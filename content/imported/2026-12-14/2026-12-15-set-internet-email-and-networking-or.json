@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "computer-awareness",
+ "topicId": "internet-email-and-networking",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ୱେବସାଇଟର ନାମକୁ IP ଠିକଣାରେ ବଦଳାଏ କେଉଁ ବ୍ୟବସ୍ଥା?",
+   "options": [
+    "HTTP",
+    "DNS",
+    "FTP",
+    "SMTP"
+   ],
+   "correct_index": 1,
+   "explanation": "DNS (Domain Name System) ଡୋମେନ ନାମକୁ IP ଠିକଣାରେ ପରିଣତ କରେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଇମେଲ ପଠାଇବା ପାଇଁ ବ୍ୟବହୃତ ପ୍ରୋଟୋକଲ କେଉଁଟି?",
+   "options": [
+    "POP3",
+    "IMAP",
+    "HTTP",
+    "SMTP"
+   ],
+   "correct_index": 3,
+   "explanation": "SMTP ଇମେଲ ପଠାଏ; POP3 ଓ IMAP ଇମେଲ ଗ୍ରହଣ ପାଇଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଇମେଲରେ BCC ରେ ଥିବା ପ୍ରାପକଙ୍କ ବିଷୟରେ କେଉଁ କଥା ଠିକ?",
+   "options": [
+    "ଅନ୍ୟ ପ୍ରାପକମାନେ ସେମାନଙ୍କ ଠିକଣା ଦେଖିପାରନ୍ତି ନାହିଁ",
+    "ସେମାନେ ଇମେଲ ପାଆନ୍ତି ନାହିଁ",
+    "ସେମାନେ କେବଳ ସଂଲଗ୍ନକ ପାଆନ୍ତି",
+    "ସେମାନଙ୍କ ଠିକଣା ସମସ୍ତେ ଦେଖନ୍ତି"
+   ],
+   "correct_index": 0,
+   "explanation": "BCC (Blind Carbon Copy) ପ୍ରାପକଙ୍କ ଠିକଣା ଅନ୍ୟମାନଙ୍କୁ ଲୁଚି ରହେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "IPv4 ଠିକଣା କେତେ ବିଟର?",
+   "options": [
+    "64 ବିଟ",
+    "128 ବିଟ",
+    "32 ବିଟ",
+    "16 ବିଟ"
+   ],
+   "correct_index": 2,
+   "explanation": "IPv4 ୩୨ ବିଟ; IPv6 ୧୨୮ ବିଟ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଗୋଟିଏ ଅଫିସ ବା ବିଲ୍ଡିଂ ଭିତରେ କମ୍ପ୍ୟୁଟରଗୁଡ଼ିକୁ ଯୋଡ଼ୁଥିବା ନେଟୱର୍କକୁ କ'ଣ କହନ୍ତି?",
+   "options": [
+    "WAN",
+    "MAN",
+    "LAN",
+    "PAN"
+   ],
+   "correct_index": 2,
+   "explanation": "LAN (Local Area Network) ଛୋଟ ଅଞ୍ଚଳ ପାଇଁ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "HTTPS ରେ 'S' ର ଅର୍ଥ କ'ଣ?",
+   "options": [
+    "Secure",
+    "Server",
+    "Site",
+    "Standard"
+   ],
+   "correct_index": 0,
+   "explanation": "HTTPS = HTTP Secure; ତଥ୍ୟ ଏନକ୍ରିପ୍ଟ ହୋଇ ଯାଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଗୋଟିଏ ନେଟୱର୍କରୁ ଅନ୍ୟ ନେଟୱର୍କକୁ ଡାଟା ପ୍ୟାକେଟ ପଠାଇବା ପାଇଁ ସର୍ବୋତ୍ତମ ପଥ କେଉଁ ଉପକରଣ ବାଛେ?",
+   "options": [
+    "ହବ",
+    "ରିପିଟର",
+    "ମୋଡେମ",
+    "ରାଉଟର"
+   ],
+   "correct_index": 3,
+   "explanation": "ରାଉଟର ବିଭିନ୍ନ ନେଟୱର୍କ ମଧ୍ୟରେ ପ୍ୟାକେଟର ପଥ ସ୍ଥିର କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସମସ୍ତ ଉପକରଣ ଏକ କେନ୍ଦ୍ରୀୟ ସୁଇଚ ବା ହବ ସହ ଯୁକ୍ତ ଥିବା ନେଟୱର୍କ ଟପୋଲୋଜି କେଉଁଟି?",
+   "options": [
+    "ବସ",
+    "ଷ୍ଟାର",
+    "ରିଙ୍ଗ",
+    "ମେଶ"
+   ],
+   "correct_index": 1,
+   "explanation": "ଷ୍ଟାର ଟପୋଲୋଜିରେ ସବୁ ନୋଡ କେନ୍ଦ୍ରୀୟ ଉପକରଣ ସହ ଯୁକ୍ତ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "URL 'https://www.example.gov.in/home' ରେ ଟପ-ଲେଭେଲ ଡୋମେନ କେଉଁଟି?",
+   "options": [
+    ".in",
+    ".gov",
+    "www",
+    "home"
+   ],
+   "correct_index": 0,
+   "explanation": "ଶେଷ ଅଂଶ .in ଟପ-ଲେଭେଲ (ଦେଶ) ଡୋମେନ; .gov ଦ୍ୱିତୀୟ ସ୍ତର।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସର୍ଭରରେ ଇମେଲ ରଖି ବିଭିନ୍ନ ଉପକରଣରୁ ସିଙ୍କ କରି ପଢ଼ିବା ପାଇଁ କେଉଁ ପ୍ରୋଟୋକଲ ଉପଯୁକ୍ତ?",
+   "options": [
+    "POP3",
+    "SMTP",
+    "IMAP",
+    "FTP"
+   ],
+   "correct_index": 2,
+   "explanation": "IMAP ମେଲ ସର୍ଭରରେ ରଖେ ଓ ସବୁ ଉପକରଣରେ ସିଙ୍କ କରେ; POP3 ସାଧାରଣତଃ ଡାଉନଲୋଡ କରି ହଟାଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଫାଇଲ ଅପଲୋଡ ଓ ଡାଉନଲୋଡ ପାଇଁ ପାରମ୍ପରିକ ପ୍ରୋଟୋକଲ କେଉଁଟି?",
+   "options": [
+    "SMTP",
+    "FTP",
+    "DNS",
+    "ARP"
+   ],
+   "correct_index": 1,
+   "explanation": "FTP (File Transfer Protocol) ଫାଇଲ ସ୍ଥାନାନ୍ତର ପାଇଁ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଡାଟା ହସ୍ତାନ୍ତର ଗତି 'Mbps' ର ପୂର୍ଣ୍ଣ ରୂପ କ'ଣ?",
+   "options": [
+    "Megabytes per second",
+    "Million bytes per signal",
+    "Megabits per signal",
+    "Megabits per second"
+   ],
+   "correct_index": 3,
+   "explanation": "ଛୋଟ b ଅର୍ଥ ବିଟ; Mbps = ମେଗାବିଟ ପ୍ରତି ସେକେଣ୍ଡ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "100 Mbps ସଂଯୋଗରେ ସର୍ବାଧିକ ଗତିରେ 500 MB (ମେଗାବାଇଟ) ଫାଇଲ ଡାଉନଲୋଡ ହେବାକୁ ପ୍ରାୟ କେତେ ସମୟ ଲାଗିବ?",
+   "options": [
+    "5 ସେକେଣ୍ଡ",
+    "50 ସେକେଣ୍ଡ",
+    "4 ସେକେଣ୍ଡ",
+    "40 ସେକେଣ୍ଡ"
+   ],
+   "correct_index": 3,
+   "explanation": "500 MB = 4000 ମେଗାବିଟ; 4000/100 = 40 ସେକେଣ୍ଡ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ୱେବ ବ୍ରାଉଜର ବ୍ୟବହାରକାରୀଙ୍କ ପସନ୍ଦ ବା ଲଗଇନ ମନେ ରଖିବା ପାଇଁ ରଖୁଥିବା ଛୋଟ ଫାଇଲକୁ କ'ଣ କହନ୍ତି?",
+   "options": [
+    "କ୍ୟାଶ ମେମୋରୀ",
+    "କୁକି",
+    "ପ୍ଲଗଇନ",
+    "ବୁକମାର୍କ"
+   ],
+   "correct_index": 1,
+   "explanation": "କୁକି ହେଉଛି ୱେବସାଇଟ ବ୍ରାଉଜରରେ ରଖୁଥିବା ଛୋଟ ତଥ୍ୟ ଫାଇଲ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଇଣ୍ଟରନେଟର ମୂଳ ପ୍ରୋଟୋକଲ ସମୂହ କେଉଁଟି?",
+   "options": [
+    "TCP/IP",
+    "HTML/CSS",
+    "USB/HDMI",
+    "JPEG/PNG"
+   ],
+   "correct_index": 0,
+   "explanation": "ଇଣ୍ଟରନେଟ TCP/IP ପ୍ରୋଟୋକଲ ସମୂହ ଉପରେ ଚାଲେ।",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "arithmetic-ability",
+ "topicId": "percentage",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A's salary is 25% more than B's. By what percent is B's salary less than A's?",
+   "options": [
+    "25%",
+    "20%",
+    "22.5%",
+    "18%"
+   ],
+   "correct_index": 1,
+   "explanation": "If B = 100, A = 125. B is 25 less than 125, and 25/125 = 20%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The price of rice rises by 20% and a family cuts its consumption by 10%. What happens to its spending on rice?",
+   "options": [
+    "It rises by 10%",
+    "It falls by 8%",
+    "It rises by 12%",
+    "It rises by 8%"
+   ],
+   "correct_index": 3,
+   "explanation": "New spending = 1.20 x 0.90 = 1.08 of the old, an 8% rise.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A town's population of 50,000 rises 10% in year 1, falls 10% in year 2 and rises 20% in year 3. What is it after three years?",
+   "options": [
+    "59,400",
+    "60,000",
+    "59,000",
+    "58,800"
+   ],
+   "correct_index": 0,
+   "explanation": "50,000 x 1.1 x 0.9 x 1.2 = 59,400.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In an election between two candidates, 20% of voters did not vote and 60 votes were invalid. The winner got 55% of the valid votes and won by 162 votes. How many voters were on the list?",
+   "options": [
+    "2,000",
+    "2,025",
+    "2,100",
+    "1,950"
+   ],
+   "correct_index": 2,
+   "explanation": "The margin is 10% of valid votes, so valid = 1,620; votes cast = 1,680 = 80% of voters, giving 2,100.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two successive discounts of 20% and 15% equal a single discount of:",
+   "options": [
+    "35%",
+    "30%",
+    "32%",
+    "33%"
+   ],
+   "correct_index": 2,
+   "explanation": "Price paid = 0.80 x 0.85 = 0.68 of the list price, so the discount is 32%.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If 40% of A equals 60% of B, and B is 20% of C, then A is what percent of C?",
+   "options": [
+    "30%",
+    "45%",
+    "24%",
+    "36%"
+   ],
+   "correct_index": 0,
+   "explanation": "A = 1.5B and B = 0.2C, so A = 0.3C = 30% of C.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A 30 kg alloy has 20% copper. How many kg of pure copper must be added to make the copper 40%?",
+   "options": [
+    "8 kg",
+    "12 kg",
+    "15 kg",
+    "10 kg"
+   ],
+   "correct_index": 3,
+   "explanation": "(6 + x)/(30 + x) = 0.4 gives 0.6x = 6, so x = 10 kg.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fresh grapes are 80% water and raisins made from them are 20% water. How many kg of raisins come from 100 kg of grapes?",
+   "options": [
+    "20 kg",
+    "25 kg",
+    "40 kg",
+    "30 kg"
+   ],
+   "correct_index": 1,
+   "explanation": "Dry matter = 20 kg, which is 80% of the raisins, so raisins = 25 kg.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A's income is 20% more than B's, and B's income is 25% less than C's. A's income is what percent of C's?",
+   "options": [
+    "90%",
+    "95%",
+    "85%",
+    "100%"
+   ],
+   "correct_index": 0,
+   "explanation": "A = 1.2 x 0.75 C = 0.9 C.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A man spends 75% of his income. His income rises 20% and his spending rises 10%. By what percent do his savings rise?",
+   "options": [
+    "40%",
+    "30%",
+    "50%",
+    "10%"
+   ],
+   "correct_index": 2,
+   "explanation": "Income 100 -> 120, spending 75 -> 82.5, savings 25 -> 37.5: a 50% rise.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two numbers are 20% and 50% more than a third number. The first is what percent of the second?",
+   "options": [
+    "75%",
+    "80%",
+    "70%",
+    "60%"
+   ],
+   "correct_index": 1,
+   "explanation": "120/150 = 80%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A 25% cut in the price of sugar lets a buyer get 2 kg more for Rs 240. What was the original price per kg?",
+   "options": [
+    "Rs 30",
+    "Rs 36",
+    "Rs 45",
+    "Rs 40"
+   ],
+   "correct_index": 3,
+   "explanation": "240/(0.75p) - 240/p = 80/p = 2, so p = Rs 40.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A student needs 36% to pass. She scores 190 and fails by 26 marks. What are the maximum marks?",
+   "options": [
+    "550",
+    "650",
+    "720",
+    "600"
+   ],
+   "correct_index": 3,
+   "explanation": "Pass mark = 216 = 36% of the maximum, so maximum = 600.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The radius of a circle is increased by 10%. By what percent does its area increase?",
+   "options": [
+    "20%",
+    "21%",
+    "10%",
+    "11%"
+   ],
+   "correct_index": 1,
+   "explanation": "Area varies as r squared: 1.1 x 1.1 = 1.21, a 21% rise.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A number is increased by 25% and the result is decreased by 20%. Then the result is increased by 10%. The final number is what percent of the original?",
+   "options": [
+    "110%",
+    "115%",
+    "105%",
+    "100%"
+   ],
+   "correct_index": 0,
+   "explanation": "1.25 x 0.80 x 1.10 = 1.10, i.e. 110%.",
+   "difficulty": "medium"
+  }
+ ]
+}

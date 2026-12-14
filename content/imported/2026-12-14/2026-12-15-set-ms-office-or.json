@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "computer-awareness",
+ "topicId": "ms-office",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "MS Wordରେ ବାଛିଥିବା ଲେଖାକୁ ମୋଟା (Bold) କରିବାର ସର୍ଟକଟ କ'ଣ?",
+   "options": [
+    "Ctrl + O",
+    "Ctrl + B",
+    "Ctrl + D",
+    "Ctrl + L"
+   ],
+   "correct_index": 1,
+   "explanation": "Ctrl + B ଲେଖାକୁ Bold କରେ; Ctrl + O ଫାଇଲ ଖୋଲେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "MS Excelରେ A1 ରୁ A10 ପର୍ଯ୍ୟନ୍ତ ସଂଖ୍ୟାର ହାରାହାରି ପାଇଁ ଠିକ ସୂତ୍ର କେଉଁଟି?",
+   "options": [
+    "=AVG(A1-A10)",
+    "=MEAN(A1:A10)",
+    "=SUM(A1:A10)/A10",
+    "=AVERAGE(A1:A10)"
+   ],
+   "correct_index": 3,
+   "explanation": "Excelରେ ହାରାହାରି ପାଇଁ AVERAGE ଫଙ୍କସନ ଓ ପରିସର ପାଇଁ କୋଲନ (:) ବ୍ୟବହାର ହୁଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Excelରେ ସୂତ୍ର କପି କଲେ ବି ସେଲ ଠିକଣା ବଦଳିବ ନାହିଁ, ଏଥିପାଇଁ କେଉଁ ଲେଖା ଠିକ?",
+   "options": [
+    "$B$2",
+    "B2",
+    "#B#2",
+    "&B&2"
+   ],
+   "correct_index": 0,
+   "explanation": "$ ଚିହ୍ନ ସ୍ତମ୍ଭ ଓ ଧାଡ଼ି ଦୁହିଁକୁ ସ୍ଥିର (absolute) କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "MS Wordରେ ଗୋଟିଏ ଶବ୍ଦକୁ ପୂରା ଡକ୍ୟୁମେଣ୍ଟରେ ଅନ୍ୟ ଶବ୍ଦରେ ବଦଳାଇବା ପାଇଁ କେଉଁ ସର୍ଟକଟ?",
+   "options": [
+    "Ctrl + F",
+    "Ctrl + R",
+    "Ctrl + H",
+    "Ctrl + G"
+   ],
+   "correct_index": 2,
+   "explanation": "Ctrl + H Find and Replace ଖୋଲେ; Ctrl + F କେବଳ ଖୋଜେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "PowerPointରେ ପ୍ରଥମ ସ୍ଲାଇଡରୁ ସ୍ଲାଇଡ ସୋ ଆରମ୍ଭ କରିବାର କି କ'ଣ?",
+   "options": [
+    "F7",
+    "F2",
+    "F5",
+    "F12"
+   ],
+   "correct_index": 2,
+   "explanation": "F5 ପ୍ରଥମରୁ ସ୍ଲାଇଡ ସୋ ଆରମ୍ଭ କରେ; Shift + F5 ବର୍ତ୍ତମାନ ସ୍ଲାଇଡରୁ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Excelରେ =IF(B2>=40,\"Pass\",\"Fail\") ସୂତ୍ରରେ B2 = 40 ହେଲେ ଫଳ କ'ଣ?",
+   "options": [
+    "Pass",
+    "Fail",
+    "40",
+    "ତ୍ରୁଟି (Error)"
+   ],
+   "correct_index": 0,
+   "explanation": ">= ଅର୍ଥ ସମାନ ବା ବଡ଼; 40 >= 40 ସତ୍ୟ, ତେଣୁ Pass।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Excelରେ =COUNT(A1:A6) କ'ଣ ଗଣେ, ଯଦି ସେଲଗୁଡ଼ିକରେ 5, 'କ', 7, ଖାଲି, 0, 'ଖ' ଅଛି?",
+   "options": [
+    "4",
+    "6",
+    "2",
+    "3"
+   ],
+   "correct_index": 3,
+   "explanation": "COUNT କେବଳ ସଂଖ୍ୟା ଥିବା ସେଲ ଗଣେ: 5, 7 ଓ 0 = 3।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "MS Wordରେ ନୂଆ ପୃଷ୍ଠା ଆରମ୍ଭ କରିବା ପାଇଁ (Page Break) କେଉଁ ସର୍ଟକଟ?",
+   "options": [
+    "Shift + Enter",
+    "Ctrl + Enter",
+    "Alt + Enter",
+    "Ctrl + Space"
+   ],
+   "correct_index": 1,
+   "explanation": "Ctrl + Enter ପେଜ ବ୍ରେକ ଦିଏ; Shift + Enter କେବଳ ଲାଇନ ବ୍ରେକ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Excel ୱର୍କସିଟରେ ସ୍ତମ୍ଭକୁ କିପରି ଚିହ୍ନଟ କରାଯାଏ?",
+   "options": [
+    "ଅକ୍ଷର (A, B, C...)",
+    "ସଂଖ୍ୟା (1, 2, 3...)",
+    "ରୋମାନ ସଂଖ୍ୟା",
+    "ରଙ୍ଗ"
+   ],
+   "correct_index": 0,
+   "explanation": "ସ୍ତମ୍ଭ ଅକ୍ଷରରେ ଓ ଧାଡ଼ି ସଂଖ୍ୟାରେ ଚିହ୍ନିତ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Excelରେ =VLOOKUP(101, A2:C50, 3, FALSE) କ'ଣ ଫେରାଏ?",
+   "options": [
+    "A ସ୍ତମ୍ଭର ତୃତୀୟ ମୂଲ୍ୟ",
+    "101 ର ତିନି ଗୁଣ",
+    "101 ଥିବା ଧାଡ଼ିର ତୃତୀୟ ସ୍ତମ୍ଭର ମୂଲ୍ୟ",
+    "101 କେତେ ଥର ଅଛି"
+   ],
+   "correct_index": 2,
+   "explanation": "VLOOKUP ପ୍ରଥମ ସ୍ତମ୍ଭରେ 101 ଖୋଜି ସେହି ଧାଡ଼ିର ୩ୟ ସ୍ତମ୍ଭ ଦିଏ; FALSE ଅର୍ଥ ଠିକ ମେଳ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "MS Wordରେ Mail Merge କାହିଁକି ବ୍ୟବହାର ହୁଏ?",
+   "options": [
+    "ଦୁଇ ଫାଇଲ ମିଶାଇବା",
+    "ଗୋଟିଏ ଚିଠିକୁ ଅନେକ ଠିକଣାକୁ ଅଲଗା ନାମ ସହ ତିଆରି କରିବା",
+    "ଇମେଲ ଡିଲିଟ କରିବା",
+    "ବନାନ ଯାଞ୍ଚ"
+   ],
+   "correct_index": 1,
+   "explanation": "Mail Merge ଏକ ତାଲିକାରୁ ନାମ ଓ ଠିକଣା ନେଇ ପ୍ରତି ଜଣଙ୍କ ପାଇଁ ଅଲଗା ଚିଠି ତିଆରି କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Excelରେ ସେଲ C1ରେ =A1*B1 ଅଛି। ଏହାକୁ C2କୁ କପି କଲେ ସୂତ୍ର କ'ଣ ହେବ?",
+   "options": [
+    "=A1*B1",
+    "=A2*B1",
+    "=B1*C1",
+    "=A2*B2"
+   ],
+   "correct_index": 3,
+   "explanation": "ସାପେକ୍ଷ (relative) ଠିକଣା ଗୋଟିଏ ଧାଡ଼ି ତଳକୁ ଗଲେ ୧ ବଢ଼େ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "PowerPointରେ ସବୁ ସ୍ଲାଇଡରେ ସମାନ ଲୋଗୋ ରଖିବା ପାଇଁ କେଉଁଠି ବଦଳାଇବା ଉଚିତ?",
+   "options": [
+    "Slide Sorter",
+    "Notes Page",
+    "Reading View",
+    "Slide Master"
+   ],
+   "correct_index": 3,
+   "explanation": "Slide Masterରେ କରିଥିବା ପରିବର୍ତ୍ତନ ସବୁ ସ୍ଲାଇଡରେ ଦେଖାଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "MS Wordର ଡିଫଲ୍ଟ ଫାଇଲ ଏକ୍ସଟେନସନ (Word 2007 ପରଠାରୁ) କ'ଣ?",
+   "options": [
+    ".doc",
+    ".docx",
+    ".txt",
+    ".xlsx"
+   ],
+   "correct_index": 1,
+   "explanation": "Word 2007 ପରଠାରୁ .docx ଡିଫଲ୍ଟ; .xlsx Excelର।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Excelରେ =ROUND(12.456, 1) ର ଫଳ କ'ଣ?",
+   "options": [
+    "12.5",
+    "12.4",
+    "12.46",
+    "13"
+   ],
+   "correct_index": 0,
+   "explanation": "ଗୋଟିଏ ଦଶମିକ ସ୍ଥାନକୁ ଗୋଲ: 12.456 → 12.5।",
+   "difficulty": "medium"
+  }
+ ]
+}

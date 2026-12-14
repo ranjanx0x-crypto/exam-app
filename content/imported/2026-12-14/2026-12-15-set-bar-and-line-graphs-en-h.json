@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "data-interpretation",
+ "topicId": "bar-and-line-graphs",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A bar graph shows a shop's sales (in Rs lakh): 2020: 40, 2021: 50, 2022: 45, 2023: 60. By what percent did sales rise from 2022 to 2023?",
+   "options": [
+    "15%",
+    "33.33%",
+    "25%",
+    "30%"
+   ],
+   "correct_index": 1,
+   "explanation": "(60 - 45)/45 = 1/3 = 33.33%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bars show students in five classes: 42, 38, 45, 35, 40. What is the average?",
+   "options": [
+    "41",
+    "39",
+    "42",
+    "40"
+   ],
+   "correct_index": 3,
+   "explanation": "Total 200 / 5 = 40.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A line graph of a firm's profit (Rs crore): 2019: 12, 2020: 9, 2021: 15, 2022: 18. In which year was the percentage change over the previous year the largest?",
+   "options": [
+    "2021",
+    "2020",
+    "2022",
+    "2019"
+   ],
+   "correct_index": 0,
+   "explanation": "2020: -25%, 2021: +66.7%, 2022: +20%. The largest change is in 2021.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Production (thousand tonnes) of two plants: Plant A 2022: 80, 2023: 96; Plant B 2022: 120, 2023: 132. What is the combined percentage growth?",
+   "options": [
+    "15%",
+    "12%",
+    "14%",
+    "16%"
+   ],
+   "correct_index": 2,
+   "explanation": "Total 200 -> 228, a rise of 28/200 = 14%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bars show exports (Rs crore) of a state: 2021: 250, 2022: 300, 2023: 360. If the same growth rate continues, what will 2024 exports be?",
+   "options": [
+    "420",
+    "400",
+    "432",
+    "450"
+   ],
+   "correct_index": 2,
+   "explanation": "Growth is 20% a year: 360 x 1.2 = 432.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A line graph shows a city's rainfall (mm): June 180, July 320, August 280, September 220. What share of the four-month total fell in July?",
+   "options": [
+    "32%",
+    "30%",
+    "28%",
+    "35%"
+   ],
+   "correct_index": 0,
+   "explanation": "Total = 1,000 mm; 320/1,000 = 32%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A bar graph: income and expenditure (Rs lakh) of a company. 2022: income 150, expenditure 120; 2023: income 180, expenditure 150. Profit % on expenditure in 2023 is lower than 2022 by how many percentage points?",
+   "options": [
+    "3",
+    "8",
+    "10",
+    "5"
+   ],
+   "correct_index": 3,
+   "explanation": "2022: 30/120 = 25%; 2023: 30/150 = 20%. Lower by 5 points.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Sales of three products (units): P 300, Q 450, R 250. If the bar for Q is 9 cm tall, how tall is the bar for R on the same scale?",
+   "options": [
+    "4.5 cm",
+    "5 cm",
+    "6 cm",
+    "5.5 cm"
+   ],
+   "correct_index": 1,
+   "explanation": "Scale: 450 units = 9 cm, so 50 units per cm; 250 units = 5 cm.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A line graph of a share price: Mon 200, Tue 210, Wed 189, Thu 207.9. What is the percent change from Tue to Thu?",
+   "options": [
+    "-1%",
+    "+1%",
+    "-2%",
+    "0%"
+   ],
+   "correct_index": 0,
+   "explanation": "Wed is 10% below Tue (189) and Thu is 10% above Wed (207.9). 207.9/210 = 0.99: a 1% fall.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bars: boys and girls in a school by year. 2022: boys 400, girls 350; 2023: boys 420, girls 420. By what percent did the number of girls rise?",
+   "options": [
+    "15%",
+    "70%",
+    "20%",
+    "17.5%"
+   ],
+   "correct_index": 2,
+   "explanation": "(420 - 350)/350 = 70/350 = 20%.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A firm's revenue (Rs crore) 2020: 50, 2021: 60, 2022: 66, 2023: 79.2. In how many years did revenue grow by exactly 20%?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "0"
+   ],
+   "correct_index": 1,
+   "explanation": "2021: +20%; 2022: +10%; 2023: 66 x 1.2 = 79.2, +20%. Two years.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Car sales over three years: Dealer X sold 120, 150 and 180; Dealer Y sold 160, 160 and 170. In total, Y sold about what percent more cars than X?",
+   "options": [
+    "10%",
+    "8.2%",
+    "9.5%",
+    "8.9%"
+   ],
+   "correct_index": 3,
+   "explanation": "X sold 450 and Y sold 490. 40/450 = 8.9%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A line graph shows the ratio of exports to imports of a country: 2021: 0.8, 2022: 1.1, 2023: 0.9. In which years were exports more than imports?",
+   "options": [
+    "2022 and 2023",
+    "2021 and 2022",
+    "All three",
+    "Only 2022"
+   ],
+   "correct_index": 3,
+   "explanation": "Exports exceed imports only when the ratio is above 1, which happens only in 2022.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bars: a farmer's wheat yield (quintals) for four years: 24, 30, 27, 33. What is the percentage rise from the lowest to the highest year?",
+   "options": [
+    "33%",
+    "37.5%",
+    "27.5%",
+    "40%"
+   ],
+   "correct_index": 1,
+   "explanation": "(33 - 24)/24 = 9/24 = 37.5%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A bar graph shows a company's expenses (Rs lakh): salary 45, rent 15, raw material 60, others 30. What is the central angle for raw material in a pie chart of the same data?",
+   "options": [
+    "144 degrees",
+    "120 degrees",
+    "150 degrees",
+    "160 degrees"
+   ],
+   "correct_index": 0,
+   "explanation": "Total = 150; 60/150 x 360 = 144 degrees.",
+   "difficulty": "medium"
+  }
+ ]
+}

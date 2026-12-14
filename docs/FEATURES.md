@@ -16,7 +16,7 @@ Legend: ✅ done and tested · 🟡 partial · ⏳ pending · ⛔ blocked on use
 | 8 | Question banks | 🟡 schema + validation + premium gating done. No content yet: needs admin dashboard (M11) or AI pipeline (M10) |
 | 9 | Quizzes and mock tests | 🟡 practice quiz done (instant feedback, explanations, skip, review, saved history). Timed mock tests with server grading ⛔ Blaze (Cloud Functions) |
 | 10 | AI content engine | ⏳ needs LLM API key in Secret Manager (user) |
-| 11 | Admin dashboard (Flutter Web) | 🟡 built + deployed to https://exam-app-dev-7c0de.web.app: admin-claim gate, exams (categories, EN/OR names, publish), subjects, topics, question-set editor with validation, JSON import. Not yet used by a real admin (no admin account granted yet). Audit log ⏳ |
+| 11 | Admin dashboard (Flutter Web) | 🟡 built + deployed to https://exam-app-dev-7c0de.web.app: admin-claim gate, exams (categories, EN/OR names, publish), subjects, topics, question-set editor with validation, JSON import. Owner account is admin (dev); sign-in + gate verified live. Audit log ⏳ |
 | 12 | Subscriptions and ads | ⏳ ⛔ Play Console + AdMob accounts (user) |
 | 13 | Security testing | ⏳ |
 | 14 | Integration testing | ⏳ |

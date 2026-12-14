@@ -17,7 +17,9 @@
 ### Verified
 - core: `dart analyze` clean, 16/16 tests. app: analyze clean, 41/41 tests. admin: analyze clean, 6/6 tests.
 - Rules on emulator: 44/44. Rules + hosting deployed to exam-app-dev-7c0de.
-- Not verified: anything against the live backend by a real user (Auth has 0 users).
+- Live check: owner signed in to the hosted admin site, admin claim granted with tools/set-admin.mjs, exam list loads.
+- Fix: admin app now fetches a fresh ID token on load and on Refresh, so new claims apply immediately.
+- Not verified: app sign-in on the phone against the backend.
 
 ## 0.3.1 — 2026-12-14
 - App renamed **Pariksha Sathi** (title + Android label). Owner decisions recorded in `docs/DECISIONS.md`

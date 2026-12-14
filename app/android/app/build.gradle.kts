@@ -29,10 +29,21 @@ android {
         versionName = flutter.versionName
     }
 
+    signingConfigs {
+        // Shared DEV-ONLY key, committed on purpose so every machine and CI run
+        // produces the same SHA-1 (registered in the exam-app-dev Firebase project,
+        // needed for Google sign-in). Never use it for Play uploads.
+        getByName("debug") {
+            storeFile = rootProject.file("dev-debug.keystore")
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+        }
+    }
+
     buildTypes {
         release {
-            // TODO: Add your own signing config for the release build.
-            // Signing with the debug keys for now, so `flutter run --release` works.
+            // Real upload key is added in milestone 15 (from key.properties / CI secrets).
             signingConfig = signingConfigs.getByName("debug")
         }
     }

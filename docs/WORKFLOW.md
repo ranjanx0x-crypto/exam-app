@@ -41,4 +41,12 @@ Stop the Codespace when done (Codespaces menu -> Stop) to save hours; it also au
 You create Firebase projects in the Firebase console yourself. Web config values (apiKey, appId, projectId,
 messagingSenderId) are not secret, but keep them out of git anyway:
 - Codespace: put them in `app/env/firebase.json` (gitignored), format in `app/env/firebase.example.json`.
-- CI: add repository secret `FIREBASE_ENV_JSON` containing the same JSON.
+- CI: add repository secret `FIREBASE_ENV_JSON` containing the same JSON (including `GOOGLE_SERVER_CLIENT_ID`).
+
+## Rules tests
+
+```
+cd firebase/rules-test
+npm install
+npm run test:emu      # needs Java 21+ and firebase-tools
+```

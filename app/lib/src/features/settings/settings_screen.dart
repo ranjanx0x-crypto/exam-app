@@ -6,6 +6,7 @@ import 'package:package_info_plus/package_info_plus.dart';
 import '../../core/router/app_router.dart';
 import '../../core/settings/settings_controller.dart';
 import '../../l10n/app_localizations.dart';
+import '../auth/auth_providers.dart';
 
 class SettingsScreen extends ConsumerWidget {
   const SettingsScreen({super.key});
@@ -16,11 +17,48 @@ class SettingsScreen extends ConsumerWidget {
     final settings = ref.watch(settingsControllerProvider);
     final controller = ref.read(settingsControllerProvider.notifier);
     const locales = AppLocalizations.supportedLocales;
+    final user = ref.watch(authStateProvider).value;
 
     return Scaffold(
       appBar: AppBar(title: Text(l10n.settingsTitle)),
       body: ListView(
         children: [
+          if (user != null) ...[
+            ListTile(
+              key: const Key('settings.account'),
+              leading: const Icon(Icons.account_circle_outlined),
+              title: Text(user.displayName ?? ''),
+              subtitle: Text(user.email ?? ''),
+            ),
+            ListTile(
+              key: const Key('settings.signOut'),
+              leading: const Icon(Icons.logout),
+              title: Text(l10n.signOut),
+              onTap: () async {
+                final ok = await showDialog<bool>(
+                  context: context,
+                  builder: (c) => AlertDialog(
+                    title: Text(l10n.signOutConfirmTitle),
+                    actions: [
+                      TextButton(
+                        onPressed: () => Navigator.pop(c, false),
+                        child: Text(l10n.cancel),
+                      ),
+                      FilledButton(
+                        key: const Key('settings.signOutConfirm'),
+                        onPressed: () => Navigator.pop(c, true),
+                        child: Text(l10n.signOut),
+                      ),
+                    ],
+                  ),
+                );
+                if (ok == true) {
+                  await ref.read(authRepositoryProvider).signOut();
+                }
+              },
+            ),
+            const Divider(),
+          ],
           ListTile(title: Text(l10n.settingsTheme)),
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 16),

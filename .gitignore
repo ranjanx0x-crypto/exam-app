@@ -5,6 +5,7 @@ app/env/*.json
 **/GoogleService-Info.plist
 *.jks
 *.keystore
+!app/android/dev-debug.keystore
 key.properties
 functions/.env*
 .firebaserc.local
@@ -17,3 +18,5 @@ build/
 .idea/
 *.iml
 .DS_Store
+firebase/rules-test/package-lock.json
+*.log

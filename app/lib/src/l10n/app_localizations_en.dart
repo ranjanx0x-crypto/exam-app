@@ -79,4 +79,39 @@ class AppLocalizationsEn extends AppLocalizations {
   String aboutVersion(String version) {
     return 'Version $version';
   }
+
+  @override
+  String homeWelcomeName(String name) {
+    return 'Welcome, $name';
+  }
+
+  @override
+  String get signInSubtitle => 'Sign in to save your progress across devices.';
+
+  @override
+  String get signInWithGoogle => 'Continue with Google';
+
+  @override
+  String get signInBackendUnavailable =>
+      'Sign-in is unavailable because this build has no server configuration.';
+
+  @override
+  String get signInGoogleNotConfigured =>
+      'Google sign-in is not set up in this build.';
+
+  @override
+  String get signInNetworkError =>
+      'No internet connection. Check your connection and try again.';
+
+  @override
+  String get signInFailed => 'Sign-in failed. Please try again.';
+
+  @override
+  String get signOut => 'Sign out';
+
+  @override
+  String get signOutConfirmTitle => 'Sign out of this device?';
+
+  @override
+  String get cancel => 'Cancel';
 }

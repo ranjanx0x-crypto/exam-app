@@ -1,47 +1,127 @@
 import 'package:exam_app/src/app.dart';
 import 'package:exam_app/src/bootstrap/backend_status.dart';
 import 'package:exam_app/src/core/settings/settings_repository.dart';
-import 'package:material_ui/material_ui.dart';
+import 'package:exam_app/src/features/auth/auth_providers.dart';
+import 'package:exam_app/src/features/auth/data/auth_repository.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-Future<void> pumpApp(WidgetTester tester, BackendStatus status) async {
+import 'helpers/fakes.dart';
+
+Future<(FakeAuthRepository, FakeUserProfileRepository)> pumpApp(
+  WidgetTester tester, {
+  BackendStatus status = const BackendReady('p'),
+  AuthUser? signedIn,
+}) async {
   SharedPreferences.setMockInitialValues({});
   final prefs = await SharedPreferences.getInstance();
+  final auth = FakeAuthRepository(initial: signedIn);
+  final profiles = FakeUserProfileRepository();
   await tester.pumpWidget(
     ProviderScope(
       overrides: [
         sharedPreferencesProvider.overrideWithValue(prefs),
         backendStatusProvider.overrideWithValue(status),
+        authRepositoryProvider.overrideWithValue(
+          status is BackendReady ? auth : const UnavailableAuthRepository(),
+        ),
+        userProfileRepositoryProvider.overrideWithValue(profiles),
       ],
       child: const ExamApp(),
     ),
   );
   await tester.pumpAndSettle();
+  return (auth, profiles);
 }
 
+const asha = AuthUser(
+  uid: 'u1',
+  displayName: 'Asha',
+  email: 'asha@example.com',
+);
+
 void main() {
-  testWidgets('not configured: banner shown, status screen lists keys', (
+  testWidgets('signed out: lands on sign-in screen', (tester) async {
+    await pumpApp(tester);
+    expect(find.byKey(const Key('signIn.google')), findsOneWidget);
+    expect(find.byKey(const Key('signIn.offlineBanner')), findsNothing);
+  });
+
+  testWidgets('not configured: banner, sign-in explains, status lists keys', (
     tester,
   ) async {
-    await pumpApp(tester, const BackendNotConfigured(['FIREBASE_API_KEY']));
+    await pumpApp(
+      tester,
+      status: const BackendNotConfigured(['FIREBASE_API_KEY']),
+    );
+    expect(find.byKey(const Key('signIn.offlineBanner')), findsOneWidget);
 
-    expect(find.text('Welcome'), findsOneWidget);
-    expect(find.byKey(const Key('home.offlineBanner')), findsOneWidget);
+    await tester.ensureVisible(find.byKey(const Key('signIn.google')));
+    await tester.tap(find.byKey(const Key('signIn.google')));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('no server configuration'), findsWidgets);
 
     await tester.tap(find.text('Server connection'));
     await tester.pumpAndSettle();
     expect(find.text('- FIREBASE_API_KEY'), findsOneWidget);
   });
 
-  testWidgets('ready: no offline banner', (tester) async {
-    await pumpApp(tester, const BackendReady('demo-proj'));
-    expect(find.byKey(const Key('home.offlineBanner')), findsNothing);
+  testWidgets('sign-in success: profile saved, home greets user', (
+    tester,
+  ) async {
+    final (_, profiles) = await pumpApp(tester);
+    await tester.tap(find.byKey(const Key('signIn.google')));
+    await tester.pumpAndSettle();
+
+    expect(profiles.saved, {'u1': 'en'});
+    expect(find.text('Welcome, Asha'), findsOneWidget);
+  });
+
+  testWidgets('cancelled sign-in shows no error', (tester) async {
+    final (auth, _) = await pumpApp(tester);
+    auth.onSignIn = () => throw const AuthFailure(AuthFailureReason.cancelled);
+    await tester.tap(find.byKey(const Key('signIn.google')));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('signIn.error')), findsNothing);
+    expect(find.byKey(const Key('signIn.google')), findsOneWidget);
+  });
+
+  testWidgets('network failure shows message', (tester) async {
+    final (auth, _) = await pumpApp(tester);
+    auth.onSignIn = () => throw const AuthFailure(AuthFailureReason.network);
+    await tester.tap(find.byKey(const Key('signIn.google')));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('No internet'), findsOneWidget);
+  });
+
+  testWidgets('profile write failure signs the user back out', (tester) async {
+    final (auth, profiles) = await pumpApp(tester);
+    profiles.failWith = Exception('permission-denied');
+    await tester.tap(find.byKey(const Key('signIn.google')));
+    await tester.pumpAndSettle();
+    expect(auth.signOutCalls, 1);
+    expect(find.byKey(const Key('signIn.error')), findsOneWidget);
+  });
+
+  testWidgets('sign out from settings returns to sign-in', (tester) async {
+    await pumpApp(tester, signedIn: asha);
+    expect(find.text('Welcome, Asha'), findsOneWidget);
+
+    await tester.tap(find.byKey(const Key('home.settings')));
+    await tester.pumpAndSettle();
+    expect(find.text('asha@example.com'), findsOneWidget);
+    await tester.tap(find.byKey(const Key('settings.signOut')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('settings.signOutConfirm')));
+    await tester.pumpAndSettle();
+
+    expect(find.byKey(const Key('signIn.google')), findsOneWidget);
   });
 
   testWidgets('theme choice in settings changes the app theme', (tester) async {
-    await pumpApp(tester, const BackendReady('p'));
+    await pumpApp(tester, signedIn: asha);
 
     await tester.tap(find.byKey(const Key('home.settings')));
     await tester.pumpAndSettle();

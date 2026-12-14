@@ -44,6 +44,11 @@ Future<BackendStatus> initBackend(
   }
 }
 
+/// Build-time Firebase settings. Overridden in `main()`.
+final firebaseEnvProvider = Provider<FirebaseEnv>(
+  (ref) => FirebaseEnv.fromEnvironment(),
+);
+
 /// Overridden in `main()` with the real startup result.
 final backendStatusProvider = Provider<BackendStatus>(
   (ref) => throw UnimplementedError('backendStatusProvider not overridden'),

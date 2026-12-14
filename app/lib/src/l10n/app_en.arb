@@ -24,5 +24,16 @@
   "@backendErrorDetail": { "placeholders": { "error": { "type": "String" } } },
   "offlineBanner": "Offline mode: server not configured",
   "aboutVersion": "Version {version}",
-  "@aboutVersion": { "placeholders": { "version": { "type": "String" } } }
+  "@aboutVersion": { "placeholders": { "version": { "type": "String" } } },
+  "homeWelcomeName": "Welcome, {name}",
+  "@homeWelcomeName": { "placeholders": { "name": { "type": "String" } } },
+  "signInSubtitle": "Sign in to save your progress across devices.",
+  "signInWithGoogle": "Continue with Google",
+  "signInBackendUnavailable": "Sign-in is unavailable because this build has no server configuration.",
+  "signInGoogleNotConfigured": "Google sign-in is not set up in this build.",
+  "signInNetworkError": "No internet connection. Check your connection and try again.",
+  "signInFailed": "Sign-in failed. Please try again.",
+  "signOut": "Sign out",
+  "signOutConfirmTitle": "Sign out of this device?",
+  "cancel": "Cancel"
 }

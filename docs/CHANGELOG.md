@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.2.0 — 2026-12-14 — Milestone 4: authentication (+ part of 5)
+
+### Added
+- Firestore database `(default)` in `asia-south1` (Mumbai), Standard edition, production mode.
+- Google sign-in provider enabled (public name "Exam Prep (dev)").
+- Shared dev signing key `app/android/dev-debug.keystore` (DEV ONLY); its SHA-1/SHA-256 registered in Firebase so Google sign-in works on any machine/CI build.
+- App: `AuthRepository` (Firebase + honest "unavailable" variant), Google sign-in via `google_sign_in` 7 + Firebase Auth,
+  sign-in screen, router guard (signed-out users only reach sign-in and settings), account + sign-out in settings,
+  `users/{uid}` profile created/updated on sign-in (user signed back out if that write fails).
+- New build define `GOOGLE_SERVER_CLIENT_ID`.
+- Firestore rules for `users/{uid}`: owner-only read, strict field whitelist, server timestamps, no client delete, no role/premium fields. Deployed to dev.
+- Rules tests (`firebase/rules-test`, Node test runner + emulator) and a CI job for them.
+
+### Verified
+- `flutter analyze`: no issues. `flutter test`: 26/26 passed.
+- Rules tests on Firestore emulator: 15/15 passed.
+- `firebase deploy --only firestore` to exam-app-dev-7c0de: success.
+- Not yet verified: Google sign-in on a real phone (needs the `FIREBASE_ENV_JSON` GitHub secret, then install the CI APK).
+
 ## 0.1.1 — 2026-12-14 — Firebase dev project
 
 ### Added

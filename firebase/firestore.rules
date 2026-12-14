@@ -1,10 +1,54 @@
 rules_version = '2';
 
-// Milestone 3 baseline: everything locked.
-// Real per-collection rules (see docs/ARCHITECTURE.md section 2) arrive with milestone 5,
-// together with emulator-based rule tests.
+// Default: deny. Each collection is opened explicitly and covered by
+// firebase/rules-test. Collections planned in docs/ARCHITECTURE.md stay
+// locked until their milestone adds rules and tests.
 service cloud.firestore {
   match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    function shortString(v, max) {
+      return v is string && v.size() <= max;
+    }
+
+    // users/{uid}: profile written by the app on sign-in.
+    // Roles are NOT stored here; they are Auth custom claims.
+    match /users/{uid} {
+      allow read: if isOwner(uid);
+
+      allow create: if isOwner(uid)
+        && request.resource.data.keys().hasOnly(
+             ['displayName', 'email', 'photoUrl', 'language', 'createdAt', 'updatedAt'])
+        && request.resource.data.keys().hasAll(['createdAt', 'updatedAt'])
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.updatedAt == request.time
+        && validProfileFields(request.resource.data);
+
+      allow update: if isOwner(uid)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(
+             ['displayName', 'email', 'photoUrl', 'language', 'updatedAt'])
+        && request.resource.data.updatedAt == request.time
+        && validProfileFields(request.resource.data);
+
+      // Account deletion goes through a Cloud Function (milestone 13),
+      // which also removes attempts and entitlements.
+      allow delete: if false;
+    }
+
+    function validProfileFields(d) {
+      return (!('displayName' in d) || shortString(d.displayName, 100))
+        && (!('email' in d) || shortString(d.email, 254))
+        && (!('photoUrl' in d) || shortString(d.photoUrl, 2048))
+        && (!('language' in d) || (d.language is string && d.language.matches('^[a-z]{2,3}$')));
+    }
+
     match /{document=**} {
       allow read, write: if false;
     }

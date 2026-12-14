@@ -12,6 +12,7 @@ class FirebaseEnv {
     required this.projectId,
     required this.messagingSenderId,
     this.storageBucket = '',
+    this.googleServerClientId = '',
   });
 
   /// Reads the compile-time defines.
@@ -21,6 +22,7 @@ class FirebaseEnv {
     projectId: String.fromEnvironment('FIREBASE_PROJECT_ID'),
     messagingSenderId: String.fromEnvironment('FIREBASE_MESSAGING_SENDER_ID'),
     storageBucket: String.fromEnvironment('FIREBASE_STORAGE_BUCKET'),
+    googleServerClientId: String.fromEnvironment('GOOGLE_SERVER_CLIENT_ID'),
   );
 
   /// Builds from a map (same keys as `env/firebase.example.json`).
@@ -30,6 +32,7 @@ class FirebaseEnv {
     projectId: map[keyProjectId]?.trim() ?? '',
     messagingSenderId: map[keyMessagingSenderId]?.trim() ?? '',
     storageBucket: map[keyStorageBucket]?.trim() ?? '',
+    googleServerClientId: map[keyGoogleServerClientId]?.trim() ?? '',
   );
 
   static const keyApiKey = 'FIREBASE_API_KEY';
@@ -38,6 +41,10 @@ class FirebaseEnv {
   static const keyMessagingSenderId = 'FIREBASE_MESSAGING_SENDER_ID';
   static const keyStorageBucket = 'FIREBASE_STORAGE_BUCKET';
 
+  /// OAuth "web" client ID; Android Google sign-in needs it to get an ID token.
+  static const keyGoogleServerClientId = 'GOOGLE_SERVER_CLIENT_ID';
+
+  final String googleServerClientId;
   final String apiKey;
   final String appId;
   final String projectId;

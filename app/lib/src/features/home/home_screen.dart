@@ -1,10 +1,10 @@
-import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 
-import '../../bootstrap/backend_status.dart';
 import '../../core/router/app_router.dart';
 import '../../l10n/app_localizations.dart';
+import '../auth/auth_providers.dart';
 
 class HomeScreen extends ConsumerWidget {
   const HomeScreen({super.key});
@@ -12,7 +12,7 @@ class HomeScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
-    final status = ref.watch(backendStatusProvider);
+    final name = ref.watch(authStateProvider).value?.displayName ?? '';
 
     return Scaffold(
       appBar: AppBar(
@@ -29,21 +29,9 @@ class HomeScreen extends ConsumerWidget {
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
-          if (status is! BackendReady)
-            MaterialBanner(
-              key: const Key('home.offlineBanner'),
-              content: Text(l10n.offlineBanner),
-              leading: const Icon(Icons.cloud_off_outlined),
-              actions: [
-                TextButton(
-                  onPressed: () => context.push(AppRoutes.backend),
-                  child: Text(l10n.settingsBackend),
-                ),
-              ],
-            ),
-          const SizedBox(height: 16),
           Text(
-            l10n.homeWelcome,
+            name.isEmpty ? l10n.homeWelcome : l10n.homeWelcomeName(name),
+            key: const Key('home.welcome'),
             style: Theme.of(context).textTheme.headlineSmall,
           ),
           const SizedBox(height: 8),

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "law-and-policing",
+ "topicId": "criminal-law-basics",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "From 1 July 2024, which law replaced the Indian Penal Code, 1860?",
+   "options": [
+    "Bharatiya Nagarik Suraksha Sanhita, 2023",
+    "Bharatiya Nyaya Sanhita, 2023",
+    "Bharatiya Sakshya Adhiniyam, 2023",
+    "Code of Criminal Procedure, 1973"
+   ],
+   "correct_index": 1,
+   "explanation": "The BNS replaced the IPC; the BNSS replaced the CrPC and the BSA replaced the Evidence Act.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which new law replaced the Indian Evidence Act, 1872?",
+   "options": [
+    "Bharatiya Nyaya Sanhita, 2023",
+    "Bharatiya Nagarik Suraksha Sanhita, 2023",
+    "Information Technology Act, 2000",
+    "Bharatiya Sakshya Adhiniyam, 2023"
+   ],
+   "correct_index": 3,
+   "explanation": "The Bharatiya Sakshya Adhiniyam, 2023 governs evidence from 1 July 2024.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Information about a cognizable offence is recorded as an FIR under which section of the BNSS (earlier Section 154 CrPC)?",
+   "options": [
+    "Section 173",
+    "Section 154",
+    "Section 35",
+    "Section 187"
+   ],
+   "correct_index": 0,
+   "explanation": "Section 173 BNSS deals with information in cognizable cases, including zero FIR and e-FIR.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A 'zero FIR' means an FIR that:",
+   "options": [
+    "Is registered only for offences with zero punishment",
+    "Is filed after the case is closed",
+    "Any police station must register even if the crime happened outside its area",
+    "Is registered only by a magistrate"
+   ],
+   "correct_index": 2,
+   "explanation": "The station registers it and transfers it to the station with jurisdiction; the BNSS makes this explicit.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a cognizable offence, the police can:",
+   "options": [
+    "Arrest only with a magistrate's warrant",
+    "Never arrest",
+    "Arrest without a warrant",
+    "Arrest only after charge sheet"
+   ],
+   "correct_index": 2,
+   "explanation": "Cognizable offences allow arrest without warrant and investigation without a magistrate's order.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "An arrested person must be produced before the nearest magistrate within:",
+   "options": [
+    "24 hours, excluding travel time",
+    "48 hours",
+    "12 hours",
+    "72 hours, including travel time"
+   ],
+   "correct_index": 0,
+   "explanation": "Article 22(2) of the Constitution and the BNSS require production within 24 hours, excluding journey time.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Under the BNS (as under the IPC), nothing done by a child below what age is an offence?",
+   "options": [
+    "10 years",
+    "12 years",
+    "16 years",
+    "7 years"
+   ],
+   "correct_index": 3,
+   "explanation": "A child under 7 is fully exempt; between 7 and 12 the exemption depends on maturity of understanding.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which new form of punishment was added in the Bharatiya Nyaya Sanhita that the IPC did not have?",
+   "options": [
+    "Fine",
+    "Community service",
+    "Life imprisonment",
+    "Forfeiture of property"
+   ],
+   "correct_index": 1,
+   "explanation": "The BNS adds community service as a punishment for certain petty offences.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A confession made to a police officer, while not in the presence of a magistrate, is:",
+   "options": [
+    "Not admissible against the accused",
+    "Fully admissible",
+    "Admissible only for theft cases",
+    "Admissible if written"
+   ],
+   "correct_index": 0,
+   "explanation": "Confessions to police are not provable against the accused (Evidence Act s.25-26, carried into the BSA).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A statement made by a person about the cause of his death, who then dies, is called a:",
+   "options": [
+    "Confession",
+    "Hearsay statement",
+    "Dying declaration",
+    "Affidavit"
+   ],
+   "correct_index": 2,
+   "explanation": "A dying declaration is relevant evidence as an exception to the hearsay rule.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The right of private defence of the body extends to causing death in which of these cases?",
+   "options": [
+    "Any trespass on land",
+    "An assault that reasonably causes fear of death or grievous hurt",
+    "Abuse in words",
+    "Theft of a small item at daytime"
+   ],
+   "correct_index": 1,
+   "explanation": "Causing death is justified only in grave cases such as reasonable fear of death, grievous hurt, rape or kidnapping.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For a bailable offence, bail is:",
+   "options": [
+    "At the discretion of the court only",
+    "Never given",
+    "Given only by the High Court",
+    "A right of the accused"
+   ],
+   "correct_index": 3,
+   "explanation": "In bailable offences the accused is entitled to bail on furnishing security.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which writ is used to produce a person held in illegal detention before the court?",
+   "options": [
+    "Mandamus",
+    "Certiorari",
+    "Quo warranto",
+    "Habeas corpus"
+   ],
+   "correct_index": 3,
+   "explanation": "Habeas corpus means 'you may have the body': the detaining authority must produce the person.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which of these is a new specific offence under the BNS that was not separately defined in the IPC?",
+   "options": [
+    "Theft",
+    "Snatching",
+    "Robbery",
+    "Cheating"
+   ],
+   "correct_index": 1,
+   "explanation": "The BNS makes snatching a separate offence; theft, robbery and cheating existed in the IPC.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "D.K. Basu v. State of West Bengal (1997) is known for:",
+   "options": [
+    "Guidelines on arrest and detention to prevent custodial violence",
+    "Basic structure doctrine",
+    "Right to privacy",
+    "Triple talaq"
+   ],
+   "correct_index": 0,
+   "explanation": "The Supreme Court laid down arrest rules such as identification of officers and an arrest memo.",
+   "difficulty": "hard"
+  }
+ ]
+}

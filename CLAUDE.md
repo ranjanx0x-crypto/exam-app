@@ -1,0 +1,35 @@
+# Pariksha Sathi (exam-prep app) — start here
+
+Owner prefers short answers and low token use. Don't retry the same thing many ways; give manual steps instead.
+Owner does: sign-ins, OTPs/codes, payments, accepting terms, pasting secrets. Never type API keys into forms.
+
+## Where things are
+- Status: `docs/FEATURES.md` · decisions: `docs/DECISIONS.md` · history: `docs/CHANGELOG.md`
+- App (Flutter 3.50.3, Android): `app/` · admin (Flutter Web): `admin/` · shared models: `packages/core/`
+- Rules + tests: `firebase/firestore.rules`, `firebase/rules-test/` · content tools: `pipeline/`, `content/PROMPT.md`
+
+## Accounts / infra (dev)
+- GitHub: ranjanx0x-crypto/exam-app (private). CI builds debug APK (artifact `app-debug-apk`).
+- Firebase: project `exam-app-dev-7c0de`, Firestore asia-south1, Google sign-in, admin site https://exam-app-dev-7c0de.web.app
+- Owner uid 8hhYBO03u7ZJEGhzflkkK9ZoJDZ2 has admin claim. Plan: Spark (Blaze later).
+- App ID `com.examprep.exam_app` is provisional (decide before Play upload).
+
+## Commands (PowerShell)
+- Flutter: `$env:Path="C:\Users\Sasmi\dev\flutter\bin;C:\Program Files\Git\cmd;$env:Path"`; format with
+  `C:\Users\Sasmi\dev\flutter\bin\cache\dart-sdk\bin\dart.exe format lib test`
+- Tests: `app`/`admin`: `flutter analyze; flutter test` · core: `dart test` · pipeline: `npm test`
+  · rules: `cd firebase/rules-test; npm run test:emu` (Java at C:\Program Files\Java\jdk-23\bin)
+- Deploy rules: `firebase deploy --only firestore --project dev` · admin: build web then `--only hosting`
+- Git: `C:\Program Files\Git\cmd\git.exe` (pushes work via stored login). End commits with
+  `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
+- Content (free, Claude Code + Pro): `cd pipeline; node src/local.js status` → write JSON to `content/inbox/`
+  → `node src/local.js import`. Daily scheduled task `pariksha-sathi-daily-content` (11:00).
+
+## Gotchas
+- Flutter 3.47+: import `package:material_ui/material_ui.dart`, not `flutter/material.dart`.
+- Built-in browser panel can't save downloads. APK: owner downloads from the CI run's Artifacts.
+- Firebase CLI token: run `firebase projects:list` to refresh before REST calls.
+
+## Next (see FEATURES.md)
+Verify phone sign-in + content in app · Blaze plan (mock-test grading, parent email verification, account
+deletion) · subscriptions/ads (Play Console, AdMob) · prod project + Play release.

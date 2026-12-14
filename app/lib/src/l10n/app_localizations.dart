@@ -1468,6 +1468,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Hard'**
   String get levelHard;
+
+  /// No description provided for @practiceTimer.
+  ///
+  /// In en, this message translates to:
+  /// **'Exam-pace timer (1 min per question)'**
+  String get practiceTimer;
 }
 
 class _AppLocalizationsDelegate

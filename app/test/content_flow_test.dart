@@ -243,4 +243,19 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.byKey(const Key('exam.topic.t1')), findsOneWidget);
   });
+
+  testWidgets('practice timer counts down and auto-finishes', (tester) async {
+    await pumpApp(tester, signedIn: user, content: content());
+    await openSet(tester, 'exam.set.set1');
+    await tester.tap(find.byKey(const Key('quiz.timerToggle')));
+    await tester.pump();
+    expect(find.text('02:00'), findsOneWidget);
+    await tester.pump(const Duration(seconds: 1));
+    expect(find.text('01:59'), findsOneWidget);
+    for (var i = 0; i < 120; i++) {
+      await tester.pump(const Duration(seconds: 1));
+    }
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('quiz.score')), findsOneWidget);
+  });
 }

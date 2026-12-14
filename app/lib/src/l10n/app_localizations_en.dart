@@ -799,4 +799,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get levelHard => 'Hard';
+
+  @override
+  String get practiceTimer => 'Exam-pace timer (1 min per question)';
 }

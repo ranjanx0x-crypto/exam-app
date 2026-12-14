@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -62,7 +64,40 @@ class _QuizRunnerState extends ConsumerState<_QuizRunner> {
   Attempt? _result;
   _SaveState _save = _SaveState.idle;
 
+  /// Optional exam-pace timer: one minute per question, auto-finishes.
+  Timer? _timer;
+  int? _left;
+
+  @override
+  void dispose() {
+    _timer?.cancel();
+    super.dispose();
+  }
+
+  void _toggleTimer() {
+    if (_timer != null) {
+      _timer!.cancel();
+      setState(() {
+        _timer = null;
+        _left = null;
+      });
+      return;
+    }
+    setState(() => _left = widget.set.questions.length * 60);
+    _timer = Timer.periodic(const Duration(seconds: 1), (_) {
+      if (!mounted || _result != null) return;
+      setState(() => _left = _left! - 1);
+      if (_left! <= 0) {
+        final l10n = AppLocalizations.of(context);
+        ScaffoldMessenger.of(context)
+            .showSnackBar(SnackBar(content: Text(l10n.mockTimeUp)));
+        _finish();
+      }
+    });
+  }
+
   Future<void> _finish() async {
+    _timer?.cancel();
     final lang = Localizations.localeOf(context).languageCode;
     setState(() => _result = _session.finish(languageCode: lang));
     await _persist();
@@ -138,7 +173,31 @@ class _QuizRunnerState extends ConsumerState<_QuizRunner> {
         if (await _confirmLeave()) nav.pop();
       },
       child: Scaffold(
-        appBar: AppBar(title: Text(title)),
+        appBar: AppBar(
+          title: Text(title),
+          actions: [
+            if (result == null && _left != null)
+              Center(
+                child: Text(
+                  '${(_left! ~/ 60).toString().padLeft(2, '0')}:'
+                  '${(_left! % 60).toString().padLeft(2, '0')}',
+                  key: const Key('quiz.timer'),
+                  style: const TextStyle(fontWeight: FontWeight.w800),
+                ),
+              ),
+            if (result == null)
+              IconButton(
+                key: const Key('quiz.timerToggle'),
+                tooltip: l10n.practiceTimer,
+                icon: Icon(
+                  _left == null
+                      ? Icons.timer_outlined
+                      : Icons.timer_off_outlined,
+                ),
+                onPressed: _toggleTimer,
+              ),
+          ],
+        ),
         body: result == null ? _question(l10n) : _results(l10n, result),
       ),
     );

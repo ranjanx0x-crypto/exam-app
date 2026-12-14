@@ -802,4 +802,7 @@ class AppLocalizationsOr extends AppLocalizations {
 
   @override
   String get levelHard => 'କଠିନ';
+
+  @override
+  String get practiceTimer => 'ପରୀକ୍ଷା ଗତି ଟାଇମର (ପ୍ରତି ପ୍ରଶ୍ନ ୧ ମିନିଟ)';
 }

@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "odisha-civil-services-examination-ocs",
+ "subjectId": "csat-aptitude",
+ "topicId": "basic-numeracy",
+ "language": "en",
+ "questions": [
+  {
+   "text": "Which of the following is the only even prime number?",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "1"
+   ],
+   "correct_index": 1,
+   "explanation": "2 has exactly two factors and is even."
+  },
+  {
+   "text": "What is the value of 18 ÷ 3 × 2 + 4 − 1?",
+   "options": [
+    "15",
+    "6",
+    "7",
+    "13"
+   ],
+   "correct_index": 0,
+   "explanation": "Left to right: 6 × 2 = 12, then 12 + 4 − 1 = 15."
+  },
+  {
+   "text": "The HCF of two numbers is 8 and their LCM is 96. If one number is 24, what is the other?",
+   "options": [
+    "36",
+    "40",
+    "32",
+    "48"
+   ],
+   "correct_index": 2,
+   "explanation": "Other = 8 × 96 ÷ 24 = 32."
+  },
+  {
+   "text": "Which number is divisible by 11?",
+   "options": [
+    "5214",
+    "4321",
+    "7356",
+    "1234"
+   ],
+   "correct_index": 0,
+   "explanation": "For 5214: (5 + 1) − (2 + 4) = 0, divisible by 11."
+  },
+  {
+   "text": "What is 98 × 102?",
+   "options": [
+    "9,996",
+    "10,004",
+    "9,904",
+    "9,999"
+   ],
+   "correct_index": 0,
+   "explanation": "(100 − 2)(100 + 2) = 10000 − 4 = 9,996."
+  },
+  {
+   "text": "What is the sum of the first 50 natural numbers?",
+   "options": [
+    "1,250",
+    "1,275",
+    "1,225",
+    "2,550"
+   ],
+   "correct_index": 1,
+   "explanation": "50 × 51 ÷ 2 = 1,275."
+  },
+  {
+   "text": "What is the unit digit of 7^4?",
+   "options": [
+    "7",
+    "9",
+    "3",
+    "1"
+   ],
+   "correct_index": 3,
+   "explanation": "7^4 = 2401; units of powers of 7 repeat 7, 9, 3, 1."
+  },
+  {
+   "text": "Which of these numbers is divisible by both 3 and 4?",
+   "options": [
+    "1,236",
+    "1,234",
+    "1,242",
+    "1,226"
+   ],
+   "correct_index": 0,
+   "explanation": "1+2+3+6 = 12 (divisible by 3) and 36 is divisible by 4."
+  },
+  {
+   "text": "What is the smallest number that must be added to 1,000 to make it divisible by 7?",
+   "options": [
+    "1",
+    "3",
+    "4",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "1000 = 7 × 142 + 6, so add 1."
+  },
+  {
+   "text": "What is the LCM of 12, 15 and 20?",
+   "options": [
+    "60",
+    "120",
+    "30",
+    "240"
+   ],
+   "correct_index": 0,
+   "explanation": "LCM = 2² × 3 × 5 = 60."
+  },
+  {
+   "text": "How many prime numbers are there between 1 and 30?",
+   "options": [
+    "9",
+    "10",
+    "11",
+    "8"
+   ],
+   "correct_index": 1,
+   "explanation": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29: ten primes."
+  },
+  {
+   "text": "Simplify: 25² − 15²",
+   "options": [
+    "400",
+    "100",
+    "600",
+    "500"
+   ],
+   "correct_index": 0,
+   "explanation": "(25 − 15)(25 + 15) = 10 × 40 = 400."
+  },
+  {
+   "text": "What is 0.25 written as a fraction in lowest terms?",
+   "options": [
+    "1/5",
+    "1/4",
+    "2/5",
+    "1/3"
+   ],
+   "correct_index": 1,
+   "explanation": "0.25 = 25/100 = 1/4."
+  },
+  {
+   "text": "What is the square root of 1,764?",
+   "options": [
+    "44",
+    "42",
+    "38",
+    "46"
+   ],
+   "correct_index": 1,
+   "explanation": "42 × 42 = 1,764."
+  },
+  {
+   "text": "If 3x − 5 = 16, what is x?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "correct_index": 2,
+   "explanation": "3x = 21, so x = 7."
+  }
+ ]
+}

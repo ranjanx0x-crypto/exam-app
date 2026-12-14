@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "physical-science",
+ "topicId": "electricity",
+ "language": "or",
+ "questions": [
+  {
+   "text": "ବିଦ୍ୟୁତ ପ୍ରବାହର SI ଏକକ?",
+   "options": [
+    "ଭୋଲ୍ଟ",
+    "ଆମ୍ପିୟର",
+    "ଓମ",
+    "ୱାଟ"
+   ],
+   "correct_index": 1,
+   "explanation": "ଆମ୍ପିୟର।"
+  },
+  {
+   "text": "ଓମଙ୍କ ନିୟମ:",
+   "options": [
+    "V = I/R",
+    "V = IR",
+    "I = VR",
+    "R = VI"
+   ],
+   "correct_index": 1,
+   "explanation": "V = I × R।"
+  },
+  {
+   "text": "ଆମିଟର କିପରି ଯୋଡ଼ାଯାଏ?",
+   "options": [
+    "ଶ୍ରେଣୀରେ",
+    "ସମାନ୍ତରାଳରେ",
+    "ଯେକୌଣସି",
+    "କୌଣସି ନୁହେଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଶ୍ରେଣୀରେ।"
+  },
+  {
+   "text": "ଭୋଲ୍ଟମିଟର କିପରି ଯୋଡ଼ାଯାଏ?",
+   "options": [
+    "ଶ୍ରେଣୀରେ",
+    "ସମାନ୍ତରାଳରେ",
+    "ଯେକୌଣସି",
+    "କୌଣସି ନୁହେଁ"
+   ],
+   "correct_index": 1,
+   "explanation": "ସମାନ୍ତରାଳରେ।"
+  },
+  {
+   "text": "ଦୁଇଟି 4 Ω ଶ୍ରେଣୀରେ?",
+   "options": [
+    "2 Ω",
+    "4 Ω",
+    "8 Ω",
+    "16 Ω"
+   ],
+   "correct_index": 2,
+   "explanation": "4 + 4।"
+  },
+  {
+   "text": "ଦୁଇଟି 4 Ω ସମାନ୍ତରାଳରେ?",
+   "options": [
+    "2 Ω",
+    "4 Ω",
+    "8 Ω",
+    "1 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "1/R = 1/4 + 1/4।"
+  },
+  {
+   "text": "220 Vରେ 0.5 A ନେଉଥିବା ବଲ୍ବର କ୍ଷମତା?",
+   "options": [
+    "110 W",
+    "440 W",
+    "220 W",
+    "55 W"
+   ],
+   "correct_index": 0,
+   "explanation": "P = VI।"
+  },
+  {
+   "text": "1 kWh = ?",
+   "options": [
+    "3.6 × 10³ J",
+    "3.6 × 10⁶ J",
+    "1000 J",
+    "3600 J"
+   ],
+   "correct_index": 1,
+   "explanation": "1000 W × 3600 s।"
+  },
+  {
+   "text": "ତାରର ଲମ୍ବ ବଢ଼ିଲେ ପ୍ରତିରୋଧ?",
+   "options": [
+    "କମେ",
+    "ବଢ଼େ",
+    "ସମାନ",
+    "ଶୂନ"
+   ],
+   "correct_index": 1,
+   "explanation": "R ∝ l।"
+  },
+  {
+   "text": "ତାର ମୋଟା ହେଲେ ପ୍ରତିରୋଧ?",
+   "options": [
+    "ବଢ଼େ",
+    "କମେ",
+    "ସମାନ",
+    "ଦୁଇଗୁଣ"
+   ],
+   "correct_index": 1,
+   "explanation": "R ∝ 1/A।"
+  },
+  {
+   "text": "ପ୍ରତିରୋଧରେ ଉତ୍ପନ୍ନ ତାପ?",
+   "options": [
+    "H = IRt",
+    "H = I²Rt",
+    "H = VIt²",
+    "H = IR²t"
+   ],
+   "correct_index": 1,
+   "explanation": "ଜୁଲଙ୍କ ନିୟମ।"
+  },
+  {
+   "text": "ପ୍ରତିରୋଧର ଏକକ?",
+   "options": [
+    "ଓମ",
+    "ଭୋଲ୍ଟ",
+    "ଆମ୍ପିୟର",
+    "ଜୁଲ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଓମ (Ω)।"
+  },
+  {
+   "text": "1,000 W ହିଟର 3 ଘଣ୍ଟା ଚାଲିଲେ ଖର୍ଚ୍ଚ?",
+   "options": [
+    "3 ୟୁନିଟ",
+    "30 ୟୁନିଟ",
+    "0.3 ୟୁନିଟ",
+    "300 ୟୁନିଟ"
+   ],
+   "correct_index": 0,
+   "explanation": "1 kW × 3 h।"
+  },
+  {
+   "text": "ଘରର ଉପକରଣ କିପରି ଯୋଡ଼ାଯାଏ?",
+   "options": [
+    "ଶ୍ରେଣୀରେ",
+    "ସମାନ୍ତରାଳରେ",
+    "ଯେକୌଣସି",
+    "କୌଣସି ନୁହେଁ"
+   ],
+   "correct_index": 1,
+   "explanation": "ସମସ୍ତେ ପୂରା ଭୋଲ୍ଟେଜ ପାଆନ୍ତି।"
+  },
+  {
+   "text": "ସ୍ଥିର ପ୍ରତିରୋଧରେ ଭୋଲ୍ଟେଜ ଦୁଇଗୁଣ ହେଲେ ପ୍ରବାହ?",
+   "options": [
+    "ଅଧା",
+    "ଦୁଇଗୁଣ",
+    "ସମାନ",
+    "ଚାରିଗୁଣ"
+   ],
+   "correct_index": 1,
+   "explanation": "I = V/R।"
+  }
+ ]
+}

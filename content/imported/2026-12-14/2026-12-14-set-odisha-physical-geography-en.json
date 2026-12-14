@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "odisha-civil-services-examination-ocs",
+ "subjectId": "geography",
+ "topicId": "physical-geography",
+ "language": "en",
+ "questions": [
+  {
+   "text": "The largest continent is:",
+   "options": [
+    "Africa",
+    "Asia",
+    "North America",
+    "Europe"
+   ],
+   "correct_index": 1,
+   "explanation": "Asia."
+  },
+  {
+   "text": "The largest and deepest ocean is the:",
+   "options": [
+    "Atlantic",
+    "Indian",
+    "Pacific",
+    "Arctic"
+   ],
+   "correct_index": 2,
+   "explanation": "Pacific."
+  },
+  {
+   "text": "The longest river in the world is the:",
+   "options": [
+    "Amazon",
+    "Nile",
+    "Yangtze",
+    "Ganga"
+   ],
+   "correct_index": 1,
+   "explanation": "Nile."
+  },
+  {
+   "text": "The largest hot desert is the:",
+   "options": [
+    "Thar",
+    "Gobi",
+    "Sahara",
+    "Kalahari"
+   ],
+   "correct_index": 2,
+   "explanation": "Sahara."
+  },
+  {
+   "text": "1° of longitude equals how many minutes of time?",
+   "options": [
+    "1",
+    "4",
+    "15",
+    "60"
+   ],
+   "correct_index": 1,
+   "explanation": "360° in 24 hours."
+  },
+  {
+   "text": "IST is based on the longitude:",
+   "options": [
+    "75° E",
+    "82.5° E",
+    "90° E",
+    "0°"
+   ],
+   "correct_index": 1,
+   "explanation": "Near Mirzapur."
+  },
+  {
+   "text": "IST is ahead of GMT by:",
+   "options": [
+    "4:30",
+    "5:00",
+    "5:30",
+    "6:00"
+   ],
+   "correct_index": 2,
+   "explanation": "82.5 × 4 min = 330 min."
+  },
+  {
+   "text": "The deepest point on Earth is the:",
+   "options": [
+    "Java Trench",
+    "Mariana Trench",
+    "Puerto Rico Trench",
+    "Tonga Trench"
+   ],
+   "correct_index": 1,
+   "explanation": "In the Pacific."
+  },
+  {
+   "text": "Weather happens in the:",
+   "options": [
+    "stratosphere",
+    "troposphere",
+    "mesosphere",
+    "exosphere"
+   ],
+   "correct_index": 1,
+   "explanation": "Lowest layer."
+  },
+  {
+   "text": "The largest country by area is:",
+   "options": [
+    "China",
+    "USA",
+    "Canada",
+    "Russia"
+   ],
+   "correct_index": 3,
+   "explanation": "Russia."
+  },
+  {
+   "text": "The Prime Meridian passes through:",
+   "options": [
+    "Paris",
+    "Greenwich",
+    "New York",
+    "Delhi"
+   ],
+   "correct_index": 1,
+   "explanation": "Greenwich, London."
+  },
+  {
+   "text": "The smallest continent is:",
+   "options": [
+    "Europe",
+    "Antarctica",
+    "Australia",
+    "South America"
+   ],
+   "correct_index": 2,
+   "explanation": "Australia."
+  },
+  {
+   "text": "The river with the largest flow of water is the:",
+   "options": [
+    "Nile",
+    "Amazon",
+    "Mississippi",
+    "Congo"
+   ],
+   "correct_index": 1,
+   "explanation": "Amazon."
+  },
+  {
+   "text": "A place 30° east of another is ahead in time by:",
+   "options": [
+    "30 min",
+    "1 hour",
+    "2 hours",
+    "3 hours"
+   ],
+   "correct_index": 2,
+   "explanation": "30 × 4 = 120 min."
+  },
+  {
+   "text": "The Equator is at latitude:",
+   "options": [
+    "0°",
+    "23.5°",
+    "66.5°",
+    "90°"
+   ],
+   "correct_index": 0,
+   "explanation": "0°."
+  }
+ ]
+}

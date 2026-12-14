@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "arithmetic-ability",
+ "topicId": "time-speed-and-distance",
+ "language": "or",
+ "questions": [
+  {
+   "text": "72 km/h = କେତେ m/s?",
+   "options": [
+    "18",
+    "20",
+    "25",
+    "72"
+   ],
+   "correct_index": 1,
+   "explanation": "72 × 5/18।"
+  },
+  {
+   "text": "15 m/s = କେତେ km/h?",
+   "options": [
+    "48",
+    "54",
+    "60",
+    "45"
+   ],
+   "correct_index": 1,
+   "explanation": "15 × 18/5।"
+  },
+  {
+   "text": "ଗାଡ଼ି 4 ଘଣ୍ଟାରେ 240 km ଯାଏ। ବେଗ?",
+   "options": [
+    "50 km/h",
+    "60 km/h",
+    "70 km/h",
+    "80 km/h"
+   ],
+   "correct_index": 1,
+   "explanation": "240 ÷ 4।"
+  },
+  {
+   "text": "40 km/hରେ ଯାଇ 60 km/hରେ ଫେରିଲେ ହାରାହାରି ବେଗ?",
+   "options": [
+    "50",
+    "48",
+    "45",
+    "52"
+   ],
+   "correct_index": 1,
+   "explanation": "2 × 40 × 60 ÷ 100।"
+  },
+  {
+   "text": "200 m ଟ୍ରେନ 54 km/hରେ 250 m ପ୍ଲାଟଫର୍ମ ପାର ହେବାକୁ ସମୟ?",
+   "options": [
+    "25 s",
+    "30 s",
+    "35 s",
+    "20 s"
+   ],
+   "correct_index": 1,
+   "explanation": "450 ÷ 15।"
+  },
+  {
+   "text": "150 m ଟ୍ରେନ 90 km/hରେ ଖୁଣ୍ଟ ପାର ହେବାକୁ ସମୟ?",
+   "options": [
+    "5 s",
+    "6 s",
+    "8 s",
+    "10 s"
+   ],
+   "correct_index": 1,
+   "explanation": "150 ÷ 25।"
+  },
+  {
+   "text": "ବିପରୀତ ଦିଗରେ 40 ଓ 50 km/hରେ ଯାଉଥିବା ଟ୍ରେନର ଆପେକ୍ଷିକ ବେଗ?",
+   "options": [
+    "10",
+    "45",
+    "90",
+    "2000"
+   ],
+   "correct_index": 2,
+   "explanation": "ଯୋଗ।"
+  },
+  {
+   "text": "ସମାନ ଦିଗରେ 12 ଓ 8 km/h। 2 ଘଣ୍ଟା ପରେ ବ୍ୟବଧାନ?",
+   "options": [
+    "4 km",
+    "8 km",
+    "16 km",
+    "40 km"
+   ],
+   "correct_index": 1,
+   "explanation": "4 × 2।"
+  },
+  {
+   "text": "ଡଙ୍ଗା ଅନୁକୂଳରେ 12, ପ୍ରତିକୂଳରେ 8 km/h। ସ୍ରୋତର ବେଗ?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "10"
+   ],
+   "correct_index": 1,
+   "explanation": "(12 − 8) ÷ 2।"
+  },
+  {
+   "text": "ସେହି ଡଙ୍ଗାର ସ୍ଥିର ଜଳରେ ବେଗ?",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "12"
+   ],
+   "correct_index": 2,
+   "explanation": "(12 + 8) ÷ 2।"
+  },
+  {
+   "text": "ସାଇକେଲ 45 ମିନିଟରେ 18 km ଯାଏ। ବେଗ km/hରେ?",
+   "options": [
+    "20",
+    "24",
+    "27",
+    "30"
+   ],
+   "correct_index": 1,
+   "explanation": "18 ÷ 0.75।"
+  },
+  {
+   "text": "120 m ଟ୍ରେନ 36 km/hରେ 180 m ପୋଲ ପାର ହେବାକୁ ସମୟ?",
+   "options": [
+    "20 s",
+    "25 s",
+    "30 s",
+    "36 s"
+   ],
+   "correct_index": 2,
+   "explanation": "300 ÷ 10।"
+  },
+  {
+   "text": "50 km/hରେ 125 km ଯିବାକୁ ସମୟ?",
+   "options": [
+    "2 h",
+    "2.5 h",
+    "3 h",
+    "2.25 h"
+   ],
+   "correct_index": 1,
+   "explanation": "125 ÷ 50।"
+  },
+  {
+   "text": "ସ୍ୱାଭାବିକ ବେଗର 3/4 ରେ ଚାଲି 20 ମିନିଟ ଡେରି ହେଲା। ସ୍ୱାଭାବିକ ସମୟ?",
+   "options": [
+    "40 ମିନିଟ",
+    "60 ମିନିଟ",
+    "80 ମିନିଟ",
+    "50 ମିନିଟ"
+   ],
+   "correct_index": 1,
+   "explanation": "ଅତିରିକ୍ତ 1/3 = 20 ମିନିଟ।"
+  },
+  {
+   "text": "ବିଜୁଳି ପରେ 3 s ରେ ଘଡ଼ଘଡ଼ି ଶୁଣାଗଲା (ଶବ୍ଦ 330 m/s)। ଦୂରତା?",
+   "options": [
+    "330 m",
+    "660 m",
+    "990 m",
+    "1,320 m"
+   ],
+   "correct_index": 2,
+   "explanation": "330 × 3।"
+  }
+ ]
+}

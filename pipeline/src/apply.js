@@ -163,3 +163,73 @@ export async function nextWork(store, cfg) {
   slots.sort((a, b) => a.count - b.count || (a.exam.order ?? 0) - (b.exam.order ?? 0));
   return { examsNeeded, syllabusNeeded, slots };
 }
+
+/** Id of the study-notes doc for one topic. Same rule in packages/core (noteId). */
+export function noteId(examId, subjectId, topicId) {
+  return `${examId}--${subjectId}--${topicId}`;
+}
+
+/**
+ * Validates and publishes (or replaces) the study notes for one topic.
+ * Every enabled language needs a title and a markdown body.
+ * @param {{ title_en, title_or, body_en, body_or, read_minutes? }} doc
+ * @returns {Promise<{ id: string, minutes: number }>}
+ */
+export async function applyNotes(store, { exam, subject, topic, doc }, cfg, meta) {
+  const title = {};
+  const body = {};
+  for (const lang of cfg.languages) {
+    const t = typeof doc[`title_${lang}`] === 'string' ? doc[`title_${lang}`].trim() : '';
+    const b = typeof doc[`body_${lang}`] === 'string' ? doc[`body_${lang}`].trim() : '';
+    if (!t) throw new Error(`title_${lang} required`);
+    if (t.length > 200) throw new Error(`title_${lang} too long`);
+    if (b.length < 300) throw new Error(`body_${lang} too short (min 300 chars)`);
+    if (b.length > 20000) throw new Error(`body_${lang} too long (max 20000 chars)`);
+    if (/<\s*script|javascript:/i.test(b)) throw new Error(`body_${lang} contains unsafe markup`);
+    title[lang] = t;
+    body[lang] = b;
+  }
+  const words = body.en.split(/\s+/).length;
+  const given = doc.read_minutes ?? doc.readMinutes;
+  const minutes = Number.isInteger(given) && given >= 1 && given <= 30 ? given : Math.min(30, Math.max(3, Math.round(words / 180)));
+  const id = noteId(exam.id, subject.id, topic.id);
+  await store.saveNote(id, {
+    examId: exam.id,
+    subjectId: subject.id,
+    topicId: topic.id,
+    title,
+    body,
+    languages: Object.keys(body),
+    readMinutes: minutes,
+    published: true,
+    ...meta,
+  });
+  return { id, minutes };
+}
+
+/** Topics of published-syllabus exams that have no study notes yet, in exam/syllabus order. */
+export async function notesNeeded(store) {
+  const have = new Set(await store.listNoteIds());
+  const exams = (await store.listExams()).sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
+  const out = [];
+  for (const exam of exams) {
+    const subjects = (await store.listSubjects(exam.id)).sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
+    for (const subject of subjects) {
+      for (const topic of subject.topics ?? []) {
+        if (have.has(noteId(exam.id, subject.id, topic.id))) continue;
+        out.push({
+          examId: exam.id,
+          exam: exam.name?.en,
+          subjectId: subject.id,
+          subject: subject.name?.en,
+          topicId: topic.id,
+          topic: topic.name?.en,
+          topicOr: topic.name?.or,
+          hasQuestionSets: (topic.sets ?? []).length > 0,
+        });
+      }
+    }
+  }
+  // Topics that already have practice sets first: the daily plan pairs notes with a test.
+  return out.sort((a, b) => Number(b.hasQuestionSets) - Number(a.hasQuestionSets));
+}

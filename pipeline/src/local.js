@@ -2,13 +2,13 @@
 // content/inbox/, this tool validates and publishes them with the Firebase CLI
 // login on this PC.
 //
-//   node src/local.js status [--slots N]     what to generate next (JSON)
+//   node src/local.js status [--slots N] [--notes N]   what to generate next (JSON)
 //   node src/local.js import [files...]      import files (default: content/inbox/*.json)
 import { mkdirSync, readdirSync, readFileSync, renameSync } from 'node:fs';
 import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { applyExamList, applyQuestionSet, applySyllabus, nextWork } from './apply.js';
+import { applyExamList, applyNotes, applyQuestionSet, applySyllabus, nextWork, notesNeeded } from './apply.js';
 import { defaultProjectId, RestStore } from './rest_store.js';
 import { configFromEnv } from './run.js';
 
@@ -21,7 +21,7 @@ export function localMeta(date = today) {
 }
 
 /** Compact work list for Claude Code, including questions to avoid repeating. */
-export async function status(store, cfg, slotLimit) {
+export async function status(store, cfg, slotLimit, notesLimit = 4) {
   const w = await nextWork(store, cfg);
   const slots = [];
   for (const s of w.slots.slice(0, slotLimit)) {
@@ -45,6 +45,7 @@ export async function status(store, cfg, slotLimit) {
     examsNeeded: w.examsNeeded,
     syllabusNeeded: w.syllabusNeeded,
     slots,
+    notesNeeded: (await notesNeeded(store)).slice(0, notesLimit),
     totalOpenSlots: w.slots.length,
     rules: {
       questionsPerSet: cfg.questionsPerSet,
@@ -54,6 +55,16 @@ export async function status(store, cfg, slotLimit) {
       languages: cfg.languages,
     },
   };
+}
+
+async function findTopic(store, doc) {
+  const exam = (await store.listExams()).find((e) => e.id === doc.examId);
+  if (!exam) throw new Error(`unknown exam ${doc.examId}`);
+  const subject = (await store.listSubjects(exam.id)).find((s) => s.id === doc.subjectId);
+  if (!subject) throw new Error(`unknown subject ${doc.subjectId}`);
+  const topic = (subject.topics ?? []).find((t) => t.id === doc.topicId);
+  if (!topic) throw new Error(`unknown topic ${doc.topicId}`);
+  return { exam, subject, topic };
 }
 
 /** Applies one parsed content file. Returns a one-line result. */
@@ -69,13 +80,13 @@ export async function importOne(store, cfg, doc, meta) {
       const n = await applySyllabus(store, exam, doc, cfg, meta);
       return `syllabus ${doc.examId}: ${n} subjects`;
     }
+    case 'notes': {
+      const { exam, subject, topic } = await findTopic(store, doc);
+      const r = await applyNotes(store, { exam, subject, topic, doc }, cfg, meta);
+      return `notes ${r.id}: ${r.minutes} min read`;
+    }
     case 'set': {
-      const exam = (await store.listExams()).find((e) => e.id === doc.examId);
-      if (!exam) throw new Error(`unknown exam ${doc.examId}`);
-      const subject = (await store.listSubjects(exam.id)).find((s) => s.id === doc.subjectId);
-      if (!subject) throw new Error(`unknown subject ${doc.subjectId}`);
-      const topic = (subject.topics ?? []).find((t) => t.id === doc.topicId);
-      if (!topic) throw new Error(`unknown topic ${doc.topicId}`);
+      const { exam, subject, topic } = await findTopic(store, doc);
       if (!cfg.languages.includes(doc.language)) throw new Error(`language ${doc.language} not enabled`);
       const r = await applyQuestionSet(
         store,
@@ -98,7 +109,9 @@ async function main() {
   if (cmd === 'status') {
     const i = rest.indexOf('--slots');
     const limit = i >= 0 ? Number(rest[i + 1]) : 6;
-    console.log(JSON.stringify(await status(store, cfg, limit), null, 2));
+    const n = rest.indexOf('--notes');
+    const notes = n >= 0 ? Number(rest[n + 1]) : 4;
+    console.log(JSON.stringify(await status(store, cfg, limit, notes), null, 2));
     return;
   }
   if (cmd === 'import') {

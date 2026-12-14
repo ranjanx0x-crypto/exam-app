@@ -1,0 +1,248 @@
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
+
+import '../../core/router/app_router.dart';
+import '../../core/theme/app_theme.dart';
+import '../../l10n/app_localizations.dart';
+import '../study/study_providers.dart';
+import 'home_screen.dart';
+import 'tab_header.dart';
+
+/// Practice centre: four practice modes, weak areas, streak banner.
+class PracticeTab extends ConsumerWidget {
+  const PracticeTab({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final l10n = AppLocalizations.of(context);
+    final goal = ref.watch(activeGoalProvider);
+    final plan = goal == null ? null : ref.watch(dailyPlanProvider(goal)).value;
+    final stats = learnerStats(ref);
+    final text = Theme.of(context).textTheme;
+
+    return ListView(
+      padding: EdgeInsets.zero,
+      children: [
+        TabHeader(title: l10n.practiceTitle),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 16, 16, 24),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              GridView.count(
+                crossAxisCount: 2,
+                shrinkWrap: true,
+                physics: const NeverScrollableScrollPhysics(),
+                mainAxisSpacing: 12,
+                crossAxisSpacing: 12,
+                childAspectRatio: .95,
+                children: [
+                  _ModeCard(
+                    id: 'daily',
+                    color: const Color(0xFF1565C0),
+                    icon: Icons.event_available_rounded,
+                    title: l10n.dailyPracticeTitle,
+                    subtitle: l10n.dailyPracticeSub,
+                    soon: true,
+                    onTap: () => showComingSoon(context, l10n.actionDailyQuiz),
+                  ),
+                  _ModeCard(
+                    id: 'mock',
+                    color: const Color(0xFF2E9E5B),
+                    icon: Icons.timer_rounded,
+                    title: l10n.actionMock,
+                    subtitle: l10n.mockSub,
+                    soon: true,
+                    onTap: () => showComingSoon(context, l10n.actionMock),
+                  ),
+                  _ModeCard(
+                    id: 'papers',
+                    color: const Color(0xFFE8590C),
+                    icon: Icons.history_edu_rounded,
+                    title: l10n.actionPapers,
+                    subtitle: l10n.papersSub,
+                    soon: true,
+                    onTap: () => showComingSoon(context, l10n.actionPapers),
+                  ),
+                  _ModeCard(
+                    id: 'topic',
+                    color: const Color(0xFF7B3FC4),
+                    icon: Icons.topic_rounded,
+                    title: l10n.topicPractice,
+                    subtitle: l10n.topicPracticeSub,
+                    onTap: goal == null
+                        ? () => context.push(AppRoutes.goals)
+                        : () => context.push(AppRoutes.exam(goal)),
+                  ),
+                ],
+              ),
+              const SizedBox(height: 18),
+              Card(
+                color: const Color(0xFFE3F4EF),
+                child: ListTile(
+                  leading: const Icon(
+                    Icons.insights_rounded,
+                    color: Color(0xFF0F6B57),
+                    size: 30,
+                  ),
+                  title: Text(
+                    l10n.weakAreas,
+                    style: const TextStyle(
+                      fontWeight: FontWeight.w800,
+                      color: Color(0xFF0F6B57),
+                    ),
+                  ),
+                  subtitle: Text(
+                    (plan?.weak.isEmpty ?? true) ? l10n.weakNone : '',
+                    style: const TextStyle(color: Color(0xFF0F6B57)),
+                  ),
+                ),
+              ),
+              if (plan != null && plan.weak.isNotEmpty) ...[
+                const SizedBox(height: 8),
+                for (final t in plan.weak.take(5)) WeakTile(topic: t),
+              ],
+              const SizedBox(height: 12),
+              Container(
+                key: const Key('practice.keepGoing'),
+                padding: const EdgeInsets.all(16),
+                decoration: BoxDecoration(
+                  color: Brand.goldSoft,
+                  borderRadius: BorderRadius.circular(16),
+                ),
+                child: Row(
+                  children: [
+                    const Icon(
+                      Icons.emoji_events_rounded,
+                      color: Color(0xFFB7791F),
+                      size: 40,
+                    ),
+                    const SizedBox(width: 12),
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            l10n.keepGoing,
+                            style: text.titleMedium?.copyWith(
+                              fontWeight: FontWeight.w800,
+                              color: Brand.onGold,
+                            ),
+                          ),
+                          Text(
+                            l10n.keepGoingBody,
+                            style: const TextStyle(color: Brand.onGold),
+                          ),
+                        ],
+                      ),
+                    ),
+                    Column(
+                      children: [
+                        const Icon(
+                          Icons.local_fire_department_rounded,
+                          color: Color(0xFFE8590C),
+                        ),
+                        Text(
+                          '${stats.streak}',
+                          style: const TextStyle(
+                            fontWeight: FontWeight.w800,
+                            color: Brand.onGold,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ],
+                ),
+              ),
+            ],
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+class _ModeCard extends StatelessWidget {
+  const _ModeCard({
+    required this.id,
+    required this.color,
+    required this.icon,
+    required this.title,
+    required this.subtitle,
+    required this.onTap,
+    this.soon = false,
+  });
+
+  final String id;
+  final Color color;
+  final IconData icon;
+  final String title;
+  final String subtitle;
+  final VoidCallback onTap;
+  final bool soon;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    return Material(
+      color: color,
+      borderRadius: BorderRadius.circular(20),
+      child: InkWell(
+        key: Key('practice.$id'),
+        borderRadius: BorderRadius.circular(20),
+        onTap: onTap,
+        child: Padding(
+          padding: const EdgeInsets.all(14),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Container(
+                padding: const EdgeInsets.all(8),
+                decoration: BoxDecoration(
+                  color: Colors.white.withValues(alpha: .2),
+                  borderRadius: BorderRadius.circular(12),
+                ),
+                child: Icon(icon, color: Colors.white, size: 28),
+              ),
+              const Spacer(),
+              Text(
+                title,
+                maxLines: 2,
+                overflow: TextOverflow.ellipsis,
+                style: const TextStyle(
+                  color: Colors.white,
+                  fontWeight: FontWeight.w800,
+                  fontSize: 15,
+                  height: 1.15,
+                ),
+              ),
+              const SizedBox(height: 2),
+              Text(
+                subtitle,
+                maxLines: 2,
+                overflow: TextOverflow.ellipsis,
+                style: const TextStyle(color: Color(0xE6FFFFFF), fontSize: 12),
+              ),
+              const SizedBox(height: 8),
+              Container(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 12,
+                  vertical: 5,
+                ),
+                decoration: BoxDecoration(
+                  color: Colors.white,
+                  borderRadius: BorderRadius.circular(14),
+                ),
+                child: Text(
+                  soon ? l10n.comingSoon : l10n.start,
+                  style: TextStyle(color: color, fontWeight: FontWeight.w800),
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}

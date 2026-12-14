@@ -4,10 +4,27 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'settings_repository.dart';
 
 class SettingsState {
-  const SettingsState({required this.themeMode, this.locale});
+  const SettingsState({
+    required this.themeMode,
+    this.locale,
+    this.languageChosen = true,
+  });
 
   final ThemeMode themeMode;
   final Locale? locale;
+
+  /// False until the first-launch language picker is answered.
+  final bool languageChosen;
+
+  SettingsState copyWith({
+    ThemeMode? themeMode,
+    Locale? Function()? locale,
+    bool? languageChosen,
+  }) => SettingsState(
+    themeMode: themeMode ?? this.themeMode,
+    locale: locale == null ? this.locale : locale(),
+    languageChosen: languageChosen ?? this.languageChosen,
+  );
 }
 
 class SettingsController extends Notifier<SettingsState> {
@@ -16,17 +33,28 @@ class SettingsController extends Notifier<SettingsState> {
   @override
   SettingsState build() {
     final repo = ref.watch(settingsRepositoryProvider);
-    return SettingsState(themeMode: repo.themeMode, locale: repo.locale);
+    return SettingsState(
+      themeMode: repo.themeMode,
+      locale: repo.locale,
+      languageChosen: repo.languageChosen,
+    );
   }
 
   Future<void> setThemeMode(ThemeMode mode) async {
     await _repo.setThemeMode(mode);
-    state = SettingsState(themeMode: mode, locale: state.locale);
+    state = state.copyWith(themeMode: mode);
   }
 
   Future<void> setLocale(Locale? locale) async {
     await _repo.setLocale(locale);
-    state = SettingsState(themeMode: state.themeMode, locale: locale);
+    state = state.copyWith(locale: () => locale);
+  }
+
+  /// First-launch language picker.
+  Future<void> chooseLanguage(Locale locale) async {
+    await _repo.setLocale(locale);
+    await _repo.setLanguageChosen();
+    state = state.copyWith(locale: () => locale, languageChosen: true);
   }
 }
 

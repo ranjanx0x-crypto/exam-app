@@ -4,6 +4,7 @@ import 'package:exam_app/src/features/auth/data/auth_repository.dart';
 import 'package:exam_app/src/features/auth/data/user_profile_repository.dart';
 import 'package:exam_app/src/features/content/data/attempt_repository.dart';
 import 'package:exam_app/src/features/content/data/content_repository.dart';
+import 'package:exam_app/src/features/study/data/study_repository.dart';
 import 'package:exam_core/exam_core.dart';
 
 /// In-memory published content.
@@ -106,6 +107,8 @@ class FakeUserProfileRepository implements UserProfileRepository {
     this.profile = const UserProfile(
       birthDate: '2000-01-01',
       ageGroup: 'adult',
+      goalExams: ['e1'],
+      dailyMinutes: 30,
     ),
   });
 
@@ -142,7 +145,12 @@ class FakeUserProfileRepository implements UserProfileRepository {
     final group = ageOn(birthDate, today ?? DateTime.now()) >= 18
         ? 'adult'
         : 'minor';
-    profile = UserProfile(birthDate: isoDate(birthDate), ageGroup: group);
+    profile = UserProfile(
+      birthDate: isoDate(birthDate),
+      ageGroup: group,
+      goalExams: profile?.goalExams ?? const [],
+      dailyMinutes: profile?.dailyMinutes,
+    );
     _emit();
     return group;
   }
@@ -151,11 +159,107 @@ class FakeUserProfileRepository implements UserProfileRepository {
   Future<void> saveParentConsent(String uid, ParentConsent consent) async {
     if (failWith != null) throw failWith!;
     consents[uid] = consent;
-    profile = UserProfile(
-      birthDate: profile?.birthDate,
-      ageGroup: profile?.ageGroup,
+    profile = (profile ?? const UserProfile()).copyWith(
       parentConsent: 'pending_verification',
     );
+    _emit();
+  }
+
+  final goalsSaved = <String, (List<String>, int)>{};
+
+  @override
+  Future<void> saveGoals(
+    String uid, {
+    required List<String> examIds,
+    required int dailyMinutes,
+  }) async {
+    if (failWith != null) throw failWith!;
+    goalsSaved[uid] = (examIds, dailyMinutes);
+    profile = (profile ?? const UserProfile()).copyWith(
+      goalExams: examIds,
+      dailyMinutes: dailyMinutes,
+    );
+    _emit();
+  }
+
+  /// Used by FakeStudyRepository to mirror streak writes.
+  void setStreak(int days, String last) {
+    profile = profile?.copyWith(streakDays: days, lastStudyDate: last);
+    _emit();
+  }
+}
+
+/// In-memory notes + progress, mirroring FirestoreStudyRepository.
+class FakeStudyRepository implements StudyRepository {
+  FakeStudyRepository({this.notes = const {}, this.profiles});
+
+  final Map<String, StudyNote> notes;
+  final FakeUserProfileRepository? profiles;
+  final progress = <String, TopicProgress>{};
+  final _ctrl = StreamController<Map<String, TopicProgress>>.broadcast();
+
+  void _emit() => _ctrl.add({...progress});
+
+  void _streak(UserProfile p, String today) {
+    final (days, last) = bumpStreak(p.streakDays, p.lastStudyDate, today);
+    profiles?.setStreak(days, last);
+  }
+
+  @override
+  Future<StudyNote?> getNote(
+    String examId,
+    String subjectId,
+    String topicId,
+  ) async => notes[topicKey(examId, subjectId, topicId)];
+
+  @override
+  Stream<Map<String, TopicProgress>> watchProgress(String uid) async* {
+    yield {...progress};
+    yield* _ctrl.stream;
+  }
+
+  @override
+  Future<void> markNotesRead(
+    String uid,
+    PlanTopic topic, {
+    required UserProfile profile,
+    required String today,
+  }) async {
+    final old = progress[topic.key];
+    progress[topic.key] = TopicProgress(
+      examId: topic.examId,
+      subjectId: topic.subject.id,
+      topicId: topic.topic.id,
+      notesRead: true,
+      bestPct: old?.bestPct,
+      completedOn: old?.completedOn ?? (topic.hasTest ? null : today),
+    );
+    _streak(profile, today);
+    _emit();
+  }
+
+  @override
+  Future<void> recordTest(
+    String uid, {
+    required String examId,
+    required String subjectId,
+    required String topicId,
+    required int pct,
+    required TopicProgress? previous,
+    required UserProfile profile,
+    required String today,
+  }) async {
+    final key = topicKey(examId, subjectId, topicId);
+    final old = progress[key];
+    progress[key] = TopicProgress(
+      examId: examId,
+      subjectId: subjectId,
+      topicId: topicId,
+      notesRead: old?.notesRead ?? false,
+      bestPct: old?.bestPct == null || pct > old!.bestPct! ? pct : old.bestPct,
+      completedOn: old?.completedOn ?? today,
+    );
+    _streak(profile, today);
     _emit();
   }
 }

@@ -98,7 +98,7 @@ abstract class AppLocalizations {
   /// App name (owner decision 2026-12-14).
   ///
   /// In en, this message translates to:
-  /// **'Pariksha Sathi'**
+  /// **'PrepOdisha'**
   String get appTitle;
 
   /// No description provided for @homeTitle.
@@ -596,7 +596,7 @@ abstract class AppLocalizations {
   /// No description provided for @consentDeclaration.
   ///
   /// In en, this message translates to:
-  /// **'I am this user\'s parent or legal guardian. I agree to them using Pariksha Sathi and to their data being processed for this app.'**
+  /// **'I am this user\'s parent or legal guardian. I agree to them using PrepOdisha and to their data being processed for this app.'**
   String get consentDeclaration;
 
   /// No description provided for @consentSubmit.
@@ -634,6 +634,516 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'English'**
   String get languageName;
+
+  /// No description provided for @appTagline.
+  ///
+  /// In en, this message translates to:
+  /// **'Your complete exam preparation partner'**
+  String get appTagline;
+
+  /// No description provided for @langPickTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose your language'**
+  String get langPickTitle;
+
+  /// No description provided for @langChangeLater.
+  ///
+  /// In en, this message translates to:
+  /// **'You can change this later in Settings.'**
+  String get langChangeLater;
+
+  /// No description provided for @goalsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'What are you preparing for?'**
+  String get goalsTitle;
+
+  /// No description provided for @goalsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick one or more exams. You can change this anytime.'**
+  String get goalsSubtitle;
+
+  /// No description provided for @goalsDailyTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily study time'**
+  String get goalsDailyTime;
+
+  /// No description provided for @minutesShort.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} min'**
+  String minutesShort(int n);
+
+  /// No description provided for @goalsStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Start preparing'**
+  String get goalsStart;
+
+  /// No description provided for @goalsSelected.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} selected'**
+  String goalsSelected(int count);
+
+  /// No description provided for @goalsPickOne.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick at least one exam.'**
+  String get goalsPickOne;
+
+  /// No description provided for @goalsNoExams.
+  ///
+  /// In en, this message translates to:
+  /// **'No exams are available yet. Please check back soon.'**
+  String get goalsNoExams;
+
+  /// No description provided for @navHome.
+  ///
+  /// In en, this message translates to:
+  /// **'Home'**
+  String get navHome;
+
+  /// No description provided for @navStudy.
+  ///
+  /// In en, this message translates to:
+  /// **'Study'**
+  String get navStudy;
+
+  /// No description provided for @navTests.
+  ///
+  /// In en, this message translates to:
+  /// **'Tests'**
+  String get navTests;
+
+  /// No description provided for @navMe.
+  ///
+  /// In en, this message translates to:
+  /// **'Me'**
+  String get navMe;
+
+  /// No description provided for @homeGreeting.
+  ///
+  /// In en, this message translates to:
+  /// **'Namaskar, {name}'**
+  String homeGreeting(String name);
+
+  /// No description provided for @homeGreetingNoName.
+  ///
+  /// In en, this message translates to:
+  /// **'Namaskar'**
+  String get homeGreetingNoName;
+
+  /// No description provided for @syllabusDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Syllabus done'**
+  String get syllabusDone;
+
+  /// No description provided for @topicsOf.
+  ///
+  /// In en, this message translates to:
+  /// **'{done} of {total} topics'**
+  String topicsOf(int done, int total);
+
+  /// No description provided for @accuracyLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'{pct}% accuracy'**
+  String accuracyLabel(int pct);
+
+  /// No description provided for @streakDays.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 day streak} other{{count} day streak}}'**
+  String streakDays(int count);
+
+  /// No description provided for @todayPlan.
+  ///
+  /// In en, this message translates to:
+  /// **'Today\'s plan'**
+  String get todayPlan;
+
+  /// No description provided for @todayPlanSteps.
+  ///
+  /// In en, this message translates to:
+  /// **'Read the notes, then take the topic test.'**
+  String get todayPlanSteps;
+
+  /// No description provided for @todayAllDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Today\'s plan is done. Great work! Come back tomorrow.'**
+  String get todayAllDone;
+
+  /// No description provided for @syllabusComplete.
+  ///
+  /// In en, this message translates to:
+  /// **'You\'ve finished the whole syllabus. Keep revising your weak topics.'**
+  String get syllabusComplete;
+
+  /// No description provided for @planEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'The syllabus for this exam is being prepared.'**
+  String get planEmpty;
+
+  /// No description provided for @start.
+  ///
+  /// In en, this message translates to:
+  /// **'Start'**
+  String get start;
+
+  /// No description provided for @quickActions.
+  ///
+  /// In en, this message translates to:
+  /// **'Quick actions'**
+  String get quickActions;
+
+  /// No description provided for @actionStudy.
+  ///
+  /// In en, this message translates to:
+  /// **'Study'**
+  String get actionStudy;
+
+  /// No description provided for @actionPractice.
+  ///
+  /// In en, this message translates to:
+  /// **'Practice'**
+  String get actionPractice;
+
+  /// No description provided for @actionDailyQuiz.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily quiz'**
+  String get actionDailyQuiz;
+
+  /// No description provided for @actionMock.
+  ///
+  /// In en, this message translates to:
+  /// **'Mock test'**
+  String get actionMock;
+
+  /// No description provided for @actionPapers.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous papers'**
+  String get actionPapers;
+
+  /// No description provided for @actionDoubt.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask a doubt'**
+  String get actionDoubt;
+
+  /// No description provided for @comingSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'Soon'**
+  String get comingSoon;
+
+  /// No description provided for @comingSoonTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'{feature} is coming soon'**
+  String comingSoonTitle(String feature);
+
+  /// No description provided for @comingSoonBody.
+  ///
+  /// In en, this message translates to:
+  /// **'We\'re building this now. It will arrive in a free app update.'**
+  String get comingSoonBody;
+
+  /// No description provided for @ok.
+  ///
+  /// In en, this message translates to:
+  /// **'OK'**
+  String get ok;
+
+  /// No description provided for @needsRevision.
+  ///
+  /// In en, this message translates to:
+  /// **'Needs revision'**
+  String get needsRevision;
+
+  /// No description provided for @scorePct.
+  ///
+  /// In en, this message translates to:
+  /// **'{pct}%'**
+  String scorePct(int pct);
+
+  /// No description provided for @myExams.
+  ///
+  /// In en, this message translates to:
+  /// **'My exams'**
+  String get myExams;
+
+  /// No description provided for @changeExams.
+  ///
+  /// In en, this message translates to:
+  /// **'Change exams'**
+  String get changeExams;
+
+  /// No description provided for @dailyGoal.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily goal: {n} min'**
+  String dailyGoal(int n);
+
+  /// No description provided for @notesMissing.
+  ///
+  /// In en, this message translates to:
+  /// **'Notes for this topic are being written. You can still take the topic test.'**
+  String get notesMissing;
+
+  /// No description provided for @readMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} min read'**
+  String readMinutes(int n);
+
+  /// No description provided for @aiWritten.
+  ///
+  /// In en, this message translates to:
+  /// **'Written with AI'**
+  String get aiWritten;
+
+  /// No description provided for @markRead.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark as read'**
+  String get markRead;
+
+  /// No description provided for @notesRead.
+  ///
+  /// In en, this message translates to:
+  /// **'Read'**
+  String get notesRead;
+
+  /// No description provided for @takeTopicTest.
+  ///
+  /// In en, this message translates to:
+  /// **'Topic test'**
+  String get takeTopicTest;
+
+  /// No description provided for @noTestYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No test for this topic yet.'**
+  String get noTestYet;
+
+  /// No description provided for @topicDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Completed'**
+  String get topicDone;
+
+  /// No description provided for @topicNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'This topic isn\'t available.'**
+  String get topicNotFound;
+
+  /// No description provided for @studyNotes.
+  ///
+  /// In en, this message translates to:
+  /// **'Study notes'**
+  String get studyNotes;
+
+  /// No description provided for @practiceSets.
+  ///
+  /// In en, this message translates to:
+  /// **'Practice sets'**
+  String get practiceSets;
+
+  /// No description provided for @settingsOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'Settings'**
+  String get settingsOpen;
+
+  /// No description provided for @statStreak.
+  ///
+  /// In en, this message translates to:
+  /// **'Streak'**
+  String get statStreak;
+
+  /// No description provided for @statSyllabus.
+  ///
+  /// In en, this message translates to:
+  /// **'Syllabus'**
+  String get statSyllabus;
+
+  /// No description provided for @navLearn.
+  ///
+  /// In en, this message translates to:
+  /// **'Learn'**
+  String get navLearn;
+
+  /// No description provided for @navPractice.
+  ///
+  /// In en, this message translates to:
+  /// **'Practice'**
+  String get navPractice;
+
+  /// No description provided for @navUpdates.
+  ///
+  /// In en, this message translates to:
+  /// **'Updates'**
+  String get navUpdates;
+
+  /// No description provided for @navProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile'**
+  String get navProfile;
+
+  /// No description provided for @brandMotto.
+  ///
+  /// In en, this message translates to:
+  /// **'Learn · Practice · Succeed'**
+  String get brandMotto;
+
+  /// No description provided for @homeLetsPrepare.
+  ///
+  /// In en, this message translates to:
+  /// **'Let\'s prepare today.'**
+  String get homeLetsPrepare;
+
+  /// No description provided for @preparingFor.
+  ///
+  /// In en, this message translates to:
+  /// **'You\'re preparing for'**
+  String get preparingFor;
+
+  /// No description provided for @actionDailyTest.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily test'**
+  String get actionDailyTest;
+
+  /// No description provided for @statDayStreak.
+  ///
+  /// In en, this message translates to:
+  /// **'Day streak'**
+  String get statDayStreak;
+
+  /// No description provided for @statTests.
+  ///
+  /// In en, this message translates to:
+  /// **'Tests'**
+  String get statTests;
+
+  /// No description provided for @learnTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Study materials'**
+  String get learnTitle;
+
+  /// No description provided for @filterAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get filterAll;
+
+  /// No description provided for @subjectProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} topics · {pct}% complete'**
+  String subjectProgress(int count, int pct);
+
+  /// No description provided for @practiceTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Practice centre'**
+  String get practiceTitle;
+
+  /// No description provided for @dailyPracticeSub.
+  ///
+  /// In en, this message translates to:
+  /// **'New questions every day'**
+  String get dailyPracticeSub;
+
+  /// No description provided for @mockSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Timed, real exam pattern'**
+  String get mockSub;
+
+  /// No description provided for @papersSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Official past papers'**
+  String get papersSub;
+
+  /// No description provided for @topicPractice.
+  ///
+  /// In en, this message translates to:
+  /// **'Topic-wise practice'**
+  String get topicPractice;
+
+  /// No description provided for @topicPracticeSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Practice sets by topic'**
+  String get topicPracticeSub;
+
+  /// No description provided for @weakAreas.
+  ///
+  /// In en, this message translates to:
+  /// **'Weak areas'**
+  String get weakAreas;
+
+  /// No description provided for @weakNone.
+  ///
+  /// In en, this message translates to:
+  /// **'No weak topics yet. Take topic tests to find them.'**
+  String get weakNone;
+
+  /// No description provided for @keepGoing.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep going!'**
+  String get keepGoing;
+
+  /// No description provided for @keepGoingBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Study a little every day to grow your streak.'**
+  String get keepGoingBody;
+
+  /// No description provided for @updatesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Exam updates'**
+  String get updatesTitle;
+
+  /// No description provided for @updatesSoonTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Official updates are coming soon'**
+  String get updatesSoonTitle;
+
+  /// No description provided for @updatesSoonBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications, exam dates, admit cards and results, only from official websites and always with the source link.'**
+  String get updatesSoonBody;
+
+  /// No description provided for @profileTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile'**
+  String get profileTitle;
+
+  /// No description provided for @dailyPracticeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily practice'**
+  String get dailyPracticeTitle;
 }
 
 class _AppLocalizationsDelegate

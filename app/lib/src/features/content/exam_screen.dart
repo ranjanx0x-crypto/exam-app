@@ -16,28 +16,40 @@ class ExamScreen extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    final lang = Localizations.localeOf(context).languageCode;
+    final exam = ref.watch(examProvider(examId));
+    return Scaffold(
+      appBar: AppBar(title: Text(exam.value?.name.resolve(lang) ?? '')),
+      body: ExamBody(examId: examId),
+    );
+  }
+}
+
+/// Practice sets of one exam, by subject and topic (also the Tests tab).
+class ExamBody extends ConsumerWidget {
+  const ExamBody({super.key, required this.examId});
+
+  final String examId;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
     final lang = Localizations.localeOf(context).languageCode;
     final exam = ref.watch(examProvider(examId));
     final subjects = ref.watch(subjectsProvider(examId));
-
-    return Scaffold(
-      appBar: AppBar(title: Text(exam.value?.name.resolve(lang) ?? '')),
-      body: switch ((exam, subjects)) {
-        (AsyncData(value: null), _) => Center(child: Text(l10n.examNotFound)),
-        (AsyncError(:final error), _) || (_, AsyncError(:final error)) =>
-          Center(child: Text('${l10n.loadFailed}\n$error')),
-        (AsyncData(), AsyncData(value: final list)) when list.isEmpty => Center(
-          child: Text(l10n.examNoSubjects),
-        ),
-        (AsyncData(), AsyncData(value: final list)) => ListView(
-          children: [
-            for (final s in list) _SubjectTile(subject: s, lang: lang),
-          ],
-        ),
-        _ => const Center(child: CircularProgressIndicator()),
-      },
-    );
+    return switch ((exam, subjects)) {
+      (AsyncData(value: null), _) => Center(child: Text(l10n.examNotFound)),
+      (AsyncError(:final error), _) || (_, AsyncError(:final error)) => Center(
+        child: Text('${l10n.loadFailed}\n$error'),
+      ),
+      (AsyncData(), AsyncData(value: final list)) when list.isEmpty => Center(
+        child: Text(l10n.examNoSubjects),
+      ),
+      (AsyncData(), AsyncData(value: final list)) => ListView(
+        children: [for (final s in list) _SubjectTile(subject: s, lang: lang)],
+      ),
+      _ => const Center(child: CircularProgressIndicator()),
+    };
   }
 }
 

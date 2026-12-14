@@ -1,0 +1,261 @@
+import 'package:exam_core/exam_core.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
+
+import '../../core/router/app_router.dart';
+import '../../core/theme/app_theme.dart';
+import '../../l10n/app_localizations.dart';
+import '../auth/auth_providers.dart';
+import '../content/content_providers.dart';
+import 'markdown_view.dart';
+import 'study_providers.dart';
+
+/// One plan step: study notes for a topic, then its topic test.
+class TopicScreen extends ConsumerStatefulWidget {
+  const TopicScreen({
+    super.key,
+    required this.examId,
+    required this.subjectId,
+    required this.topicId,
+  });
+
+  final String examId;
+  final String subjectId;
+  final String topicId;
+
+  @override
+  ConsumerState<TopicScreen> createState() => _TopicScreenState();
+}
+
+class _TopicScreenState extends ConsumerState<TopicScreen> {
+  bool _busy = false;
+
+  TopicRef get _ref => (
+    examId: widget.examId,
+    subjectId: widget.subjectId,
+    topicId: widget.topicId,
+  );
+
+  Future<void> _markRead(PlanTopic topic) async {
+    final l10n = AppLocalizations.of(context);
+    final uid = ref.read(authStateProvider).value?.uid;
+    final profile = ref.read(userProfileProvider).value;
+    if (uid == null || profile == null) return;
+    setState(() => _busy = true);
+    try {
+      await ref
+          .read(studyRepositoryProvider)
+          .markNotesRead(
+            uid,
+            topic,
+            profile: profile,
+            today: dayString(ref.read(clockProvider)()),
+          );
+    } catch (_) {
+      if (mounted) {
+        ScaffoldMessenger.of(context)
+            .showSnackBar(SnackBar(content: Text(l10n.saveFailedRetry)));
+      }
+    } finally {
+      if (mounted) setState(() => _busy = false);
+    }
+  }
+
+  /// Free set in the app language if any, else any free set.
+  SetSummary? _testSet(Topic t, String lang) {
+    final free = t.sets.where((s) => !s.premium);
+    return free.where((s) => s.id.contains('--$lang-')).firstOrNull ??
+        free.firstOrNull;
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final lang = Localizations.localeOf(context).languageCode;
+    final topic = ref.watch(planTopicProvider(_ref));
+    final note = ref.watch(noteProvider(_ref));
+    final exam = ref.watch(examProvider(widget.examId)).value;
+    final text = Theme.of(context).textTheme;
+
+    final t = topic.value;
+    if (topic is AsyncData && t == null) {
+      return Scaffold(
+        appBar: AppBar(),
+        body: Center(child: Text(l10n.topicNotFound)),
+      );
+    }
+    if (t == null) {
+      return Scaffold(
+        appBar: AppBar(),
+        body: Center(
+          child: topic.hasError
+              ? Text(l10n.loadFailed)
+              : const CircularProgressIndicator(),
+        ),
+      );
+    }
+    final set = _testSet(t.topic, lang);
+    final n = note.value;
+
+    return Scaffold(
+      body: CustomScrollView(
+        slivers: [
+          SliverAppBar(
+            pinned: true,
+            expandedHeight: 168,
+            backgroundColor: Brand.blue,
+            foregroundColor: Colors.white,
+            flexibleSpace: FlexibleSpaceBar(
+              titlePadding: const EdgeInsetsDirectional.only(
+                start: 56,
+                bottom: 14,
+                end: 16,
+              ),
+              title: Text(
+                t.topic.name.resolve(lang),
+                key: const Key('topic.title'),
+                style: const TextStyle(
+                  color: Colors.white,
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
+              background: Container(
+                decoration: const BoxDecoration(
+                  gradient: LinearGradient(
+                    begin: Alignment.topLeft,
+                    end: Alignment.bottomRight,
+                    colors: [Brand.blue, Brand.blueDeep],
+                  ),
+                ),
+                padding: const EdgeInsets.fromLTRB(56, 64, 16, 0),
+                alignment: Alignment.topLeft,
+                child: Text(
+                  '${t.subject.name.resolve(lang)} · ${exam?.name.resolve(lang) ?? ''}',
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(color: Color(0xFFD5E0F7)),
+                ),
+              ),
+            ),
+          ),
+          SliverPadding(
+            padding: const EdgeInsets.fromLTRB(16, 14, 16, 24),
+            sliver: SliverList.list(
+              children: [
+                Wrap(
+                  spacing: 8,
+                  runSpacing: 8,
+                  children: [
+                    if (n != null)
+                      _Pill(
+                        icon: Icons.schedule_rounded,
+                        label: l10n.readMinutes(n.readMinutes),
+                      ),
+                    if (n?.aiGenerated ?? false)
+                      _Pill(
+                        icon: Icons.auto_awesome_rounded,
+                        label: l10n.aiWritten,
+                      ),
+                    if (t.done)
+                      _Pill(
+                        icon: Icons.check_circle_rounded,
+                        label: l10n.topicDone,
+                        green: true,
+                      ),
+                  ],
+                ),
+                const SizedBox(height: 14),
+                switch (note) {
+                  AsyncData(value: final StudyNote note) => NotesMarkdown(
+                    note.body.resolve(lang),
+                    key: const Key('topic.notes'),
+                  ),
+                  AsyncData() => Card(
+                    key: const Key('topic.noNotes'),
+                    child: Padding(
+                      padding: const EdgeInsets.all(16),
+                      child: Text(l10n.notesMissing, style: text.bodyLarge),
+                    ),
+                  ),
+                  AsyncError() => Text(l10n.loadFailed),
+                  _ => const Padding(
+                    padding: EdgeInsets.all(32),
+                    child: Center(child: CircularProgressIndicator()),
+                  ),
+                },
+              ],
+            ),
+          ),
+        ],
+      ),
+      bottomNavigationBar: SafeArea(
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
+          child: Row(
+            children: [
+              if (n != null) ...[
+                Expanded(
+                  child: OutlinedButton.icon(
+                    key: const Key('topic.markRead'),
+                    onPressed: _busy || t.notesRead ? null : () => _markRead(t),
+                    icon: Icon(
+                      t.notesRead ? Icons.check_circle_rounded : Icons.check,
+                    ),
+                    label: Text(t.notesRead ? l10n.notesRead : l10n.markRead),
+                  ),
+                ),
+                const SizedBox(width: 10),
+              ],
+              Expanded(
+                flex: 2,
+                child: FilledButton.icon(
+                  key: const Key('topic.test'),
+                  onPressed: set == null
+                      ? null
+                      : () => context.push(AppRoutes.quiz(set.id)),
+                  icon: const Icon(Icons.play_arrow_rounded),
+                  label: Text(
+                    set == null ? l10n.noTestYet : l10n.takeTopicTest,
+                    overflow: TextOverflow.ellipsis,
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _Pill extends StatelessWidget {
+  const _Pill({required this.icon, required this.label, this.green = false});
+  final IconData icon;
+  final String label;
+  final bool green;
+
+  @override
+  Widget build(BuildContext context) {
+    final bg = green ? const Color(0xFFE3F4EF) : Brand.goldSoft;
+    final fg = green ? const Color(0xFF0F6B57) : Brand.onGold;
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+      decoration: BoxDecoration(
+        color: bg,
+        borderRadius: BorderRadius.circular(14),
+      ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Icon(icon, size: 16, color: fg),
+          const SizedBox(width: 4),
+          Text(
+            label,
+            style: TextStyle(color: fg, fontWeight: FontWeight.w600),
+          ),
+        ],
+      ),
+    );
+  }
+}

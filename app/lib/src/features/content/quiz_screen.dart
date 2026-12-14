@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/app_localizations.dart';
 import '../auth/auth_providers.dart';
+import '../study/study_providers.dart';
 import 'content_providers.dart';
 import 'data/content_repository.dart';
 
@@ -72,7 +73,27 @@ class _QuizRunnerState extends ConsumerState<_QuizRunner> {
     if (uid == null || _result == null) return;
     setState(() => _save = _SaveState.saving);
     try {
-      await ref.read(attemptRepositoryProvider).save(uid, _result!);
+      // Plan progress first: it is idempotent, so a retry after a failed
+      // attempt write is safe.
+      final a = _result!;
+      final profile = ref.read(userProfileProvider).value;
+      if (profile != null && a.total > 0) {
+        await ref
+            .read(studyRepositoryProvider)
+            .recordTest(
+              uid,
+              examId: a.examId,
+              subjectId: a.subjectId,
+              topicId: a.topicId,
+              pct: (a.correct * 100 / a.total).round(),
+              previous: ref
+                  .read(topicProgressProvider)
+                  .value?[topicKey(a.examId, a.subjectId, a.topicId)],
+              profile: profile,
+              today: dayString(ref.read(clockProvider)()),
+            );
+      }
+      await ref.read(attemptRepositoryProvider).save(uid, a);
       if (mounted) setState(() => _save = _SaveState.saved);
     } catch (_) {
       if (mounted) setState(() => _save = _SaveState.failed);

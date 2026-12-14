@@ -131,3 +131,70 @@ describe('RestStore', () => {
     await assert.rejects(store.listExams(), /403: denied/);
   });
 });
+
+describe('notes import', () => {
+  const long = (s) => `## ${s}\n\n${'- key point about the topic. '.repeat(20)}`;
+  async function seeded() {
+    const store = new MemoryStore();
+    await importOne(store, cfg, { kind: 'exams', category: 'odisha_state', exams: [{ name_en: 'OSSC CGL', description_en: 'd' }] }, meta);
+    await importOne(store, cfg, {
+      kind: 'syllabus',
+      examId: 'ossc-cgl',
+      subjects: [{ name_en: 'Maths', topics: [{ name_en: 'Percentage' }, { name_en: 'Ratio' }] }],
+    }, meta);
+    return store;
+  }
+
+  test('status lists topics without notes; import publishes both languages', async () => {
+    const store = await seeded();
+    let s = await status(store, cfg, 5);
+    assert.deepEqual(s.notesNeeded.map((x) => x.topicId), ['percentage', 'ratio']);
+
+    const out = await importOne(store, cfg, {
+      kind: 'notes',
+      examId: 'ossc-cgl',
+      subjectId: 'maths',
+      topicId: 'percentage',
+      title_en: 'Percentage',
+      title_or: 'ଶତକଡ଼ା',
+      body_en: long('Basics'),
+      body_or: long('ମୂଳ କଥା'),
+      read_minutes: 7,
+    }, meta);
+    assert.match(out, /notes ossc-cgl--maths--percentage: 7 min read/);
+    const note = store.notes.get('ossc-cgl--maths--percentage');
+    assert.deepEqual(note.languages, ['en', 'or']);
+    assert.equal(note.published, true);
+    assert.equal(note.aiGenerated, true);
+    assert.equal(note.title.or, 'ଶତକଡ଼ା');
+
+    s = await status(store, cfg, 5);
+    assert.deepEqual(s.notesNeeded.map((x) => x.topicId), ['ratio']);
+  });
+
+  test('rejects missing language, short or unsafe bodies, unknown topic', async () => {
+    const store = await seeded();
+    const base = { kind: 'notes', examId: 'ossc-cgl', subjectId: 'maths', topicId: 'ratio', title_en: 'R', title_or: 'ର', body_en: long('a'), body_or: long('b') };
+    await assert.rejects(importOne(store, cfg, { ...base, body_or: undefined }, meta), /body_or too short/);
+    await assert.rejects(importOne(store, cfg, { ...base, title_or: '' }, meta), /title_or required/);
+    await assert.rejects(importOne(store, cfg, { ...base, body_en: `${long('a')}<script>x</script>` }, meta), /unsafe/);
+    await assert.rejects(importOne(store, cfg, { ...base, topicId: 'nope' }, meta), /unknown topic/);
+    assert.equal(store.notes.size, 0);
+  });
+
+  test('RestStore.saveNote writes notes/{id}', async () => {
+    const requests = [];
+    const store = new RestStore({
+      projectId: 'p',
+      tokenProvider: () => 'tok',
+      fetchImpl: async (url, init) => {
+        requests.push({ url, body: init.body ? JSON.parse(init.body) : undefined });
+        return { ok: true, status: 200, json: async () => ({ documents: [{ name: 'x/notes/a--b--c', fields: {} }] }) };
+      },
+    });
+    await store.saveNote('a--b--c', { examId: 'a' });
+    assert.match(requests[0].body.writes[0].update.name, /documents\/notes\/a--b--c$/);
+    assert.deepEqual(await store.listNoteIds(), ['a--b--c']);
+    assert.match(requests[1].url, /mask\.fieldPaths=examId/);
+  });
+});

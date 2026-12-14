@@ -1,7 +1,9 @@
 {
   "@@locale": "en",
-  "appTitle": "Pariksha Sathi",
-  "@appTitle": { "description": "App name (owner decision 2026-12-14)." },
+  "appTitle": "PrepOdisha",
+  "@appTitle": {
+    "description": "App name (owner decision 2026-12-14)."
+  },
   "homeTitle": "Home",
   "homeWelcome": "Welcome",
   "homeNoExamsYet": "No exams are available yet. Exam content is added by the admin team.",
@@ -16,17 +18,41 @@
   "settingsAbout": "About",
   "backendTitle": "Server connection",
   "backendReady": "Connected to project {projectId}.",
-  "@backendReady": { "placeholders": { "projectId": { "type": "String" } } },
+  "@backendReady": {
+    "placeholders": {
+      "projectId": {
+        "type": "String"
+      }
+    }
+  },
   "backendNotConfigured": "This build has no server configuration, so sign-in and online content are unavailable.",
   "backendMissingKeys": "Missing build settings:",
   "backendFailed": "Could not connect to the server.",
   "backendErrorDetail": "Details: {error}",
-  "@backendErrorDetail": { "placeholders": { "error": { "type": "String" } } },
+  "@backendErrorDetail": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
   "offlineBanner": "Offline mode: server not configured",
   "aboutVersion": "Version {version}",
-  "@aboutVersion": { "placeholders": { "version": { "type": "String" } } },
+  "@aboutVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
   "homeWelcomeName": "Welcome, {name}",
-  "@homeWelcomeName": { "placeholders": { "name": { "type": "String" } } },
+  "@homeWelcomeName": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "signInSubtitle": "Sign in to save your progress across devices.",
   "signInWithGoogle": "Continue with Google",
   "signInBackendUnavailable": "Sign-in is unavailable because this build has no server configuration.",
@@ -47,12 +73,27 @@
   "examNoSubjects": "No subjects have been published for this exam yet.",
   "topicNoSets": "No practice sets yet.",
   "questionCount": "{count, plural, =1{1 question} other{{count} questions}}",
-  "@questionCount": { "placeholders": { "count": { "type": "int" } } },
+  "@questionCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "premiumLocked": "Premium (coming soon)",
   "setNotFound": "This practice set isn't available.",
   "setContentError": "This practice set has a content error and can't be opened. Please try another set.",
   "questionOf": "Question {n} of {total}",
-  "@questionOf": { "placeholders": { "n": { "type": "int" }, "total": { "type": "int" } } },
+  "@questionOf": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "correct": "Correct",
   "incorrect": "Incorrect",
   "previous": "Previous",
@@ -60,9 +101,30 @@
   "skip": "Skip",
   "finish": "Finish",
   "scoreOf": "{correct}/{total}",
-  "@scoreOf": { "placeholders": { "correct": { "type": "int" }, "total": { "type": "int" } } },
+  "@scoreOf": {
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "resultBreakdown": "{correct} correct · {wrong} wrong · {skipped} skipped",
-  "@resultBreakdown": { "placeholders": { "correct": { "type": "int" }, "wrong": { "type": "int" }, "skipped": { "type": "int" } } },
+  "@resultBreakdown": {
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "wrong": {
+        "type": "int"
+      },
+      "skipped": {
+        "type": "int"
+      }
+    }
+  },
   "saving": "Saving…",
   "savedToHistory": "Saved to your history.",
   "saveFailed": "Couldn't save this result.",
@@ -92,12 +154,182 @@
   "relationParent": "Parent",
   "relationGuardian": "Legal guardian",
   "consentParentEmail": "Parent/guardian email",
-  "consentDeclaration": "I am this user's parent or legal guardian. I agree to them using Pariksha Sathi and to their data being processed for this app.",
+  "consentDeclaration": "I am this user's parent or legal guardian. I agree to them using PrepOdisha and to their data being processed for this app.",
   "consentSubmit": "Give consent",
   "consentPendingNote": "Email verification of the parent is not live yet. This declaration is recorded and will be verified before public launch.",
   "fieldRequired": "Required",
   "emailInvalid": "Enter a valid email address",
   "saveFailedRetry": "Couldn't save. Check your connection and try again.",
   "languageName": "English",
-  "@languageName": { "description": "Name of this language, in this language (shown in the language picker)." }
+  "@languageName": {
+    "description": "Name of this language, in this language (shown in the language picker)."
+  },
+  "appTagline": "Your complete exam preparation partner",
+  "langPickTitle": "Choose your language",
+  "langChangeLater": "You can change this later in Settings.",
+  "goalsTitle": "What are you preparing for?",
+  "goalsSubtitle": "Pick one or more exams. You can change this anytime.",
+  "goalsDailyTime": "Daily study time",
+  "minutesShort": "{n} min",
+  "@minutesShort": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "goalsStart": "Start preparing",
+  "goalsSelected": "{count} selected",
+  "@goalsSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "goalsPickOne": "Pick at least one exam.",
+  "goalsNoExams": "No exams are available yet. Please check back soon.",
+  "navHome": "Home",
+  "navStudy": "Study",
+  "navTests": "Tests",
+  "navMe": "Me",
+  "homeGreeting": "Namaskar, {name}",
+  "@homeGreeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeGreetingNoName": "Namaskar",
+  "syllabusDone": "Syllabus done",
+  "topicsOf": "{done} of {total} topics",
+  "@topicsOf": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "accuracyLabel": "{pct}% accuracy",
+  "@accuracyLabel": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      }
+    }
+  },
+  "streakDays": "{count, plural, =1{1 day streak} other{{count} day streak}}",
+  "@streakDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "todayPlan": "Today's plan",
+  "todayPlanSteps": "Read the notes, then take the topic test.",
+  "todayAllDone": "Today's plan is done. Great work! Come back tomorrow.",
+  "syllabusComplete": "You've finished the whole syllabus. Keep revising your weak topics.",
+  "planEmpty": "The syllabus for this exam is being prepared.",
+  "start": "Start",
+  "quickActions": "Quick actions",
+  "actionStudy": "Study",
+  "actionPractice": "Practice",
+  "actionDailyQuiz": "Daily quiz",
+  "actionMock": "Mock test",
+  "actionPapers": "Previous papers",
+  "actionDoubt": "Ask a doubt",
+  "comingSoon": "Soon",
+  "comingSoonTitle": "{feature} is coming soon",
+  "@comingSoonTitle": {
+    "placeholders": {
+      "feature": {
+        "type": "String"
+      }
+    }
+  },
+  "comingSoonBody": "We're building this now. It will arrive in a free app update.",
+  "ok": "OK",
+  "needsRevision": "Needs revision",
+  "scorePct": "{pct}%",
+  "@scorePct": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      }
+    }
+  },
+  "myExams": "My exams",
+  "changeExams": "Change exams",
+  "dailyGoal": "Daily goal: {n} min",
+  "@dailyGoal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "notesMissing": "Notes for this topic are being written. You can still take the topic test.",
+  "readMinutes": "{n} min read",
+  "@readMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "aiWritten": "Written with AI",
+  "markRead": "Mark as read",
+  "notesRead": "Read",
+  "takeTopicTest": "Topic test",
+  "noTestYet": "No test for this topic yet.",
+  "topicDone": "Completed",
+  "topicNotFound": "This topic isn't available.",
+  "studyNotes": "Study notes",
+  "practiceSets": "Practice sets",
+  "settingsOpen": "Settings",
+  "statStreak": "Streak",
+  "statSyllabus": "Syllabus",
+  "navLearn": "Learn",
+  "navPractice": "Practice",
+  "navUpdates": "Updates",
+  "navProfile": "Profile",
+  "brandMotto": "Learn · Practice · Succeed",
+  "homeLetsPrepare": "Let's prepare today.",
+  "preparingFor": "You're preparing for",
+  "actionDailyTest": "Daily test",
+  "statDayStreak": "Day streak",
+  "statTests": "Tests",
+  "learnTitle": "Study materials",
+  "filterAll": "All",
+  "subjectProgress": "{count} topics · {pct}% complete",
+  "@subjectProgress": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "pct": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceTitle": "Practice centre",
+  "dailyPracticeSub": "New questions every day",
+  "mockSub": "Timed, real exam pattern",
+  "papersSub": "Official past papers",
+  "topicPractice": "Topic-wise practice",
+  "topicPracticeSub": "Practice sets by topic",
+  "weakAreas": "Weak areas",
+  "weakNone": "No weak topics yet. Take topic tests to find them.",
+  "keepGoing": "Keep going!",
+  "keepGoingBody": "Study a little every day to grow your streak.",
+  "updatesTitle": "Exam updates",
+  "updatesSoonTitle": "Official updates are coming soon",
+  "updatesSoonBody": "Notifications, exam dates, admit cards and results, only from official websites and always with the source link.",
+  "profileTitle": "Profile",
+  "dailyPracticeTitle": "Daily practice"
 }

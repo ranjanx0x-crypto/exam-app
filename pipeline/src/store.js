@@ -64,6 +64,15 @@ export class FirestoreStore {
     });
   }
 
+  async listNoteIds() {
+    const s = await this.db.collection('notes').select().get();
+    return s.docs.map((d) => d.id);
+  }
+
+  async saveNote(id, data) {
+    await this.db.collection('notes').doc(id).set({ ...data, updatedAt: FieldValue.serverTimestamp() });
+  }
+
   async logRun(runId, data) {
     await this.db.collection('aiRuns').doc(runId).set({ ...data, finishedAt: FieldValue.serverTimestamp() });
   }
@@ -75,6 +84,7 @@ export class MemoryStore {
     this.exams = new Map();
     this.subjects = new Map(); // examId -> Map(id -> subject)
     this.sets = new Map();
+    this.notes = new Map();
     this.runs = [];
   }
   async listExams() {
@@ -110,6 +120,12 @@ export class MemoryStore {
       t.id === set.topicId ? { ...t, sets: [...(t.sets ?? []).filter((s) => s.id !== summary.id), summary] } : t,
     );
     this.sets.set(set.id, set);
+  }
+  async listNoteIds() {
+    return [...this.notes.keys()];
+  }
+  async saveNote(id, data) {
+    this.notes.set(id, data);
   }
   async logRun(runId, data) {
     this.runs.push({ runId, ...data });

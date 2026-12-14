@@ -10,6 +10,14 @@ class SettingsRepository {
 
   static const _themeKey = 'settings.themeMode';
   static const _localeKey = 'settings.locale';
+  static const languageChosenKey = 'settings.languageChosen';
+
+  /// True once the first-launch language picker was answered (or a language
+  /// was picked in Settings by an older version).
+  bool get languageChosen =>
+      (_prefs.getBool(languageChosenKey) ?? false) || locale != null;
+
+  Future<void> setLanguageChosen() => _prefs.setBool(languageChosenKey, true);
 
   ThemeMode get themeMode => switch (_prefs.getString(_themeKey)) {
     'light' => ThemeMode.light,

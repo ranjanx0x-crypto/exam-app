@@ -9,7 +9,7 @@ class AdminApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => MaterialApp(
-    title: 'Pariksha Sathi admin',
+    title: 'PrepOdisha admin',
     theme: ThemeData(
       colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF1E5AA8)),
       useMaterial3: true,
@@ -34,7 +34,7 @@ class AdminGate extends ConsumerWidget {
             mainAxisSize: MainAxisSize.min,
             children: [
               Text(
-                'Pariksha Sathi admin',
+                'PrepOdisha admin',
                 style: Theme.of(context).textTheme.headlineMedium,
               ),
               const SizedBox(height: 24),

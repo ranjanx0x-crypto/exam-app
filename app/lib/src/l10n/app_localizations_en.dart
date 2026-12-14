@@ -10,7 +10,7 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appTitle => 'Pariksha Sathi';
+  String get appTitle => 'PrepOdisha';
 
   @override
   String get homeTitle => 'Home';
@@ -292,7 +292,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get consentDeclaration =>
-      'I am this user\'s parent or legal guardian. I agree to them using Pariksha Sathi and to their data being processed for this app.';
+      'I am this user\'s parent or legal guardian. I agree to them using PrepOdisha and to their data being processed for this app.';
 
   @override
   String get consentSubmit => 'Give consent';
@@ -313,4 +313,294 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get languageName => 'English';
+
+  @override
+  String get appTagline => 'Your complete exam preparation partner';
+
+  @override
+  String get langPickTitle => 'Choose your language';
+
+  @override
+  String get langChangeLater => 'You can change this later in Settings.';
+
+  @override
+  String get goalsTitle => 'What are you preparing for?';
+
+  @override
+  String get goalsSubtitle =>
+      'Pick one or more exams. You can change this anytime.';
+
+  @override
+  String get goalsDailyTime => 'Daily study time';
+
+  @override
+  String minutesShort(int n) {
+    return '$n min';
+  }
+
+  @override
+  String get goalsStart => 'Start preparing';
+
+  @override
+  String goalsSelected(int count) {
+    return '$count selected';
+  }
+
+  @override
+  String get goalsPickOne => 'Pick at least one exam.';
+
+  @override
+  String get goalsNoExams =>
+      'No exams are available yet. Please check back soon.';
+
+  @override
+  String get navHome => 'Home';
+
+  @override
+  String get navStudy => 'Study';
+
+  @override
+  String get navTests => 'Tests';
+
+  @override
+  String get navMe => 'Me';
+
+  @override
+  String homeGreeting(String name) {
+    return 'Namaskar, $name';
+  }
+
+  @override
+  String get homeGreetingNoName => 'Namaskar';
+
+  @override
+  String get syllabusDone => 'Syllabus done';
+
+  @override
+  String topicsOf(int done, int total) {
+    return '$done of $total topics';
+  }
+
+  @override
+  String accuracyLabel(int pct) {
+    return '$pct% accuracy';
+  }
+
+  @override
+  String streakDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count day streak',
+      one: '1 day streak',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get todayPlan => 'Today\'s plan';
+
+  @override
+  String get todayPlanSteps => 'Read the notes, then take the topic test.';
+
+  @override
+  String get todayAllDone =>
+      'Today\'s plan is done. Great work! Come back tomorrow.';
+
+  @override
+  String get syllabusComplete =>
+      'You\'ve finished the whole syllabus. Keep revising your weak topics.';
+
+  @override
+  String get planEmpty => 'The syllabus for this exam is being prepared.';
+
+  @override
+  String get start => 'Start';
+
+  @override
+  String get quickActions => 'Quick actions';
+
+  @override
+  String get actionStudy => 'Study';
+
+  @override
+  String get actionPractice => 'Practice';
+
+  @override
+  String get actionDailyQuiz => 'Daily quiz';
+
+  @override
+  String get actionMock => 'Mock test';
+
+  @override
+  String get actionPapers => 'Previous papers';
+
+  @override
+  String get actionDoubt => 'Ask a doubt';
+
+  @override
+  String get comingSoon => 'Soon';
+
+  @override
+  String comingSoonTitle(String feature) {
+    return '$feature is coming soon';
+  }
+
+  @override
+  String get comingSoonBody =>
+      'We\'re building this now. It will arrive in a free app update.';
+
+  @override
+  String get ok => 'OK';
+
+  @override
+  String get needsRevision => 'Needs revision';
+
+  @override
+  String scorePct(int pct) {
+    return '$pct%';
+  }
+
+  @override
+  String get myExams => 'My exams';
+
+  @override
+  String get changeExams => 'Change exams';
+
+  @override
+  String dailyGoal(int n) {
+    return 'Daily goal: $n min';
+  }
+
+  @override
+  String get notesMissing =>
+      'Notes for this topic are being written. You can still take the topic test.';
+
+  @override
+  String readMinutes(int n) {
+    return '$n min read';
+  }
+
+  @override
+  String get aiWritten => 'Written with AI';
+
+  @override
+  String get markRead => 'Mark as read';
+
+  @override
+  String get notesRead => 'Read';
+
+  @override
+  String get takeTopicTest => 'Topic test';
+
+  @override
+  String get noTestYet => 'No test for this topic yet.';
+
+  @override
+  String get topicDone => 'Completed';
+
+  @override
+  String get topicNotFound => 'This topic isn\'t available.';
+
+  @override
+  String get studyNotes => 'Study notes';
+
+  @override
+  String get practiceSets => 'Practice sets';
+
+  @override
+  String get settingsOpen => 'Settings';
+
+  @override
+  String get statStreak => 'Streak';
+
+  @override
+  String get statSyllabus => 'Syllabus';
+
+  @override
+  String get navLearn => 'Learn';
+
+  @override
+  String get navPractice => 'Practice';
+
+  @override
+  String get navUpdates => 'Updates';
+
+  @override
+  String get navProfile => 'Profile';
+
+  @override
+  String get brandMotto => 'Learn · Practice · Succeed';
+
+  @override
+  String get homeLetsPrepare => 'Let\'s prepare today.';
+
+  @override
+  String get preparingFor => 'You\'re preparing for';
+
+  @override
+  String get actionDailyTest => 'Daily test';
+
+  @override
+  String get statDayStreak => 'Day streak';
+
+  @override
+  String get statTests => 'Tests';
+
+  @override
+  String get learnTitle => 'Study materials';
+
+  @override
+  String get filterAll => 'All';
+
+  @override
+  String subjectProgress(int count, int pct) {
+    return '$count topics · $pct% complete';
+  }
+
+  @override
+  String get practiceTitle => 'Practice centre';
+
+  @override
+  String get dailyPracticeSub => 'New questions every day';
+
+  @override
+  String get mockSub => 'Timed, real exam pattern';
+
+  @override
+  String get papersSub => 'Official past papers';
+
+  @override
+  String get topicPractice => 'Topic-wise practice';
+
+  @override
+  String get topicPracticeSub => 'Practice sets by topic';
+
+  @override
+  String get weakAreas => 'Weak areas';
+
+  @override
+  String get weakNone => 'No weak topics yet. Take topic tests to find them.';
+
+  @override
+  String get keepGoing => 'Keep going!';
+
+  @override
+  String get keepGoingBody => 'Study a little every day to grow your streak.';
+
+  @override
+  String get updatesTitle => 'Exam updates';
+
+  @override
+  String get updatesSoonTitle => 'Official updates are coming soon';
+
+  @override
+  String get updatesSoonBody =>
+      'Notifications, exam dates, admit cards and results, only from official websites and always with the source link.';
+
+  @override
+  String get profileTitle => 'Profile';
+
+  @override
+  String get dailyPracticeTitle => 'Daily practice';
 }

@@ -2,9 +2,17 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 
 import 'auth_repository.dart';
 
-/// Age-related state of a profile (users/{uid}).
+/// Onboarding and study state of a profile (users/{uid}).
 class UserProfile {
-  const UserProfile({this.birthDate, this.ageGroup, this.parentConsent});
+  const UserProfile({
+    this.birthDate,
+    this.ageGroup,
+    this.parentConsent,
+    this.goalExams = const [],
+    this.dailyMinutes,
+    this.streakDays = 0,
+    this.lastStudyDate,
+  });
 
   /// ISO date `YYYY-MM-DD`, set once.
   final String? birthDate;
@@ -19,10 +27,45 @@ class UserProfile {
   bool get isMinor => ageGroup == 'minor';
   bool get needsParentConsent => isMinor && parentConsent == null;
 
+  /// Exam ids the student prepares for ("What are you preparing for?").
+  final List<String> goalExams;
+
+  /// 30, 60 or 90.
+  final int? dailyMinutes;
+  final int streakDays;
+
+  /// `YYYY-MM-DD` of the last day a plan step was finished.
+  final String? lastStudyDate;
+
+  bool get needsGoals => goalExams.isEmpty;
+
   static UserProfile fromMap(Map<String, Object?> m) => UserProfile(
     birthDate: m['birthDate'] as String?,
     ageGroup: m['ageGroup'] as String?,
     parentConsent: m['parentConsent'] as String?,
+    goalExams: [
+      for (final e in (m['goalExams'] as List?) ?? const [])
+        if (e is String) e,
+    ],
+    dailyMinutes: (m['dailyMinutes'] as num?)?.toInt(),
+    streakDays: (m['streakDays'] as num?)?.toInt() ?? 0,
+    lastStudyDate: m['lastStudyDate'] as String?,
+  );
+
+  UserProfile copyWith({
+    String? parentConsent,
+    List<String>? goalExams,
+    int? dailyMinutes,
+    int? streakDays,
+    String? lastStudyDate,
+  }) => UserProfile(
+    birthDate: birthDate,
+    ageGroup: ageGroup,
+    parentConsent: parentConsent ?? this.parentConsent,
+    goalExams: goalExams ?? this.goalExams,
+    dailyMinutes: dailyMinutes ?? this.dailyMinutes,
+    streakDays: streakDays ?? this.streakDays,
+    lastStudyDate: lastStudyDate ?? this.lastStudyDate,
   );
 }
 
@@ -73,6 +116,13 @@ abstract interface class UserProfileRepository {
   });
 
   Future<void> saveParentConsent(String uid, ParentConsent consent);
+
+  /// 1–10 exam ids; minutes 30, 60 or 90.
+  Future<void> saveGoals(
+    String uid, {
+    required List<String> examIds,
+    required int dailyMinutes,
+  });
 }
 
 class FirestoreUserProfileRepository implements UserProfileRepository {
@@ -149,6 +199,17 @@ class FirestoreUserProfileRepository implements UserProfileRepository {
       });
     await batch.commit();
   }
+
+  @override
+  Future<void> saveGoals(
+    String uid, {
+    required List<String> examIds,
+    required int dailyMinutes,
+  }) => _doc(uid).update({
+    'goalExams': examIds,
+    'dailyMinutes': dailyMinutes,
+    'updatedAt': FieldValue.serverTimestamp(),
+  });
 }
 
 /// No backend: nothing to store, no gate.
@@ -174,4 +235,11 @@ class NoopUserProfileRepository implements UserProfileRepository {
   @override
   Future<void> saveParentConsent(String uid, ParentConsent consent) async =>
       throw StateError('Server not configured');
+
+  @override
+  Future<void> saveGoals(
+    String uid, {
+    required List<String> examIds,
+    required int dailyMinutes,
+  }) async => throw StateError('Server not configured');
 }

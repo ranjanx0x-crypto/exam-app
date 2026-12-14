@@ -3,3 +3,4 @@ library;
 
 export 'src/models.dart';
 export 'src/quiz_session.dart';
+export 'src/study.dart';

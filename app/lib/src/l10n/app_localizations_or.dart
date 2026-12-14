@@ -10,7 +10,7 @@ class AppLocalizationsOr extends AppLocalizations {
   AppLocalizationsOr([String locale = 'or']) : super(locale);
 
   @override
-  String get appTitle => 'ପରୀକ୍ଷା ସାଥୀ';
+  String get appTitle => 'PrepOdisha';
 
   @override
   String get homeTitle => 'ମୂଳପୃଷ୍ଠା';
@@ -294,7 +294,7 @@ class AppLocalizationsOr extends AppLocalizations {
 
   @override
   String get consentDeclaration =>
-      'ମୁଁ ଏହି ବ୍ୟବହାରକାରୀଙ୍କ ପିତାମାତା ବା ଆଇନଗତ ଅଭିଭାବକ। ସେମାନେ ପରୀକ୍ଷା ସାଥୀ ବ୍ୟବହାର କରିବା ଏବଂ ଏହି ଆପ୍ ପାଇଁ ସେମାନଙ୍କ ତଥ୍ୟ ପ୍ରକ୍ରିୟାକରଣ ହେବାରେ ମୁଁ ସମ୍ମତି ଦେଉଛି।';
+      'ମୁଁ ଏହି ବ୍ୟବହାରକାରୀଙ୍କ ପିତାମାତା ବା ଆଇନଗତ ଅଭିଭାବକ। ସେମାନେ PrepOdisha ବ୍ୟବହାର କରିବା ଏବଂ ଏହି ଆପ୍ ପାଇଁ ସେମାନଙ୍କ ତଥ୍ୟ ପ୍ରକ୍ରିୟାକରଣ ହେବାରେ ମୁଁ ସମ୍ମତି ଦେଉଛି।';
 
   @override
   String get consentSubmit => 'ସମ୍ମତି ଦିଅନ୍ତୁ';
@@ -315,4 +315,296 @@ class AppLocalizationsOr extends AppLocalizations {
 
   @override
   String get languageName => 'ଓଡ଼ିଆ';
+
+  @override
+  String get appTagline => 'ଆପଣଙ୍କ ସମ୍ପୂର୍ଣ୍ଣ ପରୀକ୍ଷା ପ୍ରସ୍ତୁତି ସାଥୀ';
+
+  @override
+  String get langPickTitle => 'ଆପଣଙ୍କ ଭାଷା ବାଛନ୍ତୁ';
+
+  @override
+  String get langChangeLater => 'ଏହାକୁ ପରେ ସେଟିଂସରେ ବଦଳାଇପାରିବେ।';
+
+  @override
+  String get goalsTitle => 'ଆପଣ କେଉଁ ପରୀକ୍ଷା ପାଇଁ ପ୍ରସ୍ତୁତି କରୁଛନ୍ତି?';
+
+  @override
+  String get goalsSubtitle =>
+      'ଗୋଟିଏ ବା ଅଧିକ ପରୀକ୍ଷା ବାଛନ୍ତୁ। ଯେକୌଣସି ସମୟରେ ବଦଳାଇପାରିବେ।';
+
+  @override
+  String get goalsDailyTime => 'ଦୈନିକ ପଢ଼ା ସମୟ';
+
+  @override
+  String minutesShort(int n) {
+    return '$n ମିନିଟ';
+  }
+
+  @override
+  String get goalsStart => 'ପ୍ରସ୍ତୁତି ଆରମ୍ଭ କରନ୍ତୁ';
+
+  @override
+  String goalsSelected(int count) {
+    return '$countଟି ବଛାଗଲା';
+  }
+
+  @override
+  String get goalsPickOne => 'ଅତି କମରେ ଗୋଟିଏ ପରୀକ୍ଷା ବାଛନ୍ତୁ।';
+
+  @override
+  String get goalsNoExams =>
+      'ଏବେ କୌଣସି ପରୀକ୍ଷା ଉପଲବ୍ଧ ନାହିଁ। ଦୟାକରି କିଛି ସମୟ ପରେ ଦେଖନ୍ତୁ।';
+
+  @override
+  String get navHome => 'ମୂଳ';
+
+  @override
+  String get navStudy => 'ପଢ଼ା';
+
+  @override
+  String get navTests => 'ପରୀକ୍ଷା';
+
+  @override
+  String get navMe => 'ମୁଁ';
+
+  @override
+  String homeGreeting(String name) {
+    return 'ନମସ୍କାର, $name';
+  }
+
+  @override
+  String get homeGreetingNoName => 'ନମସ୍କାର';
+
+  @override
+  String get syllabusDone => 'ପାଠ୍ୟକ୍ରମ ସମ୍ପୂର୍ଣ୍ଣ';
+
+  @override
+  String topicsOf(int done, int total) {
+    return '$totalଟି ମଧ୍ୟରୁ $doneଟି ବିଷୟ';
+  }
+
+  @override
+  String accuracyLabel(int pct) {
+    return '$pct% ସଠିକତା';
+  }
+
+  @override
+  String streakDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count ଦିନର ଧାରା',
+      one: '1 ଦିନର ଧାରା',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get todayPlan => 'ଆଜିର ଯୋଜନା';
+
+  @override
+  String get todayPlanSteps =>
+      'ପ୍ରଥମେ ନୋଟ୍ସ ପଢ଼ନ୍ତୁ, ତା\'ପରେ ବିଷୟ ପରୀକ୍ଷା ଦିଅନ୍ତୁ।';
+
+  @override
+  String get todayAllDone =>
+      'ଆଜିର ଯୋଜନା ସମ୍ପୂର୍ଣ୍ଣ। ବହୁତ ଭଲ! କାଲି ପୁଣି ଆସନ୍ତୁ।';
+
+  @override
+  String get syllabusComplete =>
+      'ଆପଣ ସମ୍ପୂର୍ଣ୍ଣ ପାଠ୍ୟକ୍ରମ ଶେଷ କରିଛନ୍ତି। ଦୁର୍ବଳ ବିଷୟଗୁଡ଼ିକ ପୁନରାବୃତ୍ତି କରନ୍ତୁ।';
+
+  @override
+  String get planEmpty => 'ଏହି ପରୀକ୍ଷାର ପାଠ୍ୟକ୍ରମ ପ୍ରସ୍ତୁତ ହେଉଛି।';
+
+  @override
+  String get start => 'ଆରମ୍ଭ';
+
+  @override
+  String get quickActions => 'ଶୀଘ୍ର ପଦକ୍ଷେପ';
+
+  @override
+  String get actionStudy => 'ପଢ଼ନ୍ତୁ';
+
+  @override
+  String get actionPractice => 'ଅଭ୍ୟାସ';
+
+  @override
+  String get actionDailyQuiz => 'ଦୈନିକ କୁଇଜ';
+
+  @override
+  String get actionMock => 'ମକ୍ ଟେଷ୍ଟ';
+
+  @override
+  String get actionPapers => 'ପୂର୍ବ ପ୍ରଶ୍ନପତ୍ର';
+
+  @override
+  String get actionDoubt => 'ସନ୍ଦେହ ପଚାରନ୍ତୁ';
+
+  @override
+  String get comingSoon => 'ଶୀଘ୍ର';
+
+  @override
+  String comingSoonTitle(String feature) {
+    return '$feature ଶୀଘ୍ର ଆସୁଛି';
+  }
+
+  @override
+  String get comingSoonBody =>
+      'ଆମେ ଏହା ତିଆରି କରୁଛୁ। ଏହା ଏକ ମାଗଣା ଆପ୍ ଅପଡେଟରେ ଆସିବ।';
+
+  @override
+  String get ok => 'ଠିକ ଅଛି';
+
+  @override
+  String get needsRevision => 'ପୁନରାବୃତ୍ତି ଦରକାର';
+
+  @override
+  String scorePct(int pct) {
+    return '$pct%';
+  }
+
+  @override
+  String get myExams => 'ମୋ ପରୀକ୍ଷା';
+
+  @override
+  String get changeExams => 'ପରୀକ୍ଷା ବଦଳାନ୍ତୁ';
+
+  @override
+  String dailyGoal(int n) {
+    return 'ଦୈନିକ ଲକ୍ଷ୍ୟ: $n ମିନିଟ';
+  }
+
+  @override
+  String get notesMissing =>
+      'ଏହି ବିଷୟର ନୋଟ୍ସ ଲେଖାଯାଉଛି। ଆପଣ ତଥାପି ବିଷୟ ପରୀକ୍ଷା ଦେଇପାରିବେ।';
+
+  @override
+  String readMinutes(int n) {
+    return '$n ମିନିଟ ପଢ଼ା';
+  }
+
+  @override
+  String get aiWritten => 'AI ସାହାଯ୍ୟରେ ଲିଖିତ';
+
+  @override
+  String get markRead => 'ପଢ଼ା ହେଲା ବୋଲି ଚିହ୍ନିତ କରନ୍ତୁ';
+
+  @override
+  String get notesRead => 'ପଢ଼ା ହୋଇଛି';
+
+  @override
+  String get takeTopicTest => 'ବିଷୟ ପରୀକ୍ଷା';
+
+  @override
+  String get noTestYet => 'ଏହି ବିଷୟର ପରୀକ୍ଷା ଏବେ ନାହିଁ।';
+
+  @override
+  String get topicDone => 'ସମ୍ପୂର୍ଣ୍ଣ';
+
+  @override
+  String get topicNotFound => 'ଏହି ବିଷୟ ଉପଲବ୍ଧ ନାହିଁ।';
+
+  @override
+  String get studyNotes => 'ପଢ଼ା ନୋଟ୍ସ';
+
+  @override
+  String get practiceSets => 'ଅଭ୍ୟାସ ସେଟ୍';
+
+  @override
+  String get settingsOpen => 'ସେଟିଂସ';
+
+  @override
+  String get statStreak => 'ଧାରା';
+
+  @override
+  String get statSyllabus => 'ପାଠ୍ୟକ୍ରମ';
+
+  @override
+  String get navLearn => 'ପଢ଼ା';
+
+  @override
+  String get navPractice => 'ଅଭ୍ୟାସ';
+
+  @override
+  String get navUpdates => 'ଅପଡେଟ୍';
+
+  @override
+  String get navProfile => 'ପ୍ରୋଫାଇଲ';
+
+  @override
+  String get brandMotto => 'ଶିଖନ୍ତୁ · ଅଭ୍ୟାସ କରନ୍ତୁ · ସଫଳ ହୁଅନ୍ତୁ';
+
+  @override
+  String get homeLetsPrepare => 'ଆସନ୍ତୁ ଆଜି ପ୍ରସ୍ତୁତି କରିବା।';
+
+  @override
+  String get preparingFor => 'ଆପଣ ପ୍ରସ୍ତୁତି କରୁଛନ୍ତି';
+
+  @override
+  String get actionDailyTest => 'ଦୈନିକ ଟେଷ୍ଟ';
+
+  @override
+  String get statDayStreak => 'ଦିନର ଧାରା';
+
+  @override
+  String get statTests => 'ଟେଷ୍ଟ';
+
+  @override
+  String get learnTitle => 'ପାଠ୍ୟ ସାମଗ୍ରୀ';
+
+  @override
+  String get filterAll => 'ସବୁ';
+
+  @override
+  String subjectProgress(int count, int pct) {
+    return '$countଟି ବିଷୟ · $pct% ସମ୍ପୂର୍ଣ୍ଣ';
+  }
+
+  @override
+  String get practiceTitle => 'ଅଭ୍ୟାସ କେନ୍ଦ୍ର';
+
+  @override
+  String get dailyPracticeSub => 'ପ୍ରତିଦିନ ନୂଆ ପ୍ରଶ୍ନ';
+
+  @override
+  String get mockSub => 'ସମୟବଦ୍ଧ, ପ୍ରକୃତ ପରୀକ୍ଷା ଢାଞ୍ଚା';
+
+  @override
+  String get papersSub => 'ସରକାରୀ ପୂର୍ବ ପ୍ରଶ୍ନପତ୍ର';
+
+  @override
+  String get topicPractice => 'ବିଷୟଭିତ୍ତିକ ଅଭ୍ୟାସ';
+
+  @override
+  String get topicPracticeSub => 'ବିଷୟ ଅନୁସାରେ ଅଭ୍ୟାସ ସେଟ୍';
+
+  @override
+  String get weakAreas => 'ଦୁର୍ବଳ ଦିଗ';
+
+  @override
+  String get weakNone =>
+      'ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଦୁର୍ବଳ ବିଷୟ ନାହିଁ। ଜାଣିବା ପାଇଁ ବିଷୟ ପରୀକ୍ଷା ଦିଅନ୍ତୁ।';
+
+  @override
+  String get keepGoing => 'ଏମିତି ଜାରି ରଖନ୍ତୁ!';
+
+  @override
+  String get keepGoingBody => 'ଧାରା ବଢ଼ାଇବା ପାଇଁ ପ୍ରତିଦିନ ଟିକେ ପଢ଼ନ୍ତୁ।';
+
+  @override
+  String get updatesTitle => 'ପରୀକ୍ଷା ଅପଡେଟ୍';
+
+  @override
+  String get updatesSoonTitle => 'ସରକାରୀ ଅପଡେଟ୍ ଶୀଘ୍ର ଆସୁଛି';
+
+  @override
+  String get updatesSoonBody =>
+      'ବିଜ୍ଞପ୍ତି, ପରୀକ୍ଷା ତାରିଖ, ଆଡମିଟ କାର୍ଡ ଓ ଫଳାଫଳ, କେବଳ ସରକାରୀ ୱେବସାଇଟରୁ ଏବଂ ସର୍ବଦା ଉତ୍ସ ଲିଙ୍କ ସହିତ।';
+
+  @override
+  String get profileTitle => 'ପ୍ରୋଫାଇଲ';
+
+  @override
+  String get dailyPracticeTitle => 'ଦୈନିକ ଅଭ୍ୟାସ';
 }

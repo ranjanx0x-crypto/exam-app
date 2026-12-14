@@ -69,11 +69,12 @@ export class RestStore {
     return `${this.root}/${path}`;
   }
 
-  async #list(path) {
+  async #list(path, fields) {
     const out = [];
     let pageToken = '';
+    const mask = (fields ?? []).map((f) => `&mask.fieldPaths=${f}`).join('');
     do {
-      const q = `pageSize=300${pageToken ? `&pageToken=${encodeURIComponent(pageToken)}` : ''}`;
+      const q = `pageSize=300${mask}${pageToken ? `&pageToken=${encodeURIComponent(pageToken)}` : ''}`;
       const r = await this.#call('GET', `${this.base}/${path}?${q}`);
       for (const d of r.documents ?? []) out.push({ id: d.name.split('/').pop(), ...decodeFields(d.fields ?? {}) });
       pageToken = r.nextPageToken ?? '';
@@ -144,6 +145,15 @@ export class RestStore {
       ],
       transaction,
     );
+  }
+
+  async listNoteIds() {
+    return (await this.#list('notes', ['examId'])).map((d) => d.id);
+  }
+
+  /** Creates or replaces the notes doc. */
+  async saveNote(id, data) {
+    await this.#commit([this.#write(`notes/${id}`, data)]);
   }
 
   async logRun(runId, data) {

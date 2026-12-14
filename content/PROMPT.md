@@ -6,12 +6,14 @@ Work in `C:\Users\Sasmi\Desktop\exam-app`. Do not change app code, rules or docs
 ## Steps
 
 1. `cd pipeline` and run `node src/local.js status --slots 6`. It prints JSON:
-   `examsNeeded`, `syllabusNeeded`, `slots` (topic × language with the fewest sets, plus `avoidQuestions`).
+   `examsNeeded`, `syllabusNeeded`, `slots` (topic × language with the fewest sets, plus `avoidQuestions`),
+   `notesNeeded` (topics with no study notes yet).
 2. Do the work below, in this order, within this run's budget:
    - **Exams** (if `examsNeeded`): one file per category, at most the `add` count, never one already in `have`.
    - **Syllabus** (at most 2 per run): for each exam in `syllabusNeeded`, search the web for the **official**
      syllabus (conducting body's site or official notification). Use the latest one. Put the URLs you used in
      `sources`; set `officialSourceFound` honestly.
+   - **Study notes** (up to 4 per run): one file per topic in `notesNeeded`, English + Odia in the same file.
    - **Question sets** (up to 6 per run): one file per slot from `slots`.
 3. Write each file to `content/inbox/` (names like `2026-12-15-set-<topicId>-<lang>.json`).
 4. Run `node src/local.js import`. It validates everything with the app's rules, drops duplicates and bad
@@ -35,6 +37,21 @@ At most 8 subjects and 10 topics per subject; merge tiny topics.
 { "kind": "set", "examId": "", "subjectId": "", "topicId": "", "language": "en | or",
   "questions": [{ "text": "", "options": ["", "", "", ""], "correct_index": 0, "explanation": "" }] }
 ```
+
+```json
+{ "kind": "notes", "examId": "", "subjectId": "", "topicId": "", "read_minutes": 7,
+  "title_en": "", "title_or": "", "body_en": "<markdown>", "body_or": "<markdown>" }
+```
+Importing notes again for the same topic replaces them.
+
+## Study notes quality (strict)
+
+- A 5–10 minute read for this exam's level. Markdown only: `##`/`###` headings, `-` bullets, `1.` lists,
+  `**bold**`, blank lines between paragraphs. No HTML, links, images or tables.
+- Sections in this order: `## Key ideas`, `## Formulas / facts`, `## Worked examples` (2–3, step by step),
+  `## Memory tips`, `## Common mistakes`. Skip a section only if it does not fit the topic.
+- Only well-established facts; nothing time-sensitive. Original wording; never copy textbooks.
+- `body_or` is a natural Odia version (not word-for-word); numbers and formulas may stay in digits/Latin.
 
 ## Question quality (strict)
 

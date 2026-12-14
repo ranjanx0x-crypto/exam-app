@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "mathematics-algebra",
+ "topicId": "linear-equations-in-two-variables",
+ "language": "en",
+ "questions": [
+  {
+   "text": "Solve x + y = 10 and x − y = 2:",
+   "options": [
+    "x = 6, y = 4",
+    "x = 4, y = 6",
+    "x = 5, y = 5",
+    "x = 8, y = 2"
+   ],
+   "correct_index": 0,
+   "explanation": "Add: 2x = 12."
+  },
+  {
+   "text": "If 2x + 3y = 13 and x = 2, then y is:",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "correct_index": 1,
+   "explanation": "4 + 3y = 13."
+  },
+  {
+   "text": "Graphically, a pair of linear equations with a unique solution gives lines that:",
+   "options": [
+    "are parallel",
+    "coincide",
+    "intersect at one point",
+    "are perpendicular only"
+   ],
+   "correct_index": 2,
+   "explanation": "One meeting point."
+  },
+  {
+   "text": "2x + 4y = 8 and x + 2y = 5 have:",
+   "options": [
+    "one solution",
+    "no solution",
+    "infinite solutions",
+    "two solutions"
+   ],
+   "correct_index": 1,
+   "explanation": "Parallel lines: a₁/a₂ = b₁/b₂ ≠ c₁/c₂."
+  },
+  {
+   "text": "x + y = 4 and 2x + 2y = 8 have:",
+   "options": [
+    "one solution",
+    "no solution",
+    "infinitely many solutions",
+    "two solutions"
+   ],
+   "correct_index": 2,
+   "explanation": "Same line."
+  },
+  {
+   "text": "The sum of two numbers is 20 and their difference is 4. The larger number is:",
+   "options": [
+    "10",
+    "12",
+    "14",
+    "16"
+   ],
+   "correct_index": 1,
+   "explanation": "x + y = 20, x − y = 4, x = 12."
+  },
+  {
+   "text": "If 3x + 2y = 12 and y = 0, then x is:",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "correct_index": 2,
+   "explanation": "3x = 12."
+  },
+  {
+   "text": "The point where x + y = 5 meets the x-axis is:",
+   "options": [
+    "(0, 5)",
+    "(5, 0)",
+    "(5, 5)",
+    "(1, 4)"
+   ],
+   "correct_index": 1,
+   "explanation": "Put y = 0."
+  },
+  {
+   "text": "For a unique solution, the condition is:",
+   "options": [
+    "a₁/a₂ = b₁/b₂",
+    "a₁/a₂ ≠ b₁/b₂",
+    "a₁/a₂ = c₁/c₂",
+    "b₁/b₂ = c₁/c₂"
+   ],
+   "correct_index": 1,
+   "explanation": "Lines must not be parallel."
+  },
+  {
+   "text": "5 pens and 3 books cost ₹110; 2 pens and 3 books cost ₹80. One pen costs:",
+   "options": [
+    "₹5",
+    "₹10",
+    "₹15",
+    "₹20"
+   ],
+   "correct_index": 1,
+   "explanation": "Subtract: 3 pens = ₹30."
+  },
+  {
+   "text": "Is (2, 3) a solution of 2x + y = 7?",
+   "options": [
+    "Yes",
+    "No",
+    "Only if y = 0",
+    "Cannot say"
+   ],
+   "correct_index": 0,
+   "explanation": "4 + 3 = 7."
+  },
+  {
+   "text": "The father's age is 3 times the son's, and their total is 48. The son's age is:",
+   "options": [
+    "10",
+    "12",
+    "14",
+    "16"
+   ],
+   "correct_index": 1,
+   "explanation": "s + 3s = 48."
+  },
+  {
+   "text": "x − 2y = 0 passes through:",
+   "options": [
+    "(0, 0)",
+    "(1, 1)",
+    "(2, 2)",
+    "(0, 2)"
+   ],
+   "correct_index": 0,
+   "explanation": "Constant term is 0."
+  },
+  {
+   "text": "Two lines with no common point are called:",
+   "options": [
+    "intersecting",
+    "parallel",
+    "coincident",
+    "perpendicular"
+   ],
+   "correct_index": 1,
+   "explanation": "They never meet."
+  },
+  {
+   "text": "Solve 2x + y = 8 and x − y = 1:",
+   "options": [
+    "x = 3, y = 2",
+    "x = 2, y = 3",
+    "x = 4, y = 0",
+    "x = 1, y = 6"
+   ],
+   "correct_index": 0,
+   "explanation": "Add: 3x = 9."
+  }
+ ]
+}

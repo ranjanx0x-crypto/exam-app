@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "physical-science",
+ "topicId": "chemical-reactions-and-equations",
+ "language": "en",
+ "questions": [
+  {
+   "text": "The balanced form of H₂ + O₂ → H₂O is:",
+   "options": [
+    "H₂ + O₂ → H₂O₂",
+    "2H₂ + O₂ → 2H₂O",
+    "H₂ + 2O₂ → 2H₂O",
+    "2H₂ + 2O₂ → 2H₂O"
+   ],
+   "correct_index": 1,
+   "explanation": "Four H and two O on each side."
+  },
+  {
+   "text": "CaO + H₂O → Ca(OH)₂ is a:",
+   "options": [
+    "decomposition",
+    "combination",
+    "displacement",
+    "double displacement"
+   ],
+   "correct_index": 1,
+   "explanation": "Two substances form one."
+  },
+  {
+   "text": "Iron nail in CuSO₄ solution shows which reaction?",
+   "options": [
+    "combination",
+    "decomposition",
+    "displacement",
+    "neutralisation"
+   ],
+   "correct_index": 2,
+   "explanation": "Iron displaces copper."
+  },
+  {
+   "text": "Na₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl is a:",
+   "options": [
+    "displacement",
+    "double displacement",
+    "combination",
+    "redox"
+   ],
+   "correct_index": 1,
+   "explanation": "Ions swap partners."
+  },
+  {
+   "text": "Rusting of iron is an example of:",
+   "options": [
+    "reduction",
+    "corrosion",
+    "neutralisation",
+    "sublimation"
+   ],
+   "correct_index": 1,
+   "explanation": "Oxidation of iron in moist air."
+  },
+  {
+   "text": "Oil turning stale on standing is called:",
+   "options": [
+    "corrosion",
+    "rancidity",
+    "combustion",
+    "fermentation"
+   ],
+   "correct_index": 1,
+   "explanation": "Oxidation of fats."
+  },
+  {
+   "text": "In CuO + H₂ → Cu + H₂O, the substance oxidised is:",
+   "options": [
+    "CuO",
+    "H₂",
+    "Cu",
+    "H₂O"
+   ],
+   "correct_index": 1,
+   "explanation": "H₂ gains oxygen."
+  },
+  {
+   "text": "Electrolysis of water gives hydrogen and oxygen in the volume ratio:",
+   "options": [
+    "1 : 1",
+    "2 : 1",
+    "1 : 2",
+    "3 : 1"
+   ],
+   "correct_index": 1,
+   "explanation": "2H₂O → 2H₂ + O₂."
+  },
+  {
+   "text": "A chemical equation is balanced to obey the law of conservation of:",
+   "options": [
+    "energy",
+    "mass",
+    "momentum",
+    "charge only"
+   ],
+   "correct_index": 1,
+   "explanation": "Mass is neither created nor destroyed."
+  },
+  {
+   "text": "Decomposition of calcium carbonate gives:",
+   "options": [
+    "CaO + CO₂",
+    "Ca + CO₃",
+    "CaO + O₂",
+    "Ca(OH)₂"
+   ],
+   "correct_index": 0,
+   "explanation": "CaCO₃ → CaO + CO₂ on heating."
+  },
+  {
+   "text": "Reduction means:",
+   "options": [
+    "gain of oxygen",
+    "loss of hydrogen",
+    "loss of oxygen",
+    "gain of electrons lost"
+   ],
+   "correct_index": 2,
+   "explanation": "Loss of oxygen or gain of hydrogen."
+  },
+  {
+   "text": "The symbol (aq) means:",
+   "options": [
+    "solid",
+    "liquid",
+    "gas",
+    "dissolved in water"
+   ],
+   "correct_index": 3,
+   "explanation": "Aqueous solution."
+  },
+  {
+   "text": "Which is a sign of a chemical reaction?",
+   "options": [
+    "change in size",
+    "gas evolved",
+    "change in shape",
+    "dissolving sugar"
+   ],
+   "correct_index": 1,
+   "explanation": "New substances form."
+  },
+  {
+   "text": "Galvanisation protects iron by coating it with:",
+   "options": [
+    "copper",
+    "zinc",
+    "tin",
+    "lead"
+   ],
+   "correct_index": 1,
+   "explanation": "Zinc coating."
+  },
+  {
+   "text": "Burning of magnesium ribbon gives:",
+   "options": [
+    "MgO",
+    "MgCl₂",
+    "Mg(OH)₂",
+    "MgCO₃"
+   ],
+   "correct_index": 0,
+   "explanation": "2Mg + O₂ → 2MgO."
+  }
+ ]
+}

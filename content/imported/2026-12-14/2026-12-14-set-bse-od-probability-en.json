@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "mathematics-algebra",
+ "topicId": "probability",
+ "language": "en",
+ "questions": [
+  {
+   "text": "The probability of an impossible event is:",
+   "options": [
+    "0",
+    "1",
+    "1/2",
+    "−1"
+   ],
+   "correct_index": 0,
+   "explanation": "Impossible events have probability 0."
+  },
+  {
+   "text": "The probability of a sure event is:",
+   "options": [
+    "0",
+    "1/2",
+    "1",
+    "2"
+   ],
+   "correct_index": 2,
+   "explanation": "Certain events have probability 1."
+  },
+  {
+   "text": "Probability of getting an even number on a die is:",
+   "options": [
+    "1/6",
+    "1/3",
+    "1/2",
+    "2/3"
+   ],
+   "correct_index": 2,
+   "explanation": "3 even faces out of 6."
+  },
+  {
+   "text": "Probability of drawing a king from a pack of 52 cards is:",
+   "options": [
+    "1/52",
+    "1/13",
+    "1/4",
+    "4/13"
+   ],
+   "correct_index": 1,
+   "explanation": "4/52 = 1/13."
+  },
+  {
+   "text": "Probability of getting at least one head when two coins are tossed is:",
+   "options": [
+    "1/4",
+    "1/2",
+    "3/4",
+    "1"
+   ],
+   "correct_index": 2,
+   "explanation": "1 − 1/4 = 3/4."
+  },
+  {
+   "text": "If P(E) = 0.3, then P(not E) is:",
+   "options": [
+    "0.3",
+    "0.7",
+    "1.3",
+    "0.03"
+   ],
+   "correct_index": 1,
+   "explanation": "1 − 0.3 = 0.7."
+  },
+  {
+   "text": "Number of outcomes when two dice are thrown:",
+   "options": [
+    "12",
+    "18",
+    "36",
+    "6"
+   ],
+   "correct_index": 2,
+   "explanation": "6 × 6 = 36."
+  },
+  {
+   "text": "Probability of a prime number on a die is:",
+   "options": [
+    "1/3",
+    "1/2",
+    "2/3",
+    "1/6"
+   ],
+   "correct_index": 1,
+   "explanation": "Primes 2, 3, 5: 3/6."
+  },
+  {
+   "text": "Probability of drawing a red card from a pack is:",
+   "options": [
+    "1/4",
+    "1/2",
+    "1/13",
+    "3/4"
+   ],
+   "correct_index": 1,
+   "explanation": "26/52."
+  },
+  {
+   "text": "Probability of a sum of 7 with two dice is:",
+   "options": [
+    "1/6",
+    "1/12",
+    "5/36",
+    "7/36"
+   ],
+   "correct_index": 0,
+   "explanation": "6 favourable outcomes out of 36."
+  },
+  {
+   "text": "Which cannot be a probability?",
+   "options": [
+    "0.5",
+    "0",
+    "1.2",
+    "1"
+   ],
+   "correct_index": 2,
+   "explanation": "Probability lies from 0 to 1."
+  },
+  {
+   "text": "A bag has 3 red and 5 blue balls. Probability of a red ball is:",
+   "options": [
+    "3/5",
+    "3/8",
+    "5/8",
+    "1/3"
+   ],
+   "correct_index": 1,
+   "explanation": "3 out of 8."
+  },
+  {
+   "text": "Number of face cards in a pack is:",
+   "options": [
+    "4",
+    "12",
+    "16",
+    "13"
+   ],
+   "correct_index": 1,
+   "explanation": "J, Q, K in four suits."
+  },
+  {
+   "text": "Probability of getting a number greater than 4 on a die is:",
+   "options": [
+    "1/6",
+    "1/3",
+    "1/2",
+    "2/3"
+   ],
+   "correct_index": 1,
+   "explanation": "5 and 6: 2/6."
+  },
+  {
+   "text": "The sum of probabilities of all outcomes of an experiment is:",
+   "options": [
+    "0",
+    "1",
+    "100",
+    "depends"
+   ],
+   "correct_index": 1,
+   "explanation": "Always 1."
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "reasoning",
+ "topicId": "direction-sense",
+ "language": "en",
+ "questions": [
+  {
+   "text": "Ram walks 3 km North and then 4 km East. How far is he from the start?",
+   "options": [
+    "5 km",
+    "7 km",
+    "1 km",
+    "6 km"
+   ],
+   "correct_index": 0,
+   "explanation": "√(9 + 16) = 5 km."
+  },
+  {
+   "text": "Facing West, Sita turns right and then right again. Which way does she face now?",
+   "options": [
+    "North",
+    "South",
+    "East",
+    "West"
+   ],
+   "correct_index": 2,
+   "explanation": "West → North → East."
+  },
+  {
+   "text": "A man faces North and turns 90° clockwise. He now faces:",
+   "options": [
+    "East",
+    "West",
+    "South",
+    "North"
+   ],
+   "correct_index": 0,
+   "explanation": "Clockwise from North is East."
+  },
+  {
+   "text": "A man walks 10 m South, turns left and walks 5 m, then turns left and walks 10 m. Where is he from the start?",
+   "options": [
+    "5 m East",
+    "5 m West",
+    "10 m North",
+    "15 m East"
+   ],
+   "correct_index": 0,
+   "explanation": "He ends 5 m East of the start."
+  },
+  {
+   "text": "In the morning, your shadow falls towards the:",
+   "options": [
+    "East",
+    "West",
+    "North",
+    "South"
+   ],
+   "correct_index": 1,
+   "explanation": "The sun is in the East."
+  },
+  {
+   "text": "Facing South, a person turns left. Which way does he face?",
+   "options": [
+    "East",
+    "West",
+    "North",
+    "South"
+   ],
+   "correct_index": 0,
+   "explanation": "Left of South is East."
+  },
+  {
+   "text": "A walks 6 km East, then 8 km North. His straight-line distance from the start is:",
+   "options": [
+    "10 km",
+    "14 km",
+    "12 km",
+    "2 km"
+   ],
+   "correct_index": 0,
+   "explanation": "√(36 + 64) = 10."
+  },
+  {
+   "text": "Which direction is opposite to North-East?",
+   "options": [
+    "South-West",
+    "South-East",
+    "North-West",
+    "West"
+   ],
+   "correct_index": 0,
+   "explanation": "Opposite of NE is SW."
+  },
+  {
+   "text": "A person walks 5 km North and then 5 km South. How far is he from the start?",
+   "options": [
+    "10 km",
+    "5 km",
+    "0 km",
+    "2.5 km"
+   ],
+   "correct_index": 2,
+   "explanation": "The moves cancel."
+  },
+  {
+   "text": "Facing East, a man turns 180°. He now faces:",
+   "options": [
+    "North",
+    "South",
+    "West",
+    "East"
+   ],
+   "correct_index": 2,
+   "explanation": "Half turn from East is West."
+  },
+  {
+   "text": "In the evening, a shadow falls towards the:",
+   "options": [
+    "East",
+    "West",
+    "North",
+    "South"
+   ],
+   "correct_index": 0,
+   "explanation": "The sun sets in the West."
+  },
+  {
+   "text": "Facing North, a girl turns left, then left again, then right. Which way does she face?",
+   "options": [
+    "West",
+    "East",
+    "South",
+    "North"
+   ],
+   "correct_index": 0,
+   "explanation": "N → W → S → W."
+  },
+  {
+   "text": "A starts from home, walks 4 km West, then 3 km South. In which direction is he from home?",
+   "options": [
+    "North-East",
+    "South-West",
+    "South-East",
+    "North-West"
+   ],
+   "correct_index": 1,
+   "explanation": "West and South give South-West."
+  },
+  {
+   "text": "Facing South-East, a man turns 90° anticlockwise. He now faces:",
+   "options": [
+    "North-East",
+    "South-West",
+    "North-West",
+    "East"
+   ],
+   "correct_index": 0,
+   "explanation": "Anticlockwise from SE by 90° is NE."
+  },
+  {
+   "text": "A man walks 2 km East, 3 km North, 2 km West. How far is he from the start?",
+   "options": [
+    "3 km",
+    "7 km",
+    "5 km",
+    "2 km"
+   ],
+   "correct_index": 0,
+   "explanation": "East and West cancel; 3 km North."
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "mathematics-algebra",
+ "topicId": "arithmetic-progression",
+ "language": "en",
+ "questions": [
+  {
+   "text": "The common difference of 3, 7, 11, 15 … is:",
+   "options": [
+    "3",
+    "4",
+    "7",
+    "11"
+   ],
+   "correct_index": 1,
+   "explanation": "7 − 3 = 4."
+  },
+  {
+   "text": "The 10th term of 2, 5, 8 … is:",
+   "options": [
+    "27",
+    "29",
+    "30",
+    "32"
+   ],
+   "correct_index": 1,
+   "explanation": "2 + 9 × 3 = 29."
+  },
+  {
+   "text": "The sum of the first 20 odd numbers is:",
+   "options": [
+    "200",
+    "400",
+    "420",
+    "380"
+   ],
+   "correct_index": 1,
+   "explanation": "Sum of first n odd numbers = n² = 400."
+  },
+  {
+   "text": "Which term of 5, 9, 13 … is 81?",
+   "options": [
+    "18th",
+    "19th",
+    "20th",
+    "21st"
+   ],
+   "correct_index": 2,
+   "explanation": "81 = 5 + (n − 1)4, n = 20."
+  },
+  {
+   "text": "If a, b, c are in AP, then:",
+   "options": [
+    "b = a + c",
+    "2b = a + c",
+    "b² = ac",
+    "a = b + c"
+   ],
+   "correct_index": 1,
+   "explanation": "The middle term is the average."
+  },
+  {
+   "text": "The sum of the first 10 natural numbers is:",
+   "options": [
+    "45",
+    "50",
+    "55",
+    "100"
+   ],
+   "correct_index": 2,
+   "explanation": "10 × 11 ÷ 2 = 55."
+  },
+  {
+   "text": "The 5th term of an AP with a = 10 and d = −2 is:",
+   "options": [
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "10 + 4 × (−2) = 2."
+  },
+  {
+   "text": "Which of these is an AP?",
+   "options": [
+    "1, 2, 4, 8",
+    "2, 4, 6, 8",
+    "1, 4, 9, 16",
+    "1, 3, 9, 27"
+   ],
+   "correct_index": 1,
+   "explanation": "Constant difference of 2."
+  },
+  {
+   "text": "The sum of an AP with 10 terms, first term 3 and last term 21, is:",
+   "options": [
+    "120",
+    "240",
+    "210",
+    "150"
+   ],
+   "correct_index": 0,
+   "explanation": "10/2 × (3 + 21) = 120."
+  },
+  {
+   "text": "If the nth term of an AP is 3n + 2, its first term is:",
+   "options": [
+    "2",
+    "3",
+    "5",
+    "6"
+   ],
+   "correct_index": 2,
+   "explanation": "3 × 1 + 2 = 5."
+  },
+  {
+   "text": "If the nth term is 3n + 2, the common difference is:",
+   "options": [
+    "2",
+    "3",
+    "5",
+    "1"
+   ],
+   "correct_index": 1,
+   "explanation": "Coefficient of n."
+  },
+  {
+   "text": "How many two-digit numbers are divisible by 3?",
+   "options": [
+    "30",
+    "31",
+    "29",
+    "33"
+   ],
+   "correct_index": 0,
+   "explanation": "12, 15 … 99: (99 − 12) ÷ 3 + 1 = 30."
+  },
+  {
+   "text": "The common difference of 10, 7, 4, 1 … is:",
+   "options": [
+    "3",
+    "−3",
+    "7",
+    "−7"
+   ],
+   "correct_index": 1,
+   "explanation": "7 − 10 = −3."
+  },
+  {
+   "text": "For an AP, Sₙ − Sₙ₋₁ equals:",
+   "options": [
+    "a",
+    "d",
+    "aₙ",
+    "n"
+   ],
+   "correct_index": 2,
+   "explanation": "The difference of sums is the nth term."
+  },
+  {
+   "text": "Three numbers in AP have sum 15. The middle number is:",
+   "options": [
+    "3",
+    "5",
+    "7",
+    "15"
+   ],
+   "correct_index": 1,
+   "explanation": "(a − d) + a + (a + d) = 3a = 15."
+  }
+ ]
+}

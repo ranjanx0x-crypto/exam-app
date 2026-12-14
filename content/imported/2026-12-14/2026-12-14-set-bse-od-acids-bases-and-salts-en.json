@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "physical-science",
+ "topicId": "acids-bases-and-salts",
+ "language": "en",
+ "questions": [
+  {
+   "text": "Acids turn blue litmus:",
+   "options": [
+    "green",
+    "red",
+    "yellow",
+    "no change"
+   ],
+   "correct_index": 1,
+   "explanation": "Acids turn blue litmus red."
+  },
+  {
+   "text": "Bases turn red litmus:",
+   "options": [
+    "blue",
+    "green",
+    "colourless",
+    "no change"
+   ],
+   "correct_index": 0,
+   "explanation": "Bases turn red litmus blue."
+  },
+  {
+   "text": "A solution with pH 7 is:",
+   "options": [
+    "acidic",
+    "basic",
+    "neutral",
+    "strongly acidic"
+   ],
+   "correct_index": 2,
+   "explanation": "pH 7 is neutral."
+  },
+  {
+   "text": "Acid + base gives:",
+   "options": [
+    "salt + hydrogen",
+    "salt + water",
+    "only salt",
+    "oxygen"
+   ],
+   "correct_index": 1,
+   "explanation": "Neutralisation."
+  },
+  {
+   "text": "Which gas is given off when zinc reacts with dilute HCl?",
+   "options": [
+    "oxygen",
+    "hydrogen",
+    "chlorine",
+    "carbon dioxide"
+   ],
+   "correct_index": 1,
+   "explanation": "Zn + 2HCl → ZnCl₂ + H₂."
+  },
+  {
+   "text": "Acid + metal carbonate releases:",
+   "options": [
+    "hydrogen",
+    "oxygen",
+    "carbon dioxide",
+    "nitrogen"
+   ],
+   "correct_index": 2,
+   "explanation": "CO₂ turns lime water milky."
+  },
+  {
+   "text": "The chemical formula of baking soda is:",
+   "options": [
+    "Na₂CO₃",
+    "NaHCO₃",
+    "NaCl",
+    "CaCO₃"
+   ],
+   "correct_index": 1,
+   "explanation": "Sodium hydrogen carbonate."
+  },
+  {
+   "text": "Washing soda is:",
+   "options": [
+    "NaHCO₃",
+    "Na₂CO₃·10H₂O",
+    "CaOCl₂",
+    "NaOH"
+   ],
+   "correct_index": 1,
+   "explanation": "Sodium carbonate decahydrate."
+  },
+  {
+   "text": "Bleaching powder is:",
+   "options": [
+    "CaOCl₂",
+    "CaCO₃",
+    "CaSO₄",
+    "NaOCl"
+   ],
+   "correct_index": 0,
+   "explanation": "Calcium oxychloride."
+  },
+  {
+   "text": "Tooth decay starts when the pH in the mouth falls below about:",
+   "options": [
+    "7",
+    "6.5",
+    "5.5",
+    "3"
+   ],
+   "correct_index": 2,
+   "explanation": "Below 5.5 enamel corrodes."
+  },
+  {
+   "text": "Lemon juice contains:",
+   "options": [
+    "acetic acid",
+    "citric acid",
+    "lactic acid",
+    "oxalic acid"
+   ],
+   "correct_index": 1,
+   "explanation": "Citric acid."
+  },
+  {
+   "text": "Vinegar contains:",
+   "options": [
+    "citric acid",
+    "acetic acid",
+    "tartaric acid",
+    "formic acid"
+   ],
+   "correct_index": 1,
+   "explanation": "Acetic acid."
+  },
+  {
+   "text": "A soluble base is called:",
+   "options": [
+    "acid",
+    "alkali",
+    "salt",
+    "indicator"
+   ],
+   "correct_index": 1,
+   "explanation": "Alkalis dissolve in water."
+  },
+  {
+   "text": "Milk of magnesia is used as:",
+   "options": [
+    "an acid",
+    "an antacid",
+    "a salt",
+    "a bleach"
+   ],
+   "correct_index": 1,
+   "explanation": "A mild base that neutralises stomach acid."
+  },
+  {
+   "text": "Plaster of Paris is:",
+   "options": [
+    "CaSO₄·2H₂O",
+    "CaSO₄·½H₂O",
+    "CaCO₃",
+    "CaO"
+   ],
+   "correct_index": 1,
+   "explanation": "Calcium sulphate hemihydrate."
+  }
+ ]
+}

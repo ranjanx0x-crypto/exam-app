@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "physical-science",
+ "topicId": "electricity",
+ "language": "en",
+ "questions": [
+  {
+   "text": "The SI unit of electric current is:",
+   "options": [
+    "volt",
+    "ampere",
+    "ohm",
+    "watt"
+   ],
+   "correct_index": 1,
+   "explanation": "Ampere."
+  },
+  {
+   "text": "Ohm's law states:",
+   "options": [
+    "V = I/R",
+    "V = IR",
+    "I = VR",
+    "R = VI"
+   ],
+   "correct_index": 1,
+   "explanation": "V = I × R."
+  },
+  {
+   "text": "An ammeter is connected in:",
+   "options": [
+    "series",
+    "parallel",
+    "either",
+    "neither"
+   ],
+   "correct_index": 0,
+   "explanation": "It measures current through the circuit."
+  },
+  {
+   "text": "A voltmeter is connected in:",
+   "options": [
+    "series",
+    "parallel",
+    "either",
+    "neither"
+   ],
+   "correct_index": 1,
+   "explanation": "It measures potential difference across a part."
+  },
+  {
+   "text": "Two 4 Ω resistors in series give:",
+   "options": [
+    "2 Ω",
+    "4 Ω",
+    "8 Ω",
+    "16 Ω"
+   ],
+   "correct_index": 2,
+   "explanation": "4 + 4 = 8."
+  },
+  {
+   "text": "Two 4 Ω resistors in parallel give:",
+   "options": [
+    "2 Ω",
+    "4 Ω",
+    "8 Ω",
+    "1 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "1/R = 1/4 + 1/4, R = 2."
+  },
+  {
+   "text": "A bulb draws 0.5 A at 220 V. Its power is:",
+   "options": [
+    "110 W",
+    "440 W",
+    "220 W",
+    "55 W"
+   ],
+   "correct_index": 0,
+   "explanation": "P = VI = 110 W."
+  },
+  {
+   "text": "1 kWh equals:",
+   "options": [
+    "3.6 × 10³ J",
+    "3.6 × 10⁶ J",
+    "1000 J",
+    "3600 J"
+   ],
+   "correct_index": 1,
+   "explanation": "1000 W × 3600 s."
+  },
+  {
+   "text": "Resistance of a wire increases when its length:",
+   "options": [
+    "decreases",
+    "increases",
+    "stays same",
+    "none"
+   ],
+   "correct_index": 1,
+   "explanation": "R is proportional to length."
+  },
+  {
+   "text": "Resistance of a wire decreases when it becomes:",
+   "options": [
+    "thinner",
+    "thicker",
+    "longer",
+    "hotter"
+   ],
+   "correct_index": 1,
+   "explanation": "R is inversely proportional to area."
+  },
+  {
+   "text": "Heat produced in a resistor is given by:",
+   "options": [
+    "H = IRt",
+    "H = I²Rt",
+    "H = VIt²",
+    "H = IR²t"
+   ],
+   "correct_index": 1,
+   "explanation": "Joule's law of heating."
+  },
+  {
+   "text": "The unit of resistance is:",
+   "options": [
+    "ohm",
+    "volt",
+    "ampere",
+    "joule"
+   ],
+   "correct_index": 0,
+   "explanation": "Ohm (Ω)."
+  },
+  {
+   "text": "A 1,000 W heater used for 3 hours consumes:",
+   "options": [
+    "3 units",
+    "30 units",
+    "0.3 units",
+    "300 units"
+   ],
+   "correct_index": 0,
+   "explanation": "1 kW × 3 h = 3 kWh."
+  },
+  {
+   "text": "In household wiring, appliances are connected in:",
+   "options": [
+    "series",
+    "parallel",
+    "either",
+    "neither"
+   ],
+   "correct_index": 1,
+   "explanation": "Each gets full voltage and works independently."
+  },
+  {
+   "text": "If voltage is doubled across a fixed resistor, current becomes:",
+   "options": [
+    "half",
+    "double",
+    "same",
+    "four times"
+   ],
+   "correct_index": 1,
+   "explanation": "I = V/R."
+  }
+ ]
+}

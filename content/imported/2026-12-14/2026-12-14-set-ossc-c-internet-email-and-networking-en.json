@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "computer-awareness",
+ "topicId": "internet-email-and-networking",
+ "language": "en",
+ "questions": [
+  {
+   "text": "Which protocol sends email?",
+   "options": [
+    "POP3",
+    "SMTP",
+    "FTP",
+    "HTTP"
+   ],
+   "correct_index": 1,
+   "explanation": "SMTP."
+  },
+  {
+   "text": "A network inside one building is a:",
+   "options": [
+    "WAN",
+    "MAN",
+    "LAN",
+    "PAN only"
+   ],
+   "correct_index": 2,
+   "explanation": "Local Area Network."
+  },
+  {
+   "text": "DNS converts:",
+   "options": [
+    "IP to MAC",
+    "domain names to IP addresses",
+    "text to binary",
+    "email to web"
+   ],
+   "correct_index": 1,
+   "explanation": "Name resolution."
+  },
+  {
+   "text": "The WWW was invented by:",
+   "options": [
+    "Bill Gates",
+    "Tim Berners-Lee",
+    "Charles Babbage",
+    "Vint Cerf"
+   ],
+   "correct_index": 1,
+   "explanation": "Tim Berners-Lee."
+  },
+  {
+   "text": "HTTPS differs from HTTP because it is:",
+   "options": [
+    "faster",
+    "encrypted",
+    "older",
+    "for email"
+   ],
+   "correct_index": 1,
+   "explanation": "Secure."
+  },
+  {
+   "text": "FTP is used to:",
+   "options": [
+    "send email",
+    "transfer files",
+    "browse the web",
+    "make calls"
+   ],
+   "correct_index": 1,
+   "explanation": "File Transfer Protocol."
+  },
+  {
+   "text": "BCC in email means:",
+   "options": [
+    "recipients see each other",
+    "hidden recipients",
+    "urgent mail",
+    "attachment"
+   ],
+   "correct_index": 1,
+   "explanation": "Blind carbon copy."
+  },
+  {
+   "text": "A device that connects a home to the internet line is a:",
+   "options": [
+    "switch",
+    "modem",
+    "monitor",
+    "printer"
+   ],
+   "correct_index": 1,
+   "explanation": "Modem."
+  },
+  {
+   "text": "Which is a web browser?",
+   "options": [
+    "Google Search",
+    "Chrome",
+    "Windows",
+    "Excel"
+   ],
+   "correct_index": 1,
+   "explanation": "Chrome."
+  },
+  {
+   "text": "The largest WAN is:",
+   "options": [
+    "an office LAN",
+    "the Internet",
+    "a city MAN",
+    "Bluetooth"
+   ],
+   "correct_index": 1,
+   "explanation": "The Internet."
+  },
+  {
+   "text": "URL stands for:",
+   "options": [
+    "Uniform Resource Locator",
+    "Universal Link",
+    "User Route Line",
+    "Unique Resource Link"
+   ],
+   "correct_index": 0,
+   "explanation": "Web address."
+  },
+  {
+   "text": "Which protocol receives email?",
+   "options": [
+    "SMTP",
+    "IMAP",
+    "FTP",
+    "HTTP"
+   ],
+   "correct_index": 1,
+   "explanation": "IMAP (or POP3)."
+  },
+  {
+   "text": "An IP address identifies a:",
+   "options": [
+    "file",
+    "device on a network",
+    "website colour",
+    "password"
+   ],
+   "correct_index": 1,
+   "explanation": "Network address."
+  },
+  {
+   "text": "A router is used to:",
+   "options": [
+    "print",
+    "direct data between networks",
+    "store files",
+    "type text"
+   ],
+   "correct_index": 1,
+   "explanation": "Routing."
+  },
+  {
+   "text": "Which is NOT a network type?",
+   "options": [
+    "LAN",
+    "MAN",
+    "WAN",
+    "RAM"
+   ],
+   "correct_index": 3,
+   "explanation": "RAM is memory."
+  }
+ ]
+}

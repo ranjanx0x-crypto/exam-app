@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "reasoning",
+ "topicId": "analogy-and-classification",
+ "language": "en",
+ "questions": [
+  {
+   "text": "Doctor : Hospital :: Teacher : ?",
+   "options": [
+    "Student",
+    "School",
+    "Book",
+    "Class"
+   ],
+   "correct_index": 1,
+   "explanation": "Place of work."
+  },
+  {
+   "text": "4 : 64 :: 5 : ?",
+   "options": [
+    "25",
+    "100",
+    "125",
+    "150"
+   ],
+   "correct_index": 2,
+   "explanation": "Cubes."
+  },
+  {
+   "text": "Odd one out: 9, 25, 49, 50",
+   "options": [
+    "9",
+    "25",
+    "49",
+    "50"
+   ],
+   "correct_index": 3,
+   "explanation": "Others are squares."
+  },
+  {
+   "text": "Cow : Calf :: Dog : ?",
+   "options": [
+    "Kitten",
+    "Puppy",
+    "Cub",
+    "Foal"
+   ],
+   "correct_index": 1,
+   "explanation": "Young one."
+  },
+  {
+   "text": "Bee : Hive :: Bird : ?",
+   "options": [
+    "Den",
+    "Nest",
+    "Stable",
+    "Burrow"
+   ],
+   "correct_index": 1,
+   "explanation": "Home."
+  },
+  {
+   "text": "Odd one out: Apple, Mango, Potato, Banana",
+   "options": [
+    "Apple",
+    "Mango",
+    "Potato",
+    "Banana"
+   ],
+   "correct_index": 2,
+   "explanation": "Potato is a vegetable."
+  },
+  {
+   "text": "Thermometer : Temperature :: Barometer : ?",
+   "options": [
+    "Rain",
+    "Pressure",
+    "Height",
+    "Speed"
+   ],
+   "correct_index": 1,
+   "explanation": "Instrument and what it measures."
+  },
+  {
+   "text": "Odd one out: 3, 5, 7, 9",
+   "options": [
+    "3",
+    "5",
+    "7",
+    "9"
+   ],
+   "correct_index": 3,
+   "explanation": "9 is not prime."
+  },
+  {
+   "text": "Paper : Wood :: Glass : ?",
+   "options": [
+    "Sand",
+    "Water",
+    "Iron",
+    "Plastic"
+   ],
+   "correct_index": 0,
+   "explanation": "Raw material."
+  },
+  {
+   "text": "Carpenter : Saw :: Tailor : ?",
+   "options": [
+    "Cloth",
+    "Needle",
+    "Thread",
+    "Shop"
+   ],
+   "correct_index": 1,
+   "explanation": "Main tool."
+  },
+  {
+   "text": "Odd one out: Odisha, Bihar, Kolkata, Assam",
+   "options": [
+    "Odisha",
+    "Bihar",
+    "Kolkata",
+    "Assam"
+   ],
+   "correct_index": 2,
+   "explanation": "Kolkata is a city."
+  },
+  {
+   "text": "2 : 5 :: 3 : ?",
+   "options": [
+    "9",
+    "10",
+    "8",
+    "11"
+   ],
+   "correct_index": 1,
+   "explanation": "n² + 1."
+  },
+  {
+   "text": "Odd one out: A, E, I, M",
+   "options": [
+    "A",
+    "E",
+    "I",
+    "M"
+   ],
+   "correct_index": 3,
+   "explanation": "M is a consonant."
+  },
+  {
+   "text": "India : New Delhi :: Japan : ?",
+   "options": [
+    "Osaka",
+    "Tokyo",
+    "Kyoto",
+    "Beijing"
+   ],
+   "correct_index": 1,
+   "explanation": "Capital."
+  },
+  {
+   "text": "Eye : See :: Ear : ?",
+   "options": [
+    "Smell",
+    "Hear",
+    "Taste",
+    "Touch"
+   ],
+   "correct_index": 1,
+   "explanation": "Function."
+  }
+ ]
+}

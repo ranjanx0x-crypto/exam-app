@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "language-skills",
+ "topicId": "english-grammar",
+ "language": "en",
+ "questions": [
+  {
+   "text": "Choose the correct sentence:",
+   "options": [
+    "Each of the students have a book.",
+    "Each of the students has a book.",
+    "Each of the student have a book.",
+    "Each students has a book."
+   ],
+   "correct_index": 1,
+   "explanation": "Each takes a singular verb."
+  },
+  {
+   "text": "He ___ here since 2020.",
+   "options": [
+    "is living",
+    "has been living",
+    "lives",
+    "was living"
+   ],
+   "correct_index": 1,
+   "explanation": "Since + present perfect continuous."
+  },
+  {
+   "text": "Neither the teacher nor the students ___ present.",
+   "options": [
+    "was",
+    "were",
+    "is",
+    "has"
+   ],
+   "correct_index": 1,
+   "explanation": "Verb agrees with the nearer subject."
+  },
+  {
+   "text": "Choose the right article: ___ hour",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "no article"
+   ],
+   "correct_index": 1,
+   "explanation": "Silent h, vowel sound."
+  },
+  {
+   "text": "Choose the right article: ___ university",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "no article"
+   ],
+   "correct_index": 0,
+   "explanation": "\"yu\" sound."
+  },
+  {
+   "text": "I ___ him yesterday.",
+   "options": [
+    "have seen",
+    "saw",
+    "see",
+    "had see"
+   ],
+   "correct_index": 1,
+   "explanation": "Simple past with \"yesterday\"."
+  },
+  {
+   "text": "One of my ___ is a doctor.",
+   "options": [
+    "friend",
+    "friends",
+    "friend's",
+    "friendes"
+   ],
+   "correct_index": 1,
+   "explanation": "One of + plural noun."
+  },
+  {
+   "text": "She has been waiting ___ two hours.",
+   "options": [
+    "since",
+    "for",
+    "from",
+    "by"
+   ],
+   "correct_index": 1,
+   "explanation": "For a period."
+  },
+  {
+   "text": "Find the error: \"We discussed about the plan.\"",
+   "options": [
+    "We",
+    "discussed",
+    "about",
+    "the plan"
+   ],
+   "correct_index": 2,
+   "explanation": "\"Discuss\" needs no \"about\"."
+  },
+  {
+   "text": "The box of pens ___ on the table.",
+   "options": [
+    "are",
+    "is",
+    "were",
+    "have"
+   ],
+   "correct_index": 1,
+   "explanation": "Subject is \"box\"."
+  },
+  {
+   "text": "___ sun rises in the east.",
+   "options": [
+    "A",
+    "An",
+    "The",
+    "No article"
+   ],
+   "correct_index": 2,
+   "explanation": "Unique object."
+  },
+  {
+   "text": "He is ___ best player in the team.",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "no article"
+   ],
+   "correct_index": 2,
+   "explanation": "Superlative."
+  },
+  {
+   "text": "Everyone ___ to be happy.",
+   "options": [
+    "want",
+    "wants",
+    "are wanting",
+    "have want"
+   ],
+   "correct_index": 1,
+   "explanation": "Everyone is singular."
+  },
+  {
+   "text": "Choose the correct form: \"She returned ___.\"",
+   "options": [
+    "back",
+    "back home",
+    "home",
+    "back again"
+   ],
+   "correct_index": 2,
+   "explanation": "\"Return back\" is redundant."
+  },
+  {
+   "text": "I have lived here ___ Monday.",
+   "options": [
+    "for",
+    "since",
+    "from",
+    "during"
+   ],
+   "correct_index": 1,
+   "explanation": "Point of time."
+  }
+ ]
+}

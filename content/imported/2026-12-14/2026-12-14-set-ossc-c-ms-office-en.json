@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "computer-awareness",
+ "topicId": "ms-office",
+ "language": "en",
+ "questions": [
+  {
+   "text": "Ctrl + Z is used to:",
+   "options": [
+    "redo",
+    "undo",
+    "save",
+    "zoom"
+   ],
+   "correct_index": 1,
+   "explanation": "Undo."
+  },
+  {
+   "text": "Ctrl + S is used to:",
+   "options": [
+    "select",
+    "save",
+    "search",
+    "send"
+   ],
+   "correct_index": 1,
+   "explanation": "Save."
+  },
+  {
+   "text": "Every Excel formula begins with:",
+   "options": [
+    "+",
+    "=",
+    "#",
+    "@"
+   ],
+   "correct_index": 1,
+   "explanation": "Equals sign."
+  },
+  {
+   "text": "Formula to add A1 to A10:",
+   "options": [
+    "=ADD(A1:A10)",
+    "=SUM(A1:A10)",
+    "=TOTAL(A1-A10)",
+    "SUM A1:A10"
+   ],
+   "correct_index": 1,
+   "explanation": "=SUM(A1:A10)."
+  },
+  {
+   "text": "F5 in PowerPoint:",
+   "options": [
+    "saves",
+    "starts the slide show",
+    "opens a file",
+    "prints"
+   ],
+   "correct_index": 1,
+   "explanation": "Slide show."
+  },
+  {
+   "text": "F7 in MS Word runs:",
+   "options": [
+    "spell check",
+    "print preview",
+    "save as",
+    "help"
+   ],
+   "correct_index": 0,
+   "explanation": "Spelling and grammar."
+  },
+  {
+   "text": "Ctrl + X does:",
+   "options": [
+    "copy",
+    "cut",
+    "paste",
+    "close"
+   ],
+   "correct_index": 1,
+   "explanation": "Cut."
+  },
+  {
+   "text": "File extension of a Word document:",
+   "options": [
+    ".xlsx",
+    ".docx",
+    ".pptx",
+    ".txt only"
+   ],
+   "correct_index": 1,
+   "explanation": ".docx."
+  },
+  {
+   "text": "In Excel, B3 refers to:",
+   "options": [
+    "row B, column 3",
+    "column B, row 3",
+    "sheet B",
+    "page 3"
+   ],
+   "correct_index": 1,
+   "explanation": "Column letter, row number."
+  },
+  {
+   "text": "MS Excel is mainly used for:",
+   "options": [
+    "presentations",
+    "spreadsheets",
+    "email",
+    "drawing"
+   ],
+   "correct_index": 1,
+   "explanation": "Spreadsheets."
+  },
+  {
+   "text": "Ctrl + H in Word opens:",
+   "options": [
+    "help",
+    "find and replace",
+    "header",
+    "home"
+   ],
+   "correct_index": 1,
+   "explanation": "Find and replace."
+  },
+  {
+   "text": "A workbook in Excel contains:",
+   "options": [
+    "only one cell",
+    "one or more worksheets",
+    "slides",
+    "emails"
+   ],
+   "correct_index": 1,
+   "explanation": "Worksheets."
+  },
+  {
+   "text": "Ctrl + P is used to:",
+   "options": [
+    "paste",
+    "print",
+    "preview",
+    "paragraph"
+   ],
+   "correct_index": 1,
+   "explanation": "Print."
+  },
+  {
+   "text": "MS PowerPoint is used to make:",
+   "options": [
+    "databases",
+    "presentations",
+    "spreadsheets",
+    "programs"
+   ],
+   "correct_index": 1,
+   "explanation": "Slides."
+  },
+  {
+   "text": "Ctrl + B makes text:",
+   "options": [
+    "bigger",
+    "bold",
+    "blue",
+    "blank"
+   ],
+   "correct_index": 1,
+   "explanation": "Bold."
+  }
+ ]
+}

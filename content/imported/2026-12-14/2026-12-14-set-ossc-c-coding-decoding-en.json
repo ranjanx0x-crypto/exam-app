@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "reasoning",
+ "topicId": "coding-decoding",
+ "language": "en",
+ "questions": [
+  {
+   "text": "If CAT is coded DBU, how is DOG coded?",
+   "options": [
+    "EPH",
+    "EPG",
+    "DPH",
+    "FQI"
+   ],
+   "correct_index": 0,
+   "explanation": "Each letter moves +1."
+  },
+  {
+   "text": "If MANGO is written OGNAM, how is APPLE written?",
+   "options": [
+    "ELPPA",
+    "ELPAP",
+    "EPPLA",
+    "APPEL"
+   ],
+   "correct_index": 0,
+   "explanation": "The word is reversed."
+  },
+  {
+   "text": "If BAD = 7 (sum of letter positions), what is CAB?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "correct_index": 1,
+   "explanation": "3 + 1 + 2 = 6."
+  },
+  {
+   "text": "In a code, A ↔ Z, B ↔ Y and so on. What is the code for GOD?",
+   "options": [
+    "TLW",
+    "TLX",
+    "SLW",
+    "TKW"
+   ],
+   "correct_index": 0,
+   "explanation": "G→T, O→L, D→W (opposite letters)."
+  },
+  {
+   "text": "If ROSE is coded TQUG, how is LILY coded?",
+   "options": [
+    "NKNA",
+    "NKMA",
+    "MKNA",
+    "NJNA"
+   ],
+   "correct_index": 0,
+   "explanation": "Each letter +2: L→N, I→K, L→N, Y→A."
+  },
+  {
+   "text": "What is the position of the letter T in the English alphabet?",
+   "options": [
+    "18",
+    "19",
+    "20",
+    "21"
+   ],
+   "correct_index": 2,
+   "explanation": "EJOTY: T = 20."
+  },
+  {
+   "text": "If SKY is written as 19-11-25, how is SUN written?",
+   "options": [
+    "19-21-14",
+    "19-20-14",
+    "18-21-14",
+    "19-21-13"
+   ],
+   "correct_index": 0,
+   "explanation": "S = 19, U = 21, N = 14."
+  },
+  {
+   "text": "If PEN is coded QFO, what does the code BQQMF stand for?",
+   "options": [
+    "APPLE",
+    "APPLY",
+    "ABBLE",
+    "APPEL"
+   ],
+   "correct_index": 0,
+   "explanation": "Decode by moving each letter −1."
+  },
+  {
+   "text": "If \"sky\" means \"sea\", \"sea\" means \"land\" and \"land\" means \"air\", where do fish live?",
+   "options": [
+    "sea",
+    "land",
+    "sky",
+    "air"
+   ],
+   "correct_index": 1,
+   "explanation": "Fish live in the sea, and \"sea\" is called \"land\"."
+  },
+  {
+   "text": "If 2 × 3 = 13 and 3 × 4 = 25, then 4 × 5 = ?",
+   "options": [
+    "20",
+    "41",
+    "36",
+    "40"
+   ],
+   "correct_index": 1,
+   "explanation": "Pattern a² + b²: 16 + 25 = 41."
+  },
+  {
+   "text": "If TEACHER is coded VGCEJGT, what is the shift used?",
+   "options": [
+    "+1",
+    "+2",
+    "+3",
+    "−2"
+   ],
+   "correct_index": 1,
+   "explanation": "T→V, E→G: each letter +2."
+  },
+  {
+   "text": "If BOOK = 43 (sum of positions), what is the sum for PEN?",
+   "options": [
+    "35",
+    "36",
+    "37",
+    "34"
+   ],
+   "correct_index": 0,
+   "explanation": "16 + 5 + 14 = 35."
+  },
+  {
+   "text": "In a code, FRIEND is written HUMJTK. The shifts are:",
+   "options": [
+    "+2, +3, +4, +5, +6, +7",
+    "+1 each",
+    "+2 each",
+    "+3 each"
+   ],
+   "correct_index": 0,
+   "explanation": "F+2=H, R+3=U, I+4=M, E+5=J, N+6=T, D+7=K."
+  },
+  {
+   "text": "What is the opposite letter of M?",
+   "options": [
+    "N",
+    "L",
+    "O",
+    "P"
+   ],
+   "correct_index": 0,
+   "explanation": "M (13) + N (14) = 27."
+  },
+  {
+   "text": "If 1 = A, 2 = B …, what word is 3-1-18?",
+   "options": [
+    "CAR",
+    "BAR",
+    "CAT",
+    "CAN"
+   ],
+   "correct_index": 0,
+   "explanation": "C = 3, A = 1, R = 18."
+  }
+ ]
+}

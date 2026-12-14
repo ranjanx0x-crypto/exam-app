@@ -48,7 +48,7 @@ Legend: ✅ done and tested · 🟡 partial · ⏳ pending · ⛔ blocked on use
 ✅ First launch: language (Odia first) → sign-in → age/consent → goals (goalExams, dailyMinutes)
 ✅ 5 tabs: Home (goal, today's plan, stats, weak topics) · Learn (subjects → topic notes + mark read + topic test) · Practice (topic-wise; others coming soon) · Updates (coming soon) · Profile
 ✅ Collections: `notes`, `users/{uid}/topicProgress`; users goal/streak fields. Rules deployed to dev
-✅ Notes (EN+OR) for OSSC CGL Percentage, CBSE 10 Quadratic Equations; pipeline kind `notes`
+✅ Content (dev): 104 notes (EN+OR) and 102 practice sets for OSSC CGL, OSSSC CRE, Police SI, BSE 10, OCS; pipeline kind `notes`
 ⏳ Daily test, mock tests, Updates feed · ⛔ Hindi (owner decision)
 
 ## Decisions needed from the user

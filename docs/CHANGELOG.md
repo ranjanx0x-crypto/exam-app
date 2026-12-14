@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.1 — 2026-12-14 — Content fill
+- Syllabi (my outline, not checked against official notices): OSSSC CRE, Odisha Police SI, BSE Class 10, OCS.
+- 104 notes (EN+OR) and 102 practice sets (mostly EN, a few OR) across OSSC CGL, OSSSC CRE, Police SI, BSE 10, OCS.
+  Shared topics reuse OSSC notes/sets. Two live sets were patched in place (wrong/ambiguous question).
+- Still missing: Odia grammar/literature, law topics, BSE geography and English writing, most Odia-language sets.
+
 ## 0.6.0 — 2026-12-14 — PrepOdisha v2
 - Rebrand to PrepOdisha; new launcher icon; language/goals onboarding; 5-tab home; topic notes + progress + streak.
 - Core `study.dart` (22 tests), rules for notes/topicProgress (53 tests, deployed), pipeline `notes` import (18 tests), app 48 tests.

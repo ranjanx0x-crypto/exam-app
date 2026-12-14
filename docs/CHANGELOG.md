@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.3.0 — 2026-12-14 — Milestones 6-9 (generic content engine)
+
+Built without spec sections 1-13 (owner: "build, tell me what's missing"). No exams or questions are
+hard-coded or invented; all content is Firestore data (`docs/CONTENT_SCHEMA.md`).
+
+### Added
+- Domain models with strict validation: LocalizedText, Exam, Subject/Topic/SetSummary, QuestionSet/Question, Attempt.
+- `QuizSession` practice engine (lock-in answers, skip/return, scoring).
+- Repositories: Firestore + "unavailable" variants for content and attempts.
+- Screens: dashboard (stats, exams, recent practice), exam browser (subjects → topics → sets, premium locked),
+  quiz player (instant feedback, explanations, leave confirmation, results, answer review, save + retry).
+- Firestore rules: published-only content, admin-claim writes, premium sets gated by `entitlements`,
+  append-only validated attempts; composite index `exams(published, order)`. Deployed to dev.
+
+### Verified
+- `flutter analyze`: no issues. `flutter test`: 43/43 passed.
+- Rules tests on emulator: 31/31 passed.
+- Firestore rules + indexes deployed to exam-app-dev-7c0de.
+- Not verified on phone with content: the dev database has no exams yet (needs admin tool, M11).
+
 ## 0.2.1 — 2026-12-14
 - Dev Firebase client config committed as `app/env/firebase.dev.json` (owner approved); CI debug APKs now connect to exam-app-dev.
   Prod config stays out of git (GitHub secret).

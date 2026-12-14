@@ -1,0 +1,102 @@
+import 'package:cloud_firestore/cloud_firestore.dart';
+
+import '../domain/models.dart';
+
+/// Read access to published exam content.
+abstract interface class ContentRepository {
+  /// Published exams, ordered by `order`.
+  Stream<List<Exam>> watchExams();
+
+  Future<Exam?> getExam(String examId);
+
+  /// Subjects of a published exam, ordered by `order`.
+  Future<List<Subject>> getSubjects(String examId);
+
+  /// Throws [ContentAccessDenied] for premium sets without entitlement,
+  /// [ContentNotFound] if missing/unpublished, [FormatException] for bad data.
+  Future<QuestionSet> getQuestionSet(String setId);
+}
+
+class ContentNotFound implements Exception {
+  const ContentNotFound(this.path);
+  final String path;
+  @override
+  String toString() => 'ContentNotFound($path)';
+}
+
+class ContentAccessDenied implements Exception {
+  const ContentAccessDenied(this.path);
+  final String path;
+  @override
+  String toString() => 'ContentAccessDenied($path)';
+}
+
+class FirestoreContentRepository implements ContentRepository {
+  FirestoreContentRepository(this._db);
+
+  final FirebaseFirestore _db;
+
+  @override
+  Stream<List<Exam>> watchExams() => _db
+      .collection('exams')
+      .where('published', isEqualTo: true)
+      .orderBy('order')
+      .snapshots()
+      .map((s) => [for (final d in s.docs) Exam.fromMap(d.id, d.data())]);
+
+  @override
+  Future<Exam?> getExam(String examId) async {
+    try {
+      final d = await _db.collection('exams').doc(examId).get();
+      final data = d.data();
+      return data == null ? null : Exam.fromMap(d.id, data);
+    } on FirebaseException catch (e) {
+      // Unpublished exams are not readable: treat as missing.
+      if (e.code == 'permission-denied') return null;
+      rethrow;
+    }
+  }
+
+  @override
+  Future<List<Subject>> getSubjects(String examId) async {
+    final s = await _db
+        .collection('exams')
+        .doc(examId)
+        .collection('subjects')
+        .orderBy('order')
+        .get();
+    return [for (final d in s.docs) Subject.fromMap(d.id, d.data())];
+  }
+
+  @override
+  Future<QuestionSet> getQuestionSet(String setId) async {
+    final path = 'questionSets/$setId';
+    try {
+      final d = await _db.collection('questionSets').doc(setId).get();
+      final data = d.data();
+      if (data == null) throw ContentNotFound(path);
+      return QuestionSet.fromMap(d.id, data);
+    } on FirebaseException catch (e) {
+      if (e.code == 'permission-denied') throw ContentAccessDenied(path);
+      rethrow;
+    }
+  }
+}
+
+/// No backend configured: no content, stated plainly by the UI.
+class UnavailableContentRepository implements ContentRepository {
+  const UnavailableContentRepository();
+
+  @override
+  Stream<List<Exam>> watchExams() => Stream.value(const []);
+
+  @override
+  Future<Exam?> getExam(String examId) async => null;
+
+  @override
+  Future<List<Subject>> getSubjects(String examId) async => const [];
+
+  @override
+  Future<QuestionSet> getQuestionSet(String setId) async =>
+      throw ContentNotFound('questionSets/$setId');
+}

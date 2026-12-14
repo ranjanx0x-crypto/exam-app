@@ -276,6 +276,216 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Cancel'**
   String get cancel;
+
+  /// No description provided for @homeExams.
+  ///
+  /// In en, this message translates to:
+  /// **'Exams'**
+  String get homeExams;
+
+  /// No description provided for @homeRecent.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent practice'**
+  String get homeRecent;
+
+  /// No description provided for @homeNoAttempts.
+  ///
+  /// In en, this message translates to:
+  /// **'You haven\'t practised yet. Pick an exam to start.'**
+  String get homeNoAttempts;
+
+  /// No description provided for @statQuizzes.
+  ///
+  /// In en, this message translates to:
+  /// **'Quizzes'**
+  String get statQuizzes;
+
+  /// No description provided for @statQuestions.
+  ///
+  /// In en, this message translates to:
+  /// **'Questions'**
+  String get statQuestions;
+
+  /// No description provided for @statAccuracy.
+  ///
+  /// In en, this message translates to:
+  /// **'Accuracy'**
+  String get statAccuracy;
+
+  /// No description provided for @loadFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t load. Pull down to retry.'**
+  String get loadFailed;
+
+  /// No description provided for @examNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'This exam isn\'t available.'**
+  String get examNotFound;
+
+  /// No description provided for @examNoSubjects.
+  ///
+  /// In en, this message translates to:
+  /// **'No subjects have been published for this exam yet.'**
+  String get examNoSubjects;
+
+  /// No description provided for @topicNoSets.
+  ///
+  /// In en, this message translates to:
+  /// **'No practice sets yet.'**
+  String get topicNoSets;
+
+  /// No description provided for @questionCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 question} other{{count} questions}}'**
+  String questionCount(int count);
+
+  /// No description provided for @premiumLocked.
+  ///
+  /// In en, this message translates to:
+  /// **'Premium (coming soon)'**
+  String get premiumLocked;
+
+  /// No description provided for @setNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'This practice set isn\'t available.'**
+  String get setNotFound;
+
+  /// No description provided for @setContentError.
+  ///
+  /// In en, this message translates to:
+  /// **'This practice set has a content error and can\'t be opened. Please try another set.'**
+  String get setContentError;
+
+  /// No description provided for @questionOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Question {n} of {total}'**
+  String questionOf(int n, int total);
+
+  /// No description provided for @correct.
+  ///
+  /// In en, this message translates to:
+  /// **'Correct'**
+  String get correct;
+
+  /// No description provided for @incorrect.
+  ///
+  /// In en, this message translates to:
+  /// **'Incorrect'**
+  String get incorrect;
+
+  /// No description provided for @previous.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous'**
+  String get previous;
+
+  /// No description provided for @next.
+  ///
+  /// In en, this message translates to:
+  /// **'Next'**
+  String get next;
+
+  /// No description provided for @skip.
+  ///
+  /// In en, this message translates to:
+  /// **'Skip'**
+  String get skip;
+
+  /// No description provided for @finish.
+  ///
+  /// In en, this message translates to:
+  /// **'Finish'**
+  String get finish;
+
+  /// No description provided for @scoreOf.
+  ///
+  /// In en, this message translates to:
+  /// **'{correct}/{total}'**
+  String scoreOf(int correct, int total);
+
+  /// No description provided for @resultBreakdown.
+  ///
+  /// In en, this message translates to:
+  /// **'{correct} correct · {wrong} wrong · {skipped} skipped'**
+  String resultBreakdown(int correct, int wrong, int skipped);
+
+  /// No description provided for @saving.
+  ///
+  /// In en, this message translates to:
+  /// **'Saving…'**
+  String get saving;
+
+  /// No description provided for @savedToHistory.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved to your history.'**
+  String get savedToHistory;
+
+  /// No description provided for @saveFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t save this result.'**
+  String get saveFailed;
+
+  /// No description provided for @retry.
+  ///
+  /// In en, this message translates to:
+  /// **'Retry'**
+  String get retry;
+
+  /// No description provided for @review.
+  ///
+  /// In en, this message translates to:
+  /// **'Review answers'**
+  String get review;
+
+  /// No description provided for @yourAnswer.
+  ///
+  /// In en, this message translates to:
+  /// **'Your answer'**
+  String get yourAnswer;
+
+  /// No description provided for @correctAnswer.
+  ///
+  /// In en, this message translates to:
+  /// **'Correct answer'**
+  String get correctAnswer;
+
+  /// No description provided for @skipped.
+  ///
+  /// In en, this message translates to:
+  /// **'Skipped'**
+  String get skipped;
+
+  /// No description provided for @done.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get done;
+
+  /// No description provided for @quizLeaveTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Leave this quiz?'**
+  String get quizLeaveTitle;
+
+  /// No description provided for @quizLeaveBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your answers so far won\'t be saved.'**
+  String get quizLeaveBody;
+
+  /// No description provided for @quizLeave.
+  ///
+  /// In en, this message translates to:
+  /// **'Leave'**
+  String get quizLeave;
 }
 
 class _AppLocalizationsDelegate

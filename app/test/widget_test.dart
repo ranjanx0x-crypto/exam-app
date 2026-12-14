@@ -3,6 +3,7 @@ import 'package:exam_app/src/bootstrap/backend_status.dart';
 import 'package:exam_app/src/core/settings/settings_repository.dart';
 import 'package:exam_app/src/features/auth/auth_providers.dart';
 import 'package:exam_app/src/features/auth/data/auth_repository.dart';
+import 'package:exam_app/src/features/content/content_providers.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
@@ -14,6 +15,8 @@ Future<(FakeAuthRepository, FakeUserProfileRepository)> pumpApp(
   WidgetTester tester, {
   BackendStatus status = const BackendReady('p'),
   AuthUser? signedIn,
+  FakeContentRepository? content,
+  FakeAttemptRepository? attempts,
 }) async {
   SharedPreferences.setMockInitialValues({});
   final prefs = await SharedPreferences.getInstance();
@@ -22,6 +25,12 @@ Future<(FakeAuthRepository, FakeUserProfileRepository)> pumpApp(
   await tester.pumpWidget(
     ProviderScope(
       overrides: [
+        contentRepositoryProvider.overrideWithValue(
+          content ?? FakeContentRepository(),
+        ),
+        attemptRepositoryProvider.overrideWithValue(
+          attempts ?? FakeAttemptRepository(),
+        ),
         sharedPreferencesProvider.overrideWithValue(prefs),
         backendStatusProvider.overrideWithValue(status),
         authRepositoryProvider.overrideWithValue(

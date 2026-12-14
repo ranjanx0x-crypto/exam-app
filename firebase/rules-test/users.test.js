@@ -125,8 +125,9 @@ describe('users/{uid} read, update, delete', () => {
 
 describe('everything else stays locked', () => {
   test('signed-in user cannot read or write other collections', async () => {
-    await assertFails(getDoc(doc(alice(), 'entitlements/alice')));
+    await assertFails(getDoc(doc(alice(), 'entitlements/bob')));
     await assertFails(setDoc(doc(alice(), 'entitlements/alice'), { plan: 'premium' }));
+    await assertFails(setDoc(doc(alice(), 'auditLog/x'), { a: 1 }));
     await assertFails(getDoc(doc(alice(), 'mockKeys/m1')));
   });
 });

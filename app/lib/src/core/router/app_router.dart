@@ -5,6 +5,8 @@ import 'package:go_router/go_router.dart';
 import '../../features/auth/auth_providers.dart';
 import '../../features/auth/data/auth_repository.dart';
 import '../../features/auth/sign_in_screen.dart';
+import '../../features/content/exam_screen.dart';
+import '../../features/content/quiz_screen.dart';
 import '../../features/home/home_screen.dart';
 import '../../features/settings/settings_screen.dart';
 import '../../features/system/backend_status_screen.dart';
@@ -14,6 +16,8 @@ abstract final class AppRoutes {
   static const signIn = '/sign-in';
   static const settings = '/settings';
   static const backend = '/settings/backend';
+  static String exam(String id) => '/exam/${Uri.encodeComponent(id)}';
+  static String quiz(String setId) => '/quiz/${Uri.encodeComponent(setId)}';
 
   /// Reachable without signing in.
   static bool isPublic(String path) =>
@@ -45,6 +49,16 @@ final routerProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: AppRoutes.home,
         builder: (context, state) => const HomeScreen(),
+      ),
+      GoRoute(
+        path: '/exam/:examId',
+        builder: (context, state) =>
+            ExamScreen(examId: state.pathParameters['examId']!),
+      ),
+      GoRoute(
+        path: '/quiz/:setId',
+        builder: (context, state) =>
+            QuizScreen(setId: state.pathParameters['setId']!),
       ),
       GoRoute(
         path: AppRoutes.signIn,

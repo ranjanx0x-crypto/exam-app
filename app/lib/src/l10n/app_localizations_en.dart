@@ -114,4 +114,126 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get cancel => 'Cancel';
+
+  @override
+  String get homeExams => 'Exams';
+
+  @override
+  String get homeRecent => 'Recent practice';
+
+  @override
+  String get homeNoAttempts =>
+      'You haven\'t practised yet. Pick an exam to start.';
+
+  @override
+  String get statQuizzes => 'Quizzes';
+
+  @override
+  String get statQuestions => 'Questions';
+
+  @override
+  String get statAccuracy => 'Accuracy';
+
+  @override
+  String get loadFailed => 'Couldn\'t load. Pull down to retry.';
+
+  @override
+  String get examNotFound => 'This exam isn\'t available.';
+
+  @override
+  String get examNoSubjects =>
+      'No subjects have been published for this exam yet.';
+
+  @override
+  String get topicNoSets => 'No practice sets yet.';
+
+  @override
+  String questionCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count questions',
+      one: '1 question',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get premiumLocked => 'Premium (coming soon)';
+
+  @override
+  String get setNotFound => 'This practice set isn\'t available.';
+
+  @override
+  String get setContentError =>
+      'This practice set has a content error and can\'t be opened. Please try another set.';
+
+  @override
+  String questionOf(int n, int total) {
+    return 'Question $n of $total';
+  }
+
+  @override
+  String get correct => 'Correct';
+
+  @override
+  String get incorrect => 'Incorrect';
+
+  @override
+  String get previous => 'Previous';
+
+  @override
+  String get next => 'Next';
+
+  @override
+  String get skip => 'Skip';
+
+  @override
+  String get finish => 'Finish';
+
+  @override
+  String scoreOf(int correct, int total) {
+    return '$correct/$total';
+  }
+
+  @override
+  String resultBreakdown(int correct, int wrong, int skipped) {
+    return '$correct correct · $wrong wrong · $skipped skipped';
+  }
+
+  @override
+  String get saving => 'Saving…';
+
+  @override
+  String get savedToHistory => 'Saved to your history.';
+
+  @override
+  String get saveFailed => 'Couldn\'t save this result.';
+
+  @override
+  String get retry => 'Retry';
+
+  @override
+  String get review => 'Review answers';
+
+  @override
+  String get yourAnswer => 'Your answer';
+
+  @override
+  String get correctAnswer => 'Correct answer';
+
+  @override
+  String get skipped => 'Skipped';
+
+  @override
+  String get done => 'Done';
+
+  @override
+  String get quizLeaveTitle => 'Leave this quiz?';
+
+  @override
+  String get quizLeaveBody => 'Your answers so far won\'t be saved.';
+
+  @override
+  String get quizLeave => 'Leave';
 }

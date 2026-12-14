@@ -1,0 +1,46 @@
+import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+import '../../bootstrap/backend_status.dart';
+import '../auth/auth_providers.dart';
+import 'data/attempt_repository.dart';
+import 'data/content_repository.dart';
+import 'domain/models.dart';
+
+final contentRepositoryProvider = Provider<ContentRepository>((ref) {
+  if (ref.watch(backendStatusProvider) is! BackendReady) {
+    return const UnavailableContentRepository();
+  }
+  return FirestoreContentRepository(FirebaseFirestore.instance);
+});
+
+final attemptRepositoryProvider = Provider<AttemptRepository>((ref) {
+  if (ref.watch(backendStatusProvider) is! BackendReady) {
+    return const UnavailableAttemptRepository();
+  }
+  return FirestoreAttemptRepository(FirebaseFirestore.instance);
+});
+
+final examsProvider = StreamProvider<List<Exam>>(
+  (ref) => ref.watch(contentRepositoryProvider).watchExams(),
+);
+
+final examProvider = FutureProvider.family<Exam?, String>(
+  (ref, examId) => ref.watch(contentRepositoryProvider).getExam(examId),
+);
+
+final subjectsProvider = FutureProvider.family<List<Subject>, String>(
+  (ref, examId) => ref.watch(contentRepositoryProvider).getSubjects(examId),
+);
+
+final questionSetProvider = FutureProvider.autoDispose
+    .family<QuestionSet, String>(
+      (ref, setId) =>
+          ref.watch(contentRepositoryProvider).getQuestionSet(setId),
+    );
+
+final recentAttemptsProvider = StreamProvider<List<Attempt>>((ref) {
+  final uid = ref.watch(authStateProvider).value?.uid;
+  if (uid == null) return Stream.value(const []);
+  return ref.watch(attemptRepositoryProvider).watchRecent(uid);
+});

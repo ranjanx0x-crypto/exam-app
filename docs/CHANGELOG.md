@@ -3,6 +3,7 @@
 ## 0.7.0 — 2026-12-15 — Exam guide, prep path, mock tests
 - Core: `guide.dart` (ExamGuide, MockBlueprint), `mock.dart` (bank, blueprint assembly preferring unseen questions, session, negative-marking grading), `Difficulty` on questions/sets. Core tests 31.
 - App: guide screen, prep path, mock screen (timer, auto-submit, palette, mark for review, results by section); home card + mock action. App tests 52.
+- Content (live): guides + mock blueprints for OSSC CGL, OSSSC CRE, Police SI, BSE 10, OCS (patterns from recent notices, `officialSourceFound: false`); notes for Odia grammar (2 exams), Odia literature, non-verbal reasoning; 10 difficulty-tagged sets (150 questions, 6 Odia). Optional practice timer.
 - Rules: `examGuides` (public read), `users/{uid}/mockAttempts`, `seenQuestions` (61 emulator tests). Pipeline kind `guide` + bank status (22 tests).
 
 ## 0.6.1 — 2026-12-14 — Content fill

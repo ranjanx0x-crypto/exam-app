@@ -34,8 +34,22 @@ Work in `C:\Users\Sasmi\Desktop\exam-app`. Do not change app code, rules or docs
 ```
 At most 8 subjects and 10 topics per subject; merge tiny topics.
 ```json
-{ "kind": "set", "examId": "", "subjectId": "", "topicId": "", "language": "en | or",
-  "questions": [{ "text": "", "options": ["", "", "", ""], "correct_index": 0, "explanation": "" }] }
+{ "kind": "set", "examId": "", "subjectId": "", "topicId": "", "language": "en | or", "difficulty": "easy | medium | hard",
+  "questions": [{ "text": "", "options": ["", "", "", ""], "correct_index": 0, "explanation": "", "difficulty": "hard" }] }
+```
+`difficulty` on the set is the default for its questions; a question may override it. Aim for a bank mix of
+about 25% easy, 45% medium, 30% hard. **Hard** = as hard as the real exam's hardest questions or harder
+(multi-step, close distractors). Mocks are built from the bank by the exam guide's blueprint.
+```json
+{ "kind": "guide", "examId": "", "officialSourceFound": false, "sources": [], "overview_en": "", "overview_or": "",
+  "eligibility": [{ "label_en": "", "label_or": "", "value_en": "", "value_or": "" }],
+  "stages": [{ "name_en": "", "name_or": "", "detail_en": "", "detail_or": "" }],
+  "papers": [{ "name_en": "", "duration_minutes": 120, "total_marks": 200, "negative_en": "",
+    "sections": [{ "name_en": "", "questions": 100, "marks": 200 }] }],
+  "focus": [{ "subjectId": "", "note_en": "", "note_or": "" }],
+  "mock": { "name_en": "", "duration_minutes": 120, "marks_per_question": 2, "negative_mark": 0.5,
+    "difficulty": { "easy": 25, "medium": 45, "hard": 30 },
+    "sections": [{ "name_en": "", "questions": 50, "subjectIds": [""] }] } }
 ```
 
 ```json

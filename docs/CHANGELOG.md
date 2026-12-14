@@ -17,7 +17,8 @@
 - `flutter analyze`: no issues.
 - `dart format --set-exit-if-changed`: clean.
 - `flutter test`: 14/14 passed.
-- Not yet verified: `flutter build apk` (no Android SDK on the PC; CI builds it on first push), Firestore rules (milestone 5).
+- GitHub Actions run #1 (2026-12-14): format, analyze, test and `flutter build apk --debug` all passed; `app-debug-apk` artifact produced.
+- Not yet verified: APK installed on a phone; Firestore rules (milestone 5).
 
 ### Notes
 - Flutter 3.47+ deprecates `package:flutter/material.dart`; code uses `package:material_ui/material_ui.dart`.

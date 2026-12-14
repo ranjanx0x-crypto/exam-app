@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "subjectId": "reasoning",
+ "topicId": "blood-relations-and-directions",
+ "language": "en",
+ "questions": [
+  {
+   "text": "Pointing to a man, Rita says, \"He is the son of my grandfather's only son.\" The man is Rita's:",
+   "options": [
+    "cousin",
+    "brother",
+    "uncle",
+    "father"
+   ],
+   "correct_index": 1,
+   "explanation": "Grandfather's only son is her father; his son is her brother."
+  },
+  {
+   "text": "A is B's sister. C is B's mother. D is C's father. How is A related to D?",
+   "options": [
+    "daughter",
+    "granddaughter",
+    "niece",
+    "sister"
+   ],
+   "correct_index": 1,
+   "explanation": "D is A's maternal grandfather."
+  },
+  {
+   "text": "P is Q's husband. R is P's brother. R is Q's:",
+   "options": [
+    "brother",
+    "brother-in-law",
+    "cousin",
+    "uncle"
+   ],
+   "correct_index": 1,
+   "explanation": "Husband's brother is brother-in-law."
+  },
+  {
+   "text": "My father's brother's son is my:",
+   "options": [
+    "brother",
+    "nephew",
+    "cousin",
+    "uncle"
+   ],
+   "correct_index": 2,
+   "explanation": "Uncle's son is a cousin."
+  },
+  {
+   "text": "My brother's daughter is my:",
+   "options": [
+    "niece",
+    "nephew",
+    "cousin",
+    "sister"
+   ],
+   "correct_index": 0,
+   "explanation": "Brother's daughter is a niece."
+  },
+  {
+   "text": "A man says, \"She is the daughter of my mother's only son.\" She is his:",
+   "options": [
+    "sister",
+    "daughter",
+    "niece",
+    "cousin"
+   ],
+   "correct_index": 1,
+   "explanation": "His mother's only son is himself."
+  },
+  {
+   "text": "If X is the son of Y and Y is the daughter of Z, how is Z related to X?",
+   "options": [
+    "father",
+    "grandparent",
+    "uncle",
+    "brother"
+   ],
+   "correct_index": 1,
+   "explanation": "Z is Y's parent, so X's grandparent."
+  },
+  {
+   "text": "A woman's son's wife is her:",
+   "options": [
+    "daughter-in-law",
+    "sister-in-law",
+    "niece",
+    "daughter"
+   ],
+   "correct_index": 0,
+   "explanation": "Son's wife is daughter-in-law."
+  },
+  {
+   "text": "Raj is the brother of Sita. Sita is the daughter of Mohan. How is Raj related to Mohan?",
+   "options": [
+    "nephew",
+    "son",
+    "brother",
+    "grandson"
+   ],
+   "correct_index": 1,
+   "explanation": "Sita's brother is also Mohan's child; Raj is male, so son."
+  },
+  {
+   "text": "A is the father of B. B is the sister of C. C is the son of D. How is D related to A?",
+   "options": [
+    "brother",
+    "wife",
+    "sister",
+    "cannot be determined"
+   ],
+   "correct_index": 3,
+   "explanation": "D is C's parent, but D's gender is not given; D could be A or A's wife."
+  },
+  {
+   "text": "My mother's sister is my:",
+   "options": [
+    "aunt",
+    "niece",
+    "grandmother",
+    "sister-in-law"
+   ],
+   "correct_index": 0,
+   "explanation": "Mother's sister is an aunt."
+  },
+  {
+   "text": "A's daughter's husband is A's:",
+   "options": [
+    "son",
+    "son-in-law",
+    "nephew",
+    "brother-in-law"
+   ],
+   "correct_index": 1,
+   "explanation": "Daughter's husband is son-in-law."
+  },
+  {
+   "text": "M is N's brother. N is O's sister. How is M related to O?",
+   "options": [
+    "brother",
+    "sister",
+    "cousin",
+    "cannot be determined"
+   ],
+   "correct_index": 0,
+   "explanation": "M, N and O are siblings and M is male."
+  },
+  {
+   "text": "Pointing to a photo, a girl says, \"His father is my father's only son.\" The person in the photo is her:",
+   "options": [
+    "brother",
+    "son",
+    "nephew",
+    "father"
+   ],
+   "correct_index": 2,
+   "explanation": "Her father's only son is her brother, so the person is her brother's son: her nephew."
+  },
+  {
+   "text": "My father's mother is my:",
+   "options": [
+    "mother",
+    "aunt",
+    "grandmother",
+    "sister"
+   ],
+   "correct_index": 2,
+   "explanation": "Father's mother is the grandmother."
+  }
+ ]
+}

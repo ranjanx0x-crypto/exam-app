@@ -1,0 +1,34 @@
+{
+  "kind": "exams",
+  "category": "central_govt",
+  "exams": [
+    {
+      "name_en": "SSC Combined Graduate Level (CGL) Examination",
+      "name_or": "ଏସଏସସି ସମ୍ମିଳିତ ସ୍ନାତକ ସ୍ତରୀୟ (CGL) ପରୀକ୍ଷା",
+      "description_en": "Recruitment exam for Group B and C posts in central government ministries and departments.",
+      "description_or": "କେନ୍ଦ୍ର ସରକାରଙ୍କ ମନ୍ତ୍ରଣାଳୟ ଓ ବିଭାଗରେ ଗ୍ରୁପ ବି ଓ ସି ପଦବୀ ପାଇଁ ନିଯୁକ୍ତି ପରୀକ୍ଷା।",
+      "conducting_body": "Staff Selection Commission (SSC)"
+    },
+    {
+      "name_en": "SSC Combined Higher Secondary Level (CHSL) Examination",
+      "name_or": "ଏସଏସସି ସମ୍ମିଳିତ ଉଚ୍ଚ ମାଧ୍ୟମିକ ସ୍ତରୀୟ (CHSL) ପରୀକ୍ଷା",
+      "description_en": "Recruitment exam for clerical posts such as LDC, JSA and DEO for Class 12 pass candidates.",
+      "description_or": "ଦ୍ୱାଦଶ ଶ୍ରେଣୀ ଉତ୍ତୀର୍ଣ୍ଣ ପ୍ରାର୍ଥୀଙ୍କ ପାଇଁ LDC, JSA ଓ DEO ଭଳି କିରାଣି ପଦବୀ ନିଯୁକ୍ତି ପରୀକ୍ଷା।",
+      "conducting_body": "Staff Selection Commission (SSC)"
+    },
+    {
+      "name_en": "RRB Non-Technical Popular Categories (NTPC) Examination",
+      "name_or": "ଆରଆରବି ଅଣ-ବୈଷୟିକ ଲୋକପ୍ରିୟ ବର୍ଗ (NTPC) ପରୀକ୍ଷା",
+      "description_en": "Indian Railways recruitment exam for non-technical posts such as clerks, station masters and goods guards.",
+      "description_or": "କିରାଣି, ଷ୍ଟେସନ ମାଷ୍ଟର ଓ ଗୁଡ୍ସ ଗାର୍ଡ ଭଳି ଅଣ-ବୈଷୟିକ ପଦବୀ ପାଇଁ ଭାରତୀୟ ରେଳବାଇର ନିଯୁକ୍ତି ପରୀକ୍ଷା।",
+      "conducting_body": "Railway Recruitment Boards (RRB)"
+    },
+    {
+      "name_en": "IBPS Probationary Officer (PO) Examination",
+      "name_or": "ଆଇବିପିଏସ ପ୍ରୋବେସନାରୀ ଅଫିସର (PO) ପରୀକ୍ଷା",
+      "description_en": "Recruitment exam for Probationary Officers in participating public sector banks.",
+      "description_or": "ଅଂଶଗ୍ରହଣକାରୀ ରାଷ୍ଟ୍ରାୟତ୍ତ ବ୍ୟାଙ୍କରେ ପ୍ରୋବେସନାରୀ ଅଫିସର ପାଇଁ ନିଯୁକ୍ତି ପରୀକ୍ଷା।",
+      "conducting_body": "Institute of Banking Personnel Selection (IBPS)"
+    }
+  ]
+}

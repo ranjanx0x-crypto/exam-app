@@ -1,0 +1,34 @@
+{
+  "kind": "exams",
+  "category": "entrance",
+  "exams": [
+    {
+      "name_en": "JEE Main",
+      "name_or": "ଜେଇଇ ମେନ",
+      "description_en": "National engineering entrance exam for NITs, IIITs and other institutes, and the qualifier for JEE Advanced.",
+      "description_or": "ଏନଆଇଟି, ଆଇଆଇଆଇଟି ଓ ଅନ୍ୟ ଅନୁଷ୍ଠାନ ପାଇଁ ଜାତୀୟ ଇଞ୍ଜିନିୟରିଂ ପ୍ରବେଶିକା ପରୀକ୍ଷା ଏବଂ ଜେଇଇ ଆଡଭାନ୍ସଡ ପାଇଁ ଯୋଗ୍ୟତା ପରୀକ୍ଷା।",
+      "conducting_body": "National Testing Agency (NTA)"
+    },
+    {
+      "name_en": "NEET-UG",
+      "name_or": "ନିଟ-ୟୁଜି",
+      "description_en": "National entrance exam for MBBS, BDS and other undergraduate medical courses.",
+      "description_or": "ଏମବିବିଏସ, ବିଡିଏସ ଓ ଅନ୍ୟ ସ୍ନାତକ ଚିକିତ୍ସା ପାଠ୍ୟକ୍ରମ ପାଇଁ ଜାତୀୟ ପ୍ରବେଶିକା ପରୀକ୍ଷା।",
+      "conducting_body": "National Testing Agency (NTA)"
+    },
+    {
+      "name_en": "CUET-UG",
+      "name_or": "କ୍ୟୁଇଟି-ୟୁଜି",
+      "description_en": "Common University Entrance Test for undergraduate admission to central and participating universities.",
+      "description_or": "କେନ୍ଦ୍ରୀୟ ଓ ଅଂଶଗ୍ରହଣକାରୀ ବିଶ୍ୱବିଦ୍ୟାଳୟରେ ସ୍ନାତକ ନାମଲେଖା ପାଇଁ ସାଧାରଣ ବିଶ୍ୱବିଦ୍ୟାଳୟ ପ୍ରବେଶିକା ପରୀକ୍ଷା।",
+      "conducting_body": "National Testing Agency (NTA)"
+    },
+    {
+      "name_en": "Odisha Joint Entrance Examination (OJEE)",
+      "name_or": "ଓଡ଼ିଶା ଯୁଗ୍ମ ପ୍ରବେଶିକା ପରୀକ୍ଷା (OJEE)",
+      "description_en": "Odisha state entrance exam for courses such as MCA, MBA, B.Pharm and lateral-entry B.Tech.",
+      "description_or": "ଏମସିଏ, ଏମବିଏ, ବି.ଫାର୍ମ ଓ ଲାଟେରାଲ ଏଣ୍ଟ୍ରି ବି.ଟେକ ଭଳି ପାଠ୍ୟକ୍ରମ ପାଇଁ ଓଡ଼ିଶା ରାଜ୍ୟ ପ୍ରବେଶିକା ପରୀକ୍ଷା।",
+      "conducting_body": "OJEE Committee, Government of Odisha"
+    }
+  ]
+}

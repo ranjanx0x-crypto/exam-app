@@ -1,0 +1,82 @@
+{
+  "kind": "syllabus",
+  "examId": "ossc-combined-graduate-level-cgl-examination",
+  "officialSourceFound": false,
+  "sources": [
+    "https://www.adda247.com/exams/odisha/ossc-cgl-syllabus",
+    "https://testbook.com/ossc-combined-graduate-level/syllabus-exam-pattern",
+    "https://news.careers360.com/ossc-cgl-admit-card-2024-today-for-prelims-exam-at-ossc-gov-in-paper-pattern-syllabus/amp"
+  ],
+  "subjects": [
+    {
+      "name_en": "General Knowledge",
+      "name_or": "ସାଧାରଣ ଜ୍ଞାନ",
+      "topics": [
+        { "name_en": "History of India", "name_or": "ଭାରତର ଇତିହାସ" },
+        { "name_en": "History and Culture of Odisha", "name_or": "ଓଡ଼ିଶାର ଇତିହାସ ଓ ସଂସ୍କୃତି" },
+        { "name_en": "Indian Polity and Constitution", "name_or": "ଭାରତୀୟ ରାଜନୀତି ଓ ସମ୍ବିଧାନ" },
+        { "name_en": "Indian Economy", "name_or": "ଭାରତୀୟ ଅର୍ଥନୀତି" },
+        { "name_en": "Geography of India and Odisha", "name_or": "ଭାରତ ଓ ଓଡ଼ିଶାର ଭୂଗୋଳ" },
+        { "name_en": "World Geography", "name_or": "ବିଶ୍ୱ ଭୂଗୋଳ" },
+        { "name_en": "General Science", "name_or": "ସାଧାରଣ ବିଜ୍ଞାନ" },
+        { "name_en": "Environment and Climate Change", "name_or": "ପରିବେଶ ଓ ଜଳବାୟୁ ପରିବର୍ତ୍ତନ" }
+      ]
+    },
+    {
+      "name_en": "Arithmetic Ability",
+      "name_or": "ପାଟୀଗଣିତ ଦକ୍ଷତା",
+      "topics": [
+        { "name_en": "Number System and Simplification", "name_or": "ସଂଖ୍ୟା ପଦ୍ଧତି ଓ ସରଳୀକରଣ" },
+        { "name_en": "Percentage", "name_or": "ଶତକଡ଼ା" },
+        { "name_en": "Ratio, Proportion and Averages", "name_or": "ଅନୁପାତ, ସମାନୁପାତ ଓ ହାରାହାରି" },
+        { "name_en": "Profit and Loss", "name_or": "ଲାଭ ଓ କ୍ଷତି" },
+        { "name_en": "Simple and Compound Interest", "name_or": "ସରଳ ଓ ଚକ୍ରବୃଦ୍ଧି ସୁଧ" },
+        { "name_en": "Time and Work", "name_or": "ସମୟ ଓ କାର୍ଯ୍ୟ" },
+        { "name_en": "Time, Speed and Distance", "name_or": "ସମୟ, ବେଗ ଓ ଦୂରତା" },
+        { "name_en": "Mensuration", "name_or": "ପରିମିତି" }
+      ]
+    },
+    {
+      "name_en": "Reasoning",
+      "name_or": "ତାର୍କିକ ଦକ୍ଷତା",
+      "topics": [
+        { "name_en": "Analogy and Classification", "name_or": "ସାଦୃଶ୍ୟ ଓ ବର୍ଗୀକରଣ" },
+        { "name_en": "Number and Letter Series", "name_or": "ସଂଖ୍ୟା ଓ ଅକ୍ଷର ଶ୍ରେଣୀ" },
+        { "name_en": "Coding-Decoding", "name_or": "କୋଡିଂ-ଡିକୋଡିଂ" },
+        { "name_en": "Blood Relations", "name_or": "ରକ୍ତ ସମ୍ପର୍କ" },
+        { "name_en": "Direction Sense", "name_or": "ଦିଗ ଜ୍ଞାନ" },
+        { "name_en": "Syllogism", "name_or": "ନ୍ୟାୟବାକ୍ୟ (ସିଲୋଜିଜମ)" },
+        { "name_en": "Seating Arrangement and Puzzles", "name_or": "ଆସନ ବ୍ୟବସ୍ଥା ଓ ପଜଲ" }
+      ]
+    },
+    {
+      "name_en": "Computer Awareness",
+      "name_or": "କମ୍ପ୍ୟୁଟର ସଚେତନତା",
+      "topics": [
+        { "name_en": "Computer Fundamentals", "name_or": "କମ୍ପ୍ୟୁଟର ମୌଳିକ ଜ୍ଞାନ" },
+        { "name_en": "MS Office", "name_or": "ଏମଏସ ଅଫିସ" },
+        { "name_en": "Internet, Email and Networking", "name_or": "ଇଣ୍ଟରନେଟ, ଇମେଲ ଓ ନେଟୱର୍କିଂ" },
+        { "name_en": "Cyber Security Basics", "name_or": "ସାଇବର ସୁରକ୍ଷା ମୌଳିକ" }
+      ]
+    },
+    {
+      "name_en": "Data Interpretation",
+      "name_or": "ତଥ୍ୟ ବିଶ୍ଳେଷଣ",
+      "topics": [
+        { "name_en": "Tables", "name_or": "ସାରଣୀ" },
+        { "name_en": "Bar and Line Graphs", "name_or": "ଦଣ୍ଡ ଓ ରେଖା ଲେଖଚିତ୍ର" },
+        { "name_en": "Pie Charts", "name_or": "ବୃତ୍ତ ଲେଖଚିତ୍ର" }
+      ]
+    },
+    {
+      "name_en": "Language (Odia and English)",
+      "name_or": "ଭାଷା (ଓଡ଼ିଆ ଓ ଇଂରାଜୀ)",
+      "topics": [
+        { "name_en": "Odia Grammar", "name_or": "ଓଡ଼ିଆ ବ୍ୟାକରଣ" },
+        { "name_en": "English Grammar", "name_or": "ଇଂରାଜୀ ବ୍ୟାକରଣ" },
+        { "name_en": "English Vocabulary", "name_or": "ଇଂରାଜୀ ଶବ୍ଦଭଣ୍ଡାର" },
+        { "name_en": "Reading Comprehension", "name_or": "ପଠନ ବୋଧ" }
+      ]
+    }
+  ]
+}

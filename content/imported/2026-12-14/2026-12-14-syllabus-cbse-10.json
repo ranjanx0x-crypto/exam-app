@@ -1,0 +1,54 @@
+{
+  "kind": "syllabus",
+  "examId": "cbse-class-10-examination",
+  "officialSourceFound": false,
+  "sources": [
+    "https://school.careers360.com/boards/cbse/cbse-class-10-maths-syllabus-2025-26",
+    "https://school.careers360.com/boards/cbse/cbse-class-10-science-syllabus-2025-26",
+    "https://school.careers360.com/articles/cbse-syllabus-for-class-10"
+  ],
+  "subjects": [
+    {
+      "name_en": "Mathematics",
+      "name_or": "ଗଣିତ",
+      "topics": [
+        { "name_en": "Real Numbers", "name_or": "ବାସ୍ତବ ସଂଖ୍ୟା" },
+        { "name_en": "Polynomials", "name_or": "ବହୁପଦୀ" },
+        { "name_en": "Pair of Linear Equations in Two Variables", "name_or": "ଦୁଇ ଚଳରାଶି ବିଶିଷ୍ଟ ରୈଖିକ ସମୀକରଣ ଯୋଡ଼ି" },
+        { "name_en": "Quadratic Equations", "name_or": "ଦ୍ୱିଘାତ ସମୀକରଣ" },
+        { "name_en": "Arithmetic Progressions", "name_or": "ସମାନ୍ତର ପ୍ରଗତି" },
+        { "name_en": "Triangles and Coordinate Geometry", "name_or": "ତ୍ରିଭୁଜ ଓ ସ୍ଥାନାଙ୍କ ଜ୍ୟାମିତି" },
+        { "name_en": "Trigonometry and its Applications", "name_or": "ତ୍ରିକୋଣମିତି ଓ ଏହାର ପ୍ରୟୋଗ" },
+        { "name_en": "Circles and Areas Related to Circles", "name_or": "ବୃତ୍ତ ଓ ବୃତ୍ତ ସମ୍ବନ୍ଧୀୟ କ୍ଷେତ୍ରଫଳ" },
+        { "name_en": "Surface Areas and Volumes", "name_or": "ପୃଷ୍ଠତଳ କ୍ଷେତ୍ରଫଳ ଓ ଘନଫଳ" },
+        { "name_en": "Statistics and Probability", "name_or": "ପରିସଂଖ୍ୟାନ ଓ ସମ୍ଭାବ୍ୟତା" }
+      ]
+    },
+    {
+      "name_en": "Science",
+      "name_or": "ବିଜ୍ଞାନ",
+      "topics": [
+        { "name_en": "Chemical Reactions and Equations", "name_or": "ରାସାୟନିକ ପ୍ରତିକ୍ରିୟା ଓ ସମୀକରଣ" },
+        { "name_en": "Acids, Bases and Salts", "name_or": "ଅମ୍ଳ, କ୍ଷାରକ ଓ ଲବଣ" },
+        { "name_en": "Metals and Non-metals", "name_or": "ଧାତୁ ଓ ଅଧାତୁ" },
+        { "name_en": "Carbon and its Compounds", "name_or": "ଅଙ୍ଗାରକ ଓ ଏହାର ଯୌଗିକ" },
+        { "name_en": "Life Processes", "name_or": "ଜୀବନ ପ୍ରକ୍ରିୟା" },
+        { "name_en": "Control and Coordination", "name_or": "ନିୟନ୍ତ୍ରଣ ଓ ସମନ୍ୱୟ" },
+        { "name_en": "Reproduction and Heredity", "name_or": "ପ୍ରଜନନ ଓ ବଂଶାନୁକ୍ରମ" },
+        { "name_en": "Light, Human Eye and the Colourful World", "name_or": "ଆଲୋକ, ମାନବ ଚକ୍ଷୁ ଓ ରଙ୍ଗୀନ ଜଗତ" },
+        { "name_en": "Electricity and Magnetic Effects of Current", "name_or": "ବିଦ୍ୟୁତ ଓ ବିଦ୍ୟୁତ ପ୍ରବାହର ଚୁମ୍ବକୀୟ ପ୍ରଭାବ" },
+        { "name_en": "Our Environment", "name_or": "ଆମ ପରିବେଶ" }
+      ]
+    },
+    {
+      "name_en": "Social Science",
+      "name_or": "ସାମାଜିକ ବିଜ୍ଞାନ",
+      "topics": [
+        { "name_en": "History: India and the Contemporary World II", "name_or": "ଇତିହାସ: ଭାରତ ଓ ସମସାମୟିକ ବିଶ୍ୱ ୨" },
+        { "name_en": "Geography: Contemporary India II", "name_or": "ଭୂଗୋଳ: ସମସାମୟିକ ଭାରତ ୨" },
+        { "name_en": "Political Science: Democratic Politics II", "name_or": "ରାଜନୀତି ବିଜ୍ଞାନ: ଗଣତାନ୍ତ୍ରିକ ରାଜନୀତି ୨" },
+        { "name_en": "Economics: Understanding Economic Development", "name_or": "ଅର୍ଥନୀତି: ଆର୍ଥିକ ବିକାଶକୁ ବୁଝିବା" }
+      ]
+    }
+  ]
+}

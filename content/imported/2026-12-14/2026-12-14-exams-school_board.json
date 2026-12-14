@@ -1,0 +1,34 @@
+{
+  "kind": "exams",
+  "category": "school_board",
+  "exams": [
+    {
+      "name_en": "BSE Odisha Class 10 (HSC) Examination",
+      "name_or": "ବିଏସଇ ଓଡ଼ିଶା ଦଶମ ଶ୍ରେଣୀ (HSC) ପରୀକ୍ଷା",
+      "description_en": "Annual High School Certificate exam of the Board of Secondary Education, Odisha.",
+      "description_or": "ମାଧ୍ୟମିକ ଶିକ୍ଷା ପରିଷଦ, ଓଡ଼ିଶାର ବାର୍ଷିକ ଉଚ୍ଚ ବିଦ୍ୟାଳୟ ପ୍ରମାଣପତ୍ର ପରୀକ୍ଷା।",
+      "conducting_body": "Board of Secondary Education (BSE), Odisha"
+    },
+    {
+      "name_en": "CHSE Odisha Class 12 (+2) Science Examination",
+      "name_or": "ସିଏଚଏସଇ ଓଡ଼ିଶା ଦ୍ୱାଦଶ ଶ୍ରେଣୀ (+୨) ବିଜ୍ଞାନ ପରୀକ୍ଷା",
+      "description_en": "Annual Higher Secondary (+2) Science exam of the Council of Higher Secondary Education, Odisha.",
+      "description_or": "ଉଚ୍ଚ ମାଧ୍ୟମିକ ଶିକ୍ଷା ପରିଷଦ, ଓଡ଼ିଶାର ବାର୍ଷିକ ଉଚ୍ଚ ମାଧ୍ୟମିକ (+୨) ବିଜ୍ଞାନ ପରୀକ୍ଷା।",
+      "conducting_body": "Council of Higher Secondary Education (CHSE), Odisha"
+    },
+    {
+      "name_en": "CBSE Class 10 Examination",
+      "name_or": "ସିବିଏସଇ ଦଶମ ଶ୍ରେଣୀ ପରୀକ୍ଷା",
+      "description_en": "Class 10 board exam of the Central Board of Secondary Education.",
+      "description_or": "କେନ୍ଦ୍ରୀୟ ମାଧ୍ୟମିକ ଶିକ୍ଷା ବୋର୍ଡର ଦଶମ ଶ୍ରେଣୀ ବୋର୍ଡ ପରୀକ୍ଷା।",
+      "conducting_body": "Central Board of Secondary Education (CBSE)"
+    },
+    {
+      "name_en": "CBSE Class 12 Examination",
+      "name_or": "ସିବିଏସଇ ଦ୍ୱାଦଶ ଶ୍ରେଣୀ ପରୀକ୍ଷା",
+      "description_en": "Class 12 board exam of the Central Board of Secondary Education.",
+      "description_or": "କେନ୍ଦ୍ରୀୟ ମାଧ୍ୟମିକ ଶିକ୍ଷା ବୋର୍ଡର ଦ୍ୱାଦଶ ଶ୍ରେଣୀ ବୋର୍ଡ ପରୀକ୍ଷା।",
+      "conducting_body": "Central Board of Secondary Education (CBSE)"
+    }
+  ]
+}

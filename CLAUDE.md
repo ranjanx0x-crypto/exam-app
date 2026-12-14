@@ -30,6 +30,8 @@ Owner does: sign-ins, OTPs/codes, payments, accepting terms, pasting secrets. Ne
 - Built-in browser panel can't save downloads. APK: owner downloads from the CI run's Artifacts.
 - Firebase CLI token: run `firebase projects:list` to refresh before REST calls.
 
-## Next (see FEATURES.md)
+## Next: build docs/PRODUCT_SPEC.md (owner's v2 spec) — read it first
+
+## Older next steps (see FEATURES.md)
 Verify phone sign-in + content in app · Blaze plan (mock-test grading, parent email verification, account
 deletion) · subscriptions/ads (Play Console, AdMob) · prod project + Play release.

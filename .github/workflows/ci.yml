@@ -48,13 +48,13 @@ jobs:
       - run: flutter analyze
       - run: flutter test
 
-      # Firebase config is optional: without the secret the APK runs in "backend not configured" mode.
-      - name: Write Firebase env (if secret exists)
+      # Debug APKs use the committed DEV config (client config is not secret; data is
+      # protected by Firestore rules). A FIREBASE_ENV_JSON secret, if set, overrides it.
+      - name: Select Firebase env
         env:
           FIREBASE_ENV_JSON: ${{ secrets.FIREBASE_ENV_JSON }}
         run: |
-          mkdir -p env
-          if [ -n "$FIREBASE_ENV_JSON" ]; then echo "$FIREBASE_ENV_JSON" > env/firebase.json; else echo "{}" > env/firebase.json; fi
+          if [ -n "$FIREBASE_ENV_JSON" ]; then echo "$FIREBASE_ENV_JSON" > env/firebase.json; else cp env/firebase.dev.json env/firebase.json; fi
 
       - run: flutter build apk --debug --dart-define-from-file=env/firebase.json
 

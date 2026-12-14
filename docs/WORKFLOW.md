@@ -38,10 +38,12 @@ Stop the Codespace when done (Codespaces menu -> Stop) to save hours; it also au
 
 ## Firebase config (from milestone 5)
 
-You create Firebase projects in the Firebase console yourself. Web config values (apiKey, appId, projectId,
-messagingSenderId) are not secret, but keep them out of git anyway:
-- Codespace: put them in `app/env/firebase.json` (gitignored), format in `app/env/firebase.example.json`.
-- CI: add repository secret `FIREBASE_ENV_JSON` containing the same JSON (including `GOOGLE_SERVER_CLIENT_ID`).
+Firebase client config (apiKey, appId, projectId, ...) is not a secret: it ships inside every APK, and data is
+protected by Firestore rules. Decision (2026-12-14, owner approved):
+- **Dev** config is committed as `app/env/firebase.dev.json`. CI uses it for debug APKs.
+  Run locally with `flutter run --dart-define-from-file=env/firebase.dev.json`.
+- **Prod** config is never committed: it goes in the `FIREBASE_ENV_JSON` GitHub secret (milestone 15).
+- `app/env/firebase.json` stays gitignored for local overrides.
 
 ## Rules tests
 

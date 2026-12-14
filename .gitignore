@@ -1,6 +1,7 @@
 # Secrets and local config (never commit)
 app/env/*.json
 !app/env/*.example.json
+!app/env/firebase.dev.json
 **/google-services.json
 **/GoogleService-Info.plist
 *.jks

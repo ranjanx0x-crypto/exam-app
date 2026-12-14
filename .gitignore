@@ -23,3 +23,5 @@ firebase/rules-test/package-lock.json
 *.log
 
 .firebase/
+content/inbox/
+content/failed/

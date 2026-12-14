@@ -17,6 +17,8 @@
 | 2026-12-14 | Runs on **GitHub Actions** (free), daily schedule + manual trigger | Owner adds Firebase service-account JSON as secret `FIREBASE_SERVICE_ACCOUNT`. |
 | 2026-12-14 | Publishing: **fully automatic** (no human or second-AI review) | Accepted risk (RISKS.md #1): wrong answers can reach students. Mitigations kept: strict format validation, duplicate check, model told to drop uncertain questions, every item tagged `aiGenerated` with model + run id so bad batches can be unpublished. |
 
+| 2026-12-14 | **Free only**: generate content with Claude Code on the owner's PC (Claude Pro plan), not the paid API | `content/PROMPT.md` + `pipeline/src/local.js` (Firebase CLI login, no keys). Daily scheduled task on the PC; PC must be on; uses Pro usage limits. The paid API workflow stays available but manual-only (no schedule). Supersedes the two "Claude API" / "GitHub Actions" rows above for daily use. |
+
 ## Still open
 - Android application ID (permanent after first Play upload).
 - Play Console account type (personal vs organisation).

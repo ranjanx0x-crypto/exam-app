@@ -3,9 +3,9 @@ name: Content pipeline
 # Generates exams, syllabi and question sets with the Claude API and publishes
 # them to Firestore. Needs two repository secrets (docs/CONTENT_PIPELINE.md):
 #   ANTHROPIC_API_KEY, FIREBASE_SERVICE_ACCOUNT
+# Paid Claude API path: manual only. The default, free path is Claude Code on
+# the owner's PC (content/PROMPT.md); see docs/CONTENT_PIPELINE.md.
 on:
-  schedule:
-    - cron: "30 21 * * *" # 03:00 IST daily
   workflow_dispatch:
     inputs:
       max_usd:

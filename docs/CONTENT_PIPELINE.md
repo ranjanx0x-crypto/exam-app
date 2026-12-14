@@ -1,7 +1,16 @@
 # Automatic content pipeline (milestone 10)
 
-`pipeline/` runs daily on GitHub Actions (`.github/workflows/content-pipeline.yml`, 03:00 IST) and on demand
-(Actions → Content pipeline → Run workflow). Each run:
+## Default: free, Claude Code on the owner's PC
+
+A daily scheduled Claude Code task on the owner's PC (Claude Pro plan) follows `content/PROMPT.md`:
+`node pipeline/src/local.js status` → Claude writes JSON files to `content/inbox/` (with web research for
+official syllabi) → `node pipeline/src/local.js import` validates and publishes via the Firebase CLI login.
+Same rules as below (`pipeline/src/apply.js` is shared). No API key, no service-account key, no API bill.
+Limits: the PC must be on; runs count against Pro usage limits.
+
+## Optional: paid Claude API on GitHub Actions (manual only)
+
+`.github/workflows/content-pipeline.yml` (Actions → Content pipeline → Run workflow). Each run:
 
 1. **Exams:** fills each category (Odisha state, central govt, entrance, school boards) up to `EXAMS_PER_CATEGORY`
    with the most important exams, chosen by Claude. Created unpublished.

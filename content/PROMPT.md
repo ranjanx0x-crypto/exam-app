@@ -1,0 +1,48 @@
+# Daily content run (Claude Code on the owner's PC, Pro plan)
+
+You are generating exam-prep content for **Pariksha Sathi** (students in Odisha; English + Odia).
+Work in `C:\Users\Sasmi\Desktop\exam-app`. Do not change app code, rules or docs in this run.
+
+## Steps
+
+1. `cd pipeline` and run `node src/local.js status --slots 6`. It prints JSON:
+   `examsNeeded`, `syllabusNeeded`, `slots` (topic × language with the fewest sets, plus `avoidQuestions`).
+2. Do the work below, in this order, within this run's budget:
+   - **Exams** (if `examsNeeded`): one file per category, at most the `add` count, never one already in `have`.
+   - **Syllabus** (at most 2 per run): for each exam in `syllabusNeeded`, search the web for the **official**
+     syllabus (conducting body's site or official notification). Use the latest one. Put the URLs you used in
+     `sources`; set `officialSourceFound` honestly.
+   - **Question sets** (up to 6 per run): one file per slot from `slots`.
+3. Write each file to `content/inbox/` (names like `2026-12-15-set-<topicId>-<lang>.json`).
+4. Run `node src/local.js import`. It validates everything with the app's rules, drops duplicates and bad
+   questions, publishes, and moves files to `content/imported/` or `content/failed/`.
+5. If a file failed, read the reason, fix it, put it back in `content/inbox/` and import again (once).
+6. Commit the new files under `content/imported/` with message `Content: <date>` and push.
+   Commit nothing else.
+
+## File formats
+
+```json
+{ "kind": "exams", "category": "odisha_state | central_govt | entrance | school_board",
+  "exams": [{ "name_en": "", "name_or": "", "description_en": "", "description_or": "", "conducting_body": "" }] }
+```
+```json
+{ "kind": "syllabus", "examId": "<from status>", "officialSourceFound": true, "sources": ["https://..."],
+  "subjects": [{ "name_en": "", "name_or": "", "topics": [{ "name_en": "", "name_or": "" }] }] }
+```
+At most 8 subjects and 10 topics per subject; merge tiny topics.
+```json
+{ "kind": "set", "examId": "", "subjectId": "", "topicId": "", "language": "en | or",
+  "questions": [{ "text": "", "options": ["", "", "", ""], "correct_index": 0, "explanation": "" }] }
+```
+
+## Question quality (strict)
+
+- 15 questions per set, exactly 4 options, exactly one correct, options unique.
+- Match the real exam's level and style. Original wording; never copy past papers.
+- Only well-established facts. Skip anything time-sensitive (current affairs, "latest", office holders)
+  unless you verified it today; if unsure about any answer, leave the question out.
+- Explanation: 1–3 sentences on why the answer is right.
+- `language: "or"`: question, options and explanation all in natural Odia script (numbers may stay as digits).
+- Do not repeat or rephrase anything in `avoidQuestions`.
+- Spread `correct_index` across 0–3; don't make the longest option the answer by habit.

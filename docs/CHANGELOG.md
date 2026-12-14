@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.1.1 — 2026-12-14 — Firebase dev project
+
+### Added
+- Firebase project `exam-app-dev` (ID `exam-app-dev-7c0de`), Spark plan, Analytics and Gemini off.
+- Android app `com.examprep.exam_app` registered in it.
+- `.firebaserc` with `dev` alias. Local `app/env/firebase.json` generated from the CLI (gitignored).
+
+### Pending
+- GitHub secret `FIREBASE_ENV_JSON` so CI APKs connect to Firebase (user adds it).
+- Firestore database and Auth providers (milestone 4/5).
+
 ## 0.1.0 — 2026-12-14 — Milestones 1-3
 
 ### Added

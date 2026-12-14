@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.4.0 — 2026-12-14 — Categories, Odia UI, age/consent, admin dashboard
+
+### Added
+- `packages/core` (`exam_core`): shared pure-Dart models + quiz engine, now with `ExamCategory`, `published`, `toMap`,
+  `Subject.withSetSummary`, id validation. 16 tests.
+- App: dashboard groups exams by category; Odia UI (`app_or.arb`, machine-drafted, needs native review); language
+  picker shows native names; onboarding gate: birth date (once) → parental consent declaration for minors.
+- Rules: admins read drafts; `birthDate`/`ageGroup` set once and must agree (checked against server time);
+  `consents/{uid}` self-declared, `pending_verification` only; client can never mark consent verified.
+- Admin dashboard (`admin/`, Flutter Web): Google sign-in, admin-claim gate, exams/subjects/topics/sets editor,
+  JSON question import with validation, atomic set + summary writes, version bump. Hosted on Firebase Hosting (dev).
+- `tools/set-admin.mjs`: grant/remove the admin claim using the Firebase CLI login (no service-account keys).
+- CI: core and admin jobs.
+
+### Verified
+- core: `dart analyze` clean, 16/16 tests. app: analyze clean, 41/41 tests. admin: analyze clean, 6/6 tests.
+- Rules on emulator: 44/44. Rules + hosting deployed to exam-app-dev-7c0de.
+- Not verified: anything against the live backend by a real user (Auth has 0 users).
+
 ## 0.3.1 — 2026-12-14
 - App renamed **Pariksha Sathi** (title + Android label). Owner decisions recorded in `docs/DECISIONS.md`
   (exam groups, English + Odia, under-18 users, Rs 49/399 premium, Blaze later).
@@ -28,8 +47,8 @@ hard-coded or invented; all content is Firestore data (`docs/CONTENT_SCHEMA.md`)
 ## 0.2.1 — 2026-12-14
 - Dev Firebase client config committed as `app/env/firebase.dev.json` (owner approved); CI debug APKs now connect to exam-app-dev.
   Prod config stays out of git (GitHub secret).
-- Verified on a real Android phone (CI run #5 APK): Google sign-in works; `users/{uid}` profile created in exam-app-dev
-  (confirmed via Firestore REST API).
+- CORRECTION (2026-12-14): an earlier entry said phone sign-in was verified. Re-checking showed Firebase Auth has 0 users and
+  no `users` documents in exam-app-dev, so sign-in has NOT yet reached the backend. The earlier check miscounted an empty result.
 
 ## 0.2.0 — 2026-12-14 — Milestone 4: authentication (+ part of 5)
 

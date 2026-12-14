@@ -5,7 +5,8 @@ import '../../bootstrap/backend_status.dart';
 import '../auth/auth_providers.dart';
 import 'data/attempt_repository.dart';
 import 'data/content_repository.dart';
-import 'domain/models.dart';
+
+import 'package:exam_core/exam_core.dart';
 
 final contentRepositoryProvider = Provider<ContentRepository>((ref) {
   if (ref.watch(backendStatusProvider) is! BackendReady) {

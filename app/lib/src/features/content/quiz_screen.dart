@@ -5,8 +5,8 @@ import '../../l10n/app_localizations.dart';
 import '../auth/auth_providers.dart';
 import 'content_providers.dart';
 import 'data/content_repository.dart';
-import 'domain/models.dart';
-import 'domain/quiz_session.dart';
+
+import 'package:exam_core/exam_core.dart';
 
 /// Loads a question set and runs a practice quiz.
 class QuizScreen extends ConsumerWidget {

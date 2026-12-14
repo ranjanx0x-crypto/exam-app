@@ -24,6 +24,31 @@ jobs:
       - run: npm install -g firebase-tools
       - run: npm run test:emu
 
+  core-admin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.50.3
+          cache: true
+      - name: core
+        working-directory: packages/core
+        run: |
+          dart pub get
+          dart format --output=none --set-exit-if-changed lib test
+          dart analyze
+          dart test
+      - name: admin
+        working-directory: admin
+        run: |
+          flutter pub get
+          dart format --output=none --set-exit-if-changed lib test
+          flutter analyze
+          flutter test
+          flutter build web --release --dart-define-from-file=env/firebase.dev.json
+
   app:
     runs-on: ubuntu-latest
     defaults:

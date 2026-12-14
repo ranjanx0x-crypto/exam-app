@@ -5,7 +5,8 @@ import 'package:material_ui/material_ui.dart';
 import '../../core/router/app_router.dart';
 import '../../l10n/app_localizations.dart';
 import 'content_providers.dart';
-import 'domain/models.dart';
+
+import 'package:exam_core/exam_core.dart';
 
 /// Subjects -> topics -> practice sets for one exam.
 class ExamScreen extends ConsumerWidget {

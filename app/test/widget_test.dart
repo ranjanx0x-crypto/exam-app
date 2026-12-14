@@ -17,11 +17,13 @@ Future<(FakeAuthRepository, FakeUserProfileRepository)> pumpApp(
   AuthUser? signedIn,
   FakeContentRepository? content,
   FakeAttemptRepository? attempts,
+  FakeUserProfileRepository? profileRepo,
+  Map<String, Object> prefsValues = const {},
 }) async {
-  SharedPreferences.setMockInitialValues({});
+  SharedPreferences.setMockInitialValues(prefsValues);
   final prefs = await SharedPreferences.getInstance();
   final auth = FakeAuthRepository(initial: signedIn);
-  final profiles = FakeUserProfileRepository();
+  final profiles = profileRepo ?? FakeUserProfileRepository();
   await tester.pumpWidget(
     ProviderScope(
       overrides: [

@@ -4,7 +4,7 @@ import 'package:exam_app/src/features/auth/data/auth_repository.dart';
 import 'package:exam_app/src/features/auth/data/user_profile_repository.dart';
 import 'package:exam_app/src/features/content/data/attempt_repository.dart';
 import 'package:exam_app/src/features/content/data/content_repository.dart';
-import 'package:exam_app/src/features/content/domain/models.dart';
+import 'package:exam_core/exam_core.dart';
 
 /// In-memory published content.
 class FakeContentRepository implements ContentRepository {
@@ -101,8 +101,21 @@ class FakeAuthRepository implements AuthRepository {
 }
 
 class FakeUserProfileRepository implements UserProfileRepository {
+  /// Default: an adult who already finished onboarding.
+  FakeUserProfileRepository({
+    this.profile = const UserProfile(
+      birthDate: '2000-01-01',
+      ageGroup: 'adult',
+    ),
+  });
+
+  UserProfile? profile;
   final saved = <String, String>{};
+  final consents = <String, ParentConsent>{};
   Object? failWith;
+  final _ctrl = StreamController<UserProfile?>.broadcast();
+
+  void _emit() => _ctrl.add(profile);
 
   @override
   Future<void> ensureProfile(
@@ -111,5 +124,38 @@ class FakeUserProfileRepository implements UserProfileRepository {
   }) async {
     if (failWith != null) throw failWith!;
     saved[user.uid] = languageCode;
+  }
+
+  @override
+  Stream<UserProfile?> watchProfile(String uid) async* {
+    yield profile;
+    yield* _ctrl.stream;
+  }
+
+  @override
+  Future<String> saveBirthDate(
+    String uid,
+    DateTime birthDate, {
+    DateTime? today,
+  }) async {
+    if (failWith != null) throw failWith!;
+    final group = ageOn(birthDate, today ?? DateTime.now()) >= 18
+        ? 'adult'
+        : 'minor';
+    profile = UserProfile(birthDate: isoDate(birthDate), ageGroup: group);
+    _emit();
+    return group;
+  }
+
+  @override
+  Future<void> saveParentConsent(String uid, ParentConsent consent) async {
+    if (failWith != null) throw failWith!;
+    consents[uid] = consent;
+    profile = UserProfile(
+      birthDate: profile?.birthDate,
+      ageGroup: profile?.ageGroup,
+      parentConsent: 'pending_verification',
+    );
+    _emit();
   }
 }

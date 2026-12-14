@@ -26,7 +26,34 @@ class LocalizedText {
   /// Requested language, else English, else any available.
   String resolve(String languageCode) =>
       values[languageCode] ?? values['en'] ?? values.values.first;
+
+  /// Non-empty entries only.
+  Map<String, String> toMap() => {
+    for (final e in values.entries)
+      if (e.value.trim().isNotEmpty) e.key: e.value.trim(),
+  };
+
+  bool get isEmpty => toMap().isEmpty;
 }
+
+/// Exam groups chosen by the owner (docs/DECISIONS.md). Stored by [id].
+enum ExamCategory {
+  odishaState('odisha_state'),
+  centralGovt('central_govt'),
+  entrance('entrance'),
+  schoolBoard('school_board'),
+  other('other');
+
+  const ExamCategory(this.id);
+  final String id;
+
+  static ExamCategory parse(Object? raw) =>
+      values.firstWhere((c) => c.id == raw, orElse: () => ExamCategory.other);
+}
+
+/// Ids are used in Firestore paths and URLs.
+final _idPattern = RegExp(r'^[a-z0-9][a-z0-9_-]{0,63}$');
+bool isValidId(String id) => _idPattern.hasMatch(id);
 
 T _req<T>(Map<String, Object?> m, String key, String ctx) {
   final v = m[key];
@@ -60,6 +87,8 @@ class Exam {
     required this.name,
     required this.description,
     required this.order,
+    this.category = ExamCategory.other,
+    this.published = false,
   });
 
   factory Exam.fromMap(String id, Map<String, Object?> m) {
@@ -69,8 +98,10 @@ class Exam {
       name: LocalizedText.parse(m['name'], '$ctx.name'),
       description: m['description'] == null
           ? const LocalizedText({'en': ''})
-          : LocalizedText.parse(m['description'], '$ctx.description'),
+          : _optionalText(m['description']),
       order: _int(m, 'order', ctx, fallback: 0),
+      category: ExamCategory.parse(m['category']),
+      published: m['published'] == true,
     );
   }
 
@@ -78,6 +109,24 @@ class Exam {
   final LocalizedText name;
   final LocalizedText description;
   final int order;
+  final ExamCategory category;
+  final bool published;
+
+  Map<String, Object?> toMap() => {
+    'name': name.toMap(),
+    'description': description.toMap(),
+    'order': order,
+    'category': category.id,
+    'published': published,
+  };
+}
+
+LocalizedText _optionalText(Object? raw) {
+  if (raw is Map && raw.values.every((v) => v is! String || v.isEmpty)) {
+    return const LocalizedText({'en': ''});
+  }
+  if (raw is String && raw.isEmpty) return const LocalizedText({'en': ''});
+  return LocalizedText.parse(raw, 'description');
 }
 
 /// Lightweight listing of a question set, stored inside its topic so the
@@ -101,6 +150,13 @@ class SetSummary {
   final LocalizedText title;
   final int questionCount;
   final bool premium;
+
+  Map<String, Object?> toMap() => {
+    'id': id,
+    'title': title.toMap(),
+    'questionCount': questionCount,
+    'premium': premium,
+  };
 }
 
 class Topic {
@@ -122,6 +178,15 @@ class Topic {
   final String id;
   final LocalizedText name;
   final List<SetSummary> sets;
+
+  Topic copyWith({LocalizedText? name, List<SetSummary>? sets}) =>
+      Topic(id: id, name: name ?? this.name, sets: sets ?? this.sets);
+
+  Map<String, Object?> toMap() => {
+    'id': id,
+    'name': name.toMap(),
+    'sets': [for (final s in sets) s.toMap()],
+  };
 }
 
 class Subject {
@@ -149,6 +214,40 @@ class Subject {
   final LocalizedText name;
   final int order;
   final List<Topic> topics;
+
+  Subject copyWith({LocalizedText? name, int? order, List<Topic>? topics}) =>
+      Subject(
+        id: id,
+        name: name ?? this.name,
+        order: order ?? this.order,
+        topics: topics ?? this.topics,
+      );
+
+  /// Inserts or replaces [summary] in topic [topicId]; removes it from any
+  /// other topic. Throws if the topic does not exist.
+  Subject withSetSummary(String topicId, SetSummary summary) {
+    if (!topics.any((t) => t.id == topicId)) {
+      throw ArgumentError.value(topicId, 'topicId', 'no such topic');
+    }
+    return copyWith(
+      topics: [
+        for (final t in topics)
+          t.copyWith(
+            sets: [
+              for (final s in t.sets)
+                if (s.id != summary.id) s,
+              if (t.id == topicId) summary,
+            ],
+          ),
+      ],
+    );
+  }
+
+  Map<String, Object?> toMap() => {
+    'name': name.toMap(),
+    'order': order,
+    'topics': [for (final t in topics) t.toMap()],
+  };
 }
 
 class Question {
@@ -196,6 +295,14 @@ class Question {
   final List<String> options;
   final int correctIndex;
   final String explanation;
+
+  Map<String, Object?> toMap() => {
+    'id': id,
+    'text': text,
+    'options': options,
+    'correctIndex': correctIndex,
+    if (explanation.isNotEmpty) 'explanation': explanation,
+  };
 }
 
 /// A published batch of questions (one Firestore read per quiz).
@@ -210,6 +317,7 @@ class QuestionSet {
     required this.version,
     required this.premium,
     required this.questions,
+    this.published = false,
   });
 
   factory QuestionSet.fromMap(String id, Map<String, Object?> m) {
@@ -231,6 +339,7 @@ class QuestionSet {
       language: _req<String>(m, 'language', ctx),
       version: _int(m, 'version', ctx, fallback: 1),
       premium: m['premium'] == true,
+      published: m['published'] == true,
       questions: questions,
     );
   }
@@ -243,7 +352,27 @@ class QuestionSet {
   final String language;
   final int version;
   final bool premium;
+  final bool published;
   final List<Question> questions;
+
+  SetSummary get summary => SetSummary(
+    id: id,
+    title: title,
+    questionCount: questions.length,
+    premium: premium,
+  );
+
+  Map<String, Object?> toMap() => {
+    'examId': examId,
+    'subjectId': subjectId,
+    'topicId': topicId,
+    'title': title.toMap(),
+    'language': language,
+    'version': version,
+    'premium': premium,
+    'published': published,
+    'questions': [for (final q in questions) q.toMap()],
+  };
 }
 
 /// A finished practice attempt, stored in users/{uid}/attempts.

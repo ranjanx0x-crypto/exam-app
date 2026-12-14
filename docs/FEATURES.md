@@ -9,14 +9,14 @@ Legend: ✅ done and tested · 🟡 partial · ⏳ pending · ⛔ blocked on use
 | 1 | Architecture | ✅ `docs/ARCHITECTURE.md`, `docs/RISKS.md` |
 | 2 | Project structure | ✅ |
 | 3 | Flutter foundation | ✅ see below |
-| 4 | Authentication | ✅ Google sign-in, sign-out, auth guard, profile doc (verified on a real phone 2026-12-14). Phone OTP ⏳ (likely needs Blaze). Account deletion ⏳ (Play requirement; via Cloud Function, M13) |
+| 4 | Authentication | ✅ Google sign-in, sign-out, auth guard, profile doc. 🟡 NOT yet verified against the backend (0 Auth users as of 2026-12-14). Phone OTP ⏳ (likely needs Blaze). Account deletion ⏳ (Play requirement; via Cloud Function, M13) |
 | 5 | Firebase config, real security rules, rule tests | 🟡 dev project, Firestore (Mumbai), rules for users/content/attempts/entitlements + 31 emulator tests. Cloud Functions ⛔ Blaze plan. Prod project ⏳ |
 | 6 | Student dashboard | ✅ greeting, stats (quizzes, questions, accuracy), published exams, recent practice |
 | 7 | Examination modules | ✅ generic, data-driven: exam → subjects → topics → sets (`docs/CONTENT_SCHEMA.md`). ⛔ actual exam list/content: spec sections 1-13 |
 | 8 | Question banks | 🟡 schema + validation + premium gating done. No content yet: needs admin dashboard (M11) or AI pipeline (M10) |
 | 9 | Quizzes and mock tests | 🟡 practice quiz done (instant feedback, explanations, skip, review, saved history). Timed mock tests with server grading ⛔ Blaze (Cloud Functions) |
 | 10 | AI content engine | ⏳ needs LLM API key in Secret Manager (user) |
-| 11 | Admin dashboard (Flutter Web) | ⏳ |
+| 11 | Admin dashboard (Flutter Web) | 🟡 built + deployed to https://exam-app-dev-7c0de.web.app: admin-claim gate, exams (categories, EN/OR names, publish), subjects, topics, question-set editor with validation, JSON import. Not yet used by a real admin (no admin account granted yet). Audit log ⏳ |
 | 12 | Subscriptions and ads | ⏳ ⛔ Play Console + AdMob accounts (user) |
 | 13 | Security testing | ⏳ |
 | 14 | Integration testing | ⏳ |
@@ -37,9 +37,9 @@ Legend: ✅ done and tested · 🟡 partial · ⏳ pending · ⛔ blocked on use
 
 ## New work from owner decisions (docs/DECISIONS.md)
 
-⏳ Exam categories on dashboard (Odisha state jobs, central govt jobs, entrance, school boards)
-⏳ Odia UI translation (`app_or.arb`) + native review
-⏳ Age step after sign-in + parental consent flow for under-18 (DPDP Act)
+✅ Exam categories on dashboard (Odisha state jobs, central govt jobs, entrance, school boards)
+🟡 Odia UI translation (`app_or.arb`) done; ⛔ native-speaker review before release
+🟡 Age step (set once, server-checked) + parent/guardian declaration for under-18. ⛔ RELEASE BLOCKER: parent email verification (Cloud Function, Blaze)
 ⏳ Ads: non-personalised for minors (M12)
 
 ## Decisions needed from the user

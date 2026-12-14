@@ -1,0 +1,5 @@
+/// Shared content models and quiz engine. Pure Dart: no Flutter, no Firebase.
+library;
+
+export 'src/models.dart';
+export 'src/quiz_session.dart';

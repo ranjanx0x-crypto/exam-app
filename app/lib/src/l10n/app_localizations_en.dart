@@ -236,4 +236,81 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get quizLeave => 'Leave';
+
+  @override
+  String get categoryOdishaState => 'Odisha state exams';
+
+  @override
+  String get categoryCentralGovt => 'Central government jobs';
+
+  @override
+  String get categoryEntrance => 'Entrance exams';
+
+  @override
+  String get categorySchoolBoard => 'School boards';
+
+  @override
+  String get categoryOther => 'Other exams';
+
+  @override
+  String get ageTitle => 'Your date of birth';
+
+  @override
+  String get ageBody =>
+      'We need this to follow India\'s child-privacy law. It can\'t be changed later.';
+
+  @override
+  String get agePick => 'Select date of birth';
+
+  @override
+  String get ageInvalid => 'Please select a valid date of birth.';
+
+  @override
+  String get continueLabel => 'Continue';
+
+  @override
+  String get consentTitle => 'Parent or guardian consent';
+
+  @override
+  String get consentBody =>
+      'You are under 18. Indian law requires your parent or guardian to agree before you use this app. Please hand the phone to them.';
+
+  @override
+  String get consentParentName => 'Parent/guardian name';
+
+  @override
+  String get consentRelation => 'Relationship';
+
+  @override
+  String get relationParent => 'Parent';
+
+  @override
+  String get relationGuardian => 'Legal guardian';
+
+  @override
+  String get consentParentEmail => 'Parent/guardian email';
+
+  @override
+  String get consentDeclaration =>
+      'I am this user\'s parent or legal guardian. I agree to them using Pariksha Sathi and to their data being processed for this app.';
+
+  @override
+  String get consentSubmit => 'Give consent';
+
+  @override
+  String get consentPendingNote =>
+      'Email verification of the parent is not live yet. This declaration is recorded and will be verified before public launch.';
+
+  @override
+  String get fieldRequired => 'Required';
+
+  @override
+  String get emailInvalid => 'Enter a valid email address';
+
+  @override
+  String get saveFailedRetry =>
+      'Couldn\'t save. Check your connection and try again.';
+
+  @override
+  String get languageName => 'English';
 }

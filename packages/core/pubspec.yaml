@@ -1,0 +1,11 @@
+name: exam_core
+description: Shared content models, validation and quiz engine for Pariksha Sathi (app + admin).
+publish_to: none
+version: 0.1.0
+
+environment:
+  sdk: ^3.14.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: any

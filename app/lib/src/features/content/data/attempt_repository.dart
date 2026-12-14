@@ -1,6 +1,6 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 
-import '../domain/models.dart';
+import 'package:exam_core/exam_core.dart';
 
 /// The signed-in user's practice history: users/{uid}/attempts.
 abstract interface class AttemptRepository {

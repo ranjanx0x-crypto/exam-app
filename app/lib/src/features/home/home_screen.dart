@@ -7,7 +7,8 @@ import '../../core/router/app_router.dart';
 import '../../l10n/app_localizations.dart';
 import '../auth/auth_providers.dart';
 import '../content/content_providers.dart';
-import '../content/domain/models.dart';
+
+import 'package:exam_core/exam_core.dart';
 
 /// Student dashboard: progress summary, exams, recent practice.
 class HomeScreen extends ConsumerWidget {
@@ -56,23 +57,21 @@ class HomeScreen extends ConsumerWidget {
                 key: const Key('home.noExams'),
               ),
               AsyncData(:final value) => Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  for (final e in value)
-                    Card(
-                      child: ListTile(
-                        key: Key('home.exam.${e.id}'),
-                        title: Text(e.name.resolve(lang)),
-                        subtitle: e.description.resolve(lang).isEmpty
-                            ? null
-                            : Text(
-                                e.description.resolve(lang),
-                                maxLines: 2,
-                                overflow: TextOverflow.ellipsis,
-                              ),
-                        trailing: const Icon(Icons.chevron_right),
-                        onTap: () => context.push(AppRoutes.exam(e.id)),
+                  for (final c in ExamCategory.values)
+                    if (value.any((e) => e.category == c)) ...[
+                      Padding(
+                        padding: const EdgeInsets.only(top: 8, bottom: 4),
+                        child: Text(
+                          categoryLabel(l10n, c),
+                          key: Key('home.category.${c.id}'),
+                          style: text.labelLarge,
+                        ),
                       ),
-                    ),
+                      for (final e in value.where((e) => e.category == c))
+                        _ExamCard(exam: e, lang: lang),
+                    ],
                 ],
               ),
               AsyncError(:final error) => _ErrorText(l10n.loadFailed, error),
@@ -95,6 +94,40 @@ class HomeScreen extends ConsumerWidget {
             },
           ],
         ),
+      ),
+    );
+  }
+}
+
+String categoryLabel(AppLocalizations l10n, ExamCategory c) => switch (c) {
+  ExamCategory.odishaState => l10n.categoryOdishaState,
+  ExamCategory.centralGovt => l10n.categoryCentralGovt,
+  ExamCategory.entrance => l10n.categoryEntrance,
+  ExamCategory.schoolBoard => l10n.categorySchoolBoard,
+  ExamCategory.other => l10n.categoryOther,
+};
+
+class _ExamCard extends StatelessWidget {
+  const _ExamCard({required this.exam, required this.lang});
+  final Exam exam;
+  final String lang;
+
+  @override
+  Widget build(BuildContext context) {
+    final e = exam;
+    return Card(
+      child: ListTile(
+        key: Key('home.exam.${e.id}'),
+        title: Text(e.name.resolve(lang)),
+        subtitle: e.description.resolve(lang).isEmpty
+            ? null
+            : Text(
+                e.description.resolve(lang),
+                maxLines: 2,
+                overflow: TextOverflow.ellipsis,
+              ),
+        trailing: const Icon(Icons.chevron_right),
+        onTap: () => context.push(AppRoutes.exam(e.id)),
       ),
     );
   }

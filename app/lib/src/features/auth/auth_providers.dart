@@ -29,3 +29,10 @@ final userProfileRepositoryProvider = Provider<UserProfileRepository>((ref) {
 final authStateProvider = StreamProvider<AuthUser?>(
   (ref) => ref.watch(authRepositoryProvider).authStateChanges(),
 );
+
+/// Profile of the signed-in user (null when signed out or not created yet).
+final userProfileProvider = StreamProvider<UserProfile?>((ref) {
+  final uid = ref.watch(authStateProvider).value?.uid;
+  if (uid == null) return Stream.value(null);
+  return ref.watch(userProfileRepositoryProvider).watchProfile(uid);
+});

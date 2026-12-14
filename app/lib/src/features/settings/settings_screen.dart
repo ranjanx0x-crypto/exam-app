@@ -99,7 +99,8 @@ class SettingsScreen extends ConsumerWidget {
                   for (final l in locales)
                     RadioListTile<String>(
                       value: l.languageCode,
-                      title: Text(l.languageCode),
+                      key: Key('settings.lang.${l.languageCode}'),
+                      title: Text(lookupAppLocalizations(l).languageName),
                     ),
                 ],
               ),

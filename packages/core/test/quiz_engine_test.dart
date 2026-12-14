@@ -1,6 +1,5 @@
-import 'package:exam_app/src/features/content/domain/models.dart';
-import 'package:exam_app/src/features/content/domain/quiz_session.dart';
-import 'package:flutter_test/flutter_test.dart';
+import 'package:exam_core/exam_core.dart';
+import 'package:test/test.dart';
 
 Map<String, Object?> q(String id, {int correct = 0, List<Object?>? options}) =>
     {

@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart' show GlobalMaterialLocalizations;
 import 'package:intl/intl.dart' as intl;
 
 import 'app_localizations_en.dart';
+import 'app_localizations_or.dart';
 
 // ignore_for_file: type=lint
 
@@ -89,7 +90,10 @@ abstract class AppLocalizations {
       ];
 
   /// A list of this localizations delegate's supported locales.
-  static const List<Locale> supportedLocales = <Locale>[Locale('en')];
+  static const List<Locale> supportedLocales = <Locale>[
+    Locale('en'),
+    Locale('or'),
+  ];
 
   /// App name (owner decision 2026-12-14).
   ///
@@ -486,6 +490,150 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Leave'**
   String get quizLeave;
+
+  /// No description provided for @categoryOdishaState.
+  ///
+  /// In en, this message translates to:
+  /// **'Odisha state exams'**
+  String get categoryOdishaState;
+
+  /// No description provided for @categoryCentralGovt.
+  ///
+  /// In en, this message translates to:
+  /// **'Central government jobs'**
+  String get categoryCentralGovt;
+
+  /// No description provided for @categoryEntrance.
+  ///
+  /// In en, this message translates to:
+  /// **'Entrance exams'**
+  String get categoryEntrance;
+
+  /// No description provided for @categorySchoolBoard.
+  ///
+  /// In en, this message translates to:
+  /// **'School boards'**
+  String get categorySchoolBoard;
+
+  /// No description provided for @categoryOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Other exams'**
+  String get categoryOther;
+
+  /// No description provided for @ageTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your date of birth'**
+  String get ageTitle;
+
+  /// No description provided for @ageBody.
+  ///
+  /// In en, this message translates to:
+  /// **'We need this to follow India\'s child-privacy law. It can\'t be changed later.'**
+  String get ageBody;
+
+  /// No description provided for @agePick.
+  ///
+  /// In en, this message translates to:
+  /// **'Select date of birth'**
+  String get agePick;
+
+  /// No description provided for @ageInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Please select a valid date of birth.'**
+  String get ageInvalid;
+
+  /// No description provided for @continueLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue'**
+  String get continueLabel;
+
+  /// No description provided for @consentTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Parent or guardian consent'**
+  String get consentTitle;
+
+  /// No description provided for @consentBody.
+  ///
+  /// In en, this message translates to:
+  /// **'You are under 18. Indian law requires your parent or guardian to agree before you use this app. Please hand the phone to them.'**
+  String get consentBody;
+
+  /// No description provided for @consentParentName.
+  ///
+  /// In en, this message translates to:
+  /// **'Parent/guardian name'**
+  String get consentParentName;
+
+  /// No description provided for @consentRelation.
+  ///
+  /// In en, this message translates to:
+  /// **'Relationship'**
+  String get consentRelation;
+
+  /// No description provided for @relationParent.
+  ///
+  /// In en, this message translates to:
+  /// **'Parent'**
+  String get relationParent;
+
+  /// No description provided for @relationGuardian.
+  ///
+  /// In en, this message translates to:
+  /// **'Legal guardian'**
+  String get relationGuardian;
+
+  /// No description provided for @consentParentEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Parent/guardian email'**
+  String get consentParentEmail;
+
+  /// No description provided for @consentDeclaration.
+  ///
+  /// In en, this message translates to:
+  /// **'I am this user\'s parent or legal guardian. I agree to them using Pariksha Sathi and to their data being processed for this app.'**
+  String get consentDeclaration;
+
+  /// No description provided for @consentSubmit.
+  ///
+  /// In en, this message translates to:
+  /// **'Give consent'**
+  String get consentSubmit;
+
+  /// No description provided for @consentPendingNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Email verification of the parent is not live yet. This declaration is recorded and will be verified before public launch.'**
+  String get consentPendingNote;
+
+  /// No description provided for @fieldRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'Required'**
+  String get fieldRequired;
+
+  /// No description provided for @emailInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a valid email address'**
+  String get emailInvalid;
+
+  /// No description provided for @saveFailedRetry.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t save. Check your connection and try again.'**
+  String get saveFailedRetry;
+
+  /// Name of this language, in this language (shown in the language picker).
+  ///
+  /// In en, this message translates to:
+  /// **'English'**
+  String get languageName;
 }
 
 class _AppLocalizationsDelegate
@@ -499,7 +647,7 @@ class _AppLocalizationsDelegate
 
   @override
   bool isSupported(Locale locale) =>
-      <String>['en'].contains(locale.languageCode);
+      <String>['en', 'or'].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;
@@ -510,6 +658,8 @@ AppLocalizations lookupAppLocalizations(Locale locale) {
   switch (locale.languageCode) {
     case 'en':
       return AppLocalizationsEn();
+    case 'or':
+      return AppLocalizationsOr();
   }
 
   throw FlutterError(

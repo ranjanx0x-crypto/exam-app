@@ -1,4 +1,9 @@
-# core
+# exam_core
 
-Shared Dart models and validation (questions, exams, attempts), used by `app/` and `admin/`.
-Created in milestone 7, once exam definitions (spec sections 1-13) are provided.
+Shared, pure-Dart content models (validation + Firestore maps) and the practice quiz engine.
+Used by `app/` and `admin/`, so both accept exactly the same data.
+
+```
+dart pub get
+dart test
+```

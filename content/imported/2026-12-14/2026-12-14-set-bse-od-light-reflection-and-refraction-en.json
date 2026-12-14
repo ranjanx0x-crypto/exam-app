@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "physical-science",
+ "topicId": "light-reflection-and-refraction",
+ "language": "en",
+ "questions": [
+  {
+   "text": "The angle of incidence equals the angle of:",
+   "options": [
+    "refraction",
+    "reflection",
+    "deviation",
+    "emergence"
+   ],
+   "correct_index": 1,
+   "explanation": "First law of reflection."
+  },
+  {
+   "text": "The image in a plane mirror is:",
+   "options": [
+    "real and inverted",
+    "virtual and upright",
+    "real and upright",
+    "virtual and inverted"
+   ],
+   "correct_index": 1,
+   "explanation": "Same size, behind the mirror."
+  },
+  {
+   "text": "A concave mirror has radius 30 cm. Its focal length is:",
+   "options": [
+    "15 cm",
+    "30 cm",
+    "60 cm",
+    "10 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "f = R/2."
+  },
+  {
+   "text": "Rear-view mirrors in vehicles are:",
+   "options": [
+    "concave",
+    "convex",
+    "plane",
+    "cylindrical"
+   ],
+   "correct_index": 1,
+   "explanation": "Convex mirrors give a wide view."
+  },
+  {
+   "text": "Light going from air into glass bends:",
+   "options": [
+    "away from the normal",
+    "towards the normal",
+    "not at all",
+    "back"
+   ],
+   "correct_index": 1,
+   "explanation": "Into a denser medium."
+  },
+  {
+   "text": "Refractive index n equals:",
+   "options": [
+    "v/c",
+    "c/v",
+    "c × v",
+    "c − v"
+   ],
+   "correct_index": 1,
+   "explanation": "Speed in vacuum ÷ speed in medium."
+  },
+  {
+   "text": "Light travels at 2 × 10⁸ m/s in glass. Its refractive index is:",
+   "options": [
+    "1.33",
+    "1.5",
+    "2",
+    "0.67"
+   ],
+   "correct_index": 1,
+   "explanation": "3 ÷ 2 = 1.5."
+  },
+  {
+   "text": "The power of a lens with f = 0.5 m is:",
+   "options": [
+    "+0.5 D",
+    "+2 D",
+    "−2 D",
+    "+5 D"
+   ],
+   "correct_index": 1,
+   "explanation": "P = 1/f."
+  },
+  {
+   "text": "The SI unit of power of a lens is:",
+   "options": [
+    "watt",
+    "dioptre",
+    "metre",
+    "joule"
+   ],
+   "correct_index": 1,
+   "explanation": "Dioptre (D)."
+  },
+  {
+   "text": "A concave lens has:",
+   "options": [
+    "positive power",
+    "negative power",
+    "zero power",
+    "infinite power"
+   ],
+   "correct_index": 1,
+   "explanation": "Its focal length is negative."
+  },
+  {
+   "text": "The lens formula is:",
+   "options": [
+    "1/v + 1/u = 1/f",
+    "1/v − 1/u = 1/f",
+    "v + u = f",
+    "v − u = f"
+   ],
+   "correct_index": 1,
+   "explanation": "For lenses."
+  },
+  {
+   "text": "Shaving mirrors are:",
+   "options": [
+    "convex",
+    "concave",
+    "plane",
+    "none"
+   ],
+   "correct_index": 1,
+   "explanation": "Concave mirrors magnify when close."
+  },
+  {
+   "text": "A pencil looks bent in water because of:",
+   "options": [
+    "reflection",
+    "refraction",
+    "dispersion",
+    "scattering"
+   ],
+   "correct_index": 1,
+   "explanation": "Light bends at the water surface."
+  },
+  {
+   "text": "Magnification of a plane mirror is:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "−1"
+   ],
+   "correct_index": 1,
+   "explanation": "Image is the same size and upright."
+  },
+  {
+   "text": "The focal length of a plane mirror is:",
+   "options": [
+    "zero",
+    "infinite",
+    "1 m",
+    "negative"
+   ],
+   "correct_index": 1,
+   "explanation": "Its surface is flat."
+  }
+ ]
+}

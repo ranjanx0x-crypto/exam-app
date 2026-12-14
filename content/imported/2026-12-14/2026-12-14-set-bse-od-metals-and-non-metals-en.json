@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "physical-science",
+ "topicId": "metals-and-non-metals",
+ "language": "en",
+ "questions": [
+  {
+   "text": "Which metal is liquid at room temperature?",
+   "options": [
+    "sodium",
+    "mercury",
+    "gallium",
+    "aluminium"
+   ],
+   "correct_index": 1,
+   "explanation": "Mercury."
+  },
+  {
+   "text": "Which non-metal conducts electricity?",
+   "options": [
+    "sulphur",
+    "graphite",
+    "iodine",
+    "phosphorus"
+   ],
+   "correct_index": 1,
+   "explanation": "Graphite."
+  },
+  {
+   "text": "Sodium is stored in:",
+   "options": [
+    "water",
+    "kerosene",
+    "alcohol",
+    "air"
+   ],
+   "correct_index": 1,
+   "explanation": "It reacts violently with air and water."
+  },
+  {
+   "text": "Metals that can be beaten into sheets are:",
+   "options": [
+    "ductile",
+    "malleable",
+    "brittle",
+    "sonorous"
+   ],
+   "correct_index": 1,
+   "explanation": "Malleability."
+  },
+  {
+   "text": "Metals that can be drawn into wires are:",
+   "options": [
+    "ductile",
+    "malleable",
+    "lustrous",
+    "brittle"
+   ],
+   "correct_index": 0,
+   "explanation": "Ductility."
+  },
+  {
+   "text": "Brass is an alloy of:",
+   "options": [
+    "copper and tin",
+    "copper and zinc",
+    "iron and carbon",
+    "lead and tin"
+   ],
+   "correct_index": 1,
+   "explanation": "Cu + Zn."
+  },
+  {
+   "text": "Bronze is an alloy of:",
+   "options": [
+    "copper and tin",
+    "copper and zinc",
+    "iron and nickel",
+    "aluminium and copper"
+   ],
+   "correct_index": 0,
+   "explanation": "Cu + Sn."
+  },
+  {
+   "text": "Which metal does NOT react with dilute HCl?",
+   "options": [
+    "zinc",
+    "magnesium",
+    "copper",
+    "iron"
+   ],
+   "correct_index": 2,
+   "explanation": "Copper is below hydrogen."
+  },
+  {
+   "text": "The most reactive metal among these is:",
+   "options": [
+    "iron",
+    "potassium",
+    "copper",
+    "gold"
+   ],
+   "correct_index": 1,
+   "explanation": "Top of the reactivity series."
+  },
+  {
+   "text": "Galvanising means coating iron with:",
+   "options": [
+    "tin",
+    "zinc",
+    "copper",
+    "chromium"
+   ],
+   "correct_index": 1,
+   "explanation": "Zinc protects iron."
+  },
+  {
+   "text": "Metal oxides are generally:",
+   "options": [
+    "acidic",
+    "basic",
+    "neutral",
+    "none"
+   ],
+   "correct_index": 1,
+   "explanation": "They form bases."
+  },
+  {
+   "text": "An amphoteric oxide is:",
+   "options": [
+    "Na₂O",
+    "Al₂O₃",
+    "CO₂",
+    "SO₂"
+   ],
+   "correct_index": 1,
+   "explanation": "Reacts with both acids and bases."
+  },
+  {
+   "text": "The hardest natural substance is:",
+   "options": [
+    "iron",
+    "diamond",
+    "graphite",
+    "steel"
+   ],
+   "correct_index": 1,
+   "explanation": "Diamond, a form of carbon."
+  },
+  {
+   "text": "Solder is an alloy of:",
+   "options": [
+    "lead and tin",
+    "copper and zinc",
+    "iron and chromium",
+    "gold and silver"
+   ],
+   "correct_index": 0,
+   "explanation": "Low melting point, used for joining wires."
+  },
+  {
+   "text": "Metals form ions by:",
+   "options": [
+    "gaining electrons",
+    "losing electrons",
+    "sharing electrons",
+    "gaining protons"
+   ],
+   "correct_index": 1,
+   "explanation": "They form positive ions."
+  }
+ ]
+}

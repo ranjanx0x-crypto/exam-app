@@ -149,15 +149,15 @@
    "explanation": "Everyone is singular."
   },
   {
-   "text": "Choose the correct form: \"She returned ___.\"",
+   "text": "Choose the correct sentence:",
    "options": [
-    "back",
-    "back home",
-    "home",
-    "back again"
+    "She returned back yesterday.",
+    "She returned yesterday.",
+    "She did returned yesterday.",
+    "She return yesterday."
    ],
-   "correct_index": 2,
-   "explanation": "\"Return back\" is redundant."
+   "correct_index": 1,
+   "explanation": "\"Return\" already means \"come back\", so \"back\" is not needed."
   },
   {
    "text": "I have lived here ___ Monday.",

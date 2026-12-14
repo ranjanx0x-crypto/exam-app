@@ -12,6 +12,11 @@
 | 2026-12-14 | Premium: **Rs 49/month, Rs 399/year** (Play subscriptions) | Configure base plans in Play Console (M12). |
 | 2026-12-14 | Application ID: decide later | Placeholder `com.examprep.exam_app` until M15; changing it then means a new Firebase Android app + SHA registration. |
 
+| 2026-12-14 | Content must be generated **automatically**: exams, syllabi and questions by AI | Pipeline `pipeline/` (M10). |
+| 2026-12-14 | AI provider: **Claude API** (`claude-opus-5-5`), owner's own API key | Key stored only as GitHub secret `ANTHROPIC_API_KEY`, entered by the owner. Server-side refusal fallback enabled. |
+| 2026-12-14 | Runs on **GitHub Actions** (free), daily schedule + manual trigger | Owner adds Firebase service-account JSON as secret `FIREBASE_SERVICE_ACCOUNT`. |
+| 2026-12-14 | Publishing: **fully automatic** (no human or second-AI review) | Accepted risk (RISKS.md #1): wrong answers can reach students. Mitigations kept: strict format validation, duplicate check, model told to drop uncertain questions, every item tagged `aiGenerated` with model + run id so bad batches can be unpublished. |
+
 ## Still open
 - Android application ID (permanent after first Play upload).
 - Play Console account type (personal vs organisation).

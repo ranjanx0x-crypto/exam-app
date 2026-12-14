@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.5.0 — 2026-12-14 — Milestone 10: automatic content pipeline
+
+### Added
+- `pipeline/` (Node 22, `@anthropic-ai/sdk`, `firebase-admin`, `zod`): Claude `claude-opus-5-5` with structured outputs
+  and server-side refusal fallback; web search for official syllabi; per-run USD cap; exams → syllabus → question sets,
+  validated with the app's rules, de-duplicated, published automatically (owner decision), tagged with model + run id.
+- `.github/workflows/content-pipeline.yml`: daily 03:00 IST + manual run with dry-run option.
+- Rules: `aiRuns` readable by admins only. Docs: `docs/CONTENT_PIPELINE.md`.
+
+### Verified
+- Pipeline tests 10/10 (fake Claude + in-memory store: full run, idempotent re-run, dedupe, budget stop; SDK params).
+- Structured-output schema conversion checked against SDK 1.20.0 offline. Rules 44/44, deployed.
+- Not verified: a real run (no API key / service account yet).
+
 ## 0.4.0 — 2026-12-14 — Categories, Odia UI, age/consent, admin dashboard
 
 ### Added

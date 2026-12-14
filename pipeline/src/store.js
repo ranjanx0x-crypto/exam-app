@@ -1,0 +1,117 @@
+// Firestore access via the Admin SDK (bypasses security rules; runs only in
+// the GitHub Actions job with the owner's service account).
+import { cert, initializeApp } from 'firebase-admin/app';
+import { FieldValue, getFirestore } from 'firebase-admin/firestore';
+
+export class FirestoreStore {
+  constructor(serviceAccountJson) {
+    const sa = JSON.parse(serviceAccountJson);
+    initializeApp({ credential: cert(sa), projectId: sa.project_id });
+    this.db = getFirestore();
+    this.projectId = sa.project_id;
+  }
+
+  async listExams() {
+    const s = await this.db.collection('exams').get();
+    return s.docs.map((d) => ({ id: d.id, ...d.data() }));
+  }
+
+  async createExam(id, data) {
+    await this.db.collection('exams').doc(id).create({ ...data, updatedAt: FieldValue.serverTimestamp() });
+  }
+
+  async setExamPublished(id, published) {
+    await this.db.collection('exams').doc(id).update({ published, updatedAt: FieldValue.serverTimestamp() });
+  }
+
+  async listSubjects(examId) {
+    const s = await this.db.collection('exams').doc(examId).collection('subjects').get();
+    return s.docs.map((d) => ({ id: d.id, ...d.data() }));
+  }
+
+  async saveSubjects(examId, subjects) {
+    const batch = this.db.batch();
+    for (const { id, ...data } of subjects) {
+      batch.set(this.db.collection('exams').doc(examId).collection('subjects').doc(id), {
+        ...data,
+        updatedAt: FieldValue.serverTimestamp(),
+      });
+    }
+    await batch.commit();
+  }
+
+  async listSetsForTopic(examId, subjectId, topicId) {
+    const s = await this.db
+      .collection('questionSets')
+      .where('examId', '==', examId)
+      .where('subjectId', '==', subjectId)
+      .where('topicId', '==', topicId)
+      .get();
+    return s.docs.map((d) => ({ id: d.id, ...d.data() }));
+  }
+
+  /** Writes the set and its summary in the subject atomically. */
+  async publishSet(set, summary) {
+    const subjectRef = this.db.collection('exams').doc(set.examId).collection('subjects').doc(set.subjectId);
+    await this.db.runTransaction(async (tx) => {
+      const subj = await tx.get(subjectRef);
+      if (!subj.exists) throw new Error(`subject ${set.subjectId} missing`);
+      const topics = (subj.data().topics ?? []).map((t) =>
+        t.id === set.topicId ? { ...t, sets: [...(t.sets ?? []).filter((s) => s.id !== summary.id), summary] } : t,
+      );
+      tx.create(this.db.collection('questionSets').doc(set.id), { ...set, updatedAt: FieldValue.serverTimestamp() });
+      tx.update(subjectRef, { topics, updatedAt: FieldValue.serverTimestamp() });
+    });
+  }
+
+  async logRun(runId, data) {
+    await this.db.collection('aiRuns').doc(runId).set({ ...data, finishedAt: FieldValue.serverTimestamp() });
+  }
+}
+
+/** In-memory store with the same interface, for tests and --dry-run. */
+export class MemoryStore {
+  constructor() {
+    this.exams = new Map();
+    this.subjects = new Map(); // examId -> Map(id -> subject)
+    this.sets = new Map();
+    this.runs = [];
+  }
+  async listExams() {
+    return [...this.exams.entries()].map(([id, d]) => ({ id, ...d }));
+  }
+  async createExam(id, data) {
+    if (this.exams.has(id)) throw new Error(`exam ${id} exists`);
+    this.exams.set(id, data);
+  }
+  async setExamPublished(id, published) {
+    const e = this.exams.get(id);
+    if (!e) throw new Error(`exam ${id} missing`);
+    e.published = published;
+  }
+  async listSubjects(examId) {
+    return [...(this.subjects.get(examId) ?? new Map()).entries()].map(([id, d]) => ({ id, ...d }));
+  }
+  async saveSubjects(examId, subjects) {
+    const m = this.subjects.get(examId) ?? new Map();
+    for (const { id, ...d } of subjects) m.set(id, d);
+    this.subjects.set(examId, m);
+  }
+  async listSetsForTopic(examId, subjectId, topicId) {
+    return [...this.sets.entries()]
+      .filter(([, s]) => s.examId === examId && s.subjectId === subjectId && s.topicId === topicId)
+      .map(([id, s]) => ({ id, ...s }));
+  }
+  async publishSet(set, summary) {
+    if (this.sets.has(set.id)) throw new Error(`set ${set.id} exists`);
+    const subj = this.subjects.get(set.examId)?.get(set.subjectId);
+    if (!subj) throw new Error(`subject ${set.subjectId} missing`);
+    subj.topics = subj.topics.map((t) =>
+      t.id === set.topicId ? { ...t, sets: [...(t.sets ?? []).filter((s) => s.id !== summary.id), summary] } : t,
+    );
+    this.sets.set(set.id, set);
+  }
+  async logRun(runId, data) {
+    this.runs.push({ runId, ...data });
+  }
+}

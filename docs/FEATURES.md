@@ -15,7 +15,7 @@ Legend: ✅ done and tested · 🟡 partial · ⏳ pending · ⛔ blocked on use
 | 7 | Examination modules | ✅ generic, data-driven: exam → subjects → topics → sets (`docs/CONTENT_SCHEMA.md`). ⛔ actual exam list/content: spec sections 1-13 |
 | 8 | Question banks | 🟡 schema + validation + premium gating done. No content yet: needs admin dashboard (M11) or AI pipeline (M10) |
 | 9 | Quizzes and mock tests | 🟡 practice quiz done (instant feedback, explanations, skip, review, saved history). Timed mock tests with server grading ⛔ Blaze (Cloud Functions) |
-| 10 | AI content engine | ⏳ needs LLM API key in Secret Manager (user) |
+| 10 | AI content engine | 🟡 built (`pipeline/`, `docs/CONTENT_PIPELINE.md`): auto exams → official-syllabus research (web search) → EN/OR question sets → validated, deduped, auto-published; daily GitHub Actions + cost cap; 10 tests. ⛔ Not run yet: needs secrets `ANTHROPIC_API_KEY` + `FIREBASE_SERVICE_ACCOUNT` (owner) |
 | 11 | Admin dashboard (Flutter Web) | 🟡 built + deployed to https://exam-app-dev-7c0de.web.app: admin-claim gate, exams (categories, EN/OR names, publish), subjects, topics, question-set editor with validation, JSON import. Owner account is admin (dev); sign-in + gate verified live. Audit log ⏳ |
 | 12 | Subscriptions and ads | ⏳ ⛔ Play Console + AdMob accounts (user) |
 | 13 | Security testing | ⏳ |

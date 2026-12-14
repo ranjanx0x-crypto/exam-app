@@ -24,6 +24,19 @@ jobs:
       - run: npm install -g firebase-tools
       - run: npm run test:emu
 
+  pipeline:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: pipeline
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm ci --no-fund --no-audit
+      - run: npm test
+
   core-admin:
     runs-on: ubuntu-latest
     steps:

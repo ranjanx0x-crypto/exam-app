@@ -1,0 +1,17 @@
+{
+  "name": "pariksha-sathi-content-pipeline",
+  "private": true,
+  "type": "module",
+  "description": "Automatic exam, syllabus and question generation with the Claude API, written to Firestore.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node src/run.js",
+    "dry-run": "node src/run.js --dry-run",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "*",
+    "firebase-admin": "*",
+    "zod": "*"
+  }
+}

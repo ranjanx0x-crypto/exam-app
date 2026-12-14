@@ -1,0 +1,60 @@
+name: Content pipeline
+
+# Generates exams, syllabi and question sets with the Claude API and publishes
+# them to Firestore. Needs two repository secrets (docs/CONTENT_PIPELINE.md):
+#   ANTHROPIC_API_KEY, FIREBASE_SERVICE_ACCOUNT
+on:
+  schedule:
+    - cron: "30 21 * * *" # 03:00 IST daily
+  workflow_dispatch:
+    inputs:
+      max_usd:
+        description: "Spending cap for this run (USD)"
+        default: "3"
+      max_sets:
+        description: "Max question sets to publish"
+        default: "8"
+      dry_run:
+        description: "Dry run (call Claude, write nothing)"
+        type: boolean
+        default: false
+
+concurrency:
+  group: content-pipeline
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: pipeline
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: pipeline/package-lock.json
+      - run: npm ci --no-fund --no-audit
+      - run: npm test
+      - name: Check secrets
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          missing=""
+          [ -z "$ANTHROPIC_API_KEY" ] && missing="$missing ANTHROPIC_API_KEY"
+          [ -z "$FIREBASE_SERVICE_ACCOUNT" ] && missing="$missing FIREBASE_SERVICE_ACCOUNT"
+          if [ -n "$missing" ]; then
+            echo "::error::Missing repository secrets:$missing (see docs/CONTENT_PIPELINE.md)"
+            exit 1
+          fi
+      - name: Generate and publish
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          MAX_USD_PER_RUN: ${{ inputs.max_usd || '3' }}
+          MAX_SETS_PER_RUN: ${{ inputs.max_sets || '8' }}
+        run: node src/run.js ${{ inputs.dry_run && '--dry-run' || '' }}

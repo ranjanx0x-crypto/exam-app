@@ -70,6 +70,12 @@ service cloud.firestore {
       allow update, delete: if false;
     }
 
+    // ---- AI pipeline run logs: written by the pipeline (Admin SDK), admins read.
+    match /aiRuns/{runId} {
+      allow read: if isAdmin();
+      allow write: if false;
+    }
+
     // ---- Entitlements: owner may read; only Cloud Functions write.
     match /entitlements/{uid} {
       allow read: if isOwner(uid);

@@ -1,4 +1,4 @@
-# Pariksha Sathi (exam-prep app) — start here
+# PrepOdisha (exam-prep app, formerly Pariksha Sathi) — start here
 
 Owner prefers short answers and low token use. Don't retry the same thing many ways; give manual steps instead.
 Owner does: sign-ins, OTPs/codes, payments, accepting terms, pasting secrets. Never type API keys into forms.
@@ -9,7 +9,9 @@ Owner does: sign-ins, OTPs/codes, payments, accepting terms, pasting secrets. Ne
 - Rules + tests: `firebase/firestore.rules`, `firebase/rules-test/` · content tools: `pipeline/`, `content/PROMPT.md`
 
 ## Accounts / infra (dev)
-- GitHub: ranjanx0x-crypto/exam-app (private). CI builds debug APK (artifact `app-debug-apk`).
+- GitHub: ranjanx0x-crypto/exam-app (private). CI builds release split APKs (artifact `PrepOdisha-arm64-apk`).
+- Collections: exams/subjects/topics/sets, `notes`, `users/{uid}` (goal/streak), `users/{uid}/topicProgress`.
+- Launcher icon: `python app/tool/make_icon.py <res dir> <preview dir>` (no deps).
 - Firebase: project `exam-app-dev-7c0de`, Firestore asia-south1, Google sign-in, admin site https://exam-app-dev-7c0de.web.app
 - Owner uid 8hhYBO03u7ZJEGhzflkkK9ZoJDZ2 has admin claim. Plan: Spark (Blaze later).
 - App ID `com.examprep.exam_app` is provisional (decide before Play upload).
@@ -30,7 +32,7 @@ Owner does: sign-ins, OTPs/codes, payments, accepting terms, pasting secrets. Ne
 - Built-in browser panel can't save downloads. APK: owner downloads from the CI run's Artifacts.
 - Firebase CLI token: run `firebase projects:list` to refresh before REST calls.
 
-## Next: build docs/PRODUCT_SPEC.md (owner's v2 spec) — read it first
+## Next: rest of docs/PRODUCT_SPEC.md (v2 slice done: see FEATURES.md "PrepOdisha v2"). Hindi only if owner asks.
 
 ## Older next steps (see FEATURES.md)
 Verify phone sign-in + content in app · Blaze plan (mock-test grading, parent email verification, account

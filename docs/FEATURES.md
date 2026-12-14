@@ -9,7 +9,7 @@ Legend: ✅ done and tested · 🟡 partial · ⏳ pending · ⛔ blocked on use
 | 1 | Architecture | ✅ `docs/ARCHITECTURE.md`, `docs/RISKS.md` |
 | 2 | Project structure | ✅ |
 | 3 | Flutter foundation | ✅ see below |
-| 4 | Authentication | ✅ Google sign-in, sign-out, auth guard, profile doc. 🟡 not yet tried on a real phone. Phone OTP ⏳ (likely needs Blaze). Account deletion ⏳ (Play requirement; via Cloud Function, M13) |
+| 4 | Authentication | ✅ Google sign-in, sign-out, auth guard, profile doc (verified on a real phone 2026-12-14). Phone OTP ⏳ (likely needs Blaze). Account deletion ⏳ (Play requirement; via Cloud Function, M13) |
 | 5 | Firebase config, real security rules, rule tests | 🟡 dev project, Firestore (Mumbai), `users` rules + 15 emulator tests done. Cloud Functions ⛔ Blaze plan. Prod project ⏳ |
 | 6 | Student dashboard | ⏳ |
 | 7 | Examination modules | ⛔ spec sections 1-13 not provided |

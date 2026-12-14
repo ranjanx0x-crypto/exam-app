@@ -3,6 +3,8 @@
 ## 0.2.1 — 2026-12-14
 - Dev Firebase client config committed as `app/env/firebase.dev.json` (owner approved); CI debug APKs now connect to exam-app-dev.
   Prod config stays out of git (GitHub secret).
+- Verified on a real Android phone (CI run #5 APK): Google sign-in works; `users/{uid}` profile created in exam-app-dev
+  (confirmed via Firestore REST API).
 
 ## 0.2.0 — 2026-12-14 — Milestone 4: authentication (+ part of 5)
 

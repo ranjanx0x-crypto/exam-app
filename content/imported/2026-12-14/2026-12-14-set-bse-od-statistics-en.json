@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "mathematics-algebra",
+ "topicId": "statistics",
+ "language": "en",
+ "questions": [
+  {
+   "text": "Mean of 4, 6, 8, 10, 12 is:",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "9"
+   ],
+   "correct_index": 1,
+   "explanation": "40 ÷ 5 = 8."
+  },
+  {
+   "text": "Median of 3, 7, 9, 12, 15 is:",
+   "options": [
+    "7",
+    "9",
+    "12",
+    "10"
+   ],
+   "correct_index": 1,
+   "explanation": "Middle value."
+  },
+  {
+   "text": "Mode of 2, 3, 3, 5, 3, 7 is:",
+   "options": [
+    "2",
+    "3",
+    "5",
+    "7"
+   ],
+   "correct_index": 1,
+   "explanation": "3 appears most often."
+  },
+  {
+   "text": "If mean = 20 and median = 22, the mode is:",
+   "options": [
+    "24",
+    "26",
+    "18",
+    "22"
+   ],
+   "correct_index": 1,
+   "explanation": "3 × 22 − 2 × 20 = 26."
+  },
+  {
+   "text": "Median of 2, 4, 6, 8 is:",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "4.5"
+   ],
+   "correct_index": 1,
+   "explanation": "(4 + 6) ÷ 2 = 5."
+  },
+  {
+   "text": "The class mark of 10–20 is:",
+   "options": [
+    "10",
+    "15",
+    "20",
+    "30"
+   ],
+   "correct_index": 1,
+   "explanation": "(10 + 20) ÷ 2."
+  },
+  {
+   "text": "The empirical relation is:",
+   "options": [
+    "Mode = 3 Median − 2 Mean",
+    "Mean = Median + Mode",
+    "Median = Mode − Mean",
+    "Mode = Mean + Median"
+   ],
+   "correct_index": 0,
+   "explanation": "3 Median = Mode + 2 Mean."
+  },
+  {
+   "text": "Before finding the median of raw data you must:",
+   "options": [
+    "add the data",
+    "arrange it in order",
+    "find the mode",
+    "square it"
+   ],
+   "correct_index": 1,
+   "explanation": "Sort first."
+  },
+  {
+   "text": "The mean of the first 5 natural numbers is:",
+   "options": [
+    "2",
+    "2.5",
+    "3",
+    "5"
+   ],
+   "correct_index": 2,
+   "explanation": "15 ÷ 5 = 3."
+  },
+  {
+   "text": "For grouped data, the mean formula is:",
+   "options": [
+    "Σf ÷ Σx",
+    "Σfx ÷ Σf",
+    "Σx ÷ n²",
+    "Σf × Σx"
+   ],
+   "correct_index": 1,
+   "explanation": "x̄ = Σfx ÷ Σf."
+  },
+  {
+   "text": "The modal class is the class with the highest:",
+   "options": [
+    "class mark",
+    "frequency",
+    "upper limit",
+    "width"
+   ],
+   "correct_index": 1,
+   "explanation": "Highest frequency."
+  },
+  {
+   "text": "The mean of 5 numbers is 10. If one number 20 is removed, the new mean is:",
+   "options": [
+    "7.5",
+    "8",
+    "10",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "(50 − 20) ÷ 4 = 7.5."
+  },
+  {
+   "text": "Which measure is most affected by extreme values?",
+   "options": [
+    "mean",
+    "median",
+    "mode",
+    "none"
+   ],
+   "correct_index": 0,
+   "explanation": "The mean uses every value."
+  },
+  {
+   "text": "The width of class 20–30 is:",
+   "options": [
+    "20",
+    "10",
+    "30",
+    "25"
+   ],
+   "correct_index": 1,
+   "explanation": "30 − 20."
+  },
+  {
+   "text": "The cumulative frequency is used to find the:",
+   "options": [
+    "mean",
+    "median",
+    "mode",
+    "range only"
+   ],
+   "correct_index": 1,
+   "explanation": "Median formula uses cf."
+  }
+ ]
+}

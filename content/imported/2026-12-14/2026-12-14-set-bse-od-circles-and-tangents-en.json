@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "mathematics-geometry",
+ "topicId": "circles-and-tangents",
+ "language": "en",
+ "questions": [
+  {
+   "text": "A tangent touches a circle at:",
+   "options": [
+    "two points",
+    "one point",
+    "no point",
+    "three points"
+   ],
+   "correct_index": 1,
+   "explanation": "Exactly one point."
+  },
+  {
+   "text": "The tangent at a point is ___ to the radius there.",
+   "options": [
+    "parallel",
+    "perpendicular",
+    "equal",
+    "opposite"
+   ],
+   "correct_index": 1,
+   "explanation": "90° angle."
+  },
+  {
+   "text": "From a point outside a circle, how many tangents can be drawn?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "infinite"
+   ],
+   "correct_index": 2,
+   "explanation": "Two tangents."
+  },
+  {
+   "text": "From a point inside a circle, the number of tangents is:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "infinite"
+   ],
+   "correct_index": 0,
+   "explanation": "None."
+  },
+  {
+   "text": "Tangent lengths from an external point are:",
+   "options": [
+    "unequal",
+    "equal",
+    "doubled",
+    "halved"
+   ],
+   "correct_index": 1,
+   "explanation": "Always equal."
+  },
+  {
+   "text": "Point 13 cm from the centre, radius 5 cm. Tangent length is:",
+   "options": [
+    "8 cm",
+    "12 cm",
+    "18 cm",
+    "10 cm"
+   ],
+   "correct_index": 1,
+   "explanation": "√(169 − 25)."
+  },
+  {
+   "text": "The angle in a semicircle is:",
+   "options": [
+    "45°",
+    "60°",
+    "90°",
+    "180°"
+   ],
+   "correct_index": 2,
+   "explanation": "Right angle."
+  },
+  {
+   "text": "Opposite angles of a cyclic quadrilateral add up to:",
+   "options": [
+    "90°",
+    "180°",
+    "270°",
+    "360°"
+   ],
+   "correct_index": 1,
+   "explanation": "Supplementary."
+  },
+  {
+   "text": "In a cyclic quadrilateral one angle is 70°. Its opposite angle is:",
+   "options": [
+    "70°",
+    "110°",
+    "120°",
+    "90°"
+   ],
+   "correct_index": 1,
+   "explanation": "180 − 70."
+  },
+  {
+   "text": "The angle at the centre is ___ the angle at the circumference on the same arc.",
+   "options": [
+    "equal to",
+    "half",
+    "twice",
+    "thrice"
+   ],
+   "correct_index": 2,
+   "explanation": "Twice."
+  },
+  {
+   "text": "A line cutting a circle at two points is a:",
+   "options": [
+    "tangent",
+    "secant",
+    "chord only",
+    "radius"
+   ],
+   "correct_index": 1,
+   "explanation": "Secant."
+  },
+  {
+   "text": "The longest chord of a circle is the:",
+   "options": [
+    "radius",
+    "diameter",
+    "tangent",
+    "arc"
+   ],
+   "correct_index": 1,
+   "explanation": "Diameter."
+  },
+  {
+   "text": "Two tangents PA and PB, PA = 7 cm. PB is:",
+   "options": [
+    "5 cm",
+    "7 cm",
+    "14 cm",
+    "3.5 cm"
+   ],
+   "correct_index": 1,
+   "explanation": "Equal tangents."
+  },
+  {
+   "text": "Angles in the same segment of a circle are:",
+   "options": [
+    "equal",
+    "supplementary",
+    "complementary",
+    "right angles"
+   ],
+   "correct_index": 0,
+   "explanation": "Equal."
+  },
+  {
+   "text": "A circle can have how many tangents in total?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "infinitely many"
+   ],
+   "correct_index": 3,
+   "explanation": "One at every point."
+  }
+ ]
+}

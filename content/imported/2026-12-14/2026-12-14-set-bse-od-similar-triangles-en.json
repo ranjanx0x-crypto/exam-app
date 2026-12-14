@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "mathematics-geometry",
+ "topicId": "similar-triangles",
+ "language": "en",
+ "questions": [
+  {
+   "text": "Similar triangles have:",
+   "options": [
+    "same size",
+    "same shape",
+    "same area",
+    "same perimeter"
+   ],
+   "correct_index": 1,
+   "explanation": "Shape is the same."
+  },
+  {
+   "text": "If sides are in ratio 2 : 3, the areas are in ratio:",
+   "options": [
+    "2 : 3",
+    "4 : 9",
+    "8 : 27",
+    "3 : 2"
+   ],
+   "correct_index": 1,
+   "explanation": "Square of side ratio."
+  },
+  {
+   "text": "Hypotenuse of a right triangle with legs 6 and 8 is:",
+   "options": [
+    "10",
+    "12",
+    "14",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "√100."
+  },
+  {
+   "text": "In ΔABC, DE ∥ BC, AD = 2, DB = 3, AE = 4. EC is:",
+   "options": [
+    "5",
+    "6",
+    "8",
+    "3"
+   ],
+   "correct_index": 1,
+   "explanation": "Basic Proportionality Theorem."
+  },
+  {
+   "text": "Which is a Pythagorean triple?",
+   "options": [
+    "(3, 4, 6)",
+    "(5, 12, 13)",
+    "(6, 8, 11)",
+    "(7, 8, 9)"
+   ],
+   "correct_index": 1,
+   "explanation": "25 + 144 = 169."
+  },
+  {
+   "text": "The AA criterion is used to prove triangles:",
+   "options": [
+    "congruent",
+    "similar",
+    "equal in area",
+    "right-angled"
+   ],
+   "correct_index": 1,
+   "explanation": "Two equal angles mean similar."
+  },
+  {
+   "text": "Congruent triangles are always:",
+   "options": [
+    "similar",
+    "not similar",
+    "right-angled",
+    "equilateral"
+   ],
+   "correct_index": 0,
+   "explanation": "Same shape and size."
+  },
+  {
+   "text": "If two similar triangles have areas 16 and 25, their sides are in ratio:",
+   "options": [
+    "16 : 25",
+    "4 : 5",
+    "2 : 5",
+    "8 : 5"
+   ],
+   "correct_index": 1,
+   "explanation": "Square roots."
+  },
+  {
+   "text": "In a right triangle, the longest side is the:",
+   "options": [
+    "base",
+    "hypotenuse",
+    "height",
+    "median"
+   ],
+   "correct_index": 1,
+   "explanation": "Opposite the right angle."
+  },
+  {
+   "text": "The sides 8, 15 and ? form a right triangle with hypotenuse:",
+   "options": [
+    "16",
+    "17",
+    "18",
+    "20"
+   ],
+   "correct_index": 1,
+   "explanation": "64 + 225 = 289."
+  },
+  {
+   "text": "Basic Proportionality Theorem is also called:",
+   "options": [
+    "Pythagoras theorem",
+    "Thales theorem",
+    "Euclid's lemma",
+    "Midpoint theorem"
+   ],
+   "correct_index": 1,
+   "explanation": "Thales theorem."
+  },
+  {
+   "text": "A line through the midpoint of one side parallel to another side bisects the:",
+   "options": [
+    "third side",
+    "angle",
+    "area",
+    "perimeter"
+   ],
+   "correct_index": 0,
+   "explanation": "Converse of the midpoint theorem."
+  },
+  {
+   "text": "Is a triangle with sides 7, 24, 25 right-angled?",
+   "options": [
+    "Yes",
+    "No",
+    "Cannot say",
+    "Only if isosceles"
+   ],
+   "correct_index": 0,
+   "explanation": "49 + 576 = 625."
+  },
+  {
+   "text": "If ΔABC ~ ΔPQR, then AB/PQ equals:",
+   "options": [
+    "BC/QR",
+    "AC/PQ",
+    "AB/QR",
+    "PR/AB"
+   ],
+   "correct_index": 0,
+   "explanation": "Corresponding sides."
+  },
+  {
+   "text": "Ratio of perimeters of similar triangles equals the ratio of their:",
+   "options": [
+    "areas",
+    "corresponding sides",
+    "squares of sides",
+    "angles"
+   ],
+   "correct_index": 1,
+   "explanation": "Perimeter scales like sides."
+  }
+ ]
+}

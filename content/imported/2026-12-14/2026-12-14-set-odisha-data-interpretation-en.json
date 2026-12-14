@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "quantitative-aptitude",
+ "topicId": "data-interpretation",
+ "language": "en",
+ "questions": [
+  {
+   "text": "A shop's sales (₹ thousand): 2021 – 40, 2022 – 50, 2023 – 45, 2024 – 60. Total sales over 4 years?",
+   "options": [
+    "₹185 thousand",
+    "₹195 thousand",
+    "₹200 thousand",
+    "₹190 thousand"
+   ],
+   "correct_index": 1,
+   "explanation": "40 + 50 + 45 + 60 = 195."
+  },
+  {
+   "text": "A shop's sales (₹ thousand): 2021 – 40, 2022 – 50, 2023 – 45, 2024 – 60. Average yearly sales?",
+   "options": [
+    "₹45 thousand",
+    "₹48.75 thousand",
+    "₹50 thousand",
+    "₹47.5 thousand"
+   ],
+   "correct_index": 1,
+   "explanation": "195 ÷ 4 = 48.75."
+  },
+  {
+   "text": "A shop's sales (₹ thousand): 2021 – 40, 2022 – 50, 2023 – 45, 2024 – 60. Percentage growth from 2021 to 2022?",
+   "options": [
+    "20%",
+    "25%",
+    "10%",
+    "15%"
+   ],
+   "correct_index": 1,
+   "explanation": "10 ÷ 40 × 100."
+  },
+  {
+   "text": "A shop's sales (₹ thousand): 2021 – 40, 2022 – 50, 2023 – 45, 2024 – 60. In which year did sales fall?",
+   "options": [
+    "2022",
+    "2023",
+    "2024",
+    "none"
+   ],
+   "correct_index": 1,
+   "explanation": "50 → 45."
+  },
+  {
+   "text": "A shop's sales (₹ thousand): 2021 – 40, 2022 – 50, 2023 – 45, 2024 – 60. Percentage fall from 2022 to 2023?",
+   "options": [
+    "5%",
+    "10%",
+    "11.1%",
+    "12.5%"
+   ],
+   "correct_index": 1,
+   "explanation": "5 ÷ 50 × 100."
+  },
+  {
+   "text": "A shop's sales (₹ thousand): 2021 – 40, 2022 – 50, 2023 – 45, 2024 – 60. Ratio of 2021 sales to 2024 sales?",
+   "options": [
+    "2 : 3",
+    "3 : 2",
+    "4 : 5",
+    "1 : 2"
+   ],
+   "correct_index": 0,
+   "explanation": "40 : 60."
+  },
+  {
+   "text": "A shop's sales (₹ thousand): 2021 – 40, 2022 – 50, 2023 – 45, 2024 – 60. 2024 sales are what percent of 2021 sales?",
+   "options": [
+    "120%",
+    "140%",
+    "150%",
+    "160%"
+   ],
+   "correct_index": 2,
+   "explanation": "60 ÷ 40 × 100."
+  },
+  {
+   "text": "A shop's sales (₹ thousand): 2021 – 40, 2022 – 50, 2023 – 45, 2024 – 60. Increase from 2023 to 2024?",
+   "options": [
+    "₹10 thousand",
+    "₹15 thousand",
+    "₹20 thousand",
+    "₹5 thousand"
+   ],
+   "correct_index": 1,
+   "explanation": "60 − 45."
+  },
+  {
+   "text": "A shop's sales (₹ thousand): 2021 – 40, 2022 – 50, 2023 – 45, 2024 – 60. Percentage growth from 2023 to 2024?",
+   "options": [
+    "25%",
+    "33.33%",
+    "30%",
+    "15%"
+   ],
+   "correct_index": 1,
+   "explanation": "15 ÷ 45 × 100."
+  },
+  {
+   "text": "A shop's sales (₹ thousand): 2021 – 40, 2022 – 50, 2023 – 45, 2024 – 60. Highest sales were in:",
+   "options": [
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "correct_index": 3,
+   "explanation": "60."
+  },
+  {
+   "text": "Percentage change is always calculated on the:",
+   "options": [
+    "new value",
+    "old (base) value",
+    "average",
+    "total"
+   ],
+   "correct_index": 1,
+   "explanation": "Base value."
+  },
+  {
+   "text": "A value rises from 80 to 100. Percentage rise?",
+   "options": [
+    "20%",
+    "25%",
+    "15%",
+    "30%"
+   ],
+   "correct_index": 1,
+   "explanation": "20 ÷ 80."
+  },
+  {
+   "text": "A value falls from 100 to 80. Percentage fall?",
+   "options": [
+    "20%",
+    "25%",
+    "15%",
+    "30%"
+   ],
+   "correct_index": 0,
+   "explanation": "20 ÷ 100."
+  },
+  {
+   "text": "If a table says \"in lakh\", 3.5 means:",
+   "options": [
+    "3,500",
+    "35,000",
+    "3,50,000",
+    "35,00,000"
+   ],
+   "correct_index": 2,
+   "explanation": "3.5 lakh."
+  },
+  {
+   "text": "A shop's sales (₹ thousand): 2021 – 40, 2022 – 50, 2023 – 45, 2024 – 60. Sales in 2022 and 2023 together?",
+   "options": [
+    "₹90 thousand",
+    "₹95 thousand",
+    "₹100 thousand",
+    "₹85 thousand"
+   ],
+   "correct_index": 1,
+   "explanation": "50 + 45."
+  }
+ ]
+}

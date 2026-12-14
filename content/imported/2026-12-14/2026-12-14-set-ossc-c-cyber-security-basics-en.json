@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "computer-awareness",
+ "topicId": "cyber-security-basics",
+ "language": "en",
+ "questions": [
+  {
+   "text": "Malware that locks files and demands money is:",
+   "options": [
+    "worm",
+    "ransomware",
+    "spyware",
+    "adware"
+   ],
+   "correct_index": 1,
+   "explanation": "Ransomware."
+  },
+  {
+   "text": "A fake email asking you to \"verify your account\" is:",
+   "options": [
+    "spam only",
+    "phishing",
+    "firewall",
+    "encryption"
+   ],
+   "correct_index": 1,
+   "explanation": "Phishing."
+  },
+  {
+   "text": "A program that spreads by itself across networks is a:",
+   "options": [
+    "virus",
+    "worm",
+    "Trojan",
+    "cookie"
+   ],
+   "correct_index": 1,
+   "explanation": "Worm."
+  },
+  {
+   "text": "A harmful program disguised as useful software is a:",
+   "options": [
+    "worm",
+    "Trojan",
+    "firewall",
+    "patch"
+   ],
+   "correct_index": 1,
+   "explanation": "Trojan horse."
+  },
+  {
+   "text": "A firewall is used to:",
+   "options": [
+    "speed up the PC",
+    "block unwanted network traffic",
+    "store passwords",
+    "print"
+   ],
+   "correct_index": 1,
+   "explanation": "Network filter."
+  },
+  {
+   "text": "India's cyber crime helpline number is:",
+   "options": [
+    "100",
+    "112",
+    "1930",
+    "1098"
+   ],
+   "correct_index": 2,
+   "explanation": "1930."
+  },
+  {
+   "text": "India's main cyber law is the IT Act of:",
+   "options": [
+    "1995",
+    "2000",
+    "2005",
+    "2008 only"
+   ],
+   "correct_index": 1,
+   "explanation": "Information Technology Act, 2000."
+  },
+  {
+   "text": "A strong password should have:",
+   "options": [
+    "only your name",
+    "letters, numbers and symbols",
+    "only numbers",
+    "4 characters"
+   ],
+   "correct_index": 1,
+   "explanation": "Mixed and long."
+  },
+  {
+   "text": "2FA adds:",
+   "options": [
+    "a second check like an OTP",
+    "two passwords on paper",
+    "two computers",
+    "a faster login"
+   ],
+   "correct_index": 0,
+   "explanation": "Two-factor authentication."
+  },
+  {
+   "text": "Should you share an OTP with a bank caller?",
+   "options": [
+    "Yes",
+    "No",
+    "Only once",
+    "If they insist"
+   ],
+   "correct_index": 1,
+   "explanation": "Never share OTPs."
+  },
+  {
+   "text": "Software that secretly watches your activity is:",
+   "options": [
+    "spyware",
+    "firmware",
+    "freeware",
+    "shareware"
+   ],
+   "correct_index": 0,
+   "explanation": "Spyware."
+  },
+  {
+   "text": "Encryption:",
+   "options": [
+    "deletes data",
+    "scrambles data so only authorised people can read it",
+    "copies data",
+    "compresses images"
+   ],
+   "correct_index": 1,
+   "explanation": "Protects data."
+  },
+  {
+   "text": "Antivirus software:",
+   "options": [
+    "creates viruses",
+    "detects and removes malware",
+    "speeds the internet",
+    "blocks all websites"
+   ],
+   "correct_index": 1,
+   "explanation": "Protection."
+  },
+  {
+   "text": "HTTPS means a site is:",
+   "options": [
+    "always honest",
+    "using an encrypted connection",
+    "government owned",
+    "virus free"
+   ],
+   "correct_index": 1,
+   "explanation": "Only the connection is secure."
+  },
+  {
+   "text": "Using one password for every site is:",
+   "options": [
+    "safe",
+    "risky",
+    "required",
+    "recommended"
+   ],
+   "correct_index": 1,
+   "explanation": "One leak exposes all accounts."
+  }
+ ]
+}

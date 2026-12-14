@@ -156,6 +156,15 @@ export class RestStore {
     await this.#commit([this.#write(`notes/${id}`, data)]);
   }
 
+  async listGuideIds() {
+    return (await this.#list('examGuides', ['examId'])).map((d) => d.id);
+  }
+
+  /** Creates or replaces the exam guide. */
+  async saveGuide(id, data) {
+    await this.#commit([this.#write(`examGuides/${id}`, data)]);
+  }
+
   async logRun(runId, data) {
     await this.#commit([
       {

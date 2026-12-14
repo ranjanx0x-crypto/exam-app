@@ -8,6 +8,9 @@ import '../../features/auth/data/user_profile_repository.dart';
 import '../../features/auth/sign_in_screen.dart';
 import '../../features/content/exam_screen.dart';
 import '../../features/content/quiz_screen.dart';
+import '../../features/guide/exam_guide_screen.dart';
+import '../../features/guide/prep_path_screen.dart';
+import '../../features/mock/mock_screen.dart';
 import '../../features/home/home_screen.dart';
 import '../../features/onboarding/age_screen.dart';
 import '../../features/onboarding/consent_screen.dart';
@@ -33,6 +36,9 @@ abstract final class AppRoutes {
       '${Uri.encodeComponent(topicId)}';
   static String exam(String id) => '/exam/${Uri.encodeComponent(id)}';
   static String quiz(String setId) => '/quiz/${Uri.encodeComponent(setId)}';
+  static String guide(String examId) => '/guide/${Uri.encodeComponent(examId)}';
+  static String path(String examId) => '/path/${Uri.encodeComponent(examId)}';
+  static String mock(String examId) => '/mock/${Uri.encodeComponent(examId)}';
 
   /// Reachable without signing in.
   static bool isPublic(String path) =>
@@ -129,6 +135,21 @@ final routerProvider = Provider<GoRouter>((ref) {
         path: '/quiz/:setId',
         builder: (context, state) =>
             QuizScreen(setId: state.pathParameters['setId']!),
+      ),
+      GoRoute(
+        path: '/guide/:examId',
+        builder: (context, state) =>
+            ExamGuideScreen(examId: state.pathParameters['examId']!),
+      ),
+      GoRoute(
+        path: '/path/:examId',
+        builder: (context, state) =>
+            PrepPathScreen(examId: state.pathParameters['examId']!),
+      ),
+      GoRoute(
+        path: '/mock/:examId',
+        builder: (context, state) =>
+            MockScreen(examId: state.pathParameters['examId']!),
       ),
       GoRoute(
         path: AppRoutes.signIn,

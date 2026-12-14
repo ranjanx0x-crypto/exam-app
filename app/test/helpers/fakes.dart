@@ -4,6 +4,7 @@ import 'package:exam_app/src/features/auth/data/auth_repository.dart';
 import 'package:exam_app/src/features/auth/data/user_profile_repository.dart';
 import 'package:exam_app/src/features/content/data/attempt_repository.dart';
 import 'package:exam_app/src/features/content/data/content_repository.dart';
+import 'package:exam_app/src/features/mock/data/mock_repository.dart';
 import 'package:exam_app/src/features/study/data/study_repository.dart';
 import 'package:exam_core/exam_core.dart';
 
@@ -14,7 +15,10 @@ class FakeContentRepository implements ContentRepository {
     this.subjects = const {},
     this.sets = const {},
     this.denied = const {},
+    this.guides = const {},
   });
+
+  final Map<String, ExamGuide> guides;
 
   final List<Exam> exams;
   final Map<String, List<Subject>> subjects;
@@ -43,6 +47,16 @@ class FakeContentRepository implements ContentRepository {
     if (m == null) throw ContentNotFound('questionSets/$setId');
     return QuestionSet.fromMap(setId, m);
   }
+
+  @override
+  Future<ExamGuide?> getGuide(String examId) async => guides[examId];
+
+  @override
+  Future<List<QuestionSet>> getBank(String examId) async => [
+    for (final e in sets.entries)
+      if (e.value['examId'] == examId && !denied.contains(e.key))
+        QuestionSet.fromMap(e.key, e.value),
+  ];
 }
 
 class FakeAttemptRepository implements AttemptRepository {
@@ -262,4 +276,29 @@ class FakeStudyRepository implements StudyRepository {
     _streak(profile, today);
     _emit();
   }
+}
+
+class FakeMockRepository implements MockRepository {
+  FakeMockRepository({Set<String>? seen}) : seen = seen ?? {};
+  final Set<String> seen;
+  final saved = <MockSession>[];
+
+  @override
+  Future<Set<String>> getSeen(String uid, String examId) async => {...seen};
+
+  @override
+  Future<void> save(
+    String uid, {
+    required String examId,
+    required String title,
+    required String language,
+    required MockSession session,
+  }) async {
+    saved.add(session);
+    seen.addAll([for (final i in session.paper.items) i.source.key]);
+  }
+
+  @override
+  Stream<List<MockHistoryEntry>> watchRecent(String uid, String examId) =>
+      Stream.value(const []);
 }

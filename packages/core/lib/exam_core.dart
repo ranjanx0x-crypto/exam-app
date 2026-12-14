@@ -4,3 +4,5 @@ library;
 export 'src/models.dart';
 export 'src/quiz_session.dart';
 export 'src/study.dart';
+export 'src/guide.dart';
+export 'src/mock.dart';

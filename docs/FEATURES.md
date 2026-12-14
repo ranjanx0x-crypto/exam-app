@@ -49,7 +49,10 @@ Legend: ✅ done and tested · 🟡 partial · ⏳ pending · ⛔ blocked on use
 ✅ 5 tabs: Home (goal, today's plan, stats, weak topics) · Learn (subjects → topic notes + mark read + topic test) · Practice (topic-wise; others coming soon) · Updates (coming soon) · Profile
 ✅ Collections: `notes`, `users/{uid}/topicProgress`; users goal/streak fields. Rules deployed to dev
 ✅ Content (dev): 106 notes (EN+OR) and 146 practice sets (52 Odia) for OSSC CGL, OSSSC CRE, Police SI, BSE 10, OCS; pipeline kind `notes`
-⏳ Daily test, mock tests, Updates feed · ⛔ Hindi (owner decision)
+✅ Exam guide screen (`examGuides/{examId}`: eligibility, stages, paper pattern, syllabus + focus, Start preparation) and guided path (series → topics: notes then practice, progress). Code + tests done; ⏳ guide content per exam
+✅ Difficulty easy/medium/hard on questions (`difficulty`) and sets (`level`); untagged = medium
+✅ Mock tests from the guide's blueprint: sections, count, duration, countdown + auto-submit, palette, mark-for-review, negative marking, section analysis; bank-assembled with seen ids per user (`users/{uid}/seenQuestions`, `mockAttempts`), rules + tests
+⏳ Daily test, Updates feed, optional timer on practice sets · ⛔ Hindi (owner decision)
 
 ## Decisions needed from the user
 

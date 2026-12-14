@@ -15,6 +15,13 @@ abstract interface class ContentRepository {
   /// Throws [ContentAccessDenied] for premium sets without entitlement,
   /// [ContentNotFound] if missing/unpublished, [FormatException] for bad data.
   Future<QuestionSet> getQuestionSet(String setId);
+
+  /// Published guide of an exam, or null if none yet.
+  Future<ExamGuide?> getGuide(String examId);
+
+  /// All published free question sets of an exam (the mock-test bank).
+  /// Sets that fail validation are skipped.
+  Future<List<QuestionSet>> getBank(String examId);
 }
 
 class ContentNotFound implements Exception {
@@ -81,6 +88,40 @@ class FirestoreContentRepository implements ContentRepository {
       rethrow;
     }
   }
+
+  @override
+  Future<ExamGuide?> getGuide(String examId) async {
+    try {
+      final d = await _db.collection('examGuides').doc(examId).get();
+      final data = d.data();
+      return data == null ? null : ExamGuide.fromMap(examId, data);
+    } on FirebaseException catch (e) {
+      if (e.code == 'permission-denied') return null;
+      rethrow;
+    }
+  }
+
+  @override
+  Future<List<QuestionSet>> getBank(String examId) async {
+    final s = await _db
+        .collection('questionSets')
+        .where('examId', isEqualTo: examId)
+        .where('published', isEqualTo: true)
+        .where('premium', isEqualTo: false)
+        .get();
+    return [
+      for (final d in s.docs)
+        if (_tryParse(d.id, d.data()) case final QuestionSet set) set,
+    ];
+  }
+
+  static QuestionSet? _tryParse(String id, Map<String, Object?> m) {
+    try {
+      return QuestionSet.fromMap(id, m);
+    } on FormatException {
+      return null;
+    }
+  }
 }
 
 /// No backend configured: no content, stated plainly by the UI.
@@ -99,4 +140,10 @@ class UnavailableContentRepository implements ContentRepository {
   @override
   Future<QuestionSet> getQuestionSet(String setId) async =>
       throw ContentNotFound('questionSets/$setId');
+
+  @override
+  Future<ExamGuide?> getGuide(String examId) async => null;
+
+  @override
+  Future<List<QuestionSet>> getBank(String examId) async => const [];
 }

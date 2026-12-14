@@ -4,6 +4,7 @@
 export const ID_PATTERN = /^[a-z0-9][a-z0-9_-]{0,63}$/;
 export const CATEGORIES = ['odisha_state', 'central_govt', 'entrance', 'school_board', 'other'];
 export const LANGUAGES = ['en', 'or'];
+export const DIFFICULTIES = ['easy', 'medium', 'hard'];
 
 export function isValidId(id) {
   return typeof id === 'string' && ID_PATTERN.test(id);
@@ -39,7 +40,16 @@ export function validateQuestion(q) {
     throw new Error('correctIndex out of range');
   }
   const explanation = typeof q.explanation === 'string' ? q.explanation.trim() : '';
-  return { id: q.id, text, options, correctIndex: q.correctIndex, ...(explanation ? { explanation } : {}) };
+  if (/\uFFFD/.test(text + options.join('') + explanation)) throw new Error('broken characters (U+FFFD)');
+  if (q.difficulty !== undefined && !DIFFICULTIES.includes(q.difficulty)) throw new Error(`bad difficulty ${q.difficulty}`);
+  return {
+    id: q.id,
+    text,
+    options,
+    correctIndex: q.correctIndex,
+    ...(explanation ? { explanation } : {}),
+    difficulty: q.difficulty ?? 'medium',
+  };
 }
 
 /** Normalised text used to spot duplicate questions across sets. */

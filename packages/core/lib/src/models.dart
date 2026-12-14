@@ -51,6 +51,16 @@ enum ExamCategory {
       values.firstWhere((c) => c.id == raw, orElse: () => ExamCategory.other);
 }
 
+/// Question difficulty. Older questions without a tag count as [medium].
+enum Difficulty {
+  easy,
+  medium,
+  hard;
+
+  static Difficulty parse(Object? raw) =>
+      values.firstWhere((d) => d.name == raw, orElse: () => Difficulty.medium);
+}
+
 /// Ids are used in Firestore paths and URLs.
 final _idPattern = RegExp(r'^[a-z0-9][a-z0-9_-]{0,63}$');
 bool isValidId(String id) => _idPattern.hasMatch(id);
@@ -137,6 +147,7 @@ class SetSummary {
     required this.title,
     required this.questionCount,
     required this.premium,
+    this.level,
   });
 
   factory SetSummary.fromMap(Map<String, Object?> m, String ctx) => SetSummary(
@@ -144,6 +155,7 @@ class SetSummary {
     title: LocalizedText.parse(m['title'], '$ctx.title'),
     questionCount: _int(m, 'questionCount', ctx),
     premium: m['premium'] == true,
+    level: m['level'] is String ? Difficulty.parse(m['level']) : null,
   );
 
   final String id;
@@ -151,11 +163,19 @@ class SetSummary {
   final int questionCount;
   final bool premium;
 
+  /// Main difficulty of the set; null for older, untagged sets.
+  final Difficulty? level;
+
+  /// Language from the id pattern `exam--topic--<lang>-<n>`, if any.
+  String? get language =>
+      RegExp(r'--([a-z]{2,3})-\d+$').firstMatch(id)?.group(1);
+
   Map<String, Object?> toMap() => {
     'id': id,
     'title': title.toMap(),
     'questionCount': questionCount,
     'premium': premium,
+    if (level != null) 'level': level!.name,
   };
 }
 
@@ -257,6 +277,7 @@ class Question {
     required this.options,
     required this.correctIndex,
     this.explanation = '',
+    this.difficulty = Difficulty.medium,
   });
 
   factory Question.fromMap(Map<String, Object?> m, String ctx) {
@@ -287,6 +308,7 @@ class Question {
       options: options,
       correctIndex: correct,
       explanation: explanation is String ? explanation.trim() : '',
+      difficulty: Difficulty.parse(m['difficulty']),
     );
   }
 
@@ -295,6 +317,7 @@ class Question {
   final List<String> options;
   final int correctIndex;
   final String explanation;
+  final Difficulty difficulty;
 
   Map<String, Object?> toMap() => {
     'id': id,
@@ -302,6 +325,7 @@ class Question {
     'options': options,
     'correctIndex': correctIndex,
     if (explanation.isNotEmpty) 'explanation': explanation,
+    'difficulty': difficulty.name,
   };
 }
 
@@ -354,6 +378,28 @@ class QuestionSet {
   final bool premium;
   final bool published;
   final List<Question> questions;
+
+  /// Same set with questions ordered easy -> medium -> hard (stable).
+  QuestionSet easyToHard() {
+    final sorted = [...questions];
+    final pos = {for (var i = 0; i < questions.length; i++) questions[i]: i};
+    sorted.sort((a, b) {
+      final c = a.difficulty.index.compareTo(b.difficulty.index);
+      return c != 0 ? c : pos[a]!.compareTo(pos[b]!);
+    });
+    return QuestionSet(
+      id: id,
+      examId: examId,
+      subjectId: subjectId,
+      topicId: topicId,
+      title: title,
+      language: language,
+      version: version,
+      premium: premium,
+      published: published,
+      questions: sorted,
+    );
+  }
 
   SetSummary get summary => SetSummary(
     id: id,

@@ -55,6 +55,12 @@ service cloud.firestore {
       allow write: if isAdmin();
     }
 
+    // ---- Exam guide per exam (eligibility, pattern, mock blueprint).
+    match /examGuides/{examId} {
+      allow read: if isAdmin() || (signedIn() && resource.data.published == true);
+      allow write: if isAdmin();
+    }
+
     // ---- Parental consent for minors (DPDP Act). Client may only record a
     // self-declaration; verification is done server-side (Cloud Function, later).
     match /consents/{uid} {
@@ -89,7 +95,7 @@ service cloud.firestore {
     }
 
     // ---- Practice attempts: append-only history, scored on device.
-    // (Mock tests are graded server-side in M9b and use a different path.)
+    // (Mock tests: users/{uid}/mockAttempts below.)
     match /users/{uid}/attempts/{attemptId} {
       allow read: if isOwner(uid);
       allow create: if isOwner(uid) && validAttempt(request.resource.data);
@@ -101,6 +107,52 @@ service cloud.firestore {
       allow read: if isOwner(uid);
       allow create, update: if isOwner(uid) && validProgress(request.resource.data, progressId);
       allow delete: if false;
+    }
+
+    // ---- Mock tests, graded on device (Spark plan: no Cloud Functions).
+    // Append-only history; the score is the student's own record.
+    match /users/{uid}/mockAttempts/{attemptId} {
+      allow read: if isOwner(uid);
+      allow create: if isOwner(uid) && validMockAttempt(request.resource.data);
+      allow update, delete: if false;
+    }
+
+    // ---- Question ids already served in mocks, per exam ("setId#qid"),
+    // so new mocks avoid repeats. The owner may reset it.
+    match /users/{uid}/seenQuestions/{examId} {
+      allow read, delete: if isOwner(uid);
+      allow create, update: if isOwner(uid)
+        && request.resource.data.keys().hasOnly(['ids', 'updatedAt'])
+        && request.resource.data.ids is list
+        && request.resource.data.ids.size() <= 15000
+        && request.resource.data.updatedAt == request.time;
+    }
+
+    function validMockAttempt(d) {
+      return d.keys().hasOnly(['examId', 'title', 'language', 'questionKeys', 'answers',
+                               'correct', 'wrong', 'skipped', 'score', 'maxScore', 'sections',
+                               'durationSeconds', 'timeTakenSeconds', 'autoSubmitted',
+                               'startedAt', 'finishedAt'])
+        && d.keys().hasAll(['examId', 'title', 'questionKeys', 'answers', 'correct', 'wrong',
+                            'skipped', 'score', 'maxScore', 'startedAt', 'finishedAt'])
+        && shortString(d.examId, 128) && shortString(d.title, 200)
+        && (!('language' in d) || shortString(d.language, 3))
+        && d.questionKeys is list && d.answers is list
+        && d.answers.size() >= 1 && d.answers.size() <= 300
+        && d.questionKeys.size() == d.answers.size()
+        && d.correct is int && d.wrong is int && d.skipped is int
+        && d.correct >= 0 && d.wrong >= 0 && d.skipped >= 0
+        && d.correct + d.wrong + d.skipped == d.answers.size()
+        && d.score is number && d.maxScore is number
+        && d.score <= d.maxScore && d.maxScore <= 1000
+        && (!('sections' in d) || (d.sections is list && d.sections.size() <= 10))
+        && (!('durationSeconds' in d) || (d.durationSeconds is int
+                                          && d.durationSeconds > 0 && d.durationSeconds <= 18000))
+        && (!('timeTakenSeconds' in d) || (d.timeTakenSeconds is int
+                                            && d.timeTakenSeconds >= 0))
+        && (!('autoSubmitted' in d) || d.autoSubmitted is bool)
+        && d.startedAt is timestamp && d.startedAt <= request.time
+        && d.finishedAt == request.time;
     }
 
     function isoDateString(v) {

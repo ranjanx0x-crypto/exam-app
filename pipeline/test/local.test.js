@@ -66,7 +66,7 @@ describe('local import (Claude Code path)', () => {
       language: 'or',
       questions: [q('ପ୍ରଶ୍ନ ୧?'), q('ପ୍ରଶ୍ନ ୨?'), q('bad', { correct_index: 9 }), q('ପ୍ରଶ୍ନ ୧?')],
     }, meta);
-    assert.match(out, /--or-1: 2 published, 2 dropped/);
+    assert.match(out, /--or-1 \(medium\): 2 published, 2 dropped/);
 
     s = await status(store, cfg, 5);
     const orSlot = s.slots.find((x) => x.language === 'or');
@@ -196,5 +196,93 @@ describe('notes import', () => {
     assert.match(requests[0].body.writes[0].update.name, /documents\/notes\/a--b--c$/);
     assert.deepEqual(await store.listNoteIds(), ['a--b--c']);
     assert.match(requests[1].url, /mask\.fieldPaths=examId/);
+  });
+});
+
+describe('difficulty and exam guide', () => {
+  async function seeded() {
+    const store = new MemoryStore();
+    await importOne(store, cfg, { kind: 'exams', category: 'odisha_state', exams: [{ name_en: 'OSSC CGL', description_en: 'd' }] }, meta);
+    await importOne(store, cfg, {
+      kind: 'syllabus',
+      examId: 'ossc-cgl',
+      subjects: [
+        { name_en: 'Maths', topics: [{ name_en: 'Percentage' }] },
+        { name_en: 'GK', topics: [{ name_en: 'History' }] },
+      ],
+    }, meta);
+    return store;
+  }
+  const guide = (over = {}) => ({
+    kind: 'guide',
+    examId: 'ossc-cgl',
+    officialSourceFound: true,
+    sources: ['https://www.ossc.gov.in/'],
+    overview_en: 'Group B posts',
+    overview_or: 'ଗ୍ରୁପ ବି',
+    eligibility: [{ label_en: 'Age', label_or: 'ବୟସ', value_en: '21-38', value_or: '୨୧-୩୮' }],
+    stages: [{ name_en: 'Prelims', detail_en: 'Screening', name_or: 'ପ୍ରାରମ୍ଭିକ', detail_or: 'ଛଟେଇ' }],
+    papers: [{ name_en: 'Prelims', duration_minutes: 150, total_marks: 200, negative_en: '0.25 per wrong',
+      sections: [{ name_en: 'GS', questions: 100, marks: 200 }] }],
+    focus: [{ subjectId: 'maths', note_en: 'Arithmetic' }],
+    mock: { name_en: 'Prelims mock', duration_minutes: 150, marks_per_question: 2, negative_mark: 0.5,
+      difficulty: { easy: 20, medium: 40, hard: 40 },
+      sections: [{ name_en: 'Maths', questions: 50, subjectIds: ['maths'] }, { name_en: 'GK', questions: 50, subjectIds: ['gk'] }] },
+    ...over,
+  });
+
+  test('question difficulty is stored; set level is the most common', async () => {
+    const store = await seeded();
+    const out = await importOne(store, cfg, {
+      kind: 'set', examId: 'ossc-cgl', subjectId: 'maths', topicId: 'percentage', language: 'en', difficulty: 'hard',
+      questions: [q('one?'), q('two?'), q('three?', { difficulty: 'easy' })],
+    }, meta);
+    assert.match(out, /\(hard\): 3 published/);
+    const set = store.sets.get('ossc-cgl--percentage--en-1');
+    assert.deepEqual(set.questions.map((x) => x.difficulty), ['hard', 'hard', 'easy']);
+    assert.equal(set.level, 'hard');
+    assert.match(set.title.en, /\(Hard\)$/);
+    const [maths] = await store.listSubjects('ossc-cgl');
+    assert.equal(maths.topics[0].sets[0].level, 'hard');
+    await assert.rejects(importOne(store, cfg, {
+      kind: 'set', examId: 'ossc-cgl', subjectId: 'maths', topicId: 'percentage', language: 'en', difficulty: 'insane', questions: [q('x?'), q('y?')],
+    }, meta), /bad difficulty/);
+  });
+
+  test('U+FFFD questions are dropped', async () => {
+    const store = await seeded();
+    const out = await importOne(store, cfg, {
+      kind: 'set', examId: 'ossc-cgl', subjectId: 'maths', topicId: 'percentage', language: 'or',
+      questions: [q('ଭଲ?'), q('ଭଲ ୨?'), q('ଭ�ଲ?')],
+    }, meta);
+    assert.match(out, /2 published, 1 dropped/);
+  });
+
+  test('guide import, status lists missing guides and bank size', async () => {
+    const store = await seeded();
+    let s = await status(store, cfg, 1);
+    assert.deepEqual(s.guidesNeeded.map((g) => g.examId), ['ossc-cgl']);
+    assert.equal(s.bank[0].questions, 0);
+    assert.match(await importOne(store, cfg, guide(), meta), /guide ossc-cgl: mock of 100 questions/);
+    const g = store.guides.get('ossc-cgl');
+    assert.equal(g.published, true);
+    assert.equal(g.mock.negativeMark, 0.5);
+    assert.deepEqual(g.mock.sections[1].subjectIds, ['gk']);
+    assert.equal(g.eligibility[0].value.or, '୨୧-୩୮');
+    s = await status(store, cfg, 1);
+    assert.deepEqual(s.guidesNeeded, []);
+  });
+
+  test('guide rejects unknown subjects, bad numbers, broken text', async () => {
+    const store = await seeded();
+    const bad = guide();
+    bad.mock.sections[0].subjectIds = ['nope'];
+    await assert.rejects(importOne(store, cfg, bad, meta), /unknown subject nope/);
+    await assert.rejects(importOne(store, cfg, guide({ focus: [{ subjectId: 'x', note_en: 'n' }] }), meta), /unknown subject x/);
+    const long = guide();
+    long.mock.duration_minutes = 0;
+    await assert.rejects(importOne(store, cfg, long, meta), /duration_minutes/);
+    await assert.rejects(importOne(store, cfg, guide({ overview_en: 'a�' }), meta), /U\+FFFD/);
+    await assert.rejects(importOne(store, cfg, guide({ examId: 'none' }), meta), /unknown exam/);
   });
 });

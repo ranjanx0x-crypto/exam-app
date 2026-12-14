@@ -4,6 +4,7 @@ import 'package:exam_app/src/core/settings/settings_repository.dart';
 import 'package:exam_app/src/features/auth/auth_providers.dart';
 import 'package:exam_app/src/features/auth/data/auth_repository.dart';
 import 'package:exam_app/src/features/content/content_providers.dart';
+import 'package:exam_app/src/features/mock/mock_providers.dart';
 import 'package:exam_app/src/features/study/study_providers.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -22,6 +23,7 @@ Future<(FakeAuthRepository, FakeUserProfileRepository)> pumpApp(
   Map<String, Object> prefsValues = const {},
   bool languageChosen = true,
   FakeStudyRepository? study,
+  FakeMockRepository? mocks,
   DateTime? now,
 }) async {
   SharedPreferences.setMockInitialValues({
@@ -49,6 +51,7 @@ Future<(FakeAuthRepository, FakeUserProfileRepository)> pumpApp(
         studyRepositoryProvider.overrideWithValue(
           study ?? FakeStudyRepository(profiles: profiles),
         ),
+        mockRepositoryProvider.overrideWithValue(mocks ?? FakeMockRepository()),
         clockProvider.overrideWithValue(() => now ?? DateTime(2026, 12, 14)),
       ],
       child: const ExamApp(),

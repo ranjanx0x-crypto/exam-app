@@ -607,4 +607,199 @@ class AppLocalizationsOr extends AppLocalizations {
 
   @override
   String get dailyPracticeTitle => 'ଦୈନିକ ଅଭ୍ୟାସ';
+
+  @override
+  String get guideTitle => 'ପରୀକ୍ଷା ଗାଇଡ୍';
+
+  @override
+  String get guideOverview => 'ପରୀକ୍ଷା ବିଷୟରେ';
+
+  @override
+  String get guideEligibility => 'ଯୋଗ୍ୟତା';
+
+  @override
+  String get guideStages => 'ଚୟନ ପ୍ରକ୍ରିୟା';
+
+  @override
+  String get guidePattern => 'ପରୀକ୍ଷା ଢାଞ୍ଚା';
+
+  @override
+  String get guideSyllabus => 'ସମ୍ପୂର୍ଣ୍ଣ ପାଠ୍ୟକ୍ରମ';
+
+  @override
+  String get guideMissing =>
+      'ଏହି ପରୀକ୍ଷାର ଗାଇଡ୍ ପ୍ରସ୍ତୁତ ହେଉଛି। ତଳେ ଥିବା ପାଠ୍ୟକ୍ରମ ପଢ଼ିପାରିବେ।';
+
+  @override
+  String get guideUnofficial =>
+      'ସାର୍ବଜନୀନ ତଥ୍ୟରୁ ସଂକଳିତ। ସର୍ବଦା ସର୍ବଶେଷ ସରକାରୀ ବିଜ୍ଞପ୍ତି ଦେଖନ୍ତୁ।';
+
+  @override
+  String get guideOfficial =>
+      'ସରକାରୀ ବିଜ୍ଞପ୍ତି ଅନୁଯାୟୀ। ଆବେଦନ ପୂର୍ବରୁ ସର୍ବଶେଷ ବିଜ୍ଞପ୍ତି ଦେଖନ୍ତୁ।';
+
+  @override
+  String get guideSources => 'ଉତ୍ସ';
+
+  @override
+  String get startPreparation => 'ପ୍ରସ୍ତୁତି ଆରମ୍ଭ କରନ୍ତୁ';
+
+  @override
+  String paperSummary(int questions, int marks, int minutes) {
+    return '$questions ପ୍ରଶ୍ନ · $marks ମାର୍କ · $minutes ମିନିଟ୍';
+  }
+
+  @override
+  String get pathTitle => 'ପ୍ରସ୍ତୁତି ପଥ';
+
+  @override
+  String pathSeries(int n) {
+    return 'ସିରିଜ୍ $n';
+  }
+
+  @override
+  String pathProgress(int done, int total) {
+    return '$totalଟି ମଧ୍ୟରୁ $doneଟି ବିଷୟ ସମ୍ପୂର୍ଣ୍ଣ';
+  }
+
+  @override
+  String get pathNotes => 'ନୋଟ୍ସ';
+
+  @override
+  String get pathPractice => 'ଅଭ୍ୟାସ';
+
+  @override
+  String get pathNext => 'ପରବର୍ତ୍ତୀ';
+
+  @override
+  String get pathHow =>
+      'ପ୍ରତି ବିଷୟ: ପ୍ରଥମେ ନୋଟ୍ସ ପଢ଼ନ୍ତୁ, ତା\'ପରେ ସହଜରୁ କଠିନ ଅଭ୍ୟାସ କରନ୍ତୁ। ପ୍ରତି ସିରିଜ୍ ପରେ ଏକ ପୂର୍ଣ୍ଣ ମକ୍ ଦିଅନ୍ତୁ।';
+
+  @override
+  String get mockTitle => 'ମକ୍ ଟେଷ୍ଟ';
+
+  @override
+  String get mockStart => 'ମକ୍ ଟେଷ୍ଟ ଆରମ୍ଭ କରନ୍ତୁ';
+
+  @override
+  String mockNegative(String mark) {
+    return 'ନେଗେଟିଭ୍ ମାର୍କିଂ: ପ୍ରତି ଭୁଲ ଉତ୍ତରରେ −$mark';
+  }
+
+  @override
+  String get mockNoNegative => 'ନେଗେଟିଭ୍ ମାର୍କିଂ ନାହିଁ';
+
+  @override
+  String mockMarksEach(String marks) {
+    return 'ପ୍ରତି ପ୍ରଶ୍ନ $marks ମାର୍କ';
+  }
+
+  @override
+  String mockShort(int have, int need) {
+    return 'ପ୍ରଶ୍ନ ଭଣ୍ଡାର ଏବେ ବଢ଼ୁଛି: ଏହି ମକ୍‌ରେ ପ୍ରକୃତ $needଟି ମଧ୍ୟରୁ $haveଟି ପ୍ରଶ୍ନ ଅଛି, ସମୟ ମଧ୍ୟ ସେହି ଅନୁସାରେ କମ୍।';
+  }
+
+  @override
+  String mockRepeats(int n) {
+    return '$nଟି ପ୍ରଶ୍ନ ଆପଣଙ୍କ ପୂର୍ବ ମକ୍‌ରୁ ପୁନରାବୃତ୍ତି (ବାକି ସବୁ ପ୍ରଶ୍ନ ଆପଣ ଦେଖିସାରିଛନ୍ତି)।';
+  }
+
+  @override
+  String mockFresh(int n) {
+    return 'ଆପଣ ଦେଖିନଥିବା $nଟି ପ୍ରଶ୍ନ';
+  }
+
+  @override
+  String get mockUnavailable => 'ଏହି ପରୀକ୍ଷାର ମକ୍ ଟେଷ୍ଟ ଶୀଘ୍ର ଆସୁଛି।';
+
+  @override
+  String get mockEmpty => 'ମକ୍ ପାଇଁ ଭଣ୍ଡାରରେ ଏବେ ଯଥେଷ୍ଟ ପ୍ରଶ୍ନ ନାହିଁ।';
+
+  @override
+  String get mockRules =>
+      'ସମୟ ଏବେଠାରୁ ଆରମ୍ଭ ହେବ, ସମୟ ସରିଲେ ଟେଷ୍ଟ ନିଜେ ଦାଖଲ ହେବ। ଦାଖଲ ପୂର୍ବରୁ ଉତ୍ତର ବଦଳାଇ ପାରିବେ ଓ ପୁନର୍ବିଚାର ପାଇଁ ଚିହ୍ନିତ କରିପାରିବେ।';
+
+  @override
+  String get mockSubmit => 'ଦାଖଲ କରନ୍ତୁ';
+
+  @override
+  String get mockSubmitTitle => 'ଟେଷ୍ଟ ଦାଖଲ କରିବେ?';
+
+  @override
+  String mockSubmitBody(int answered, int total, int marked) {
+    return '$totalଟି ମଧ୍ୟରୁ $answeredଟି ଉତ୍ତର ଦିଆଯାଇଛି। ପୁନର୍ବିଚାର ପାଇଁ ଚିହ୍ନିତ: $marked।';
+  }
+
+  @override
+  String get mockMark => 'ପୁନର୍ବିଚାର ପାଇଁ ଚିହ୍ନିତ';
+
+  @override
+  String get mockUnmark => 'ଚିହ୍ନ ହଟାନ୍ତୁ';
+
+  @override
+  String get mockClear => 'ସଫା କରନ୍ତୁ';
+
+  @override
+  String get mockPalette => 'ପ୍ରଶ୍ନ ତାଲିକା';
+
+  @override
+  String get mockTimeUp => 'ସମୟ ସରିଗଲା। ଆପଣଙ୍କ ଟେଷ୍ଟ ଦାଖଲ ହେଲା।';
+
+  @override
+  String mockScore(String score, String max) {
+    return '$score / $max';
+  }
+
+  @override
+  String get mockAnalysis => 'ବିଭାଗ ବିଶ୍ଳେଷଣ';
+
+  @override
+  String mockAccuracy(int pct) {
+    return 'ସଠିକତା $pct%';
+  }
+
+  @override
+  String mockTimeTaken(String time) {
+    return 'ନିଆଯାଇଥିବା ସମୟ: $time';
+  }
+
+  @override
+  String get mockHistory => 'ଆପଣଙ୍କ ପୂର୍ବ ମକ୍';
+
+  @override
+  String get mockLeaveBody => 'ଏବେ ଛାଡ଼ିଲେ ସ୍କୋର ସେଭ୍ ନହୋଇ ଟେଷ୍ଟ ଶେଷ ହେବ।';
+
+  @override
+  String mockSectionOf(int n, String name) {
+    return 'ବିଭାଗ $n: $name';
+  }
+
+  @override
+  String get palAnswered => 'ଉତ୍ତର ଦିଆଯାଇଛି';
+
+  @override
+  String get palNotAnswered => 'ଉତ୍ତର ଦିଆଯାଇନି';
+
+  @override
+  String get palNotVisited => 'ଦେଖାଯାଇନି';
+
+  @override
+  String get palMarked => 'ପୁନର୍ବିଚାର ପାଇଁ ଚିହ୍ନିତ';
+
+  @override
+  String get timedMode => 'ସମୟ ସୀମା ମୋଡ୍';
+
+  @override
+  String timedOn(int minutes) {
+    return 'ଟାଇମର୍: ଏହି ସେଟ୍ ପାଇଁ $minutes ମିନିଟ୍';
+  }
+
+  @override
+  String get levelEasy => 'ସହଜ';
+
+  @override
+  String get levelMedium => 'ମଧ୍ୟମ';
+
+  @override
+  String get levelHard => 'କଠିନ';
 }

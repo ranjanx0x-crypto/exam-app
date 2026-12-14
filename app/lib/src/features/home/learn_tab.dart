@@ -69,6 +69,30 @@ class _LearnTabState extends ConsumerState<LearnTab> {
         if (goal == null)
           const NoGoal()
         else ...[
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 10, 16, 0),
+            child: Row(
+              children: [
+                Expanded(
+                  child: OutlinedButton.icon(
+                    key: const Key('learn.guide'),
+                    onPressed: () => context.push(AppRoutes.guide(goal)),
+                    icon: const Icon(Icons.map_rounded),
+                    label: Text(l10n.guideTitle),
+                  ),
+                ),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: FilledButton.icon(
+                    key: const Key('learn.path'),
+                    onPressed: () => context.push(AppRoutes.path(goal)),
+                    icon: const Icon(Icons.route_rounded),
+                    label: Text(l10n.pathTitle),
+                  ),
+                ),
+              ],
+            ),
+          ),
           if (list.length > 1)
             SizedBox(
               height: 56,

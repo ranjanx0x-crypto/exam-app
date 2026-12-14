@@ -1144,6 +1144,330 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Daily practice'**
   String get dailyPracticeTitle;
+
+  /// No description provided for @guideTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Exam guide'**
+  String get guideTitle;
+
+  /// No description provided for @guideOverview.
+  ///
+  /// In en, this message translates to:
+  /// **'About the exam'**
+  String get guideOverview;
+
+  /// No description provided for @guideEligibility.
+  ///
+  /// In en, this message translates to:
+  /// **'Eligibility'**
+  String get guideEligibility;
+
+  /// No description provided for @guideStages.
+  ///
+  /// In en, this message translates to:
+  /// **'Selection process'**
+  String get guideStages;
+
+  /// No description provided for @guidePattern.
+  ///
+  /// In en, this message translates to:
+  /// **'Exam pattern'**
+  String get guidePattern;
+
+  /// No description provided for @guideSyllabus.
+  ///
+  /// In en, this message translates to:
+  /// **'Full syllabus'**
+  String get guideSyllabus;
+
+  /// No description provided for @guideMissing.
+  ///
+  /// In en, this message translates to:
+  /// **'The guide for this exam is being prepared. You can still study the syllabus below.'**
+  String get guideMissing;
+
+  /// No description provided for @guideUnofficial.
+  ///
+  /// In en, this message translates to:
+  /// **'Compiled from public information. Always check the latest official notification.'**
+  String get guideUnofficial;
+
+  /// No description provided for @guideOfficial.
+  ///
+  /// In en, this message translates to:
+  /// **'Based on the official notification. Check the latest one before you apply.'**
+  String get guideOfficial;
+
+  /// No description provided for @guideSources.
+  ///
+  /// In en, this message translates to:
+  /// **'Sources'**
+  String get guideSources;
+
+  /// No description provided for @startPreparation.
+  ///
+  /// In en, this message translates to:
+  /// **'Start preparation'**
+  String get startPreparation;
+
+  /// No description provided for @paperSummary.
+  ///
+  /// In en, this message translates to:
+  /// **'{questions} questions · {marks} marks · {minutes} min'**
+  String paperSummary(int questions, int marks, int minutes);
+
+  /// No description provided for @pathTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Preparation path'**
+  String get pathTitle;
+
+  /// No description provided for @pathSeries.
+  ///
+  /// In en, this message translates to:
+  /// **'Series {n}'**
+  String pathSeries(int n);
+
+  /// No description provided for @pathProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'{done} of {total} topics done'**
+  String pathProgress(int done, int total);
+
+  /// No description provided for @pathNotes.
+  ///
+  /// In en, this message translates to:
+  /// **'Notes'**
+  String get pathNotes;
+
+  /// No description provided for @pathPractice.
+  ///
+  /// In en, this message translates to:
+  /// **'Practice'**
+  String get pathPractice;
+
+  /// No description provided for @pathNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Next up'**
+  String get pathNext;
+
+  /// No description provided for @pathHow.
+  ///
+  /// In en, this message translates to:
+  /// **'Each topic: read the notes, then practise from easy to hard. Take a full mock after each series.'**
+  String get pathHow;
+
+  /// No description provided for @mockTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Mock tests'**
+  String get mockTitle;
+
+  /// No description provided for @mockStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Start mock test'**
+  String get mockStart;
+
+  /// No description provided for @mockNegative.
+  ///
+  /// In en, this message translates to:
+  /// **'Negative marking: −{mark} per wrong answer'**
+  String mockNegative(String mark);
+
+  /// No description provided for @mockNoNegative.
+  ///
+  /// In en, this message translates to:
+  /// **'No negative marking'**
+  String get mockNoNegative;
+
+  /// No description provided for @mockMarksEach.
+  ///
+  /// In en, this message translates to:
+  /// **'{marks} marks per question'**
+  String mockMarksEach(String marks);
+
+  /// No description provided for @mockShort.
+  ///
+  /// In en, this message translates to:
+  /// **'The question bank is still growing: this mock has {have} of the real {need} questions, and the time is cut to match.'**
+  String mockShort(int have, int need);
+
+  /// No description provided for @mockRepeats.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} questions repeat from your earlier mocks (you have seen every other question).'**
+  String mockRepeats(int n);
+
+  /// No description provided for @mockFresh.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} questions you have not seen before'**
+  String mockFresh(int n);
+
+  /// No description provided for @mockUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Mock tests for this exam are coming soon.'**
+  String get mockUnavailable;
+
+  /// No description provided for @mockEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Not enough questions in the bank yet for a mock.'**
+  String get mockEmpty;
+
+  /// No description provided for @mockRules.
+  ///
+  /// In en, this message translates to:
+  /// **'The timer starts now and the test submits itself when time is up. You can change answers and mark questions for review until you submit.'**
+  String get mockRules;
+
+  /// No description provided for @mockSubmit.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit'**
+  String get mockSubmit;
+
+  /// No description provided for @mockSubmitTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit the test?'**
+  String get mockSubmitTitle;
+
+  /// No description provided for @mockSubmitBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Answered {answered} of {total}. Marked for review: {marked}.'**
+  String mockSubmitBody(int answered, int total, int marked);
+
+  /// No description provided for @mockMark.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark for review'**
+  String get mockMark;
+
+  /// No description provided for @mockUnmark.
+  ///
+  /// In en, this message translates to:
+  /// **'Unmark'**
+  String get mockUnmark;
+
+  /// No description provided for @mockClear.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear'**
+  String get mockClear;
+
+  /// No description provided for @mockPalette.
+  ///
+  /// In en, this message translates to:
+  /// **'Question palette'**
+  String get mockPalette;
+
+  /// No description provided for @mockTimeUp.
+  ///
+  /// In en, this message translates to:
+  /// **'Time is up. Your test was submitted.'**
+  String get mockTimeUp;
+
+  /// No description provided for @mockScore.
+  ///
+  /// In en, this message translates to:
+  /// **'{score} / {max}'**
+  String mockScore(String score, String max);
+
+  /// No description provided for @mockAnalysis.
+  ///
+  /// In en, this message translates to:
+  /// **'Section analysis'**
+  String get mockAnalysis;
+
+  /// No description provided for @mockAccuracy.
+  ///
+  /// In en, this message translates to:
+  /// **'Accuracy {pct}%'**
+  String mockAccuracy(int pct);
+
+  /// No description provided for @mockTimeTaken.
+  ///
+  /// In en, this message translates to:
+  /// **'Time taken: {time}'**
+  String mockTimeTaken(String time);
+
+  /// No description provided for @mockHistory.
+  ///
+  /// In en, this message translates to:
+  /// **'Your past mocks'**
+  String get mockHistory;
+
+  /// No description provided for @mockLeaveBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Leaving now ends the test without saving a score.'**
+  String get mockLeaveBody;
+
+  /// No description provided for @mockSectionOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Section {n}: {name}'**
+  String mockSectionOf(int n, String name);
+
+  /// No description provided for @palAnswered.
+  ///
+  /// In en, this message translates to:
+  /// **'Answered'**
+  String get palAnswered;
+
+  /// No description provided for @palNotAnswered.
+  ///
+  /// In en, this message translates to:
+  /// **'Not answered'**
+  String get palNotAnswered;
+
+  /// No description provided for @palNotVisited.
+  ///
+  /// In en, this message translates to:
+  /// **'Not visited'**
+  String get palNotVisited;
+
+  /// No description provided for @palMarked.
+  ///
+  /// In en, this message translates to:
+  /// **'Marked for review'**
+  String get palMarked;
+
+  /// No description provided for @timedMode.
+  ///
+  /// In en, this message translates to:
+  /// **'Timed mode'**
+  String get timedMode;
+
+  /// No description provided for @timedOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Timer: {minutes} min for this set'**
+  String timedOn(int minutes);
+
+  /// No description provided for @levelEasy.
+  ///
+  /// In en, this message translates to:
+  /// **'Easy'**
+  String get levelEasy;
+
+  /// No description provided for @levelMedium.
+  ///
+  /// In en, this message translates to:
+  /// **'Medium'**
+  String get levelMedium;
+
+  /// No description provided for @levelHard.
+  ///
+  /// In en, this message translates to:
+  /// **'Hard'**
+  String get levelHard;
 }
 
 class _AppLocalizationsDelegate

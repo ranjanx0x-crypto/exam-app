@@ -331,5 +331,181 @@
   "updatesSoonTitle": "Official updates are coming soon",
   "updatesSoonBody": "Notifications, exam dates, admit cards and results, only from official websites and always with the source link.",
   "profileTitle": "Profile",
-  "dailyPracticeTitle": "Daily practice"
+  "dailyPracticeTitle": "Daily practice",
+  "guideTitle": "Exam guide",
+  "guideOverview": "About the exam",
+  "guideEligibility": "Eligibility",
+  "guideStages": "Selection process",
+  "guidePattern": "Exam pattern",
+  "guideSyllabus": "Full syllabus",
+  "guideMissing": "The guide for this exam is being prepared. You can still study the syllabus below.",
+  "guideUnofficial": "Compiled from public information. Always check the latest official notification.",
+  "guideOfficial": "Based on the official notification. Check the latest one before you apply.",
+  "guideSources": "Sources",
+  "startPreparation": "Start preparation",
+  "paperSummary": "{questions} questions · {marks} marks · {minutes} min",
+  "@paperSummary": {
+    "placeholders": {
+      "questions": {
+        "type": "int"
+      },
+      "marks": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "pathTitle": "Preparation path",
+  "pathSeries": "Series {n}",
+  "@pathSeries": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "pathProgress": "{done} of {total} topics done",
+  "@pathProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "pathNotes": "Notes",
+  "pathPractice": "Practice",
+  "pathNext": "Next up",
+  "pathHow": "Each topic: read the notes, then practise from easy to hard. Take a full mock after each series.",
+  "mockTitle": "Mock tests",
+  "mockStart": "Start mock test",
+  "mockNegative": "Negative marking: −{mark} per wrong answer",
+  "@mockNegative": {
+    "placeholders": {
+      "mark": {
+        "type": "String"
+      }
+    }
+  },
+  "mockNoNegative": "No negative marking",
+  "mockMarksEach": "{marks} marks per question",
+  "@mockMarksEach": {
+    "placeholders": {
+      "marks": {
+        "type": "String"
+      }
+    }
+  },
+  "mockShort": "The question bank is still growing: this mock has {have} of the real {need} questions, and the time is cut to match.",
+  "@mockShort": {
+    "placeholders": {
+      "have": {
+        "type": "int"
+      },
+      "need": {
+        "type": "int"
+      }
+    }
+  },
+  "mockRepeats": "{n} questions repeat from your earlier mocks (you have seen every other question).",
+  "@mockRepeats": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "mockFresh": "{n} questions you have not seen before",
+  "@mockFresh": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "mockUnavailable": "Mock tests for this exam are coming soon.",
+  "mockEmpty": "Not enough questions in the bank yet for a mock.",
+  "mockRules": "The timer starts now and the test submits itself when time is up. You can change answers and mark questions for review until you submit.",
+  "mockSubmit": "Submit",
+  "mockSubmitTitle": "Submit the test?",
+  "mockSubmitBody": "Answered {answered} of {total}. Marked for review: {marked}.",
+  "@mockSubmitBody": {
+    "placeholders": {
+      "answered": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "marked": {
+        "type": "int"
+      }
+    }
+  },
+  "mockMark": "Mark for review",
+  "mockUnmark": "Unmark",
+  "mockClear": "Clear",
+  "mockPalette": "Question palette",
+  "mockTimeUp": "Time is up. Your test was submitted.",
+  "mockScore": "{score} / {max}",
+  "@mockScore": {
+    "placeholders": {
+      "score": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "mockAnalysis": "Section analysis",
+  "mockAccuracy": "Accuracy {pct}%",
+  "@mockAccuracy": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      }
+    }
+  },
+  "mockTimeTaken": "Time taken: {time}",
+  "@mockTimeTaken": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "mockHistory": "Your past mocks",
+  "mockLeaveBody": "Leaving now ends the test without saving a score.",
+  "mockSectionOf": "Section {n}: {name}",
+  "@mockSectionOf": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "palAnswered": "Answered",
+  "palNotAnswered": "Not answered",
+  "palNotVisited": "Not visited",
+  "palMarked": "Marked for review",
+  "timedMode": "Timed mode",
+  "timedOn": "Timer: {minutes} min for this set",
+  "@timedOn": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "levelEasy": "Easy",
+  "levelMedium": "Medium",
+  "levelHard": "Hard"
 }

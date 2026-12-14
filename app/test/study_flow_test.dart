@@ -26,7 +26,7 @@ final note = StudyNote(
 );
 
 void main() {
-  testWidgets('home: greeting, plan, coming-soon actions', (tester) async {
+  testWidgets('home: greeting, plan, mock action', (tester) async {
     await pumpApp(tester, signedIn: user, content: content());
     expect(find.text('Namaskar, Asha'), findsOneWidget);
     expect(find.byKey(const Key('home.todayPlan')), findsOneWidget);
@@ -35,7 +35,7 @@ void main() {
     await tester.ensureVisible(find.byKey(const Key('home.action.mock')));
     await tester.tap(find.byKey(const Key('home.action.mock')));
     await tester.pumpAndSettle();
-    expect(find.byKey(const Key('comingSoon')), findsOneWidget);
+    expect(find.byKey(const Key('mock.unavailable')), findsOneWidget);
   });
 
   testWidgets('plan topic: notes render, mark read keeps topic open, streak', (

@@ -1,7 +1,7 @@
 // Turns generated content (from the Claude API pipeline OR from Claude Code
 // writing JSON files) into validated Firestore writes. One code path for both,
 // so the same rules apply everywhere.
-import { localized, questionKey, slugify, validateQuestion } from './validate.js';
+import { DIFFICULTIES, localized, questionKey, slugify, validateQuestion } from './validate.js';
 
 export const CATEGORY_ORDER = ['odisha_state', 'central_govt', 'entrance', 'school_board'];
 
@@ -81,7 +81,8 @@ export function setCount(topic, lang) {
  * Questions may use `correct_index` or `correctIndex`; `confident: false` drops one.
  * @returns {Promise<{ id: string, kept: number, dropped: number }>}
  */
-export async function applyQuestionSet(store, { exam, subject, topic, lang, questions }, cfg, meta) {
+export async function applyQuestionSet(store, { exam, subject, topic, lang, questions, difficulty }, cfg, meta) {
+  if (difficulty !== undefined && !DIFFICULTIES.includes(difficulty)) throw new Error(`bad difficulty ${difficulty}`);
   const existing = await store.listSetsForTopic(exam.id, subject.id, topic.id);
   const seen = new Set(existing.flatMap((s) => (s.questions ?? []).map((q) => questionKey(q.text))));
   const kept = [];
@@ -95,6 +96,7 @@ export async function applyQuestionSet(store, { exam, subject, topic, lang, ques
         options: q.options,
         correctIndex: q.correct_index ?? q.correctIndex,
         explanation: q.explanation,
+        difficulty: q.difficulty ?? difficulty,
       });
       const key = questionKey(v.text);
       if (seen.has(key)) throw new Error('duplicate');
@@ -109,9 +111,13 @@ export async function applyQuestionSet(store, { exam, subject, topic, lang, ques
   }
   const n = existing.filter((s) => s.language === lang).length + 1;
   const id = `${exam.id}--${topic.id}--${lang}-${n}`.slice(0, 120);
+  // Set level = most common question difficulty (ties go to the harder one).
+  const counts = DIFFICULTIES.map((d) => kept.filter((q) => q.difficulty === d).length);
+  const level = DIFFICULTIES[counts.lastIndexOf(Math.max(...counts))];
+  const levelName = { easy: ['Easy', 'ସହଜ'], medium: ['Medium', 'ମଧ୍ୟମ'], hard: ['Hard', 'କଠିନ'] }[level];
   const title = {
-    en: `${topic.name.en} · Practice ${n}`,
-    ...(topic.name.or ? { or: `${topic.name.or} · ଅଭ୍ୟାସ ${n}` } : {}),
+    en: `${topic.name.en} · Practice ${n} (${levelName[0]})`,
+    ...(topic.name.or ? { or: `${topic.name.or} · ଅଭ୍ୟାସ ${n} (${levelName[1]})` } : {}),
   };
   await store.publishSet(
     {
@@ -124,12 +130,13 @@ export async function applyQuestionSet(store, { exam, subject, topic, lang, ques
       version: 1,
       premium: false,
       published: true,
+      level,
       questions: kept,
       ...meta,
     },
-    { id, title, questionCount: kept.length, premium: false },
+    { id, title, questionCount: kept.length, premium: false, level },
   );
-  return { id, kept: kept.length, dropped };
+  return { id, kept: kept.length, dropped, level };
 }
 
 /** Next work, fewest-first: what Claude (API or Code) should generate. */
@@ -232,4 +239,124 @@ export async function notesNeeded(store) {
   }
   // Topics that already have practice sets first: the daily plan pairs notes with a test.
   return out.sort((a, b) => Number(b.hasQuestionSets) - Number(a.hasQuestionSets));
+}
+
+const pair = (o, key, ctx, required = true) => {
+  const en = typeof o?.[`${key}_en`] === 'string' ? o[`${key}_en`].trim() : '';
+  const or = typeof o?.[`${key}_or`] === 'string' ? o[`${key}_or`].trim() : '';
+  if (!en) {
+    if (required) throw new Error(`${ctx}.${key}_en required`);
+    return undefined;
+  }
+  if (/\uFFFD/.test(en + or)) throw new Error(`${ctx}.${key} has broken characters (U+FFFD)`);
+  return or ? { en, or } : { en };
+};
+const int = (v, ctx, min, max) => {
+  if (!Number.isInteger(v) || v < min || v > max) throw new Error(`${ctx} must be an integer ${min}..${max}`);
+  return v;
+};
+
+/**
+ * Validates and publishes (or replaces) the exam guide: eligibility, stages,
+ * paper pattern, syllabus focus and the mock-test blueprint.
+ * Mock sections may only draw from subjects in the exam's syllabus.
+ */
+export async function applyGuide(store, exam, doc, meta) {
+  const subjects = await store.listSubjects(exam.id);
+  if (subjects.length === 0) throw new Error(`${exam.id} has no syllabus yet`);
+  const subjectIds = new Set(subjects.map((s) => s.id));
+  const list = (v, ctx) => {
+    if (!Array.isArray(v)) throw new Error(`${ctx} must be a list`);
+    return v;
+  };
+  const eligibility = list(doc.eligibility, 'eligibility').map((f, i) => ({
+    label: pair(f, 'label', `eligibility[${i}]`),
+    value: pair(f, 'value', `eligibility[${i}]`),
+  }));
+  const stages = list(doc.stages, 'stages').map((f, i) => ({
+    name: pair(f, 'name', `stages[${i}]`),
+    detail: pair(f, 'detail', `stages[${i}]`),
+  }));
+  const papers = list(doc.papers, 'papers').map((p, i) => ({
+    name: pair(p, 'name', `papers[${i}]`),
+    durationMinutes: int(p.duration_minutes, `papers[${i}].duration_minutes`, 0, 600),
+    totalMarks: int(p.total_marks, `papers[${i}].total_marks`, 0, 2000),
+    ...(pair(p, 'negative', `papers[${i}]`, false) ? { negative: pair(p, 'negative', `papers[${i}]`) } : {}),
+    ...(pair(p, 'note', `papers[${i}]`, false) ? { note: pair(p, 'note', `papers[${i}]`) } : {}),
+    sections: list(p.sections ?? [], `papers[${i}].sections`).map((s, j) => ({
+      name: pair(s, 'name', `papers[${i}].sections[${j}]`),
+      questions: int(s.questions ?? 0, `papers[${i}].sections[${j}].questions`, 0, 500),
+      marks: int(s.marks ?? 0, `papers[${i}].sections[${j}].marks`, 0, 2000),
+    })),
+  }));
+  const focus = list(doc.focus ?? [], 'focus').map((f, i) => {
+    if (!subjectIds.has(f.subjectId)) throw new Error(`focus[${i}]: unknown subject ${f.subjectId}`);
+    return { subjectId: f.subjectId, note: pair(f, 'note', `focus[${i}]`) };
+  });
+  let mock;
+  if (doc.mock) {
+    const m = doc.mock;
+    const sections = list(m.sections, 'mock.sections').map((s, i) => {
+      const ids = list(s.subjectIds, `mock.sections[${i}].subjectIds`);
+      if (ids.length === 0) throw new Error(`mock.sections[${i}] needs subjectIds`);
+      for (const id of ids) if (!subjectIds.has(id)) throw new Error(`mock.sections[${i}]: unknown subject ${id}`);
+      return { name: pair(s, 'name', `mock.sections[${i}]`), questions: int(s.questions, `mock.sections[${i}].questions`, 1, 300), subjectIds: ids };
+    });
+    if (sections.length === 0 || sections.length > 10) throw new Error('mock needs 1-10 sections');
+    const total = sections.reduce((n, s) => n + s.questions, 0);
+    if (total > 300) throw new Error('mock has more than 300 questions');
+    const num = (v, ctx, fb) => {
+      if (v === undefined) return fb;
+      if (typeof v !== 'number' || v < 0 || v > 10) throw new Error(`${ctx} must be a number 0..10`);
+      return v;
+    };
+    const mix = m.difficulty ?? { easy: 25, medium: 45, hard: 30 };
+    for (const d of DIFFICULTIES) int(mix[d], `mock.difficulty.${d}`, 0, 100);
+    mock = {
+      name: pair(m, 'name', 'mock'),
+      durationMinutes: int(m.duration_minutes, 'mock.duration_minutes', 1, 300),
+      marksPerQuestion: num(m.marks_per_question, 'mock.marks_per_question', 1),
+      negativeMark: num(m.negative_mark, 'mock.negative_mark', 0),
+      difficulty: { easy: mix.easy, medium: mix.medium, hard: mix.hard },
+      sections,
+    };
+  }
+  const overview = pair(doc, 'overview', 'guide', false);
+  const data = {
+    examId: exam.id,
+    ...(overview ? { overview } : {}),
+    eligibility,
+    stages,
+    papers,
+    focus,
+    ...(mock ? { mock } : {}),
+    sources: (doc.sources ?? []).filter((u) => /^https?:\/\//.test(u)).slice(0, 10),
+    officialSourceFound: doc.officialSourceFound === true,
+    published: true,
+    ...meta,
+  };
+  await store.saveGuide(exam.id, data);
+  return { id: exam.id, questions: mock ? mock.sections.reduce((n, s) => n + s.questions, 0) : 0 };
+}
+
+/** Exams with a syllabus but no guide yet, plus bank size per exam by difficulty. */
+export async function guideStatus(store) {
+  const have = new Set(await store.listGuideIds());
+  const out = { guidesNeeded: [], bank: [] };
+  for (const exam of await store.listExams()) {
+    const subjects = await store.listSubjects(exam.id);
+    if (subjects.length === 0) continue;
+    if (!have.has(exam.id)) {
+      out.guidesNeeded.push({
+        examId: exam.id,
+        name: exam.name?.en,
+        subjects: subjects.map((s) => ({ id: s.id, name: s.name?.en, topics: (s.topics ?? []).map((t) => t.id) })),
+      });
+    }
+    const sets = subjects.flatMap((s) => (s.topics ?? []).flatMap((t) => t.sets ?? []));
+    const level = { easy: 0, medium: 0, hard: 0, untagged: 0 };
+    for (const s of sets) level[s.level ?? 'untagged'] += s.questionCount ?? 0;
+    out.bank.push({ examId: exam.id, sets: sets.length, questions: sets.reduce((n, s) => n + (s.questionCount ?? 0), 0), byLevel: level });
+  }
+  return out;
 }

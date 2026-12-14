@@ -53,8 +53,9 @@ class PracticeTab extends ConsumerWidget {
                     icon: Icons.timer_rounded,
                     title: l10n.actionMock,
                     subtitle: l10n.mockSub,
-                    soon: true,
-                    onTap: () => showComingSoon(context, l10n.actionMock),
+                    onTap: goal == null
+                        ? () => context.push(AppRoutes.goals)
+                        : () => context.push(AppRoutes.mock(goal)),
                   ),
                   _ModeCard(
                     id: 'papers',

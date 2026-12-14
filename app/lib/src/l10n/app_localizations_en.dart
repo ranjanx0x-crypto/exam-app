@@ -603,4 +603,200 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get dailyPracticeTitle => 'Daily practice';
+
+  @override
+  String get guideTitle => 'Exam guide';
+
+  @override
+  String get guideOverview => 'About the exam';
+
+  @override
+  String get guideEligibility => 'Eligibility';
+
+  @override
+  String get guideStages => 'Selection process';
+
+  @override
+  String get guidePattern => 'Exam pattern';
+
+  @override
+  String get guideSyllabus => 'Full syllabus';
+
+  @override
+  String get guideMissing =>
+      'The guide for this exam is being prepared. You can still study the syllabus below.';
+
+  @override
+  String get guideUnofficial =>
+      'Compiled from public information. Always check the latest official notification.';
+
+  @override
+  String get guideOfficial =>
+      'Based on the official notification. Check the latest one before you apply.';
+
+  @override
+  String get guideSources => 'Sources';
+
+  @override
+  String get startPreparation => 'Start preparation';
+
+  @override
+  String paperSummary(int questions, int marks, int minutes) {
+    return '$questions questions · $marks marks · $minutes min';
+  }
+
+  @override
+  String get pathTitle => 'Preparation path';
+
+  @override
+  String pathSeries(int n) {
+    return 'Series $n';
+  }
+
+  @override
+  String pathProgress(int done, int total) {
+    return '$done of $total topics done';
+  }
+
+  @override
+  String get pathNotes => 'Notes';
+
+  @override
+  String get pathPractice => 'Practice';
+
+  @override
+  String get pathNext => 'Next up';
+
+  @override
+  String get pathHow =>
+      'Each topic: read the notes, then practise from easy to hard. Take a full mock after each series.';
+
+  @override
+  String get mockTitle => 'Mock tests';
+
+  @override
+  String get mockStart => 'Start mock test';
+
+  @override
+  String mockNegative(String mark) {
+    return 'Negative marking: −$mark per wrong answer';
+  }
+
+  @override
+  String get mockNoNegative => 'No negative marking';
+
+  @override
+  String mockMarksEach(String marks) {
+    return '$marks marks per question';
+  }
+
+  @override
+  String mockShort(int have, int need) {
+    return 'The question bank is still growing: this mock has $have of the real $need questions, and the time is cut to match.';
+  }
+
+  @override
+  String mockRepeats(int n) {
+    return '$n questions repeat from your earlier mocks (you have seen every other question).';
+  }
+
+  @override
+  String mockFresh(int n) {
+    return '$n questions you have not seen before';
+  }
+
+  @override
+  String get mockUnavailable => 'Mock tests for this exam are coming soon.';
+
+  @override
+  String get mockEmpty => 'Not enough questions in the bank yet for a mock.';
+
+  @override
+  String get mockRules =>
+      'The timer starts now and the test submits itself when time is up. You can change answers and mark questions for review until you submit.';
+
+  @override
+  String get mockSubmit => 'Submit';
+
+  @override
+  String get mockSubmitTitle => 'Submit the test?';
+
+  @override
+  String mockSubmitBody(int answered, int total, int marked) {
+    return 'Answered $answered of $total. Marked for review: $marked.';
+  }
+
+  @override
+  String get mockMark => 'Mark for review';
+
+  @override
+  String get mockUnmark => 'Unmark';
+
+  @override
+  String get mockClear => 'Clear';
+
+  @override
+  String get mockPalette => 'Question palette';
+
+  @override
+  String get mockTimeUp => 'Time is up. Your test was submitted.';
+
+  @override
+  String mockScore(String score, String max) {
+    return '$score / $max';
+  }
+
+  @override
+  String get mockAnalysis => 'Section analysis';
+
+  @override
+  String mockAccuracy(int pct) {
+    return 'Accuracy $pct%';
+  }
+
+  @override
+  String mockTimeTaken(String time) {
+    return 'Time taken: $time';
+  }
+
+  @override
+  String get mockHistory => 'Your past mocks';
+
+  @override
+  String get mockLeaveBody =>
+      'Leaving now ends the test without saving a score.';
+
+  @override
+  String mockSectionOf(int n, String name) {
+    return 'Section $n: $name';
+  }
+
+  @override
+  String get palAnswered => 'Answered';
+
+  @override
+  String get palNotAnswered => 'Not answered';
+
+  @override
+  String get palNotVisited => 'Not visited';
+
+  @override
+  String get palMarked => 'Marked for review';
+
+  @override
+  String get timedMode => 'Timed mode';
+
+  @override
+  String timedOn(int minutes) {
+    return 'Timer: $minutes min for this set';
+  }
+
+  @override
+  String get levelEasy => 'Easy';
+
+  @override
+  String get levelMedium => 'Medium';
+
+  @override
+  String get levelHard => 'Hard';
 }

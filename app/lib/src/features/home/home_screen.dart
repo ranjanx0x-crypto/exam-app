@@ -401,11 +401,34 @@ class HomeTab extends ConsumerWidget {
                           icon: Icons.local_fire_department_rounded,
                           label: l10n.actionMock,
                           color: const Color(0xFFE8590C),
-                          onTap: () => showComingSoon(context, l10n.actionMock),
+                          onTap: goal == null
+                              ? () => context.push(AppRoutes.goals)
+                              : () => context.push(AppRoutes.mock(goal)),
                         ),
                       ),
                     ],
                   ),
+                  if (goal != null) ...[
+                    const SizedBox(height: 14),
+                    Card(
+                      color: Brand.goldSoft,
+                      child: ListTile(
+                        key: const Key('home.guide'),
+                        leading: const Icon(
+                          Icons.map_rounded,
+                          color: Brand.onGold,
+                          size: 30,
+                        ),
+                        title: Text(
+                          l10n.guideTitle,
+                          style: const TextStyle(fontWeight: FontWeight.w800),
+                        ),
+                        subtitle: Text(l10n.pathTitle),
+                        trailing: const Icon(Icons.chevron_right_rounded),
+                        onTap: () => context.push(AppRoutes.guide(goal)),
+                      ),
+                    ),
+                  ],
                   const SizedBox(height: 14),
                   Card(
                     key: const Key('home.stats'),

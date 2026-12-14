@@ -45,3 +45,7 @@ final recentAttemptsProvider = StreamProvider<List<Attempt>>((ref) {
   if (uid == null) return Stream.value(const []);
   return ref.watch(attemptRepositoryProvider).watchRecent(uid);
 });
+
+final guideProvider = FutureProvider.family<ExamGuide?, String>(
+  (ref, examId) => ref.watch(contentRepositoryProvider).getGuide(examId),
+);

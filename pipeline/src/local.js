@@ -8,7 +8,7 @@ import { mkdirSync, readdirSync, readFileSync, renameSync } from 'node:fs';
 import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { applyExamList, applyNotes, applyQuestionSet, applySyllabus, nextWork, notesNeeded } from './apply.js';
+import { applyExamList, applyGuide, applyNotes, applyQuestionSet, applySyllabus, guideStatus, nextWork, notesNeeded } from './apply.js';
 import { defaultProjectId, RestStore } from './rest_store.js';
 import { configFromEnv } from './run.js';
 
@@ -46,6 +46,7 @@ export async function status(store, cfg, slotLimit, notesLimit = 4) {
     syllabusNeeded: w.syllabusNeeded,
     slots,
     notesNeeded: (await notesNeeded(store)).slice(0, notesLimit),
+    ...(await guideStatus(store)),
     totalOpenSlots: w.slots.length,
     rules: {
       questionsPerSet: cfg.questionsPerSet,
@@ -85,16 +86,22 @@ export async function importOne(store, cfg, doc, meta) {
       const r = await applyNotes(store, { exam, subject, topic, doc }, cfg, meta);
       return `notes ${r.id}: ${r.minutes} min read`;
     }
+    case 'guide': {
+      const exam = (await store.listExams()).find((e) => e.id === doc.examId);
+      if (!exam) throw new Error(`unknown exam ${doc.examId}`);
+      const r = await applyGuide(store, exam, doc, meta);
+      return `guide ${r.id}: mock of ${r.questions} questions`;
+    }
     case 'set': {
       const { exam, subject, topic } = await findTopic(store, doc);
       if (!cfg.languages.includes(doc.language)) throw new Error(`language ${doc.language} not enabled`);
       const r = await applyQuestionSet(
         store,
-        { exam, subject, topic, lang: doc.language, questions: doc.questions ?? [] },
+        { exam, subject, topic, lang: doc.language, questions: doc.questions ?? [], difficulty: doc.difficulty },
         cfg,
         meta,
       );
-      return `set ${r.id}: ${r.kept} published, ${r.dropped} dropped`;
+      return `set ${r.id} (${r.level}): ${r.kept} published, ${r.dropped} dropped`;
     }
     default:
       throw new Error(`unknown kind "${doc.kind}"`);

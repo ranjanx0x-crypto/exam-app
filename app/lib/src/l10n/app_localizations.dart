@@ -91,10 +91,10 @@ abstract class AppLocalizations {
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[Locale('en')];
 
-  /// Provisional app name until the brand is decided.
+  /// App name (owner decision 2026-12-14).
   ///
   /// In en, this message translates to:
-  /// **'Exam Prep'**
+  /// **'Pariksha Sathi'**
   String get appTitle;
 
   /// No description provided for @homeTitle.

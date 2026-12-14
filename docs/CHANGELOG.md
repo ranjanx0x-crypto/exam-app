@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.1 — 2026-12-14
+- App renamed **Pariksha Sathi** (title + Android label). Owner decisions recorded in `docs/DECISIONS.md`
+  (exam groups, English + Odia, under-18 users, Rs 49/399 premium, Blaze later).
+- Fix: sign-in screen now scrolls on short screens (button could sit below the fold). Tests 43/43, analyze clean.
+
 ## 0.3.0 — 2026-12-14 — Milestones 6-9 (generic content engine)
 
 Built without spec sections 1-13 (owner: "build, tell me what's missing"). No exams or questions are

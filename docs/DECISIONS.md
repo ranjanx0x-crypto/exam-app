@@ -8,8 +8,10 @@
 | 2026-12-14 | Firebase Blaze plan: **later** | Keep building Spark-compatible parts (admin dashboard, Odia UI, age gate). Blocked until Blaze: mock-test server grading, AI pipeline, subscriptions verification, account deletion, phone OTP. |
 | 2026-12-14 | Dev Firebase client config committed (`app/env/firebase.dev.json`) | Prod config stays out of git. |
 
+| 2026-12-14 | App name: **Pariksha Sathi** | App title and Android label updated. Check Play Store / trademark for conflicts before release. |
+| 2026-12-14 | Premium: **Rs 49/month, Rs 399/year** (Play subscriptions) | Configure base plans in Play Console (M12). |
+| 2026-12-14 | Application ID: decide later | Placeholder `com.examprep.exam_app` until M15; changing it then means a new Firebase Android app + SHA registration. |
+
 ## Still open
-- App name and brand.
 - Android application ID (permanent after first Play upload).
-- Premium price and plans (monthly / yearly).
 - Play Console account type (personal vs organisation).

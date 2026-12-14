@@ -38,71 +38,74 @@ class SignInScreen extends ConsumerWidget {
       ),
       body: SafeArea(
         child: Center(
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 420),
-            child: ListView(
-              shrinkWrap: true,
-              padding: const EdgeInsets.all(24),
-              children: [
-                Text(
-                  l10n.appTitle,
-                  textAlign: TextAlign.center,
-                  style: Theme.of(context).textTheme.headlineMedium,
-                ),
-                const SizedBox(height: 8),
-                Text(l10n.signInSubtitle, textAlign: TextAlign.center),
-                const SizedBox(height: 24),
-                if (ref.watch(backendStatusProvider) is! BackendReady) ...[
-                  MaterialBanner(
-                    key: const Key('signIn.offlineBanner'),
-                    content: Text(l10n.offlineBanner),
-                    leading: const Icon(Icons.cloud_off_outlined),
-                    actions: [
-                      TextButton(
-                        onPressed: () => context.push(AppRoutes.backend),
-                        child: Text(l10n.settingsBackend),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: 16),
-                ],
-                const SizedBox(height: 8),
-                FilledButton.icon(
-                  key: const Key('signIn.google'),
-                  onPressed: state.busy
-                      ? null
-                      : () => ref
-                            .read(signInControllerProvider.notifier)
-                            .signInWithGoogle(
-                              languageCode: Localizations.localeOf(context)
-                                  .languageCode,
-                            ),
-                  icon: state.busy
-                      ? const SizedBox.square(
-                          dimension: 18,
-                          child: CircularProgressIndicator(strokeWidth: 2),
-                        )
-                      : const Icon(Icons.login),
-                  label: Text(l10n.signInWithGoogle),
-                ),
-                if (failure != null) ...[
-                  const SizedBox(height: 16),
+          child: SingleChildScrollView(
+            padding: const EdgeInsets.all(24),
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(maxWidth: 420),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
                   Text(
-                    failureText(l10n, failure),
-                    key: const Key('signIn.error'),
+                    l10n.appTitle,
                     textAlign: TextAlign.center,
-                    style: TextStyle(
-                      color: Theme.of(context).colorScheme.error,
-                    ),
+                    style: Theme.of(context).textTheme.headlineMedium,
                   ),
-                  if (failure.detail != null)
-                    SelectableText(
-                      failure.detail!,
-                      textAlign: TextAlign.center,
-                      style: Theme.of(context).textTheme.bodySmall,
+                  const SizedBox(height: 8),
+                  Text(l10n.signInSubtitle, textAlign: TextAlign.center),
+                  const SizedBox(height: 24),
+                  if (ref.watch(backendStatusProvider) is! BackendReady) ...[
+                    MaterialBanner(
+                      key: const Key('signIn.offlineBanner'),
+                      content: Text(l10n.offlineBanner),
+                      leading: const Icon(Icons.cloud_off_outlined),
+                      actions: [
+                        TextButton(
+                          onPressed: () => context.push(AppRoutes.backend),
+                          child: Text(l10n.settingsBackend),
+                        ),
+                      ],
                     ),
+                    const SizedBox(height: 16),
+                  ],
+                  const SizedBox(height: 8),
+                  FilledButton.icon(
+                    key: const Key('signIn.google'),
+                    onPressed: state.busy
+                        ? null
+                        : () => ref
+                              .read(signInControllerProvider.notifier)
+                              .signInWithGoogle(
+                                languageCode: Localizations.localeOf(context)
+                                    .languageCode,
+                              ),
+                    icon: state.busy
+                        ? const SizedBox.square(
+                            dimension: 18,
+                            child: CircularProgressIndicator(strokeWidth: 2),
+                          )
+                        : const Icon(Icons.login),
+                    label: Text(l10n.signInWithGoogle),
+                  ),
+                  if (failure != null) ...[
+                    const SizedBox(height: 16),
+                    Text(
+                      failureText(l10n, failure),
+                      key: const Key('signIn.error'),
+                      textAlign: TextAlign.center,
+                      style: TextStyle(
+                        color: Theme.of(context).colorScheme.error,
+                      ),
+                    ),
+                    if (failure.detail != null)
+                      SelectableText(
+                        failure.detail!,
+                        textAlign: TextAlign.center,
+                        style: Theme.of(context).textTheme.bodySmall,
+                      ),
+                  ],
                 ],
-              ],
+              ),
             ),
           ),
         ),

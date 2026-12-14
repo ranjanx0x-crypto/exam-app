@@ -1,0 +1,29 @@
+{ "kind": "syllabus", "examId": "osssc-combined-recruitment-examination-cre", "officialSourceFound": false, "sources": [],
+  "subjects": [
+    { "name_en": "General English", "name_or": "ସାଧାରଣ ଇଂରାଜୀ", "topics": [
+      { "name_en": "Grammar and Usage", "name_or": "ବ୍ୟାକରଣ ଓ ପ୍ରୟୋଗ" },
+      { "name_en": "Vocabulary", "name_or": "ଶବ୍ଦଭଣ୍ଡାର" },
+      { "name_en": "Reading Comprehension", "name_or": "ପଠନ ବୋଧ" } ] },
+    { "name_en": "Odia Language", "name_or": "ଓଡ଼ିଆ ଭାଷା", "topics": [
+      { "name_en": "Odia Grammar", "name_or": "ଓଡ଼ିଆ ବ୍ୟାକରଣ" },
+      { "name_en": "Odia Literature", "name_or": "ଓଡ଼ିଆ ସାହିତ୍ୟ" } ] },
+    { "name_en": "General Knowledge", "name_or": "ସାଧାରଣ ଜ୍ଞାନ", "topics": [
+      { "name_en": "History of Odisha", "name_or": "ଓଡ଼ିଶାର ଇତିହାସ" },
+      { "name_en": "Geography of Odisha", "name_or": "ଓଡ଼ିଶାର ଭୂଗୋଳ" },
+      { "name_en": "Indian Polity", "name_or": "ଭାରତୀୟ ରାଜନୀତି" },
+      { "name_en": "Indian Economy", "name_or": "ଭାରତୀୟ ଅର୍ଥନୀତି" },
+      { "name_en": "General Science", "name_or": "ସାଧାରଣ ବିଜ୍ଞାନ" } ] },
+    { "name_en": "Arithmetic", "name_or": "ପାଟୀଗଣିତ", "topics": [
+      { "name_en": "Number System", "name_or": "ସଂଖ୍ୟା ପଦ୍ଧତି" },
+      { "name_en": "Ratio and Proportion", "name_or": "ଅନୁପାତ ଓ ସମାନୁପାତ" },
+      { "name_en": "Profit and Loss", "name_or": "ଲାଭ ଓ କ୍ଷତି" },
+      { "name_en": "Simple and Compound Interest", "name_or": "ସରଳ ଓ ଚକ୍ରବୃଦ୍ଧି ସୁଧ" },
+      { "name_en": "Time and Work", "name_or": "ସମୟ ଓ କାର୍ଯ୍ୟ" } ] },
+    { "name_en": "Reasoning", "name_or": "ଯୁକ୍ତି", "topics": [
+      { "name_en": "Series and Analogy", "name_or": "ଶ୍ରେଣୀ ଓ ସାଦୃଶ୍ୟ" },
+      { "name_en": "Coding-Decoding", "name_or": "କୋଡିଂ-ଡିକୋଡିଂ" },
+      { "name_en": "Blood Relations and Directions", "name_or": "ରକ୍ତ ସମ୍ପର୍କ ଓ ଦିଗ" } ] },
+    { "name_en": "Computer Awareness", "name_or": "କମ୍ପ୍ୟୁଟର ସଚେତନତା", "topics": [
+      { "name_en": "Computer Basics", "name_or": "କମ୍ପ୍ୟୁଟର ମୌଳିକ" },
+      { "name_en": "MS Office and Internet", "name_or": "MS Office ଓ ଇଣ୍ଟରନେଟ" } ] }
+  ] }

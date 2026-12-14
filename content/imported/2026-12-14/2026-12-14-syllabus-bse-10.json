@@ -1,0 +1,39 @@
+{ "kind": "syllabus", "examId": "bse-odisha-class-10-hsc-examination", "officialSourceFound": false, "sources": [],
+  "subjects": [
+    { "name_en": "Mathematics (Algebra)", "name_or": "ଗଣିତ (ବୀଜଗଣିତ)", "topics": [
+      { "name_en": "Linear Equations in Two Variables", "name_or": "ଦୁଇ ଅଜ୍ଞାତ ରାଶି ବିଶିଷ୍ଟ ସରଳ ସମୀକରଣ" },
+      { "name_en": "Quadratic Equations", "name_or": "ଦ୍ୱିଘାତ ସମୀକରଣ" },
+      { "name_en": "Arithmetic Progression", "name_or": "ସମାନ୍ତର ପ୍ରଗତି" },
+      { "name_en": "Probability", "name_or": "ସମ୍ଭାବ୍ୟତା" },
+      { "name_en": "Statistics", "name_or": "ପରିସଂଖ୍ୟାନ" } ] },
+    { "name_en": "Mathematics (Geometry)", "name_or": "ଗଣିତ (ଜ୍ୟାମିତି)", "topics": [
+      { "name_en": "Circles and Tangents", "name_or": "ବୃତ୍ତ ଓ ସ୍ପର୍ଶକ" },
+      { "name_en": "Similar Triangles", "name_or": "ସଦୃଶ ତ୍ରିଭୁଜ" },
+      { "name_en": "Trigonometry", "name_or": "ତ୍ରିକୋଣମିତି" },
+      { "name_en": "Mensuration", "name_or": "ପରିମିତି" } ] },
+    { "name_en": "Physical Science", "name_or": "ଭୌତିକ ବିଜ୍ଞାନ", "topics": [
+      { "name_en": "Chemical Reactions and Equations", "name_or": "ରାସାୟନିକ ପ୍ରତିକ୍ରିୟା ଓ ସମୀକରଣ" },
+      { "name_en": "Acids, Bases and Salts", "name_or": "ଅମ୍ଳ, କ୍ଷାରକ ଓ ଲବଣ" },
+      { "name_en": "Metals and Non-metals", "name_or": "ଧାତୁ ଓ ଅଧାତୁ" },
+      { "name_en": "Light: Reflection and Refraction", "name_or": "ଆଲୋକ: ପ୍ରତିଫଳନ ଓ ପ୍ରତିସରଣ" },
+      { "name_en": "Electricity", "name_or": "ବିଦ୍ୟୁତ" } ] },
+    { "name_en": "Life Science", "name_or": "ଜୀବ ବିଜ୍ଞାନ", "topics": [
+      { "name_en": "Life Processes", "name_or": "ଜୈବିକ ପ୍ରକ୍ରିୟା" },
+      { "name_en": "Control and Coordination", "name_or": "ନିୟନ୍ତ୍ରଣ ଓ ସମନ୍ୱୟ" },
+      { "name_en": "Heredity and Evolution", "name_or": "ବଂଶାନୁକ୍ରମ ଓ ବିବର୍ତ୍ତନ" },
+      { "name_en": "Our Environment", "name_or": "ଆମ ପରିବେଶ" } ] },
+    { "name_en": "History and Political Science", "name_or": "ଇତିହାସ ଓ ରାଜନୀତି ବିଜ୍ଞାନ", "topics": [
+      { "name_en": "Indian Freedom Struggle", "name_or": "ଭାରତୀୟ ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ" },
+      { "name_en": "Freedom Movement in Odisha", "name_or": "ଓଡ଼ିଶାରେ ସ୍ୱାଧୀନତା ଆନ୍ଦୋଳନ" },
+      { "name_en": "Indian Constitution and Government", "name_or": "ଭାରତୀୟ ସମ୍ବିଧାନ ଓ ସରକାର" } ] },
+    { "name_en": "Geography and Economics", "name_or": "ଭୂଗୋଳ ଓ ଅର୍ଥନୀତି", "topics": [
+      { "name_en": "Resources and Agriculture", "name_or": "ସମ୍ପଦ ଓ କୃଷି" },
+      { "name_en": "Industries and Transport", "name_or": "ଶିଳ୍ପ ଓ ପରିବହନ" },
+      { "name_en": "Money, Banking and Development", "name_or": "ଅର୍ଥ, ବ୍ୟାଙ୍କିଙ୍ଗ ଓ ବିକାଶ" } ] },
+    { "name_en": "English", "name_or": "ଇଂରାଜୀ", "topics": [
+      { "name_en": "Grammar", "name_or": "ବ୍ୟାକରଣ" },
+      { "name_en": "Writing Skills", "name_or": "ଲିଖନ ଦକ୍ଷତା" } ] },
+    { "name_en": "Odia", "name_or": "ଓଡ଼ିଆ", "topics": [
+      { "name_en": "Odia Grammar", "name_or": "ଓଡ଼ିଆ ବ୍ୟାକରଣ" },
+      { "name_en": "Odia Literature", "name_or": "ଓଡ଼ିଆ ସାହିତ୍ୟ" } ] }
+  ] }

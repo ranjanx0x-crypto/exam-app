@@ -1,0 +1,25 @@
+{ "kind": "syllabus", "examId": "odisha-police-sub-inspector-si-examination", "officialSourceFound": false, "sources": [],
+  "subjects": [
+    { "name_en": "Reasoning and Analytical Ability", "name_or": "ଯୁକ୍ତି ଓ ବିଶ୍ଳେଷଣାତ୍ମକ ଦକ୍ଷତା", "topics": [
+      { "name_en": "Verbal Reasoning", "name_or": "ମୌଖିକ ଯୁକ୍ତି" },
+      { "name_en": "Non-verbal Reasoning", "name_or": "ଅମୌଖିକ ଯୁକ୍ତି" },
+      { "name_en": "Logical Deduction", "name_or": "ତାର୍କିକ ନିଷ୍କର୍ଷ" } ] },
+    { "name_en": "Quantitative Aptitude", "name_or": "ପରିମାଣାତ୍ମକ ଦକ୍ଷତା", "topics": [
+      { "name_en": "Percentage", "name_or": "ଶତକଡ଼ା" },
+      { "name_en": "Average", "name_or": "ହାରାହାରି" },
+      { "name_en": "Speed, Time and Distance", "name_or": "ବେଗ, ସମୟ ଓ ଦୂରତା" },
+      { "name_en": "Data Interpretation", "name_or": "ତଥ୍ୟ ବିଶ୍ଳେଷଣ" } ] },
+    { "name_en": "General Awareness", "name_or": "ସାଧାରଣ ସଚେତନତା", "topics": [
+      { "name_en": "Odisha History and Culture", "name_or": "ଓଡ଼ିଶା ଇତିହାସ ଓ ସଂସ୍କୃତି" },
+      { "name_en": "Indian Constitution", "name_or": "ଭାରତୀୟ ସମ୍ବିଧାନ" },
+      { "name_en": "Geography of India", "name_or": "ଭାରତର ଭୂଗୋଳ" },
+      { "name_en": "Everyday Science", "name_or": "ଦୈନନ୍ଦିନ ବିଜ୍ଞାନ" } ] },
+    { "name_en": "Law and Policing", "name_or": "ଆଇନ ଓ ପୋଲିସ", "topics": [
+      { "name_en": "Criminal Law Basics", "name_or": "ଅପରାଧିକ ଆଇନର ମୌଳିକ" },
+      { "name_en": "Human Rights", "name_or": "ମାନବ ଅଧିକାର" } ] },
+    { "name_en": "Language Skills", "name_or": "ଭାଷା ଦକ୍ଷତା", "topics": [
+      { "name_en": "English Grammar", "name_or": "ଇଂରାଜୀ ବ୍ୟାକରଣ" },
+      { "name_en": "Odia Grammar", "name_or": "ଓଡ଼ିଆ ବ୍ୟାକରଣ" } ] },
+    { "name_en": "Computer Awareness", "name_or": "କମ୍ପ୍ୟୁଟର ସଚେତନତା", "topics": [
+      { "name_en": "Computer Basics", "name_or": "କମ୍ପ୍ୟୁଟର ମୌଳିକ" } ] }
+  ] }

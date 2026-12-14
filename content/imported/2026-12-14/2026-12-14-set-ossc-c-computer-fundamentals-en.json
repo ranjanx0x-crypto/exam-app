@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "computer-awareness",
+ "topicId": "computer-fundamentals",
+ "language": "en",
+ "questions": [
+  {
+   "text": "Which part of the CPU does calculations?",
+   "options": [
+    "Control Unit",
+    "ALU",
+    "Register",
+    "Cache"
+   ],
+   "correct_index": 1,
+   "explanation": "The Arithmetic Logic Unit."
+  },
+  {
+   "text": "Which memory loses data when power is switched off?",
+   "options": [
+    "ROM",
+    "RAM",
+    "Hard disk",
+    "DVD"
+   ],
+   "correct_index": 1,
+   "explanation": "RAM is volatile."
+  },
+  {
+   "text": "1 byte equals:",
+   "options": [
+    "4 bits",
+    "8 bits",
+    "16 bits",
+    "1024 bits"
+   ],
+   "correct_index": 1,
+   "explanation": "1 byte = 8 bits."
+  },
+  {
+   "text": "1 KB equals:",
+   "options": [
+    "1000 bytes",
+    "1024 bytes",
+    "1024 bits",
+    "100 bytes"
+   ],
+   "correct_index": 1,
+   "explanation": "1 KB = 1024 bytes."
+  },
+  {
+   "text": "Which is the fastest memory?",
+   "options": [
+    "RAM",
+    "Cache",
+    "Registers",
+    "Hard disk"
+   ],
+   "correct_index": 2,
+   "explanation": "Registers are inside the CPU."
+  },
+  {
+   "text": "Binary 1101 in decimal is:",
+   "options": [
+    "11",
+    "12",
+    "13",
+    "14"
+   ],
+   "correct_index": 2,
+   "explanation": "8 + 4 + 0 + 1 = 13."
+  },
+  {
+   "text": "Decimal 10 in binary is:",
+   "options": [
+    "1001",
+    "1010",
+    "1100",
+    "1110"
+   ],
+   "correct_index": 1,
+   "explanation": "8 + 2 = 10."
+  },
+  {
+   "text": "Which is an input device?",
+   "options": [
+    "Monitor",
+    "Printer",
+    "Scanner",
+    "Speaker"
+   ],
+   "correct_index": 2,
+   "explanation": "A scanner sends data into the computer."
+  },
+  {
+   "text": "Which is an output device?",
+   "options": [
+    "Keyboard",
+    "Mouse",
+    "Microphone",
+    "Printer"
+   ],
+   "correct_index": 3,
+   "explanation": "A printer gives output on paper."
+  },
+  {
+   "text": "An operating system is an example of:",
+   "options": [
+    "application software",
+    "system software",
+    "hardware",
+    "firmware only"
+   ],
+   "correct_index": 1,
+   "explanation": "It runs the computer itself."
+  },
+  {
+   "text": "A touchscreen is:",
+   "options": [
+    "only input",
+    "only output",
+    "both input and output",
+    "a storage device"
+   ],
+   "correct_index": 2,
+   "explanation": "It shows output and takes touch input."
+  },
+  {
+   "text": "The \"brain\" of the computer is the:",
+   "options": [
+    "Monitor",
+    "CPU",
+    "RAM",
+    "Keyboard"
+   ],
+   "correct_index": 1,
+   "explanation": "The CPU processes instructions."
+  },
+  {
+   "text": "ROM stands for:",
+   "options": [
+    "Random Only Memory",
+    "Read Only Memory",
+    "Run On Memory",
+    "Read Output Memory"
+   ],
+   "correct_index": 1,
+   "explanation": "Read Only Memory."
+  },
+  {
+   "text": "Which of these is NOT a storage device?",
+   "options": [
+    "SSD",
+    "Pen drive",
+    "Hard disk",
+    "Mouse"
+   ],
+   "correct_index": 3,
+   "explanation": "A mouse is an input device."
+  },
+  {
+   "text": "1 GB equals:",
+   "options": [
+    "1024 KB",
+    "1024 MB",
+    "1000 TB",
+    "1024 TB"
+   ],
+   "correct_index": 1,
+   "explanation": "1 GB = 1024 MB."
+  }
+ ]
+}

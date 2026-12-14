@@ -1,0 +1,244 @@
+{
+ "kind": "guide",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "officialSourceFound": false,
+ "sources": [
+  "https://www.osssc.gov.in/"
+ ],
+ "overview_en": "OSSSC CRE fills Group C posts (Junior Assistant, Revenue Inspector, Statistical Assistant and others) across Odisha departments.",
+ "overview_or": "OSSSC CRE ଓଡ଼ିଶାର ବିଭିନ୍ନ ବିଭାଗରେ ଗ୍ରୁପ ସି ପଦ (କନିଷ୍ଠ ସହାୟକ, ରାଜସ୍ୱ ନିରୀକ୍ଷକ, ପରିସଂଖ୍ୟାନ ସହାୟକ ଆଦି) ପୂରଣ କରେ।",
+ "eligibility": [
+  {
+   "label_en": "Age",
+   "label_or": "ବୟସ",
+   "value_en": "21 to 38 years (relaxation for reserved categories, women, PwD and ex-servicemen)",
+   "value_or": "୨୧ରୁ ୩୮ ବର୍ଷ (ସଂରକ୍ଷିତ ବର୍ଗ, ମହିଳା, ଦିବ୍ୟାଙ୍ଗ ଓ ପୂର୍ବତନ ସୈନିକଙ୍କ ପାଇଁ ଛାଡ଼)"
+  },
+  {
+   "label_en": "Qualification",
+   "label_or": "ଯୋଗ୍ୟତା",
+   "value_en": "Graduation for most posts; some posts accept +2 or need a specific degree",
+   "value_or": "ଅଧିକାଂଶ ପଦ ପାଇଁ ସ୍ନାତକ; କିଛି ପଦ ପାଇଁ +୨ ବା ନିର୍ଦ୍ଦିଷ୍ଟ ଡିଗ୍ରୀ"
+  },
+  {
+   "label_en": "Computer",
+   "label_or": "କମ୍ପ୍ୟୁଟର",
+   "value_en": "Computer knowledge needed for clerical posts (certificate or skill test)",
+   "value_or": "କିରାଣି ପଦ ପାଇଁ କମ୍ପ୍ୟୁଟର ଜ୍ଞାନ ଆବଶ୍ୟକ (ପ୍ରମାଣପତ୍ର ବା ଦକ୍ଷତା ପରୀକ୍ଷା)"
+  },
+  {
+   "label_en": "Language",
+   "label_or": "ଭାଷା",
+   "value_en": "Odia: read, write, speak",
+   "value_or": "ଓଡ଼ିଆ ପଢ଼ିବା, ଲେଖିବା, କହିବା"
+  },
+  {
+   "label_en": "Note",
+   "label_or": "ଟୀକା",
+   "value_en": "Based on recent notifications; always confirm with the latest official notice.",
+   "value_or": "ସାମ୍ପ୍ରତିକ ବିଜ୍ଞପ୍ତି ଅନୁସାରେ; ସର୍ବଦା ନୂଆ ସରକାରୀ ବିଜ୍ଞପ୍ତି ସହ ମିଳାଇ ଦେଖନ୍ତୁ।"
+  }
+ ],
+ "stages": [
+  {
+   "name_en": "Preliminary exam",
+   "name_or": "ପ୍ରାରମ୍ଭିକ ପରୀକ୍ଷା",
+   "detail_en": "Objective screening test; qualifying.",
+   "detail_or": "ବସ୍ତୁନିଷ୍ଠ ଛଟେଇ ପରୀକ୍ଷା; କେବଳ ଯୋଗ୍ୟତା ପାଇଁ।"
+  },
+  {
+   "name_en": "Main written exam",
+   "name_or": "ମୁଖ୍ୟ ଲିଖିତ ପରୀକ୍ଷା",
+   "detail_en": "Objective paper; marks decide the merit list.",
+   "detail_or": "ବସ୍ତୁନିଷ୍ଠ ପତ୍ର; ନମ୍ବର ମେଧା ତାଲିକା ସ୍ଥିର କରେ।"
+  },
+  {
+   "name_en": "Computer skill test",
+   "name_or": "କମ୍ପ୍ୟୁଟର ଦକ୍ଷତା ପରୀକ୍ଷା",
+   "detail_en": "Typing and MS Office for clerical posts; qualifying.",
+   "detail_or": "କିରାଣି ପଦ ପାଇଁ ଟାଇପିଂ ଓ MS Office; ଯୋଗ୍ୟତା ପାଇଁ।"
+  },
+  {
+   "name_en": "Document verification",
+   "name_or": "ପ୍ରମାଣପତ୍ର ଯାଞ୍ଚ",
+   "detail_en": "Before appointment.",
+   "detail_or": "ନିଯୁକ୍ତି ପୂର୍ବରୁ।"
+  }
+ ],
+ "papers": [
+  {
+   "name_en": "Preliminary exam",
+   "name_or": "ପ୍ରାରମ୍ଭିକ ପରୀକ୍ଷା",
+   "duration_minutes": 90,
+   "total_marks": 100,
+   "negative_en": "0.25 mark per wrong answer",
+   "negative_or": "ପ୍ରତି ଭୁଲ ଉତ୍ତର ପାଇଁ ୦.୨୫ ନମ୍ବର",
+   "sections": [
+    {
+     "name_en": "General Knowledge and Current Affairs",
+     "name_or": "ସାଧାରଣ ଜ୍ଞାନ ଓ ସାମ୍ପ୍ରତିକ",
+     "questions": 40,
+     "marks": 40
+    },
+    {
+     "name_en": "Arithmetic",
+     "name_or": "ଗଣିତ",
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "name_en": "Reasoning",
+     "name_or": "ତର୍କ",
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "name_en": "Computer",
+     "name_or": "କମ୍ପ୍ୟୁଟର",
+     "questions": 20,
+     "marks": 20
+    }
+   ]
+  },
+  {
+   "name_en": "Main written exam",
+   "name_or": "ମୁଖ୍ୟ ଲିଖିତ ପରୀକ୍ଷା",
+   "duration_minutes": 150,
+   "total_marks": 150,
+   "negative_en": "0.25 mark per wrong answer",
+   "negative_or": "ପ୍ରତି ଭୁଲ ଉତ୍ତର ପାଇଁ ୦.୨୫ ନମ୍ବର",
+   "sections": [
+    {
+     "name_en": "Odia language",
+     "name_or": "ଓଡ଼ିଆ ଭାଷା",
+     "questions": 25,
+     "marks": 25
+    },
+    {
+     "name_en": "General English",
+     "name_or": "ସାଧାରଣ ଇଂରାଜୀ",
+     "questions": 25,
+     "marks": 25
+    },
+    {
+     "name_en": "General Knowledge",
+     "name_or": "ସାଧାରଣ ଜ୍ଞାନ",
+     "questions": 40,
+     "marks": 40
+    },
+    {
+     "name_en": "Arithmetic",
+     "name_or": "ଗଣିତ",
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "name_en": "Reasoning",
+     "name_or": "ତର୍କ",
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "name_en": "Computer",
+     "name_or": "କମ୍ପ୍ୟୁଟର",
+     "questions": 20,
+     "marks": 20
+    }
+   ]
+  }
+ ],
+ "focus": [
+  {
+   "subjectId": "general-knowledge",
+   "note_en": "Odisha-specific GK carries heavy weight: districts, rivers, schemes, culture.",
+   "note_or": "ଓଡ଼ିଶା ସମ୍ବନ୍ଧୀୟ ସାଧାରଣ ଜ୍ଞାନ ଉପରେ ଅଧିକ ଗୁରୁତ୍ୱ: ଜିଲ୍ଲା, ନଦୀ, ଯୋଜନା, ସଂସ୍କୃତି।"
+  },
+  {
+   "subjectId": "arithmetic",
+   "note_en": "Class 10 level: percentage, average, ratio, interest, time and work.",
+   "note_or": "ଦଶମ ଶ୍ରେଣୀ ସ୍ତର: ଶତକଡ଼ା, ହାରାହାରି, ଅନୁପାତ, ସୁଧ, ସମୟ-କାର୍ଯ୍ୟ।"
+  },
+  {
+   "subjectId": "reasoning",
+   "note_en": "Analogy, series, coding, directions, blood relations.",
+   "note_or": "ସାଦୃଶ୍ୟ, ଶ୍ରେଣୀ, କୋଡିଂ, ଦିଗ, ରକ୍ତ ସମ୍ପର୍କ।"
+  },
+  {
+   "subjectId": "computer-awareness",
+   "note_en": "MS Word, Excel, internet and email, basic terms.",
+   "note_or": "MS Word, Excel, ଇଣ୍ଟରନେଟ ଓ ଇମେଲ, ମୂଳ ଶବ୍ଦାବଳୀ।"
+  },
+  {
+   "subjectId": "general-english",
+   "note_en": "Error spotting, synonyms, antonyms, fill in the blanks, idioms.",
+   "note_or": "ତ୍ରୁଟି ଚିହ୍ନଟ, ସମାର୍ଥକ, ବିପରୀତାର୍ଥକ, ଶୂନ୍ୟସ୍ଥାନ, ରୂଢ଼ି।"
+  },
+  {
+   "subjectId": "odia-language",
+   "note_en": "Sandhi, samasa, spelling, synonyms, Odia literature basics.",
+   "note_or": "ସନ୍ଧି, ସମାସ, ବନାନ, ସମାର୍ଥକ, ଓଡ଼ିଆ ସାହିତ୍ୟ ମୂଳ କଥା।"
+  }
+ ],
+ "mock": {
+  "name_en": "OSSSC CRE Main full mock",
+  "name_or": "OSSSC CRE ମୁଖ୍ୟ ପୂର୍ଣ୍ଣ ମକ",
+  "duration_minutes": 150,
+  "marks_per_question": 1,
+  "negative_mark": 0.25,
+  "difficulty": {
+   "easy": 25,
+   "medium": 45,
+   "hard": 30
+  },
+  "sections": [
+   {
+    "name_en": "Odia language",
+    "name_or": "ଓଡ଼ିଆ ଭାଷା",
+    "questions": 25,
+    "subjectIds": [
+     "odia-language"
+    ]
+   },
+   {
+    "name_en": "General English",
+    "name_or": "ସାଧାରଣ ଇଂରାଜୀ",
+    "questions": 25,
+    "subjectIds": [
+     "general-english"
+    ]
+   },
+   {
+    "name_en": "General Knowledge",
+    "name_or": "ସାଧାରଣ ଜ୍ଞାନ",
+    "questions": 40,
+    "subjectIds": [
+     "general-knowledge"
+    ]
+   },
+   {
+    "name_en": "Arithmetic",
+    "name_or": "ଗଣିତ",
+    "questions": 20,
+    "subjectIds": [
+     "arithmetic"
+    ]
+   },
+   {
+    "name_en": "Reasoning",
+    "name_or": "ତର୍କ",
+    "questions": 20,
+    "subjectIds": [
+     "reasoning"
+    ]
+   },
+   {
+    "name_en": "Computer",
+    "name_or": "କମ୍ପ୍ୟୁଟର",
+    "questions": 20,
+    "subjectIds": [
+     "computer-awareness"
+    ]
+   }
+  ]
+ }
+}

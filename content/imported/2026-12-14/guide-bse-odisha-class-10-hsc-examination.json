@@ -1,0 +1,154 @@
+{
+ "kind": "guide",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "officialSourceFound": false,
+ "sources": [
+  "https://bseodisha.ac.in/"
+ ],
+ "overview_en": "The Board of Secondary Education, Odisha holds the annual HSC (Class 10) exam. Each paper has an objective Part I (OMR) and a written Part II.",
+ "overview_or": "ମାଧ୍ୟମିକ ଶିକ୍ଷା ପରିଷଦ, ଓଡ଼ିଶା ବାର୍ଷିକ HSC (ଦଶମ) ପରୀକ୍ଷା ନିଏ। ପ୍ରତି ପତ୍ରରେ ବସ୍ତୁନିଷ୍ଠ ପ୍ରଥମ ଭାଗ (OMR) ଓ ଲିଖିତ ଦ୍ୱିତୀୟ ଭାଗ ଥାଏ।",
+ "eligibility": [
+  {
+   "label_en": "Who can sit",
+   "label_or": "କିଏ ବସିପାରିବେ",
+   "value_en": "Regular Class 10 students of BSE-recognised schools, ex-regular and correspondence candidates",
+   "value_or": "BSE ସ୍ୱୀକୃତ ବିଦ୍ୟାଳୟର ନିୟମିତ ଦଶମ ଛାତ୍ରଛାତ୍ରୀ, ପୂର୍ବତନ ନିୟମିତ ଓ ପତ୍ରାଚାର ପ୍ରାର୍ଥୀ"
+  },
+  {
+   "label_en": "Attendance",
+   "label_or": "ଉପସ୍ଥାନ",
+   "value_en": "Minimum attendance and internal assessment as set by the Board",
+   "value_or": "ପରିଷଦ ସ୍ଥିର କରିଥିବା ସର୍ବନିମ୍ନ ଉପସ୍ଥାନ ଓ ଆଭ୍ୟନ୍ତରୀଣ ମୂଲ୍ୟାୟନ"
+  },
+  {
+   "label_en": "Pass mark",
+   "label_or": "ପାସ ନମ୍ବର",
+   "value_en": "About 30% in each subject and in aggregate (check the current rules)",
+   "value_or": "ପ୍ରତି ବିଷୟ ଓ ମୋଟରେ ପ୍ରାୟ ୩୦% (ବର୍ତ୍ତମାନ ନିୟମ ଦେଖନ୍ତୁ)"
+  },
+  {
+   "label_en": "Note",
+   "label_or": "ଟୀକା",
+   "value_en": "Based on recent notifications; always confirm with the latest official notice.",
+   "value_or": "ସାମ୍ପ୍ରତିକ ବିଜ୍ଞପ୍ତି ଅନୁସାରେ; ସର୍ବଦା ନୂଆ ସରକାରୀ ବିଜ୍ଞପ୍ତି ସହ ମିଳାଇ ଦେଖନ୍ତୁ।"
+  }
+ ],
+ "stages": [
+  {
+   "name_en": "Internal assessment",
+   "name_or": "ଆଭ୍ୟନ୍ତରୀଣ ମୂଲ୍ୟାୟନ",
+   "detail_en": "Projects and school tests during the year.",
+   "detail_or": "ବର୍ଷସାରା ପ୍ରୋଜେକ୍ଟ ଓ ବିଦ୍ୟାଳୟ ପରୀକ୍ଷା।"
+  },
+  {
+   "name_en": "Annual HSC exam",
+   "name_or": "ବାର୍ଷିକ HSC ପରୀକ୍ଷା",
+   "detail_en": "February-March; one paper per subject.",
+   "detail_or": "ଫେବୃଆରୀ-ମାର୍ଚ୍ଚ; ପ୍ରତି ବିଷୟରେ ଗୋଟିଏ ପତ୍ର।"
+  },
+  {
+   "name_en": "Result and supplementary",
+   "name_or": "ଫଳ ଓ ସପ୍ଲିମେଣ୍ଟାରୀ",
+   "detail_en": "Results in May; supplementary exam for those who fail a subject.",
+   "detail_or": "ମେ ମାସରେ ଫଳ; ବିଷୟରେ ଫେଲ ହେଲେ ସପ୍ଲିମେଣ୍ଟାରୀ ପରୀକ୍ଷା।"
+  }
+ ],
+ "papers": [
+  {
+   "name_en": "Each subject paper",
+   "name_or": "ପ୍ରତି ବିଷୟ ପତ୍ର",
+   "duration_minutes": 150,
+   "total_marks": 100,
+   "negative_en": "No negative marking",
+   "negative_or": "ନକାରାତ୍ମକ ମାର୍କିଂ ନାହିଁ",
+   "note_en": "Subjects: First language (Odia), Second language (English), Third language, Mathematics, Science, Social Science. Part I is answered on OMR in the first part of the time.",
+   "note_or": "ବିଷୟ: ପ୍ରଥମ ଭାଷା (ଓଡ଼ିଆ), ଦ୍ୱିତୀୟ ଭାଷା (ଇଂରାଜୀ), ତୃତୀୟ ଭାଷା, ଗଣିତ, ବିଜ୍ଞାନ, ସାମାଜିକ ବିଜ୍ଞାନ। ପ୍ରଥମ ଭାଗ OMRରେ ପ୍ରଥମେ ଲେଖାଯାଏ।",
+   "sections": [
+    {
+     "name_en": "Part I: objective (OMR)",
+     "name_or": "ପ୍ରଥମ ଭାଗ: ବସ୍ତୁନିଷ୍ଠ (OMR)",
+     "questions": 50,
+     "marks": 50
+    },
+    {
+     "name_en": "Part II: short and long answers",
+     "name_or": "ଦ୍ୱିତୀୟ ଭାଗ: ସଂକ୍ଷିପ୍ତ ଓ ଦୀର୍ଘ ଉତ୍ତର",
+     "questions": 0,
+     "marks": 50
+    }
+   ]
+  }
+ ],
+ "focus": [
+  {
+   "subjectId": "mathematics-algebra",
+   "note_en": "Sets, linear equations, quadratic equations, AP, probability and statistics.",
+   "note_or": "ସେଟ, ସରଳ ସମୀକରଣ, ଦ୍ୱିଘାତ ସମୀକରଣ, ସମାନ୍ତର ପ୍ରଗତି, ସମ୍ଭାବ୍ୟତା ଓ ପରିସଂଖ୍ୟାନ।"
+  },
+  {
+   "subjectId": "mathematics-geometry",
+   "note_en": "Similarity, circles, trigonometry, mensuration, constructions.",
+   "note_or": "ସାଦୃଶ୍ୟ, ବୃତ୍ତ, ତ୍ରିକୋଣମିତି, ପରିମିତି, ଅଙ୍କନ।"
+  },
+  {
+   "subjectId": "physical-science",
+   "note_en": "Chemical reactions, acids and bases, metals, carbon, light, electricity.",
+   "note_or": "ରାସାୟନିକ ପ୍ରତିକ୍ରିୟା, ଅମ୍ଳ ଓ କ୍ଷାରକ, ଧାତୁ, ଅଙ୍ଗାରକ, ଆଲୋକ, ବିଦ୍ୟୁତ।"
+  },
+  {
+   "subjectId": "life-science",
+   "note_en": "Life processes, control and coordination, reproduction, heredity, environment.",
+   "note_or": "ଜୈବିକ ପ୍ରକ୍ରିୟା, ନିୟନ୍ତ୍ରଣ ଓ ସମନ୍ୱୟ, ପ୍ରଜନନ, ବଂଶାନୁକ୍ରମ, ପରିବେଶ।"
+  },
+  {
+   "subjectId": "history-and-political-science",
+   "note_en": "Freedom struggle, Odisha in the national movement, Indian democracy.",
+   "note_or": "ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ, ଜାତୀୟ ଆନ୍ଦୋଳନରେ ଓଡ଼ିଶା, ଭାରତୀୟ ଗଣତନ୍ତ୍ର।"
+  },
+  {
+   "subjectId": "geography-and-economics",
+   "note_en": "Resources, agriculture, industry, transport; money, banking and development.",
+   "note_or": "ସମ୍ପଦ, କୃଷି, ଶିଳ୍ପ, ପରିବହନ; ଟଙ୍କା, ବ୍ୟାଙ୍କିଙ୍ଗ ଓ ବିକାଶ।"
+  },
+  {
+   "subjectId": "english",
+   "note_en": "Grammar, reading comprehension, writing letters and paragraphs.",
+   "note_or": "ବ୍ୟାକରଣ, ପଠନ ବୋଧ, ଚିଠି ଓ ଅନୁଚ୍ଛେଦ ଲେଖା।"
+  },
+  {
+   "subjectId": "odia",
+   "note_en": "Grammar (sandhi, samasa, karaka), prose and poetry lessons, essay writing.",
+   "note_or": "ବ୍ୟାକରଣ (ସନ୍ଧି, ସମାସ, କାରକ), ଗଦ୍ୟ ଓ ପଦ୍ୟ ପାଠ, ପ୍ରବନ୍ଧ ଲେଖା।"
+  }
+ ],
+ "mock": {
+  "name_en": "Science Part I (OMR) mock",
+  "name_or": "ବିଜ୍ଞାନ ପ୍ରଥମ ଭାଗ (OMR) ମକ",
+  "duration_minutes": 60,
+  "marks_per_question": 1,
+  "negative_mark": 0,
+  "difficulty": {
+   "easy": 35,
+   "medium": 45,
+   "hard": 20
+  },
+  "sections": [
+   {
+    "name_en": "Physical Science",
+    "name_or": "ଭୌତିକ ବିଜ୍ଞାନ",
+    "questions": 25,
+    "subjectIds": [
+     "physical-science"
+    ]
+   },
+   {
+    "name_en": "Life Science",
+    "name_or": "ଜୀବ ବିଜ୍ଞାନ",
+    "questions": 25,
+    "subjectIds": [
+     "life-science"
+    ]
+   }
+  ]
+ }
+}

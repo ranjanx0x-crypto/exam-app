@@ -1,0 +1,178 @@
+{
+ "kind": "guide",
+ "examId": "odisha-civil-services-examination-ocs",
+ "officialSourceFound": false,
+ "sources": [
+  "https://www.opsc.gov.in/"
+ ],
+ "overview_en": "OPSC's Odisha Civil Services exam recruits to OAS, OPS, OFS and allied Group A and B services in three stages.",
+ "overview_or": "OPSCର ଓଡ଼ିଶା ସିଭିଲ ସେବା ପରୀକ୍ଷା ତିନି ପର୍ଯ୍ୟାୟରେ OAS, OPS, OFS ଓ ସମ୍ବନ୍ଧିତ ଗ୍ରୁପ A ଓ B ସେବାକୁ ନିଯୁକ୍ତି ଦିଏ।",
+ "eligibility": [
+  {
+   "label_en": "Age",
+   "label_or": "ବୟସ",
+   "value_en": "21 to 38 years (relaxation for SC, ST, SEBC, women and PwD)",
+   "value_or": "୨୧ରୁ ୩୮ ବର୍ଷ (SC, ST, SEBC, ମହିଳା ଓ ଦିବ୍ୟାଙ୍ଗଙ୍କ ପାଇଁ ଛାଡ଼)"
+  },
+  {
+   "label_en": "Qualification",
+   "label_or": "ଯୋଗ୍ୟତା",
+   "value_en": "Bachelor's degree in any subject",
+   "value_or": "ଯେକୌଣସି ବିଷୟରେ ସ୍ନାତକ ଡିଗ୍ରୀ"
+  },
+  {
+   "label_en": "Language",
+   "label_or": "ଭାଷା",
+   "value_en": "Odia: read, write and speak",
+   "value_or": "ଓଡ଼ିଆ ପଢ଼ିବା, ଲେଖିବା ଓ କହିବା"
+  },
+  {
+   "label_en": "Note",
+   "label_or": "ଟୀକା",
+   "value_en": "Based on recent notifications; always confirm with the latest official notice.",
+   "value_or": "ସାମ୍ପ୍ରତିକ ବିଜ୍ଞପ୍ତି ଅନୁସାରେ; ସର୍ବଦା ନୂଆ ସରକାରୀ ବିଜ୍ଞପ୍ତି ସହ ମିଳାଇ ଦେଖନ୍ତୁ।"
+  }
+ ],
+ "stages": [
+  {
+   "name_en": "Preliminary exam",
+   "name_or": "ପ୍ରାରମ୍ଭିକ ପରୀକ୍ଷା",
+   "detail_en": "Two objective papers: GS (merit) and CSAT (qualifying, 33%).",
+   "detail_or": "ଦୁଇଟି ବସ୍ତୁନିଷ୍ଠ ପତ୍ର: ସାଧାରଣ ଅଧ୍ୟୟନ (ମେଧା) ଓ CSAT (ଯୋଗ୍ୟତା, ୩୩%)।"
+  },
+  {
+   "name_en": "Main exam",
+   "name_or": "ମୁଖ୍ୟ ପରୀକ୍ଷା",
+   "detail_en": "Descriptive: Odia and English (qualifying), essay, general studies papers and an optional subject.",
+   "detail_or": "ବର୍ଣ୍ଣନାତ୍ମକ: ଓଡ଼ିଆ ଓ ଇଂରାଜୀ (ଯୋଗ୍ୟତା), ପ୍ରବନ୍ଧ, ସାଧାରଣ ଅଧ୍ୟୟନ ପତ୍ର ଓ ଏକ ବୈକଳ୍ପିକ ବିଷୟ।"
+  },
+  {
+   "name_en": "Personality test",
+   "name_or": "ବ୍ୟକ୍ତିତ୍ୱ ପରୀକ୍ଷା",
+   "detail_en": "Interview; added to Main marks for the final list.",
+   "detail_or": "ସାକ୍ଷାତକାର; ଅନ୍ତିମ ତାଲିକା ପାଇଁ ମୁଖ୍ୟ ପରୀକ୍ଷା ନମ୍ବର ସହ ଯୋଗ।"
+  }
+ ],
+ "papers": [
+  {
+   "name_en": "Prelims Paper I: General Studies",
+   "name_or": "ପ୍ରାରମ୍ଭିକ ପତ୍ର ୧: ସାଧାରଣ ଅଧ୍ୟୟନ",
+   "duration_minutes": 120,
+   "total_marks": 200,
+   "negative_en": "One third of the question's marks per wrong answer",
+   "negative_or": "ପ୍ରତି ଭୁଲ ଉତ୍ତର ପାଇଁ ପ୍ରଶ୍ନର ଏକ ତୃତୀୟାଂଶ ନମ୍ବର",
+   "sections": [
+    {
+     "name_en": "General Studies",
+     "name_or": "ସାଧାରଣ ଅଧ୍ୟୟନ",
+     "questions": 100,
+     "marks": 200
+    }
+   ]
+  },
+  {
+   "name_en": "Prelims Paper II: CSAT",
+   "name_or": "ପ୍ରାରମ୍ଭିକ ପତ୍ର ୨: CSAT",
+   "duration_minutes": 120,
+   "total_marks": 200,
+   "negative_en": "One third of the question's marks per wrong answer",
+   "negative_or": "ପ୍ରତି ଭୁଲ ଉତ୍ତର ପାଇଁ ପ୍ରଶ୍ନର ଏକ ତୃତୀୟାଂଶ ନମ୍ବର",
+   "note_en": "Qualifying: 33% needed; marks not counted for merit.",
+   "note_or": "ଯୋଗ୍ୟତା: ୩୩% ଆବଶ୍ୟକ; ମେଧାରେ ଗଣାଯାଏ ନାହିଁ।",
+   "sections": [
+    {
+     "name_en": "Comprehension, reasoning, numeracy",
+     "name_or": "ବୋଧପରୀକ୍ଷା, ତର୍କ, ସଂଖ୍ୟାଜ୍ଞାନ",
+     "questions": 80,
+     "marks": 200
+    }
+   ]
+  }
+ ],
+ "focus": [
+  {
+   "subjectId": "history",
+   "note_en": "Ancient to modern India, Odisha history and culture, freedom movement.",
+   "note_or": "ପ୍ରାଚୀନରୁ ଆଧୁନିକ ଭାରତ, ଓଡ଼ିଶା ଇତିହାସ ଓ ସଂସ୍କୃତି, ସ୍ୱାଧୀନତା ଆନ୍ଦୋଳନ।"
+  },
+  {
+   "subjectId": "geography",
+   "note_en": "Physical, Indian and Odisha geography; maps.",
+   "note_or": "ଭୌତିକ, ଭାରତ ଓ ଓଡ଼ିଶା ଭୂଗୋଳ; ମାନଚିତ୍ର।"
+  },
+  {
+   "subjectId": "polity-and-governance",
+   "note_en": "Constitution, Parliament, judiciary, panchayati raj, governance.",
+   "note_or": "ସମ୍ବିଧାନ, ସଂସଦ, ନ୍ୟାୟପାଳିକା, ପଞ୍ଚାୟତିରାଜ, ଶାସନ।"
+  },
+  {
+   "subjectId": "economy",
+   "note_en": "Budget, banking, inflation, schemes, Odisha economy.",
+   "note_or": "ବଜେଟ, ବ୍ୟାଙ୍କିଙ୍ଗ, ମୁଦ୍ରାସ୍ଫୀତି, ଯୋଜନା, ଓଡ଼ିଶା ଅର୍ଥନୀତି।"
+  },
+  {
+   "subjectId": "environment-and-science",
+   "note_en": "Ecology, climate change, biodiversity, science and technology in the news.",
+   "note_or": "ପରିସ୍ଥିତି ବିଜ୍ଞାନ, ଜଳବାୟୁ ପରିବର୍ତ୍ତନ, ଜୈବ ବିବିଧତା, ସମ୍ବାଦରେ ବିଜ୍ଞାନ ଓ ପ୍ରଯୁକ୍ତି।"
+  },
+  {
+   "subjectId": "csat-aptitude",
+   "note_en": "Paper II only: comprehension, reasoning, Class 10 maths.",
+   "note_or": "କେବଳ ପତ୍ର ୨: ବୋଧପରୀକ୍ଷା, ତର୍କ, ଦଶମ ଶ୍ରେଣୀ ଗଣିତ।"
+  }
+ ],
+ "mock": {
+  "name_en": "OCS Prelims GS Paper I mock",
+  "name_or": "OCS ପ୍ରାରମ୍ଭିକ ସାଧାରଣ ଅଧ୍ୟୟନ ପତ୍ର ୧ ମକ",
+  "duration_minutes": 120,
+  "marks_per_question": 2,
+  "negative_mark": 0.67,
+  "difficulty": {
+   "easy": 15,
+   "medium": 45,
+   "hard": 40
+  },
+  "sections": [
+   {
+    "name_en": "History",
+    "name_or": "ଇତିହାସ",
+    "questions": 22,
+    "subjectIds": [
+     "history"
+    ]
+   },
+   {
+    "name_en": "Geography",
+    "name_or": "ଭୂଗୋଳ",
+    "questions": 18,
+    "subjectIds": [
+     "geography"
+    ]
+   },
+   {
+    "name_en": "Polity",
+    "name_or": "ରାଜନୀତି",
+    "questions": 20,
+    "subjectIds": [
+     "polity-and-governance"
+    ]
+   },
+   {
+    "name_en": "Economy",
+    "name_or": "ଅର୍ଥନୀତି",
+    "questions": 18,
+    "subjectIds": [
+     "economy"
+    ]
+   },
+   {
+    "name_en": "Environment and Science",
+    "name_or": "ପରିବେଶ ଓ ବିଜ୍ଞାନ",
+    "questions": 22,
+    "subjectIds": [
+     "environment-and-science"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "kind": "guide",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "officialSourceFound": false,
+ "sources": [
+  "https://odishapolice.gov.in/"
+ ],
+ "overview_en": "The Odisha Police Recruitment Board selects Sub-Inspectors of Police through a written test, physical tests and a medical check.",
+ "overview_or": "ଓଡ଼ିଶା ପୋଲିସ ନିଯୁକ୍ତି ବୋର୍ଡ ଲିଖିତ ପରୀକ୍ଷା, ଶାରୀରିକ ପରୀକ୍ଷା ଓ ସ୍ୱାସ୍ଥ୍ୟ ଯାଞ୍ଚ ମାଧ୍ୟମରେ ସବ-ଇନ୍ସପେକ୍ଟର ଚୟନ କରେ।",
+ "eligibility": [
+  {
+   "label_en": "Age",
+   "label_or": "ବୟସ",
+   "value_en": "21 to 25 years (relaxation for SC, ST, SEBC, women and ex-servicemen)",
+   "value_or": "୨୧ରୁ ୨୫ ବର୍ଷ (SC, ST, SEBC, ମହିଳା ଓ ପୂର୍ବତନ ସୈନିକଙ୍କ ପାଇଁ ଛାଡ଼)"
+  },
+  {
+   "label_en": "Qualification",
+   "label_or": "ଯୋଗ୍ୟତା",
+   "value_en": "Bachelor's degree from a recognised university",
+   "value_or": "ସ୍ୱୀକୃତିପ୍ରାପ୍ତ ବିଶ୍ୱବିଦ୍ୟାଳୟରୁ ସ୍ନାତକ ଡିଗ୍ରୀ"
+  },
+  {
+   "label_en": "Physical standards",
+   "label_or": "ଶାରୀରିକ ମାନ",
+   "value_en": "Minimum height and chest (men) as per notice; relaxed for ST candidates",
+   "value_or": "ବିଜ୍ଞପ୍ତି ଅନୁସାରେ ସର୍ବନିମ୍ନ ଉଚ୍ଚତା ଓ ଛାତି (ପୁରୁଷ); ST ପ୍ରାର୍ଥୀଙ୍କ ପାଇଁ ଛାଡ଼"
+  },
+  {
+   "label_en": "Language",
+   "label_or": "ଭାଷା",
+   "value_en": "Odia up to the level in the notice",
+   "value_or": "ବିଜ୍ଞପ୍ତି ଅନୁସାରେ ଓଡ଼ିଆ ଜ୍ଞାନ"
+  },
+  {
+   "label_en": "Note",
+   "label_or": "ଟୀକା",
+   "value_en": "Based on recent notifications; always confirm with the latest official notice.",
+   "value_or": "ସାମ୍ପ୍ରତିକ ବିଜ୍ଞପ୍ତି ଅନୁସାରେ; ସର୍ବଦା ନୂଆ ସରକାରୀ ବିଜ୍ଞପ୍ତି ସହ ମିଳାଇ ଦେଖନ୍ତୁ।"
+  }
+ ],
+ "stages": [
+  {
+   "name_en": "Written exam (CBT/OMR)",
+   "name_or": "ଲିଖିତ ପରୀକ୍ଷା (CBT/OMR)",
+   "detail_en": "Objective; decides who goes to the physical tests and most of the merit.",
+   "detail_or": "ବସ୍ତୁନିଷ୍ଠ; ଶାରୀରିକ ପରୀକ୍ଷାକୁ କିଏ ଯିବେ ଓ ମେଧାର ମୁଖ୍ୟ ଅଂଶ ସ୍ଥିର କରେ।"
+  },
+  {
+   "name_en": "Physical measurement and efficiency test",
+   "name_or": "ଶାରୀରିକ ମାପ ଓ ଦକ୍ଷତା ପରୀକ୍ଷା",
+   "detail_en": "Height, chest; running, long jump, high jump; qualifying.",
+   "detail_or": "ଉଚ୍ଚତା, ଛାତି; ଦୌଡ଼, ଲମ୍ବ ଡିଆଁ, ଉଚ୍ଚ ଡିଆଁ; ଯୋଗ୍ୟତା ପାଇଁ।"
+  },
+  {
+   "name_en": "Medical test and verification",
+   "name_or": "ସ୍ୱାସ୍ଥ୍ୟ ପରୀକ୍ଷା ଓ ଯାଞ୍ଚ",
+   "detail_en": "Fitness, documents and character verification.",
+   "detail_or": "ସୁସ୍ଥତା, ପ୍ରମାଣପତ୍ର ଓ ଚରିତ୍ର ଯାଞ୍ଚ।"
+  }
+ ],
+ "papers": [
+  {
+   "name_en": "Written exam",
+   "name_or": "ଲିଖିତ ପରୀକ୍ଷା",
+   "duration_minutes": 150,
+   "total_marks": 150,
+   "negative_en": "0.25 mark per wrong answer",
+   "negative_or": "ପ୍ରତି ଭୁଲ ଉତ୍ତର ପାଇଁ ୦.୨୫ ନମ୍ବର",
+   "sections": [
+    {
+     "name_en": "General Awareness",
+     "name_or": "ସାଧାରଣ ସଚେତନତା",
+     "questions": 45,
+     "marks": 45
+    },
+    {
+     "name_en": "Quantitative Aptitude",
+     "name_or": "ପରିମାଣାତ୍ମକ ଦକ୍ଷତା",
+     "questions": 30,
+     "marks": 30
+    },
+    {
+     "name_en": "Reasoning",
+     "name_or": "ତର୍କ",
+     "questions": 30,
+     "marks": 30
+    },
+    {
+     "name_en": "Odia and English",
+     "name_or": "ଓଡ଼ିଆ ଓ ଇଂରାଜୀ",
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "name_en": "Law and Policing",
+     "name_or": "ଆଇନ ଓ ପୋଲିସ",
+     "questions": 15,
+     "marks": 15
+    },
+    {
+     "name_en": "Computer",
+     "name_or": "କମ୍ପ୍ୟୁଟର",
+     "questions": 10,
+     "marks": 10
+    }
+   ]
+  }
+ ],
+ "focus": [
+  {
+   "subjectId": "general-awareness",
+   "note_en": "Odisha GK, polity, history, geography, science and current affairs.",
+   "note_or": "ଓଡ଼ିଶା ସାଧାରଣ ଜ୍ଞାନ, ରାଜନୀତି, ଇତିହାସ, ଭୂଗୋଳ, ବିଜ୍ଞାନ ଓ ସାମ୍ପ୍ରତିକ ଘଟଣା।"
+  },
+  {
+   "subjectId": "quantitative-aptitude",
+   "note_en": "Arithmetic at graduate level; speed matters.",
+   "note_or": "ସ୍ନାତକ ସ୍ତର ଗଣିତ; ଗତି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ।"
+  },
+  {
+   "subjectId": "reasoning-and-analytical-ability",
+   "note_en": "Verbal and non-verbal reasoning, puzzles, statements and conclusions.",
+   "note_or": "ମୌଖିକ ଓ ଅମୌଖିକ ତର୍କ, ପଜଲ, ଉକ୍ତି ଓ ସିଦ୍ଧାନ୍ତ।"
+  },
+  {
+   "subjectId": "law-and-policing",
+   "note_en": "BNS/IPC basics, BNSS/CrPC, Evidence Act, Constitution and human rights.",
+   "note_or": "BNS/IPC ମୂଳ କଥା, BNSS/CrPC, ସାକ୍ଷ୍ୟ ଆଇନ, ସମ୍ବିଧାନ ଓ ମାନବାଧିକାର।"
+  },
+  {
+   "subjectId": "language-skills",
+   "note_en": "Odia and English grammar and comprehension.",
+   "note_or": "ଓଡ଼ିଆ ଓ ଇଂରାଜୀ ବ୍ୟାକରଣ ଓ ବୋଧପରୀକ୍ଷା।"
+  },
+  {
+   "subjectId": "computer-awareness",
+   "note_en": "Basics, MS Office, internet, cyber safety.",
+   "note_or": "ମୂଳ କଥା, MS Office, ଇଣ୍ଟରନେଟ, ସାଇବର ସୁରକ୍ଷା।"
+  }
+ ],
+ "mock": {
+  "name_en": "Police SI written full mock",
+  "name_or": "ପୋଲିସ SI ଲିଖିତ ପୂର୍ଣ୍ଣ ମକ",
+  "duration_minutes": 150,
+  "marks_per_question": 1,
+  "negative_mark": 0.25,
+  "difficulty": {
+   "easy": 20,
+   "medium": 45,
+   "hard": 35
+  },
+  "sections": [
+   {
+    "name_en": "General Awareness",
+    "name_or": "ସାଧାରଣ ସଚେତନତା",
+    "questions": 45,
+    "subjectIds": [
+     "general-awareness"
+    ]
+   },
+   {
+    "name_en": "Quantitative Aptitude",
+    "name_or": "ପରିମାଣାତ୍ମକ ଦକ୍ଷତା",
+    "questions": 30,
+    "subjectIds": [
+     "quantitative-aptitude"
+    ]
+   },
+   {
+    "name_en": "Reasoning",
+    "name_or": "ତର୍କ",
+    "questions": 30,
+    "subjectIds": [
+     "reasoning-and-analytical-ability"
+    ]
+   },
+   {
+    "name_en": "Odia and English",
+    "name_or": "ଓଡ଼ିଆ ଓ ଇଂରାଜୀ",
+    "questions": 20,
+    "subjectIds": [
+     "language-skills"
+    ]
+   },
+   {
+    "name_en": "Law and Policing",
+    "name_or": "ଆଇନ ଓ ପୋଲିସ",
+    "questions": 15,
+    "subjectIds": [
+     "law-and-policing"
+    ]
+   },
+   {
+    "name_en": "Computer",
+    "name_or": "କମ୍ପ୍ୟୁଟର",
+    "questions": 10,
+    "subjectIds": [
+     "computer-awareness"
+    ]
+   }
+  ]
+ }
+}

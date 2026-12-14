@@ -35,10 +35,13 @@ Legend: ✅ done and tested · 🟡 partial · ⏳ pending · ⛔ blocked on use
 ✅ Codespaces dev container
 ✅ Firestore rules locked (deny-all) until milestone 5
 
+## New work from owner decisions (docs/DECISIONS.md)
+
+⏳ Exam categories on dashboard (Odisha state jobs, central govt jobs, entrance, school boards)
+⏳ Odia UI translation (`app_or.arb`) + native review
+⏳ Age step after sign-in + parental consent flow for under-18 (DPDP Act)
+⏳ Ads: non-personalised for minors (M12)
+
 ## Decisions needed from the user
 
-1. App name and brand (current "Exam Prep" is provisional).
-2. Android application ID (provisional `com.examprep.exam_app`). **Cannot change after first Play upload.**
-3. Target languages (spec sections 1-13).
-4. Target age group: under-18 users trigger parental-consent and ads restrictions (RISKS.md #3).
-5. Play developer account type: personal (closed-test rule) or organisation (D-U-N-S).
+See "Still open" in `docs/DECISIONS.md` (app name, application ID, price, Play account type).

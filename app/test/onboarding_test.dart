@@ -5,6 +5,7 @@ import 'package:exam_core/exam_core.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import 'helpers/fakes.dart';
 import 'widget_test.dart' show pumpApp;
@@ -41,8 +42,13 @@ void main() {
         birthDate: '2010-01-01',
         ageGroup: 'minor',
         parentConsent: 'pending_verification',
+        goalExams: ['e1'],
       );
-      const adult = UserProfile(birthDate: '2000-01-01', ageGroup: 'adult');
+      const adult = UserProfile(
+        birthDate: '2000-01-01',
+        ageGroup: 'adult',
+        goalExams: ['e1'],
+      );
       expect(
         authRedirect(signedIn, '/', profile: const AsyncData(minor)),
         isNull,
@@ -50,6 +56,27 @@ void main() {
       expect(
         authRedirect(signedIn, AppRoutes.age, profile: const AsyncData(adult)),
         AppRoutes.home,
+      );
+    });
+    test('no goal exams -> goals step', () {
+      const p = UserProfile(birthDate: '2000-01-01', ageGroup: 'adult');
+      expect(
+        authRedirect(signedIn, '/', profile: const AsyncData(p)),
+        AppRoutes.goalsOnboarding,
+      );
+    });
+    test('first launch: language picker before everything', () {
+      expect(
+        authRedirect(const AsyncData(null), '/', languageChosen: false),
+        AppRoutes.welcome,
+      );
+      expect(
+        authRedirect(signedIn, AppRoutes.signIn, languageChosen: false),
+        AppRoutes.welcome,
+      );
+      expect(
+        authRedirect(const AsyncData(null), AppRoutes.welcome),
+        AppRoutes.signIn,
       );
     });
     test('settings stay reachable during onboarding', () {
@@ -77,7 +104,7 @@ void main() {
 
     await profiles.saveBirthDate('u1', DateTime(1995, 3, 3));
     await tester.pumpAndSettle();
-    expect(find.byKey(const Key('home.welcome')), findsOneWidget);
+    expect(find.byKey(const Key('goals.save')), findsOneWidget);
   });
 
   testWidgets('minor: consent form validates, then dashboard', (tester) async {
@@ -118,7 +145,7 @@ void main() {
 
     expect(profiles.consents['u1']!.parentEmail, 'ravi@example.com');
     expect(profiles.consents['u1']!.relationship, 'parent');
-    expect(find.byKey(const Key('home.welcome')), findsOneWidget);
+    expect(find.byKey(const Key('goals.save')), findsOneWidget);
   });
 
   testWidgets('Odia UI: picker shows language names and switches strings', (
@@ -134,7 +161,9 @@ void main() {
     expect(find.text('ସେଟିଂସ'), findsOneWidget);
   });
 
-  testWidgets('dashboard groups exams by category', (tester) async {
+  testWidgets('goals: exams grouped by category, saved, then home', (
+    tester,
+  ) async {
     const exams = [
       Exam(
         id: 'a',
@@ -151,18 +180,50 @@ void main() {
         category: ExamCategory.odishaState,
       ),
     ];
+    final profiles = FakeUserProfileRepository(
+      profile: const UserProfile(birthDate: '2000-01-01', ageGroup: 'adult'),
+    );
     await pumpApp(
       tester,
       signedIn: user,
+      profileRepo: profiles,
       content: FakeContentRepository(exams: exams),
     );
     final odisha = tester.getTopLeft(
-      find.byKey(const Key('home.category.odisha_state')),
+      find.byKey(const Key('goals.category.odisha_state')),
     );
     final central = tester.getTopLeft(
-      find.byKey(const Key('home.category.central_govt')),
+      find.byKey(const Key('goals.category.central_govt')),
     );
     expect(odisha.dy, lessThan(central.dy));
-    expect(find.byKey(const Key('home.category.entrance')), findsNothing);
+    expect(find.byKey(const Key('goals.category.entrance')), findsNothing);
+
+    // Nothing picked: explained, not saved.
+    await tester.tap(find.byKey(const Key('goals.save')));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('goals.error')), findsOneWidget);
+    expect(profiles.goalsSaved, isEmpty);
+
+    await tester.tap(find.byKey(const Key('goals.exam.b')));
+    await tester.tap(find.byKey(const Key('goals.minutes.60')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('goals.save')));
+    await tester.pumpAndSettle();
+    expect(profiles.goalsSaved['u1']!.$1, ['b']);
+    expect(profiles.goalsSaved['u1']!.$2, 60);
+    expect(find.byKey(const Key('home.welcome')), findsOneWidget);
+    expect(find.text('OSSC CGL'), findsWidgets);
+  });
+
+  testWidgets('first launch: Odia picked before sign-in', (tester) async {
+    await pumpApp(tester, languageChosen: false);
+    expect(find.byKey(const Key('lang.or')), findsOneWidget);
+    expect(find.byKey(const Key('signIn.google')), findsNothing);
+    await tester.tap(find.byKey(const Key('lang.or')));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('signIn.google')), findsOneWidget);
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getString('settings.locale'), 'or');
+    expect(prefs.getBool('settings.languageChosen'), isTrue);
   });
 }

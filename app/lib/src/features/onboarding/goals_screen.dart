@@ -102,6 +102,7 @@ class _GoalsScreenState extends ConsumerState<GoalsScreen> {
                     Padding(
                       padding: const EdgeInsets.only(top: 12, bottom: 8),
                       child: Row(
+                        key: Key('goals.category.${c.id}'),
                         children: [
                           TintIcon(categoryIcon(c), tint: i, size: 32),
                           const SizedBox(width: 10),
@@ -185,6 +186,9 @@ class _GoalsScreenState extends ConsumerState<GoalsScreen> {
           padding: const EdgeInsets.fromLTRB(20, 8, 20, 12),
           child: FilledButton(
             key: const Key('goals.save'),
+            style: FilledButton.styleFrom(
+              minimumSize: const Size.fromHeight(52),
+            ),
             onPressed: _busy ? null : _save,
             child: _busy
                 ? const SizedBox.square(

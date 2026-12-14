@@ -75,7 +75,11 @@ FakeContentRepository content({Map<String, Map<String, Object?>>? sets}) =>
     );
 
 Future<void> openSet(WidgetTester tester, String setKey) async {
-  await tester.tap(find.byKey(const Key('home.exam.e1')));
+  await tester.tap(find.byKey(const Key('nav.practice')));
+  await tester.pumpAndSettle();
+  await tester.ensureVisible(find.byKey(const Key('practice.topic')));
+  await tester.pumpAndSettle();
+  await tester.tap(find.byKey(const Key('practice.topic')));
   await tester.pumpAndSettle();
   await tester.tap(find.byKey(const Key('exam.subject.s1')));
   await tester.pumpAndSettle();
@@ -90,21 +94,29 @@ void main() {
     tester,
   ) async {
     await pumpApp(tester, signedIn: user);
-    expect(find.byKey(const Key('home.noExams')), findsOneWidget);
-    expect(find.byKey(const Key('home.stats')), findsNothing);
+    expect(
+      find.text('The syllabus for this exam is being prepared.'),
+      findsOneWidget,
+    );
+    expect(find.byKey(const Key('home.stats')), findsOneWidget);
+    expect(find.text('0%'), findsOneWidget);
   });
 
   testWidgets('full practice flow saves attempt and updates dashboard', (
     tester,
   ) async {
     final attempts = FakeAttemptRepository();
+    final study = FakeStudyRepository();
     await pumpApp(
       tester,
       signedIn: user,
       content: content(),
       attempts: attempts,
+      study: study,
     );
-    expect(find.text('Exam One'), findsOneWidget);
+    expect(find.text('Exam One'), findsWidgets);
+    // Today's plan offers the only topic.
+    expect(find.byKey(const Key('plan.topic.t1')), findsOneWidget);
 
     await openSet(tester, 'exam.set.set1');
     expect(find.text('Question 1 of 2'), findsOneWidget);
@@ -137,8 +149,20 @@ void main() {
     await tester.pumpAndSettle();
     await tester.pageBack();
     await tester.pumpAndSettle();
-    expect(find.byKey(const Key('home.stats')), findsOneWidget);
-    expect(find.text('50%'), findsOneWidget);
+    await tester.tap(find.byKey(const Key('nav.home')));
+    await tester.pumpAndSettle();
+    // Topic test completes the topic and feeds the plan.
+    final p = study.progress['e1--s1--t1']!;
+    expect((p.bestPct, p.completedOn), (50, '2026-12-14'));
+    // Accuracy tile + the weak-topic score (50% < 60%).
+    expect(find.text('50%'), findsNWidgets(2));
+    expect(find.byKey(const Key('weak.t1')), findsOneWidget);
+    expect(find.text('100%'), findsOneWidget); // syllabus
+    expect(
+      find.text("Today's plan is done. Great work! Come back tomorrow."),
+      findsNothing,
+    ); // syllabus complete message wins
+    expect(find.textContaining('finished the whole syllabus'), findsOneWidget);
   });
 
   testWidgets('save failure is shown with retry', (tester) async {
@@ -165,7 +189,11 @@ void main() {
 
   testWidgets('premium set is locked and not tappable', (tester) async {
     await pumpApp(tester, signedIn: user, content: content());
-    await tester.tap(find.byKey(const Key('home.exam.e1')));
+    await tester.tap(find.byKey(const Key('nav.practice')));
+    await tester.pumpAndSettle();
+    await tester.ensureVisible(find.byKey(const Key('practice.topic')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('practice.topic')));
     await tester.pumpAndSettle();
     await tester.tap(find.byKey(const Key('exam.subject.s1')));
     await tester.pumpAndSettle();

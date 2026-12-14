@@ -4,6 +4,7 @@ import 'package:exam_app/src/core/settings/settings_repository.dart';
 import 'package:exam_app/src/features/auth/auth_providers.dart';
 import 'package:exam_app/src/features/auth/data/auth_repository.dart';
 import 'package:exam_app/src/features/content/content_providers.dart';
+import 'package:exam_app/src/features/study/study_providers.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
@@ -19,8 +20,14 @@ Future<(FakeAuthRepository, FakeUserProfileRepository)> pumpApp(
   FakeAttemptRepository? attempts,
   FakeUserProfileRepository? profileRepo,
   Map<String, Object> prefsValues = const {},
+  bool languageChosen = true,
+  FakeStudyRepository? study,
+  DateTime? now,
 }) async {
-  SharedPreferences.setMockInitialValues(prefsValues);
+  SharedPreferences.setMockInitialValues({
+    if (languageChosen) 'settings.languageChosen': true,
+    ...prefsValues,
+  });
   final prefs = await SharedPreferences.getInstance();
   final auth = FakeAuthRepository(initial: signedIn);
   final profiles = profileRepo ?? FakeUserProfileRepository();
@@ -39,6 +46,10 @@ Future<(FakeAuthRepository, FakeUserProfileRepository)> pumpApp(
           status is BackendReady ? auth : const UnavailableAuthRepository(),
         ),
         userProfileRepositoryProvider.overrideWithValue(profiles),
+        studyRepositoryProvider.overrideWithValue(
+          study ?? FakeStudyRepository(profiles: profiles),
+        ),
+        clockProvider.overrideWithValue(() => now ?? DateTime(2026, 12, 14)),
       ],
       child: const ExamApp(),
     ),
@@ -87,7 +98,7 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(profiles.saved, {'u1': 'en'});
-    expect(find.text('Welcome, Asha'), findsOneWidget);
+    expect(find.text('Namaskar, Asha'), findsOneWidget);
   });
 
   testWidgets('cancelled sign-in shows no error', (tester) async {
@@ -118,7 +129,7 @@ void main() {
 
   testWidgets('sign out from settings returns to sign-in', (tester) async {
     await pumpApp(tester, signedIn: asha);
-    expect(find.text('Welcome, Asha'), findsOneWidget);
+    expect(find.text('Namaskar, Asha'), findsOneWidget);
 
     await tester.tap(find.byKey(const Key('home.settings')));
     await tester.pumpAndSettle();

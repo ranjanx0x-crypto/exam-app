@@ -94,10 +94,16 @@ jobs:
         run: |
           if [ -n "$FIREBASE_ENV_JSON" ]; then echo "$FIREBASE_ENV_JSON" > env/firebase.json; else cp env/firebase.dev.json env/firebase.json; fi
 
-      - run: flutter build apk --debug --dart-define-from-file=env/firebase.json
+      # Small shareable APKs: release build split per CPU type, signed with the
+      # shared DEV key for now (Play upload key comes later). arm64 fits almost
+      # every phone in use today.
+      - run: flutter build apk --release --split-per-abi --dart-define-from-file=env/firebase.json
+
+      - name: APK sizes
+        run: ls -lh build/app/outputs/flutter-apk/*.apk
 
       - uses: actions/upload-artifact@v4
         with:
-          name: app-debug-apk
-          path: app/build/app/outputs/flutter-apk/app-debug.apk
-          retention-days: 14
+          name: PrepOdisha-arm64-apk
+          path: app/build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
+          retention-days: 30

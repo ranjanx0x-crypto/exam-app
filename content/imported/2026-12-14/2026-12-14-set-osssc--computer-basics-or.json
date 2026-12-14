@@ -1,0 +1,174 @@
+{
+ "kind": "set",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "subjectId": "computer-awareness",
+ "topicId": "computer-basics",
+ "language": "or",
+ "questions": [
+  {
+   "text": "CPUର କେଉଁ ଅଂଶ ଗଣନା କରେ?",
+   "options": [
+    "କଣ୍ଟ୍ରୋଲ ୟୁନିଟ",
+    "ALU",
+    "ରେଜିଷ୍ଟର",
+    "କ୍ୟାଶ"
+   ],
+   "correct_index": 1,
+   "explanation": "Arithmetic Logic Unit।"
+  },
+  {
+   "text": "ବିଦ୍ୟୁତ ଗଲେ କେଉଁ ମେମୋରୀର ତଥ୍ୟ ଲିଭେ?",
+   "options": [
+    "ROM",
+    "RAM",
+    "ହାର୍ଡ ଡିସ୍କ",
+    "DVD"
+   ],
+   "correct_index": 1,
+   "explanation": "RAM ଅସ୍ଥାୟୀ।"
+  },
+  {
+   "text": "1 ବାଇଟ = କେତେ ବିଟ?",
+   "options": [
+    "4",
+    "8",
+    "16",
+    "1024"
+   ],
+   "correct_index": 1,
+   "explanation": "8 ବିଟ।"
+  },
+  {
+   "text": "1 KB = କେତେ ବାଇଟ?",
+   "options": [
+    "1000",
+    "1024",
+    "100",
+    "512"
+   ],
+   "correct_index": 1,
+   "explanation": "1024 ବାଇଟ।"
+  },
+  {
+   "text": "ସବୁଠୁ ଦ୍ରୁତ ମେମୋରୀ?",
+   "options": [
+    "RAM",
+    "କ୍ୟାଶ",
+    "ରେଜିଷ୍ଟର",
+    "ହାର୍ଡ ଡିସ୍କ"
+   ],
+   "correct_index": 2,
+   "explanation": "CPU ଭିତରେ।"
+  },
+  {
+   "text": "ବାଇନାରୀ 1101 ଦଶମିକରେ?",
+   "options": [
+    "11",
+    "12",
+    "13",
+    "14"
+   ],
+   "correct_index": 2,
+   "explanation": "8 + 4 + 1 = 13।"
+  },
+  {
+   "text": "ଦଶମିକ 10 ବାଇନାରୀରେ?",
+   "options": [
+    "1001",
+    "1010",
+    "1100",
+    "1110"
+   ],
+   "correct_index": 1,
+   "explanation": "8 + 2।"
+  },
+  {
+   "text": "କେଉଁଟି ଇନପୁଟ ଉପକରଣ?",
+   "options": [
+    "ମନିଟର",
+    "ପ୍ରିଣ୍ଟର",
+    "ସ୍କାନର",
+    "ସ୍ପିକର"
+   ],
+   "correct_index": 2,
+   "explanation": "ସ୍କାନର।"
+  },
+  {
+   "text": "କେଉଁଟି ଆଉଟପୁଟ ଉପକରଣ?",
+   "options": [
+    "କିବୋର୍ଡ",
+    "ମାଉସ",
+    "ମାଇକ୍ରୋଫୋନ",
+    "ପ୍ରିଣ୍ଟର"
+   ],
+   "correct_index": 3,
+   "explanation": "ପ୍ରିଣ୍ଟର।"
+  },
+  {
+   "text": "ଅପରେଟିଂ ସିଷ୍ଟମ କେଉଁ ପ୍ରକାର ସଫ୍ଟୱେର?",
+   "options": [
+    "ଆପ୍ଲିକେସନ",
+    "ସିଷ୍ଟମ",
+    "ହାର୍ଡୱେର",
+    "ଗେମ"
+   ],
+   "correct_index": 1,
+   "explanation": "ସିଷ୍ଟମ ସଫ୍ଟୱେର।"
+  },
+  {
+   "text": "ଟଚସ୍କ୍ରିନ କ'ଣ?",
+   "options": [
+    "କେବଳ ଇନପୁଟ",
+    "କେବଳ ଆଉଟପୁଟ",
+    "ଇନପୁଟ ଓ ଆଉଟପୁଟ",
+    "ସଞ୍ଚୟ ଉପକରଣ"
+   ],
+   "correct_index": 2,
+   "explanation": "ଦୁଇଟି।"
+  },
+  {
+   "text": "କମ୍ପ୍ୟୁଟରର \"ମସ୍ତିଷ୍କ\"?",
+   "options": [
+    "ମନିଟର",
+    "CPU",
+    "RAM",
+    "କିବୋର୍ଡ"
+   ],
+   "correct_index": 1,
+   "explanation": "CPU।"
+  },
+  {
+   "text": "ROMର ପୂର୍ଣ୍ଣ ରୂପ?",
+   "options": [
+    "Random Only Memory",
+    "Read Only Memory",
+    "Run On Memory",
+    "Read Output Memory"
+   ],
+   "correct_index": 1,
+   "explanation": "Read Only Memory।"
+  },
+  {
+   "text": "କେଉଁଟି ସଞ୍ଚୟ ଉପକରଣ ନୁହେଁ?",
+   "options": [
+    "SSD",
+    "ପେନ ଡ୍ରାଇଭ",
+    "ହାର୍ଡ ଡିସ୍କ",
+    "ମାଉସ"
+   ],
+   "correct_index": 3,
+   "explanation": "ମାଉସ ଇନପୁଟ ଉପକରଣ।"
+  },
+  {
+   "text": "1 GB = ?",
+   "options": [
+    "1024 KB",
+    "1024 MB",
+    "1000 TB",
+    "1024 TB"
+   ],
+   "correct_index": 1,
+   "explanation": "1024 MB।"
+  }
+ ]
+}

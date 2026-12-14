@@ -1,0 +1,11 @@
+{
+ "kind": "notes",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "mathematics-algebra",
+ "topicId": "probability",
+ "read_minutes": 6,
+ "title_en": "Probability",
+ "title_or": "ସମ୍ଭାବ୍ୟତା",
+ "body_en": "## Key ideas\n\n- **Probability** measures how likely an event is, from **0** (impossible) to **1** (certain).\n- For equally likely outcomes: **P(E) = favourable outcomes ÷ total outcomes**.\n- **P(not E) = 1 − P(E)**.\n\n## Formulas / facts\n\n- One coin: 2 outcomes (H, T). Two coins: 4 outcomes.\n- One die: 6 outcomes (1–6). Two dice: **36** outcomes.\n- A pack of cards: **52** cards, 4 suits of 13, **26 red** and 26 black, **12 face cards** (J, Q, K), 4 aces.\n- Sum of probabilities of all outcomes = 1.\n\n## Worked examples\n\n1. Probability of an even number on a die = 3/6 = **1/2**.\n2. Probability of drawing a king from a pack = 4/52 = **1/13**.\n3. Probability of getting at least one head with two coins = 1 − P(no head) = 1 − 1/4 = **3/4**.\n\n## Memory tips\n\n- **\"Wanted over all.\"**\n- For \"at least one\", use **1 − none**.\n\n## Common mistakes\n\n- Getting a probability greater than 1; that means an error.\n- Forgetting that 1 is neither prime nor composite in die questions on primes (primes on a die: 2, 3, 5).\n- Counting the outcomes of two dice as 12 instead of 36.",
+ "body_or": "## ମୁଖ୍ୟ କଥା\n\n- **ସମ୍ଭାବ୍ୟତା** ଏକ ଘଟଣା ଘଟିବାର ସମ୍ଭାବନା ମାପେ, **0** (ଅସମ୍ଭବ)ରୁ **1** (ନିଶ୍ଚିତ) ପର୍ଯ୍ୟନ୍ତ।\n- ସମସମ୍ଭାବ୍ୟ ଫଳାଫଳ ପାଇଁ: **P(E) = ଅନୁକୂଳ ଫଳାଫଳ ÷ ମୋଟ ଫଳାଫଳ**।\n- **P(E ନୁହେଁ) = 1 − P(E)**।\n\n## ସୂତ୍ର / ତଥ୍ୟ\n\n- ଗୋଟିଏ ମୁଦ୍ରା: 2 ଫଳାଫଳ (H, T)। ଦୁଇଟି ମୁଦ୍ରା: 4 ଫଳାଫଳ।\n- ଗୋଟିଏ ଲୁଡ଼ୁ ଗୋଟି: 6 ଫଳାଫଳ (1–6)। ଦୁଇଟି: **36** ଫଳାଫଳ।\n- ତାସ ପ୍ୟାକ: **52** ତାସ, 13ର 4ଟି ରଙ୍ଗ, **26 ଲାଲ** ଓ 26 କଳା, **12 ଚିତ୍ର ତାସ** (J, Q, K), 4 ଏସ।\n- ସବୁ ଫଳାଫଳର ସମ୍ଭାବ୍ୟତାର ଯୋଗଫଳ = 1।\n\n## ଉଦାହରଣ\n\n1. ଲୁଡ଼ୁ ଗୋଟିରେ ଯୁଗ୍ମ ସଂଖ୍ୟା ପଡ଼ିବାର ସମ୍ଭାବ୍ୟତା = 3/6 = **1/2**।\n2. ତାସ ପ୍ୟାକରୁ ରଜା ବାହାରିବାର ସମ୍ଭାବ୍ୟତା = 4/52 = **1/13**।\n3. ଦୁଇଟି ମୁଦ୍ରାରେ ଅତି କମରେ ଗୋଟିଏ ହେଡ୍ = 1 − P(କୌଣସି ହେଡ୍ ନାହିଁ) = 1 − 1/4 = **3/4**।\n\n## ମନେ ରଖିବା କୌଶଳ\n\n- **\"ଦରକାରୀ ÷ ସବୁ।\"**\n- \"ଅତି କମରେ ଗୋଟିଏ\" ପାଇଁ **1 − କିଛି ନାହିଁ** ବ୍ୟବହାର କରନ୍ତୁ।\n\n## ସାଧାରଣ ଭୁଲ\n\n- 1ରୁ ଅଧିକ ସମ୍ଭାବ୍ୟତା ପାଇବା; ଏହା ଭୁଲର ସଙ୍କେତ।\n- ଲୁଡ଼ୁ ଗୋଟିରେ ମୌଳିକ ସଂଖ୍ୟା ଗଣିଲାବେଳେ 1 କୁ ଗଣିବା (ମୌଳିକ: 2, 3, 5)।\n- ଦୁଇଟି ଲୁଡ଼ୁ ଗୋଟିର ଫଳାଫଳ 36 ବଦଳରେ 12 ଗଣିବା।"
+}

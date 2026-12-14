@@ -1,0 +1,15 @@
+{
+  "name": "exam-app (Flutter + Firebase)",
+  "image": "ghcr.io/cirruslabs/flutter:stable",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": { "version": "22" },
+    "ghcr.io/devcontainers/features/java:1": { "version": "21" }
+  },
+  "postCreateCommand": "npm i -g firebase-tools && cd app && flutter pub get",
+  "customizations": {
+    "vscode": {
+      "extensions": ["Dart-Code.flutter", "Dart-Code.dart-code", "toba.vsfire"]
+    }
+  },
+  "hostRequirements": { "cpus": 2 }
+}

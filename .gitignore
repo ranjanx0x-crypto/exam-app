@@ -1,0 +1,19 @@
+# Secrets and local config (never commit)
+app/env/*.json
+!app/env/*.example.json
+**/google-services.json
+**/GoogleService-Info.plist
+*.jks
+*.keystore
+key.properties
+functions/.env*
+.firebaserc.local
+
+# Build output
+node_modules/
+functions/lib/
+.dart_tool/
+build/
+.idea/
+*.iml
+.DS_Store

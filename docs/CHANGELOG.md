@@ -1,0 +1,24 @@
+# Changelog
+
+## 0.1.0 — 2026-12-14 — Milestones 1-3
+
+### Added
+- Architecture, data model, AI pipeline design (`docs/ARCHITECTURE.md`).
+- Risk register (`docs/RISKS.md`).
+- Phone-only workflow: GitHub + Codespaces + Actions (`docs/WORKFLOW.md`).
+- Repo layout: `app/`, `admin/`, `packages/core/`, `functions/`, `firebase/`, `docs/`.
+- Flutter app foundation (Flutter 3.50.3 / Dart 3.14.3): Riverpod, go_router, gen-l10n, Material 3 theme,
+  persisted settings, Firebase config from build defines with honest offline state, error reporter.
+- Tests: Firebase env parsing, backend init states, settings persistence, widget flows.
+- CI workflow and dev container.
+- Firestore rules: deny-all baseline.
+
+### Verified (Windows PC, Flutter 3.50.3)
+- `flutter analyze`: no issues.
+- `dart format --set-exit-if-changed`: clean.
+- `flutter test`: 14/14 passed.
+- Not yet verified: `flutter build apk` (no Android SDK on the PC; CI builds it on first push), Firestore rules (milestone 5).
+
+### Notes
+- Flutter 3.47+ deprecates `package:flutter/material.dart`; code uses `package:material_ui/material_ui.dart`.
+- Application ID `com.examprep.exam_app` is provisional.

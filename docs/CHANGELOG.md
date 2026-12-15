@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.11.0 — 2026-12-15 — Subscriptions and ads (test mode)
+- Google Play Billing (`in_app_purchase`): product `prepodisha_premium`, base plans monthly Rs 49 / yearly Rs 399; Premium screen (Profile → Premium), restore, pending state. Gating only once Play has the product: full mocks and pattern tests 2–5 need Premium (pattern test 1 free); notes, practice, calendar, doubts stay free.
+- AdMob (`google_mobile_ads`) with Google's TEST app/banner ids; UMP consent before any ad; minors/unknown age: non-personalised, teen treatment, max rating PG; no ads for Premium. Banner on the Practice tab.
+- Owner steps: `docs/OWNER_STEPS.md` (Play Console, subscription, AdMob). App tests 63.
+
 ## 0.10.0 — 2026-12-15 — Weak areas + Ask a doubt
 - Weak topics: student flags a topic "I'm weak at this" (topic screen) + auto-detected (best score < 60%); shown in Practice → Weak areas with notes and topic test. `topicProgress.markedWeak`.
 - Ask a doubt: `users/{uid}/doubts` (student writes; only the owner reads/deletes; students cannot write answers). The daily content run answers open doubts (`openDoubts` in status, kind `doubtAnswers`), labelled AI-written. Human experts: "coming soon" (owner decision pending).

@@ -950,4 +950,54 @@ class AppLocalizationsOr extends AppLocalizations {
   @override
   String get doubtPrivacy =>
       'ନିଜ ନାମ, ଫୋନ ନମ୍ବର କିମ୍ବା ବ୍ୟକ୍ତିଗତ ତଥ୍ୟ ଲେଖନ୍ତୁ ନାହିଁ।';
+
+  @override
+  String get premiumTitle => 'PrepOdisha ପ୍ରିମିୟମ୍';
+
+  @override
+  String get premiumHeadline =>
+      'ଅସୀମିତ ପୂର୍ଣ୍ଣ ମକ୍ ଟେଷ୍ଟ ଓ ପୂର୍ବ ବର୍ଷ ଢାଞ୍ଚା ଟେଷ୍ଟ';
+
+  @override
+  String get premiumF1 => 'ପ୍ରକୃତ ପରୀକ୍ଷା ଢାଞ୍ଚାରେ ଅସୀମିତ ସମୟବଦ୍ଧ ମକ୍ ଟେଷ୍ଟ';
+
+  @override
+  String get premiumF2 => 'ପ୍ରତି ପରୀକ୍ଷାର ସମସ୍ତ ୫ଟି ପୂର୍ବ ବର୍ଷ ଢାଞ୍ଚା ଟେଷ୍ଟ';
+
+  @override
+  String get premiumF3 => 'ବିଜ୍ଞାପନ ନାହିଁ';
+
+  @override
+  String get premiumF4 => 'ବିଶେଷଜ୍ଞଙ୍କ ସନ୍ଦେହ ଉତ୍ତର (ଆରମ୍ଭ ହେଲେ)';
+
+  @override
+  String get premiumFree =>
+      'ସର୍ବଦା ମାଗଣା: ପାଠ ନୋଟ୍, ବିଷୟ ଅଭ୍ୟାସ, ଦୈନିକ କୁଇଜ୍, ପରୀକ୍ଷା କ୍ୟାଲେଣ୍ଡର, AI ସନ୍ଦେହ ଉତ୍ତର।';
+
+  @override
+  String get premiumActive => 'ପ୍ରିମିୟମ୍ ସକ୍ରିୟ। ଧନ୍ୟବାଦ!';
+
+  @override
+  String get premiumNotYet =>
+      'ପ୍ରିମିୟମ୍ ଏପର୍ଯ୍ୟନ୍ତ ବିକ୍ରି ହେଉନାହିଁ: ବର୍ତ୍ତମାନ ସବୁ ମାଗଣା।';
+
+  @override
+  String get premiumPending =>
+      'ପେମେଣ୍ଟ ଅପେକ୍ଷାରେ। Google Play ନିଶ୍ଚିତ କଲେ ପ୍ରିମିୟମ୍ ଖୋଲିବ।';
+
+  @override
+  String get premiumRestore => 'କ୍ରୟ ପୁନଃସ୍ଥାପନ';
+
+  @override
+  String get premiumTerms =>
+      'ମାସିକ Rs 49 କିମ୍ବା ବାର୍ଷିକ Rs 399, Google Play ଦ୍ୱାରା। ସ୍ୱତଃ ନବୀକରଣ; Play Store → Payments & subscriptions ରେ ଯେକୌଣସି ସମୟରେ ବାତିଲ କରନ୍ତୁ।';
+
+  @override
+  String get premiumMockLocked => 'ପୂର୍ଣ୍ଣ ମକ୍ ପ୍ରିମିୟମ୍ର ଅଂଶ';
+
+  @override
+  String get premiumUnlock => 'ପ୍ରିମିୟମ୍ ଦେଖନ୍ତୁ';
+
+  @override
+  String get mePremium => 'ପ୍ରିମିୟମ୍';
 }

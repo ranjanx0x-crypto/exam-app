@@ -1,5 +1,6 @@
 import 'package:exam_app/src/features/updates/push_service.dart';
 import 'package:exam_app/src/features/doubts/doubt_repository.dart';
+import 'package:exam_app/src/features/premium/billing.dart';
 import 'package:exam_app/src/app.dart';
 import 'package:exam_app/src/bootstrap/backend_status.dart';
 import 'package:exam_app/src/core/settings/settings_repository.dart';
@@ -27,6 +28,7 @@ Future<(FakeAuthRepository, FakeUserProfileRepository)> pumpApp(
   FakeStudyRepository? study,
   FakeMockRepository? mocks,
   FakeDoubtRepository? doubts,
+  PremiumState premium = const PremiumState(),
   DateTime? now,
 }) async {
   SharedPreferences.setMockInitialValues({
@@ -55,6 +57,7 @@ Future<(FakeAuthRepository, FakeUserProfileRepository)> pumpApp(
           study ?? FakeStudyRepository(profiles: profiles),
         ),
         pushServiceProvider.overrideWithValue(const NoopPushService()),
+        billingServiceProvider.overrideWithValue(NoBillingService(premium)),
         doubtRepositoryProvider.overrideWithValue(
           doubts ?? FakeDoubtRepository(),
         ),

@@ -9,6 +9,10 @@ import '../../l10n/app_localizations.dart';
 import '../auth/auth_providers.dart';
 import '../content/content_providers.dart';
 import 'mock_providers.dart';
+import '../premium/billing.dart';
+import '../../core/router/app_router.dart';
+
+import 'package:go_router/go_router.dart';
 
 String _fmtMarks(double v) =>
     v == v.roundToDouble() ? v.toInt().toString() : v.toStringAsFixed(2);
@@ -364,6 +368,13 @@ class _MockScreenState extends ConsumerState<MockScreen> {
         const SizedBox(height: 16),
         if (paper.items.isEmpty)
           Text(l10n.mockEmpty, key: const Key('mock.empty'))
+        else if (!ref.watch(premiumUnlockedProvider) && !(widget.pattern == 1))
+          FilledButton.icon(
+            key: const Key('mock.locked'),
+            onPressed: () => context.push(AppRoutes.premium),
+            icon: const Icon(Icons.workspace_premium_rounded),
+            label: Text('${l10n.premiumMockLocked} · ${l10n.premiumUnlock}'),
+          )
         else
           FilledButton.icon(
             key: const Key('mock.start'),

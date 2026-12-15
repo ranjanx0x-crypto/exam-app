@@ -194,6 +194,16 @@ class MeTab extends ConsumerWidget {
                           onTap: () => context.push(AppRoutes.goals),
                         ),
                       ListTile(
+                        key: const Key('me.premium'),
+                        leading: const TintIcon(
+                          Icons.workspace_premium_rounded,
+                          tint: 1,
+                        ),
+                        title: Text(l10n.mePremium),
+                        trailing: const Icon(Icons.chevron_right_rounded),
+                        onTap: () => context.push(AppRoutes.premium),
+                      ),
+                      ListTile(
                         key: const Key('me.settings'),
                         leading: const TintIcon(
                           Icons.settings_rounded,

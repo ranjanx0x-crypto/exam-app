@@ -14,6 +14,7 @@ import '../../features/guide/prep_path_screen.dart';
 import '../../features/mock/mock_screen.dart';
 import '../../features/pyq/pyq_screen.dart';
 import '../../features/doubts/doubts_screen.dart';
+import '../../features/premium/premium_screen.dart';
 import '../../features/home/home_screen.dart';
 import '../../features/onboarding/age_screen.dart';
 import '../../features/onboarding/consent_screen.dart';
@@ -44,6 +45,7 @@ abstract final class AppRoutes {
   static String mock(String examId, {int? pattern}) =>
       '/mock/${Uri.encodeComponent(examId)}'
       '${pattern == null ? '' : '?pattern=$pattern'}';
+  static const premium = '/premium';
   static String doubts({String? topic}) => topic == null
       ? '/doubts'
       : '/doubts?topic=${Uri.encodeQueryComponent(topic)}';
@@ -166,6 +168,10 @@ final routerProvider = Provider<GoRouter>((ref) {
             _ => null,
           },
         ),
+      ),
+      GoRoute(
+        path: AppRoutes.premium,
+        builder: (context, state) => const PremiumScreen(),
       ),
       GoRoute(
         path: '/doubts',

@@ -2,6 +2,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../premium/ads.dart';
+
 import '../../core/router/app_router.dart';
 import '../../core/theme/app_theme.dart';
 import '../../l10n/app_localizations.dart';
@@ -178,6 +180,7 @@ class PracticeTab extends ConsumerWidget {
             ],
           ),
         ),
+        const Center(child: AdBanner()),
       ],
     );
   }

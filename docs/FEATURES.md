@@ -17,7 +17,7 @@ Legend: ✅ done and tested · 🟡 partial · ⏳ pending · ⛔ blocked on use
 | 9 | Quizzes and mock tests | 🟡 practice quiz done (instant feedback, explanations, skip, review, saved history). Timed mock tests with server grading ⛔ Blaze (Cloud Functions) |
 | 10 | AI content engine | ✅ free path live: Claude Code (Pro) + `pipeline/src/local.js` import via Firebase CLI login; daily scheduled task on owner's PC (11:00). First batch published 2026-12-14: 16 exams, 2 syllabi, 2 sets. 🟡 paid API workflow built, manual-only, unused |
 | 11 | Admin dashboard (Flutter Web) | 🟡 built + deployed to https://exam-app-dev-7c0de.web.app: admin-claim gate, exams (categories, EN/OR names, publish), subjects, topics, question-set editor with validation, JSON import. Owner account is admin (dev); sign-in + gate verified live. Audit log ⏳ |
-| 12 | Subscriptions and ads | ⏳ ⛔ Play Console + AdMob accounts (user) |
+| 12 | Subscriptions and ads | ✅ code + tests in test mode (Play Billing Rs 49/399, AdMob test ids, UMP, minors non-personalised). ⛔ activation: owner's Play Console + AdMob (`docs/OWNER_STEPS.md`); server purchase check needs Blaze |
 | 13 | Security testing | ⏳ |
 | 14 | Integration testing | ⏳ |
 | 15 | Production deployment / Play release package | ⏳ |
@@ -40,7 +40,7 @@ Legend: ✅ done and tested · 🟡 partial · ⏳ pending · ⛔ blocked on use
 ✅ Exam categories on dashboard (Odisha state jobs, central govt jobs, entrance, school boards)
 🟡 Odia UI translation (`app_or.arb`) done; ⛔ native-speaker review before release
 🟡 Age step (set once, server-checked) + parent/guardian declaration for under-18. ⛔ RELEASE BLOCKER: parent email verification (Cloud Function, Blaze)
-⏳ Ads: non-personalised for minors (M12)
+✅ Ads: non-personalised for minors (M12)
 
 ## PrepOdisha v2 (docs/PRODUCT_SPEC.md)
 

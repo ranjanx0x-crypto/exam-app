@@ -1732,6 +1732,96 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Don\'t include your name, phone number or other personal details.'**
   String get doubtPrivacy;
+
+  /// No description provided for @premiumTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'PrepOdisha Premium'**
+  String get premiumTitle;
+
+  /// No description provided for @premiumHeadline.
+  ///
+  /// In en, this message translates to:
+  /// **'Unlimited full mock tests and previous-year pattern tests'**
+  String get premiumHeadline;
+
+  /// No description provided for @premiumF1.
+  ///
+  /// In en, this message translates to:
+  /// **'Unlimited timed mock tests in the real exam pattern'**
+  String get premiumF1;
+
+  /// No description provided for @premiumF2.
+  ///
+  /// In en, this message translates to:
+  /// **'All 5 previous-year pattern tests per exam'**
+  String get premiumF2;
+
+  /// No description provided for @premiumF3.
+  ///
+  /// In en, this message translates to:
+  /// **'No ads'**
+  String get premiumF3;
+
+  /// No description provided for @premiumF4.
+  ///
+  /// In en, this message translates to:
+  /// **'Expert doubt answers (when launched)'**
+  String get premiumF4;
+
+  /// No description provided for @premiumFree.
+  ///
+  /// In en, this message translates to:
+  /// **'Always free: study notes, topic practice, daily quiz, exam calendar, AI doubt answers.'**
+  String get premiumFree;
+
+  /// No description provided for @premiumActive.
+  ///
+  /// In en, this message translates to:
+  /// **'Premium is active. Thank you!'**
+  String get premiumActive;
+
+  /// No description provided for @premiumNotYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Premium is not on sale yet: all features are free for now.'**
+  String get premiumNotYet;
+
+  /// No description provided for @premiumPending.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment pending. Premium unlocks when Google Play confirms it.'**
+  String get premiumPending;
+
+  /// No description provided for @premiumRestore.
+  ///
+  /// In en, this message translates to:
+  /// **'Restore purchase'**
+  String get premiumRestore;
+
+  /// No description provided for @premiumTerms.
+  ///
+  /// In en, this message translates to:
+  /// **'Rs 49/month or Rs 399/year, billed by Google Play. Auto-renews; cancel any time in Play Store → Payments & subscriptions.'**
+  String get premiumTerms;
+
+  /// No description provided for @premiumMockLocked.
+  ///
+  /// In en, this message translates to:
+  /// **'Full mocks are part of Premium'**
+  String get premiumMockLocked;
+
+  /// No description provided for @premiumUnlock.
+  ///
+  /// In en, this message translates to:
+  /// **'See Premium'**
+  String get premiumUnlock;
+
+  /// No description provided for @mePremium.
+  ///
+  /// In en, this message translates to:
+  /// **'Premium'**
+  String get mePremium;
 }
 
 class _AppLocalizationsDelegate

@@ -949,4 +949,54 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get doubtPrivacy =>
       'Don\'t include your name, phone number or other personal details.';
+
+  @override
+  String get premiumTitle => 'PrepOdisha Premium';
+
+  @override
+  String get premiumHeadline =>
+      'Unlimited full mock tests and previous-year pattern tests';
+
+  @override
+  String get premiumF1 => 'Unlimited timed mock tests in the real exam pattern';
+
+  @override
+  String get premiumF2 => 'All 5 previous-year pattern tests per exam';
+
+  @override
+  String get premiumF3 => 'No ads';
+
+  @override
+  String get premiumF4 => 'Expert doubt answers (when launched)';
+
+  @override
+  String get premiumFree =>
+      'Always free: study notes, topic practice, daily quiz, exam calendar, AI doubt answers.';
+
+  @override
+  String get premiumActive => 'Premium is active. Thank you!';
+
+  @override
+  String get premiumNotYet =>
+      'Premium is not on sale yet: all features are free for now.';
+
+  @override
+  String get premiumPending =>
+      'Payment pending. Premium unlocks when Google Play confirms it.';
+
+  @override
+  String get premiumRestore => 'Restore purchase';
+
+  @override
+  String get premiumTerms =>
+      'Rs 49/month or Rs 399/year, billed by Google Play. Auto-renews; cancel any time in Play Store → Payments & subscriptions.';
+
+  @override
+  String get premiumMockLocked => 'Full mocks are part of Premium';
+
+  @override
+  String get premiumUnlock => 'See Premium';
+
+  @override
+  String get mePremium => 'Premium';
 }

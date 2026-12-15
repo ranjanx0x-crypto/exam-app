@@ -1,0 +1,185 @@
+{
+  "kind": "set",
+  "examId": "ossc-combined-graduate-level-cgl-examination",
+  "subjectId": "reasoning",
+  "topicId": "number-and-letter-series",
+  "language": "or",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "text": "ଶୃଙ୍ଖଳାରେ ? ସ୍ଥାନରେ କ'ଣ ଆସିବ? 2, 6, 12, 20, 30, ?",
+      "options": [
+        "40",
+        "42",
+        "44",
+        "36"
+      ],
+      "correct_index": 1,
+      "explanation": "ପଦଗୁଡ଼ିକ n(n+1): 1×2, 2×3 ... 6×7 = 42।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "ଶୃଙ୍ଖଳାରେ ? ସ୍ଥାନରେ କ'ଣ ଆସିବ? 3, 9, 27, 81, ?",
+      "options": [
+        "162",
+        "324",
+        "243",
+        "189"
+      ],
+      "correct_index": 2,
+      "explanation": "ପ୍ରତି ଥର 3 ଗୁଣ: 81 × 3 = 243।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "ଶୃଙ୍ଖଳାରେ ? ସ୍ଥାନରେ କ'ଣ ଆସିବ? 5, 11, 23, 47, 95, ?",
+      "options": [
+        "191",
+        "190",
+        "189",
+        "193"
+      ],
+      "correct_index": 0,
+      "explanation": "ପ୍ରତି ପଦ = ପୂର୍ବ ପଦ × 2 + 1: 95 × 2 + 1 = 191।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଶୃଙ୍ଖଳାରେ ? ସ୍ଥାନରେ କ'ଣ ଆସିବ? 2, 3, 5, 7, 11, 13, ?",
+      "options": [
+        "15",
+        "19",
+        "16",
+        "17"
+      ],
+      "correct_index": 3,
+      "explanation": "କ୍ରମାଗତ ମୌଳିକ ସଂଖ୍ୟା; 13 ପରେ 17।"
+    },
+    {
+      "text": "ଶୃଙ୍ଖଳାରେ ? ସ୍ଥାନରେ କ'ଣ ଆସିବ? 4, 9, 25, 49, 121, ?",
+      "options": [
+        "144",
+        "169",
+        "196",
+        "225"
+      ],
+      "correct_index": 1,
+      "explanation": "ମୌଳିକ ସଂଖ୍ୟାର ବର୍ଗ: 2², 3², 5², 7², 11², 13² = 169।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଶୃଙ୍ଖଳାରେ ? ସ୍ଥାନରେ କ'ଣ ଆସିବ? 1, 1, 2, 3, 5, 8, 13, ?",
+      "options": [
+        "18",
+        "20",
+        "21",
+        "26"
+      ],
+      "correct_index": 2,
+      "explanation": "ପ୍ରତି ପଦ ପୂର୍ବ ଦୁଇ ପଦର ଯୋଗଫଳ: 8 + 13 = 21।"
+    },
+    {
+      "text": "ଶୃଙ୍ଖଳାରେ ? ସ୍ଥାନରେ କ'ଣ ଆସିବ? 7, 10, 16, 25, 37, ?",
+      "options": [
+        "52",
+        "49",
+        "50",
+        "54"
+      ],
+      "correct_index": 0,
+      "explanation": "ଅନ୍ତର 3, 6, 9, 12, 15: 37 + 15 = 52।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଶୃଙ୍ଖଳାରେ ? ସ୍ଥାନରେ କ'ଣ ଆସିବ? 120, 99, 80, 63, 48, ?",
+      "options": [
+        "36",
+        "33",
+        "24",
+        "35"
+      ],
+      "correct_index": 3,
+      "explanation": "ପଦଗୁଡ଼ିକ 11²−1, 10²−1 ... ତେଣୁ 6² − 1 = 35।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଶୃଙ୍ଖଳାରେ ? ସ୍ଥାନରେ କ'ଣ ଆସିବ? A, C, F, J, O, ?",
+      "options": [
+        "T",
+        "U",
+        "V",
+        "S"
+      ],
+      "correct_index": 1,
+      "explanation": "ଅନ୍ତର +2, +3, +4, +5, +6: O(15) + 6 = 21 = U।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଶୃଙ୍ଖଳାରେ ? ସ୍ଥାନରେ କ'ଣ ଆସିବ? B, E, H, K, N, ?",
+      "options": [
+        "P",
+        "R",
+        "Q",
+        "O"
+      ],
+      "correct_index": 2,
+      "explanation": "ପ୍ରତି ଥର ତିନି ଅକ୍ଷର ଆଗକୁ: N → Q।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "ଶୃଙ୍ଖଳାରେ ? ସ୍ଥାନରେ କ'ଣ ଆସିବ? Z, X, U, Q, L, ?",
+      "options": [
+        "F",
+        "G",
+        "E",
+        "H"
+      ],
+      "correct_index": 0,
+      "explanation": "ଅନ୍ତର −2, −3, −4, −5, −6: L(12) − 6 = 6 = F।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଶୃଙ୍ଖଳାରେ ? ସ୍ଥାନରେ କ'ଣ ଆସିବ? AZ, BY, CX, DW, ?",
+      "options": [
+        "EU",
+        "FV",
+        "EW",
+        "EV"
+      ],
+      "correct_index": 3,
+      "explanation": "ପ୍ରଥମ ଅକ୍ଷର ଆଗକୁ ଓ ଦ୍ୱିତୀୟ ଅକ୍ଷର ପଛକୁ: E ଓ V।"
+    },
+    {
+      "text": "ଶୃଙ୍ଖଳାରେ ଭୁଲ୍ ପଦଟି ବାଛ: 3, 8, 15, 24, 34, 48",
+      "options": [
+        "15",
+        "34",
+        "24",
+        "48"
+      ],
+      "correct_index": 1,
+      "explanation": "ପଦଗୁଡ଼ିକ n² − 1: 3, 8, 15, 24, 35, 48; ତେଣୁ 34 ଭୁଲ୍।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଶୃଙ୍ଖଳାରେ ? ସ୍ଥାନରେ କ'ଣ ଆସିବ? 2, 5, 10, 17, 26, 37, ?",
+      "options": [
+        "48",
+        "49",
+        "50",
+        "52"
+      ],
+      "correct_index": 2,
+      "explanation": "ପଦଗୁଡ଼ିକ n² + 1: 7² + 1 = 50।"
+    },
+    {
+      "text": "ଶୃଙ୍ଖଳାରେ ? ସ୍ଥାନରେ କ'ଣ ଆସିବ? ACE, BDF, CEG, ?",
+      "options": [
+        "DFH",
+        "DEG",
+        "EGI",
+        "DFG"
+      ],
+      "correct_index": 0,
+      "explanation": "ପ୍ରତି ଅକ୍ଷର ଗୋଟିଏ ସ୍ଥାନ ଆଗକୁ: D, F, H।"
+    }
+  ]
+}

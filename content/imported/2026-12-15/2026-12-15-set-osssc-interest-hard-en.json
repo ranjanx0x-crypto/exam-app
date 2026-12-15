@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "osssc-combined-recruitment-examination-cre", "subjectId": "arithmetic", "topicId": "simple-and-compound-interest", "language": "en", "difficulty": "hard",
+  "questions": [
+    { "text": "The difference between CI and SI on ₹10,000 for 2 years at 10% per annum is:", "options": ["₹50", "₹100", "₹150", "₹200"], "correct_index": 1, "explanation": "Difference = P(r/100)² = 10,000 × 0.01 = ₹100." },
+    { "text": "The difference between CI and SI for 3 years at 10% on ₹1,000 is:", "options": ["₹21", "₹31", "₹30", "₹33.10"], "correct_index": 1, "explanation": "P(r/100)²(3 + r/100) = 1,000 × 0.01 × 3.1 = ₹31." },
+    { "text": "A sum doubles in 8 years at simple interest. The rate is:", "options": ["10%", "12.5%", "8%", "15%"], "correct_index": 1, "explanation": "SI = P in 8 years → r = 100/8 = 12.5%." },
+    { "text": "A sum becomes 4 times itself in 10 years at simple interest. In how many years will it become 7 times?", "options": ["15", "20", "25", "30"], "correct_index": 1, "explanation": "3P interest in 10 years; 6P needs 20 years." },
+    { "text": "A sum at compound interest doubles in 5 years. In how many years will it become 8 times?", "options": ["10", "15", "20", "40"], "correct_index": 1, "explanation": "8 = 2³, so 3 × 5 = 15 years." },
+    { "text": "At what rate of CI will ₹6,250 become ₹7,290 in 2 years?", "options": ["6%", "8%", "9%", "10%"], "correct_index": 1, "explanation": "7,290/6,250 = 1.1664 = 1.08² → 8%." },
+    { "text": "₹8,000 at 10% per annum compounded half-yearly for 1 year amounts to:", "options": ["₹8,800", "₹8,820", "₹8,840", "₹8,400"], "correct_index": 1, "explanation": "5% per half-year for 2 periods: 8,000 × 1.05² = 8,820." },
+    { "text": "A sum amounts to ₹6,050 in 2 years and ₹6,655 in 3 years at CI. The rate is:", "options": ["8%", "10%", "12%", "15%"], "correct_index": 1, "explanation": "605/6,050 = 10%." },
+    { "text": "In the above case (₹6,050 after 2 years at 10% CI), the principal is:", "options": ["₹5,000", "₹5,500", "₹4,800", "₹5,200"], "correct_index": 0, "explanation": "6,050/1.21 = 5,000." },
+    { "text": "₹12,000 is lent partly at 8% and partly at 10% simple interest. Total yearly interest is ₹1,060. The amount lent at 10% is:", "options": ["₹4,000", "₹5,000", "₹6,000", "₹7,000"], "correct_index": 1, "explanation": "0.08 × 12,000 = 960; extra 100 = 2% of x → x = 5,000." },
+    { "text": "Simple interest on a sum for 3 years at 8% is ₹1,200. The compound interest on the same sum for 2 years at 10% is:", "options": ["₹1,000", "₹1,050", "₹1,100", "₹1,210"], "correct_index": 1, "explanation": "P = 1,200/0.24 = 5,000; CI = 5,000 × 0.21 = ₹1,050." },
+    { "text": "A loan of ₹2,100 is to be repaid in two equal annual instalments at 10% CI. Each instalment is:", "options": ["₹1,100", "₹1,155", "₹1,210", "₹1,200"], "correct_index": 2, "explanation": "x/1.1 + x/1.21 = 2,100 → x(1.1 + 1)/1.21 = 2,100 → x = 2,100 × 1.21/2.1 = ₹1,210." },
+    { "text": "The SI on a sum for 2 years is ₹400 and the CI for the same period and rate is ₹420. The rate is:", "options": ["5%", "8%", "10%", "12%"], "correct_index": 2, "explanation": "Yearly SI = 200; extra 20 is interest on 200 for 1 year → 10%." },
+    { "text": "A population grows 10% in the first year and 20% in the second. If it is now 13,200, what was it two years ago?", "options": ["10,000", "11,000", "9,800", "10,500"], "correct_index": 0, "explanation": "P × 1.1 × 1.2 = 13,200 → P = 10,000." },
+    { "text": "A machine worth ₹50,000 depreciates 10% every year. Its value after 2 years is:", "options": ["₹40,000", "₹40,500", "₹41,000", "₹45,000"], "correct_index": 1, "explanation": "50,000 × 0.9² = 40,500." }
+  ] }

@@ -1,0 +1,176 @@
+{
+ "kind": "set",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "subjectId": "arithmetic",
+ "topicId": "profit-and-loss",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A trader marks goods 40% above cost and allows a 15% discount. His profit percent is:",
+   "options": [
+    "19%",
+    "21%",
+    "23%",
+    "25%"
+   ],
+   "correct_index": 0,
+   "explanation": "1.40 × 0.85 = 1.19, so 19% profit."
+  },
+  {
+   "text": "Two articles are sold for ₹1,200 each, one at 20% profit and the other at 20% loss. The overall result is:",
+   "options": [
+    "No profit no loss",
+    "Loss of ₹100",
+    "Profit of ₹100",
+    "Loss of 4% on sale price"
+   ],
+   "correct_index": 1,
+   "explanation": "CPs: 1,000 and 1,500; total CP 2,500, SP 2,400: loss ₹100 (4% of CP)."
+  },
+  {
+   "text": "By selling 33 metres of cloth, a shopkeeper gains the selling price of 11 metres. His gain percent is:",
+   "options": [
+    "33.33%",
+    "50%",
+    "25%",
+    "40%"
+   ],
+   "correct_index": 1,
+   "explanation": "SP(33) − CP(33) = SP(11) → CP(33) = SP(22); gain = 11/22 = 50%."
+  },
+  {
+   "text": "A dishonest dealer sells at cost price but uses a 900 g weight for 1 kg. His gain percent is:",
+   "options": [
+    "10%",
+    "11.11%",
+    "9.09%",
+    "12.5%"
+   ],
+   "correct_index": 1,
+   "explanation": "Gain = 100/900 × 100 = 11.11%."
+  },
+  {
+   "text": "A shopkeeper buys 12 pens for ₹10 and sells 10 pens for ₹12. His profit percent is:",
+   "options": [
+    "20%",
+    "40%",
+    "44%",
+    "36%"
+   ],
+   "correct_index": 2,
+   "explanation": "CP per pen = 10/12, SP = 12/10; SP/CP = 1.44, so 44%."
+  },
+  {
+   "text": "After two successive discounts of 10% and 20%, an article sells for ₹576. Its marked price is:",
+   "options": [
+    "₹750",
+    "₹800",
+    "₹820",
+    "₹720"
+   ],
+   "correct_index": 1,
+   "explanation": "MP × 0.9 × 0.8 = 576 → MP = 800."
+  },
+  {
+   "text": "If the cost price of 15 articles equals the selling price of 12 articles, the profit percent is:",
+   "options": [
+    "20%",
+    "25%",
+    "15%",
+    "30%"
+   ],
+   "correct_index": 1,
+   "explanation": "SP/CP = 15/12 = 1.25 → 25%."
+  },
+  {
+   "text": "A man sold an article at 10% loss. Had he sold it for ₹90 more, he would have gained 8%. The cost price is:",
+   "options": [
+    "₹450",
+    "₹500",
+    "₹540",
+    "₹600"
+   ],
+   "correct_index": 1,
+   "explanation": "18% of CP = 90 → CP = 500."
+  },
+  {
+   "text": "A trader wants 25% profit after giving a 20% discount. By what percent above cost must he mark the price?",
+   "options": [
+    "45%",
+    "50%",
+    "56.25%",
+    "60%"
+   ],
+   "correct_index": 2,
+   "explanation": "MP × 0.8 = 1.25 CP → MP = 1.5625 CP, i.e. 56.25% above cost."
+  },
+  {
+   "text": "A sells to B at 20% profit, B sells to C at 10% loss. If C paid ₹1,080, what did A pay?",
+   "options": [
+    "₹900",
+    "₹1,000",
+    "₹960",
+    "₹1,050"
+   ],
+   "correct_index": 1,
+   "explanation": "A's CP × 1.2 × 0.9 = 1,080 → CP = 1,000."
+  },
+  {
+   "text": "A shopkeeper gives 1 article free on every 4 bought and still earns 20% profit. If he had not given the free article, his profit would have been:",
+   "options": [
+    "40%",
+    "45%",
+    "50%",
+    "60%"
+   ],
+   "correct_index": 2,
+   "explanation": "SP of 4 = 1.2 × CP of 5 = 6 CP-units, so SP per article = 1.5 CP: 50%."
+  },
+  {
+   "text": "An article is sold at a profit of 12%. If both CP and SP were ₹100 less, the profit would be 16%. Find the CP.",
+   "options": [
+    "₹350",
+    "₹400",
+    "₹500",
+    "₹600"
+   ],
+   "correct_index": 1,
+   "explanation": "1.12C − 100 = 1.16(C − 100) → 1.12C − 100 = 1.16C − 116 → 0.04C = 16 → C = ₹400.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Selling price of an article is ₹840 at a loss of 16%. To gain 10%, it should be sold for:",
+   "options": [
+    "₹1,050",
+    "₹1,100",
+    "₹1,000",
+    "₹1,120"
+   ],
+   "correct_index": 1,
+   "explanation": "CP = 840/0.84 = 1,000; SP = 1,100."
+  },
+  {
+   "text": "A milkman mixes water with milk so that he gains 25% by selling at cost price. The ratio of water to milk is:",
+   "options": [
+    "1 : 4",
+    "1 : 5",
+    "1 : 3",
+    "2 : 5"
+   ],
+   "correct_index": 0,
+   "explanation": "Every 1 litre of milk sold as 1.25 litres: water : milk = 0.25 : 1 = 1 : 4."
+  },
+  {
+   "text": "A radio was sold for ₹2,400 at a loss of 20%. What should be the SP to make a profit of 15%?",
+   "options": [
+    "₹3,300",
+    "₹3,450",
+    "₹3,500",
+    "₹3,600"
+   ],
+   "correct_index": 1,
+   "explanation": "CP = 2,400/0.8 = 3,000; SP = 3,450."
+  }
+ ]
+}

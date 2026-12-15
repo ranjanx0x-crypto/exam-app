@@ -1,0 +1,177 @@
+{
+ "kind": "set",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "subjectId": "arithmetic",
+ "topicId": "time-and-work",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A can do a job in 12 days and B in 18 days. They work together for 4 days, then A leaves. In how many more days will B finish?",
+   "options": [
+    "6",
+    "8",
+    "7",
+    "5"
+   ],
+   "correct_index": 1,
+   "explanation": "Together 4 days: 4(1/12 + 1/18) = 4 × 5/36 = 20/36. Left 16/36; B takes 16/36 × 18 = 8 days."
+  },
+  {
+   "text": "A is twice as efficient as B. Together they finish a work in 14 days. A alone would take:",
+   "options": [
+    "18 days",
+    "21 days",
+    "24 days",
+    "28 days"
+   ],
+   "correct_index": 1,
+   "explanation": "Rates 2:1; total 3 units/day × 14 = 42 units; A: 42/2 = 21 days."
+  },
+  {
+   "text": "Pipe A fills a tank in 20 min, pipe B in 30 min, and pipe C empties it in 15 min. All open together, the tank fills in:",
+   "options": [
+    "60 min",
+    "45 min",
+    "30 min",
+    "Never"
+   ],
+   "correct_index": 0,
+   "explanation": "1/20 + 1/30 − 1/15 = (3 + 2 − 4)/60 = 1/60 → 60 min."
+  },
+  {
+   "text": "10 men can finish a work in 15 days. After 5 days, 5 more men join. The remaining work is finished in:",
+   "options": [
+    "6 2/3 days",
+    "7 days",
+    "10 days",
+    "5 days"
+   ],
+   "correct_index": 0,
+   "explanation": "Total 150 man-days; 50 done; 100 left with 15 men = 6 2/3 days."
+  },
+  {
+   "text": "A and B together can do a work in 8 days, B and C in 12 days, and A and C in 8 days. In how many days can A, B and C together finish it?",
+   "options": [
+    "5 days",
+    "6 days",
+    "7 days",
+    "4 4/5 days"
+   ],
+   "correct_index": 1,
+   "explanation": "2(A+B+C) = 1/8 + 1/12 + 1/8 = 1/3 → A+B+C = 1/6 → 6 days."
+  },
+  {
+   "text": "If 12 men or 18 women can do a job in 14 days, in how many days can 8 men and 16 women do it?",
+   "options": [
+    "7 days",
+    "8 days",
+    "9 days",
+    "10 days"
+   ],
+   "correct_index": 2,
+   "explanation": "1 man = 1.5 women. 8 men + 16 women = 28 women; 18 × 14 / 28 = 9 days."
+  },
+  {
+   "text": "A can finish a work in 15 days. He works 5 days and then B finishes the rest in 20 days. A and B together would take:",
+   "options": [
+    "10 days",
+    "12 days",
+    "9 days",
+    "11 days"
+   ],
+   "correct_index": 0,
+   "explanation": "A does 1/3; B does 2/3 in 20 days → B alone 30 days. Together 1/15 + 1/30 = 1/10 → 10 days."
+  },
+  {
+   "text": "A tap fills a tank in 6 hours. Due to a leak it takes 8 hours. The leak alone empties the full tank in:",
+   "options": [
+    "14 hours",
+    "24 hours",
+    "20 hours",
+    "12 hours"
+   ],
+   "correct_index": 1,
+   "explanation": "1/6 − 1/8 = 1/24 → 24 hours."
+  },
+  {
+   "text": "A, B and C can do a work in 10, 12 and 15 days. They start together, but A leaves after 2 days and B leaves 3 days before the work ends. How many days does the work take?",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "5"
+   ],
+   "correct_index": 1,
+   "explanation": "Let total = T. A: 2/10; B: (T−3)/12; C: T/15. Sum = 1 → 1/5 + (T−3)/12 + T/15 = 1 → multiply by 60: 12 + 5T − 15 + 4T = 60 → 9T = 63 → T = 7."
+  },
+  {
+   "text": "20 workers working 6 hours a day build a wall in 18 days. How many days will 15 workers take working 8 hours a day?",
+   "options": [
+    "16",
+    "18",
+    "20",
+    "24"
+   ],
+   "correct_index": 1,
+   "explanation": "20 × 6 × 18 = 15 × 8 × D → D = 18."
+  },
+  {
+   "text": "A is 50% more efficient than B. If B alone takes 30 days, A and B together take:",
+   "options": [
+    "12 days",
+    "15 days",
+    "18 days",
+    "10 days"
+   ],
+   "correct_index": 0,
+   "explanation": "A takes 20 days; 1/20 + 1/30 = 1/12 → 12 days."
+  },
+  {
+   "text": "Two pipes fill a tank in 12 and 15 hours. Both are opened, but the first is closed 3 hours before the tank is full. Total time taken:",
+   "options": [
+    "8 hours",
+    "8 1/3 hours",
+    "9 hours",
+    "7 1/2 hours"
+   ],
+   "correct_index": 1,
+   "explanation": "(T − 3)/12 + T/15 = 1 → 5T − 15 + 4T = 60 → 9T = 75 → T = 8 1/3 hours.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A and B can do a job in 20 days. A alone does it in 30 days. A and B are paid ₹6,000 in total. B's share is:",
+   "options": [
+    "₹2,000",
+    "₹2,400",
+    "₹3,000",
+    "₹3,600"
+   ],
+   "correct_index": 0,
+   "explanation": "B alone = 60 days. Work shares A : B = 1/30 : 1/60 = 2 : 1, so B gets ₹2,000."
+  },
+  {
+   "text": "A cistern has three pipes: A fills in 6 h, B fills in 8 h, C empties in 12 h. If all three are opened at 9 a.m., when will it be full?",
+   "options": [
+    "12:00 noon",
+    "1:48 p.m.",
+    "1:00 p.m.",
+    "2:24 p.m."
+   ],
+   "correct_index": 1,
+   "explanation": "1/6 + 1/8 − 1/12 = (4 + 3 − 2)/24 = 5/24 → 4.8 h = 4 h 48 min → 1:48 p.m."
+  },
+  {
+   "text": "5 men and 2 boys can do a work in 4 days, while 4 men and 4 boys take 4 days too. One man alone takes:",
+   "options": [
+    "20 days",
+    "24 days",
+    "16 days",
+    "12 days"
+   ],
+   "correct_index": 1,
+   "explanation": "5M + 2B = 4M + 4B → M = 2B, so 5M + 2B = 6M. 6 men take 4 days, so 1 man takes 24 days.",
+   "difficulty": "hard"
+  }
+ ]
+}

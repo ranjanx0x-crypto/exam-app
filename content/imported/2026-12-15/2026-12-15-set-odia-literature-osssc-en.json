@@ -1,0 +1,108 @@
+{
+  "kind": "set",
+  "examId": "osssc-combined-recruitment-examination-cre",
+  "subjectId": "odia-language",
+  "topicId": "odia-literature",
+  "language": "en",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "text": "Who is known as the 'Adikabi' (first poet) of Odia literature?",
+      "options": ["Jagannath Das", "Sarala Das", "Upendra Bhanja", "Balaram Das"],
+      "correct_index": 1,
+      "explanation": "Sarala Das, author of the Odia Mahabharata, is called the Adikabi of Odia.",
+      "difficulty": "easy"
+    },
+    {
+      "text": "Who wrote the novel 'Paraja'?",
+      "options": ["Fakir Mohan Senapati", "Kalindi Charan Panigrahi", "Gopinath Mohanty", "Surendra Mohanty"],
+      "correct_index": 2,
+      "explanation": "'Paraja', about the life of a tribal community in Koraput, is by Gopinath Mohanty.",
+      "difficulty": "easy"
+    },
+    {
+      "text": "Which poet is known by the title 'Kabibara'?",
+      "options": ["Radhanath Ray", "Gangadhar Meher", "Madhusudan Rao", "Upendra Bhanja"],
+      "correct_index": 0,
+      "explanation": "Radhanath Ray, author of 'Chilika', is called Kabibara.",
+      "difficulty": "easy"
+    },
+    {
+      "text": "Who wrote the novel 'Matira Manisa'?",
+      "options": ["Gopinath Mohanty", "Fakir Mohan Senapati", "Pratibha Ray", "Kalindi Charan Panigrahi"],
+      "correct_index": 3,
+      "explanation": "'Matira Manisa' is by Kalindi Charan Panigrahi.",
+      "difficulty": "easy"
+    },
+    {
+      "text": "The title 'Utkal Bharati' was given to which poet?",
+      "options": ["Pratibha Ray", "Kuntala Kumari Sabat", "Binapani Mohanty", "Sarala Devi"],
+      "correct_index": 1,
+      "explanation": "Kuntala Kumari Sabat was honoured with the title 'Utkal Bharati'."
+    },
+    {
+      "text": "What is the name of Fakir Mohan Senapati's autobiography?",
+      "options": ["Bandira Atmakatha", "Amrutara Santana", "Atma Jibana Charita", "Chha Mana Atha Guntha"],
+      "correct_index": 2,
+      "explanation": "Fakir Mohan's autobiography is 'Atma Jibana Charita'. 'Bandira Atmakatha' is by Gopabandhu Das."
+    },
+    {
+      "text": "Who is regarded as the father of modern Odia drama and wrote 'Kanchi Kaveri'?",
+      "options": ["Ramashankar Ray", "Kali Charan Pattnaik", "Aswini Kumar Ghosh", "Gopal Chhotray"],
+      "correct_index": 0,
+      "explanation": "Ramashankar Ray's 'Kanchi Kaveri' is an early landmark of Odia drama; he is called its father."
+    },
+    {
+      "text": "Who composed 'Rasakallola', in which every line begins with the letter 'ka'?",
+      "options": ["Upendra Bhanja", "Abhimanyu Samanta Singhar", "Kabisurya Baladeva Rath", "Dinakrushna Das"],
+      "correct_index": 3,
+      "explanation": "'Rasakallola' is by Dinakrushna Das; each line starts with 'ka'."
+    },
+    {
+      "text": "Which poet is known as 'Bhaktakabi'?",
+      "options": ["Gangadhar Meher", "Madhusudan Rao", "Radhanath Ray", "Nanda Kishore Bal"],
+      "correct_index": 1,
+      "explanation": "Madhusudan Rao, known for devotional and reflective poems, is called Bhaktakabi."
+    },
+    {
+      "text": "The prophetic 'Malika' works are associated with which Panchasakha poet?",
+      "options": ["Achyutananda Das", "Jagannath Das", "Balaram Das", "Ananta Das"],
+      "correct_index": 0,
+      "explanation": "Achyutananda Das is famous for the 'Malika' prophecies."
+    },
+    {
+      "text": "Who wrote 'Kishora Chandrananda Champu'?",
+      "options": ["Upendra Bhanja", "Dinakrushna Das", "Kabisurya Baladeva Rath", "Gopalakrushna Pattanayak"],
+      "correct_index": 2,
+      "explanation": "Kabisurya Baladeva Rath is known for champu poetry, especially 'Kishora Chandrananda Champu'."
+    },
+    {
+      "text": "Fakir Mohan Senapati is also called 'Vyasakabi'. Why?",
+      "options": ["He wrote the first Odia novel", "He edited the first Odia newspaper", "He was born in Vyasa village", "He translated the Mahabharata into Odia"],
+      "correct_index": 3,
+      "explanation": "He translated the Mahabharata (as well as the Ramayana) into Odia, earning the name Vyasakabi after the Mahabharata's author Vyasa.",
+      "difficulty": "hard"
+    },
+    {
+      "text": "Arrange these Odia Jnanpith Award winners in the order in which they received the award.",
+      "options": ["Sachidananda Routray, Gopinath Mohanty, Sitakant Mahapatra, Pratibha Ray", "Gopinath Mohanty, Sachidananda Routray, Sitakant Mahapatra, Pratibha Ray", "Gopinath Mohanty, Sitakant Mahapatra, Sachidananda Routray, Pratibha Ray", "Sitakant Mahapatra, Gopinath Mohanty, Pratibha Ray, Sachidananda Routray"],
+      "correct_index": 1,
+      "explanation": "Gopinath Mohanty (1973), Sachidananda Routray (1986), Sitakant Mahapatra (1993), Pratibha Ray (2011).",
+      "difficulty": "hard"
+    },
+    {
+      "text": "Which pair of work and author is INCORRECTLY matched?",
+      "options": ["Tapaswini – Gangadhar Meher", "Chilika – Radhanath Ray", "Bandira Atmakatha – Fakir Mohan Senapati", "Lavanyabati – Upendra Bhanja"],
+      "correct_index": 2,
+      "explanation": "'Bandira Atmakatha' was written by Gopabandhu Das in prison, not by Fakir Mohan Senapati.",
+      "difficulty": "hard"
+    },
+    {
+      "text": "The 'Satyabadi' group of writers in early 20th-century Odisha was led by:",
+      "options": ["Gopabandhu Das", "Fakir Mohan Senapati", "Radhanath Ray", "Madhusudan Das"],
+      "correct_index": 0,
+      "explanation": "Utkalmani Gopabandhu Das led the Satyabadi group (with Nilakantha Das, Godavarish Mishra and others) around the Satyabadi school.",
+      "difficulty": "hard"
+    }
+  ]
+}

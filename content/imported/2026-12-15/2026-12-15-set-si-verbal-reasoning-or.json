@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "odisha-police-sub-inspector-si-examination", "subjectId": "reasoning-and-analytical-ability", "topicId": "verbal-reasoning", "language": "or", "difficulty": "medium",
+  "questions": [
+    { "text": "ସମ୍ପର୍କ ଦେଖି ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କରନ୍ତୁ: ଡାକ୍ତର : ହସ୍ପିଟାଲ :: ଶିକ୍ଷକ : ?", "options": ["ଛାତ୍ର", "ବିଦ୍ୟାଳୟ", "ପୁସ୍ତକ", "ପରୀକ୍ଷା"], "correct_index": 1, "explanation": "କାର୍ଯ୍ୟସ୍ଥଳ ସମ୍ପର୍କ: ଡାକ୍ତର ହସ୍ପିଟାଲରେ, ଶିକ୍ଷକ ବିଦ୍ୟାଳୟରେ।", "difficulty": "easy" },
+    { "text": "ଭିନ୍ନ ଶବ୍ଦଟି ବାଛନ୍ତୁ:", "options": ["ମହାନଦୀ", "ବ୍ରାହ୍ମଣୀ", "ଚିଲିକା", "ବୈତରଣୀ"], "correct_index": 2, "explanation": "ଚିଲିକା ଏକ ହ୍ରଦ; ଅନ୍ୟଗୁଡ଼ିକ ନଦୀ।", "difficulty": "easy" },
+    { "text": "ସଂଖ୍ୟା ସାଦୃଶ୍ୟ: ୩ : ୨୭ :: ୫ : ?", "options": ["୨୫", "୧୨୫", "୧୫", "୬୨୫"], "correct_index": 1, "explanation": "ଘନ ସମ୍ପର୍କ: ୩³ = ୨୭, ୫³ = ୧୨୫।", "difficulty": "easy" },
+    { "text": "ଯଦି CAT କୁ DBU ଲେଖାଯାଏ, ତେବେ DOG କୁ କିପରି ଲେଖାଯିବ?", "options": ["EPH", "EOH", "CPF", "FPH"], "correct_index": 0, "explanation": "ପ୍ରତି ଅକ୍ଷର ଗୋଟିଏ ପଛକୁ: D→E, O→P, G→H।", "difficulty": "easy" },
+    { "text": "ଯଦି POLICE କୁ QNMHDD ଲେଖାଯାଏ, ତେବେ THIEF କୁ କିପରି ଲେଖାଯିବ?", "options": ["UGJDG", "UGHDG", "SIJFE", "UIJFG"], "correct_index": 0, "explanation": "ଅକ୍ଷରଗୁଡ଼ିକ ପାଳି କରି +୧, −୧: T→U, H→G, I→J, E→D, F→G।", "difficulty": "hard" },
+    { "text": "ଶୃଙ୍ଖଳା ପୂରଣ କରନ୍ତୁ: ୨, ୬, ୧୨, ୨୦, ୩୦, ?", "options": ["୪୦", "୪୨", "୩୮", "୪୪"], "correct_index": 1, "explanation": "n(n+1): ୬×୭ = ୪୨।", "difficulty": "medium" },
+    { "text": "ଅକ୍ଷର ଶୃଙ୍ଖଳା: A, C, F, J, O, ?", "options": ["T", "U", "S", "V"], "correct_index": 1, "explanation": "ବ୍ୟବଧାନ +୨, +୩, +୪, +୫, +୬: O(୧୫)+୬ = U(୨୧)।", "difficulty": "medium" },
+    { "text": "ରମେଶ ଉତ୍ତରକୁ ୫ କିମି ଗଲେ, ଡାହାଣକୁ ବୁଲି ୩ କିମି, ପୁଣି ଡାହାଣକୁ ବୁଲି ୫ କିମି ଗଲେ। ଆରମ୍ଭ ସ୍ଥାନରୁ ସେ କେତେ ଦୂର ଓ କେଉଁ ଦିଗରେ?", "options": ["୩ କିମି ପୂର୍ବ", "୩ କିମି ପଶ୍ଚିମ", "୫ କିମି ଦକ୍ଷିଣ", "୮ କିମି ପୂର୍ବ"], "correct_index": 0, "explanation": "ଉତ୍ତର ୫, ପୂର୍ବ ୩, ଦକ୍ଷିଣ ୫ — ଶେଷରେ ଆରମ୍ଭରୁ ୩ କିମି ପୂର୍ବରେ।", "difficulty": "medium" },
+    { "text": "ଏକ ଫଟୋ ଦେଖାଇ ଜଣେ କହିଲେ, \"ଏହି ପୁରୁଷଙ୍କ ମା ମୋ ମା'ଙ୍କର ଏକମାତ୍ର ଝିଅ।\" ଫଟୋର ପୁରୁଷ ବକ୍ତାଙ୍କର କିଏ? (ବକ୍ତା ମହିଳା)", "options": ["ଭାଇ", "ପୁଅ", "ସ୍ୱାମୀ", "ଭଣଜା"], "correct_index": 1, "explanation": "ମା'ଙ୍କର ଏକମାତ୍ର ଝିଅ ବକ୍ତା ନିଜେ; ତେଣୁ ଫଟୋର ପୁରୁଷ ତାଙ୍କ ପୁଅ।", "difficulty": "medium" },
+    { "text": "A, B ର ଭାଇ। C, A ର ବାପା। D, C ର ମା। B, D ର କିଏ?", "options": ["ପୁଅ", "ନାତି ବା ନାତୁଣୀ", "ଭାଇ", "ଝିଅ"], "correct_index": 1, "explanation": "B, C ର ସନ୍ତାନ; C, D ର ପୁଅ; ତେଣୁ B, D ର ନାତି/ନାତୁଣୀ (B ର ଲିଙ୍ଗ ଜଣା ନାହିଁ)।", "difficulty": "hard" },
+    { "text": "ଶବ୍ଦଗୁଡ଼ିକୁ ଅଭିଧାନ କ୍ରମରେ ସଜାଇଲେ ତୃତୀୟ ଶବ୍ଦ କେଉଁଟି? Police, Polish, Polite, Policy", "options": ["Police", "Policy", "Polish", "Polite"], "correct_index": 2, "explanation": "Police, Policy, Polish, Polite — ତୃତୀୟ Polish।", "difficulty": "hard" },
+    { "text": "ଗୋଟିଏ ଧାଡ଼ିରେ ମୀନା ବାମରୁ ୧୨ତମ ଓ ଡାହାଣରୁ ୧୫ତମ। ଧାଡ଼ିରେ ମୋଟ କେତେ ଜଣ?", "options": ["୨୬", "୨୭", "୨୮", "୨୫"], "correct_index": 0, "explanation": "୧୨ + ୧୫ − ୧ = ୨୬।", "difficulty": "easy" },
+    { "text": "ଭିନ୍ନ ସଂଖ୍ୟାଟି ବାଛନ୍ତୁ: ୧୨୧, ୧୬୯, ୨୨୫, ୨୮୦", "options": ["୧୨୧", "୧୬୯", "୨୨୫", "୨୮୦"], "correct_index": 3, "explanation": "୧୧², ୧୩², ୧୫² ପୂର୍ଣ୍ଣ ବର୍ଗ; ୨୮୦ ନୁହେଁ।", "difficulty": "medium" },
+    { "text": "ଯଦି '+' ର ଅର୍ଥ '×', '−' ର ଅର୍ଥ '+', '×' ର ଅର୍ଥ '÷' ଓ '÷' ର ଅର୍ଥ '−', ତେବେ ୮ + ୩ − ୧୨ × ୪ ÷ ୫ = ?", "options": ["୨୨", "୨୪", "୧୯", "୨୬"], "correct_index": 0, "explanation": "୮ × ୩ + ୧୨ ÷ ୪ − ୫ = ୨୪ + ୩ − ୫ = ୨୨।", "difficulty": "hard" },
+    { "text": "ଆଜି ସୋମବାର। ୬୩ ଦିନ ପରେ କେଉଁ ବାର ହେବ?", "options": ["ସୋମବାର", "ମଙ୍ଗଳବାର", "ରବିବାର", "ବୁଧବାର"], "correct_index": 0, "explanation": "୬୩ = ୭ × ୯, ଅବଶେଷ ୦, ତେଣୁ ସୋମବାର।", "difficulty": "medium" }
+  ] }

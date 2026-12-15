@@ -41,6 +41,9 @@ export function decodeFields(fields) {
 
 const nowTransform = (field = 'updatedAt') => ({ fieldPath: field, setToServerValue: 'REQUEST_TIME' });
 
+/** Every per-user subcollection (keep in sync with firestore.rules). */
+export const USER_SUBCOLLECTIONS = ['attempts', 'topicProgress', 'mockAttempts', 'seenQuestions', 'doubts'];
+
 // ---- store ----------------------------------------------------------------
 export class RestStore {
   /**
@@ -163,6 +166,33 @@ export class RestStore {
   /** Creates or replaces the exam guide. */
   async saveGuide(id, data) {
     await this.#commit([this.#write(`examGuides/${id}`, data)]);
+  }
+
+  listDeletionRequests() {
+    return this.#list('deletionRequests');
+  }
+
+  /**
+   * Deletes everything stored for one user (Firestore + Firebase Auth
+   * account), then the request itself. Play policy: account deletion.
+   */
+  async deleteUser(uid) {
+    const paths = [];
+    for (const sub of USER_SUBCOLLECTIONS) {
+      for (const d of await this.#list(`users/${uid}/${sub}`, ['__name__'])) paths.push(`users/${uid}/${sub}/${d.id}`);
+    }
+    paths.push(`users/${uid}`, `consents/${uid}`, `entitlements/${uid}`);
+    for (let i = 0; i < paths.length; i += 400) {
+      await this.#commit(paths.slice(i, i + 400).map((p) => ({ delete: this.#name(p) })));
+    }
+    const res = await this.fetch(`https://identitytoolkit.googleapis.com/v1/projects/${this.projectId}/accounts:delete`, {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${this.token()}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ localId: uid }),
+    });
+    if (!res.ok && res.status !== 400) throw new Error(`Auth delete ${res.status}: ${await res.text()}`);
+    await this.#commit([{ delete: this.#name(`deletionRequests/${uid}`) }]);
+    return paths.length;
   }
 
   /** Unanswered doubts of all students (collection group, no index needed). */

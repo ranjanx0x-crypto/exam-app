@@ -26,5 +26,10 @@ Everything else is built and tested. Do these when you are ready; tell Claude wh
 6. App settings → **Content rating: PG** (you have under-18 users) and turn on "Tag for under age of consent" handling as default if offered.
 7. Give Claude the two IDs in chat (they are not secret). Until then the app shows Google's TEST ads only.
 
-## D. Firebase production project + Blaze (when you want to launch)
-See `docs/RELEASE.md` → "Production Firebase plan".
+## D. Upload key, production Firebase, Blaze (when you want to launch)
+See `docs/RELEASE.md` sections 1–3 (upload key: one PowerShell command; you type the password).
+
+## E. Restrict Firebase API keys (free, 5 minutes)
+Google Cloud console → project exam-app-dev-7c0de → APIs & Services → Credentials → each "API key":
+Android key → Application restrictions: Android apps → package `com.examprep.exam_app` + SHA-1 of the signing key.
+Browser key → Websites → `exam-app-dev-7c0de.web.app/*`.

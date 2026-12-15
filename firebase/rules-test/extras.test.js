@@ -83,3 +83,13 @@ describe('doubts + weak topics', () => {
     await assertFails(setDoc(doc(alice(), 'users/alice/topicProgress/e--s--t'), p('yes')));
   });
 });
+
+describe('deletionRequests', () => {
+  test('owner requests once with server time only', async () => {
+    await assertFails(setDoc(doc(alice(), 'deletionRequests/bob'), { requestedAt: serverTimestamp() }));
+    await assertFails(setDoc(doc(alice(), 'deletionRequests/alice'), { requestedAt: serverTimestamp(), why: 'x' }));
+    await assertSucceeds(setDoc(doc(alice(), 'deletionRequests/alice'), { requestedAt: serverTimestamp() }));
+    await assertSucceeds(getDoc(doc(alice(), 'deletionRequests/alice')));
+    await assertFails(deleteDoc(doc(alice(), 'deletionRequests/alice')));
+  });
+});

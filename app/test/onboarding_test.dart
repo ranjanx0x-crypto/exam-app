@@ -154,6 +154,8 @@ void main() {
     await pumpApp(tester, signedIn: user);
     await tester.tap(find.byKey(const Key('home.settings')));
     await tester.pumpAndSettle();
+    await tester.ensureVisible(find.byKey(const Key('settings.lang.or')));
+    await tester.pumpAndSettle();
     expect(find.text('ଓଡ଼ିଆ'), findsOneWidget);
 
     await tester.tap(find.byKey(const Key('settings.lang.or')));

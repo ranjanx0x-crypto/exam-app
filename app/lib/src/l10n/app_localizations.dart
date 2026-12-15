@@ -1828,6 +1828,42 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Could not send. You can ask one doubt per minute; please try again shortly.'**
   String get doubtSendFailed;
+
+  /// No description provided for @deleteAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete my account'**
+  String get deleteAccount;
+
+  /// No description provided for @deleteAccountBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your profile, progress, test history, doubts and sign-in account will be permanently deleted within 7 days. This cannot be undone. A Premium subscription must be cancelled separately in the Play Store.'**
+  String get deleteAccountBody;
+
+  /// No description provided for @deleteAccountConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get deleteAccountConfirm;
+
+  /// No description provided for @deleteAccountDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Deletion requested. You have been signed out.'**
+  String get deleteAccountDone;
+
+  /// No description provided for @legalPrivacy.
+  ///
+  /// In en, this message translates to:
+  /// **'Privacy policy'**
+  String get legalPrivacy;
+
+  /// No description provided for @legalTerms.
+  ///
+  /// In en, this message translates to:
+  /// **'Terms of use'**
+  String get legalTerms;
 }
 
 class _AppLocalizationsDelegate

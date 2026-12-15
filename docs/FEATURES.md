@@ -9,7 +9,7 @@ Legend: ✅ done and tested · 🟡 partial · ⏳ pending · ⛔ blocked on use
 | 1 | Architecture | ✅ `docs/ARCHITECTURE.md`, `docs/RISKS.md` |
 | 2 | Project structure | ✅ |
 | 3 | Flutter foundation | ✅ see below |
-| 4 | Authentication | ✅ Google sign-in, sign-out, auth guard, profile doc. 🟡 NOT yet verified against the backend (0 Auth users as of 2026-12-14). Phone OTP ⏳ (likely needs Blaze). Account deletion ⏳ (Play requirement; via Cloud Function, M13) |
+| 4 | Authentication | ✅ Google sign-in, sign-out, auth guard, profile doc. 🟡 NOT yet verified against the backend (0 Auth users as of 2026-12-14). Phone OTP ⏳ (likely needs Blaze). Account deletion ✅ (in-app request, processed by the daily run) |
 | 5 | Firebase config, real security rules, rule tests | 🟡 dev project, Firestore (Mumbai), rules for users/content/attempts/entitlements + 31 emulator tests. Cloud Functions ⛔ Blaze plan. Prod project ⏳ |
 | 6 | Student dashboard | ✅ greeting, stats (quizzes, questions, accuracy), published exams, recent practice |
 | 7 | Examination modules | ✅ generic, data-driven: exam → subjects → topics → sets (`docs/CONTENT_SCHEMA.md`). ⛔ actual exam list/content: spec sections 1-13 |
@@ -20,7 +20,7 @@ Legend: ✅ done and tested · 🟡 partial · ⏳ pending · ⛔ blocked on use
 | 12 | Subscriptions and ads | ✅ code + tests in test mode (Play Billing Rs 49/399, AdMob test ids, UMP, minors non-personalised). ⛔ activation: owner's Play Console + AdMob (`docs/OWNER_STEPS.md`); server purchase check needs Blaze |
 | 13 | Security testing | ✅ `docs/SECURITY.md`: review + fixes, 68 rules tests. ⛔ server-side premium/consent checks need Blaze; owner: restrict API keys |
 | 14 | Integration testing | ✅ end-to-end student journey test (CI) + unit/widget/rules/pipeline suites. Manual phone checks: `docs/RELEASE.md` |
-| 15 | Production deployment / Play release package | ⏳ |
+| 15 | Production deployment / Play release package | ✅ package ready (`docs/RELEASE.md`, `docs/store/`): signing, policy/terms hosted, account deletion, listing EN/OR, data safety, screenshots, icon. ⛔ owner: Play Console, upload key, prod Firebase/Blaze, feature graphic |
 
 ## Milestone 3 detail
 

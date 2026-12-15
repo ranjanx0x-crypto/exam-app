@@ -4,6 +4,7 @@
 //
 //   node src/local.js status [--slots N] [--notes N]   what to generate next (JSON)
 //   node src/local.js import [--no-push] [files...]  import files (default: content/inbox/*.json)
+//   node src/local.js deletions              delete accounts users asked to delete
 //   node src/local.js remind                 push "tomorrow" reminders (once a day)
 import { mkdirSync, readdirSync, readFileSync, renameSync } from 'node:fs';
 import { basename, dirname, join, resolve } from 'node:path';
@@ -167,6 +168,16 @@ export async function remind(store, day = today) {
   return sent;
 }
 
+/** Deletes accounts whose owners asked for it in the app (deletionRequests/{uid}). */
+export async function processDeletions(store) {
+  const out = [];
+  for (const r of await store.listDeletionRequests()) {
+    if (!/^[A-Za-z0-9]{1,128}$/.test(r.id)) continue;
+    out.push({ uid: r.id, docs: await store.deleteUser(r.id) });
+  }
+  return out;
+}
+
 async function main() {
   let [cmd, ...rest] = process.argv.slice(2);
   const cfg = configFromEnv();
@@ -178,6 +189,11 @@ async function main() {
     const n = rest.indexOf('--notes');
     const notes = n >= 0 ? Number(rest[n + 1]) : 4;
     console.log(JSON.stringify(await status(store, cfg, limit, notes), null, 2));
+    return;
+  }
+  if (cmd === 'deletions') {
+    const r = await processDeletions(store);
+    console.log(`accounts deleted: ${r.length}${r.length ? ` (${r.map((x) => `${x.docs} docs`).join(', ')})` : ''}`);
     return;
   }
   if (cmd === 'remind') {
@@ -219,7 +235,7 @@ async function main() {
     if (failures) process.exitCode = 1;
     return;
   }
-  console.error('Usage: node src/local.js status [--slots N] | import [--no-push] [files...] | remind');
+  console.error('Usage: node src/local.js status [--slots N] | import [--no-push] [files...] | remind | deletions');
   process.exitCode = 2;
 }
 

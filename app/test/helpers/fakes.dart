@@ -142,6 +142,10 @@ class FakeUserProfileRepository implements UserProfileRepository {
 
   UserProfile? profile;
   final saved = <String, String>{};
+  final deletionRequests = <String>[];
+
+  @override
+  Future<void> requestDeletion(String uid) async => deletionRequests.add(uid);
   final consents = <String, ParentConsent>{};
   Object? failWith;
   final _ctrl = StreamController<UserProfile?>.broadcast();

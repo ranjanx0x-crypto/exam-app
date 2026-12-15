@@ -94,6 +94,16 @@ service cloud.firestore {
       allow update, delete: if false;
     }
 
+    // ---- Account deletion requests (Play policy). The owner's daily run
+    // deletes all user data + the Auth account, then this doc.
+    match /deletionRequests/{uid} {
+      allow read: if isOwner(uid);
+      allow create: if isOwner(uid)
+        && request.resource.data.keys().hasOnly(['requestedAt'])
+        && request.resource.data.requestedAt == request.time;
+      allow update, delete: if false;
+    }
+
     // ---- AI pipeline run logs: written by the pipeline (Admin SDK), admins read.
     match /aiRuns/{runId} {
       allow read: if isAdmin();

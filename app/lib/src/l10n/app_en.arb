@@ -571,5 +571,11 @@
   "premiumMockLocked": "Full mocks are part of Premium",
   "premiumUnlock": "See Premium",
   "mePremium": "Premium",
-  "doubtSendFailed": "Could not send. You can ask one doubt per minute; please try again shortly."
+  "doubtSendFailed": "Could not send. You can ask one doubt per minute; please try again shortly.",
+  "deleteAccount": "Delete my account",
+  "deleteAccountBody": "Your profile, progress, test history, doubts and sign-in account will be permanently deleted within 7 days. This cannot be undone. A Premium subscription must be cancelled separately in the Play Store.",
+  "deleteAccountConfirm": "Delete",
+  "deleteAccountDone": "Deletion requested. You have been signed out.",
+  "legalPrivacy": "Privacy policy",
+  "legalTerms": "Terms of use"
 }

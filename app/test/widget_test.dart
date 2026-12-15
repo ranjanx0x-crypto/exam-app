@@ -155,6 +155,22 @@ void main() {
     expect(find.byKey(const Key('signIn.google')), findsOneWidget);
   });
 
+  testWidgets('delete account: confirm → request recorded → signed out', (
+    tester,
+  ) async {
+    final (_, profiles) = await pumpApp(tester, signedIn: asha);
+    await tester.tap(find.byKey(const Key('home.settings')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('settings.delete')));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('within 7 days'), findsOneWidget);
+    await tester.tap(find.byKey(const Key('settings.deleteConfirm')));
+    await tester.pumpAndSettle();
+    expect(profiles.deletionRequests, ['u1']);
+    expect(find.byKey(const Key('signIn.google')), findsOneWidget);
+    expect(find.byKey(const Key('settings.privacy')), findsNothing);
+  });
+
   testWidgets('theme choice in settings changes the app theme', (tester) async {
     await pumpApp(tester, signedIn: asha);
 

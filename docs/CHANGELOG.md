@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.12.0 — 2026-12-15 — Release package
+- Release signing with the Play upload key (key.properties or env; DEV fallback), `app/tool/make_upload_key.ps1`, manual workflow "Release bundle" (signed `.aab`).
+- Privacy policy + terms (EN, Odia summary) live on Firebase Hosting; links in Settings.
+- Account deletion (Play policy): Settings → Delete my account → `deletionRequests/{uid}` (rules + tests) → daily run `node src/local.js deletions` removes Firestore data and the Auth account.
+- Store kit: listing EN/OR, data-safety answers, 4 screenshots from real app screens, 512 px icon (`docs/store/`), `docs/RELEASE.md` (production Firebase plan, Play checklist, phone checks). Tests: app 65, pipeline 29, rules 69.
+
 ## 0.11.2 — 2026-12-15 — Integration test
 - `app/test/student_journey_test.dart`: one end-to-end run of the real app widgets (in-memory backends, runs in CI): language → Google sign-in → age → goal exam → today's plan → notes → mark read → topic test (attempt saved, progress + weak topic) → full mock (graded, saved) → Practice → Ask a doubt. App tests 64.
 - Not covered: real Firebase/Play/AdMob on a phone (manual check list in `docs/RELEASE.md`).

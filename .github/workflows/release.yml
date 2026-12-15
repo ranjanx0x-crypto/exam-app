@@ -1,0 +1,55 @@
+name: Release bundle
+
+# Manual only. Builds the signed Play bundle (.aab) with the owner's upload
+# key from GitHub secrets (docs/RELEASE.md). Nothing is uploaded to Play.
+on:
+  workflow_dispatch:
+
+jobs:
+  aab:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.50.3
+          cache: true
+      - name: Check secrets
+        env:
+          KS: ${{ secrets.UPLOAD_KEYSTORE_BASE64 }}
+          ENVJ: ${{ secrets.FIREBASE_ENV_JSON }}
+        run: |
+          if [ -z "$KS" ]; then echo "::error::Add secret UPLOAD_KEYSTORE_BASE64 (docs/RELEASE.md)"; exit 1; fi
+          if [ -z "$ENVJ" ]; then echo "::error::Add secret FIREBASE_ENV_JSON (production Firebase config)"; exit 1; fi
+      - name: Prepare key and config
+        env:
+          KS: ${{ secrets.UPLOAD_KEYSTORE_BASE64 }}
+          ENVJ: ${{ secrets.FIREBASE_ENV_JSON }}
+        run: |
+          echo "$KS" | base64 -d > "$RUNNER_TEMP/upload.jks"
+          echo "$ENVJ" > env/firebase.json
+      - run: flutter pub get
+      - run: flutter test
+      - name: Build bundle
+        env:
+          UPLOAD_STORE_FILE: ${{ runner.temp }}/upload.jks
+          UPLOAD_STORE_PASSWORD: ${{ secrets.UPLOAD_STORE_PASSWORD }}
+          UPLOAD_KEY_PASSWORD: ${{ secrets.UPLOAD_KEY_PASSWORD }}
+          ADMOB_APP_ID: ${{ secrets.ADMOB_APP_ID }}
+        run: |
+          ARGS="--release --dart-define-from-file=env/firebase.json --dart-define=LEGAL_BASE_URL=${{ vars.LEGAL_BASE_URL || 'https://exam-app-dev-7c0de.web.app' }}"
+          if [ -n "${{ secrets.ADMOB_BANNER_ID }}" ]; then ARGS="$ARGS --dart-define=ADMOB_BANNER_ID=${{ secrets.ADMOB_BANNER_ID }}"; fi
+          flutter build appbundle $ARGS
+          rm -f "$RUNNER_TEMP/upload.jks"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PrepOdisha-release-aab
+          path: app/build/app/outputs/bundle/release/app-release.aab

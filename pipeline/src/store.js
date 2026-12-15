@@ -165,6 +165,18 @@ export class MemoryStore {
   async listGuideIds() {
     return [...(this.guides ??= new Map()).keys()];
   }
+  async listDeletionRequests() {
+    return [...(this.deletionRequests ??= new Set())].map((id) => ({ id }));
+  }
+  async deleteUser(uid) {
+    let n = 0;
+    for (const m of [this.doubts, this.userDocs]) {
+      for (const k of [...(m?.keys() ?? [])]) if (k === `users/${uid}` || k.startsWith(`users/${uid}/`)) { m.delete(k); n++; }
+    }
+    this.deletedAuth = [...(this.deletedAuth ?? []), uid];
+    this.deletionRequests.delete(uid);
+    return n;
+  }
   async listOpenDoubts(limit = 20) {
     return [...(this.doubts ??= new Map()).entries()]
       .filter(([, d]) => d.status === 'open')

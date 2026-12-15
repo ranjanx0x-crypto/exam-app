@@ -1003,4 +1003,24 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get doubtSendFailed =>
       'Could not send. You can ask one doubt per minute; please try again shortly.';
+
+  @override
+  String get deleteAccount => 'Delete my account';
+
+  @override
+  String get deleteAccountBody =>
+      'Your profile, progress, test history, doubts and sign-in account will be permanently deleted within 7 days. This cannot be undone. A Premium subscription must be cancelled separately in the Play Store.';
+
+  @override
+  String get deleteAccountConfirm => 'Delete';
+
+  @override
+  String get deleteAccountDone =>
+      'Deletion requested. You have been signed out.';
+
+  @override
+  String get legalPrivacy => 'Privacy policy';
+
+  @override
+  String get legalTerms => 'Terms of use';
 }

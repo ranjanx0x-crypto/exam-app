@@ -36,6 +36,7 @@ Work in `C:\Users\Sasmi\Desktop\exam-app`. Do not change app code, rules or docs
 3. Write each file to `content/inbox/` (names like `2026-12-15-set-<topicId>-<lang>.json`).
 4. Run `node src/local.js import`. It validates everything with the app's rules, drops duplicates and bad
    questions, publishes, and moves files to `content/imported/` or `content/failed/`.
+4a. Run `node src/local.js deletions` (deletes accounts students asked to delete; Play policy, within 7 days).
 4b. Run `node src/local.js remind` once (pushes "tomorrow" reminders for last dates, exams, admit cards).
 5. If a file failed, read the reason, fix it, put it back in `content/inbox/` and import again (once).
 6. Commit the new files under `content/imported/` with message `Content: <date>` and push.

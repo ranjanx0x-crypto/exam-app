@@ -1004,4 +1004,23 @@ class AppLocalizationsOr extends AppLocalizations {
   @override
   String get doubtSendFailed =>
       'ପଠାଯାଇପାରିଲା ନାହିଁ। ମିନିଟରେ ଗୋଟିଏ ସନ୍ଦେହ ପଚାରିପାରିବେ; ଟିକେ ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।';
+
+  @override
+  String get deleteAccount => 'ମୋ ଆକାଉଣ୍ଟ ବିଲୋପ କରନ୍ତୁ';
+
+  @override
+  String get deleteAccountBody =>
+      'ଆପଣଙ୍କ ପ୍ରୋଫାଇଲ, ପ୍ରଗତି, ଟେଷ୍ଟ ଇତିହାସ, ସନ୍ଦେହ ଓ ସାଇନ-ଇନ ଆକାଉଣ୍ଟ ୭ ଦିନ ମଧ୍ୟରେ ସ୍ଥାୟୀ ଭାବେ ବିଲୋପ ହେବ। ଏହାକୁ ଫେରାଇ ହେବ ନାହିଁ। ପ୍ରିମିୟମ୍ ସବସ୍କ୍ରିପସନ Play Store ରେ ଅଲଗା ଭାବେ ବାତିଲ କରନ୍ତୁ।';
+
+  @override
+  String get deleteAccountConfirm => 'ବିଲୋପ';
+
+  @override
+  String get deleteAccountDone => 'ବିଲୋପ ଅନୁରୋଧ ହେଲା। ଆପଣ ସାଇନ ଆଉଟ ହୋଇଛନ୍ତି।';
+
+  @override
+  String get legalPrivacy => 'ଗୋପନୀୟତା ନୀତି';
+
+  @override
+  String get legalTerms => 'ବ୍ୟବହାର ସର୍ତ୍ତାବଳୀ';
 }

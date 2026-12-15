@@ -123,6 +123,10 @@ abstract interface class UserProfileRepository {
     required List<String> examIds,
     required int dailyMinutes,
   });
+
+  /// Asks for the account and all its data to be deleted (within 7 days,
+  /// by the owner's daily run). Play policy.
+  Future<void> requestDeletion(String uid);
 }
 
 class FirestoreUserProfileRepository implements UserProfileRepository {
@@ -131,6 +135,12 @@ class FirestoreUserProfileRepository implements UserProfileRepository {
   final FirebaseFirestore _db;
 
   static const collection = 'users';
+
+  @override
+  Future<void> requestDeletion(String uid) => _db
+      .collection('deletionRequests')
+      .doc(uid)
+      .set({'requestedAt': FieldValue.serverTimestamp()});
 
   DocumentReference<Map<String, dynamic>> _doc(String uid) =>
       _db.collection(collection).doc(uid);
@@ -215,6 +225,10 @@ class FirestoreUserProfileRepository implements UserProfileRepository {
 /// No backend: nothing to store, no gate.
 class NoopUserProfileRepository implements UserProfileRepository {
   const NoopUserProfileRepository();
+
+  @override
+  Future<void> requestDeletion(String uid) async =>
+      throw StateError('Server not configured');
 
   @override
   Future<void> ensureProfile(

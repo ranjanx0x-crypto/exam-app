@@ -1,3 +1,17 @@
+import java.util.Properties
+
+// Release signing with the Play upload key. Values come from
+// android/key.properties (git-ignored, on the owner's PC) or env vars
+// (CI secrets). Without them, release builds use the shared DEV key so CI
+// can still produce test APKs. See docs/RELEASE.md.
+val keyProps = Properties().apply {
+    val f = rootProject.file("key.properties")
+    if (f.exists()) f.inputStream().use { load(it) }
+}
+fun signing(name: String, env: String): String? =
+    keyProps.getProperty(name) ?: System.getenv(env)?.takeIf { it.isNotEmpty() }
+val uploadStore = signing("storeFile", "UPLOAD_STORE_FILE")
+
 plugins {
     id("com.android.application")
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
@@ -27,9 +41,10 @@ android {
         // flag during build.
         versionCode = flutter.versionCode
         versionName = flutter.versionName
-        // AdMob app id: Google's TEST id unless -PADMOB_APP_ID=... (docs/RELEASE.md).
+        // AdMob app id: Google's TEST id unless ADMOB_APP_ID is set (docs/RELEASE.md).
         manifestPlaceholders["admobAppId"] =
             (project.findProperty("ADMOB_APP_ID") as String?)
+                ?: System.getenv("ADMOB_APP_ID")?.takeIf { it.isNotEmpty() }
                 ?: "ca-app-pub-3940256099942544~3347511713"
     }
 

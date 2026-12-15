@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { describe, test } from 'node:test';
 
-import { importOne, localMeta, remind, status } from '../src/local.js';
+import { importOne, localMeta, processDeletions, remind, status } from '../src/local.js';
 import { decode, decodeFields, encode, RestStore } from '../src/rest_store.js';
 import { MemoryStore } from '../src/store.js';
 
@@ -378,5 +378,21 @@ describe('doubts', () => {
     await assert.rejects(importOne(store, cfg, { kind: 'doubtAnswers', answers: [{ path: 'exams/x', answer: ans }] }, meta), /path/);
     store.doubts.set('users/u1/doubts/c', { text: 'q', status: 'open' });
     await assert.rejects(importOne(store, cfg, { kind: 'doubtAnswers', answers: [{ path: 'users/u1/doubts/c', answer: 'short' }] }, meta), /20-3000/);
+  });
+});
+
+describe('account deletion', () => {
+  test('deletes only requested users, then the request', async () => {
+    const store = new MemoryStore();
+    store.doubts = new Map([
+      ['users/u1/doubts/a', { text: 'q', status: 'open' }],
+      ['users/u2/doubts/b', { text: 'q', status: 'open' }],
+    ]);
+    store.deletionRequests = new Set(['u1', 'bad/id']);
+    const r = await processDeletions(store);
+    assert.deepEqual(r.map((x) => x.uid), ['u1']);
+    assert.deepEqual([...store.doubts.keys()], ['users/u2/doubts/b']);
+    assert.deepEqual(store.deletedAuth, ['u1']);
+    assert.deepEqual([...store.deletionRequests], ['bad/id']);
   });
 });

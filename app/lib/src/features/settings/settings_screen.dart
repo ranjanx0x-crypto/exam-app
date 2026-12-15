@@ -2,11 +2,18 @@ import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:package_info_plus/package_info_plus.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../../core/router/app_router.dart';
 import '../../core/settings/settings_controller.dart';
 import '../../l10n/app_localizations.dart';
 import '../auth/auth_providers.dart';
+
+/// Where privacy policy and terms are hosted (Firebase Hosting).
+const legalBaseUrl = String.fromEnvironment(
+  'LEGAL_BASE_URL',
+  defaultValue: 'https://exam-app-dev-7c0de.web.app',
+);
 
 class SettingsScreen extends ConsumerWidget {
   const SettingsScreen({super.key});
@@ -57,8 +64,66 @@ class SettingsScreen extends ConsumerWidget {
                 }
               },
             ),
+            ListTile(
+              key: const Key('settings.delete'),
+              leading: const Icon(Icons.delete_forever_outlined),
+              title: Text(l10n.deleteAccount),
+              onTap: () async {
+                final messenger = ScaffoldMessenger.of(context);
+                final ok = await showDialog<bool>(
+                  context: context,
+                  builder: (c) => AlertDialog(
+                    title: Text(l10n.deleteAccount),
+                    content: Text(l10n.deleteAccountBody),
+                    actions: [
+                      TextButton(
+                        onPressed: () => Navigator.pop(c, false),
+                        child: Text(l10n.cancel),
+                      ),
+                      FilledButton(
+                        key: const Key('settings.deleteConfirm'),
+                        style: FilledButton.styleFrom(
+                          backgroundColor: Theme.of(c).colorScheme.error,
+                        ),
+                        onPressed: () => Navigator.pop(c, true),
+                        child: Text(l10n.deleteAccountConfirm),
+                      ),
+                    ],
+                  ),
+                );
+                if (ok != true) return;
+                try {
+                  await ref
+                      .read(userProfileRepositoryProvider)
+                      .requestDeletion(user.uid);
+                  messenger.showSnackBar(
+                    SnackBar(content: Text(l10n.deleteAccountDone)),
+                  );
+                  await ref.read(authRepositoryProvider).signOut();
+                } catch (_) {
+                  messenger.showSnackBar(
+                    SnackBar(content: Text(l10n.saveFailedRetry)),
+                  );
+                }
+              },
+            ),
             const Divider(),
           ],
+          for (final (key, label, page) in [
+            ('settings.privacy', l10n.legalPrivacy, 'privacy.html'),
+            ('settings.terms', l10n.legalTerms, 'terms.html'),
+          ])
+            ListTile(
+              key: Key(key),
+              leading: const Icon(Icons.policy_outlined),
+              title: Text(label),
+              trailing: const Icon(Icons.open_in_new, size: 18),
+              onTap: () => launchUrl(
+                Uri.parse('$legalBaseUrl/$page'),
+                mode: LaunchMode.externalApplication,
+              ),
+            ),
+          const Divider(),
           ListTile(title: Text(l10n.settingsTheme)),
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 16),

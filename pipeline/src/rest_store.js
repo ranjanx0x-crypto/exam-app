@@ -165,6 +165,25 @@ export class RestStore {
     await this.#commit([this.#write(`examGuides/${id}`, data)]);
   }
 
+  /** Unanswered doubts of all students (collection group, no index needed). */
+  async listOpenDoubts(limit = 20) {
+    const rows = await this.#call('POST', `${this.base}:runQuery`, {
+      structuredQuery: { from: [{ collectionId: 'doubts', allDescendants: true }], limit: 500 },
+    });
+    return rows
+      .filter((r) => r.document)
+      .map((r) => ({ path: r.document.name.slice(this.root.length + 1), ...decodeFields(r.document.fields ?? {}) }))
+      .filter((d) => d.status === 'open')
+      .slice(0, limit)
+      .map(({ path, text, examId, topic }) => ({ path, text, examId, topic }));
+  }
+
+  async answerDoubt(path, data) {
+    const w = this.#write(path, { status: 'answered', ...data }, { mustExist: true, mask: ['status', ...Object.keys(data)] });
+    w.updateTransforms = [nowTransform('answeredAt')];
+    await this.#commit([w]);
+  }
+
   /** One document's fields, or null if it does not exist. */
   async getDoc(collection, id) {
     try {

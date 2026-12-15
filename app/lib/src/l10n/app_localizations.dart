@@ -1100,7 +1100,7 @@ abstract class AppLocalizations {
   /// No description provided for @weakNone.
   ///
   /// In en, this message translates to:
-  /// **'No weak topics yet. Take topic tests to find them.'**
+  /// **'No weak topics yet. Mark a topic \"I\'m weak at this\" or take topic tests to find them.'**
   String get weakNone;
 
   /// No description provided for @keepGoing.
@@ -1630,6 +1630,108 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'You get a notification when a new date is published for your exams.'**
   String get updatesPushNote;
+
+  /// No description provided for @markWeak.
+  ///
+  /// In en, this message translates to:
+  /// **'I\'m weak at this'**
+  String get markWeak;
+
+  /// No description provided for @unmarkWeak.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove from weak topics'**
+  String get unmarkWeak;
+
+  /// No description provided for @markedWeakSnack.
+  ///
+  /// In en, this message translates to:
+  /// **'Added to weak topics for extra practice'**
+  String get markedWeakSnack;
+
+  /// No description provided for @doubtTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask a doubt'**
+  String get doubtTitle;
+
+  /// No description provided for @doubtSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Get an explanation for any study question'**
+  String get doubtSub;
+
+  /// No description provided for @doubtHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Type your question (e.g. How do I find compound interest for 2 years?)'**
+  String get doubtHint;
+
+  /// No description provided for @doubtTopicHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Topic (optional)'**
+  String get doubtTopicHint;
+
+  /// No description provided for @doubtSend.
+  ///
+  /// In en, this message translates to:
+  /// **'Send'**
+  String get doubtSend;
+
+  /// No description provided for @doubtTooShort.
+  ///
+  /// In en, this message translates to:
+  /// **'Please write at least 5 characters (max 1000).'**
+  String get doubtTooShort;
+
+  /// No description provided for @doubtWaiting.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for answer: AI explanations are added once a day.'**
+  String get doubtWaiting;
+
+  /// No description provided for @doubtAnswered.
+  ///
+  /// In en, this message translates to:
+  /// **'Answer'**
+  String get doubtAnswered;
+
+  /// No description provided for @doubtAiNote.
+  ///
+  /// In en, this message translates to:
+  /// **'AI-written explanation. Check important facts with your book or teacher.'**
+  String get doubtAiNote;
+
+  /// No description provided for @doubtNone.
+  ///
+  /// In en, this message translates to:
+  /// **'No doubts yet. Ask anything about your syllabus.'**
+  String get doubtNone;
+
+  /// No description provided for @doubtExpertTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask a human expert'**
+  String get doubtExpertTitle;
+
+  /// No description provided for @doubtExpertSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'Coming soon: teachers will answer doubts here.'**
+  String get doubtExpertSoon;
+
+  /// No description provided for @doubtDelete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get doubtDelete;
+
+  /// No description provided for @doubtPrivacy.
+  ///
+  /// In en, this message translates to:
+  /// **'Don\'t include your name, phone number or other personal details.'**
+  String get doubtPrivacy;
 }
 
 class _AppLocalizationsDelegate

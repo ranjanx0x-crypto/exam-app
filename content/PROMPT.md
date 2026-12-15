@@ -15,6 +15,11 @@ Work in `C:\Users\Sasmi\Desktop\exam-app`. Do not change app code, rules or docs
      `sources`; set `officialSourceFound` honestly.
    - **Study notes** (up to 4 per run): one file per topic in `notesNeeded`, English + Odia in the same file.
    - **Question sets** (up to 6 per run): one file per slot from `slots`.
+   - **Doubts** (every run, first): answer every item in `openDoubts` in ONE `doubtAnswers` file.
+     Plain text (no markdown), 3–10 short lines, in the language the student wrote in (Odia or English),
+     step by step for maths. Only study questions: for anything else (personal, medical, unsafe, cheating
+     on a live exam) answer politely that you can only help with exam preparation. Never ask for or repeat
+     personal details. If unsure of a fact, say so and suggest checking the textbook.
    - **Exam calendar** (every run, 1–2 exams, rotating; goal exams first): open the conducting body's
      official site in the browser (OSSC, OSSSC, OPSC, Odisha Police, BSE…) and read the latest notices for
      the current cycle: notification, last date, exam date, admit card, result. Rewrite that exam's
@@ -79,6 +84,10 @@ Importing notes again for the same topic replaces them.
   "events": [{ "type": "notification|lastDate|exam|admitCard|result", "date": "YYYY-MM-DD",
                "title": "CGLRE-2025 prelims exam", "title_or": "<Odia>", "sourceUrl": "https://..." }] }
 ```
+```json
+{ "kind": "doubtAnswers", "answers": [{ "path": "users/<uid>/doubts/<id>", "answer": "<plain text>" }] }
+```
+
 At most 12 events. Use `--no-push` on import when only fixing typos.
 
 At most 5 rows; `official` needs at least one link. Importing again replaces the exam's list.

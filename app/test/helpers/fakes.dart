@@ -6,6 +6,7 @@ import 'package:exam_app/src/features/content/data/attempt_repository.dart';
 import 'package:exam_app/src/features/content/data/content_repository.dart';
 import 'package:exam_app/src/features/mock/data/mock_repository.dart';
 import 'package:exam_app/src/features/study/data/study_repository.dart';
+import 'package:exam_app/src/features/doubts/doubt_repository.dart';
 import 'package:exam_core/exam_core.dart';
 
 /// In-memory published content.
@@ -260,6 +261,7 @@ class FakeStudyRepository implements StudyRepository {
       notesRead: true,
       bestPct: old?.bestPct,
       completedOn: old?.completedOn ?? (topic.hasTest ? null : today),
+      markedWeak: old?.markedWeak ?? false,
     );
     _streak(profile, today);
     _emit();
@@ -285,8 +287,31 @@ class FakeStudyRepository implements StudyRepository {
       notesRead: old?.notesRead ?? false,
       bestPct: old?.bestPct == null || pct > old!.bestPct! ? pct : old.bestPct,
       completedOn: old?.completedOn ?? today,
+      markedWeak: old?.markedWeak ?? false,
     );
     _streak(profile, today);
+    _emit();
+  }
+
+  @override
+  Future<void> setWeak(
+    String uid, {
+    required String examId,
+    required String subjectId,
+    required String topicId,
+    required bool weak,
+  }) async {
+    final key = topicKey(examId, subjectId, topicId);
+    final old = progress[key];
+    progress[key] = TopicProgress(
+      examId: examId,
+      subjectId: subjectId,
+      topicId: topicId,
+      notesRead: old?.notesRead ?? false,
+      bestPct: old?.bestPct,
+      completedOn: old?.completedOn,
+      markedWeak: weak,
+    );
     _emit();
   }
 }
@@ -314,4 +339,54 @@ class FakeMockRepository implements MockRepository {
   @override
   Stream<List<MockHistoryEntry>> watchRecent(String uid, String examId) =>
       Stream.value(const []);
+}
+
+class FakeDoubtRepository implements DoubtRepository {
+  final doubts = <Doubt>[];
+  final _ctrl = StreamController<List<Doubt>>.broadcast();
+  void _emit() => _ctrl.add([...doubts]);
+
+  @override
+  Stream<List<Doubt>> watch(String uid) async* {
+    yield [...doubts];
+    yield* _ctrl.stream;
+  }
+
+  @override
+  Future<void> ask(
+    String uid, {
+    required String text,
+    String? examId,
+    String? topic,
+  }) async {
+    doubts.insert(
+      0,
+      Doubt(
+        id: 'd${doubts.length}',
+        text: text,
+        status: DoubtStatus.open,
+        examId: examId,
+        topic: topic,
+      ),
+    );
+    _emit();
+  }
+
+  @override
+  Future<void> delete(String uid, String id) async {
+    doubts.removeWhere((d) => d.id == id);
+    _emit();
+  }
+
+  void answer(String id, String text) {
+    final i = doubts.indexWhere((d) => d.id == id);
+    final d = doubts[i];
+    doubts[i] = Doubt(
+      id: d.id,
+      text: d.text,
+      status: DoubtStatus.answered,
+      answer: text,
+    );
+    _emit();
+  }
 }

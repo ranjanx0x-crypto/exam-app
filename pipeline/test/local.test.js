@@ -357,3 +357,26 @@ describe('exam calendar + push', () => {
     assert.match(store.pushes[0].notification.body, /^Tomorrow/);
   });
 });
+
+describe('doubts', () => {
+  test('status lists open doubts; answers only open ones; validates', async () => {
+    const store = new MemoryStore();
+    store.doubts = new Map([
+      ['users/u1/doubts/a', { text: 'Why 25%?', status: 'open', examId: 'ossc-cgl' }],
+      ['users/u2/doubts/b', { text: 'Old', status: 'answered', answer: 'x' }],
+    ]);
+    const s = await status(store, cfg, 0, 0);
+    assert.deepEqual(s.openDoubts.map((d) => d.path), ['users/u1/doubts/a']);
+    const ans = 'One out of four equal parts is 25 percent.';
+    const r = await importOne(store, cfg, { kind: 'doubtAnswers', answers: [
+      { path: 'users/u1/doubts/a', answer: ans },
+      { path: 'users/u2/doubts/b', answer: ans },
+    ] }, meta);
+    assert.equal(r, 'doubts answered: 1');
+    assert.equal(store.doubts.get('users/u1/doubts/a').answer, ans);
+    assert.equal(store.doubts.get('users/u2/doubts/b').answer, 'x');
+    await assert.rejects(importOne(store, cfg, { kind: 'doubtAnswers', answers: [{ path: 'exams/x', answer: ans }] }, meta), /path/);
+    store.doubts.set('users/u1/doubts/c', { text: 'q', status: 'open' });
+    await assert.rejects(importOne(store, cfg, { kind: 'doubtAnswers', answers: [{ path: 'users/u1/doubts/c', answer: 'short' }] }, meta), /20-3000/);
+  });
+});

@@ -13,6 +13,7 @@ import '../../features/guide/exam_guide_screen.dart';
 import '../../features/guide/prep_path_screen.dart';
 import '../../features/mock/mock_screen.dart';
 import '../../features/pyq/pyq_screen.dart';
+import '../../features/doubts/doubts_screen.dart';
 import '../../features/home/home_screen.dart';
 import '../../features/onboarding/age_screen.dart';
 import '../../features/onboarding/consent_screen.dart';
@@ -43,6 +44,9 @@ abstract final class AppRoutes {
   static String mock(String examId, {int? pattern}) =>
       '/mock/${Uri.encodeComponent(examId)}'
       '${pattern == null ? '' : '?pattern=$pattern'}';
+  static String doubts({String? topic}) => topic == null
+      ? '/doubts'
+      : '/doubts?topic=${Uri.encodeQueryComponent(topic)}';
   static String pyq(String examId) => '/pyq/${Uri.encodeComponent(examId)}';
 
   /// Reachable without signing in.
@@ -162,6 +166,11 @@ final routerProvider = Provider<GoRouter>((ref) {
             _ => null,
           },
         ),
+      ),
+      GoRoute(
+        path: '/doubts',
+        builder: (context, state) =>
+            DoubtsScreen(topic: state.uri.queryParameters['topic']),
       ),
       GoRoute(
         path: '/pyq/:examId',

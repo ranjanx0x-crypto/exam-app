@@ -580,7 +580,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get weakAreas => 'Weak areas';
 
   @override
-  String get weakNone => 'No weak topics yet. Take topic tests to find them.';
+  String get weakNone =>
+      'No weak topics yet. Mark a topic \"I\'m weak at this\" or take topic tests to find them.';
 
   @override
   String get keepGoing => 'Keep going!';
@@ -892,4 +893,60 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get updatesPushNote =>
       'You get a notification when a new date is published for your exams.';
+
+  @override
+  String get markWeak => 'I\'m weak at this';
+
+  @override
+  String get unmarkWeak => 'Remove from weak topics';
+
+  @override
+  String get markedWeakSnack => 'Added to weak topics for extra practice';
+
+  @override
+  String get doubtTitle => 'Ask a doubt';
+
+  @override
+  String get doubtSub => 'Get an explanation for any study question';
+
+  @override
+  String get doubtHint =>
+      'Type your question (e.g. How do I find compound interest for 2 years?)';
+
+  @override
+  String get doubtTopicHint => 'Topic (optional)';
+
+  @override
+  String get doubtSend => 'Send';
+
+  @override
+  String get doubtTooShort => 'Please write at least 5 characters (max 1000).';
+
+  @override
+  String get doubtWaiting =>
+      'Waiting for answer: AI explanations are added once a day.';
+
+  @override
+  String get doubtAnswered => 'Answer';
+
+  @override
+  String get doubtAiNote =>
+      'AI-written explanation. Check important facts with your book or teacher.';
+
+  @override
+  String get doubtNone => 'No doubts yet. Ask anything about your syllabus.';
+
+  @override
+  String get doubtExpertTitle => 'Ask a human expert';
+
+  @override
+  String get doubtExpertSoon =>
+      'Coming soon: teachers will answer doubts here.';
+
+  @override
+  String get doubtDelete => 'Delete';
+
+  @override
+  String get doubtPrivacy =>
+      'Don\'t include your name, phone number or other personal details.';
 }

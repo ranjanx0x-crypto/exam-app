@@ -47,6 +47,7 @@ export async function status(store, cfg, slotLimit, notesLimit = 4) {
     syllabusNeeded: w.syllabusNeeded,
     slots,
     notesNeeded: (await notesNeeded(store)).slice(0, notesLimit),
+    openDoubts: store.listOpenDoubts ? await store.listOpenDoubts(10) : [],
     ...(await guideStatus(store)),
     totalOpenSlots: w.slots.length,
     rules: {
@@ -115,6 +116,20 @@ export async function importOne(store, cfg, doc, meta, { push = true, today: day
         }
       }
       return `calendar ${r.id}: ${r.events.length} events, ${r.added.length} new, ${sent} pushes`;
+    }
+    case 'doubtAnswers': {
+      if (!Array.isArray(doc.answers) || doc.answers.length === 0 || doc.answers.length > 20) throw new Error('answers: 1-20 items');
+      const open = new Set((await store.listOpenDoubts(500)).map((d) => d.path));
+      let n = 0;
+      for (const [i, a] of doc.answers.entries()) {
+        if (typeof a.path !== 'string' || !/^users\/[^/]+\/doubts\/[^/]+$/.test(a.path)) throw new Error(`answers[${i}].path invalid`);
+        if (!open.has(a.path)) continue; // already answered or deleted by the student
+        const text = typeof a.answer === 'string' ? a.answer.trim() : '';
+        if (text.length < 20 || text.length > 3000) throw new Error(`answers[${i}].answer must be 20-3000 chars`);
+        await store.answerDoubt(a.path, { answer: text, aiGenerated: true, model: meta.model, runId: meta.runId });
+        n++;
+      }
+      return `doubts answered: ${n}`;
     }
     case 'set': {
       const { exam, subject, topic } = await findTopic(store, doc);

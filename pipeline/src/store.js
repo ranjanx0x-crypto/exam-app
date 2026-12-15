@@ -82,6 +82,18 @@ export class FirestoreStore {
     await this.db.collection('examGuides').doc(id).set({ ...data, updatedAt: FieldValue.serverTimestamp() });
   }
 
+  async listOpenDoubts(limit = 20) {
+    const s = await this.db.collectionGroup('doubts').limit(500).get();
+    return s.docs
+      .filter((d) => d.get('status') === 'open')
+      .slice(0, limit)
+      .map((d) => ({ path: d.ref.path, text: d.get('text'), examId: d.get('examId'), topic: d.get('topic') }));
+  }
+
+  async answerDoubt(path, data) {
+    await this.db.doc(path).update({ status: 'answered', ...data, answeredAt: FieldValue.serverTimestamp() });
+  }
+
   async getDoc(collection, id) {
     const d = await this.db.collection(collection).doc(id).get();
     return d.exists ? d.data() : null;
@@ -152,6 +164,17 @@ export class MemoryStore {
   }
   async listGuideIds() {
     return [...(this.guides ??= new Map()).keys()];
+  }
+  async listOpenDoubts(limit = 20) {
+    return [...(this.doubts ??= new Map()).entries()]
+      .filter(([, d]) => d.status === 'open')
+      .slice(0, limit)
+      .map(([path, d]) => ({ path, text: d.text, examId: d.examId, topic: d.topic }));
+  }
+  async answerDoubt(path, data) {
+    const d = this.doubts?.get(path);
+    if (!d) throw new Error(`no doubt ${path}`);
+    this.doubts.set(path, { ...d, status: 'answered', ...data });
   }
   async getDoc(collection, id) {
     return this.docs?.[collection]?.get(id) ?? null;

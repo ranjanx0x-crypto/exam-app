@@ -32,6 +32,15 @@ abstract interface class StudyRepository {
     required UserProfile profile,
     required String today,
   });
+
+  /// Student marks/unmarks the topic as weak (extra practice).
+  Future<void> setWeak(
+    String uid, {
+    required String examId,
+    required String subjectId,
+    required String topicId,
+    required bool weak,
+  });
 }
 
 class FirestoreStudyRepository implements StudyRepository {
@@ -124,6 +133,21 @@ class FirestoreStudyRepository implements StudyRepository {
     _streak(b, uid, profile, today);
     await b.commit();
   }
+
+  @override
+  Future<void> setWeak(
+    String uid, {
+    required String examId,
+    required String subjectId,
+    required String topicId,
+    required bool weak,
+  }) => _progress(uid, topicKey(examId, subjectId, topicId)).set({
+    'examId': examId,
+    'subjectId': subjectId,
+    'topicId': topicId,
+    'markedWeak': weak,
+    'updatedAt': FieldValue.serverTimestamp(),
+  }, SetOptions(merge: true));
 }
 
 class UnavailableStudyRepository implements StudyRepository {
@@ -158,5 +182,14 @@ class UnavailableStudyRepository implements StudyRepository {
     required TopicProgress? previous,
     required UserProfile profile,
     required String today,
+  }) async => throw StateError('Server not configured');
+
+  @override
+  Future<void> setWeak(
+    String uid, {
+    required String examId,
+    required String subjectId,
+    required String topicId,
+    required bool weak,
   }) async => throw StateError('Server not configured');
 }

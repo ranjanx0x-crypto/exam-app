@@ -584,7 +584,7 @@ class AppLocalizationsOr extends AppLocalizations {
 
   @override
   String get weakNone =>
-      'ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଦୁର୍ବଳ ବିଷୟ ନାହିଁ। ଜାଣିବା ପାଇଁ ବିଷୟ ପରୀକ୍ଷା ଦିଅନ୍ତୁ।';
+      'ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଦୁର୍ବଳ ବିଷୟ ନାହିଁ। ବିଷୟକୁ \"ମୁଁ ଏଥିରେ ଦୁର୍ବଳ\" ଚିହ୍ନିତ କରନ୍ତୁ କିମ୍ବା ଟେଷ୍ଟ ଦିଅନ୍ତୁ।';
 
   @override
   String get keepGoing => 'ଏମିତି ଜାରି ରଖନ୍ତୁ!';
@@ -895,4 +895,59 @@ class AppLocalizationsOr extends AppLocalizations {
   @override
   String get updatesPushNote =>
       'ଆପଣଙ୍କ ପରୀକ୍ଷା ପାଇଁ ନୂଆ ତାରିଖ ପ୍ରକାଶ ହେଲେ ବିଜ୍ଞପ୍ତି ପାଇବେ।';
+
+  @override
+  String get markWeak => 'ମୁଁ ଏଥିରେ ଦୁର୍ବଳ';
+
+  @override
+  String get unmarkWeak => 'ଦୁର୍ବଳ ବିଷୟରୁ ହଟାନ୍ତୁ';
+
+  @override
+  String get markedWeakSnack => 'ଅଧିକ ଅଭ୍ୟାସ ପାଇଁ ଦୁର୍ବଳ ବିଷୟରେ ଯୋଡ଼ାଗଲା';
+
+  @override
+  String get doubtTitle => 'ସନ୍ଦେହ ପଚାରନ୍ତୁ';
+
+  @override
+  String get doubtSub => 'ଯେକୌଣସି ପାଠ ପ୍ରଶ୍ନର ବ୍ୟାଖ୍ୟା ପାଆନ୍ତୁ';
+
+  @override
+  String get doubtHint =>
+      'ଆପଣଙ୍କ ପ୍ରଶ୍ନ ଲେଖନ୍ତୁ (ଯେପରି ୨ ବର୍ଷର ଚକ୍ରବୃଦ୍ଧି ସୁଧ କିପରି ବାହାର କରିବି?)';
+
+  @override
+  String get doubtTopicHint => 'ବିଷୟ (ଇଚ୍ଛାଧୀନ)';
+
+  @override
+  String get doubtSend => 'ପଠାନ୍ତୁ';
+
+  @override
+  String get doubtTooShort => 'ଅତି କମରେ ୫ ଅକ୍ଷର ଲେଖନ୍ତୁ (ସର୍ବାଧିକ ୧୦୦୦)।';
+
+  @override
+  String get doubtWaiting => 'ଉତ୍ତର ଅପେକ୍ଷାରେ: AI ବ୍ୟାଖ୍ୟା ଦିନକୁ ଥରେ ଯୋଡ଼ାଯାଏ।';
+
+  @override
+  String get doubtAnswered => 'ଉତ୍ତର';
+
+  @override
+  String get doubtAiNote =>
+      'AI ଲିଖିତ ବ୍ୟାଖ୍ୟା। ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ତଥ୍ୟ ବହି କିମ୍ବା ଶିକ୍ଷକଙ୍କ ସହ ମିଳାନ୍ତୁ।';
+
+  @override
+  String get doubtNone =>
+      'ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ସନ୍ଦେହ ନାହିଁ। ପାଠ୍ୟକ୍ରମ ବିଷୟରେ ଯାହା ବି ପଚାରନ୍ତୁ।';
+
+  @override
+  String get doubtExpertTitle => 'ବିଶେଷଜ୍ଞଙ୍କୁ ପଚାରନ୍ତୁ';
+
+  @override
+  String get doubtExpertSoon => 'ଶୀଘ୍ର ଆସୁଛି: ଶିକ୍ଷକମାନେ ଏଠାରେ ଉତ୍ତର ଦେବେ।';
+
+  @override
+  String get doubtDelete => 'ବିଲୋପ';
+
+  @override
+  String get doubtPrivacy =>
+      'ନିଜ ନାମ, ଫୋନ ନମ୍ବର କିମ୍ବା ବ୍ୟକ୍ତିଗତ ତଥ୍ୟ ଲେଖନ୍ତୁ ନାହିଁ।';
 }

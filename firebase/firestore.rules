@@ -121,6 +121,22 @@ service cloud.firestore {
       allow delete: if false;
     }
 
+    // ---- "Ask a doubt": the student's question; the AI answer is written by
+    // the daily content run (owner credentials). Students cannot answer.
+    match /users/{uid}/doubts/{doubtId} {
+      allow read, delete: if isOwner(uid);
+      allow create: if isOwner(uid)
+        && request.resource.data.keys().hasOnly(['text', 'examId', 'topic', 'status', 'createdAt'])
+        && request.resource.data.keys().hasAll(['text', 'status', 'createdAt'])
+        && request.resource.data.text is string
+        && request.resource.data.text.size() >= 5 && request.resource.data.text.size() <= 1000
+        && (!('examId' in request.resource.data) || shortString(request.resource.data.examId, 128))
+        && (!('topic' in request.resource.data) || shortString(request.resource.data.topic, 200))
+        && request.resource.data.status == 'open'
+        && request.resource.data.createdAt == request.time;
+      allow update: if false;
+    }
+
     // ---- Mock tests, graded on device (Spark plan: no Cloud Functions).
     // Append-only history; the score is the student's own record.
     match /users/{uid}/mockAttempts/{attemptId} {
@@ -173,11 +189,12 @@ service cloud.firestore {
 
     function validProgress(d, id) {
       return d.keys().hasOnly(['examId', 'subjectId', 'topicId', 'notesRead', 'bestPct',
-                               'completedOn', 'updatedAt'])
+                               'completedOn', 'markedWeak', 'updatedAt'])
         && d.keys().hasAll(['examId', 'subjectId', 'topicId', 'updatedAt'])
         && shortString(d.examId, 64) && shortString(d.subjectId, 64) && shortString(d.topicId, 64)
         && id == d.examId + '--' + d.subjectId + '--' + d.topicId
         && (!('notesRead' in d) || d.notesRead is bool)
+        && (!('markedWeak' in d) || d.markedWeak is bool)
         && (!('bestPct' in d) || (d.bestPct is int && d.bestPct >= 0 && d.bestPct <= 100))
         && (!('completedOn' in d) || isoDateString(d.completedOn))
         && d.updatedAt == request.time;

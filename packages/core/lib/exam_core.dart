@@ -8,3 +8,4 @@ export 'src/guide.dart';
 export 'src/mock.dart';
 export 'src/pyq.dart';
 export 'src/calendar.dart';
+export 'src/doubt.dart';

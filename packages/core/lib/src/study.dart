@@ -76,6 +76,7 @@ class TopicProgress {
     this.notesRead = false,
     this.bestPct,
     this.completedOn,
+    this.markedWeak = false,
   });
 
   factory TopicProgress.fromMap(Map<String, Object?> m) => TopicProgress(
@@ -85,6 +86,7 @@ class TopicProgress {
     notesRead: m['notesRead'] == true,
     bestPct: (m['bestPct'] as num?)?.toInt(),
     completedOn: m['completedOn'] as String?,
+    markedWeak: m['markedWeak'] == true,
   );
 
   final String examId;
@@ -101,8 +103,14 @@ class TopicProgress {
   String get key => topicKey(examId, subjectId, topicId);
   bool get completed => completedOn != null;
 
-  /// Tested but scored under 60%.
-  bool get weak => bestPct != null && bestPct! < 60;
+  /// The student marked this topic "I'm weak at this".
+  final bool markedWeak;
+
+  /// Tested and best score under 60%.
+  bool get lowScore => bestPct != null && bestPct! < 60;
+
+  /// Needs extra practice: marked by the student or detected from scores.
+  bool get weak => markedWeak || lowScore;
 }
 
 /// One topic of a plan, with where it sits in the syllabus.

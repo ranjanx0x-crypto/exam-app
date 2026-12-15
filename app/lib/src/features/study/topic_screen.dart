@@ -62,6 +62,32 @@ class _TopicScreenState extends ConsumerState<TopicScreen> {
     }
   }
 
+  Future<void> _toggleWeak(PlanTopic topic, bool weak) async {
+    final l10n = AppLocalizations.of(context);
+    final messenger = ScaffoldMessenger.of(context);
+    final uid = ref.read(authStateProvider).value?.uid;
+    if (uid == null) return;
+    setState(() => _busy = true);
+    try {
+      await ref
+          .read(studyRepositoryProvider)
+          .setWeak(
+            uid,
+            examId: topic.examId,
+            subjectId: topic.subject.id,
+            topicId: topic.topic.id,
+            weak: weak,
+          );
+      if (weak) {
+        messenger.showSnackBar(SnackBar(content: Text(l10n.markedWeakSnack)));
+      }
+    } catch (_) {
+      messenger.showSnackBar(SnackBar(content: Text(l10n.saveFailedRetry)));
+    } finally {
+      if (mounted) setState(() => _busy = false);
+    }
+  }
+
   /// Free set in the app language if any, else any free set.
   SetSummary? _testSet(Topic t, String lang) {
     final free = t.sets.where((s) => !s.premium);
@@ -104,6 +130,30 @@ class _TopicScreenState extends ConsumerState<TopicScreen> {
           SliverAppBar(
             pinned: true,
             expandedHeight: 168,
+            actions: [
+              IconButton(
+                key: const Key('topic.weak'),
+                tooltip: (t.progress?.markedWeak ?? false)
+                    ? l10n.unmarkWeak
+                    : l10n.markWeak,
+                onPressed: _busy
+                    ? null
+                    : () => _toggleWeak(t, !(t.progress?.markedWeak ?? false)),
+                icon: Icon(
+                  (t.progress?.markedWeak ?? false)
+                      ? Icons.flag_rounded
+                      : Icons.outlined_flag_rounded,
+                ),
+              ),
+              IconButton(
+                key: const Key('topic.doubt'),
+                tooltip: l10n.doubtTitle,
+                onPressed: () => context.push(
+                  AppRoutes.doubts(topic: t.topic.name.resolve(lang)),
+                ),
+                icon: const Icon(Icons.live_help_outlined),
+              ),
+            ],
             backgroundColor: Brand.blue,
             foregroundColor: Colors.white,
             flexibleSpace: FlexibleSpaceBar(

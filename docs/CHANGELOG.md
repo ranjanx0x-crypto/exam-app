@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.10.0 — 2026-12-15 — Weak areas + Ask a doubt
+- Weak topics: student flags a topic "I'm weak at this" (topic screen) + auto-detected (best score < 60%); shown in Practice → Weak areas with notes and topic test. `topicProgress.markedWeak`.
+- Ask a doubt: `users/{uid}/doubts` (student writes; only the owner reads/deletes; students cannot write answers). The daily content run answers open doubts (`openDoubts` in status, kind `doubtAnswers`), labelled AI-written. Human experts: "coming soon" (owner decision pending).
+- Tests: core 36, pipeline 28, rules 67, app 58.
+
 ## 0.9.0 — 2026-12-15 — Exam calendar + push notifications
 - `examCalendar/{examId}`: notification / last date / exam / admit card / result, each with its own official https link. Pipeline kind `calendar` (27 tests); rules + tests (64).
 - Push via FCM HTTP v1 from the local daily run with the Firebase CLI login (verified, free on Spark): new upcoming events on import; `node src/local.js remind` for "tomorrow" reminders. Topics `exam-<examId>-<en|or>`.

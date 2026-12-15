@@ -105,6 +105,24 @@ class PracticeTab extends ConsumerWidget {
                 const SizedBox(height: 8),
                 for (final t in plan.weak.take(5)) WeakTile(topic: t),
               ],
+              const SizedBox(height: 8),
+              Card(
+                child: ListTile(
+                  key: const Key('practice.doubt'),
+                  leading: const Icon(
+                    Icons.live_help_rounded,
+                    color: Brand.blue,
+                    size: 30,
+                  ),
+                  title: Text(
+                    l10n.doubtTitle,
+                    style: const TextStyle(fontWeight: FontWeight.w800),
+                  ),
+                  subtitle: Text(l10n.doubtSub),
+                  trailing: const Icon(Icons.chevron_right),
+                  onTap: () => context.push(AppRoutes.doubts()),
+                ),
+              ),
               const SizedBox(height: 12),
               Container(
                 key: const Key('practice.keepGoing'),

@@ -57,6 +57,7 @@ Legend: ✅ done and tested · 🟡 partial · ⏳ pending · ⛔ blocked on use
 🟡 Bank: older ~2,600 questions untagged (count as medium); new sets tagged. Grow hard questions per exam (ongoing via daily content task)
 ✅ Previous papers: official links (last 5 sittings, honest status) + 5 fixed pattern tests per exam, labelled not real papers. 🟡 most sittings `not_found` (sites block automation; weekly retry)
 ✅ Exam calendar (Updates tab) + FCM push for goal exams, sent from the local daily run (free). 🟡 no confirmed dates yet; daily run fills from official sites
+✅ Weak areas (marked + auto from scores) and Ask a doubt (AI answer from the daily run, within ~24 h). ⛔ human experts: owner decision (spec open question 1)
 ⏳ Daily test · ⛔ Hindi (owner decision)
 
 ## Decisions needed from the user

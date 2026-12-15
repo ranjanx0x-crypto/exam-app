@@ -1,0 +1,107 @@
+{
+  "kind": "set",
+  "examId": "osssc-combined-recruitment-examination-cre",
+  "subjectId": "reasoning",
+  "topicId": "coding-decoding",
+  "language": "or",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "text": "ଏକ ସଙ୍କେତରେ CAT କୁ DBU ଲେଖାଯାଏ। ସେହି ସଙ୍କେତରେ DOG କୁ କିପରି ଲେଖାଯିବ?",
+      "options": ["EPI", "EPH", "CNF", "FQI"],
+      "correct_index": 1,
+      "explanation": "ପ୍ରତ୍ୟେକ ଅକ୍ଷର ଗୋଟିଏ ସ୍ଥାନ ଆଗକୁ: D→E, O→P, G→H।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "ଯଦି BOOK କୁ KOOB ଲେଖାଯାଏ, ତେବେ DESK କୁ କିପରି ଲେଖାଯିବ?",
+      "options": ["KSED", "SKED", "KDES", "EDKS"],
+      "correct_index": 0,
+      "explanation": "ଶବ୍ଦଟିକୁ ଓଲଟା କ୍ରମରେ ଲେଖାଯାଇଛି: DESK → KSED।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "ଯଦି CAB = 6 (ଅକ୍ଷରର ସ୍ଥାନ ମୂଲ୍ୟର ଯୋଗଫଳ), ତେବେ BAD = କେତେ?",
+      "options": ["6", "8", "7", "9"],
+      "correct_index": 2,
+      "explanation": "B=2, A=1, D=4; ଯୋଗଫଳ 2+1+4 = 7।"
+    },
+    {
+      "text": "ଏକ ସଙ୍କେତରେ ROSE = 6821, CHAIR = 73456 ଓ PREACH = 961473। ସେହି ସଙ୍କେତରେ SEARCH = କେତେ?",
+      "options": ["214763", "216473", "214673", "241673"],
+      "correct_index": 2,
+      "explanation": "S=2, E=1, A=4, R=6, C=7, H=3, ତେଣୁ SEARCH = 214673।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଏକ ସଙ୍କେତରେ ଶବ୍ଦକୁ ଓଲଟାଇ ପ୍ରତ୍ୟେକ ଅକ୍ଷରକୁ ଗୋଟିଏ ସ୍ଥାନ ପଛକୁ ନିଆଯାଏ, ଯେପରି MONKEY → XDJMNL। ତେବେ TIGER → ?",
+      "options": ["SHFDQ", "QDFHS", "SFHDQ", "QFDHS"],
+      "correct_index": 1,
+      "explanation": "TIGER ଓଲଟା REGIT; ପ୍ରତ୍ୟେକ ଅକ୍ଷର −1: R→Q, E→D, G→F, I→H, T→S = QDFHS।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଯଦି ପ୍ରତ୍ୟେକ ଅକ୍ଷରକୁ ବର୍ଣ୍ଣମାଳାର ବିପରୀତ ଅକ୍ଷର (A↔Z, B↔Y ...) ଦ୍ୱାରା ବଦଳାଯାଏ ଓ GOOD = TLLW, ତେବେ BAD = ?",
+      "options": ["YZW", "YAW", "ZYW", "XZW"],
+      "correct_index": 0,
+      "explanation": "B↔Y, A↔Z, D↔W, ତେଣୁ BAD = YZW।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଯଦି ଆକାଶକୁ 'ସମୁଦ୍ର', ସମୁଦ୍ରକୁ 'ପାଣି', ପାଣିକୁ 'ବାୟୁ' ଓ ବାୟୁକୁ 'ମେଘ' କୁହାଯାଏ, ତେବେ ମାଛ କେଉଁଥିରେ ରହେ?",
+      "options": ["ପାଣି", "ସମୁଦ୍ର", "ମେଘ", "ବାୟୁ"],
+      "correct_index": 3,
+      "explanation": "ମାଛ ପାଣିରେ ରହେ ଓ ପାଣିକୁ 'ବାୟୁ' କୁହାଯାଉଛି।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "A=1, B=2 ... Z=26 ହେଲେ FACE = 15। ତେବେ DEAF = କେତେ?",
+      "options": ["15", "17", "14", "16"],
+      "correct_index": 3,
+      "explanation": "D=4, E=5, A=1, F=6; ଯୋଗଫଳ 16।"
+    },
+    {
+      "text": "ଯଦି PENCIL କୁ RGPENK ଲେଖାଯାଏ, ତେବେ ERASER କୁ କିପରି ଲେଖାଯିବ?",
+      "options": ["GTCUGT", "GTBUGT", "FSBTFS", "GTCVGT"],
+      "correct_index": 0,
+      "explanation": "ପ୍ରତ୍ୟେକ ଅକ୍ଷର ଦୁଇ ସ୍ଥାନ ଆଗକୁ: E→G, R→T, A→C, S→U, E→G, R→T।"
+    },
+    {
+      "text": "ଯଦି CAB = 9 1 4 (ସ୍ଥାନ ମୂଲ୍ୟର ବର୍ଗ), ତେବେ DEA = ?",
+      "options": ["16 20 1", "16 25 1", "8 10 2", "4 5 1"],
+      "correct_index": 1,
+      "explanation": "D=4→16, E=5→25, A=1→1।"
+    },
+    {
+      "text": "ଏକ ସଙ୍କେତ ଭାଷାରେ 'ka la ma' ର ଅର୍ଥ 'I like tea' ଓ 'ma pa ra' ର ଅର୍ଥ 'tea is hot'। 'tea' ପାଇଁ ସଙ୍କେତ କ'ଣ?",
+      "options": ["ka", "pa", "ma", "la"],
+      "correct_index": 2,
+      "explanation": "ଦୁଇ ବାକ୍ୟରେ ସାଧାରଣ ଶବ୍ଦ 'tea' ଓ ସାଧାରଣ ସଙ୍କେତ 'ma'।"
+    },
+    {
+      "text": "ଯଦି NAME କୁ OCPI ଲେଖାଯାଏ, ତେବେ GAME କୁ କିପରି ଲେଖାଯିବ?",
+      "options": ["HBNF", "HCPI", "HCOI", "ICPI"],
+      "correct_index": 1,
+      "explanation": "କ୍ରମରେ +1, +2, +3, +4: G→H, A→C, M→P, E→I।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଯଦି ROAD କୁ URDG ଲେଖାଯାଏ, ତେବେ SWAN କୁ କିପରି ଲେଖାଯିବ?",
+      "options": ["VZDP", "UYCP", "VZDQ", "VYDQ"],
+      "correct_index": 2,
+      "explanation": "ପ୍ରତ୍ୟେକ ଅକ୍ଷର ତିନି ସ୍ଥାନ ଆଗକୁ: S→V, W→Z, A→D, N→Q।"
+    },
+    {
+      "text": "ଯଦି RED = 27 (ସ୍ଥାନ ମୂଲ୍ୟର ଯୋଗଫଳ), ତେବେ BLUE = କେତେ?",
+      "options": ["40", "38", "42", "41"],
+      "correct_index": 0,
+      "explanation": "B=2, L=12, U=21, E=5; ଯୋଗଫଳ 40।"
+    },
+    {
+      "text": "ଯଦି MAN କୁ NBO ଲେଖାଯାଏ, ତେବେ କେଉଁ ଶବ୍ଦକୁ GJTI ଲେଖାଯିବ?",
+      "options": ["HKUJ", "FISH", "FIRH", "EHSG"],
+      "correct_index": 1,
+      "explanation": "ସଙ୍କେତରେ ପ୍ରତ୍ୟେକ ଅକ୍ଷର +1; ଓଲଟାଇଲେ G→F, J→I, T→S, I→H = FISH।"
+    }
+  ]
+}

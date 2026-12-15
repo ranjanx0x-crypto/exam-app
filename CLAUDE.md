@@ -32,8 +32,7 @@ Owner does: sign-ins, OTPs/codes, payments, accepting terms, pasting secrets. Ne
 - Built-in browser panel can't save downloads. APK: owner downloads from the CI run's Artifacts.
 - Firebase CLI token: run `firebase projects:list` to refresh before REST calls.
 
-## Next: rest of docs/PRODUCT_SPEC.md (v2 slice done: see FEATURES.md "PrepOdisha v2"). Hindi only if owner asks.
-
-## Older next steps (see FEATURES.md)
-Verify phone sign-in + content in app · Blaze plan (mock-test grading, parent email verification, account
-deletion) · subscriptions/ads (Play Console, AdMob) · prod project + Play release.
+## Next (2026-12-16): all 15 milestones built; owner steps in `docs/OWNER_STEPS.md`, release in `docs/RELEASE.md`.
+- Daily run (content/PROMPT.md) now also: doubts, exam calendar + FCM push, `deletions`, `remind`, weekly PYQ links.
+- No Android SDK on this PC: APKs/AABs build only in CI. `gh` not installed.
+- Blaze-only gaps: server purchase check, parent email verification, phone OTP, server-graded mocks.

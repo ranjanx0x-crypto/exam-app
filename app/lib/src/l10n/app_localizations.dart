@@ -1474,6 +1474,102 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Exam-pace timer (1 min per question)'**
   String get practiceTimer;
+
+  /// No description provided for @pyqTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous papers'**
+  String get pyqTitle;
+
+  /// No description provided for @pyqOfficialHeader.
+  ///
+  /// In en, this message translates to:
+  /// **'Official papers & answer keys'**
+  String get pyqOfficialHeader;
+
+  /// No description provided for @pyqOfficialNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Links open the exam board\'s own website. We never copy or invent past papers.'**
+  String get pyqOfficialNote;
+
+  /// No description provided for @pyqPaper.
+  ///
+  /// In en, this message translates to:
+  /// **'Question paper'**
+  String get pyqPaper;
+
+  /// No description provided for @pyqKey.
+  ///
+  /// In en, this message translates to:
+  /// **'Answer key'**
+  String get pyqKey;
+
+  /// No description provided for @pyqSource.
+  ///
+  /// In en, this message translates to:
+  /// **'Official page'**
+  String get pyqSource;
+
+  /// No description provided for @pyqNotPublished.
+  ///
+  /// In en, this message translates to:
+  /// **'Not published officially'**
+  String get pyqNotPublished;
+
+  /// No description provided for @pyqNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'Not found on the official site yet'**
+  String get pyqNotFound;
+
+  /// No description provided for @pyqNone.
+  ///
+  /// In en, this message translates to:
+  /// **'No official papers listed for this exam yet.'**
+  String get pyqNone;
+
+  /// No description provided for @pyqChecked.
+  ///
+  /// In en, this message translates to:
+  /// **'Checked on {date}'**
+  String pyqChecked(String date);
+
+  /// No description provided for @pyqPatternHeader.
+  ///
+  /// In en, this message translates to:
+  /// **'Practice in the previous-year pattern'**
+  String get pyqPatternHeader;
+
+  /// No description provided for @pyqPatternNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Full tests in the official pattern, timing and marking. Questions are new (written for PrepOdisha), not real past papers.'**
+  String get pyqPatternNote;
+
+  /// No description provided for @pyqPatternTest.
+  ///
+  /// In en, this message translates to:
+  /// **'Pattern test {n}'**
+  String pyqPatternTest(int n);
+
+  /// No description provided for @pyqPatternLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Not a real past paper'**
+  String get pyqPatternLabel;
+
+  /// No description provided for @pyqNoPattern.
+  ///
+  /// In en, this message translates to:
+  /// **'Pattern tests appear once the exam guide is ready.'**
+  String get pyqNoPattern;
+
+  /// No description provided for @pyqOpenFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not open the link'**
+  String get pyqOpenFailed;
 }
 
 class _AppLocalizationsDelegate

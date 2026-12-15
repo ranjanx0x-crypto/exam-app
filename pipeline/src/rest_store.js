@@ -165,6 +165,11 @@ export class RestStore {
     await this.#commit([this.#write(`examGuides/${id}`, data)]);
   }
 
+  /** Creates or replaces any document (pyq, examCalendar...). */
+  async saveDoc(collection, id, data) {
+    await this.#commit([this.#write(`${collection}/${id}`, data)]);
+  }
+
   async logRun(runId, data) {
     await this.#commit([
       {

@@ -8,7 +8,7 @@ import { mkdirSync, readdirSync, readFileSync, renameSync } from 'node:fs';
 import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { applyExamList, applyGuide, applyNotes, applyQuestionSet, applySyllabus, guideStatus, nextWork, notesNeeded } from './apply.js';
+import { applyExamList, applyGuide, applyNotes, applyPyq, applyQuestionSet, applySyllabus, guideStatus, nextWork, notesNeeded } from './apply.js';
 import { defaultProjectId, RestStore } from './rest_store.js';
 import { configFromEnv } from './run.js';
 
@@ -91,6 +91,12 @@ export async function importOne(store, cfg, doc, meta) {
       if (!exam) throw new Error(`unknown exam ${doc.examId}`);
       const r = await applyGuide(store, exam, doc, meta);
       return `guide ${r.id}: mock of ${r.questions} questions`;
+    }
+    case 'pyq': {
+      const exam = (await store.listExams()).find((e) => e.id === doc.examId);
+      if (!exam) throw new Error(`unknown exam ${doc.examId}`);
+      const r = await applyPyq(store, exam, doc, meta);
+      return `pyq ${r.id}: ${r.official}/${r.total} official`;
     }
     case 'set': {
       const { exam, subject, topic } = await findTopic(store, doc);

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.0 — 2026-12-15 — Previous year papers
+- `pyq/{examId}`: links to official papers/answer keys of the last 5 sittings (never copies; `not_published` / `not_found` shown honestly). Pipeline kind `pyq` accepts only https `*.gov.in`/`*.nic.in`/`*.ac.in` links (24 tests). Rules + tests (63).
+- 5 fixed "previous-year pattern" tests per exam: same paper for everyone, distinct questions, built from the app's own bank, labelled "Not a real past paper" (core 33 tests).
+- App: Practice → Previous papers screen; mock screen `?pattern=N` (app 54 tests).
+- Data (live, checked 2026-12-15): official links found for OSSSC CRE-2023 keys (3), BSE HSC 2019 key, OSSC CGLRE-2025 (home page). Most other sittings `not_found`: official sites block automated access; the Monday content run retries.
+
 ## 0.7.1 — 2026-12-15 — Notes complete for target exams
 - Notes (EN+OR): Police SI criminal law (BNS/BNSS/BSA), human rights, Odia grammar; BSE writing skills, Odia grammar, Odia literature; CBSE real numbers, polynomials, linear equations, AP (some reused from other exams).
 - Sets (105 questions, difficulty-tagged): OSSC seating/puzzles (EN), Odia syllogism, blood relations, number/letter series; OSSSC Odia grammar, coding-decoding, series/analogy (Odia).

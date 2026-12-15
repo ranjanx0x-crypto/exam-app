@@ -22,6 +22,9 @@ abstract interface class ContentRepository {
   /// All published free question sets of an exam (the mock-test bank).
   /// Sets that fail validation are skipped.
   Future<List<QuestionSet>> getBank(String examId);
+
+  /// Official previous-paper links of an exam, or null if none yet.
+  Future<PyqIndex?> getPyq(String examId);
 }
 
 class ContentNotFound implements Exception {
@@ -115,6 +118,18 @@ class FirestoreContentRepository implements ContentRepository {
     ];
   }
 
+  @override
+  Future<PyqIndex?> getPyq(String examId) async {
+    try {
+      final d = await _db.collection('pyq').doc(examId).get();
+      final data = d.data();
+      return data == null ? null : PyqIndex.fromMap(examId, data);
+    } on FirebaseException catch (e) {
+      if (e.code == 'permission-denied') return null;
+      rethrow;
+    }
+  }
+
   static QuestionSet? _tryParse(String id, Map<String, Object?> m) {
     try {
       return QuestionSet.fromMap(id, m);
@@ -146,4 +161,7 @@ class UnavailableContentRepository implements ContentRepository {
 
   @override
   Future<List<QuestionSet>> getBank(String examId) async => const [];
+
+  @override
+  Future<PyqIndex?> getPyq(String examId) async => null;
 }

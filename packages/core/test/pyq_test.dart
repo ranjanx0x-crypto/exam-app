@@ -1,0 +1,81 @@
+import 'package:exam_core/exam_core.dart';
+import 'package:test/test.dart';
+
+import 'mock_test.dart' show bankSet, guideMap;
+
+void main() {
+  test(
+    'index parses, sorts newest first, keeps 5, demotes link-less official',
+    () {
+      final idx = PyqIndex.fromMap('e', {
+        'checkedOn': '2026-12-15',
+        'papers': [
+          for (var y = 2018; y <= 2024; y++)
+            {
+              'year': y,
+              'title': 'Paper $y',
+              'status': y == 2024 ? 'official' : 'not_published',
+              if (y == 2024) 'keyUrl': 'https://ossc.gov.in/key.pdf',
+            },
+          {'year': 2025, 'title': 'x', 'status': 'official'},
+          {
+            'year': 2026,
+            'title': 'y',
+            'status': 'official',
+            'paperUrl': 'http://insecure',
+          },
+        ],
+      });
+      expect(idx.papers.length, 5);
+      expect(idx.papers.first.year, 2026);
+      expect(idx.papers[0].status, PyqStatus.notFound);
+      expect(idx.papers[0].paperUrl, isNull);
+      expect(idx.papers[1].status, PyqStatus.notFound);
+      expect(idx.papers[2].status, PyqStatus.official);
+      expect(idx.papers[2].keyUrl, 'https://ossc.gov.in/key.pdf');
+      expect(idx.papers[3].status, PyqStatus.notPublished);
+    },
+  );
+
+  test('pattern tests are fixed, distinct and full when the bank allows', () {
+    final bp = ExamGuide.fromMap('e', guideMap()).mock!;
+    final bank = bankFrom([
+      for (final s in bp.sections.expand((s) => s.subjectIds).toSet())
+        bankSet('set-$s', s, 'en', 60),
+    ]);
+    final a1 = assemblePatternTest(
+      blueprint: bp,
+      bank: bank,
+      number: 1,
+      language: 'en',
+    );
+    final a1b = assemblePatternTest(
+      blueprint: bp,
+      bank: bank.reversed.toList(),
+      number: 1,
+      language: 'en',
+      name: const LocalizedText({'en': 'Pattern test 1'}),
+    );
+    final a2 = assemblePatternTest(
+      blueprint: bp,
+      bank: bank,
+      number: 2,
+      language: 'en',
+    );
+    keys(MockPaper p) => p.items.map((i) => i.source.key).toList();
+    expect(keys(a1), keys(a1b));
+    expect(a1.isFull, isTrue);
+    expect(keys(a1).toSet().intersection(keys(a2).toSet()), isEmpty);
+    expect(a2.repeats, 0);
+    expect(a1b.blueprint.name.resolve('en'), 'Pattern test 1');
+    expect(
+      () => assemblePatternTest(
+        blueprint: bp,
+        bank: bank,
+        number: 6,
+        language: 'en',
+      ),
+      throwsRangeError,
+    );
+  });
+}

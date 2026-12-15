@@ -48,6 +48,7 @@ dependencies:
   google_sign_in: ^7.2.0
   exam_core:
     path: ../packages/core
+  url_launcher: ^6.3.3
 
 dev_dependencies:
   flutter_test:

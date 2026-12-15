@@ -1,3 +1,4 @@
+import 'package:exam_core/exam_core.dart' show patternTestCount;
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -11,6 +12,7 @@ import '../../features/content/quiz_screen.dart';
 import '../../features/guide/exam_guide_screen.dart';
 import '../../features/guide/prep_path_screen.dart';
 import '../../features/mock/mock_screen.dart';
+import '../../features/pyq/pyq_screen.dart';
 import '../../features/home/home_screen.dart';
 import '../../features/onboarding/age_screen.dart';
 import '../../features/onboarding/consent_screen.dart';
@@ -38,7 +40,10 @@ abstract final class AppRoutes {
   static String quiz(String setId) => '/quiz/${Uri.encodeComponent(setId)}';
   static String guide(String examId) => '/guide/${Uri.encodeComponent(examId)}';
   static String path(String examId) => '/path/${Uri.encodeComponent(examId)}';
-  static String mock(String examId) => '/mock/${Uri.encodeComponent(examId)}';
+  static String mock(String examId, {int? pattern}) =>
+      '/mock/${Uri.encodeComponent(examId)}'
+      '${pattern == null ? '' : '?pattern=$pattern'}';
+  static String pyq(String examId) => '/pyq/${Uri.encodeComponent(examId)}';
 
   /// Reachable without signing in.
   static bool isPublic(String path) =>
@@ -148,8 +153,20 @@ final routerProvider = Provider<GoRouter>((ref) {
       ),
       GoRoute(
         path: '/mock/:examId',
+        builder: (context, state) => MockScreen(
+          examId: state.pathParameters['examId']!,
+          pattern: switch (int.tryParse(
+            state.uri.queryParameters['pattern'] ?? '',
+          )) {
+            final n? when n >= 1 && n <= patternTestCount => n,
+            _ => null,
+          },
+        ),
+      ),
+      GoRoute(
+        path: '/pyq/:examId',
         builder: (context, state) =>
-            MockScreen(examId: state.pathParameters['examId']!),
+            PyqScreen(examId: state.pathParameters['examId']!),
       ),
       GoRoute(
         path: AppRoutes.signIn,

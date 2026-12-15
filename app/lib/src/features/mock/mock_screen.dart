@@ -22,8 +22,12 @@ String _fmtTime(int seconds) {
 /// Full mock test in the real exam's pattern: intro → timed test with
 /// palette and mark-for-review → score and section analysis.
 class MockScreen extends ConsumerStatefulWidget {
-  const MockScreen({super.key, required this.examId});
+  const MockScreen({super.key, required this.examId, this.pattern});
   final String examId;
+
+  /// Previous-year pattern test number (1..5): a fixed paper. Null = a
+  /// fresh mock from unseen questions.
+  final int? pattern;
 
   @override
   ConsumerState<MockScreen> createState() => _MockScreenState();
@@ -50,6 +54,7 @@ class _MockScreenState extends ConsumerState<MockScreen> {
     if (_building || _paper != null) return;
     _building = true;
     final lang = Localizations.localeOf(context).languageCode;
+    final l10n = AppLocalizations.of(context);
     try {
       final uid = ref.read(authStateProvider).value?.uid;
       final bank = await ref
@@ -58,12 +63,25 @@ class _MockScreenState extends ConsumerState<MockScreen> {
       final seen = uid == null
           ? <String>{}
           : await ref.read(mockRepositoryProvider).getSeen(uid, widget.examId);
-      final paper = assembleMock(
-        blueprint: bp,
-        bank: bankFrom(bank),
-        seen: seen,
-        language: lang,
-      );
+      final n = widget.pattern;
+      final paper = n == null
+          ? assembleMock(
+              blueprint: bp,
+              bank: bankFrom(bank),
+              seen: seen,
+              language: lang,
+            )
+          : assemblePatternTest(
+              blueprint: bp,
+              bank: bankFrom(bank),
+              number: n,
+              language: lang,
+              name: LocalizedText({
+                lang:
+                    '${l10n.pyqPatternTest(n)} · '
+                    '${bp.name.resolve(lang)}',
+              }),
+            );
       if (mounted) setState(() => _paper = paper);
     } catch (e) {
       if (mounted) setState(() => _error = e);
@@ -277,9 +295,20 @@ class _MockScreenState extends ConsumerState<MockScreen> {
       padding: const EdgeInsets.all(16),
       children: [
         Text(
-          bp.name.resolve(lang),
+          paper.blueprint.name.resolve(lang),
           style: text.titleLarge?.copyWith(fontWeight: FontWeight.w800),
         ),
+        if (widget.pattern != null)
+          Padding(
+            padding: const EdgeInsets.only(top: 6),
+            child: Text(
+              '${l10n.pyqPatternLabel}. ${l10n.pyqPatternNote}',
+              key: const Key('mock.patternLabel'),
+              style: text.bodySmall?.copyWith(
+                color: Theme.of(context).colorScheme.error,
+              ),
+            ),
+          ),
         const SizedBox(height: 6),
         Text(
           l10n.paperSummary(
@@ -318,7 +347,8 @@ class _MockScreenState extends ConsumerState<MockScreen> {
           ),
         ),
         const SizedBox(height: 8),
-        Text(l10n.mockFresh(paper.fresh), key: const Key('mock.fresh')),
+        if (widget.pattern == null)
+          Text(l10n.mockFresh(paper.fresh), key: const Key('mock.fresh')),
         if (paper.repeats > 0) Text(l10n.mockRepeats(paper.repeats)),
         if (!paper.isFull && paper.items.isNotEmpty)
           Padding(

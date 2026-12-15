@@ -360,3 +360,45 @@ export async function guideStatus(store) {
   }
   return out;
 }
+
+/** Hosts accepted as official sources (government / board sites only). */
+export function isOfficialUrl(u) {
+  if (typeof u !== 'string') return false;
+  let url;
+  try {
+    url = new URL(u);
+  } catch {
+    return false;
+  }
+  return url.protocol === 'https:' && /(^|\.)(gov\.in|nic\.in|ac\.in)$/.test(url.hostname);
+}
+
+const PYQ_STATUS = ['official', 'not_published', 'not_found'];
+
+/**
+ * Validates and publishes pyq/{examId}: links to official previous papers and
+ * answer keys (last 5 sittings). Never stores question text. Links must be on
+ * official domains; "official" needs at least one link.
+ */
+export async function applyPyq(store, exam, doc, meta) {
+  if (!Array.isArray(doc.papers) || doc.papers.length === 0) throw new Error('papers must be a non-empty list');
+  if (doc.papers.length > 5) throw new Error('at most 5 papers');
+  const papers = doc.papers.map((p, i) => {
+    const ctx = `papers[${i}]`;
+    const year = int(p.year, `${ctx}.year`, 1990, 2100);
+    if (typeof p.title !== 'string' || !p.title.trim() || p.title.length > 200) throw new Error(`${ctx}.title required (<=200)`);
+    if (!PYQ_STATUS.includes(p.status)) throw new Error(`${ctx}.status must be one of ${PYQ_STATUS.join('/')}`);
+    const out = { year, title: p.title.trim(), status: p.status };
+    for (const k of ['paperUrl', 'keyUrl', 'sourceUrl']) {
+      if (p[k] == null || p[k] === '') continue;
+      if (!isOfficialUrl(p[k])) throw new Error(`${ctx}.${k} is not an official https link: ${p[k]}`);
+      out[k] = p[k];
+    }
+    if (p.status === 'official' && !out.paperUrl && !out.keyUrl && !out.sourceUrl) throw new Error(`${ctx}: official needs a link`);
+    if (typeof p.note === 'string' && p.note.trim()) out.note = p.note.trim().slice(0, 300);
+    return out;
+  });
+  const checkedOn = /^\d{4}-\d{2}-\d{2}$/.test(doc.checkedOn ?? '') ? doc.checkedOn : new Date().toISOString().slice(0, 10);
+  await store.saveDoc('pyq', exam.id, { examId: exam.id, papers, checkedOn, published: true, ...meta });
+  return { id: exam.id, official: papers.filter((p) => p.status === 'official').length, total: papers.length };
+}

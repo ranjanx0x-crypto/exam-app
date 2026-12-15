@@ -16,7 +16,13 @@ class FakeContentRepository implements ContentRepository {
     this.sets = const {},
     this.denied = const {},
     this.guides = const {},
+    this.pyq = const {},
   });
+
+  final Map<String, PyqIndex> pyq;
+
+  @override
+  Future<PyqIndex?> getPyq(String examId) async => pyq[examId];
 
   final Map<String, ExamGuide> guides;
 

@@ -63,8 +63,9 @@ class PracticeTab extends ConsumerWidget {
                     icon: Icons.history_edu_rounded,
                     title: l10n.actionPapers,
                     subtitle: l10n.papersSub,
-                    soon: true,
-                    onTap: () => showComingSoon(context, l10n.actionPapers),
+                    onTap: goal == null
+                        ? () => context.push(AppRoutes.goals)
+                        : () => context.push(AppRoutes.pyq(goal)),
                   ),
                   _ModeCard(
                     id: 'topic',

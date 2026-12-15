@@ -286,3 +286,39 @@ describe('difficulty and exam guide', () => {
     await assert.rejects(importOne(store, cfg, guide({ examId: 'none' }), meta), /unknown exam/);
   });
 });
+
+describe('previous year papers', () => {
+  async function seeded() {
+    const store = new MemoryStore();
+    await importOne(store, cfg, { kind: 'exams', category: 'odisha_state', exams: [{ name_en: 'OSSC CGL', description_en: 'd' }] }, meta);
+    return store;
+  }
+  const pyq = (papers) => ({ kind: 'pyq', examId: 'ossc-cgl', checkedOn: '2026-12-15', papers });
+
+  test('imports official links and honest not-published rows', async () => {
+    const store = await seeded();
+    const r = await importOne(store, cfg, pyq([
+      { year: 2024, title: 'CGL 2024', status: 'official', keyUrl: 'https://www.ossc.gov.in/key.pdf', note: ' n ' },
+      { year: 2023, title: 'CGL 2023', status: 'not_published' },
+    ]), meta);
+    assert.match(r, /pyq ossc-cgl: 1\/2 official/);
+    const d = store.docs.pyq.get('ossc-cgl');
+    assert.equal(d.published, true);
+    assert.equal(d.papers[0].keyUrl, 'https://www.ossc.gov.in/key.pdf');
+    assert.equal(d.papers[0].note, 'n');
+    assert.equal(d.papers[1].paperUrl, undefined);
+  });
+
+  test('rejects unofficial or insecure links, official without link, unknown exam', async () => {
+    const store = await seeded();
+    const bad = [
+      [{ year: 2024, title: 't', status: 'official', paperUrl: 'https://someblog.com/paper.pdf' }],
+      [{ year: 2024, title: 't', status: 'official', paperUrl: 'http://ossc.gov.in/a.pdf' }],
+      [{ year: 2024, title: 't', status: 'official' }],
+      [{ year: 2024, title: 't', status: 'maybe' }],
+      Array.from({ length: 6 }, (_, i) => ({ year: 2020 + i, title: 't', status: 'not_found' })),
+    ];
+    for (const papers of bad) await assert.rejects(importOne(store, cfg, pyq(papers), meta));
+    await assert.rejects(importOne(store, cfg, { ...pyq([]), examId: 'nope' }, meta), /unknown exam/);
+  });
+});

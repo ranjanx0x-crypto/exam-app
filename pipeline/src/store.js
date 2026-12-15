@@ -82,6 +82,10 @@ export class FirestoreStore {
     await this.db.collection('examGuides').doc(id).set({ ...data, updatedAt: FieldValue.serverTimestamp() });
   }
 
+  async saveDoc(collection, id, data) {
+    await this.db.collection(collection).doc(id).set({ ...data, updatedAt: FieldValue.serverTimestamp() });
+  }
+
   async logRun(runId, data) {
     await this.db.collection('aiRuns').doc(runId).set({ ...data, finishedAt: FieldValue.serverTimestamp() });
   }
@@ -138,6 +142,9 @@ export class MemoryStore {
   }
   async listGuideIds() {
     return [...(this.guides ??= new Map()).keys()];
+  }
+  async saveDoc(collection, id, data) {
+    ((this.docs ??= {})[collection] ??= new Map()).set(id, data);
   }
   async saveGuide(id, data) {
     (this.guides ??= new Map()).set(id, data);

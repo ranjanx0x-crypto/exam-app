@@ -15,6 +15,10 @@ Work in `C:\Users\Sasmi\Desktop\exam-app`. Do not change app code, rules or docs
      `sources`; set `officialSourceFound` honestly.
    - **Study notes** (up to 4 per run): one file per topic in `notesNeeded`, English + Odia in the same file.
    - **Question sets** (up to 6 per run): one file per slot from `slots`.
+   - **Previous papers** (Mondays only, 1 exam per run, the one with most `not_found`): open the exam's
+     official site in the browser and look for question papers / answer keys of the last 5 sittings.
+     Rewrite its `pyq` file (all 5 rows). Links only from official https sites (`*.gov.in`, `*.nic.in`,
+     `*.ac.in`); never invent a URL or a paper; `not_published` / `not_found` when none exists.
 3. Write each file to `content/inbox/` (names like `2026-12-15-set-<topicId>-<lang>.json`).
 4. Run `node src/local.js import`. It validates everything with the app's rules, drops duplicates and bad
    questions, publishes, and moves files to `content/imported/` or `content/failed/`.
@@ -57,6 +61,13 @@ about 25% easy, 45% medium, 30% hard. **Hard** = as hard as the real exam's hard
   "title_en": "", "title_or": "", "body_en": "<markdown>", "body_or": "<markdown>" }
 ```
 Importing notes again for the same topic replaces them.
+
+```json
+{ "kind": "pyq", "examId": "", "checkedOn": "YYYY-MM-DD",
+  "papers": [{ "year": 2024, "title": "", "status": "official|not_published|not_found",
+               "paperUrl": null, "keyUrl": null, "sourceUrl": null, "note": "" }] }
+```
+At most 5 rows; `official` needs at least one link. Importing again replaces the exam's list.
 
 ## Study notes quality (strict)
 

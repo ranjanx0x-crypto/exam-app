@@ -49,3 +49,7 @@ final recentAttemptsProvider = StreamProvider<List<Attempt>>((ref) {
 final guideProvider = FutureProvider.family<ExamGuide?, String>(
   (ref, examId) => ref.watch(contentRepositoryProvider).getGuide(examId),
 );
+
+final pyqProvider = FutureProvider.family<PyqIndex?, String>(
+  (ref, examId) => ref.watch(contentRepositoryProvider).getPyq(examId),
+);

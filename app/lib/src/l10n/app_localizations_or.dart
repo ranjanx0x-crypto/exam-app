@@ -805,4 +805,59 @@ class AppLocalizationsOr extends AppLocalizations {
 
   @override
   String get practiceTimer => 'ପରୀକ୍ଷା ଗତି ଟାଇମର (ପ୍ରତି ପ୍ରଶ୍ନ ୧ ମିନିଟ)';
+
+  @override
+  String get pyqTitle => 'ପୂର୍ବ ପ୍ରଶ୍ନପତ୍ର';
+
+  @override
+  String get pyqOfficialHeader => 'ସରକାରୀ ପ୍ରଶ୍ନପତ୍ର ଓ ଉତ୍ତର ସୂଚୀ';
+
+  @override
+  String get pyqOfficialNote =>
+      'ଲିଙ୍କ ପରୀକ୍ଷା ବୋର୍ଡର ନିଜ ୱେବସାଇଟ ଖୋଲେ। ଆମେ ପୂର୍ବ ପ୍ରଶ୍ନପତ୍ର କପି କିମ୍ବା ତିଆରି କରୁନାହୁଁ।';
+
+  @override
+  String get pyqPaper => 'ପ୍ରଶ୍ନପତ୍ର';
+
+  @override
+  String get pyqKey => 'ଉତ୍ତର ସୂଚୀ';
+
+  @override
+  String get pyqSource => 'ସରକାରୀ ପୃଷ୍ଠା';
+
+  @override
+  String get pyqNotPublished => 'ସରକାରୀ ଭାବେ ପ୍ରକାଶିତ ହୋଇନାହିଁ';
+
+  @override
+  String get pyqNotFound => 'ସରକାରୀ ସାଇଟରେ ଏପର୍ଯ୍ୟନ୍ତ ମିଳିନାହିଁ';
+
+  @override
+  String get pyqNone =>
+      'ଏହି ପରୀକ୍ଷା ପାଇଁ ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ସରକାରୀ ପ୍ରଶ୍ନପତ୍ର ନାହିଁ।';
+
+  @override
+  String pyqChecked(String date) {
+    return '$date ରେ ଯାଞ୍ଚ';
+  }
+
+  @override
+  String get pyqPatternHeader => 'ପୂର୍ବ ବର୍ଷର ଢାଞ୍ଚାରେ ଅଭ୍ୟାସ';
+
+  @override
+  String get pyqPatternNote =>
+      'ସରକାରୀ ଢାଞ୍ଚା, ସମୟ ଓ ମାର୍କିଂରେ ପୂର୍ଣ୍ଣ ଟେଷ୍ଟ। ପ୍ରଶ୍ନଗୁଡ଼ିକ ନୂଆ (PrepOdisha ପାଇଁ ଲେଖା), ପ୍ରକୃତ ପୂର୍ବ ପ୍ରଶ୍ନପତ୍ର ନୁହେଁ।';
+
+  @override
+  String pyqPatternTest(int n) {
+    return 'ଢାଞ୍ଚା ଟେଷ୍ଟ $n';
+  }
+
+  @override
+  String get pyqPatternLabel => 'ପ୍ରକୃତ ପୂର୍ବ ପ୍ରଶ୍ନପତ୍ର ନୁହେଁ';
+
+  @override
+  String get pyqNoPattern => 'ପରୀକ୍ଷା ଗାଇଡ ପ୍ରସ୍ତୁତ ହେଲେ ଢାଞ୍ଚା ଟେଷ୍ଟ ଦେଖାଯିବ।';
+
+  @override
+  String get pyqOpenFailed => 'ଲିଙ୍କ ଖୋଲିହେଲା ନାହିଁ';
 }

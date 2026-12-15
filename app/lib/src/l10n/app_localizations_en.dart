@@ -802,4 +802,59 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get practiceTimer => 'Exam-pace timer (1 min per question)';
+
+  @override
+  String get pyqTitle => 'Previous papers';
+
+  @override
+  String get pyqOfficialHeader => 'Official papers & answer keys';
+
+  @override
+  String get pyqOfficialNote =>
+      'Links open the exam board\'s own website. We never copy or invent past papers.';
+
+  @override
+  String get pyqPaper => 'Question paper';
+
+  @override
+  String get pyqKey => 'Answer key';
+
+  @override
+  String get pyqSource => 'Official page';
+
+  @override
+  String get pyqNotPublished => 'Not published officially';
+
+  @override
+  String get pyqNotFound => 'Not found on the official site yet';
+
+  @override
+  String get pyqNone => 'No official papers listed for this exam yet.';
+
+  @override
+  String pyqChecked(String date) {
+    return 'Checked on $date';
+  }
+
+  @override
+  String get pyqPatternHeader => 'Practice in the previous-year pattern';
+
+  @override
+  String get pyqPatternNote =>
+      'Full tests in the official pattern, timing and marking. Questions are new (written for PrepOdisha), not real past papers.';
+
+  @override
+  String pyqPatternTest(int n) {
+    return 'Pattern test $n';
+  }
+
+  @override
+  String get pyqPatternLabel => 'Not a real past paper';
+
+  @override
+  String get pyqNoPattern =>
+      'Pattern tests appear once the exam guide is ready.';
+
+  @override
+  String get pyqOpenFailed => 'Could not open the link';
 }

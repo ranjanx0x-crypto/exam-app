@@ -61,6 +61,12 @@ service cloud.firestore {
       allow write: if isAdmin();
     }
 
+    // ---- Previous papers: official links per exam (pyq/{examId}).
+    match /pyq/{examId} {
+      allow read: if isAdmin() || (signedIn() && resource.data.published == true);
+      allow write: if isAdmin();
+    }
+
     // ---- Parental consent for minors (DPDP Act). Client may only record a
     // self-declaration; verification is done server-side (Cloud Function, later).
     match /consents/{uid} {

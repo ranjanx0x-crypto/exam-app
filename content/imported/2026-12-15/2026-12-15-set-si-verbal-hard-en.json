@@ -1,0 +1,175 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "reasoning-and-analytical-ability",
+ "topicId": "verbal-reasoning",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "If CAT is coded as 24 (sum of letter positions), DOG is coded as:",
+   "options": [
+    "24",
+    "26",
+    "27",
+    "25"
+   ],
+   "correct_index": 1,
+   "explanation": "D4 + O15 + G7 = 26."
+  },
+  {
+   "text": "In a code MONDAY is written NPOEBZ. How is FRIDAY written?",
+   "options": [
+    "GSJEBZ",
+    "GSIEBZ",
+    "GRJEBZ",
+    "HSJEBZ"
+   ],
+   "correct_index": 0,
+   "explanation": "Each letter moves one step forward: F→G, R→S, I→J, D→E, A→B, Y→Z."
+  },
+  {
+   "text": "Find the next term: 2, 6, 12, 20, 30, ?",
+   "options": [
+    "44",
+    "40",
+    "36",
+    "42"
+   ],
+   "correct_index": 3,
+   "explanation": "n(n+1): 1×2, 2×3, … 6×7 = 42."
+  },
+  {
+   "text": "Find the next term: 3, 5, 9, 17, 33, ?",
+   "options": [
+    "49",
+    "63",
+    "65",
+    "66"
+   ],
+   "correct_index": 2,
+   "explanation": "Each term = 2 × previous − 1: 2 × 33 − 1 = 65."
+  },
+  {
+   "text": "Find the next letter: Z, X, U, Q, L, ?",
+   "options": [
+    "G",
+    "F",
+    "E",
+    "H"
+   ],
+   "correct_index": 1,
+   "explanation": "Steps back 2, 3, 4, 5, 6: L(12) − 6 = F(6)."
+  },
+  {
+   "text": "Pointing to a man, Rina says, \"His mother is the only daughter of my mother.\" How is Rina related to the man?",
+   "options": [
+    "Sister",
+    "Aunt",
+    "Mother",
+    "Grandmother"
+   ],
+   "correct_index": 2,
+   "explanation": "The only daughter of Rina's mother is Rina herself, so she is his mother."
+  },
+  {
+   "text": "A is the brother of B. B is the sister of C. C is the father of D. How is A related to D?",
+   "options": [
+    "Uncle",
+    "Father",
+    "Brother",
+    "Cousin"
+   ],
+   "correct_index": 0,
+   "explanation": "A, B and C are siblings; A is the brother of D's father → uncle."
+  },
+  {
+   "text": "A man walks 3 km north, then 4 km east, then 6 km south, then 8 km west. Where is he from the start?",
+   "options": [
+    "5 km North-West",
+    "7 km South-West",
+    "5 km South-East",
+    "5 km South-West"
+   ],
+   "correct_index": 3,
+   "explanation": "Net: 3 km south and 4 km west → √(9 + 16) = 5 km, South-West."
+  },
+  {
+   "text": "8 : 28 :: 27 : ?",
+   "options": [
+    "64",
+    "65",
+    "82",
+    "126"
+   ],
+   "correct_index": 1,
+   "explanation": "8 = 2³ → 3³ + 1 = 28; 27 = 3³ → 4³ + 1 = 65."
+  },
+  {
+   "text": "Find the odd one out: 17, 23, 29, 35, 41",
+   "options": [
+    "23",
+    "29",
+    "35",
+    "41"
+   ],
+   "correct_index": 2,
+   "explanation": "All are prime except 35 = 5 × 7."
+  },
+  {
+   "text": "P × Q means P is the brother of Q; P + Q means P is the mother of Q; P − Q means P is the sister of Q. Which shows that M is the maternal uncle of N?",
+   "options": [
+    "M + R × N",
+    "M − R + N",
+    "M × R − N",
+    "M × R + N"
+   ],
+   "correct_index": 3,
+   "explanation": "M × R: M is R's brother; R + N: R is N's mother → M is N's maternal uncle."
+  },
+  {
+   "text": "In a row of 40 students, A is 15th from the left and B is 10th from the right. How many students are between them?",
+   "options": [
+    "16",
+    "13",
+    "15",
+    "14"
+   ],
+   "correct_index": 2,
+   "explanation": "B is 31st from the left. Between = 31 − 15 − 1 = 15."
+  },
+  {
+   "text": "If SISTER is coded RHRSDQ, how is BROTHER coded?",
+   "options": [
+    "AQNSGDQ",
+    "CSPUIFS",
+    "ASNSGDQ",
+    "AQNSGFQ"
+   ],
+   "correct_index": 0,
+   "explanation": "Each letter moves one step back: B→A, R→Q, O→N, T→S, H→G, E→D, R→Q."
+  },
+  {
+   "text": "Today is Monday. What day will it be after 61 days?",
+   "options": [
+    "Friday",
+    "Saturday",
+    "Sunday",
+    "Thursday"
+   ],
+   "correct_index": 1,
+   "explanation": "61 = 8 × 7 + 5. Monday + 5 days = Saturday."
+  },
+  {
+   "text": "Statements: All pens are books. Some books are bags. Conclusions: I. Some pens are bags. II. Some books are pens.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both follow",
+    "Neither follows"
+   ],
+   "correct_index": 1,
+   "explanation": "All pens are books → some books are pens (II). Pens and bags need not overlap, so I does not follow."
+  }
+ ]
+}

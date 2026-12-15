@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.11.2 — 2026-12-15 — Integration test
+- `app/test/student_journey_test.dart`: one end-to-end run of the real app widgets (in-memory backends, runs in CI): language → Google sign-in → age → goal exam → today's plan → notes → mark read → topic test (attempt saved, progress + weak topic) → full mock (graded, saved) → Practice → Ask a doubt. App tests 64.
+- Not covered: real Firebase/Play/AdMob on a phone (manual check list in `docs/RELEASE.md`).
+
 ## 0.11.1 — 2026-12-15 — Security review
 - `docs/SECURITY.md`: rules, app, admin, pipeline and repo reviewed. Fixed: doubt rate limit (1/min, rules + tests), prompt-injection guard for doubts in the daily run, Android backup off, admin HSTS/Permissions-Policy. Accepted risks listed (device-side premium and scores, consent verification, API-key restriction, App Check). Rules tests 68.
 

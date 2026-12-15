@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "bse-odisha-class-10-hsc-examination", "subjectId": "physical-science", "topicId": "metals-and-non-metals", "language": "or", "difficulty": "medium",
+  "questions": [
+    { "text": "କକ୍ଷ ତାପମାତ୍ରାରେ ତରଳ ଧାତୁ କେଉଁଟି?", "options": ["ସୋଡିୟମ୍", "ପାରଦ (Mercury)", "ବ୍ରୋମିନ୍", "ଗାଲିୟମ୍"], "correct_index": 1, "explanation": "ପାରଦ ତରଳ ଧାତୁ; ବ୍ରୋମିନ୍ ତରଳ ଅଧାତୁ।", "difficulty": "easy" },
+    { "text": "ବିଦ୍ୟୁତ୍ ପରିବହନ କରୁଥିବା ଅଧାତୁ:", "options": ["ସଲଫର", "ଗ୍ରାଫାଇଟ୍", "ଫସଫରସ୍", "ଆୟୋଡିନ୍"], "correct_index": 1, "explanation": "କାର୍ବନର ରୂପ ଗ୍ରାଫାଇଟ୍ ବିଦ୍ୟୁତ୍ ପରିବାହୀ।", "difficulty": "easy" },
+    { "text": "କିରୋସିନ ତେଲରେ ରଖାଯାଉଥିବା ଧାତୁ:", "options": ["ଲୁହା", "ସୋଡିୟମ୍", "ତମ୍ବା", "ଆଲୁମିନିୟମ୍"], "correct_index": 1, "explanation": "ସୋଡିୟମ୍ ବାୟୁ ଓ ଜଳ ସହ ତୀବ୍ର ପ୍ରତିକ୍ରିୟା କରେ।", "difficulty": "easy" },
+    { "text": "ସକ୍ରିୟତା କ୍ରମରେ ସବୁଠୁ ଅଧିକ ସକ୍ରିୟ ଧାତୁ:", "options": ["ଜିଙ୍କ", "ପୋଟାସିୟମ୍", "ଲୁହା", "ସୁନା"], "correct_index": 1, "explanation": "K > Na > Ca > Mg > Al > Zn > Fe ... > Au।", "difficulty": "medium" },
+    { "text": "ଧାତୁ ଅକ୍ସାଇଡ୍ ସାଧାରଣତଃ କି ପ୍ରକୃତିର?", "options": ["ଅମ୍ଳୀୟ", "କ୍ଷାରୀୟ", "ନିରପେକ୍ଷ ମାତ୍ର", "ବିସ୍ଫୋରକ"], "correct_index": 1, "explanation": "ଧାତୁ ଅକ୍ସାଇଡ୍ କ୍ଷାରୀୟ; ଅଧାତୁ ଅକ୍ସାଇଡ୍ ଅମ୍ଳୀୟ।", "difficulty": "easy" },
+    { "text": "ଅମ୍ଳ ଓ କ୍ଷାର ଉଭୟ ସହ ପ୍ରତିକ୍ରିୟା କରୁଥିବା (ଉଭୟଧର୍ମୀ) ଅକ୍ସାଇଡ୍:", "options": ["Na₂O", "Al₂O₃", "CO₂", "MgO"], "correct_index": 1, "explanation": "Al₂O₃ ଓ ZnO ଉଭୟଧର୍ମୀ ଅକ୍ସାଇଡ୍।", "difficulty": "medium" },
+    { "text": "ଆୟନିକ ଯୌଗିକର ଗୁଣ କେଉଁଟି ନୁହେଁ?", "options": ["ଉଚ୍ଚ ଗଳନାଙ୍କ", "ଜଳରେ ଦ୍ରବଣୀୟ", "କଠିନ ଅବସ୍ଥାରେ ବିଦ୍ୟୁତ୍ ପରିବହନ", "ଗଳିତ ଅବସ୍ଥାରେ ବିଦ୍ୟୁତ୍ ପରିବହନ"], "correct_index": 2, "explanation": "କଠିନ ଅବସ୍ଥାରେ ଆୟନ ମୁକ୍ତ ଭାବେ ଘୂରିପାରନ୍ତି ନାହିଁ।", "difficulty": "hard" },
+    { "text": "NaCl ଗଠନରେ ସୋଡିୟମ୍ କ'ଣ କରେ?", "options": ["ଗୋଟିଏ ଇଲେକ୍ଟ୍ରନ ହରାଏ", "ଗୋଟିଏ ଇଲେକ୍ଟ୍ରନ ଲାଭ କରେ", "ଇଲେକ୍ଟ୍ରନ ଅଂଶୀଦାର କରେ", "ପ୍ରୋଟନ ହରାଏ"], "correct_index": 0, "explanation": "Na → Na⁺ + e⁻; Cl ଲାଭ କରି Cl⁻ ହୁଏ।", "difficulty": "medium" },
+    { "text": "ଲୁହାରେ କଳଙ୍କି ଲାଗିବା ପାଇଁ କ'ଣ ଦରକାର?", "options": ["କେବଳ ଜଳ", "କେବଳ ବାୟୁ", "ବାୟୁ (ଅମ୍ଳଜାନ) ଓ ଜଳ ଦୁହେଁ", "କେବଳ ତାପ"], "correct_index": 2, "explanation": "ଅମ୍ଳଜାନ ଓ ଆର୍ଦ୍ରତା ଉଭୟ ଆବଶ୍ୟକ।", "difficulty": "easy" },
+    { "text": "ଲୁହା ଉପରେ ଜିଙ୍କ ପ୍ରଲେପ ଦେବାକୁ କ'ଣ କୁହାଯାଏ?", "options": ["ଆନୋଡାଇଜିଂ", "ଗାଲଭାନାଇଜେସନ୍", "ଇଲେକ୍ଟ୍ରୋପ୍ଲେଟିଂ ସୁନା", "ସଂକର ଧାତୁ"], "correct_index": 1, "explanation": "ଜିଙ୍କ ପ୍ରଲେପ — ଗାଲଭାନାଇଜେସନ୍।", "difficulty": "medium" },
+    { "text": "ପିତଳ (Brass) କେଉଁ ଧାତୁଗୁଡ଼ିକର ସଂକର?", "options": ["ତମ୍ବା ଓ ଟିଣ", "ତମ୍ବା ଓ ଜିଙ୍କ", "ଲୁହା ଓ କାର୍ବନ", "ସୀସା ଓ ଟିଣ"], "correct_index": 1, "explanation": "ପିତଳ = Cu + Zn; କଂସା = Cu + Sn; ସୋଲ୍ଡର = Pb + Sn।", "difficulty": "medium" },
+    { "text": "ଥର୍ମିଟ ପ୍ରକ୍ରିୟାରେ (Fe₂O₃ + 2Al → 2Fe + Al₂O₃) ଆଲୁମିନିୟମ୍‌ର ଭୂମିକା:", "options": ["ଜାରକ", "ବିଜାରକ (Reducing agent)", "ଉତ୍ପ୍ରେରକ", "ଦ୍ରାବକ"], "correct_index": 1, "explanation": "Al ଅମ୍ଳଜାନ ନେଇ Fe₂O₃ କୁ ବିଜାରିତ କରେ; ରେଳଲାଇନ ଯୋଡ଼ିବାରେ ବ୍ୟବହୃତ।", "difficulty": "hard" },
+    { "text": "ସଲ୍ଫାଇଡ୍ ଖଣିଜକୁ ଅଧିକ ବାୟୁରେ ଗରମ କରି ଅକ୍ସାଇଡ୍ କରିବା ପ୍ରକ୍ରିୟା:", "options": ["ଭର୍ଜନ (Roasting)", "ନିସ୍ତାପନ (Calcination)", "ପ୍ରଗଳନ", "ପରିଷ୍କରଣ"], "correct_index": 0, "explanation": "ସଲ୍ଫାଇଡ୍ — ଭର୍ଜନ; କାର୍ବୋନେଟ୍ — ସୀମିତ ବାୟୁରେ ନିସ୍ତାପନ।", "difficulty": "hard" },
+    { "text": "ତମ୍ବାର ତଡ଼ିତ୍ ପରିଷ୍କରଣରେ ବିଶୁଦ୍ଧ ତମ୍ବା କେଉଁ ଇଲେକ୍ଟ୍ରୋଡ୍‌ରେ ଜମେ?", "options": ["ଆନୋଡ୍", "କ୍ୟାଥୋଡ୍", "ଦୁହେଁ", "କୌଣସିଟି ନୁହେଁ"], "correct_index": 1, "explanation": "ଅଶୁଦ୍ଧ ତମ୍ବା ଆନୋଡ୍; ବିଶୁଦ୍ଧ ତମ୍ବା କ୍ୟାଥୋଡ୍‌ରେ ଜମେ।", "difficulty": "hard" },
+    { "text": "ଲଘୁ HCl ସହ ଜିଙ୍କ ପ୍ରତିକ୍ରିୟାରୁ କେଉଁ ଗ୍ୟାସ ମିଳେ?", "options": ["ଅମ୍ଳଜାନ", "ଉଦ୍‌ଜାନ", "କ୍ଲୋରିନ୍", "CO₂"], "correct_index": 1, "explanation": "Zn + 2HCl → ZnCl₂ + H₂; ଜଳନ୍ତା କାଠି ପାଖରେ 'ପପ୍' ଶବ୍ଦ।", "difficulty": "easy" }
+  ] }

@@ -4,6 +4,7 @@
 - Notes (EN+OR): Police SI criminal law (BNS/BNSS/BSA), human rights, Odia grammar; BSE writing skills, Odia grammar, Odia literature; CBSE real numbers, polynomials, linear equations, AP (some reused from other exams).
 - Sets (105 questions, difficulty-tagged): OSSC seating/puzzles (EN), Odia syllogism, blood relations, number/letter series; OSSSC Odia grammar, coding-decoding, series/analogy (Odia).
 - Sets (165 more, difficulty-tagged): OSSC Odia coding-decoding and seating/puzzles; OCS Odia logical reasoning; OSSSC English Odia-literature; OSSSC Odia MS Office/internet, English grammar, vocabulary, blood relations/directions, Odia literature, English reading comprehension; OCS CSAT comprehension.
+- Sets (270 more, difficulty-tagged): OCS Odisha economy (EN/OR), Odisha geography (EN), physical geography, ancient/medieval India, parliament, panchayati raj, comprehension (OR); OSSSC Odia grammar (EN), English RC (OR); Police SI percentage (EN), DI, criminal law, human rights, English grammar (OR), Odia grammar (EN/OR).
 
 ## 0.7.0 — 2026-12-15 — Exam guide, prep path, mock tests
 - Core: `guide.dart` (ExamGuide, MockBlueprint), `mock.dart` (bank, blueprint assembly preferring unseen questions, session, negative-marking grading), `Difficulty` on questions/sets. Core tests 31.

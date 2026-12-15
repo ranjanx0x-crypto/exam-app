@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.1 — 2026-12-15 — Notes complete for target exams
+- Notes (EN+OR): Police SI criminal law (BNS/BNSS/BSA), human rights, Odia grammar; BSE writing skills, Odia grammar, Odia literature; CBSE real numbers, polynomials, linear equations, AP (some reused from other exams).
+- Sets: OSSC seating/puzzles (EN, hard-heavy), OSSSC Odia grammar and coding-decoding (Odia, difficulty-tagged).
+
 ## 0.7.0 — 2026-12-15 — Exam guide, prep path, mock tests
 - Core: `guide.dart` (ExamGuide, MockBlueprint), `mock.dart` (bank, blueprint assembly preferring unseen questions, session, negative-marking grading), `Difficulty` on questions/sets. Core tests 31.
 - App: guide screen, prep path, mock screen (timer, auto-submit, palette, mark for review, results by section); home card + mock action. App tests 52.

@@ -53,7 +53,8 @@ Legend: ✅ done and tested · 🟡 partial · ⏳ pending · ⛔ blocked on use
 ✅ Difficulty easy/medium/hard on questions (`difficulty`) and sets (`level`); untagged = medium
 ✅ Mock tests from the guide's blueprint: sections, count, duration, countdown + auto-submit, palette, mark-for-review, negative marking, section analysis; bank-assembled with seen ids per user (`users/{uid}/seenQuestions`, `mockAttempts`), rules + tests
 ✅ Optional exam-pace timer on practice sets
-🟡 Bank: older ~2,600 questions untagged (count as medium); new sets tagged. Grow hard questions per exam
+✅ Notes (EN+OR) for every syllabus topic of the 5 target exams (criminal law, human rights, Odia grammar/literature, writing skills added 2026-12-15)
+🟡 Bank: older ~2,600 questions untagged (count as medium); new sets tagged. Grow hard questions per exam (ongoing via daily content task)
 ⏳ Daily test, Updates feed · ⛔ Hindi (owner decision)
 
 ## Decisions needed from the user

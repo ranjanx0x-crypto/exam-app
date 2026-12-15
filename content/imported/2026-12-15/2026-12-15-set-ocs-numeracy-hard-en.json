@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "odisha-civil-services-examination-ocs", "subjectId": "csat-aptitude", "topicId": "basic-numeracy", "language": "en", "difficulty": "hard",
+  "questions": [
+    { "text": "A shopkeeper marks goods 40% above cost and gives a 20% discount. His profit is:", "options": ["20%", "12%", "15%", "10%"], "correct_index": 1, "explanation": "1.4 × 0.8 = 1.12 → 12% profit." },
+    { "text": "If x + 1/x = 4, then x² + 1/x² equals:", "options": ["16", "18", "14", "12"], "correct_index": 2, "explanation": "(x + 1/x)² − 2 = 16 − 2 = 14." },
+    { "text": "The price of sugar rises by 25%. By what percentage must a family cut consumption to keep spending unchanged?", "options": ["20%", "25%", "15%", "22.5%"], "correct_index": 0, "explanation": "25/125 × 100 = 20%." },
+    { "text": "The probability that a leap year has 53 Sundays is:", "options": ["1/7", "53/366", "3/7", "2/7"], "correct_index": 3, "explanation": "366 days = 52 weeks + 2 days; 2 of the 7 possible day-pairs include a Sunday." },
+    { "text": "A town's population rises 10% in one year and falls 10% the next. The net change is:", "options": ["No change", "1% decrease", "1% increase", "2% decrease"], "correct_index": 1, "explanation": "1.1 × 0.9 = 0.99 → 1% decrease." },
+    { "text": "In how many ways can the letters of LEVEL be arranged?", "options": ["120", "60", "30", "20"], "correct_index": 2, "explanation": "5!/(2! × 2!) = 120/4 = 30 (L and E each repeat)." },
+    { "text": "Two dice are thrown. The probability that the sum is 9 is:", "options": ["1/9", "1/6", "5/36", "1/12"], "correct_index": 0, "explanation": "(3,6), (4,5), (5,4), (6,3) → 4/36 = 1/9." },
+    { "text": "The angle between the hands of a clock at 3:40 is:", "options": ["120°", "140°", "130°", "125°"], "correct_index": 2, "explanation": "|30 × 3 − 5.5 × 40| = |90 − 220| = 130°." },
+    { "text": "Pipe A fills a tank in 12 h and pipe B in 15 h; pipe C empties it in 20 h. With all three open, the tank fills in:", "options": ["8 h", "12 h", "9 h", "10 h"], "correct_index": 3, "explanation": "1/12 + 1/15 − 1/20 = (5 + 4 − 3)/60 = 1/10 → 10 h." },
+    { "text": "How many integers from 1 to 300 are divisible by 3 or 5?", "options": ["140", "160", "150", "145"], "correct_index": 0, "explanation": "100 + 60 − 20 (divisible by 15) = 140." },
+    { "text": "The number of diagonals of a 12-sided polygon is:", "options": ["66", "54", "48", "60"], "correct_index": 1, "explanation": "n(n − 3)/2 = 12 × 9/2 = 54." },
+    { "text": "The compound interest on ₹12,000 at 10% per annum for 3 years is:", "options": ["₹3,600", "₹3,960", "₹3,972", "₹4,000"], "correct_index": 2, "explanation": "12,000 × (1.331 − 1) = ₹3,972." },
+    { "text": "15 men finish a work in 20 days. In how many days will 25 men finish 1.5 times that work?", "options": ["18", "20", "15", "24"], "correct_index": 0, "explanation": "15 × 20 × 1.5 / 25 = 18 days." },
+    { "text": "A father's and son's ages are in the ratio 7 : 2. After 10 years the ratio will be 9 : 4. The father's present age is:", "options": ["42", "35", "40", "28"], "correct_index": 1, "explanation": "4(7k + 10) = 9(2k + 10) → 10k = 50 → k = 5. Father = 35." },
+    { "text": "A committee of 3 is chosen from 5 men and 4 women. In how many ways can it include at least one woman?", "options": ["80", "70", "84", "74"], "correct_index": 3, "explanation": "C(9,3) − C(5,3) = 84 − 10 = 74." }
+  ] }

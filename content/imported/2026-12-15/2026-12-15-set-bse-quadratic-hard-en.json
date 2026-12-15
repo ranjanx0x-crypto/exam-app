@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "bse-odisha-class-10-hsc-examination", "subjectId": "mathematics-algebra", "topicId": "quadratic-equations", "language": "en", "difficulty": "hard",
+  "questions": [
+    { "text": "If 3 is a root of x² − kx + 12 = 0, then k is:", "options": ["6", "7", "8", "4"], "correct_index": 1, "explanation": "9 − 3k + 12 = 0 → k = 7." },
+    { "text": "For what values of k does 2x² + kx + 8 = 0 have equal roots?", "options": ["±4", "8 only", "±16", "±8"], "correct_index": 3, "explanation": "k² − 64 = 0 → k = ±8." },
+    { "text": "The sum of a number and its reciprocal is 10/3. The number is:", "options": ["3 or 1/3", "2 or 1/2", "5 or 1/5", "4 or 1/4"], "correct_index": 0, "explanation": "3x² − 10x + 3 = 0 → (3x − 1)(x − 3) = 0." },
+    { "text": "The roots of 6x² − x − 2 = 0 are:", "options": ["−2/3, 1/2", "3/2, −2", "2/3, −1/2", "1/3, −1"], "correct_index": 2, "explanation": "6x² − x − 2 = (3x − 2)(2x + 1)." },
+    { "text": "The equation 2x² − 4x + 3 = 0 has:", "options": ["two equal real roots", "two distinct real roots", "no real roots", "exactly one real root"], "correct_index": 2, "explanation": "D = 16 − 24 = −8 < 0." },
+    { "text": "If α and β are the roots of x² − 5x + 6 = 0, then α² + β² is:", "options": ["13", "25", "12", "11"], "correct_index": 0, "explanation": "(α + β)² − 2αβ = 25 − 12 = 13." },
+    { "text": "The product of two consecutive positive integers is 306. They are:", "options": ["16, 17", "17, 18", "18, 19", "15, 16"], "correct_index": 1, "explanation": "x(x + 1) = 306 → x = 17." },
+    { "text": "A train covers 360 km at a uniform speed. Were the speed 5 km/h more, it would take 1 hour less. The speed is:", "options": ["45 km/h", "36 km/h", "50 km/h", "40 km/h"], "correct_index": 3, "explanation": "360/v − 360/(v + 5) = 1 → v² + 5v − 1800 = 0 → v = 40." },
+    { "text": "The quadratic equation whose roots are 2 + √3 and 2 − √3 is:", "options": ["x² + 4x + 1 = 0", "x² − 4x + 1 = 0", "x² − 4x − 1 = 0", "x² − 2x + 1 = 0"], "correct_index": 1, "explanation": "Sum = 4, product = 4 − 3 = 1 → x² − 4x + 1 = 0." },
+    { "text": "For which values of k does kx² − 6x + 1 = 0 have real roots?", "options": ["k ≥ 9", "k < 9", "k ≤ 9, k ≠ 0", "k = 9"], "correct_index": 2, "explanation": "D = 36 − 4k ≥ 0 → k ≤ 9; k ≠ 0 for it to be quadratic." },
+    { "text": "A rectangular field's length is 3 m more than its breadth and its area is 180 m². The breadth is:", "options": ["12 m", "15 m", "10 m", "9 m"], "correct_index": 0, "explanation": "b² + 3b − 180 = 0 → (b + 15)(b − 12) = 0 → b = 12." },
+    { "text": "The discriminant of √3x² + 2√2x − 2√3 = 0 is:", "options": ["8", "24", "−16", "32"], "correct_index": 3, "explanation": "b² − 4ac = 8 − 4(√3)(−2√3) = 8 + 24 = 32." },
+    { "text": "If 2 and 3 are the roots of ax² + bx + 6 = 0, then:", "options": ["a = 1, b = −5", "a = −1, b = 5", "a = 1, b = 5", "a = 2, b = −5"], "correct_index": 0, "explanation": "Product 6/a = 6 → a = 1; sum −b/a = 5 → b = −5." },
+    { "text": "Two pipes together fill a tank in 6 hours. One alone takes 5 hours less than the other. The faster pipe alone takes:", "options": ["15 h", "10 h", "12 h", "8 h"], "correct_index": 1, "explanation": "1/x + 1/(x + 5) = 1/6 → x² − 7x − 30 = 0 → x = 10." },
+    { "text": "Each root of x² + px + q = 0 is one more than a root of x² − 5x + 6 = 0. Then:", "options": ["p = 7, q = 12", "p = −5, q = 6", "p = −7, q = 12", "p = −7, q = −12"], "correct_index": 2, "explanation": "Old roots 2, 3 → new 3, 4: sum 7 = −p, product 12 = q." }
+  ] }

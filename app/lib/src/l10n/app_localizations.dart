@@ -1822,6 +1822,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Premium'**
   String get mePremium;
+
+  /// No description provided for @doubtSendFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not send. You can ask one doubt per minute; please try again shortly.'**
+  String get doubtSendFailed;
 }
 
 class _AppLocalizationsDelegate

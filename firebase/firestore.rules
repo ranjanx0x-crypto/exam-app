@@ -133,7 +133,13 @@ service cloud.firestore {
         && (!('examId' in request.resource.data) || shortString(request.resource.data.examId, 128))
         && (!('topic' in request.resource.data) || shortString(request.resource.data.topic, 200))
         && request.resource.data.status == 'open'
-        && request.resource.data.createdAt == request.time;
+        && request.resource.data.createdAt == request.time
+        // Rate limit: one doubt per minute, via users/{uid}.lastDoubtAt set
+        // in the same batch (it can only move to request.time).
+        && getAfter(/databases/$(database)/documents/users/$(uid)).data.lastDoubtAt == request.time
+        && (!('lastDoubtAt' in get(/databases/$(database)/documents/users/$(uid)).data)
+            || get(/databases/$(database)/documents/users/$(uid)).data.lastDoubtAt
+                 < request.time - duration.value(60, 's'));
       allow update: if false;
     }
 
@@ -236,8 +242,11 @@ service cloud.firestore {
         && request.resource.data.diff(resource.data).affectedKeys().hasOnly(
              ['displayName', 'email', 'photoUrl', 'language', 'updatedAt',
               'birthDate', 'ageGroup', 'parentConsent',
-              'goalExams', 'dailyMinutes', 'streakDays', 'lastStudyDate'])
+              'goalExams', 'dailyMinutes', 'streakDays', 'lastStudyDate', 'lastDoubtAt'])
         && request.resource.data.updatedAt == request.time
+        && (!('lastDoubtAt' in request.resource.data)
+            || request.resource.data.lastDoubtAt == resource.data.get('lastDoubtAt', null)
+            || request.resource.data.lastDoubtAt == request.time)
         && validProfileFields(request.resource.data)
         && validAgeChange(request.resource.data.diff(resource.data).affectedKeys(),
                           resource.data, request.resource.data, uid);

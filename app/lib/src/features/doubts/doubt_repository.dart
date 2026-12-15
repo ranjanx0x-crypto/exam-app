@@ -46,13 +46,22 @@ class FirestoreDoubtRepository implements DoubtRepository {
     required String text,
     String? examId,
     String? topic,
-  }) => _col(uid).add({
-    'text': text,
-    'examId': ?examId,
-    if (topic != null && topic.isNotEmpty) 'topic': topic,
-    'status': 'open',
-    'createdAt': FieldValue.serverTimestamp(),
-  });
+  }) {
+    // Same batch as users/{uid}.lastDoubtAt: rules allow one doubt a minute.
+    final b = _db.batch()
+      ..set(_col(uid).doc(), {
+        'text': text,
+        'examId': ?examId,
+        if (topic != null && topic.isNotEmpty) 'topic': topic,
+        'status': 'open',
+        'createdAt': FieldValue.serverTimestamp(),
+      })
+      ..update(_db.collection('users').doc(uid), {
+        'lastDoubtAt': FieldValue.serverTimestamp(),
+        'updatedAt': FieldValue.serverTimestamp(),
+      });
+    return b.commit();
+  }
 
   @override
   Future<void> delete(String uid, String id) => _col(uid).doc(id).delete();

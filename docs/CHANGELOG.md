@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.11.1 — 2026-12-15 — Security review
+- `docs/SECURITY.md`: rules, app, admin, pipeline and repo reviewed. Fixed: doubt rate limit (1/min, rules + tests), prompt-injection guard for doubts in the daily run, Android backup off, admin HSTS/Permissions-Policy. Accepted risks listed (device-side premium and scores, consent verification, API-key restriction, App Check). Rules tests 68.
+
 ## 0.11.0 — 2026-12-15 — Subscriptions and ads (test mode)
 - Google Play Billing (`in_app_purchase`): product `prepodisha_premium`, base plans monthly Rs 49 / yearly Rs 399; Premium screen (Profile → Premium), restore, pending state. Gating only once Play has the product: full mocks and pattern tests 2–5 need Premium (pattern test 1 free); notes, practice, calendar, doubts stay free.
 - AdMob (`google_mobile_ads`) with Google's TEST app/banner ids; UMP consent before any ad; minors/unknown age: non-personalised, teen treatment, max rating PG; no ads for Premium. Banner on the Practice tab.

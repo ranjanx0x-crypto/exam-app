@@ -999,4 +999,8 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get mePremium => 'Premium';
+
+  @override
+  String get doubtSendFailed =>
+      'Could not send. You can ask one doubt per minute; please try again shortly.';
 }

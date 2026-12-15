@@ -1000,4 +1000,8 @@ class AppLocalizationsOr extends AppLocalizations {
 
   @override
   String get mePremium => 'ପ୍ରିମିୟମ୍';
+
+  @override
+  String get doubtSendFailed =>
+      'ପଠାଯାଇପାରିଲା ନାହିଁ। ମିନିଟରେ ଗୋଟିଏ ସନ୍ଦେହ ପଚାରିପାରିବେ; ଟିକେ ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।';
 }

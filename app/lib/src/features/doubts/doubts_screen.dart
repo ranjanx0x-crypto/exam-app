@@ -55,7 +55,7 @@ class _DoubtsScreenState extends ConsumerState<DoubtsScreen> {
           );
       _text.clear();
     } catch (_) {
-      messenger.showSnackBar(SnackBar(content: Text(l10n.saveFailedRetry)));
+      messenger.showSnackBar(SnackBar(content: Text(l10n.doubtSendFailed)));
     } finally {
       if (mounted) setState(() => _busy = false);
     }

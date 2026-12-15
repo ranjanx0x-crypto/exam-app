@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "osssc-combined-recruitment-examination-cre", "subjectId": "computer-awareness", "topicId": "computer-basics", "language": "en", "difficulty": "hard",
+  "questions": [
+    { "text": "Decimal 45 in binary is:", "options": ["101101", "110101", "101011", "100101"], "correct_index": 0, "explanation": "45 = 32 + 8 + 4 + 1 → 101101." },
+    { "text": "Hexadecimal 2F in decimal is:", "options": ["45", "47", "31", "63"], "correct_index": 1, "explanation": "2 × 16 + 15 = 47." },
+    { "text": "Which memory loses its contents when power is switched off?", "options": ["ROM", "Hard disk", "RAM", "Flash drive"], "correct_index": 2, "explanation": "RAM is volatile." },
+    { "text": "Which logic gate outputs 1 only when its two inputs differ?", "options": ["AND", "OR", "NAND", "XOR"], "correct_index": 3, "explanation": "XOR (exclusive OR)." },
+    { "text": "In binary units, 1 GB equals:", "options": ["1000 MB", "1024 MB", "512 MB", "2048 MB"], "correct_index": 1, "explanation": "1 GB = 2¹⁰ MB = 1024 MB." },
+    { "text": "First-generation computers used:", "options": ["Vacuum tubes", "Transistors", "Integrated circuits", "Microprocessors"], "correct_index": 0, "explanation": "1940s–50s machines used vacuum tubes; transistors came in the 2nd generation." },
+    { "text": "Which of these is NOT an operating system?", "options": ["Linux", "Android", "Python", "Windows"], "correct_index": 2, "explanation": "Python is a programming language." },
+    { "text": "Cache memory sits between:", "options": ["RAM and hard disk", "CPU and main memory", "Keyboard and CPU", "ROM and RAM"], "correct_index": 1, "explanation": "It holds frequently used data close to the CPU to reduce main-memory access time." },
+    { "text": "Octal 17 in binary is:", "options": ["1111", "10001", "1110", "0111"], "correct_index": 0, "explanation": "1 → 001, 7 → 111 → 001111 = 1111." },
+    { "text": "Which part of the CPU carries out arithmetic and logical operations?", "options": ["Control unit", "Memory address register", "ALU", "Program counter"], "correct_index": 2, "explanation": "The Arithmetic Logic Unit." },
+    { "text": "The BIOS of a computer is stored in:", "options": ["RAM", "Hard disk", "Cache", "ROM"], "correct_index": 3, "explanation": "BIOS is firmware kept in ROM/flash ROM so it survives power-off." },
+    { "text": "The 4-bit two's complement of 0101 is:", "options": ["1010", "1011", "0110", "1101"], "correct_index": 1, "explanation": "Invert → 1010, add 1 → 1011." },
+    { "text": "A compiler differs from an interpreter because a compiler:", "options": ["translates the whole program before execution", "translates one line at a time", "only checks spelling", "runs only on Linux"], "correct_index": 0, "explanation": "An interpreter translates and runs statement by statement." },
+    { "text": "Which device forwards packets between networks using IP addresses?", "options": ["Hub", "Repeater", "Switch", "Router"], "correct_index": 3, "explanation": "Routers work at the network layer; switches at the data-link layer." },
+    { "text": "Which of these is a non-impact printer?", "options": ["Dot-matrix", "Daisy wheel", "Laser", "Line printer"], "correct_index": 2, "explanation": "Laser printers fuse toner without striking the paper." }
+  ] }

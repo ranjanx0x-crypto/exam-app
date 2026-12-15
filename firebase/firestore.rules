@@ -67,6 +67,12 @@ service cloud.firestore {
       allow write: if isAdmin();
     }
 
+    // ---- Exam calendar: official key dates per exam (examCalendar/{examId}).
+    match /examCalendar/{examId} {
+      allow read: if isAdmin() || (signedIn() && resource.data.published == true);
+      allow write: if isAdmin();
+    }
+
     // ---- Parental consent for minors (DPDP Act). Client may only record a
     // self-declaration; verification is done server-side (Cloud Function, later).
     match /consents/{uid} {

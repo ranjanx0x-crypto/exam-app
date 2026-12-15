@@ -165,6 +165,32 @@ export class RestStore {
     await this.#commit([this.#write(`examGuides/${id}`, data)]);
   }
 
+  /** One document's fields, or null if it does not exist. */
+  async getDoc(collection, id) {
+    try {
+      const d = await this.#call('GET', `${this.base}/${collection}/${encodeURIComponent(id)}`);
+      return decodeFields(d.fields ?? {});
+    } catch (e) {
+      if (/ 404:/.test(e.message)) return null;
+      throw e;
+    }
+  }
+
+  /**
+   * Push notification via FCM HTTP v1 (free on Spark), with the same CLI
+   * login (cloud-platform scope). `message` is an FCM v1 Message object.
+   */
+  async sendPush(message) {
+    const res = await this.fetch(`https://fcm.googleapis.com/v1/projects/${this.projectId}/messages:send`, {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${this.token()}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ message }),
+    });
+    const json = await res.json();
+    if (!res.ok) throw new Error(`FCM ${res.status}: ${json.error?.message ?? JSON.stringify(json)}`);
+    return json.name;
+  }
+
   /** Creates or replaces any document (pyq, examCalendar...). */
   async saveDoc(collection, id, data) {
     await this.#commit([this.#write(`${collection}/${id}`, data)]);

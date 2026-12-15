@@ -25,6 +25,9 @@ abstract interface class ContentRepository {
 
   /// Official previous-paper links of an exam, or null if none yet.
   Future<PyqIndex?> getPyq(String examId);
+
+  /// Official key dates of an exam (empty if none yet).
+  Future<List<ExamEvent>> getCalendar(String examId);
 }
 
 class ContentNotFound implements Exception {
@@ -130,6 +133,18 @@ class FirestoreContentRepository implements ContentRepository {
     }
   }
 
+  @override
+  Future<List<ExamEvent>> getCalendar(String examId) async {
+    try {
+      final d = await _db.collection('examCalendar').doc(examId).get();
+      final data = d.data();
+      return data == null ? const [] : eventsFrom(examId, data);
+    } on FirebaseException catch (e) {
+      if (e.code == 'permission-denied') return const [];
+      rethrow;
+    }
+  }
+
   static QuestionSet? _tryParse(String id, Map<String, Object?> m) {
     try {
       return QuestionSet.fromMap(id, m);
@@ -164,4 +179,7 @@ class UnavailableContentRepository implements ContentRepository {
 
   @override
   Future<PyqIndex?> getPyq(String examId) async => null;
+
+  @override
+  Future<List<ExamEvent>> getCalendar(String examId) async => const [];
 }

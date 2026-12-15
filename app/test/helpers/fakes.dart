@@ -17,7 +17,14 @@ class FakeContentRepository implements ContentRepository {
     this.denied = const {},
     this.guides = const {},
     this.pyq = const {},
+    this.calendar = const {},
   });
+
+  final Map<String, List<ExamEvent>> calendar;
+
+  @override
+  Future<List<ExamEvent>> getCalendar(String examId) async =>
+      calendar[examId] ?? const [];
 
   final Map<String, PyqIndex> pyq;
 

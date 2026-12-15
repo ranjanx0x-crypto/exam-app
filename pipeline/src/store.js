@@ -82,6 +82,16 @@ export class FirestoreStore {
     await this.db.collection('examGuides').doc(id).set({ ...data, updatedAt: FieldValue.serverTimestamp() });
   }
 
+  async getDoc(collection, id) {
+    const d = await this.db.collection(collection).doc(id).get();
+    return d.exists ? d.data() : null;
+  }
+
+  async sendPush(message) {
+    const { getMessaging } = await import('firebase-admin/messaging');
+    return getMessaging().send(message);
+  }
+
   async saveDoc(collection, id, data) {
     await this.db.collection(collection).doc(id).set({ ...data, updatedAt: FieldValue.serverTimestamp() });
   }
@@ -142,6 +152,13 @@ export class MemoryStore {
   }
   async listGuideIds() {
     return [...(this.guides ??= new Map()).keys()];
+  }
+  async getDoc(collection, id) {
+    return this.docs?.[collection]?.get(id) ?? null;
+  }
+  async sendPush(message) {
+    (this.pushes ??= []).push(message);
+    return `projects/test/messages/${this.pushes.length}`;
   }
   async saveDoc(collection, id, data) {
     ((this.docs ??= {})[collection] ??= new Map()).set(id, data);

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { describe, test } from 'node:test';
 
-import { importOne, localMeta, status } from '../src/local.js';
+import { importOne, localMeta, remind, status } from '../src/local.js';
 import { decode, decodeFields, encode, RestStore } from '../src/rest_store.js';
 import { MemoryStore } from '../src/store.js';
 
@@ -320,5 +320,40 @@ describe('previous year papers', () => {
     ];
     for (const papers of bad) await assert.rejects(importOne(store, cfg, pyq(papers), meta));
     await assert.rejects(importOne(store, cfg, { ...pyq([]), examId: 'nope' }, meta), /unknown exam/);
+  });
+});
+
+describe('exam calendar + push', () => {
+  async function seeded() {
+    const store = new MemoryStore();
+    await importOne(store, cfg, { kind: 'exams', category: 'odisha_state', exams: [{ name_en: 'OSSC CGL', name_or: 'ଓଏସଏସସି', description_en: 'd' }] }, meta);
+    return store;
+  }
+  const ev = (type, date, title = `${type} ${date}`) => ({ type, date, title, title_or: `ଓ ${title}`, sourceUrl: 'https://www.ossc.gov.in/n.pdf' });
+  const cal = (events) => ({ kind: 'calendar', examId: 'ossc-cgl', checkedOn: '2026-12-15', events });
+
+  test('imports, pushes only new upcoming events, per language topic', async () => {
+    const store = await seeded();
+    const r1 = await importOne(store, cfg, cal([ev('notification', '2026-12-01'), ev('lastDate', '2026-12-30')]), meta, { today: '2026-12-15' });
+    assert.match(r1, /2 events, 2 new, 2 pushes/);
+    assert.deepEqual(store.pushes.map((m) => m.topic), ['exam-ossc-cgl-en', 'exam-ossc-cgl-or']);
+    assert.match(store.pushes[1].notification.body, /ଶେଷ ତାରିଖ/);
+    const r2 = await importOne(store, cfg, cal([ev('notification', '2026-12-01'), ev('lastDate', '2026-12-30'), ev('exam', '2027-01-20')]), meta, { today: '2026-12-15', push: false });
+    assert.match(r2, /3 events, 1 new, 0 pushes/);
+    assert.equal(store.docs.examCalendar.get('ossc-cgl').events[0].title.or, 'ଓ notification 2026-12-01');
+  });
+
+  test('rejects unofficial source, bad date, bad type', async () => {
+    const store = await seeded();
+    await assert.rejects(importOne(store, cfg, cal([{ ...ev('exam', '2027-01-01'), sourceUrl: 'https://news.example.com/x' }]), meta), /official/);
+    await assert.rejects(importOne(store, cfg, cal([ev('exam', '2027-13-45')]), meta), /YYYY-MM-DD/);
+    await assert.rejects(importOne(store, cfg, cal([ev('party', '2027-01-01')]), meta), /type/);
+  });
+
+  test('remind pushes tomorrow\'s last dates/exams only', async () => {
+    const store = await seeded();
+    await importOne(store, cfg, cal([ev('lastDate', '2026-12-16'), ev('result', '2026-12-16'), ev('exam', '2026-12-20')]), meta, { push: false });
+    assert.equal(await remind(store, '2026-12-15'), 2);
+    assert.match(store.pushes[0].notification.body, /^Tomorrow/);
   });
 });

@@ -402,3 +402,59 @@ export async function applyPyq(store, exam, doc, meta) {
   await store.saveDoc('pyq', exam.id, { examId: exam.id, papers, checkedOn, published: true, ...meta });
   return { id: exam.id, official: papers.filter((p) => p.status === 'official').length, total: papers.length };
 }
+
+export const EVENT_TYPES = ['notification', 'lastDate', 'exam', 'admitCard', 'result'];
+const isoDay = (v) => typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v) && !Number.isNaN(Date.parse(`${v}T00:00:00Z`));
+const eventKey = (e) => `${e.type}|${e.date}|${e.title.en}`;
+
+/**
+ * Validates and publishes examCalendar/{examId}: key dates of the current
+ * cycle, each with its own official source link. Returns the events that
+ * were not in the previous version (for push notifications).
+ */
+export async function applyCalendar(store, exam, doc, meta) {
+  if (!Array.isArray(doc.events)) throw new Error('events must be a list');
+  if (doc.events.length > 12) throw new Error('at most 12 events');
+  const events = doc.events.map((e, i) => {
+    const ctx = `events[${i}]`;
+    if (!EVENT_TYPES.includes(e.type)) throw new Error(`${ctx}.type must be one of ${EVENT_TYPES.join('/')}`);
+    if (!isoDay(e.date)) throw new Error(`${ctx}.date must be YYYY-MM-DD`);
+    if (typeof e.title !== 'string' || !e.title.trim() || e.title.length > 160) throw new Error(`${ctx}.title required (<=160)`);
+    if (!isOfficialUrl(e.sourceUrl)) throw new Error(`${ctx}.sourceUrl must be an official https link`);
+    const title = { en: e.title.trim() };
+    if (typeof e.title_or === 'string' && e.title_or.trim()) title.or = e.title_or.trim().slice(0, 160);
+    return { type: e.type, date: e.date, title, sourceUrl: e.sourceUrl };
+  }).sort((a, b) => a.date.localeCompare(b.date));
+  const before = await store.getDoc('examCalendar', exam.id);
+  const old = new Set((before?.events ?? []).map(eventKey));
+  const checkedOn = isoDay(doc.checkedOn) ? doc.checkedOn : new Date().toISOString().slice(0, 10);
+  await store.saveDoc('examCalendar', exam.id, {
+    examId: exam.id,
+    examName: exam.name ?? { en: exam.id },
+    events,
+    checkedOn,
+    published: true,
+    ...meta,
+  });
+  return { id: exam.id, events, added: events.filter((e) => !old.has(eventKey(e))) };
+}
+
+const EVENT_WORD = {
+  en: { notification: 'Notification', lastDate: 'Last date', exam: 'Exam', admitCard: 'Admit card', result: 'Result' },
+  or: { notification: 'ବିଜ୍ଞପ୍ତି', lastDate: 'ଶେଷ ତାରିଖ', exam: 'ପରୀକ୍ଷା', admitCard: 'ଆଡମିଟ କାର୍ଡ', result: 'ଫଳାଫଳ' },
+};
+
+/** FCM v1 messages for one event: topic per exam and app language. */
+export function pushMessages(examId, examName, event, { reminder = false } = {}) {
+  return ['en', 'or'].map((lang) => {
+    const name = examName?.[lang] ?? examName?.en ?? examId;
+    const what = `${EVENT_WORD[lang][event.type]}: ${event.date}`;
+    const lead = reminder ? (lang === 'or' ? 'ଆସନ୍ତାକାଲି · ' : 'Tomorrow · ') : '';
+    return {
+      topic: `exam-${examId}-${lang}`,
+      notification: { title: name.slice(0, 100), body: `${lead}${event.title[lang] ?? event.title.en} (${what})`.slice(0, 240) },
+      data: { route: '/updates', examId },
+      android: { priority: 'high' },
+    };
+  });
+}

@@ -49,6 +49,7 @@ dependencies:
   exam_core:
     path: ../packages/core
   url_launcher: ^6.3.3
+  firebase_messaging: ^17.2.0
 
 dev_dependencies:
   flutter_test:

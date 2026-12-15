@@ -1,3 +1,4 @@
+import 'package:exam_app/src/features/updates/push_service.dart';
 import 'package:exam_app/src/app.dart';
 import 'package:exam_app/src/bootstrap/backend_status.dart';
 import 'package:exam_app/src/core/settings/settings_repository.dart';
@@ -51,6 +52,7 @@ Future<(FakeAuthRepository, FakeUserProfileRepository)> pumpApp(
         studyRepositoryProvider.overrideWithValue(
           study ?? FakeStudyRepository(profiles: profiles),
         ),
+        pushServiceProvider.overrideWithValue(const NoopPushService()),
         mockRepositoryProvider.overrideWithValue(mocks ?? FakeMockRepository()),
         clockProvider.overrideWithValue(() => now ?? DateTime(2026, 12, 14)),
       ],

@@ -1124,13 +1124,13 @@ abstract class AppLocalizations {
   /// No description provided for @updatesSoonTitle.
   ///
   /// In en, this message translates to:
-  /// **'Official updates are coming soon'**
+  /// **'No confirmed dates yet'**
   String get updatesSoonTitle;
 
   /// No description provided for @updatesSoonBody.
   ///
   /// In en, this message translates to:
-  /// **'Notifications, exam dates, admit cards and results, only from official websites and always with the source link.'**
+  /// **'We show dates only from official websites, always with the source link. New dates appear here and as notifications.'**
   String get updatesSoonBody;
 
   /// No description provided for @profileTitle.
@@ -1570,6 +1570,66 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Could not open the link'**
   String get pyqOpenFailed;
+
+  /// No description provided for @evNotification.
+  ///
+  /// In en, this message translates to:
+  /// **'Notification'**
+  String get evNotification;
+
+  /// No description provided for @evLastDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Last date'**
+  String get evLastDate;
+
+  /// No description provided for @evExam.
+  ///
+  /// In en, this message translates to:
+  /// **'Exam'**
+  String get evExam;
+
+  /// No description provided for @evAdmitCard.
+  ///
+  /// In en, this message translates to:
+  /// **'Admit card'**
+  String get evAdmitCard;
+
+  /// No description provided for @evResult.
+  ///
+  /// In en, this message translates to:
+  /// **'Result'**
+  String get evResult;
+
+  /// No description provided for @evToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Today'**
+  String get evToday;
+
+  /// No description provided for @evInDays.
+  ///
+  /// In en, this message translates to:
+  /// **'In {n} days'**
+  String evInDays(int n);
+
+  /// No description provided for @evDaysAgo.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} days ago'**
+  String evDaysAgo(int n);
+
+  /// No description provided for @evSource.
+  ///
+  /// In en, this message translates to:
+  /// **'Official source'**
+  String get evSource;
+
+  /// No description provided for @updatesPushNote.
+  ///
+  /// In en, this message translates to:
+  /// **'You get a notification when a new date is published for your exams.'**
+  String get updatesPushNote;
 }
 
 class _AppLocalizationsDelegate

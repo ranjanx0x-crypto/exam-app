@@ -592,11 +592,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get updatesTitle => 'Exam updates';
 
   @override
-  String get updatesSoonTitle => 'Official updates are coming soon';
+  String get updatesSoonTitle => 'No confirmed dates yet';
 
   @override
   String get updatesSoonBody =>
-      'Notifications, exam dates, admit cards and results, only from official websites and always with the source link.';
+      'We show dates only from official websites, always with the source link. New dates appear here and as notifications.';
 
   @override
   String get profileTitle => 'Profile';
@@ -857,4 +857,39 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get pyqOpenFailed => 'Could not open the link';
+
+  @override
+  String get evNotification => 'Notification';
+
+  @override
+  String get evLastDate => 'Last date';
+
+  @override
+  String get evExam => 'Exam';
+
+  @override
+  String get evAdmitCard => 'Admit card';
+
+  @override
+  String get evResult => 'Result';
+
+  @override
+  String get evToday => 'Today';
+
+  @override
+  String evInDays(int n) {
+    return 'In $n days';
+  }
+
+  @override
+  String evDaysAgo(int n) {
+    return '$n days ago';
+  }
+
+  @override
+  String get evSource => 'Official source';
+
+  @override
+  String get updatesPushNote =>
+      'You get a notification when a new date is published for your exams.';
 }

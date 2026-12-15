@@ -15,6 +15,12 @@ Work in `C:\Users\Sasmi\Desktop\exam-app`. Do not change app code, rules or docs
      `sources`; set `officialSourceFound` honestly.
    - **Study notes** (up to 4 per run): one file per topic in `notesNeeded`, English + Odia in the same file.
    - **Question sets** (up to 6 per run): one file per slot from `slots`.
+   - **Exam calendar** (every run, 1–2 exams, rotating; goal exams first): open the conducting body's
+     official site in the browser (OSSC, OSSSC, OPSC, Odisha Police, BSE…) and read the latest notices for
+     the current cycle: notification, last date, exam date, admit card, result. Rewrite that exam's
+     `calendar` file with all known events (old ones kept). Each event needs a precise day and its own
+     official https link (`*.gov.in`, `*.nic.in`, `*.ac.in`); otherwise leave it out. Import sends a push
+     to students of that exam for every NEW upcoming event, so never re-date or re-title events needlessly.
    - **Previous papers** (Mondays only, 1 exam per run, the one with most `not_found`): open the exam's
      official site in the browser and look for question papers / answer keys of the last 5 sittings.
      Rewrite its `pyq` file (all 5 rows). Links only from official https sites (`*.gov.in`, `*.nic.in`,
@@ -22,6 +28,7 @@ Work in `C:\Users\Sasmi\Desktop\exam-app`. Do not change app code, rules or docs
 3. Write each file to `content/inbox/` (names like `2026-12-15-set-<topicId>-<lang>.json`).
 4. Run `node src/local.js import`. It validates everything with the app's rules, drops duplicates and bad
    questions, publishes, and moves files to `content/imported/` or `content/failed/`.
+4b. Run `node src/local.js remind` once (pushes "tomorrow" reminders for last dates, exams, admit cards).
 5. If a file failed, read the reason, fix it, put it back in `content/inbox/` and import again (once).
 6. Commit the new files under `content/imported/` with message `Content: <date>` and push.
    Commit nothing else.
@@ -67,6 +74,13 @@ Importing notes again for the same topic replaces them.
   "papers": [{ "year": 2024, "title": "", "status": "official|not_published|not_found",
                "paperUrl": null, "keyUrl": null, "sourceUrl": null, "note": "" }] }
 ```
+```json
+{ "kind": "calendar", "examId": "", "checkedOn": "YYYY-MM-DD",
+  "events": [{ "type": "notification|lastDate|exam|admitCard|result", "date": "YYYY-MM-DD",
+               "title": "CGLRE-2025 prelims exam", "title_or": "<Odia>", "sourceUrl": "https://..." }] }
+```
+At most 12 events. Use `--no-push` on import when only fixing typos.
+
 At most 5 rows; `official` needs at least one link. Importing again replaces the exam's list.
 
 ## Study notes quality (strict)

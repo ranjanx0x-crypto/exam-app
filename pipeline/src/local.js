@@ -3,12 +3,13 @@
 // login on this PC.
 //
 //   node src/local.js status [--slots N] [--notes N]   what to generate next (JSON)
-//   node src/local.js import [files...]      import files (default: content/inbox/*.json)
+//   node src/local.js import [--no-push] [files...]  import files (default: content/inbox/*.json)
+//   node src/local.js remind                 push "tomorrow" reminders (once a day)
 import { mkdirSync, readdirSync, readFileSync, renameSync } from 'node:fs';
 import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { applyExamList, applyGuide, applyNotes, applyPyq, applyQuestionSet, applySyllabus, guideStatus, nextWork, notesNeeded } from './apply.js';
+import { applyExamList, applyGuide, applyCalendar, applyNotes, applyPyq, pushMessages, applyQuestionSet, applySyllabus, guideStatus, nextWork, notesNeeded } from './apply.js';
 import { defaultProjectId, RestStore } from './rest_store.js';
 import { configFromEnv } from './run.js';
 
@@ -69,7 +70,7 @@ async function findTopic(store, doc) {
 }
 
 /** Applies one parsed content file. Returns a one-line result. */
-export async function importOne(store, cfg, doc, meta) {
+export async function importOne(store, cfg, doc, meta, { push = true, today: day = today } = {}) {
   switch (doc.kind) {
     case 'exams': {
       const ids = await applyExamList(store, { category: doc.category, exams: doc.exams ?? [] }, meta);
@@ -98,6 +99,23 @@ export async function importOne(store, cfg, doc, meta) {
       const r = await applyPyq(store, exam, doc, meta);
       return `pyq ${r.id}: ${r.official}/${r.total} official`;
     }
+    case 'calendar': {
+      const exam = (await store.listExams()).find((e) => e.id === doc.examId);
+      if (!exam) throw new Error(`unknown exam ${doc.examId}`);
+      const r = await applyCalendar(store, exam, doc, meta);
+      // Notify students of new upcoming events only (not old history).
+      const fresh = r.added.filter((e) => e.date >= day);
+      let sent = 0;
+      if (push) {
+        for (const e of fresh) {
+          for (const m of pushMessages(exam.id, exam.name, e)) {
+            await store.sendPush(m);
+            sent++;
+          }
+        }
+      }
+      return `calendar ${r.id}: ${r.events.length} events, ${r.added.length} new, ${sent} pushes`;
+    }
     case 'set': {
       const { exam, subject, topic } = await findTopic(store, doc);
       if (!cfg.languages.includes(doc.language)) throw new Error(`language ${doc.language} not enabled`);
@@ -114,8 +132,28 @@ export async function importOne(store, cfg, doc, meta) {
   }
 }
 
+/** Pushes "tomorrow" reminders for last dates, exams and admit cards. Run once a day. */
+export async function remind(store, day = today) {
+  const t = new Date(`${day}T00:00:00Z`);
+  t.setUTCDate(t.getUTCDate() + 1);
+  const tomorrow = t.toISOString().slice(0, 10);
+  let sent = 0;
+  for (const exam of await store.listExams()) {
+    const cal = await store.getDoc('examCalendar', exam.id);
+    if (!cal?.published) continue;
+    for (const e of cal.events ?? []) {
+      if (e.date !== tomorrow || !['lastDate', 'exam', 'admitCard'].includes(e.type)) continue;
+      for (const m of pushMessages(exam.id, cal.examName ?? exam.name, e, { reminder: true })) {
+        await store.sendPush(m);
+        sent++;
+      }
+    }
+  }
+  return sent;
+}
+
 async function main() {
-  const [cmd, ...rest] = process.argv.slice(2);
+  let [cmd, ...rest] = process.argv.slice(2);
   const cfg = configFromEnv();
   const store = new RestStore({ projectId: process.env.FIREBASE_PROJECT || defaultProjectId(join(repo, '.firebaserc')) });
 
@@ -127,7 +165,13 @@ async function main() {
     console.log(JSON.stringify(await status(store, cfg, limit, notes), null, 2));
     return;
   }
+  if (cmd === 'remind') {
+    console.log(`reminders sent: ${await remind(store)}`);
+    return;
+  }
   if (cmd === 'import') {
+    const push = !rest.includes('--no-push');
+    rest = rest.filter((a) => a !== '--no-push');
     mkdirSync(inbox, { recursive: true });
     const files = rest.length
       ? rest.map((f) => resolve(f))
@@ -142,7 +186,7 @@ async function main() {
     for (const f of files) {
       try {
         const doc = JSON.parse(readFileSync(f, 'utf8').replace(/^﻿/, ''));
-        console.log(`OK   ${basename(f)}: ${await importOne(store, cfg, doc, localMeta())}`);
+        console.log(`OK   ${basename(f)}: ${await importOne(store, cfg, doc, localMeta(), { push })}`);
         mkdirSync(doneDir, { recursive: true });
         renameSync(f, join(doneDir, basename(f)));
       } catch (e) {
@@ -160,7 +204,7 @@ async function main() {
     if (failures) process.exitCode = 1;
     return;
   }
-  console.error('Usage: node src/local.js status [--slots N] | import [files...]');
+  console.error('Usage: node src/local.js status [--slots N] | import [--no-push] [files...] | remind');
   process.exitCode = 2;
 }
 

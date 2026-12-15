@@ -56,7 +56,8 @@ Legend: ✅ done and tested · 🟡 partial · ⏳ pending · ⛔ blocked on use
 ✅ Notes (EN+OR) for every syllabus topic of the 5 target exams (criminal law, human rights, Odia grammar/literature, writing skills added 2026-12-15)
 🟡 Bank: older ~2,600 questions untagged (count as medium); new sets tagged. Grow hard questions per exam (ongoing via daily content task)
 ✅ Previous papers: official links (last 5 sittings, honest status) + 5 fixed pattern tests per exam, labelled not real papers. 🟡 most sittings `not_found` (sites block automation; weekly retry)
-⏳ Daily test, Updates feed · ⛔ Hindi (owner decision)
+✅ Exam calendar (Updates tab) + FCM push for goal exams, sent from the local daily run (free). 🟡 no confirmed dates yet; daily run fills from official sites
+⏳ Daily test · ⛔ Hindi (owner decision)
 
 ## Decisions needed from the user
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.0 — 2026-12-15 — Exam calendar + push notifications
+- `examCalendar/{examId}`: notification / last date / exam / admit card / result, each with its own official https link. Pipeline kind `calendar` (27 tests); rules + tests (64).
+- Push via FCM HTTP v1 from the local daily run with the Firebase CLI login (verified, free on Spark): new upcoming events on import; `node src/local.js remind` for "tomorrow" reminders. Topics `exam-<examId>-<en|or>`.
+- App: Updates tab = calendar of goal exams (upcoming first, days left, source link); subscribes to goal-exam topics (Android 13 permission asked once). Core `calendar.dart` (34 tests), app tests 57.
+- Data: no confirmed dates yet (official sites hide notice PDFs behind scripts); the daily run fills them via the browser.
+
 ## 0.8.0 — 2026-12-15 — Previous year papers
 - `pyq/{examId}`: links to official papers/answer keys of the last 5 sittings (never copies; `not_published` / `not_found` shown honestly). Pipeline kind `pyq` accepts only https `*.gov.in`/`*.nic.in`/`*.ac.in` links (24 tests). Rules + tests (63).
 - 5 fixed "previous-year pattern" tests per exam: same paper for everyone, distinct questions, built from the app's own bank, labelled "Not a real past paper" (core 33 tests).

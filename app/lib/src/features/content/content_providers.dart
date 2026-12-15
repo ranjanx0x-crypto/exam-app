@@ -5,6 +5,7 @@ import '../../bootstrap/backend_status.dart';
 import '../auth/auth_providers.dart';
 import 'data/attempt_repository.dart';
 import 'data/content_repository.dart';
+import '../study/study_providers.dart' show clockProvider;
 
 import 'package:exam_core/exam_core.dart';
 
@@ -53,3 +54,13 @@ final guideProvider = FutureProvider.family<ExamGuide?, String>(
 final pyqProvider = FutureProvider.family<PyqIndex?, String>(
   (ref, examId) => ref.watch(contentRepositoryProvider).getPyq(examId),
 );
+
+/// Calendar of the student's goal exams: upcoming first, then recent past.
+final calendarProvider = FutureProvider<List<ExamEvent>>((ref) async {
+  final goals = ref.watch(
+    userProfileProvider.select((p) => p.value?.goalExams ?? const <String>[]),
+  );
+  final repo = ref.watch(contentRepositoryProvider);
+  final lists = await Future.wait(goals.map(repo.getCalendar));
+  return calendarView(lists.expand((l) => l), ref.read(clockProvider)());
+});

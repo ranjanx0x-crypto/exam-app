@@ -596,11 +596,11 @@ class AppLocalizationsOr extends AppLocalizations {
   String get updatesTitle => 'ପରୀକ୍ଷା ଅପଡେଟ୍';
 
   @override
-  String get updatesSoonTitle => 'ସରକାରୀ ଅପଡେଟ୍ ଶୀଘ୍ର ଆସୁଛି';
+  String get updatesSoonTitle => 'ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ନିଶ୍ଚିତ ତାରିଖ ନାହିଁ';
 
   @override
   String get updatesSoonBody =>
-      'ବିଜ୍ଞପ୍ତି, ପରୀକ୍ଷା ତାରିଖ, ଆଡମିଟ କାର୍ଡ ଓ ଫଳାଫଳ, କେବଳ ସରକାରୀ ୱେବସାଇଟରୁ ଏବଂ ସର୍ବଦା ଉତ୍ସ ଲିଙ୍କ ସହିତ।';
+      'ଆମେ କେବଳ ସରକାରୀ ୱେବସାଇଟର ତାରିଖ ଉତ୍ସ ଲିଙ୍କ ସହିତ ଦେଖାଉ। ନୂଆ ତାରିଖ ଏଠାରେ ଓ ବିଜ୍ଞପ୍ତି ଭାବେ ଆସିବ।';
 
   @override
   String get profileTitle => 'ପ୍ରୋଫାଇଲ';
@@ -860,4 +860,39 @@ class AppLocalizationsOr extends AppLocalizations {
 
   @override
   String get pyqOpenFailed => 'ଲିଙ୍କ ଖୋଲିହେଲା ନାହିଁ';
+
+  @override
+  String get evNotification => 'ବିଜ୍ଞପ୍ତି';
+
+  @override
+  String get evLastDate => 'ଶେଷ ତାରିଖ';
+
+  @override
+  String get evExam => 'ପରୀକ୍ଷା';
+
+  @override
+  String get evAdmitCard => 'ଆଡମିଟ କାର୍ଡ';
+
+  @override
+  String get evResult => 'ଫଳାଫଳ';
+
+  @override
+  String get evToday => 'ଆଜି';
+
+  @override
+  String evInDays(int n) {
+    return '$n ଦିନ ପରେ';
+  }
+
+  @override
+  String evDaysAgo(int n) {
+    return '$n ଦିନ ପୂର୍ବରୁ';
+  }
+
+  @override
+  String get evSource => 'ସରକାରୀ ଉତ୍ସ';
+
+  @override
+  String get updatesPushNote =>
+      'ଆପଣଙ୍କ ପରୀକ୍ଷା ପାଇଁ ନୂଆ ତାରିଖ ପ୍ରକାଶ ହେଲେ ବିଜ୍ଞପ୍ତି ପାଇବେ।';
 }

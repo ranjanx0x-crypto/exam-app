@@ -17,6 +17,7 @@ beforeEach(async () => {
   await env.withSecurityRulesDisabled(async (ctx) => {
     const db = ctx.firestore();
     await setDoc(doc(db, 'pyq/e'), { examId: 'e', published: true, papers: [] });
+    await setDoc(doc(db, 'examCalendar/e'), { examId: 'e', published: true, events: [] });
     await setDoc(doc(db, 'pyq/draft'), { examId: 'draft', published: false, papers: [] });
   });
 });
@@ -35,5 +36,14 @@ describe('pyq', () => {
   test('only admins write', async () => {
     await assertFails(setDoc(doc(alice(), 'pyq/e'), { published: true, papers: [] }));
     await assertSucceeds(setDoc(doc(admin(), 'pyq/x'), { published: true }));
+  });
+});
+
+describe('examCalendar', () => {
+  test('signed-in read; admin-only write', async () => {
+    await assertSucceeds(getDoc(doc(alice(), 'examCalendar/e')));
+    await assertFails(getDoc(doc(anon(), 'examCalendar/e')));
+    await assertFails(setDoc(doc(alice(), 'examCalendar/e'), { published: true, events: [] }));
+    await assertSucceeds(setDoc(doc(admin(), 'examCalendar/e'), { published: true, events: [] }));
   });
 });

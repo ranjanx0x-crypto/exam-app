@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "bse-odisha-class-10-hsc-examination", "subjectId": "mathematics-algebra", "topicId": "statistics", "language": "or", "difficulty": "medium",
+  "questions": [
+    { "text": "୨, ୪, ୬, ୮, ୧୦ ର ମାଧ୍ୟ (Mean) କେତେ?", "options": ["୫", "୬", "୭", "୮"], "correct_index": 1, "explanation": "୩୦ ÷ ୫ = ୬।", "difficulty": "easy" },
+    { "text": "୩, ୭, ୨, ୯, ୫ ର ମଧ୍ୟମା (Median) କେତେ?", "options": ["୨", "୫", "୭", "୯"], "correct_index": 1, "explanation": "କ୍ରମରେ ୨, ୩, ୫, ୭, ୯ — ମଝି ୫।", "difficulty": "easy" },
+    { "text": "୪, ୬, ୪, ୮, ୪, ୬, ୯ ର ଗରିଷ୍ଠକ (Mode) କେତେ?", "options": ["୪", "୬", "୮", "୯"], "correct_index": 0, "explanation": "୪ ତିନିଥର — ସବୁଠୁ ଅଧିକ।", "difficulty": "easy" },
+    { "text": "ମାଧ୍ୟ, ମଧ୍ୟମା ଓ ଗରିଷ୍ଠକ ମଧ୍ୟରେ ଅନୁଭବସିଦ୍ଧ ସମ୍ପର୍କ:", "options": ["Mode = 3 Median − 2 Mean", "Mode = 2 Median − 3 Mean", "Mean = 3 Median − 2 Mode", "Median = Mode − Mean"], "correct_index": 0, "explanation": "ଗରିଷ୍ଠକ = ୩ ମଧ୍ୟମା − ୨ ମାଧ୍ୟ।", "difficulty": "medium" },
+    { "text": "ମଧ୍ୟମା ୨୬ ଓ ମାଧ୍ୟ ୨୭ ହେଲେ ଗରିଷ୍ଠକ:", "options": ["୨୪", "୨୫", "୨୮", "୨୯"], "correct_index": 0, "explanation": "୩ × ୨୬ − ୨ × ୨୭ = ୭୮ − ୫୪ = ୨୪।", "difficulty": "medium" },
+    { "text": "୧୦ ଟି ସଂଖ୍ୟାର ମାଧ୍ୟ ୨୦। ପ୍ରତି ସଂଖ୍ୟାରେ ୫ ମିଶାଇଲେ ନୂଆ ମାଧ୍ୟ:", "options": ["୨୦", "୨୫", "୩୦", "୧୫"], "correct_index": 1, "explanation": "ପ୍ରତି ମୂଲ୍ୟରେ ୫ ମିଶିଲେ ମାଧ୍ୟ ମଧ୍ୟ ୫ ବଢ଼େ।", "difficulty": "easy" },
+    { "text": "୧୦ ଟି ସଂଖ୍ୟାର ମାଧ୍ୟ ୨୦। ପ୍ରତି ସଂଖ୍ୟାକୁ ୩ ରେ ଗୁଣି ୨ ବିୟୋଗ କଲେ ନୂଆ ମାଧ୍ୟ:", "options": ["୫୮", "୬୦", "୬୨", "୫୪"], "correct_index": 0, "explanation": "୩ × ୨୦ − ୨ = ୫୮।", "difficulty": "hard" },
+    { "text": "୫ ଜଣ ଛାତ୍ରଙ୍କ ହାରାହାରି ନମ୍ବର ୬୦। ଜଣେ ନୂଆ ଛାତ୍ର ଯୋଗଦେବାରୁ ହାରାହାରି ୬୨ ହେଲା। ନୂଆ ଛାତ୍ରର ନମ୍ବର:", "options": ["୬୨", "୬୮", "୭୨", "୭୦"], "correct_index": 2, "explanation": "୬ × ୬୨ − ୫ × ୬୦ = ୩୭୨ − ୩୦୦ = ୭୨।", "difficulty": "medium" },
+    { "text": "ଶ୍ରେଣୀ ୧୦–୨୦ ର ଶ୍ରେଣୀ ମଧ୍ୟବିନ୍ଦୁ (class mark) କେତେ?", "options": ["୧୦", "୧୫", "୨୦", "୩୦"], "correct_index": 1, "explanation": "(୧୦ + ୨୦)/୨ = ୧୫।", "difficulty": "easy" },
+    { "text": "ବିଭକ୍ତ ତଥ୍ୟର ମଧ୍ୟମା ସୂତ୍ର Median = l + [(n/2 − cf)/f] × h ରେ 'cf' କ'ଣ?", "options": ["ମଧ୍ୟମା ଶ୍ରେଣୀର ବାରମ୍ବାରତା", "ମଧ୍ୟମା ଶ୍ରେଣୀର ପୂର୍ବ ଶ୍ରେଣୀର କ୍ରମଯୋଜିତ ବାରମ୍ବାରତା", "ମୋଟ ବାରମ୍ବାରତା", "ଶ୍ରେଣୀ ଦୈର୍ଘ୍ୟ"], "correct_index": 1, "explanation": "cf = ମଧ୍ୟମା ଶ୍ରେଣୀର ଠିକ୍ ପୂର୍ବ ଶ୍ରେଣୀର କ୍ରମଯୋଜିତ ବାରମ୍ବାରତା।", "difficulty": "medium" },
+    { "text": "ଗରିଷ୍ଠକ ଶ୍ରେଣୀ ୪୦–୫୦, f₁ = ୧୨, f₀ = ୮, f₂ = ୬, h = ୧୦। ଗରିଷ୍ଠକ କେତେ?", "options": ["୪୨", "୪୪", "୪୫", "୪୬"], "correct_index": 1, "explanation": "୪୦ + [(୧୨−୮)/(୨୪−୮−୬)] × ୧୦ = ୪୦ + (୪/୧୦)×୧୦ = ୪୪।", "difficulty": "hard" },
+    { "text": "ମଧ୍ୟମା ଶ୍ରେଣୀ ୨୦–୩୦, n = ୫୦, cf = ୧୮, f = ୧୪। ମଧ୍ୟମା କେତେ?", "options": ["୨୩.୫", "୨୪.୫", "୨୫", "୨୬"], "correct_index": 2, "explanation": "୨୦ + [(୨୫ − ୧୮)/୧୪] × ୧୦ = ୨୦ + ୫ = ୨୫।", "difficulty": "hard" },
+    { "text": "x, x+2, x+4, x+6, x+8 ର ମାଧ୍ୟ ୧୩ ହେଲେ x = ?", "options": ["୭", "୮", "୯", "୧୧"], "correct_index": 2, "explanation": "(5x + ୨୦)/୫ = ୧୩ → x + ୪ = ୧୩ → x = ୯।", "difficulty": "medium" },
+    { "text": "ଓଗିଭ (cumulative frequency curve) ରୁ ସିଧାସଳଖ କେଉଁଟି ମିଳେ?", "options": ["ମାଧ୍ୟ", "ମଧ୍ୟମା", "ଗରିଷ୍ଠକ", "ପରିସର ମାତ୍ର"], "correct_index": 1, "explanation": "'less than' ଓ 'more than' ଓଗିଭ ଛେଦ ବିନ୍ଦୁର x ମାନ ମଧ୍ୟମା।", "difficulty": "medium" },
+    { "text": "ଗୋଟିଏ ତଥ୍ୟର ମାଧ୍ୟ ୨୫। ଯଦି ଗୋଟିଏ ମାନ ୩୫ ଭୁଲରେ ୫୩ ଲେଖାଯାଇଥିଲା ଓ n = ୨୦, ତେବେ ସଠିକ୍ ମାଧ୍ୟ:", "options": ["୨୪.୧", "୨୪.୫", "୨୫.୯", "୨୩.୨"], "correct_index": 0, "explanation": "ଭୁଲ ଯୋଗ ୫୦୦; ସଠିକ୍ ଯୋଗ ୫୦୦ − ୧୮ = ୪୮୨; ୪୮୨/୨୦ = ୨୪.୧।", "difficulty": "hard" }
+  ] }

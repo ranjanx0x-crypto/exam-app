@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "bse-odisha-class-10-hsc-examination", "subjectId": "mathematics-algebra", "topicId": "quadratic-equations", "language": "or", "difficulty": "medium",
+  "questions": [
+    { "text": "x² − 5x + 6 = ୦ ର ବୀଜ କେଉଁଗୁଡ଼ିକ?", "options": ["୨, ୩", "−୨, −୩", "୧, ୬", "−୧, ୬"], "correct_index": 0, "explanation": "(x − ୨)(x − ୩) = ୦।", "difficulty": "easy" },
+    { "text": "ax² + bx + c = ୦ ର ପୃଥକ୍କାରୀ (discriminant) କ'ଣ?", "options": ["b² + 4ac", "b² − 4ac", "4ac − b²", "b − 4ac"], "correct_index": 1, "explanation": "D = b² − 4ac।", "difficulty": "easy" },
+    { "text": "2x² − 4x + 3 = ୦ ର ବୀଜର ପ୍ରକୃତି କ'ଣ?", "options": ["ଦୁଇଟି ଭିନ୍ନ ବାସ୍ତବ", "ଦୁଇଟି ସମାନ ବାସ୍ତବ", "ବାସ୍ତବ ବୀଜ ନାହିଁ", "ଗୋଟିଏ ଶୂନ"], "correct_index": 2, "explanation": "D = ୧୬ − ୨୪ = −୮ < ୦।", "difficulty": "medium" },
+    { "text": "k ର କେଉଁ ମାନ ପାଇଁ x² − kx + 9 = ୦ ର ସମାନ ବୀଜ ଅଛି?", "options": ["କେବଳ ୩", "କେବଳ ୬", "±୬", "±୩"], "correct_index": 2, "explanation": "k² − ୩୬ = ୦ → k = ±୬।", "difficulty": "medium" },
+    { "text": "x² − 7x + 10 = ୦ ର ବୀଜଦ୍ୱୟର ଯୋଗଫଳ ଓ ଗୁଣଫଳ:", "options": ["୭, ୧୦", "−୭, ୧୦", "୧୦, ୭", "୭, −୧୦"], "correct_index": 0, "explanation": "ଯୋଗ = −b/a = ୭, ଗୁଣ = c/a = ୧୦।", "difficulty": "easy" },
+    { "text": "ଯଦି α, β, x² − 6x + 4 = ୦ ର ବୀଜ, ତେବେ α² + β² = ?", "options": ["୨୮", "୩୨", "୩୬", "୪୪"], "correct_index": 0, "explanation": "(α+β)² − 2αβ = ୩୬ − ୮ = ୨୮।", "difficulty": "hard" },
+    { "text": "ଯଦି α, β, x² − 6x + 4 = ୦ ର ବୀଜ, ତେବେ ୧/α + ୧/β = ?", "options": ["୩/୨", "୨/୩", "୬", "୪"], "correct_index": 0, "explanation": "(α+β)/αβ = ୬/୪ = ୩/୨।", "difficulty": "hard" },
+    { "text": "ଦୁଇଟି କ୍ରମିକ ଧନାତ୍ମକ ପୂର୍ଣ୍ଣସଂଖ୍ୟାର ଗୁଣଫଳ ୧୩୨। ଛୋଟ ସଂଖ୍ୟାଟି କେତେ?", "options": ["୧୦", "୧୧", "୧୨", "୧୩"], "correct_index": 1, "explanation": "x(x+୧) = ୧୩୨ → x = ୧୧।", "difficulty": "medium" },
+    { "text": "ଏକ ଆୟତକ୍ଷେତ୍ରର ଦୈର୍ଘ୍ୟ ପ୍ରସ୍ଥଠାରୁ ୩ ମି. ଅଧିକ ଓ କ୍ଷେତ୍ରଫଳ ୫୪ ବର୍ଗମି.। ପ୍ରସ୍ଥ କେତେ?", "options": ["୪ ମି.", "୫ ମି.", "୬ ମି.", "୯ ମି."], "correct_index": 2, "explanation": "x(x+୩) = ୫୪ → x² + 3x − ୫୪ = ୦ → (x+୯)(x−୬) = ୦, x = ୬।", "difficulty": "medium" },
+    { "text": "ଯେଉଁ ଦ୍ୱିଘାତ ସମୀକରଣର ବୀଜ ୩ ଓ −୫, ତାହା:", "options": ["x² + 2x − 15 = ୦", "x² − 2x − 15 = ୦", "x² + 2x + 15 = ୦", "x² − 8x + 15 = ୦"], "correct_index": 0, "explanation": "ଯୋଗ −୨, ଗୁଣ −୧୫: x² − (−2)x + (−15) = x² + 2x − 15।", "difficulty": "medium" },
+    { "text": "√(x + 7) = x + 1 ର ସମାଧାନ (ବାସ୍ତବ, ଯାଞ୍ଚ କରି) କେତେ?", "options": ["x = ୨", "x = −୩", "x = ୨ ବା −୩", "x = ୩"], "correct_index": 0, "explanation": "ବର୍ଗ କଲେ x² + x − ୬ = ୦ → x = ୨ ବା −୩। x = −୩ ରେ ଡାହାଣ ପାର୍ଶ୍ୱ −୨ (ଋଣାତ୍ମକ), ତେଣୁ ଅଗ୍ରହଣୀୟ।", "difficulty": "hard" },
+    { "text": "ଏକ ଟ୍ରେନ ୩୬୦ କିମି ସମାନ ବେଗରେ ଯାଏ। ବେଗ ୫ କିମି/ଘଣ୍ଟା ଅଧିକ ହୋଇଥିଲେ ୧ ଘଣ୍ଟା କମ୍ ଲାଗିଥାନ୍ତା। ଟ୍ରେନର ବେଗ କେତେ?", "options": ["୩୦ କିମି/ଘଣ୍ଟା", "୪୦ କିମି/ଘଣ୍ଟା", "୪୫ କିମି/ଘଣ୍ଟା", "୫୦ କିମି/ଘଣ୍ଟା"], "correct_index": 1, "explanation": "୩୬୦/x − ୩୬୦/(x+୫) = ୧ → x² + 5x − ୧୮୦୦ = ୦ → x = ୪୦।", "difficulty": "hard" },
+    { "text": "x² = ୪୯ ର ବୀଜ:", "options": ["କେବଳ ୭", "±୭", "କେବଳ −୭", "୪୯"], "correct_index": 1, "explanation": "x = ±୭।", "difficulty": "easy" },
+    { "text": "ଯଦି x = ୨, kx² + 2x − 3 = ୦ ର ଏକ ବୀଜ, ତେବେ k = ?", "options": ["−୧/୪", "୧/୪", "୧/୨", "−୧/୨"], "correct_index": 0, "explanation": "4k + ୪ − ୩ = ୦ → k = −୧/୪।", "difficulty": "medium" },
+    { "text": "x² + px + 12 = ୦ ର ଗୋଟିଏ ବୀଜ ୨ ହେଲେ ଅନ୍ୟ ବୀଜ ଓ p:", "options": ["୬, −୮", "୬, ୮", "−୬, ୮", "୪, −୬"], "correct_index": 0, "explanation": "ଗୁଣଫଳ ୧୨ → ଅନ୍ୟ ବୀଜ ୬; ଯୋଗ ୮ = −p → p = −୮।", "difficulty": "hard" }
+  ] }

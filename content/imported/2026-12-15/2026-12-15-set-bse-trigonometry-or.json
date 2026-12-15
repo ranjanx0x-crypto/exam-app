@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "bse-odisha-class-10-hsc-examination", "subjectId": "mathematics-geometry", "topicId": "trigonometry", "language": "or", "difficulty": "medium",
+  "questions": [
+    { "text": "sin ୩୦° ର ମାନ:", "options": ["୧/୨", "√୩/୨", "୧", "୧/√୨"], "correct_index": 0, "explanation": "sin ୩୦° = ୧/୨।", "difficulty": "easy" },
+    { "text": "tan ୪୫° = ?", "options": ["୦", "୧", "√୩", "୧/√୩"], "correct_index": 1, "explanation": "tan ୪୫° = ୧।", "difficulty": "easy" },
+    { "text": "sin²θ + cos²θ = ?", "options": ["୦", "୧", "୨", "tan θ"], "correct_index": 1, "explanation": "ମୌଳିକ ତ୍ରିକୋଣମିତିକ ଅଭେଦ।", "difficulty": "easy" },
+    { "text": "sin A = ୩/୫ (A ସୂକ୍ଷ୍ମକୋଣ) ହେଲେ cos A = ?", "options": ["୪/୫", "୩/୪", "୫/୪", "୫/୩"], "correct_index": 0, "explanation": "√(୧ − ୯/୨୫) = ୪/୫।", "difficulty": "easy" },
+    { "text": "sin A = ୩/୫ ହେଲେ tan A + sec A = ?", "options": ["୧", "୨", "୭/୪", "୩/୨"], "correct_index": 1, "explanation": "tan A = ୩/୪, sec A = ୫/୪; ଯୋଗ ୮/୪ = ୨।", "difficulty": "medium" },
+    { "text": "sin ୬୦° cos ୩୦° + cos ୬୦° sin ୩୦° = ?", "options": ["୦", "୧/୨", "√୩/୨", "୧"], "correct_index": 3, "explanation": "= sin(୬୦° + ୩୦°) = sin ୯୦° = ୧; ବା ୩/୪ + ୧/୪ = ୧।", "difficulty": "medium" },
+    { "text": "sec²θ − tan²θ = ?", "options": ["୦", "୧", "−୧", "୨"], "correct_index": 1, "explanation": "୧ + tan²θ = sec²θ।", "difficulty": "easy" },
+    { "text": "sin(୯୦° − θ) = ?", "options": ["sin θ", "cos θ", "tan θ", "−cos θ"], "correct_index": 1, "explanation": "ପୂରକ କୋଣ ସମ୍ପର୍କ।", "difficulty": "easy" },
+    { "text": "tan ୬୫° / cot ୨୫° = ?", "options": ["୦", "୧", "tan ୪୦°", "−୧"], "correct_index": 1, "explanation": "cot ୨୫° = tan ୬୫°, ତେଣୁ ୧।", "difficulty": "medium" },
+    { "text": "୨୦ ମି. ଉଚ୍ଚ ଟାୱାରର ପାଦଠାରୁ କେତେ ଦୂରରେ ଟାୱାର ଶୀର୍ଷର ଉନ୍ନତି କୋଣ ୪୫°?", "options": ["୧୦ ମି.", "୨୦ ମି.", "୨୦√୩ ମି.", "୪୦ ମି."], "correct_index": 1, "explanation": "tan ୪୫° = ୨୦/d → d = ୨୦ ମି.।", "difficulty": "medium" },
+    { "text": "ଏକ ଟାୱାରର ପାଦଠାରୁ ୩୦√୩ ମି. ଦୂରରୁ ଶୀର୍ଷର ଉନ୍ନତି କୋଣ ୩୦°। ଟାୱାରର ଉଚ୍ଚତା:", "options": ["୧୦ ମି.", "୩୦ ମି.", "୩୦√୩ ମି.", "୯୦ ମି."], "correct_index": 1, "explanation": "h = ୩୦√୩ × tan ୩୦° = ୩୦√୩ × ୧/√୩ = ୩୦।", "difficulty": "medium" },
+    { "text": "ଏକ ଖୁଣ୍ଟର ଛାଇ ତାର ଉଚ୍ଚତାର √୩ ଗୁଣ ହେଲେ ସୂର୍ଯ୍ୟର ଉନ୍ନତି କୋଣ:", "options": ["୩୦°", "୪୫°", "୬୦°", "୯୦°"], "correct_index": 0, "explanation": "tan θ = h/(√୩ h) = ୧/√୩ → θ = ୩୦°।", "difficulty": "medium" },
+    { "text": "(୧ + tan²A)(୧ − sin A)(୧ + sin A) = ?", "options": ["୦", "୧", "sec²A", "cos²A"], "correct_index": 1, "explanation": "sec²A × (୧ − sin²A) = sec²A × cos²A = ୧।", "difficulty": "hard" },
+    { "text": "tan θ + cot θ = ୨ ହେଲେ tan²θ + cot²θ = ?", "options": ["୧", "୨", "୩", "୪"], "correct_index": 1, "explanation": "(tan + cot)² − ୨ tan·cot = ୪ − ୨ = ୨।", "difficulty": "hard" },
+    { "text": "ଏକ ଅଟ୍ଟାଳିକା ଶୀର୍ଷରୁ ୬୦ ମି. ଉଚ୍ଚ ଟାୱାରର ଶୀର୍ଷ ଓ ପାଦର ଅବନତି କୋଣ ଯଥାକ୍ରମେ ୩୦° ଓ ୬୦°। ଅଟ୍ଟାଳିକାର ଉଚ୍ଚତା (ଟାୱାର ଛୋଟ):", "options": ["୨୦ ମି.", "୪୦ ମି.", "୬୦ ମି.", "୯୦ ମି."], "correct_index": 3, "explanation": "ଦୂରତା d: H = d√୩ ଓ H − ୬୦ = d/√୩ → H − ୬୦ = H/୩ → H = ୯୦ ମି.।", "difficulty": "hard" }
+  ] }

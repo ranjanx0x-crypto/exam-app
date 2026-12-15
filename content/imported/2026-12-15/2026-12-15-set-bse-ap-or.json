@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "bse-odisha-class-10-hsc-examination", "subjectId": "mathematics-algebra", "topicId": "arithmetic-progression", "language": "or", "difficulty": "medium",
+  "questions": [
+    { "text": "୩, ୭, ୧୧, ୧୫, ... ର ସାଧାରଣ ଅନ୍ତର କେତେ?", "options": ["୩", "୪", "୫", "୭"], "correct_index": 1, "explanation": "୭ − ୩ = ୪।", "difficulty": "easy" },
+    { "text": "୩, ୭, ୧୧, ... ର ୧୦ମ ପଦ କେତେ?", "options": ["୩୭", "୩୯", "୪୧", "୪୩"], "correct_index": 1, "explanation": "a + 9d = ୩ + ୩୬ = ୩୯।", "difficulty": "easy" },
+    { "text": "AP ର nତମ ପଦର ସୂତ୍ର:", "options": ["a + nd", "a + (n − 1)d", "a(n − 1)d", "n/2 (a + l)"], "correct_index": 1, "explanation": "aₙ = a + (n − 1)d।", "difficulty": "easy" },
+    { "text": "ପ୍ରଥମ ୨୦ଟି ସ୍ୱାଭାବିକ ସଂଖ୍ୟାର ଯୋଗଫଳ କେତେ?", "options": ["୨୦୦", "୨୧୦", "୨୨୦", "୪୨୦"], "correct_index": 1, "explanation": "n(n+1)/2 = ୨୦ × ୨୧ / ୨ = ୨୧୦।", "difficulty": "easy" },
+    { "text": "୫, ୮, ୧୧, ... ର କେଉଁ ପଦ ୮୦?", "options": ["୨୪ତମ", "୨୫ତମ", "୨୬ତମ", "୨୭ତମ"], "correct_index": 2, "explanation": "୫ + (n−୧)୩ = ୮୦ → n − ୧ = ୨୫ → n = ୨୬।", "difficulty": "medium" },
+    { "text": "ଏକ AP ର ତୃତୀୟ ପଦ ୧୬ ଓ ସପ୍ତମ ପଦ ପଞ୍ଚମ ପଦଠାରୁ ୧୨ ଅଧିକ। ପ୍ରଥମ ପଦ କେତେ?", "options": ["୨", "୪", "୬", "୧୦"], "correct_index": 1, "explanation": "2d = ୧୨ → d = ୬; a + 2d = ୧୬ → a = ୪।", "difficulty": "medium" },
+    { "text": "୨ ଅଙ୍କ ବିଶିଷ୍ଟ କେତୋଟି ସଂଖ୍ୟା ୭ ଦ୍ୱାରା ବିଭାଜ୍ୟ?", "options": ["୧୨", "୧୩", "୧୪", "୧୫"], "correct_index": 1, "explanation": "୧୪, ୨୧, ..., ୯୮: (୯୮ − ୧୪)/୭ + ୧ = ୧୩।", "difficulty": "medium" },
+    { "text": "AP ର ପ୍ରଥମ n ପଦର ଯୋଗଫଳ Sₙ = 3n² + 5n ହେଲେ ସାଧାରଣ ଅନ୍ତର କେତେ?", "options": ["୩", "୫", "୬", "୮"], "correct_index": 2, "explanation": "a₁ = S₁ = ୮, S₂ = ୨୨ → a₂ = ୧୪, d = ୬।", "difficulty": "hard" },
+    { "text": "ସେହି Sₙ = 3n² + 5n ରୁ ୧୦ମ ପଦ କେତେ?", "options": ["୫୬", "୬୨", "୬୪", "୬୮"], "correct_index": 1, "explanation": "a₁₀ = ୮ + ୯ × ୬ = ୬୨।", "difficulty": "hard" },
+    { "text": "୧୦, ୭, ୪, ... ର କେତୋଟି ପଦର ଯୋଗଫଳ −୩୫?", "options": ["୧୦", "୧୧", "୧୨", "୧୩"], "correct_index": 0, "explanation": "n/2[୨୦ + (n−୧)(−୩)] = −୩୫ → 3n² − 23n − ୭୦ = ୦ → n = ୧୦ (ଅନ୍ୟ ବୀଜ ଋଣାତ୍ମକ)।", "difficulty": "hard" },
+    { "text": "x, ୧୩, y, ୩ ଏକ AP ହେଲେ x ଓ y:", "options": ["୧୮, ୮", "୧୭, ୯", "୧୮, ୯", "୧୯, ୭"], "correct_index": 0, "explanation": "୧୩ ରୁ ୩ ଦୁଇ ପଦରେ: 2d = −୧୦, d = −୫ → y = ୮, x = ୧୮।", "difficulty": "medium" },
+    { "text": "ଗୋଟିଏ AP ରେ a = ୫, l = ୪୫ ଓ ପଦସଂଖ୍ୟା ୯ ହେଲେ ଯୋଗଫଳ କେତେ?", "options": ["୨୨୫", "୨୫୦", "୨୭୦", "୪୫୦"], "correct_index": 0, "explanation": "S = n/2 (a + l) = ୯/୨ × ୫୦ = ୨୨୫।", "difficulty": "easy" },
+    { "text": "ଜଣେ ଛାତ୍ର ପ୍ରଥମ ଦିନ ₹୫, ପ୍ରତିଦିନ ₹୨ ଅଧିକ ସଞ୍ଚୟ କରେ। ୩୦ ଦିନରେ ମୋଟ ସଞ୍ଚୟ କେତେ?", "options": ["₹୯୦୦", "₹୧,୦୩୦", "₹୧,୦୨୦", "₹୧,୦୫୦"], "correct_index": 2, "explanation": "S = ୩୦/୨ [୧୦ + ୨୯ × ୨] = ୧୫ × ୬୮ = ₹୧,୦୨୦।", "difficulty": "hard" },
+    { "text": "AP ର ୪ର୍ଥ ପଦ ଶୂନ ହେଲେ ୨୫ତମ ପଦ ୧୧ତମ ପଦର କେତେ ଗୁଣ?", "options": ["୨", "୩", "୪", "୫"], "correct_index": 1, "explanation": "a = −3d; a₂₅ = 21d, a₁₁ = 7d, ଅନୁପାତ ୩।", "difficulty": "hard" },
+    { "text": "−୨, −୨, −୨, ... ର ସାଧାରଣ ଅନ୍ତର:", "options": ["−୨", "୨", "୦", "୧"], "correct_index": 2, "explanation": "ସବୁ ପଦ ସମାନ, d = ୦।", "difficulty": "easy" }
+  ] }

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "mathematics-algebra",
+ "topicId": "linear-equations-in-two-variables",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "x + y = ୧୦ ଓ x − y = ୨ ହେଲେ x ର ମାନ କେତେ?",
+   "options": [
+    "୪",
+    "୫",
+    "୬",
+    "୮"
+   ],
+   "correct_index": 2,
+   "explanation": "ଯୋଗ କଲେ 2x = ୧୨, x = ୬।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "2x + 3y = ୧୨ ଓ x = ୩ ହେଲେ y = ?",
+   "options": [
+    "୧",
+    "୨",
+    "୩",
+    "୪"
+   ],
+   "correct_index": 1,
+   "explanation": "୬ + 3y = ୧୨, y = ୨।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "a₁x + b₁y + c₁ = ୦ ଓ a₂x + b₂y + c₂ = ୦ ର ଅନନ୍ୟ (unique) ସମାଧାନ ପାଇଁ ସର୍ତ୍ତ କ'ଣ?",
+   "options": [
+    "a₁/a₂ = b₁/b₂",
+    "a₁/a₂ ≠ b₁/b₂",
+    "a₁/a₂ = b₁/b₂ = c₁/c₂",
+    "a₁/a₂ = b₁/b₂ ≠ c₁/c₂"
+   ],
+   "correct_index": 1,
+   "explanation": "ରେଖା ଦୁଇଟି ଛେଦ କଲେ ଅନନ୍ୟ ସମାଧାନ: a₁/a₂ ≠ b₁/b₂।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x + 2y = ୪ ଓ 2x + 4y = ୧୨ ସମୀକରଣ ଯୋଡ଼ି ବିଷୟରେ କେଉଁଟି ଠିକ୍?",
+   "options": [
+    "ଅନନ୍ୟ ସମାଧାନ",
+    "ଅସୀମ ସମାଧାନ",
+    "କୌଣସି ସମାଧାନ ନାହିଁ",
+    "ଦୁଇଟି ସମାଧାନ"
+   ],
+   "correct_index": 2,
+   "explanation": "୧/୨ = ୨/୪ ≠ ୪/୧୨; ସମାନ୍ତର ରେଖା, ସମାଧାନ ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "k ର କେଉଁ ମାନ ପାଇଁ kx + 3y = ୩ ଓ 12x + ky = ୬ ର କୌଣସି ସମାଧାନ ନାହିଁ?",
+   "options": [
+    "୬",
+    "−୬",
+    "୬ ବା −୬",
+    "୩"
+   ],
+   "correct_index": 1,
+   "explanation": "k/12 = 3/k ଦେଲେ k = ±୬। k = ୬ ରେ 3/k = ୧/୨ ଓ c ଅନୁପାତ ୩/୬ = ୧/୨ — ଅସୀମ ସମାଧାନ। k = −୬ ରେ 3/k = −୧/୨ ≠ ୧/୨ — ସମାଧାନ ନାହିଁ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଦୁଇଟି ସଂଖ୍ୟାର ଯୋଗଫଳ ୫୦ ଓ ଅନ୍ତର ୧୪। ବଡ଼ ସଂଖ୍ୟାଟି କେତେ?",
+   "options": [
+    "୩୦",
+    "୩୨",
+    "୩୪",
+    "୩୬"
+   ],
+   "correct_index": 1,
+   "explanation": "x + y = ୫୦, x − y = ୧୪, x = ୩୨।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "୫ଟି କଲମ ଓ ୩ଟି ଖାତାର ଦାମ ₹୧୦୬; ୩ଟି କଲମ ଓ ୫ଟି ଖାତାର ଦାମ ₹୧୩୪। ଗୋଟିଏ ଖାତାର ଦାମ କେତେ?",
+   "options": [
+    "₹୧୮",
+    "₹୨୦",
+    "₹୨୨",
+    "₹୨୫"
+   ],
+   "correct_index": 2,
+   "explanation": "ଯୋଗ: 8(p+n) = ୨୪୦ → p+n = ୩୦; ବିୟୋଗ: 2(n−p) = ୨୮ → n−p = ୧୪; ତେଣୁ n = ୨୨।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ଭଗ୍ନାଂଶର ଲବ ଓ ହର ଯୋଗଫଳ ୧୮। ହରରେ ୨ ମିଶାଇଲେ ଭଗ୍ନାଂଶ ୧/୩ ହୁଏ। ଭଗ୍ନାଂଶଟି କ'ଣ?",
+   "options": [
+    "୫/୧୩",
+    "୪/୧୪",
+    "୬/୧୨",
+    "୭/୧୧"
+   ],
+   "correct_index": 0,
+   "explanation": "x + y = ୧୮, 3x = y + ୨ → 4x = ୨୦, x = ୫, y = ୧୩।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "y = 2x ରେଖା କେଉଁ ବିନ୍ଦୁ ଦେଇ ଯାଏ?",
+   "options": [
+    "(୦, ୨)",
+    "(୧, ୨)",
+    "(୨, ୧)",
+    "(୨, ୨)"
+   ],
+   "correct_index": 1,
+   "explanation": "x = ୧ ରେ y = ୨।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "x = ୩ ରେଖାର ଲେଖଚିତ୍ର କିପରି?",
+   "options": [
+    "x-ଅକ୍ଷ ସହ ସମାନ୍ତର",
+    "y-ଅକ୍ଷ ସହ ସମାନ୍ତର",
+    "ମୂଳବିନ୍ଦୁ ଦେଇ",
+    "y = x ସହ ସମାନ୍ତର"
+   ],
+   "correct_index": 1,
+   "explanation": "x = ୩ ସବୁ ବିନ୍ଦୁରେ x ସ୍ଥିର — y-ଅକ୍ଷ ସହ ସମାନ୍ତର ଉଲମ୍ବ ରେଖା।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବାପାଙ୍କ ବୟସ ପୁଅର ବୟସର ତିନିଗୁଣ। ୫ ବର୍ଷ ପରେ ବାପା ପୁଅର ଅଢ଼େଇଗୁଣ ହେବେ। ପୁଅର ବର୍ତ୍ତମାନ ବୟସ?",
+   "options": [
+    "୧୦",
+    "୧୫",
+    "୧୨",
+    "୨୦"
+   ],
+   "correct_index": 1,
+   "explanation": "3x + ୫ = 2.5(x + ୫) → 0.5x = ୭.୫, x = ୧୫।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ଦୁଇ ଅଙ୍କ ସଂଖ୍ୟାର ଅଙ୍କ ଯୋଗଫଳ ୯। ଅଙ୍କ ଓଲଟାଇଲେ ସଂଖ୍ୟା ୨୭ ବଢ଼େ। ସଂଖ୍ୟାଟି କେତେ?",
+   "options": [
+    "୩୬",
+    "୪୫",
+    "୨୭",
+    "୧୮"
+   ],
+   "correct_index": 0,
+   "explanation": "୩୬ → ୬୩, ୬୩ − ୩୬ = ୨୭; ଅଙ୍କ ଯୋଗ ୯।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "2x + y = ୭ ଓ x + 2y = ୮ ହେଲେ x + y = ?",
+   "options": [
+    "୪",
+    "୫",
+    "୬",
+    "୭"
+   ],
+   "correct_index": 1,
+   "explanation": "ଯୋଗ କଲେ 3x + 3y = ୧୫, x + y = ୫।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3x − y = ୫ ର ଗୋଟିଏ ସମାଧାନ କେଉଁଟି?",
+   "options": [
+    "(୧, ୨)",
+    "(୨, ୧)",
+    "(୩, ୨)",
+    "(୦, ୫)"
+   ],
+   "correct_index": 1,
+   "explanation": "୩×୨ − ୧ = ୫।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଦୁଇଟି ସମୀକରଣର ଲେଖଚିତ୍ର ପରସ୍ପରକୁ ମିଶିଯାଉଥିବା (coincident) ରେଖା ହେଲେ ସମାଧାନ ସଂଖ୍ୟା:",
+   "options": [
+    "ଶୂନ",
+    "ଗୋଟିଏ",
+    "ଦୁଇଟି",
+    "ଅସୀମ"
+   ],
+   "correct_index": 3,
+   "explanation": "ସମାପାତୀ ରେଖାର ପ୍ରତି ବିନ୍ଦୁ ସମାଧାନ — ଅସୀମ।",
+   "difficulty": "medium"
+  }
+ ]
+}

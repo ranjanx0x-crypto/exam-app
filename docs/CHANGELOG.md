@@ -5,6 +5,7 @@
 - Sets (105 questions, difficulty-tagged): OSSC seating/puzzles (EN), Odia syllogism, blood relations, number/letter series; OSSSC Odia grammar, coding-decoding, series/analogy (Odia).
 - Sets (165 more, difficulty-tagged): OSSC Odia coding-decoding and seating/puzzles; OCS Odia logical reasoning; OSSSC English Odia-literature; OSSSC Odia MS Office/internet, English grammar, vocabulary, blood relations/directions, Odia literature, English reading comprehension; OCS CSAT comprehension.
 - Sets (270 more, difficulty-tagged): OCS Odisha economy (EN/OR), Odisha geography (EN), physical geography, ancient/medieval India, parliament, panchayati raj, comprehension (OR); OSSSC Odia grammar (EN), English RC (OR); Police SI percentage (EN), DI, criminal law, human rights, English grammar (OR), Odia grammar (EN/OR).
+- Sets (585 more, difficulty-tagged): Police SI non-verbal (EN/OR), verbal reasoning, logical deduction (OR); BSE maths and science in Odia (14 topics), freedom movement, resources/agriculture, industries/transport, Odia literature, Odia grammar (EN/OR), English grammar (OR), writing skills (EN/OR). Every topic × language of the 5 target exams now has a set.
 
 ## 0.7.0 — 2026-12-15 — Exam guide, prep path, mock tests
 - Core: `guide.dart` (ExamGuide, MockBlueprint), `mock.dart` (bank, blueprint assembly preferring unseen questions, session, negative-marking grading), `Difficulty` on questions/sets. Core tests 31.

@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "bse-odisha-class-10-hsc-examination", "subjectId": "odia", "topicId": "odia-grammar", "language": "or", "difficulty": "medium",
+  "questions": [
+    { "text": "'ଦେବାଳୟ' ର ସନ୍ଧି ବିଚ୍ଛେଦ:", "options": ["ଦେବ + ଆଳୟ", "ଦେବା + ଳୟ", "ଦେ + ବାଳୟ", "ଦେବ + ଅଳୟ"], "correct_index": 0, "explanation": "ଅ + ଆ = ଆ, ଦୀର୍ଘ ସନ୍ଧି।", "difficulty": "easy" },
+    { "text": "'ସୁରେଶ' (ସୁର + ଈଶ) କେଉଁ ସନ୍ଧି?", "options": ["ଦୀର୍ଘ", "ଗୁଣ", "ବୃଦ୍ଧି", "ଯଣ୍"], "correct_index": 1, "explanation": "ଅ + ଈ = ଏ, ଗୁଣ ସନ୍ଧି।", "difficulty": "easy" },
+    { "text": "'ଜନୈକ' ର ସନ୍ଧି ବିଚ୍ଛେଦ:", "options": ["ଜନ + ଏକ", "ଜନୈ + କ", "ଜନା + ଏକ", "ଜନ + ଐକ"], "correct_index": 0, "explanation": "ଅ + ଏ = ଐ, ବୃଦ୍ଧି ସନ୍ଧି।", "difficulty": "medium" },
+    { "text": "'ପ୍ରତ୍ୟେକ' ର ସନ୍ଧି ବିଚ୍ଛେଦ:", "options": ["ପ୍ରତି + ଏକ", "ପ୍ରତ୍ୟ + ଏକ", "ପ୍ରତ + ଏକ", "ପ୍ରତୀ + ଏକ"], "correct_index": 0, "explanation": "ଇ + ଏ = ୟେ, ଯଣ୍ ସନ୍ଧି।", "difficulty": "medium" },
+    { "text": "'ମନୋହର' କେଉଁ ସନ୍ଧି?", "options": ["ସ୍ୱର", "ବ୍ୟଞ୍ଜନ", "ବିସର୍ଗ", "ଗୁଣ"], "correct_index": 2, "explanation": "ମନଃ + ହର, ବିସର୍ଗ 'ଓ' ହୋଇଛି।", "difficulty": "medium" },
+    { "text": "'ବାଗ୍ଦେବୀ' ର ସନ୍ଧି ବିଚ୍ଛେଦ:", "options": ["ବାକ୍ + ଦେବୀ", "ବାଗ + ଦେବୀ", "ବା + ଗ୍ଦେବୀ", "ବାକ + ଦେବୀ"], "correct_index": 0, "explanation": "କ୍ ପରେ ଦ ଆସିବାରୁ ଗ୍ ହୋଇଛି — ବ୍ୟଞ୍ଜନ ସନ୍ଧି।", "difficulty": "hard" },
+    { "text": "'ପୀତାମ୍ବର' (ଶ୍ରୀକୃଷ୍ଣ ଅର୍ଥରେ) କେଉଁ ସମାସ?", "options": ["କର୍ମଧାରୟ", "ବହୁବ୍ରୀହି", "ଦ୍ୱିଗୁ", "ଦ୍ୱନ୍ଦ୍ୱ"], "correct_index": 1, "explanation": "ପୀତ ଅମ୍ବର ଯାହାର — ଅନ୍ୟପଦ ପ୍ରଧାନ, ବହୁବ୍ରୀହି।", "difficulty": "medium" },
+    { "text": "'ତ୍ରିଭୁବନ' କେଉଁ ସମାସ?", "options": ["ଦ୍ୱିଗୁ", "ବହୁବ୍ରୀହି", "ଅବ୍ୟୟୀଭାବ", "ଦ୍ୱନ୍ଦ୍ୱ"], "correct_index": 0, "explanation": "ସଂଖ୍ୟାବାଚକ ପୂର୍ବପଦ — ଦ୍ୱିଗୁ।", "difficulty": "easy" },
+    { "text": "'ଆଜୀବନ' କେଉଁ ସମାସ?", "options": ["ଅବ୍ୟୟୀଭାବ", "ତତ୍ପୁରୁଷ", "କର୍ମଧାରୟ", "ଦ୍ୱିଗୁ"], "correct_index": 0, "explanation": "'ଆ' ଅବ୍ୟୟ ପୂର୍ବପଦ — ଜୀବନ ପର୍ଯ୍ୟନ୍ତ, ଅବ୍ୟୟୀଭାବ।", "difficulty": "hard" },
+    { "text": "'ଜୟ' ର ବିପରୀତ ଶବ୍ଦ:", "options": ["ବିଜୟ", "ପରାଜୟ", "ଜୟନ୍ତୀ", "ଅଜୟ"], "correct_index": 1, "explanation": "ଜୟ ↔ ପରାଜୟ।", "difficulty": "easy" },
+    { "text": "'ସମୁଦ୍ର' ର ସମାର୍ଥକ ନୁହେଁ କେଉଁଟି?", "options": ["ସାଗର", "ଜଳଧି", "ପୟୋଧି", "ପର୍ବତ"], "correct_index": 3, "explanation": "ପର୍ବତ ଅର୍ଥ ପାହାଡ଼।", "difficulty": "easy" },
+    { "text": "'ସେ ହାତରେ ଲେଖେ' — 'ହାତରେ' କେଉଁ କାରକ?", "options": ["ଅଧିକରଣ", "କରଣ", "ଅପାଦାନ", "କର୍ମ"], "correct_index": 1, "explanation": "ହାତ ଲେଖିବାର ସାଧନ — କରଣ କାରକ (ତୃତୀୟା), ଯଦିଓ 'ରେ' ଚିହ୍ନ।", "difficulty": "hard" },
+    { "text": "'ପିଲାଟି ଘରେ ଅଛି' — 'ଘରେ' କେଉଁ କାରକ?", "options": ["ଅଧିକରଣ", "କରଣ", "ସମ୍ପ୍ରଦାନ", "କର୍ତ୍ତା"], "correct_index": 0, "explanation": "ସ୍ଥାନ ବୁଝାଏ — ଅଧିକରଣ (ସପ୍ତମୀ)।", "difficulty": "medium" },
+    { "text": "'ଯାହା କହି ହୁଏ ନାହିଁ' — ଏକ ପଦରେ:", "options": ["ଅକଥନୀୟ", "ଅଦୃଶ୍ୟ", "ଅସମ୍ଭବ", "ଅଜ୍ଞାତ"], "correct_index": 0, "explanation": "ଅକଥନୀୟ / ଅବର୍ଣ୍ଣନୀୟ।", "difficulty": "medium" },
+    { "text": "କେଉଁ ଶବ୍ଦର ବନାନ ଶୁଦ୍ଧ?", "options": ["ପରିକ୍ଷା", "ପରୀକ୍ଷା", "ପରିକ୍ଶା", "ପରୀକ୍ଶା"], "correct_index": 1, "explanation": "ଶୁଦ୍ଧ ବନାନ 'ପରୀକ୍ଷା'।", "difficulty": "medium" }
+  ] }

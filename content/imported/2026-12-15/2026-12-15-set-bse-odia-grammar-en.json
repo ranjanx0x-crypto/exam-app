@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "bse-odisha-class-10-hsc-examination", "subjectId": "odia", "topicId": "odia-grammar", "language": "en", "difficulty": "medium",
+  "questions": [
+    { "text": "Split 'ହିମାଳୟ' correctly.", "options": ["ହିମ + ଆଳୟ", "ହିମା + ଳୟ", "ହି + ମାଳୟ", "ହିମ + ଅଳୟ"], "correct_index": 0, "explanation": "ଅ + ଆ = ଆ, dirgha sandhi.", "difficulty": "easy" },
+    { "text": "'ମହେଶ' (ମହା + ଈଶ) shows which sandhi?", "options": ["Dirgha", "Guna", "Vriddhi", "Yan"], "correct_index": 1, "explanation": "ଆ + ଈ = ଏ is guna.", "difficulty": "medium" },
+    { "text": "'ସଦୈବ' is split as:", "options": ["ସଦା + ଏବ", "ସଦ + ଏବ", "ସଦୈ + ବ", "ସଦା + ଐବ"], "correct_index": 0, "explanation": "ଆ + ଏ = ଐ, vriddhi sandhi.", "difficulty": "hard" },
+    { "text": "'ଅନ୍ୱେଷଣ' (ଅନୁ + ଏଷଣ) is an example of:", "options": ["Guna sandhi", "Yan sandhi", "Dirgha sandhi", "Bisarga sandhi"], "correct_index": 1, "explanation": "ଉ + ଏ = ୱେ, yan sandhi.", "difficulty": "hard" },
+    { "text": "'ନିଶ୍ଚଳ' (ନିଃ + ଚଳ) belongs to:", "options": ["Swara sandhi", "Vyanjana sandhi", "Bisarga sandhi", "No sandhi"], "correct_index": 2, "explanation": "Visarga becomes ଶ୍ before ଚ: bisarga sandhi.", "difficulty": "medium" },
+    { "text": "'ଲମ୍ବୋଦର' (Ganesha, one with a big belly) is which samasa?", "options": ["Karmadharaya", "Bahubrihi", "Dwigu", "Tatpurusha"], "correct_index": 1, "explanation": "It refers to a third person, Ganesha: bahubrihi.", "difficulty": "medium" },
+    { "text": "'ସପ୍ତାହ' (a group of seven days) is:", "options": ["Dwigu", "Dwandwa", "Bahubrihi", "Abyayibhaba"], "correct_index": 0, "explanation": "Number + group meaning = dwigu.", "difficulty": "easy" },
+    { "text": "'ଭାତ-ଡାଲି' is which samasa?", "options": ["Dwandwa", "Dwigu", "Tatpurusha", "Karmadharaya"], "correct_index": 0, "explanation": "Both parts equally important: dwandwa.", "difficulty": "easy" },
+    { "text": "'ମହାପୁରୁଷ' (great man) is an example of:", "options": ["Karmadharaya", "Bahubrihi", "Dwandwa", "Dwigu"], "correct_index": 0, "explanation": "Adjective (ମହାନ୍) + noun (ପୁରୁଷ): karmadharaya.", "difficulty": "medium" },
+    { "text": "Antonym of 'ଶୀତଳ':", "options": ["ଥଣ୍ଡା", "ଉଷ୍ଣ", "ଶାନ୍ତ", "କୋମଳ"], "correct_index": 1, "explanation": "ଶୀତଳ (cool) ↔ ଉଷ୍ଣ (hot).", "difficulty": "easy" },
+    { "text": "Which is NOT a synonym of 'ଆକାଶ'?", "options": ["ଗଗନ", "ଅମ୍ବର", "ନଭ", "ଧରଣୀ"], "correct_index": 3, "explanation": "ଧରଣୀ means earth.", "difficulty": "medium" },
+    { "text": "In 'ଗଛରୁ ପତ୍ର ଝଡ଼ିଲା', the case (bibhakti) of 'ଗଛରୁ' is:", "options": ["Panchami", "Saptami", "Tritiya", "Shashthi"], "correct_index": 0, "explanation": "Separation (from the tree): panchami (apadana).", "difficulty": "easy" },
+    { "text": "In 'ରାମ ପୁଅକୁ ବହି ଦେଲେ', 'ପୁଅକୁ' is in which karaka?", "options": ["Karma", "Sampradana", "Karana", "Apadana"], "correct_index": 1, "explanation": "The receiver of a gift is sampradana (chaturthi), even though it takes 'କୁ'.", "difficulty": "hard" },
+    { "text": "One word for 'ଯିଏ ମାଂସ ଖାଏ ନାହିଁ':", "options": ["ମାଂସାଶୀ", "ନିରାମିଷାଶୀ", "ସର୍ବଭୋଜୀ", "ଉପବାସୀ"], "correct_index": 1, "explanation": "ନିରାମିଷାଶୀ = vegetarian.", "difficulty": "medium" },
+    { "text": "Which word is correctly spelt?", "options": ["ଉଜ୍ଜଳ", "ଉଜ୍ଜ୍ୱଳ", "ଉଜଳ", "ଉଜ୍ୱଳ"], "correct_index": 1, "explanation": "The standard spelling is ଉଜ୍ଜ୍ୱଳ (ଉତ୍ + ଜ୍ୱଳ).", "difficulty": "hard" }
+  ] }

@@ -1,0 +1,68 @@
+{ "kind": "syllabus", "examId": "jee-main", "officialSourceFound": true,
+  "sources": [
+    "https://jeemain.nta.nic.in/",
+    "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf"
+  ],
+  "subjects": [
+    { "name_en": "Mathematics (Algebra)", "name_or": "ଗଣିତ (ବୀଜଗଣିତ)", "topics": [
+      { "name_en": "Sets, Relations and Functions", "name_or": "ସେଟ୍, ସମ୍ବନ୍ଧ ଓ ଫଳନ" },
+      { "name_en": "Complex Numbers and Quadratic Equations", "name_or": "ଜଟିଳ ସଂଖ୍ୟା ଓ ଦ୍ୱିଘାତ ସମୀକରଣ" },
+      { "name_en": "Matrices and Determinants", "name_or": "ମ୍ୟାଟ୍ରିକ୍ସ ଓ ନିର୍ଣ୍ଣାୟକ" },
+      { "name_en": "Permutations and Combinations", "name_or": "କ୍ରମଚୟ ଓ ସଂଚୟ" },
+      { "name_en": "Binomial Theorem and its Simple Applications", "name_or": "ଦ୍ୱିପଦ ଉପପାଦ୍ୟ ଓ ଏହାର ସରଳ ପ୍ରୟୋଗ" },
+      { "name_en": "Sequence and Series", "name_or": "ଅନୁକ୍ରମ ଓ ଶ୍ରେଣୀ" } ] },
+    { "name_en": "Mathematics (Calculus, Geometry and Others)", "name_or": "ଗଣିତ (କଳନ, ଜ୍ୟାମିତି ଓ ଅନ୍ୟାନ୍ୟ)", "topics": [
+      { "name_en": "Limit, Continuity and Differentiability", "name_or": "ସୀମା, ସାତତ୍ୟ ଓ ଅବକଳନୀୟତା" },
+      { "name_en": "Integral Calculus", "name_or": "ସମାକଳନ" },
+      { "name_en": "Differential Equations", "name_or": "ଅବକଳ ସମୀକରଣ" },
+      { "name_en": "Coordinate Geometry", "name_or": "ସ୍ଥାନାଙ୍କ ଜ୍ୟାମିତି" },
+      { "name_en": "Three Dimensional Geometry", "name_or": "ତ୍ରିମାତ୍ରିକ ଜ୍ୟାମିତି" },
+      { "name_en": "Vector Algebra", "name_or": "ଭେକ୍ଟର ବୀଜଗଣିତ" },
+      { "name_en": "Statistics and Probability", "name_or": "ପରିସଂଖ୍ୟାନ ଓ ସମ୍ଭାବ୍ୟତା" },
+      { "name_en": "Trigonometry", "name_or": "ତ୍ରିକୋଣମିତି" } ] },
+    { "name_en": "Physics (Mechanics, Heat and Waves)", "name_or": "ପଦାର୍ଥ ବିଜ୍ଞାନ (ବଳବିଜ୍ଞାନ, ତାପ ଓ ତରଙ୍ଗ)", "topics": [
+      { "name_en": "Units and Measurements", "name_or": "ଏକକ ଓ ମାପ" },
+      { "name_en": "Kinematics", "name_or": "ଗତିବିଜ୍ଞାନ" },
+      { "name_en": "Laws of Motion", "name_or": "ଗତି ନିୟମ" },
+      { "name_en": "Work, Energy and Power", "name_or": "କାର୍ଯ୍ୟ, ଶକ୍ତି ଓ କ୍ଷମତା" },
+      { "name_en": "Rotational Motion", "name_or": "ଘୂର୍ଣ୍ଣନ ଗତି" },
+      { "name_en": "Gravitation", "name_or": "ମହାକର୍ଷଣ" },
+      { "name_en": "Properties of Solids and Liquids", "name_or": "କଠିନ ଓ ତରଳର ଗୁଣଧର୍ମ" },
+      { "name_en": "Thermodynamics", "name_or": "ତାପଗତିବିଜ୍ଞାନ" },
+      { "name_en": "Kinetic Theory of Gases", "name_or": "ଗ୍ୟାସର ଗତିଜ ତତ୍ତ୍ୱ" },
+      { "name_en": "Oscillations and Waves", "name_or": "ଦୋଳନ ଓ ତରଙ୍ଗ" } ] },
+    { "name_en": "Physics (Electricity, Optics and Modern Physics)", "name_or": "ପଦାର୍ଥ ବିଜ୍ଞାନ (ବିଦ୍ୟୁତ୍, ଆଲୋକ ଓ ଆଧୁନିକ ପଦାର୍ଥ ବିଜ୍ଞାନ)", "topics": [
+      { "name_en": "Electrostatics", "name_or": "ସ୍ଥିରବିଦ୍ୟୁତ୍" },
+      { "name_en": "Current Electricity", "name_or": "ପ୍ରବାହୀ ବିଦ୍ୟୁତ୍" },
+      { "name_en": "Magnetic Effects of Current and Magnetism", "name_or": "ବିଦ୍ୟୁତ୍ ପ୍ରବାହର ଚୁମ୍ବକୀୟ ପ୍ରଭାବ ଓ ଚୁମ୍ବକତ୍ୱ" },
+      { "name_en": "Electromagnetic Induction and Alternating Currents", "name_or": "ବିଦ୍ୟୁତ୍-ଚୁମ୍ବକୀୟ ଆବେଶ ଓ ପରିବର୍ତ୍ତୀ ପ୍ରବାହ" },
+      { "name_en": "Electromagnetic Waves", "name_or": "ବିଦ୍ୟୁତ୍-ଚୁମ୍ବକୀୟ ତରଙ୍ଗ" },
+      { "name_en": "Optics", "name_or": "ଆଲୋକ ବିଜ୍ଞାନ" },
+      { "name_en": "Dual Nature of Matter and Radiation", "name_or": "ପଦାର୍ଥ ଓ ବିକିରଣର ଦ୍ୱୈତ ପ୍ରକୃତି" },
+      { "name_en": "Atoms and Nuclei", "name_or": "ପରମାଣୁ ଓ ନ୍ୟୁକ୍ଲିୟସ" },
+      { "name_en": "Electronic Devices", "name_or": "ଇଲେକ୍ଟ୍ରୋନିକ୍ ଉପକରଣ" },
+      { "name_en": "Experimental Skills", "name_or": "ପରୀକ୍ଷଣ କୌଶଳ" } ] },
+    { "name_en": "Physical Chemistry", "name_or": "ଭୌତିକ ରସାୟନ", "topics": [
+      { "name_en": "Some Basic Concepts in Chemistry", "name_or": "ରସାୟନର କିଛି ମୌଳିକ ଧାରଣା" },
+      { "name_en": "Atomic Structure", "name_or": "ପରମାଣୁ ଗଠନ" },
+      { "name_en": "Chemical Bonding and Molecular Structure", "name_or": "ରାସାୟନିକ ବନ୍ଧ ଓ ଅଣୁ ଗଠନ" },
+      { "name_en": "Chemical Thermodynamics", "name_or": "ରାସାୟନିକ ତାପଗତିବିଜ୍ଞାନ" },
+      { "name_en": "Solutions", "name_or": "ଦ୍ରବଣ" },
+      { "name_en": "Equilibrium", "name_or": "ସାମ୍ୟାବସ୍ଥା" },
+      { "name_en": "Redox Reactions and Electrochemistry", "name_or": "ଜାରଣ-ବିଜାରଣ ପ୍ରତିକ୍ରିୟା ଓ ବିଦ୍ୟୁତ୍ ରସାୟନ" },
+      { "name_en": "Chemical Kinetics", "name_or": "ରାସାୟନିକ ଗତିବିଜ୍ଞାନ" } ] },
+    { "name_en": "Inorganic Chemistry", "name_or": "ଅଜୈବ ରସାୟନ", "topics": [
+      { "name_en": "Classification of Elements and Periodicity in Properties", "name_or": "ମୌଳିକର ବର୍ଗୀକରଣ ଓ ଗୁଣଧର୍ମରେ ପର୍ଯ୍ୟାବୃତ୍ତତା" },
+      { "name_en": "p-Block Elements", "name_or": "p-ବ୍ଲକ୍ ମୌଳିକ" },
+      { "name_en": "d- and f-Block Elements", "name_or": "d- ଓ f-ବ୍ଲକ୍ ମୌଳିକ" },
+      { "name_en": "Coordination Compounds", "name_or": "ସମନ୍ୱୟ ଯୌଗିକ" } ] },
+    { "name_en": "Organic Chemistry", "name_or": "ଜୈବ ରସାୟନ", "topics": [
+      { "name_en": "Purification and Characterisation of Organic Compounds", "name_or": "ଜୈବ ଯୌଗିକର ଶୋଧନ ଓ ଲକ୍ଷଣ ନିର୍ଣ୍ଣୟ" },
+      { "name_en": "Some Basic Principles of Organic Chemistry", "name_or": "ଜୈବ ରସାୟନର କିଛି ମୌଳିକ ନୀତି" },
+      { "name_en": "Hydrocarbons", "name_or": "ହାଇଡ୍ରୋକାର୍ବନ" },
+      { "name_en": "Organic Compounds Containing Halogens", "name_or": "ହାଲୋଜେନଯୁକ୍ତ ଜୈବ ଯୌଗିକ" },
+      { "name_en": "Organic Compounds Containing Oxygen", "name_or": "ଅମ୍ଳଜାନଯୁକ୍ତ ଜୈବ ଯୌଗିକ" },
+      { "name_en": "Organic Compounds Containing Nitrogen", "name_or": "ଯବକ୍ଷାରଜାନଯୁକ୍ତ ଜୈବ ଯୌଗିକ" },
+      { "name_en": "Biomolecules", "name_or": "ଜୈବ ଅଣୁ" },
+      { "name_en": "Principles Related to Practical Chemistry", "name_or": "ବ୍ୟାବହାରିକ ରସାୟନ ସମ୍ବନ୍ଧୀୟ ନୀତି" } ] }
+  ] }

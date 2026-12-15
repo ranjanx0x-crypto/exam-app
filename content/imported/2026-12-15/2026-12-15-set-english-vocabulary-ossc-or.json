@@ -1,0 +1,108 @@
+{
+  "kind": "set",
+  "examId": "ossc-combined-graduate-level-cgl-examination",
+  "subjectId": "language-odia-and-english",
+  "topicId": "english-vocabulary",
+  "language": "or",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "text": "'Abundant' ଶବ୍ଦର ସମାର୍ଥକ ଶବ୍ଦ ବାଛ।",
+      "options": ["Scarce", "Plentiful", "Tiny", "Rare"],
+      "correct_index": 1,
+      "explanation": "'Abundant' ର ଅର୍ଥ ପ୍ରଚୁର। 'Plentiful' ର ଅର୍ଥ ମଧ୍ୟ ପ୍ରଚୁର, ତେଣୁ ଏହା ସମାର୍ଥକ।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "'Ancient' ଶବ୍ଦର ବିପରୀତ ଶବ୍ଦ ବାଛ।",
+      "options": ["Old", "Antique", "Modern", "Archaic"],
+      "correct_index": 2,
+      "explanation": "'Ancient' ର ଅର୍ଥ ପ୍ରାଚୀନ। ଏହାର ବିପରୀତ 'Modern' (ଆଧୁନିକ)। ବାକି ତିନୋଟି ପୁରୁଣା ଅର୍ଥ ବୁଝାନ୍ତି।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "'Candid' ଶବ୍ଦର ସମାର୍ଥକ ଶବ୍ଦ ବାଛ।",
+      "options": ["Secretive", "Cunning", "Rude", "Frank"],
+      "correct_index": 3,
+      "explanation": "'Candid' ର ଅର୍ଥ ଖୋଲାଖୋଲି ଓ ସ୍ପଷ୍ଟବାଦୀ। 'Frank' ର ଅର୍ଥ ମଧ୍ୟ ସମାନ।"
+    },
+    {
+      "text": "'Benevolent' ଶବ୍ଦର ବିପରୀତ ଶବ୍ଦ ବାଛ।",
+      "options": ["Malevolent", "Generous", "Kind", "Charitable"],
+      "correct_index": 0,
+      "explanation": "'Benevolent' ର ଅର୍ଥ ପରୋପକାରୀ ବା ଦୟାଳୁ। 'Malevolent' ର ଅର୍ଥ ଅନ୍ୟର ଅନିଷ୍ଟ ଚାହୁଁଥିବା, ତେଣୁ ଏହା ବିପରୀତ।"
+    },
+    {
+      "text": "'ଯେଉଁ ବ୍ୟକ୍ତି ଅନେକ ଭାଷା ଜାଣନ୍ତି' ପାଇଁ ଗୋଟିଏ ଇଂରାଜୀ ଶବ୍ଦ ବାଛ।",
+      "options": ["Bibliophile", "Polyglot", "Misanthrope", "Philanthropist"],
+      "correct_index": 1,
+      "explanation": "'Polyglot' ଅର୍ଥ ଅନେକ ଭାଷା ଜାଣିଥିବା ବ୍ୟକ୍ତି। Bibliophile ପୁସ୍ତକପ୍ରେମୀ, misanthrope ମଣିଷକୁ ଘୃଣା କରୁଥିବା ଏବଂ philanthropist ଦାନଶୀଳ ବ୍ୟକ୍ତି।"
+    },
+    {
+      "text": "'ଅନେକ ଦେଶ ବା ସାରା ବିଶ୍ୱରେ ବ୍ୟାପିଥିବା ମହାମାରୀ' ପାଇଁ ଗୋଟିଏ ଇଂରାଜୀ ଶବ୍ଦ ବାଛ।",
+      "options": ["Endemic", "Epidemic", "Pandemic", "Sporadic"],
+      "correct_index": 2,
+      "explanation": "'Pandemic' ଅନେକ ଦେଶ ବା ମହାଦେଶରେ ବ୍ୟାପିଥିବା ରୋଗ। 'Epidemic' ଏକ ଅଞ୍ଚଳରେ ହଠାତ୍ ବ୍ୟାପେ ଏବଂ 'Endemic' ଏକ ଅଞ୍ଚଳରେ ସବୁବେଳେ ରହେ।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "Idiom 'A piece of cake' ର ଅର୍ଥ କ'ଣ?",
+      "options": ["ଏକ ମିଠା ଉପହାର", "କୌଣସି ଜିନିଷର ଛୋଟ ଅଂଶ", "ଏକ କଠିନ ସମସ୍ୟା", "ଅତି ସହଜ କାମ"],
+      "correct_index": 3,
+      "explanation": "'A piece of cake' କୌଣସି ଅତି ସହଜ କାମକୁ ବୁଝାଏ।"
+    },
+    {
+      "text": "Idiom 'To bury the hatchet' ର ଅର୍ଥ କ'ଣ?",
+      "options": ["ଶତ୍ରୁତା ଭୁଲି ମେଳ କରିବା", "ଧନ ଲୁଚାଇ ରଖିବା", "ଯୁଦ୍ଧ ଆରମ୍ଭ କରିବା", "କାମ ଅଧାରୁ ଛାଡ଼ିଦେବା"],
+      "correct_index": 0,
+      "explanation": "'To bury the hatchet' ର ଅର୍ଥ ପୁରୁଣା ଝଗଡ଼ା ବା ଶତ୍ରୁତା ଶେଷ କରି ମେଳ କରିବା।"
+    },
+    {
+      "text": "Idiom 'To beat about the bush' ର ଅର୍ଥ କ'ଣ?",
+      "options": ["ଜଙ୍ଗଲରେ ଶିକାର କରିବା", "ମୂଳ କଥାକୁ ନ ଆସି ଏଣୁତେଣୁ କହିବା", "କଠିନ ପରିଶ୍ରମ କରିବା", "କାହାକୁ ଦଣ୍ଡ ଦେବା"],
+      "correct_index": 1,
+      "explanation": "'To beat about the bush' ର ଅର୍ଥ ମୁଖ୍ୟ ବିଷୟକୁ ସିଧାସଳଖ ନ କହି ଘୁରାଇ ବୁଲାଇ କଥା କହିବା।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଠିକ୍ ବନାନ ଥିବା ଶବ୍ଦଟି ବାଛ।",
+      "options": ["Accomodation", "Acommodation", "Accommodation", "Acomodation"],
+      "correct_index": 2,
+      "explanation": "ଠିକ୍ ବନାନ 'Accommodation': ଏଥିରେ ଦୁଇଟି 'c' ଓ ଦୁଇଟି 'm' ଅଛି।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "ଠିକ୍ ବନାନ ଥିବା ଶବ୍ଦଟି ବାଛ।",
+      "options": ["Consciencious", "Conscientious", "Conscentious", "Consientious"],
+      "correct_index": 1,
+      "explanation": "ଠିକ୍ ବନାନ 'Conscientious' (କର୍ତ୍ତବ୍ୟନିଷ୍ଠ): 'consci' ପରେ 'entious' ଆସେ।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "'Ephemeral' ଶବ୍ଦର ସମାର୍ଥକ ଶବ୍ଦ ବାଛ।",
+      "options": ["Eternal", "Ethereal", "Essential", "Short-lived"],
+      "correct_index": 3,
+      "explanation": "'Ephemeral' ର ଅର୍ଥ କ୍ଷଣସ୍ଥାୟୀ, ତେଣୁ 'Short-lived' ସମାର୍ଥକ। 'Eternal' ଏହାର ବିପରୀତ।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "'Obstinate' ଶବ୍ଦର ବିପରୀତ ଶବ୍ଦ ବାଛ।",
+      "options": ["Yielding", "Stubborn", "Adamant", "Headstrong"],
+      "correct_index": 0,
+      "explanation": "'Obstinate' ର ଅର୍ଥ ଜିଦ୍‌ଖୋର। 'Yielding' ର ଅର୍ଥ ସହଜରେ ମାନିଯାଉଥିବା, ତେଣୁ ଏହା ବିପରୀତ। ବାକି ତିନୋଟି ସମାର୍ଥକ।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଶୂନ୍ୟସ୍ଥାନ ପାଇଁ ଠିକ୍ ଶବ୍ଦ ବାଛ: The medicine had a good ___ on him.",
+      "options": ["affect", "effect", "affection", "effort"],
+      "correct_index": 1,
+      "explanation": "'Effect' ଏକ ବିଶେଷ୍ୟ, ଯାହାର ଅର୍ଥ ପ୍ରଭାବ। 'Affect' ସାଧାରଣତଃ କ୍ରିୟା ଭାବେ ବ୍ୟବହୃତ ହୁଏ।"
+    },
+    {
+      "text": "ଶୂନ୍ୟସ୍ଥାନ ପାଇଁ ଠିକ୍ ଶବ୍ଦ ବାଛ: Everyone came ___ Ravi, who was ill.",
+      "options": ["accept", "expect", "except", "excess"],
+      "correct_index": 2,
+      "explanation": "'Except' ର ଅର୍ଥ 'ବ୍ୟତୀତ'। ରବିଙ୍କୁ ଛାଡ଼ି ସମସ୍ତେ ଆସିଥିଲେ, ତେଣୁ 'except'।"
+    }
+  ]
+}

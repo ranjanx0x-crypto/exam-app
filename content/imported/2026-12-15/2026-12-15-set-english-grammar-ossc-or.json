@@ -1,0 +1,107 @@
+{
+  "kind": "set",
+  "examId": "ossc-combined-graduate-level-cgl-examination",
+  "subjectId": "language-odia-and-english",
+  "topicId": "english-grammar",
+  "language": "or",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: She ___ to school every day.",
+      "options": ["go", "goes", "going", "gone"],
+      "correct_index": 1,
+      "explanation": "Simple present tenseରେ third person singular କର୍ତ୍ତା (She) ସହ କ୍ରିୟାରେ -s/-es ଯୋଗ ହୁଏ, ତେଣୁ 'goes' ଠିକ୍।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "ଠିକ୍ article ବାଛ: He is ___ honest man.",
+      "options": ["an", "a", "the", "କୌଣସି article ଦରକାର ନାହିଁ"],
+      "correct_index": 0,
+      "explanation": "'honest' ଶବ୍ଦରେ 'h' ଉଚ୍ଚାରିତ ହୁଏ ନାହିଁ, ଶବ୍ଦଟି ସ୍ୱରଧ୍ୱନିରେ ଆରମ୍ଭ ହୁଏ। ତେଣୁ 'an' ବ୍ୟବହାର ହେବ।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: Neither the teacher nor the students ___ present.",
+      "options": ["was", "is", "were", "has been"],
+      "correct_index": 2,
+      "explanation": "'Neither ... nor' ବାକ୍ୟରେ କ୍ରିୟା ନିକଟତମ କର୍ତ୍ତା ଅନୁସାରେ ହୁଏ। ଏଠାରେ 'students' ବହୁବଚନ, ତେଣୁ 'were'।"
+    },
+    {
+      "text": "ଠିକ୍ preposition ବାଛ: He has been ill ___ Monday.",
+      "options": ["for", "from", "by", "since"],
+      "correct_index": 3,
+      "explanation": "Present perfect tenseରେ ଏକ ନିର୍ଦ୍ଦିଷ୍ଟ ଆରମ୍ଭ ସମୟ (Monday) ଦେଖାଇବାକୁ 'since' ବ୍ୟବହାର ହୁଏ। ସମୟର ଅବଧି ପାଇଁ 'for' ବ୍ୟବହାର ହୁଏ।"
+    },
+    {
+      "text": "Passive voiceକୁ ବଦଳାଅ: They are building a bridge.",
+      "options": ["A bridge is built by them.", "A bridge is being built by them.", "A bridge was being built by them.", "A bridge has been built by them."],
+      "correct_index": 1,
+      "explanation": "Present continuous tenseର passive ଗଠନ: is/am/are + being + past participle। ତେଣୁ 'is being built'।"
+    },
+    {
+      "text": "Indirect speechକୁ ବଦଳାଅ: He said, \"I am tired.\"",
+      "options": ["He said that he is tired.", "He said that I was tired.", "He said that he was tired.", "He said that he had been tiring."],
+      "correct_index": 2,
+      "explanation": "Reporting verb 'said' past tenseରେ ଥିବାରୁ 'am' 'was' ହୁଏ ଏବଂ 'I' କର୍ତ୍ତା ଅନୁସାରେ 'he' ହୁଏ।"
+    },
+    {
+      "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: No sooner had he reached the station ___ the train left.",
+      "options": ["than", "when", "then", "that"],
+      "correct_index": 0,
+      "explanation": "'No sooner' ସହ ସର୍ବଦା 'than' ବ୍ୟବହାର ହୁଏ, 'when' ନୁହେଁ।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଭୁଲ ଥିବା ଅଂଶ ଚିହ୍ନଟ କର: One of my friends (A) / are going (B) / to Puri tomorrow (C) / No error (D)",
+      "options": ["A ଅଂଶରେ", "B ଅଂଶରେ", "C ଅଂଶରେ", "D (କୌଣସି ଭୁଲ ନାହିଁ)"],
+      "correct_index": 1,
+      "explanation": "'One of + ବହୁବଚନ ବିଶେଷ୍ୟ' ର ପ୍ରକୃତ କର୍ତ୍ତା 'One', ଯାହା ଏକବଚନ। ତେଣୁ 'are going' ସ୍ଥାନରେ 'is going' ହେବ।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: If I ___ a bird, I would fly.",
+      "options": ["am", "had", "was being", "were"],
+      "correct_index": 3,
+      "explanation": "କାଳ୍ପନିକ ବା ଅସମ୍ଭବ ସର୍ତ୍ତ ପାଇଁ ସବୁ କର୍ତ୍ତା ସହ 'were' ବ୍ୟବହାର ହୁଏ (subjunctive mood)।"
+    },
+    {
+      "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: Hardly ___ the room when the lights went out.",
+      "options": ["had I entered", "I had entered", "I entered", "did I entered"],
+      "correct_index": 0,
+      "explanation": "'Hardly' ପରି ନକାରାତ୍ମକ କ୍ରିୟାବିଶେଷଣରେ ବାକ୍ୟ ଆରମ୍ଭ ହେଲେ ସହାୟକ କ୍ରିୟା କର୍ତ୍ତା ଆଗକୁ ଆସେ (inversion): 'had I entered'।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଠିକ୍ question tag ବାଛ: She can swim, ___?",
+      "options": ["can she", "doesn't she", "isn't she", "can't she"],
+      "correct_index": 3,
+      "explanation": "ସକାରାତ୍ମକ ବାକ୍ୟ ପରେ ନକାରାତ୍ମକ tag ଆସେ ଏବଂ ସେହି ସହାୟକ କ୍ରିୟା (can) ବ୍ୟବହାର ହୁଏ: 'can't she?'"
+    },
+    {
+      "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: The sun ___ in the east.",
+      "options": ["rose", "rise", "rises", "is rising"],
+      "correct_index": 2,
+      "explanation": "ଚିରନ୍ତନ ସତ୍ୟ ପାଇଁ simple present tense ବ୍ୟବହାର ହୁଏ। କର୍ତ୍ତା ଏକବଚନ ହୋଇଥିବାରୁ 'rises'।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: I would rather you ___ now.",
+      "options": ["leave", "left", "will leave", "had leave"],
+      "correct_index": 1,
+      "explanation": "'Would rather' ପରେ ଅନ୍ୟ ଏକ କର୍ତ୍ତା ଆସିଲେ ବର୍ତ୍ତମାନ ବା ଭବିଷ୍ୟତ ଇଚ୍ଛା ପାଇଁ past simple ବ୍ୟବହାର ହୁଏ: 'you left'।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: Of the two sisters, Rina is the ___.",
+      "options": ["taller", "tallest", "more tall", "most tall"],
+      "correct_index": 0,
+      "explanation": "ଦୁଇ ଜଣଙ୍କ ମଧ୍ୟରେ ତୁଳନା ପାଇଁ comparative degree (taller) ବ୍ୟବହାର ହୁଏ, superlative ନୁହେଁ।"
+    },
+    {
+      "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: Each of the boys ___ given a prize.",
+      "options": ["were", "are", "have been", "was"],
+      "correct_index": 3,
+      "explanation": "'Each of' ପରେ ବହୁବଚନ ବିଶେଷ୍ୟ ଥିଲେ ମଧ୍ୟ କର୍ତ୍ତା 'Each' ଏକବଚନ। ତେଣୁ କ୍ରିୟା 'was' ହେବ।"
+    }
+  ]
+}

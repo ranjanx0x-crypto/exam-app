@@ -1,0 +1,108 @@
+{
+  "kind": "set",
+  "examId": "ossc-combined-graduate-level-cgl-examination",
+  "subjectId": "language-odia-and-english",
+  "topicId": "odia-grammar",
+  "language": "en",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "text": "Join the sandhi: ବିଦ୍ୟା + ଆଳୟ = ?",
+      "options": ["ବିଦ୍ୟାଳୟ", "ବିଦ୍ୟେଳୟ", "ବିଦ୍ୟୋଳୟ", "ବିଦ୍ୟାୟଳ"],
+      "correct_index": 0,
+      "explanation": "ଆ + ଆ joins to give ଆ (Dirgha swara sandhi), so ବିଦ୍ୟା + ଆଳୟ = ବିଦ୍ୟାଳୟ.",
+      "difficulty": "easy"
+    },
+    {
+      "text": "ସୂର୍ଯ୍ୟୋଦୟ (ସୂର୍ଯ୍ୟ + ଉଦୟ) is an example of which sandhi?",
+      "options": ["Dirgha swara sandhi (ଦୀର୍ଘ ସ୍ୱର ସନ୍ଧି)", "Guna sandhi (ଗୁଣ ସନ୍ଧି)", "Vriddhi sandhi (ବୃଦ୍ଧି ସନ୍ଧି)", "Yan sandhi (ଯଣ୍ ସନ୍ଧି)"],
+      "correct_index": 1,
+      "explanation": "When ଅ/ଆ is followed by ଉ/ଊ, they combine into ଓ. This is Guna sandhi: ସୂର୍ଯ୍ୟ + ଉଦୟ = ସୂର୍ଯ୍ୟୋଦୟ."
+    },
+    {
+      "text": "Which is the correct sandhi-split of ଇତ୍ୟାଦି?",
+      "options": ["ଇତ + ଆଦି", "ଇତ୍ୟ + ଆଦି", "ଇତି + ଆଦି", "ଇତୀ + ଅଦି"],
+      "correct_index": 2,
+      "explanation": "ଇ followed by a different vowel (ଆ) changes to ଯ, giving ଯା. This is Yan sandhi: ଇତି + ଆଦି = ଇତ୍ୟାଦି."
+    },
+    {
+      "text": "In which of the following words does Vriddhi sandhi occur?",
+      "options": ["ମହୋତ୍ସବ", "ସ୍ୱାଗତ", "ପରୀକ୍ଷା", "ସଦୈବ"],
+      "correct_index": 3,
+      "explanation": "ସଦା + ଏବ: ଆ + ଏ becomes ଐ, which is Vriddhi sandhi. ମହୋତ୍ସବ is Guna, ସ୍ୱାଗତ is Yan and ପରୀକ୍ଷା is Dirgha sandhi.",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ମନୋରଥ = ମନଃ + ରଥ is an example of which sandhi?",
+      "options": ["Vyanjana sandhi (ବ୍ୟଞ୍ଜନ ସନ୍ଧି)", "Swara sandhi (ସ୍ୱର ସନ୍ଧି)", "Visarga sandhi (ବିସର୍ଗ ସନ୍ଧି)", "It is not a sandhi"],
+      "correct_index": 2,
+      "explanation": "The visarga of ମନଃ changes to ଓ before the voiced consonant ର. A change in a visarga is Visarga sandhi."
+    },
+    {
+      "text": "Which word is correctly matched with its type of sandhi?",
+      "options": ["ପବନ – Ayadi sandhi", "ଦିଗନ୍ତ – Swara sandhi", "ନମସ୍କାର – Guna sandhi", "ହିମାଳୟ – Yan sandhi"],
+      "correct_index": 0,
+      "explanation": "ପୋ + ଅନ: ଓ before a vowel changes to ଅବ, giving ପବନ, which is Ayadi sandhi. ଦିଗନ୍ତ is Vyanjana, ନମସ୍କାର is Visarga and ହିମାଳୟ is Dirgha sandhi.",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ମାତାପିତା is an example of which samasa?",
+      "options": ["Tatpurusha (ତତ୍ପୁରୁଷ)", "Dvigu (ଦ୍ୱିଗୁ)", "Dvandva (ଦ୍ୱନ୍ଦ୍ୱ)", "Bahubrihi (ବହୁବ୍ରୀହି)"],
+      "correct_index": 2,
+      "explanation": "ମାତାପିତା means ମାତା ଓ ପିତା. Both parts are equally important and joined by 'and', so it is Dvandva samasa.",
+      "difficulty": "easy"
+    },
+    {
+      "text": "ତ୍ରିଭୁବନ belongs to which samasa?",
+      "options": ["Dvigu (ଦ୍ୱିଗୁ)", "Karmadharaya (କର୍ମଧାରୟ)", "Avyayibhava (ଅବ୍ୟୟୀଭାବ)", "Dvandva (ଦ୍ୱନ୍ଦ୍ୱ)"],
+      "correct_index": 0,
+      "explanation": "ତ୍ରିଭୁବନ means ତିନି ଭୁବନର ସମାହାର. The first part is a number and the compound shows a group, so it is Dvigu samasa."
+    },
+    {
+      "text": "ଦଶାନନ, when used to mean Ravana, is an example of which samasa?",
+      "options": ["Dvigu (ଦ୍ୱିଗୁ)", "Bahubrihi (ବହୁବ୍ରୀହି)", "Karmadharaya (କର୍ମଧାରୟ)", "Tatpurusha (ତତ୍ପୁରୁଷ)"],
+      "correct_index": 1,
+      "explanation": "ଦଶ ଆନନ ଯାହାର, ସେ (Ravana). The compound points to a third person, not to either part, so it is Bahubrihi. It would be Dvigu only if it simply meant 'ten faces'.",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଯଥାଶକ୍ତି is an example of which samasa?",
+      "options": ["Tatpurusha (ତତ୍ପୁରୁଷ)", "Dvandva (ଦ୍ୱନ୍ଦ୍ୱ)", "Bahubrihi (ବହୁବ୍ରୀହି)", "Avyayibhava (ଅବ୍ୟୟୀଭାବ)"],
+      "correct_index": 3,
+      "explanation": "ଯଥାଶକ୍ତି means ଶକ୍ତି ଅନୁସାରେ. The first part is the indeclinable ଯଥା and the whole word works like an adverb, so it is Avyayibhava samasa."
+    },
+    {
+      "text": "Which word is NOT a synonym of ଜଳ?",
+      "options": ["ନୀର", "ବାରି", "ଅନଳ", "ସଲିଳ"],
+      "correct_index": 2,
+      "explanation": "ନୀର, ବାରି and ସଲିଳ all mean water. ଅନଳ means fire.",
+      "difficulty": "easy"
+    },
+    {
+      "text": "Choose the one-word substitute in Odia for 'one who does not believe in God'.",
+      "options": ["ଆସ୍ତିକ", "ନାସ୍ତିକ", "ନିରୀହ", "ଅଜ୍ଞ"],
+      "correct_index": 1,
+      "explanation": "ନାସ୍ତିକ is a person who does not believe in God. ଆସ୍ତିକ is its opposite.",
+      "difficulty": "easy"
+    },
+    {
+      "text": "Choose the one-word substitute in Odia for 'one whose enemy has not been born'.",
+      "options": ["ଅଜାତଶତ୍ରୁ", "ଶତ୍ରୁଘ୍ନ", "ଅରିନ୍ଦମ", "ନିର୍ଭୟ"],
+      "correct_index": 0,
+      "explanation": "ଅଜାତ means 'not born', so ଅଜାତଶତ୍ରୁ is one whose enemy has not been born. ଅରିନ୍ଦମ and ଶତ୍ରୁଘ୍ନ mean a destroyer of enemies."
+    },
+    {
+      "text": "In the sentence 'ଗଛରୁ ପତ୍ର ଝଡ଼େ', the word ଗଛରୁ is in which karaka?",
+      "options": ["Karana (କରଣ)", "Adhikarana (ଅଧିକରଣ)", "Sampradana (ସମ୍ପ୍ରଦାନ)", "Apadana (ଅପାଦାନ)"],
+      "correct_index": 3,
+      "explanation": "The leaf separates from the tree. The source of separation is Apadana karaka, shown here by ରୁ (Panchami vibhakti)."
+    },
+    {
+      "text": "Which pair of a tatsama word and its tadbhava form is correctly matched?",
+      "options": ["ହସ୍ତ – ହସ", "କର୍ଣ୍ଣ – କାନ୍ଧ", "ଅଗ୍ନି – ଆଗି", "ଦୁଗ୍ଧ – ଦହି"],
+      "correct_index": 2,
+      "explanation": "ଅଗ୍ନି becomes ଆଗି in everyday Odia. The correct tadbhava forms for the others are ହସ୍ତ – ହାତ, କର୍ଣ୍ଣ – କାନ and ଦୁଗ୍ଧ – ଦୁଧ.",
+      "difficulty": "hard"
+    }
+  ]
+}

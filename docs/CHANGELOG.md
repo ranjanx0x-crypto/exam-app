@@ -3,6 +3,7 @@
 ## 0.7.1 — 2026-12-15 — Notes complete for target exams
 - Notes (EN+OR): Police SI criminal law (BNS/BNSS/BSA), human rights, Odia grammar; BSE writing skills, Odia grammar, Odia literature; CBSE real numbers, polynomials, linear equations, AP (some reused from other exams).
 - Sets (105 questions, difficulty-tagged): OSSC seating/puzzles (EN), Odia syllogism, blood relations, number/letter series; OSSSC Odia grammar, coding-decoding, series/analogy (Odia).
+- Sets (135 more, difficulty-tagged): OSSC Odia coding-decoding and seating/puzzles; OSSSC Odia MS Office/internet, English grammar, vocabulary, blood relations/directions, Odia literature, English reading comprehension; OCS CSAT comprehension.
 
 ## 0.7.0 — 2026-12-15 — Exam guide, prep path, mock tests
 - Core: `guide.dart` (ExamGuide, MockBlueprint), `mock.dart` (bank, blueprint assembly preferring unseen questions, session, negative-marking grading), `Difficulty` on questions/sets. Core tests 31.

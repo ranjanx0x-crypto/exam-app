@@ -1,0 +1,183 @@
+{
+  "kind": "set",
+  "examId": "odisha-civil-services-examination-ocs",
+  "subjectId": "csat-aptitude",
+  "topicId": "comprehension",
+  "language": "en",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "text": "Read the passage and answer.\n\nCities are often several degrees warmer than the surrounding countryside, a phenomenon known as the urban heat island effect. Concrete and asphalt absorb sunlight during the day and release it slowly at night, while the scarcity of trees reduces cooling through evaporation. Planting trees, using reflective roofing and protecting water bodies can lower city temperatures. Yet such measures are often neglected because their benefits are spread across the whole city, while their costs fall on particular owners or departments.\n\nAccording to the passage, why do cities stay warm at night?",
+      "options": [
+        "Factories work through the night",
+        "Concrete and asphalt release the heat they absorbed during the day slowly",
+        "Water bodies trap heat",
+        "Reflective roofs keep heat inside"
+      ],
+      "correct_index": 1,
+      "explanation": "The passage says concrete and asphalt absorb sunlight by day and release it slowly at night.",
+      "difficulty": "easy"
+    },
+    {
+      "text": "Read the passage and answer.\n\nCities are often several degrees warmer than the surrounding countryside, a phenomenon known as the urban heat island effect. Concrete and asphalt absorb sunlight during the day and release it slowly at night, while the scarcity of trees reduces cooling through evaporation. Planting trees, using reflective roofing and protecting water bodies can lower city temperatures. Yet such measures are often neglected because their benefits are spread across the whole city, while their costs fall on particular owners or departments.\n\nWhy are cooling measures often neglected?",
+      "options": [
+        "They do not work",
+        "Their benefits are spread across the city while their costs fall on particular owners or departments",
+        "They are illegal",
+        "Citizens prefer warm cities"
+      ],
+      "correct_index": 1,
+      "explanation": "The last sentence gives this reason: diffuse benefits, concentrated costs."
+    },
+    {
+      "text": "Read the passage and answer.\n\nCities are often several degrees warmer than the surrounding countryside, a phenomenon known as the urban heat island effect. Concrete and asphalt absorb sunlight during the day and release it slowly at night, while the scarcity of trees reduces cooling through evaporation. Planting trees, using reflective roofing and protecting water bodies can lower city temperatures. Yet such measures are often neglected because their benefits are spread across the whole city, while their costs fall on particular owners or departments.\n\nWhich policy would best address the problem described in the last sentence?",
+      "options": [
+        "Banning the use of concrete",
+        "A city-wide fund that pays owners who install reflective roofs",
+        "Asking citizens to stay indoors at night",
+        "Moving people to the countryside"
+      ],
+      "correct_index": 1,
+      "explanation": "The problem is that costs fall on a few while all benefit. A shared fund spreads the cost across those who benefit. A is impractical; C and D do not touch the incentive problem.",
+      "difficulty": "hard"
+    },
+    {
+      "text": "Read the passage and answer.\n\nA survey found that students who ate breakfast regularly scored higher in examinations than those who did not. A newspaper concluded that eating breakfast improves exam performance. However, students who eat breakfast regularly may also sleep on time and receive more support at home, and these factors could explain the difference.\n\nThe passage mainly points out a weakness in which kind of reasoning?",
+      "options": [
+        "Assuming that because two things occur together, one causes the other",
+        "Using too small a sample",
+        "Relying on expert opinion",
+        "Generalising from one school to a whole country"
+      ],
+      "correct_index": 0,
+      "explanation": "Breakfast and higher scores occur together, but other factors (sleep, home support) may cause both. This is the correlation-versus-causation error.",
+      "difficulty": "hard"
+    },
+    {
+      "text": "Read the passage and answer.\n\nA survey found that students who ate breakfast regularly scored higher in examinations than those who did not. A newspaper concluded that eating breakfast improves exam performance. However, students who eat breakfast regularly may also sleep on time and receive more support at home, and these factors could explain the difference.\n\nWhich finding would most strengthen the newspaper's conclusion?",
+      "options": [
+        "Students who eat breakfast also own more books",
+        "Most toppers say they skip lunch",
+        "In a trial, randomly chosen students given breakfast improved more than a similar group who were not",
+        "Breakfast foods have become more expensive"
+      ],
+      "correct_index": 2,
+      "explanation": "A randomised comparison removes the influence of sleep and home support, so an improvement would point to breakfast itself. A actually adds another confounding factor.",
+      "difficulty": "hard"
+    },
+    {
+      "text": "Read the passage and answer.\n\nA survey found that students who ate breakfast regularly scored higher in examinations than those who did not. A newspaper concluded that eating breakfast improves exam performance. However, students who eat breakfast regularly may also sleep on time and receive more support at home, and these factors could explain the difference.\n\nWhich alternative explanations does the passage offer?",
+      "options": [
+        "Better teachers and smaller classes",
+        "Sleeping on time and support at home",
+        "Private tuition and coaching",
+        "Easier exam papers"
+      ],
+      "correct_index": 1,
+      "explanation": "The passage names sleeping on time and receiving more support at home.",
+      "difficulty": "easy"
+    },
+    {
+      "text": "Read the passage and answer.\n\nSelf-help groups in Odisha, most of them run by women, have moved beyond small savings to running enterprises such as food processing and tailoring school uniforms. Access to bank credit has helped, but members say that training in marketing and accounts has mattered even more. Where groups received only loans without such training, many enterprises closed within two years.\n\nAccording to members, what has mattered more than bank credit?",
+      "options": [
+        "Government subsidies",
+        "Training in marketing and accounts",
+        "Larger group size",
+        "Free raw materials"
+      ],
+      "correct_index": 1,
+      "explanation": "Members say training in marketing and accounts mattered even more than credit."
+    },
+    {
+      "text": "Read the passage and answer.\n\nSelf-help groups in Odisha, most of them run by women, have moved beyond small savings to running enterprises such as food processing and tailoring school uniforms. Access to bank credit has helped, but members say that training in marketing and accounts has mattered even more. Where groups received only loans without such training, many enterprises closed within two years.\n\nWhat can be inferred about groups that received only loans?",
+      "options": [
+        "They all succeeded",
+        "Their enterprises were more likely to close",
+        "They did not need training",
+        "They repaid loans faster"
+      ],
+      "correct_index": 1,
+      "explanation": "Many of them closed within two years, so they were more likely to fail than trained groups."
+    },
+    {
+      "text": "Read the passage and answer.\n\nSelf-help groups in Odisha, most of them run by women, have moved beyond small savings to running enterprises such as food processing and tailoring school uniforms. Access to bank credit has helped, but members say that training in marketing and accounts has mattered even more. Where groups received only loans without such training, many enterprises closed within two years.\n\nWhich finding, if true, would most weaken the claim that training matters more than credit?",
+      "options": [
+        "Trained groups earned higher profits",
+        "Most self-help group members are women",
+        "Groups that got training but no credit failed as often as groups that got neither",
+        "Banks reduced interest rates last year"
+      ],
+      "correct_index": 2,
+      "explanation": "If training without credit gives no benefit, training alone does not explain success, which undercuts the claim. A supports the claim; B and D are irrelevant.",
+      "difficulty": "hard"
+    },
+    {
+      "text": "Read the passage and answer.\n\nNearly half of India's farmland depends on rain. When the monsoon arrives late or ends early, sowing is delayed and yields fall. Drip irrigation and drought-tolerant seed varieties reduce this risk, but small farmers often cannot afford the initial cost. Crop insurance can protect incomes, though delays in settling claims have reduced trust in such schemes.\n\nWhat share of India's farmland depends on rain, according to the passage?",
+      "options": [
+        "About a quarter",
+        "Nearly half",
+        "Almost all",
+        "Very little"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Nearly half of India's farmland depends on rain.\"",
+      "difficulty": "easy"
+    },
+    {
+      "text": "Read the passage and answer.\n\nNearly half of India's farmland depends on rain. When the monsoon arrives late or ends early, sowing is delayed and yields fall. Drip irrigation and drought-tolerant seed varieties reduce this risk, but small farmers often cannot afford the initial cost. Crop insurance can protect incomes, though delays in settling claims have reduced trust in such schemes.\n\nWhy do many small farmers not adopt drip irrigation?",
+      "options": [
+        "They distrust technology",
+        "The initial cost is too high for them",
+        "It does not suit Indian soil",
+        "It increases water use"
+      ],
+      "correct_index": 1,
+      "explanation": "The passage says small farmers often cannot afford the initial cost."
+    },
+    {
+      "text": "Read the passage and answer.\n\nNearly half of India's farmland depends on rain. When the monsoon arrives late or ends early, sowing is delayed and yields fall. Drip irrigation and drought-tolerant seed varieties reduce this risk, but small farmers often cannot afford the initial cost. Crop insurance can protect incomes, though delays in settling claims have reduced trust in such schemes.\n\nWhich problem with crop insurance does the passage mention?",
+      "options": [
+        "High premiums",
+        "Delays in settling claims",
+        "Lack of insurance companies",
+        "Coverage only for large farms"
+      ],
+      "correct_index": 1,
+      "explanation": "Delays in settling claims have reduced trust in such schemes."
+    },
+    {
+      "text": "Read the passage and answer.\n\nSome argue that because technology changes so fast, schools should stop teaching specific software and focus on general skills such as reasoning, reading and communication. Others reply that students also need practical familiarity with the tools used at work. The two views are not entirely opposed: general skills make it easier to learn new tools, and working with real tools gives those skills a context.\n\nWhat is the author's own position?",
+      "options": [
+        "Schools should teach only software",
+        "Schools should teach only general skills",
+        "General skills and practical tools complement each other",
+        "Technology should be kept out of schools"
+      ],
+      "correct_index": 2,
+      "explanation": "The final sentence says the views are not entirely opposed and each supports the other.",
+      "difficulty": "hard"
+    },
+    {
+      "text": "Read the passage and answer.\n\nSome argue that because technology changes so fast, schools should stop teaching specific software and focus on general skills such as reasoning, reading and communication. Others reply that students also need practical familiarity with the tools used at work. The two views are not entirely opposed: general skills make it easier to learn new tools, and working with real tools gives those skills a context.\n\nWhy does the first view say schools should stop teaching specific software?",
+      "options": [
+        "Software is too expensive",
+        "Technology changes very fast",
+        "Teachers lack training",
+        "Students already know it"
+      ],
+      "correct_index": 1,
+      "explanation": "\"because technology changes so fast\"."
+    },
+    {
+      "text": "Read the passage and answer.\n\nSome argue that because technology changes so fast, schools should stop teaching specific software and focus on general skills such as reasoning, reading and communication. Others reply that students also need practical familiarity with the tools used at work. The two views are not entirely opposed: general skills make it easier to learn new tools, and working with real tools gives those skills a context.\n\nWhich best describes how the passage is organised?",
+      "options": [
+        "It states a problem and proposes a law",
+        "It presents two opposing views and then reconciles them",
+        "It narrates a personal experience",
+        "It lists statistics and draws no conclusion"
+      ],
+      "correct_index": 1,
+      "explanation": "Two views are presented, then the author shows how they fit together."
+    }
+  ]
+}

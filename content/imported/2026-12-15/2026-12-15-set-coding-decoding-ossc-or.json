@@ -1,0 +1,109 @@
+{
+  "kind": "set",
+  "examId": "ossc-combined-graduate-level-cgl-examination",
+  "subjectId": "reasoning",
+  "topicId": "coding-decoding",
+  "language": "or",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "text": "ଏକ ସଙ୍କେତ ଭାଷାରେ CAT କୁ DBU ଲେଖାଯାଏ। ସେହି ଭାଷାରେ DOG କୁ କିପରି ଲେଖାଯିବ?",
+      "options": ["EPH", "FQI", "CNF", "EOH"],
+      "correct_index": 0,
+      "explanation": "ପ୍ରତ୍ୟେକ ଅକ୍ଷରକୁ ବର୍ଣ୍ଣମାଳାରେ ଗୋଟିଏ ଆଗକୁ ନିଆଯାଇଛି (+1)। D→E, O→P, G→H, ତେଣୁ EPH।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "ଯଦି A=1, B=2, C=3 … Z=26 ହୁଏ, ତେବେ BAD ଶବ୍ଦର ଅକ୍ଷର ମୂଲ୍ୟର ଯୋଗଫଳ କେତେ?",
+      "options": ["6", "8", "7", "9"],
+      "correct_index": 2,
+      "explanation": "B=2, A=1, D=4; ଯୋଗଫଳ 2+1+4 = 7।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "ଏକ ସଙ୍କେତରେ LAMP କୁ PMAL ଲେଖାଯାଏ। ସେହି ସଙ୍କେତରେ TIGER କୁ କିପରି ଲେଖାଯିବ?",
+      "options": ["RGEIT", "REGIT", "TIGRE", "ERGIT"],
+      "correct_index": 1,
+      "explanation": "ଶବ୍ଦଟିକୁ ଓଲଟା କରି ଲେଖାଯାଇଛି: LAMP → PMAL। ସେହିପରି TIGER → REGIT।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "ଏକ ସଙ୍କେତରେ MANGO କୁ 13-1-14-7-15 ଲେଖାଯାଏ। ସେହି ସଙ୍କେତରେ GRAPE କୁ କିପରି ଲେଖାଯିବ?",
+      "options": ["7-18-1-15-5", "7-17-1-16-5", "8-18-1-16-5", "7-18-1-16-5"],
+      "correct_index": 3,
+      "explanation": "ପ୍ରତ୍ୟେକ ଅକ୍ଷରକୁ ତାର ବର୍ଣ୍ଣମାଳା କ୍ରମ ସଂଖ୍ୟାରେ ଲେଖାଯାଇଛି। G=7, R=18, A=1, P=16, E=5।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "ଏକ ସଙ୍କେତରେ PENCIL କୁ QDOBJK ଲେଖାଯାଏ। ସେହି ସଙ୍କେତରେ BRANCH କୁ କିପରି ଲେଖାଯିବ?",
+      "options": ["CQBODG", "CQBMDG", "DQBMDG", "CSBMDG"],
+      "correct_index": 1,
+      "explanation": "ଅକ୍ଷରଗୁଡ଼ିକରେ ପାଳିକ୍ରମେ +1 ଓ −1 କରାଯାଇଛି (P→Q, E→D, N→O, C→B…)। B→C, R→Q, A→B, N→M, C→D, H→G, ତେଣୁ CQBMDG।"
+    },
+    {
+      "text": "ଏକ ସଙ୍କେତରେ FRIEND କୁ HUMJTK ଲେଖାଯାଏ। ସେହି ସଙ୍କେତରେ CANDLE କୁ କିପରି ଲେଖାଯିବ?",
+      "options": ["EDRJRL", "ECRIRL", "EDRIRL", "EDQIRL"],
+      "correct_index": 2,
+      "explanation": "ଅକ୍ଷରଗୁଡ଼ିକୁ କ୍ରମଶଃ +2, +3, +4, +5, +6, +7 ଆଗକୁ ନିଆଯାଇଛି। C+2=E, A+3=D, N+4=R, D+5=I, L+6=R, E+7=L → EDRIRL।"
+    },
+    {
+      "text": "ଏକ ସଙ୍କେତରେ ପ୍ରତ୍ୟେକ ଅକ୍ଷରକୁ ବର୍ଣ୍ଣମାଳାର ବିପରୀତ ଅକ୍ଷର (A↔Z, B↔Y …) ଦ୍ୱାରା ଲେଖାଯାଏ। GOLD କୁ କିପରି ଲେଖାଯିବ?",
+      "options": ["TLPW", "SLOW", "TMOW", "TLOW"],
+      "correct_index": 3,
+      "explanation": "ବିପରୀତ ଅକ୍ଷରର କ୍ରମ = 27 − ମୂଳ କ୍ରମ। G(7)→T(20), O(15)→L(12), L(12)→O(15), D(4)→W(23) → TLOW।"
+    },
+    {
+      "text": "ଯଦି CAT = 24 ଓ BAT = 23 ହୁଏ, ତେବେ DOG = କେତେ?",
+      "options": ["24", "25", "26", "27"],
+      "correct_index": 2,
+      "explanation": "ଅକ୍ଷର କ୍ରମ ସଂଖ୍ୟାର ଯୋଗଫଳ: CAT = 3+1+20 = 24, BAT = 2+1+20 = 23। DOG = 4+15+7 = 26।"
+    },
+    {
+      "text": "ଯଦି CAT = 48 ହୁଏ, ତେବେ RAT = କେତେ?",
+      "options": ["76", "78", "80", "74"],
+      "correct_index": 1,
+      "explanation": "CAT ର ଅକ୍ଷର ଯୋଗଫଳ 3+1+20 = 24, ତାର ଦୁଇଗୁଣ 48। RAT = (18+1+20)×2 = 39×2 = 78।"
+    },
+    {
+      "text": "ଏକ ସଙ୍କେତ ଭାଷାରେ 'sky is blue' କୁ 'ta na pa', 'sea is blue' କୁ 'pa ka na' ଏବଂ 'sea is deep' କୁ 'ri ka na' ଲେଖାଯାଏ। 'deep' ର ସଙ୍କେତ କ'ଣ?",
+      "options": ["ka", "na", "ri", "pa"],
+      "correct_index": 2,
+      "explanation": "ତିନୋଟିରେ ସାଧାରଣ 'is' = na। ଦ୍ୱିତୀୟ ଓ ତୃତୀୟରେ ସାଧାରଣ 'sea' = ka। ତେଣୁ ତୃତୀୟ ବାକ୍ୟରେ ବାକି 'deep' = ri।"
+    },
+    {
+      "text": "ଏକ ସଙ୍କେତରେ ROSE କୁ 6821, CHAIR କୁ 73456 ଏବଂ PREACH କୁ 961473 ଲେଖାଯାଏ। SEARCH କୁ କିପରି ଲେଖାଯିବ?",
+      "options": ["214763", "241673", "214673", "214637"],
+      "correct_index": 2,
+      "explanation": "ROSE ରୁ R=6, O=8, S=2, E=1; CHAIR ରୁ C=7, H=3, A=4, I=5; PREACH ରୁ P=9। SEARCH = S2 E1 A4 R6 C7 H3 = 214673।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଏକ ସଙ୍କେତରେ CODE କୁ DQGI ଲେଖାଯାଏ। ସେହି ସଙ୍କେତରେ WORD କୁ କିପରି ଲେଖାଯିବ?",
+      "options": ["XQVH", "XQUH", "XPUH", "YQUH"],
+      "correct_index": 1,
+      "explanation": "ପ୍ରତ୍ୟେକ ଅକ୍ଷରକୁ ତାର ସ୍ଥାନ ସଂଖ୍ୟା ଅନୁସାରେ ଆଗକୁ ନିଆଯାଇଛି: C+1=D, O+2=Q, D+3=G, E+4=I। WORD: W+1=X, O+2=Q, R+3=U, D+4=H → XQUH।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଏକ ସଙ୍କେତରେ MONKEY କୁ ZFLOPN ଲେଖାଯାଏ। ସେହି ସଙ୍କେତରେ TIGER କୁ କିପରି ଲେଖାଯିବ?",
+      "options": ["SFHJU", "SFHIU", "UJHFS", "SFGJU"],
+      "correct_index": 0,
+      "explanation": "ପ୍ରଥମେ ଶବ୍ଦକୁ ଓଲଟା କରାଯାଇଛି (MONKEY → YEKNOM), ତାପରେ ପ୍ରତ୍ୟେକ ଅକ୍ଷର +1 (→ ZFLOPN)। TIGER → REGIT → SFHJU।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଏକ ସଙ୍କେତରେ APPLE = 55 ଓ BALL = 31 ଲେଖାଯାଏ। ସେହି ସଙ୍କେତରେ GRAPE = କେତେ?",
+      "options": ["47", "50", "52", "57"],
+      "correct_index": 2,
+      "explanation": "ଅକ୍ଷର କ୍ରମର ଯୋଗଫଳ + ଅକ୍ଷର ସଂଖ୍ୟା: APPLE = 50+5 = 55, BALL = 27+4 = 31। GRAPE = (7+18+1+16+5) + 5 = 47+5 = 52।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଏକ ସଙ୍କେତରେ BEAT କୁ GZVY ଲେଖାଯାଏ। ସେହି ସଙ୍କେତରେ SOUL କୁ କିପରି ଲେଖାଯିବ?",
+      "options": ["HLFO", "OFLI", "PFLH", "OFLH"],
+      "correct_index": 3,
+      "explanation": "ପ୍ରତ୍ୟେକ ଅକ୍ଷରକୁ ବିପରୀତ ଅକ୍ଷରରେ ବଦଳାଇ (B→Y, E→V, A→Z, T→G = YVZG) ଶବ୍ଦକୁ ଓଲଟା କରାଯାଇଛି (GZVY)। SOUL → HLFO → OFLH।",
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "kind": "set",
+  "examId": "osssc-combined-recruitment-examination-cre",
+  "subjectId": "computer-awareness",
+  "topicId": "ms-office-and-internet",
+  "language": "or",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "text": "MS Word ରେ ବଛା ଲେଖାକୁ ମୋଟା (Bold) କରିବା ପାଇଁ କେଉଁ shortcut ବ୍ୟବହୃତ ହୁଏ?",
+      "options": ["Ctrl+I", "Ctrl+B", "Ctrl+U", "Ctrl+D"],
+      "correct_index": 1,
+      "explanation": "Ctrl+B = Bold, Ctrl+I = Italic, Ctrl+U = Underline, Ctrl+D = Font dialog।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "MS Excel ରେ ଧାଡ଼ି (row) ଓ ସ୍ତମ୍ଭ (column) ର ମିଳନ ସ୍ଥାନକୁ କ'ଣ କୁହାଯାଏ?",
+      "options": ["Cell", "Range", "Sheet", "Workbook"],
+      "correct_index": 0,
+      "explanation": "ଧାଡ଼ି ଓ ସ୍ତମ୍ଭ ଯେଉଁଠି ମିଳନ୍ତି ତାକୁ Cell କୁହାଯାଏ, ଯେପରି B3।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "MS PowerPoint ଉପସ୍ଥାପନାର ପ୍ରତ୍ୟେକ ପୃଷ୍ଠାକୁ କ'ଣ କୁହାଯାଏ?",
+      "options": ["Page", "Sheet", "Slide", "Frame"],
+      "correct_index": 2,
+      "explanation": "PowerPoint ର ପ୍ରତ୍ୟେକ ପୃଷ୍ଠାକୁ Slide କୁହାଯାଏ।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "URL ର ପୂର୍ଣ୍ଣ ରୂପ କ'ଣ?",
+      "options": ["Universal Resource Link", "Uniform Retrieval Locator", "Unique Resource Language", "Uniform Resource Locator"],
+      "correct_index": 3,
+      "explanation": "URL = Uniform Resource Locator, ଯାହା ଇଣ୍ଟରନେଟରେ ଏକ ୱେବ୍ ପୃଷ୍ଠାର ଠିକଣା।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "Excel ରେ A1 ରୁ A4 ରେ ଯଥାକ୍ରମେ 2, 4, 6, 8 ଅଛି। =SUM(A1:A4) ର ଫଳ କେତେ?",
+      "options": ["18", "20", "4", "8"],
+      "correct_index": 1,
+      "explanation": "SUM ସମସ୍ତ ମୂଲ୍ୟ ଯୋଗ କରେ: 2+4+6+8 = 20।"
+    },
+    {
+      "text": "ଶେଷ କରାଯାଇଥିବା କାମକୁ ପୂର୍ବାବସ୍ଥାକୁ ଫେରାଇବା (Undo) ପାଇଁ କେଉଁ shortcut?",
+      "options": ["Ctrl+Y", "Ctrl+X", "Ctrl+Z", "Ctrl+V"],
+      "correct_index": 2,
+      "explanation": "Ctrl+Z = Undo, Ctrl+Y = Redo, Ctrl+X = Cut, Ctrl+V = Paste।"
+    },
+    {
+      "text": "Email ରେ BCC ର ପୂର୍ଣ୍ଣ ରୂପ କ'ଣ?",
+      "options": ["Blind Carbon Copy", "Basic Carbon Copy", "Blind Common Copy", "Backup Carbon Copy"],
+      "correct_index": 0,
+      "explanation": "BCC = Blind Carbon Copy; BCC ରେ ଥିବା ପ୍ରାପକଙ୍କ ଠିକଣା ଅନ୍ୟ ପ୍ରାପକମାନେ ଦେଖିପାରନ୍ତି ନାହିଁ।"
+    },
+    {
+      "text": "Excel ରେ ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି ସମ୍ପୂର୍ଣ୍ଣ absolute cell reference?",
+      "options": ["A1", "A$1", "$A$1", "$A1"],
+      "correct_index": 2,
+      "explanation": "$A$1 ରେ ସ୍ତମ୍ଭ ଓ ଧାଡ଼ି ଦୁଇଟି ସ୍ଥିର। A$1 ଓ $A1 mixed reference, A1 relative।"
+    },
+    {
+      "text": "MS Word ରେ Find and Replace ବାକ୍ସ ଖୋଲିବା ପାଇଁ କେଉଁ shortcut?",
+      "options": ["Ctrl+F", "Ctrl+R", "Ctrl+H", "Ctrl+G"],
+      "correct_index": 2,
+      "explanation": "Ctrl+H = Replace। Ctrl+F = Find, Ctrl+R = ଡାହାଣ ସଂରେଖଣ, Ctrl+G = Go To।"
+    },
+    {
+      "text": "HTTPS ରେ 'S' ଅକ୍ଷରର ଅର୍ଥ କ'ଣ?",
+      "options": ["Server", "System", "Standard", "Secure"],
+      "correct_index": 3,
+      "explanation": "HTTPS = HyperText Transfer Protocol Secure; ତଥ୍ୟ ଏନକ୍ରିପ୍ଟ ହୋଇ ପଠାଯାଏ।"
+    },
+    {
+      "text": "PowerPoint ରେ ପ୍ରଥମ slide ରୁ slide show ଆରମ୍ଭ କରିବା ପାଇଁ କେଉଁ key ଦବାଯାଏ?",
+      "options": ["F1", "F5", "F7", "F12"],
+      "correct_index": 1,
+      "explanation": "F5 ପ୍ରଥମ slide ରୁ slide show ଆରମ୍ଭ କରେ (Shift+F5 ବର୍ତ୍ତମାନ slide ରୁ)। F7 = Spelling, F12 = Save As।"
+    },
+    {
+      "text": "Excel ରେ A1 = 50। =IF(A1>50,\"Pass\",\"Fail\") ର ଫଳ କ'ଣ?",
+      "options": ["Fail", "Pass", "50", "#VALUE!"],
+      "correct_index": 0,
+      "explanation": "50 > 50 ମିଥ୍ୟା (ସମାନ, ବଡ଼ ନୁହେଁ), ତେଣୁ IF ତୃତୀୟ ମୂଲ୍ୟ \"Fail\" ଦିଏ।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "Excel ର C1 cell ରେ =A1*$B$1 ସୂତ୍ର ଅଛି। ଏହାକୁ C2 କୁ copy କଲେ C2 ରେ କେଉଁ ସୂତ୍ର ଆସିବ?",
+      "options": ["=A2*$B$2", "=A1*$B$1", "=A2*$B$1", "=B2*$C$1"],
+      "correct_index": 2,
+      "explanation": "Relative reference A1 ଗୋଟିଏ ଧାଡ଼ି ତଳକୁ ଯାଇ A2 ହୁଏ; absolute $B$1 ବଦଳେ ନାହିଁ।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "Excel ରେ A1:A5 ରେ 5, 12, 10, 15, 20 ଅଛି। =COUNTIF(A1:A5,\">10\") ର ଫଳ କେତେ?",
+      "options": ["4", "2", "3", "5"],
+      "correct_index": 2,
+      "explanation": "10 ରୁ ବଡ଼ ମୂଲ୍ୟ: 12, 15, 20 = 3 ଟି। 10 ନିଜେ >10 ନୁହେଁ।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଏକାଧିକ ଡିଭାଇସରେ email server ରେ ରଖି sync କରି ପଢ଼ିବା ପାଇଁ କେଉଁ protocol ବ୍ୟବହୃତ ହୁଏ?",
+      "options": ["SMTP", "POP3", "FTP", "IMAP"],
+      "correct_index": 3,
+      "explanation": "IMAP ମେଲ୍ server ରେ ରଖି ସବୁ ଡିଭାଇସରେ sync କରେ। POP3 ସାଧାରଣତଃ ଡାଉନଲୋଡ୍ କରି ନିଏ; SMTP ମେଲ୍ ପଠାଇବା ପାଇଁ।",
+      "difficulty": "hard"
+    }
+  ]
+}

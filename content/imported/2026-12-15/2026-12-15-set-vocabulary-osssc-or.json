@@ -1,0 +1,109 @@
+{
+  "kind": "set",
+  "examId": "osssc-combined-recruitment-examination-cre",
+  "subjectId": "general-english",
+  "topicId": "vocabulary",
+  "language": "or",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "text": "'Big' ର ସମାର୍ଥକ ଶବ୍ଦ (Synonym) ବାଛ।",
+      "options": ["Small", "Large", "Thin", "Weak"],
+      "correct_index": 1,
+      "explanation": "Big = ବଡ଼; Large ମଧ୍ୟ ବଡ଼।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "'Ancient' ର ବିପରୀତ ଶବ୍ଦ (Antonym) ବାଛ।",
+      "options": ["Old", "Antique", "Modern", "Historic"],
+      "correct_index": 2,
+      "explanation": "Ancient = ପ୍ରାଚୀନ; ବିପରୀତ Modern = ଆଧୁନିକ।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "'Happy' ର ସମାର୍ଥକ ଶବ୍ଦ ବାଛ।",
+      "options": ["Glad", "Sad", "Angry", "Tired"],
+      "correct_index": 0,
+      "explanation": "Happy ଓ Glad ଦୁଇଟିର ଅର୍ଥ ଖୁସି।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "'Generous' ର ବିପରୀତ ଶବ୍ଦ ବାଛ।",
+      "options": ["Kind", "Liberal", "Noble", "Miserly"],
+      "correct_index": 3,
+      "explanation": "Generous = ଉଦାର; ବିପରୀତ Miserly = କୃପଣ।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "'Abundant' ର ସମାର୍ଥକ ଶବ୍ଦ ବାଛ।",
+      "options": ["Scarce", "Plentiful", "Rare", "Empty"],
+      "correct_index": 1,
+      "explanation": "Abundant = ପ୍ରଚୁର; Plentiful ସମାନ ଅର୍ଥ। Scarce ଓ Rare ବିପରୀତ।"
+    },
+    {
+      "text": "'Transparent' ର ବିପରୀତ ଶବ୍ଦ ବାଛ।",
+      "options": ["Opaque", "Clear", "Visible", "Bright"],
+      "correct_index": 0,
+      "explanation": "Transparent = ସ୍ୱଚ୍ଛ; Opaque = ଅସ୍ୱଚ୍ଛ (ଯାହା ଦେଇ ଆଲୋକ ଯାଏ ନାହିଁ)।"
+    },
+    {
+      "text": "ଏକ ଶବ୍ଦରେ ପ୍ରକାଶ କର: One who cannot read or write.",
+      "options": ["Ignorant", "Innocent", "Illiterate", "Illegal"],
+      "correct_index": 2,
+      "explanation": "ଯିଏ ପଢ଼ି ବା ଲେଖି ପାରେ ନାହିଁ = Illiterate (ନିରକ୍ଷର)।"
+    },
+    {
+      "text": "Idiom 'A piece of cake' ର ଅର୍ଥ କ'ଣ?",
+      "options": ["A sweet dish", "Something very easy", "A small share", "A costly gift"],
+      "correct_index": 1,
+      "explanation": "'A piece of cake' = ଅତି ସହଜ କାମ।"
+    },
+    {
+      "text": "ଠିକ୍ ବନାନ (spelling) ଥିବା ଶବ୍ଦ ବାଛ।",
+      "options": ["Acommodate", "Accomodate", "Acomodate", "Accommodate"],
+      "correct_index": 3,
+      "explanation": "ଠିକ୍ ବନାନ Accommodate (ଦୁଇଟି c ଓ ଦୁଇଟି m)।"
+    },
+    {
+      "text": "'Diligent' ର ସମାର୍ଥକ ଶବ୍ଦ ବାଛ।",
+      "options": ["Hardworking", "Lazy", "Careless", "Clever"],
+      "correct_index": 0,
+      "explanation": "Diligent = ପରିଶ୍ରମୀ, ଯତ୍ନଶୀଳ = Hardworking।"
+    },
+    {
+      "text": "'Ephemeral' ର ସମାର୍ଥକ ଶବ୍ଦ ବାଛ।",
+      "options": ["Eternal", "Enormous", "Short-lived", "Essential"],
+      "correct_index": 2,
+      "explanation": "Ephemeral = କ୍ଷଣସ୍ଥାୟୀ = Short-lived। Eternal ଏହାର ବିପରୀତ।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "'Obstinate' ର ବିପରୀତ ଶବ୍ଦ ବାଛ।",
+      "options": ["Stubborn", "Flexible", "Rigid", "Adamant"],
+      "correct_index": 1,
+      "explanation": "Obstinate = ଜିଦ୍‌ଖୋର; Stubborn, Rigid, Adamant ସମାର୍ଥକ। ବିପରୀତ Flexible।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଏକ ଶବ୍ଦରେ ପ୍ରକାଶ କର: Government by a small group of powerful people.",
+      "options": ["Monarchy", "Democracy", "Anarchy", "Oligarchy"],
+      "correct_index": 3,
+      "explanation": "କିଛି ଲୋକଙ୍କ ଶାସନ = Oligarchy। Monarchy = ରାଜତନ୍ତ୍ର, Anarchy = ଅରାଜକତା।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "Idiom 'To burn the midnight oil' ର ଅର୍ଥ କ'ଣ?",
+      "options": ["To work or study late into the night", "To waste money", "To start a quarrel", "To light a lamp for prayer"],
+      "correct_index": 0,
+      "explanation": "'Burn the midnight oil' = ରାତି ଅଧିଆ ପର୍ଯ୍ୟନ୍ତ ପଢ଼ିବା ବା କାମ କରିବା।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "'Ubiquitous' ର ସମାର୍ଥକ ଶବ୍ଦ ବାଛ।",
+      "options": ["Unique", "Omnipresent", "Uncommon", "Ambiguous"],
+      "correct_index": 1,
+      "explanation": "Ubiquitous = ସର୍ବତ୍ର ଦେଖାଯାଉଥିବା = Omnipresent।",
+      "difficulty": "hard"
+    }
+  ]
+}

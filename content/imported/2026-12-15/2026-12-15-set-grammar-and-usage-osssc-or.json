@@ -1,0 +1,109 @@
+{
+  "kind": "set",
+  "examId": "osssc-combined-recruitment-examination-cre",
+  "subjectId": "general-english",
+  "topicId": "grammar-and-usage",
+  "language": "or",
+  "difficulty": "medium",
+  "questions": [
+    {
+      "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: She ___ to school every day.",
+      "options": ["go", "goes", "going", "gone"],
+      "correct_index": 1,
+      "explanation": "ଅଭ୍ୟାସଗତ କାମ ପାଇଁ Simple Present; ତୃତୀୟ ପୁରୁଷ ଏକବଚନ (She) ସହ goes।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "ଠିକ୍ article ବାଛ: He is ___ honest man.",
+      "options": ["a", "the", "an", "କୌଣସି article ନାହିଁ"],
+      "correct_index": 2,
+      "explanation": "honest ର 'h' ଉଚ୍ଚାରିତ ହୁଏ ନାହିଁ; ସ୍ୱରଧ୍ୱନି (o) ରେ ଆରମ୍ଭ, ତେଣୁ an।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "'child' ର ବହୁବଚନ କ'ଣ?",
+      "options": ["children", "childs", "childes", "childrens"],
+      "correct_index": 0,
+      "explanation": "child ର ଅନିୟମିତ ବହୁବଚନ children।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "'write' କ୍ରିୟାର Past Tense ରୂପ କ'ଣ?",
+      "options": ["writed", "written", "writing", "wrote"],
+      "correct_index": 3,
+      "explanation": "write – wrote – written। Past Tense = wrote; written ହେଉଛି Past Participle।",
+      "difficulty": "easy"
+    },
+    {
+      "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: Neither the teacher nor the students ___ present.",
+      "options": ["was", "were", "is", "has"],
+      "correct_index": 1,
+      "explanation": "neither…nor ରେ କ୍ରିୟା ନିକଟତମ କର୍ତ୍ତା (students, ବହୁବଚନ) ଅନୁସାରେ ହୁଏ: were।"
+    },
+    {
+      "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: He has been living here ___ 2015.",
+      "options": ["for", "from", "since", "by"],
+      "correct_index": 2,
+      "explanation": "ନିର୍ଦ୍ଦିଷ୍ଟ ସମୟ ବିନ୍ଦୁ (2015) ସହ Perfect Continuous ରେ since; ସମୟ ଅବଧି ସହ for।"
+    },
+    {
+      "text": "ତ୍ରୁଟିଥିବା ଅଂଶ ଚିହ୍ନଟ କର: One of my friend / is a doctor / in Cuttack. / No error",
+      "options": ["One of my friend", "is a doctor", "in Cuttack", "No error"],
+      "correct_index": 0,
+      "explanation": "'One of' ପରେ ବହୁବଚନ ବିଶେଷ୍ୟ ଆସେ: One of my friends।"
+    },
+    {
+      "text": "Passive Voice ରେ ବଦଳାଅ: They are building a bridge.",
+      "options": ["A bridge is being built by them.", "A bridge is built by them.", "A bridge was being built by them.", "A bridge has been built by them."],
+      "correct_index": 0,
+      "explanation": "Present Continuous ର Passive: is/are + being + Past Participle।"
+    },
+    {
+      "text": "Indirect Speech ରେ ବଦଳାଅ: He said, \"I am tired.\"",
+      "options": ["He said that I am tired.", "He said that he is tired.", "He says that he was tired.", "He said that he was tired."],
+      "correct_index": 3,
+      "explanation": "Reporting verb Past (said) ଥିଲେ am → was ଏବଂ I → he ହୁଏ।"
+    },
+    {
+      "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: If I ___ a bird, I would fly over the hills.",
+      "options": ["was", "am", "were", "be"],
+      "correct_index": 2,
+      "explanation": "କାଳ୍ପନିକ ଅବସ୍ଥା (subjunctive) ରେ ସବୁ କର୍ତ୍ତା ସହ were ବ୍ୟବହୃତ ହୁଏ।"
+    },
+    {
+      "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: Hardly had he reached the station ___ the train left.",
+      "options": ["than", "when", "then", "while"],
+      "correct_index": 1,
+      "explanation": "'Hardly/Scarcely … when' ଏକ ନିର୍ଦ୍ଦିଷ୍ଟ ଯୋଡ଼ି; 'than' ଏଠାରେ ଭୁଲ।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: No sooner did the bell ring ___ the students rushed out.",
+      "options": ["than", "when", "then", "as"],
+      "correct_index": 0,
+      "explanation": "'No sooner … than' ନିର୍ଦ୍ଦିଷ୍ଟ ଯୋଡ଼ି।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ତ୍ରୁଟିଥିବା ଅଂଶ ଚିହ୍ନଟ କର: The committee / have submitted / its report. / No error",
+      "options": ["The committee", "have submitted", "its report", "No error"],
+      "correct_index": 1,
+      "explanation": "'its' ଦର୍ଶାଏ କମିଟି ଏକକ ଭାବେ କାମ କରୁଛି, ତେଣୁ କ୍ରିୟା ଏକବଚନ: has submitted।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: I look forward to ___ you at the meeting.",
+      "options": ["meet", "met", "meeting", "have met"],
+      "correct_index": 2,
+      "explanation": "'look forward to' ରେ 'to' preposition, ତେଣୁ ପରେ gerund (-ing): meeting।",
+      "difficulty": "hard"
+    },
+    {
+      "text": "ଠିକ୍ Question Tag ବାଛ: Let's go for a walk, ___?",
+      "options": ["won't we", "don't we", "will you", "shall we"],
+      "correct_index": 3,
+      "explanation": "'Let's' ରେ ଆରମ୍ଭ ବାକ୍ୟର question tag ସର୍ବଦା 'shall we'।",
+      "difficulty": "hard"
+    }
+  ]
+}

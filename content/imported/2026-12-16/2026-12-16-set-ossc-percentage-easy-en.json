@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "ossc-combined-graduate-level-cgl-examination", "subjectId": "arithmetic-ability", "topicId": "percentage", "language": "en", "difficulty": "easy",
+  "questions": [
+    { "text": "25% of 360 is:", "options": ["80", "90", "100", "72"], "correct_index": 1, "explanation": "360 × 1/4 = 90." },
+    { "text": "What percent of 80 is 20?", "options": ["20%", "25%", "40%", "4%"], "correct_index": 1, "explanation": "20/80 × 100 = 25%." },
+    { "text": "3/5 expressed as a percentage is:", "options": ["35%", "53%", "60%", "65%"], "correct_index": 2, "explanation": "3/5 × 100 = 60%." },
+    { "text": "If 40% of a number is 120, the number is:", "options": ["48", "300", "160", "480"], "correct_index": 1, "explanation": "Number = 120 × 100/40 = 300." },
+    { "text": "A price rises from ₹50 to ₹60. The percentage increase is:", "options": ["10%", "16.67%", "20%", "25%"], "correct_index": 2, "explanation": "Increase 10 on 50 → 10/50 × 100 = 20%." },
+    { "text": "A shirt of ₹800 is sold at 15% discount. The selling price is:", "options": ["₹680", "₹700", "₹720", "₹785"], "correct_index": 0, "explanation": "800 × 0.85 = ₹680." },
+    { "text": "12.5% as a fraction is:", "options": ["1/4", "1/6", "1/8", "1/12"], "correct_index": 2, "explanation": "12.5/100 = 1/8." },
+    { "text": "A student scores 45 out of 60. His percentage is:", "options": ["70%", "75%", "80%", "65%"], "correct_index": 1, "explanation": "45/60 × 100 = 75%." },
+    { "text": "A town's population of 20,000 increases by 5%. The new population is:", "options": ["20,500", "21,000", "25,000", "21,500"], "correct_index": 1, "explanation": "20000 × 1.05 = 21,000." },
+    { "text": "A value falls from 200 to 150. The percentage decrease is:", "options": ["25%", "33.33%", "50%", "20%"], "correct_index": 0, "explanation": "Decrease 50 on 200 → 25%." },
+    { "text": "0.45 written as a percentage is:", "options": ["4.5%", "45%", "0.45%", "450%"], "correct_index": 1, "explanation": "0.45 × 100 = 45%." },
+    { "text": "In a class of 50, 60% are girls. The number of boys is:", "options": ["30", "20", "25", "15"], "correct_index": 1, "explanation": "Boys = 40% of 50 = 20." },
+    { "text": "10% of 10% of 5000 is:", "options": ["5", "50", "500", "100"], "correct_index": 1, "explanation": "10% of 5000 = 500; 10% of 500 = 50." },
+    { "text": "A man spends 80% of his income and saves ₹4,000. His income is:", "options": ["₹16,000", "₹20,000", "₹24,000", "₹32,000"], "correct_index": 1, "explanation": "Savings = 20% = 4000 → income = 20,000." },
+    { "text": "x is 20% more than y. Then y is what percent of x (approx.)?", "options": ["80%", "83.33%", "120%", "75%"], "correct_index": 1, "explanation": "x = 1.2y → y/x = 1/1.2 = 83.33%." }
+  ] }

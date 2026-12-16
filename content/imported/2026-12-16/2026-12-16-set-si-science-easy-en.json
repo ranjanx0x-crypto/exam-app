@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "odisha-police-sub-inspector-si-examination", "subjectId": "general-awareness", "topicId": "everyday-science", "language": "en", "difficulty": "easy",
+  "questions": [
+    { "text": "Which vitamin is produced in human skin when exposed to sunlight?", "options": ["Vitamin A", "Vitamin C", "Vitamin D", "Vitamin K"], "correct_index": 2, "explanation": "Skin makes Vitamin D using ultraviolet rays from sunlight." },
+    { "text": "The chemical formula of common salt is:", "options": ["NaCl", "KCl", "CaCO₃", "NaHCO₃"], "correct_index": 0, "explanation": "Common salt is sodium chloride, NaCl. NaHCO₃ is baking soda." },
+    { "text": "Which gas do plants take in for photosynthesis?", "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Hydrogen"], "correct_index": 2, "explanation": "Plants use carbon dioxide and water with sunlight to make glucose and release oxygen." },
+    { "text": "The normal human body temperature is about:", "options": ["35 °C", "37 °C", "39 °C", "42 °C"], "correct_index": 1, "explanation": "Normal body temperature is about 37 °C (98.6 °F)." },
+    { "text": "Which organ purifies blood by removing urea?", "options": ["Liver", "Lungs", "Kidney", "Heart"], "correct_index": 2, "explanation": "Kidneys filter the blood and remove urea as urine." },
+    { "text": "The unit of electric current is:", "options": ["Volt", "Ohm", "Ampere", "Watt"], "correct_index": 2, "explanation": "Current is measured in ampere (A)." },
+    { "text": "Which metal is liquid at room temperature?", "options": ["Iron", "Mercury", "Aluminium", "Copper"], "correct_index": 1, "explanation": "Mercury is the only metal that is liquid at ordinary room temperature." },
+    { "text": "Lack of iodine in the diet mainly causes:", "options": ["Goitre", "Anaemia", "Night blindness", "Scurvy"], "correct_index": 0, "explanation": "Iodine deficiency causes goitre (swelling of the thyroid gland)." },
+    { "text": "Which part of the eye controls the amount of light entering it?", "options": ["Retina", "Cornea", "Iris", "Lens"], "correct_index": 2, "explanation": "The iris changes the size of the pupil to control incoming light." },
+    { "text": "Water boils at 100 °C at:", "options": ["Any height", "Sea level (normal pressure)", "Mountain tops only", "Below sea level only"], "correct_index": 1, "explanation": "At normal atmospheric pressure (sea level) water boils at 100 °C; at high altitude it boils lower." },
+    { "text": "Which device converts electrical energy into mechanical energy?", "options": ["Electric generator", "Electric motor", "Transformer", "Battery"], "correct_index": 1, "explanation": "A motor turns electrical energy into motion; a generator does the reverse." },
+    { "text": "The gas used in fire extinguishers is commonly:", "options": ["Oxygen", "Carbon dioxide", "Hydrogen", "Chlorine"], "correct_index": 1, "explanation": "CO₂ does not support burning and is heavier than air, so it smothers fire." },
+    { "text": "Which blood group is called the universal donor?", "options": ["A", "B", "AB", "O negative"], "correct_index": 3, "explanation": "O negative red cells can be given to people of any blood group in emergencies." },
+    { "text": "Dengue is spread by the bite of:", "options": ["Anopheles mosquito", "Aedes mosquito", "Housefly", "Sandfly"], "correct_index": 1, "explanation": "Aedes mosquitoes spread dengue; female Anopheles spread malaria." },
+    { "text": "Rusting of iron needs:", "options": ["Only water", "Only oxygen", "Both water and oxygen", "Only sunlight"], "correct_index": 2, "explanation": "Iron rusts when it is in contact with both oxygen (air) and moisture." }
+  ] }

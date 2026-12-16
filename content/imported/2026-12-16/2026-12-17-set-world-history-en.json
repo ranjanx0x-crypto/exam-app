@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "odisha-civil-services-examination-ocs", "subjectId": "history", "topicId": "world-history", "language": "en", "difficulty": "medium",
+  "questions": [
+    { "text": "The French Revolution began in:", "options": ["1776", "1789", "1815", "1848"], "correct_index": 1, "explanation": "It began with the storming of the Bastille on 14 July 1789.", "difficulty": "easy" },
+    { "text": "The American Declaration of Independence was adopted in:", "options": ["1776", "1789", "1765", "1812"], "correct_index": 0, "explanation": "It was adopted on 4 July 1776." },
+    { "text": "The Industrial Revolution began in:", "options": ["France", "Germany", "Britain", "USA"], "correct_index": 2, "explanation": "It started in Britain in the mid-18th century with textile and steam technology." },
+    { "text": "The First World War began in:", "options": ["1905", "1910", "1912", "1914"], "correct_index": 3, "explanation": "It began in July 1914 after the assassination of Archduke Franz Ferdinand." },
+    { "text": "The Second World War ended in:", "options": ["1944", "1945", "1946", "1939"], "correct_index": 1, "explanation": "Germany surrendered in May and Japan in September 1945." },
+    { "text": "The Bolshevik Revolution of 1917 in Russia was led by:", "options": ["Vladimir Lenin", "Joseph Stalin", "Leon Trotsky only", "Tsar Nicholas II"], "correct_index": 0, "explanation": "Lenin's Bolsheviks seized power in October 1917." },
+    { "text": "The Magna Carta, limiting the power of the English king, was signed in:", "options": ["1066", "1453", "1215", "1688"], "correct_index": 2, "explanation": "King John sealed it at Runnymede in 1215.", "difficulty": "hard" },
+    { "text": "The United Nations was founded in:", "options": ["1919", "1939", "1945", "1950"], "correct_index": 2, "explanation": "The UN Charter came into force on 24 October 1945." },
+    { "text": "The League of Nations was set up after the:", "options": ["Napoleonic Wars", "Second World War", "Cold War", "First World War"], "correct_index": 3, "explanation": "It was created in 1920 under the Treaty of Versailles.", "difficulty": "hard" },
+    { "text": "The Renaissance began in:", "options": ["England", "Italy", "Spain", "Germany"], "correct_index": 1, "explanation": "It started in Italian city-states such as Florence in the 14th century." },
+    { "text": "The Berlin Wall fell in:", "options": ["1989", "1991", "1985", "1961"], "correct_index": 0, "explanation": "It fell on 9 November 1989; it had been built in 1961." },
+    { "text": "The People's Republic of China was founded in 1949 under:", "options": ["Sun Yat-sen", "Chiang Kai-shek", "Deng Xiaoping", "Mao Zedong"], "correct_index": 3, "explanation": "Mao proclaimed it on 1 October 1949.", "difficulty": "hard" },
+    { "text": "The Protestant Reformation was started in 1517 by:", "options": ["John Calvin", "Martin Luther", "Henry VIII", "Erasmus"], "correct_index": 1, "explanation": "Luther posted his Ninety-five Theses at Wittenberg." },
+    { "text": "Which treaty formally ended the First World War with Germany?", "options": ["Treaty of Versailles (1919)", "Treaty of Paris (1783)", "Treaty of Vienna (1815)", "Treaty of Westphalia (1648)"], "correct_index": 0, "explanation": "Signed in June 1919, it imposed heavy terms on Germany.", "difficulty": "hard" },
+    { "text": "Nelson Mandela became South Africa's first democratically elected president in:", "options": ["1990", "1992", "1994", "1999"], "correct_index": 2, "explanation": "He was elected after the first all-race elections of April 1994, ending apartheid.", "difficulty": "hard" }
+  ] }

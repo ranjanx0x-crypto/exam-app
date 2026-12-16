@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "odisha-civil-services-examination-ocs", "subjectId": "environment-and-science", "topicId": "biology-and-health", "language": "en", "difficulty": "medium",
+  "questions": [
+    { "text": "Which cell organelle is called the 'powerhouse of the cell'?", "options": ["Nucleus", "Ribosome", "Mitochondria", "Golgi body"], "correct_index": 2, "explanation": "Mitochondria produce ATP through cellular respiration.", "difficulty": "easy" },
+    { "text": "Deficiency of vitamin D in children causes:", "options": ["Scurvy", "Rickets", "Beriberi", "Night blindness"], "correct_index": 1, "explanation": "Vitamin D is needed for calcium absorption; its lack softens bones." },
+    { "text": "Scurvy is caused by a deficiency of:", "options": ["Vitamin C", "Vitamin A", "Vitamin B1", "Vitamin K"], "correct_index": 0, "explanation": "Vitamin C is needed to make collagen; scurvy causes bleeding gums." },
+    { "text": "Which blood group is called the universal donor?", "options": ["AB positive", "A negative", "B positive", "O negative"], "correct_index": 3, "explanation": "O negative red cells carry no A, B or Rh antigens." },
+    { "text": "Insulin is produced by the:", "options": ["Pancreas", "Liver", "Kidney", "Thyroid"], "correct_index": 0, "explanation": "Beta cells in the islets of Langerhans of the pancreas secrete insulin." },
+    { "text": "Malaria is caused by a:", "options": ["Virus", "Bacterium", "Protozoan", "Fungus"], "correct_index": 2, "explanation": "Plasmodium, a protozoan, is spread by the female Anopheles mosquito." },
+    { "text": "Lack of iodine in the diet causes:", "options": ["Goitre", "Anaemia", "Rickets", "Scurvy"], "correct_index": 0, "explanation": "Iodine is needed for thyroid hormones; deficiency enlarges the thyroid." },
+    { "text": "The largest organ of the human body is the:", "options": ["Liver", "Brain", "Heart", "Skin"], "correct_index": 3, "explanation": "Skin is the largest organ by area and weight; the liver is the largest internal organ." },
+    { "text": "Tuberculosis is caused by a:", "options": ["Virus", "Bacterium", "Protozoan", "Fungus"], "correct_index": 1, "explanation": "Mycobacterium tuberculosis is a bacterium.", "difficulty": "hard" },
+    { "text": "Haemoglobin contains which metal?", "options": ["Copper", "Magnesium", "Zinc", "Iron"], "correct_index": 3, "explanation": "Iron in haem binds oxygen; chlorophyll contains magnesium.", "difficulty": "hard" },
+    { "text": "Dengue is spread by the:", "options": ["Anopheles mosquito", "Culex mosquito", "Aedes mosquito", "Housefly"], "correct_index": 2, "explanation": "Aedes aegypti, a day-biting mosquito, spreads dengue, chikungunya and Zika.", "difficulty": "hard" },
+    { "text": "Normal human body temperature is about:", "options": ["35°C", "39°C", "37°C", "40°C"], "correct_index": 2, "explanation": "About 37°C (98.6°F)." },
+    { "text": "The BCG vaccine protects against:", "options": ["Tuberculosis", "Polio", "Measles", "Tetanus"], "correct_index": 0, "explanation": "Bacillus Calmette–Guérin is given at birth against TB.", "difficulty": "hard" },
+    { "text": "Red blood cells are produced mainly in the:", "options": ["Liver", "Heart", "Spleen", "Bone marrow"], "correct_index": 3, "explanation": "In adults, red marrow in flat bones makes red blood cells." },
+    { "text": "How many chromosomes are there in a normal human body cell?", "options": ["44", "46", "48", "23"], "correct_index": 1, "explanation": "23 pairs = 46; egg and sperm cells have 23.", "difficulty": "hard" }
+  ] }

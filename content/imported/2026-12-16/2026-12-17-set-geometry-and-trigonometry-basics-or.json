@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "ossc-combined-graduate-level-cgl-examination", "subjectId": "arithmetic-ability", "topicId": "geometry-and-trigonometry-basics", "language": "or", "difficulty": "medium",
+  "questions": [
+    { "text": "ଗୋଟିଏ ପଞ୍ଚଭୁଜର ଅନ୍ତଃକୋଣଗୁଡ଼ିକର ସମଷ୍ଟି କେତେ?", "options": ["360°", "540°", "720°", "900°"], "correct_index": 1, "explanation": "ସମଷ୍ଟି = (n − 2) × 180° = 3 × 180° = 540° ।", "difficulty": "easy" },
+    { "text": "cos θ = 4/5 ଓ θ ସୂକ୍ଷ୍ମକୋଣ ହେଲେ sin θ କେତେ?", "options": ["3/4", "5/3", "3/5", "4/3"], "correct_index": 2, "explanation": "sin²θ = 1 − 16/25 = 9/25, ତେଣୁ sin θ = 3/5 ।" },
+    { "text": "sin 60° × cos 30° ର ମୂଲ୍ୟ କେତେ?", "options": ["3/4", "1/2", "√3/4", "1"], "correct_index": 0, "explanation": "ଦୁହେଁ √3/2; ଗୁଣଫଳ = 3/4 ।" },
+    { "text": "ଏକ ସମକୋଣୀ ତ୍ରିଭୁଜର କର୍ଣ୍ଣ 10 ସେମି ଓ ଗୋଟିଏ ବାହୁ 6 ସେମି । ଅନ୍ୟ ବାହୁ କେତେ?", "options": ["4 ସେମି", "7 ସେମି", "9 ସେମି", "8 ସେମି"], "correct_index": 3, "explanation": "√(100 − 36) = √64 = 8 ସେମି ।" },
+    { "text": "ସମ ଷଡ଼ଭୁଜର ପ୍ରତ୍ୟେକ ବହିଃକୋଣ କେତେ?", "options": ["60°", "72°", "45°", "120°"], "correct_index": 0, "explanation": "ବହିଃକୋଣ ସମଷ୍ଟି 360°; 360° ÷ 6 = 60° ।" },
+    { "text": "ତ୍ରିଭୁଜର ଦୁଇଟି କୋଣ 50° ଓ 60° ହେଲେ ତୃତୀୟ କୋଣ କେତେ?", "options": ["80°", "70°", "60°", "90°"], "correct_index": 1, "explanation": "180° − (50° + 60°) = 70° ।", "difficulty": "easy" },
+    { "text": "tan 60° × cot 60° ର ମୂଲ୍ୟ କେତେ?", "options": ["√3", "3", "1", "1/√3"], "correct_index": 2, "explanation": "cot θ = 1/tan θ, ତେଣୁ ଗୁଣଫଳ ସର୍ବଦା 1 ।", "difficulty": "easy" },
+    { "text": "7 ସେମି ବ୍ୟାସାର୍ଦ୍ଧ ବିଶିଷ୍ଟ ବୃତ୍ତର ପରିଧି କେତେ? (π = 22/7)", "options": ["22 ସେମି", "44 ସେମି", "154 ସେମି", "49 ସେମି"], "correct_index": 1, "explanation": "ପରିଧି = 2πr = 2 × 22/7 × 7 = 44 ସେମି ।" },
+    { "text": "cosec θ − cot θ = 1/4 ହେଲେ cosec θ + cot θ କେତେ?", "options": ["1/4", "4", "3/4", "2"], "correct_index": 1, "explanation": "cosec²θ − cot²θ = 1 = (cosec θ − cot θ)(cosec θ + cot θ), ତେଣୁ ଉତ୍ତର 4 ।", "difficulty": "hard" },
+    { "text": "ଏକ ଖୁଣ୍ଟର ଉଚ୍ଚତା ଓ ତାହାର ଛାଇର ଦୈର୍ଘ୍ୟ ସମାନ । ସୂର୍ଯ୍ୟର ଉନ୍ନତି କୋଣ କେତେ?", "options": ["30°", "60°", "45°", "90°"], "correct_index": 2, "explanation": "tan θ = ଉଚ୍ଚତା ÷ ଛାଇ = 1, ତେଣୁ θ = 45° ।" },
+    { "text": "4 ସେମି ବାହୁ ବିଶିଷ୍ଟ ସମବାହୁ ତ୍ରିଭୁଜର କ୍ଷେତ୍ରଫଳ କେତେ?", "options": ["4√3 ବର୍ଗ ସେମି", "8√3 ବର୍ଗ ସେମି", "16√3 ବର୍ଗ ସେମି", "2√3 ବର୍ଗ ସେମି"], "correct_index": 0, "explanation": "କ୍ଷେତ୍ରଫଳ = (√3/4) × 16 = 4√3 ବର୍ଗ ସେମି ।" },
+    { "text": "ଏକ ବିନ୍ଦୁ 6 ସେମି ବ୍ୟାସାର୍ଦ୍ଧ ବୃତ୍ତର କେନ୍ଦ୍ରଠାରୁ 10 ସେମି ଦୂରରେ ଅଛି । ସେହି ବିନ୍ଦୁରୁ ସ୍ପର୍ଶକର ଦୈର୍ଘ୍ୟ କେତେ?", "options": ["4 ସେମି", "16 ସେମି", "6 ସେମି", "8 ସେମି"], "correct_index": 3, "explanation": "ବ୍ୟାସାର୍ଦ୍ଧ ସ୍ପର୍ଶକ ଉପରେ ଲମ୍ବ; ଦୈର୍ଘ୍ୟ = √(100 − 36) = 8 ସେମି ।" },
+    { "text": "ସୂକ୍ଷ୍ମକୋଣ θ ପାଇଁ sin θ = cos θ ହେଲେ 2tan²θ + sin²θ − 1 ର ମୂଲ୍ୟ କେତେ?", "options": ["3/2", "1/2", "2", "5/2"], "correct_index": 0, "explanation": "θ = 45°: 2 × 1 + 1/2 − 1 = 3/2 ।", "difficulty": "hard" },
+    { "text": "ତ୍ରିଭୁଜର ତିନୋଟି ମଧ୍ୟମା ଯେଉଁ ବିନ୍ଦୁରେ ମିଳିତ ହୁଅନ୍ତି, ତାହାକୁ କ'ଣ କୁହାଯାଏ?", "options": ["ଅନ୍ତଃକେନ୍ଦ୍ର", "ପରିକେନ୍ଦ୍ର", "ଲମ୍ବକେନ୍ଦ୍ର", "ଭାରକେନ୍ଦ୍ର"], "correct_index": 3, "explanation": "ମଧ୍ୟମାଗୁଡ଼ିକର ଛେଦବିନ୍ଦୁ ହେଉଛି ଭାରକେନ୍ଦ୍ର (centroid) ।" },
+    { "text": "(sec²θ − 1) × cot²θ ର ମୂଲ୍ୟ କେତେ?", "options": ["0", "sin²θ", "1", "cos²θ"], "correct_index": 2, "explanation": "sec²θ − 1 = tan²θ, ଓ tan²θ × cot²θ = 1 ।", "difficulty": "hard" }
+  ] }

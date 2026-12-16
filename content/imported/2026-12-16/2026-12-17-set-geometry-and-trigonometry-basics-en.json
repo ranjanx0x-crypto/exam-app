@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "ossc-combined-graduate-level-cgl-examination", "subjectId": "arithmetic-ability", "topicId": "geometry-and-trigonometry-basics", "language": "en", "difficulty": "medium",
+  "questions": [
+    { "text": "The sum of the interior angles of a hexagon is:", "options": ["540°", "720°", "900°", "1080°"], "correct_index": 1, "explanation": "Sum = (n − 2) × 180° = 4 × 180° = 720°.", "difficulty": "easy" },
+    { "text": "If sin θ = 3/5 and θ is acute, then tan θ = ?", "options": ["4/5", "5/3", "3/4", "4/3"], "correct_index": 2, "explanation": "cos θ = 4/5 (3-4-5 triangle), so tan θ = (3/5) ÷ (4/5) = 3/4." },
+    { "text": "The value of sin 30° + cos 60° is:", "options": ["1", "1/2", "√3", "0"], "correct_index": 0, "explanation": "sin 30° = 1/2 and cos 60° = 1/2, so the sum is 1.", "difficulty": "easy" },
+    { "text": "A right triangle has legs 9 cm and 12 cm. Its hypotenuse is:", "options": ["13 cm", "17 cm", "15 cm", "21 cm"], "correct_index": 2, "explanation": "√(81 + 144) = √225 = 15 cm." },
+    { "text": "Each exterior angle of a regular octagon measures:", "options": ["45°", "40°", "36°", "60°"], "correct_index": 0, "explanation": "Exterior angles of any polygon add to 360°; 360° ÷ 8 = 45°." },
+    { "text": "The angle subtended by a diameter at any point on the circle (angle in a semicircle) is:", "options": ["60°", "180°", "45°", "90°"], "correct_index": 3, "explanation": "The angle in a semicircle is always a right angle.", "difficulty": "easy" },
+    { "text": "tan 45° + sec 60° = ?", "options": ["2", "3", "1 + √2", "1 + 2/√3"], "correct_index": 1, "explanation": "tan 45° = 1 and sec 60° = 1/cos 60° = 2, so the sum is 3." },
+    { "text": "The angles of a triangle are in the ratio 2 : 3 : 4. The largest angle is:", "options": ["60°", "70°", "80°", "90°"], "correct_index": 2, "explanation": "9 parts = 180°, so one part = 20° and the largest is 4 × 20° = 80°." },
+    { "text": "If sec θ + tan θ = 3, then sec θ − tan θ = ?", "options": ["3", "1/3", "2/3", "1"], "correct_index": 1, "explanation": "sec²θ − tan²θ = 1 = (sec θ + tan θ)(sec θ − tan θ), so sec θ − tan θ = 1/3.", "difficulty": "hard" },
+    { "text": "If sin θ + cos θ = √2 for an acute angle θ, then tan θ + cot θ = ?", "options": ["1", "√2", "2", "2√2"], "correct_index": 2, "explanation": "Squaring: 1 + 2 sin θ cos θ = 2, so sin θ cos θ = 1/2. tan θ + cot θ = 1/(sin θ cos θ) = 2.", "difficulty": "hard" },
+    { "text": "The area of an equilateral triangle of side 6 cm is:", "options": ["9√3 cm²", "18√3 cm²", "36√3 cm²", "6√3 cm²"], "correct_index": 0, "explanation": "Area = (√3/4) × 6² = 9√3 cm²." },
+    { "text": "A point is 13 cm from the centre of a circle of radius 5 cm. The length of the tangent from the point is:", "options": ["8 cm", "10 cm", "18 cm", "12 cm"], "correct_index": 3, "explanation": "The radius is perpendicular to the tangent, so length = √(13² − 5²) = √144 = 12 cm." },
+    { "text": "The shadow of a pole is √3 times its height. The angle of elevation of the sun is:", "options": ["30°", "45°", "60°", "90°"], "correct_index": 0, "explanation": "tan θ = height ÷ shadow = 1/√3, so θ = 30°.", "difficulty": "hard" },
+    { "text": "The centroid of a triangle divides each median in the ratio (from the vertex):", "options": ["3 : 2", "1 : 1", "3 : 1", "2 : 1"], "correct_index": 3, "explanation": "The centroid lies two-thirds of the way along each median from the vertex, i.e. 2 : 1." },
+    { "text": "(1 − sin²θ) × sec²θ is equal to:", "options": ["0", "1", "tan²θ", "sin²θ"], "correct_index": 1, "explanation": "1 − sin²θ = cos²θ, and cos²θ × sec²θ = 1.", "difficulty": "hard" }
+  ] }

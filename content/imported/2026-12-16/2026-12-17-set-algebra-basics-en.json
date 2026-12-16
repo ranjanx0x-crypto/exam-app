@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "ossc-combined-graduate-level-cgl-examination", "subjectId": "arithmetic-ability", "topicId": "algebra-basics", "language": "en", "difficulty": "medium",
+  "questions": [
+    { "text": "If x + 1/x = 5, what is the value of x² + 1/x²?", "options": ["23", "25", "27", "21"], "correct_index": 0, "explanation": "x² + 1/x² = (x + 1/x)² − 2 = 25 − 2 = 23." },
+    { "text": "If a + b = 10 and ab = 21, find a² + b².", "options": ["42", "58", "79", "121"], "correct_index": 1, "explanation": "a² + b² = (a + b)² − 2ab = 100 − 42 = 58." },
+    { "text": "If a − b = 3 and ab = 10, find a³ − b³.", "options": ["87", "97", "117", "127"], "correct_index": 2, "explanation": "a³ − b³ = (a − b)³ + 3ab(a − b) = 27 + 90 = 117." },
+    { "text": "Solve: 3x − 7 = 2x + 5.", "options": ["2", "−12", "12", "10"], "correct_index": 2, "explanation": "Subtract 2x from both sides and add 7: x = 12.", "difficulty": "easy" },
+    { "text": "If x + 1/x = 3, what is x³ + 1/x³?", "options": ["27", "24", "21", "18"], "correct_index": 3, "explanation": "x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x) = 27 − 9 = 18." },
+    { "text": "The roots of x² − 5x + 6 = 0 are:", "options": ["2 and 3", "−2 and −3", "1 and 6", "−1 and 6"], "correct_index": 0, "explanation": "x² − 5x + 6 = (x − 2)(x − 3), so x = 2 or x = 3.", "difficulty": "easy" },
+    { "text": "If 2^(x + 1) = 32, then x = ?", "options": ["5", "4", "3", "6"], "correct_index": 1, "explanation": "32 = 2⁵, so x + 1 = 5 and x = 4." },
+    { "text": "(a + b)² − (a − b)² is equal to:", "options": ["0", "2ab", "2(a² + b²)", "4ab"], "correct_index": 3, "explanation": "(a² + 2ab + b²) − (a² − 2ab + b²) = 4ab." },
+    { "text": "If x = 2 + √3, what is the value of x + 1/x?", "options": ["2√3", "4", "2", "4 + 2√3"], "correct_index": 1, "explanation": "1/x = 1/(2 + √3) = 2 − √3 after rationalising, so x + 1/x = 4.", "difficulty": "hard" },
+    { "text": "If a + b + c = 0, then a³ + b³ + c³ equals:", "options": ["0", "abc", "3abc", "a² + b² + c²"], "correct_index": 2, "explanation": "a³ + b³ + c³ − 3abc = (a + b + c)(…), which is 0 when a + b + c = 0, so the sum is 3abc." },
+    { "text": "The sum of two numbers is 40 and their difference is 8. The larger number is:", "options": ["16", "28", "32", "24"], "correct_index": 3, "explanation": "Larger = (40 + 8) ÷ 2 = 24.", "difficulty": "easy" },
+    { "text": "If 1/x + 1/y = 1/4 and x = 12, then y = ?", "options": ["3", "8", "16", "6"], "correct_index": 3, "explanation": "1/y = 1/4 − 1/12 = 2/12 = 1/6, so y = 6." },
+    { "text": "If x² + y² = 25 and xy = 12 (x, y positive), then x + y = ?", "options": ["49", "1", "7", "5"], "correct_index": 2, "explanation": "(x + y)² = x² + y² + 2xy = 25 + 24 = 49, so x + y = 7." },
+    { "text": "If x + y = 7 and x² + y² = 29, find x³ + y³.", "options": ["133", "343", "213", "143"], "correct_index": 0, "explanation": "xy = (49 − 29) ÷ 2 = 10. x³ + y³ = (x + y)³ − 3xy(x + y) = 343 − 210 = 133.", "difficulty": "hard" },
+    { "text": "If x − 1/x = 4, find x⁴ + 1/x⁴.", "options": ["256", "322", "324", "318"], "correct_index": 1, "explanation": "x² + 1/x² = 16 + 2 = 18; x⁴ + 1/x⁴ = 18² − 2 = 322.", "difficulty": "hard" }
+  ] }

@@ -2,6 +2,7 @@
 
 ## 0.12.2 — 2026-12-16 — Easy sets + more hard sets
 - 18 easy sets (first easy questions in the bank, 260 Q): OSSC percentage, time and work, coding-decoding, computer, geography; OSSSC number system, profit/loss, science; Police SI everyday science, verbal reasoning, geography, average, Odisha culture; BSE mensuration, AP, probability, our environment; OCS basic numeracy.
+- Night batch (90 Q, hard): OSSC syllogism, number/letter series, seating arrangement and puzzles, pie charts; OSSSC blood relations and directions; Police SI criminal law (BNS/BNSS/BSA).
 - Evening batches (188 Q): easy BSE light, freedom struggle; OCS constitution, Indian geography; SI computer; OSSC economy; hard OSSC blood relations, SI human rights, BSE similar triangles; OSSSC easy grammar, hard series/analogy, coding-decoding; easy OCS history of Odisha, BSE life processes.
 - 12 hard sets (178 Q): OSSC general science, polity, history of India; OSSSC Odisha history, Odisha geography, economy; Police SI constitution; OCS modern India, economy, ecology, general science; BSE acids/bases.
 

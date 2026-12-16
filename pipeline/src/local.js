@@ -10,7 +10,7 @@ import { mkdirSync, readdirSync, readFileSync, renameSync } from 'node:fs';
 import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { applyExamList, applyGuide, applyCalendar, applyNotes, applyPyq, pushMessages, applyQuestionSet, applySyllabus, guideStatus, nextWork, notesNeeded } from './apply.js';
+import { applyExamList, applyGuide, applyCalendar, applyNotes, applyPyq, pushMessages, applyQuestionSet, applySyllabus, applyTopics, guideStatus, nextWork, notesNeeded } from './apply.js';
 import { defaultProjectId, RestStore } from './rest_store.js';
 import { configFromEnv } from './run.js';
 
@@ -83,6 +83,12 @@ export async function importOne(store, cfg, doc, meta, { push = true, today: day
       if (!exam) throw new Error(`unknown exam ${doc.examId}`);
       const n = await applySyllabus(store, exam, doc, cfg, meta);
       return `syllabus ${doc.examId}: ${n} subjects`;
+    }
+    case 'topics': {
+      const exam = (await store.listExams()).find((e) => e.id === doc.examId);
+      if (!exam) throw new Error(`unknown exam ${doc.examId}`);
+      const r = await applyTopics(store, exam, doc, cfg, meta);
+      return `topics ${doc.examId}: +${r.added} in ${r.subjects} subjects`;
     }
     case 'notes': {
       const { exam, subject, topic } = await findTopic(store, doc);

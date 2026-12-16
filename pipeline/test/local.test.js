@@ -396,3 +396,31 @@ describe('account deletion', () => {
     assert.deepEqual([...store.deletionRequests], ['bad/id']);
   });
 });
+
+describe('topics (book-style chapters)', () => {
+  test('adds chapters to an existing syllabus, keeps old topics, skips duplicates', async () => {
+    const store = new MemoryStore();
+    await importOne(store, cfg, { kind: 'exams', category: 'odisha_state', exams: [{ name_en: 'OSSC CGL', description_en: 'd' }] }, meta);
+    await importOne(store, cfg, {
+      kind: 'syllabus', examId: 'ossc-cgl',
+      subjects: [{ name_en: 'General Studies', name_or: 'ସାଧାରଣ ଅଧ୍ୟୟନ', topics: [{ name_en: 'Odisha History', name_or: 'ଓଡ଼ିଶା ଇତିହାସ' }] }],
+    }, meta);
+    await assert.rejects(importOne(store, cfg, { kind: 'topics', examId: 'nope', subjects: [] }, meta), /unknown exam/);
+
+
+    assert.match(
+      await importOne(store, cfg, {
+        kind: 'topics',
+        examId: 'ossc-cgl',
+        subjects: [
+          { name_en: 'General Studies', topics: [{ name_en: 'Odisha History' }, { name_en: 'Odisha Geography', name_or: 'ଓଡ଼ିଶା ଭୂଗୋଳ' }] },
+          { name_en: 'Reasoning', name_or: 'ତର୍କ', topics: [{ name_en: 'Series', name_or: 'ଶ୍ରେଣୀ' }] },
+        ],
+      }, meta),
+      /\+2 in 2 subjects/,
+    );
+    const subs = await store.listSubjects('ossc-cgl');
+    assert.deepEqual(subs.map((x) => x.id), ['general-studies', 'reasoning']);
+    assert.deepEqual(subs[0].topics.map((t) => t.id), ['odisha-history', 'odisha-geography']);
+  });
+});

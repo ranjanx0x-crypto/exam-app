@@ -71,6 +71,51 @@ export async function applySyllabus(store, exam, input, cfg, meta) {
   return subjects.length;
 }
 
+/**
+ * Adds chapters (topics) to an exam that already has a syllabus, keeping every
+ * existing topic and its sets. Subjects are matched by id (slug of name_en);
+ * unknown subjects are appended. Topics whose slug already exists are skipped.
+ * @param {{ subjects: Array<{name_en,name_or,topics:Array<{name_en,name_or}>}> }} input
+ * @returns {Promise<{ added: number, subjects: number }>}
+ */
+export async function applyTopics(store, exam, input, cfg, meta) {
+  const subjects = await store.listSubjects(exam.id);
+  if (subjects.length === 0) throw new Error(`${exam.id} has no syllabus yet (send kind "syllabus" first)`);
+  const maxTopics = cfg.maxTopicsPerBookSubject ?? 30;
+  let added = 0;
+  const touched = new Set();
+  for (const s of input.subjects ?? []) {
+    if (!s?.name_en) continue;
+    const want = slugify(s.name_en, new Set(), 'subject');
+    let subj = subjects.find((x) => x.id === want || x.name?.en?.toLowerCase() === s.name_en.toLowerCase());
+    if (!subj) {
+      if (subjects.length >= cfg.maxSubjects + 4) continue;
+      subj = {
+        id: slugify(s.name_en, new Set(subjects.map((x) => x.id)), 'subject'),
+        name: localized(s.name_en, s.name_or),
+        order: Math.max(0, ...subjects.map((x) => x.order ?? 0)) + 1,
+        topics: [],
+        sources: [],
+        officialSourceFound: false,
+        ...meta,
+      };
+      subjects.push(subj);
+    }
+    const ids = new Set((subj.topics ?? []).map((t) => t.id));
+    for (const t of s.topics ?? []) {
+      if (!t?.name_en || subj.topics.length >= maxTopics) continue;
+      const tid = slugify(t.name_en, new Set(), 'topic');
+      if (ids.has(tid)) continue;
+      ids.add(tid);
+      subj.topics.push({ id: tid, name: localized(t.name_en, t.name_or), sets: [] });
+      added++;
+      touched.add(subj.id);
+    }
+  }
+  if (added > 0) await store.saveSubjects(exam.id, subjects.filter((x) => touched.has(x.id)));
+  return { added, subjects: touched.size };
+}
+
 /** Number of existing sets for a topic in a language (from the summary ids). */
 export function setCount(topic, lang) {
   return (topic.sets ?? []).filter((s) => s.id.includes(`--${lang}-`)).length;

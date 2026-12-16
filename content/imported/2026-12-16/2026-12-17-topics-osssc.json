@@ -1,0 +1,82 @@
+{
+ "kind": "topics",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "subjects": [
+  {
+   "name_en": "Arithmetic",
+   "name_or": "ଗଣିତ",
+   "topics": [
+    {
+     "name_en": "Percentage",
+     "name_or": "ପ୍ରତିଶତ"
+    },
+    {
+     "name_en": "Average",
+     "name_or": "ହାରାହାରି"
+    },
+    {
+     "name_en": "Time, Speed and Distance",
+     "name_or": "ସମୟ, ବେଗ ଓ ଦୂରତା"
+    },
+    {
+     "name_en": "Mensuration",
+     "name_or": "କ୍ଷେତ୍ରମିତି"
+    },
+    {
+     "name_en": "Data Interpretation",
+     "name_or": "ତଥ୍ୟ ବିଶ୍ଳେଷଣ"
+    }
+   ]
+  },
+  {
+   "name_en": "Reasoning",
+   "name_or": "ତର୍କ",
+   "topics": [
+    {
+     "name_en": "Syllogism",
+     "name_or": "ନ୍ୟାୟବାକ୍ୟ"
+    },
+    {
+     "name_en": "Seating Arrangement and Puzzles",
+     "name_or": "ଆସନ ବ୍ୟବସ୍ଥା ଓ ପଜଲ୍"
+    },
+    {
+     "name_en": "Non-verbal Reasoning",
+     "name_or": "ଅଶାବ୍ଦିକ ତର୍କ"
+    }
+   ]
+  },
+  {
+   "name_en": "General Knowledge",
+   "name_or": "ସାଧାରଣ ଜ୍ଞାନ",
+   "topics": [
+    {
+     "name_en": "Indian History",
+     "name_or": "ଭାରତୀୟ ଇତିହାସ"
+    },
+    {
+     "name_en": "Indian Geography",
+     "name_or": "ଭାରତୀୟ ଭୂଗୋଳ"
+    },
+    {
+     "name_en": "Culture of Odisha",
+     "name_or": "ଓଡ଼ିଶାର ସଂସ୍କୃତି"
+    },
+    {
+     "name_en": "Environment and Ecology",
+     "name_or": "ପରିବେଶ ଓ ପରିସଂସ୍ଥାନ"
+    }
+   ]
+  },
+  {
+   "name_en": "Computer Awareness",
+   "name_or": "କମ୍ପ୍ୟୁଟର ସଚେତନତା",
+   "topics": [
+    {
+     "name_en": "Cyber Security Basics",
+     "name_or": "ସାଇବର ସୁରକ୍ଷା ମୂଳ କଥା"
+    }
+   ]
+  }
+ ]
+}

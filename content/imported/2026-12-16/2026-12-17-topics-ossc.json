@@ -1,0 +1,48 @@
+{
+ "kind": "topics",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjects": [
+  {
+   "name_en": "Arithmetic Ability",
+   "name_or": "ଗଣିତ ଦକ୍ଷତା",
+   "topics": [
+    {
+     "name_en": "Algebra Basics",
+     "name_or": "ବୀଜଗଣିତ ମୂଳ କଥା"
+    },
+    {
+     "name_en": "Geometry and Trigonometry Basics",
+     "name_or": "ଜ୍ୟାମିତି ଓ ତ୍ରିକୋଣମିତି ମୂଳ କଥା"
+    }
+   ]
+  },
+  {
+   "name_en": "General Knowledge",
+   "name_or": "ସାଧାରଣ ଜ୍ଞାନ",
+   "topics": [
+    {
+     "name_en": "Art and Culture of India",
+     "name_or": "ଭାରତର କଳା ଓ ସଂସ୍କୃତି"
+    },
+    {
+     "name_en": "Economy of Odisha",
+     "name_or": "ଓଡ଼ିଶାର ଅର୍ଥନୀତି"
+    }
+   ]
+  },
+  {
+   "name_en": "Reasoning",
+   "name_or": "ତର୍କ",
+   "topics": [
+    {
+     "name_en": "Non-verbal Reasoning",
+     "name_or": "ଅଶାବ୍ଦିକ ତର୍କ"
+    },
+    {
+     "name_en": "Statement and Conclusion",
+     "name_or": "ବିବୃତି ଓ ସିଦ୍ଧାନ୍ତ"
+    }
+   ]
+  }
+ ]
+}

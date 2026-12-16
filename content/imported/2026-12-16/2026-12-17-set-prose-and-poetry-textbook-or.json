@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "bse-odisha-class-10-hsc-examination", "subjectId": "english", "topicId": "prose-and-poetry-textbook", "language": "or", "difficulty": "medium",
+  "questions": [
+    { "text": "'The river sang a happy song.' — ଏଥିରେ କେଉଁ ଅଳଙ୍କାର (figure of speech) ବ୍ୟବହୃତ?", "options": ["Simile", "Personification", "Alliteration", "Hyperbole"], "correct_index": 1, "explanation": "ନଦୀକୁ ମଣିଷ ପରି ଗୀତ ଗାଉଥିବା ଦେଖାଯାଇଛି (ମାନବୀକରଣ) ।", "difficulty": "easy" },
+    { "text": "'Her smile is like sunshine.' — ଏଥିରେ କେଉଁ ଅଳଙ୍କାର?", "options": ["Simile", "Metaphor", "Personification", "Irony"], "correct_index": 0, "explanation": "'like' ବା 'as' ଦେଇ ତୁଳନା ହେଉଛି ଉପମା (simile) ।", "difficulty": "easy" },
+    { "text": "'The classroom was a zoo.' — ଏଥିରେ କେଉଁ ଅଳଙ୍କାର?", "options": ["Simile", "Onomatopoeia", "Metaphor", "Alliteration"], "correct_index": 2, "explanation": "'like/as' ବିନା ସିଧାସଳଖ ତୁଳନା ହେଉଛି ରୂପକ (metaphor) ।" },
+    { "text": "'Big brown bears bounce.' — ଏକା ଆରମ୍ଭିକ ଧ୍ୱନିର ପୁନରାବୃତ୍ତିକୁ କ'ଣ କୁହାଯାଏ?", "options": ["Rhyme", "Assonance", "Hyperbole", "Alliteration"], "correct_index": 3, "explanation": "ଆରମ୍ଭିକ ବ୍ୟଞ୍ଜନ ଧ୍ୱନିର ପୁନରାବୃତ୍ତି ଅନୁପ୍ରାସ (alliteration) ।" },
+    { "text": "ଚାରି ଧାଡ଼ିର ଶେଷ ଶବ୍ଦ 'day', 'play', 'night', 'light' । ମିତ୍ରାକ୍ଷର କ୍ରମ (rhyme scheme) କ'ଣ?", "options": ["ABAB", "AABB", "ABBA", "ABCD"], "correct_index": 1, "explanation": "ଧାଡ଼ି 1–2 ମିଳେ (A) ଓ ଧାଡ଼ି 3–4 ମିଳେ (B) ।" },
+    { "text": "'buzz', 'hiss', 'splash' ଭଳି ଧ୍ୱନି ଅନୁକରଣକାରୀ ଶବ୍ଦ କାହାର ଉଦାହରଣ?", "options": ["Onomatopoeia", "Oxymoron", "Metaphor", "Simile"], "correct_index": 0, "explanation": "ଶବ୍ଦଟି ସେହି ଧ୍ୱନି ପରି ଶୁଣାଯାଏ ।" },
+    { "text": "'My bag weighs a ton!' — ଏହି ଅତିରଞ୍ଜନ କାହାର ଉଦାହରଣ?", "options": ["Simile", "Personification", "Hyperbole", "Alliteration"], "correct_index": 2, "explanation": "ପ୍ରଭାବ ପାଇଁ ଜାଣିଶୁଣି ଅତିରଞ୍ଜନ ହେଉଛି Hyperbole ।" },
+    { "text": "ଚଉଦ ଧାଡ଼ିର କବିତାକୁ କ'ଣ କୁହାଯାଏ?", "options": ["Ballad", "Ode", "Limerick", "Sonnet"], "correct_index": 3, "explanation": "ସନେଟ୍‌ରେ ଚଉଦ ଧାଡ଼ି ଓ ନିର୍ଦ୍ଦିଷ୍ଟ ମିତ୍ରାକ୍ଷର କ୍ରମ ।" },
+    { "text": "କାହାର ମୃତ୍ୟୁରେ ଶୋକ ପ୍ରକାଶ କରି ଲେଖା କବିତାକୁ କ'ଣ କୁହାଯାଏ?", "options": ["Epic", "Elegy", "Ode", "Ballad"], "correct_index": 1, "explanation": "Elegy ଏକ ଶୋକ କବିତା ।", "difficulty": "hard" },
+    { "text": "'Deafening silence' ଦୁଇ ବିପରୀତ ଧାରଣା ଯୋଡ଼େ । ଏହାକୁ କ'ଣ କୁହାଯାଏ?", "options": ["Oxymoron", "Hyperbole", "Simile", "Pun"], "correct_index": 0, "explanation": "ବିରୋଧୀ ଶବ୍ଦକୁ ପାଖାପାଖି ରଖିବା ହେଉଛି Oxymoron ।", "difficulty": "hard" },
+    { "text": "'I' ବ୍ୟବହାର କରି କାହାଣୀ କହୁଥିବା ବର୍ଣ୍ଣନାକାରୀଙ୍କ କାହାଣୀ କେଉଁ ପୁରୁଷରେ ଲେଖା?", "options": ["Second person", "Third person", "First person", "Passive voice"], "correct_index": 2, "explanation": "ବର୍ଣ୍ଣନାକାରୀ କାହାଣୀର ଏକ ଚରିତ୍ର ।" },
+    { "text": "କବିତା ବା କାହାଣୀର ମୂଳ ଭାବ ବା ସନ୍ଦେଶକୁ କ'ଣ କୁହାଯାଏ?", "options": ["Rhyme", "Metre", "Title", "Theme"], "correct_index": 3, "explanation": "ଲେଖକ ଯାହା କହିବାକୁ ଚାହାନ୍ତି ତାହା Theme ।" },
+    { "text": "ଜଣେ ବ୍ୟକ୍ତି ନିଜ ଜୀବନୀ ନିଜେ ଲେଖିଲେ ତାହାକୁ କ'ଣ କୁହାଯାଏ?", "options": ["Biography", "Autobiography", "Essay", "Ode"], "correct_index": 1, "explanation": "Biography ଅନ୍ୟ କେହି ଲେଖନ୍ତି ।" },
+    { "text": "ଚାରି ଧାଡ଼ିର ପଦ (stanza) କୁ କ'ଣ କୁହାଯାଏ?", "options": ["Quatrain", "Couplet", "Sestet", "Octave"], "correct_index": 0, "explanation": "Couplet ରେ ଦୁଇ, Sestet ରେ ଛଅ ଓ Octave ରେ ଆଠ ଧାଡ଼ି ।", "difficulty": "hard" },
+    { "text": "'O Wind, take my message to my friend!' — ଅନୁପସ୍ଥିତ ବ୍ୟକ୍ତି ବା ବସ୍ତୁକୁ ସିଧାସଳଖ ସମ୍ବୋଧନ କରିବାକୁ କ'ଣ କୁହାଯାଏ?", "options": ["Simile", "Alliteration", "Apostrophe", "Onomatopoeia"], "correct_index": 2, "explanation": "କବି ପବନକୁ ଶୁଣିପାରୁଥିବା ପରି ସମ୍ବୋଧନ କରୁଛନ୍ତି ।", "difficulty": "hard" }
+  ] }

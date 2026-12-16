@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "osssc-combined-recruitment-examination-cre", "subjectId": "arithmetic", "topicId": "number-system", "language": "en", "difficulty": "easy",
+  "questions": [
+    { "text": "Which of these is a prime number?", "options": ["21", "27", "29", "33"], "correct_index": 2, "explanation": "29 has no divisors other than 1 and itself; 21 = 3×7, 27 = 3³, 33 = 3×11." },
+    { "text": "The HCF of 12 and 18 is:", "options": ["2", "3", "6", "36"], "correct_index": 2, "explanation": "12 = 2²×3, 18 = 2×3² → HCF = 2×3 = 6." },
+    { "text": "The LCM of 4, 6 and 8 is:", "options": ["12", "24", "48", "16"], "correct_index": 1, "explanation": "LCM = 2³ × 3 = 24." },
+    { "text": "Which number is divisible by 9?", "options": ["2341", "4563", "1234", "5555"], "correct_index": 1, "explanation": "4+5+6+3 = 18, which is divisible by 9." },
+    { "text": "The smallest prime number is:", "options": ["0", "1", "2", "3"], "correct_index": 2, "explanation": "2 is the smallest (and only even) prime." },
+    { "text": "The value of 15 + 5 × 3 − 6 ÷ 2 is:", "options": ["57", "27", "30", "21"], "correct_index": 1, "explanation": "BODMAS: 5×3 = 15, 6÷2 = 3 → 15 + 15 − 3 = 27." },
+    { "text": "√144 + √81 = ?", "options": ["21", "25", "15", "23"], "correct_index": 0, "explanation": "12 + 9 = 21." },
+    { "text": "How many numbers between 1 and 50 are divisible by 7?", "options": ["6", "7", "8", "5"], "correct_index": 1, "explanation": "7, 14, 21, 28, 35, 42, 49 → 7 numbers." },
+    { "text": "The product of two numbers is 96 and their HCF is 4. Their LCM is:", "options": ["24", "12", "48", "384"], "correct_index": 0, "explanation": "LCM = product / HCF = 96/4 = 24." },
+    { "text": "Which is the largest fraction?", "options": ["2/3", "3/4", "5/8", "7/12"], "correct_index": 1, "explanation": "As decimals: 0.667, 0.75, 0.625, 0.583 → 3/4 is largest." },
+    { "text": "The sum of the first 10 natural numbers is:", "options": ["45", "50", "55", "100"], "correct_index": 2, "explanation": "n(n+1)/2 = 10×11/2 = 55." },
+    { "text": "0.25 × 0.4 = ?", "options": ["1", "0.1", "0.01", "0.001"], "correct_index": 1, "explanation": "25 × 4 = 100 with 3 decimal places → 0.100 = 0.1." },
+    { "text": "The remainder when 100 is divided by 7 is:", "options": ["1", "2", "3", "4"], "correct_index": 1, "explanation": "7 × 14 = 98; 100 − 98 = 2." },
+    { "text": "Which of these is a perfect square?", "options": ["200", "225", "250", "275"], "correct_index": 1, "explanation": "225 = 15²." },
+    { "text": "The place value of 7 in 4,73,215 is:", "options": ["7", "7,000", "70,000", "7,00,000"], "correct_index": 2, "explanation": "7 is in the ten-thousands place → 70,000." }
+  ] }

@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.12.3 — 2026-12-17 — Sets for new book-chapter topics
+- 18 medium sets (270 Q, EN+OR, mixed easy/hard per question) for chapters that had none: OSSC algebra, geometry and trigonometry, art and culture of India, economy of Odisha, non-verbal reasoning, statement and conclusion; OSSSC percentage, average, time-speed-distance. OCS notes (+8) committed.
+
 ## 0.12.2 — 2026-12-16 — Easy sets + more hard sets
 - 18 easy sets (first easy questions in the bank, 260 Q): OSSC percentage, time and work, coding-decoding, computer, geography; OSSSC number system, profit/loss, science; Police SI everyday science, verbal reasoning, geography, average, Odisha culture; BSE mensuration, AP, probability, our environment; OCS basic numeracy.
 - Night batch (90 Q, hard): OSSC syllogism, number/letter series, seating arrangement and puzzles, pie charts; OSSSC blood relations and directions; Police SI criminal law (BNS/BNSS/BSA). Easy (47 Q after duplicate drops): BSE statistics, chemical reactions; OCS Panchayati Raj; OSSC MS Office. Hard BSE linear equations (15 Q).

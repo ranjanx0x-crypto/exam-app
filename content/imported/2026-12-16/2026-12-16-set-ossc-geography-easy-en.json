@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "ossc-combined-graduate-level-cgl-examination", "subjectId": "general-knowledge", "topicId": "geography-of-india-and-odisha", "language": "en", "difficulty": "easy",
+  "questions": [
+    { "text": "The largest lagoon (brackish-water lake) in India is:", "options": ["Wular", "Chilika", "Dal", "Pulicat"], "correct_index": 1, "explanation": "Chilika Lake in Odisha is India's largest brackish-water lagoon." },
+    { "text": "The longest river of Odisha is:", "options": ["Brahmani", "Mahanadi", "Baitarani", "Subarnarekha"], "correct_index": 1, "explanation": "The Mahanadi is Odisha's longest and largest river." },
+    { "text": "Odisha's coast lies along the:", "options": ["Arabian Sea", "Bay of Bengal", "Indian Ocean directly", "Palk Strait"], "correct_index": 1, "explanation": "Odisha's coastline is on the Bay of Bengal." },
+    { "text": "Which neighbouring state lies to the south of Odisha?", "options": ["West Bengal", "Jharkhand", "Andhra Pradesh", "Chhattisgarh"], "correct_index": 2, "explanation": "Andhra Pradesh borders Odisha on the south; West Bengal on the north-east." },
+    { "text": "Hirakud dam is near which city?", "options": ["Cuttack", "Sambalpur", "Rourkela", "Berhampur"], "correct_index": 1, "explanation": "Hirakud dam is near Sambalpur." },
+    { "text": "Rourkela Steel Plant is in which district of Odisha?", "options": ["Sundargarh", "Angul", "Kendujhar", "Jajpur"], "correct_index": 0, "explanation": "Rourkela Steel Plant (SAIL) is in Sundargarh district." },
+    { "text": "Paradip port is located in which district?", "options": ["Balasore", "Jagatsinghpur", "Puri", "Ganjam"], "correct_index": 1, "explanation": "Paradip, a major port, is in Jagatsinghpur district." },
+    { "text": "Which is the largest district of Odisha by area?", "options": ["Mayurbhanj", "Sundargarh", "Koraput", "Kandhamal"], "correct_index": 0, "explanation": "Mayurbhanj is the largest district by area." },
+    { "text": "The Tropic of Cancer passes through which Indian state that borders Odisha?", "options": ["Andhra Pradesh", "Jharkhand", "Telangana", "None of these"], "correct_index": 1, "explanation": "The Tropic of Cancer passes through Jharkhand (and West Bengal, Chhattisgarh); it does not pass through Odisha." },
+    { "text": "Which river forms a delta along with the Mahanadi and Brahmani on the Odisha coast?", "options": ["Godavari", "Baitarani", "Krishna", "Narmada"], "correct_index": 1, "explanation": "The Mahanadi, Brahmani and Baitarani together form a large delta in coastal Odisha." },
+    { "text": "India's highest rainfall place, Mawsynram, is in:", "options": ["Assam", "Meghalaya", "Kerala", "Sikkim"], "correct_index": 1, "explanation": "Mawsynram (Meghalaya) records the highest average annual rainfall." },
+    { "text": "Which river is known as the 'Dakshin Ganga'?", "options": ["Krishna", "Kaveri", "Godavari", "Mahanadi"], "correct_index": 2, "explanation": "The Godavari, the longest river of peninsular India, is called Dakshin Ganga." },
+    { "text": "Which soil is formed by deposits of rivers and is very fertile?", "options": ["Laterite", "Alluvial", "Desert", "Red"], "correct_index": 1, "explanation": "Alluvial soil, found in river plains and deltas, is very fertile." },
+    { "text": "Similipal National Park is in which district?", "options": ["Mayurbhanj", "Kendujhar", "Balasore", "Koraput"], "correct_index": 0, "explanation": "Similipal is in Mayurbhanj district." },
+    { "text": "The Nicobar Islands are separated from the Andaman Islands by the:", "options": ["Ten Degree Channel", "Nine Degree Channel", "Palk Strait", "Eight Degree Channel"], "correct_index": 0, "explanation": "The Ten Degree Channel separates Little Andaman from Car Nicobar." }
+  ] }

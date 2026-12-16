@@ -1,8 +1,8 @@
 # Changelog
 
 ## 0.12.2 — 2026-12-16 — Easy sets + more hard sets
-- 14 easy sets (first easy questions in the bank, 203 Q): OSSC percentage, time and work, coding-decoding, computer; OSSSC number system, profit/loss; Police SI everyday science, verbal reasoning, geography, average; BSE mensuration, AP, probability; OCS basic numeracy.
-- 10 hard sets (148 Q): OSSC general science, polity; OSSSC Odisha history, Odisha geography; Police SI constitution; OCS modern India, economy, ecology, general science; BSE acids/bases.
+- 18 easy sets (first easy questions in the bank, 260 Q): OSSC percentage, time and work, coding-decoding, computer, geography; OSSSC number system, profit/loss, science; Police SI everyday science, verbal reasoning, geography, average, Odisha culture; BSE mensuration, AP, probability, our environment; OCS basic numeracy.
+- 12 hard sets (178 Q): OSSC general science, polity, history of India; OSSSC Odisha history, Odisha geography, economy; Police SI constitution; OCS modern India, economy, ecology, general science; BSE acids/bases.
 
 ## 0.12.1 — 2026-12-16 — Hard question sets
 - 11 new hard sets (164 questions, EN): OSSC CGL profit/loss, interest, time and work, mensuration, direction sense; Police SI percentage, data interpretation; OSSSC ratio and proportion, number system; BSE trigonometry, electricity.

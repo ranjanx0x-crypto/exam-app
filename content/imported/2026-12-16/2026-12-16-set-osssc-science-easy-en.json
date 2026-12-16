@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "osssc-combined-recruitment-examination-cre", "subjectId": "general-knowledge", "topicId": "general-science", "language": "en", "difficulty": "easy",
+  "questions": [
+    { "text": "The chemical symbol of gold is:", "options": ["Go", "Gd", "Au", "Ag"], "correct_index": 2, "explanation": "Au (from Latin aurum). Ag is silver." },
+    { "text": "Which planet is known as the Red Planet?", "options": ["Venus", "Mars", "Jupiter", "Saturn"], "correct_index": 1, "explanation": "Iron oxide on its surface makes Mars look red." },
+    { "text": "The chemical formula of water is:", "options": ["H₂O", "CO₂", "O₂", "H₂O₂"], "correct_index": 0, "explanation": "Two hydrogen atoms and one oxygen atom: H₂O." },
+    { "text": "Which organ pumps blood through the body?", "options": ["Lungs", "Liver", "Heart", "Brain"], "correct_index": 2, "explanation": "The heart pumps blood through the blood vessels." },
+    { "text": "The largest planet in the solar system is:", "options": ["Earth", "Saturn", "Jupiter", "Neptune"], "correct_index": 2, "explanation": "Jupiter is the largest planet." },
+    { "text": "Which gas is most abundant in the Earth's atmosphere?", "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Argon"], "correct_index": 1, "explanation": "Nitrogen makes up about 78% of air; oxygen about 21%." },
+    { "text": "The unit of force is:", "options": ["Joule", "Newton", "Watt", "Pascal"], "correct_index": 1, "explanation": "Force is measured in newton (N)." },
+    { "text": "Vitamin C deficiency causes:", "options": ["Rickets", "Scurvy", "Beriberi", "Night blindness"], "correct_index": 1, "explanation": "Lack of Vitamin C causes scurvy (bleeding gums)." },
+    { "text": "Which part of a plant makes food?", "options": ["Root", "Stem", "Leaf", "Flower"], "correct_index": 2, "explanation": "Leaves contain chlorophyll and carry out photosynthesis." },
+    { "text": "Sound cannot travel through:", "options": ["Air", "Water", "Iron", "Vacuum"], "correct_index": 3, "explanation": "Sound needs a medium; there is none in a vacuum." },
+    { "text": "The number of bones in an adult human body is:", "options": ["206", "212", "196", "300"], "correct_index": 0, "explanation": "An adult has 206 bones; a newborn has about 300 that fuse later." },
+    { "text": "Light from the Sun reaches the Earth in about:", "options": ["8 seconds", "8 minutes", "8 hours", "1 second"], "correct_index": 1, "explanation": "About 8 minutes 20 seconds." },
+    { "text": "Which of these is a non-renewable source of energy?", "options": ["Solar", "Wind", "Coal", "Tidal"], "correct_index": 2, "explanation": "Coal is a fossil fuel that cannot be replaced quickly." },
+    { "text": "Plants release which gas during photosynthesis?", "options": ["Carbon dioxide", "Oxygen", "Nitrogen", "Methane"], "correct_index": 1, "explanation": "Oxygen is released as a by-product." },
+    { "text": "The instrument used to measure temperature is:", "options": ["Barometer", "Thermometer", "Hygrometer", "Ammeter"], "correct_index": 1, "explanation": "A thermometer measures temperature; a barometer measures air pressure." }
+  ] }

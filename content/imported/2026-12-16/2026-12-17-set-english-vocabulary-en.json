@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "odisha-police-sub-inspector-si-examination", "subjectId": "language-skills", "topicId": "english-vocabulary", "language": "en", "difficulty": "medium",
+  "questions": [
+    { "text": "Choose the synonym of 'ABUNDANT'.", "options": ["Scarce", "Plentiful", "Tiny", "Rare"], "correct_index": 1, "explanation": "Abundant means existing in large quantities.", "difficulty": "easy" },
+    { "text": "Choose the antonym of 'ANCIENT'.", "options": ["Old", "Antique", "Modern", "Aged"], "correct_index": 2, "explanation": "Ancient means very old; modern is its opposite.", "difficulty": "easy" },
+    { "text": "Choose the synonym of 'CANDID'.", "options": ["Frank", "Secretive", "Rude", "Shy"], "correct_index": 0, "explanation": "A candid person speaks openly and honestly." },
+    { "text": "Choose the antonym of 'RELUCTANT'.", "options": ["Unwilling", "Hesitant", "Doubtful", "Willing"], "correct_index": 3, "explanation": "Reluctant means unwilling." },
+    { "text": "One word for 'a person who cannot be corrected or reformed':", "options": ["Infallible", "Incorrigible", "Invincible", "Inevitable"], "correct_index": 1, "explanation": "Incorrigible: beyond correction.", "difficulty": "hard" },
+    { "text": "The idiom 'a piece of cake' means:", "options": ["Something very easy", "A small reward", "A sweet dish", "A shared profit"], "correct_index": 0, "explanation": "It describes a task that is very easy." },
+    { "text": "Choose the correctly spelt word.", "options": ["Accomodation", "Accommodation", "Acommodation", "Accommadation"], "correct_index": 1, "explanation": "Accommodation has double c and double m." },
+    { "text": "Choose the synonym of 'DILIGENT'.", "options": ["Lazy", "Careless", "Hardworking", "Clever"], "correct_index": 2, "explanation": "Diligent means showing care and effort in work." },
+    { "text": "One word for 'an abnormal fear of heights':", "options": ["Claustrophobia", "Hydrophobia", "Xenophobia", "Acrophobia"], "correct_index": 3, "explanation": "Acro = height; claustrophobia is fear of closed spaces.", "difficulty": "hard" },
+    { "text": "Choose the antonym of 'TRANSPARENT'.", "options": ["Opaque", "Clear", "Bright", "Visible"], "correct_index": 0, "explanation": "Opaque objects do not let light pass through." },
+    { "text": "The idiom 'to bury the hatchet' means:", "options": ["To hide weapons", "To start a fight", "To make peace and end a quarrel", "To dig a grave"], "correct_index": 2, "explanation": "It means to settle a dispute." },
+    { "text": "One word for 'the killing of one's own father':", "options": ["Fratricide", "Matricide", "Genocide", "Patricide"], "correct_index": 3, "explanation": "Patri = father; matricide is killing one's mother; fratricide, a brother.", "difficulty": "hard" },
+    { "text": "Choose the synonym of 'OBSOLETE'.", "options": ["Modern", "Outdated", "Useful", "Popular"], "correct_index": 1, "explanation": "Obsolete means no longer in use." },
+    { "text": "One word for 'a place where weapons and ammunition are stored':", "options": ["Arsenal", "Archive", "Granary", "Mint"], "correct_index": 0, "explanation": "An archive stores records; a granary, grain; a mint makes coins.", "difficulty": "hard" },
+    { "text": "The idiom 'to turn a blind eye' means:", "options": ["To lose one's sight", "To look carefully", "To deliberately ignore something", "To close one's eyes in prayer"], "correct_index": 2, "explanation": "It means pretending not to notice wrongdoing." }
+  ] }

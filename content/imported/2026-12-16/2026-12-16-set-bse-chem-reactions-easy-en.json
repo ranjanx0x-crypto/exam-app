@@ -1,0 +1,19 @@
+{ "kind": "set", "examId": "bse-odisha-class-10-hsc-examination", "subjectId": "physical-science", "topicId": "chemical-reactions-and-equations", "language": "en", "difficulty": "easy",
+  "questions": [
+    { "text": "Rusting of iron is an example of:", "options": ["Reduction", "Oxidation", "Neutralisation", "Sublimation"], "correct_index": 1, "explanation": "Iron combines with oxygen (and moisture) to form hydrated iron oxide." },
+    { "text": "CaO + H₂O → Ca(OH)₂ is a:", "options": ["Combination reaction", "Decomposition reaction", "Displacement reaction", "Double displacement reaction"], "correct_index": 0, "explanation": "Two substances combine to form one product." },
+    { "text": "Splitting water into hydrogen and oxygen using electricity is a:", "options": ["Combination reaction", "Decomposition reaction", "Displacement reaction", "Redox-free change"], "correct_index": 1, "explanation": "Electrolytic decomposition: 2H₂O → 2H₂ + O₂." },
+    { "text": "Fe + CuSO₄ → FeSO₄ + Cu is a:", "options": ["Combination reaction", "Decomposition reaction", "Displacement reaction", "Double displacement reaction"], "correct_index": 2, "explanation": "More reactive iron displaces copper from its salt." },
+    { "text": "Na₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl is a:", "options": ["Combination reaction", "Decomposition reaction", "Displacement reaction", "Double displacement reaction"], "correct_index": 3, "explanation": "The two compounds exchange ions." },
+    { "text": "In Na₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl, the white precipitate is:", "options": ["NaCl", "BaSO₄", "BaCl₂", "Na₂SO₄"], "correct_index": 1, "explanation": "Barium sulphate is insoluble and settles as a white precipitate." },
+    { "text": "Burning magnesium ribbon in air gives:", "options": ["Magnesium hydroxide", "Magnesium oxide", "Magnesium carbonate", "Magnesium chloride"], "correct_index": 1, "explanation": "2Mg + O₂ → 2MgO, a white powder." },
+    { "text": "We balance chemical equations because of the law of:", "options": ["Conservation of mass", "Constant proportions", "Gravitation", "Multiple proportions"], "correct_index": 0, "explanation": "Mass is neither created nor destroyed, so atoms must balance on both sides." },
+    { "text": "Rancidity of oily food can be slowed by:", "options": ["Keeping it in sunlight", "Adding antioxidants or flushing packets with nitrogen", "Adding water", "Heating it repeatedly"], "correct_index": 1, "explanation": "Rancidity is oxidation of fats; antioxidants and nitrogen limit it." },
+    { "text": "A reaction that releases heat is called:", "options": ["Endothermic", "Exothermic", "Photochemical", "Reversible"], "correct_index": 1, "explanation": "Exothermic reactions give out heat." },
+    { "text": "Silver chloride turns grey in sunlight. This reaction is used in:", "options": ["Black-and-white photography", "Making soap", "Water purification", "Making glass"], "correct_index": 0, "explanation": "2AgCl → 2Ag + Cl₂ in light (photolytic decomposition)." },
+    { "text": "Gain of oxygen by a substance is called:", "options": ["Reduction", "Oxidation", "Hydration", "Precipitation"], "correct_index": 1, "explanation": "Oxidation = gain of oxygen (or loss of hydrogen)." },
+    { "text": "In CuO + H₂ → Cu + H₂O, the substance oxidised is:", "options": ["CuO", "H₂", "Cu", "H₂O"], "correct_index": 1, "explanation": "Hydrogen gains oxygen to become water." },
+    { "text": "Respiration in our body is:", "options": ["Endothermic", "Exothermic", "A physical change", "A displacement reaction"], "correct_index": 1, "explanation": "Glucose is oxidised and energy is released." },
+    { "text": "When an iron nail is placed in copper sulphate solution, the solution's colour changes from:", "options": ["Green to blue", "Blue to light green", "Colourless to blue", "Blue to colourless"], "correct_index": 1, "explanation": "Blue CuSO₄ becomes light green FeSO₄." }
+  ]
+}

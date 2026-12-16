@@ -1,0 +1,19 @@
+{ "kind": "set", "examId": "bse-odisha-class-10-hsc-examination", "subjectId": "mathematics-algebra", "topicId": "statistics", "language": "en", "difficulty": "easy",
+  "questions": [
+    { "text": "The mean of 2, 4, 6, 8, 10 is:", "options": ["5", "6", "7", "8"], "correct_index": 1, "explanation": "Sum 30 ÷ 5 = 6." },
+    { "text": "The median of 3, 7, 5, 9, 1 is:", "options": ["3", "5", "7", "9"], "correct_index": 1, "explanation": "Sorted: 1, 3, 5, 7, 9; the middle value is 5." },
+    { "text": "The mode of 2, 3, 3, 5, 3, 7, 5 is:", "options": ["2", "3", "5", "7"], "correct_index": 1, "explanation": "3 occurs most often (three times)." },
+    { "text": "The empirical relation between mean, median and mode is:", "options": ["Mode = 3 Median − 2 Mean", "Mode = 2 Median − 3 Mean", "Mean = 3 Median − 2 Mode", "Median = Mode + Mean"], "correct_index": 0, "explanation": "Mode = 3 Median − 2 Mean (for moderately skewed data)." },
+    { "text": "The mean of the first 10 natural numbers is:", "options": ["5", "5.5", "6", "10"], "correct_index": 1, "explanation": "Sum 55 ÷ 10 = 5.5." },
+    { "text": "The mean of 5 numbers is 12. Their sum is:", "options": ["17", "48", "60", "72"], "correct_index": 2, "explanation": "Sum = mean × count = 12 × 5 = 60." },
+    { "text": "The median of 4, 8, 6, 10 is:", "options": ["6", "7", "8", "6.5"], "correct_index": 1, "explanation": "Sorted 4, 6, 8, 10; median = (6 + 8)/2 = 7." },
+    { "text": "The class mark of the class 10–20 is:", "options": ["10", "15", "20", "30"], "correct_index": 1, "explanation": "Class mark = (10 + 20)/2 = 15." },
+    { "text": "Cumulative frequency is mainly used to find the:", "options": ["Mean", "Median", "Mode", "Range"], "correct_index": 1, "explanation": "The median class is located using cumulative frequency (n/2)." },
+    { "text": "An ogive is the graph of:", "options": ["Frequency", "Cumulative frequency", "Class marks", "Class widths"], "correct_index": 1, "explanation": "An ogive plots cumulative frequency against class limits." },
+    { "text": "The mean of 5 observations is 10. If the observation 14 is removed, the mean of the rest is:", "options": ["8", "9", "9.5", "10"], "correct_index": 1, "explanation": "Sum 50 − 14 = 36; 36 ÷ 4 = 9." },
+    { "text": "The range of 12, 5, 20, 9, 15 is:", "options": ["10", "15", "20", "25"], "correct_index": 1, "explanation": "Range = highest − lowest = 20 − 5 = 15." },
+    { "text": "If median = 20 and mean = 22, the mode by the empirical formula is:", "options": ["16", "18", "24", "26"], "correct_index": 0, "explanation": "Mode = 3 × 20 − 2 × 22 = 60 − 44 = 16." },
+    { "text": "Which measure is most affected by extreme values?", "options": ["Mean", "Median", "Mode", "None of these"], "correct_index": 0, "explanation": "The mean uses every value, so one very large or small value shifts it." },
+    { "text": "The modal class is the class with the:", "options": ["Lowest frequency", "Highest frequency", "Largest class width", "Middle position"], "correct_index": 1, "explanation": "Mode lies in the class with the highest frequency." }
+  ]
+}

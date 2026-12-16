@@ -1,0 +1,19 @@
+{ "kind": "set", "examId": "ossc-combined-graduate-level-cgl-examination", "subjectId": "computer-awareness", "topicId": "ms-office", "language": "en", "difficulty": "easy",
+  "questions": [
+    { "text": "In MS Office, Ctrl + C is used to:", "options": ["Cut", "Copy", "Close", "Centre text"], "correct_index": 1, "explanation": "Ctrl + C copies; Ctrl + X cuts; Ctrl + V pastes." },
+    { "text": "Ctrl + Z is used to:", "options": ["Redo", "Undo", "Zoom", "Save"], "correct_index": 1, "explanation": "Ctrl + Z undoes the last action; Ctrl + Y redoes." },
+    { "text": "The default file extension of a Word document (2007 and later) is:", "options": [".doc", ".docx", ".txt", ".pdf"], "correct_index": 1, "explanation": "Word 2007+ saves as .docx." },
+    { "text": "The default file extension of an Excel workbook (2007 and later) is:", "options": [".xls", ".xlsx", ".csv", ".pptx"], "correct_index": 1, "explanation": "Excel 2007+ saves as .xlsx." },
+    { "text": "MS PowerPoint is mainly used to make:", "options": ["Databases", "Presentations", "Spreadsheets", "Web browsers"], "correct_index": 1, "explanation": "PowerPoint builds slide presentations." },
+    { "text": "In Excel, the intersection of a row and a column is called a:", "options": ["Cell", "Sheet", "Range", "Tab"], "correct_index": 0, "explanation": "Each cell has an address such as B3." },
+    { "text": "An Excel formula always begins with:", "options": ["#", "=", "@", "$"], "correct_index": 1, "explanation": "Typing = tells Excel to calculate." },
+    { "text": "=SUM(A1:A5) in Excel:", "options": ["Counts cells A1 to A5", "Adds the values in A1 to A5", "Finds the average of A1 and A5", "Multiplies A1 by A5"], "correct_index": 1, "explanation": "SUM adds every value in the range." },
+    { "text": "Ctrl + B in Word makes the selected text:", "options": ["Italic", "Bold", "Underlined", "Bigger"], "correct_index": 1, "explanation": "Ctrl + B bold, Ctrl + I italic, Ctrl + U underline." },
+    { "text": "Which key starts a PowerPoint slide show from the first slide?", "options": ["F1", "F5", "F7", "F12"], "correct_index": 1, "explanation": "F5 starts from the beginning; Shift + F5 from the current slide." },
+    { "text": "The Word feature that sends the same letter to many addresses is:", "options": ["Track Changes", "Mail Merge", "Macro", "Thesaurus"], "correct_index": 1, "explanation": "Mail Merge combines a letter with a list of names and addresses." },
+    { "text": "Ctrl + S is used to:", "options": ["Select all", "Save", "Search", "Spell check"], "correct_index": 1, "explanation": "Ctrl + S saves the file." },
+    { "text": "In Excel, columns are labelled with:", "options": ["Numbers", "Letters", "Roman numerals", "Symbols"], "correct_index": 1, "explanation": "Columns are A, B, C…; rows are 1, 2, 3…" },
+    { "text": "Ctrl + P is used to:", "options": ["Paste", "Print", "Open a new page", "Protect the file"], "correct_index": 1, "explanation": "Ctrl + P opens the print dialog." },
+    { "text": "Ctrl + A is used to:", "options": ["Align text", "Select all", "Add a page", "Open a file"], "correct_index": 1, "explanation": "Ctrl + A selects everything in the document." }
+  ]
+}

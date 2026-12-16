@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "bse-odisha-class-10-hsc-examination", "subjectId": "physical-science", "topicId": "carbon-and-its-compounds", "language": "en", "difficulty": "medium",
+  "questions": [
+    { "text": "Carbon mostly forms which type of bond?", "options": ["Ionic", "Covalent", "Metallic", "Hydrogen"], "correct_index": 1, "explanation": "Carbon shares electrons because gaining or losing four is hard.", "difficulty": "easy" },
+    { "text": "The ability of carbon atoms to link with each other to form long chains is called:", "options": ["Catenation", "Isomerism", "Oxidation", "Hydrogenation"], "correct_index": 0, "explanation": "Catenation gives carbon a huge number of compounds." },
+    { "text": "The formula of methane is:", "options": ["C₂H₆", "CH₃OH", "CH₄", "C₂H₄"], "correct_index": 2, "explanation": "Methane is the simplest alkane." },
+    { "text": "Diamond and graphite are:", "options": ["Isotopes of carbon", "Compounds of carbon", "Ores of carbon", "Allotropes of carbon"], "correct_index": 3, "explanation": "Both are pure carbon with different atomic arrangements." },
+    { "text": "The functional group of alcohols is:", "options": ["–COOH", "–OH", "–CHO", "–CO–"], "correct_index": 1, "explanation": "Ethanol is C₂H₅OH." },
+    { "text": "The common name of ethanoic acid is:", "options": ["Acetic acid", "Formic acid", "Citric acid", "Lactic acid"], "correct_index": 0, "explanation": "A dilute solution of it is vinegar." },
+    { "text": "The general formula of alkanes is:", "options": ["CₙH₂ₙ", "CₙH₂ₙ₋₂", "CₙH₂ₙ₊₂", "CₙHₙ"], "correct_index": 2, "explanation": "For n = 1 it gives CH₄." },
+    { "text": "Saturated hydrocarbons contain:", "options": ["Double bonds", "Triple bonds", "Ionic bonds", "Only single bonds between carbon atoms"], "correct_index": 3, "explanation": "Alkanes are saturated; alkenes and alkynes are unsaturated." },
+    { "text": "Soaps are:", "options": ["Esters of alcohol", "Sodium or potassium salts of long-chain fatty acids", "Hydrocarbons", "Acids"], "correct_index": 1, "explanation": "Their molecules have a water-loving head and an oil-loving tail." },
+    { "text": "Which form of carbon conducts electricity?", "options": ["Graphite", "Diamond", "Both", "Neither"], "correct_index": 0, "explanation": "Graphite has free electrons between its layers." },
+    { "text": "The reaction of a carboxylic acid with an alcohol to form a sweet-smelling compound is called:", "options": ["Saponification", "Hydrogenation", "Esterification", "Combustion"], "correct_index": 2, "explanation": "The product is an ester, used in perfumes.", "difficulty": "hard" },
+    { "text": "The valency of carbon is:", "options": ["1", "2", "3", "4"], "correct_index": 3, "explanation": "Carbon has four electrons in its outer shell." },
+    { "text": "Buckminsterfullerene is an allotrope of carbon with the formula:", "options": ["C₂₀", "C₆₀", "C₁₂", "C₄"], "correct_index": 1, "explanation": "Its 60 atoms form a football-like shape.", "difficulty": "hard" },
+    { "text": "The formula of ethene is:", "options": ["C₂H₄", "C₂H₆", "C₂H₂", "CH₄"], "correct_index": 0, "explanation": "Ethene has a carbon–carbon double bond.", "difficulty": "hard" },
+    { "text": "Soap does not lather well in hard water because:", "options": ["Hard water is too hot", "Soap dissolves too fast", "Calcium and magnesium salts form scum with soap", "Hard water has no ions"], "correct_index": 2, "explanation": "Detergents work better in hard water.", "difficulty": "hard" }
+  ] }

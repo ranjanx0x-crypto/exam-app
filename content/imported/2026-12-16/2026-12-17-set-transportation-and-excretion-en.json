@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "bse-odisha-class-10-hsc-examination", "subjectId": "life-science", "topicId": "transportation-and-excretion", "language": "en", "difficulty": "medium",
+  "questions": [
+    { "text": "How many chambers does the human heart have?", "options": ["2", "4", "3", "6"], "correct_index": 1, "explanation": "Two atria and two ventricles.", "difficulty": "easy" },
+    { "text": "Arteries carry blood:", "options": ["Away from the heart", "Towards the heart", "Only to the lungs", "Only to the brain"], "correct_index": 0, "explanation": "Veins bring blood back to the heart." },
+    { "text": "Which blood vessel carries oxygen-rich blood from the lungs to the heart?", "options": ["Pulmonary artery", "Aorta", "Pulmonary vein", "Vena cava"], "correct_index": 2, "explanation": "It is the only vein carrying oxygenated blood.", "difficulty": "hard" },
+    { "text": "In plants, water and minerals are carried by the:", "options": ["Phloem", "Stomata", "Cambium", "Xylem"], "correct_index": 3, "explanation": "Xylem moves water up from the roots." },
+    { "text": "In plants, food made in the leaves is carried by the:", "options": ["Xylem", "Phloem", "Root hairs", "Guard cells"], "correct_index": 1, "explanation": "Phloem translocates sugars to all parts." },
+    { "text": "The functional unit of the kidney is the:", "options": ["Nephron", "Neuron", "Alveolus", "Villus"], "correct_index": 0, "explanation": "Each kidney has about a million nephrons." },
+    { "text": "Blood clotting is helped by:", "options": ["Red blood cells", "White blood cells", "Platelets", "Plasma water only"], "correct_index": 2, "explanation": "Platelets plug wounds and start clotting." },
+    { "text": "Oxygen is carried in the blood mainly by:", "options": ["Plasma", "Platelets", "White blood cells", "Haemoglobin in red blood cells"], "correct_index": 3, "explanation": "Haemoglobin binds oxygen in the lungs." },
+    { "text": "Loss of water vapour from the aerial parts of a plant is called:", "options": ["Respiration", "Transpiration", "Translocation", "Photosynthesis"], "correct_index": 1, "explanation": "It also helps pull water up through the xylem." },
+    { "text": "Urine is stored in the:", "options": ["Urinary bladder", "Kidney", "Ureter", "Urethra"], "correct_index": 0, "explanation": "Ureters carry it from the kidneys to the bladder." },
+    { "text": "'Double circulation' in humans means that blood:", "options": ["Flows twice as fast", "Has two colours", "Passes through the heart twice in one complete cycle", "Goes to two organs only"], "correct_index": 2, "explanation": "Once through the lungs and once through the body.", "difficulty": "hard" },
+    { "text": "Dialysis is used when a person's:", "options": ["Heart fails", "Lungs fail", "Liver fails only", "Kidneys fail"], "correct_index": 3, "explanation": "An artificial kidney filters waste from the blood." },
+    { "text": "Valves in the heart and veins:", "options": ["Make blood", "Prevent backflow of blood", "Store oxygen", "Produce hormones"], "correct_index": 1, "explanation": "They keep blood moving in one direction." },
+    { "text": "Normal blood pressure of a healthy adult is about:", "options": ["120/80 mm Hg", "80/120 mm Hg", "200/100 mm Hg", "60/40 mm Hg"], "correct_index": 0, "explanation": "Systolic about 120 and diastolic about 80.", "difficulty": "hard" },
+    { "text": "How many chambers does a fish's heart have?", "options": ["4", "3", "2", "1"], "correct_index": 2, "explanation": "One atrium and one ventricle; blood passes the heart once per circuit.", "difficulty": "hard" }
+  ] }

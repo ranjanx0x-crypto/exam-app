@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "bse-odisha-class-10-hsc-examination", "subjectId": "life-science", "topicId": "nutrition-and-respiration", "language": "en", "difficulty": "medium",
+  "questions": [
+    { "text": "The raw materials for photosynthesis are:", "options": ["Oxygen and glucose", "Carbon dioxide and water", "Nitrogen and water", "Starch and oxygen"], "correct_index": 1, "explanation": "Using sunlight and chlorophyll, plants turn CO₂ and water into glucose and oxygen.", "difficulty": "easy" },
+    { "text": "Chlorophyll is found in the:", "options": ["Chloroplasts", "Mitochondria", "Nucleus", "Cell wall"], "correct_index": 0, "explanation": "Chloroplasts are the sites of photosynthesis." },
+    { "text": "The tiny pores on leaves used for gas exchange are called:", "options": ["Villi", "Alveoli", "Stomata", "Nephrons"], "correct_index": 2, "explanation": "Guard cells open and close them." },
+    { "text": "In the iodine test, the presence of starch is shown by:", "options": ["Red colour", "Yellow colour", "Green colour", "Blue-black colour"], "correct_index": 3, "explanation": "Iodine turns blue-black with starch." },
+    { "text": "Digestion of starch in humans begins in the mouth by the enzyme:", "options": ["Pepsin", "Salivary amylase", "Trypsin", "Lipase"], "correct_index": 1, "explanation": "Saliva breaks starch into sugar." },
+    { "text": "Bile is produced by the:", "options": ["Liver", "Pancreas", "Stomach", "Gall bladder"], "correct_index": 0, "explanation": "It is stored in the gall bladder and helps digest fats." },
+    { "text": "Finger-like villi in the small intestine help by:", "options": ["Producing bile", "Storing food", "Increasing the surface area for absorption", "Making enzymes only"], "correct_index": 2, "explanation": "More surface means faster absorption of digested food." },
+    { "text": "Anaerobic respiration in yeast produces:", "options": ["Lactic acid", "Water and CO₂ only", "Oxygen", "Ethanol and carbon dioxide"], "correct_index": 3, "explanation": "This fermentation is used in baking and brewing." },
+    { "text": "Muscle cramps after heavy exercise are caused by the build-up of:", "options": ["Glucose", "Lactic acid", "Ethanol", "Urea"], "correct_index": 1, "explanation": "When oxygen runs short, muscles make lactic acid." },
+    { "text": "The energy currency of the cell is:", "options": ["ATP", "DNA", "Glucose", "Haemoglobin"], "correct_index": 0, "explanation": "Energy released in respiration is stored as ATP." },
+    { "text": "The enzyme pepsin digests proteins in the:", "options": ["Mouth", "Small intestine", "Stomach", "Large intestine"], "correct_index": 2, "explanation": "It works in the acidic stomach.", "difficulty": "hard" },
+    { "text": "The complete breakdown of glucose in aerobic respiration takes place in the:", "options": ["Cytoplasm only", "Chloroplast", "Nucleus", "Mitochondria"], "correct_index": 3, "explanation": "Pyruvate is fully oxidised to CO₂ and water there." },
+    { "text": "In human lungs, exchange of gases takes place in the:", "options": ["Trachea", "Alveoli", "Bronchi", "Diaphragm"], "correct_index": 1, "explanation": "Thin-walled air sacs surrounded by capillaries." },
+    { "text": "Organisms that make their own food are called:", "options": ["Autotrophs", "Heterotrophs", "Parasites", "Saprophytes"], "correct_index": 0, "explanation": "Green plants are autotrophs.", "difficulty": "hard" },
+    { "text": "Which plant shows parasitic nutrition?", "options": ["Mango", "Neem", "Cuscuta (amarbel)", "Rice"], "correct_index": 2, "explanation": "Cuscuta draws food from its host plant.", "difficulty": "hard" }
+  ] }

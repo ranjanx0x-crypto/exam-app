@@ -54,7 +54,7 @@ Legend: ✅ done and tested · 🟡 partial · ⏳ pending · ⛔ blocked on use
 ✅ Mock tests from the guide's blueprint: sections, count, duration, countdown + auto-submit, palette, mark-for-review, negative marking, section analysis; bank-assembled with seen ids per user (`users/{uid}/seenQuestions`, `mockAttempts`), rules + tests
 ✅ Optional exam-pace timer on practice sets
 ✅ Notes (EN+OR) for every syllabus topic of the 5 target exams (criminal law, human rights, Odia grammar/literature, writing skills added 2026-12-15)
-🟡 Bank: older ~2,600 questions untagged (count as medium); new sets tagged. Grow hard questions per exam (ongoing via daily content task)
+🟡 Bank: older ~2,600 questions untagged (count as medium); new sets tagged. Easy sets started 2026-12-16 (all 5 exams); keep growing easy + hard per exam toward 25/45/30 (ongoing via daily content task)
 ✅ Previous papers: official links (last 5 sittings, honest status) + 5 fixed pattern tests per exam, labelled not real papers. 🟡 most sittings `not_found` (sites block automation; weekly retry)
 ✅ Exam calendar (Updates tab) + FCM push for goal exams, sent from the local daily run (free). 🟡 no confirmed dates yet; daily run fills from official sites
 ✅ Weak areas (marked + auto from scores) and Ask a doubt (AI answer from the daily run, within ~24 h). ⛔ human experts: owner decision (spec open question 1)

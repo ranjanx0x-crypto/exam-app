@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "odisha-police-sub-inspector-si-examination", "subjectId": "quantitative-aptitude", "topicId": "average", "language": "en", "difficulty": "easy",
+  "questions": [
+    { "text": "The average of 4, 8, 12 and 16 is:", "options": ["8", "10", "12", "40"], "correct_index": 1, "explanation": "Sum 40 ÷ 4 = 10." },
+    { "text": "The average of the first 5 natural numbers is:", "options": ["2", "2.5", "3", "5"], "correct_index": 2, "explanation": "(1+2+3+4+5)/5 = 15/5 = 3." },
+    { "text": "The average of 5 numbers is 20. Their sum is:", "options": ["4", "25", "100", "120"], "correct_index": 2, "explanation": "Sum = average × count = 20 × 5 = 100." },
+    { "text": "A batsman scores 40, 60 and 50 runs in three matches. His average is:", "options": ["45", "50", "55", "150"], "correct_index": 1, "explanation": "150/3 = 50." },
+    { "text": "The average of the first 10 even numbers is:", "options": ["10", "11", "12", "20"], "correct_index": 1, "explanation": "2 to 20: average = (2 + 20)/2 = 11." },
+    { "text": "The average age of 3 children is 8 years. If the mother's age (32) is included, the new average is:", "options": ["10", "12", "14", "16"], "correct_index": 2, "explanation": "(24 + 32)/4 = 56/4 = 14." },
+    { "text": "The average of 6 numbers is 15. If one number, 25, is removed, the average of the rest is:", "options": ["12", "13", "14", "15"], "correct_index": 1, "explanation": "Sum 90 − 25 = 65; 65/5 = 13." },
+    { "text": "A student's marks are 70, 80 and x. If the average is 80, x is:", "options": ["80", "85", "90", "95"], "correct_index": 2, "explanation": "Total needed 240; 240 − 150 = 90." },
+    { "text": "The average of 10, 20, 30, 40 and 50 is:", "options": ["25", "30", "35", "150"], "correct_index": 1, "explanation": "150/5 = 30 (middle term of an AP)." },
+    { "text": "A car travels 60 km in the first hour and 40 km in the second. Its average speed is:", "options": ["45 km/h", "50 km/h", "100 km/h", "48 km/h"], "correct_index": 1, "explanation": "Total 100 km in 2 hours = 50 km/h." },
+    { "text": "The average weight of 4 boys is 40 kg. A fifth boy of 50 kg joins. New average:", "options": ["41 kg", "42 kg", "45 kg", "44 kg"], "correct_index": 1, "explanation": "(160 + 50)/5 = 210/5 = 42 kg." },
+    { "text": "The average of 7 consecutive numbers is 20. The largest number is:", "options": ["21", "22", "23", "26"], "correct_index": 2, "explanation": "Middle (4th) number is 20, so they are 17 to 23." },
+    { "text": "Rainfall on 3 days was 12 mm, 18 mm and 15 mm. The average rainfall is:", "options": ["14 mm", "15 mm", "16 mm", "45 mm"], "correct_index": 1, "explanation": "45/3 = 15 mm." },
+    { "text": "If each of 5 numbers is increased by 3, their average:", "options": ["Stays the same", "Increases by 3", "Increases by 15", "Increases by 5"], "correct_index": 1, "explanation": "Adding the same value to every number raises the average by that value." },
+    { "text": "The average of a and b is 10, and of b and c is 15. Then c − a is:", "options": ["5", "10", "15", "25"], "correct_index": 1, "explanation": "a + b = 20, b + c = 30 → c − a = 10." }
+  ] }

@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "osssc-combined-recruitment-examination-cre", "subjectId": "arithmetic", "topicId": "profit-and-loss", "language": "en", "difficulty": "easy",
+  "questions": [
+    { "text": "An article bought for ₹200 is sold for ₹250. The profit is:", "options": ["₹25", "₹50", "₹450", "₹20"], "correct_index": 1, "explanation": "Profit = SP − CP = 250 − 200 = ₹50." },
+    { "text": "An article bought for ₹400 is sold for ₹500. The profit percentage is:", "options": ["20%", "25%", "10%", "100%"], "correct_index": 1, "explanation": "100/400 × 100 = 25%." },
+    { "text": "A pen bought for ₹50 is sold for ₹45. The loss percentage is:", "options": ["5%", "10%", "11.1%", "15%"], "correct_index": 1, "explanation": "Loss 5 on 50 → 10%." },
+    { "text": "CP = ₹800, profit = 10%. The SP is:", "options": ["₹810", "₹880", "₹900", "₹720"], "correct_index": 1, "explanation": "800 × 1.10 = ₹880." },
+    { "text": "CP = ₹600, loss = 20%. The SP is:", "options": ["₹480", "₹500", "₹580", "₹720"], "correct_index": 0, "explanation": "600 × 0.8 = ₹480." },
+    { "text": "An article is sold for ₹330 at a 10% profit. Its CP is:", "options": ["₹297", "₹300", "₹363", "₹310"], "correct_index": 1, "explanation": "CP = 330/1.1 = ₹300." },
+    { "text": "Marked price ₹1000, discount 10%. The selling price is:", "options": ["₹900", "₹990", "₹1100", "₹910"], "correct_index": 0, "explanation": "1000 × 0.9 = ₹900." },
+    { "text": "A shopkeeper buys 10 pens for ₹100 and sells each for ₹12. His total profit is:", "options": ["₹12", "₹20", "₹2", "₹120"], "correct_index": 1, "explanation": "SP of 10 pens = 120; profit = 120 − 100 = ₹20." },
+    { "text": "If SP = CP, then:", "options": ["Profit", "Loss", "No profit, no loss", "Cannot say"], "correct_index": 2, "explanation": "Equal CP and SP means neither profit nor loss." },
+    { "text": "A bicycle bought for ₹2,000 is sold at a loss of ₹200. The loss percentage is:", "options": ["5%", "10%", "20%", "2%"], "correct_index": 1, "explanation": "200/2000 × 100 = 10%." },
+    { "text": "An item marked ₹500 is sold for ₹450. The discount percentage is:", "options": ["5%", "10%", "11.1%", "50%"], "correct_index": 1, "explanation": "Discount 50 on MP 500 → 10%." },
+    { "text": "A trader gains ₹60 by selling an article at 15% profit. The CP is:", "options": ["₹300", "₹400", "₹460", "₹900"], "correct_index": 1, "explanation": "15% of CP = 60 → CP = 400." },
+    { "text": "Profit percentage is always calculated on:", "options": ["Selling price", "Cost price", "Marked price", "Discount"], "correct_index": 1, "explanation": "Profit % and loss % are calculated on the cost price (unless stated otherwise)." },
+    { "text": "A man buys a phone for ₹5,000 and sells it for ₹5,500. His profit percentage is:", "options": ["5%", "10%", "11%", "9.09%"], "correct_index": 1, "explanation": "500/5000 × 100 = 10%." },
+    { "text": "If the cost of 5 books equals the selling price of 4 books, the profit is:", "options": ["20%", "25%", "15%", "10%"], "correct_index": 1, "explanation": "Let CP of 1 book = 4, so 5 books cost 20 = SP of 4 → SP of 1 = 5. Profit = 1/4 = 25%." }
+  ] }

@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "bse-odisha-class-10-hsc-examination", "subjectId": "mathematics-algebra", "topicId": "probability", "language": "en", "difficulty": "easy",
+  "questions": [
+    { "text": "The probability of getting a head when a fair coin is tossed is:", "options": ["0", "1/4", "1/2", "1"], "correct_index": 2, "explanation": "Two equally likely outcomes, one favourable → 1/2." },
+    { "text": "A die is thrown once. The probability of getting 4 is:", "options": ["1/4", "1/6", "4/6", "1/3"], "correct_index": 1, "explanation": "One favourable outcome out of six." },
+    { "text": "The probability of a sure (certain) event is:", "options": ["0", "1/2", "1", "−1"], "correct_index": 2, "explanation": "A certain event has probability 1." },
+    { "text": "The probability of an impossible event is:", "options": ["0", "1", "1/2", "Cannot be found"], "correct_index": 0, "explanation": "An impossible event has probability 0." },
+    { "text": "A die is thrown. The probability of an even number is:", "options": ["1/6", "1/3", "1/2", "2/3"], "correct_index": 2, "explanation": "Even numbers 2, 4, 6 → 3/6 = 1/2." },
+    { "text": "If P(E) = 0.3, then P(not E) is:", "options": ["0.3", "0.7", "1.3", "0"], "correct_index": 1, "explanation": "P(not E) = 1 − 0.3 = 0.7." },
+    { "text": "Which of these cannot be a probability?", "options": ["0.5", "2/3", "1.2", "0"], "correct_index": 2, "explanation": "Probability lies between 0 and 1; 1.2 is impossible." },
+    { "text": "A bag has 3 red and 2 blue balls. The probability of drawing a red ball is:", "options": ["2/5", "3/5", "3/2", "1/5"], "correct_index": 1, "explanation": "3 red out of 5 balls → 3/5." },
+    { "text": "A card is drawn from a well-shuffled deck of 52. The probability that it is a king is:", "options": ["1/52", "1/13", "4/13", "1/4"], "correct_index": 1, "explanation": "4 kings out of 52 → 4/52 = 1/13." },
+    { "text": "The probability of drawing a red card from a deck of 52 cards is:", "options": ["1/4", "1/2", "1/13", "26/13"], "correct_index": 1, "explanation": "26 red cards (hearts and diamonds) → 1/2." },
+    { "text": "A die is thrown. The probability of getting a number greater than 4 is:", "options": ["1/6", "1/3", "1/2", "2/3"], "correct_index": 1, "explanation": "5 and 6 → 2/6 = 1/3." },
+    { "text": "Two coins are tossed together. The probability of getting two heads is:", "options": ["1/2", "1/3", "1/4", "3/4"], "correct_index": 2, "explanation": "Outcomes HH, HT, TH, TT; only HH → 1/4." },
+    { "text": "The sum of the probabilities of all elementary events of an experiment is:", "options": ["0", "1/2", "1", "Depends on the experiment"], "correct_index": 2, "explanation": "The probabilities of all elementary events always add up to 1." },
+    { "text": "A number is chosen from 1 to 10. The probability that it is a prime is:", "options": ["2/5", "1/2", "3/10", "1/5"], "correct_index": 0, "explanation": "Primes 2, 3, 5, 7 → 4/10 = 2/5." },
+    { "text": "A die is thrown. The probability of getting 7 is:", "options": ["1/6", "7/6", "0", "1"], "correct_index": 2, "explanation": "A die has no 7, so it is impossible: probability 0." }
+  ] }

@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "ossc-combined-graduate-level-cgl-examination", "subjectId": "arithmetic-ability", "topicId": "time-and-work", "language": "en", "difficulty": "easy",
+  "questions": [
+    { "text": "A can finish a work in 10 days. How much of the work does he do in one day?", "options": ["1/5", "1/10", "1/20", "10"], "correct_index": 1, "explanation": "One day's work = 1/10." },
+    { "text": "A can do a job in 6 days and B in 12 days. Together they finish it in:", "options": ["3 days", "4 days", "9 days", "18 days"], "correct_index": 1, "explanation": "1/6 + 1/12 = 3/12 = 1/4 → 4 days." },
+    { "text": "If 5 men can build a wall in 8 days, 10 men can build it in:", "options": ["2 days", "4 days", "16 days", "6 days"], "correct_index": 1, "explanation": "Men × days constant: 40/10 = 4 days." },
+    { "text": "A does 1/4 of a job in 3 days. The whole job will take him:", "options": ["7 days", "12 days", "9 days", "4 days"], "correct_index": 1, "explanation": "3 × 4 = 12 days." },
+    { "text": "A and B together finish a work in 10 days; A alone in 15 days. B alone takes:", "options": ["20 days", "25 days", "30 days", "5 days"], "correct_index": 2, "explanation": "1/10 − 1/15 = 1/30 → 30 days." },
+    { "text": "12 workers finish a job in 15 days. How many workers are needed to finish it in 10 days?", "options": ["8", "16", "18", "20"], "correct_index": 2, "explanation": "12 × 15 = 180 worker-days; 180/10 = 18." },
+    { "text": "A tap fills a tank in 4 hours. What part is filled in 1 hour?", "options": ["1/2", "1/3", "1/4", "1/8"], "correct_index": 2, "explanation": "One hour fills 1/4 of the tank." },
+    { "text": "Pipe A fills a tank in 3 hours and pipe B in 6 hours. Both together fill it in:", "options": ["1 hour", "2 hours", "4.5 hours", "9 hours"], "correct_index": 1, "explanation": "1/3 + 1/6 = 1/2 → 2 hours." },
+    { "text": "A works twice as fast as B. If B takes 12 days for a job, A takes:", "options": ["24 days", "6 days", "8 days", "4 days"], "correct_index": 1, "explanation": "Twice as fast means half the time: 6 days." },
+    { "text": "A can do a work in 20 days. After working 5 days, what fraction is left?", "options": ["1/4", "3/4", "1/5", "4/5"], "correct_index": 1, "explanation": "Done = 5/20 = 1/4; left = 3/4." },
+    { "text": "A tap fills a tank in 2 hours; a leak empties it in 6 hours. With both open the tank fills in:", "options": ["3 hours", "4 hours", "1.5 hours", "8 hours"], "correct_index": 0, "explanation": "1/2 − 1/6 = 1/3 → 3 hours." },
+    { "text": "If 4 machines make 400 bottles in 4 minutes, 1 machine makes 100 bottles in:", "options": ["1 minute", "4 minutes", "16 minutes", "2 minutes"], "correct_index": 1, "explanation": "Each machine makes 100 bottles in 4 minutes." },
+    { "text": "A, B and C can do a work in 10, 20 and 20 days. Together they take:", "options": ["5 days", "4 days", "6 days", "8 days"], "correct_index": 0, "explanation": "1/10 + 1/20 + 1/20 = 4/20 = 1/5 → 5 days." },
+    { "text": "A earns ₹300 for a job he finishes in 6 days. His daily wage is:", "options": ["₹30", "₹50", "₹60", "₹1800"], "correct_index": 1, "explanation": "300/6 = ₹50." },
+    { "text": "A and B do a job together and get ₹600. A's share of work is 2/3. A gets:", "options": ["₹200", "₹300", "₹400", "₹450"], "correct_index": 2, "explanation": "2/3 × 600 = ₹400." }
+  ] }

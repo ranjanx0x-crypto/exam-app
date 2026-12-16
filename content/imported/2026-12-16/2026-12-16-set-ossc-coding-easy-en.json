@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "ossc-combined-graduate-level-cgl-examination", "subjectId": "reasoning", "topicId": "coding-decoding", "language": "en", "difficulty": "easy",
+  "questions": [
+    { "text": "If BOOK is written as CPPL, how is DESK written?", "options": ["EFTL", "EFSL", "CDRJ", "EFTJ"], "correct_index": 0, "explanation": "Each letter +1: D→E, E→F, S→T, K→L." },
+    { "text": "If PEN is written as ODM, how is CUP written?", "options": ["BTO", "DVQ", "BVO", "DTQ"], "correct_index": 0, "explanation": "Each letter −1: C→B, U→T, P→O." },
+    { "text": "If A = 1, B = 2, C = 3, …, then the code for CAB is:", "options": ["312", "321", "123", "213"], "correct_index": 0, "explanation": "C = 3, A = 1, B = 2 → 312." },
+    { "text": "If A = 1, B = 2, …, Z = 26, the sum of the letters of BAD is:", "options": ["6", "7", "8", "9"], "correct_index": 1, "explanation": "B 2 + A 1 + D 4 = 7." },
+    { "text": "If GO is coded as TL (each letter replaced by its opposite letter, A↔Z, B↔Y…), how is CAT coded?", "options": ["XZG", "XYG", "DBU", "ZXG"], "correct_index": 0, "explanation": "Opposite letters: C↔X, A↔Z, T↔G → XZG." },
+    { "text": "If RAT is written as TAR, how is MAN written?", "options": ["NAM", "AMN", "MNA", "NMA"], "correct_index": 0, "explanation": "The word is reversed: MAN → NAM." },
+    { "text": "If 'sky' is called 'water', 'water' is called 'air', and 'air' is called 'tree', what do fish live in?", "options": ["Water", "Air", "Sky", "Tree"], "correct_index": 1, "explanation": "Fish live in water, and water is called 'air'." },
+    { "text": "If CAT = 24 (sum of letter positions), then DOG = ?", "options": ["24", "26", "28", "30"], "correct_index": 1, "explanation": "D 4 + O 15 + G 7 = 26." },
+    { "text": "If ROSE is coded as 6821 and CHAIR as 73456, how is SEARCH coded?", "options": ["214673", "214763", "216473", "241673"], "correct_index": 0, "explanation": "S 2, E 1, A 4, R 6, C 7, H 3 → 214673." },
+    { "text": "If MANGO is written as NBOHP, how is APPLE written?", "options": ["BQQMF", "BQQLF", "ZOOKD", "BPQMF"], "correct_index": 0, "explanation": "Each letter +1: A→B, P→Q, P→Q, L→M, E→F." },
+    { "text": "In a code, 2 means 'and', 4 means 'or', 6 means 'not'. What does 6 2 4 mean in order?", "options": ["and not or", "not and or", "or not and", "not or and"], "correct_index": 1, "explanation": "6 = not, 2 = and, 4 = or." },
+    { "text": "If TABLE is coded as UBCMF, the code GSJFOE decodes to:", "options": ["FRIEND", "FREIND", "GRIEND", "FRIENE"], "correct_index": 0, "explanation": "Shift each letter back by 1: G→F, S→R, J→I, F→E, O→N, E→D → FRIEND." },
+    { "text": "If 3 × 4 = 25 under the rule a × b = a² + b², then 2 × 5 = ?", "options": ["10", "29", "21", "49"], "correct_index": 1, "explanation": "2² + 5² = 4 + 25 = 29." },
+    { "text": "If BAD is coded as YZW (opposite letters), what is the code for FED?", "options": ["UVW", "UVX", "TUW", "VUW"], "correct_index": 0, "explanation": "F↔U, E↔V, D↔W → UVW." },
+    { "text": "If 'red' means 'blue', 'blue' means 'green', 'green' means 'yellow', what is the colour of clear sky?", "options": ["Blue", "Green", "Red", "Yellow"], "correct_index": 1, "explanation": "The sky is blue, and 'blue' is called 'green'." }
+  ] }

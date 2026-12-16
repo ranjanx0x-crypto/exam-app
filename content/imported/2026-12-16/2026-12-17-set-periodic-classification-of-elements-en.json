@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "bse-odisha-class-10-hsc-examination", "subjectId": "physical-science", "topicId": "periodic-classification-of-elements", "language": "en", "difficulty": "medium",
+  "questions": [
+    { "text": "The modern periodic table arranges elements in order of increasing:", "options": ["Atomic mass", "Atomic number", "Density", "Valency"], "correct_index": 1, "explanation": "Moseley showed atomic number is the basic property.", "difficulty": "easy" },
+    { "text": "Mendeleev arranged elements in order of increasing:", "options": ["Atomic mass", "Atomic number", "Number of neutrons", "Melting point"], "correct_index": 0, "explanation": "He left gaps for undiscovered elements." },
+    { "text": "How many groups does the modern periodic table have?", "options": ["7", "8", "18", "16"], "correct_index": 2, "explanation": "Vertical columns are called groups." },
+    { "text": "How many periods does the modern periodic table have?", "options": ["18", "8", "9", "7"], "correct_index": 3, "explanation": "Horizontal rows are called periods." },
+    { "text": "Lithium, sodium and potassium form an example of:", "options": ["Newlands' octave", "Döbereiner's triad", "Mendeleev's period", "Noble gases"], "correct_index": 1, "explanation": "The middle element's mass is about the average of the other two.", "difficulty": "hard" },
+    { "text": "Newlands' classification of elements is known as the:", "options": ["Law of octaves", "Law of triads", "Periodic law", "Law of masses"], "correct_index": 0, "explanation": "Every eighth element had similar properties, like notes in music." },
+    { "text": "Noble gases are placed in group:", "options": ["1", "17", "18", "2"], "correct_index": 2, "explanation": "They have full outer shells and are unreactive." },
+    { "text": "Alkali metals such as sodium are placed in group:", "options": ["2", "17", "18", "1"], "correct_index": 3, "explanation": "They have one electron in the outer shell." },
+    { "text": "Moving from left to right across a period, atomic size generally:", "options": ["Increases", "Decreases", "Stays the same", "First doubles"], "correct_index": 1, "explanation": "Rising nuclear charge pulls the electrons closer." },
+    { "text": "Moving from left to right across a period, metallic character:", "options": ["Decreases", "Increases", "Stays the same", "Becomes zero at once"], "correct_index": 0, "explanation": "Elements become less willing to lose electrons." },
+    { "text": "Mendeleev's predicted element 'eka-aluminium' was later discovered as:", "options": ["Germanium", "Scandium", "Gallium", "Silicon"], "correct_index": 2, "explanation": "Its properties closely matched his prediction.", "difficulty": "hard" },
+    { "text": "Halogens such as chlorine are placed in group:", "options": ["1", "2", "16", "17"], "correct_index": 3, "explanation": "They have seven electrons in the outer shell." },
+    { "text": "Elements of group 1 have a valency of:", "options": ["2", "1", "3", "0"], "correct_index": 1, "explanation": "They lose their single outer electron." },
+    { "text": "The element with atomic number 12 (magnesium) belongs to:", "options": ["Period 3, group 2", "Period 2, group 2", "Period 3, group 12", "Period 2, group 12"], "correct_index": 0, "explanation": "Configuration 2, 8, 2: three shells and two outer electrons.", "difficulty": "hard" },
+    { "text": "Moving down a group, atomic size generally:", "options": ["Decreases", "Stays the same", "Increases", "Becomes zero"], "correct_index": 2, "explanation": "A new shell is added in each period.", "difficulty": "hard" }
+  ] }

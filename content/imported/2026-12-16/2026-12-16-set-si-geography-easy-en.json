@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "odisha-police-sub-inspector-si-examination", "subjectId": "general-awareness", "topicId": "geography-of-india", "language": "en", "difficulty": "easy",
+  "questions": [
+    { "text": "The longest river of India is:", "options": ["Godavari", "Ganga", "Brahmaputra", "Mahanadi"], "correct_index": 1, "explanation": "The Ganga (about 2,525 km) is the longest river flowing within India." },
+    { "text": "The highest mountain peak in India is:", "options": ["Mount Everest", "Kangchenjunga", "Nanda Devi", "K2"], "correct_index": 1, "explanation": "Kangchenjunga (8,586 m) is the highest peak within India's administered territory; Everest is in Nepal." },
+    { "text": "The Tropic of Cancer passes through how many Indian states?", "options": ["6", "7", "8", "9"], "correct_index": 2, "explanation": "Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram: 8 states." },
+    { "text": "The Thar Desert is mainly in:", "options": ["Gujarat", "Punjab", "Rajasthan", "Haryana"], "correct_index": 2, "explanation": "Most of the Thar Desert lies in western Rajasthan." },
+    { "text": "Which is the largest state of India by area?", "options": ["Madhya Pradesh", "Maharashtra", "Rajasthan", "Uttar Pradesh"], "correct_index": 2, "explanation": "Rajasthan is the largest state by area." },
+    { "text": "Black soil is best suited for growing:", "options": ["Rice", "Tea", "Cotton", "Wheat"], "correct_index": 2, "explanation": "Black (regur) soil holds moisture and is ideal for cotton." },
+    { "text": "Which strait separates India from Sri Lanka?", "options": ["Palk Strait", "Malacca Strait", "Bering Strait", "Strait of Hormuz"], "correct_index": 0, "explanation": "The Palk Strait lies between Tamil Nadu and Sri Lanka." },
+    { "text": "The southernmost point of mainland India is:", "options": ["Indira Point", "Kanyakumari", "Rameswaram", "Chennai"], "correct_index": 1, "explanation": "Kanyakumari is the southern tip of the mainland; Indira Point (Great Nicobar) is the southernmost point of the country." },
+    { "text": "The Western Ghats are also called:", "options": ["Sahyadri", "Aravalli", "Vindhya", "Satpura"], "correct_index": 0, "explanation": "The Western Ghats are known as the Sahyadri." },
+    { "text": "Which state is known as the 'Land of Five Rivers'?", "options": ["Haryana", "Punjab", "Bihar", "Assam"], "correct_index": 1, "explanation": "Punjab means 'five waters' (rivers)." },
+    { "text": "The capital of Assam is:", "options": ["Guwahati", "Dispur", "Shillong", "Imphal"], "correct_index": 1, "explanation": "Dispur (part of Guwahati city) is Assam's capital; Shillong is Meghalaya's." },
+    { "text": "The Sundarbans delta is formed by the Ganga and the:", "options": ["Yamuna", "Brahmaputra", "Mahanadi", "Godavari"], "correct_index": 1, "explanation": "The Ganga–Brahmaputra delta forms the Sundarbans." },
+    { "text": "India's standard time (IST) is based on the longitude:", "options": ["82.5° E", "75° E", "90° E", "68° E"], "correct_index": 0, "explanation": "IST is based on 82°30′ E, which passes near Mirzapur (Prayagraj)." },
+    { "text": "The southwest monsoon reaches India first in:", "options": ["Tamil Nadu", "Kerala", "Goa", "Odisha"], "correct_index": 1, "explanation": "The monsoon usually arrives in Kerala around 1 June." },
+    { "text": "Which river is called the 'Sorrow of Bihar'?", "options": ["Gandak", "Son", "Kosi", "Damodar"], "correct_index": 2, "explanation": "The Kosi floods often and shifts its course. The Damodar was called the 'Sorrow of Bengal'." }
+  ] }

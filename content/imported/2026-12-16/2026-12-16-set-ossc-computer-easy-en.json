@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "ossc-combined-graduate-level-cgl-examination", "subjectId": "computer-awareness", "topicId": "computer-fundamentals", "language": "en", "difficulty": "easy",
+  "questions": [
+    { "text": "CPU stands for:", "options": ["Central Processing Unit", "Computer Personal Unit", "Central Program Utility", "Control Processing Unit"], "correct_index": 0, "explanation": "CPU = Central Processing Unit, the 'brain' of the computer." },
+    { "text": "Which of these is an input device?", "options": ["Monitor", "Printer", "Keyboard", "Speaker"], "correct_index": 2, "explanation": "A keyboard sends data into the computer; the others are output devices." },
+    { "text": "1 byte is equal to:", "options": ["4 bits", "8 bits", "16 bits", "1024 bits"], "correct_index": 1, "explanation": "1 byte = 8 bits." },
+    { "text": "RAM is a type of:", "options": ["Permanent memory", "Volatile memory", "Secondary storage", "Input device"], "correct_index": 1, "explanation": "RAM loses its contents when power is switched off, so it is volatile." },
+    { "text": "Which memory holds the start-up (boot) instructions and is not erased when power is off?", "options": ["RAM", "ROM", "Cache", "Register"], "correct_index": 1, "explanation": "ROM is non-volatile and stores firmware such as boot instructions." },
+    { "text": "Which of these is an operating system?", "options": ["MS Word", "Windows", "Google Chrome", "MS Excel"], "correct_index": 1, "explanation": "Windows is an operating system; the others are application software." },
+    { "text": "1 KB (kilobyte) is equal to:", "options": ["1000 bytes", "1024 bytes", "1024 bits", "100 bytes"], "correct_index": 1, "explanation": "In binary measurement 1 KB = 1024 bytes." },
+    { "text": "The physical parts of a computer are called:", "options": ["Software", "Hardware", "Firmware", "Freeware"], "correct_index": 1, "explanation": "Hardware is the physical equipment; software is the programs." },
+    { "text": "The binary number system uses the digits:", "options": ["0 and 1", "0 to 7", "0 to 9", "1 and 2"], "correct_index": 0, "explanation": "Binary is base 2 and uses only 0 and 1." },
+    { "text": "Which device prints on paper?", "options": ["Scanner", "Printer", "Mouse", "Webcam"], "correct_index": 1, "explanation": "A printer is an output device that produces hard copy." },
+    { "text": "The shortcut key to copy selected text in Windows is:", "options": ["Ctrl + V", "Ctrl + X", "Ctrl + C", "Ctrl + Z"], "correct_index": 2, "explanation": "Ctrl + C copies; Ctrl + V pastes; Ctrl + X cuts; Ctrl + Z undoes." },
+    { "text": "Who is known as the 'Father of the Computer'?", "options": ["Alan Turing", "Charles Babbage", "Bill Gates", "Tim Berners-Lee"], "correct_index": 1, "explanation": "Charles Babbage designed the Analytical Engine in the 19th century." },
+    { "text": "A hard disk is an example of:", "options": ["Primary memory", "Secondary storage", "Cache memory", "Output device"], "correct_index": 1, "explanation": "Hard disks store data permanently as secondary storage." },
+    { "text": "Which part of the CPU performs arithmetic and logical operations?", "options": ["Control Unit", "ALU", "Register", "Bus"], "correct_index": 1, "explanation": "The Arithmetic Logic Unit (ALU) does calculations and comparisons." },
+    { "text": "A computer virus is a:", "options": ["Hardware fault", "Harmful program", "Type of cable", "Input device"], "correct_index": 1, "explanation": "A virus is malicious software that can copy itself and damage data." }
+  ] }

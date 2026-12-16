@@ -64,6 +64,7 @@ android {
         release {
             // Real upload key is added in milestone 15 (from key.properties / CI secrets).
             signingConfig = signingConfigs.getByName("debug")
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
     }
 }

@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "odisha-police-sub-inspector-si-examination", "subjectId": "computer-awareness", "topicId": "computer-basics", "language": "en", "difficulty": "easy",
+  "questions": [
+    { "text": "CPU stands for:", "options": ["Central Processing Unit", "Computer Personal Unit", "Central Program Utility", "Control Processing Unit"], "correct_index": 0, "explanation": "The CPU is the Central Processing Unit." },
+    { "text": "Which of these is an input device?", "options": ["Monitor", "Printer", "Keyboard", "Speaker"], "correct_index": 2, "explanation": "A keyboard sends data into the computer; the others are output devices." },
+    { "text": "RAM is a type of:", "options": ["Permanent storage", "Volatile memory", "Input device", "Software"], "correct_index": 1, "explanation": "RAM loses its contents when power is off, so it is volatile." },
+    { "text": "1 kilobyte (KB) equals:", "options": ["1000 bits", "1024 bytes", "1024 bits", "100 bytes"], "correct_index": 1, "explanation": "In binary usage, 1 KB = 1024 bytes." },
+    { "text": "Which is an operating system?", "options": ["MS Word", "Windows", "Google Chrome", "Excel"], "correct_index": 1, "explanation": "Windows is an operating system; the rest are application software." },
+    { "text": "The brain of the computer is the:", "options": ["Hard disk", "Monitor", "CPU", "Mouse"], "correct_index": 2, "explanation": "The CPU carries out instructions." },
+    { "text": "The keyboard shortcut to copy is:", "options": ["Ctrl + V", "Ctrl + C", "Ctrl + X", "Ctrl + Z"], "correct_index": 1, "explanation": "Ctrl+C copies; Ctrl+V pastes; Ctrl+X cuts; Ctrl+Z undoes." },
+    { "text": "A computer virus is a:", "options": ["Hardware fault", "Harmful program", "Type of cable", "Kind of monitor"], "correct_index": 1, "explanation": "A virus is malicious software that spreads and damages data." },
+    { "text": "Which device converts digital signals for transmission over telephone lines?", "options": ["Modem", "Scanner", "Plotter", "Projector"], "correct_index": 0, "explanation": "Modem = modulator-demodulator." },
+    { "text": "The binary number system uses the digits:", "options": ["0–9", "0 and 1", "1 and 2", "0–7"], "correct_index": 1, "explanation": "Binary is base 2: 0 and 1." },
+    { "text": "URL stands for:", "options": ["Uniform Resource Locator", "Universal Router Link", "Unified Record List", "User Resource Line"], "correct_index": 0, "explanation": "A URL is a web address." },
+    { "text": "Which of these is a web browser?", "options": ["Linux", "Firefox", "Oracle", "PowerPoint"], "correct_index": 1, "explanation": "Mozilla Firefox is a browser." },
+    { "text": "The physical parts of a computer are called:", "options": ["Software", "Hardware", "Firmware", "Freeware"], "correct_index": 1, "explanation": "Hardware is what you can touch; software is programs." },
+    { "text": "Which storage holds the most data?", "options": ["1 MB", "1 GB", "1 TB", "1 KB"], "correct_index": 2, "explanation": "1 TB = 1024 GB = about a million MB." },
+    { "text": "An OTP sent to your phone should be:", "options": ["Shared with bank callers", "Posted online", "Kept secret", "Sent to friends"], "correct_index": 2, "explanation": "Banks never ask for OTPs; sharing one is the usual route to cyber fraud." }
+  ] }

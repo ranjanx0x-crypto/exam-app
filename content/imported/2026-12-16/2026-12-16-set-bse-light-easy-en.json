@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "bse-odisha-class-10-hsc-examination", "subjectId": "physical-science", "topicId": "light-reflection-and-refraction", "language": "en", "difficulty": "easy",
+  "questions": [
+    { "text": "The angle of incidence is equal to the angle of reflection. This is:", "options": ["Snell's law", "A law of reflection", "Ohm's law", "Newton's first law"], "correct_index": 1, "explanation": "It is one of the two laws of reflection." },
+    { "text": "The image formed by a plane mirror is:", "options": ["Real and inverted", "Virtual and erect", "Real and erect", "Virtual and inverted"], "correct_index": 1, "explanation": "A plane mirror forms a virtual, erect image of the same size." },
+    { "text": "A concave mirror is also called a:", "options": ["Diverging mirror", "Converging mirror", "Plane mirror", "Convex mirror"], "correct_index": 1, "explanation": "A concave mirror converges parallel rays to its focus." },
+    { "text": "The mirror used as a rear-view mirror in vehicles is:", "options": ["Concave", "Plane", "Convex", "Cylindrical"], "correct_index": 2, "explanation": "A convex mirror gives an erect, diminished image and a wide field of view." },
+    { "text": "For a spherical mirror, the focal length f and radius of curvature R are related by:", "options": ["f = 2R", "f = R/2", "f = R", "f = R²"], "correct_index": 1, "explanation": "f = R/2." },
+    { "text": "The SI unit of power of a lens is:", "options": ["Watt", "Metre", "Dioptre", "Joule"], "correct_index": 2, "explanation": "Power P = 1/f (f in metres), measured in dioptres (D)." },
+    { "text": "A lens of focal length +0.5 m has power:", "options": ["+0.5 D", "+2 D", "−2 D", "+5 D"], "correct_index": 1, "explanation": "P = 1/0.5 = +2 D." },
+    { "text": "A convex lens is a:", "options": ["Diverging lens", "Converging lens", "Plane lens", "Mirror"], "correct_index": 1, "explanation": "A convex lens converges parallel rays to its focus." },
+    { "text": "Bending of light when it passes from one medium to another is called:", "options": ["Reflection", "Refraction", "Dispersion", "Scattering"], "correct_index": 1, "explanation": "Change of direction at the boundary of two media is refraction." },
+    { "text": "When light goes from air into glass, it bends:", "options": ["Away from the normal", "Towards the normal", "Along the surface", "Does not bend at all, ever"], "correct_index": 1, "explanation": "Glass is optically denser, so light slows down and bends towards the normal." },
+    { "text": "Refractive index of a medium = speed of light in vacuum ÷", "options": ["Speed of light in the medium", "Frequency of light", "Wavelength in vacuum", "Focal length"], "correct_index": 0, "explanation": "n = c / v." },
+    { "text": "The speed of light in vacuum is about:", "options": ["3 × 10⁵ m/s", "3 × 10⁸ m/s", "3 × 10¹⁰ m/s", "340 m/s"], "correct_index": 1, "explanation": "c ≈ 3 × 10⁸ m/s; 340 m/s is roughly the speed of sound in air." },
+    { "text": "By sign convention, the focal length of a concave lens is:", "options": ["Positive", "Negative", "Zero", "Infinite"], "correct_index": 1, "explanation": "A concave (diverging) lens has a negative focal length and negative power." },
+    { "text": "A pencil partly dipped in water looks bent because of:", "options": ["Reflection", "Refraction", "Diffraction", "Polarisation"], "correct_index": 1, "explanation": "Light from the dipped part refracts at the water surface." },
+    { "text": "Magnification m of a mirror is defined as:", "options": ["Image height ÷ object height", "Object height ÷ image height", "Focal length ÷ distance", "u × v"], "correct_index": 0, "explanation": "m = h′/h = −v/u for a mirror." }
+  ] }

@@ -1,0 +1,175 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "reasoning",
+ "topicId": "blood-relations",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "Pointing to a man, Rina says, 'His mother's only daughter is my mother.' How is the man related to Rina?",
+   "options": [
+    "Brother",
+    "Maternal uncle",
+    "Father",
+    "Cousin"
+   ],
+   "correct_index": 1,
+   "explanation": "His mother's only daughter is his sister, who is Rina's mother; so he is Rina's maternal uncle."
+  },
+  {
+   "text": "A + B means A is the father of B; A − B means A is the wife of B; A × B means A is the brother of B; A ÷ B means A is the daughter of B. If P ÷ Q + R − S, how is P related to S?",
+   "options": [
+    "Sister-in-law",
+    "Sister",
+    "Daughter",
+    "Wife"
+   ],
+   "correct_index": 0,
+   "explanation": "Q is father of R; R is wife of S. P is daughter of Q, so P is R's sister, i.e. S's sister-in-law."
+  },
+  {
+   "text": "Using the same code (+ father, − wife, × brother, ÷ daughter), which expression means M is the maternal grandfather of T?",
+   "options": [
+    "M + N − K + T",
+    "M + N ÷ K + T",
+    "M + N − K ÷ T",
+    "M × N + K − T"
+   ],
+   "correct_index": 0,
+   "explanation": "M is father of N; N is wife of K; K is father of T. So N (M's daughter) is T's mother: M is T's maternal grandfather."
+  },
+  {
+   "text": "A is B's sister. C is B's mother. D is C's father. E is D's mother. How is A related to D?",
+   "options": [
+    "Grandmother",
+    "Granddaughter",
+    "Daughter",
+    "Great-granddaughter"
+   ],
+   "correct_index": 1,
+   "explanation": "A is C's daughter and C is D's daughter, so A is D's granddaughter."
+  },
+  {
+   "text": "Introducing a woman, Arun said, 'She is the wife of the only grandson of my mother's father.' Arun has no brothers, and his mother has no siblings. The woman is Arun's:",
+   "options": [
+    "Sister-in-law",
+    "Wife",
+    "Mother",
+    "Aunt"
+   ],
+   "correct_index": 1,
+   "explanation": "Mother's father's only grandson (mother has no siblings, Arun no brothers) is Arun himself; so she is his wife."
+  },
+  {
+   "text": "In a family of six (P, Q, R, S, T, U) there are two married couples. Q is P's husband. U is P's son and S is U's wife. R is S's son and T is R's sister. How is T related to Q?",
+   "options": [
+    "Daughter",
+    "Granddaughter",
+    "Daughter-in-law",
+    "Niece"
+   ],
+   "correct_index": 1,
+   "explanation": "U is the son of P and Q; T is U's daughter, so T is Q's granddaughter."
+  },
+  {
+   "text": "X's father's sister's husband's only son is Y. How is Y related to X?",
+   "options": [
+    "Brother",
+    "Cousin",
+    "Nephew",
+    "Uncle"
+   ],
+   "correct_index": 1,
+   "explanation": "Father's sister = paternal aunt; her husband's son is the aunt's son, X's cousin."
+  },
+  {
+   "text": "Pointing to a photo, Mohan says, 'The only son of this man's father is my father.' Whose photo is it?",
+   "options": [
+    "Mohan's grandfather",
+    "Mohan's father",
+    "Mohan's uncle",
+    "Mohan himself"
+   ],
+   "correct_index": 1,
+   "explanation": "The only son of the man's father is the man himself, so the man is Mohan's father."
+  },
+  {
+   "text": "If A is B's brother, B is C's sister, C is D's father, and E is D's mother, how is A related to E?",
+   "options": [
+    "Brother-in-law",
+    "Husband",
+    "Father-in-law",
+    "Brother"
+   ],
+   "correct_index": 0,
+   "explanation": "A is C's brother; C is E's husband. So A is E's brother-in-law."
+  },
+  {
+   "text": "K is the son of L. M is L's sister. N is M's mother. O is N's husband. How is K related to O?",
+   "options": [
+    "Son",
+    "Grandson",
+    "Nephew",
+    "Great-grandson"
+   ],
+   "correct_index": 1,
+   "explanation": "L and M are siblings, children of N and O. K is L's son, so K is O's grandson."
+  },
+  {
+   "text": "A woman says of a boy, 'His mother is the only daughter of my mother.' How is the woman related to the boy?",
+   "options": [
+    "Sister",
+    "Mother",
+    "Aunt",
+    "Grandmother"
+   ],
+   "correct_index": 1,
+   "explanation": "The only daughter of the woman's mother is the woman herself, so she is his mother."
+  },
+  {
+   "text": "P is Q's brother. R is P's mother. S is R's father. T is S's mother. How is Q related to T?",
+   "options": [
+    "Grandson or granddaughter",
+    "Great-grandchild",
+    "Child",
+    "Great-great-grandchild"
+   ],
+   "correct_index": 1,
+   "explanation": "T → S → R → Q: Q is T's great-grandchild (gender unknown)."
+  },
+  {
+   "text": "In code: A $ B means A is B's mother; A # B means A is B's husband; A @ B means A is B's sister. If J @ K $ L # M, how is J related to M?",
+   "options": [
+    "Aunt",
+    "Mother-in-law",
+    "Husband's aunt",
+    "Sister"
+   ],
+   "correct_index": 2,
+   "explanation": "K is L's mother; L is M's husband; J is K's sister, so J is L's maternal aunt — M's husband's aunt."
+  },
+  {
+   "text": "A family has a man, his wife, their 3 sons and their wives, and 2 children per son. How many females are there at least, if each son has exactly one daughter and one son?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "correct_index": 2,
+   "explanation": "1 wife + 3 daughters-in-law + 3 granddaughters = 7."
+  },
+  {
+   "text": "Sita is the only daughter-in-law of her husband's mother. Ravi is Sita's brother. How is Ravi related to Sita's husband?",
+   "options": [
+    "Brother",
+    "Brother-in-law",
+    "Cousin",
+    "Father-in-law"
+   ],
+   "correct_index": 1,
+   "explanation": "A wife's brother is the husband's brother-in-law."
+  }
+ ]
+}

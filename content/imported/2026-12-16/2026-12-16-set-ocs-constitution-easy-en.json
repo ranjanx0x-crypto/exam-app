@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "odisha-civil-services-examination-ocs", "subjectId": "polity-and-governance", "topicId": "constitution-of-india", "language": "en", "difficulty": "easy",
+  "questions": [
+    { "text": "The Constitution of India came into force on:", "options": ["15 August 1947", "26 November 1949", "26 January 1950", "2 October 1950"], "correct_index": 2, "explanation": "It was adopted on 26 November 1949 and came into force on 26 January 1950." },
+    { "text": "Who was the Chairman of the Drafting Committee of the Constitution?", "options": ["Jawaharlal Nehru", "B. R. Ambedkar", "Rajendra Prasad", "Sardar Patel"], "correct_index": 1, "explanation": "Dr B. R. Ambedkar chaired the Drafting Committee." },
+    { "text": "Who was the President of the Constituent Assembly?", "options": ["B. R. Ambedkar", "Rajendra Prasad", "J. B. Kripalani", "Sachchidananda Sinha"], "correct_index": 1, "explanation": "Dr Rajendra Prasad was its permanent President; Sachchidananda Sinha was the temporary chairman." },
+    { "text": "Fundamental Rights are in which Part of the Constitution?", "options": ["Part II", "Part III", "Part IV", "Part V"], "correct_index": 1, "explanation": "Part III, Articles 12–35." },
+    { "text": "Directive Principles of State Policy are in:", "options": ["Part III", "Part IV", "Part IV-A", "Part VI"], "correct_index": 1, "explanation": "Part IV, Articles 36–51." },
+    { "text": "Fundamental Duties were added by which Amendment?", "options": ["42nd", "44th", "73rd", "86th"], "correct_index": 0, "explanation": "The 42nd Amendment (1976) added Part IV-A, Article 51A." },
+    { "text": "Article 17 of the Constitution deals with:", "options": ["Equality before law", "Abolition of untouchability", "Freedom of speech", "Right to education"], "correct_index": 1, "explanation": "Article 17 abolishes untouchability." },
+    { "text": "Dr Ambedkar called which Article the 'heart and soul' of the Constitution?", "options": ["Article 14", "Article 21", "Article 32", "Article 356"], "correct_index": 2, "explanation": "Article 32, the right to constitutional remedies." },
+    { "text": "The words 'Socialist' and 'Secular' were added to the Preamble in:", "options": ["1950", "1976", "1978", "1992"], "correct_index": 1, "explanation": "By the 42nd Amendment, 1976." },
+    { "text": "The supreme commander of India's armed forces is the:", "options": ["Prime Minister", "Defence Minister", "President", "Chief of Defence Staff"], "correct_index": 2, "explanation": "Article 53(2) vests the supreme command in the President." },
+    { "text": "The minimum age to be President of India is:", "options": ["25 years", "30 years", "35 years", "40 years"], "correct_index": 2, "explanation": "Article 58: 35 years." },
+    { "text": "The Right to Education (Article 21A) covers children aged:", "options": ["3–10", "6–14", "5–15", "6–18"], "correct_index": 1, "explanation": "Free and compulsory education for ages 6–14 (86th Amendment, 2002)." },
+    { "text": "How many Schedules does the Constitution currently have?", "options": ["8", "10", "12", "14"], "correct_index": 2, "explanation": "12 Schedules (originally 8)." },
+    { "text": "Odia is listed in which Schedule as an official language?", "options": ["Seventh", "Eighth", "Ninth", "Tenth"], "correct_index": 1, "explanation": "The Eighth Schedule lists the 22 scheduled languages, including Odia." },
+    { "text": "The Vice-President of India is the ex-officio Chairman of the:", "options": ["Lok Sabha", "Rajya Sabha", "NITI Aayog", "Election Commission"], "correct_index": 1, "explanation": "Article 64: the Vice-President chairs the Rajya Sabha." }
+  ] }

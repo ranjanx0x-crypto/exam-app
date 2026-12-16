@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "osssc-combined-recruitment-examination-cre", "subjectId": "general-english", "topicId": "grammar-and-usage", "language": "en", "difficulty": "easy",
+  "questions": [
+    { "text": "Choose the correct sentence:", "options": ["She don't like tea.", "She doesn't like tea.", "She not like tea.", "She doesn't likes tea."], "correct_index": 1, "explanation": "Third person singular takes 'doesn't' + base verb." },
+    { "text": "Fill in the blank: He is ___ honest man.", "options": ["a", "an", "the", "no article"], "correct_index": 1, "explanation": "'Honest' begins with a vowel sound (silent h), so 'an'." },
+    { "text": "The plural of 'child' is:", "options": ["Childs", "Childes", "Children", "Childrens"], "correct_index": 2, "explanation": "'Children' is an irregular plural." },
+    { "text": "Fill in the blank: I have lived here ___ 2015.", "options": ["for", "since", "from", "by"], "correct_index": 1, "explanation": "'Since' is used with a point in time." },
+    { "text": "The past tense of 'go' is:", "options": ["Goed", "Gone", "Went", "Going"], "correct_index": 2, "explanation": "go – went – gone." },
+    { "text": "Choose the antonym of 'ancient':", "options": ["Old", "Modern", "Historic", "Antique"], "correct_index": 1, "explanation": "Ancient is the opposite of modern." },
+    { "text": "Choose the synonym of 'brave':", "options": ["Coward", "Courageous", "Weak", "Lazy"], "correct_index": 1, "explanation": "Brave = courageous." },
+    { "text": "Fill in the blank: The book is ___ the table.", "options": ["in", "on", "at", "into"], "correct_index": 1, "explanation": "A surface takes 'on'." },
+    { "text": "Identify the noun: 'The dog barked loudly.'", "options": ["The", "dog", "barked", "loudly"], "correct_index": 1, "explanation": "'Dog' names an animal; 'barked' is a verb and 'loudly' an adverb." },
+    { "text": "Fill in the blank: Neither Ram nor his friends ___ present.", "options": ["was", "were", "is", "has"], "correct_index": 1, "explanation": "With neither…nor, the verb agrees with the nearer subject ('friends'): were." },
+    { "text": "The comparative form of 'good' is:", "options": ["Gooder", "Better", "Best", "More good"], "correct_index": 1, "explanation": "good – better – best." },
+    { "text": "Change to passive: 'Sita writes a letter.'", "options": ["A letter is written by Sita.", "A letter was written by Sita.", "A letter is wrote by Sita.", "A letter has written by Sita."], "correct_index": 0, "explanation": "Simple present active → is/am/are + past participle." },
+    { "text": "Choose the correctly spelt word:", "options": ["Recieve", "Receive", "Receeve", "Riceive"], "correct_index": 1, "explanation": "'i before e except after c': receive." },
+    { "text": "Fill in the blank: If it rains, we ___ stay at home.", "options": ["will", "would", "had", "were"], "correct_index": 0, "explanation": "First conditional: if + present, will + verb." },
+    { "text": "One word for 'a person who writes poems':", "options": ["Novelist", "Poet", "Editor", "Painter"], "correct_index": 1, "explanation": "A poet writes poems." }
+  ] }

@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "osssc-combined-recruitment-examination-cre", "subjectId": "reasoning", "topicId": "coding-decoding", "language": "en", "difficulty": "hard",
+  "questions": [
+    { "text": "If CAT is coded as DBU, how is DOG coded?", "options": ["EPH", "EOH", "CNF", "EPG"], "correct_index": 0, "explanation": "Each letter +1: D→E, O→P, G→H." },
+    { "text": "If MANGO is coded as OCPIQ, how is APPLE coded?", "options": ["CRRNG", "CRRMG", "BQQMF", "CQRNG"], "correct_index": 0, "explanation": "Each letter +2: A→C, P→R, P→R, L→N, E→G." },
+    { "text": "If ROAD is written as URDG, how is SWAN written?", "options": ["VZDQ", "VXDQ", "UZDQ", "VZCQ"], "correct_index": 0, "explanation": "Each letter +3: S→V, W→Z, A→D, N→Q." },
+    { "text": "If PENCIL is coded as LICNEP, how is MOTHER coded?", "options": ["REHTOM", "RETHOM", "MREHTO", "REHOTM"], "correct_index": 0, "explanation": "The word is written in reverse." },
+    { "text": "In a code, each letter is replaced by its position in the alphabet. Then BAD =", "options": ["214", "213", "241", "124"], "correct_index": 0, "explanation": "B = 2, A = 1, D = 4." },
+    { "text": "If the sum of letter positions gives the code, CAB = 6. What is FACE?", "options": ["14", "15", "16", "17"], "correct_index": 1, "explanation": "F 6 + A 1 + C 3 + E 5 = 15." },
+    { "text": "If GOLD is coded as TLOW (each letter replaced by its opposite: A↔Z, B↔Y …), how is IRON coded?", "options": ["RILM", "RJLM", "SILM", "RILN"], "correct_index": 0, "explanation": "Opposite of I (9) is R (18), R → I, O → L, N → M." },
+    { "text": "In a code language, 'sky is blue' = 'ta na pa', 'blue is deep' = 'pa ra ta', 'deep sea' = 'ra ko'. What is the code for 'sky'?", "options": ["ta", "na", "pa", "ra"], "correct_index": 1, "explanation": "'is blue' = ta/pa (common to first two), 'deep' = ra; so 'sky' = na." },
+    { "text": "In the same code ('sky is blue' = 'ta na pa', 'blue is deep' = 'pa ra ta', 'deep sea' = 'ra ko'), 'sea' is:", "options": ["ra", "ko", "ta", "pa"], "correct_index": 1, "explanation": "'deep' = ra, so 'sea' = ko." },
+    { "text": "If 'TEACHER' is coded as 'VGCEJGT', how is 'STUDENT' coded?", "options": ["UVWFGPV", "UVWFGOV", "UVXFGPV", "TUVEFOU"], "correct_index": 0, "explanation": "Each letter +2: S→U, T→V, U→W, D→F, E→G, N→P, T→V." },
+    { "text": "If 2 = 6, 3 = 12, 4 = 20, then 6 = ?", "options": ["30", "36", "42", "48"], "correct_index": 2, "explanation": "n × (n + 1): 6 × 7 = 42." },
+    { "text": "If BOOK is coded as 2-15-15-11, then KING is:", "options": ["11-9-14-7", "11-9-13-7", "10-9-14-7", "11-8-14-7"], "correct_index": 0, "explanation": "K 11, I 9, N 14, G 7." },
+    { "text": "If 'ODISHA' is written as 'AHSIDO', how is 'PURI' written?", "options": ["IRUP", "IURP", "RIUP", "PIRU"], "correct_index": 0, "explanation": "Reverse order." },
+    { "text": "If WATER = 23-1-20-5-18 and each number is then reduced by 1, the code for WATER becomes:", "options": ["22-0-19-4-17", "24-2-21-6-19", "22-1-19-4-17", "23-0-19-4-17"], "correct_index": 0, "explanation": "Subtract 1 from each: 22, 0, 19, 4, 17." },
+    { "text": "In a code, '+' means '×', '−' means '+', '×' means '÷' and '÷' means '−'. Find 8 + 3 − 12 × 4 ÷ 2.", "options": ["25", "23", "27", "29"], "correct_index": 0, "explanation": "8 × 3 + 12 ÷ 4 − 2 = 24 + 3 − 2 = 25." }
+  ] }

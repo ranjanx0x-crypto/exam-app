@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "osssc-combined-recruitment-examination-cre", "subjectId": "arithmetic", "topicId": "time-speed-and-distance", "language": "or", "difficulty": "medium",
+  "questions": [
+    { "text": "54 km/h ସମାନ କେତେ ମିଟର ପ୍ରତି ସେକେଣ୍ଡ?", "options": ["12", "15", "18", "20"], "correct_index": 1, "explanation": "54 × 5/18 = 15 m/s ।", "difficulty": "easy" },
+    { "text": "120 m ଲମ୍ବା ଏକ ରେଳଗାଡ଼ି 36 km/h ବେଗରେ ଗୋଟିଏ ଖୁଣ୍ଟକୁ କେତେ ସମୟରେ ପାର କରିବ?", "options": ["12 s", "10 s", "15 s", "20 s"], "correct_index": 0, "explanation": "36 km/h = 10 m/s; 120 ÷ 10 = 12 s ।" },
+    { "text": "ଏକ ବସ୍ 3 ଘଣ୍ଟାରେ 210 km ଯାଏ । ତାହାର ବେଗ କେତେ?", "options": ["60 km/h", "65 km/h", "70 km/h", "75 km/h"], "correct_index": 2, "explanation": "210 ÷ 3 = 70 km/h ।", "difficulty": "easy" },
+    { "text": "250 m ଲମ୍ବା ରେଳଗାଡ଼ି 90 km/h ବେଗରେ 350 m ଲମ୍ବା ପ୍ଲାଟଫର୍ମକୁ କେତେ ସମୟରେ ପାର କରିବ?", "options": ["20 s", "22 s", "24 s", "30 s"], "correct_index": 2, "explanation": "90 km/h = 25 m/s; 600 ÷ 25 = 24 s ।" },
+    { "text": "150 m ଓ 100 m ଲମ୍ବା ଦୁଇଟି ରେଳଗାଡ଼ି ବିପରୀତ ଦିଗରେ 50 km/h ଓ 40 km/h ବେଗରେ ଚାଲୁଛନ୍ତି । ପରସ୍ପରକୁ ପାର କରିବାକୁ କେତେ ସମୟ ଲାଗିବ?", "options": ["8 s", "10 s", "12 s", "15 s"], "correct_index": 1, "explanation": "ଆପେକ୍ଷିକ ବେଗ 90 km/h = 25 m/s; 250 ÷ 25 = 10 s ।" },
+    { "text": "200 m ଓ 160 m ଲମ୍ବା ଦୁଇଟି ରେଳଗାଡ଼ି ଏକା ଦିଗରେ 70 km/h ଓ 52 km/h ବେଗରେ ଚାଲୁଛନ୍ତି । ଦ୍ରୁତଗାମୀଟି ଅନ୍ୟକୁ କେତେ ସମୟରେ ପାର କରିବ?", "options": ["60 s", "72 s", "80 s", "36 s"], "correct_index": 1, "explanation": "ଆପେକ୍ଷିକ ବେଗ 18 km/h = 5 m/s; 360 ÷ 5 = 72 s ।", "difficulty": "hard" },
+    { "text": "6 km/h ରେ ଚାଲିଲେ ଜଣେ 10 ମିନିଟ୍ ବିଳମ୍ବରେ ଓ 8 km/h ରେ 10 ମିନିଟ୍ ଆଗରୁ ପହଞ୍ଚେ । ଦୂରତା କେତେ?", "options": ["6 km", "10 km", "12 km", "8 km"], "correct_index": 3, "explanation": "d/6 − d/8 = 20 ମିନିଟ୍ = 1/3 ଘଣ୍ଟା, ତେଣୁ d/24 = 1/3 ଓ d = 8 km ।", "difficulty": "hard" },
+    { "text": "ସ୍ଥିର ଜଳରେ ଡଙ୍ଗାର ବେଗ 12 km/h ଓ ସ୍ରୋତର ବେଗ 3 km/h । ଉଜାଣିରେ 27 km ଯିବାକୁ କେତେ ସମୟ ଲାଗିବ?", "options": ["3 h", "2 h", "2.25 h", "4 h"], "correct_index": 0, "explanation": "ଉଜାଣି ବେଗ 9 km/h; 27 ÷ 9 = 3 ଘଣ୍ଟା ।" },
+    { "text": "ଏକ ଡଙ୍ଗାର ଭଟ୍ଟି ବେଗ 15 km/h ଓ ଉଜାଣି ବେଗ 9 km/h । ସ୍ରୋତର ବେଗ କେତେ?", "options": ["6 km/h", "12 km/h", "3 km/h", "4 km/h"], "correct_index": 2, "explanation": "ସ୍ରୋତ ବେଗ = (15 − 9) ÷ 2 = 3 km/h ।" },
+    { "text": "60 km/h ରେ 4 ଘଣ୍ଟା ଲାଗୁଥିବା ଦୂରତାକୁ 3 ଘଣ୍ଟାରେ ଯିବାକୁ ବେଗ କେତେ ହେବା ଦରକାର?", "options": ["70 km/h", "75 km/h", "90 km/h", "80 km/h"], "correct_index": 3, "explanation": "ଦୂରତା 240 km; 240 ÷ 3 = 80 km/h ।" },
+    { "text": "A ଓ B ର ବେଗ ଅନୁପାତ 2 : 3 । ସମାନ ଦୂରତା ପାଇଁ ସମୟ ଅନୁପାତ କେତେ?", "options": ["2 : 3", "3 : 2", "4 : 9", "9 : 4"], "correct_index": 1, "explanation": "ନିର୍ଦ୍ଦିଷ୍ଟ ଦୂରତା ପାଇଁ ସମୟ ବେଗର ବିଲୋମାନୁପାତୀ ।" },
+    { "text": "360 km ଦୂରରେ ଥିବା ଦୁଇ ସ୍ଥାନରୁ ଦୁଇଟି ଗାଡ଼ି 50 km/h ଓ 70 km/h ରେ ପରସ୍ପର ଆଡ଼କୁ ବାହାରିଲେ କେତେ ଘଣ୍ଟା ପରେ ଭେଟିବେ?", "options": ["2", "4", "3.5", "3"], "correct_index": 3, "explanation": "ମିଳିତ ବେଗ 120 km/h; 360 ÷ 120 = 3 ଘଣ୍ଟା ।" },
+    { "text": "ଜଣେ ଭଟ୍ଟିରେ 2 ଘଣ୍ଟାରେ 28 km ଓ ଉଜାଣିରେ 3 ଘଣ୍ଟାରେ 24 km ଡଙ୍ଗା ବାହେ । ସ୍ଥିର ଜଳରେ ତାଙ୍କ ବେଗ କେତେ?", "options": ["11 km/h", "3 km/h", "10 km/h", "12 km/h"], "correct_index": 0, "explanation": "ଭଟ୍ଟି 14 km/h, ଉଜାଣି 8 km/h; ସ୍ଥିର ଜଳ = (14 + 8) ÷ 2 = 11 km/h ।", "difficulty": "hard" },
+    { "text": "ଏକ ରେଳଗାଡ଼ି ଖୁଣ୍ଟକୁ 12 s ରେ ଓ 120 m ପ୍ଲାଟଫର୍ମକୁ 20 s ରେ ପାର କରେ । ରେଳଗାଡ଼ିର ଲମ୍ବ କେତେ?", "options": ["150 m", "120 m", "180 m", "240 m"], "correct_index": 2, "explanation": "L/12 = (L + 120)/20 ରୁ 20L = 12L + 1440, ତେଣୁ L = 180 m ।", "difficulty": "hard" },
+    { "text": "20 m/s ସମାନ କେତେ km/h?", "options": ["72", "60", "80", "54"], "correct_index": 0, "explanation": "20 × 18/5 = 72 km/h ।" }
+  ] }

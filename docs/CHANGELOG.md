@@ -1,7 +1,7 @@
 # Changelog
 
 ## 0.12.1 — 2026-12-16 — Hard question sets
-- 8 new hard sets (119 questions, EN): OSSC CGL profit/loss, interest, time and work, mensuration; Police SI percentage; OSSSC ratio and proportion; BSE trigonometry, electricity.
+- 11 new hard sets (164 questions, EN): OSSC CGL profit/loss, interest, time and work, mensuration, direction sense; Police SI percentage, data interpretation; OSSSC ratio and proportion, number system; BSE trigonometry, electricity.
 
 ## 0.12.0 — 2026-12-15 — Release package
 - Release signing with the Play upload key (key.properties or env; DEV fallback), `app/tool/make_upload_key.ps1`, manual workflow "Release bundle" (signed `.aab`).

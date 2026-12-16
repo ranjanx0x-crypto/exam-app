@@ -1,0 +1,19 @@
+{ "kind": "set", "examId": "odisha-police-sub-inspector-si-examination", "subjectId": "quantitative-aptitude", "topicId": "data-interpretation", "language": "en", "difficulty": "hard",
+  "questions": [
+    { "text": "Sales (₹ lakh) of a firm: 2020 – 120, 2021 – 150, 2022 – 180, 2023 – 135, 2024 – 210. The percentage increase from 2020 to 2021 is:", "options": ["20%", "25%", "30%", "15%"], "correct_index": 1, "explanation": "30/120 = 25%." },
+    { "text": "Sales (₹ lakh): 2020 – 120, 2021 – 150, 2022 – 180, 2023 – 135, 2024 – 210. The average yearly sales are:", "options": ["₹159 lakh", "₹155 lakh", "₹165 lakh", "₹150 lakh"], "correct_index": 0, "explanation": "795 / 5 = 159." },
+    { "text": "Sales (₹ lakh): 2020 – 120, 2021 – 150, 2022 – 180, 2023 – 135, 2024 – 210. The percentage fall from 2022 to 2023 is:", "options": ["33.3%", "20%", "25%", "45%"], "correct_index": 2, "explanation": "45/180 = 25%." },
+    { "text": "Sales (₹ lakh): 2020 – 120, 2021 – 150, 2022 – 180, 2023 – 135, 2024 – 210. The ratio of 2021 sales to 2024 sales is:", "options": ["7 : 5", "3 : 4", "5 : 7", "5 : 6"], "correct_index": 2, "explanation": "150 : 210 = 5 : 7." },
+    { "text": "Sales (₹ lakh): 2020 – 120, 2021 – 150, 2022 – 180, 2023 – 135, 2024 – 210. In how many years were sales above the 5-year average?", "options": ["1", "2", "3", "4"], "correct_index": 1, "explanation": "Average 159; only 2022 (180) and 2024 (210) exceed it." },
+    { "text": "Sales (₹ lakh): 2020 – 120, 2021 – 150, 2022 – 180, 2023 – 135, 2024 – 210. Sales in 2024 are what percent of sales in 2020?", "options": ["157.5%", "175%", "75%", "190%"], "correct_index": 1, "explanation": "210/120 = 1.75." },
+    { "text": "Colleges P, Q, R, S have boys 400, 300, 500, 350 and girls 200, 300, 250, 150. Total students in Q:", "options": ["500", "650", "600", "550"], "correct_index": 2, "explanation": "300 + 300 = 600." },
+    { "text": "Colleges P, Q, R, S have boys 400, 300, 500, 350 and girls 200, 300, 250, 150. What percentage of R's students are girls?", "options": ["25%", "33 1/3%", "50%", "30%"], "correct_index": 1, "explanation": "250 / 750 = 1/3." },
+    { "text": "Colleges P, Q, R, S have boys 400, 300, 500, 350 and girls 200, 300, 250, 150. The ratio of boys in P to girls in S is:", "options": ["8 : 3", "3 : 8", "4 : 3", "2 : 1"], "correct_index": 0, "explanation": "400 : 150 = 8 : 3." },
+    { "text": "Colleges P, Q, R, S have boys 400, 300, 500, 350 and girls 200, 300, 250, 150. Which college has the highest share of girls?", "options": ["P", "R", "S", "Q"], "correct_index": 3, "explanation": "Q: 50%; P and R 33.3%; S 30%." },
+    { "text": "Colleges P, Q, R, S have boys 400, 300, 500, 350 and girls 200, 300, 250, 150. Total boys exceed total girls by:", "options": ["550", "650", "700", "600"], "correct_index": 1, "explanation": "1550 − 900 = 650." },
+    { "text": "Colleges P, Q, R, S have boys 400, 300, 500, 350 and girls 200, 300, 250, 150. The average number of girls per college is:", "options": ["225", "250", "200", "300"], "correct_index": 0, "explanation": "900 / 4 = 225." },
+    { "text": "A ₹40,000 monthly budget: rent 25%, food 30%, education 15%, transport 10%, savings 20%. Money spent on food:", "options": ["₹10,000", "₹14,000", "₹12,000", "₹8,000"], "correct_index": 2, "explanation": "30% of 40000 = 12000." },
+    { "text": "A ₹40,000 monthly budget: rent 25%, food 30%, education 15%, transport 10%, savings 20%. In a pie chart, the central angle for education is:", "options": ["45°", "54°", "60°", "36°"], "correct_index": 1, "explanation": "15% of 360° = 54°." },
+    { "text": "A ₹40,000 monthly budget: rent 25%, food 30%, education 15%, transport 10%, savings 20%. Rent exceeds transport by:", "options": ["₹4,000", "₹5,000", "₹8,000", "₹6,000"], "correct_index": 3, "explanation": "15% of 40000 = 6000." }
+  ]
+}

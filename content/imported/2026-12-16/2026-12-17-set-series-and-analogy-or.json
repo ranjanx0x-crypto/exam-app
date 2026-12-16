@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "odisha-police-sub-inspector-si-examination", "subjectId": "reasoning-and-analytical-ability", "topicId": "series-and-analogy", "language": "or", "difficulty": "medium",
+  "questions": [
+    { "text": "ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା: 2, 4, 8, 16, ?", "options": ["24", "32", "30", "64"], "correct_index": 1, "explanation": "ପ୍ରତି ପଦ ଦୁଇଗୁଣ ହୁଏ ।", "difficulty": "easy" },
+    { "text": "ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା: 3, 6, 11, 18, 27, ?", "options": ["36", "38", "40", "35"], "correct_index": 1, "explanation": "ଅନ୍ତର 3, 5, 7, 9, 11: 27 + 11 = 38 ।" },
+    { "text": "ପରବର୍ତ୍ତୀ ଅକ୍ଷର: A, C, E, G, ?", "options": ["H", "J", "I", "K"], "correct_index": 2, "explanation": "ଗୋଟିଏ ଛାଡ଼ି ଅକ୍ଷର: G + 2 = I ।", "difficulty": "easy" },
+    { "text": "ଡାକ୍ତର : ହସ୍ପିଟାଲ :: ଶିକ୍ଷକ : ?", "options": ["ଛାତ୍ର", "ବହି", "ଶ୍ରେଣୀ ଚୌକି", "ବିଦ୍ୟାଳୟ"], "correct_index": 3, "explanation": "କାର୍ଯ୍ୟସ୍ଥଳ: ଡାକ୍ତର ହସ୍ପିଟାଲରେ, ଶିକ୍ଷକ ବିଦ୍ୟାଳୟରେ ।" },
+    { "text": "ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା: 1, 4, 9, 16, 25, ?", "options": ["36", "30", "49", "35"], "correct_index": 0, "explanation": "1, 2, 3, ... ର ବର୍ଗ: 6² = 36 ।" },
+    { "text": "ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା: 2, 6, 12, 20, 30, 42, ?", "options": ["54", "56", "60", "52"], "correct_index": 1, "explanation": "n(n + 1): 7 × 8 = 56 ।", "difficulty": "hard" },
+    { "text": "ପକ୍ଷୀ : ବସା :: ମହୁମାଛି : ?", "options": ["ମହୁ", "ଫୁଲ", "ମହୁଫେଣା", "ମହମ"], "correct_index": 2, "explanation": "ବାସସ୍ଥାନ: ମହୁମାଛି ମହୁଫେଣାରେ ରହେ ।" },
+    { "text": "ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା: 5, 11, 23, 47, ?", "options": ["94", "96", "95", "93"], "correct_index": 2, "explanation": "ପ୍ରତି ପଦ × 2 + 1: 47 × 2 + 1 = 95 ।", "difficulty": "hard" },
+    { "text": "ପରବର୍ତ୍ତୀ ପଦ: AZ, BY, CX, ?", "options": ["DV", "EW", "CW", "DW"], "correct_index": 3, "explanation": "ପ୍ରଥମ ଅକ୍ଷର ଆଗକୁ, ଦ୍ୱିତୀୟ ଅକ୍ଷର ପଛକୁ ଯାଏ ।" },
+    { "text": "କଲମ : ଲେଖିବା :: ଛୁରୀ : ?", "options": ["କାଟିବା", "ଧାରୁଆ", "ଇସ୍ପାତ", "ରୋଷେଇ ଘର"], "correct_index": 0, "explanation": "ଉପକରଣ ଓ ତାହାର ବ୍ୟବହାର ।" },
+    { "text": "ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା: 1, 1, 2, 3, 5, 8, ?", "options": ["13", "11", "12", "14"], "correct_index": 0, "explanation": "ପ୍ରତି ପଦ ପୂର୍ବ ଦୁଇ ପଦର ଯୋଗଫଳ: 5 + 8 = 13 ।", "difficulty": "hard" },
+    { "text": "7 : 49 :: 9 : ?", "options": ["63", "18", "81", "72"], "correct_index": 2, "explanation": "ଦ୍ୱିତୀୟ ସଂଖ୍ୟା ପ୍ରଥମର ବର୍ଗ ।", "difficulty": "hard" },
+    { "text": "ଅସଙ୍ଗତ ଶବ୍ଦ ବାଛନ୍ତୁ: ସେଓ, ଆମ୍ବ, କଦଳୀ, ଆଳୁ", "options": ["ସେଓ", "ଆମ୍ବ", "କଦଳୀ", "ଆଳୁ"], "correct_index": 3, "explanation": "ଆଳୁ ପନିପରିବା (କନ୍ଦ); ଅନ୍ୟଗୁଡ଼ିକ ଫଳ ।" },
+    { "text": "ପରବର୍ତ୍ତୀ ଅକ୍ଷର: Z, X, U, Q, ?", "options": ["M", "L", "K", "N"], "correct_index": 1, "explanation": "2, 3, 4, 5 ସ୍ଥାନ ପଛକୁ: Q − 5 = L ।", "difficulty": "hard" },
+    { "text": "ଆଖି : ଦେଖିବା :: କାନ : ?", "options": ["ଶୁଣିବା", "ଶବ୍ଦ", "କୋଳାହଳ", "ସଙ୍ଗୀତ"], "correct_index": 0, "explanation": "ଅଙ୍ଗ ଓ ତାହାର କାର୍ଯ୍ୟ ।" }
+  ] }

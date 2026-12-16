@@ -1,8 +1,11 @@
 name: CI
 
 on:
+  # Content and docs commits (several a day) don't need a 15-minute build.
   push:
+    paths-ignore: ['content/**', 'docs/**', '**/*.md']
   pull_request:
+    paths-ignore: ['content/**', 'docs/**', '**/*.md']
   workflow_dispatch:
 
 jobs:

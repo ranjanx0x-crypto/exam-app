@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "odisha-police-sub-inspector-si-examination", "subjectId": "reasoning-and-analytical-ability", "topicId": "coding-decoding", "language": "en", "difficulty": "medium",
+  "questions": [
+    { "text": "If CAT is coded as DBU, how is DOG coded?", "options": ["EPH", "DPH", "EOH", "FQI"], "correct_index": 0, "explanation": "Each letter moves one step forward: D→E, O→P, G→H.", "difficulty": "easy" },
+    { "text": "If BOOK is written as 2-15-15-11, how is COOK written?", "options": ["3-15-15-12", "3-15-15-11", "2-15-15-11", "3-14-14-11"], "correct_index": 1, "explanation": "Letters are replaced by their positions: C = 3, O = 15, K = 11." },
+    { "text": "If PEN is written as NEP, how is LAMP written?", "options": ["LPMA", "PALM", "PMAL", "MPLA"], "correct_index": 2, "explanation": "The word is written in reverse order." },
+    { "text": "If ROSE is coded as TQUG, how is LILY coded?", "options": ["NKNZ", "MJMZ", "NJNA", "NKNA"], "correct_index": 3, "explanation": "Each letter moves two steps forward; Y + 2 wraps round to A." },
+    { "text": "In a code, each letter is replaced by its opposite in the alphabet (A↔Z, B↔Y, ...). How is GOOD written?", "options": ["TMMW", "TLLW", "SLLW", "TLLX"], "correct_index": 1, "explanation": "G↔T, O↔L, D↔W.", "difficulty": "hard" },
+    { "text": "If 'sky' is called 'sea', 'sea' is called 'water' and 'water' is called 'air', where do fish live?", "options": ["Water", "Sea", "Air", "Sky"], "correct_index": 2, "explanation": "Fish live in water, and water is called 'air' in this code.", "difficulty": "hard" },
+    { "text": "If MONDAY is coded as NPOEBZ, how is TUESDAY coded?", "options": ["UVFSEBZ", "UWFTEBZ", "TVFTEBZ", "UVFTEBZ"], "correct_index": 3, "explanation": "Each letter moves one step forward." },
+    { "text": "If 2 × 3 = 13 and 3 × 4 = 25, then 4 × 5 = ?", "options": ["20", "41", "9", "36"], "correct_index": 1, "explanation": "The rule is a² + b²: 16 + 25 = 41." },
+    { "text": "If A = 1, B = 2, ..., Z = 26, what is the sum of the letters of PEN?", "options": ["33", "34", "35", "36"], "correct_index": 2, "explanation": "16 + 5 + 14 = 35.", "difficulty": "easy" },
+    { "text": "In a code language, 'ka pa ta' means 'eat sweet fruit', 'pa na ri' means 'fruit is ripe' and 'ta lo na' means 'sweet is good'. What is the code for 'eat'?", "options": ["pa", "ta", "na", "ka"], "correct_index": 3, "explanation": "'pa' = fruit (sentences 1 and 2), 'ta' = sweet (1 and 3), so 'ka' = eat.", "difficulty": "hard" },
+    { "text": "In a code language, 'ka pa ta' means 'eat sweet fruit', 'pa na ri' means 'fruit is ripe' and 'ta lo na' means 'sweet is good'. What is the code for 'ripe'?", "options": ["na", "ri", "lo", "pa"], "correct_index": 1, "explanation": "'pa' = fruit and 'na' = is, so 'ri' = ripe." },
+    { "text": "If WATER is written as YCVGT, how is FIRE written?", "options": ["GJSF", "HKSG", "IKTG", "HKTG"], "correct_index": 3, "explanation": "Each letter moves two steps forward: F→H, I→K, R→T, E→G." },
+    { "text": "If P means '+', M means '×', S means '−' and D means '÷', what is 8 P 4 M 3 S 6 D 2?", "options": ["17", "21", "15", "9"], "correct_index": 0, "explanation": "8 + 4 × 3 − 6 ÷ 2 = 8 + 12 − 3 = 17.", "difficulty": "hard" },
+    { "text": "If BLUE is coded as YOFV, how is PINK coded?", "options": ["KRMP", "KQMP", "JRMP", "KRNP"], "correct_index": 0, "explanation": "Opposite letters: P↔K, I↔R, N↔M, K↔P.", "difficulty": "hard" },
+    { "text": "If TABLE is written as 20-1-2-12-5, how is CHAIR written?", "options": ["3-8-1-9-17", "3-7-1-9-18", "3-8-1-9-18", "4-8-1-9-18"], "correct_index": 2, "explanation": "C = 3, H = 8, A = 1, I = 9, R = 18." }
+  ] }

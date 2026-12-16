@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "odisha-police-sub-inspector-si-examination", "subjectId": "reasoning-and-analytical-ability", "topicId": "coding-decoding", "language": "or", "difficulty": "medium",
+  "questions": [
+    { "text": "CAT କୁ DBU ଲେଖାଗଲେ DOG କୁ କିପରି ଲେଖାଯିବ?", "options": ["EPH", "DPH", "EOH", "FQI"], "correct_index": 0, "explanation": "ପ୍ରତି ଅକ୍ଷର ଗୋଟିଏ ସ୍ଥାନ ଆଗକୁ: D→E, O→P, G→H ।", "difficulty": "easy" },
+    { "text": "BOOK କୁ 2-15-15-11 ଲେଖାଗଲେ COOK କୁ କିପରି ଲେଖାଯିବ?", "options": ["3-15-15-12", "3-15-15-11", "2-15-15-11", "3-14-14-11"], "correct_index": 1, "explanation": "ଅକ୍ଷର ସ୍ଥାନରେ ତାହାର କ୍ରମ ସଂଖ୍ୟା: C = 3, O = 15, K = 11 ।" },
+    { "text": "PEN କୁ NEP ଲେଖାଗଲେ LAMP କୁ କିପରି ଲେଖାଯିବ?", "options": ["LPMA", "PALM", "PMAL", "MPLA"], "correct_index": 2, "explanation": "ଶବ୍ଦକୁ ଓଲଟା କ୍ରମରେ ଲେଖାଯାଏ ।" },
+    { "text": "ROSE କୁ TQUG ଲେଖାଗଲେ LILY କୁ କିପରି ଲେଖାଯିବ?", "options": ["NKNZ", "MJMZ", "NJNA", "NKNA"], "correct_index": 3, "explanation": "ପ୍ରତି ଅକ୍ଷର ଦୁଇ ସ୍ଥାନ ଆଗକୁ; Y + 2 ଘୂରି A ହୁଏ ।" },
+    { "text": "ଏକ କୋଡ୍‌ରେ ପ୍ରତି ଅକ୍ଷରକୁ ବର୍ଣ୍ଣମାଳାର ବିପରୀତ ଅକ୍ଷର (A↔Z, B↔Y, ...) ରେ ବଦଳାଯାଏ । GOOD କିପରି ଲେଖାଯିବ?", "options": ["TMMW", "TLLW", "SLLW", "TLLX"], "correct_index": 1, "explanation": "G↔T, O↔L, D↔W ।", "difficulty": "hard" },
+    { "text": "'ଆକାଶ'କୁ 'ସମୁଦ୍ର', 'ସମୁଦ୍ର'କୁ 'ପାଣି' ଓ 'ପାଣି'କୁ 'ପବନ' କୁହାଗଲେ ମାଛ କେଉଁଠି ରହେ?", "options": ["ପାଣି", "ସମୁଦ୍ର", "ପବନ", "ଆକାଶ"], "correct_index": 2, "explanation": "ମାଛ ପାଣିରେ ରହେ, ଓ ଏହି କୋଡ୍‌ରେ ପାଣିକୁ 'ପବନ' କୁହାଯାଏ ।", "difficulty": "hard" },
+    { "text": "MONDAY କୁ NPOEBZ ଲେଖାଗଲେ TUESDAY କୁ କିପରି ଲେଖାଯିବ?", "options": ["UVFSEBZ", "UWFTEBZ", "TVFTEBZ", "UVFTEBZ"], "correct_index": 3, "explanation": "ପ୍ରତି ଅକ୍ଷର ଗୋଟିଏ ସ୍ଥାନ ଆଗକୁ ।" },
+    { "text": "2 × 3 = 13 ଓ 3 × 4 = 25 ହେଲେ 4 × 5 = ?", "options": ["20", "41", "9", "36"], "correct_index": 1, "explanation": "ନିୟମ a² + b²: 16 + 25 = 41 ।" },
+    { "text": "A = 1, B = 2, ..., Z = 26 ହେଲେ PEN ର ଅକ୍ଷର ମୂଲ୍ୟର ଯୋଗଫଳ କେତେ?", "options": ["33", "34", "35", "36"], "correct_index": 2, "explanation": "16 + 5 + 14 = 35 ।", "difficulty": "easy" },
+    { "text": "ଏକ କୋଡ୍ ଭାଷାରେ 'ka pa ta' ଅର୍ଥ 'ଖାଅ ମିଠା ଫଳ', 'pa na ri' ଅର୍ଥ 'ଫଳ ଅଟେ ପାଚିଲା' ଓ 'ta lo na' ଅର୍ଥ 'ମିଠା ଅଟେ ଭଲ' । 'ଖାଅ' ପାଇଁ କୋଡ୍ କ'ଣ?", "options": ["pa", "ta", "na", "ka"], "correct_index": 3, "explanation": "'pa' = ଫଳ (1 ଓ 2), 'ta' = ମିଠା (1 ଓ 3), ତେଣୁ 'ka' = ଖାଅ ।", "difficulty": "hard" },
+    { "text": "ଏକ କୋଡ୍ ଭାଷାରେ 'ka pa ta' ଅର୍ଥ 'ଖାଅ ମିଠା ଫଳ', 'pa na ri' ଅର୍ଥ 'ଫଳ ଅଟେ ପାଚିଲା' ଓ 'ta lo na' ଅର୍ଥ 'ମିଠା ଅଟେ ଭଲ' । 'ପାଚିଲା' ପାଇଁ କୋଡ୍ କ'ଣ?", "options": ["na", "ri", "lo", "pa"], "correct_index": 1, "explanation": "'pa' = ଫଳ ଓ 'na' = ଅଟେ, ତେଣୁ 'ri' = ପାଚିଲା ।" },
+    { "text": "WATER କୁ YCVGT ଲେଖାଗଲେ FIRE କୁ କିପରି ଲେଖାଯିବ?", "options": ["GJSF", "HKSG", "IKTG", "HKTG"], "correct_index": 3, "explanation": "ପ୍ରତି ଅକ୍ଷର ଦୁଇ ସ୍ଥାନ ଆଗକୁ: F→H, I→K, R→T, E→G ।" },
+    { "text": "P ଅର୍ଥ '+', M ଅର୍ଥ '×', S ଅର୍ଥ '−' ଓ D ଅର୍ଥ '÷' ହେଲେ 8 P 4 M 3 S 6 D 2 = ?", "options": ["17", "21", "15", "9"], "correct_index": 0, "explanation": "8 + 4 × 3 − 6 ÷ 2 = 8 + 12 − 3 = 17 ।", "difficulty": "hard" },
+    { "text": "BLUE କୁ YOFV ଲେଖାଗଲେ PINK କୁ କିପରି ଲେଖାଯିବ?", "options": ["KRMP", "KQMP", "JRMP", "KRNP"], "correct_index": 0, "explanation": "ବିପରୀତ ଅକ୍ଷର: P↔K, I↔R, N↔M, K↔P ।", "difficulty": "hard" },
+    { "text": "TABLE କୁ 20-1-2-12-5 ଲେଖାଗଲେ CHAIR କୁ କିପରି ଲେଖାଯିବ?", "options": ["3-8-1-9-17", "3-7-1-9-18", "3-8-1-9-18", "4-8-1-9-18"], "correct_index": 2, "explanation": "C = 3, H = 8, A = 1, I = 9, R = 18 ।" }
+  ] }

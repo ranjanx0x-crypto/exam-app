@@ -1,0 +1,183 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "inorganic-chemistry",
+ "difficulty": "medium",
+ "topicId": "d-and-f-block-elements",
+ "language": "en",
+ "questions": [
+  {
+   "text": "The ground-state electronic configuration of chromium (Z = 24) is:",
+   "options": [
+    "[Ar] 3d4 4s2",
+    "[Ar] 3d5 4s1",
+    "[Ar] 3d6",
+    "[Ar] 3d3 4s2 4p1"
+   ],
+   "correct_index": 1,
+   "explanation": "A half-filled 3d5 subshell is extra stable, so one 4s electron shifts to 3d, giving 3d5 4s1.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The highest oxidation state shown by manganese is:",
+   "options": [
+    "+4",
+    "+6",
+    "+7",
+    "+8"
+   ],
+   "correct_index": 2,
+   "explanation": "Mn (3d5 4s2) can use all seven 3d and 4s electrons, reaching +7 as in KMnO4.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The most common oxidation state of the lanthanoids is:",
+   "options": [
+    "+2",
+    "+3",
+    "+4",
+    "+5"
+   ],
+   "correct_index": 1,
+   "explanation": "All lanthanoids show the +3 state; +2 and +4 appear only for a few elements such as Eu, Yb and Ce.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which of the following ions is colourless in aqueous solution?",
+   "options": [
+    "Ti3+",
+    "Mn2+",
+    "Cu+",
+    "Fe2+"
+   ],
+   "correct_index": 2,
+   "explanation": "Cu+ has a completely filled 3d10 configuration, so no d–d transition is possible and it is colourless.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The spin-only magnetic moment of Fe3+ (Z of Fe = 26) is about:",
+   "options": [
+    "3.87 BM",
+    "4.90 BM",
+    "5.92 BM",
+    "1.73 BM"
+   ],
+   "correct_index": 2,
+   "explanation": "Fe3+ is 3d5 with 5 unpaired electrons; μ = √[n(n+2)] = √35 ≈ 5.92 BM."
+  },
+  {
+   "text": "The lanthanoid contraction is mainly caused by:",
+   "options": [
+    "Poor shielding by 4f electrons",
+    "Strong shielding by 4f electrons",
+    "Increase in the number of shells",
+    "Filling of 5d orbitals"
+   ],
+   "correct_index": 0,
+   "explanation": "As the nuclear charge rises across the series, the diffuse 4f orbitals shield poorly, so the size decreases steadily."
+  },
+  {
+   "text": "Which lanthanoid commonly shows the +4 oxidation state?",
+   "options": [
+    "Europium",
+    "Ytterbium",
+    "Cerium",
+    "Gadolinium"
+   ],
+   "correct_index": 2,
+   "explanation": "Ce4+ attains the stable noble-gas (4f0) configuration; Eu and Yb are known for the +2 state."
+  },
+  {
+   "text": "When acidified KMnO4 acts as an oxidising agent, manganese changes its oxidation state from:",
+   "options": [
+    "+7 to +4",
+    "+7 to +2",
+    "+6 to +2",
+    "+7 to +6"
+   ],
+   "correct_index": 1,
+   "explanation": "In acid, MnO4− + 8H+ + 5e− → Mn2+ + 4H2O, so Mn goes from +7 to +2."
+  },
+  {
+   "text": "On adding alkali to an orange solution of potassium dichromate, the solution turns yellow because:",
+   "options": [
+    "Cr2O7 2− is reduced to Cr3+",
+    "Cr2O7 2− changes to CrO4 2−",
+    "CrO4 2− changes to Cr2O7 2−",
+    "Chromium is oxidised to +7"
+   ],
+   "correct_index": 1,
+   "explanation": "Dichromate and chromate are in pH-dependent equilibrium; in alkaline medium yellow CrO4 2− is formed, with Cr staying at +6."
+  },
+  {
+   "text": "Interstitial compounds of transition metals are formed when:",
+   "options": [
+    "Small atoms like H, C or N occupy holes in the metal lattice",
+    "Metals form ionic bonds with halogens",
+    "Two transition metals form an alloy",
+    "Metals lose all their d electrons"
+   ],
+   "correct_index": 0,
+   "explanation": "Small non-metal atoms trapped in the voids of the crystal lattice give interstitial compounds such as TiC and Fe3H."
+  },
+  {
+   "text": "Zn, Cd and Hg are not regarded as typical transition elements because:",
+   "options": [
+    "They are liquids",
+    "They have completely filled d orbitals in the ground state and in their common oxidation state",
+    "They do not form alloys",
+    "Their atomic radii are very large"
+   ],
+   "correct_index": 1,
+   "explanation": "A transition element has an incompletely filled d subshell in the atom or a common ion; Zn, Cd and Hg have d10 in both."
+  },
+  {
+   "text": "Which ion has a spin-only magnetic moment of 3.87 BM?",
+   "options": [
+    "Cr3+",
+    "Mn2+",
+    "Fe2+",
+    "Cu2+"
+   ],
+   "correct_index": 0,
+   "explanation": "3.87 BM = √15 corresponds to 3 unpaired electrons; Cr3+ (3d3) has 3, while Mn2+ has 5, Fe2+ has 4 and Cu2+ has 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Among the first-row transition metals, which one has a positive standard electrode potential E°(M2+/M)?",
+   "options": [
+    "Zn",
+    "Ni",
+    "Fe",
+    "Cu"
+   ],
+   "correct_index": 3,
+   "explanation": "Cu has E°(Cu2+/Cu) = +0.34 V because its high atomisation enthalpy and ionisation enthalpies are not offset by hydration enthalpy.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many moles of KMnO4 are needed to oxidise 1 mole of FeSO4 in acidic medium?",
+   "options": [
+    "5",
+    "1",
+    "0.2",
+    "0.5"
+   ],
+   "correct_index": 2,
+   "explanation": "MnO4− + 5Fe2+ + 8H+ → Mn2+ + 5Fe3+ + 4H2O; one mole of MnO4− oxidises 5 moles of Fe2+, so 1 mole needs 0.2 mole.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The actinoid contraction is greater from element to element than the lanthanoid contraction because:",
+   "options": [
+    "5f electrons shield even more poorly than 4f electrons",
+    "5f electrons shield better than 4f electrons",
+    "Actinoids have fewer protons",
+    "Actinoids have no f electrons"
+   ],
+   "correct_index": 0,
+   "explanation": "The 5f orbitals are more diffuse, so 5f electrons shield the outer electrons even less effectively, increasing the contraction.",
+   "difficulty": "hard"
+  }
+ ]
+}

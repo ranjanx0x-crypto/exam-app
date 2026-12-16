@@ -1,0 +1,182 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "inorganic-chemistry",
+ "difficulty": "medium",
+ "topicId": "p-block-elements",
+ "language": "en",
+ "questions": [
+  {
+   "text": "Which hydrogen halide is the strongest acid in aqueous solution?",
+   "options": [
+    "HF",
+    "HCl",
+    "HBr",
+    "HI"
+   ],
+   "correct_index": 3,
+   "explanation": "The H–I bond is the weakest of the hydrogen halides, so HI ionises most readily in water.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which allotrope of carbon is a good conductor of electricity?",
+   "options": [
+    "Graphite",
+    "Diamond",
+    "Fullerene C60",
+    "Charcoal"
+   ],
+   "correct_index": 0,
+   "explanation": "In graphite each carbon uses three electrons for bonding; the fourth is delocalised over the layers and carries current.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which halogen shows only the −1 oxidation state in its compounds?",
+   "options": [
+    "Chlorine",
+    "Bromine",
+    "Fluorine",
+    "Iodine"
+   ],
+   "correct_index": 2,
+   "explanation": "Fluorine is the most electronegative element and has no d orbitals in its valence shell, so it shows only −1.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In group 13, the stability of the +1 oxidation state relative to +3 is greatest for:",
+   "options": [
+    "B",
+    "Al",
+    "Ga",
+    "Tl"
+   ],
+   "correct_index": 3,
+   "explanation": "Due to the inert pair effect, the ns2 pair becomes less available down the group, so Tl+ is more stable than Tl3+."
+  },
+  {
+   "text": "Boric acid (H3BO3) behaves in water as a:",
+   "options": [
+    "Weak monobasic Lewis acid",
+    "Strong tribasic protonic acid",
+    "Weak tribasic protonic acid",
+    "Strong monobasic Lewis acid"
+   ],
+   "correct_index": 0,
+   "explanation": "Boric acid accepts OH− from water to form [B(OH)4]− and release H+, so it is a weak monobasic Lewis acid."
+  },
+  {
+   "text": "The shape of the XeF4 molecule is:",
+   "options": [
+    "Tetrahedral",
+    "See-saw",
+    "Square planar",
+    "Square pyramidal"
+   ],
+   "correct_index": 2,
+   "explanation": "Xe in XeF4 has 4 bond pairs and 2 lone pairs (sp3d2); the lone pairs sit opposite each other, giving a square planar shape."
+  },
+  {
+   "text": "The basicity of phosphorous acid (H3PO3) is:",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "0"
+   ],
+   "correct_index": 1,
+   "explanation": "H3PO3 has two P–OH groups and one P–H bond; only the OH hydrogens are ionisable, so it is dibasic."
+  },
+  {
+   "text": "In the brown ring test for nitrate, the brown colour is due to:",
+   "options": [
+    "[Fe(H2O)5(NO)]2+",
+    "[Fe(H2O)6]3+",
+    "Fe2(SO4)3",
+    "NO2 gas"
+   ],
+   "correct_index": 0,
+   "explanation": "NO formed by reduction of nitrate by Fe2+ binds to the iron to give the brown complex [Fe(H2O)5(NO)]2+."
+  },
+  {
+   "text": "The shape of the ClF3 molecule is:",
+   "options": [
+    "Trigonal planar",
+    "Trigonal pyramidal",
+    "T-shaped",
+    "See-saw"
+   ],
+   "correct_index": 2,
+   "explanation": "Cl has 3 bond pairs and 2 lone pairs (sp3d); the lone pairs take equatorial positions, giving a T shape."
+  },
+  {
+   "text": "The first noble gas compound prepared by Neil Bartlett was:",
+   "options": [
+    "XeF2",
+    "Xe+[PtF6]−",
+    "XeO3",
+    "KrF2"
+   ],
+   "correct_index": 1,
+   "explanation": "Bartlett noticed that O2 and Xe have similar ionisation enthalpies and, after making O2+[PtF6]−, prepared Xe+[PtF6]−."
+  },
+  {
+   "text": "Among the group 16 hydrides, the least thermally stable is:",
+   "options": [
+    "H2O",
+    "H2S",
+    "H2Se",
+    "H2Te"
+   ],
+   "correct_index": 3,
+   "explanation": "The M–H bond becomes longer and weaker down the group, so thermal stability falls from H2O to H2Te."
+  },
+  {
+   "text": "Which oxoacid of phosphorus is monobasic and a strong reducing agent?",
+   "options": [
+    "H3PO4",
+    "H3PO3",
+    "H3PO2",
+    "H4P2O7"
+   ],
+   "correct_index": 2,
+   "explanation": "Hypophosphorous acid H3PO2 has one P–OH (monobasic) and two P–H bonds, which make it a strong reducing agent.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of 3-centre-2-electron (banana) bonds in diborane (B2H6) is:",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "6"
+   ],
+   "correct_index": 1,
+   "explanation": "B2H6 has four terminal 2c-2e B–H bonds and two bridging B–H–B bonds, each a 3-centre-2-electron bond.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The oxidation state of sulphur in peroxodisulphuric acid (H2S2O8) is:",
+   "options": [
+    "+7",
+    "+6",
+    "+5",
+    "+8"
+   ],
+   "correct_index": 1,
+   "explanation": "H2S2O8 contains one peroxide (O–O) linkage whose oxygens are −1, so each S is +6, not +7.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of P–O–P bonds in a molecule of P4O10 is:",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "10"
+   ],
+   "correct_index": 2,
+   "explanation": "P4O10 has six bridging oxygens forming P–O–P links in the cage and four terminal P=O groups.",
+   "difficulty": "hard"
+  }
+ ]
+}

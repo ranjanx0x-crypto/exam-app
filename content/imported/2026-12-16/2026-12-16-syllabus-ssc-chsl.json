@@ -1,0 +1,51 @@
+{ "kind": "syllabus", "examId": "ssc-combined-higher-secondary-level-chsl-examination", "officialSourceFound": true,
+  "sources": ["https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsle_2026.pdf"],
+  "subjects": [
+    { "name_en": "Quantitative Aptitude (Arithmetic)", "name_or": "ପରିମାଣାତ୍ମକ ଦକ୍ଷତା (ପାଟୀଗଣିତ)", "topics": [
+      { "name_en": "Number System", "name_or": "ସଂଖ୍ୟା ପଦ୍ଧତି" },
+      { "name_en": "Percentage", "name_or": "ଶତକଡ଼ା" },
+      { "name_en": "Ratio, Proportion and Partnership", "name_or": "ଅନୁପାତ, ସମାନୁପାତ ଓ ଅଂଶୀଦାରୀ" },
+      { "name_en": "Averages", "name_or": "ହାରାହାରି" },
+      { "name_en": "Simple and Compound Interest", "name_or": "ସରଳ ଓ ଚକ୍ରବୃଦ୍ଧି ସୁଧ" },
+      { "name_en": "Profit, Loss and Discount", "name_or": "ଲାଭ, କ୍ଷତି ଓ ରିହାତି" },
+      { "name_en": "Mixture and Alligation", "name_or": "ମିଶ୍ରଣ ଓ ଆଲିଗେସନ" },
+      { "name_en": "Time and Distance", "name_or": "ସମୟ ଓ ଦୂରତା" },
+      { "name_en": "Time and Work", "name_or": "ସମୟ ଓ କାର୍ଯ୍ୟ" } ] },
+    { "name_en": "Quantitative Aptitude (Advanced Maths)", "name_or": "ପରିମାଣାତ୍ମକ ଦକ୍ଷତା (ଉଚ୍ଚତର ଗଣିତ)", "topics": [
+      { "name_en": "Algebra and Surds", "name_or": "ବୀଜଗଣିତ ଓ କରଣୀ" },
+      { "name_en": "Geometry: Triangles and Circles", "name_or": "ଜ୍ୟାମିତି: ତ୍ରିଭୁଜ ଓ ବୃତ୍ତ" },
+      { "name_en": "Mensuration (2D and 3D)", "name_or": "ପରିମିତି (ଦ୍ୱିମାତ୍ରିକ ଓ ତ୍ରିମାତ୍ରିକ)" },
+      { "name_en": "Trigonometry and Heights and Distances", "name_or": "ତ୍ରିକୋଣମିତି ଓ ଉଚ୍ଚତା-ଦୂରତା" },
+      { "name_en": "Statistical Charts and Probability", "name_or": "ପରିସାଂଖ୍ୟିକ ଚାର୍ଟ ଓ ସମ୍ଭାବ୍ୟତା" } ] },
+    { "name_en": "General Intelligence and Reasoning", "name_or": "ସାଧାରଣ ବୁଦ୍ଧିମତ୍ତା ଓ ତର୍କଶକ୍ତି", "topics": [
+      { "name_en": "Analogy and Classification", "name_or": "ସାଦୃଶ୍ୟ ଓ ବର୍ଗୀକରଣ" },
+      { "name_en": "Number and Figural Series", "name_or": "ସଂଖ୍ୟା ଓ ଚିତ୍ର ଶୃଙ୍ଖଳା" },
+      { "name_en": "Coding-Decoding", "name_or": "କୋଡିଂ-ଡିକୋଡିଂ" },
+      { "name_en": "Venn Diagrams and Drawing Inferences", "name_or": "ଭେନ ଚିତ୍ର ଓ ସିଦ୍ଧାନ୍ତ ଗ୍ରହଣ" },
+      { "name_en": "Symbolic and Numerical Operations", "name_or": "ପ୍ରତୀକ ଓ ସାଂଖ୍ୟିକ ପ୍ରକ୍ରିୟା" },
+      { "name_en": "Space Orientation, Paper Folding and Embedded Figures", "name_or": "ସ୍ଥାନ ଦିଗବୋଧ, କାଗଜ ଭାଙ୍ଗିବା ଓ ଅନ୍ତର୍ନିହିତ ଚିତ୍ର" },
+      { "name_en": "Word Building and Trends", "name_or": "ଶବ୍ଦ ଗଠନ ଓ ପ୍ରବୃତ୍ତି" },
+      { "name_en": "Critical Thinking and Problem Solving", "name_or": "ସମାଲୋଚନାତ୍ମକ ଚିନ୍ତନ ଓ ସମସ୍ୟା ସମାଧାନ" },
+      { "name_en": "Emotional and Social Intelligence", "name_or": "ଭାବନାତ୍ମକ ଓ ସାମାଜିକ ବୁଦ୍ଧିମତ୍ତା" } ] },
+    { "name_en": "English Language and Comprehension", "name_or": "ଇଂରାଜୀ ଭାଷା ଓ ବୋଧଗମ୍ୟତା", "topics": [
+      { "name_en": "Spot the Error and Sentence Improvement", "name_or": "ତ୍ରୁଟି ଚିହ୍ନଟ ଓ ବାକ୍ୟ ସଂଶୋଧନ" },
+      { "name_en": "Fill in the Blanks and Cloze Passage", "name_or": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ ଓ କ୍ଲୋଜ ପାସେଜ" },
+      { "name_en": "Synonyms, Antonyms and Spellings", "name_or": "ସମାର୍ଥକ, ବିପରୀତାର୍ଥକ ଶବ୍ଦ ଓ ବନାନ" },
+      { "name_en": "Idioms, Phrases and One-word Substitution", "name_or": "ରୂଢ଼ି, ବାକ୍ୟାଂଶ ଓ ଏକ ଶବ୍ଦରେ ପ୍ରକାଶ" },
+      { "name_en": "Active-Passive Voice and Narration", "name_or": "କର୍ତ୍ତୃବାଚ୍ୟ-କର୍ମବାଚ୍ୟ ଓ ଉକ୍ତି ପରିବର୍ତ୍ତନ" },
+      { "name_en": "Sentence and Paragraph Rearrangement", "name_or": "ବାକ୍ୟ ଓ ଅନୁଚ୍ଛେଦ ପୁନର୍ବିନ୍ୟାସ" },
+      { "name_en": "Reading Comprehension", "name_or": "ପଠନ ବୋଧଗମ୍ୟତା" } ] },
+    { "name_en": "General Awareness", "name_or": "ସାଧାରଣ ସଚେତନତା", "topics": [
+      { "name_en": "History and Culture", "name_or": "ଇତିହାସ ଓ ସଂସ୍କୃତି" },
+      { "name_en": "Geography", "name_or": "ଭୂଗୋଳ" },
+      { "name_en": "Indian Polity", "name_or": "ଭାରତୀୟ ରାଜନୀତି" },
+      { "name_en": "Indian Economy", "name_or": "ଭାରତୀୟ ଅର୍ଥନୀତି" },
+      { "name_en": "General Science", "name_or": "ସାଧାରଣ ବିଜ୍ଞାନ" },
+      { "name_en": "India and Neighbouring Countries", "name_or": "ଭାରତ ଓ ପଡ଼ୋଶୀ ଦେଶ" },
+      { "name_en": "Current Events", "name_or": "ସାମ୍ପ୍ରତିକ ଘଟଣା" } ] },
+    { "name_en": "Computer Knowledge", "name_or": "କମ୍ପ୍ୟୁଟର ଜ୍ଞାନ", "topics": [
+      { "name_en": "Computer Basics and Memory", "name_or": "କମ୍ପ୍ୟୁଟର ମୌଳିକ ଜ୍ଞାନ ଓ ମେମୋରୀ" },
+      { "name_en": "Windows and MS Office", "name_or": "ୱିଣ୍ଡୋଜ ଓ ଏମଏସ ଅଫିସ" },
+      { "name_en": "Internet, E-mail and e-Banking", "name_or": "ଇଣ୍ଟରନେଟ, ଇ-ମେଲ ଓ ଇ-ବ୍ୟାଙ୍କିଙ୍ଗ" },
+      { "name_en": "Networking and Cyber Security", "name_or": "ନେଟୱାର୍କିଙ୍ଗ ଓ ସାଇବର ସୁରକ୍ଷା" } ] }
+  ] }

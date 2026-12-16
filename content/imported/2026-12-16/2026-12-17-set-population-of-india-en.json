@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "bse-odisha-class-10-hsc-examination", "subjectId": "geography-and-economics", "topicId": "population-of-india", "language": "en", "difficulty": "medium",
+  "questions": [
+    { "text": "In India, the Census is normally held every:", "options": ["5 years", "10 years", "12 years", "15 years"], "correct_index": 1, "explanation": "It has been a decennial exercise since 1881.", "difficulty": "easy" },
+    { "text": "According to the 2011 Census, the most populous state of India was:", "options": ["Uttar Pradesh", "Maharashtra", "Bihar", "West Bengal"], "correct_index": 0, "explanation": "Uttar Pradesh had about 20 crore people." },
+    { "text": "India's sex ratio in the 2011 Census was:", "options": ["933", "940", "943", "950"], "correct_index": 2, "explanation": "943 females per 1,000 males.", "difficulty": "hard" },
+    { "text": "India's literacy rate in the 2011 Census was about:", "options": ["65%", "70%", "80%", "74%"], "correct_index": 3, "explanation": "It was 74.04%.", "difficulty": "hard" },
+    { "text": "India's population density in the 2011 Census was:", "options": ["324 persons per sq km", "382 persons per sq km", "412 persons per sq km", "350 persons per sq km"], "correct_index": 1, "explanation": "It was 382 persons per square kilometre.", "difficulty": "hard" },
+    { "text": "The least populous state of India (2011) was:", "options": ["Sikkim", "Goa", "Mizoram", "Arunachal Pradesh"], "correct_index": 0, "explanation": "Sikkim had about 6 lakh people." },
+    { "text": "Which state had the highest population density in 2011?", "options": ["West Bengal", "Kerala", "Bihar", "Uttar Pradesh"], "correct_index": 2, "explanation": "Bihar had 1,106 persons per sq km.", "difficulty": "hard" },
+    { "text": "Which state had the highest literacy rate in 2011?", "options": ["Goa", "Mizoram", "Tamil Nadu", "Kerala"], "correct_index": 3, "explanation": "Kerala had about 94% literacy." },
+    { "text": "Odisha's population in the 2011 Census was about:", "options": ["3.2 crore", "4.2 crore", "5.2 crore", "6.2 crore"], "correct_index": 1, "explanation": "It was about 4.19 crore.", "difficulty": "hard" },
+    { "text": "'Birth rate' is the number of live births per:", "options": ["1,000 people in a year", "100 people in a year", "1,000 women in a lifetime", "family"], "correct_index": 0, "explanation": "It is a key measure of population growth." },
+    { "text": "People migrate from villages to cities mainly in search of:", "options": ["Cooler weather", "More forests", "Jobs and better facilities", "Fewer schools"], "correct_index": 2, "explanation": "Employment and services are the main pull factors." },
+    { "text": "Odisha's sex ratio in the 2011 Census was:", "options": ["940", "960", "979", "1,001"], "correct_index": 2, "explanation": "979 females per 1,000 males, above the national average.", "difficulty": "hard" },
+    { "text": "The age group generally counted as the working population is:", "options": ["0–14 years", "60 years and above", "5–15 years", "15–59 years"], "correct_index": 3, "explanation": "The young (0–14) and old (60+) are mostly dependants." },
+    { "text": "Odisha's literacy rate in the 2011 Census was about:", "options": ["63%", "73%", "83%", "53%"], "correct_index": 1, "explanation": "It was about 72.9%.", "difficulty": "hard" },
+    { "text": "A 'demographic dividend' arises when a country has:", "options": ["A large share of people in the working-age group", "Many elderly people", "A falling population", "Mostly children"], "correct_index": 0, "explanation": "More workers than dependants can speed up growth." }
+  ] }

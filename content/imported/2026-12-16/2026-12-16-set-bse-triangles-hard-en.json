@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "bse-odisha-class-10-hsc-examination", "subjectId": "mathematics-geometry", "topicId": "similar-triangles", "language": "en", "difficulty": "hard",
+  "questions": [
+    { "text": "In △ABC, DE ∥ BC with D on AB and E on AC. If AD = x, DB = x − 2, AE = x + 2 and EC = x − 1, then x =", "options": ["2", "3", "4", "5"], "correct_index": 2, "explanation": "x/(x−2) = (x+2)/(x−1) ⇒ x² − x = x² − 4 ⇒ x = 4." },
+    { "text": "The areas of two similar triangles are 81 cm² and 49 cm². If an altitude of the larger is 6.3 cm, the corresponding altitude of the smaller is:", "options": ["4.9 cm", "5.4 cm", "4.2 cm", "3.5 cm"], "correct_index": 0, "explanation": "Ratio of sides = 9 : 7, so 6.3 × 7/9 = 4.9 cm." },
+    { "text": "In a right triangle ABC, right-angled at A, AD ⊥ BC. If BD = 4 cm and DC = 9 cm, then AD =", "options": ["5 cm", "6 cm", "6.5 cm", "13 cm"], "correct_index": 1, "explanation": "AD² = BD·DC = 36, so AD = 6 cm." },
+    { "text": "In the same triangle (BD = 4, DC = 9), AB =", "options": ["2√13 cm", "3√13 cm", "6 cm", "√52 cm + 1"], "correct_index": 0, "explanation": "AB² = BD·BC = 4 × 13 = 52, AB = 2√13 cm." },
+    { "text": "A vertical pole 6 m high casts a 4 m shadow. At the same time a tower casts a 28 m shadow. The tower's height is:", "options": ["36 m", "40 m", "42 m", "48 m"], "correct_index": 2, "explanation": "6/4 = h/28 ⇒ h = 42 m." },
+    { "text": "△ABC ~ △PQR with perimeters 36 cm and 24 cm. If PQ = 10 cm, AB =", "options": ["12 cm", "15 cm", "18 cm", "6.67 cm"], "correct_index": 1, "explanation": "Ratio = 36 : 24 = 3 : 2, so AB = 15 cm." },
+    { "text": "The diagonals of trapezium ABCD (AB ∥ CD) meet at O. If AB = 2CD, the ratio of areas of △AOB and △COD is:", "options": ["2 : 1", "4 : 1", "1 : 4", "√2 : 1"], "correct_index": 1, "explanation": "△AOB ~ △COD with side ratio 2 : 1, so area ratio 4 : 1." },
+    { "text": "In an equilateral triangle of side a, the altitude is:", "options": ["a/2", "a√2/2", "a√3/2", "a√3"], "correct_index": 2, "explanation": "h² = a² − a²/4 = 3a²/4." },
+    { "text": "The ratio of the areas of equilateral triangles drawn on the side and on the diagonal of a square is:", "options": ["1 : 2", "1 : √2", "2 : 1", "1 : 4"], "correct_index": 0, "explanation": "Diagonal = side × √2, so area ratio = 1 : 2." },
+    { "text": "In △ABC, the bisector of ∠A meets BC at D. If AB = 6, AC = 9 and BC = 10, then BD =", "options": ["4", "5", "6", "3.6"], "correct_index": 0, "explanation": "BD/DC = 6/9 ⇒ BD = 10 × 6/15 = 4." },
+    { "text": "A ladder 25 m long reaches a window 24 m high. Keeping its foot fixed, it is turned to the other side and reaches a window 7 m high. The width of the street is:", "options": ["24 m", "31 m", "32 m", "25 m"], "correct_index": 1, "explanation": "Distances of foot: √(625−576) = 7 m and √(625−49) = 24 m; total 31 m." },
+    { "text": "In △ABC, AD is a median. Then AB² + AC² =", "options": ["2AD² + BC²", "2AD² + BC²/2", "AD² + BC²", "4AD² + BC²"], "correct_index": 1, "explanation": "Apollonius: AB² + AC² = 2AD² + 2BD² = 2AD² + BC²/2." },
+    { "text": "D and E are points on AB and AC of △ABC with AD/DB = 2/3. If DE ∥ BC, then area △ADE : area of trapezium DBCE is:", "options": ["4 : 25", "4 : 21", "2 : 3", "4 : 9"], "correct_index": 1, "explanation": "AD/AB = 2/5, so △ADE : △ABC = 4 : 25, leaving 4 : 21." },
+    { "text": "Which set of lengths forms a right triangle?", "options": ["8, 15, 17", "6, 9, 11", "5, 12, 14", "7, 20, 22"], "correct_index": 0, "explanation": "64 + 225 = 289 = 17²." },
+    { "text": "In △PQR, ∠Q = 90° and QS ⊥ PR. If PS = 5 and PQ = 10, then PR =", "options": ["15", "20", "25", "10√2"], "correct_index": 1, "explanation": "PQ² = PS·PR ⇒ 100 = 5·PR ⇒ PR = 20." }
+  ] }

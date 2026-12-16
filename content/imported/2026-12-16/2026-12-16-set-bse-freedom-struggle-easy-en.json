@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "bse-odisha-class-10-hsc-examination", "subjectId": "history-and-political-science", "topicId": "indian-freedom-struggle", "language": "en", "difficulty": "easy",
+  "questions": [
+    { "text": "The Indian National Congress was founded in:", "options": ["1857", "1885", "1905", "1920"], "correct_index": 1, "explanation": "Founded in 1885 in Bombay; A. O. Hume was a founder." },
+    { "text": "The first President of the Indian National Congress was:", "options": ["Dadabhai Naoroji", "W. C. Bonnerjee", "Surendranath Banerjee", "A. O. Hume"], "correct_index": 1, "explanation": "W. C. Bonnerjee presided over the first session." },
+    { "text": "The partition of Bengal took place in:", "options": ["1885", "1905", "1911", "1919"], "correct_index": 1, "explanation": "Lord Curzon partitioned Bengal in 1905; it was annulled in 1911." },
+    { "text": "The Jallianwala Bagh massacre happened in:", "options": ["1917", "1919", "1922", "1930"], "correct_index": 1, "explanation": "13 April 1919 at Amritsar, ordered by General Dyer." },
+    { "text": "The Non-Cooperation Movement was withdrawn after the incident at:", "options": ["Champaran", "Chauri Chaura", "Dandi", "Bardoli"], "correct_index": 1, "explanation": "Gandhi withdrew it after the violence at Chauri Chaura (February 1922)." },
+    { "text": "The Dandi March (1930) was against the:", "options": ["Salt tax", "Rowlatt Act", "Simon Commission", "Partition of Bengal"], "correct_index": 0, "explanation": "It began the Civil Disobedience Movement against the salt law." },
+    { "text": "The Quit India Movement began in:", "options": ["1930", "1939", "1942", "1946"], "correct_index": 2, "explanation": "8 August 1942, with the call 'Do or Die'." },
+    { "text": "Who gave the slogan 'Swaraj is my birthright and I shall have it'?", "options": ["Gandhi", "Bal Gangadhar Tilak", "Lala Lajpat Rai", "Bhagat Singh"], "correct_index": 1, "explanation": "Bal Gangadhar Tilak." },
+    { "text": "Who founded the Indian National Army's 'Azad Hind' government?", "options": ["Rash Behari Bose", "Subhas Chandra Bose", "Mohan Singh", "Bhagat Singh"], "correct_index": 1, "explanation": "Netaji Subhas Chandra Bose (born in Cuttack) set up the Azad Hind government in 1943." },
+    { "text": "The Simon Commission was boycotted because it had:", "options": ["Too many members", "No Indian member", "Only Indian members", "No legal power"], "correct_index": 1, "explanation": "All seven members were British; the slogan was 'Simon, go back'." },
+    { "text": "Gandhi's first satyagraha in India was at:", "options": ["Kheda", "Champaran", "Ahmedabad", "Dandi"], "correct_index": 1, "explanation": "Champaran, Bihar (1917), for indigo farmers." },
+    { "text": "The Revolt of 1857 started at:", "options": ["Delhi", "Meerut", "Kanpur", "Lucknow"], "correct_index": 1, "explanation": "Sepoys rose at Meerut on 10 May 1857." },
+    { "text": "The Muslim League was founded in:", "options": ["1885", "1906", "1916", "1940"], "correct_index": 1, "explanation": "Founded at Dhaka in 1906." },
+    { "text": "India became independent on:", "options": ["26 January 1947", "15 August 1947", "26 January 1950", "15 August 1950"], "correct_index": 1, "explanation": "15 August 1947." },
+    { "text": "The Lahore session of Congress (1929) demanded:", "options": ["Dominion status", "Purna Swaraj", "Separate electorates", "Partition"], "correct_index": 1, "explanation": "Under Nehru, it declared complete independence (Purna Swaraj) as the goal." }
+  ] }

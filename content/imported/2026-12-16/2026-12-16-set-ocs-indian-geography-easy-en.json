@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "odisha-civil-services-examination-ocs", "subjectId": "geography", "topicId": "indian-geography", "language": "en", "difficulty": "easy",
+  "questions": [
+    { "text": "The Tropic of Cancer does NOT pass through which state?", "options": ["Gujarat", "Odisha", "Jharkhand", "Mizoram"], "correct_index": 1, "explanation": "It passes through 8 states (Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, WB, Tripura, Mizoram), not Odisha." },
+    { "text": "The longest river flowing entirely within India is the:", "options": ["Godavari", "Ganga", "Krishna", "Mahanadi"], "correct_index": 1, "explanation": "The Ganga (about 2,525 km) is the longest river in India; the Godavari is the longest peninsular river." },
+    { "text": "The highest peak in India (administered area) is:", "options": ["Nanda Devi", "Kangchenjunga", "K2", "Mount Everest"], "correct_index": 1, "explanation": "Kangchenjunga (8,586 m) in Sikkim; Everest is in Nepal." },
+    { "text": "Black soil is best suited for growing:", "options": ["Tea", "Cotton", "Rice", "Coffee"], "correct_index": 1, "explanation": "Black (regur) soil holds moisture and suits cotton." },
+    { "text": "The Western Ghats are also known as the:", "options": ["Sahyadri", "Aravalli", "Vindhya", "Satpura"], "correct_index": 0, "explanation": "The Western Ghats are called the Sahyadri." },
+    { "text": "Which is the oldest mountain range in India?", "options": ["Himalayas", "Aravalli", "Western Ghats", "Satpura"], "correct_index": 1, "explanation": "The Aravalli range is among the oldest fold mountains in the world." },
+    { "text": "The southernmost point of India is:", "options": ["Kanyakumari", "Indira Point", "Rameswaram", "Point Calimere"], "correct_index": 1, "explanation": "Indira Point in Great Nicobar; Kanyakumari is the southern tip of the mainland." },
+    { "text": "Chilika Lake is located in:", "options": ["Andhra Pradesh", "Odisha", "West Bengal", "Tamil Nadu"], "correct_index": 1, "explanation": "Chilika, Asia's largest brackish-water lagoon, is in Odisha." },
+    { "text": "The monsoon that brings most of India's rainfall is the:", "options": ["North-east monsoon", "South-west monsoon", "Western disturbance", "Retreating monsoon"], "correct_index": 1, "explanation": "The south-west monsoon (June–September)." },
+    { "text": "The state with the longest coastline in India is:", "options": ["Andhra Pradesh", "Gujarat", "Tamil Nadu", "Odisha"], "correct_index": 1, "explanation": "Gujarat has the longest mainland coastline." },
+    { "text": "Which river is called the 'Sorrow of Bihar'?", "options": ["Damodar", "Kosi", "Son", "Gandak"], "correct_index": 1, "explanation": "The Kosi, for its frequent floods; the Damodar was the 'Sorrow of Bengal'." },
+    { "text": "Hirakud Dam is built on the river:", "options": ["Brahmani", "Mahanadi", "Baitarani", "Subarnarekha"], "correct_index": 1, "explanation": "Hirakud, near Sambalpur, is on the Mahanadi." },
+    { "text": "The Standard Meridian of India is:", "options": ["82°30′ E", "80° E", "85°30′ E", "88° E"], "correct_index": 0, "explanation": "82°30′ E, passing near Mirzapur (Prayagraj region)." },
+    { "text": "Mangrove forests of the Sundarbans are found in the delta of:", "options": ["Mahanadi", "Ganga–Brahmaputra", "Godavari", "Krishna"], "correct_index": 1, "explanation": "The Sundarbans lie in the Ganga–Brahmaputra delta; Bhitarkanika in Odisha is another major mangrove." },
+    { "text": "Which pass connects Srinagar and Leh?", "options": ["Nathu La", "Zoji La", "Shipki La", "Bomdi La"], "correct_index": 1, "explanation": "Zoji La links the Kashmir valley with Ladakh." }
+  ] }

@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "bse-odisha-class-10-hsc-examination", "subjectId": "life-science", "topicId": "life-processes", "language": "en", "difficulty": "easy",
+  "questions": [
+    { "text": "Plants make their food by:", "options": ["Respiration", "Photosynthesis", "Transpiration", "Digestion"], "correct_index": 1, "explanation": "Photosynthesis uses CO₂, water and sunlight to make glucose." },
+    { "text": "The green pigment that traps sunlight is:", "options": ["Haemoglobin", "Chlorophyll", "Melanin", "Carotene"], "correct_index": 1, "explanation": "Chlorophyll in chloroplasts absorbs light." },
+    { "text": "Gas released during photosynthesis is:", "options": ["Carbon dioxide", "Oxygen", "Nitrogen", "Hydrogen"], "correct_index": 1, "explanation": "Oxygen comes from the splitting of water." },
+    { "text": "Tiny pores on leaves for gas exchange are called:", "options": ["Stomata", "Villi", "Alveoli", "Nephrons"], "correct_index": 0, "explanation": "Stomata, opened and closed by guard cells." },
+    { "text": "Digestion of starch begins in the:", "options": ["Stomach", "Mouth", "Small intestine", "Large intestine"], "correct_index": 1, "explanation": "Salivary amylase starts breaking starch in the mouth." },
+    { "text": "The enzyme in gastric juice that digests proteins is:", "options": ["Amylase", "Pepsin", "Lipase", "Trypsin only"], "correct_index": 1, "explanation": "Pepsin acts in the acidic stomach." },
+    { "text": "Bile is produced by the:", "options": ["Pancreas", "Liver", "Gall bladder", "Stomach"], "correct_index": 1, "explanation": "The liver makes bile; the gall bladder stores it." },
+    { "text": "Absorption of digested food mainly takes place in the:", "options": ["Stomach", "Small intestine", "Large intestine", "Oesophagus"], "correct_index": 1, "explanation": "Villi of the small intestine absorb digested food." },
+    { "text": "Anaerobic respiration in yeast produces:", "options": ["Lactic acid", "Ethanol and CO₂", "Only water", "Glucose"], "correct_index": 1, "explanation": "Yeast ferments glucose to ethanol and carbon dioxide." },
+    { "text": "Muscle cramps after heavy exercise are due to build-up of:", "options": ["Ethanol", "Lactic acid", "Urea", "Glucose"], "correct_index": 1, "explanation": "Lack of oxygen makes muscle cells produce lactic acid." },
+    { "text": "The energy currency of the cell is:", "options": ["DNA", "ATP", "RNA", "Glucose"], "correct_index": 1, "explanation": "ATP stores and releases energy for cell work." },
+    { "text": "Exchange of gases in human lungs takes place in the:", "options": ["Trachea", "Bronchi", "Alveoli", "Larynx"], "correct_index": 2, "explanation": "Thin-walled alveoli are surrounded by capillaries." },
+    { "text": "The human heart has how many chambers?", "options": ["2", "3", "4", "5"], "correct_index": 2, "explanation": "Two atria and two ventricles." },
+    { "text": "Water is carried in plants by:", "options": ["Phloem", "Xylem", "Stomata", "Root hair only"], "correct_index": 1, "explanation": "Xylem carries water and minerals; phloem carries food." },
+    { "text": "The basic filtering unit of the kidney is the:", "options": ["Neuron", "Nephron", "Alveolus", "Villus"], "correct_index": 1, "explanation": "Each kidney has about a million nephrons." }
+  ] }

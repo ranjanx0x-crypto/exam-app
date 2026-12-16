@@ -3,6 +3,7 @@
 Everything else is built and tested. Do these when you are ready; tell Claude when one is done.
 
 ## A. Play Console (one-time USD 25) — needed for release, subscriptions and ads
+⏳ Blocked: Play sign-up first asks you to turn on **2-step verification** on the Google account (myaccount.google.com → Security).
 1. https://play.google.com/console → sign up (personal or organisation account; organisation needs a D-U-N-S number). Pay USD 25. Verify identity (takes 1–3 days).
 2. Decide the **application ID** for ever (suggestion: `in.prepodisha.app`). Tell Claude; it updates the app, Firebase and the signing setup.
 3. Create app → name "PrepOdisha", default language English (India), App, Free.
@@ -18,7 +19,7 @@ Everything else is built and tested. Do these when you are ready; tell Claude wh
 7. Later (Blaze plan): server check of purchases (Cloud Function) for premium question sets.
 
 ## C. AdMob (free)
-✅ 1–4 done 2026-12-16 (app PrepOdisha `ca-app-pub-2017644860240554~1379644089`, banner `ca-app-pub-2017644860240554/8192464440`, wired into the release workflow). After Play listing: AdMob → Apps → Add store.
+✅ 1–4 done 2026-12-16 (app PrepOdisha `ca-app-pub-2017644860240554~1379644089`, banner `ca-app-pub-2017644860240554/8192464440`, wired into the release workflow). Also done: GDPR + US-states messages published, ad content rating PG. Owner left: AdMob → Payments → complete payment profile ("Fix it" banner); after Play listing: Apps → Add store.
 1. https://admob.google.com → sign in with the same Google account → accept terms.
 2. Apps → Add app → Android → "Is the app listed on a store?" No (for now) → name PrepOdisha.
 3. Copy the **App ID** (`ca-app-pub-…~…`).

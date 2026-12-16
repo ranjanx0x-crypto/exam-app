@@ -23,7 +23,7 @@ Owner-only steps are marked **[owner]**. Account steps: `docs/OWNER_STEPS.md`.
    - `UPLOAD_KEYSTORE_BASE64`: run `[Convert]::ToBase64String([IO.File]::ReadAllBytes("$env:USERPROFILE\prepodisha-upload.jks")) | Set-Clipboard` and paste.
    - `UPLOAD_STORE_PASSWORD` and `UPLOAD_KEY_PASSWORD`: the password (same for both).
    - `FIREBASE_ENV_JSON`: production Firebase config (step 2), same keys as `app/env/firebase.example.json`.
-   - Optional `ADMOB_APP_ID`, `ADMOB_BANNER_ID` (from AdMob); without them test ads are used.
+   - AdMob IDs are built in to the release workflow (app `ca-app-pub-2017644860240554~1379644089`, banner `practice-banner` `ca-app-pub-2017644860240554/8192464440`); debug/CI test APKs keep Google's test ads. Secrets `ADMOB_APP_ID`/`ADMOB_BANNER_ID` override.
 4. Actions → "Release bundle" → Run workflow → download `PrepOdisha-release-aab`. Use **Play App Signing** (default) when uploading.
 
 ## 2. Production Firebase plan

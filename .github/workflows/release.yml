@@ -43,10 +43,10 @@ jobs:
           UPLOAD_STORE_FILE: ${{ runner.temp }}/upload.jks
           UPLOAD_STORE_PASSWORD: ${{ secrets.UPLOAD_STORE_PASSWORD }}
           UPLOAD_KEY_PASSWORD: ${{ secrets.UPLOAD_KEY_PASSWORD }}
-          ADMOB_APP_ID: ${{ secrets.ADMOB_APP_ID }}
+          ADMOB_APP_ID: ${{ secrets.ADMOB_APP_ID || 'ca-app-pub-2017644860240554~1379644089' }}
         run: |
           ARGS="--release --dart-define-from-file=env/firebase.json --dart-define=LEGAL_BASE_URL=${{ vars.LEGAL_BASE_URL || 'https://exam-app-dev-7c0de.web.app' }}"
-          if [ -n "${{ secrets.ADMOB_BANNER_ID }}" ]; then ARGS="$ARGS --dart-define=ADMOB_BANNER_ID=${{ secrets.ADMOB_BANNER_ID }}"; fi
+          ARGS="$ARGS --dart-define=ADMOB_BANNER_ID=${{ secrets.ADMOB_BANNER_ID || 'ca-app-pub-2017644860240554/8192464440' }}"
           flutter build appbundle $ARGS
           rm -f "$RUNNER_TEMP/upload.jks"
       - uses: actions/upload-artifact@v4

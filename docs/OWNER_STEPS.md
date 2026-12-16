@@ -18,6 +18,7 @@ Everything else is built and tested. Do these when you are ready; tell Claude wh
 7. Later (Blaze plan): server check of purchases (Cloud Function) for premium question sets.
 
 ## C. AdMob (free)
+✅ 1–4 done 2026-12-16 (app PrepOdisha `ca-app-pub-2017644860240554~1379644089`, banner `ca-app-pub-2017644860240554/8192464440`, wired into the release workflow). After Play listing: AdMob → Apps → Add store.
 1. https://admob.google.com → sign in with the same Google account → accept terms.
 2. Apps → Add app → Android → "Is the app listed on a store?" No (for now) → name PrepOdisha.
 3. Copy the **App ID** (`ca-app-pub-…~…`).

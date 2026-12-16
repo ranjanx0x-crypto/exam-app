@@ -1,0 +1,19 @@
+{ "kind": "set", "examId": "bse-odisha-class-10-hsc-examination", "subjectId": "physical-science", "topicId": "electricity", "language": "en", "difficulty": "hard",
+  "questions": [
+    { "text": "A current of 0.5 A flows for 10 minutes. The charge that passes is:", "options": ["5 C", "50 C", "300 C", "3000 C"], "correct_index": 2, "explanation": "Q = I t = 0.5 × 600 = 300 C." },
+    { "text": "Three 6 Ω resistors are connected in parallel. The equivalent resistance is:", "options": ["18 Ω", "2 Ω", "3 Ω", "6 Ω"], "correct_index": 1, "explanation": "1/R = 3/6 → R = 2 Ω." },
+    { "text": "A wire of resistance R is stretched to twice its length (volume unchanged). Its new resistance is:", "options": ["2R", "R/2", "4R", "R/4"], "correct_index": 2, "explanation": "Length doubles and area halves: R ∝ l/A → 4R." },
+    { "text": "A 100 W bulb is used 5 hours a day for 30 days. Energy used:", "options": ["15 kWh", "150 kWh", "1.5 kWh", "50 kWh"], "correct_index": 0, "explanation": "0.1 kW × 150 h = 15 kWh (15 units)." },
+    { "text": "A heater is rated 1100 W, 220 V. The current it draws is:", "options": ["4 A", "5 A", "2.5 A", "10 A"], "correct_index": 1, "explanation": "I = P/V = 1100/220 = 5 A." },
+    { "text": "The resistance of the same 1100 W, 220 V heater is:", "options": ["22 Ω", "55 Ω", "44 Ω", "40 Ω"], "correct_index": 2, "explanation": "R = V²/P = 48400/1100 = 44 Ω." },
+    { "text": "2 Ω and 3 Ω resistors in series are connected to a 6 V battery. The current is:", "options": ["3 A", "2 A", "0.5 A", "1.2 A"], "correct_index": 3, "explanation": "I = 6/5 = 1.2 A." },
+    { "text": "If the current through a resistor is doubled for the same time, the heat produced becomes:", "options": ["2 times", "4 times", "half", "unchanged"], "correct_index": 1, "explanation": "H = I²Rt → 2² = 4 times." },
+    { "text": "The SI unit of resistivity is:", "options": ["Ω", "Ω/m", "Ω m", "Ω m²"], "correct_index": 2, "explanation": "ρ = RA/l → Ω × m²/m = Ω m." },
+    { "text": "A 60 W and a 100 W bulb (both 220 V) are joined in series to 220 V. Which glows brighter?", "options": ["100 W bulb", "60 W bulb", "Both equally", "Neither glows"], "correct_index": 1, "explanation": "Same current in series; the 60 W bulb has higher resistance, so I²R is larger." },
+    { "text": "1 kWh equals:", "options": ["3.6 × 10⁵ J", "3.6 × 10⁶ J", "3.6 × 10⁷ J", "1000 J"], "correct_index": 1, "explanation": "1000 W × 3600 s = 3.6 × 10⁶ J." },
+    { "text": "The equivalent resistance of 4 Ω and 12 Ω in parallel is:", "options": ["16 Ω", "8 Ω", "3 Ω", "4 Ω"], "correct_index": 2, "explanation": "(4 × 12)/(4 + 12) = 3 Ω." },
+    { "text": "A wire of resistance R is cut into 5 equal pieces, which are joined in parallel. The equivalent resistance is:", "options": ["R/5", "R/25", "5R", "25R"], "correct_index": 1, "explanation": "Each piece R/5; five in parallel → R/25." },
+    { "text": "12 J of work is done in moving 2 C of charge between two points. The potential difference is:", "options": ["24 V", "10 V", "14 V", "6 V"], "correct_index": 3, "explanation": "V = W/Q = 6 V." },
+    { "text": "A fuse wire should have:", "options": ["High melting point, low resistivity", "Low melting point, high resistivity", "Low melting point, low resistivity", "High melting point, high resistivity"], "correct_index": 1, "explanation": "It must heat up and melt quickly when excess current flows." }
+  ]
+}

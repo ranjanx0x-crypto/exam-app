@@ -27,12 +27,17 @@ Work in `C:\Users\Sasmi\Desktop\exam-app`. Do not change app code, rules or docs
      official site in the browser (OSSC, OSSSC, OPSC, Odisha Police, BSE…) and read the latest notices for
      the current cycle: notification, last date, exam date, admit card, result. Rewrite that exam's
      `calendar` file with all known events (old ones kept). Each event needs a precise day and its own
-     official https link (`*.gov.in`, `*.nic.in`, `*.ac.in`); otherwise leave it out. Import sends a push
+     official https link (`*.gov.in`, `*.nic.in`, `*.ac.in`); otherwise leave it out. OSSC/OSSSC/OPSC notice links are
+     `javascript:__doPostBack` (no direct URL): then use the site's https home page (e.g.
+     `https://www.ossc.gov.in/Public/OSSC/Default.aspx`) as `sourceUrl`; the dated notice there is enough.
+     Calendar `notification`/`result` rows may be past events (the app shows the last 60 days). Import sends a push
      to students of that exam for every NEW upcoming event, so never re-date or re-title events needlessly.
    - **Previous papers** (Mondays only, 1 exam per run, the one with most `not_found`): open the exam's
      official site in the browser and look for question papers / answer keys of the last 5 sittings.
      Rewrite its `pyq` file (all 5 rows). Links only from official https sites (`*.gov.in`, `*.nic.in`,
      `*.ac.in`); never invent a URL or a paper; `not_published` / `not_found` when none exists.
+     OSSC/OPSC papers download via a form (no direct PDF URL): mark `official`, set `sourceUrl` to
+     `https://www.<ossc|opsc>.gov.in/Public/Pages/Question_Ans_Paper.aspx` and put the Select Post / Advt. No. choices in `note`.
 3. Write each file to `content/inbox/` (names like `2026-12-15-set-<topicId>-<lang>.json`).
 4. Run `node src/local.js import`. It validates everything with the app's rules, drops duplicates and bad
    questions, publishes, and moves files to `content/imported/` or `content/failed/`.

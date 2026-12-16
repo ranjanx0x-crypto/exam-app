@@ -34,6 +34,7 @@ Owner does: sign-ins, OTPs/codes, payments, accepting terms, pasting secrets. Ne
 
 ## Next (2026-12-16): all 15 milestones built; owner steps in `docs/OWNER_STEPS.md`, release in `docs/RELEASE.md`.
 - AdMob done (IDs in release workflow, privacy msgs, PG). Waiting on owner: 2-step verification → Play sign-up + USD 25, AdMob payment profile, app ID choice.
+- 2026-12-16: calendars/PYQ filled from official sites (OSSC/OSSSC/OPSC postback rule in PROMPT.md); new `topics` import (book chapters, BSE +31); content task now 11:00+19:00, 10 sets/8 notes per run. Police SI site was down.
 - Daily run (content/PROMPT.md) now also: doubts, exam calendar + FCM push, `deletions`, `remind`, weekly PYQ links.
 - No Android SDK on this PC: APKs/AABs build only in CI. `gh` not installed.
 - Blaze-only gaps: server purchase check, parent email verification, phone OTP, server-graded mocks.

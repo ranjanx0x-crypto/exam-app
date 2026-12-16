@@ -1,0 +1,19 @@
+{ "kind": "set", "examId": "odisha-police-sub-inspector-si-examination", "subjectId": "quantitative-aptitude", "topicId": "percentage", "language": "en", "difficulty": "hard",
+  "questions": [
+    { "text": "The price of sugar rises by 25%. To keep spending the same, consumption must fall by:", "options": ["25%", "20%", "22.5%", "18%"], "correct_index": 1, "explanation": "25/125 × 100 = 20%." },
+    { "text": "A's salary is 25% more than B's. B's salary is less than A's by:", "options": ["25%", "20%", "22%", "15%"], "correct_index": 1, "explanation": "25/125 × 100 = 20%." },
+    { "text": "A town of 1,25,000 grows 4% a year (compounded). Its population after 2 years is:", "options": ["1,35,000", "1,35,200", "1,30,000", "1,36,000"], "correct_index": 1, "explanation": "125000 × 1.04 × 1.04 = 135200." },
+    { "text": "The length of a rectangle is increased by 20% and its breadth decreased by 20%. Its area:", "options": ["Does not change", "Decreases by 4%", "Increases by 4%", "Decreases by 2%"], "correct_index": 1, "explanation": "1.2 × 0.8 = 0.96 → 4% decrease." },
+    { "text": "A candidate needs 40% to pass. He scores 178 and fails by 22 marks. The maximum marks are:", "options": ["450", "500", "480", "550"], "correct_index": 1, "explanation": "Pass mark = 200 = 40% → maximum 500." },
+    { "text": "In a two-candidate election 4% of votes were invalid. The winner got 58% of valid votes and won by 4,800. Total votes cast:", "options": ["30,000", "31,250", "32,000", "31,500"], "correct_index": 1, "explanation": "Margin = 16% of valid = 4800 → valid 30000 = 96% of total → 31250." },
+    { "text": "If 20% of a equals 30% of b, then a : b is:", "options": ["2 : 3", "3 : 2", "3 : 5", "5 : 3"], "correct_index": 1, "explanation": "0.2a = 0.3b → a/b = 3/2." },
+    { "text": "Successive increases of 10% and 20% equal a single increase of:", "options": ["30%", "32%", "31%", "33%"], "correct_index": 1, "explanation": "1.1 × 1.2 = 1.32." },
+    { "text": "A 20% fall in the price of rice lets a man buy 5 kg more for ₹600. The reduced price per kg is:", "options": ["₹24", "₹30", "₹20", "₹25"], "correct_index": 0, "explanation": "20% of 600 = ₹120 buys 5 kg → ₹24 per kg." },
+    { "text": "A 40 L mixture has 10% water. How much water must be added to make water 20% of the mixture?", "options": ["4 L", "5 L", "6 L", "8 L"], "correct_index": 1, "explanation": "Milk 36 L must be 80%: total 45 L → add 5 L." },
+    { "text": "A number is increased by 20% and then decreased by 20%, giving 480. The number is:", "options": ["480", "500", "520", "450"], "correct_index": 1, "explanation": "0.96x = 480 → x = 500." },
+    { "text": "A man spends 75% of his income. His income rises 20% and spending rises 10%. His savings rise by:", "options": ["30%", "40%", "50%", "25%"], "correct_index": 2, "explanation": "Income 100 → 120, spending 75 → 82.5, savings 25 → 37.5: +50%." },
+    { "text": "60% of a class are boys. 25% of boys and 50% of girls passed. What percentage of the class failed?", "options": ["60%", "65%", "62.5%", "70%"], "correct_index": 1, "explanation": "Failed = 0.6 × 0.75 + 0.4 × 0.5 = 0.45 + 0.20 = 65%." },
+    { "text": "A machine loses 10% of its value each year and is now worth ₹8,100. Its value 2 years ago was:", "options": ["₹9,900", "₹10,000", "₹9,720", "₹10,200"], "correct_index": 1, "explanation": "8100 / 0.81 = 10000." },
+    { "text": "A is 50% more than B, and B is 40% less than C. A is what percent of C?", "options": ["90%", "110%", "84%", "100%"], "correct_index": 0, "explanation": "B = 0.6C, A = 1.5 × 0.6C = 0.9C." }
+  ]
+}

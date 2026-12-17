@@ -1,0 +1,17 @@
+{"kind":"set","examId":"ossc-combined-graduate-level-cgl-examination","subjectId":"arithmetic-ability","topicId":"geometry-and-trigonometry-basics","language":"en","difficulty":"hard","questions":[
+{"text":"If sin θ + cos θ = √2, then θ (0° < θ < 90°) is:","options":["30°","45°","60°","90°"],"correct_index":1,"explanation":"Squaring: 1 + 2 sin θ cos θ = 2, so sin 2θ = 1, 2θ = 90°, θ = 45°."},
+{"text":"The value of sin²30° + cos²60° + tan²45° is:","options":["1","1.5","2","2.5"],"correct_index":1,"explanation":"1/4 + 1/4 + 1 = 1.5."},
+{"text":"If tan θ = 3/4, then sin θ × cos θ =","options":["12/25","7/25","9/16","3/5"],"correct_index":0,"explanation":"sin θ = 3/5, cos θ = 4/5, product 12/25."},
+{"text":"Each interior angle of a regular polygon is 150°. The number of sides is:","options":["10","12","15","8"],"correct_index":1,"explanation":"Exterior angle = 30°, so sides = 360/30 = 12."},
+{"text":"In a triangle, the angles are in the ratio 2:3:4. The largest angle is:","options":["60°","80°","90°","100°"],"correct_index":1,"explanation":"Sum 9 parts = 180°, so each part is 20°; largest = 80°."},
+{"text":"A chord of length 16 cm is 6 cm from the centre of a circle. The radius is:","options":["8 cm","10 cm","12 cm","9 cm"],"correct_index":1,"explanation":"r² = 8² + 6² = 100, r = 10 cm."},
+{"text":"The centroid divides each median in the ratio:","options":["1:1","2:1","3:1","1:2 from the vertex"],"correct_index":1,"explanation":"From the vertex, the centroid divides the median 2:1."},
+{"text":"Two tangents from an external point P to a circle of radius 5 cm; OP = 13 cm. Length of each tangent:","options":["8 cm","12 cm","10 cm","18 cm"],"correct_index":1,"explanation":"Tangent ⟂ radius: √(13² − 5²) = 12 cm."},
+{"text":"The value of (1 − cos²θ) × cosec²θ is:","options":["0","1","sin²θ","sec²θ"],"correct_index":1,"explanation":"1 − cos²θ = sin²θ, and sin²θ × cosec²θ = 1."},
+{"text":"An angle in a semicircle is:","options":["Acute","Obtuse","Right","Straight"],"correct_index":2,"explanation":"Thales' theorem: the angle subtended by a diameter on the circle is 90°."},
+{"text":"In ΔABC, DE ∥ BC with D on AB and E on AC. If AD = 3, DB = 2 and AE = 4.5, then EC =","options":["3","2.5","3.5","2"],"correct_index":0,"explanation":"AD/DB = AE/EC: 3/2 = 4.5/EC, so EC = 3."},
+{"text":"sec²θ − tan²θ equals:","options":["0","1","−1","2"],"correct_index":1,"explanation":"A standard identity: 1 + tan²θ = sec²θ."},
+{"text":"The sum of exterior angles of any convex polygon is:","options":["180°","360°","540°","Depends on sides"],"correct_index":1,"explanation":"Exterior angles of a convex polygon always add up to 360°."},
+{"text":"If cos A = sin B for acute angles A and B, then A + B =","options":["45°","60°","90°","180°"],"correct_index":2,"explanation":"cos A = sin(90° − A), so B = 90° − A."},
+{"text":"The areas of two similar triangles are 81 and 49 sq cm. The ratio of their corresponding sides is:","options":["9:7","81:49","3:7","7:9"],"correct_index":0,"explanation":"Area ratio = (side ratio)², so sides = √81 : √49 = 9:7."}
+]}

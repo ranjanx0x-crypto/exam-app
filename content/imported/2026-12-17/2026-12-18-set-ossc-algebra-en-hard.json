@@ -1,0 +1,17 @@
+{"kind":"set","examId":"ossc-combined-graduate-level-cgl-examination","subjectId":"arithmetic-ability","topicId":"algebra-basics","language":"en","difficulty":"hard","questions":[
+{"text":"If x + 1/x = 5, find x³ + 1/x³.","options":["110","125","115","120"],"correct_index":0,"explanation":"x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x) = 125 − 15 = 110."},
+{"text":"If x − 1/x = 3, find x⁴ + 1/x⁴.","options":["119","121","117","123"],"correct_index":0,"explanation":"x² + 1/x² = 9 + 2 = 11; x⁴ + 1/x⁴ = 121 − 2 = 119."},
+{"text":"If a + b + c = 0, then a³ + b³ + c³ equals:","options":["0","abc","3abc","a²b²c²"],"correct_index":2,"explanation":"a³ + b³ + c³ − 3abc = (a+b+c)(…) = 0, so a³ + b³ + c³ = 3abc."},
+{"text":"If a + b = 10 and ab = 21, then a² + b² =","options":["58","79","100","42"],"correct_index":0,"explanation":"a² + b² = (a+b)² − 2ab = 100 − 42 = 58."},
+{"text":"If 2x + 3y = 13 and 3x − 2y = 0, then x + y =","options":["5","4","6","3"],"correct_index":0,"explanation":"From the second, 3x = 2y, so y = 1.5x; 2x + 4.5x = 13 gives x = 2, y = 3, x + y = 5."},
+{"text":"The value of (0.75³ − 0.25³)/(0.75² + 0.75×0.25 + 0.25²) is:","options":["1","0.5","0.25","0.75"],"correct_index":1,"explanation":"(a³ − b³)/(a² + ab + b²) = a − b = 0.5."},
+{"text":"If x = √3 + √2, find x + 1/x.","options":["2√3","2√2","√3","4"],"correct_index":0,"explanation":"1/x = √3 − √2, so x + 1/x = 2√3."},
+{"text":"The roots of x² − 7x + 12 = 0 are:","options":["3 and 4","−3 and −4","2 and 6","1 and 12"],"correct_index":0,"explanation":"x² − 7x + 12 = (x − 3)(x − 4)."},
+{"text":"If the roots of x² + kx + 16 = 0 are equal, the positive value of k is:","options":["4","8","16","2"],"correct_index":1,"explanation":"Discriminant k² − 64 = 0 gives k = ±8."},
+{"text":"If a/b = 3/4, then (5a − 2b)/(5a + 2b) =","options":["7/23","1/3","3/7","7/22"],"correct_index":0,"explanation":"Take a = 3, b = 4: (15 − 8)/(15 + 8) = 7/23."},
+{"text":"If x² − 5x + 1 = 0, find x² + 1/x².","options":["23","25","27","21"],"correct_index":0,"explanation":"Dividing by x: x + 1/x = 5; x² + 1/x² = 25 − 2 = 23."},
+{"text":"(a + b)² − (a − b)² equals:","options":["2ab","4ab","2(a² + b²)","0"],"correct_index":1,"explanation":"Expanding, the squares cancel and 4ab remains."},
+{"text":"If 3^(x+1) = 81, then x =","options":["2","3","4","5"],"correct_index":1,"explanation":"81 = 3⁴, so x + 1 = 4, x = 3."},
+{"text":"If a² + b² + c² = ab + bc + ca and a = 4, then a + b + c =","options":["4","8","12","Cannot be found"],"correct_index":2,"explanation":"The condition means (a−b)² + (b−c)² + (c−a)² = 0, so a = b = c = 4 and the sum is 12."},
+{"text":"The HCF of x² − 4 and x² + x − 6 is:","options":["x − 2","x + 2","x + 3","(x − 2)(x + 2)"],"correct_index":0,"explanation":"x² − 4 = (x−2)(x+2); x² + x − 6 = (x+3)(x−2); common factor x − 2."}
+]}

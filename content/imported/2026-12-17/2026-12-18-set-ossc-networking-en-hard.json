@@ -1,0 +1,17 @@
+{"kind":"set","examId":"ossc-combined-graduate-level-cgl-examination","subjectId":"computer-awareness","topicId":"internet-email-and-networking","language":"en","difficulty":"hard","questions":[
+{"text":"Which protocol translates domain names into IP addresses?","options":["DHCP","DNS","ARP","SMTP"],"correct_index":1,"explanation":"DNS resolves names like example.gov.in to IP addresses; ARP maps IP to MAC."},
+{"text":"Which protocol is used to SEND email from a client to a mail server?","options":["POP3","IMAP","SMTP","FTP"],"correct_index":2,"explanation":"SMTP sends mail; POP3 and IMAP retrieve it."},
+{"text":"An IPv4 address has how many bits?","options":["32","64","128","48"],"correct_index":0,"explanation":"IPv4 is 32-bit; IPv6 is 128-bit; a MAC address is 48-bit."},
+{"text":"Which device forwards packets between different networks using IP addresses?","options":["Hub","Switch","Router","Repeater"],"correct_index":2,"explanation":"Routers work at the network layer; switches forward frames by MAC address within a LAN."},
+{"text":"In email, 'BCC' recipients are:","options":["Visible to all","Hidden from other recipients","Only the sender","Sent a reply automatically"],"correct_index":1,"explanation":"Blind carbon copy addresses are not shown to the other recipients."},
+{"text":"The default port number for HTTPS is:","options":["80","21","443","25"],"correct_index":2,"explanation":"HTTPS uses 443; HTTP 80; FTP 21; SMTP 25."},
+{"text":"Which topology connects all nodes to a central device?","options":["Bus","Ring","Star","Mesh"],"correct_index":2,"explanation":"In a star, every node links to a central hub or switch."},
+{"text":"Which layer of the OSI model handles end-to-end delivery and error recovery (e.g. TCP)?","options":["Network","Transport","Session","Data link"],"correct_index":1,"explanation":"The transport layer (layer 4) provides reliable end-to-end delivery."},
+{"text":"DHCP is used to:","options":["Encrypt traffic","Assign IP addresses automatically","Send email","Resolve MAC addresses"],"correct_index":1,"explanation":"Dynamic Host Configuration Protocol leases IP settings to devices."},
+{"text":"A network spread across a city, such as a cable TV network, is a:","options":["LAN","MAN","PAN","WAN"],"correct_index":1,"explanation":"Metropolitan Area Network covers a city."},
+{"text":"Which of these is NOT a web browser?","options":["Firefox","Chrome","Thunderbird","Edge"],"correct_index":2,"explanation":"Thunderbird is an email client from Mozilla."},
+{"text":"In a URL https://www.odisha.gov.in/home, '.gov.in' is part of the:","options":["Protocol","Domain name","Path","Port"],"correct_index":1,"explanation":".gov.in is the second- and top-level domain; '/home' is the path."},
+{"text":"Bandwidth of a network is measured in:","options":["Hertz only","Bits per second","Bytes per minute","Pixels"],"correct_index":1,"explanation":"Data rate is expressed in bps (kbps, Mbps, Gbps)."},
+{"text":"Which protocol keeps emails on the server and syncs folders across devices?","options":["POP3","IMAP","SMTP","SNMP"],"correct_index":1,"explanation":"IMAP keeps mail on the server; POP3 usually downloads and removes it."},
+{"text":"A firewall's main job is to:","options":["Speed up the internet","Filter network traffic by rules","Store backups","Assign domain names"],"correct_index":1,"explanation":"Firewalls allow or block traffic based on security rules."}
+]}

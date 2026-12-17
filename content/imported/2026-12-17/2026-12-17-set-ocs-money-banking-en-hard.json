@@ -1,0 +1,175 @@
+{
+ "kind": "set",
+ "examId": "odisha-civil-services-examination-ocs",
+ "subjectId": "economy",
+ "topicId": "money-banking-and-inflation",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The Reserve Bank of India began operations and was nationalised in:",
+   "options": [
+    "1947 and 1950",
+    "1935 and 1949",
+    "1935 and 1969",
+    "1921 and 1949"
+   ],
+   "correct_index": 1,
+   "explanation": "It was set up on 1 April 1935 under the RBI Act, 1934, and nationalised on 1 January 1949."
+  },
+  {
+   "text": "The repo rate is the rate at which:",
+   "options": [
+    "The RBI lends short-term funds to commercial banks against government securities",
+    "Banks lend to their best customers",
+    "The RBI borrows from commercial banks",
+    "Banks pay interest on savings accounts"
+   ],
+   "correct_index": 0,
+   "explanation": "Reverse repo is the rate at which the RBI absorbs funds from banks."
+  },
+  {
+   "text": "If the RBI raises the Cash Reserve Ratio (CRR), money supply in the economy will:",
+   "options": [
+    "Increase",
+    "Stay the same",
+    "Become infinite",
+    "Decrease"
+   ],
+   "correct_index": 3,
+   "explanation": "Banks must keep more cash with the RBI, so they have less to lend."
+  },
+  {
+   "text": "The Monetary Policy Committee has how many members, and who has the casting vote in a tie?",
+   "options": [
+    "7; the Finance Minister",
+    "5; the Deputy Governor",
+    "6; the RBI Governor",
+    "6; the Finance Secretary"
+   ],
+   "correct_index": 2,
+   "explanation": "Three members are from the RBI and three are appointed by the Government."
+  },
+  {
+   "text": "Under flexible inflation targeting, India's inflation target is:",
+   "options": [
+    "2% WPI inflation",
+    "4% CPI inflation, with a band of 2% to 6%",
+    "5% CPI inflation, with a band of 3% to 7%",
+    "6% GDP deflator"
+   ],
+   "correct_index": 1,
+   "explanation": "The target is set under the amended RBI Act."
+  },
+  {
+   "text": "Which index does the RBI use for its inflation target?",
+   "options": [
+    "Consumer Price Index (Combined)",
+    "Wholesale Price Index",
+    "GDP deflator",
+    "Index of Industrial Production"
+   ],
+   "correct_index": 0,
+   "explanation": "CPI (Combined) is compiled by the NSO."
+  },
+  {
+   "text": "M3 is commonly known as:",
+   "options": [
+    "Narrow money",
+    "Reserve money",
+    "High-powered money",
+    "Broad money"
+   ],
+   "correct_index": 3,
+   "explanation": "M3 = M1 + time deposits with banks. M0 is reserve or high-powered money."
+  },
+  {
+   "text": "The Statutory Liquidity Ratio (SLR) is kept by banks in the form of:",
+   "options": [
+    "Cash deposited only with the RBI",
+    "Foreign currency deposits",
+    "Cash, gold and approved government securities held by the banks themselves",
+    "Loans to priority sectors"
+   ],
+   "correct_index": 2,
+   "explanation": "CRR is the cash deposited with the RBI; SLR assets are held by the banks."
+  },
+  {
+   "text": "Stagflation means:",
+   "options": [
+    "Falling prices with high growth",
+    "High inflation together with slow growth and high unemployment",
+    "Rapid growth with low inflation",
+    "A sudden fall in the exchange rate"
+   ],
+   "correct_index": 1,
+   "explanation": "It makes policy hard: fighting inflation can deepen the slowdown."
+  },
+  {
+   "text": "Demand-pull inflation is caused mainly by:",
+   "options": [
+    "Total demand rising faster than total supply",
+    "A rise in wages and input costs",
+    "Higher indirect taxes",
+    "A rise in oil import prices"
+   ],
+   "correct_index": 0,
+   "explanation": "Rising wages and input costs cause cost-push inflation."
+  },
+  {
+   "text": "Which of these can a payments bank NOT do?",
+   "options": [
+    "Accept demand deposits",
+    "Issue debit cards",
+    "Offer internet banking",
+    "Give loans and issue credit cards"
+   ],
+   "correct_index": 3,
+   "explanation": "Payments banks may accept deposits up to a limit but cannot lend."
+  },
+  {
+   "text": "The 'lender of last resort' in India is:",
+   "options": [
+    "The State Bank of India",
+    "NABARD",
+    "The Reserve Bank of India",
+    "The Ministry of Finance"
+   ],
+   "correct_index": 2,
+   "explanation": "The RBI supports banks facing a liquidity crisis."
+  },
+  {
+   "text": "When the RBI buys government securities in open market operations, liquidity in the banking system:",
+   "options": [
+    "Decreases",
+    "Increases",
+    "Is unaffected",
+    "First falls, then stays fixed"
+   ],
+   "correct_index": 1,
+   "explanation": "The RBI pays for the securities, putting money into the system."
+  },
+  {
+   "text": "The number of commercial banks nationalised in 1969 and in 1980 was:",
+   "options": [
+    "14 and 6",
+    "20 and 14",
+    "6 and 14",
+    "14 and 8"
+   ],
+   "correct_index": 0,
+   "explanation": "Banks with deposits of over ₹50 crore were nationalised in 1969, and those with over ₹200 crore in 1980."
+  },
+  {
+   "text": "Deflation is:",
+   "options": [
+    "A slower rate of inflation",
+    "A fall in the value of the rupee",
+    "A cut in government spending",
+    "A sustained fall in the general price level"
+   ],
+   "correct_index": 3,
+   "explanation": "A slower rate of inflation is called disinflation."
+  }
+ ]
+}

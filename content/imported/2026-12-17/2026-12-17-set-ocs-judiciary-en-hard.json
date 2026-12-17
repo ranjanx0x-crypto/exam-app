@@ -1,0 +1,175 @@
+{
+ "kind": "set",
+ "examId": "odisha-civil-services-examination-ocs",
+ "subjectId": "polity-and-governance",
+ "topicId": "judiciary",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The Supreme Court's original jurisdiction in disputes between the Centre and one or more States comes from Article:",
+   "options": [
+    "32",
+    "131",
+    "136",
+    "143"
+   ],
+   "correct_index": 1,
+   "explanation": "Art 32 is writ jurisdiction, Art 136 special leave and Art 143 advisory jurisdiction."
+  },
+  {
+   "text": "The President can seek the Supreme Court's opinion on a question of law or fact under Article:",
+   "options": [
+    "143",
+    "131",
+    "137",
+    "139"
+   ],
+   "correct_index": 0,
+   "explanation": "The opinion given under advisory jurisdiction does not bind the President."
+  },
+  {
+   "text": "Special Leave to Appeal from any court or tribunal in India (except military tribunals) is granted under Article:",
+   "options": [
+    "132",
+    "134",
+    "226",
+    "136"
+   ],
+   "correct_index": 3,
+   "explanation": "Article 136 gives the Supreme Court discretionary power."
+  },
+  {
+   "text": "A High Court's writ jurisdiction is wider than the Supreme Court's because a High Court can issue writs:",
+   "options": [
+    "Only against private persons",
+    "Without any petition",
+    "For enforcing fundamental rights and for any other purpose",
+    "Only on matters in the State List"
+   ],
+   "correct_index": 2,
+   "explanation": "Art 226 covers 'any other purpose'; Art 32 is limited to fundamental rights."
+  },
+  {
+   "text": "A Supreme Court judge can be removed only on the ground of:",
+   "options": [
+    "Loss of the President's confidence",
+    "Proved misbehaviour or incapacity",
+    "Loss of confidence of the Lok Sabha",
+    "Reaching 62 years of age"
+   ],
+   "correct_index": 1,
+   "explanation": "Removal needs an address by each House passed by a special majority, followed by the President's order (Art 124(4))."
+  },
+  {
+   "text": "The retirement ages of Supreme Court and High Court judges are:",
+   "options": [
+    "65 and 62",
+    "62 and 60",
+    "65 and 65",
+    "70 and 65"
+   ],
+   "correct_index": 0,
+   "explanation": "High Court judges retire at 62 and Supreme Court judges at 65."
+  },
+  {
+   "text": "Which writ asks 'by what authority' a person holds a public office?",
+   "options": [
+    "Mandamus",
+    "Certiorari",
+    "Prohibition",
+    "Quo warranto"
+   ],
+   "correct_index": 3,
+   "explanation": "Quo warranto tests the legality of a person's claim to a public office."
+  },
+  {
+   "text": "Which writ does a higher court issue to quash an order already passed by a lower court or tribunal?",
+   "options": [
+    "Prohibition",
+    "Habeas corpus",
+    "Certiorari",
+    "Mandamus"
+   ],
+   "correct_index": 2,
+   "explanation": "Prohibition stops proceedings that are still pending; certiorari quashes an order already made."
+  },
+  {
+   "text": "The collegium system of appointing judges came from:",
+   "options": [
+    "The First Judges Case (1981)",
+    "The Second Judges Case (1993)",
+    "The Kesavananda Bharati case (1973)",
+    "The Minerva Mills case (1980)"
+   ],
+   "correct_index": 1,
+   "explanation": "The Third Judges Case (1998) widened the collegium to the CJI plus four senior judges."
+  },
+  {
+   "text": "The National Judicial Appointments Commission (99th Amendment) was struck down by the Supreme Court in:",
+   "options": [
+    "2015",
+    "2014",
+    "2010",
+    "2018"
+   ],
+   "correct_index": 0,
+   "explanation": "The Fourth Judges Case (2015) restored the collegium."
+  },
+  {
+   "text": "The 'basic structure' doctrine was laid down in:",
+   "options": [
+    "Golaknath v. State of Punjab (1967)",
+    "Maneka Gandhi v. Union of India (1978)",
+    "S.R. Bommai v. Union of India (1994)",
+    "Kesavananda Bharati v. State of Kerala (1973)"
+   ],
+   "correct_index": 3,
+   "explanation": "Parliament can amend the Constitution but cannot destroy its basic structure."
+  },
+  {
+   "text": "The judges most associated with pioneering Public Interest Litigation in India are:",
+   "options": [
+    "Y.V. Chandrachud and H.R. Khanna",
+    "K. Subba Rao and M. Hidayatullah",
+    "P.N. Bhagwati and V.R. Krishna Iyer",
+    "J.S. Verma and A.M. Ahmadi"
+   ],
+   "correct_index": 2,
+   "explanation": "They relaxed the rule of locus standi in the late 1970s and early 1980s."
+  },
+  {
+   "text": "The Orissa High Court was established in:",
+   "options": [
+    "1936",
+    "1948",
+    "1950",
+    "1956"
+   ],
+   "correct_index": 1,
+   "explanation": "It was set up on 26 July 1948 under the Orissa High Court Order, 1948."
+  },
+  {
+   "text": "Lok Adalats got statutory status under:",
+   "options": [
+    "The Legal Services Authorities Act, 1987",
+    "The Gram Nyayalayas Act, 2008",
+    "The Arbitration and Conciliation Act, 1996",
+    "The Code of Civil Procedure, 1908"
+   ],
+   "correct_index": 0,
+   "explanation": "An award of a Lok Adalat is final, and no appeal lies against it."
+  },
+  {
+   "text": "A High Court judge is transferred to another High Court by:",
+   "options": [
+    "The Governor of the State",
+    "The Chief Justice of the High Court",
+    "The Union Law Minister",
+    "The President, after consulting the Chief Justice of India"
+   ],
+   "correct_index": 3,
+   "explanation": "Article 222; in practice, on the collegium's recommendation."
+  }
+ ]
+}

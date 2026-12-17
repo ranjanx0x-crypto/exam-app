@@ -1,0 +1,175 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "law-and-policing",
+ "topicId": "criminal-procedure-basics",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "Under the BNSS 2023, a 'Zero FIR' is:",
+   "options": [
+    "An FIR that names no offence",
+    "An FIR any police station must register regardless of where the offence happened, then transfer to the police station with jurisdiction",
+    "An FIR that can only be filed online",
+    "An FIR in which no accused is named"
+   ],
+   "correct_index": 1,
+   "explanation": "BNSS s.173 lets information be given at any police station irrespective of the area where the offence was committed."
+  },
+  {
+   "text": "Under the BNSS, information given by electronic communication (e-FIR) must be signed by the informant within:",
+   "options": [
+    "3 days",
+    "24 hours",
+    "7 days",
+    "15 days"
+   ],
+   "correct_index": 0,
+   "explanation": "The e-FIR is taken on record when the informant signs it within three days."
+  },
+  {
+   "text": "A person arrested without a warrant must be produced before a Magistrate within:",
+   "options": [
+    "24 hours, including the time of the journey",
+    "48 hours",
+    "72 hours, excluding holidays",
+    "24 hours, excluding the time of the journey"
+   ],
+   "correct_index": 3,
+   "explanation": "Article 22(2) of the Constitution and BNSS s.58 set 24 hours, excluding journey time."
+  },
+  {
+   "text": "For cognizable offences punishable with 3 years or more but less than 7 years, the BNSS allows a preliminary enquiry (with a DSP's permission) to be completed within:",
+   "options": [
+    "7 days",
+    "30 days",
+    "14 days",
+    "3 days"
+   ],
+   "correct_index": 2,
+   "explanation": "BNSS s.173(3) allows a 14-day preliminary enquiry to see if a prima facie case exists."
+  },
+  {
+   "text": "The BNSS makes a forensic expert's visit to the crime scene mandatory for offences punishable with:",
+   "options": [
+    "3 years or more",
+    "7 years or more",
+    "Death only",
+    "Any cognizable offence"
+   ],
+   "correct_index": 1,
+   "explanation": "BNSS s.176(3) requires forensic collection of evidence for offences punishable with 7 years or more."
+  },
+  {
+   "text": "Default (statutory) bail arises after 90 days without a police report for offences punishable with:",
+   "options": [
+    "Death, life imprisonment or imprisonment of not less than 10 years",
+    "Any imprisonment above 3 years",
+    "Only death",
+    "Any non-bailable offence"
+   ],
+   "correct_index": 0,
+   "explanation": "For these the limit is 90 days; for all other offences it is 60 days."
+  },
+  {
+   "text": "Except in exceptional circumstances, a woman may not be arrested after sunset and before sunrise. In such a case the arrest needs:",
+   "options": [
+    "Only an oral order of the SHO",
+    "The written consent of the woman",
+    "The permission of the Superintendent of Police",
+    "A woman police officer and the prior permission of the Judicial Magistrate of the first class with local jurisdiction"
+   ],
+   "correct_index": 3,
+   "explanation": "BNSS s.43(5), formerly CrPC s.46(4)."
+  },
+  {
+   "text": "A 'warrant case' relates to an offence punishable with:",
+   "options": [
+    "Imprisonment of up to two years",
+    "A fine only",
+    "Death, life imprisonment or imprisonment for more than two years",
+    "Imprisonment of up to one year"
+   ],
+   "correct_index": 2,
+   "explanation": "Every other case is a summons case."
+  },
+  {
+   "text": "In a cognizable offence, the police:",
+   "options": [
+    "Must get a warrant before arresting",
+    "May arrest without a warrant and investigate without a Magistrate's order",
+    "Can investigate only after a Magistrate's order",
+    "Can only register a non-cognizable report"
+   ],
+   "correct_index": 1,
+   "explanation": "That power is what makes an offence cognizable."
+  },
+  {
+   "text": "Confessions and statements recorded by a Magistrate (formerly CrPC s.164) are now covered by which BNSS section?",
+   "options": [
+    "183",
+    "180",
+    "173",
+    "193"
+   ],
+   "correct_index": 0,
+   "explanation": "s.180 is the police examination of witnesses, s.173 the FIR and s.193 the police report."
+  },
+  {
+   "text": "Plea bargaining is NOT available for an offence punishable with:",
+   "options": [
+    "Imprisonment of up to 3 years",
+    "Imprisonment of up to 7 years",
+    "A fine only",
+    "Death, life imprisonment or imprisonment for more than 7 years"
+   ],
+   "correct_index": 3,
+   "explanation": "Plea bargaining is limited to offences punishable with up to 7 years, and excludes some offences against women and children and socio-economic offences."
+  },
+  {
+   "text": "Under the BNSS, the 15 days of police custody:",
+   "options": [
+    "Must be taken in one stretch right after arrest",
+    "Can be extended to 30 days by the SP",
+    "May be taken in parts, at any time during the first 40 or 60 days of the 60- or 90-day detention period",
+    "Applies only to terrorism cases"
+   ],
+   "correct_index": 2,
+   "explanation": "BNSS s.187 allows police custody in parts within that window."
+  },
+  {
+   "text": "The BNSS requires search and seizure to be:",
+   "options": [
+    "Done only by an officer of DSP rank or above",
+    "Recorded by audio-video electronic means, preferably on a mobile phone",
+    "Done only in daylight",
+    "Approved by a Magistrate in advance in every case"
+   ],
+   "correct_index": 1,
+   "explanation": "BNSS s.105 requires the recording, and it must be sent to the Magistrate without delay."
+  },
+  {
+   "text": "The BNSS replaced the CrPC 1973 with effect from:",
+   "options": [
+    "1 July 2024",
+    "1 January 2024",
+    "25 December 2023",
+    "1 April 2024"
+   ],
+   "correct_index": 0,
+   "explanation": "The BNS, BNSS and BSA all came into force on 1 July 2024."
+  },
+  {
+   "text": "The BNSS allows trial in absentia against:",
+   "options": [
+    "Any accused who misses one hearing",
+    "A juvenile in conflict with law",
+    "Any accused who is on bail",
+    "A proclaimed offender who has absconded to avoid trial and has no immediate prospect of arrest"
+   ],
+   "correct_index": 3,
+   "explanation": "BNSS s.356 allows trial and judgment in the absence of such a proclaimed offender."
+  }
+ ]
+}

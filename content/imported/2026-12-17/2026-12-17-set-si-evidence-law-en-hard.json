@@ -1,0 +1,175 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "law-and-policing",
+ "topicId": "evidence-law-basics",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The Bharatiya Sakshya Adhiniyam (BSA), 2023 replaced:",
+   "options": [
+    "The Code of Criminal Procedure, 1973",
+    "The Indian Penal Code, 1860",
+    "The Information Technology Act, 2000",
+    "The Indian Evidence Act, 1872"
+   ],
+   "correct_index": 3,
+   "explanation": "The BSA came into force on 1 July 2024."
+  },
+  {
+   "text": "Under the BSA, electronic and digital records:",
+   "options": [
+    "Are never admissible",
+    "Are only secondary evidence",
+    "Are documents and can be primary evidence",
+    "Are admissible only with the accused's consent"
+   ],
+   "correct_index": 2,
+   "explanation": "The BSA widened the meaning of 'document' and lets electronic records count as primary evidence."
+  },
+  {
+   "text": "A confession made to a police officer:",
+   "options": [
+    "Is conclusive proof of guilt",
+    "Cannot be proved against the person accused",
+    "Is admissible if made in the presence of the SHO",
+    "Is admissible if written down by the accused"
+   ],
+   "correct_index": 1,
+   "explanation": "The rule keeps out confessions extracted by police pressure."
+  },
+  {
+   "text": "Information from an accused in police custody that leads to the discovery of a fact:",
+   "options": [
+    "May be proved, as far as it clearly relates to the fact discovered",
+    "Is fully inadmissible",
+    "Is admissible only if recorded on video",
+    "Becomes a confession binding on the court"
+   ],
+   "correct_index": 0,
+   "explanation": "This is the exception to the bar on confessions in custody (former IEA s.27)."
+  },
+  {
+   "text": "Under Indian law, a dying declaration about the cause of death is relevant:",
+   "options": [
+    "Only if the person expected to die at the time",
+    "Only if recorded by a Magistrate",
+    "Only in murder cases tried by a Sessions Court",
+    "Whether or not the person expected to die when making it"
+   ],
+   "correct_index": 3,
+   "explanation": "Unlike the English rule, Indian law does not require expectation of death."
+  },
+  {
+   "text": "Leading questions are generally allowed:",
+   "options": [
+    "Freely in examination-in-chief",
+    "Never, in any examination",
+    "In cross-examination",
+    "Only when asked by the prosecutor"
+   ],
+   "correct_index": 2,
+   "explanation": "In examination-in-chief and re-examination they may not be asked if the other side objects, except with the court's permission."
+  },
+  {
+   "text": "The general rule on burden of proof is:",
+   "options": [
+    "The accused must always prove innocence",
+    "Whoever wants the court to decide a legal right that depends on certain facts must prove those facts",
+    "The court must find the facts on its own",
+    "The police must prove every fact in civil cases"
+   ],
+   "correct_index": 1,
+   "explanation": "The burden lies on the person who asserts the fact."
+  },
+  {
+   "text": "About an accomplice as a witness, the law says:",
+   "options": [
+    "An accomplice is a competent witness, and a conviction is not illegal just because it rests on uncorroborated accomplice evidence",
+    "An accomplice can never testify",
+    "An accomplice's evidence is conclusive",
+    "An accomplice can testify only for the defence"
+   ],
+   "correct_index": 0,
+   "explanation": "In practice, courts look for corroboration in material particulars."
+  },
+  {
+   "text": "The correct order of examining a witness is:",
+   "options": [
+    "Cross-examination, examination-in-chief, re-examination",
+    "Re-examination, examination-in-chief, cross-examination",
+    "Examination-in-chief, re-examination, cross-examination",
+    "Examination-in-chief, cross-examination, re-examination"
+   ],
+   "correct_index": 3,
+   "explanation": "Cross-examination follows the chief, and re-examination comes last."
+  },
+  {
+   "text": "When a witness turns hostile, the court may:",
+   "options": [
+    "Order the witness's immediate arrest",
+    "Strike out all of the witness's evidence",
+    "Allow the party who called the witness to put questions that could be put in cross-examination",
+    "Bar the party from asking more questions"
+   ],
+   "correct_index": 2,
+   "explanation": "The court has discretion to let a party cross-examine its own witness."
+  },
+  {
+   "text": "As a general rule, hearsay evidence is:",
+   "options": [
+    "Always admissible",
+    "Inadmissible, because oral evidence must be direct",
+    "Admissible if two witnesses repeat it",
+    "Admissible only in civil cases"
+   ],
+   "correct_index": 1,
+   "explanation": "Oral evidence must come from the person who saw, heard or perceived the fact."
+  },
+  {
+   "text": "How many sections does the Bharatiya Sakshya Adhiniyam, 2023 have?",
+   "options": [
+    "170",
+    "167",
+    "358",
+    "531"
+   ],
+   "correct_index": 0,
+   "explanation": "The old Evidence Act had 167; the BNS has 358 and the BNSS 531."
+  },
+  {
+   "text": "The rule that a person who by words or conduct made another believe something cannot later deny it is called:",
+   "options": [
+    "Res judicata",
+    "Presumption",
+    "Alibi",
+    "Estoppel"
+   ],
+   "correct_index": 3,
+   "explanation": "Estoppel applies in proceedings between those persons or their representatives."
+  },
+  {
+   "text": "Facts of which the court takes judicial notice:",
+   "options": [
+    "Must be proved by two witnesses",
+    "Must be proved by documents",
+    "Need not be proved",
+    "Must be admitted by the accused"
+   ],
+   "correct_index": 2,
+   "explanation": "Examples are the laws in force in India and well-known public facts."
+  },
+  {
+   "text": "'Primary evidence' of a document means:",
+   "options": [
+    "A certified copy of the document",
+    "The document itself produced for the court to inspect",
+    "Oral account of the document's contents",
+    "A photocopy compared with the original"
+   ],
+   "correct_index": 1,
+   "explanation": "Copies and oral accounts are secondary evidence."
+  }
+ ]
+}

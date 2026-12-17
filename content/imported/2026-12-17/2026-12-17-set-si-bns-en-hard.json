@@ -1,0 +1,175 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "law-and-policing",
+ "topicId": "indian-penal-code-and-bns-basics",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "How many sections does the Bharatiya Nyaya Sanhita (BNS), 2023 have?",
+   "options": [
+    "511",
+    "531",
+    "358",
+    "170"
+   ],
+   "correct_index": 2,
+   "explanation": "The IPC had 511; the BNSS has 531 and the BSA 170."
+  },
+  {
+   "text": "Under the BNS, murder is punishable under section:",
+   "options": [
+    "302",
+    "103",
+    "101",
+    "105"
+   ],
+   "correct_index": 1,
+   "explanation": "s.101 defines murder and s.103 sets the punishment; s.302 was the IPC section."
+  },
+  {
+   "text": "Which new form of punishment did the BNS add?",
+   "options": [
+    "Community service",
+    "Transportation for life",
+    "Penal servitude",
+    "Whipping"
+   ],
+   "correct_index": 0,
+   "explanation": "Community service is listed among the punishments for some petty offences."
+  },
+  {
+   "text": "Under the BNS, the mob lynching provision covers murder committed by a group of at least how many persons acting together on grounds such as race, caste, community or language?",
+   "options": [
+    "3",
+    "7",
+    "10",
+    "5"
+   ],
+   "correct_index": 3,
+   "explanation": "BNS s.103(2) applies to a group of five or more."
+  },
+  {
+   "text": "The IPC offence of sedition is replaced in the BNS by:",
+   "options": [
+    "Waging war against the Government of India",
+    "Criminal intimidation",
+    "Acts endangering the sovereignty, unity and integrity of India",
+    "Unlawful assembly"
+   ],
+   "correct_index": 2,
+   "explanation": "BNS s.152 covers this offence."
+  },
+  {
+   "text": "Under the BNS, nothing is an offence that is done by a child under the age of:",
+   "options": [
+    "10 years",
+    "7 years",
+    "12 years",
+    "16 years"
+   ],
+   "correct_index": 1,
+   "explanation": "Children aged 7 to 12 are protected only if they lack enough maturity to understand the act."
+  },
+  {
+   "text": "Causing death by rash or negligent driving and escaping without reporting to the police or a Magistrate (hit-and-run) is punishable under the BNS with imprisonment of up to:",
+   "options": [
+    "10 years",
+    "2 years",
+    "5 years",
+    "Life"
+   ],
+   "correct_index": 0,
+   "explanation": "BNS s.106(2)."
+  },
+  {
+   "text": "Which of these IPC offences is NOT in the BNS?",
+   "options": [
+    "Theft",
+    "Dowry death",
+    "Cheating",
+    "Adultery"
+   ],
+   "correct_index": 3,
+   "explanation": "The Supreme Court struck down adultery (Joseph Shine, 2018) and the BNS left it out."
+  },
+  {
+   "text": "Which of these is a newly defined, separate offence in the BNS?",
+   "options": [
+    "Theft",
+    "Extortion",
+    "Snatching",
+    "Robbery"
+   ],
+   "correct_index": 2,
+   "explanation": "Snatching is defined separately in BNS s.304."
+  },
+  {
+   "text": "Theft can be committed only in respect of:",
+   "options": [
+    "Immovable property",
+    "Movable property",
+    "Both movable and immovable property",
+    "Intellectual property only"
+   ],
+   "correct_index": 1,
+   "explanation": "Theft is dishonestly moving movable property out of someone's possession without their consent."
+  },
+  {
+   "text": "Robbery becomes dacoity when it is committed or attempted by:",
+   "options": [
+    "Five or more persons together",
+    "Two or more persons",
+    "Any person with a weapon",
+    "At night"
+   ],
+   "correct_index": 0,
+   "explanation": "The number of offenders makes the difference."
+  },
+  {
+   "text": "The right of private defence of the body extends to causing death when the assault:",
+   "options": [
+    "Is only a verbal threat",
+    "Is against property worth more than ₹1 lakh",
+    "Has already ended",
+    "Reasonably causes fear of death or grievous hurt"
+   ],
+   "correct_index": 3,
+   "explanation": "The right does not exist where there is time to seek police protection."
+  },
+  {
+   "text": "For a dowry death, the woman's death under abnormal circumstances must occur within how many years of marriage, after cruelty for dowry soon before her death?",
+   "options": [
+    "5 years",
+    "10 years",
+    "7 years",
+    "3 years"
+   ],
+   "correct_index": 2,
+   "explanation": "Dowry death is BNS s.80 (formerly IPC s.304B)."
+  },
+  {
+   "text": "Which statement about culpable homicide and murder is correct?",
+   "options": [
+    "All culpable homicide is murder",
+    "All murder is culpable homicide, but not all culpable homicide is murder",
+    "They are exactly the same offence",
+    "Murder is a lesser offence than culpable homicide"
+   ],
+   "correct_index": 1,
+   "explanation": "Murder is the aggravated form; the exceptions reduce it to culpable homicide not amounting to murder."
+  },
+  {
+   "text": "Under the BNS, 'organised crime' by a crime syndicate (kidnapping, extortion, contract killing, cyber-crime, etc.) is punishable under section:",
+   "options": [
+    "111",
+    "113",
+    "103",
+    "152"
+   ],
+   "correct_index": 0,
+   "explanation": "s.112 covers petty organised crime and s.113 terrorist acts."
+  }
+ ]
+}

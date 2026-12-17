@@ -1,0 +1,102 @@
+{ "kind": "syllabus", "examId": "cuet-ug", "officialSourceFound": true,
+  "sources": [
+    "https://cuet.nta.nic.in/cuetug-2026-syllabus/",
+    "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227980877010.pdf",
+    "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227140287889.pdf",
+    "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271334142557.pdf",
+    "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227437950608.pdf",
+    "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271521179041.pdf",
+    "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227553390532.pdf",
+    "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512271366341541.pdf",
+    "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/20251227522720880.pdf"
+  ],
+  "subjects": [
+    { "name_en": "English (Language)", "name_or": "ଇଂରାଜୀ (ଭାଷା)", "topics": [
+      { "name_en": "Reading Comprehension: Factual Passages", "name_or": "ପଠନ ବୋଧ: ତଥ୍ୟମୂଳକ ଅନୁଚ୍ଛେଦ" },
+      { "name_en": "Reading Comprehension: Narrative Passages", "name_or": "ପଠନ ବୋଧ: ବର୍ଣ୍ଣନାତ୍ମକ ଅନୁଚ୍ଛେଦ" },
+      { "name_en": "Reading Comprehension: Literary Passages", "name_or": "ପଠନ ବୋଧ: ସାହିତ୍ୟିକ ଅନୁଚ୍ଛେଦ" },
+      { "name_en": "Rearranging the Parts", "name_or": "ଅଂଶଗୁଡ଼ିକର ପୁନର୍ବିନ୍ୟାସ" },
+      { "name_en": "Match the Following", "name_or": "ମେଳ କର" },
+      { "name_en": "Choosing the Correct Word", "name_or": "ସଠିକ ଶବ୍ଦ ଚୟନ" },
+      { "name_en": "Synonyms and Antonyms", "name_or": "ସମାର୍ଥକ ଓ ବିପରୀତାର୍ଥକ ଶବ୍ଦ" }
+    ]},
+    { "name_en": "General Aptitude Test", "name_or": "ସାଧାରଣ ଦକ୍ଷତା ପରୀକ୍ଷା", "topics": [
+      { "name_en": "General Knowledge", "name_or": "ସାଧାରଣ ଜ୍ଞାନ" },
+      { "name_en": "Current Affairs", "name_or": "ସାମ୍ପ୍ରତିକ ଘଟଣା" },
+      { "name_en": "General Mental Ability", "name_or": "ସାଧାରଣ ମାନସିକ ଦକ୍ଷତା" },
+      { "name_en": "Numerical Ability and Quantitative Reasoning", "name_or": "ସାଂଖ୍ୟିକ ଦକ୍ଷତା ଓ ପରିମାଣାତ୍ମକ ତର୍କ" },
+      { "name_en": "Logical and Analytical Reasoning", "name_or": "ତାର୍କିକ ଓ ବିଶ୍ଳେଷଣାତ୍ମକ ତର୍କ" },
+      { "name_en": "General Science and Environment Literacy", "name_or": "ସାଧାରଣ ବିଜ୍ଞାନ ଓ ପରିବେଶ ସଚେତନତା" }
+    ]},
+    { "name_en": "Physics", "name_or": "ପଦାର୍ଥ ବିଜ୍ଞାନ", "topics": [
+      { "name_en": "Electrostatics", "name_or": "ସ୍ଥିର ବିଦ୍ୟୁତ୍" },
+      { "name_en": "Current Electricity", "name_or": "ପ୍ରବାହୀ ବିଦ୍ୟୁତ୍" },
+      { "name_en": "Magnetic Effects of Current and Magnetism", "name_or": "ବିଦ୍ୟୁତ୍ ପ୍ରବାହର ଚୁମ୍ବକୀୟ ପ୍ରଭାବ ଓ ଚୁମ୍ବକତ୍ୱ" },
+      { "name_en": "Electromagnetic Induction and Alternating Currents", "name_or": "ବିଦ୍ୟୁତ୍-ଚୁମ୍ବକୀୟ ପ୍ରେରଣ ଓ ପରିବର୍ତ୍ତୀ ପ୍ରବାହ" },
+      { "name_en": "Electromagnetic Waves", "name_or": "ବିଦ୍ୟୁତ୍-ଚୁମ୍ବକୀୟ ତରଙ୍ଗ" },
+      { "name_en": "Optics", "name_or": "ଆଲୋକ ବିଜ୍ଞାନ" },
+      { "name_en": "Dual Nature of Matter and Radiation", "name_or": "ପଦାର୍ଥ ଓ ବିକିରଣର ଦ୍ୱୈତ ପ୍ରକୃତି" },
+      { "name_en": "Atoms and Nuclei", "name_or": "ପରମାଣୁ ଓ ନ୍ୟୁକ୍ଲିୟସ" },
+      { "name_en": "Electronic Devices", "name_or": "ଇଲେକ୍ଟ୍ରୋନିକ ଉପକରଣ" }
+    ]},
+    { "name_en": "Chemistry", "name_or": "ରସାୟନ ବିଜ୍ଞାନ", "topics": [
+      { "name_en": "Solutions", "name_or": "ଦ୍ରବଣ" },
+      { "name_en": "Electrochemistry", "name_or": "ବିଦ୍ୟୁତ୍ ରସାୟନ" },
+      { "name_en": "Chemical Kinetics", "name_or": "ରାସାୟନିକ ଗତିବିଜ୍ଞାନ" },
+      { "name_en": "d and f Block Elements", "name_or": "d ଓ f ବ୍ଲକ ମୌଳିକ" },
+      { "name_en": "Coordination Compounds", "name_or": "ସମନ୍ୱୟ ଯୌଗିକ" },
+      { "name_en": "Haloalkanes and Haloarenes", "name_or": "ହାଲୋଆଲକେନ ଓ ହାଲୋଏରିନ" },
+      { "name_en": "Alcohols, Phenols and Ethers", "name_or": "ଆଲକୋହଲ, ଫେନଲ ଓ ଇଥର" },
+      { "name_en": "Aldehydes, Ketones and Carboxylic Acids", "name_or": "ଆଲଡିହାଇଡ, କିଟୋନ ଓ କାର୍ବକ୍ସିଲିକ ଅମ୍ଳ" },
+      { "name_en": "Amines", "name_or": "ଏମାଇନ" },
+      { "name_en": "Biomolecules", "name_or": "ଜୈବ ଅଣୁ" }
+    ]},
+    { "name_en": "Mathematics", "name_or": "ଗଣିତ", "topics": [
+      { "name_en": "Relations and Functions", "name_or": "ସମ୍ବନ୍ଧ ଓ ଫଳନ" },
+      { "name_en": "Inverse Trigonometric Functions", "name_or": "ବିଲୋମ ତ୍ରିକୋଣମିତିକ ଫଳନ" },
+      { "name_en": "Matrices and Determinants", "name_or": "ମାଟ୍ରିକ୍ସ ଓ ନିର୍ଣ୍ଣାୟକ" },
+      { "name_en": "Continuity and Differentiability", "name_or": "ନିରନ୍ତରତା ଓ ଅବକଳନୀୟତା" },
+      { "name_en": "Applications of Derivatives", "name_or": "ଅବକଳଜର ପ୍ରୟୋଗ" },
+      { "name_en": "Integrals and Their Applications", "name_or": "ସମାକଳନ ଓ ଏହାର ପ୍ରୟୋଗ" },
+      { "name_en": "Differential Equations", "name_or": "ଅବକଳ ସମୀକରଣ" },
+      { "name_en": "Vectors and Three-dimensional Geometry", "name_or": "ଭେକ୍ଟର ଓ ତ୍ରିମାତ୍ରିକ ଜ୍ୟାମିତି" },
+      { "name_en": "Linear Programming", "name_or": "ରୈଖିକ ପ୍ରୋଗ୍ରାମିଂ" },
+      { "name_en": "Probability", "name_or": "ସମ୍ଭାବ୍ୟତା" }
+    ]},
+    { "name_en": "Biology", "name_or": "ଜୀବ ବିଜ୍ଞାନ", "topics": [
+      { "name_en": "Sexual Reproduction in Flowering Plants", "name_or": "ସପୁଷ୍ପକ ଉଦ୍ଭିଦରେ ଯୌନ ପ୍ରଜନନ" },
+      { "name_en": "Human Reproduction and Reproductive Health", "name_or": "ମାନବ ପ୍ରଜନନ ଓ ପ୍ରଜନନ ସ୍ୱାସ୍ଥ୍ୟ" },
+      { "name_en": "Principles of Inheritance and Variation", "name_or": "ବଂଶାନୁକ୍ରମ ଓ ବିଭିନ୍ନତାର ନୀତି" },
+      { "name_en": "Molecular Basis of Inheritance", "name_or": "ବଂଶାନୁକ୍ରମର ଆଣବିକ ଆଧାର" },
+      { "name_en": "Evolution", "name_or": "ବିବର୍ତ୍ତନ" },
+      { "name_en": "Human Health and Disease", "name_or": "ମାନବ ସ୍ୱାସ୍ଥ୍ୟ ଓ ରୋଗ" },
+      { "name_en": "Microbes in Human Welfare", "name_or": "ମାନବ କଲ୍ୟାଣରେ ଜୀବାଣୁ" },
+      { "name_en": "Biotechnology: Principles, Processes and Applications", "name_or": "ଜୈବ ପ୍ରଯୁକ୍ତିବିଦ୍ୟା: ନୀତି, ପ୍ରକ୍ରିୟା ଓ ପ୍ରୟୋଗ" },
+      { "name_en": "Organisms, Populations and Ecosystem", "name_or": "ଜୀବ, ଜନସଂଖ୍ୟା ଓ ପରିସଂସ୍ଥାନ" },
+      { "name_en": "Biodiversity and Conservation", "name_or": "ଜୈବ ବିବିଧତା ଓ ସଂରକ୍ଷଣ" }
+    ]},
+    { "name_en": "Economics", "name_or": "ଅର୍ଥନୀତି", "topics": [
+      { "name_en": "Introduction and Theory of Consumer Behaviour", "name_or": "ଉପକ୍ରମ ଓ ଉପଭୋକ୍ତା ଆଚରଣ ତତ୍ତ୍ୱ" },
+      { "name_en": "Production and Costs", "name_or": "ଉତ୍ପାଦନ ଓ ବ୍ୟୟ" },
+      { "name_en": "Perfect Competition and Market Equilibrium", "name_or": "ପୂର୍ଣ୍ଣ ପ୍ରତିଯୋଗିତା ଓ ବଜାର ସନ୍ତୁଳନ" },
+      { "name_en": "National Income Accounting", "name_or": "ଜାତୀୟ ଆୟ ହିସାବ" },
+      { "name_en": "Money and Banking", "name_or": "ମୁଦ୍ରା ଓ ବ୍ୟାଙ୍କିଙ୍ଗ" },
+      { "name_en": "Determination of Income and Employment", "name_or": "ଆୟ ଓ ନିଯୁକ୍ତି ନିର୍ଦ୍ଧାରଣ" },
+      { "name_en": "Government Budget and the Economy", "name_or": "ସରକାରୀ ବଜେଟ ଓ ଅର୍ଥବ୍ୟବସ୍ଥା" },
+      { "name_en": "Open Economy Macroeconomics", "name_or": "ମୁକ୍ତ ଅର୍ଥବ୍ୟବସ୍ଥାର ସମଷ୍ଟି ଅର୍ଥନୀତି" },
+      { "name_en": "Indian Economic Development (1947-90) and Reforms since 1991", "name_or": "ଭାରତୀୟ ଅର୍ଥନୈତିକ ବିକାଶ (୧୯୪୭-୯୦) ଓ ୧୯୯୧ ପରର ସଂସ୍କାର" },
+      { "name_en": "Current Challenges and Comparison with Neighbours", "name_or": "ସାମ୍ପ୍ରତିକ ଆହ୍ୱାନ ଓ ପଡ଼ୋଶୀ ଦେଶ ସହ ତୁଳନା" }
+    ]},
+    { "name_en": "Accountancy", "name_or": "ହିସାବ ଶାସ୍ତ୍ର", "topics": [
+      { "name_en": "Accounting for Partnership Firms", "name_or": "ଅଂଶୀଦାରୀ ଫାର୍ମର ହିସାବ" },
+      { "name_en": "Reconstitution of a Partnership Firm", "name_or": "ଅଂଶୀଦାରୀ ଫାର୍ମର ପୁନର୍ଗଠନ" },
+      { "name_en": "Dissolution of a Partnership Firm", "name_or": "ଅଂଶୀଦାରୀ ଫାର୍ମର ବିଲୋପ" },
+      { "name_en": "Accounting for Share Capital", "name_or": "ଅଂଶ ପୁଞ୍ଜିର ହିସାବ" },
+      { "name_en": "Issue of Debentures", "name_or": "ଡିବେଞ୍ଚର ପ୍ରଦାନ" },
+      { "name_en": "Financial Statements of a Company", "name_or": "କମ୍ପାନୀର ଆର୍ଥିକ ବିବରଣୀ" },
+      { "name_en": "Accounting Ratios", "name_or": "ହିସାବ ଅନୁପାତ" },
+      { "name_en": "Cash Flow Statement", "name_or": "ନଗଦ ପ୍ରବାହ ବିବରଣୀ" },
+      { "name_en": "Computerised Accounting System", "name_or": "କମ୍ପ୍ୟୁଟରୀକୃତ ହିସାବ ପଦ୍ଧତି" }
+    ]}
+  ]
+}

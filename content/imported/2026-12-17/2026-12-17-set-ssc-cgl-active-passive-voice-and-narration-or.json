@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "english-language-and-comprehension",
+ "topicId": "active-passive-voice-and-narration",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Passive voice କୁ ବଦଳାନ୍ତୁ: He plays football.",
+   "options": [
+    "Football was played by him.",
+    "Football is played by him.",
+    "Football is being played by him.",
+    "Football has been played by him."
+   ],
+   "correct_index": 1,
+   "explanation": "Simple Present ର Passive ରେ \"is/am/are + past participle\" ବସେ ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Passive voice କୁ ବଦଳାନ୍ତୁ: She was singing a song.",
+   "options": [
+    "A song was being sung by her.",
+    "A song was sung by her.",
+    "A song is being sung by her.",
+    "A song had been sung by her."
+   ],
+   "correct_index": 0,
+   "explanation": "Past Continuous ର Passive \"was/were being + past participle\" ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Passive voice କୁ ବଦଳାନ୍ତୁ: The cat killed the rat.",
+   "options": [
+    "The rat is killed by the cat.",
+    "The rat has been killed by the cat.",
+    "The rat had killed the cat.",
+    "The rat was killed by the cat."
+   ],
+   "correct_index": 3,
+   "explanation": "Simple Past ର Passive \"was/were + past participle\" ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Passive voice କୁ ବଦଳାନ୍ତୁ: Do it at once.",
+   "options": [
+    "It is done at once.",
+    "Let it do at once.",
+    "Let it be done at once.",
+    "It should do at once."
+   ],
+   "correct_index": 2,
+   "explanation": "ଆଜ୍ଞାସୂଚକ ବାକ୍ୟର Passive \"Let + object + be + past participle\" ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Passive voice କୁ ବଦଳାନ୍ତୁ: Has she finished the work?",
+   "options": [
+    "Had the work been finished by her?",
+    "Has the work been finished by her?",
+    "Was the work finished by her?",
+    "Has the work finished by her?"
+   ],
+   "correct_index": 1,
+   "explanation": "Present Perfect ପ୍ରଶ୍ନର Passive \"Has/Have + object + been + past participle\" ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Passive voice କୁ ବଦଳାନ୍ତୁ: Rina will help you.",
+   "options": [
+    "You will be helped by Rina.",
+    "You would be helped by Rina.",
+    "You will help by Rina.",
+    "You are helped by Rina."
+   ],
+   "correct_index": 0,
+   "explanation": "Simple Future ର Passive \"will be + past participle\" ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Passive voice କୁ ବଦଳାନ୍ତୁ: Who wrote this book?",
+   "options": [
+    "Who was this book written?",
+    "By whom is this book written?",
+    "By whom this book was written?",
+    "By whom was this book written?"
+   ],
+   "correct_index": 3,
+   "explanation": "\"Who\" ର Passive ରେ \"By whom\" ବସେ ଓ ପ୍ରଶ୍ନ ଗଠନ ରହେ ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Passive voice କୁ ବଦଳାନ୍ତୁ: They had completed the project.",
+   "options": [
+    "The project has been completed by them.",
+    "The project was completed by them.",
+    "The project had been completed by them.",
+    "The project had completed by them."
+   ],
+   "correct_index": 2,
+   "explanation": "Past Perfect ର Passive \"had been + past participle\" ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Indirect speech କୁ ବଦଳାନ୍ତୁ: He said, \"I like mangoes.\"",
+   "options": [
+    "He said that he liked mangoes.",
+    "He said that I like mangoes.",
+    "He said that he likes mangoes.",
+    "He said that he had liked mangoes."
+   ],
+   "correct_index": 0,
+   "explanation": "Reporting verb ଅତୀତରେ ଥିଲେ Simple Present \"like\" Simple Past \"liked\" ହୁଏ ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Indirect speech କୁ ବଦଳାନ୍ତୁ: She said to him, \"Are you coming?\"",
+   "options": [
+    "She asked him if he is coming.",
+    "She asked him if he was coming.",
+    "She asked him was he coming.",
+    "She told him that he was coming."
+   ],
+   "correct_index": 1,
+   "explanation": "ହଁ/ନା ପ୍ରଶ୍ନ ପାଇଁ \"asked ... if/whether\" ଓ କାଳ ଗୋଟିଏ ପାହାଚ ପଛକୁ ଯାଏ ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Indirect speech କୁ ବଦଳାନ୍ତୁ: The boy said, \"I went to school yesterday.\"",
+   "options": [
+    "The boy said that he went to school yesterday.",
+    "The boy said that he has gone to school the previous day.",
+    "The boy said that I had gone to school the previous day.",
+    "The boy said that he had gone to school the previous day."
+   ],
+   "correct_index": 3,
+   "explanation": "Simple Past \"went\" Past Perfect \"had gone\" ହୁଏ ଓ \"yesterday\" \"the previous day\" ହୁଏ ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Indirect speech କୁ ବଦଳାନ୍ତୁ: Mother said to me, \"Don't play in the sun.\"",
+   "options": [
+    "Mother told me don't play in the sun.",
+    "Mother said to me not play in the sun.",
+    "Mother told me not to play in the sun.",
+    "Mother told me that not to play in the sun."
+   ],
+   "correct_index": 2,
+   "explanation": "ନିଷେଧାତ୍ମକ ଆଦେଶ \"told/asked + object + not to + verb\" ରେ ପରିଣତ ହୁଏ ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Indirect speech କୁ ବଦଳାନ୍ତୁ: He said, \"Honesty is the best policy.\"",
+   "options": [
+    "He said that honesty is the best policy.",
+    "He said that honesty was the best policy.",
+    "He said that honesty had been the best policy.",
+    "He said that honesty would be the best policy."
+   ],
+   "correct_index": 0,
+   "explanation": "ସାର୍ବଜନୀନ ସତ୍ୟ ବା ପ୍ରବାଦର କାଳ ବଦଳେ ନାହିଁ ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Active voice କୁ ବଦଳାନ୍ତୁ: The letter must be posted today.",
+   "options": [
+    "You must have posted the letter today.",
+    "You must posted the letter today.",
+    "You must be posting the letter today.",
+    "You must post the letter today."
+   ],
+   "correct_index": 3,
+   "explanation": "\"Must be + past participle\" ର Active ରେ \"must + verb\"; ଅନିର୍ଦ୍ଦିଷ୍ଟ କର୍ତ୍ତା ପାଇଁ \"You\" ନିଆଯାଏ ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Indirect speech କୁ ବଦଳାନ୍ତୁ: She said, \"What a beautiful flower it is!\"",
+   "options": [
+    "She exclaimed that what a beautiful flower it was.",
+    "She exclaimed that it was a very beautiful flower.",
+    "She said that what a beautiful flower it is.",
+    "She asked that it was a very beautiful flower."
+   ],
+   "correct_index": 1,
+   "explanation": "ବିସ୍ମୟସୂଚକ ବାକ୍ୟ \"exclaimed that\" ସହ ସାଧାରଣ ବାକ୍ୟ ହୁଏ, \"What a\" \"very\" ରେ ବଦଳେ ।",
+   "difficulty": "hard"
+  }
+ ]
+}

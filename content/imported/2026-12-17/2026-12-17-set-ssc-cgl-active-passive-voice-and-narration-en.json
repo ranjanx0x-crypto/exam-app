@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "english-language-and-comprehension",
+ "topicId": "active-passive-voice-and-narration",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Change into passive voice: She writes a letter.",
+   "options": [
+    "A letter was written by her.",
+    "A letter has been written by her.",
+    "A letter is written by her.",
+    "A letter is being written by her."
+   ],
+   "correct_index": 2,
+   "explanation": "Simple present active becomes \"is/am/are + past participle\" in the passive.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Change into passive voice: They are building a bridge.",
+   "options": [
+    "A bridge is being built by them.",
+    "A bridge is built by them.",
+    "A bridge has been built by them.",
+    "A bridge was being built by them."
+   ],
+   "correct_index": 0,
+   "explanation": "Present continuous passive uses \"is/are being + past participle\".",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Change into passive voice: Who taught you English?",
+   "options": [
+    "Who was taught English by you?",
+    "By whom are you taught English?",
+    "By whom you were taught English?",
+    "By whom were you taught English?"
+   ],
+   "correct_index": 3,
+   "explanation": "\"Who\" becomes \"By whom\", and the simple past passive question takes \"were you taught\".",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Change into passive voice: Shut the door.",
+   "options": [
+    "The door is shut.",
+    "Let the door be shut.",
+    "The door should shut.",
+    "Let the door shut."
+   ],
+   "correct_index": 1,
+   "explanation": "Imperative sentences become passive with \"Let + object + be + past participle\".",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Change into passive voice: The police have arrested the thief.",
+   "options": [
+    "The thief had been arrested by the police.",
+    "The thief was arrested by the police.",
+    "The thief has been arrested by the police.",
+    "The thief is arrested by the police."
+   ],
+   "correct_index": 2,
+   "explanation": "Present perfect passive uses \"has/have been + past participle\"; the new subject \"thief\" is singular.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Change into passive voice: Somebody had stolen my purse.",
+   "options": [
+    "My purse had been stolen.",
+    "My purse was stolen by somebody.",
+    "My purse has been stolen.",
+    "My purse had stolen."
+   ],
+   "correct_index": 0,
+   "explanation": "Past perfect passive uses \"had been + past participle\"; an indefinite agent such as \"somebody\" is usually dropped.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Change into active voice: The work will be finished by him tomorrow.",
+   "options": [
+    "He would finish the work tomorrow.",
+    "He will have finished the work tomorrow.",
+    "He finishes the work tomorrow.",
+    "He will finish the work tomorrow."
+   ],
+   "correct_index": 3,
+   "explanation": "\"Will be finished\" is simple future passive, so the active is \"will finish\".",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Change into direct-to-indirect speech: He said, \"I am tired.\"",
+   "options": [
+    "He said that I am tired.",
+    "He said that he was tired.",
+    "He said that he is tired.",
+    "He said that he had been tired."
+   ],
+   "correct_index": 1,
+   "explanation": "With a past reporting verb, \"am\" changes to \"was\" and \"I\" becomes \"he\".",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Change into indirect speech: She said to me, \"Where do you live?\"",
+   "options": [
+    "She asked me where did I live.",
+    "She asked me where do I live.",
+    "She asked me where I lived.",
+    "She told me where I lived."
+   ],
+   "correct_index": 2,
+   "explanation": "In reported questions \"said to\" becomes \"asked\", the word order becomes a statement, and the tense moves back.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Change into indirect speech: The teacher said, \"The earth revolves around the sun.\"",
+   "options": [
+    "The teacher said that the earth revolves around the sun.",
+    "The teacher said that the earth revolved around the sun.",
+    "The teacher said that the earth had revolved around the sun.",
+    "The teacher said that the earth was revolving around the sun."
+   ],
+   "correct_index": 0,
+   "explanation": "A universal truth keeps its present tense even after a past reporting verb.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Change into indirect speech: He said to me, \"Please help me.\"",
+   "options": [
+    "He ordered me to help him.",
+    "He said to me to help me.",
+    "He requested me that help him.",
+    "He requested me to help him."
+   ],
+   "correct_index": 3,
+   "explanation": "\"Please\" shows a request, so \"said to\" becomes \"requested\" followed by an infinitive.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Change into indirect speech: Ram said, \"I will go to Puri tomorrow.\"",
+   "options": [
+    "Ram said that he will go to Puri tomorrow.",
+    "Ram said that he would go to Puri the next day.",
+    "Ram said that he would go to Puri tomorrow.",
+    "Ram said that I would go to Puri the next day."
+   ],
+   "correct_index": 1,
+   "explanation": "\"Will\" becomes \"would\" and \"tomorrow\" becomes \"the next day\" in indirect speech.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Change into indirect speech: She said, \"Alas! I have lost my purse.\"",
+   "options": [
+    "She exclaimed with joy that she had lost her purse.",
+    "She said alas that she has lost her purse.",
+    "She exclaimed with sorrow that she had lost her purse.",
+    "She exclaimed with sorrow that she has lost my purse."
+   ],
+   "correct_index": 2,
+   "explanation": "\"Alas\" shows sorrow; the present perfect changes to past perfect and \"my\" becomes \"her\".",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Change into indirect speech: \"Let us go for a walk,\" he said.",
+   "options": [
+    "He proposed that they should go for a walk.",
+    "He ordered that they must go for a walk.",
+    "He said let us go for a walk.",
+    "He requested to go for a walk."
+   ],
+   "correct_index": 0,
+   "explanation": "\"Let us\" expresses a suggestion, reported with \"proposed/suggested that ... should\".",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Change into passive voice: People speak English all over the world.",
+   "options": [
+    "English was spoken all over the world.",
+    "English is speaking all over the world.",
+    "English has spoken all over the world.",
+    "English is spoken all over the world."
+   ],
+   "correct_index": 3,
+   "explanation": "Simple present passive \"is spoken\"; the general agent \"people\" is dropped.",
+   "difficulty": "easy"
+  }
+ ]
+}

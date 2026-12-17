@@ -1,0 +1,175 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "language": "en",
+ "difficulty": "easy",
+ "subjectId": "general-knowledge",
+ "topicId": "environment-and-climate-change",
+ "questions": [
+  {
+   "text": "Which greenhouse gas is released most by burning fossil fuels?",
+   "options": [
+    "Oxygen",
+    "Argon",
+    "Carbon dioxide",
+    "Nitrogen"
+   ],
+   "correct_index": 2,
+   "explanation": "CO2 is the main cause of human-made global warming."
+  },
+  {
+   "text": "The ozone layer protects us from:",
+   "options": [
+    "Sound waves",
+    "Infrared rays",
+    "Ultraviolet rays",
+    "Radio waves"
+   ],
+   "correct_index": 2,
+   "explanation": "Ozone in the stratosphere absorbs most harmful UV-B radiation."
+  },
+  {
+   "text": "Which chemicals are mainly blamed for damaging the ozone layer?",
+   "options": [
+    "Chlorofluorocarbons (CFCs)",
+    "Carbon monoxide",
+    "Methane",
+    "Water vapour"
+   ],
+   "correct_index": 0,
+   "explanation": "CFCs from old fridges and sprays release chlorine that breaks ozone."
+  },
+  {
+   "text": "The Kyoto Protocol is about:",
+   "options": [
+    "Protecting wetlands",
+    "Reducing greenhouse gas emissions",
+    "Banning nuclear tests",
+    "Saving tigers"
+   ],
+   "correct_index": 1,
+   "explanation": "Adopted in 1997 under the UN climate convention."
+  },
+  {
+   "text": "What is the main goal of the Paris Agreement (2015)?",
+   "options": [
+    "Ban plastic",
+    "Protect the ozone layer",
+    "Save migratory birds",
+    "Keep global warming well below 2 °C"
+   ],
+   "correct_index": 3,
+   "explanation": "It also aims to try to limit warming to 1.5 °C."
+  },
+  {
+   "text": "World Environment Day is observed on:",
+   "options": [
+    "16 September",
+    "5 October",
+    "22 April",
+    "5 June"
+   ],
+   "correct_index": 3,
+   "explanation": "Since 1974, led by the UN Environment Programme."
+  },
+  {
+   "text": "Chilika in Odisha is:",
+   "options": [
+    "Asia's largest brackish water lagoon",
+    "A desert",
+    "A freshwater lake",
+    "A mountain pass"
+   ],
+   "correct_index": 0,
+   "explanation": "It spreads over Puri, Khurda and Ganjam districts."
+  },
+  {
+   "text": "Bhitarkanika in Odisha is famous for:",
+   "options": [
+    "Snow leopards",
+    "Coral reefs",
+    "Desert foxes",
+    "Mangroves and saltwater crocodiles"
+   ],
+   "correct_index": 3,
+   "explanation": "It is a national park in Kendrapara district."
+  },
+  {
+   "text": "Simlipal, in Mayurbhanj district, is a:",
+   "options": [
+    "Desert reserve",
+    "Tiger reserve and national park",
+    "Coral island",
+    "Salt lake"
+   ],
+   "correct_index": 1,
+   "explanation": "It is also a UNESCO biosphere reserve."
+  },
+  {
+   "text": "Olive Ridley turtles nest in large numbers at:",
+   "options": [
+    "Simlipal",
+    "Hirakud",
+    "Gahirmatha",
+    "Chilika"
+   ],
+   "correct_index": 2,
+   "explanation": "Gahirmatha beach is one of the world's largest nesting sites."
+  },
+  {
+   "text": "Acid rain is mainly caused by:",
+   "options": [
+    "Oxygen and nitrogen",
+    "Sulphur dioxide and nitrogen oxides",
+    "Helium and neon",
+    "Carbon dioxide and water"
+   ],
+   "correct_index": 1,
+   "explanation": "These gases form sulphuric and nitric acid in rain."
+  },
+  {
+   "text": "International Ozone Day is observed on:",
+   "options": [
+    "22 March",
+    "5 June",
+    "16 September",
+    "1 December"
+   ],
+   "correct_index": 2,
+   "explanation": "It marks the signing of the Montreal Protocol in 1987."
+  },
+  {
+   "text": "Which of these is biodegradable?",
+   "options": [
+    "Plastic bags",
+    "Vegetable peels",
+    "Aluminium cans",
+    "Glass bottles"
+   ],
+   "correct_index": 1,
+   "explanation": "Microbes can break down vegetable waste."
+  },
+  {
+   "text": "The Montreal Protocol aims to:",
+   "options": [
+    "Protect wetlands",
+    "Cut greenhouse gases",
+    "Stop deforestation",
+    "Phase out ozone-depleting substances"
+   ],
+   "correct_index": 3,
+   "explanation": "Signed in 1987; it is regarded as very successful."
+  },
+  {
+   "text": "In which year was the National Green Tribunal set up in India?",
+   "options": [
+    "2015",
+    "1986",
+    "2002",
+    "2010"
+   ],
+   "correct_index": 3,
+   "explanation": "It hears environmental cases quickly."
+  }
+ ]
+}

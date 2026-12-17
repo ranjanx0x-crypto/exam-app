@@ -1,0 +1,175 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "language": "en",
+ "difficulty": "easy",
+ "subjectId": "general-knowledge",
+ "topicId": "world-geography",
+ "questions": [
+  {
+   "text": "Which is the largest ocean?",
+   "options": [
+    "Arctic Ocean",
+    "Pacific Ocean",
+    "Atlantic Ocean",
+    "Indian Ocean"
+   ],
+   "correct_index": 1,
+   "explanation": "The Pacific covers about one-third of Earth's surface."
+  },
+  {
+   "text": "Which is generally taken as the longest river in the world?",
+   "options": [
+    "Amazon",
+    "Yangtze",
+    "Nile",
+    "Mississippi"
+   ],
+   "correct_index": 2,
+   "explanation": "The Nile is about 6,650 km long."
+  },
+  {
+   "text": "Which is the largest hot desert in the world?",
+   "options": [
+    "Sahara",
+    "Gobi",
+    "Kalahari",
+    "Thar"
+   ],
+   "correct_index": 0,
+   "explanation": "The Sahara covers much of North Africa."
+  },
+  {
+   "text": "Which is the highest mountain peak in the world?",
+   "options": [
+    "K2",
+    "Mount Kilimanjaro",
+    "Mount Everest",
+    "Kangchenjunga"
+   ],
+   "correct_index": 2,
+   "explanation": "Mount Everest is about 8,849 m high."
+  },
+  {
+   "text": "Which is the largest continent?",
+   "options": [
+    "North America",
+    "Asia",
+    "Europe",
+    "Africa"
+   ],
+   "correct_index": 1,
+   "explanation": "Asia has about 30% of Earth's land."
+  },
+  {
+   "text": "Which line divides the Earth into Northern and Southern Hemispheres?",
+   "options": [
+    "Equator",
+    "Tropic of Cancer",
+    "International Date Line",
+    "Prime Meridian"
+   ],
+   "correct_index": 0,
+   "explanation": "The Equator is 0° latitude."
+  },
+  {
+   "text": "The Prime Meridian (0° longitude) passes through:",
+   "options": [
+    "Paris",
+    "Delhi",
+    "New York",
+    "Greenwich"
+   ],
+   "correct_index": 3,
+   "explanation": "It passes through Greenwich, London."
+  },
+  {
+   "text": "Which is the smallest continent?",
+   "options": [
+    "Australia",
+    "Antarctica",
+    "Europe",
+    "South America"
+   ],
+   "correct_index": 0,
+   "explanation": "Australia is both a continent and a country."
+  },
+  {
+   "text": "Which country is called the \"Land of the Rising Sun\"?",
+   "options": [
+    "Japan",
+    "Korea",
+    "China",
+    "India"
+   ],
+   "correct_index": 0,
+   "explanation": "Japan lies at the eastern edge of Asia."
+  },
+  {
+   "text": "The Amazon River flows mainly through:",
+   "options": [
+    "Brazil",
+    "China",
+    "Egypt",
+    "India"
+   ],
+   "correct_index": 0,
+   "explanation": "Most of the Amazon basin is in Brazil."
+  },
+  {
+   "text": "Which is the largest country by area?",
+   "options": [
+    "China",
+    "Russia",
+    "USA",
+    "Canada"
+   ],
+   "correct_index": 1,
+   "explanation": "Russia spans Europe and Asia."
+  },
+  {
+   "text": "Which strait separates India and Sri Lanka?",
+   "options": [
+    "Palk Strait",
+    "Bering Strait",
+    "Strait of Gibraltar",
+    "Strait of Malacca"
+   ],
+   "correct_index": 0,
+   "explanation": "The Palk Strait lies between Tamil Nadu and Sri Lanka."
+  },
+  {
+   "text": "Which is the deepest known point in the oceans?",
+   "options": [
+    "Puerto Rico Trench",
+    "Java Trench",
+    "Mariana Trench",
+    "Tonga Trench"
+   ],
+   "correct_index": 2,
+   "explanation": "Its deepest point (Challenger Deep) is about 11 km deep, in the Pacific."
+  },
+  {
+   "text": "The Great Barrier Reef lies off the coast of:",
+   "options": [
+    "India",
+    "South Africa",
+    "Brazil",
+    "Australia"
+   ],
+   "correct_index": 3,
+   "explanation": "It is the world's largest coral reef system."
+  },
+  {
+   "text": "The Panama Canal links:",
+   "options": [
+    "The Mediterranean and Red Seas",
+    "The Black and Caspian Seas",
+    "The Indian and Pacific Oceans",
+    "The Atlantic and Pacific Oceans"
+   ],
+   "correct_index": 3,
+   "explanation": "The Suez Canal links the Mediterranean and the Red Sea."
+  }
+ ]
+}

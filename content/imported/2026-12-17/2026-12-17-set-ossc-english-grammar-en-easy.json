@@ -1,0 +1,175 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "language": "en",
+ "difficulty": "easy",
+ "subjectId": "language-odia-and-english",
+ "topicId": "english-grammar",
+ "questions": [
+  {
+   "text": "Choose the correct verb: She ___ to school every day.",
+   "options": [
+    "gone",
+    "goes",
+    "go",
+    "going"
+   ],
+   "correct_index": 1,
+   "explanation": "A singular subject in the simple present takes \"goes\"."
+  },
+  {
+   "text": "What is the plural of \"child\"?",
+   "options": [
+    "childs",
+    "childrens",
+    "childes",
+    "children"
+   ],
+   "correct_index": 3,
+   "explanation": "\"Child\" has an irregular plural."
+  },
+  {
+   "text": "Fill in the article: He is ___ honest man.",
+   "options": [
+    "a",
+    "an",
+    "no article",
+    "the"
+   ],
+   "correct_index": 1,
+   "explanation": "\"Honest\" starts with a vowel sound (the h is silent)."
+  },
+  {
+   "text": "What is the past tense of \"write\"?",
+   "options": [
+    "wrote",
+    "writed",
+    "written",
+    "writes"
+   ],
+   "correct_index": 0,
+   "explanation": "write – wrote – written."
+  },
+  {
+   "text": "Choose the correct verb: Neither Ram nor his friends ___ present.",
+   "options": [
+    "was",
+    "were",
+    "is",
+    "has been"
+   ],
+   "correct_index": 1,
+   "explanation": "With \"neither … nor\", the verb agrees with the nearer subject, \"friends\" (plural)."
+  },
+  {
+   "text": "Which word is an adverb in \"She sang beautifully\"?",
+   "options": [
+    "none of the words",
+    "She",
+    "sang",
+    "beautifully"
+   ],
+   "correct_index": 3,
+   "explanation": "\"Beautifully\" tells how she sang."
+  },
+  {
+   "text": "Fill in the blank: I have been living here ___ 2015.",
+   "options": [
+    "by",
+    "from",
+    "since",
+    "for"
+   ],
+   "correct_index": 2,
+   "explanation": "\"Since\" is used with a point of time; \"for\" with a length of time."
+  },
+  {
+   "text": "What is the comparative form of \"good\"?",
+   "options": [
+    "best",
+    "better",
+    "gooder",
+    "more good"
+   ],
+   "correct_index": 1,
+   "explanation": "good – better – best."
+  },
+  {
+   "text": "Choose the passive form of \"He wrote a letter.\"",
+   "options": [
+    "A letter is written by him.",
+    "A letter was written by him.",
+    "A letter was wrote by him.",
+    "A letter has been written by him."
+   ],
+   "correct_index": 1,
+   "explanation": "Simple past active becomes \"was/were + past participle\"."
+  },
+  {
+   "text": "Fill in the blank: If I ___ a bird, I would fly.",
+   "options": [
+    "be",
+    "were",
+    "was",
+    "am"
+   ],
+   "correct_index": 1,
+   "explanation": "An imaginary condition uses \"were\" for all persons."
+  },
+  {
+   "text": "Fill in the blank: The news ___ good.",
+   "options": [
+    "is",
+    "have been",
+    "were",
+    "are"
+   ],
+   "correct_index": 0,
+   "explanation": "\"News\" is an uncountable noun and takes a singular verb."
+  },
+  {
+   "text": "Fill in the preposition: He is fond ___ music.",
+   "options": [
+    "of",
+    "for",
+    "about",
+    "with"
+   ],
+   "correct_index": 0,
+   "explanation": "\"Fond of\" is the fixed phrase."
+  },
+  {
+   "text": "Change to indirect speech: He said, \"I am tired.\"",
+   "options": [
+    "He said that he is tired.",
+    "He told that I was tired.",
+    "He said that I am tired.",
+    "He said that he was tired."
+   ],
+   "correct_index": 3,
+   "explanation": "Past reporting verb: \"am\" becomes \"was\", and \"I\" becomes \"he\"."
+  },
+  {
+   "text": "Fill in the article: ___ sun rises in the east.",
+   "options": [
+    "The",
+    "An",
+    "no article",
+    "A"
+   ],
+   "correct_index": 0,
+   "explanation": "Unique things like the sun take \"the\"."
+  },
+  {
+   "text": "Choose the correct pronoun: This is a secret between you and ___.",
+   "options": [
+    "myself",
+    "me",
+    "I",
+    "mine"
+   ],
+   "correct_index": 1,
+   "explanation": "After a preposition (\"between\"), use the object form \"me\"."
+  }
+ ]
+}

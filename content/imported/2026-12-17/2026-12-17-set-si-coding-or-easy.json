@@ -1,0 +1,17 @@
+{"kind":"set","examId":"odisha-police-sub-inspector-si-examination","subjectId":"reasoning-and-analytical-ability","topicId":"coding-decoding","language":"or","difficulty":"easy","questions":[
+{"text":"ଯଦି CAT କୁ DBU ଲେଖାଯାଏ, ତେବେ DOG କୁ କ'ଣ ଲେଖାଯିବ?","options":["EPH","EPG","FQI","CNF"],"correct_index":0,"explanation":"ପ୍ରତି ଅକ୍ଷର +1: D→E, O→P, G→H।"},
+{"text":"ଯଦି BAT = 2-1-20, ତେବେ CAB = ?","options":["3-1-2","3-2-1","2-1-3","3-1-3"],"correct_index":0,"explanation":"ଅକ୍ଷରର ସ୍ଥାନ: C=3, A=1, B=2।"},
+{"text":"ଯଦି PEN କୁ NEP ଲେଖାଯାଏ, ତେବେ TOP କୁ କ'ଣ ଲେଖାଯିବ?","options":["POT","OPT","TPO","PTO"],"correct_index":0,"explanation":"ଶବ୍ଦକୁ ଓଲଟା ଲେଖାଯାଇଛି: TOP → POT।"},
+{"text":"ଯଦି FISH କୁ HKUJ ଲେଖାଯାଏ, ତେବେ BIRD କୁ କ'ଣ?","options":["DKTF","CJSE","DJTF","DKSF"],"correct_index":0,"explanation":"ପ୍ରତି ଅକ୍ଷର +2: B→D, I→K, R→T, D→F।"},
+{"text":"ଯଦି A = 1, B = 2 ... ତେବେ 'BAD' ର ଅକ୍ଷର ମାନର ସମଷ୍ଟି କେତେ?","options":["6","7","8","9"],"correct_index":1,"explanation":"2 + 1 + 4 = 7।"},
+{"text":"ଯଦି ZOO କୁ AOO ଲେଖାଯାଏ (Z→A), ଏହା କେଉଁ ନିୟମ?","options":["ପ୍ରଥମ ଅକ୍ଷର +1 (ଚକ୍ରାକାର)","ସବୁ ଅକ୍ଷର +1","ଓଲଟା","ବିପରୀତ ଅକ୍ଷର"],"correct_index":0,"explanation":"କେବଳ ପ୍ରଥମ ଅକ୍ଷର ଏକ ପଦ ଆଗକୁ (Z ପରେ A)।"},
+{"text":"ବିପରୀତ ଅକ୍ଷର ନିୟମରେ (A↔Z, B↔Y) 'C' ର କୋଡ କ'ଣ?","options":["X","W","V","Y"],"correct_index":0,"explanation":"C (3) ର ବିପରୀତ 27 − 3 = 24 = X।"},
+{"text":"ଯଦି MAN କୁ NBO ଲେଖାଯାଏ, ତେବେ SUN କୁ କ'ଣ?","options":["TVO","TVM","RTM","TWO"],"correct_index":0,"explanation":"+1 ପ୍ରତି ଅକ୍ଷର: S→T, U→V, N→O।"},
+{"text":"ଯଦି ROAD କୁ URDG ଲେଖାଯାଏ, ତେବେ SWAN କୁ କ'ଣ?","options":["VZDQ","VYCQ","UZDP","VZCQ"],"correct_index":0,"explanation":"+3 ପ୍ରତି ଅକ୍ଷର: S→V, W→Z, A→D, N→Q।"},
+{"text":"ଯଦି 'sky' କୁ 'water', 'water' କୁ 'tree' ଓ 'tree' କୁ 'road' କୁହାଯାଏ, ତେବେ ପକ୍ଷୀ କେଉଁଠି ଉଡ଼େ?","options":["sky","water","tree","road"],"correct_index":1,"explanation":"ପକ୍ଷୀ ଆକାଶରେ ଉଡ଼େ; ଆକାଶ (sky) କୁ 'water' କୁହାଯାଉଛି।"},
+{"text":"ଯଦି 246 କୁ 357 ଲେଖାଯାଏ, ତେବେ 579 କୁ କ'ଣ?","options":["680","6810","68A","5810"],"correct_index":1,"explanation":"ପ୍ରତି ଅଙ୍କ +1: 5→6, 7→8, 9→10 ⇒ 6810।"},
+{"text":"ଯଦି DEAR = 4-5-1-18, ତେବେ READ = ?","options":["18-5-1-4","18-1-5-4","4-1-5-18","18-5-4-1"],"correct_index":0,"explanation":"R=18, E=5, A=1, D=4।"},
+{"text":"ଯଦି GOOD କୁ FNNC ଲେଖାଯାଏ, ତେବେ BAD କୁ କ'ଣ?","options":["AZC","CBE","AZB","ABC"],"correct_index":0,"explanation":"−1 ପ୍ରତି ଅକ୍ଷର: B→A, A→Z (ଚକ୍ରାକାର), D→C।"},
+{"text":"ଯଦି 'pen' = 3, 'book' = 4, ତେବେ 'police' = ?","options":["5","6","7","4"],"correct_index":1,"explanation":"କୋଡ = ଶବ୍ଦର ଅକ୍ଷର ସଂଖ୍ୟା; police = 6।"},
+{"text":"ଯଦି LION କୁ MJPO ଲେଖାଯାଏ, ତେବେ BEAR କୁ କ'ଣ?","options":["CFBS","CFAS","DFBS","CGBS"],"correct_index":0,"explanation":"+1: B→C, E→F, A→B, R→S।"}
+]}

@@ -1,0 +1,17 @@
+{"kind":"set","examId":"bse-odisha-class-10-hsc-examination","subjectId":"mathematics-geometry","topicId":"trigonometry","language":"or","difficulty":"hard","questions":[
+{"text":"sin θ + cos θ = √2 ହେଲେ sin θ · cos θ କେତେ?","options":["1","1/2","√2/2","0"],"correct_index":1,"explanation":"ବର୍ଗ କଲେ 1 + 2 sin θ cos θ = 2 ⇒ sin θ cos θ = 1/2।"},
+{"text":"tan θ = 3/4 (θ ସୂକ୍ଷ୍ମକୋଣ) ହେଲେ (sin θ + cos θ) ÷ (sin θ − cos θ) କେତେ?","options":["7","−7","1/7","−1/7"],"correct_index":1,"explanation":"sin = 3/5, cos = 4/5; (7/5) ÷ (−1/5) = −7।"},
+{"text":"sec θ + tan θ = 5 ହେଲେ sec θ − tan θ କେତେ?","options":["5","1/5","−5","4"],"correct_index":1,"explanation":"sec² − tan² = 1 ⇒ (sec + tan)(sec − tan) = 1 ⇒ 1/5।"},
+{"text":"sec θ + tan θ = 5 ହେଲେ sin θ କେତେ?","options":["12/13","5/13","13/12","24/25"],"correct_index":0,"explanation":"sec − tan = 1/5; sec = 13/5, tan = 12/5; sin = tan/sec = 12/13।"},
+{"text":"(1 − sin² 60°) ÷ (1 + tan² 45°) ର ମାନ କେତେ?","options":["1/4","1/8","3/8","1/2"],"correct_index":1,"explanation":"cos² 60° = 1/4; 1 + 1 = 2; (1/4) ÷ 2 = 1/8।"},
+{"text":"sin² 1° + sin² 2° + ... + sin² 89° ର ମାନ କେତେ?","options":["44","44.5","45","89"],"correct_index":1,"explanation":"sin² x + sin² (90° − x) = 1; 44 ଯୋଡ଼ା = 44, ସହ sin² 45° = 1/2; ମୋଟ 44.5।"},
+{"text":"tan 1° · tan 2° · tan 3° ... tan 89° ର ମାନ କେତେ?","options":["0","1","√3","ଅସୀମ"],"correct_index":1,"explanation":"tan x · tan (90° − x) = 1 ଓ tan 45° = 1; ଗୁଣଫଳ 1।"},
+{"text":"cos θ ÷ (1 − sin θ) + cos θ ÷ (1 + sin θ) ର ସରଳ ରୂପ କ'ଣ?","options":["2 sec θ","2 cos θ","2 tan θ","sec θ"],"correct_index":0,"explanation":"ଲବ cos θ (1 + sin + 1 − sin) = 2 cos θ; ହର 1 − sin² = cos²; ଫଳ 2/cos θ = 2 sec θ।"},
+{"text":"5 cos θ = 3 ହେଲେ (cosec θ − cot θ) ÷ (cosec θ + cot θ) କେତେ?","options":["1/4","1/2","1/3","1/9"],"correct_index":0,"explanation":"sin = 4/5; cosec = 5/4, cot = 3/4; (2/4) ÷ (8/4) = 1/4।"},
+{"text":"ଏକ ସୂକ୍ଷ୍ମକୋଣ θ ପାଇଁ 2 sin² θ = 3 cos θ ହେଲେ θ କେତେ?","options":["30°","45°","60°","90°"],"correct_index":2,"explanation":"2(1 − cos²) = 3 cos ⇒ 2cos² + 3cos − 2 = 0 ⇒ cos = 1/2 ⇒ θ = 60°।"},
+{"text":"sin (A + B) = 1 ଓ cos (A − B) = √3/2 (0 < A + B ≤ 90°, A > B) ହେଲେ A ଓ B କେତେ?","options":["A = 60°, B = 30°","A = 45°, B = 45°","A = 75°, B = 15°","A = 50°, B = 40°"],"correct_index":0,"explanation":"A + B = 90°, A − B = 30° ⇒ A = 60°, B = 30°।"},
+{"text":"(sin θ + cosec θ)² + (cos θ + sec θ)² − (tan² θ + cot² θ) ର ମାନ କେତେ?","options":["5","7","9","1"],"correct_index":1,"explanation":"ବିସ୍ତାର କଲେ 1 + 4 + cosec² + sec² = 5 + (1 + cot²) + (1 + tan²); tan² + cot² କାଟିଲେ 7।"},
+{"text":"x = a sec θ ଓ y = b tan θ ହେଲେ x²/a² − y²/b² କେତେ?","options":["0","1","−1","2"],"correct_index":1,"explanation":"sec² θ − tan² θ = 1।"},
+{"text":"cos 38° · cos 52° − sin 38° · sin 52° ର ମାନ କେତେ?","options":["1","0","1/2","−1"],"correct_index":1,"explanation":"cos 52° = sin 38° ଓ sin 52° = cos 38°; ଦୁଇ ପଦ ସମାନ, ବିୟୋଗ 0।"},
+{"text":"tan θ + cot θ = 2 ହେଲେ tan⁵ θ + cot⁵ θ କେତେ?","options":["2","10","32","1"],"correct_index":0,"explanation":"tan + 1/tan = 2 ⇒ tan θ = 1 ⇒ 1 + 1 = 2।"}
+]}

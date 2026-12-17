@@ -1,0 +1,175 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "reasoning-and-analytical-ability",
+ "language": "en",
+ "difficulty": "hard",
+ "topicId": "direction-sense",
+ "questions": [
+  {
+   "text": "Ram walks 10 m north, turns right and walks 15 m, turns right and walks 18 m, then turns right and walks 9 m. How far is he from his starting point?",
+   "options": [
+    "8 m",
+    "12 m",
+    "10 m",
+    "14 m"
+   ],
+   "correct_index": 2,
+   "explanation": "Positions: (0, 10), (15, 10), (15, −8), (6, −8). Distance = √(6² + 8²) = 10 m."
+  },
+  {
+   "text": "A man facing north turns 90° clockwise, then 180° anticlockwise, then 45° clockwise. Which way is he facing now?",
+   "options": [
+    "North-west",
+    "South-east",
+    "South-west",
+    "North-east"
+   ],
+   "correct_index": 0,
+   "explanation": "North → east → west → 45° clockwise from west = north-west."
+  },
+  {
+   "text": "At 6 a.m., Ravi's shadow falls to his right. Which direction is he facing?",
+   "options": [
+    "South",
+    "East",
+    "North",
+    "West"
+   ],
+   "correct_index": 0,
+   "explanation": "The morning sun is in the east, so the shadow falls west. West on his right means he faces south."
+  },
+  {
+   "text": "A is 5 km east of B. C is 3 km north of B, and D is 3 km north of A. Where is D with respect to C?",
+   "options": [
+    "3 km north",
+    "5 km west",
+    "√34 km north-east",
+    "5 km east"
+   ],
+   "correct_index": 3,
+   "explanation": "C and D are both 3 km north of the line BA, so D is 5 km east of C."
+  },
+  {
+   "text": "In the evening, two friends stand facing each other. The first one's shadow falls exactly to his left. Which way is the first friend facing?",
+   "options": [
+    "North",
+    "West",
+    "East",
+    "South"
+   ],
+   "correct_index": 3,
+   "explanation": "The evening sun is in the west, so shadows fall east. East on his left means he faces south."
+  },
+  {
+   "text": "P walks 4 km south, then turns left and walks 3 km. In which direction is he from his starting point?",
+   "options": [
+    "North-east",
+    "East",
+    "South-west",
+    "South-east"
+   ],
+   "correct_index": 3,
+   "explanation": "Left from south is east. He ends 4 km south and 3 km east of the start: south-east (5 km away)."
+  },
+  {
+   "text": "If north becomes east and east becomes south, what does west become?",
+   "options": [
+    "West",
+    "South",
+    "East",
+    "North"
+   ],
+   "correct_index": 3,
+   "explanation": "Every direction turns 90° clockwise: west → north."
+  },
+  {
+   "text": "At exactly 3 o'clock, the minute hand of a clock points north. In which direction does the hour hand point?",
+   "options": [
+    "East",
+    "West",
+    "South",
+    "North-east"
+   ],
+   "correct_index": 0,
+   "explanation": "At 3:00 the hour hand is 90° clockwise from the minute hand: east."
+  },
+  {
+   "text": "A man walks 6 km east, turns left and walks 8 km, then turns left and walks 6 km. Where is he from his starting point?",
+   "options": [
+    "6 km north",
+    "10 km north-east",
+    "8 km north",
+    "8 km south"
+   ],
+   "correct_index": 2,
+   "explanation": "Positions: (6, 0), (6, 8), (0, 8): 8 km north of the start."
+  },
+  {
+   "text": "X is south-west of Y. Z is east of X and south of Y. Where is Y with respect to Z?",
+   "options": [
+    "North",
+    "South",
+    "West",
+    "East"
+   ],
+   "correct_index": 0,
+   "explanation": "Z lies straight below Y on the same vertical line, so Y is north of Z."
+  },
+  {
+   "text": "A walks 20 m west, turns left and walks 10 m, turns left and walks 20 m, then turns right and walks 5 m. Where is he from the start?",
+   "options": [
+    "15 m north",
+    "5 m south",
+    "25 m south",
+    "15 m south"
+   ],
+   "correct_index": 3,
+   "explanation": "Positions: (−20, 0), (−20, −10), (0, −10); facing east, a right turn is south: (0, −15). 15 m south."
+  },
+  {
+   "text": "Q faces south-east and turns 135° anticlockwise. Which way is he facing?",
+   "options": [
+    "East",
+    "West",
+    "South",
+    "North"
+   ],
+   "correct_index": 3,
+   "explanation": "South-east is 135° clockwise from north; turning 135° back brings him to north."
+  },
+  {
+   "text": "Town B is 12 km north of town A, and town C is 5 km east of B. What is the straight-line distance from A to C?",
+   "options": [
+    "17 km",
+    "13 km",
+    "12 km",
+    "7 km"
+   ],
+   "correct_index": 1,
+   "explanation": "√(12² + 5²) = 13 km."
+  },
+  {
+   "text": "Facing east, a girl turns left, then left again, then right. Which way is she facing?",
+   "options": [
+    "East",
+    "South",
+    "West",
+    "North"
+   ],
+   "correct_index": 3,
+   "explanation": "East → north → west → north."
+  },
+  {
+   "text": "Sita walks 3 km north, 4 km east and then 3 km south. Where is she from her starting point?",
+   "options": [
+    "7 km east",
+    "5 km north-east",
+    "4 km west",
+    "4 km east"
+   ],
+   "correct_index": 3,
+   "explanation": "The north and south walks cancel, leaving 4 km east."
+  }
+ ]
+}

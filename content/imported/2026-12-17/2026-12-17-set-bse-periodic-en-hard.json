@@ -1,0 +1,175 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "physical-science",
+ "language": "en",
+ "difficulty": "hard",
+ "topicId": "periodic-classification-of-elements",
+ "questions": [
+  {
+   "text": "The element with atomic number 17 is in:",
+   "options": [
+    "Group 1, period 3",
+    "Group 17, period 3",
+    "Group 7, period 3",
+    "Group 17, period 2"
+   ],
+   "correct_index": 1,
+   "explanation": "Configuration 2, 8, 7: three shells (period 3) and 7 valence electrons (group 17). It is chlorine."
+  },
+  {
+   "text": "How does atomic radius change from left to right across a period?",
+   "options": [
+    "It increases",
+    "It stays the same",
+    "It decreases",
+    "It first decreases, then increases"
+   ],
+   "correct_index": 2,
+   "explanation": "Nuclear charge increases while electrons enter the same shell, so they are pulled closer."
+  },
+  {
+   "text": "Which is the most metallic: Na, Mg, Al or Si?",
+   "options": [
+    "Na",
+    "Al",
+    "Si",
+    "Mg"
+   ],
+   "correct_index": 0,
+   "explanation": "Metallic character decreases across a period; sodium is at the left of period 3."
+  },
+  {
+   "text": "In Döbereiner's triad Li, Na, K, the atomic masses of Li and K are 7 and 39. What mass did the triad law predict for Na?",
+   "options": [
+    "32",
+    "16",
+    "23",
+    "46"
+   ],
+   "correct_index": 2,
+   "explanation": "The middle element's mass is about the average of the other two: (7 + 39) ÷ 2 = 23."
+  },
+  {
+   "text": "Newlands' law of octaves worked well only up to:",
+   "options": [
+    "Argon",
+    "Calcium",
+    "Iron",
+    "Potassium"
+   ],
+   "correct_index": 1,
+   "explanation": "Beyond calcium, every eighth element did not show similar properties."
+  },
+  {
+   "text": "Mendeleev's \"eka-aluminium\", predicted before its discovery, is now called:",
+   "options": [
+    "Gallium",
+    "Scandium",
+    "Indium",
+    "Germanium"
+   ],
+   "correct_index": 0,
+   "explanation": "Eka-aluminium = gallium; eka-silicon = germanium; eka-boron = scandium."
+  },
+  {
+   "text": "The modern periodic law states that properties of elements are a periodic function of their:",
+   "options": [
+    "Atomic mass",
+    "Density",
+    "Number of neutrons",
+    "Atomic number"
+   ],
+   "correct_index": 3,
+   "explanation": "Moseley showed atomic number is the more fundamental property."
+  },
+  {
+   "text": "Element X has atomic number 13. What is the formula of its oxide?",
+   "options": [
+    "X2O3",
+    "XO2",
+    "XO",
+    "X3O2"
+   ],
+   "correct_index": 0,
+   "explanation": "X (2, 8, 3) has valency 3; oxygen has valency 2. Criss-cross gives X2O3 (like Al2O3)."
+  },
+  {
+   "text": "How many elements are there in the 4th period of the modern periodic table?",
+   "options": [
+    "18",
+    "16",
+    "8",
+    "32"
+   ],
+   "correct_index": 0,
+   "explanation": "Periods 1 to 6 have 2, 8, 8, 18, 18, 32 elements."
+  },
+  {
+   "text": "Which pair of atomic numbers belongs to the same group?",
+   "options": [
+    "9 and 17",
+    "3 and 12",
+    "9 and 10",
+    "11 and 13"
+   ],
+   "correct_index": 0,
+   "explanation": "9 (2, 7) and 17 (2, 8, 7) both have 7 valence electrons: group 17."
+  },
+  {
+   "text": "How does non-metallic character change down a group?",
+   "options": [
+    "It stays the same",
+    "It decreases",
+    "It first increases, then decreases",
+    "It increases"
+   ],
+   "correct_index": 1,
+   "explanation": "Atoms get larger down a group, so they gain electrons less readily."
+  },
+  {
+   "text": "A has configuration 2, 8, 1 and B has 2, 8, 7. What compound do they form?",
+   "options": [
+    "AB, ionic",
+    "A2B, ionic",
+    "AB, covalent",
+    "AB2, covalent"
+   ],
+   "correct_index": 0,
+   "explanation": "A gives one electron and B takes one: A⁺B⁻, an ionic compound (like NaCl)."
+  },
+  {
+   "text": "Which group was added to Mendeleev's table later without disturbing the existing order?",
+   "options": [
+    "Halogens",
+    "Alkali metals",
+    "Noble gases",
+    "Transition metals"
+   ],
+   "correct_index": 2,
+   "explanation": "Noble gases were discovered later and fitted in as a separate group."
+  },
+  {
+   "text": "Which of these group 1 elements has the largest atom?",
+   "options": [
+    "Na",
+    "K",
+    "Li",
+    "Rb"
+   ],
+   "correct_index": 3,
+   "explanation": "Atomic size increases down a group as shells are added: Li < Na < K < Rb."
+  },
+  {
+   "text": "An element has configuration 2, 8, 8, 2. Where is it in the periodic table?",
+   "options": [
+    "Period 2, group 4",
+    "Period 4, group 12",
+    "Period 3, group 2",
+    "Period 4, group 2"
+   ],
+   "correct_index": 3,
+   "explanation": "Four shells (period 4), two valence electrons (group 2). It is calcium."
+  }
+ ]
+}

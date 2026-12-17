@@ -1,0 +1,175 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "physical-science",
+ "language": "en",
+ "difficulty": "hard",
+ "topicId": "magnetic-effects-of-electric-current",
+ "questions": [
+  {
+   "text": "The right-hand thumb rule gives the direction of:",
+   "options": [
+    "The force on a conductor in a field",
+    "The current in a battery",
+    "The magnetic field around a straight current-carrying wire",
+    "The induced current in a coil"
+   ],
+   "correct_index": 2,
+   "explanation": "Thumb along the current; curled fingers show the field lines."
+  },
+  {
+   "text": "In Fleming's left-hand rule, the thumb points in the direction of:",
+   "options": [
+    "The induced current",
+    "The magnetic field",
+    "The force (motion) on the conductor",
+    "The current"
+   ],
+   "correct_index": 2,
+   "explanation": "Forefinger: field; middle finger: current; thumb: force/motion."
+  },
+  {
+   "text": "The magnetic field at the centre of a circular coil increases when:",
+   "options": [
+    "The number of turns is increased",
+    "The current is decreased",
+    "The radius is increased",
+    "The coil is moved away from a magnet"
+   ],
+   "correct_index": 0,
+   "explanation": "B at the centre is proportional to the number of turns and the current, and inversely to the radius."
+  },
+  {
+   "text": "The magnetic field inside a long current-carrying solenoid is:",
+   "options": [
+    "Zero",
+    "Uniform, with parallel field lines",
+    "Strongest at the ends only",
+    "Circular around the axis"
+   ],
+   "correct_index": 1,
+   "explanation": "Parallel, equally spaced lines inside show a uniform field, which is why solenoids make electromagnets."
+  },
+  {
+   "text": "The force on a current-carrying conductor in a magnetic field is greatest when the current is:",
+   "options": [
+    "Parallel to the field",
+    "At 30° to the field",
+    "Opposite to the field",
+    "Perpendicular to the field"
+   ],
+   "correct_index": 3,
+   "explanation": "The force is maximum at 90° and zero when the current is parallel or antiparallel to the field."
+  },
+  {
+   "text": "An electric motor converts:",
+   "options": [
+    "Chemical energy into electrical energy",
+    "Heat energy into electrical energy",
+    "Mechanical energy into electrical energy",
+    "Electrical energy into mechanical energy"
+   ],
+   "correct_index": 3,
+   "explanation": "A generator does the reverse: mechanical to electrical."
+  },
+  {
+   "text": "In a DC motor, the split rings act as:",
+   "options": [
+    "A commutator that reverses the current every half turn",
+    "A fuse",
+    "A source of current",
+    "The field magnet"
+   ],
+   "correct_index": 0,
+   "explanation": "Reversing the current each half turn keeps the coil rotating in the same direction."
+  },
+  {
+   "text": "Who discovered electromagnetic induction?",
+   "options": [
+    "Hans Christian Oersted",
+    "James Clerk Maxwell",
+    "André-Marie Ampère",
+    "Michael Faraday"
+   ],
+   "correct_index": 3,
+   "explanation": "Faraday (1831) showed a changing magnetic field induces a current. Oersted found that a current makes a magnetic field."
+  },
+  {
+   "text": "What is the frequency of household AC supply in India?",
+   "options": [
+    "220 Hz",
+    "50 Hz",
+    "100 Hz",
+    "60 Hz"
+   ],
+   "correct_index": 1,
+   "explanation": "India uses 220 V, 50 Hz AC; the direction reverses 100 times a second."
+  },
+  {
+   "text": "A galvanometer is used to:",
+   "options": [
+    "Store charge",
+    "Step up voltage",
+    "Detect the presence and direction of a current",
+    "Measure resistance"
+   ],
+   "correct_index": 2,
+   "explanation": "Its needle deflects one way or the other depending on the current's direction."
+  },
+  {
+   "text": "In the traditional Indian colour code, the live, neutral and earth wires are:",
+   "options": [
+    "Live black, neutral red, earth green",
+    "Live red, neutral black, earth green",
+    "Live red, neutral green, earth black",
+    "Live green, neutral black, earth red"
+   ],
+   "correct_index": 1,
+   "explanation": "Red (live), black (neutral), green (earth) is the convention used in Class 10 textbooks."
+  },
+  {
+   "text": "How is a fuse connected in a household circuit?",
+   "options": [
+    "In series with the earth wire",
+    "In parallel with the appliance",
+    "In series with the live wire",
+    "Across the live and neutral wires"
+   ],
+   "correct_index": 2,
+   "explanation": "It melts and breaks the circuit when too much current flows through the live wire."
+  },
+  {
+   "text": "Short-circuiting happens when:",
+   "options": [
+    "The earth wire is connected",
+    "The live and neutral wires touch directly",
+    "The fuse wire is thick",
+    "Too few appliances are switched on"
+   ],
+   "correct_index": 1,
+   "explanation": "Resistance drops almost to zero, so a very large current flows."
+  },
+  {
+   "text": "A horizontal wire carries current towards the east. What is the direction of the magnetic field at a point directly below the wire?",
+   "options": [
+    "East",
+    "South",
+    "Vertically upward",
+    "North"
+   ],
+   "correct_index": 3,
+   "explanation": "With the right-hand thumb pointing east, the fingers curl so that below the wire they point north."
+  },
+  {
+   "text": "A proton moving towards the west enters a magnetic field directed vertically upward. In which direction is it pushed?",
+   "options": [
+    "Downward",
+    "South",
+    "East",
+    "North"
+   ],
+   "correct_index": 3,
+   "explanation": "Fleming's left-hand rule: current (proton motion) west, field up, so the force is towards the north."
+  }
+ ]
+}

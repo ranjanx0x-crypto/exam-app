@@ -1,0 +1,175 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "physical-science",
+ "language": "en",
+ "difficulty": "hard",
+ "topicId": "sources-of-energy",
+ "questions": [
+  {
+   "text": "What is the main component of biogas?",
+   "options": [
+    "Nitrogen",
+    "Methane",
+    "Carbon dioxide",
+    "Hydrogen"
+   ],
+   "correct_index": 1,
+   "explanation": "Biogas has up to about 75% methane, with CO2, H2 and H2S."
+  },
+  {
+   "text": "Which fuel has the highest calorific value?",
+   "options": [
+    "LPG",
+    "Coal",
+    "Petrol",
+    "Hydrogen"
+   ],
+   "correct_index": 3,
+   "explanation": "Hydrogen gives about 150 kJ/g, far more than LPG (about 55 kJ/g)."
+  },
+  {
+   "text": "Solar cells are mostly made from:",
+   "options": [
+    "Copper",
+    "Silicon",
+    "Lead",
+    "Iron"
+   ],
+   "correct_index": 1,
+   "explanation": "Silicon is a semiconductor that converts sunlight to electricity."
+  },
+  {
+   "text": "Nuclear power plants get energy from:",
+   "options": [
+    "Fission of heavy nuclei such as uranium-235",
+    "Fusion of hydrogen nuclei",
+    "Burning uranium in oxygen",
+    "Radioactive decay of carbon"
+   ],
+   "correct_index": 0,
+   "explanation": "A slow neutron splits U-235, releasing energy and more neutrons (a chain reaction)."
+  },
+  {
+   "text": "The inside of a solar cooker box is painted black because black surfaces:",
+   "options": [
+    "Reflect more heat",
+    "Absorb more heat",
+    "Conduct electricity",
+    "Stay cool"
+   ],
+   "correct_index": 1,
+   "explanation": "A black surface absorbs most of the radiation falling on it."
+  },
+  {
+   "text": "The glass cover of a solar cooker:",
+   "options": [
+    "Cools the food",
+    "Reflects all sunlight away",
+    "Produces electricity",
+    "Traps heat inside by the greenhouse effect"
+   ],
+   "correct_index": 3,
+   "explanation": "Glass lets sunlight in but blocks most of the infrared radiation going out."
+  },
+  {
+   "text": "Tidal energy is mainly due to:",
+   "options": [
+    "The rotation of turbines",
+    "The heat of the sun on the sea",
+    "The gravitational pull of the moon",
+    "Wind blowing over the sea"
+   ],
+   "correct_index": 2,
+   "explanation": "The moon's pull causes the sea level to rise and fall twice a day."
+  },
+  {
+   "text": "About what minimum wind speed is needed for a windmill to produce electricity?",
+   "options": [
+    "50 km/h",
+    "15 km/h",
+    "5 km/h",
+    "100 km/h"
+   ],
+   "correct_index": 1,
+   "explanation": "Wind energy farms need a wind speed of at least about 15 km/h for most of the year."
+  },
+  {
+   "text": "Geothermal energy comes from:",
+   "options": [
+    "Burning of fossil fuels",
+    "Hot spots where molten rock heats underground water",
+    "Sunlight on the soil",
+    "Ocean tides"
+   ],
+   "correct_index": 1,
+   "explanation": "Hot underground water or steam is piped up to run turbines."
+  },
+  {
+   "text": "Which of these is a non-renewable source of energy?",
+   "options": [
+    "Biomass",
+    "Coal",
+    "Wind",
+    "Sunlight"
+   ],
+   "correct_index": 1,
+   "explanation": "Coal took millions of years to form and cannot be replaced on a human timescale."
+  },
+  {
+   "text": "Ocean thermal energy conversion (OTEC) plants work when the surface water is warmer than deep water by:",
+   "options": [
+    "20 °C or more",
+    "100 °C",
+    "5 °C",
+    "2 °C"
+   ],
+   "correct_index": 0,
+   "explanation": "A difference of 20 °C or more is needed to boil a volatile liquid like ammonia and run a turbine."
+  },
+  {
+   "text": "The energy released in a nuclear reaction comes from:",
+   "options": [
+    "Conversion of a small amount of mass into energy (E = mc²)",
+    "Breaking chemical bonds",
+    "Burning in oxygen",
+    "Friction between nuclei"
+   ],
+   "correct_index": 0,
+   "explanation": "The products have slightly less mass than the reactants; the lost mass becomes energy."
+  },
+  {
+   "text": "A hydroelectric plant converts:",
+   "options": [
+    "Heat into electrical energy",
+    "Electrical energy into potential energy",
+    "Chemical energy into electrical energy",
+    "Potential energy of stored water into electrical energy"
+   ],
+   "correct_index": 3,
+   "explanation": "Water falling from a dam turns turbines, which drive generators."
+  },
+  {
+   "text": "The slurry left in a biogas plant is used as:",
+   "options": [
+    "Manure",
+    "Building material",
+    "Drinking water",
+    "Fuel for vehicles"
+   ],
+   "correct_index": 0,
+   "explanation": "It is rich in nitrogen and phosphorus, so it is a good manure."
+  },
+  {
+   "text": "A major problem with nuclear power is:",
+   "options": [
+    "Release of a lot of smoke",
+    "Safe storage and disposal of radioactive waste",
+    "Very low energy output",
+    "Dependence on wind speed"
+   ],
+   "correct_index": 1,
+   "explanation": "Spent fuel stays radioactive for a very long time and must be stored safely."
+  }
+ ]
+}

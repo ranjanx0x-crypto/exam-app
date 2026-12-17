@@ -1,0 +1,175 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "quantitative-aptitude",
+ "language": "en",
+ "difficulty": "hard",
+ "topicId": "time-and-work",
+ "questions": [
+  {
+   "text": "A can do a job in 12 days and B in 18 days. In how many days can they do it together?",
+   "options": [
+    "6 days",
+    "8 days",
+    "7.2 days",
+    "7.5 days"
+   ],
+   "correct_index": 2,
+   "explanation": "1/12 + 1/18 = 5/36 per day, so 36/5 = 7.2 days."
+  },
+  {
+   "text": "A and B together finish a job in 10 days; A alone takes 15 days. How long does B alone take?",
+   "options": [
+    "30 days",
+    "35 days",
+    "25 days",
+    "20 days"
+   ],
+   "correct_index": 0,
+   "explanation": "B's rate = 1/10 − 1/15 = 1/30: 30 days."
+  },
+  {
+   "text": "A can do a job in 20 days and B in 30 days. They work together for 5 days, then A leaves. In how many more days does B finish?",
+   "options": [
+    "17.5 days",
+    "20 days",
+    "15 days",
+    "12.5 days"
+   ],
+   "correct_index": 0,
+   "explanation": "Together 1/12 per day; 5 days give 5/12. The remaining 7/12 takes B 7/12 × 30 = 17.5 days."
+  },
+  {
+   "text": "12 men or 18 women can do a job in 14 days. How long will 8 men and 16 women take?",
+   "options": [
+    "8 days",
+    "10 days",
+    "12 days",
+    "9 days"
+   ],
+   "correct_index": 3,
+   "explanation": "1 man = 1.5 women, so 8 men + 16 women = 28 women. Work = 18 × 14 = 252 woman-days; 252 ÷ 28 = 9 days."
+  },
+  {
+   "text": "Pipe A fills a tank in 20 hours, pipe B in 30 hours, and pipe C empties it in 60 hours. If all are opened together, how long does the tank take to fill?",
+   "options": [
+    "12 hours",
+    "10 hours",
+    "18 hours",
+    "15 hours"
+   ],
+   "correct_index": 3,
+   "explanation": "1/20 + 1/30 − 1/60 = (3 + 2 − 1)/60 = 1/15: 15 hours."
+  },
+  {
+   "text": "A is twice as efficient as B. Together they finish a job in 12 days. How long would A take alone?",
+   "options": [
+    "36 days",
+    "16 days",
+    "24 days",
+    "18 days"
+   ],
+   "correct_index": 3,
+   "explanation": "If B does b per day, A does 2b: 3b = 1/12, b = 1/36, A = 1/18: 18 days."
+  },
+  {
+   "text": "15 men finish a job in 20 days working 8 hours a day. How many days will 20 men take working 6 hours a day?",
+   "options": [
+    "16 days",
+    "18 days",
+    "24 days",
+    "20 days"
+   ],
+   "correct_index": 3,
+   "explanation": "Work = 15 × 20 × 8 = 2400 man-hours. 2400 ÷ (20 × 6) = 20 days."
+  },
+  {
+   "text": "A, B and C can do a job in 10, 12 and 15 days. Working together they earn Rs 4,500. What is B's share?",
+   "options": [
+    "Rs 1,500",
+    "Rs 1,200",
+    "Rs 1,800",
+    "Rs 1,350"
+   ],
+   "correct_index": 0,
+   "explanation": "Rates 1/10 : 1/12 : 1/15 = 6 : 5 : 4. B gets 5/15 × 4500 = Rs 1,500."
+  },
+  {
+   "text": "A does 1/3 of a job in 5 days and B does 2/5 of it in 10 days. How long will they take together for the whole job?",
+   "options": [
+    "8 days",
+    "10 days",
+    "9 3/8 days",
+    "9 days"
+   ],
+   "correct_index": 2,
+   "explanation": "A alone 15 days, B alone 25 days. Together 15 × 25 ÷ 40 = 9 3/8 days."
+  },
+  {
+   "text": "A pipe fills a tank in 6 hours, but a leak makes it take 8 hours. How long would the leak take to empty the full tank?",
+   "options": [
+    "24 hours",
+    "14 hours",
+    "18 hours",
+    "48 hours"
+   ],
+   "correct_index": 0,
+   "explanation": "Leak rate = 1/6 − 1/8 = 1/24: 24 hours."
+  },
+  {
+   "text": "A and B can do a job in 12 days, B and C in 15 days, C and A in 20 days. How long will A, B and C take together?",
+   "options": [
+    "8 days",
+    "12 days",
+    "15 days",
+    "10 days"
+   ],
+   "correct_index": 3,
+   "explanation": "2(A + B + C) = 1/12 + 1/15 + 1/20 = 1/5, so A + B + C = 1/10: 10 days."
+  },
+  {
+   "text": "A and B can do a job in 12 days, B and C in 15 days, C and A in 20 days. How long would A take alone?",
+   "options": [
+    "24 days",
+    "40 days",
+    "60 days",
+    "30 days"
+   ],
+   "correct_index": 3,
+   "explanation": "A + B + C = 1/10 per day. A = 1/10 − 1/15 (B + C) = 1/30: 30 days."
+  },
+  {
+   "text": "10 men can finish a job in 15 days. After 5 days, 5 more men join. In how many days in all is the job finished?",
+   "options": [
+    "12 days",
+    "11 2/3 days",
+    "13 1/3 days",
+    "10 days"
+   ],
+   "correct_index": 1,
+   "explanation": "Work = 150 man-days; 50 done in 5 days. The remaining 100 by 15 men takes 6 2/3 days. Total 11 2/3 days."
+  },
+  {
+   "text": "A can do a job in 8 days and B in 12 days. They work on alternate days, A starting. In how many days is the job done?",
+   "options": [
+    "9 days",
+    "10 days",
+    "10.5 days",
+    "9.5 days"
+   ],
+   "correct_index": 3,
+   "explanation": "Each 2-day pair does 1/8 + 1/12 = 5/24. After 8 days 20/24 is done. Day 9 (A) adds 3/24, leaving 1/24, which B does in half a day. Total 9.5 days."
+  },
+  {
+   "text": "A is 25% more efficient than B. B alone takes 25 days. How long does A alone take?",
+   "options": [
+    "15 days",
+    "22 days",
+    "18.75 days",
+    "20 days"
+   ],
+   "correct_index": 3,
+   "explanation": "A's rate = 1.25 × B's, so A takes 25 ÷ 1.25 = 20 days."
+  }
+ ]
+}

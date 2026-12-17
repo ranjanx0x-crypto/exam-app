@@ -1,0 +1,175 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "quantitative-aptitude",
+ "language": "en",
+ "difficulty": "hard",
+ "topicId": "profit-and-loss",
+ "questions": [
+  {
+   "text": "A shopkeeper marks goods 40% above cost and gives a 20% discount. What is his profit percent?",
+   "options": [
+    "20%",
+    "10%",
+    "12%",
+    "15%"
+   ],
+   "correct_index": 2,
+   "explanation": "SP = 1.4 × 0.8 = 1.12 of CP: profit 12%."
+  },
+  {
+   "text": "By selling 33 metres of cloth, a trader gains the selling price of 11 metres. What is his gain percent?",
+   "options": [
+    "40%",
+    "33⅓%",
+    "50%",
+    "25%"
+   ],
+   "correct_index": 2,
+   "explanation": "SP(33) − CP(33) = SP(11), so CP(33) = SP(22). SP/CP per metre = 33/22 = 1.5: gain 50%."
+  },
+  {
+   "text": "Two articles are sold at Rs 990 each, one at 10% profit and the other at 10% loss. What is the overall result?",
+   "options": [
+    "1% loss",
+    "No profit, no loss",
+    "1% gain",
+    "2% loss"
+   ],
+   "correct_index": 0,
+   "explanation": "Equal SPs with equal profit and loss percent x always give a loss of x²/100 % = 1%."
+  },
+  {
+   "text": "A dealer sells at cost price but uses a 900 g weight for 1 kg. What is his gain percent?",
+   "options": [
+    "10%",
+    "11 1/9%",
+    "9 1/11%",
+    "12.5%"
+   ],
+   "correct_index": 1,
+   "explanation": "Gain = 100 g on 900 g = 100/900 × 100 = 11 1/9%."
+  },
+  {
+   "text": "What single discount equals successive discounts of 20%, 10% and 5%?",
+   "options": [
+    "35%",
+    "30%",
+    "32.4%",
+    "31.6%"
+   ],
+   "correct_index": 3,
+   "explanation": "Price paid = 0.8 × 0.9 × 0.95 = 0.684, so discount = 31.6%."
+  },
+  {
+   "text": "The cost price of 15 articles equals the selling price of 12 articles. What is the profit percent?",
+   "options": [
+    "30%",
+    "15%",
+    "20%",
+    "25%"
+   ],
+   "correct_index": 3,
+   "explanation": "15 CP = 12 SP, so SP/CP = 15/12 = 1.25: profit 25%."
+  },
+  {
+   "text": "A sells a watch to B at 20% profit and B sells it to C at 25% profit. If C pays Rs 225, what did A pay for it?",
+   "options": [
+    "Rs 150",
+    "Rs 135",
+    "Rs 160",
+    "Rs 140"
+   ],
+   "correct_index": 0,
+   "explanation": "A's cost × 1.2 × 1.25 = 225, so A's cost = 225 ÷ 1.5 = Rs 150."
+  },
+  {
+   "text": "Selling an article for Rs 720 gives a 10% loss. At what price should it be sold to gain 15%?",
+   "options": [
+    "Rs 900",
+    "Rs 940",
+    "Rs 880",
+    "Rs 920"
+   ],
+   "correct_index": 3,
+   "explanation": "CP = 720 ÷ 0.9 = 800. SP for 15% gain = 800 × 1.15 = Rs 920."
+  },
+  {
+   "text": "An article is sold at 12% profit. Had it been sold for Rs 45 more, the profit would have been 15%. What is the cost price?",
+   "options": [
+    "Rs 1,350",
+    "Rs 1,500",
+    "Rs 1,800",
+    "Rs 1,200"
+   ],
+   "correct_index": 1,
+   "explanation": "3% of CP = Rs 45, so CP = Rs 1,500."
+  },
+  {
+   "text": "A trader wants a 26% gain after giving a 12.5% discount. By what percent above cost must he mark the goods?",
+   "options": [
+    "38.5%",
+    "48%",
+    "44%",
+    "40%"
+   ],
+   "correct_index": 2,
+   "explanation": "MP × 0.875 = 1.26 × CP, so MP = 1.44 × CP: 44% above cost."
+  },
+  {
+   "text": "A man buys oranges at 6 for Rs 5 and sells them at 5 for Rs 6. What is his gain percent?",
+   "options": [
+    "20%",
+    "44%",
+    "30%",
+    "36%"
+   ],
+   "correct_index": 1,
+   "explanation": "CP each = 5/6, SP each = 6/5. SP/CP = 36/25 = 1.44: gain 44%."
+  },
+  {
+   "text": "The loss on selling an article for Rs 425 equals the profit on selling it for Rs 575. What is the cost price?",
+   "options": [
+    "Rs 480",
+    "Rs 450",
+    "Rs 500",
+    "Rs 525"
+   ],
+   "correct_index": 2,
+   "explanation": "CP − 425 = 575 − CP, so CP = (425 + 575)/2 = Rs 500."
+  },
+  {
+   "text": "A shop gives one article free with every three bought and also 10% off the marked price, yet makes a 20% profit. By what percent above cost is the marked price?",
+   "options": [
+    "70%",
+    "77 7/9%",
+    "80%",
+    "60%"
+   ],
+   "correct_index": 1,
+   "explanation": "For 4 articles: revenue = 3 × 0.9 × MP = 2.7 MP, cost = 4 CP. 2.7 MP = 1.2 × 4 CP gives MP = 16/9 CP, i.e. 77 7/9% above cost."
+  },
+  {
+   "text": "A man buys a horse and a carriage for Rs 3,000. He sells the horse at 20% gain and the carriage at 10% loss, gaining 2% overall. What did the horse cost?",
+   "options": [
+    "Rs 1,000",
+    "Rs 1,800",
+    "Rs 1,500",
+    "Rs 1,200"
+   ],
+   "correct_index": 3,
+   "explanation": "0.2h − 0.1(3000 − h) = 0.02 × 3000 = 60, so 0.3h = 360 and h = Rs 1,200."
+  },
+  {
+   "text": "The profit on selling an article for Rs 1,920 equals the loss on selling it for Rs 1,280. At what price should it be sold for a 25% profit?",
+   "options": [
+    "Rs 2,050",
+    "Rs 1,920",
+    "Rs 2,100",
+    "Rs 2,000"
+   ],
+   "correct_index": 3,
+   "explanation": "CP = (1920 + 1280)/2 = 1600. SP = 1600 × 1.25 = Rs 2,000."
+  }
+ ]
+}

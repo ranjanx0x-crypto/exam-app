@@ -1,0 +1,175 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "quantitative-aptitude",
+ "language": "en",
+ "difficulty": "hard",
+ "topicId": "ratio-and-proportion",
+ "questions": [
+  {
+   "text": "If a : b = 2 : 3, b : c = 4 : 5 and c : d = 6 : 7, what is a : d?",
+   "options": [
+    "16 : 21",
+    "16 : 35",
+    "8 : 15",
+    "12 : 35"
+   ],
+   "correct_index": 1,
+   "explanation": "a/d = (2/3)(4/5)(6/7) = 48/105 = 16/35."
+  },
+  {
+   "text": "Rs 1,210 is divided among A, B and C so that A : B = 5 : 4 and B : C = 9 : 10. What is C's share?",
+   "options": [
+    "Rs 360",
+    "Rs 450",
+    "Rs 400",
+    "Rs 440"
+   ],
+   "correct_index": 2,
+   "explanation": "A : B : C = 45 : 36 : 40 (total 121). C = 1210 × 40/121 = Rs 400."
+  },
+  {
+   "text": "What is the mean proportional between 0.08 and 0.18?",
+   "options": [
+    "0.12",
+    "0.0144",
+    "1.2",
+    "0.13"
+   ],
+   "correct_index": 0,
+   "explanation": "Mean proportional = √(0.08 × 0.18) = √0.0144 = 0.12."
+  },
+  {
+   "text": "What is the third proportional to 16 and 36?",
+   "options": [
+    "72",
+    "64",
+    "81",
+    "54"
+   ],
+   "correct_index": 2,
+   "explanation": "16 : 36 = 36 : x, so x = 36² ÷ 16 = 1296 ÷ 16 = 81."
+  },
+  {
+   "text": "Two numbers are in the ratio 3 : 5. If 9 is subtracted from each, the ratio becomes 12 : 23. What are the numbers?",
+   "options": [
+    "36 and 60",
+    "33 and 55",
+    "30 and 50",
+    "27 and 45"
+   ],
+   "correct_index": 1,
+   "explanation": "(3x − 9)/(5x − 9) = 12/23 gives 69x − 207 = 60x − 108, so 9x = 99 and x = 11: the numbers are 33 and 55."
+  },
+  {
+   "text": "A 60-litre mixture has milk and water in the ratio 2 : 1. How much water must be added to make the ratio 1 : 2?",
+   "options": [
+    "60 litres",
+    "80 litres",
+    "20 litres",
+    "40 litres"
+   ],
+   "correct_index": 0,
+   "explanation": "Milk = 40 L, water = 20 L. For 1 : 2 water must be 80 L, so add 60 L."
+  },
+  {
+   "text": "A bag has Rs 1, 50 paise and 25 paise coins in the ratio 2 : 3 : 5, worth Rs 38 in all. How many 25 paise coins are there?",
+   "options": [
+    "24",
+    "48",
+    "16",
+    "40"
+   ],
+   "correct_index": 3,
+   "explanation": "Value = 2x(1) + 3x(0.5) + 5x(0.25) = 4.75x = 38, so x = 8. 25 paise coins = 5 × 8 = 40."
+  },
+  {
+   "text": "The incomes of A and B are in the ratio 5 : 4 and their expenses in the ratio 3 : 2. If each saves Rs 1,600, what is A's income?",
+   "options": [
+    "Rs 4,000",
+    "Rs 4,800",
+    "Rs 3,200",
+    "Rs 3,600"
+   ],
+   "correct_index": 0,
+   "explanation": "5x − 3y = 1600 and 4x − 2y = 1600. The second gives y = 2x − 800; substituting, 5x − 6x + 2400 = 1600, so x = 800. A's income = 5 × 800 = Rs 4,000."
+  },
+  {
+   "text": "A : B = 3 : 4. If A is increased by 20% and B decreased by 10%, what is the new ratio?",
+   "options": [
+    "1 : 1",
+    "6 : 5",
+    "9 : 10",
+    "4 : 3"
+   ],
+   "correct_index": 0,
+   "explanation": "New values 3 × 1.2 = 3.6 and 4 × 0.9 = 3.6, so the ratio is 1 : 1."
+  },
+  {
+   "text": "If x : y = 3 : 4, what is (4x + 5y) : (5x − 2y)?",
+   "options": [
+    "32 : 7",
+    "16 : 7",
+    "7 : 32",
+    "32 : 9"
+   ],
+   "correct_index": 0,
+   "explanation": "Put x = 3, y = 4: (12 + 20) : (15 − 8) = 32 : 7."
+  },
+  {
+   "text": "The salaries of A, B and C are in the ratio 2 : 3 : 5. If they get increments of 15%, 10% and 20%, what is the new ratio?",
+   "options": [
+    "21 : 33 : 60",
+    "23 : 33 : 60",
+    "23 : 30 : 60",
+    "3 : 3 : 10"
+   ],
+   "correct_index": 1,
+   "explanation": "2 × 1.15 = 2.3, 3 × 1.1 = 3.3, 5 × 1.2 = 6. Multiply by 10: 23 : 33 : 60."
+  },
+  {
+   "text": "From a vessel of 80 litres of wine, 8 litres are removed and replaced with water. This is done three times in all. How much wine is left?",
+   "options": [
+    "58.32 litres",
+    "60.12 litres",
+    "57.6 litres",
+    "56 litres"
+   ],
+   "correct_index": 0,
+   "explanation": "Wine left = 80 × (1 − 8/80)³ = 80 × 0.729 = 58.32 L."
+  },
+  {
+   "text": "If (a + b) : (b + c) : (c + a) = 6 : 7 : 8 and a + b + c = 14, what is c?",
+   "options": [
+    "8",
+    "7",
+    "6",
+    "5"
+   ],
+   "correct_index": 2,
+   "explanation": "Sum of the three = 2(a + b + c) = 28 = 21k, so k = 4/3 and a + b = 8. c = 14 − 8 = 6."
+  },
+  {
+   "text": "What is the fourth proportional to 4, 9 and 12?",
+   "options": [
+    "24",
+    "18",
+    "36",
+    "27"
+   ],
+   "correct_index": 3,
+   "explanation": "4 : 9 = 12 : x, so x = 9 × 12 ÷ 4 = 27."
+  },
+  {
+   "text": "The ages of A and B are in the ratio 4 : 5. Six years ago the ratio was 7 : 9. What is A's present age?",
+   "options": [
+    "40 years",
+    "52 years",
+    "36 years",
+    "48 years"
+   ],
+   "correct_index": 3,
+   "explanation": "(4x − 6)/(5x − 6) = 7/9 gives 36x − 54 = 35x − 42, so x = 12 and A = 48 years."
+  }
+ ]
+}

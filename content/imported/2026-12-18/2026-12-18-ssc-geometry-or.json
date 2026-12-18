@@ -1,0 +1,17 @@
+{"kind":"set","examId":"ssc-combined-graduate-level-cgl-examination","subjectId":"quantitative-aptitude-advanced-maths","topicId":"geometry-triangles-and-circles","language":"or","difficulty":"hard","questions":[
+{"text":"△ABC ରେ ∠A = 80°। ∠B ଓ ∠C ର ସମଦ୍ୱିଖଣ୍ଡକ I ରେ ମିଳେ। ∠BIC କେତେ?","options":["130°","120°","140°","50°"],"correct_index":0,"explanation":"∠BIC = 90° + A/2 = 90° + 40° = 130°।","difficulty":"easy"},
+{"text":"△ABC ରେ H ଲମ୍ବକେନ୍ଦ୍ର ଓ ∠A = 48°। ∠BHC କେତେ?","options":["132°","96°","114°","42°"],"correct_index":0,"explanation":"∠BHC = 180° − A = 132°।","difficulty":"medium"},
+{"text":"ଦୁଇ ସଦୃଶ ତ୍ରିଭୁଜର ବାହୁ ଅନୁପାତ 3 : 5। ଛୋଟଟିର କ୍ଷେତ୍ରଫଳ 54 cm² ହେଲେ ବଡ଼ଟିର?","options":["150 cm²","90 cm²","125 cm²","135 cm²"],"correct_index":0,"explanation":"କ୍ଷେତ୍ରଫଳ ଅନୁପାତ 9 : 25। ବଡ଼ = 54 × 25/9 = 150 cm²।","difficulty":"medium"},
+{"text":"△ABC ରେ AD, ∠A କୁ ସମଦ୍ୱିଖଣ୍ଡ କରି BC କୁ D ରେ ଛେଦେ। AB = 10, AC = 8, BC = 12 cm ହେଲେ DC କେତେ?","options":["16/3 cm","20/3 cm","6 cm","5 cm"],"correct_index":0,"explanation":"BD/DC = 10/8 = 5/4। DC = 12 × 4/9 = 16/3 cm।","difficulty":"medium"},
+{"text":"10 cm ବ୍ୟାସାର୍ଦ୍ଧ ବୃତ୍ତରେ କେନ୍ଦ୍ରରୁ 6 cm ଦୂରରେ ଥିବା ଜ୍ୟାର ଦୈର୍ଘ୍ୟ କେତେ?","options":["16 cm","8 cm","12 cm","20 cm"],"correct_index":0,"explanation":"2√(100 − 36) = 2 × 8 = 16 cm।","difficulty":"easy"},
+{"text":"ବ୍ୟାସାର୍ଦ୍ଧ 9 cm ଓ 4 cm ଦୁଇ ବୃତ୍ତର କେନ୍ଦ୍ର ଦୂରତା 13 cm। ପ୍ରତ୍ୟକ୍ଷ ସାଧାରଣ ସ୍ପର୍ଶକ କେତେ?","options":["12 cm","5 cm","13 cm","√153 cm"],"correct_index":0,"explanation":"√(169 − 25) = 12 cm।","difficulty":"medium"},
+{"text":"ବ୍ୟାସାର୍ଦ୍ଧ 6 cm ଓ 2 cm ଦୁଇ ବୃତ୍ତର କେନ୍ଦ୍ର ଦୂରତା 10 cm। ତିର୍ଯ୍ୟକ ସାଧାରଣ ସ୍ପର୍ଶକ କେତେ?","options":["6 cm","8 cm","4√6 cm","2√21 cm"],"correct_index":0,"explanation":"√(100 − 64) = 6 cm।","difficulty":"medium"},
+{"text":"ବାହାର ବିନ୍ଦୁ P ରୁ ସ୍ପର୍ଶକ PT ଓ ଛେଦକ PAB। PA = 3 cm, AB = 9 cm ହେଲେ PT କେତେ?","options":["6 cm","√27 cm","12 cm","3√3 cm"],"correct_index":0,"explanation":"PT² = 3 × 12 = 36, PT = 6 cm।","difficulty":"medium"},
+{"text":"ବୃତ୍ତୀୟ ଚତୁର୍ଭୁଜ ABCD ରେ ∠B = (4x − 20)° ଓ ∠D = (2x + 20)°। ∠B କେତେ?","options":["100°","80°","120°","60°"],"correct_index":0,"explanation":"∠B + ∠D = 180 ⇒ 6x = 180 ⇒ x = 30। ∠B = 100°।","difficulty":"medium"},
+{"text":"G ଭରକେନ୍ଦ୍ର ଓ ମଧ୍ୟମା AD = 18 cm। GD କେତେ?","options":["6 cm","12 cm","9 cm","3 cm"],"correct_index":0,"explanation":"AG : GD = 2 : 1, GD = 18/3 = 6 cm।","difficulty":"easy"},
+{"text":"6√3 cm ବାହୁ ସମବାହୁ ତ୍ରିଭୁଜର ଅନ୍ତଃବ୍ୟାସାର୍ଦ୍ଧ କେତେ?","options":["3 cm","6 cm","3√3 cm","2√3 cm"],"correct_index":0,"explanation":"r = a/(2√3) = 6√3/(2√3) = 3 cm।","difficulty":"medium"},
+{"text":"ଜ୍ୟା AB ଓ CD ବୃତ୍ତ ଭିତରେ E ରେ ଛେଦନ୍ତି। AE = 8, EB = 3, ED = 4 ହେଲେ CE କେତେ?","options":["6","5","4","32/3"],"correct_index":0,"explanation":"AE × EB = CE × ED ⇒ 24 = 4 CE ⇒ CE = 6।","difficulty":"medium"},
+{"text":"△ABC ରେ ∠B = 90°, AB = 15, BC = 20 cm। BD ⊥ AC ହେଲେ BD କେତେ?","options":["12 cm","10 cm","15 cm","9 cm"],"correct_index":0,"explanation":"AC = 25। BD = (15 × 20)/25 = 12 cm।","difficulty":"hard"},
+{"text":"△ABC ରେ DE ∥ BC, D ଓ E ଯଥାକ୍ରମେ AB ଓ AC ଉପରେ। AD : DB = 3 : 2 ହେଲେ △ADE : ଟ୍ରାପିଜିୟମ୍ DBCE କ୍ଷେତ୍ରଫଳ ଅନୁପାତ?","options":["9 : 16","9 : 25","3 : 2","9 : 4"],"correct_index":0,"explanation":"AD : AB = 3 : 5, ADE : ABC = 9 : 25। ଟ୍ରାପିଜିୟମ୍ = 16। ଅନୁପାତ 9 : 16।","difficulty":"hard"},
+{"text":"ବାହୁ 5, 12, 13 cm ତ୍ରିଭୁଜର ଅନ୍ତଃବ୍ୟାସାର୍ଦ୍ଧ କେତେ?","options":["2 cm","3 cm","2.5 cm","6.5 cm"],"correct_index":0,"explanation":"ସମକୋଣୀ (25 + 144 = 169)। r = (5 + 12 − 13)/2 = 2 cm।","difficulty":"hard"}
+]}

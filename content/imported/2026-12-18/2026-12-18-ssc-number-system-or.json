@@ -1,0 +1,17 @@
+{"kind":"set","examId":"ssc-combined-graduate-level-cgl-examination","subjectId":"quantitative-aptitude-arithmetic","topicId":"number-system","language":"or","difficulty":"hard","questions":[
+{"text":"3^65 ର ଏକକ ଅଙ୍କ କେତେ?","options":["3","9","7","1"],"correct_index":0,"explanation":"3 ର ଘାତର ଏକକ ଅଙ୍କ ଚକ୍ର 3, 9, 7, 1। 65 mod 4 = 1 → 3।","difficulty":"medium"},
+{"text":"3^50 କୁ 8 ରେ ଭାଗ କଲେ ଭାଗଶେଷ କେତେ?","options":["1","3","5","7"],"correct_index":0,"explanation":"3² = 9 ≡ 1 (mod 8)। 3^50 = (3²)^25 ≡ 1।","difficulty":"hard"},
+{"text":"540 ର କେତୋଟି ଗୁଣନୀୟକ ଅଛି?","options":["24","18","20","30"],"correct_index":0,"explanation":"540 = 2² × 3³ × 5। ଗୁଣନୀୟକ = 3 × 4 × 2 = 24।","difficulty":"medium"},
+{"text":"6 ଅଙ୍କ ସଂଖ୍ୟା 7x532y, 72 ରେ ବିଭାଜ୍ୟ (ଅଙ୍କ: 7, x, 5, 3, 2, y)। (x, y) କେତେ?","options":["x = 1, y = 0","x = 1, y = 8","x = 9, y = 0","x = 0, y = 1"],"correct_index":0,"explanation":"8 ପାଇଁ 32y: 320 ✓ (y = 0); 328 = 8 × 41 ✓ (y = 8)। 9 ପାଇଁ ଅଙ୍କ ଯୋଗ 17 + x + y: y = 0 ହେଲେ x = 1 (18); y = 8 ହେଲେ x = 2 (27)। ବିକଳ୍ପରେ କେବଳ x = 1, y = 0 ଠିକ୍। ଯାଞ୍ଚ: 715320 = 72 × 9935।","difficulty":"hard"},
+{"text":"77 ରେ ସମ୍ପୂର୍ଣ୍ଣ ବିଭାଜ୍ୟ ସବୁଠୁ ଛୋଟ 5 ଅଙ୍କ ସଂଖ୍ୟା କେଉଁଟି?","options":["10010","10001","10087","10049"],"correct_index":0,"explanation":"10000 = 77 × 129 + 67। 10000 + (77 − 67) = 10010।","difficulty":"medium"},
+{"text":"ଚାରି କ୍ରମିକ ଯୁଗ୍ମ ସଂଖ୍ୟାର ଯୋଗ 116। ସବୁଠୁ ଛୋଟଟି?","options":["26","28","24","30"],"correct_index":0,"explanation":"x + (x+2) + (x+4) + (x+6) = 116 ⇒ 4x = 104 ⇒ x = 26।","difficulty":"easy"},
+{"text":"200 ରୁ 500 ମଧ୍ୟରେ 4 ଓ 6 ଉଭୟରେ ବିଭାଜ୍ୟ କେତୋଟି ସଂଖ୍ୟା?","options":["25","24","26","50"],"correct_index":0,"explanation":"ଲ.ସା.ଗୁ. 12। 204 ରୁ 492: (492 − 204)/12 + 1 = 25।","difficulty":"medium"},
+{"text":"50! ର ଶେଷରେ କେତୋଟି ଶୂନ୍ୟ?","options":["12","10","11","15"],"correct_index":0,"explanation":"⌊50/5⌋ + ⌊50/25⌋ = 10 + 2 = 12।","difficulty":"medium"},
+{"text":"ଏକ ସଂଖ୍ୟାକୁ 5 ରେ ଭାଗ କଲେ ଭାଗଶେଷ 3। ତାର ବର୍ଗକୁ 5 ରେ ଭାଗ କଲେ ଭାଗଶେଷ?","options":["4","3","9","1"],"correct_index":0,"explanation":"n² ≡ 9 ≡ 4 (mod 5)।","difficulty":"medium"},
+{"text":"ନିମ୍ନରୁ କେଉଁଟି ମୌଳିକ ସଂଖ୍ୟା?","options":["193","203","209","217"],"correct_index":0,"explanation":"203 = 7 × 29, 209 = 11 × 19, 217 = 7 × 31। 193 ର 13 ପର୍ଯ୍ୟନ୍ତ କୌଣସି ମୌଳିକ ଗୁଣନୀୟକ ନାହିଁ।","difficulty":"medium"},
+{"text":"0.363636… (36 ପୁନରାବୃତ୍ତ) ର ଭଗ୍ନାଂଶ ରୂପ —","options":["4/11","36/100","9/22","3/11"],"correct_index":0,"explanation":"36/99 = 4/11।","difficulty":"easy"},
+{"text":"0.8333… (3 ପୁନରାବୃତ୍ତ) ର ଭଗ୍ନାଂଶ ରୂପ —","options":["5/6","83/99","4/5","7/9"],"correct_index":0,"explanation":"(83 − 8)/90 = 75/90 = 5/6।","difficulty":"medium"},
+{"text":"19^21 + 21^21 କୁ 40 ରେ ଭାଗ କଲେ ଭାଗଶେଷ?","options":["0","1","19","21"],"correct_index":0,"explanation":"n ଅଯୁଗ୍ମ ହେଲେ aⁿ + bⁿ, (a + b) ରେ ବିଭାଜ୍ୟ। 19 + 21 = 40।","difficulty":"hard"},
+{"text":"48 ର ସମସ୍ତ ଗୁଣନୀୟକର ଯୋଗ —","options":["124","120","116","96"],"correct_index":0,"explanation":"48 = 2⁴ × 3। (1 + 2 + 4 + 8 + 16)(1 + 3) = 31 × 4 = 124।","difficulty":"hard"},
+{"text":"ଦୁଇ ସଂଖ୍ୟାର ଗ.ସା.ଗୁ. 12 ଓ ଲ.ସା.ଗୁ. 180। ଗୋଟିଏ ସଂଖ୍ୟା 36 ହେଲେ ଅନ୍ୟଟି?","options":["60","48","72","15"],"correct_index":0,"explanation":"ଗୁଣଫଳ = 12 × 180 = 2160। ଅନ୍ୟ = 2160/36 = 60।","difficulty":"easy"}
+]}

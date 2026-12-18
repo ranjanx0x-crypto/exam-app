@@ -1,0 +1,17 @@
+{"kind":"set","examId":"ssc-combined-graduate-level-cgl-examination","subjectId":"quantitative-aptitude-arithmetic","topicId":"number-system","language":"en","difficulty":"hard","questions":[
+{"text":"What is the unit digit of 7^95?","options":["3","7","9","1"],"correct_index":0,"explanation":"Unit digits of powers of 7 cycle 7, 9, 3, 1. 95 mod 4 = 3 → 3.","difficulty":"medium"},
+{"text":"What is the remainder when 2^100 is divided by 7?","options":["2","1","4","3"],"correct_index":0,"explanation":"2³ = 8 ≡ 1 (mod 7). 2^100 = (2³)^33 × 2 ≡ 2.","difficulty":"hard"},
+{"text":"How many factors does 360 have?","options":["24","18","20","36"],"correct_index":0,"explanation":"360 = 2³ × 3² × 5. Factors = 4 × 3 × 2 = 24.","difficulty":"medium"},
+{"text":"If the 6-digit number 52x74y is divisible by 72, which pair (x, y) works?","options":["x = 5, y = 4","x = 2, y = 4","x = 5, y = 2","x = 3, y = 6"],"correct_index":0,"explanation":"72 = 8 × 9. For 8, the last three digits 74y must be divisible by 8: only 744 works, so y = 4. For 9, the digit sum 5 + 2 + x + 7 + 4 + 4 = 22 + x must be a multiple of 9, so x = 5. Check: 525744 = 72 × 7302.","difficulty":"hard"},
+{"text":"What is the largest 4-digit number exactly divisible by 88?","options":["9944","9988","9900","9856"],"correct_index":0,"explanation":"9999 ÷ 88 leaves remainder 55. 9999 − 55 = 9944.","difficulty":"medium"},
+{"text":"The sum of three consecutive odd numbers is 147. What is the largest?","options":["51","49","47","53"],"correct_index":0,"explanation":"Middle = 147/3 = 49; largest = 51.","difficulty":"easy"},
+{"text":"How many numbers between 100 and 400 are divisible by both 6 and 9?","options":["17","16","18","33"],"correct_index":0,"explanation":"LCM = 18. Multiples from 108 to 396: (396 − 108)/18 + 1 = 17.","difficulty":"medium"},
+{"text":"What is the number of trailing zeros in 100!?","options":["24","20","25","22"],"correct_index":0,"explanation":"⌊100/5⌋ + ⌊100/25⌋ = 20 + 4 = 24.","difficulty":"medium"},
+{"text":"A number when divided by 6 leaves remainder 3. What remainder is left when its square is divided by 6?","options":["3","0","1","9"],"correct_index":0,"explanation":"n = 6k + 3. n² ≡ 9 ≡ 3 (mod 6).","difficulty":"medium"},
+{"text":"Which of these is a prime number?","options":["179","187","161","221"],"correct_index":0,"explanation":"187 = 11 × 17, 161 = 7 × 23, 221 = 13 × 17. 179 has no prime factor up to 13.","difficulty":"medium"},
+{"text":"The value of 0.474747… (47 recurring) as a fraction is:","options":["47/99","47/90","47/100","43/90"],"correct_index":0,"explanation":"A pure recurring two-digit block equals the block over 99.","difficulty":"easy"},
+{"text":"The value of 0.2777… (7 recurring) as a fraction is:","options":["5/18","27/99","5/17","5/19"],"correct_index":0,"explanation":"(27 − 2)/90 = 25/90 = 5/18.","difficulty":"medium"},
+{"text":"What is the remainder when 17^23 + 23^23 is divided by 40?","options":["0","1","17","23"],"correct_index":0,"explanation":"aⁿ + bⁿ is divisible by a + b when n is odd. 17 + 23 = 40.","difficulty":"hard"},
+{"text":"The sum of all factors of 72 is:","options":["195","180","168","210"],"correct_index":0,"explanation":"72 = 2³ × 3². Sum = (1 + 2 + 4 + 8)(1 + 3 + 9) = 15 × 13 = 195.","difficulty":"hard"},
+{"text":"The product of two co-prime numbers is 117. Their LCM is:","options":["117","39","13","9"],"correct_index":0,"explanation":"For co-prime numbers HCF = 1, so LCM = product = 117.","difficulty":"easy"}
+]}

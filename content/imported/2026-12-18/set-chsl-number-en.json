@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "quantitative-aptitude-arithmetic",
+ "topicId": "number-system",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The unit digit of 7^95 is:",
+   "options": [
+    "1",
+    "3",
+    "7",
+    "9"
+   ],
+   "correct_index": 1,
+   "explanation": "Unit digits of powers of 7 repeat 7, 9, 3, 1. 95 = 4×23 + 3, so the digit is 3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The LCM of 12, 18 and 24 is:",
+   "options": [
+    "36",
+    "48",
+    "72",
+    "144"
+   ],
+   "correct_index": 2,
+   "explanation": "12 = 2²·3, 18 = 2·3², 24 = 2³·3; LCM = 2³·3² = 72.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The HCF of 36 and 84 is:",
+   "options": [
+    "6",
+    "12",
+    "18",
+    "24"
+   ],
+   "correct_index": 1,
+   "explanation": "36 = 2²·3², 84 = 2²·3·7; HCF = 12.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The smallest number to be added to 1000 to make it divisible by 7 is:",
+   "options": [
+    "1",
+    "6",
+    "3",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "1000 = 7×142 + 6, so add 1 to get 1001.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "How many factors does 360 have?",
+   "options": [
+    "18",
+    "20",
+    "24",
+    "30"
+   ],
+   "correct_index": 2,
+   "explanation": "360 = 2³·3²·5; (3+1)(2+1)(1+1) = 24.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the 3-digit number 5x7 is divisible by 9, the digit x is:",
+   "options": [
+    "3",
+    "6",
+    "8",
+    "0"
+   ],
+   "correct_index": 1,
+   "explanation": "5 + x + 7 must be a multiple of 9, so x = 6.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The sum of the first 50 natural numbers is:",
+   "options": [
+    "1250",
+    "1275",
+    "1300",
+    "2550"
+   ],
+   "correct_index": 1,
+   "explanation": "n(n+1)/2 = 50×51/2 = 1275.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The remainder when 2^31 is divided by 5 is:",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correct_index": 2,
+   "explanation": "Powers of 2 mod 5 repeat 2, 4, 3, 1. 31 = 4×7 + 3, so remainder 3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many zeros are there at the end of 100! ?",
+   "options": [
+    "20",
+    "24",
+    "25",
+    "22"
+   ],
+   "correct_index": 1,
+   "explanation": "100/5 + 100/25 = 20 + 4 = 24.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A number leaves remainder 75 when divided by 296. What is the remainder when it is divided by 37?",
+   "options": [
+    "1",
+    "2",
+    "8",
+    "11"
+   ],
+   "correct_index": 0,
+   "explanation": "296 = 8×37, so the remainder is 75 mod 37 = 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The largest number that divides 1305, 4665 and 6905 leaving the same remainder in each case is:",
+   "options": [
+    "1120",
+    "1210",
+    "1020",
+    "1250"
+   ],
+   "correct_index": 0,
+   "explanation": "HCF of the differences 3360, 2240 and 5600 = 1120.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The least number which leaves remainder 2 when divided by 6, 9, 12 and 15 is:",
+   "options": [
+    "180",
+    "182",
+    "178",
+    "362"
+   ],
+   "correct_index": 1,
+   "explanation": "LCM(6, 9, 12, 15) = 180; 180 + 2 = 182.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The unit digit of 3^65 × 6^59 × 7^71 is:",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "6"
+   ],
+   "correct_index": 2,
+   "explanation": "3^65 ends in 3, 6^59 in 6, 7^71 in 3; 3×6×3 = 54, so 4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For every natural number n, (x^n − a^n) is divisible by (x + a) when n is:",
+   "options": [
+    "odd",
+    "even",
+    "prime",
+    "any natural number"
+   ],
+   "correct_index": 1,
+   "explanation": "Putting x = −a gives (−a)^n − a^n = 0 only when n is even.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The sum of all two-digit numbers divisible by 3 is:",
+   "options": [
+    "1665",
+    "1683",
+    "1566",
+    "1710"
+   ],
+   "correct_index": 0,
+   "explanation": "12, 15, …, 99: 30 terms; sum = 30 × (12 + 99)/2 = 1665.",
+   "difficulty": "hard"
+  }
+ ]
+}

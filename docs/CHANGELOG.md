@@ -1,7 +1,7 @@
 # Changelog
 
 ## 0.12.5 — 2026-12-18 — Last missing notes; first SSC CGL hard sets
-- Midday: SSC CGL first sets for open slots: hard EN coding-decoding, hard OR number series, hard OR analogy/classification, medium OR reading comprehension (57 Q after 3 duplicate drops); then hard EN syllogism/Venn, hard EN symbolic operations, hard OR coding-decoding (+45 Q). Then hard OR syllogism/Venn and symbolic operations (+30 Q). Only SSC current events (time-sensitive) has no set.
+- Midday: SSC CGL first sets for open slots: hard EN coding-decoding, hard OR number series, hard OR analogy/classification, medium OR reading comprehension (57 Q after 3 duplicate drops); then hard EN syllogism/Venn, hard EN symbolic operations, hard OR coding-decoding (+45 Q). Then hard OR syllogism/Venn and symbolic operations (+30 Q). Then hard EN+OR word building and dictionary order (+30 Q).
 - Notes (EN+OR) for Police SI criminal procedure (CrPC/BNSS) and evidence law (Evidence Act/BSA), SSC CGL spot the error and cloze; notesNeeded is now empty. SSC CGL EN sets: hard history, polity, geography, economy, analogy, series; medium general science (+105 Q).
 
 ## 0.12.4 — 2026-12-18 — More hard Police SI sets

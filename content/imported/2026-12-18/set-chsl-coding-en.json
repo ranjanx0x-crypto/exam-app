@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "coding-decoding",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "If CAT is coded as DBU, how is DOG coded?",
+   "options": [
+    "EPH",
+    "CNF",
+    "EPG",
+    "FQI"
+   ],
+   "correct_index": 0,
+   "explanation": "Each letter moves one place forward: D→E, O→P, G→H.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If MANGO is written as OGNAM, how is APPLE written?",
+   "options": [
+    "ELPPA",
+    "ELPAP",
+    "EPLPA",
+    "APPLE"
+   ],
+   "correct_index": 0,
+   "explanation": "The word is written in reverse.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If each letter is written as its position in the alphabet (A = 1), BAD is 214. How is CAB written?",
+   "options": [
+    "312",
+    "321",
+    "213",
+    "231"
+   ],
+   "correct_index": 0,
+   "explanation": "C = 3, A = 1, B = 2.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If ROSE = 6821, CHAIR = 73456 and PREACH = 961473, then SEARCH = ?",
+   "options": [
+    "214673",
+    "214763",
+    "216473",
+    "241673"
+   ],
+   "correct_index": 0,
+   "explanation": "S = 2, E = 1, A = 4, R = 6, C = 7, H = 3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If FRIEND is coded as HUMJTK, how is CANDLE coded?",
+   "options": [
+    "EDRIRL",
+    "EDRIRK",
+    "DCQHQK",
+    "EDRHRL"
+   ],
+   "correct_index": 0,
+   "explanation": "Letters move +2, +3, +4, +5, +6, +7: C→E, A→D, N→R, D→I, L→R, E→L.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If 'sky' means 'sea', 'sea' means 'water', 'water' means 'air' and 'air' means 'cloud', where do fish live?",
+   "options": [
+    "sea",
+    "water",
+    "air",
+    "cloud"
+   ],
+   "correct_index": 2,
+   "explanation": "Fish live in water, and water is called 'air'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If each letter is replaced by its opposite letter (A↔Z, B↔Y ...), GOLD becomes:",
+   "options": [
+    "TLOW",
+    "TLWO",
+    "SLOW",
+    "TKOW"
+   ],
+   "correct_index": 0,
+   "explanation": "G↔T, O↔L, L↔O, D↔W.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code, 'pit na sa' means 'you are good', 'na ho pa' means 'they are bad' and 'sa ka ho' means 'good and bad'. Which word means 'bad'?",
+   "options": [
+    "na",
+    "ho",
+    "sa",
+    "pa"
+   ],
+   "correct_index": 1,
+   "explanation": "'ho' is common to the 2nd and 3rd sentences, and so is 'bad'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code, 'pit na sa' means 'you are good', 'na ho pa' means 'they are bad' and 'sa ka ho' means 'good and bad'. Which word means 'they'?",
+   "options": [
+    "na",
+    "ho",
+    "sa",
+    "pa"
+   ],
+   "correct_index": 3,
+   "explanation": "na = are (1st and 2nd), ho = bad, so pa = they.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If DELHI is coded as 73541 and CALCUTTA as 82589662, how is CALICUT coded?",
+   "options": [
+    "8251896",
+    "8521896",
+    "8251698",
+    "8215896"
+   ],
+   "correct_index": 0,
+   "explanation": "C = 8, A = 2, L = 5, I = 1, U = 9, T = 6.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If A = 2, B = 4, C = 6 and so on, what is the value of ACE?",
+   "options": [
+    "18",
+    "9",
+    "16",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "A = 2, C = 6, E = 10; total 18.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If MONDAY is coded as NPOEBZ, how is FRIDAY coded?",
+   "options": [
+    "GSJEBZ",
+    "GSJECZ",
+    "ESHCZX",
+    "GSKEBZ"
+   ],
+   "correct_index": 0,
+   "explanation": "Each letter moves one place forward.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If TEACHER is written as VGCEJGT, how is STUDENT written?",
+   "options": [
+    "UVWFGPV",
+    "UVWGFPV",
+    "UVXFGPV",
+    "TUVEFOU"
+   ],
+   "correct_index": 0,
+   "explanation": "Each letter moves two places forward.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If PAPER is coded as QCSIW, how is MOUSE coded?",
+   "options": [
+    "NQXWJ",
+    "NQXVJ",
+    "NPXWJ",
+    "NQWXJ"
+   ],
+   "correct_index": 0,
+   "explanation": "Letters move +1, +2, +3, +4, +5: M→N, O→Q, U→X, S→W, E→J.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If CAT = 24 and DOG = 26 (sum of letter positions), then BAT = ?",
+   "options": [
+    "23",
+    "24",
+    "22",
+    "25"
+   ],
+   "correct_index": 0,
+   "explanation": "B + A + T = 2 + 1 + 20 = 23.",
+   "difficulty": "medium"
+  }
+ ]
+}

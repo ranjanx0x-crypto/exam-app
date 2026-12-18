@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "quantitative-aptitude-arithmetic",
+ "topicId": "time-and-work",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A can do a work in 10 days and B in 15 days. Working together they finish it in:",
+   "options": [
+    "5 days",
+    "6 days",
+    "7 days",
+    "8 days"
+   ],
+   "correct_index": 1,
+   "explanation": "1/10 + 1/15 = 1/6, so 6 days.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A and B together finish a work in 12 days; A alone takes 20 days. B alone takes:",
+   "options": [
+    "25 days",
+    "30 days",
+    "35 days",
+    "40 days"
+   ],
+   "correct_index": 1,
+   "explanation": "1/12 − 1/20 = 1/30.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "12 men finish a work in 18 days. How many days will 27 men take?",
+   "options": [
+    "6",
+    "8",
+    "9",
+    "10"
+   ],
+   "correct_index": 1,
+   "explanation": "12 × 18 = 216 man-days; 216/27 = 8.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A is twice as efficient as B. Together they finish a work in 14 days. A alone would take:",
+   "options": [
+    "21 days",
+    "28 days",
+    "42 days",
+    "18 days"
+   ],
+   "correct_index": 0,
+   "explanation": "Rates 2:1, total work = 3 × 14 = 42 units; A alone = 42/2 = 21 days.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pipe A fills a tank in 20 minutes and pipe B empties it in 30 minutes. With both open, the empty tank fills in:",
+   "options": [
+    "50 min",
+    "60 min",
+    "40 min",
+    "45 min"
+   ],
+   "correct_index": 1,
+   "explanation": "1/20 − 1/30 = 1/60.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A can do a work in 10 days and B in 20 days. They work together for 5 days, then A leaves. B finishes the rest in:",
+   "options": [
+    "4 days",
+    "5 days",
+    "6 days",
+    "10 days"
+   ],
+   "correct_index": 1,
+   "explanation": "In 5 days they do 5 × 3/20 = 3/4. B does the remaining 1/4 in 5 days.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A, B and C can do a work in 20, 30 and 60 days. A works every day and is helped by B and C on every third day. The work is finished in:",
+   "options": [
+    "12 days",
+    "15 days",
+    "16 days",
+    "18 days"
+   ],
+   "correct_index": 1,
+   "explanation": "Every 3 days: 3/20 + 1/30 + 1/60 = 1/5 of the work, so 15 days.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "10 men or 15 women can finish a work in 36 days. In how many days will 5 men and 6 women finish it?",
+   "options": [
+    "36",
+    "40",
+    "45",
+    "30"
+   ],
+   "correct_index": 1,
+   "explanation": "1 man = 1.5 women; work = 540 woman-days; 5 men + 6 women = 13.5 women; 540/13.5 = 40.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A does 2/3 of a work in 8 days and B does 3/5 of it in 9 days. Together they finish the whole work in:",
+   "options": [
+    "6 days",
+    "6 2/3 days",
+    "7 days",
+    "7 1/2 days"
+   ],
+   "correct_index": 1,
+   "explanation": "A: 12 days, B: 15 days. 1/12 + 1/15 = 3/20, so 20/3 days.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A and B can do a work in 12 days, B and C in 15 days, C and A in 20 days. All three together take:",
+   "options": [
+    "8 days",
+    "10 days",
+    "12 days",
+    "9 days"
+   ],
+   "correct_index": 1,
+   "explanation": "2(A+B+C) = 1/12 + 1/15 + 1/20 = 1/5, so A+B+C = 1/10.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A and B can do a work in 12 days, B and C in 15 days, C and A in 20 days. A alone takes:",
+   "options": [
+    "24 days",
+    "30 days",
+    "40 days",
+    "60 days"
+   ],
+   "correct_index": 1,
+   "explanation": "A+B+C = 1/10; A = 1/10 − 1/15 = 1/30.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two pipes fill a tank in 12 and 15 minutes; a third pipe empties it in 20 minutes. With all three open, the tank fills in:",
+   "options": [
+    "8 min",
+    "10 min",
+    "12 min",
+    "15 min"
+   ],
+   "correct_index": 1,
+   "explanation": "1/12 + 1/15 − 1/20 = 6/60 = 1/10.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A can finish a work in 20 days and B in 30 days. They start together but A leaves 5 days before the work ends. The work lasts:",
+   "options": [
+    "12 days",
+    "15 days",
+    "18 days",
+    "14 days"
+   ],
+   "correct_index": 1,
+   "explanation": "t/30 + (t − 5)/20 = 1 gives 5t − 15 = 60, t = 15.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "6 men and 8 boys finish a work in 10 days; 26 men and 48 boys finish it in 2 days. 15 men and 20 boys will finish it in:",
+   "options": [
+    "4 days",
+    "5 days",
+    "6 days",
+    "3 days"
+   ],
+   "correct_index": 0,
+   "explanation": "60m + 80b = 52m + 96b, so 1 man = 2 boys. Work = 10 × 20 = 200 boy-days; 15 men + 20 boys = 50 boys; 200/50 = 4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A can do a work in 6 days and B in 8 days. Together they are paid ₹1,400. A's share is:",
+   "options": [
+    "₹600",
+    "₹700",
+    "₹800",
+    "₹850"
+   ],
+   "correct_index": 2,
+   "explanation": "Shares follow work rates 1/6 : 1/8 = 4 : 3. A gets 4/7 × 1400 = ₹800.",
+   "difficulty": "medium"
+  }
+ ]
+}

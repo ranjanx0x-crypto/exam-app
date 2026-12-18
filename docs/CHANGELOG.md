@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.12.7 — 2026-12-19 — More CHSL sets
+- Sets: CHSL percentage (EN+OR), Indian polity (EN+OR), time and work (EN), coding-decoding (EN), synonyms/antonyms/spellings (EN; 2 duplicate-text drops) (+103 Q). Each set mixes easy/medium/hard.
+
 ## 0.12.6 — 2026-12-18 — CHSL notes and first sets
 - Notes (EN+OR) for 36 SSC CHSL topics: 35 adapted from the matching SSC CGL notes, 1 new (statistical charts and probability). CHSL now has notes for every topic except current events.
 - Sets: CHSL Windows/MS Office (EN+OR), internet/e-mail/e-banking (EN+OR), networking and cyber security (EN+OR), spot the error (EN); SSC CGL time series and index numbers (OR) (+120 Q). Every SSC CGL topic except current events now has EN and OR sets.

@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.12.5 — 2026-12-18 — Last missing notes; first SSC CGL hard sets
+- Notes (EN+OR) for Police SI criminal procedure (CrPC/BNSS) and evidence law (Evidence Act/BSA), SSC CGL spot the error and cloze; notesNeeded is now empty. SSC CGL EN sets: hard history, polity, geography, economy, analogy, series; medium general science (+105 Q).
+
 ## 0.12.4 — 2026-12-18 — More hard Police SI sets
 - 9 hard EN Police SI sets (131 Q after duplicate drops): Indian history and freedom struggle, geography of Odisha, Indian economy, environment, internet and cyber security, logical deduction, MS Office, English vocabulary, police organisation and ethics. Hard OR SI percentage, time and work (30 Q). Hard EN OSSC algebra, geometry and trigonometry, DI tables (44 Q); art and culture of India, economy of Odisha, internet/email/networking (45 Q).
 

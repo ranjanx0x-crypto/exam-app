@@ -1,0 +1,17 @@
+{"kind":"set","examId":"ssc-combined-graduate-level-cgl-examination","subjectId":"quantitative-aptitude-arithmetic","topicId":"ratio-proportion-and-partnership","language":"or","difficulty":"hard","questions":[
+{"text":"A : B = 3 : 4 ଓ B : C = 6 : 7 ହେଲେ A : B : C?","options":["9 : 12 : 14","3 : 4 : 7","9 : 12 : 7","18 : 24 : 21"],"correct_index":0,"explanation":"B = 12 କରି A = 9, C = 14।","difficulty":"easy"},
+{"text":"4 ଓ 25 ର ମଧ୍ୟ ସମାନୁପାତୀ?","options":["10","14.5","12","100"],"correct_index":0,"explanation":"√100 = 10।","difficulty":"easy"},
+{"text":"9 ଓ 15 ର ତୃତୀୟ ସମାନୁପାତୀ?","options":["25","21","30","24"],"correct_index":0,"explanation":"225/9 = 25।","difficulty":"medium"},
+{"text":"₹6,500 କୁ A, B, C ମଧ୍ୟରେ ଏପରି ବାଣ୍ଟନ୍ତୁ ଯେ A, B ର 1/3 ଓ B, C ର 1/3 ପାଏ। A ର ଅଂଶ?","options":["₹500","₹1,500","₹4,500","₹650"],"correct_index":0,"explanation":"A : B : C = 1 : 3 : 9 (ଯୋଗ 13)। A = 6,500/13 = ₹500।","difficulty":"hard"},
+{"text":"10, 18, 22 ଓ 42 ପ୍ରତ୍ୟେକରୁ କେତେ ବିୟୋଗ କଲେ ସେଗୁଡ଼ିକ ସମାନୁପାତୀ ହେବ?","options":["2","3","4","1"],"correct_index":0,"explanation":"(10 − x)(42 − x) = (18 − x)(22 − x) ⇒ 420 − 52x = 396 − 40x ⇒ x = 2। ଯାଞ୍ଚ: 8 : 16 = 20 : 40।","difficulty":"hard"},
+{"text":"A ଓ B ର ଆୟ 3 : 2 ଓ ଖର୍ଚ୍ଚ 5 : 3। ପ୍ରତ୍ୟେକ ₹2,000 ସଞ୍ଚୟ କଲେ A ର ଆୟ?","options":["₹12,000","₹8,000","₹10,000","₹15,000"],"correct_index":0,"explanation":"3x − 5y = 2,000, 2x − 3y = 2,000। ସମାଧାନ: x = 4,000, y = 2,000। A ର ଆୟ 3x = ₹12,000।","difficulty":"hard"},
+{"text":"ଏକ ଥଳିରେ ₹1, 50 ପଇସା ଓ 25 ପଇସା ମୁଦ୍ରା 2 : 3 : 4 ଅନୁପାତରେ, ମୋଟ ₹360। 50 ପଇସା ମୁଦ୍ରା କେତୋଟି?","options":["240","180","360","120"],"correct_index":0,"explanation":"ମୂଲ୍ୟ ଅନୁପାତ 2 : 1.5 : 1 = 4 : 3 : 2 (ଯୋଗ 9)। 50 ପଇସାର ମୂଲ୍ୟ ₹120 ⇒ 240 ମୁଦ୍ରା।","difficulty":"hard"},
+{"text":"A ₹40,000 ଓ B ₹60,000 ରେ ବ୍ୟବସାୟ ଆରମ୍ଭ। 6 ମାସ ପରେ B ₹20,000 ଉଠାଇନେଲେ। ବର୍ଷ ଶେଷରେ ଲାଭ ଅନୁପାତ?","options":["4 : 5","2 : 3","1 : 1","5 : 6"],"correct_index":0,"explanation":"A: 40k × 12 = 480k; B: 60k × 6 + 40k × 6 = 600k। 480 : 600 = 4 : 5।","difficulty":"hard"},
+{"text":"A, B, C ର ପୁଞ୍ଜି 2 : 3 : 4, ସମୟ 6, 4, 3 ମାସ। ଲାଭ ₹9,000 ହେଲେ C ର ଅଂଶ?","options":["₹3,000","₹4,000","₹2,000","₹3,600"],"correct_index":0,"explanation":"12 : 12 : 12 = 1 : 1 : 1। C = ₹3,000।","difficulty":"medium"},
+{"text":"ଦୁଇ ସଂଖ୍ୟା 2 : 3 ଅନୁପାତରେ। ପ୍ରତ୍ୟେକରେ 6 ଯୋଗ କଲେ 3 : 4 ହୁଏ। ବଡ଼ ସଂଖ୍ୟା?","options":["18","12","24","15"],"correct_index":0,"explanation":"(2x + 6)/(3x + 6) = 3/4 ⇒ 8x + 24 = 9x + 18 ⇒ x = 6। ବଡ଼ = 18।","difficulty":"medium"},
+{"text":"(a + b) : (a − b) = 9 : 5 ହେଲେ a : b?","options":["7 : 2","9 : 5","2 : 7","14 : 5"],"correct_index":0,"explanation":"ଯୋଗ-ବିୟୋଗ ନିୟମ: a/b = 14/4 = 7/2।","difficulty":"medium"},
+{"text":"ଶ୍ରେଣୀରେ ପୁଅ : ଝିଅ = 5 : 4। 8 ଜଣ ପୁଅ ଚାଲିଗଲେ ଅନୁପାତ 1 : 1। ଝିଅ କେତେ?","options":["32","40","36","24"],"correct_index":0,"explanation":"5x − 8 = 4x ⇒ x = 8। ଝିଅ = 32।","difficulty":"easy"},
+{"text":"କାମ କରୁଥିବା ଅଂଶୀଦାର A ଲାଭର 20% ବେତନ ପାଆନ୍ତି, ବାକି A ଓ B ସମାନ ବାଣ୍ଟନ୍ତି। A ମୋଟ ₹12,000 ପାଇଲେ ମୋଟ ଲାଭ?","options":["₹20,000","₹24,000","₹15,000","₹18,000"],"correct_index":0,"explanation":"0.2P + 0.4P = 0.6P = 12,000 ⇒ P = ₹20,000।","difficulty":"medium"},
+{"text":"5, 8 ଓ 15 ର ଚତୁର୍ଥ ସମାନୁପାତୀ?","options":["24","20","30","40"],"correct_index":0,"explanation":"8 × 15/5 = 24।","difficulty":"easy"},
+{"text":"ଦୁଇ ପାତ୍ରରେ ଦୁଧ : ପାଣି 4 : 1 ଓ 3 : 2। ସମାନ ପରିମାଣ ମିଶାଇଲେ ଅନୁପାତ?","options":["7 : 3","7 : 2","2 : 1","4 : 3"],"correct_index":0,"explanation":"ପ୍ରତ୍ୟେକରୁ 5 L: ଦୁଧ 4 + 3 = 7, ପାଣି 1 + 2 = 3।","difficulty":"medium"}
+]}

@@ -123,7 +123,7 @@ describe('pipeline', () => {
     const set = store.sets.get(subject.topics[0].sets[0].id);
     assert.equal(set.published, true);
     assert.equal(set.questions.length, 2);
-    assert.ok(set.questions.every((q) => q.correctIndex === 1));
+    assert.ok(set.questions.every((q) => q.options[q.correctIndex] === 'B'));
     assert.equal(store.runs[0].runId, 'r1');
   });
 
@@ -211,5 +211,24 @@ describe('ClaudeClient', () => {
     assert.equal(calls[0].tools[0].type, 'web_search_20260318');
     assert.equal(r.text, 'Syllabus...');
     assert.deepEqual(r.sources, ['https://b.gov']);
+  });
+});
+
+describe('shuffleOptions', async () => {
+  const { shuffleOptions } = await import('../src/validate.js');
+  test('keeps the correct answer and is deterministic', () => {
+    const a = shuffleOptions('Q?', ['w', 'x', 'y', 'z'], 2);
+    assert.equal(a.options[a.correctIndex], 'y');
+    assert.deepEqual(shuffleOptions('Q?', ['w', 'x', 'y', 'z'], 2), a);
+    assert.deepEqual([...a.options].sort(), ['w', 'x', 'y', 'z']);
+  });
+  test('spreads answers across positions', () => {
+    const pos = [0, 0, 0, 0];
+    for (let i = 0; i < 400; i++) pos[shuffleOptions(`question ${i}`, ['a', 'b', 'c', 'd'], 0).correctIndex]++;
+    for (const p of pos) assert.ok(p > 60, `uneven ${pos}`);
+  });
+  test('leaves "all of the above" questions alone', () => {
+    const o = ['a', 'b', 'c', 'All of the above'];
+    assert.deepEqual(shuffleOptions('Q', o, 3), { options: o, correctIndex: 3 });
   });
 });

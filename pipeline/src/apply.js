@@ -1,7 +1,7 @@
 // Turns generated content (from the Claude API pipeline OR from Claude Code
 // writing JSON files) into validated Firestore writes. One code path for both,
 // so the same rules apply everywhere.
-import { DIFFICULTIES, localized, questionKey, slugify, validateQuestion } from './validate.js';
+import { DIFFICULTIES, localized, questionKey, shuffleOptions, slugify, validateQuestion } from './validate.js';
 
 export const CATEGORY_ORDER = ['odisha_state', 'central_govt', 'entrance', 'school_board'];
 
@@ -135,11 +135,12 @@ export async function applyQuestionSet(store, { exam, subject, topic, lang, ques
   for (const q of questions) {
     try {
       if (q.confident === false) throw new Error('not confident');
+      const mixed = shuffleOptions(q.text, q.options, q.correct_index ?? q.correctIndex);
       const v = validateQuestion({
         id: `q${kept.length + 1}`,
         text: q.text,
-        options: q.options,
-        correctIndex: q.correct_index ?? q.correctIndex,
+        options: mixed.options,
+        correctIndex: mixed.correctIndex,
         explanation: q.explanation,
         difficulty: q.difficulty ?? difficulty,
       });

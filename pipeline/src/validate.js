@@ -65,3 +65,26 @@ export function localized(en, or) {
   if (!m.en) throw new Error('English text required');
   return m;
 }
+
+/** Options that only make sense in their written position ("All of the above"). */
+const ORDER_BOUND = /\babove\b|ଉପରୋକ୍ତ/i;
+
+/**
+ * Deterministically shuffles a question's options (seeded by its text) so the
+ * correct answer is not always in the same slot. Questions with order-bound
+ * options are left as written. Returns a new { options, correctIndex }.
+ */
+export function shuffleOptions(text, options, correctIndex) {
+  if (!Array.isArray(options) || options.some((o) => ORDER_BOUND.test(String(o)))) {
+    return { options, correctIndex };
+  }
+  let h = 2166136261;
+  for (const ch of String(text)) h = Math.imul(h ^ ch.codePointAt(0), 16777619) >>> 0;
+  const order = options.map((_, i) => i);
+  for (let i = order.length - 1; i > 0; i--) {
+    h = Math.imul(h ^ (h >>> 15), 2246822507) >>> 0;
+    const j = h % (i + 1);
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  return { options: order.map((i) => options[i]), correctIndex: order.indexOf(correctIndex) };
+}

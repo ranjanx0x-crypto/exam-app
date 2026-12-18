@@ -1,0 +1,17 @@
+{"kind":"set","examId":"ssc-combined-graduate-level-cgl-examination","subjectId":"statistics-paper-ii-jso-si-posts","topicId":"analysis-of-variance","language":"en","difficulty":"hard","questions":[
+{"text":"The technique of analysis of variance was developed by:","options":["R. A. Fisher","Karl Pearson","W. S. Gosset","P. C. Mahalanobis"],"correct_index":0,"explanation":"Fisher introduced ANOVA in the 1920s.","difficulty":"easy"},
+{"text":"ANOVA is used to test the equality of:","options":["Several population means","Two variances only","Proportions","Medians"],"correct_index":0,"explanation":"It compares three or more group means.","difficulty":"easy"},
+{"text":"In one-way ANOVA with 5 treatments and 30 observations, the error degrees of freedom are:","options":["25","29","4","26"],"correct_index":0,"explanation":"N − k = 30 − 5 = 25.","difficulty":"medium"},
+{"text":"In one-way ANOVA with 5 treatments and 30 observations, the treatment degrees of freedom are:","options":["4","5","25","29"],"correct_index":0,"explanation":"k − 1 = 4.","difficulty":"easy"},
+{"text":"SSB = 48 with 3 df and SSW = 64 with 16 df. What is F?","options":["4","0.75","3","16"],"correct_index":0,"explanation":"MSB = 16, MSW = 4, F = 4.","difficulty":"medium"},
+{"text":"The test statistic used in ANOVA follows the:","options":["F-distribution","t-distribution","Normal distribution","χ²-distribution"],"correct_index":0,"explanation":"F = MSB/MSW.","difficulty":"easy"},
+{"text":"Grand total G = 180 for N = 30 observations. What is the correction factor?","options":["1,080","6","5,400","180"],"correct_index":0,"explanation":"G²/N = 32,400/30 = 1,080.","difficulty":"medium"},
+{"text":"Total SS = 250 and between-group SS = 90. What is within-group SS?","options":["160","340","90","250"],"correct_index":0,"explanation":"250 − 90 = 160.","difficulty":"easy"},
+{"text":"In a two-way ANOVA with 4 rows and 6 columns (one observation per cell), the error df is:","options":["15","24","23","10"],"correct_index":0,"explanation":"(4 − 1)(6 − 1) = 15.","difficulty":"medium"},
+{"text":"Which is NOT an assumption of ANOVA?","options":["Sample sizes must be equal","Populations are normal","Variances are equal","Observations are independent"],"correct_index":0,"explanation":"One-way ANOVA works with unequal group sizes.","difficulty":"hard"},
+{"text":"If the calculated F exceeds the table F at 5% level, we conclude:","options":["At least one mean differs significantly","All means are equal","Variances are equal","The test is invalid"],"correct_index":0,"explanation":"H₀ (all means equal) is rejected.","difficulty":"medium"},
+{"text":"Mean square is obtained by dividing a sum of squares by its:","options":["Degrees of freedom","Number of groups","Total observations","Grand total"],"correct_index":0,"explanation":"MS = SS/df.","difficulty":"easy"},
+{"text":"Three groups of sizes 5, 6 and 7. The total degrees of freedom are:","options":["17","18","15","2"],"correct_index":0,"explanation":"N − 1 = 18 − 1 = 17.","difficulty":"medium"},
+{"text":"Treatment totals 30, 40, 50, each from 5 observations; N = 15. What is the between-treatment SS?","options":["40","960","1,000","20"],"correct_index":0,"explanation":"Σ(T²/n) = (900 + 1,600 + 2,500)/5 = 1,000; CF = 120²/15 = 960; SSB = 40.","difficulty":"hard"},
+{"text":"With SSB = 40 (2 df) and SSW = 60 (12 df), the F ratio is:","options":["4","0.67","2","6"],"correct_index":0,"explanation":"MSB = 20, MSW = 5, F = 4.","difficulty":"medium"}
+]}

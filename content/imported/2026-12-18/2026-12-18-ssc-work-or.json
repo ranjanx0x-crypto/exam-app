@@ -1,0 +1,17 @@
+{"kind":"set","examId":"ssc-combined-graduate-level-cgl-examination","subjectId":"quantitative-aptitude-arithmetic","topicId":"time-and-work","language":"or","difficulty":"hard","questions":[
+{"text":"A ଏକ କାମ 15 ଦିନରେ ଓ B 10 ଦିନରେ କରେ। ଏକାଠି କେତେ ଦିନ?","options":["6 ଦିନ","12.5 ଦିନ","5 ଦିନ","8 ଦିନ"],"correct_index":0,"explanation":"1/15 + 1/10 = 1/6।","difficulty":"easy"},
+{"text":"A ଓ B ଏକାଠି 8 ଦିନରେ, A ଏକା 12 ଦିନରେ। B ଏକା?","options":["24 ଦିନ","20 ଦିନ","16 ଦିନ","18 ଦିନ"],"correct_index":0,"explanation":"1/8 − 1/12 = 1/24।","difficulty":"easy"},
+{"text":"A, B, C ଯଥାକ୍ରମେ 6, 8, 12 ଦିନରେ। ଏକାଠି?","options":["8/3 ଦିନ","3 ଦିନ","2 ଦିନ","4 ଦିନ"],"correct_index":0,"explanation":"LCM 24: 4 + 3 + 2 = 9 ଏକକ/ଦିନ ⇒ 24/9 = 8/3 ଦିନ।","difficulty":"medium"},
+{"text":"A, B ଠାରୁ ତିନିଗୁଣ ଦକ୍ଷ; ଏକାଠି 12 ଦିନ। B ଏକା?","options":["48 ଦିନ","16 ଦିନ","36 ଦିନ","24 ଦିନ"],"correct_index":0,"explanation":"ଦର 3 : 1, ମୋଟ 4 × 12 = 48 ଏକକ। B = 48 ଦିନ।","difficulty":"medium"},
+{"text":"ପାଇପ୍ A ଟାଙ୍କି 12 ମିନିଟ୍‌ରେ ଭରେ, B 18 ମିନିଟ୍‌ରେ ଖାଲି କରେ। ଦୁହେଁ ଖୋଲା ଥିଲେ?","options":["36 ମିନିଟ୍","30 ମିନିଟ୍","6 ମିନିଟ୍","24 ମିନିଟ୍"],"correct_index":0,"explanation":"1/12 − 1/18 = 1/36।","difficulty":"easy"},
+{"text":"15 ଜଣ 24 ଦିନରେ କାମ କରନ୍ତି। 20 ଜଣ କେତେ ଦିନରେ?","options":["18 ଦିନ","20 ଦିନ","16 ଦିନ","32 ଦିନ"],"correct_index":0,"explanation":"360/20 = 18।","difficulty":"easy"},
+{"text":"A + B 10 ଦିନ, B + C 12 ଦିନ, C + A 15 ଦିନ। A, B, C ଏକାଠି?","options":["8 ଦିନ","9 ଦିନ","7.5 ଦିନ","10 ଦିନ"],"correct_index":0,"explanation":"LCM 60: 2(A+B+C) = 6 + 5 + 4 = 15 ⇒ 7.5 ଏକକ/ଦିନ ⇒ 8 ଦିନ।","difficulty":"medium"},
+{"text":"A + B 10 ଦିନ, B + C 12 ଦିନ, C + A 15 ଦିନ। C ଏକା?","options":["40 ଦିନ","24 ଦିନ","20 ଦିନ","30 ଦିନ"],"correct_index":0,"explanation":"A+B+C = 7.5, A+B = 6 ⇒ C = 1.5 ଏକକ/ଦିନ ⇒ 60/1.5 = 40 ଦିନ।","difficulty":"hard"},
+{"text":"A ଏକ କାମ 24 ଦିନରେ କରେ। 8 ଦିନ କାମ ପରେ B ବାକି 12 ଦିନରେ ଶେଷ କରେ। B ଏକା?","options":["18 ଦିନ","16 ଦିନ","20 ଦିନ","24 ଦିନ"],"correct_index":0,"explanation":"A 1/3 କଲା; B 2/3 କୁ 12 ଦିନରେ ⇒ ପୂରା 18 ଦିନ।","difficulty":"medium"},
+{"text":"6 ପୁରୁଷ ବା 10 ମହିଳା 15 ଦିନରେ କାମ କରନ୍ତି। 3 ପୁରୁଷ ଓ 5 ମହିଳା?","options":["15 ଦିନ","12 ଦିନ","18 ଦିନ","10 ଦିନ"],"correct_index":0,"explanation":"1 ପୁରୁଷ = 5/3 ମହିଳା। 3 ପୁରୁଷ + 5 ମହିଳା = 10 ମହିଳା ⇒ 15 ଦିନ।","difficulty":"hard"},
+{"text":"A 10 ଦିନରେ ଓ B 15 ଦିନରେ କାମ କରନ୍ତି; ଏକାଠି ₹2,500 ପାଆନ୍ତି। A ର ଅଂଶ?","options":["₹1,500","₹1,000","₹1,250","₹2,000"],"correct_index":0,"explanation":"ଦର 3 : 2। A = 2,500 × 3/5 = ₹1,500।","difficulty":"medium"},
+{"text":"ଦୁଇ ପାଇପ୍ 10 ଓ 15 ଘଣ୍ଟାରେ ଭରେ; ଛିଦ୍ର ପୂରା ଟାଙ୍କି 30 ଘଣ୍ଟାରେ ଖାଲି କରେ। ସବୁ ଖୋଲା ଥିଲେ?","options":["7.5 ଘଣ୍ଟା","6 ଘଣ୍ଟା","8 ଘଣ୍ଟା","9 ଘଣ୍ଟା"],"correct_index":0,"explanation":"LCM 30: 3 + 2 − 1 = 4 ଏକକ/ଘଣ୍ଟା ⇒ 7.5 ଘଣ୍ଟା।","difficulty":"medium"},
+{"text":"A 12 ଦିନରେ, B 18 ଦିନରେ। ଏକାନ୍ତର ଦିନରେ କାମ, A ରୁ ଆରମ୍ଭ। କେତେ ଦିନରେ ଶେଷ?","options":["14.33 ଦିନ","14 ଦିନ","15 ଦିନ","13 ଦିନ"],"correct_index":0,"explanation":"LCM 36: A 3, B 2। 7 ଚକ୍ର (14 ଦିନ) = 35 ଏକକ; 15ତମ ଦିନ A ବାକି 1 ଏକକ 1/3 ଦିନରେ ⇒ 14⅓ ଦିନ।","difficulty":"hard"},
+{"text":"A, B ଠାରୁ 5 ଦିନ ଅଧିକ ନିଏ; ଏକାଠି 6 ଦିନ। B ଏକା?","options":["10 ଦିନ","15 ଦିନ","12 ଦିନ","8 ଦିନ"],"correct_index":0,"explanation":"1/x + 1/(x + 5) = 1/6 ⇒ x² − 7x − 30 = 0 ⇒ x = 10। ଯାଞ୍ଚ: 1/10 + 1/15 = 1/6।","difficulty":"hard"},
+{"text":"10 ଜଣ ଦିନକୁ 6 ଘଣ୍ଟା କାମ କରି 18 ଦିନରେ ଶେଷ କରନ୍ତି। 12 ଜଣ ଦିନକୁ 9 ଘଣ୍ଟାରେ?","options":["10 ଦିନ","12 ଦିନ","9 ଦିନ","15 ଦିନ"],"correct_index":0,"explanation":"10 × 6 × 18 = 12 × 9 × d ⇒ d = 1,080/108 = 10।","difficulty":"medium"}
+]}

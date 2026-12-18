@@ -1,0 +1,59 @@
+{
+  "kind": "syllabus",
+  "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+  "officialSourceFound": true,
+  "sources": [
+    "https://rrb.indianrailways.gov.in/-/image/1762325939510Detailed_CEN_07_2025_NTPC_Under_Graduate_English.pdf/examsDocuments",
+    "https://rrb.indianrailways.gov.in/getdata?cennum=07/2025&loc=bhubaneswar&category=Notification"
+  ],
+  "subjects": [
+    {
+      "name_en": "Mathematics",
+      "name_or": "ଗଣିତ",
+      "topics": [
+        { "name_en": "Number System, Decimals and Fractions", "name_or": "ସଂଖ୍ୟା ପଦ୍ଧତି, ଦଶମିକ ଓ ଭଗ୍ନାଂଶ" },
+        { "name_en": "LCM and HCF", "name_or": "ଲ.ସା.ଗୁ. ଓ ଗ.ସା.ଗୁ." },
+        { "name_en": "Ratio and Proportion", "name_or": "ଅନୁପାତ ଓ ସମାନୁପାତ" },
+        { "name_en": "Percentage", "name_or": "ଶତକଡ଼ା" },
+        { "name_en": "Mensuration", "name_or": "ପରିମିତି" },
+        { "name_en": "Time and Work", "name_or": "ସମୟ ଓ କାର୍ଯ୍ୟ" },
+        { "name_en": "Time and Distance", "name_or": "ସମୟ ଓ ଦୂରତା" },
+        { "name_en": "Simple and Compound Interest, Profit and Loss", "name_or": "ସରଳ ଓ ଚକ୍ରବୃଦ୍ଧି ସୁଧ, ଲାଭ ଓ କ୍ଷତି" },
+        { "name_en": "Elementary Algebra, Geometry and Trigonometry", "name_or": "ପ୍ରାରମ୍ଭିକ ବୀଜଗଣିତ, ଜ୍ୟାମିତି ଓ ତ୍ରିକୋଣମିତି" },
+        { "name_en": "Elementary Statistics", "name_or": "ପ୍ରାରମ୍ଭିକ ପରିସଂଖ୍ୟାନ" }
+      ]
+    },
+    {
+      "name_en": "General Intelligence and Reasoning",
+      "name_or": "ସାଧାରଣ ବୁଦ୍ଧିମତ୍ତା ଓ ତର୍କ",
+      "topics": [
+        { "name_en": "Analogies, Similarities and Differences", "name_or": "ସାଦୃଶ୍ୟ, ସମାନତା ଓ ପାର୍ଥକ୍ୟ" },
+        { "name_en": "Number and Alphabetical Series", "name_or": "ସଂଖ୍ୟା ଓ ଅକ୍ଷର ଶୃଙ୍ଖଳା" },
+        { "name_en": "Coding-Decoding and Jumbling", "name_or": "କୋଡିଂ-ଡିକୋଡିଂ ଓ ଜମ୍ବଲିଂ" },
+        { "name_en": "Mathematical Operations", "name_or": "ଗାଣିତିକ କ୍ରିୟା" },
+        { "name_en": "Relationships", "name_or": "ସମ୍ପର୍କ" },
+        { "name_en": "Analytical Reasoning and Puzzles", "name_or": "ବିଶ୍ଳେଷଣାତ୍ମକ ତର୍କ ଓ ପଜଲ୍" },
+        { "name_en": "Syllogism and Venn Diagrams", "name_or": "ସିଲୋଜିଜମ୍ ଓ ଭେନ୍ ଚିତ୍ର" },
+        { "name_en": "Data Sufficiency", "name_or": "ତଥ୍ୟ ପର୍ଯ୍ୟାପ୍ତତା" },
+        { "name_en": "Statement-Conclusion, Courses of Action and Decision Making", "name_or": "ଉକ୍ତି-ସିଦ୍ଧାନ୍ତ, କାର୍ଯ୍ୟପନ୍ଥା ଓ ନିଷ୍ପତ୍ତି ଗ୍ରହଣ" },
+        { "name_en": "Maps and Interpretation of Graphs", "name_or": "ମାନଚିତ୍ର ଓ ଗ୍ରାଫ୍ ବ୍ୟାଖ୍ୟା" }
+      ]
+    },
+    {
+      "name_en": "General Awareness",
+      "name_or": "ସାଧାରଣ ସଚେତନତା",
+      "topics": [
+        { "name_en": "Current Events, Games and Sports", "name_or": "ସାମ୍ପ୍ରତିକ ଘଟଣା, ଖେଳ ଓ କ୍ରୀଡ଼ା" },
+        { "name_en": "Art, Culture, Literature and Monuments of India", "name_or": "ଭାରତର କଳା, ସଂସ୍କୃତି, ସାହିତ୍ୟ ଓ ସ୍ମାରକୀ" },
+        { "name_en": "General Science and Life Science (up to Class 10)", "name_or": "ସାଧାରଣ ବିଜ୍ଞାନ ଓ ଜୀବ ବିଜ୍ଞାନ (ଦଶମ ଶ୍ରେଣୀ ପର୍ଯ୍ୟନ୍ତ)" },
+        { "name_en": "History of India and Freedom Struggle", "name_or": "ଭାରତର ଇତିହାସ ଓ ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ" },
+        { "name_en": "Geography of India and the World", "name_or": "ଭାରତ ଓ ବିଶ୍ୱର ଭୂଗୋଳ" },
+        { "name_en": "Indian Polity and Governance", "name_or": "ଭାରତୀୟ ରାଜନୀତି ଓ ଶାସନ" },
+        { "name_en": "Indian Economy and Government Programmes", "name_or": "ଭାରତୀୟ ଅର୍ଥନୀତି ଓ ସରକାରୀ କାର୍ଯ୍ୟକ୍ରମ" },
+        { "name_en": "Science and Technology, Space and Nuclear Programmes", "name_or": "ବିଜ୍ଞାନ ଓ ପ୍ରଯୁକ୍ତି, ମହାକାଶ ଓ ପରମାଣୁ କାର୍ଯ୍ୟକ୍ରମ" },
+        { "name_en": "Environment, Flora and Fauna of India", "name_or": "ପରିବେଶ, ଭାରତର ଉଦ୍ଭିଦ ଓ ପ୍ରାଣୀ" },
+        { "name_en": "Computers, Abbreviations, Organisations and Transport Systems", "name_or": "କମ୍ପ୍ୟୁଟର, ସଂକ୍ଷିପ୍ତ ରୂପ, ସଂଗଠନ ଓ ପରିବହନ ବ୍ୟବସ୍ଥା" }
+      ]
+    }
+  ]
+}

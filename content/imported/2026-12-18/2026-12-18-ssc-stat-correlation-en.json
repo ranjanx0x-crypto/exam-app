@@ -1,0 +1,17 @@
+{"kind":"set","examId":"ssc-combined-graduate-level-cgl-examination","subjectId":"statistics-paper-ii-jso-si-posts","topicId":"correlation-and-regression","language":"en","difficulty":"hard","questions":[
+{"text":"Karl Pearson's coefficient of correlation lies between:","options":["−1 and +1","0 and 1","−∞ and +∞","0 and ∞"],"correct_index":0,"explanation":"|r| ≤ 1.","difficulty":"easy"},
+{"text":"bᵧₓ = 0.9 and bₓᵧ = 0.4. What is r?","options":["0.6","0.36","0.65","0.5"],"correct_index":0,"explanation":"r = √(0.9 × 0.4) = √0.36 = 0.6.","difficulty":"medium"},
+{"text":"bᵧₓ = −0.5 and bₓᵧ = −0.8. What is r?","options":["−0.632","0.632","−0.4","0.4"],"correct_index":0,"explanation":"r² = 0.4, r = −√0.4 ≈ −0.632 (same sign as the coefficients).","difficulty":"hard"},
+{"text":"Which pair cannot be regression coefficients?","options":["1.5 and 0.8","0.5 and 0.8","−0.3 and −0.6","0.9 and 0.2"],"correct_index":0,"explanation":"Their product 1.2 would make r² > 1.","difficulty":"hard"},
+{"text":"r = 0.8, σₓ = 5, σᵧ = 10. What is bᵧₓ?","options":["1.6","0.4","0.8","2"],"correct_index":0,"explanation":"bᵧₓ = r σᵧ/σₓ = 0.8 × 2 = 1.6.","difficulty":"medium"},
+{"text":"The two regression lines intersect at:","options":["(x̄, ȳ)","(0, 0)","(σₓ, σᵧ)","(bₓᵧ, bᵧₓ)"],"correct_index":0,"explanation":"Both lines pass through the means.","difficulty":"easy"},
+{"text":"Regression lines are 3x + 2y = 26 and 6x + y = 31. What is x̄?","options":["4","7","5","3"],"correct_index":0,"explanation":"From the second y = 31 − 6x; 3x + 62 − 12x = 26 ⇒ x = 4, y = 7.","difficulty":"hard"},
+{"text":"If r = 0, the two regression lines are:","options":["Perpendicular to each other","Coincident","Parallel","At 45°"],"correct_index":0,"explanation":"They become y = ȳ and x = x̄.","difficulty":"medium"},
+{"text":"If r = ±1, the two regression lines:","options":["Coincide","Are perpendicular","Are parallel","Do not meet"],"correct_index":0,"explanation":"Perfect correlation gives one line.","difficulty":"medium"},
+{"text":"For 6 pairs of ranks, Σd² = 14. What is Spearman's rank correlation?","options":["0.6","0.4","0.8","0.2"],"correct_index":0,"explanation":"1 − 6 × 14/(6 × 35) = 1 − 84/210 = 0.6.","difficulty":"medium"},
+{"text":"If r = 0.7, what percentage of the variation in Y is explained by X?","options":["49%","70%","30%","51%"],"correct_index":0,"explanation":"r² = 0.49.","difficulty":"easy"},
+{"text":"If U = 2X + 3 and V = −4Y + 1, and r(X, Y) = 0.6, then r(U, V) is:","options":["−0.6","0.6","−4.8","0.3"],"correct_index":0,"explanation":"Magnitude unchanged; sign flips because the scale factors have opposite signs.","difficulty":"hard"},
+{"text":"Cov(X, Y) = 12, σₓ = 4, σᵧ = 5. What is r?","options":["0.6","0.75","0.48","0.8"],"correct_index":0,"explanation":"12/(4 × 5) = 0.6.","difficulty":"easy"},
+{"text":"Correlation between the number of umbrellas sold and rainfall is likely to be:","options":["Positive","Negative","Zero","Perfect negative"],"correct_index":0,"explanation":"Both rise together.","difficulty":"easy"},
+{"text":"The probable error of r when r = 0.6 and n = 64 is approximately:","options":["0.054","0.08","0.6745","0.03"],"correct_index":0,"explanation":"0.6745 × (1 − 0.36)/8 = 0.6745 × 0.08 ≈ 0.054.","difficulty":"hard"}
+]}

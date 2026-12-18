@@ -1,0 +1,17 @@
+{"kind":"set","examId":"ssc-combined-graduate-level-cgl-examination","subjectId":"statistics-paper-ii-jso-si-posts","topicId":"measures-of-central-tendency-and-dispersion","language":"or","difficulty":"hard","questions":[
+{"text":"ମଧ୍ୟମ ବିଷମ ବଣ୍ଟନରେ ମାଧ୍ୟ = 35, ମଧ୍ୟମା = 33। ବହୁଳକ ପ୍ରାୟ?","options":["29","31","37","27"],"correct_index":0,"explanation":"3 × 33 − 2 × 35 = 99 − 70 = 29।","difficulty":"medium"},
+{"text":"ଦୁଇ ସଂଖ୍ୟାର GM = 12, HM = 9.6। AM?","options":["15","14","13.5","16"],"correct_index":0,"explanation":"AM = GM²/HM = 144/9.6 = 15।","difficulty":"medium"},
+{"text":"ପ୍ରଥମ 7 ପ୍ରାକୃତିକ ସଂଖ୍ୟାର ପ୍ରସରଣ?","options":["4","2","7","3.5"],"correct_index":0,"explanation":"(n² − 1)/12 = 48/12 = 4।","difficulty":"hard"},
+{"text":"ପ୍ରତି ପର୍ଯ୍ୟବେକ୍ଷଣରୁ 5 ବିୟୋଗ କଲେ ପ୍ରସରଣ —","options":["ଅପରିବର୍ତ୍ତିତ","5 କମେ","25 କମେ","5 ଗୁଣ"],"correct_index":0,"explanation":"ମୂଳବିନ୍ଦୁ ପରିବର୍ତ୍ତନରେ ପ୍ରସରଣ ବଦଳେ ନାହିଁ।","difficulty":"easy"},
+{"text":"ପ୍ରତି ପର୍ଯ୍ୟବେକ୍ଷଣକୁ 4 ରେ ଗୁଣିଲେ ପ୍ରସରଣ 3 ରୁ କେତେ ହେବ?","options":["48","12","3","192"],"correct_index":0,"explanation":"ପ୍ରସରଣ k² ଗୁଣ: 3 × 16 = 48।","difficulty":"medium"},
+{"text":"କେଉଁ ବିନ୍ଦୁରୁ ନେଲେ ମାଧ୍ୟ ବିଚ୍ୟୁତି ସର୍ବନିମ୍ନ?","options":["ମଧ୍ୟମା","ମାଧ୍ୟ","ବହୁଳକ","ଶୂନ୍ୟ"],"correct_index":0,"explanation":"Σ|x − A| ମଧ୍ୟମାରେ ସର୍ବନିମ୍ନ।","difficulty":"medium"},
+{"text":"ଶ୍ରେଣୀ A: ମାଧ୍ୟ 50, SD 5; ଶ୍ରେଣୀ B: ମାଧ୍ୟ 40, SD 6। କେଉଁଟି ଅଧିକ ସ୍ଥିର?","options":["A","B","ଉଭୟ ସମାନ","କୁହାଯାଇପାରିବ ନାହିଁ"],"correct_index":0,"explanation":"CV(A) = 10%, CV(B) = 15%। କମ୍ CV ଅଧିକ ସ୍ଥିର।","difficulty":"medium"},
+{"text":"Q₁ = 18, Q₃ = 42 ହେଲେ ଚତୁର୍ଥାଂଶ ବିଚ୍ୟୁତି?","options":["12","24","0.4","30"],"correct_index":0,"explanation":"(42 − 18)/2 = 12।","difficulty":"easy"},
+{"text":"4, 8, 12, 16, 20 ର ମାନକ ବିଚ୍ୟୁତି?","options":["4√2","32","8","√8"],"correct_index":0,"explanation":"ମାଧ୍ୟ 12; ବିଚ୍ୟୁତି ବର୍ଗ 64, 16, 0, 16, 64 = 160; 160/5 = 32; SD = √32 = 4√2।","difficulty":"medium"},
+{"text":"ଧନାତ୍ମକ ଅସମାନ ସଂଖ୍ୟା ପାଇଁ ସର୍ବଦା ସତ୍ୟ —","options":["AM > GM > HM","HM > AM > GM","GM > HM > AM","AM < HM"],"correct_index":0,"explanation":"AM > GM > HM।","difficulty":"easy"},
+{"text":"ମଧ୍ୟମା ଶ୍ରେଣୀ 40–50, f = 10, ପୂର୍ବ cf = 22, N = 60। ମଧ୍ୟମା?","options":["48","45","46","50"],"correct_index":0,"explanation":"40 + ((30 − 22)/10) × 10 = 48।","difficulty":"hard"},
+{"text":"ବହୁଳକ ଶ୍ରେଣୀ 20–30: f₁ = 18, f₀ = 10, f₂ = 12। ବହୁଳକ?","options":["25.71","24","26.5","28"],"correct_index":0,"explanation":"20 + (8/(36 − 22)) × 10 = 20 + 5.71 = 25.71।","difficulty":"hard"},
+{"text":"40 ଓ 60 ଜଣଙ୍କ ଦୁଇ ଗୋଷ୍ଠୀର ମାଧ୍ୟ 25 ଓ 30। ମିଳିତ ମାଧ୍ୟ?","options":["28","27.5","27","29"],"correct_index":0,"explanation":"(1,000 + 1,800)/100 = 28।","difficulty":"easy"},
+{"text":"ସାଧାରଣ ବଣ୍ଟନରେ ମାଧ୍ୟ ବିଚ୍ୟୁତି ପ୍ରାୟ —","options":["(4/5)σ","(2/3)σ","σ","(1/2)σ"],"correct_index":0,"explanation":"MD ≈ 0.7979σ ≈ (4/5)σ।","difficulty":"hard"},
+{"text":"ମାଧ୍ୟ 40, CV 15% ହେଲେ SD?","options":["6","2.67","15","0.375"],"correct_index":0,"explanation":"0.15 × 40 = 6।","difficulty":"easy"}
+]}

@@ -1,0 +1,182 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "english-language-and-comprehension",
+ "topicId": "active-passive-voice-and-narration",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Change into passive voice: The cat killed the rat.",
+   "options": [
+    "The rat is killed by the cat.",
+    "The rat was killed by the cat.",
+    "The rat had been killed by the cat.",
+    "The rat was being killed by the cat."
+   ],
+   "correct_index": 1,
+   "explanation": "Simple past active becomes 'was/were + past participle' in the passive.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Change into passive voice: She writes a letter.",
+   "options": [
+    "A letter was written by her.",
+    "A letter is being written by her.",
+    "A letter is written by her.",
+    "A letter has been written by her."
+   ],
+   "correct_index": 2,
+   "explanation": "Simple present active becomes 'is/are + past participle'.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Change into passive voice: They are building a new bridge.",
+   "options": [
+    "A new bridge is built by them.",
+    "A new bridge was being built by them.",
+    "A new bridge has been built by them.",
+    "A new bridge is being built by them."
+   ],
+   "correct_index": 3,
+   "explanation": "Present continuous active becomes 'is/are being + past participle'."
+  },
+  {
+   "text": "Change into passive voice: Who wrote this novel?",
+   "options": [
+    "By whom was this novel written?",
+    "Who was this novel written?",
+    "By whom this novel was written?",
+    "Whom was this novel written by him?"
+   ],
+   "correct_index": 0,
+   "explanation": "'Who' becomes 'By whom' and the question order 'was + subject + past participle' is kept."
+  },
+  {
+   "text": "Change into passive voice: Open the door.",
+   "options": [
+    "The door is opened.",
+    "Let the door be opened.",
+    "The door should opened.",
+    "Let the door is opened."
+   ],
+   "correct_index": 1,
+   "explanation": "An imperative sentence becomes 'Let + object + be + past participle'."
+  },
+  {
+   "text": "Change into passive voice: He has finished the work.",
+   "options": [
+    "The work was finished by him.",
+    "The work had been finished by him.",
+    "The work has been finished by him.",
+    "The work is finished by him."
+   ],
+   "correct_index": 2,
+   "explanation": "Present perfect active becomes 'has/have been + past participle'."
+  },
+  {
+   "text": "Change into active voice: The match will be won by our team.",
+   "options": [
+    "Our team will have won the match.",
+    "Our team would win the match.",
+    "Our team wins the match.",
+    "Our team will win the match."
+   ],
+   "correct_index": 3,
+   "explanation": "'Will be + past participle' goes back to 'will + base verb' in the active voice."
+  },
+  {
+   "text": "Change into passive voice: People speak English all over the world.",
+   "options": [
+    "English is spoken all over the world.",
+    "English was spoken all over the world.",
+    "English is being spoken by people all over the world.",
+    "English has spoken all over the world."
+   ],
+   "correct_index": 0,
+   "explanation": "Simple present becomes 'is + past participle'; a vague agent like 'people' is usually dropped.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Change into indirect speech: He said, \"I am tired.\"",
+   "options": [
+    "He said that he is tired.",
+    "He said that he was tired.",
+    "He said that I was tired.",
+    "He said that he had been tired."
+   ],
+   "correct_index": 1,
+   "explanation": "With a past reporting verb, 'am' changes to 'was' and 'I' changes to 'he'.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Change into indirect speech: She said to me, \"Where do you live?\"",
+   "options": [
+    "She asked me where did I live.",
+    "She asked me where I live.",
+    "She asked me where I lived.",
+    "She told me where I lived."
+   ],
+   "correct_index": 2,
+   "explanation": "A question becomes a statement order (subject + verb), 'said to' becomes 'asked', and the present becomes past."
+  },
+  {
+   "text": "Change into indirect speech: The teacher said, \"The earth revolves around the sun.\"",
+   "options": [
+    "The teacher said that the earth revolved around the sun.",
+    "The teacher told that the earth revolves around the sun.",
+    "The teacher said that the earth had revolved around the sun.",
+    "The teacher said that the earth revolves around the sun."
+   ],
+   "correct_index": 3,
+   "explanation": "A universal truth keeps its present tense even after a past reporting verb.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Change into indirect speech: He said to his servant, \"Bring me a glass of water.\"",
+   "options": [
+    "He ordered his servant to bring him a glass of water.",
+    "He ordered his servant that bring him a glass of water.",
+    "He said his servant to bring me a glass of water.",
+    "He asked his servant brings him a glass of water."
+   ],
+   "correct_index": 0,
+   "explanation": "An order becomes 'ordered + object + to + verb', and 'me' changes to 'him'."
+  },
+  {
+   "text": "Change into indirect speech: She said, \"I will go to Puri tomorrow.\"",
+   "options": [
+    "She said that she will go to Puri tomorrow.",
+    "She said that she would go to Puri the next day.",
+    "She said that she would go to Puri tomorrow.",
+    "She said that I would go to Puri the next day."
+   ],
+   "correct_index": 1,
+   "explanation": "'Will' becomes 'would' and 'tomorrow' becomes 'the next day' or 'the following day'.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Change into indirect speech: He said, \"What a beautiful flower it is!\"",
+   "options": [
+    "He said that what a beautiful flower it was.",
+    "He exclaimed what a beautiful flower it is.",
+    "He exclaimed that it was a very beautiful flower.",
+    "He asked that it was a beautiful flower."
+   ],
+   "correct_index": 2,
+   "explanation": "An exclamation becomes 'exclaimed that' with 'what a' replaced by 'very' and tense moved back.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Change into indirect speech: Ravi said, \"I have passed the exam.\"",
+   "options": [
+    "Ravi said that he has passed the exam.",
+    "Ravi said that he passed the exam.",
+    "Ravi said that I had passed the exam.",
+    "Ravi said that he had passed the exam."
+   ],
+   "correct_index": 3,
+   "explanation": "Present perfect 'have passed' changes to past perfect 'had passed' after a past reporting verb."
+  }
+ ]
+}

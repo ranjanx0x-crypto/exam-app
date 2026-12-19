@@ -1,0 +1,182 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "english-language-and-comprehension",
+ "topicId": "active-passive-voice-and-narration",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Passive voice କୁ ବଦଳାନ୍ତୁ: Ramesh plays football.",
+   "options": [
+    "Football was played by Ramesh.",
+    "Football is played by Ramesh.",
+    "Football is being played by Ramesh.",
+    "Football has been played by Ramesh."
+   ],
+   "correct_index": 1,
+   "explanation": "Simple present active ରୁ passive କଲେ 'is/are + past participle' ହୁଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Passive voice କୁ ବଦଳାନ୍ତୁ: The police caught the thief.",
+   "options": [
+    "The thief is caught by the police.",
+    "The thief has been caught by the police.",
+    "The thief was caught by the police.",
+    "The thief was being caught by the police."
+   ],
+   "correct_index": 2,
+   "explanation": "Simple past ରୁ passive କଲେ 'was/were + past participle' ହୁଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Passive voice କୁ ବଦଳାନ୍ତୁ: Mother was cooking food.",
+   "options": [
+    "Food was cooked by Mother.",
+    "Food is being cooked by Mother.",
+    "Food had been cooked by Mother.",
+    "Food was being cooked by Mother."
+   ],
+   "correct_index": 3,
+   "explanation": "Past continuous ରୁ passive କଲେ 'was/were being + past participle' ହୁଏ।"
+  },
+  {
+   "text": "Passive voice କୁ ବଦଳାନ୍ତୁ: They will announce the result tomorrow.",
+   "options": [
+    "The result will be announced tomorrow.",
+    "The result would be announced tomorrow.",
+    "The result will announced tomorrow.",
+    "The result is announced tomorrow."
+   ],
+   "correct_index": 0,
+   "explanation": "Simple future ରୁ passive କଲେ 'will be + past participle' ହୁଏ; ଅସ୍ପଷ୍ଟ କର୍ତ୍ତା 'they' ସାଧାରଣତଃ ବାଦ ଦିଆଯାଏ।"
+  },
+  {
+   "text": "Passive voice କୁ ବଦଳାନ୍ତୁ: Please help me.",
+   "options": [
+    "I am helped.",
+    "You are requested to help me.",
+    "Let me helped.",
+    "Me be helped please."
+   ],
+   "correct_index": 1,
+   "explanation": "ଅନୁରୋଧସୂଚକ imperative ବାକ୍ୟ passive ରେ 'You are requested to ...' ହୁଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Passive voice କୁ ବଦଳାନ୍ତୁ: Did she sing a song?",
+   "options": [
+    "Was a song sang by her?",
+    "Is a song sung by her?",
+    "Was a song sung by her?",
+    "Had a song been sung by her?"
+   ],
+   "correct_index": 2,
+   "explanation": "'Did' ଥିବା ପ୍ରଶ୍ନ passive ରେ 'Was/Were + object + past participle' ହୁଏ; 'sing' ର past participle 'sung'।"
+  },
+  {
+   "text": "Active voice କୁ ବଦଳାନ୍ତୁ: The window has been broken by the boys.",
+   "options": [
+    "The boys broke the window.",
+    "The boys are breaking the window.",
+    "The boys had broken the window.",
+    "The boys have broken the window."
+   ],
+   "correct_index": 3,
+   "explanation": "'has/have been + past participle' active ରେ present perfect 'have broken' ହୁଏ।"
+  },
+  {
+   "text": "Passive voice କୁ ବଦଳାନ୍ତୁ: One should keep one's promises.",
+   "options": [
+    "Promises should be kept.",
+    "Promises should kept.",
+    "Promises must be keep.",
+    "Promises are kept."
+   ],
+   "correct_index": 0,
+   "explanation": "Modal (should) ସହ passive ହେଲେ 'should be + past participle' ହୁଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Indirect speech କୁ ବଦଳାନ୍ତୁ: Gita said, \"I like mangoes.\"",
+   "options": [
+    "Gita said that she likes mangoes.",
+    "Gita said that she liked mangoes.",
+    "Gita said that I liked mangoes.",
+    "Gita said that she had liked mangoes."
+   ],
+   "correct_index": 1,
+   "explanation": "Reporting verb ଅତୀତରେ ଥିଲେ 'like' ବଦଳି 'liked' ହୁଏ ଓ 'I' ବଦଳି 'she' ହୁଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Indirect speech କୁ ବଦଳାନ୍ତୁ: He said to me, \"Are you coming?\"",
+   "options": [
+    "He told me if I am coming.",
+    "He asked me was I coming.",
+    "He asked me if I was coming.",
+    "He asked me that whether I was coming."
+   ],
+   "correct_index": 2,
+   "explanation": "Yes/No ପ୍ରଶ୍ନ indirect ରେ 'asked + if/whether' ହୁଏ ଓ ବାକ୍ୟ ବିବୃତି ଆକାରରେ ଲେଖାଯାଏ।"
+  },
+  {
+   "text": "Indirect speech କୁ ବଦଳାନ୍ତୁ: The doctor said to the patient, \"Do not eat oily food.\"",
+   "options": [
+    "The doctor advised the patient that not eat oily food.",
+    "The doctor advised the patient do not eat oily food.",
+    "The doctor said the patient to not eat oily food.",
+    "The doctor advised the patient not to eat oily food."
+   ],
+   "correct_index": 3,
+   "explanation": "ନିଷେଧାତ୍ମକ ଉପଦେଶ indirect ରେ 'advised + object + not to + verb' ହୁଏ।"
+  },
+  {
+   "text": "Indirect speech କୁ ବଦଳାନ୍ତୁ: She said, \"I was reading a book.\"",
+   "options": [
+    "She said that she had been reading a book.",
+    "She said that she was reading a book.",
+    "She said that she has been reading a book.",
+    "She said that I had been reading a book."
+   ],
+   "correct_index": 0,
+   "explanation": "Past continuous ବଦଳି past perfect continuous 'had been reading' ହୁଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Indirect speech କୁ ବଦଳାନ୍ତୁ: He said, \"I can solve this problem.\"",
+   "options": [
+    "He said that he can solve this problem.",
+    "He said that he could solve that problem.",
+    "He said that he could solve this problem.",
+    "He said that I could solve that problem."
+   ],
+   "correct_index": 1,
+   "explanation": "'can' ବଦଳି 'could' ଓ 'this' ବଦଳି 'that' ହୁଏ।"
+  },
+  {
+   "text": "Indirect speech କୁ ବଦଳାନ୍ତୁ: The boy said, \"Alas! I have lost my pen.\"",
+   "options": [
+    "The boy exclaimed with joy that he had lost his pen.",
+    "The boy said alas that he had lost his pen.",
+    "The boy exclaimed with sorrow that he had lost his pen.",
+    "The boy exclaimed with sorrow that he has lost my pen."
+   ],
+   "correct_index": 2,
+   "explanation": "'Alas' ଦୁଃଖ ପ୍ରକାଶ କରେ, ତେଣୁ 'exclaimed with sorrow that'; 'have lost' ବଦଳି 'had lost'।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Indirect speech କୁ ବଦଳାନ୍ତୁ: He said, \"I met her yesterday.\"",
+   "options": [
+    "He said that he met her yesterday.",
+    "He said that I had met her yesterday.",
+    "He said that he has met her the previous day.",
+    "He said that he had met her the previous day."
+   ],
+   "correct_index": 3,
+   "explanation": "Simple past ବଦଳି past perfect ହୁଏ ଓ 'yesterday' ବଦଳି 'the previous day' ହୁଏ।"
+  }
+ ]
+}

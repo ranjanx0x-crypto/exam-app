@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "osssc-combined-recruitment-examination-cre", "subjectId": "reasoning", "topicId": "coding-decoding", "language": "or", "difficulty": "hard",
+  "questions": [
+    { "text": "ଏକ ସଙ୍କେତରେ MONKEY କୁ XDJMNL ଲେଖାଯାଏ। ସେହି ସଙ୍କେତରେ TIGER କୁ କ'ଣ ଲେଖାଯିବ?", "options": ["QDFHS", "SHFDQ", "QDHFS", "UJHFS"], "correct_index": 0, "explanation": "ଶବ୍ଦକୁ ଓଲଟାଇ (YEKNOM) ପ୍ରତି ଅକ୍ଷରରୁ 1 କମାଯାଏ। TIGER → REGIT → QDFHS।" },
+    { "text": "A = 1, B = 2 … ହେଲେ FACE = 15। ସେହିପରି BEAD କେତେ?", "options": ["12", "11", "13", "14"], "correct_index": 0, "explanation": "B 2 + E 5 + A 1 + D 4 = 12।" },
+    { "text": "ଏକ ସଙ୍କେତରେ GOOD କୁ TLLW ଲେଖାଯାଏ। BAD କୁ କ'ଣ ଲେଖାଯିବ?", "options": ["YZW", "ZYW", "YZV", "XZW"], "correct_index": 0, "explanation": "ପ୍ରତି ଅକ୍ଷରକୁ ବିପରୀତ ଅକ୍ଷର (A↔Z, B↔Y …) ଦିଆଯାଏ। B→Y, A→Z, D→W।" },
+    { "text": "PEN = 35 ହେଲେ (ଅକ୍ଷରର ସ୍ଥାନ ମୂଲ୍ୟର ଯୋଗ), INK = କେତେ?", "options": ["34", "33", "35", "36"], "correct_index": 0, "explanation": "I 9 + N 14 + K 11 = 34।" },
+    { "text": "ROSE = 6821, CHAIR = 73456 ଓ PREACH = 961473 ହେଲେ SEARCH ର ସଙ୍କେତ କ'ଣ?", "options": ["214673", "214763", "241673", "216473"], "correct_index": 0, "explanation": "S = 2, E = 1, A = 4, R = 6, C = 7, H = 3, ତେଣୁ SEARCH = 214673।" },
+    { "text": "WORD କୁ XMSB ଲେଖାଗଲେ LAMP କୁ କ'ଣ ଲେଖାଯିବ?", "options": ["MYNN", "MZNN", "KYNN", "MYON"], "correct_index": 0, "explanation": "ପାଳି କରି +1, −2: L→M, A→Y, M→N, P→N।" },
+    { "text": "COMPUTER କୁ SFUVQNPD ଲେଖାଗଲେ LAPTOP କୁ କ'ଣ ଲେଖାଯିବ?", "options": ["QPUQBM", "QPUQMB", "MBQUPQ", "QOUQBM"], "correct_index": 0, "explanation": "ଶବ୍ଦ ଓଲଟାଇ ପ୍ରତି ଅକ୍ଷରରେ 1 ଯୋଡ଼ାଯାଏ: LAPTOP → POTPAL → QPUQBM।" },
+    { "text": "TEACHER କୁ VGCEJGT ଲେଖାଗଲେ STUDENT କୁ କ'ଣ ଲେଖାଯିବ?", "options": ["UVWFGPV", "UVWFGPU", "UWVFGPV", "TVWFGPV"], "correct_index": 0, "explanation": "ପ୍ରତି ଅକ୍ଷରରେ 2 ଯୋଡ଼ାଯାଏ: S→U, T→V, U→W, D→F, E→G, N→P, T→V।" },
+    { "text": "RED = 6 ଓ BLUE = 8 ହେଲେ GREEN = କେତେ?", "options": ["10", "5", "12", "15"], "correct_index": 0, "explanation": "ସଙ୍କେତ = ଅକ୍ଷର ସଂଖ୍ୟା × 2। GREEN ରେ 5 ଅକ୍ଷର, ତେଣୁ 10।" },
+    { "text": "P ଅର୍ଥ '+', Q ଅର୍ଥ '×', R ଅର୍ଥ '−' ଓ S ଅର୍ଥ '÷' ହେଲେ 18 S 3 Q 4 P 6 R 2 = କେତେ?", "options": ["28", "30", "26", "24"], "correct_index": 0, "explanation": "18 ÷ 3 × 4 + 6 − 2 = 6 × 4 + 6 − 2 = 24 + 4 = 28।" },
+    { "text": "FRIEND କୁ HUMJTK ଲେଖାଗଲେ CANDLE କୁ କ'ଣ ଲେଖାଯିବ?", "options": ["EDRIRL", "EDRJRL", "EDQIRL", "DERIRL"], "correct_index": 0, "explanation": "ଅକ୍ଷରଗୁଡ଼ିକରେ କ୍ରମରେ +2, +3, +4, +5, +6, +7: C→E, A→D, N→R, D→I, L→R, E→L।" },
+    { "text": "ଏକ ଭାଷାରେ 'mo ka ti' = 'ram eats mango', 'ti ra po' = 'mango is sweet' ଓ 'po se ka' = 'sweet ram smiles'। 'eats' ର ସଙ୍କେତ କ'ଣ?", "options": ["mo", "ka", "ti", "se"], "correct_index": 0, "explanation": "mango = ti, ram = ka, sweet = po (ଦୁଇଟି ବାକ୍ୟରେ ସାଧାରଣ)। ପ୍ରଥମ ବାକ୍ୟରୁ eats = mo।" },
+    { "text": "ଏକ ଭାଷାରେ 'sky is blue' = 'ta na pa', 'blue water' = 'pa ri' ଓ 'water is cold' = 'ri na zo'। 'sky' ର ସଙ୍କେତ କ'ଣ?", "options": ["ta", "na", "pa", "zo"], "correct_index": 0, "explanation": "blue = pa, water = ri, is = na; ପ୍ରଥମ ବାକ୍ୟରେ ବାକି ରହିଲା sky = ta।" },
+    { "text": "ODISHA କୁ PEJTIB ଲେଖାଗଲେ କେଉଁ ଶବ୍ଦକୁ QVSJ ଲେଖାଯିବ?", "options": ["PURI", "PURE", "QURI", "PUSI"], "correct_index": 0, "explanation": "ସଙ୍କେତରେ ପ୍ରତି ଅକ୍ଷର +1। ଓଲଟା ଦିଗରେ QVSJ ର ପ୍ରତି ଅକ୍ଷରରୁ 1 କମାଇଲେ PURI।" },
+    { "text": "BAT = 23 ଓ CAT = 24 (ଅକ୍ଷର ସ୍ଥାନ ମୂଲ୍ୟର ଯୋଗ) ହେଲେ କେଉଁ ଶବ୍ଦର ମୂଲ୍ୟ 26?", "options": ["EAT", "FAT", "HAT", "RAT"], "correct_index": 0, "explanation": "?AT = 26 ⇒ ପ୍ରଥମ ଅକ୍ଷର = 26 − 1 − 20 = 5 = E, ତେଣୁ EAT।" }
+  ] }

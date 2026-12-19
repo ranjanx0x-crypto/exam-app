@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "osssc-combined-recruitment-examination-cre", "subjectId": "reasoning", "topicId": "series-and-analogy", "language": "or", "difficulty": "hard",
+  "questions": [
+    { "text": "ଶୃଙ୍ଖଳା ପୂରଣ କର: 2, 6, 12, 20, 30, ?", "options": ["42", "40", "36", "44"], "correct_index": 0, "explanation": "n(n + 1): 1×2, 2×3, … 6×7 = 42।" },
+    { "text": "ଶୃଙ୍ଖଳା ପୂରଣ କର: 3, 7, 15, 31, 63, ?", "options": ["127", "126", "125", "95"], "correct_index": 0, "explanation": "ପ୍ରତି ପଦ = ପୂର୍ବ ପଦ × 2 + 1; 63 × 2 + 1 = 127।" },
+    { "text": "ଶୃଙ୍ଖଳା ପୂରଣ କର: 1, 4, 27, 256, ?", "options": ["3125", "625", "1024", "3025"], "correct_index": 0, "explanation": "nⁿ: 1¹, 2², 3³, 4⁴, 5⁵ = 3125।" },
+    { "text": "ଶୃଙ୍ଖଳା ପୂରଣ କର: 5, 11, 23, 47, 95, ?", "options": ["191", "190", "189", "143"], "correct_index": 0, "explanation": "× 2 + 1: 95 × 2 + 1 = 191।" },
+    { "text": "ଶୃଙ୍ଖଳା ପୂରଣ କର: 0, 7, 26, 63, 124, ?", "options": ["215", "216", "217", "225"], "correct_index": 0, "explanation": "n³ − 1: 6³ − 1 = 215।" },
+    { "text": "ଭୁଲ ପଦଟି ଚିହ୍ନଟ କର: 8, 27, 64, 125, 215, 343", "options": ["215", "125", "64", "343"], "correct_index": 0, "explanation": "ଏଗୁଡ଼ିକ 2³ ରୁ 7³; 6³ = 216 ହେବା କଥା, 215 ନୁହେଁ।" },
+    { "text": "ଅକ୍ଷର ଶୃଙ୍ଖଳା ପୂରଣ କର: B, E, H, K, ?", "options": ["N", "M", "O", "L"], "correct_index": 0, "explanation": "ପ୍ରତିଥର 3 ଅକ୍ଷର ଆଗକୁ: K (11) + 3 = N (14)।" },
+    { "text": "ଶୃଙ୍ଖଳା ପୂରଣ କର: AZ, BY, CX, ?", "options": ["DW", "DV", "EW", "DX"], "correct_index": 0, "explanation": "ପ୍ରଥମ ଅକ୍ଷର ଆଗକୁ, ଦ୍ୱିତୀୟ ଅକ୍ଷର ପଛକୁ: D ଓ W।" },
+    { "text": "ଶୃଙ୍ଖଳା ପୂରଣ କର: ACE, FHJ, KMO, ?", "options": ["PRT", "PQR", "OQS", "QSU"], "correct_index": 0, "explanation": "ପ୍ରତି ଗୁଚ୍ଛରେ ଏକ ଅକ୍ଷର ଛାଡ଼ି; ପରବର୍ତ୍ତୀ ଗୁଚ୍ଛ ପୂର୍ବ ଗୁଚ୍ଛର ଶେଷ ଅକ୍ଷରଠାରୁ 1 ପରେ ଆରମ୍ଭ: O → P, ତେଣୁ PRT।" },
+    { "text": "ଶୃଙ୍ଖଳା ପୂରଣ କର: 4, 9, 25, 49, 121, ?", "options": ["169", "144", "196", "225"], "correct_index": 0, "explanation": "ମୌଳିକ ସଂଖ୍ୟାର ବର୍ଗ: 2², 3², 5², 7², 11², 13² = 169।" },
+    { "text": "3 : 27 :: 5 : ?", "options": ["125", "25", "75", "135"], "correct_index": 0, "explanation": "ଦ୍ୱିତୀୟ ସଂଖ୍ୟା ପ୍ରଥମର ଘନ: 5³ = 125।" },
+    { "text": "7 : 50 :: 9 : ?", "options": ["82", "81", "80", "90"], "correct_index": 0, "explanation": "n² + 1: 7² + 1 = 50, 9² + 1 = 82।" },
+    { "text": "ଡାକ୍ତର : ଡାକ୍ତରଖାନା :: ଶିକ୍ଷକ : ?", "options": ["ବିଦ୍ୟାଳୟ", "ପୁସ୍ତକ", "ଛାତ୍ର", "କଲମ"], "correct_index": 0, "explanation": "ପ୍ରଥମ ଜଣ ଦ୍ୱିତୀୟ ସ୍ଥାନରେ କାମ କରନ୍ତି।" },
+    { "text": "ଅଲଗା ସଂଖ୍ୟାଟି ବାଛ: 13, 17, 19, 21, 23", "options": ["21", "13", "19", "23"], "correct_index": 0, "explanation": "21 = 3 × 7 ମୌଳିକ ନୁହେଁ; ବାକି ସବୁ ମୌଳିକ ସଂଖ୍ୟା।" },
+    { "text": "ଶୃଙ୍ଖଳା ପୂରଣ କର: 1, 2, 6, 24, 120, ?", "options": ["720", "600", "240", "840"], "correct_index": 0, "explanation": "କ୍ରମଗୁଣିତ (n!): 6! = 720।" }
+  ] }

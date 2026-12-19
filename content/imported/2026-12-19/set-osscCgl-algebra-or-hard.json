@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "ossc-combined-graduate-level-cgl-examination", "subjectId": "arithmetic-ability", "topicId": "algebra-basics", "language": "or", "difficulty": "hard",
+  "questions": [
+    { "text": "ଯଦି x + 1/x = 5, ତେବେ x² + 1/x² କେତେ?", "options": ["23", "25", "27", "21"], "correct_index": 0, "explanation": "(x + 1/x)² − 2 = 25 − 2 = 23।" },
+    { "text": "ଯଦି x − 1/x = 3, ତେବେ x³ − 1/x³ କେତେ?", "options": ["36", "27", "30", "18"], "correct_index": 0, "explanation": "x³ − 1/x³ = (x − 1/x)³ + 3(x − 1/x) = 27 + 9 = 36।" },
+    { "text": "ଯଦି a + b = 10 ଏବଂ ab = 21, ତେବେ a² + b² କେତେ?", "options": ["58", "79", "42", "62"], "correct_index": 0, "explanation": "a² + b² = (a + b)² − 2ab = 100 − 42 = 58।" },
+    { "text": "ଯଦି a + b + c = 0, ତେବେ a³ + b³ + c³ କେତେ?", "options": ["3abc", "0", "abc", "a + b + c"], "correct_index": 0, "explanation": "a³ + b³ + c³ − 3abc = (a + b + c)(...) = 0, ତେଣୁ a³ + b³ + c³ = 3abc।" },
+    { "text": "ଯଦି 2x + 3y = 12 ଏବଂ 3x + 2y = 13, ତେବେ x + y କେତେ?", "options": ["5", "6", "4", "25"], "correct_index": 0, "explanation": "ଦୁଇଟିକୁ ମିଶାଇଲେ 5x + 5y = 25 ⇒ x + y = 5।" },
+    { "text": "ଯଦି (x − 2), x³ − 3x² + kx − 2 ର ଏକ ଗୁଣନୀୟକ, ତେବେ k କେତେ?", "options": ["3", "2", "−3", "4"], "correct_index": 0, "explanation": "x = 2 ରଖିଲେ: 8 − 12 + 2k − 2 = 0 ⇒ 2k = 6 ⇒ k = 3।" },
+    { "text": "x² − 5x + 6 = 0 ର ମୂଳଦ୍ୱୟର ବର୍ଗର ଯୋଗଫଳ କେତେ?", "options": ["13", "25", "12", "5"], "correct_index": 0, "explanation": "α + β = 5, αβ = 6; α² + β² = 25 − 12 = 13।" },
+    { "text": "997² − 3² ର ମୂଲ୍ୟ କେତେ?", "options": ["994000", "994009", "990000", "1000000"], "correct_index": 0, "explanation": "(997 + 3)(997 − 3) = 1000 × 994 = 994000।" },
+    { "text": "ଯଦି a : b = 3 : 4, ତେବେ (2a + b) : (a + 2b) କେତେ?", "options": ["10 : 11", "11 : 10", "3 : 4", "7 : 11"], "correct_index": 0, "explanation": "a = 3k, b = 4k: (6k + 4k) : (3k + 8k) = 10 : 11।" },
+    { "text": "ଯଦି x = √3 + √2, ତେବେ x + 1/x କେତେ?", "options": ["2√3", "2√2", "2", "√6"], "correct_index": 0, "explanation": "1/x = √3 − √2 (ପରିମେୟକରଣ), ତେଣୁ x + 1/x = 2√3।" },
+    { "text": "ଯଦି 2^(x + 3) = 32, ତେବେ 3^(x − 1) କେତେ?", "options": ["3", "9", "1", "27"], "correct_index": 0, "explanation": "32 = 2⁵ ⇒ x + 3 = 5 ⇒ x = 2; 3^(2 − 1) = 3।" },
+    { "text": "ବାସ୍ତବ ସଂଖ୍ୟା a, b, c ପାଇଁ ଯଦି a² + b² + c² = ab + bc + ca (c ≠ 0), ତେବେ (a + b)/c କେତେ?", "options": ["2", "1", "3", "0"], "correct_index": 0, "explanation": "½[(a − b)² + (b − c)² + (c − a)²] = 0 ⇒ a = b = c, ତେଣୁ (a + b)/c = 2।" },
+    { "text": "x² − kx + 12 = 0 ର ଗୋଟିଏ ମୂଳ 3। k ର ମୂଲ୍ୟ କେତେ?", "options": ["7", "4", "12", "−7"], "correct_index": 0, "explanation": "ମୂଳଦ୍ୱୟର ଗୁଣଫଳ 12 ⇒ ଅନ୍ୟ ମୂଳ 4; k = 3 + 4 = 7।" },
+    { "text": "ଯଦି x + y = 7 ଏବଂ xy = 12, ତେବେ x³ + y³ କେତେ?", "options": ["91", "127", "343", "63"], "correct_index": 0, "explanation": "x³ + y³ = (x + y)³ − 3xy(x + y) = 343 − 252 = 91।" },
+    { "text": "a = 5, b = 3, c = 2 ହେଲେ (a − b)³ + (b − c)³ + (c − a)³ କେତେ?", "options": ["−18", "18", "0", "−36"], "correct_index": 0, "explanation": "ତିନି ପଦର ଯୋଗଫଳ 0, ତେଣୁ ମୂଲ୍ୟ = 3(a − b)(b − c)(c − a) = 3 × 2 × 1 × (−3) = −18।" }
+  ] }

@@ -1,0 +1,18 @@
+{ "kind": "set", "examId": "ossc-combined-graduate-level-cgl-examination", "subjectId": "arithmetic-ability", "topicId": "geometry-and-trigonometry-basics", "language": "or", "difficulty": "hard",
+  "questions": [
+    { "text": "θ ସୂକ୍ଷ୍ମକୋଣ ଓ sin θ = 3/5 ହେଲେ tan θ କେତେ?", "options": ["3/4", "4/3", "4/5", "5/4"], "correct_index": 0, "explanation": "cos θ = 4/5, ତେଣୁ tan θ = 3/4।" },
+    { "text": "sin²30° + cos²60° + tan²45° ର ମୂଲ୍ୟ କେତେ?", "options": ["3/2", "1", "2", "5/4"], "correct_index": 0, "explanation": "1/4 + 1/4 + 1 = 3/2।" },
+    { "text": "ଏକ ତ୍ରିଭୁଜର କୋଣଗୁଡ଼ିକର ଅନୁପାତ 2 : 3 : 4। ସବୁଠାରୁ ବଡ଼ କୋଣ କେତେ?", "options": ["80°", "60°", "90°", "40°"], "correct_index": 0, "explanation": "9 ଭାଗ = 180° ⇒ 1 ଭାଗ = 20°; ସବୁଠାରୁ ବଡ଼ = 80°।" },
+    { "text": "ଏକ ସୁଷମ ବହୁଭୁଜର ପ୍ରତ୍ୟେକ ଅନ୍ତଃକୋଣ 150°। ଏହାର କେତୋଟି ବାହୁ?", "options": ["12", "10", "15", "9"], "correct_index": 0, "explanation": "ବହିଃକୋଣ = 30°; ବାହୁ ସଂଖ୍ୟା = 360 ÷ 30 = 12।" },
+    { "text": "ଯଦି sec θ + tan θ = 2, ତେବେ sec θ − tan θ କେତେ?", "options": ["1/2", "2", "−2", "1/4"], "correct_index": 0, "explanation": "sec²θ − tan²θ = 1 ⇒ (sec θ − tan θ) = 1/2।" },
+    { "text": "ସୂର୍ଯ୍ୟର ଉନ୍ନତି କୋଣ 30° ହେଲେ ଏକ ଖମ୍ବର ଛାଇ 20√3 m। ଖମ୍ବର ଉଚ୍ଚତା କେତେ?", "options": ["20 m", "20√3 m", "60 m", "10 m"], "correct_index": 0, "explanation": "h = 20√3 × tan 30° = 20√3 × 1/√3 = 20 m।" },
+    { "text": "10 cm ବ୍ୟାସାର୍ଦ୍ଧର ବୃତ୍ତରେ 16 cm ଲମ୍ବର ଜ୍ୟା କେନ୍ଦ୍ରରୁ କେତେ ଦୂରରେ?", "options": ["6 cm", "8 cm", "4 cm", "12 cm"], "correct_index": 0, "explanation": "√(10² − 8²) = √36 = 6 cm।" },
+    { "text": "ସମକୋଣୀ ତ୍ରିଭୁଜର ଦୁଇ ବାହୁ 9 cm ଓ 12 cm। ଏହାର ପରିବୃତ୍ତର ବ୍ୟାସାର୍ଦ୍ଧ କେତେ?", "options": ["7.5 cm", "15 cm", "6 cm", "9 cm"], "correct_index": 0, "explanation": "କର୍ଣ୍ଣ = 15; ସମକୋଣୀ ତ୍ରିଭୁଜରେ ପରିବ୍ୟାସାର୍ଦ୍ଧ = କର୍ଣ୍ଣ/2 = 7.5 cm।" },
+    { "text": "9, 12, 15 cm ବାହୁ ବିଶିଷ୍ଟ ତ୍ରିଭୁଜର ଅନ୍ତଃବ୍ୟାସାର୍ଦ୍ଧ କେତେ?", "options": ["3 cm", "4 cm", "6 cm", "2 cm"], "correct_index": 0, "explanation": "ସମକୋଣୀ ତ୍ରିଭୁଜ: r = (a + b − c)/2 = (9 + 12 − 15)/2 = 3 cm।" },
+    { "text": "5 cm ବ୍ୟାସାର୍ଦ୍ଧର ବୃତ୍ତର କେନ୍ଦ୍ରରୁ 13 cm ଦୂରରେ ଥିବା ବିନ୍ଦୁରୁ ଟଣା ସ୍ପର୍ଶକର ଦୈର୍ଘ୍ୟ କେତେ?", "options": ["12 cm", "8 cm", "18 cm", "√194 cm"], "correct_index": 0, "explanation": "√(13² − 5²) = √144 = 12 cm।" },
+    { "text": "tan 10° · tan 20° · tan 70° · tan 80° ର ମୂଲ୍ୟ କେତେ?", "options": ["1", "0", "√3", "1/√3"], "correct_index": 0, "explanation": "tan(90° − θ) = cot θ, ତେଣୁ tan 10° · tan 80° = 1 ଓ tan 20° · tan 70° = 1।" },
+    { "text": "ଯଦି cos θ + cos²θ = 1, ତେବେ sin²θ + sin⁴θ କେତେ?", "options": ["1", "0", "2", "1/2"], "correct_index": 0, "explanation": "cos θ = 1 − cos²θ = sin²θ; ତେଣୁ sin²θ + sin⁴θ = cos θ + cos²θ = 1।" },
+    { "text": "ଏକ ଚକ୍ରୀୟ ଚତୁର୍ଭୁଜର ଗୋଟିଏ କୋଣ 70°। ଏହାର ବିପରୀତ କୋଣ କେତେ?", "options": ["110°", "70°", "90°", "20°"], "correct_index": 0, "explanation": "ଚକ୍ରୀୟ ଚତୁର୍ଭୁଜର ବିପରୀତ କୋଣର ଯୋଗଫଳ 180°।" },
+    { "text": "△ABC ରେ DE ∥ BC ଏବଂ AD : DB = 2 : 3। △ADE ଓ △ABC ର କ୍ଷେତ୍ରଫଳ ଅନୁପାତ କେତେ?", "options": ["4 : 25", "4 : 9", "2 : 5", "2 : 3"], "correct_index": 0, "explanation": "AD : AB = 2 : 5; ସଦୃଶ ତ୍ରିଭୁଜର କ୍ଷେତ୍ରଫଳ ଅନୁପାତ = (2/5)² = 4 : 25।" },
+    { "text": "△ABC ର ମଧ୍ୟମା AD = 12 cm ଓ G ଭରକେନ୍ଦ୍ର। AG କେତେ?", "options": ["8 cm", "6 cm", "4 cm", "9 cm"], "correct_index": 0, "explanation": "ଭରକେନ୍ଦ୍ର ମଧ୍ୟମାକୁ 2 : 1 ରେ ବିଭକ୍ତ କରେ: AG = 2/3 × 12 = 8 cm।" }
+  ] }

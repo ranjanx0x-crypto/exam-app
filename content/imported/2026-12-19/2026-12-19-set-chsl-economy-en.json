@@ -1,0 +1,25 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "general-awareness",
+ "topicId": "indian-economy",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {"text": "NITI Aayog replaced which body in 2015?", "options": ["Finance Commission", "National Development Council", "Planning Commission", "Inter-State Council"], "correct_index": 2, "explanation": "NITI Aayog was set up on 1 January 2015 in place of the Planning Commission.", "difficulty": "easy"},
+  {"text": "The Goods and Services Tax (GST) came into force in India on:", "options": ["1 July 2017", "1 April 2017", "1 January 2018", "8 November 2016"], "correct_index": 0, "explanation": "GST was rolled out nationwide from 1 July 2017 after the 101st Constitutional Amendment.", "difficulty": "easy"},
+  {"text": "Repo rate is the rate at which:", "options": ["Commercial banks lend to the public", "RBI borrows from commercial banks", "Banks pay interest on savings deposits", "RBI lends short-term funds to commercial banks"], "correct_index": 3, "explanation": "Under repo, the RBI lends to banks against government securities; reverse repo is when the RBI absorbs money from banks."},
+  {"text": "Which of the following is a direct tax?", "options": ["GST", "Income tax", "Customs duty", "Excise duty"], "correct_index": 1, "explanation": "Income tax is paid directly by the person on whom it is levied, so it is a direct tax.", "difficulty": "easy"},
+  {"text": "Fiscal deficit is best defined as:", "options": ["Total expenditure minus total receipts excluding borrowings", "Revenue expenditure minus revenue receipts", "Total expenditure minus revenue receipts", "Fiscal deficit minus interest payments"], "correct_index": 0, "explanation": "Fiscal deficit equals total expenditure minus total receipts other than borrowings, so it shows the government's total borrowing need.", "difficulty": "hard"},
+  {"text": "The Second Five-Year Plan was based on the model of:", "options": ["Harrod-Domar", "M. Visvesvaraya", "P. C. Mahalanobis", "Gadgil"], "correct_index": 2, "explanation": "The Second Plan (1956-61) followed the Mahalanobis model with emphasis on heavy industry."},
+  {"text": "The First Five-Year Plan of India was based on which model?", "options": ["Mahalanobis model", "Harrod-Domar model", "Lewis model", "Rostow model"], "correct_index": 1, "explanation": "The First Plan (1951-56), focused on agriculture, was based on the Harrod-Domar growth model.", "difficulty": "hard"},
+  {"text": "In banking, CRR stands for:", "options": ["Credit Reserve Ratio", "Capital Reserve Ratio", "Current Reserve Rate", "Cash Reserve Ratio"], "correct_index": 3, "explanation": "Cash Reserve Ratio is the share of deposits banks must keep with the RBI as cash.", "difficulty": "easy"},
+  {"text": "Under its inflation-targeting framework, the RBI targets inflation measured by:", "options": ["Wholesale Price Index", "GDP deflator", "Consumer Price Index (Combined)", "Producer Price Index"], "correct_index": 2, "explanation": "The flexible inflation-targeting framework uses headline CPI (Combined) inflation."},
+  {"text": "The Green Revolution in India was mainly based on:", "options": ["High-yielding variety seeds", "Organic farming", "Land reforms only", "Cooperative farming"], "correct_index": 0, "explanation": "High-yielding variety seeds, especially of wheat, together with fertilisers and irrigation drove the Green Revolution."},
+  {"text": "Which of the following belongs to the tertiary sector?", "options": ["Mining", "Banking", "Dairy farming", "Manufacturing"], "correct_index": 1, "explanation": "The tertiary sector provides services such as banking, transport and trade.", "difficulty": "easy"},
+  {"text": "'Stagflation' refers to a situation of:", "options": ["Rapid growth with falling prices", "Falling prices with high unemployment", "Stable prices with full employment", "High inflation with stagnant growth and high unemployment"], "correct_index": 3, "explanation": "Stagflation combines rising prices with slow growth and high unemployment.", "difficulty": "hard"},
+  {"text": "Primary deficit is equal to:", "options": ["Revenue deficit minus interest payments", "Fiscal deficit plus interest payments", "Fiscal deficit minus interest payments", "Revenue deficit minus capital receipts"], "correct_index": 2, "explanation": "Primary deficit removes interest on past borrowing from the fiscal deficit.", "difficulty": "hard"},
+  {"text": "Which institution is called the 'lender of last resort' in India?", "options": ["Reserve Bank of India", "State Bank of India", "NABARD", "Ministry of Finance"], "correct_index": 0, "explanation": "As the central bank, the RBI provides emergency liquidity to banks when no one else will."},
+  {"text": "The 'Narasimham Committee' is associated with reforms in:", "options": ["Taxation", "Agriculture", "Insurance", "Banking sector"], "correct_index": 3, "explanation": "The Narasimham Committees (1991 and 1998) recommended reforms of the banking and financial sector.", "difficulty": "hard"}
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "general-awareness",
+ "topicId": "india-and-neighbouring-countries",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {"text": "With which country does India share its longest land border?", "options": ["China", "Pakistan", "Bangladesh", "Nepal"], "correct_index": 2, "explanation": "The India–Bangladesh border, about 4,096 km long, is India's longest land boundary."},
+  {"text": "The McMahon Line marks the boundary between India and:", "options": ["China", "Pakistan", "Nepal", "Myanmar"], "correct_index": 0, "explanation": "The McMahon Line, drawn at the Simla Convention of 1914, is the boundary claimed by India with China in the eastern sector."},
+  {"text": "The Durand Line today forms the boundary between:", "options": ["India and Pakistan", "India and China", "Pakistan and Iran", "Pakistan and Afghanistan"], "correct_index": 3, "explanation": "The Durand Line (1893) was drawn between British India and Afghanistan and now separates Pakistan and Afghanistan."},
+  {"text": "The Radcliffe Line is associated with the boundary between:", "options": ["India and Nepal", "India and Pakistan", "India and China", "India and Myanmar"], "correct_index": 1, "explanation": "Sir Cyril Radcliffe drew the 1947 partition boundary between India and Pakistan.", "difficulty": "hard"},
+  {"text": "What is the capital of Bhutan?", "options": ["Paro", "Punakha", "Thimphu", "Gangtok"], "correct_index": 2, "explanation": "Thimphu is the capital of Bhutan; Gangtok is the capital of Sikkim.", "difficulty": "easy"},
+  {"text": "What is the capital of Myanmar?", "options": ["Naypyidaw", "Yangon", "Mandalay", "Bagan"], "correct_index": 0, "explanation": "Myanmar moved its capital from Yangon to Naypyidaw in 2005-06."},
+  {"text": "Which of these Indian states does NOT share a border with Nepal?", "options": ["Bihar", "Sikkim", "Uttarakhand", "Himachal Pradesh"], "correct_index": 3, "explanation": "Uttarakhand, Uttar Pradesh, Bihar, West Bengal and Sikkim border Nepal; Himachal Pradesh does not.", "difficulty": "hard"},
+  {"text": "What is the currency of Bangladesh?", "options": ["Rupee", "Taka", "Ngultrum", "Kyat"], "correct_index": 1, "explanation": "Bangladesh uses the taka; Bhutan uses the ngultrum and Myanmar the kyat.", "difficulty": "easy"},
+  {"text": "Which narrow water body separates India from Sri Lanka?", "options": ["Strait of Malacca", "Ten Degree Channel", "Palk Strait", "Eight Degree Channel"], "correct_index": 2, "explanation": "The Palk Strait lies between Tamil Nadu and northern Sri Lanka.", "difficulty": "easy"},
+  {"text": "Which of the following Indian states shares a border with Myanmar?", "options": ["Tripura", "Meghalaya", "Assam", "Mizoram"], "correct_index": 3, "explanation": "Arunachal Pradesh, Nagaland, Manipur and Mizoram border Myanmar."},
+  {"text": "Where is the secretariat of SAARC located?", "options": ["Kathmandu", "New Delhi", "Dhaka", "Colombo"], "correct_index": 0, "explanation": "The SAARC Secretariat was set up in Kathmandu, Nepal, in 1987."},
+  {"text": "SAARC was founded in 1985 at which city?", "options": ["Kathmandu", "Dhaka", "Islamabad", "Colombo"], "correct_index": 1, "explanation": "SAARC was established at Dhaka on 8 December 1985.", "difficulty": "hard"},
+  {"text": "How many countries share a land border with India?", "options": ["5", "6", "8", "7"], "correct_index": 3, "explanation": "India shares land borders with Pakistan, Afghanistan, China, Nepal, Bhutan, Bangladesh and Myanmar."},
+  {"text": "Which Indian state has the longest border with Bangladesh?", "options": ["Assam", "Meghalaya", "West Bengal", "Tripura"], "correct_index": 2, "explanation": "West Bengal has more than half of the India–Bangladesh boundary.", "difficulty": "hard"},
+  {"text": "The Teesta river water-sharing issue is between India and:", "options": ["Bangladesh", "Nepal", "Bhutan", "China"], "correct_index": 0, "explanation": "The Teesta flows from Sikkim and West Bengal into Bangladesh, and its water sharing is a long-standing India–Bangladesh issue.", "difficulty": "hard"}
+ ]
+}

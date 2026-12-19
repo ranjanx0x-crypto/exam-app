@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.12.8 — 2026-12-19 — More OSSSC CRE sets
+- Sets: OSSSC hard EN time-speed-distance, mensuration, vocabulary (1 duplicate drop); medium EN cyber security (+59 Q).
+
 ## 0.12.7 — 2026-12-19 — More CHSL sets
 - Sets: CHSL percentage (EN+OR), Indian polity (EN+OR), time and work, coding-decoding, synonyms/antonyms/spellings, number system, geography, analogy/classification (EN; 5 duplicate-text drops) (+145 Q). Each set mixes easy/medium/hard.
 

@@ -1,0 +1,175 @@
+{
+ "kind": "set",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "subjectId": "computer-awareness",
+ "topicId": "ms-office-and-internet",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "In MS Excel, what does the formula =MID(\"ODISHA\",2,3) return?",
+   "options": [
+    "DIS",
+    "ODI",
+    "ISH",
+    "DISH"
+   ],
+   "correct_index": 0,
+   "explanation": "MID returns 3 characters starting at position 2: D, I, S."
+  },
+  {
+   "text": "In Excel, the reference $A1 inside a formula means:",
+   "options": [
+    "Column A is fixed, the row changes when copied",
+    "Row 1 is fixed, the column changes when copied",
+    "Both column and row are fixed",
+    "Neither is fixed"
+   ],
+   "correct_index": 0,
+   "explanation": "The $ sign locks only what follows it; here the column A is absolute and the row is relative."
+  },
+  {
+   "text": "Which key cycles a selected cell reference through absolute and relative forms while editing an Excel formula?",
+   "options": [
+    "F4",
+    "F2",
+    "F9",
+    "F11"
+   ],
+   "correct_index": 0,
+   "explanation": "F4 toggles A1 → $A$1 → A$1 → $A1; F2 edits a cell, F9 recalculates, F11 creates a chart sheet."
+  },
+  {
+   "text": "What is the key difference between the COUNT and COUNTA functions in MS Excel?",
+   "options": [
+    "COUNT counts only numeric cells; COUNTA counts all non-empty cells",
+    "COUNT counts all non-empty cells; COUNTA counts only numbers",
+    "Both ignore zero values",
+    "COUNTA counts only blank cells"
+   ],
+   "correct_index": 0,
+   "explanation": "COUNT counts cells holding numbers (0 included); COUNTA counts every non-empty cell, text included."
+  },
+  {
+   "text": "An Excel VLOOKUP that cannot find the lookup value with exact match returns:",
+   "options": [
+    "#N/A",
+    "#VALUE!",
+    "#REF!",
+    "#DIV/0!"
+   ],
+   "correct_index": 0,
+   "explanation": "#N/A means 'value not available'; #DIV/0! is division by zero, #REF! an invalid reference."
+  },
+  {
+   "text": "VLOOKUP searches for the lookup value in:",
+   "options": [
+    "The first column of the table range",
+    "The first row of the table range",
+    "Any column of the range",
+    "The last column of the range"
+   ],
+   "correct_index": 0,
+   "explanation": "VLOOKUP looks down the leftmost column and returns a value from a column to its right; HLOOKUP searches the first row."
+  },
+  {
+   "text": "What does =ROUND(7.456,1) return in Excel?",
+   "options": [
+    "7.5",
+    "7.4",
+    "7.46",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "Rounding to one decimal place: the second decimal 5 rounds 7.4 up to 7.5."
+  },
+  {
+   "text": "In MS PowerPoint, which shortcut starts the slide show from the CURRENT slide?",
+   "options": [
+    "Shift + F5",
+    "F5",
+    "Ctrl + F5",
+    "Alt + F5"
+   ],
+   "correct_index": 0,
+   "explanation": "F5 starts from the first slide; Shift + F5 starts from the slide currently selected."
+  },
+  {
+   "text": "In MS Word, which shortcut inserts a manual page break?",
+   "options": [
+    "Ctrl + Enter",
+    "Shift + Enter",
+    "Alt + Enter",
+    "Ctrl + Shift + B"
+   ],
+   "correct_index": 0,
+   "explanation": "Ctrl + Enter inserts a page break; Shift + Enter inserts a line break within a paragraph."
+  },
+  {
+   "text": "Mail Merge in MS Word is used to:",
+   "options": [
+    "Combine a main document with a data source to create personalised copies",
+    "Merge two Word files into one",
+    "Send e-mail from Word directly to Outlook folders",
+    "Merge cells of a Word table"
+   ],
+   "correct_index": 0,
+   "explanation": "Mail Merge fills fields such as names and addresses from a data list into a standard letter or label."
+  },
+  {
+   "text": "Which protocol keeps e-mails on the server and synchronises folders across several devices?",
+   "options": [
+    "IMAP",
+    "POP3",
+    "SMTP",
+    "FTP"
+   ],
+   "correct_index": 0,
+   "explanation": "IMAP works on mail stored on the server; POP3 usually downloads and removes it; SMTP only sends mail."
+  },
+  {
+   "text": "When an e-mail is sent with addresses in the BCC field:",
+   "options": [
+    "Other recipients cannot see the BCC addresses",
+    "BCC recipients cannot reply",
+    "The mail is encrypted",
+    "BCC recipients get only the subject line"
+   ],
+   "correct_index": 0,
+   "explanation": "Blind carbon copy hides those addresses from all other recipients."
+  },
+  {
+   "text": "HTTPS normally uses which TCP port?",
+   "options": [
+    "443",
+    "80",
+    "21",
+    "25"
+   ],
+   "correct_index": 0,
+   "explanation": "HTTPS uses port 443; HTTP 80, FTP 21 and SMTP 25."
+  },
+  {
+   "text": "An IPv4 address and an IPv6 address are respectively how many bits long?",
+   "options": [
+    "32 and 128",
+    "32 and 64",
+    "64 and 128",
+    "16 and 64"
+   ],
+   "correct_index": 0,
+   "explanation": "IPv4 uses 32-bit addresses; IPv6 uses 128-bit addresses."
+  },
+  {
+   "text": "The Domain Name System (DNS) on the internet:",
+   "options": [
+    "Translates domain names into IP addresses",
+    "Assigns IP addresses to devices on a LAN automatically",
+    "Encrypts web traffic",
+    "Stores web pages for faster loading"
+   ],
+   "correct_index": 0,
+   "explanation": "DNS resolves names like example.com to IP addresses; DHCP assigns addresses, and caches/proxies store pages."
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "physical-science",
+ "topicId": "human-eye-and-the-colourful-world",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The far point of a myopic person is 80 cm. The power of the lens needed is:",
+   "options": [
+    "−1.25 D",
+    "+1.25 D",
+    "−0.80 D",
+    "−2.50 D"
+   ],
+   "correct_index": 0,
+   "explanation": "f = −0.80 m, so P = −1.25 D.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The near point of a hypermetropic person is 1 m. What lens power is needed to read at 25 cm?",
+   "options": [
+    "+3 D",
+    "+4 D",
+    "−3 D",
+    "+1 D"
+   ],
+   "correct_index": 0,
+   "explanation": "1/f = 1/v − 1/u = −1 + 4 = +3 D.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A person wears spectacles of power −2 D. The focal length and defect are:",
+   "options": [
+    "−50 cm, myopia",
+    "+50 cm, hypermetropia",
+    "−20 cm, myopia",
+    "−200 cm, hypermetropia"
+   ],
+   "correct_index": 0,
+   "explanation": "f = 1/(−2) m = −50 cm; a concave lens corrects myopia.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Myopia may be caused by:",
+   "options": [
+    "Elongation of the eyeball",
+    "Shortening of the eyeball",
+    "A cloudy lens",
+    "Absence of the retina"
+   ],
+   "correct_index": 0,
+   "explanation": "The image then forms in front of the retina.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "While looking at a very near object, the eye lens becomes:",
+   "options": [
+    "Thicker, with a shorter focal length",
+    "Thinner, with a longer focal length",
+    "Thinner, with a shorter focal length",
+    "Unchanged"
+   ],
+   "correct_index": 0,
+   "explanation": "Ciliary muscles contract and make the lens more curved.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The disease in which the eye lens of old people becomes milky and cloudy is:",
+   "options": [
+    "Cataract",
+    "Myopia",
+    "Colour blindness",
+    "Night blindness"
+   ],
+   "correct_index": 0,
+   "explanation": "Surgery with an artificial lens restores vision.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Most of the refraction of light entering the eye occurs at the:",
+   "options": [
+    "Cornea",
+    "Retina",
+    "Iris",
+    "Optic nerve"
+   ],
+   "correct_index": 0,
+   "explanation": "The lens only makes the fine adjustment of focus.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Planets do not twinkle because they:",
+   "options": [
+    "Are nearer and act as extended sources",
+    "Give out their own light",
+    "Send light that does not pass through air",
+    "Give only red light"
+   ],
+   "correct_index": 0,
+   "explanation": "Brightness changes from many points average out.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The sky looks dark to an astronaut in space because:",
+   "options": [
+    "There is no atmosphere to scatter light",
+    "Sunlight does not reach there",
+    "Eyes do not work there",
+    "All light is absorbed"
+   ],
+   "correct_index": 0,
+   "explanation": "Scattering needs particles.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Sun looks red at sunset because:",
+   "options": [
+    "Most blue light is scattered away on the long path through air",
+    "The Sun cools down",
+    "Red light is scattered the most",
+    "Light is reflected from water"
+   ],
+   "correct_index": 0,
+   "explanation": "The least scattered red light reaches our eyes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Red light bends the least in a glass prism because in glass:",
+   "options": [
+    "Its speed is the greatest",
+    "Its speed is the least",
+    "Its wavelength is the shortest",
+    "It is not refracted"
+   ],
+   "correct_index": 0,
+   "explanation": "Greater speed means a smaller refractive index and less bending.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The path of sunlight becomes visible in a misty forest due to:",
+   "options": [
+    "The Tyndall effect",
+    "Dispersion",
+    "Total internal reflection",
+    "Accommodation"
+   ],
+   "correct_index": 0,
+   "explanation": "Tiny water droplets scatter the light.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "To see a rainbow, the Sun must be:",
+   "options": [
+    "Behind the observer",
+    "In front of the observer",
+    "Exactly overhead",
+    "Only on the left"
+   ],
+   "correct_index": 0,
+   "explanation": "A rainbow always forms opposite to the Sun.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In common bifocal spectacles, the upper and lower parts are usually:",
+   "options": [
+    "Concave above, convex below",
+    "Convex above, concave below",
+    "Both concave",
+    "Both plane"
+   ],
+   "correct_index": 0,
+   "explanation": "The upper part is for distant vision and the lower for reading.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "On entering a dark cinema hall from sunlight, we cannot see for a while because:",
+   "options": [
+    "The pupil takes time to widen",
+    "The pupil takes time to narrow",
+    "The lens turns cloudy",
+    "The cornea closes"
+   ],
+   "correct_index": 0,
+   "explanation": "In bright light the pupil is small; it opens slowly in the dark.",
+   "difficulty": "hard"
+  }
+ ]
+}

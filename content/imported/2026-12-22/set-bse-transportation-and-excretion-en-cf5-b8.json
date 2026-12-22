@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "life-science",
+ "topicId": "transportation-and-excretion",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which is the correct path of blood?",
+   "options": [
+    "Vena cava → right atrium → right ventricle → lungs",
+    "Right ventricle → right atrium → aorta",
+    "Lungs → right atrium → left ventricle",
+    "Aorta → left ventricle → lungs"
+   ],
+   "correct_index": 0,
+   "explanation": "From the lungs, blood returns to the left atrium, then left ventricle and aorta.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The left ventricle has the thickest wall because it:",
+   "options": [
+    "Pumps blood to the whole body at high pressure",
+    "Pumps blood only to the lungs",
+    "Stores blood",
+    "Has no valve"
+   ],
+   "correct_index": 0,
+   "explanation": "The right ventricle pumps only to the nearby lungs.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which artery carries deoxygenated blood?",
+   "options": [
+    "Pulmonary artery",
+    "Aorta",
+    "Renal artery",
+    "Coronary artery"
+   ],
+   "correct_index": 0,
+   "explanation": "It carries blood from the right ventricle to the lungs.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A heart beats 72 times a minute and pumps 70 mL each time. Output per minute is:",
+   "options": [
+    "5.04 litres",
+    "7.2 litres",
+    "1.42 litres",
+    "50.4 litres"
+   ],
+   "correct_index": 0,
+   "explanation": "72 × 70 = 5,040 mL.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The wall of a capillary is only one cell thick so that:",
+   "options": [
+    "Substances can be exchanged easily",
+    "It can bear high pressure",
+    "Blood can be stopped",
+    "Blood can be made"
+   ],
+   "correct_index": 0,
+   "explanation": "Oxygen, food and wastes diffuse through the thin wall.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How do veins differ from arteries?",
+   "options": [
+    "They have thinner walls and valves",
+    "They have thicker walls and no valves",
+    "They carry blood away from the heart",
+    "They carry blood at higher pressure"
+   ],
+   "correct_index": 0,
+   "explanation": "Valves stop blood from flowing backwards at low pressure.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The main force that pulls water up a tall tree in the daytime is:",
+   "options": [
+    "Transpiration pull",
+    "Root pressure",
+    "Phloem pressure",
+    "Gravity"
+   ],
+   "correct_index": 0,
+   "explanation": "Root pressure is more important at night.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which statement about transport of food in phloem is correct?",
+   "options": [
+    "It uses ATP and can go up or down",
+    "It goes only upwards",
+    "It needs no energy",
+    "It takes place in dead cells"
+   ],
+   "correct_index": 0,
+   "explanation": "This process is called translocation.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a nephron, blood is filtered at the:",
+   "options": [
+    "Glomerulus and Bowman's capsule",
+    "Urinary bladder",
+    "Ureter",
+    "Collecting duct"
+   ],
+   "correct_index": 0,
+   "explanation": "Glucose, salts and water are later reabsorbed in the tubule.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The kidneys form 180 litres of filtrate a day but only 1.8 litres of urine. What percentage is reabsorbed?",
+   "options": [
+    "99%",
+    "90%",
+    "98.2%",
+    "1%"
+   ],
+   "correct_index": 0,
+   "explanation": "178.2 ÷ 180 × 100 = 99%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which substance is normally absent from the urine of a healthy person?",
+   "options": [
+    "Glucose",
+    "Urea",
+    "Water",
+    "Salts"
+   ],
+   "correct_index": 0,
+   "explanation": "Glucose is fully reabsorbed; its presence may indicate diabetes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Urea is formed in the:",
+   "options": [
+    "Liver",
+    "Kidney",
+    "Lungs",
+    "Spleen"
+   ],
+   "correct_index": 0,
+   "explanation": "The liver changes toxic ammonia into urea; kidneys filter it out.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which is a function of lymph?",
+   "options": [
+    "Carrying digested fat from the intestine",
+    "Carrying oxygen",
+    "Digesting food",
+    "Filtering urine"
+   ],
+   "correct_index": 0,
+   "explanation": "It also returns extra tissue fluid to the blood.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Plants get rid of some wastes through:",
+   "options": [
+    "Falling leaves, gum and resin",
+    "Kidneys",
+    "Lungs",
+    "Sweat"
+   ],
+   "correct_index": 0,
+   "explanation": "Some wastes are also stored in old xylem and vacuoles.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A frog manages with some mixing of blood in its three-chambered heart because:",
+   "options": [
+    "It is cold-blooded and needs less energy",
+    "It does not breathe",
+    "It has no blood",
+    "Its body temperature is constant"
+   ],
+   "correct_index": 0,
+   "explanation": "Birds and mammals need more energy to stay warm, so they have four chambers.",
+   "difficulty": "hard"
+  }
+ ]
+}

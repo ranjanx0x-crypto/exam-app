@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "physical-science",
+ "topicId": "metals-and-non-metals",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What happens when an iron nail is kept in copper sulphate solution?",
+   "options": [
+    "The blue colour fades and copper deposits on the nail",
+    "Nothing happens",
+    "The solution turns deep blue",
+    "Hydrogen gas is released"
+   ],
+   "correct_index": 0,
+   "explanation": "Iron is more reactive than copper: Fe + CuSO₄ → FeSO₄ + Cu.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In which solution will a copper strip cause a displacement reaction?",
+   "options": [
+    "AgNO₃",
+    "ZnSO₄",
+    "FeSO₄",
+    "MgSO₄"
+   ],
+   "correct_index": 0,
+   "explanation": "Copper can displace only the less reactive silver.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the thermit reaction, iron(III) oxide is reduced by:",
+   "options": [
+    "Aluminium",
+    "Copper",
+    "Silver",
+    "Lead"
+   ],
+   "correct_index": 0,
+   "explanation": "The molten iron produced is used to join railway tracks.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A sulphide ore is usually first converted to an oxide by:",
+   "options": [
+    "Roasting in excess air",
+    "Calcination without air",
+    "Galvanising",
+    "Alloying"
+   ],
+   "correct_index": 0,
+   "explanation": "Carbonate ores are converted by calcination.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Highly reactive metals such as sodium are extracted by:",
+   "options": [
+    "Electrolysis of the molten chloride",
+    "Reduction with carbon",
+    "Heating alone",
+    "Magnetic separation"
+   ],
+   "correct_index": 0,
+   "explanation": "They have more affinity for oxygen than carbon has.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In electrolytic refining of copper, the impure copper is made the:",
+   "options": [
+    "Anode",
+    "Cathode",
+    "Both electrodes",
+    "Electrolyte"
+   ],
+   "correct_index": 0,
+   "explanation": "Copper dissolves from the anode and deposits on the pure cathode.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In forming MgCl₂, a magnesium atom:",
+   "options": [
+    "Loses 2 electrons",
+    "Gains 2 electrons",
+    "Loses 1 electron",
+    "Shares 2 electrons"
+   ],
+   "correct_index": 0,
+   "explanation": "Magnesium (2, 8, 2) gives one electron to each chlorine atom.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ionic compounds conduct electricity when molten but not when solid because:",
+   "options": [
+    "Ions are free to move only in the molten state",
+    "Ions are destroyed on melting",
+    "Solids contain no ions",
+    "They become metals"
+   ],
+   "correct_index": 0,
+   "explanation": "In the solid the ions are held in fixed positions.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For iron to rust, both of these are needed:",
+   "options": [
+    "Oxygen (air) and water",
+    "Dry air alone",
+    "Boiled water alone",
+    "Oil and water"
+   ],
+   "correct_index": 0,
+   "explanation": "Iron does not rust in dry air or in air-free water.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Silver articles turn black after some time due to a coating of:",
+   "options": [
+    "Silver sulphide",
+    "Silver chloride",
+    "Carbon",
+    "Copper carbonate"
+   ],
+   "correct_index": 0,
+   "explanation": "Silver reacts with sulphur compounds in the air.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The green coating on a copper vessel is:",
+   "options": [
+    "Basic copper carbonate",
+    "Copper sulphide",
+    "Iron oxide",
+    "Copper chloride"
+   ],
+   "correct_index": 0,
+   "explanation": "It forms with moist carbon dioxide; lemon or tamarind removes it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "22-carat gold contains about what percentage of pure gold?",
+   "options": [
+    "91.67%",
+    "22%",
+    "88%",
+    "95.5%"
+   ],
+   "correct_index": 0,
+   "explanation": "22 ÷ 24 × 100 ≈ 91.67%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Zinc with dilute nitric acid usually does not give hydrogen gas because nitric acid:",
+   "options": [
+    "Is an oxidising agent and oxidises hydrogen to water",
+    "Does not react with zinc",
+    "Contains no hydrogen",
+    "Is not an acid"
+   ],
+   "correct_index": 0,
+   "explanation": "The acid itself is reduced to oxides of nitrogen.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "When non-metal oxides dissolve in water they generally form:",
+   "options": [
+    "Acids",
+    "Bases",
+    "Metals",
+    "Alloys"
+   ],
+   "correct_index": 0,
+   "explanation": "For example, SO₂ + H₂O → H₂SO₃.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Cooking pans have copper or aluminium bottoms because these metals:",
+   "options": [
+    "Conduct heat well",
+    "Melt easily",
+    "Are poor conductors",
+    "Dissolve in water"
+   ],
+   "correct_index": 0,
+   "explanation": "Food gets heated quickly and evenly.",
+   "difficulty": "medium"
+  }
+ ]
+}

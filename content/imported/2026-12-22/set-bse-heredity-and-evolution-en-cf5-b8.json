@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "life-science",
+ "topicId": "heredity-and-evolution",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "In a Tt × tt cross, the ratio of tall to dwarf plants is:",
+   "options": [
+    "1 : 1",
+    "3 : 1",
+    "1 : 2",
+    "All tall"
+   ],
+   "correct_index": 0,
+   "explanation": "Half the offspring are Tt (tall) and half tt (dwarf).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A Tt × Tt cross gives 160 plants. About how many will be dwarf?",
+   "options": [
+    "40",
+    "80",
+    "120",
+    "53"
+   ],
+   "correct_index": 0,
+   "explanation": "Dwarf (tt) = 1/4 of 160 = 40.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Out of 200 offspring of Tt × Tt, about how many will be heterozygous?",
+   "options": [
+    "100",
+    "50",
+    "150",
+    "200"
+   ],
+   "correct_index": 0,
+   "explanation": "Genotype ratio 1 : 2 : 1, so half are Tt.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "From RrYy × RrYy, 320 seeds are obtained. About how many will be wrinkled and green (rryy)?",
+   "options": [
+    "20",
+    "60",
+    "180",
+    "80"
+   ],
+   "correct_index": 0,
+   "explanation": "rryy = 1/16 of 320 = 20.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two tall pea plants are crossed and some offspring are dwarf. The parents are:",
+   "options": [
+    "Tt and Tt",
+    "TT and TT",
+    "TT and Tt",
+    "TT and tt"
+   ],
+   "correct_index": 0,
+   "explanation": "A dwarf plant (tt) needs one t from each parent.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many chromosomes does a human sperm contain?",
+   "options": [
+    "23",
+    "46",
+    "22",
+    "92"
+   ],
+   "correct_index": 0,
+   "explanation": "Gametes carry half the number in body cells.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A couple has three daughters. The chance that the fourth child is a son is:",
+   "options": [
+    "1/2",
+    "3/4",
+    "1/4",
+    "1/8"
+   ],
+   "correct_index": 0,
+   "explanation": "Each conception is independent; X and Y sperms are equally likely.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is an acquired trait that is not inherited?",
+   "options": [
+    "Muscles built by exercise",
+    "Eye colour",
+    "Blood group",
+    "Shape of the ear lobe"
+   ],
+   "correct_index": 0,
+   "explanation": "Acquired traits do not change the DNA of germ cells.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Father is blood group A (IᴬIᴼ) and mother is B (IᴮIᴼ). Which groups are possible in their children?",
+   "options": [
+    "A, B, AB and O",
+    "Only A and B",
+    "Only AB",
+    "Only AB and O"
+   ],
+   "correct_index": 0,
+   "explanation": "The combinations are IᴬIᴮ, IᴬIᴼ, IᴮIᴼ and IᴼIᴼ.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Differences among individuals of the same species are called:",
+   "options": [
+    "Variations",
+    "Imitations",
+    "Germination",
+    "Fertilisation"
+   ],
+   "correct_index": 0,
+   "explanation": "Variation is the raw material for evolution.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Sexual reproduction produces more variation than asexual reproduction because:",
+   "options": [
+    "Genes of two parents combine",
+    "DNA is not copied",
+    "Only one cell takes part",
+    "It gives fewer offspring"
+   ],
+   "correct_index": 0,
+   "explanation": "New gene combinations arise in gamete formation and fertilisation.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Mendel crossed round-yellow with wrinkled-green peas and found round-green seeds in F2. This supports:",
+   "options": [
+    "Independent assortment",
+    "Natural selection",
+    "Inheritance of acquired traits",
+    "Sex determination"
+   ],
+   "correct_index": 0,
+   "explanation": "Seed shape and seed colour are inherited independently.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Cabbage, cauliflower and broccoli were developed from one wild species by:",
+   "options": [
+    "Artificial selection",
+    "Acquired traits",
+    "Fragmentation",
+    "Fossilisation"
+   ],
+   "correct_index": 0,
+   "explanation": "Farmers selected plants with the features they wanted over many generations.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fossils are found in an upper and a lower layer of undisturbed rock. Usually the older one is in the:",
+   "options": [
+    "Lower layer",
+    "Upper layer",
+    "Both are of the same age",
+    "Age cannot be compared"
+   ],
+   "correct_index": 0,
+   "explanation": "Older sediments are deposited first and lie deeper.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Genes are located on:",
+   "options": [
+    "Chromosomes",
+    "The cell wall",
+    "Vacuoles",
+    "The plasma membrane"
+   ],
+   "correct_index": 0,
+   "explanation": "A gene is a segment of DNA that carries information for making a protein.",
+   "difficulty": "easy"
+  }
+ ]
+}

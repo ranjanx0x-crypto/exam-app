@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "mathematics-geometry",
+ "topicId": "similar-triangles",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "∆ABC ରେ DE ∥ BC; AD = 4, DB = 6, AE = 6 ସେ.ମି.। EC କେତେ?",
+   "options": [
+    "9 ସେ.ମି.",
+    "8 ସେ.ମି.",
+    "4 ସେ.ମି.",
+    "10 ସେ.ମି."
+   ],
+   "correct_index": 0,
+   "explanation": "AD/DB = AE/EC; 4/6 = 6/EC; EC = 9।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1.5 ମି. ଖୁଣ୍ଟର ଛାଇ 2 ମି.; ସେହି ସମୟରେ ଗଛର ଛାଇ 12 ମି.। ଗଛର ଉଚ୍ଚତା କେତେ?",
+   "options": [
+    "9 ମି.",
+    "16 ମି.",
+    "8 ମି.",
+    "6 ମି."
+   ],
+   "correct_index": 0,
+   "explanation": "h/12 = 1.5/2; h = 9।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦୁଇ ସଦୃଶ ତ୍ରିଭୁଜର ବାହୁ ଅନୁପାତ 3 : 5। କ୍ଷେତ୍ରଫଳ ଅନୁପାତ କେତେ?",
+   "options": [
+    "9 : 25",
+    "3 : 5",
+    "6 : 10",
+    "27 : 125"
+   ],
+   "correct_index": 0,
+   "explanation": "କ୍ଷେତ୍ରଫଳ ଅନୁପାତ = ବାହୁ ଅନୁପାତର ବର୍ଗ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସଦୃଶ ତ୍ରିଭୁଜଦ୍ୱୟର କ୍ଷେତ୍ରଫଳ 64 ଓ 121 ବର୍ଗ ସେ.ମି.। ଛୋଟର ଏକ ବାହୁ 16 ସେ.ମି. ହେଲେ ବଡ଼ର ଅନୁରୂପ ବାହୁ?",
+   "options": [
+    "22 ସେ.ମି.",
+    "11 ସେ.ମି.",
+    "30.25 ସେ.ମି.",
+    "20 ସେ.ମି."
+   ],
+   "correct_index": 0,
+   "explanation": "ବାହୁ ଅନୁପାତ 8 : 11; 16 × 11/8 = 22।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପରିସୀମା ଅନୁପାତ 4 : 7 ର ଦୁଇ ସଦୃଶ ତ୍ରିଭୁଜ। ଛୋଟର ବାହୁ 12 ସେ.ମି. ହେଲେ ବଡ଼ର ଅନୁରୂପ ବାହୁ?",
+   "options": [
+    "21 ସେ.ମି.",
+    "28 ସେ.ମି.",
+    "15 ସେ.ମି.",
+    "24 ସେ.ମି."
+   ],
+   "correct_index": 0,
+   "explanation": "12 × 7/4 = 21।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସମକୋଣୀ ∆ABC ରେ B ରେ 90°, BD ⊥ AC; AD = 4, DC = 9 ସେ.ମି.। BD କେତେ?",
+   "options": [
+    "6 ସେ.ମି.",
+    "6.5 ସେ.ମି.",
+    "13 ସେ.ମି.",
+    "5 ସେ.ମି."
+   ],
+   "correct_index": 0,
+   "explanation": "BD² = AD × DC = 36; BD = 6।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କେଉଁଟି ସମକୋଣୀ ତ୍ରିଭୁଜର ବାହୁ?",
+   "options": [
+    "9, 40, 41",
+    "7, 8, 9",
+    "10, 15, 20",
+    "6, 7, 10"
+   ],
+   "correct_index": 0,
+   "explanation": "81 + 1600 = 1681 = 41²।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦୁଇ ଖୁଣ୍ଟ 7 ମି. ଓ 12 ମି. ଉଚ୍ଚ, ମଧ୍ୟରେ 12 ମି. ଦୂରତା। ଶୀର୍ଷ ଦୁଇଟିର ଦୂରତା କେତେ?",
+   "options": [
+    "13 ମି.",
+    "17 ମି.",
+    "12 ମି.",
+    "5 ମି."
+   ],
+   "correct_index": 0,
+   "explanation": "√(12² + 5²) = 13।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "∆ABC ରେ AD, ∠A ର ସମଦ୍ୱିଖଣ୍ଡକ; AB = 10, AC = 6, BD = 5 ସେ.ମି.। DC କେତେ?",
+   "options": [
+    "3 ସେ.ମି.",
+    "4 ସେ.ମି.",
+    "2.5 ସେ.ମି.",
+    "8 ସେ.ମି."
+   ],
+   "correct_index": 0,
+   "explanation": "AB/AC = BD/DC; 10/6 = 5/DC; DC = 3।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଦୁଇ ତ୍ରିଭୁଜର ଦୁଇ କୋଣ ଯଥାକ୍ରମେ ସମାନ ହେଲେ ସେମାନେ କେଉଁ ସର୍ତ୍ତରେ ସଦୃଶ?",
+   "options": [
+    "AA",
+    "SSS",
+    "SAS",
+    "RHS"
+   ],
+   "correct_index": 0,
+   "explanation": "ତୃତୀୟ କୋଣ ଆପେ ସମାନ ହୁଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "15 ମି. ଲମ୍ବା ସିଡ଼ି କାନ୍ଥର 12 ମି. ଉଚ୍ଚତାକୁ ଛୁଏଁ। ସିଡ଼ିର ତଳ କାନ୍ଥଠାରୁ କେତେ ଦୂର?",
+   "options": [
+    "9 ମି.",
+    "3 ମି.",
+    "10 ମି.",
+    "8 ମି."
+   ],
+   "correct_index": 0,
+   "explanation": "√(225 − 144) = 9।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "∆ABC ~ ∆PQR; AB = 6, PQ = 9, BC = 8 ହେଲେ QR କେତେ?",
+   "options": [
+    "12",
+    "10",
+    "11",
+    "5.33"
+   ],
+   "correct_index": 0,
+   "explanation": "8 × 9/6 = 12।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦୁଇଟି ସମବାହୁ ତ୍ରିଭୁଜ ସର୍ବଦା କିପରି?",
+   "options": [
+    "ସଦୃଶ",
+    "ସର୍ବସମ",
+    "ସମାନ କ୍ଷେତ୍ରଫଳ ବିଶିଷ୍ଟ",
+    "ସମକୋଣୀ"
+   ],
+   "correct_index": 0,
+   "explanation": "ସବୁ କୋଣ 60°, କିନ୍ତୁ ବାହୁ ଭିନ୍ନ ହୋଇପାରେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ବାହୁଦ୍ୱୟର ମଧ୍ୟବିନ୍ଦୁ ଯୋଡ଼ିଲେ ଗଠିତ ଛୋଟ ତ୍ରିଭୁଜର କ୍ଷେତ୍ରଫଳ ମୂଳର କେତେ?",
+   "options": [
+    "1/4",
+    "1/2",
+    "1/3",
+    "1/8"
+   ],
+   "correct_index": 0,
+   "explanation": "ବାହୁ ଅନୁପାତ 1/2, ତେଣୁ କ୍ଷେତ୍ରଫଳ 1/4।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସମବାହୁ ତ୍ରିଭୁଜର ବାହୁ 6 ସେ.ମି.। ଉଚ୍ଚତା କେତେ?",
+   "options": [
+    "3√3 ସେ.ମି.",
+    "6√3 ସେ.ମି.",
+    "3 ସେ.ମି.",
+    "2√3 ସେ.ମି."
+   ],
+   "correct_index": 0,
+   "explanation": "h = (√3/2) × 6 = 3√3।",
+   "difficulty": "medium"
+  }
+ ]
+}

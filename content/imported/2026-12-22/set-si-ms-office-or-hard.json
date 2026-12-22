@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "computer-awareness",
+ "topicId": "ms-office",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "Excel ରେ A1 = 10, A2 = 20, A3 = 30 ଓ A4 ଖାଲି। =AVERAGE(A1:A4) ର ଫଳ କେତେ?",
+   "options": [
+    "20",
+    "15",
+    "60",
+    "ତ୍ରୁଟି"
+   ],
+   "correct_index": 0,
+   "explanation": "AVERAGE ଖାଲି ସେଲକୁ ଗଣେ ନାହିଁ: 60/3 = 20।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Excel ରେ =2+3*4^2 ର ଫଳ କେତେ?",
+   "options": [
+    "80",
+    "50",
+    "400",
+    "146"
+   ],
+   "correct_index": 1,
+   "explanation": "ପ୍ରଥମେ ଘାତ 16, ପରେ ଗୁଣନ 48, ଶେଷରେ ଯୋଗ 50।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସେଲ୍ C1 ରେ ସୂତ୍ର =A1*$B$1 ଅଛି। ଏହାକୁ C3 କୁ କପି କଲେ କ'ଣ ହେବ?",
+   "options": [
+    "=A3*$B$3",
+    "=A1*$B$1",
+    "=A3*$B$1",
+    "=A1*$B$3"
+   ],
+   "correct_index": 2,
+   "explanation": "$ ଥିବା ରେଫରେନ୍ସ ବଦଳେ ନାହିଁ; A1 ଆପେକ୍ଷିକ ହୋଇଥିବାରୁ A3 ହୁଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସୂତ୍ର =IF(A1>=50,\"Pass\",\"Fail\") ରେ A1 = 50 ହେଲେ ଫଳ କ'ଣ?",
+   "options": [
+    "Fail",
+    "50",
+    "TRUE",
+    "Pass"
+   ],
+   "correct_index": 3,
+   "explanation": ">= ଅର୍ଥ ସମାନ ବା ଅଧିକ, ତେଣୁ 50 ମଧ୍ୟ ସର୍ତ୍ତ ପୂରଣ କରେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Excel ରେ #DIV/0! ତ୍ରୁଟି କେବେ ଆସେ?",
+   "options": [
+    "ସଂଖ୍ୟାକୁ ଶୂନ ବା ଖାଲି ସେଲ୍ ଦ୍ୱାରା ଭାଗ କଲେ",
+    "ସ୍ତମ୍ଭ ଅତି ସରୁ ହେଲେ",
+    "ଫଙ୍କସନ୍ ନାମ ଭୁଲ୍ ହେଲେ",
+    "ସେଲ୍ ଡିଲିଟ୍ ହେଲେ"
+   ],
+   "correct_index": 0,
+   "explanation": "ସରୁ ସ୍ତମ୍ଭରେ ##### , ଭୁଲ୍ ନାମରେ #NAME? ଓ ଡିଲିଟ୍ ସେଲରେ #REF! ଆସେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A1:A5 ରେ 4, 8, \"ରାମ\", ଖାଲି, 12 ଅଛି। =COUNT(A1:A5) ର ଫଳ କେତେ?",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "24"
+   ],
+   "correct_index": 1,
+   "explanation": "COUNT କେବଳ ସଂଖ୍ୟା ଗଣେ; COUNTA ହେଲେ 4 ହୋଇଥାନ୍ତା।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "50 ରୁ ଅଧିକ ନମ୍ବର ଥିବା ସେଲ୍ ଗଣିବା ପାଇଁ କେଉଁ ସୂତ୍ର ଠିକ୍?",
+   "options": [
+    "=COUNT(B1:B20>50)",
+    "=SUMIF(B1:B20,\">50\")",
+    "=COUNTIF(B1:B20,\">50\")",
+    "=IF(B1:B20>50)"
+   ],
+   "correct_index": 2,
+   "explanation": "COUNTIF ସର୍ତ୍ତ ପୂରଣ କରୁଥିବା ସେଲ୍ ଗଣେ; SUMIF ସେଗୁଡ଼ିକର ଯୋଗଫଳ ଦିଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ବଡ଼ ତାଲିକାକୁ ବିଭାଗ ଅନୁସାରେ ସଂକ୍ଷେପ ଓ ବିଶ୍ଳେଷଣ କରିବା ପାଇଁ Excel ର ସର୍ବୋତ୍ତମ ସୁବିଧା କେଉଁଟି?",
+   "options": [
+    "Freeze Panes",
+    "Wrap Text",
+    "Format Painter",
+    "PivotTable"
+   ],
+   "correct_index": 3,
+   "explanation": "Freeze Panes ସ୍କ୍ରୋଲ୍ ବେଳେ ହେଡିଂ ସ୍ଥିର ରଖେ; Wrap Text ସେଲ୍ ଭିତରେ ଧାଡ଼ି ଭାଙ୍ଗେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Word ରେ ନୂଆ ପୃଷ୍ଠା ଆରମ୍ଭ କରିବା (Page Break) ର ଶର୍ଟକଟ୍ କେଉଁଟି?",
+   "options": [
+    "Ctrl + Enter",
+    "Shift + Enter",
+    "Alt + Enter",
+    "Ctrl + N"
+   ],
+   "correct_index": 0,
+   "explanation": "Shift + Enter ଏକ ଧାଡ଼ି ଭାଙ୍ଗେ ଓ Ctrl + N ନୂଆ ଡକ୍ୟୁମେଣ୍ଟ ଖୋଲେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Word ରେ ଅନ୍ୟମାନଙ୍କ ସମ୍ପାଦନାକୁ ଦେଖି ଗ୍ରହଣ ବା ପ୍ରତ୍ୟାଖ୍ୟାନ କରିବା ପାଇଁ କେଉଁ ସୁବିଧା?",
+   "options": [
+    "Mail Merge",
+    "Track Changes",
+    "Macro",
+    "Watermark"
+   ],
+   "correct_index": 1,
+   "explanation": "ଏହା Review ଟ୍ୟାବରେ ଥାଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Word ରେ Ctrl + H କ'ଣ କରେ?",
+   "options": [
+    "ହେଡିଂ ଯୋଡ଼ିବା",
+    "ହାଇପରଲିଙ୍କ୍ ଯୋଡ଼ିବା",
+    "ଖୋଜି ବଦଳାଇବା (Find and Replace)",
+    "ସାହାଯ୍ୟ ଖୋଲିବା"
+   ],
+   "correct_index": 2,
+   "explanation": "ହାଇପରଲିଙ୍କ୍ ପାଇଁ Ctrl + K ଓ ସାହାଯ୍ୟ ପାଇଁ F1।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "PowerPoint ରେ ସମସ୍ତ ସ୍ଲାଇଡ୍‌ରେ ଏକା ଲୋଗୋ ଓ ଫଣ୍ଟ ରଖିବାର ସର୍ବୋତ୍ତମ ଉପାୟ କ'ଣ?",
+   "options": [
+    "ପ୍ରତି ସ୍ଲାଇଡ୍‌ରେ ପେଷ୍ଟ କରିବା",
+    "Slide Sorter ଖୋଲିବା",
+    "Rehearse Timings",
+    "Slide Master ବଦଳାଇବା"
+   ],
+   "correct_index": 3,
+   "explanation": "Slide Master ରେ କରାଯାଇଥିବା ପରିବର୍ତ୍ତନ ସେଥିରେ ଆଧାରିତ ସବୁ ସ୍ଲାଇଡ୍‌ରେ ଲାଗୁ ହୁଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "PowerPoint ରେ Transition ଓ Animation ମଧ୍ୟରେ ପାର୍ଥକ୍ୟ କ'ଣ?",
+   "options": [
+    "Transition ସ୍ଲାଇଡ୍ ବଦଳିବା ବେଳେ, Animation ସ୍ଲାଇଡ୍ ଭିତରର ବସ୍ତୁ ପାଇଁ",
+    "Animation ସ୍ଲାଇଡ୍ ବଦଳିବା ବେଳେ, Transition ସ୍ଲାଇଡ୍ ଭିତରର ବସ୍ତୁ ପାଇଁ",
+    "ଦୁହେଁ ଏକା",
+    "Transition କେବଳ ଶବ୍ଦ ପାଇଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "ବର୍ତ୍ତମାନ ସ୍ଲାଇଡ୍‌ରୁ ଶୋ ଆରମ୍ଭ କରିବା ପାଇଁ Shift + F5।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "MS Access ରେ ପ୍ରତି ରେକର୍ଡକୁ ଅନନ୍ୟ ଭାବେ ଚିହ୍ନୁଥିବା ଫିଲ୍ଡକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "Foreign Key",
+    "Primary Key",
+    "Query",
+    "Report"
+   ],
+   "correct_index": 1,
+   "explanation": "Primary Key ଖାଲି ବା ପୁନରାବୃତ୍ତ ହୋଇପାରେ ନାହିଁ; Foreign Key ଅନ୍ୟ ଟେବୁଲ୍ ସହ ଯୋଡ଼େ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Excel ରେ ରୋଲ୍ ନମ୍ବରରେ ନାମ ଖୋଜିବାକୁ =VLOOKUP(101,A1:C50,2,FALSE) ଲେଖାଗଲା। FALSE ର ଅର୍ଥ କ'ଣ?",
+   "options": [
+    "ପାଖାପାଖି ମୂଲ୍ୟ ଖୋଜ",
+    "ଦ୍ୱିତୀୟ ଧାଡ଼ି ଖୋଜ",
+    "ଠିକ୍ ସମାନ ମୂଲ୍ୟ ଖୋଜ",
+    "ଫଳ ଲୁଚାଅ"
+   ],
+   "correct_index": 2,
+   "explanation": "TRUE ହେଲେ ପାଖାପାଖି ମୂଲ୍ୟ ଖୋଜେ ଓ ପ୍ରଥମ ସ୍ତମ୍ଭ ସଜା ହୋଇଥିବା ଦରକାର।",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "english",
+ "topicId": "grammar",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଠିକ୍ passive voice ବାଛନ୍ତୁ: \"Who broke the window?\"",
+   "options": [
+    "By whom was the window broken?",
+    "Who was broken the window?",
+    "By whom the window was broken?",
+    "By whom is the window broken?"
+   ],
+   "correct_index": 0,
+   "explanation": "Past simple ପ୍ରଶ୍ନର passive: By whom + was + object + V3?",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଠିକ୍ passive voice ବାଛନ୍ତୁ: \"Open the door.\"",
+   "options": [
+    "Let the door be opened.",
+    "The door is opened.",
+    "Let the door opened.",
+    "The door was opened."
+   ],
+   "correct_index": 0,
+   "explanation": "ଆଦେଶ ବାକ୍ୟ: Let + object + be + V3।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Reported speech: He said, \"I will come tomorrow.\"",
+   "options": [
+    "He said that he would come the next day.",
+    "He said that he will come tomorrow.",
+    "He said that I would come the next day.",
+    "He said that he would come tomorrow."
+   ],
+   "correct_index": 0,
+   "explanation": "will → would, I → he, tomorrow → the next day।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Reported speech: Mother said to me, \"Do not play in the sun.\"",
+   "options": [
+    "Mother told me not to play in the sun.",
+    "Mother told me to not played in the sun.",
+    "Mother said me do not play in the sun.",
+    "Mother told that I do not play in the sun."
+   ],
+   "correct_index": 0,
+   "explanation": "ନିଷେଧ ଆଦେଶ: told/forbade + not to + V1।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ: \"If I ___ a bird, I would fly.\"",
+   "options": [
+    "were",
+    "am",
+    "will be",
+    "have been"
+   ],
+   "correct_index": 0,
+   "explanation": "କାଳ୍ପନିକ ସର୍ତ୍ତ (second conditional) ରେ were ବ୍ୟବହୃତ ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ: \"If she had worked hard, she ___ the exam.\"",
+   "options": [
+    "would have passed",
+    "will pass",
+    "would pass",
+    "had passed"
+   ],
+   "correct_index": 0,
+   "explanation": "Third conditional: If + had + V3, would have + V3।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ: \"The train ___ before we reached the station.\"",
+   "options": [
+    "had left",
+    "has left",
+    "leaves",
+    "was leaving"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୁଇଟି ଅତୀତ ଘଟଣା ମଧ୍ୟରୁ ପୂର୍ବଟି past perfect ରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଠିକ୍ comparative ବାଛନ୍ତୁ: \"Gold is ___ than silver.\"",
+   "options": [
+    "costlier",
+    "costly",
+    "more costlier",
+    "the costliest"
+   ],
+   "correct_index": 0,
+   "explanation": "than ଥିଲେ comparative; more ଓ -er ଏକାଠି ଆସେ ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "\"No other boy in the class is as tall as Hari.\" ର ସମାନ ଅର୍ଥ କେଉଁଟି?",
+   "options": [
+    "Hari is the tallest boy in the class.",
+    "Hari is as tall as other boys.",
+    "Hari is not the tallest boy.",
+    "Hari is taller than some boys."
+   ],
+   "correct_index": 0,
+   "explanation": "Positive degree ରୁ superlative ରୂପାନ୍ତର।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଠିକ୍ modal ବାଛନ୍ତୁ: \"You ___ smoke here; it is prohibited.\"",
+   "options": [
+    "must not",
+    "need not",
+    "may",
+    "should"
+   ],
+   "correct_index": 0,
+   "explanation": "must not = ନିଷେଧ; need not = ଆବଶ୍ୟକ ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ: \"The Mahanadi is ___ longest river in Odisha.\"",
+   "options": [
+    "the",
+    "a",
+    "an",
+    "କୌଣସି article ନୁହେଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "Superlative ପୂର୍ବରୁ the ଆସେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଠିକ୍ tag ବାଛନ୍ତୁ: \"Let us go for a walk, ___?\"",
+   "options": [
+    "shall we",
+    "will you",
+    "don't we",
+    "let we"
+   ],
+   "correct_index": 0,
+   "explanation": "Let us (ପ୍ରସ୍ତାବ) ପାଇଁ tag shall we।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଠିକ୍ preposition: \"She is good ___ mathematics.\"",
+   "options": [
+    "at",
+    "in",
+    "on",
+    "with"
+   ],
+   "correct_index": 0,
+   "explanation": "good at = ଦକ୍ଷ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଠିକ୍ ବାକ୍ୟ ବାଛନ୍ତୁ।",
+   "options": [
+    "Each of the students has a book.",
+    "Each of the students have a book.",
+    "Each of the student has a book.",
+    "Each of the students are having a book."
+   ],
+   "correct_index": 0,
+   "explanation": "Each of + plural noun + singular verb।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "'Quickly' କେଉଁ part of speech? \"He ran quickly.\"",
+   "options": [
+    "Adverb",
+    "Adjective",
+    "Noun",
+    "Verb"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା verb 'ran' କୁ ବିଶେଷିତ କରେ।",
+   "difficulty": "easy"
+  }
+ ]
+}

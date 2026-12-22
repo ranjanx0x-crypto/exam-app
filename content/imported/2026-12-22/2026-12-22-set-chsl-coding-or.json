@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "coding-decoding",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଯଦି BAT କୁ CBU ଲେଖାଯାଏ, ତେବେ HEN କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "IFN",
+    "IFO",
+    "GDM",
+    "IGO"
+   ],
+   "correct_index": 1,
+   "explanation": "ପ୍ରତ୍ୟେକ ଅକ୍ଷର 1 ସ୍ଥାନ ଆଗକୁ: H→I, E→F, N→O।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଯଦି A = 1, B = 2, C = 3 ଇତ୍ୟାଦି ଓ CAD = 8 ହୁଏ, ତେବେ BED = ?",
+   "options": [
+    "11",
+    "9",
+    "10",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅକ୍ଷର ସ୍ଥାନର ଯୋଗଫଳ: 2 + 5 + 4 = 11।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଯଦି RIVER କୁ REVIR ଲେଖାଯାଏ, ତେବେ TABLE କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "ELABT",
+    "EBLAT",
+    "ETBAL",
+    "ELBAT"
+   ],
+   "correct_index": 3,
+   "explanation": "ଅକ୍ଷରଗୁଡ଼ିକ ଓଲଟା କ୍ରମରେ ଲେଖାଯାଇଛି।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଯଦି ପ୍ରତ୍ୟେକ ଅକ୍ଷର ବଦଳରେ ବିପରୀତ ଅକ୍ଷର (A↔Z, B↔Y) ଲେଖାଯାଏ, ତେବେ BOOK ର ସଙ୍କେତ କ'ଣ?",
+   "options": [
+    "YLLO",
+    "XLLP",
+    "YLLP",
+    "YMMP"
+   ],
+   "correct_index": 2,
+   "explanation": "B→Y, O→L, O→L, K→P।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯଦି SCHOOL କୁ UEJQQN ଲେଖାଯାଏ, ତେବେ TEMPLE କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "VGOSNG",
+    "VGORNG",
+    "UGORNG",
+    "VGORMG"
+   ],
+   "correct_index": 1,
+   "explanation": "ପ୍ରତ୍ୟେକ ଅକ୍ଷର 2 ସ୍ଥାନ ଆଗକୁ: T→V, E→G, M→O, P→R, L→N, E→G।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯଦି NIGHT କୁ MHFGS ଲେଖାଯାଏ, ତେବେ LIGHT କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "KHFGS",
+    "MJHIU",
+    "KHGFS",
+    "KIFGS"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତ୍ୟେକ ଅକ୍ଷର 1 ସ୍ଥାନ ପଛକୁ: L→K, I→H, G→F, H→G, T→S।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଯଦି 'ନୀଳ' କୁ 'ସବୁଜ', 'ସବୁଜ' କୁ 'ଧଳା', 'ଧଳା' କୁ 'ହଳଦିଆ' ଓ 'ହଳଦିଆ' କୁ 'ନାଲି' କୁହାଯାଏ, ତେବେ କ୍ଷୀରର ରଙ୍ଗକୁ କ'ଣ କୁହାଯିବ?",
+   "options": [
+    "ଧଳା",
+    "ନାଲି",
+    "ସବୁଜ",
+    "ହଳଦିଆ"
+   ],
+   "correct_index": 3,
+   "explanation": "କ୍ଷୀରର ରଙ୍ଗ ଧଳା ଓ ଏଠାରେ ଧଳାକୁ 'ହଳଦିଆ' କୁହାଯାଉଛି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତରେ 'ka pa ta' = 'ଫଳ ମିଠା ଅଟେ', 'pa ra sa' = 'ମିଠା ଭଲ ଲାଗେ' ଓ 'ta ma sa' = 'ଫଳ ଭଲ ଅଛି'। 'ଅଟେ' ର ସଙ୍କେତ କ'ଣ?",
+   "options": [
+    "pa",
+    "ta",
+    "ka",
+    "sa"
+   ],
+   "correct_index": 2,
+   "explanation": "'ମିଠା' = pa (1 ଓ 2 ରେ ସାଧାରଣ), 'ଫଳ' = ta (1 ଓ 3 ରେ ସାଧାରଣ), ତେଣୁ 'ଅଟେ' = ka।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯଦି COLD କୁ DNMC ଲେଖାଯାଏ, ତେବେ WARM କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "XBSN",
+    "XZSL",
+    "XZSN",
+    "VZSL"
+   ],
+   "correct_index": 1,
+   "explanation": "ପର୍ଯ୍ୟାୟକ୍ରମେ +1, −1, +1, −1: W→X, A→Z, R→S, M→L।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A = 1, B = 2 ଇତ୍ୟାଦି ଧରି ଯଦି BAD = 8 ଓ CAB = 6 ହୁଏ, ତେବେ FACE = ?",
+   "options": [
+    "90",
+    "15",
+    "80",
+    "60"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅକ୍ଷର ସ୍ଥାନର ଗୁଣଫଳ: 2 × 1 × 4 = 8, ସେହିପରି 6 × 1 × 3 × 5 = 90।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯଦି TIME ର ସଙ୍କେତ 4932 ହୁଏ, ତେବେ MEET ର ସଙ୍କେତ କ'ଣ?",
+   "options": [
+    "3242",
+    "2334",
+    "3924",
+    "3224"
+   ],
+   "correct_index": 3,
+   "explanation": "T = 4, I = 9, M = 3, E = 2; ତେଣୁ MEET = 3224।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଯଦି GOAL କୁ HQDP ଲେଖାଯାଏ, ତେବେ PLAY କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "QNDB",
+    "QMDC",
+    "QNDC",
+    "RNDC"
+   ],
+   "correct_index": 2,
+   "explanation": "କ୍ରମରେ +1, +2, +3, +4: P→Q, L→N, A→D, Y→C (Z ପରେ ପୁଣି A)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯଦି LAMP କୁ QNBM ଲେଖାଯାଏ, ତେବେ DESK କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "LTFD",
+    "LTFE",
+    "EFTL",
+    "KTFE"
+   ],
+   "correct_index": 1,
+   "explanation": "ଶବ୍ଦକୁ ଓଲଟାଇ ପ୍ରତ୍ୟେକ ଅକ୍ଷର +1: KSED → LTFE।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A = 1, B = 2 ଇତ୍ୟାଦି ଧରି ଯଦି CUP = 40 ହୁଏ, ତେବେ PEN = ?",
+   "options": [
+    "35",
+    "34",
+    "36",
+    "37"
+   ],
+   "correct_index": 0,
+   "explanation": "CUP = 3 + 21 + 16 = 40; PEN = 16 + 5 + 14 = 35।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯଦି Z = 1, Y = 2, ..., A = 26 ହୁଏ, ତେବେ ACT ର ଅକ୍ଷର ମୂଲ୍ୟର ଯୋଗଫଳ କେତେ?",
+   "options": [
+    "24",
+    "56",
+    "60",
+    "57"
+   ],
+   "correct_index": 3,
+   "explanation": "ଓଲଟା ମୂଲ୍ୟ = 27 − ସ୍ଥାନ: A = 26, C = 24, T = 7; ଯୋଗଫଳ 57।",
+   "difficulty": "hard"
+  }
+ ]
+}

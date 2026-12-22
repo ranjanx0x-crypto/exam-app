@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "analogy-and-classification",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଆଖି : ଦେଖିବା :: କାନ : ?",
+   "options": [
+    "କହିବା",
+    "ଶୁଣିବା",
+    "ଶୁଙ୍ଘିବା",
+    "ଛୁଇଁବା"
+   ],
+   "correct_index": 1,
+   "explanation": "ଆଖିର କାମ ଦେଖିବା, ସେହିପରି କାନର କାମ ଶୁଣିବା।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "5 : 25 :: 9 : ?",
+   "options": [
+    "81",
+    "18",
+    "72",
+    "90"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦ୍ୱିତୀୟ ସଂଖ୍ୟା ପ୍ରଥମର ବର୍ଗ: 5² = 25, 9² = 81।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଓଡ଼ିଶା : ଭୁବନେଶ୍ୱର :: ଆସାମ : ?",
+   "options": [
+    "ଶିଲଂ",
+    "ଇମ୍ଫାଲ",
+    "ଆଇଜଲ",
+    "ଦିସପୁର"
+   ],
+   "correct_index": 3,
+   "explanation": "ସମ୍ପର୍କ ରାଜ୍ୟ ଓ ରାଜଧାନୀର; ଆସାମର ରାଜଧାନୀ ଦିସପୁର।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଅଲଗା ଶବ୍ଦଟି ବାଛନ୍ତୁ: ଗୋଲାପ, ପଦ୍ମ, ମଲ୍ଲୀ, ଆଳୁ",
+   "options": [
+    "ଗୋଲାପ",
+    "ପଦ୍ମ",
+    "ଆଳୁ",
+    "ମଲ୍ଲୀ"
+   ],
+   "correct_index": 2,
+   "explanation": "ଗୋଲାପ, ପଦ୍ମ ଓ ମଲ୍ଲୀ ଫୁଲ; ଆଳୁ ଏକ ପରିବା।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "6 : 42 :: 8 : ?",
+   "options": [
+    "64",
+    "72",
+    "70",
+    "80"
+   ],
+   "correct_index": 1,
+   "explanation": "6 × 7 = 42, ସେହିପରି 8 × 9 = 72।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "4 : 60 :: 5 : ?",
+   "options": [
+    "120",
+    "125",
+    "100",
+    "130"
+   ],
+   "correct_index": 0,
+   "explanation": "ସମ୍ପର୍କ n³ − n: 64 − 4 = 60, 125 − 5 = 120।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "CEG : XVT :: ADI : ?",
+   "options": [
+    "ZXR",
+    "YWR",
+    "ZWS",
+    "ZWR"
+   ],
+   "correct_index": 3,
+   "explanation": "ପ୍ରତ୍ୟେକ ଅକ୍ଷର ସ୍ଥାନରେ ବିପରୀତ ଅକ୍ଷର (A↔Z): A→Z, D→W, I→R।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅଲଗା ସଂଖ୍ୟାଟି ବାଛନ୍ତୁ: 64, 125, 216, 300",
+   "options": [
+    "64",
+    "125",
+    "300",
+    "216"
+   ],
+   "correct_index": 2,
+   "explanation": "64 = 4³, 125 = 5³, 216 = 6³; 300 ପୂର୍ଣ୍ଣ ଘନ ନୁହେଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅଲଗା ସଂଖ୍ୟାଟି ବାଛନ୍ତୁ: 37, 41, 47, 51",
+   "options": [
+    "37",
+    "51",
+    "41",
+    "47"
+   ],
+   "correct_index": 1,
+   "explanation": "51 = 3 × 17, ତେଣୁ ଏହା ଯୌଗିକ; ଅନ୍ୟ ତିନୋଟି ମୌଳିକ ସଂଖ୍ୟା।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅଲଗା ଯୋଡ଼ିଟି ବାଛନ୍ତୁ: 2 : 8, 3 : 27, 4 : 64, 5 : 100",
+   "options": [
+    "5 : 100",
+    "2 : 8",
+    "3 : 27",
+    "4 : 64"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅନ୍ୟ ଯୋଡ଼ିରେ ଦ୍ୱିତୀୟ ସଂଖ୍ୟା ପ୍ରଥମର ଘନ; 5³ = 125, 100 ନୁହେଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଥର୍ମୋମିଟର : ତାପମାତ୍ରା :: ବାରୋମିଟର : ?",
+   "options": [
+    "ଆର୍ଦ୍ରତା",
+    "ପବନର ବେଗ",
+    "ବର୍ଷା ପରିମାଣ",
+    "ବାୟୁଚାପ"
+   ],
+   "correct_index": 3,
+   "explanation": "ଯନ୍ତ୍ର ଓ ତାହା ମାପୁଥିବା ରାଶିର ସମ୍ପର୍କ; ବାରୋମିଟର ବାୟୁଚାପ ମାପେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଅଲଗା ଅକ୍ଷର ସମୂହଟି ବାଛନ୍ତୁ: BDG, HJM, NPS, TVX",
+   "options": [
+    "BDG",
+    "HJM",
+    "TVX",
+    "NPS"
+   ],
+   "correct_index": 2,
+   "explanation": "ଅନ୍ୟ ସମୂହରେ ବ୍ୟବଧାନ +2, +3; TVX ରେ ବ୍ୟବଧାନ +2, +2।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "23 : 13 :: 45 : ?",
+   "options": [
+    "9",
+    "41",
+    "20",
+    "61"
+   ],
+   "correct_index": 1,
+   "explanation": "ଅଙ୍କମାନଙ୍କ ବର୍ଗର ଯୋଗଫଳ: 2² + 3² = 13, 4² + 5² = 41।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଅଲଗା ସଂଖ୍ୟାଟି ବାଛନ୍ତୁ: 253, 374, 495, 681",
+   "options": [
+    "681",
+    "253",
+    "374",
+    "495"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅନ୍ୟ ସଂଖ୍ୟାରେ ମଝି ଅଙ୍କ = ପ୍ରଥମ + ଶେଷ ଅଙ୍କ (2 + 3 = 5 ଇତ୍ୟାଦି); 681 ରେ 6 + 1 = 7, 8 ନୁହେଁ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଅଲଗା ସମୂହଟି ବାଛନ୍ତୁ: (3, 4, 5), (5, 12, 13), (8, 15, 17), (7, 20, 25)",
+   "options": [
+    "(3, 4, 5)",
+    "(5, 12, 13)",
+    "(8, 15, 17)",
+    "(7, 20, 25)"
+   ],
+   "correct_index": 3,
+   "explanation": "ଅନ୍ୟଗୁଡ଼ିକ ପିଥାଗୋରୀୟ ତ୍ରୟୀ (a² + b² = c²); 49 + 400 = 449, କିନ୍ତୁ 25² = 625।",
+   "difficulty": "hard"
+  }
+ ]
+}

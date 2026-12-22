@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "general-awareness",
+ "topicId": "current-events",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which country won the 2026 FIFA Men's World Cup?",
+   "options": [
+    "Argentina",
+    "Spain",
+    "France",
+    "Brazil"
+   ],
+   "correct_index": 1,
+   "explanation": "Spain beat Argentina 1-0 after extra time in the final on 19 July 2026 to win its second title.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "India finished fourth at the 2026 Commonwealth Games with 39 medals. Which city hosted these Games?",
+   "options": [
+    "Glasgow",
+    "Birmingham",
+    "Gold Coast",
+    "Ahmedabad"
+   ],
+   "correct_index": 0,
+   "explanation": "The 2026 Commonwealth Games were held in Glasgow, Scotland, from 23 July to 2 August 2026.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many medals did India win at the 2026 Asian Games held at Aichi-Nagoya?",
+   "options": [
+    "107",
+    "70",
+    "39",
+    "85"
+   ],
+   "correct_index": 3,
+   "explanation": "India won 85 medals (21 gold, 27 silver, 37 bronze), its second-highest Asian Games tally.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "India won the 2026 ICC Men's T20 World Cup by defeating which team in the final?",
+   "options": [
+    "South Africa",
+    "Australia",
+    "New Zealand",
+    "England"
+   ],
+   "correct_index": 2,
+   "explanation": "India beat New Zealand in the final on 8 March 2026.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Francis Halzen received a 2026 Nobel Prize for work connected with neutrinos. In which field was the prize awarded?",
+   "options": [
+    "Chemistry",
+    "Physics",
+    "Physiology or Medicine",
+    "Economic Sciences"
+   ],
+   "correct_index": 1,
+   "explanation": "Halzen won the 2026 Nobel Prize in Physics for his work on neutrinos.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The 2026 Nobel Prize in Physiology or Medicine recognised discoveries in optogenetics. What does optogenetics use to control cell activity?",
+   "options": [
+    "Light",
+    "Sound waves",
+    "Magnetic fields",
+    "Heat"
+   ],
+   "correct_index": 0,
+   "explanation": "Optogenetics uses light to study and control the activity of cells such as neurons. The prize went to Karl Deisseroth, Peter Hegemann and Georg Nagel.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Who was awarded the 2026 Nobel Peace Prize?",
+   "options": [
+    "Anne Carson",
+    "Robert E. Hall",
+    "Kenso Soai",
+    "Navi Pillay"
+   ],
+   "correct_index": 3,
+   "explanation": "Navanethem \"Navi\" Pillay, a South African jurist, received the 2026 Peace Prize. Carson, Hall and Soai were laureates in other fields that year.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Anne Carson, winner of the 2026 Nobel Prize in Literature, belongs to which country?",
+   "options": [
+    "United Kingdom",
+    "Australia",
+    "Canada",
+    "Ireland"
+   ],
+   "correct_index": 2,
+   "explanation": "Anne Carson is a Canadian poet, essayist and translator.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Robert E. Hall and Michael Woodford shared a Nobel Prize in 2026 in which field?",
+   "options": [
+    "Peace",
+    "Economic Sciences",
+    "Physics",
+    "Literature"
+   ],
+   "correct_index": 1,
+   "explanation": "They received the 2026 Prize in Economic Sciences for work related to stabilisation policy.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which city hosted the 18th BRICS Summit in September 2026?",
+   "options": [
+    "New Delhi",
+    "Rio de Janeiro",
+    "Kazan",
+    "Johannesburg"
+   ],
+   "correct_index": 0,
+   "explanation": "India chaired BRICS in 2026 and hosted the summit at Bharat Mandapam, New Delhi, on 12-13 September.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which site became India's 45th UNESCO World Heritage Site in July 2026?",
+   "options": [
+    "Dholavira",
+    "Nalanda",
+    "Santiniketan",
+    "Sarnath"
+   ],
+   "correct_index": 3,
+   "explanation": "The Ancient Buddhist Site of Sarnath was inscribed on 25 July 2026. The other three had been inscribed in earlier years.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Under the VB-G RAM G Act, which replaced MGNREGA from 1 July 2026, how many days of wage employment are guaranteed per rural household in a year?",
+   "options": [
+    "100",
+    "150",
+    "125",
+    "200"
+   ],
+   "correct_index": 2,
+   "explanation": "The Act raised the statutory guarantee from 100 days to 125 days.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which Indian city was chosen in March 2026 to host the 2028 World Athletics Indoor Championships?",
+   "options": [
+    "Ahmedabad",
+    "Bhubaneswar",
+    "New Delhi",
+    "Guwahati"
+   ],
+   "correct_index": 1,
+   "explanation": "The World Athletics Council awarded the event to India, with Bhubaneswar as the host city.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The Prototype Fast Breeder Reactor, which attained first criticality on 6 April 2026, is located at:",
+   "options": [
+    "Kalpakkam",
+    "Kudankulam",
+    "Tarapur",
+    "Kakrapar"
+   ],
+   "correct_index": 0,
+   "explanation": "The 500 MWe reactor was built by BHAVINI at Kalpakkam, Tamil Nadu, and marks the second stage of India's nuclear power programme.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "India's Free Trade Agreement with which country came into force on 20 October 2026?",
+   "options": [
+    "Canada",
+    "Israel",
+    "Chile",
+    "New Zealand"
+   ],
+   "correct_index": 3,
+   "explanation": "The India-New Zealand FTA, signed in April 2026, came into force on 20 October 2026.",
+   "difficulty": "hard"
+  }
+ ]
+}

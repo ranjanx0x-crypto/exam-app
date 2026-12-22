@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "venn-diagrams-and-drawing-inferences",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which diagram best shows the relation among Animals, Dogs and Cats?",
+   "options": [
+    "Three circles one inside another",
+    "Two separate circles inside one large circle",
+    "Three separate circles",
+    "Three circles that all overlap"
+   ],
+   "correct_index": 1,
+   "explanation": "Dogs and cats are both animals, but no dog is a cat.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which diagram best shows the relation among Women, Mothers and Doctors?",
+   "options": [
+    "One circle inside another, with a third circle overlapping both",
+    "Three circles one inside another",
+    "Two separate circles inside a third",
+    "Three separate circles"
+   ],
+   "correct_index": 0,
+   "explanation": "All mothers are women. Some doctors are women and some are mothers, while other doctors are neither.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which diagram best shows the relation among India, Odisha and Cuttack?",
+   "options": [
+    "Three separate circles",
+    "Two separate circles inside a third",
+    "Two overlapping circles and one separate circle",
+    "Three circles one inside another"
+   ],
+   "correct_index": 3,
+   "explanation": "Cuttack is in Odisha, and Odisha is in India.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which diagram best shows the relation among Teachers, Singers and Cricketers?",
+   "options": [
+    "Three circles one inside another",
+    "Three separate circles",
+    "Three circles that all overlap one another",
+    "Two separate circles inside a third"
+   ],
+   "correct_index": 2,
+   "explanation": "A person can belong to any one, any two or all three of these groups.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a class of 60 students, 35 like tea, 30 like coffee and 15 like both. How many like neither?",
+   "options": [
+    "5",
+    "10",
+    "15",
+    "20"
+   ],
+   "correct_index": 1,
+   "explanation": "At least one: 35 + 30 − 15 = 50. Neither: 60 − 50 = 10.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a group of 100 people, 70 read English, 45 read Odia and 25 read both. How many read exactly one of the two languages?",
+   "options": [
+    "65",
+    "45",
+    "70",
+    "90"
+   ],
+   "correct_index": 0,
+   "explanation": "English only is 70 − 25 = 45 and Odia only is 45 − 25 = 20, so the total is 65.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: All roses are flowers. All flowers are plants. Which conclusion follows?",
+   "options": [
+    "All plants are roses",
+    "No rose is a plant",
+    "All plants are flowers",
+    "All roses are plants"
+   ],
+   "correct_index": 3,
+   "explanation": "Roses lie inside flowers, and flowers lie inside plants.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Statements: No pen is a pencil. All pencils are books. Which conclusion definitely follows?",
+   "options": [
+    "No book is a pen",
+    "All books are pencils",
+    "Some books are not pens",
+    "Some pens are books"
+   ],
+   "correct_index": 2,
+   "explanation": "The books that are pencils cannot be pens, so some books are not pens. Nothing definite is known about the other books.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: Some artists are painters. All painters are creative. Which conclusion definitely follows?",
+   "options": [
+    "All artists are creative",
+    "Some artists are creative",
+    "No artist is creative",
+    "All creative people are painters"
+   ],
+   "correct_index": 1,
+   "explanation": "The artists who are painters must also be creative.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Only graduates are eligible for a post. Ravi is eligible for the post. What can be inferred?",
+   "options": [
+    "Ravi is a graduate",
+    "All graduates are eligible",
+    "Ravi will be selected",
+    "Ravi is the only graduate"
+   ],
+   "correct_index": 0,
+   "explanation": "\"Only graduates are eligible\" means that every eligible person is a graduate. It does not make every graduate eligible.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Of 100 people, 40 read paper A, 35 read B and 30 read C; 15 read A and B, 10 read B and C, 12 read A and C, and 5 read all three. How many read none?",
+   "options": [
+    "22",
+    "32",
+    "73",
+    "27"
+   ],
+   "correct_index": 3,
+   "explanation": "At least one: 40 + 35 + 30 − 15 − 10 − 12 + 5 = 73. None: 100 − 73 = 27.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a survey, 18 people play cricket and hockey, 14 play hockey and football, 16 play cricket and football, and 6 play all three (the 6 are counted in each pair). How many play exactly two games?",
+   "options": [
+    "36",
+    "42",
+    "30",
+    "48"
+   ],
+   "correct_index": 2,
+   "explanation": "Subtract the 6 from each pair: 12 + 8 + 10 = 30.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If it rains, the match is cancelled. The match was not cancelled. What can be concluded?",
+   "options": [
+    "It rained",
+    "It did not rain",
+    "The match was postponed",
+    "It rained after the match"
+   ],
+   "correct_index": 1,
+   "explanation": "If it had rained, the match would have been cancelled, so it did not rain.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "All the apples in a basket are red. The apple in Mina's hand is green. What can be concluded?",
+   "options": [
+    "It is not one of the apples in the basket",
+    "It was taken from the basket",
+    "All green apples are in the basket",
+    "The basket is empty"
+   ],
+   "correct_index": 0,
+   "explanation": "Every apple in the basket is red, so a green apple cannot be one of them.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which diagram best shows the relation among Even numbers, Odd numbers and Prime numbers?",
+   "options": [
+    "Three circles that all overlap one another",
+    "Three separate circles",
+    "Two separate circles inside a third",
+    "Two separate circles, with a third circle overlapping both"
+   ],
+   "correct_index": 3,
+   "explanation": "No number is both even and odd. Primes include one even number (2) and many odd numbers.",
+   "difficulty": "hard"
+  }
+ ]
+}

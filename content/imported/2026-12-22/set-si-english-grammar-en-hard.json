@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "language-skills",
+ "topicId": "english-grammar",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "Choose the correct sentence:",
+   "options": [
+    "Hardly had the police arrived when the thief fled.",
+    "Hardly had the police arrived than the thief fled.",
+    "Hardly the police had arrived when the thief fled.",
+    "Hardly had the police arrive when the thief fled."
+   ],
+   "correct_index": 0,
+   "explanation": "'Hardly' takes 'had + subject + past participle' and is followed by 'when', not 'than'.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the part with an error: \"The inspector (A) / along with his constables (B) / were present (C) / at the spot (D).\"",
+   "options": [
+    "A",
+    "C",
+    "B",
+    "D"
+   ],
+   "correct_index": 1,
+   "explanation": "The subject is 'the inspector', so the verb must be 'was'; 'along with' does not make it plural.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fill in the blank: If he ___ the warning, the accident would not have happened.",
+   "options": [
+    "heeded",
+    "would have heeded",
+    "had heeded",
+    "has heeded"
+   ],
+   "correct_index": 2,
+   "explanation": "A past unreal condition (third conditional) uses 'had + past participle' in the if-clause.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Change to passive: \"They are questioning the suspect.\"",
+   "options": [
+    "The suspect was being questioned by them.",
+    "The suspect is questioned by them.",
+    "The suspect has been questioned by them.",
+    "The suspect is being questioned by them."
+   ],
+   "correct_index": 3,
+   "explanation": "Present continuous active becomes 'is/are being + past participle'.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Change to indirect speech: He said to me, \"Where are you going?\"",
+   "options": [
+    "He asked me where I was going.",
+    "He asked me where was I going.",
+    "He asked me where I am going.",
+    "He told me that where I was going."
+   ],
+   "correct_index": 0,
+   "explanation": "A reported question takes statement word order, and the tense shifts to the past continuous.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Choose the correct preposition: The accused was acquitted ___ all charges.",
+   "options": [
+    "from",
+    "of",
+    "with",
+    "off"
+   ],
+   "correct_index": 1,
+   "explanation": "The verb 'acquit' takes 'of'.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Choose the correct sentence:",
+   "options": [
+    "Neither of the two witnesses were willing to speaking.",
+    "Neither of the two witness was willing to speak.",
+    "Neither of the two witnesses was willing to speak.",
+    "Neither of the two witnesses are willing to spoke."
+   ],
+   "correct_index": 2,
+   "explanation": "'Neither of' takes a plural noun and, in standard usage, a singular verb.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fill in the blank: He insisted ___ the report himself.",
+   "options": [
+    "to write",
+    "for writing",
+    "in writing",
+    "on writing"
+   ],
+   "correct_index": 3,
+   "explanation": "'Insist' is followed by 'on' and a gerund.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the part with an error: \"He is senior (A) / than me (B) / by three years (C) / in service (D).\"",
+   "options": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "'Senior' takes 'to', not 'than': 'senior to me'.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Choose the correct question tag: \"Let us start the search, ___?\"",
+   "options": [
+    "will you",
+    "shall we",
+    "don't we",
+    "do we"
+   ],
+   "correct_index": 1,
+   "explanation": "Suggestions with 'Let us/Let's' that include the speaker take 'shall we'.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Change to passive: \"Who wrote this complaint?\"",
+   "options": [
+    "By whom this complaint was written?",
+    "Who was written this complaint by?",
+    "By whom was this complaint written?",
+    "By whom is this complaint written?"
+   ],
+   "correct_index": 2,
+   "explanation": "The simple past becomes 'was written', with inversion because it is a question.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fill in the blank: By the time the ambulance arrived, the crowd ___ the victim to hospital.",
+   "options": [
+    "has taken",
+    "took",
+    "was taking",
+    "had taken"
+   ],
+   "correct_index": 3,
+   "explanation": "The earlier of two past actions is put in the past perfect.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Choose the correct sentence:",
+   "options": [
+    "No sooner did he see the police than he ran away.",
+    "No sooner did he see the police when he ran away.",
+    "No sooner he saw the police than he ran away.",
+    "No sooner did he saw the police than he ran away."
+   ],
+   "correct_index": 0,
+   "explanation": "'No sooner' needs inversion with the base verb and is paired with 'than'.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fill in the blank: The committee ___ divided in their opinions.",
+   "options": [
+    "was",
+    "were",
+    "has",
+    "is being"
+   ],
+   "correct_index": 1,
+   "explanation": "When members act as separate individuals ('their opinions'), the collective noun takes a plural verb.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the part with an error: \"One should do (A) / his duty (B) / with sincerity (C) / and courage (D).\"",
+   "options": [
+    "A",
+    "C",
+    "B",
+    "D"
+   ],
+   "correct_index": 2,
+   "explanation": "In standard exam usage, the pronoun 'one' is followed by 'one's': 'One should do one's duty'.",
+   "difficulty": "hard"
+  }
+ ]
+}

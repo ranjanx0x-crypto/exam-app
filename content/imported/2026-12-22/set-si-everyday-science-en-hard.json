@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "general-awareness",
+ "topicId": "everyday-science",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A stone and a sealed empty tin of equal volume are fully under water. The buoyant force on the stone is:",
+   "options": [
+    "equal to that on the tin",
+    "greater than that on the tin",
+    "less than that on the tin",
+    "zero because it sinks"
+   ],
+   "correct_index": 0,
+   "explanation": "Buoyant force equals the weight of water displaced, which depends only on the volume under water.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A car's speed doubles. For the same braking force, its stopping distance after the brakes are applied becomes:",
+   "options": [
+    "double",
+    "four times",
+    "half",
+    "eight times"
+   ],
+   "correct_index": 1,
+   "explanation": "Kinetic energy varies as the square of speed, so the same force needs four times the distance.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which pair of disease and causative agent is NOT correctly matched?",
+   "options": [
+    "Malaria - Protozoa",
+    "Ringworm - Fungus",
+    "Typhoid - Virus",
+    "Tuberculosis - Bacteria"
+   ],
+   "correct_index": 2,
+   "explanation": "Typhoid is caused by the bacterium Salmonella Typhi.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A pressure cooker cooks food faster because:",
+   "options": [
+    "higher pressure lowers the boiling point of water",
+    "steam has less heat than boiling water",
+    "food absorbs more salt",
+    "higher pressure raises the boiling point of water"
+   ],
+   "correct_index": 3,
+   "explanation": "Water inside boils at about 120 °C, so food is cooked at a higher temperature.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which colour of light is bent the most when white light passes through a glass prism?",
+   "options": [
+    "Violet",
+    "Red",
+    "Yellow",
+    "Green"
+   ],
+   "correct_index": 0,
+   "explanation": "Violet has the shortest visible wavelength and the highest refractive index in glass.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A bulb marked 100 W - 220 V and another marked 60 W - 220 V are joined in series to a 220 V supply. Which glows brighter?",
+   "options": [
+    "The 100 W bulb",
+    "The 60 W bulb",
+    "Both equally",
+    "Neither glows at all"
+   ],
+   "correct_index": 1,
+   "explanation": "In series the current is the same, so the bulb with the higher resistance (60 W) uses more power.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which gas in motor exhaust is dangerous because it binds strongly to haemoglobin?",
+   "options": [
+    "Carbon dioxide",
+    "Nitrogen",
+    "Carbon monoxide",
+    "Water vapour"
+   ],
+   "correct_index": 2,
+   "explanation": "Carbon monoxide forms carboxyhaemoglobin, which stops blood from carrying enough oxygen.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which hormone-gland pair is NOT correctly matched?",
+   "options": [
+    "Adrenaline - Adrenal",
+    "Growth hormone - Pituitary",
+    "Oestrogen - Ovary",
+    "Insulin - Thyroid"
+   ],
+   "correct_index": 3,
+   "explanation": "Insulin is made by the pancreas; the thyroid makes thyroxine.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Milk of magnesia relieves acidity because it is:",
+   "options": [
+    "a mild base",
+    "a strong acid",
+    "a neutral salt",
+    "a mild acid"
+   ],
+   "correct_index": 0,
+   "explanation": "Magnesium hydroxide neutralises the extra hydrochloric acid in the stomach.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A sound echo is heard 2 seconds after a shot. If the speed of sound is 340 m/s, how far is the reflecting wall?",
+   "options": [
+    "680 m",
+    "340 m",
+    "170 m",
+    "1020 m"
+   ],
+   "correct_index": 1,
+   "explanation": "Sound covers the distance twice, so distance = 340 × 2 ÷ 2 = 340 m.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A person who cannot see distant objects clearly but sees near objects well needs:",
+   "options": [
+    "a convex lens",
+    "a cylindrical lens",
+    "a concave lens",
+    "a plane glass"
+   ],
+   "correct_index": 2,
+   "explanation": "In myopia the image forms in front of the retina; a diverging (concave) lens corrects it.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which vitamins are soluble in fat?",
+   "options": [
+    "B and C",
+    "A, B, C and D",
+    "B, C, E and K",
+    "A, D, E and K"
+   ],
+   "correct_index": 3,
+   "explanation": "Vitamins B and C dissolve in water and are not stored in large amounts.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "On the Moon, compared with the Earth, an astronaut has:",
+   "options": [
+    "the same mass but less weight",
+    "less mass and the same weight",
+    "less mass and less weight",
+    "the same mass and the same weight"
+   ],
+   "correct_index": 0,
+   "explanation": "Mass does not change; weight falls to about one-sixth because the Moon's gravity is weaker.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which blood vessel carries oxygen-rich blood from the lungs to the heart?",
+   "options": [
+    "Pulmonary artery",
+    "Pulmonary vein",
+    "Vena cava",
+    "Renal vein"
+   ],
+   "correct_index": 1,
+   "explanation": "It is an exception: most veins carry oxygen-poor blood.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Why are electric fuse wires made of a material with a low melting point?",
+   "options": [
+    "So that the wire conducts no current",
+    "So that voltage increases during overload",
+    "So that the wire melts and breaks the circuit when the current is too high",
+    "So that the wire never becomes hot"
+   ],
+   "correct_index": 2,
+   "explanation": "The heating effect of an excessive current melts the fuse and protects the appliances.",
+   "difficulty": "hard"
+  }
+ ]
+}

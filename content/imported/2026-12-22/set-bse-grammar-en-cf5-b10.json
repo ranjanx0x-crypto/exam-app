@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "english",
+ "topicId": "grammar",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Choose the passive form of \"Who wrote this poem?\"",
+   "options": [
+    "By whom was this poem written?",
+    "Who was written this poem?",
+    "By whom this poem was written?",
+    "By whom is this poem written?"
+   ],
+   "correct_index": 0,
+   "explanation": "By whom + was + object + past participle?",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the passive form of \"Close the gate.\"",
+   "options": [
+    "Let the gate be closed.",
+    "The gate is closed.",
+    "Let the gate closed.",
+    "The gate was closed."
+   ],
+   "correct_index": 0,
+   "explanation": "A command becomes Let + object + be + past participle.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Report: Rita said, \"I shall call you tonight.\" (She said this to me.)",
+   "options": [
+    "Rita told me that she would call me that night.",
+    "Rita told me that she will call you tonight.",
+    "Rita said me that she would call me that night.",
+    "Rita told me that I would call her that night."
+   ],
+   "correct_index": 0,
+   "explanation": "shall → would, you → me, tonight → that night.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Report: The guard said to us, \"Do not touch the wires.\"",
+   "options": [
+    "The guard warned us not to touch the wires.",
+    "The guard warned us do not touch the wires.",
+    "The guard said us not to touch the wires.",
+    "The guard warned that we not touch the wires."
+   ],
+   "correct_index": 0,
+   "explanation": "A negative command becomes not to + base verb.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fill in the blank: \"If I ___ you, I would accept the offer.\"",
+   "options": [
+    "were",
+    "am",
+    "will be",
+    "have been"
+   ],
+   "correct_index": 0,
+   "explanation": "The second conditional uses 'were' for an unreal situation.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: \"If they had left early, they ___ the bus.\"",
+   "options": [
+    "would have caught",
+    "will catch",
+    "would catch",
+    "had caught"
+   ],
+   "correct_index": 0,
+   "explanation": "Third conditional: would have + past participle.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fill in the blank: \"The film ___ before we entered the hall.\"",
+   "options": [
+    "had begun",
+    "has begun",
+    "begins",
+    "was beginning"
+   ],
+   "correct_index": 0,
+   "explanation": "The earlier of two past actions takes the past perfect.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the correct word: \"Iron is ___ than cotton.\"",
+   "options": [
+    "heavier",
+    "heavy",
+    "more heavier",
+    "the heaviest"
+   ],
+   "correct_index": 0,
+   "explanation": "Use the comparative with 'than'; do not use 'more' with '-er'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which sentence means the same as \"Very few cities are as clean as Indore\"?",
+   "options": [
+    "Indore is one of the cleanest cities.",
+    "Indore is cleaner than no other city.",
+    "Indore is as clean as all cities.",
+    "Indore is not a clean city."
+   ],
+   "correct_index": 0,
+   "explanation": "'Very few ... as' changes to 'one of the' + superlative.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Choose the correct modal: \"You ___ bring food; lunch will be provided.\"",
+   "options": [
+    "need not",
+    "must not",
+    "cannot",
+    "must"
+   ],
+   "correct_index": 0,
+   "explanation": "'Need not' shows that something is unnecessary.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: \"He is ___ honest man.\"",
+   "options": [
+    "an",
+    "a",
+    "the only of",
+    "no article"
+   ],
+   "correct_index": 0,
+   "explanation": "'Honest' begins with a vowel sound because the h is silent.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the correct tag: \"Open the window, ___?\"",
+   "options": [
+    "will you",
+    "don't you",
+    "shall we",
+    "isn't it"
+   ],
+   "correct_index": 0,
+   "explanation": "Commands usually take the tag 'will you'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: \"She is afraid ___ dogs.\"",
+   "options": [
+    "of",
+    "from",
+    "with",
+    "at"
+   ],
+   "correct_index": 0,
+   "explanation": "'Afraid' is followed by 'of'.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which sentence is correct?",
+   "options": [
+    "Neither of the answers is right.",
+    "Neither of the answers are right.",
+    "Neither of the answer is right.",
+    "Neither of the answers were being right."
+   ],
+   "correct_index": 0,
+   "explanation": "Neither of + plural noun takes a singular verb.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In \"The brave girl saved the child\", the word 'brave' is:",
+   "options": [
+    "An adjective",
+    "An adverb",
+    "A noun",
+    "A verb"
+   ],
+   "correct_index": 0,
+   "explanation": "It describes the noun 'girl'.",
+   "difficulty": "easy"
+  }
+ ]
+}

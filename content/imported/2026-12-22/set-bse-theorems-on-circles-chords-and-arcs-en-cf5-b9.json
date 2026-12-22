@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "mathematics-geometry",
+ "topicId": "theorems-on-circles-chords-and-arcs",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "In a circle of radius 17 cm, how far from the centre is a 30 cm chord?",
+   "options": [
+    "8 cm",
+    "13 cm",
+    "15 cm",
+    "2 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "√(17² − 15²) = 8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two parallel chords of 12 cm and 16 cm lie on opposite sides of the centre of a circle of radius 10 cm. The distance between them is:",
+   "options": [
+    "14 cm",
+    "2 cm",
+    "28 cm",
+    "10 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "Their distances from the centre are 8 and 6; the sum is 14.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A 24 cm chord is 9 cm from the centre. The radius is:",
+   "options": [
+    "15 cm",
+    "12 cm",
+    "21 cm",
+    "13 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "√(12² + 9²) = 15.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "O is the centre, AB is a chord and ∠OAB = 35°. ∠AOB is:",
+   "options": [
+    "110°",
+    "70°",
+    "145°",
+    "55°"
+   ],
+   "correct_index": 0,
+   "explanation": "OA = OB, so ∠AOB = 180 − 70.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "O is the centre, C lies on the major arc AB and ∠OAB = 40°. ∠ACB is:",
+   "options": [
+    "50°",
+    "40°",
+    "80°",
+    "100°"
+   ],
+   "correct_index": 0,
+   "explanation": "∠AOB = 100°, so the angle at the circumference is 50°.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a cyclic quadrilateral, opposite angles are (2x + 10)° and (3x − 5)°. x is:",
+   "options": [
+    "35",
+    "37",
+    "25",
+    "33"
+   ],
+   "correct_index": 0,
+   "explanation": "5x + 5 = 180.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Chords AB and CD meet inside a circle at P. PA = 6, PB = 4, PC = 3 cm. PD is:",
+   "options": [
+    "8 cm",
+    "7 cm",
+    "2 cm",
+    "4.5 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "PA × PB = PC × PD.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "AB is a diameter, C is on the circle and ∠CAB = 28°. ∠ABC is:",
+   "options": [
+    "62°",
+    "28°",
+    "90°",
+    "152°"
+   ],
+   "correct_index": 0,
+   "explanation": "The angle in a semicircle is 90°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An arc measures 140°. The measure of the remaining arc is:",
+   "options": [
+    "220°",
+    "40°",
+    "180°",
+    "140°"
+   ],
+   "correct_index": 0,
+   "explanation": "360 − 140 = 220.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The length of a 90° arc of a circle of radius 7 cm is: (π = 22/7)",
+   "options": [
+    "11 cm",
+    "22 cm",
+    "44 cm",
+    "5.5 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "One quarter of 44 cm.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A chord of a circle of radius 6 cm subtends 60° at the centre. Its length is:",
+   "options": [
+    "6 cm",
+    "3 cm",
+    "12 cm",
+    "6√3 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "The triangle formed with two radii is equilateral.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "As a chord moves nearer to the centre, its length:",
+   "options": [
+    "Increases",
+    "Decreases",
+    "Stays the same",
+    "Becomes zero"
+   ],
+   "correct_index": 0,
+   "explanation": "The diameter, which passes through the centre, is the longest chord.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "How many circles can pass through three non-collinear points?",
+   "options": [
+    "1",
+    "0",
+    "3",
+    "Infinitely many"
+   ],
+   "correct_index": 0,
+   "explanation": "The circumcentre of three points is unique.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A parallelogram inscribed in a circle is always a:",
+   "options": [
+    "Rectangle",
+    "Rhombus",
+    "Trapezium",
+    "Kite"
+   ],
+   "correct_index": 0,
+   "explanation": "Opposite angles are equal and add up to 180°, so each is 90°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ABCD is cyclic, ∠DBC = 55° and ∠BAC = 45°. ∠BCD is:",
+   "options": [
+    "80°",
+    "100°",
+    "90°",
+    "70°"
+   ],
+   "correct_index": 0,
+   "explanation": "∠BDC = ∠BAC = 45°; 180 − 55 − 45 = 80.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "mathematics-geometry",
+ "topicId": "geometrical-constructions",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which information is NOT enough to construct a unique triangle?",
+   "options": [
+    "Three angles",
+    "Three sides",
+    "Two sides and the included angle",
+    "Two angles and one side"
+   ],
+   "correct_index": 0,
+   "explanation": "Angles alone give infinitely many similar triangles.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two sides of a triangle are 6 cm and 9 cm. The third side cannot be:",
+   "options": [
+    "3 cm",
+    "4 cm",
+    "10 cm",
+    "14 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "It must be greater than 3 cm and less than 15 cm.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A point is 10 cm from the centre of a circle of radius 6 cm. The tangent constructed from it will measure:",
+   "options": [
+    "8 cm",
+    "4 cm",
+    "16 cm",
+    "6 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "√(100 − 36) = 8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "To construct two tangents inclined at 60° to each other, the angle between the radii drawn must be:",
+   "options": [
+    "120°",
+    "60°",
+    "90°",
+    "30°"
+   ],
+   "correct_index": 0,
+   "explanation": "The two angles add up to 180°.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A 9 cm segment is divided internally in the ratio 4 : 5. The smaller part is:",
+   "options": [
+    "4 cm",
+    "5 cm",
+    "3.6 cm",
+    "4.5 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "9 × 4/9 = 4 cm.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "To divide AB in the ratio 5 : 3, the least number of equal parts to mark on ray AX is:",
+   "options": [
+    "8",
+    "5",
+    "3",
+    "15"
+   ],
+   "correct_index": 0,
+   "explanation": "5 + 3 = 8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A triangle similar to a given one is drawn with scale factor 5/3. The new triangle is:",
+   "options": [
+    "Larger, with sides 5/3 times",
+    "Smaller, with sides 3/5 times",
+    "Congruent",
+    "Larger, with angles 5/3 times"
+   ],
+   "correct_index": 0,
+   "explanation": "Angles stay the same; a factor above 1 enlarges the sides.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If the scale factor is 2/3, the area of the new similar triangle is what part of the original?",
+   "options": [
+    "4/9",
+    "2/3",
+    "1/3",
+    "9/4"
+   ],
+   "correct_index": 0,
+   "explanation": "Areas are in the ratio of squares of sides.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An angle of 105° can be constructed with a compass by combining:",
+   "options": [
+    "60° and 45°",
+    "60° and 30°",
+    "90° and 30°",
+    "45° and 45°"
+   ],
+   "correct_index": 0,
+   "explanation": "60 + 45 = 105.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An angle of 22.5° is obtained by bisecting:",
+   "options": [
+    "45°",
+    "60°",
+    "30°",
+    "90°"
+   ],
+   "correct_index": 0,
+   "explanation": "45 ÷ 2 = 22.5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The circumcircle of a triangle with sides 6, 8 and 10 cm has radius:",
+   "options": [
+    "5 cm",
+    "2 cm",
+    "4 cm",
+    "10 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a right triangle, so R is half the hypotenuse.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Stepping off chords equal to the radius around a circle gives a regular:",
+   "options": [
+    "Hexagon",
+    "Pentagon",
+    "Square",
+    "Octagon"
+   ],
+   "correct_index": 0,
+   "explanation": "Each chord subtends 60°; 360 ÷ 60 = 6.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "To inscribe a regular octagon in a circle, each side must subtend at the centre:",
+   "options": [
+    "45°",
+    "60°",
+    "36°",
+    "135°"
+   ],
+   "correct_index": 0,
+   "explanation": "360 ÷ 8 = 45.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How do we find the unknown centre of a given circle?",
+   "options": [
+    "By the intersection of perpendicular bisectors of two non-parallel chords",
+    "By drawing one tangent",
+    "By measuring one chord",
+    "By joining two parallel chords"
+   ],
+   "correct_index": 0,
+   "explanation": "Every perpendicular bisector of a chord passes through the centre.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "An isosceles triangle has base 8 cm and height 3 cm. Each equal side is:",
+   "options": [
+    "5 cm",
+    "7 cm",
+    "5.5 cm",
+    "4 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "√(4² + 3²) = 5.",
+   "difficulty": "medium"
+  }
+ ]
+}

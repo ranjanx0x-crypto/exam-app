@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "word-building-and-trends",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "PHOTOGRAPH ଶବ୍ଦର ଅକ୍ଷରରୁ କେଉଁ ଶବ୍ଦଟି ଗଢ଼ାଯାଇପାରିବ ନାହିଁ?",
+   "options": [
+    "GRAPH",
+    "TROOP",
+    "PATROL",
+    "PHOTO"
+   ],
+   "correct_index": 2,
+   "explanation": "PATROL ରେ L ଅଛି, କିନ୍ତୁ PHOTOGRAPH ରେ L ନାହିଁ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "INDEPENDENCE ଶବ୍ଦର ଅକ୍ଷରରୁ କେଉଁ ଶବ୍ଦଟି ଗଢ଼ାଯାଇପାରିବ?",
+   "options": [
+    "NEEDED",
+    "DEPENDS",
+    "POUND",
+    "DANCE"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏଥିରେ N, E ଓ D ଯଥେଷ୍ଟ ଥର ଅଛି। S, O, U ଓ A ଏହି ଶବ୍ଦରେ ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅଭିଧାନ କ୍ରମରେ ସଜାନ୍ତୁ: BRAVE, BRASS, BRAND, BRAIN। ଦ୍ୱିତୀୟରେ କେଉଁ ଶବ୍ଦ ଆସିବ?",
+   "options": [
+    "BRAIN",
+    "BRASS",
+    "BRAVE",
+    "BRAND"
+   ],
+   "correct_index": 3,
+   "explanation": "କ୍ରମ: BRAIN, BRAND, BRASS, BRAVE।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଠିକ୍ ଅଭିଧାନ କ୍ରମ ବାଛନ୍ତୁ: 1. Flower  2. Floor  3. Flour  4. Float",
+   "options": [
+    "4, 3, 2, 1",
+    "4, 2, 3, 1",
+    "2, 4, 3, 1",
+    "4, 2, 1, 3"
+   ],
+   "correct_index": 1,
+   "explanation": "କ୍ରମ: Float, Floor, Flour, Flower।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁ ଅକ୍ଷରଟି ପ୍ରଥମ ଶବ୍ଦର ଶେଷ ଓ ଦ୍ୱିତୀୟ ଶବ୍ଦର ଆରମ୍ଭ ହେବ? TEA(?)OON",
+   "options": [
+    "R",
+    "M",
+    "K",
+    "D"
+   ],
+   "correct_index": 1,
+   "explanation": "ଏଥିରୁ TEAM ଓ MOON ମିଳେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "କେଉଁ ଶବ୍ଦଟି ପ୍ରଥମ ଶବ୍ଦକୁ ଶେଷ କରେ ଓ ଦ୍ୱିତୀୟ ଶବ୍ଦକୁ ଆରମ୍ଭ କରେ? RAIN(___)TIE",
+   "options": [
+    "COAT",
+    "DROP",
+    "FALL",
+    "BOW"
+   ],
+   "correct_index": 3,
+   "explanation": "ଏଥିରୁ RAINBOW ଓ BOWTIE ମିଳେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ଶବ୍ଦ କେଉଁଟି? PAT, PET, PIT, ?",
+   "options": [
+    "POT",
+    "PUT",
+    "PEN",
+    "TOP"
+   ],
+   "correct_index": 0,
+   "explanation": "ମଝି ଅକ୍ଷର A, E, I ପରେ ପରବର୍ତ୍ତୀ ସ୍ୱରବର୍ଣ୍ଣ O।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ସମୂହ କେଉଁଟି? A, BC, DEF, GHIJ, ?",
+   "options": [
+    "KLMN",
+    "LMNOP",
+    "KLMNO",
+    "JKLMN"
+   ],
+   "correct_index": 2,
+   "explanation": "ପ୍ରତି ଥର ଗୋଟିଏ ଅକ୍ଷର ବଢ଼େ ଓ ବର୍ଣ୍ଣମାଳା ଆଗକୁ ଚାଲେ, ତେଣୁ 5 ଅକ୍ଷର: KLMNO।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "STRANGE ଶବ୍ଦର ଅକ୍ଷରକୁ ବର୍ଣ୍ଣମାଳା କ୍ରମରେ ସଜାଇଲେ ମଝିରେ କେଉଁ ଅକ୍ଷର ରହିବ?",
+   "options": [
+    "G",
+    "R",
+    "E",
+    "N"
+   ],
+   "correct_index": 3,
+   "explanation": "କ୍ରମ: A, E, G, N, R, S, T; ଚତୁର୍ଥ ଅକ୍ଷର N ମଝିରେ ଅଛି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "HEART ଶବ୍ଦର ଅକ୍ଷରକୁ ବର୍ଣ୍ଣମାଳା କ୍ରମରେ ସଜାଇଲେ କେତୋଟି ଅକ୍ଷର ନିଜ ସ୍ଥାନରେ ରହିବ?",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "4"
+   ],
+   "correct_index": 1,
+   "explanation": "କ୍ରମ A, E, H, R, T; E, R ଓ T ର ସ୍ଥାନ ବଦଳେ ନାହିଁ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "LRBAIZ ଅକ୍ଷରଗୁଡ଼ିକୁ ଠିକ୍ ଭାବେ ସଜାଇଲେ କାହାର ନାମ ମିଳେ?",
+   "options": [
+    "ଏକ ନଦୀ",
+    "ଏକ ଫଳ",
+    "ଏକ ଦେଶ",
+    "ଏକ ଖେଳ"
+   ],
+   "correct_index": 2,
+   "explanation": "ଅକ୍ଷରଗୁଡ଼ିକ ସଜାଇଲେ BRAZIL ହୁଏ, ଯାହା ଏକ ଦେଶ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "CARPET ଶବ୍ଦର ପ୍ରଥମ, ଦ୍ୱିତୀୟ ଓ ଷଷ୍ଠ ଅକ୍ଷରକୁ କ୍ରମରେ ନେଲେ କେଉଁ ଶବ୍ଦ ହେବ?",
+   "options": [
+    "CAT",
+    "RAT",
+    "PAT",
+    "CAP"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅକ୍ଷରଗୁଡ଼ିକ C, A ଓ T।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "'ନବ' ଶବ୍ଦର ଅକ୍ଷର ଓଲଟା କ୍ରମରେ ଲେଖିଲେ ମିଳୁଥିବା ଶବ୍ଦର ଅର୍ଥ କ'ଣ?",
+   "options": [
+    "ଜଙ୍ଗଲ",
+    "ନୂଆ",
+    "ପାଣି",
+    "ଘର"
+   ],
+   "correct_index": 0,
+   "explanation": "'ନବ' ଓଲଟାଇଲେ 'ବନ' ହୁଏ, ଯାହାର ଅର୍ଥ ଜଙ୍ଗଲ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ମାସ କେଉଁଟି? ଫେବୃଆରୀ, ଏପ୍ରିଲ, ଜୁନ, ?",
+   "options": [
+    "ଜୁଲାଇ",
+    "ସେପ୍ଟେମ୍ବର",
+    "ଅଗଷ୍ଟ",
+    "ଅକ୍ଟୋବର"
+   ],
+   "correct_index": 2,
+   "explanation": "ପ୍ରତି ଥର ଗୋଟିଏ ମାସ ଛାଡ଼ି ଯାଉଛି, ତେଣୁ ଜୁନ ପରେ ଅଗଷ୍ଟ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "STOLEN ଶବ୍ଦରେ କେତେ ଯୋଡ଼ା ଅକ୍ଷର ଅଛି, ଯାହାଙ୍କ ମଧ୍ୟରେ ଶବ୍ଦରେ ଯେତୋଟି ଅକ୍ଷର ଅଛି, ଇଂରାଜୀ ବର୍ଣ୍ଣମାଳାରେ (ଆଗ ବା ପଛ କ୍ରମରେ) ମଧ୍ୟ ସେତିକି ଅଛି?",
+   "options": [
+    "1",
+    "3",
+    "2",
+    "4"
+   ],
+   "correct_index": 1,
+   "explanation": "ଯୋଡ଼ାଗୁଡ଼ିକ ହେଲା S-T, S-N ଓ L-N।",
+   "difficulty": "hard"
+  }
+ ]
+}

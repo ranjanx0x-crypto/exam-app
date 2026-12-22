@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "space-orientation-paper-folding-and-embedded-figures",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A boy faces north. He turns 90° to his right, then turns 180°, and then turns 45° to his left. Which direction does he face now?",
+   "options": [
+    "North-west",
+    "South-east",
+    "South-west",
+    "North-east"
+   ],
+   "correct_index": 2,
+   "explanation": "North → east → west. Turning 45° left from west gives south-west.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A square sheet is folded in half twice and one hole is punched through all the layers, away from the folds. How many holes will be seen when it is opened?",
+   "options": [
+    "4",
+    "2",
+    "8",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "Two folds make 4 layers, so one punch makes 4 holes.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A sheet is folded in half three times and one hole is punched through all the layers, away from the folds. How many holes will the open sheet have?",
+   "options": [
+    "6",
+    "3",
+    "16",
+    "8"
+   ],
+   "correct_index": 3,
+   "explanation": "Three folds make 2 × 2 × 2 = 8 layers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What shape do you get when a square sheet is folded once along a diagonal?",
+   "options": [
+    "Equilateral triangle",
+    "Right-angled isosceles triangle",
+    "Rectangle",
+    "Smaller square"
+   ],
+   "correct_index": 1,
+   "explanation": "The two equal sides of the square meet at a right angle, so the triangle is right-angled and isosceles.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "On a standard die, the numbers on opposite faces add up to 7. Which number is opposite 3?",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "1"
+   ],
+   "correct_index": 1,
+   "explanation": "7 − 3 = 4.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "On a die numbered 1 to 6, the faces 2, 3, 4 and 5 all touch the face 1. Which number is opposite 1?",
+   "options": [
+    "3",
+    "5",
+    "2",
+    "6"
+   ],
+   "correct_index": 3,
+   "explanation": "Each face touches four faces. The only face left, 6, must be opposite 1.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A cube is painted on all faces and cut into 27 equal small cubes. How many small cubes have exactly two painted faces?",
+   "options": [
+    "12",
+    "8",
+    "6",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "They are the middle cubes of the 12 edges, one on each edge.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A cube is painted on all faces and cut into 64 equal small cubes. How many small cubes have no painted face?",
+   "options": [
+    "24",
+    "16",
+    "8",
+    "27"
+   ],
+   "correct_index": 2,
+   "explanation": "The cube is 4 × 4 × 4, so the inner part is 2 × 2 × 2 = 8 cubes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A square is drawn with both its diagonals. How many triangles are there in the figure?",
+   "options": [
+    "4",
+    "6",
+    "10",
+    "8"
+   ],
+   "correct_index": 3,
+   "explanation": "There are 4 small triangles and 4 larger ones, each made of two small triangles.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many squares of all sizes are there in a 3 × 3 grid?",
+   "options": [
+    "9",
+    "14",
+    "10",
+    "13"
+   ],
+   "correct_index": 1,
+   "explanation": "9 small + 4 of size 2 × 2 + 1 of size 3 × 3 = 14.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A clock without numbers shows 3:40. What time will its mirror image appear to show?",
+   "options": [
+    "9:20",
+    "8:40",
+    "8:20",
+    "7:20"
+   ],
+   "correct_index": 2,
+   "explanation": "Subtract from 12:00: 11:60 − 3:40 = 8:20.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Anu walks 5 km north and then 12 km east. How far is she from the starting point in a straight line?",
+   "options": [
+    "13 km",
+    "17 km",
+    "7 km",
+    "15 km"
+   ],
+   "correct_index": 0,
+   "explanation": "The path makes a right angle: √(25 + 144) = √169 = 13.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which of these words looks exactly the same when a mirror is held to its right side?",
+   "options": [
+    "TOOT",
+    "NOON",
+    "DEED",
+    "PEEP"
+   ],
+   "correct_index": 0,
+   "explanation": "T and O are the same in such a mirror and the word reads the same backwards. N, D, E and P change shape.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many rectangles, including squares, are there in a 2 × 2 grid of squares?",
+   "options": [
+    "4",
+    "5",
+    "9",
+    "8"
+   ],
+   "correct_index": 2,
+   "explanation": "Choose 2 of the 3 vertical and 2 of the 3 horizontal lines: 3 × 3 = 9.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A square sheet is folded in half from left to right and then from top to bottom, making a smaller square. The corner that is the centre of the sheet is cut off. What is seen when the sheet is opened?",
+   "options": [
+    "Four holes near the corners",
+    "One hole at the centre",
+    "Two holes on one side",
+    "Cuts at all four corners"
+   ],
+   "correct_index": 1,
+   "explanation": "All four layers meet at the centre, so the four cuts join into one hole there.",
+   "difficulty": "hard"
+  }
+ ]
+}

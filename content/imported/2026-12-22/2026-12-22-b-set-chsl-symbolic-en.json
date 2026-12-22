@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "symbolic-and-numerical-operations",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "If + means ×, − means +, × means ÷ and ÷ means −, find the value of 8 + 4 − 12 × 3 ÷ 5.",
+   "options": [
+    "39",
+    "27",
+    "31",
+    "33"
+   ],
+   "correct_index": 2,
+   "explanation": "It becomes 8 × 4 + 12 ÷ 3 − 5 = 32 + 4 − 5 = 31.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If P means +, Q means −, R means × and S means ÷, find the value of 36 S 6 R 4 P 7 Q 9.",
+   "options": [
+    "22",
+    "26",
+    "40",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "It becomes 36 ÷ 6 × 4 + 7 − 9 = 24 + 7 − 9 = 22.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the signs + and × are interchanged, what is the value of 5 + 3 × 6?",
+   "options": [
+    "23",
+    "48",
+    "33",
+    "21"
+   ],
+   "correct_index": 3,
+   "explanation": "It becomes 5 × 3 + 6 = 21.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which two signs must be interchanged to make this equation correct? 18 + 6 ÷ 3 × 5 − 4 = 14",
+   "options": [
+    "+ and ×",
+    "+ and ÷",
+    "÷ and ×",
+    "− and ÷"
+   ],
+   "correct_index": 1,
+   "explanation": "After the change: 18 ÷ 6 + 3 × 5 − 4 = 3 + 15 − 4 = 14.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which two numbers must be interchanged to make this equation correct? 7 × 3 + 16 ÷ 8 − 5 = 34",
+   "options": [
+    "7 and 8",
+    "3 and 5",
+    "3 and 8",
+    "5 and 8"
+   ],
+   "correct_index": 1,
+   "explanation": "After the change: 7 × 5 + 16 ÷ 8 − 3 = 35 + 2 − 3 = 34.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If a * b = 2a + 3b, what is the value of 4 * 5?",
+   "options": [
+    "22",
+    "26",
+    "20",
+    "23"
+   ],
+   "correct_index": 3,
+   "explanation": "2 × 4 + 3 × 5 = 8 + 15 = 23.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If a # b = a² − ab + b², what is the value of 5 # 3?",
+   "options": [
+    "19",
+    "49",
+    "34",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "25 − 15 + 9 = 19.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If 3 @ 4 = 25 and 5 @ 12 = 169, then 8 @ 6 = ?",
+   "options": [
+    "196",
+    "48",
+    "100",
+    "28"
+   ],
+   "correct_index": 2,
+   "explanation": "The rule is a² + b²: 64 + 36 = 100.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If 5 △ 3 = 16, 7 △ 4 = 33 and 9 △ 2 = 77, then 6 △ 5 = ?",
+   "options": [
+    "30",
+    "61",
+    "1",
+    "11"
+   ],
+   "correct_index": 3,
+   "explanation": "The rule is a² − b²: 36 − 25 = 11.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In each group the third number comes from the first two by the same rule: (4, 5, 22), (6, 3, 20), (7, 8, ?). Find the missing number.",
+   "options": [
+    "56",
+    "58",
+    "54",
+    "60"
+   ],
+   "correct_index": 1,
+   "explanation": "The rule is product + 2: 7 × 8 + 2 = 58.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "\"P $ Q\" means P is greater than Q, \"P # Q\" means P is smaller than Q and \"P @ Q\" means P is equal to Q. If A $ B, B @ C and C $ D, which is definitely true?",
+   "options": [
+    "D $ A",
+    "A @ C",
+    "A $ D",
+    "C $ A"
+   ],
+   "correct_index": 2,
+   "explanation": "A > B = C > D, so A is greater than D.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Simplify: 15 − [6 − {4 + (9 − 7)}]",
+   "options": [
+    "15",
+    "3",
+    "11",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "Work from the inside: 9 − 7 = 2, 4 + 2 = 6, 6 − 6 = 0, 15 − 0 = 15.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If − means ×, × means +, + means ÷ and ÷ means −, which equation is correct?",
+   "options": [
+    "20 + 5 − 3 × 8 ÷ 6 = 14",
+    "16 + 4 × 5 − 2 ÷ 3 = 10",
+    "9 − 2 + 3 × 4 ÷ 1 = 10",
+    "30 + 6 ÷ 2 × 7 − 1 = 12"
+   ],
+   "correct_index": 0,
+   "explanation": "20 ÷ 5 × 3 + 8 − 6 = 14. The other three give 11, 9 and 10.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If 2 = 6, 3 = 12 and 4 = 20 in a certain system, then 7 = ?",
+   "options": [
+    "49",
+    "42",
+    "56",
+    "63"
+   ],
+   "correct_index": 2,
+   "explanation": "The rule is n × (n + 1): 7 × 8 = 56.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If 32 @ 14 = 10 and 45 @ 23 = 14, then 67 @ 58 = ?",
+   "options": [
+    "125",
+    "26",
+    "24",
+    "30"
+   ],
+   "correct_index": 1,
+   "explanation": "All the digits are added: 6 + 7 + 5 + 8 = 26.",
+   "difficulty": "hard"
+  }
+ ]
+}

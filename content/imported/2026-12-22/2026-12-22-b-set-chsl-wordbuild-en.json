@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "word-building-and-trends",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which word CANNOT be formed from the letters of EDUCATION, using each letter only once?",
+   "options": [
+    "NOTICE",
+    "ACTION",
+    "CANTEEN",
+    "CAUTION"
+   ],
+   "correct_index": 2,
+   "explanation": "CANTEEN needs two Ns and two Es, but EDUCATION has only one of each.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which word can be formed from the letters of RESTAURANT, using each letter only as often as it appears?",
+   "options": [
+    "NATURE",
+    "TENANT",
+    "STREET",
+    "RESULT"
+   ],
+   "correct_index": 0,
+   "explanation": "N, A, T, U, R and E are all present. TENANT needs two Ns, STREET needs two Es and RESULT needs an L.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The letters K, T, A, R, E, M are arranged to form a word for a place where goods are bought and sold. What is the last letter of the word?",
+   "options": [
+    "M",
+    "R",
+    "K",
+    "T"
+   ],
+   "correct_index": 3,
+   "explanation": "The word is MARKET.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Arrange in dictionary order: Planet, Plain, Plank, Plane. Which word comes third?",
+   "options": [
+    "Plane",
+    "Planet",
+    "Plank",
+    "Plain"
+   ],
+   "correct_index": 1,
+   "explanation": "The order is Plain, Plane, Planet, Plank.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the correct dictionary order: 1. Carry  2. Carpet  3. Carrot  4. Cartoon",
+   "options": [
+    "2, 1, 3, 4",
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 3, 4, 1"
+   ],
+   "correct_index": 1,
+   "explanation": "The order is Carpet, Carrot, Carry, Cartoon.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which single letter can end the first word and also begin the second? STAR(?)RAIN",
+   "options": [
+    "E",
+    "S",
+    "K",
+    "T"
+   ],
+   "correct_index": 3,
+   "explanation": "It gives START and TRAIN.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which letter can be placed before all three to form words? _EAT, _OAT, _OOK",
+   "options": [
+    "B",
+    "C",
+    "H",
+    "G"
+   ],
+   "correct_index": 0,
+   "explanation": "The words are BEAT, BOAT and BOOK.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which word completes the first word and also begins the second? FOOT(____)ROOM",
+   "options": [
+    "PATH",
+    "STEP",
+    "BALL",
+    "NOTE"
+   ],
+   "correct_index": 2,
+   "explanation": "It gives FOOTBALL and BALLROOM.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Only one letter changes at each step: CAT, COT, DOT, ? Which word can come next?",
+   "options": [
+    "RAG",
+    "CAR",
+    "TAP",
+    "DOG"
+   ],
+   "correct_index": 3,
+   "explanation": "DOT becomes DOG when only its last letter changes. The others need more than one change.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The first, second, fourth and fifth letters of MASTER are taken in the same order. Which word is formed?",
+   "options": [
+    "MEAT",
+    "MATE",
+    "TEAM",
+    "TAME"
+   ],
+   "correct_index": 1,
+   "explanation": "The letters are M, A, T and E.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The letters of BRIDGE are arranged in alphabetical order. Which letter is fourth from the left?",
+   "options": [
+    "E",
+    "I",
+    "G",
+    "D"
+   ],
+   "correct_index": 2,
+   "explanation": "The order is B, D, E, G, I, R.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The letters of CHAIR are arranged in alphabetical order. How many letters stay in their original position?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "The order is A, C, H, I, R. Only I and R keep their places.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many pairs of letters in HOSTEL have as many letters between them in the word as in the English alphabet, counting forwards or backwards?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "None"
+   ],
+   "correct_index": 0,
+   "explanation": "Only the pair S and T fits: they are next to each other in both the word and the alphabet.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the next group: AB, CDE, FGHI, ?",
+   "options": [
+    "JKLM",
+    "KLMNO",
+    "JKLMN",
+    "JKLMNO"
+   ],
+   "correct_index": 2,
+   "explanation": "The groups go on through the alphabet and grow by one letter: 2, 3, 4, 5.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Find the next word: MONDAY, WEDNESDAY, FRIDAY, ?",
+   "options": [
+    "SATURDAY",
+    "SUNDAY",
+    "TUESDAY",
+    "THURSDAY"
+   ],
+   "correct_index": 1,
+   "explanation": "One day is skipped each time, so Saturday is skipped and Sunday comes next.",
+   "difficulty": "easy"
+  }
+ ]
+}

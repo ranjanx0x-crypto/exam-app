@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "reasoning-and-analytical-ability",
+ "topicId": "series-and-analogy",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "What comes next: 4, 9, 19, 39, 79, ?",
+   "options": [
+    "159",
+    "158",
+    "149",
+    "169"
+   ],
+   "correct_index": 0,
+   "explanation": "Each term is twice the previous one plus 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What comes next: 7, 8, 16, 43, 107, ?",
+   "options": [
+    "171",
+    "232",
+    "207",
+    "223"
+   ],
+   "correct_index": 1,
+   "explanation": "The differences are 1, 8, 27, 64, 125 (cubes).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What comes next: 3, 4, 10, 33, 136, ?",
+   "options": [
+    "680",
+    "544",
+    "685",
+    "681"
+   ],
+   "correct_index": 2,
+   "explanation": "The rule is ×1+1, ×2+2, ×3+3, ×4+4, ×5+5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What comes next: 120, 99, 80, 63, 48, ?",
+   "options": [
+    "33",
+    "37",
+    "24",
+    "35"
+   ],
+   "correct_index": 3,
+   "explanation": "The terms are 11² − 1, 10² − 1, 9² − 1, 8² − 1, 7² − 1, 6² − 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What comes next: 4, 9, 25, 49, 121, ?",
+   "options": [
+    "169",
+    "144",
+    "196",
+    "225"
+   ],
+   "correct_index": 0,
+   "explanation": "These are the squares of consecutive primes: 2, 3, 5, 7, 11, 13.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What comes next: 6, 11, 21, 36, 56, ?",
+   "options": [
+    "76",
+    "81",
+    "86",
+    "79"
+   ],
+   "correct_index": 1,
+   "explanation": "The differences are 5, 10, 15, 20, 25.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the wrong number: 5, 10, 17, 26, 38, 50",
+   "options": [
+    "26",
+    "17",
+    "38",
+    "50"
+   ],
+   "correct_index": 2,
+   "explanation": "The terms are n² + 1: 5, 10, 17, 26, 37, 50.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What comes next: 5, 6, 14, 45, 184, ?",
+   "options": [
+    "920",
+    "736",
+    "915",
+    "925"
+   ],
+   "correct_index": 3,
+   "explanation": "The rule is ×1+1, ×2+2, ×3+3, ×4+4, ×5+5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What comes next: BDF, CFI, DHL, ?",
+   "options": [
+    "EJO",
+    "EJN",
+    "EIO",
+    "FJO"
+   ],
+   "correct_index": 0,
+   "explanation": "The first letters go +1, the second +2 and the third +3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What comes next: Z1A, X2C, V6E, T21G, ?",
+   "options": [
+    "R84I",
+    "R88I",
+    "S88I",
+    "R66I"
+   ],
+   "correct_index": 1,
+   "explanation": "The letters go −2 and +2; the numbers are ×1+1, ×2+2, ×3+3, ×4+4 = 88.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "8 : 81 :: 64 : ?",
+   "options": [
+    "512",
+    "125",
+    "625",
+    "525"
+   ],
+   "correct_index": 2,
+   "explanation": "8 = 2³ and 81 = 3⁴; 64 = 4³ and 5⁴ = 625.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "13 : 182 :: 16 : ?",
+   "options": [
+    "256",
+    "240",
+    "288",
+    "272"
+   ],
+   "correct_index": 3,
+   "explanation": "The rule is n(n + 1): 13 × 14 = 182 and 16 × 17 = 272.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Judge : Verdict :: Umpire : ?",
+   "options": [
+    "Decision",
+    "Match",
+    "Player",
+    "Stadium"
+   ],
+   "correct_index": 0,
+   "explanation": "A judge gives a verdict; an umpire gives a decision.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the odd one out: 27, 64, 125, 144",
+   "options": [
+    "27",
+    "144",
+    "64",
+    "125"
+   ],
+   "correct_index": 1,
+   "explanation": "144 is not a perfect cube.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What are the next two terms: 3, 20, 6, 17, 12, 14, ?, ?",
+   "options": [
+    "18, 11",
+    "24, 12",
+    "24, 11",
+    "15, 11"
+   ],
+   "correct_index": 2,
+   "explanation": "Two series are mixed: 3, 6, 12, 24 (×2) and 20, 17, 14, 11 (−3).",
+   "difficulty": "hard"
+  }
+ ]
+}

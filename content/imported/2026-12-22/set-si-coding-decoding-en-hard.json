@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "reasoning-and-analytical-ability",
+ "topicId": "coding-decoding",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "If POLICE is coded as RQNKEG, how is ARREST coded?",
+   "options": [
+    "CTTGUV",
+    "CTTFUV",
+    "CSTGUV",
+    "BSSFTU"
+   ],
+   "correct_index": 0,
+   "explanation": "Each letter moves 2 places forward.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If CRIME is coded as DTLQJ, how is FRAUD coded?",
+   "options": [
+    "GTDXI",
+    "GTDYI",
+    "GSBVE",
+    "HTCYI"
+   ],
+   "correct_index": 1,
+   "explanation": "The shifts are +1, +2, +3, +4, +5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a code, a word is reversed and each letter is then moved 1 place forward. How is GUARD coded?",
+   "options": [
+    "HVBSE",
+    "ESBUH",
+    "ESBVH",
+    "DRAUG"
+   ],
+   "correct_index": 2,
+   "explanation": "GUARD reversed is DRAUG, and +1 on each letter gives ESBVH.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If COURT is coded as XLFIG, how is JUDGE coded?",
+   "options": [
+    "QGWTV",
+    "QFXTV",
+    "PFWTV",
+    "QFWTV"
+   ],
+   "correct_index": 3,
+   "explanation": "Each letter is replaced by its opposite (A↔Z, B↔Y, and so on).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If PATROL is coded as OBSSNM, how is SEARCH coded?",
+   "options": [
+    "RFZSBI",
+    "TFBSDI",
+    "RFZQBI",
+    "TDBQDG"
+   ],
+   "correct_index": 0,
+   "explanation": "The shifts alternate −1, +1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If A = 1, B = 2, ..., Z = 26 and the code of a word is the sum of its letters times the number of letters, what is the code of BAIL?",
+   "options": [
+    "24",
+    "96",
+    "100",
+    "92"
+   ],
+   "correct_index": 1,
+   "explanation": "2 + 1 + 9 + 12 = 24, and 24 × 4 = 96.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If A = 26, B = 25, ..., Z = 1, what is the sum of the letters of LAW?",
+   "options": [
+    "36",
+    "47",
+    "45",
+    "42"
+   ],
+   "correct_index": 2,
+   "explanation": "L = 15, A = 26, W = 4, so the total is 45.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a code, 'mi to na' means 'police catch thief', 'to ra si' means 'thief runs fast' and 'na si le' means 'police act fast'. Which word is the code for 'catch'?",
+   "options": [
+    "to",
+    "na",
+    "si",
+    "mi"
+   ],
+   "correct_index": 3,
+   "explanation": "'to' is thief and 'na' is police, so 'mi' is catch.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a code, 'mi to na' means 'police catch thief', 'to ra si' means 'thief runs fast' and 'na si le' means 'police act fast'. What does 'ra le' mean?",
+   "options": [
+    "runs act",
+    "fast act",
+    "runs fast",
+    "thief act"
+   ],
+   "correct_index": 0,
+   "explanation": "'to' is thief and 'si' is fast, so 'ra' is runs; 'le' is act.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If 5 ★ 3 = 34 and 7 ★ 2 = 53, then 6 ★ 4 = ?",
+   "options": [
+    "48",
+    "52",
+    "24",
+    "100"
+   ],
+   "correct_index": 1,
+   "explanation": "The rule is a² + b²: 36 + 16 = 52.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If '+' means '×', '×' means '−', '−' means '÷' and '÷' means '+', then 18 − 6 + 4 ÷ 5 × 3 = ?",
+   "options": [
+    "12",
+    "17",
+    "14",
+    "9"
+   ],
+   "correct_index": 2,
+   "explanation": "It becomes 18 ÷ 6 × 4 + 5 − 3 = 12 + 5 − 3 = 14.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If STATION is coded by writing its letters in alphabetical order, which letter is in the middle?",
+   "options": [
+    "N",
+    "S",
+    "T",
+    "O"
+   ],
+   "correct_index": 3,
+   "explanation": "The order is A I N O S T T, and the 4th letter is O.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a code, vowels move 1 place forward and consonants move 1 place back. How is BRIDGE coded?",
+   "options": [
+    "AQJCFF",
+    "AQJCFD",
+    "CSJEHF",
+    "AQHCFF"
+   ],
+   "correct_index": 0,
+   "explanation": "B→A, R→Q, I→J, D→C, G→F, E→F.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The code of a word is the product of its letter values (A = 1, ..., Z = 26) divided by the value of its first letter. What is the code of BED?",
+   "options": [
+    "40",
+    "20",
+    "10",
+    "22"
+   ],
+   "correct_index": 1,
+   "explanation": "B = 2, E = 5, D = 4; the product 40 divided by 2 is 20.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which code pair does NOT follow the same rule as the others?",
+   "options": [
+    "CELL : EGNN",
+    "CASE : ECUG",
+    "JAIL : LCKM",
+    "BOND : DQPF"
+   ],
+   "correct_index": 2,
+   "explanation": "The rule is +2; JAIL should be LCKN, not LCKM.",
+   "difficulty": "hard"
+  }
+ ]
+}

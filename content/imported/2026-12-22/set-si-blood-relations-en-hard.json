@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "reasoning-and-analytical-ability",
+ "topicId": "blood-relations",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A is the father of B. C is the daughter of B. D is the brother of B. E is the son of A. How many of B, D and E must be male?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "D is a brother and E is a son, so both are male. B's gender is not given.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Pointing to a man, Sunita says, 'His brother's father is the only son of my father's father.' How is the man related to Sunita?",
+   "options": [
+    "Father",
+    "Brother",
+    "Uncle",
+    "Cousin"
+   ],
+   "correct_index": 1,
+   "explanation": "Her grandfather's only son is her father, so the man is also his son.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "P is the husband of Q. R is the mother of S and Q. How is R related to P?",
+   "options": [
+    "Mother",
+    "Aunt",
+    "Mother-in-law",
+    "Sister-in-law"
+   ],
+   "correct_index": 2,
+   "explanation": "R is the mother of P's wife Q.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a family of six, A and B are a married couple and A is male. D is the only son of C, who is A's brother. E is D's sister. B is F's daughter-in-law, and F's husband has died. How is F related to C?",
+   "options": [
+    "Mother-in-law",
+    "Sister",
+    "Aunt",
+    "Mother"
+   ],
+   "correct_index": 3,
+   "explanation": "B's husband is A, so F is A's mother. C is A's brother, so F is also C's mother.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a family of six, A and B are a married couple and A is male. D is the only son of C, who is A's brother. E is D's sister. B is F's daughter-in-law, and F's husband has died. How is E related to A?",
+   "options": [
+    "Niece",
+    "Daughter",
+    "Sister",
+    "Cousin"
+   ],
+   "correct_index": 0,
+   "explanation": "E is the daughter of C, who is A's brother.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If A $ B means A is the brother of B, A # B means A is the mother of B and A @ B means A is the father of B, which expression shows that P is the maternal uncle of R?",
+   "options": [
+    "P $ Q @ R",
+    "P $ Q # R",
+    "P # Q $ R",
+    "P @ Q # R"
+   ],
+   "correct_index": 1,
+   "explanation": "P is Q's brother and Q is R's mother. P $ Q @ R would make P a paternal uncle.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If A $ B means A is the brother of B, A # B means A is the mother of B and A @ B means A is the father of B, what does M @ N # O tell us about M and O?",
+   "options": [
+    "M is O's paternal grandfather",
+    "M is O's father",
+    "M is O's maternal grandfather",
+    "M is O's uncle"
+   ],
+   "correct_index": 2,
+   "explanation": "M is the father of N, and N is the mother of O.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A woman introduces a man as 'the son of the brother of my mother'. How is the man related to the woman?",
+   "options": [
+    "Nephew",
+    "Uncle",
+    "Brother",
+    "Cousin"
+   ],
+   "correct_index": 3,
+   "explanation": "Her mother's brother is her maternal uncle, and his son is her cousin.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "X is the sister of Y. Y is the son of Z. W is the father of Z. How is X related to W?",
+   "options": [
+    "Granddaughter",
+    "Daughter",
+    "Grandson",
+    "Niece"
+   ],
+   "correct_index": 0,
+   "explanation": "X and Y are Z's children, and Z is W's child.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Anil said, 'This girl is the wife of the grandson of my mother.' Anil is an only child. How is Anil related to the girl?",
+   "options": [
+    "Father",
+    "Father-in-law",
+    "Grandfather",
+    "Husband"
+   ],
+   "correct_index": 1,
+   "explanation": "As Anil is an only child, his mother's grandson is his own son. The girl is his son's wife.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "T is the son of U. U and V are sisters. W is the mother of V. X is the son of W. How is X related to T?",
+   "options": [
+    "Father",
+    "Brother",
+    "Maternal uncle",
+    "Grandfather"
+   ],
+   "correct_index": 2,
+   "explanation": "U, V and X are W's children, so X is the brother of T's mother U.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A's mother is the sister of B. C is the daughter of B. How is C related to A?",
+   "options": [
+    "Sister",
+    "Aunt",
+    "Niece",
+    "Cousin"
+   ],
+   "correct_index": 3,
+   "explanation": "The children of two siblings are cousins.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Five people: K is L's wife, M is K's brother, N is L's father and O is M's daughter. How is O related to K?",
+   "options": [
+    "Niece",
+    "Daughter",
+    "Sister",
+    "Cousin"
+   ],
+   "correct_index": 0,
+   "explanation": "O is the daughter of K's brother.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Looking at a portrait, a man says, 'I have no brother or sister, but that man's father is my father's son.' Whose portrait is it?",
+   "options": [
+    "His own",
+    "His son's",
+    "His father's",
+    "His nephew's"
+   ],
+   "correct_index": 1,
+   "explanation": "'My father's son' is the speaker himself, so he is the father of the man in the portrait.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Q is the brother of R. R is the daughter of S. S is the wife of T. T is the son of U. How is Q related to U?",
+   "options": [
+    "Son",
+    "Nephew",
+    "Grandson",
+    "Son-in-law"
+   ],
+   "correct_index": 2,
+   "explanation": "Q and R are the children of S and T, and T is U's son.",
+   "difficulty": "hard"
+  }
+ ]
+}

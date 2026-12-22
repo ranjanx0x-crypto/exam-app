@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "reasoning-and-analytical-ability",
+ "topicId": "coding-decoding",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "POLICE କୁ RQNKEG ଲେଖାଗଲେ ESCORT କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "GUEQTV",
+    "GUEPTV",
+    "FTDPSU",
+    "GTEQTV"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତି ଅକ୍ଷର 2 ଘର ଆଗକୁ ଯାଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "CRIME କୁ DTLQJ ଲେଖାଗଲେ THEFT କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "UJHKY",
+    "UJHJY",
+    "UIFGU",
+    "VJHJY"
+   ],
+   "correct_index": 1,
+   "explanation": "ଅକ୍ଷରଗୁଡ଼ିକ କ୍ରମରେ +1, +2, +3, +4, +5 ଘର ଆଗକୁ ଯାଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ କୋଡ୍‌ରେ ଶବ୍ଦକୁ ଓଲଟାଇ ପ୍ରତି ଅକ୍ଷରକୁ 1 ଘର ଆଗକୁ ନିଆଯାଏ। TRUCK ର କୋଡ୍ କ'ଣ?",
+   "options": [
+    "USVDL",
+    "KCURT",
+    "LDVSU",
+    "LDVTU"
+   ],
+   "correct_index": 2,
+   "explanation": "ଓଲଟାଇଲେ KCURT; ପ୍ରତି ଅକ୍ଷର +1 କଲେ LDVSU।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "COURT କୁ XLFIG ଲେଖାଗଲେ TRIAL କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "GIRZP",
+    "GJRZO",
+    "HIRZO",
+    "GIRZO"
+   ],
+   "correct_index": 3,
+   "explanation": "ପ୍ରତି ଅକ୍ଷର ବିପରୀତ ଅକ୍ଷର (A↔Z, B↔Y) ରେ ବଦଳେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "PATROL କୁ OBSSNM ଲେଖାଗଲେ RESCUE କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "QFRDTF",
+    "SFTDVF",
+    "QFRBTF",
+    "QDRBTD"
+   ],
+   "correct_index": 0,
+   "explanation": "ପର୍ଯ୍ୟାୟକ୍ରମେ −1, +1 ନିୟମ ଲାଗେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A = 1, B = 2, ..., Z = 26 ଓ ଶବ୍ଦର କୋଡ୍ = ଅକ୍ଷର ମୂଲ୍ୟର ଯୋଗଫଳ × ଅକ୍ଷର ସଂଖ୍ୟା ହେଲେ CASE ର କୋଡ୍ କେତେ?",
+   "options": [
+    "28",
+    "112",
+    "108",
+    "84"
+   ],
+   "correct_index": 1,
+   "explanation": "3 + 1 + 19 + 5 = 28; 28 × 4 = 112।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A = 26, B = 25, ..., Z = 1 ହେଲେ JAIL ର ଅକ୍ଷର ମୂଲ୍ୟର ଯୋଗଫଳ କେତେ?",
+   "options": [
+    "32",
+    "72",
+    "76",
+    "80"
+   ],
+   "correct_index": 2,
+   "explanation": "J = 17, A = 26, I = 18, L = 15; ଯୋଗଫଳ 76।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ କୋଡ୍‌ରେ 'mi to na' = 'ପୋଲିସ ଚୋର ଧରିଲା', 'to ra si' = 'ଚୋର ଜୋରରେ ଦୌଡ଼ିଲା', 'na si le' = 'ପୋଲିସ ଜୋରରେ ଡାକିଲା'। 'ଧରିଲା' ର କୋଡ୍ କ'ଣ?",
+   "options": [
+    "to",
+    "na",
+    "si",
+    "mi"
+   ],
+   "correct_index": 3,
+   "explanation": "'to' = ଚୋର ଓ 'na' = ପୋଲିସ, ତେଣୁ 'mi' = ଧରିଲା।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ କୋଡ୍‌ରେ 'mi to na' = 'ପୋଲିସ ଚୋର ଧରିଲା', 'to ra si' = 'ଚୋର ଜୋରରେ ଦୌଡ଼ିଲା', 'na si le' = 'ପୋଲିସ ଜୋରରେ ଡାକିଲା'। 'ra' ର ଅର୍ଥ କ'ଣ?",
+   "options": [
+    "ଦୌଡ଼ିଲା",
+    "ଜୋରରେ",
+    "ଚୋର",
+    "ଡାକିଲା"
+   ],
+   "correct_index": 0,
+   "explanation": "'to' = ଚୋର ଓ 'si' = ଜୋରରେ, ତେଣୁ 'ra' = ଦୌଡ଼ିଲା।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "5 ★ 3 = 34 ଓ 7 ★ 2 = 53 ହେଲେ 8 ★ 3 = ?",
+   "options": [
+    "55",
+    "73",
+    "24",
+    "121"
+   ],
+   "correct_index": 1,
+   "explanation": "ନିୟମ a² + b²: 64 + 9 = 73।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'+' ଅର୍ଥ '×', '×' ଅର୍ଥ '−', '−' ଅର୍ଥ '÷' ଓ '÷' ଅର୍ଥ '+' ହେଲେ 24 − 8 + 5 ÷ 7 × 4 = ?",
+   "options": [
+    "26",
+    "11",
+    "18",
+    "32"
+   ],
+   "correct_index": 2,
+   "explanation": "24 ÷ 8 × 5 + 7 − 4 = 15 + 7 − 4 = 18।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "OFFICER ଶବ୍ଦର ଅକ୍ଷରଗୁଡ଼ିକୁ ବର୍ଣ୍ଣମାଳା କ୍ରମରେ ସଜାଇଲେ ମଝି ଅକ୍ଷର କେଉଁଟି?",
+   "options": [
+    "I",
+    "E",
+    "O",
+    "F"
+   ],
+   "correct_index": 3,
+   "explanation": "କ୍ରମ: C E F F I O R; 4ର୍ଥ ଅକ୍ଷର F।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ କୋଡ୍‌ରେ ସ୍ୱର (A, E, I, O, U) 1 ଘର ଆଗକୁ ଓ ବ୍ୟଞ୍ଜନ 1 ଘର ପଛକୁ ଯାଏ। PRISON ର କୋଡ୍ କ'ଣ?",
+   "options": [
+    "OQJRPM",
+    "OQJRPO",
+    "QSJTPO",
+    "OQHRNM"
+   ],
+   "correct_index": 0,
+   "explanation": "P→O, R→Q, I→J, S→R, O→P, N→M।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ କୋଡ୍‌ରେ ଶବ୍ଦର ପ୍ରଥମ ଅଧା ଓ ଶେଷ ଅଧା ପ୍ରତ୍ୟେକକୁ ଓଲଟା ଲେଖାଯାଏ। DETECT ର କୋଡ୍ କ'ଣ?",
+   "options": [
+    "TCETED",
+    "TEDTCE",
+    "ECTDET",
+    "DETTCE"
+   ],
+   "correct_index": 1,
+   "explanation": "DET → TED ଓ ECT → TCE, ତେଣୁ TEDTCE।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କେଉଁ ଯୋଡ଼ି ଅନ୍ୟମାନଙ୍କ ନିୟମ ମାନେ ନାହିଁ?",
+   "options": [
+    "LOCK : NQEM",
+    "GATE : ICVG",
+    "BAIL : DCKM",
+    "SHOE : UJQG"
+   ],
+   "correct_index": 2,
+   "explanation": "ନିୟମ +2; BAIL ର କୋଡ୍ DCKN ହେବା ଉଚିତ।",
+   "difficulty": "hard"
+  }
+ ]
+}

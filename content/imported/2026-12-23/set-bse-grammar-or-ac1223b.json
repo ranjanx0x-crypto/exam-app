@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "english",
+ "topicId": "grammar",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କରନ୍ତୁ: \"By next March, we ___ this course.\"",
+   "options": [
+    "have completed",
+    "will have completed",
+    "completed",
+    "are completing"
+   ],
+   "correct_index": 1,
+   "explanation": "\"By next March\" ଭବିଷ୍ୟତର ନିର୍ଦ୍ଦିଷ୍ଟ ସମୟ ପୂର୍ବରୁ ଶେଷ ହେବା ବୁଝାଏ, ତେଣୁ future perfect।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କରନ୍ତୁ: \"Mina enjoys ___ stories to her brother.\"",
+   "options": [
+    "told",
+    "to tell",
+    "telling",
+    "tell"
+   ],
+   "correct_index": 2,
+   "explanation": "\"enjoy\" ପରେ gerund (verb + -ing) ବସେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କରନ୍ତୁ: \"My father made me ___ the letter again.\"",
+   "options": [
+    "write",
+    "to write",
+    "writing",
+    "wrote"
+   ],
+   "correct_index": 0,
+   "explanation": "Active voice ରେ \"make + object\" ପରେ \"to\" ବିନା ମୂଳ verb ବସେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଠିକ୍ passive voice ବାଛନ୍ତୁ: \"People speak Odia in this village.\"",
+   "options": [
+    "Odia was spoken in this village.",
+    "Odia has spoken in this village.",
+    "Odia is speaking in this village.",
+    "Odia is spoken in this village."
+   ],
+   "correct_index": 3,
+   "explanation": "Simple present ର passive: is/am/are + past participle।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଠିକ୍ reported speech ବାଛନ୍ତୁ: Ravi said, \"I am reading a novel.\"",
+   "options": [
+    "Ravi said that I was reading a novel.",
+    "Ravi said that he had read a novel.",
+    "Ravi said that he was reading a novel.",
+    "Ravi said that he is reads a novel."
+   ],
+   "correct_index": 2,
+   "explanation": "\"I\" ବଦଳି \"he\" ଓ \"am reading\" ବଦଳି \"was reading\" ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଠିକ୍ reported speech ବାଛନ୍ତୁ: He said to me, \"Can you help me?\"",
+   "options": [
+    "He asked me that I can help him.",
+    "He asked me if could I help him.",
+    "He asked me if I could help him.",
+    "He told me if you could help me."
+   ],
+   "correct_index": 2,
+   "explanation": "Yes/no ପ୍ରଶ୍ନରେ \"if/whether\" ବସେ ଓ ବାକ୍ୟର କ୍ରମ statement ପରି ହୁଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କରନ୍ତୁ: \"The house ___ roof was damaged has been repaired.\"",
+   "options": [
+    "whom",
+    "whose",
+    "which",
+    "who"
+   ],
+   "correct_index": 1,
+   "explanation": "\"Whose\" ଅଧିକାର ବା ସମ୍ପର୍କ ବୁଝାଏ ଓ ବସ୍ତୁ ପାଇଁ ମଧ୍ୟ ବ୍ୟବହୃତ ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କରନ୍ତୁ: \"The news ___ very good today.\"",
+   "options": [
+    "are",
+    "were",
+    "have been",
+    "is"
+   ],
+   "correct_index": 3,
+   "explanation": "\"News\" uncountable noun, ତେଣୁ ଏହା ସହ singular verb ବସେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କରନ୍ତୁ: \"The bridge was built ___ local workers.\"",
+   "options": [
+    "by",
+    "at",
+    "from",
+    "of"
+   ],
+   "correct_index": 0,
+   "explanation": "Passive ବାକ୍ୟରେ କାମ କରୁଥିବା ବ୍ୟକ୍ତି ପୂର୍ବରୁ \"by\" ବସେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଠିକ୍ question tag ବାଛନ୍ତୁ: \"He hardly speaks in class, ___?\"",
+   "options": [
+    "does he",
+    "doesn't he",
+    "is he",
+    "did he"
+   ],
+   "correct_index": 0,
+   "explanation": "\"Hardly\" ର ଅର୍ଥ ନାସ୍ତିବାଚକ, ତେଣୁ tag ଅସ୍ତିବାଚକ ହୁଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ବାକ୍ୟ ଦୁଇଟିକୁ ଯୋଡ଼ନ୍ତୁ: \"The box is very heavy. I cannot lift it.\"",
+   "options": [
+    "The box is very heavy that I can lift it.",
+    "The box is so heavy that I cannot lift it.",
+    "The box is too heavy that I cannot lift it.",
+    "The box is so heavy to lift it."
+   ],
+   "correct_index": 1,
+   "explanation": "ଗଠନ ହେଉଛି \"so + adjective + that\"। \"Too\" ପରେ \"to + verb\" ବସେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁ ବାକ୍ୟଟି ଶୁଦ୍ଧ?",
+   "options": [
+    "There is little water left in the pot, so we must fill it.",
+    "There are little water left in the pot, so we must fill it.",
+    "There is many water left in the pot, so we must fill it.",
+    "There is few water left in the pot, so we must fill it."
+   ],
+   "correct_index": 0,
+   "explanation": "\"Water\" uncountable, ତେଣୁ \"little\" ଓ singular verb ବସେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "\"She sings sweetly\" ବାକ୍ୟରେ \"sweetly\" କେଉଁ part of speech?",
+   "options": [
+    "a noun",
+    "a preposition",
+    "an adverb",
+    "an adjective"
+   ],
+   "correct_index": 2,
+   "explanation": "ଏହା କିପରି ଗାଏ ବୋଲି କହେ, ଅର୍ଥାତ୍ verb କୁ ବିଶେଷିତ କରେ, ତେଣୁ adverb।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କରନ୍ତୁ: \"I would rather walk ___ wait for the bus.\"",
+   "options": [
+    "but",
+    "then",
+    "to",
+    "than"
+   ],
+   "correct_index": 3,
+   "explanation": "ଦୁଇଟି ବିକଳ୍ପ ତୁଳନା କଲେ \"would rather ... than\" ବ୍ୟବହୃତ ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଠିକ୍ phrasal verb ବାଛନ୍ତୁ: \"The match was ___ because of heavy rain, and it will be held next week.\"",
+   "options": [
+    "put up",
+    "put off",
+    "put out",
+    "put on"
+   ],
+   "correct_index": 1,
+   "explanation": "\"Put off\" ର ଅର୍ଥ ସ୍ଥଗିତ ରଖିବା ବା ଘୁଞ୍ଚାଇବା।",
+   "difficulty": "medium"
+  }
+ ]
+}

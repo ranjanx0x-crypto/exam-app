@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "english",
+ "topicId": "grammar",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Fill in the blank: \"By next March, we ___ this course.\"",
+   "options": [
+    "have completed",
+    "are completing",
+    "completed",
+    "will have completed"
+   ],
+   "correct_index": 3,
+   "explanation": "\"By next March\" needs the future perfect, for an action finished before a future time.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fill in the blank: \"Mina enjoys ___ stories to her brother.\"",
+   "options": [
+    "telling",
+    "tell",
+    "to tell",
+    "told"
+   ],
+   "correct_index": 0,
+   "explanation": "The verb \"enjoy\" is followed by a gerund (verb + -ing).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: \"My father made me ___ the letter again.\"",
+   "options": [
+    "writing",
+    "wrote",
+    "write",
+    "to write"
+   ],
+   "correct_index": 2,
+   "explanation": "\"Make + object\" takes the bare infinitive in the active voice.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Choose the passive form: \"People speak Odia in this village.\"",
+   "options": [
+    "Odia was spoken in this village.",
+    "Odia is spoken in this village.",
+    "Odia is speaking in this village.",
+    "Odia has spoken in this village."
+   ],
+   "correct_index": 1,
+   "explanation": "Simple present passive is is/am/are + past participle.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the reported form: Ravi said, \"I am reading a novel.\"",
+   "options": [
+    "Ravi said that he is reads a novel.",
+    "Ravi said that I was reading a novel.",
+    "Ravi said that he had read a novel.",
+    "Ravi said that he was reading a novel."
+   ],
+   "correct_index": 3,
+   "explanation": "\"I\" changes to \"he\", and \"am reading\" changes to \"was reading\".",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the reported form: He said to me, \"Can you help me?\"",
+   "options": [
+    "He asked me that I can help him.",
+    "He asked me if I could help him.",
+    "He asked me if could I help him.",
+    "He told me if you could help me."
+   ],
+   "correct_index": 1,
+   "explanation": "A yes/no question is joined with \"if\" or \"whether\", and the statement word order is used.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fill in the blank: \"The house ___ roof was damaged has been repaired.\"",
+   "options": [
+    "which",
+    "whom",
+    "whose",
+    "who"
+   ],
+   "correct_index": 2,
+   "explanation": "\"Whose\" shows possession and can be used for things as well as people.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: \"The news ___ very good today.\"",
+   "options": [
+    "have been",
+    "is",
+    "are",
+    "were"
+   ],
+   "correct_index": 1,
+   "explanation": "\"News\" is an uncountable noun and takes a singular verb.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Fill in the blank: \"The bridge was built ___ local workers.\"",
+   "options": [
+    "from",
+    "at",
+    "by",
+    "of"
+   ],
+   "correct_index": 2,
+   "explanation": "In a passive sentence, the doer of the action follows \"by\".",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Choose the correct tag: \"He hardly speaks in class, ___?\"",
+   "options": [
+    "does he",
+    "did he",
+    "is he",
+    "doesn't he"
+   ],
+   "correct_index": 0,
+   "explanation": "\"Hardly\" has a negative meaning, so the tag is positive.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Join the sentences: \"The box is very heavy. I cannot lift it.\"",
+   "options": [
+    "The box is so heavy that I cannot lift it.",
+    "The box is very heavy that I can lift it.",
+    "The box is too heavy that I cannot lift it.",
+    "The box is so heavy to lift it."
+   ],
+   "correct_index": 0,
+   "explanation": "The pattern is \"so + adjective + that\". \"Too\" is followed by \"to + verb\".",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which sentence is correct?",
+   "options": [
+    "There is little water left in the pot, so we must fill it.",
+    "There are little water left in the pot, so we must fill it.",
+    "There is few water left in the pot, so we must fill it.",
+    "There is many water left in the pot, so we must fill it."
+   ],
+   "correct_index": 0,
+   "explanation": "\"Water\" is uncountable, so it takes \"little\" and a singular verb.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In \"She sings sweetly\", the word \"sweetly\" is:",
+   "options": [
+    "an adjective",
+    "an adverb",
+    "a noun",
+    "a preposition"
+   ],
+   "correct_index": 1,
+   "explanation": "It tells us how she sings, so it modifies the verb.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Fill in the blank: \"I would rather walk ___ wait for the bus.\"",
+   "options": [
+    "but",
+    "then",
+    "than",
+    "to"
+   ],
+   "correct_index": 2,
+   "explanation": "\"Would rather\" is followed by \"than\" when two choices are compared.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the correct phrasal verb: \"The match was ___ because of heavy rain, and it will be held next week.\"",
+   "options": [
+    "put out",
+    "put on",
+    "put up",
+    "put off"
+   ],
+   "correct_index": 3,
+   "explanation": "\"Put off\" means to postpone.",
+   "difficulty": "medium"
+  }
+ ]
+}

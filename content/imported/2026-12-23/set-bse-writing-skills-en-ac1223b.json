@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "english",
+ "topicId": "writing-skills",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Where is the writer's address placed in the usual layout of a formal letter?",
+   "options": [
+    "After the signature",
+    "Only on the envelope",
+    "In the middle of the body",
+    "At the top"
+   ],
+   "correct_index": 3,
+   "explanation": "The sender's address comes first, followed by the date and the receiver's address.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which sentence is most suitable for a leave application?",
+   "options": [
+    "I am not coming, bye.",
+    "Give me two days off, okay?",
+    "I request you to grant me leave for two days.",
+    "You must give me leave now."
+   ],
+   "correct_index": 2,
+   "explanation": "An application uses polite and direct formal language.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Choose the linker: \"He was tired; ___, he went to bed early.\"",
+   "options": [
+    "for example",
+    "therefore",
+    "on the other hand",
+    "however"
+   ],
+   "correct_index": 1,
+   "explanation": "\"Therefore\" introduces a result.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which linker adds another point of the same kind?",
+   "options": [
+    "Unless",
+    "Although",
+    "Moreover",
+    "But"
+   ],
+   "correct_index": 2,
+   "explanation": "\"Moreover\" means \"in addition\". The others show contrast or condition.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Arrange into a paragraph: P. Then add tea leaves and sugar. Q. First, boil some water. R. Finally, strain the tea into a cup. S. After that, pour in the milk.",
+   "options": [
+    "Q, P, S, R",
+    "P, Q, R, S",
+    "Q, S, R, P",
+    "R, Q, P, S"
+   ],
+   "correct_index": 0,
+   "explanation": "The words First, Then, After that and Finally show the order.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which sentence has the comma in the right place?",
+   "options": [
+    "When the bell rang, the students went out.",
+    "When the bell rang the students, went out.",
+    "When, the bell rang the students went out.",
+    "When the bell, rang the students went out."
+   ],
+   "correct_index": 0,
+   "explanation": "A comma follows an introductory adverb clause.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which sentence uses the apostrophe correctly?",
+   "options": [
+    "The books' are on the desk.",
+    "The girl's are reading books.",
+    "The girls' books are on their desks.",
+    "The girls books' are on their desks."
+   ],
+   "correct_index": 2,
+   "explanation": "For a plural noun ending in -s, the apostrophe comes after the s.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a notice, the heading should be:",
+   "options": [
+    "the writer's home address",
+    "a proverb",
+    "a full paragraph",
+    "short and clear about the event"
+   ],
+   "correct_index": 3,
+   "explanation": "A brief heading tells the reader at once what the notice is about.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Choose the most concise sentence with the same meaning as \"He returned back to his home again.\"",
+   "options": [
+    "He again returned back home.",
+    "He returned home.",
+    "He came returning to home back.",
+    "He returned back home."
+   ],
+   "correct_index": 1,
+   "explanation": "\"Return\" already means \"go back\", so \"back\" is not needed.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which would be the best concluding sentence for a paragraph on \"The value of reading\"?",
+   "options": [
+    "There are many kinds of paper.",
+    "Thus, reading a little every day enriches our whole life.",
+    "First, let me tell you what a book is.",
+    "My school has a big playground."
+   ],
+   "correct_index": 1,
+   "explanation": "A concluding sentence sums up the main idea of the paragraph.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which sentence states a fact and not an opinion, and so suits a report?",
+   "options": [
+    "I think everyone should love fairs.",
+    "The fair was the most wonderful one ever.",
+    "The fair was surely better than all others.",
+    "The fair was held on 5 January at the school ground."
+   ],
+   "correct_index": 3,
+   "explanation": "A report gives facts such as date and place that can be checked.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a dialogue written in story form, the exact words of a speaker are put inside:",
+   "options": [
+    "question marks",
+    "brackets",
+    "quotation marks",
+    "dashes"
+   ],
+   "correct_index": 2,
+   "explanation": "Direct speech is shown by quotation marks (inverted commas).",
+   "difficulty": "easy"
+  },
+  {
+   "text": "You address a letter to an editor as \"Sir\" or \"Madam\". The body should first:",
+   "options": [
+    "tell a joke",
+    "state the purpose of writing",
+    "give your signature",
+    "ask about the editor's family"
+   ],
+   "correct_index": 1,
+   "explanation": "The first paragraph of a formal letter says why it is being written.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A graph shows that sales rose from 20 to 80. Which sentence describes it correctly?",
+   "options": [
+    "Sales became four times as high.",
+    "Sales fell by 60.",
+    "Sales doubled.",
+    "Sales remained steady."
+   ],
+   "correct_index": 0,
+   "explanation": "80 ÷ 20 = 4, so sales became four times as large.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which word is spelt correctly?",
+   "options": [
+    "Necessary",
+    "Neccessary",
+    "Neccesary",
+    "Necesary"
+   ],
+   "correct_index": 0,
+   "explanation": "\"Necessary\" has one c and two s's.",
+   "difficulty": "medium"
+  }
+ ]
+}

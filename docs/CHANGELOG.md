@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.12.11 — 2026-12-23 — Two sets per language everywhere; Class 10 third sets
+- Checked the answers of the 9 hard Police SI sets from commit 4783c12 (135 Q): no wrong answers found.
+- 75 new sets (+1,123 Q, 2 duplicate drops): OSSC CGL 17 OR + 3 EN, OSSSC 12 OR + 4 EN, Police SI 6 OR + 3 EN, OCS 2 OR, Class 10 14 OR + 14 EN. Every topic of the five target exams now has at least 2 EN and 2 OR sets.
+- Class 10 topics now at 3 per language: linear and quadratic equations, AP, probability, statistics, trigonometry, heights and distances, mensuration, similar triangles, circles and tangents, chords and arcs, electricity, light, metals and non-metals.
+- Still missing for 3 per topic (EN / OR): Class 10 45 / 45, OSSC 39 / 39, Police SI 33 / 36, OSSSC 30 / 33, OCS 34 / 38.
+- Import note: an Odia question that is only a formula is rejected; add Odia words (e.g. "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କର:").
+
 ## 0.12.10 — 2026-12-22 — Hard OCS Odia sets complete; hard Police SI maths and reasoning
 - Hard OR OCS sets for the 19 topics that had none: Constitution of India, judiciary, constitutional and statutory bodies, Panchayati Raj; science and technology, biology and health, ecology, general science; world, Indian, Odisha, physical, economic and human geography, climate and monsoon; modern India, history of Odisha, art and culture, post-independence India; economy of Odisha (+285 Q). Hard EN CSAT comprehension (+15 Q). Every OCS topic now has a hard set in both languages.
 - Hard OR Police SI maths: number system, ratio, profit and loss, interest, mensuration, speed-time-distance, data interpretation (+105 Q). Hard EN+OR Police SI coding-decoding, series and analogy, blood relations (+90 Q). Hard OR Police SI direction sense, syllogism, criminal law basics, Indian Constitution (+60 Q). Hard OR Police SI geography of India, computer basics, MS Office, internet and cyber security, everyday science, Indian economy, environment (+105 Q). Numeric and code answers were recomputed by script before import.

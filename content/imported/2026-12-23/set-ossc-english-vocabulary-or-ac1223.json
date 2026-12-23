@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "language-odia-and-english",
+ "topicId": "english-vocabulary",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "'Rare' ଶବ୍ଦର ସମାର୍ଥକ ଶବ୍ଦ ବାଛ।",
+   "options": [
+    "Common",
+    "Scarce",
+    "Cheap",
+    "Large"
+   ],
+   "correct_index": 1,
+   "explanation": "Scarce ଅର୍ଥ ଯାହା କମ୍ ମିଳେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "'Humble' ଶବ୍ଦର ବିପରୀତ ଶବ୍ଦ ବାଛ।",
+   "options": [
+    "Modest",
+    "Polite",
+    "Simple",
+    "Proud"
+   ],
+   "correct_index": 3,
+   "explanation": "Humble ଅର୍ଥ ନମ୍ର, Proud ଅର୍ଥ ଗର୍ବୀ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "'Enormous' ଶବ୍ଦର ସମାର୍ଥକ ଶବ୍ଦ ବାଛ।",
+   "options": [
+    "Huge",
+    "Tiny",
+    "Narrow",
+    "Ordinary"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୁଇଟିର ଅର୍ଥ ଅତି ବଡ଼।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "'Rigid' ଶବ୍ଦର ବିପରୀତ ଶବ୍ଦ ବାଛ।",
+   "options": [
+    "Stiff",
+    "Firm",
+    "Flexible",
+    "Strict"
+   ],
+   "correct_index": 2,
+   "explanation": "Rigid ଅର୍ଥ କଠିନ ଓ ଅନମନୀୟ, Flexible ଅର୍ଥ ନମନୀୟ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ପକ୍ଷୀ ରଖାଯାଉଥିବା ବଡ଼ ଘେରା ସ୍ଥାନ' ପାଇଁ ଗୋଟିଏ ଇଂରାଜୀ ଶବ୍ଦ ବାଛ।",
+   "options": [
+    "Apiary",
+    "Aviary",
+    "Aquarium",
+    "Kennel"
+   ],
+   "correct_index": 1,
+   "explanation": "Apiary ମହୁମାଛି ଓ Aquarium ମାଛ ପାଇଁ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'ଯିଏ ସବୁବେଳେ ଭଲ ଦିଗ ଦେଖେ' ପାଇଁ ଗୋଟିଏ ଇଂରାଜୀ ଶବ୍ଦ ବାଛ।",
+   "options": [
+    "Pessimist",
+    "Atheist",
+    "Egoist",
+    "Optimist"
+   ],
+   "correct_index": 3,
+   "explanation": "Pessimist ସବୁବେଳେ ଖରାପ ଦିଗ ଦେଖେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Idiom 'To let the cat out of the bag' ର ଅର୍ଥ କ'ଣ?",
+   "options": [
+    "ଗୋପନ କଥା ପ୍ରକାଶ କରିଦେବା",
+    "ବିଲେଇ ପାଳିବା",
+    "ବଡ଼ ଭୁଲ୍ କରିବା",
+    "କାମ ଛାଡ଼ି ପଳାଇବା"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅଜାଣତରେ ଗୋପନ କଥା କହିଦେବାକୁ ଏହା କୁହାଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Idiom 'To turn a deaf ear' ର ଅର୍ଥ କ'ଣ?",
+   "options": [
+    "କାନ ଯନ୍ତ୍ରଣା ହେବା",
+    "ଧ୍ୟାନ ଦେଇ ଶୁଣିବା",
+    "କଥାକୁ ଅଣଦେଖା କରିବା",
+    "ଜୋର୍‌ରେ କହିବା"
+   ],
+   "correct_index": 2,
+   "explanation": "ଶୁଣିବାକୁ ଇଚ୍ଛା ନ କରିବା ଏହାର ଭାବ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଠିକ୍ ବନାନ ଥିବା ଶବ୍ଦଟି ବାଛ:  (ଅର୍ଥ: ବିଶେଷ ସୁବିଧା)",
+   "options": [
+    "Priviledge",
+    "Privilege",
+    "Privelege",
+    "Previlege"
+   ],
+   "correct_index": 1,
+   "explanation": "ଶବ୍ଦରେ 'd' ନାହିଁ: P-r-i-v-i-l-e-g-e।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଠିକ୍ ବନାନ ଥିବା ଶବ୍ଦଟି ବାଛ:  (ଅର୍ଥ: ଘଟଣା)",
+   "options": [
+    "Occurence",
+    "Ocurrence",
+    "Occurrance",
+    "Occurrence"
+   ],
+   "correct_index": 3,
+   "explanation": "ଦୁଇଟି c, ଦୁଇଟି r ଓ ଶେଷରେ -ence।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'Lucid' ଶବ୍ଦର ସମାର୍ଥକ ଶବ୍ଦ ବାଛ।",
+   "options": [
+    "Clear",
+    "Confused",
+    "Dark",
+    "Lazy"
+   ],
+   "correct_index": 0,
+   "explanation": "Lucid ଅର୍ଥ ସ୍ପଷ୍ଟ ଓ ସହଜରେ ବୁଝିହେବା ଭଳି।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'Transparent' ଶବ୍ଦର ବିପରୀତ ଶବ୍ଦ ବାଛ।",
+   "options": [
+    "Clear",
+    "Bright",
+    "Opaque",
+    "Thin"
+   ],
+   "correct_index": 2,
+   "explanation": "Opaque ଦେଇ ଆଲୋକ ଯାଏ ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପାଇଁ ଠିକ୍ ଶବ୍ଦ ବାଛ: The ___ of our school is strict but kind.",
+   "options": [
+    "principle",
+    "principal",
+    "principled",
+    "principally"
+   ],
+   "correct_index": 1,
+   "explanation": "Principal ଅର୍ଥ ଅଧ୍ୟକ୍ଷ, principle ଅର୍ଥ ନୀତି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପାଇଁ ଠିକ୍ ଶବ୍ଦ ବାଛ: The bus hit a ___ truck parked by the road.",
+   "options": [
+    "stationery",
+    "station",
+    "stationed at",
+    "stationary"
+   ],
+   "correct_index": 3,
+   "explanation": "Stationary ଅର୍ଥ ସ୍ଥିର, stationery ଅର୍ଥ କାଗଜ-କଲମ ସାମଗ୍ରୀ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ଯିଏ ମାଛ-ମାଂସ ଖାଏ ନାହିଁ' ପାଇଁ ଗୋଟିଏ ଇଂରାଜୀ ଶବ୍ଦ ବାଛ।",
+   "options": [
+    "Vegetarian",
+    "Carnivore",
+    "Omnivore",
+    "Cannibal"
+   ],
+   "correct_index": 0,
+   "explanation": "Omnivore ଉଭୟ ଉଦ୍ଭିଦ ଓ ମାଂସ ଖାଏ।",
+   "difficulty": "easy"
+  }
+ ]
+}

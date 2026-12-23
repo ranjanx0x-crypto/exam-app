@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "language-odia-and-english",
+ "topicId": "english-grammar",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଠିକ୍ preposition ବାଛ: He is junior ___ me in service.",
+   "options": [
+    "than",
+    "to",
+    "from",
+    "of"
+   ],
+   "correct_index": 1,
+   "explanation": "Senior, junior, superior ପରି ଶବ୍ଦ ପରେ 'to' ବସେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଠିକ୍ article ବାଛ: ___ Ganga is a holy river.",
+   "options": [
+    "A",
+    "An",
+    "No article",
+    "The"
+   ],
+   "correct_index": 3,
+   "explanation": "ନଦୀର ନାମ ପୂର୍ବରୁ 'the' ବସେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Passive voiceକୁ ବଦଳାଅ: Open the door.",
+   "options": [
+    "Let the door be opened.",
+    "The door is opened.",
+    "The door was opened.",
+    "Let the door opened."
+   ],
+   "correct_index": 0,
+   "explanation": "ଆଦେଶସୂଚକ ବାକ୍ୟର passive ରୂପ: Let + object + be + V3।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: She is good ___ mathematics.",
+   "options": [
+    "on",
+    "with",
+    "at",
+    "by"
+   ],
+   "correct_index": 2,
+   "explanation": "ଦକ୍ଷତା ବୁଝାଇବାକୁ 'good at' ବ୍ୟବହୃତ ହୁଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଭୁଲ ଥିବା ଅଂଶ ଚିହ୍ନଟ କର: He gave me (A) / many useful (B) / informations. (C) / No error (D)",
+   "options": [
+    "A ଅଂଶରେ",
+    "C ଅଂଶରେ",
+    "B ଅଂଶରେ",
+    "D (କୌଣସି ଭୁଲ ନାହିଁ)"
+   ],
+   "correct_index": 1,
+   "explanation": "'Information' ର ବହୁବଚନ ହୁଏ ନାହିଁ; ଠିକ୍ ରୂପ 'much useful information'।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: Unless you ___ hard, you will fail.",
+   "options": [
+    "do not work",
+    "will work",
+    "worked",
+    "work"
+   ],
+   "correct_index": 3,
+   "explanation": "'Unless' ନିଜେ ନାସ୍ତିସୂଚକ, ତେଣୁ ଏହା ପରେ simple present ବସେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Indirect speechକୁ ବଦଳାଅ: She said to him, \"Please help me.\"",
+   "options": [
+    "She requested him to help her.",
+    "She said him to help her.",
+    "She requested him to help me.",
+    "She ordered him that help her."
+   ],
+   "correct_index": 0,
+   "explanation": "'Please' ଥିଲେ 'requested ... to' ବ୍ୟବହୃତ ହୁଏ ଓ me ବଦଳି her ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: I saw him ___ the road.",
+   "options": [
+    "crosses",
+    "to cross",
+    "crossing",
+    "was crossing"
+   ],
+   "correct_index": 2,
+   "explanation": "'See + object' ପରେ V-ing ବା to ବିନା ମୂଳ କ୍ରିୟା ବସେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: The news ___ true.",
+   "options": [
+    "are",
+    "is",
+    "were",
+    "have been"
+   ],
+   "correct_index": 1,
+   "explanation": "'News' ଦେଖିବାକୁ ବହୁବଚନ, କିନ୍ତୁ ଏକବଚନ କ୍ରିୟା ନିଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: This is the ___ book I have ever read.",
+   "options": [
+    "more interesting",
+    "interesting",
+    "much interesting",
+    "most interesting"
+   ],
+   "correct_index": 3,
+   "explanation": "'the ... ever' ସହ superlative ରୂପ ବସେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଠିକ୍ question tag ବାଛ: He hardly speaks, ___?",
+   "options": [
+    "does he",
+    "doesn't he",
+    "is he",
+    "isn't he"
+   ],
+   "correct_index": 0,
+   "explanation": "'Hardly' ନାସ୍ତିସୂଚକ, ତେଣୁ tag ଅସ୍ତିସୂଚକ ହେବ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: The rain prevented us ___ going out.",
+   "options": [
+    "to",
+    "for",
+    "from",
+    "of"
+   ],
+   "correct_index": 2,
+   "explanation": "'Prevent someone from + V-ing' ଠିକ୍ ଗଠନ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: Bread and butter ___ his usual breakfast.",
+   "options": [
+    "are",
+    "is",
+    "were",
+    "have been"
+   ],
+   "correct_index": 1,
+   "explanation": "ଦୁଇଟି ମିଶି ଗୋଟିଏ ଖାଦ୍ୟ ବୁଝାଉଥିବାରୁ କ୍ରିୟା ଏକବଚନ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: By next June, I ___ my course.",
+   "options": [
+    "have completed",
+    "had completed",
+    "am completing",
+    "will have completed"
+   ],
+   "correct_index": 3,
+   "explanation": "ଭବିଷ୍ୟତର ଏକ ସମୟ ପୂର୍ବରୁ ସରିବା କାମ ପାଇଁ future perfect।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'Decide' କ୍ରିୟାର noun ରୂପ କେଉଁଟି?",
+   "options": [
+    "Decision",
+    "Decisive",
+    "Decidedly",
+    "Deciding power"
+   ],
+   "correct_index": 0,
+   "explanation": "Decisive ହେଉଛି adjective ଓ decidedly ହେଉଛି adverb।",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "computer-awareness",
+ "topicId": "internet-email-and-networking",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "IPv6 ଠିକଣା କେତେ ବିଟର?",
+   "options": [
+    "64 ବିଟ",
+    "128 ବିଟ",
+    "32 ବିଟ",
+    "256 ବିଟ"
+   ],
+   "correct_index": 1,
+   "explanation": "IPv4ର 32 ବିଟ ତୁଳନାରେ IPv6 ବହୁତ ଅଧିକ ଠିକଣା ଦିଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ନେଟୱର୍କ କାର୍ଡରେ ନିର୍ମାତା ଦେଇଥିବା 48 ବିଟର ଭୌତିକ ଠିକଣାକୁ କ'ଣ କହନ୍ତି?",
+   "options": [
+    "IP ଠିକଣା",
+    "URL",
+    "ପୋର୍ଟ ନମ୍ବର",
+    "MAC ଠିକଣା"
+   ],
+   "correct_index": 3,
+   "explanation": "MAC ଠିକଣା ଉପକରଣର ନେଟୱର୍କ ହାର୍ଡୱେର ସହ ଜଡ଼ିତ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଅନଧିକୃତ ନେଟୱର୍କ ସଂଯୋଗକୁ ନିୟମ ଅନୁସାରେ ଅଟକାଉଥିବା ବ୍ୟବସ୍ଥା କେଉଁଟି?",
+   "options": [
+    "ଫାୟାରୱାଲ",
+    "ମୋଡେମ",
+    "ବ୍ରାଉଜର",
+    "ସର୍ଚ୍ଚ ଇଞ୍ଜିନ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଫାୟାରୱାଲ ଆସୁଥିବା ଓ ଯାଉଥିବା ଡାଟା ଉପରେ ନଜର ରଖେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ବ୍ୟାଙ୍କ ନାମରେ ନକଲି ଇମେଲ ପଠାଇ ପାସୱାର୍ଡ ଠକି ନେବାକୁ କ'ଣ କହନ୍ତି?",
+   "options": [
+    "କ୍ୟାସିଂ",
+    "ଷ୍ଟ୍ରିମିଂ",
+    "ଫିସିଂ",
+    "ବ୍ରାଉଜିଂ"
+   ],
+   "correct_index": 2,
+   "explanation": "ଫିସିଂରେ ବିଶ୍ୱସ୍ତ ସଂସ୍ଥା ସାଜି ଗୋପନ ତଥ୍ୟ ଠକାଯାଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଡିଜିଟାଲ ସଙ୍କେତକୁ ଆନାଲଗ ଓ ଆନାଲଗକୁ ଡିଜିଟାଲରେ ବଦଳାଉଥିବା ଉପକରଣ କେଉଁଟି?",
+   "options": [
+    "ହବ",
+    "ମୋଡେମ",
+    "ସୁଇଚ",
+    "ରିପିଟର"
+   ],
+   "correct_index": 1,
+   "explanation": "Modulator-Demodulatorରୁ Modem ନାମ ଆସିଛି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଇମେଲରେ CC ଘରେ ଠିକଣା ଲେଖିଲେ କ'ଣ ହୁଏ?",
+   "options": [
+    "ସେମାନଙ୍କ ଠିକଣା ଲୁଚି ରହେ",
+    "ମେଲ କେବଳ ଡ୍ରାଫ୍ଟରେ ରହେ",
+    "ମେଲ ପାସୱାର୍ଡରେ ବନ୍ଦ ହୁଏ",
+    "ସେମାନେ ନକଲ ପାଆନ୍ତି ଓ ସମସ୍ତେ ତାଙ୍କ ଠିକଣା ଦେଖନ୍ତି"
+   ],
+   "correct_index": 3,
+   "explanation": "ଠିକଣା ଲୁଚାଇବାକୁ ହେଲେ BCC ବ୍ୟବହାର କରିବାକୁ ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "World Wide Web (WWW) ର ଉଦ୍ଭାବକ କିଏ?",
+   "options": [
+    "ଟିମ୍ ବର୍ଣ୍ଣର୍ସ-ଲି",
+    "ବିଲ୍ ଗେଟ୍ସ",
+    "ଚାର୍ଲ୍ସ ବାବେଜ୍",
+    "ଭିଣ୍ଟ ସର୍ଫ"
+   ],
+   "correct_index": 0,
+   "explanation": "ସେ 1989ରେ CERN ଠାରେ ଏହାର ପ୍ରସ୍ତାବ ଦେଇଥିଲେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ନେଟୱର୍କର ଉପକରଣକୁ ଆପେ ଆପେ IP ଠିକଣା ବଣ୍ଟନ କରୁଥିବା ପ୍ରୋଟୋକଲ କେଉଁଟି?",
+   "options": [
+    "FTP",
+    "SMTP",
+    "DHCP",
+    "HTTP"
+   ],
+   "correct_index": 2,
+   "explanation": "DHCPର ପୂର୍ଣ୍ଣ ରୂପ Dynamic Host Configuration Protocol।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଗ୍ରାହକଙ୍କୁ ଇଣ୍ଟରନେଟ ସେବା ଯୋଗାଉଥିବା କମ୍ପାନୀକୁ କ'ଣ କହନ୍ତି?",
+   "options": [
+    "URL",
+    "ISP",
+    "LAN",
+    "ASP"
+   ],
+   "correct_index": 1,
+   "explanation": "ISPର ପୂର୍ଣ୍ଣ ରୂପ Internet Service Provider।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ବହୁ ସହର ବା ଦେଶକୁ ଯୋଡ଼ୁଥିବା ନେଟୱର୍କ କେଉଁ ଶ୍ରେଣୀର?",
+   "options": [
+    "PAN",
+    "LAN",
+    "CAN",
+    "WAN"
+   ],
+   "correct_index": 3,
+   "explanation": "WAN ଅର୍ଥ Wide Area Network; ଇଣ୍ଟରନେଟ ଏହାର ସବୁଠାରୁ ବଡ଼ ଉଦାହରଣ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "HTTPS ସାଧାରଣତଃ କେଉଁ ପୋର୍ଟ ନମ୍ବର ବ୍ୟବହାର କରେ?",
+   "options": [
+    "443",
+    "80",
+    "25",
+    "21"
+   ],
+   "correct_index": 0,
+   "explanation": "80 HTTP, 25 SMTP ଓ 21 FTP ପାଇଁ ବ୍ୟବହୃତ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "5ଟି କମ୍ପ୍ୟୁଟରକୁ ପୂର୍ଣ୍ଣ ମେସ୍ (mesh) ଟପୋଲୋଜିରେ ଯୋଡ଼ିବାକୁ କେତୋଟି ସଂଯୋଗ ଦରକାର?",
+   "options": [
+    "5",
+    "20",
+    "10",
+    "25"
+   ],
+   "correct_index": 2,
+   "explanation": "n(n − 1)/2 = 5 × 4 ÷ 2 = 10।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ୱେବପୃଷ୍ଠାର ଗଠନ ଲେଖିବା ପାଇଁ ମୂଳତଃ କେଉଁ ଭାଷା ବ୍ୟବହୃତ ହୁଏ?",
+   "options": [
+    "SQL",
+    "HTML",
+    "COBOL",
+    "FORTRAN"
+   ],
+   "correct_index": 1,
+   "explanation": "HTMLର ପୂର୍ଣ୍ଣ ରୂପ HyperText Markup Language।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅନ୍ୟ ଏକ କମ୍ପ୍ୟୁଟର ନେଟୱର୍କରେ ପହଞ୍ଚୁଛି କି ନାହିଁ ଜାଣିବା ପାଇଁ କେଉଁ କମାଣ୍ଡ?",
+   "options": [
+    "copy",
+    "format",
+    "dir",
+    "ping"
+   ],
+   "correct_index": 3,
+   "explanation": "ping ଛୋଟ ପ୍ୟାକେଟ ପଠାଇ ଉତ୍ତର ଆସିବା ସମୟ ଦେଖାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ravi@example.com' ଇମେଲ ଠିକଣାରେ 'example.com' କ'ଣ?",
+   "options": [
+    "ଡୋମେନ ନାମ",
+    "ବ୍ୟବହାରକାରୀ ନାମ",
+    "ପାସୱାର୍ଡ",
+    "ପ୍ରୋଟୋକଲ"
+   ],
+   "correct_index": 0,
+   "explanation": "@ ପୂର୍ବରୁ ବ୍ୟବହାରକାରୀ ନାମ ଓ ପରେ ଡୋମେନ ରହେ।",
+   "difficulty": "easy"
+  }
+ ]
+}

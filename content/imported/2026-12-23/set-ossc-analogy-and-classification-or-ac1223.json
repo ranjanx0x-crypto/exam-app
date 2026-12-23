@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "reasoning",
+ "topicId": "analogy-and-classification",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ପକ୍ଷୀ : ବସା :: ମହୁମାଛି : ?",
+   "options": [
+    "ଗାତ",
+    "ଫେଣା",
+    "ଗୁହାଳ",
+    "ଜାଲ"
+   ],
+   "correct_index": 1,
+   "explanation": "ପ୍ରାଣୀ ଓ ତାହାର ବାସସ୍ଥାନର ସମ୍ପର୍କ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଭାରତ : ଟଙ୍କା :: ଜାପାନ : ?",
+   "options": [
+    "ୟୁଆନ୍",
+    "ଡଲାର୍",
+    "ପାଉଣ୍ଡ",
+    "ୟେନ୍"
+   ],
+   "correct_index": 3,
+   "explanation": "ଦେଶ ଓ ତାହାର ମୁଦ୍ରାର ସମ୍ପର୍କ; ୟୁଆନ୍ ଚୀନର।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "4 : 20 :: 7 : ?",
+   "options": [
+    "56",
+    "49",
+    "63",
+    "35"
+   ],
+   "correct_index": 0,
+   "explanation": "n² + n: 16 + 4 = 20, 49 + 7 = 56।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "11 : 120 :: 13 : ?",
+   "options": [
+    "169",
+    "170",
+    "168",
+    "156"
+   ],
+   "correct_index": 2,
+   "explanation": "n² − 1: 121 − 1 = 120, 169 − 1 = 168।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "B : 4 :: E : ?",
+   "options": [
+    "10",
+    "25",
+    "20",
+    "16"
+   ],
+   "correct_index": 1,
+   "explanation": "ଅକ୍ଷରର ସ୍ଥାନ ସଂଖ୍ୟାର ବର୍ଗ: B = 2, E = 5।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଥର୍ମୋମିଟର : ତାପମାତ୍ରା :: ବାରୋମିଟର : ?",
+   "options": [
+    "ଆର୍ଦ୍ରତା",
+    "ବର୍ଷା",
+    "ପବନର ବେଗ",
+    "ବାୟୁଚାପ"
+   ],
+   "correct_index": 3,
+   "explanation": "ଯନ୍ତ୍ର ଓ ତାହା ମାପୁଥିବା ରାଶି; ଆର୍ଦ୍ରତା ହାଇଗ୍ରୋମିଟର ମାପେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "PEN : QFO :: INK : ?",
+   "options": [
+    "JOL",
+    "JML",
+    "HMJ",
+    "JOM"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତି ଅକ୍ଷରକୁ ଗୋଟିଏ ଘର ଆଗକୁ ନିଆଯାଇଛି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "AZ : BY :: CX : ?",
+   "options": [
+    "DV",
+    "EW",
+    "DW",
+    "DX"
+   ],
+   "correct_index": 2,
+   "explanation": "ପ୍ରଥମ ଅକ୍ଷର +1 ଓ ଦ୍ୱିତୀୟ ଅକ୍ଷର −1।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅଲଗା ପ୍ରକାରର ଶବ୍ଦଟି ବାଛ: ତମ୍ବା, ଲୁହା, ରୂପା, ହୀରା",
+   "options": [
+    "ତମ୍ବା",
+    "ହୀରା",
+    "ଲୁହା",
+    "ରୂପା"
+   ],
+   "correct_index": 1,
+   "explanation": "ହୀରା ଅଧାତୁ କାର୍ବନର ରୂପ; ଅନ୍ୟଗୁଡ଼ିକ ଧାତୁ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଅଲଗା ପ୍ରକାରର ସଂଖ୍ୟାଟି ବାଛ: 11, 13, 17, 21",
+   "options": [
+    "11",
+    "13",
+    "17",
+    "21"
+   ],
+   "correct_index": 3,
+   "explanation": "21 = 3 × 7 ଯୌଗିକ; ଅନ୍ୟଗୁଡ଼ିକ ମୌଳିକ ସଂଖ୍ୟା।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଅଲଗା ପ୍ରକାରର ସଂଖ୍ୟାଟି ବାଛ: 36, 49, 64, 80",
+   "options": [
+    "80",
+    "36",
+    "49",
+    "64"
+   ],
+   "correct_index": 0,
+   "explanation": "80 ପୂର୍ଣ୍ଣ ବର୍ଗ ନୁହେଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅଲଗା ପ୍ରକାରର ଅକ୍ଷର-ଗୁଚ୍ଛଟି ବାଛ: ACE, GIK, MOQ, SUX",
+   "options": [
+    "ACE",
+    "GIK",
+    "SUX",
+    "MOQ"
+   ],
+   "correct_index": 2,
+   "explanation": "ଅନ୍ୟଗୁଡ଼ିକରେ +2, +2; S, U ପରେ W ଆସିବା କଥା।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଅଲଗା ପ୍ରକାରର ଶବ୍ଦଟି ବାଛ: ଗୋଲାପ, ମଲ୍ଲୀ, ଆମ୍ବ, ଗେଣ୍ଡୁ",
+   "options": [
+    "ଗୋଲାପ",
+    "ଆମ୍ବ",
+    "ମଲ୍ଲୀ",
+    "ଗେଣ୍ଡୁ"
+   ],
+   "correct_index": 1,
+   "explanation": "ଆମ୍ବ ଫଳ, ଅନ୍ୟଗୁଡ଼ିକ ଫୁଲ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "6 : 42 :: 9 : ? (ନିୟମ: 6 × 7 = 42 ପରି)",
+   "options": [
+    "81",
+    "99",
+    "72",
+    "90"
+   ],
+   "correct_index": 3,
+   "explanation": "n(n + 1): 9 × 10 = 90।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅଲଗା ପ୍ରକାରର ଯୋଡ଼ିଟି ବାଛ: 3-10, 5-26, 6-37, 7-48",
+   "options": [
+    "7-48",
+    "3-10",
+    "5-26",
+    "6-37"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମ n² + 1: 7 ପାଇଁ 50 ହେବା କଥା।",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "computer-awareness",
+ "topicId": "ms-office",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "MS Wordରେ ବାଛିଥିବା ଲେଖାରେ ହାଇପରଲିଙ୍କ ଯୋଡ଼ିବାର ସର୍ଟକଟ କ'ଣ?",
+   "options": [
+    "Ctrl + L",
+    "Ctrl + K",
+    "Ctrl + J",
+    "Ctrl + G"
+   ],
+   "correct_index": 1,
+   "explanation": "Ctrl + L ବାମ ସଜା, Ctrl + J ଦୁଇ ପାର୍ଶ୍ୱ ସମାନ ସଜା ପାଇଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Excelରେ B1 ରୁ B20 ମଧ୍ୟରୁ ସର୍ବାଧିକ ସଂଖ୍ୟା ଜାଣିବା ପାଇଁ କେଉଁ ସୂତ୍ର?",
+   "options": [
+    "=TOP(B1:B20)",
+    "=MIN(B1:B20)",
+    "=HIGH(B1:B20)",
+    "=MAX(B1:B20)"
+   ],
+   "correct_index": 3,
+   "explanation": "MAX ସର୍ବାଧିକ ଓ MIN ସର୍ବନିମ୍ନ ମୂଲ୍ୟ ଦିଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Excelରେ ଏକାଧିକ ସେଲକୁ ଗୋଟିଏ କରି ଲେଖାକୁ ମଝିରେ ରଖିବା ପାଇଁ କେଉଁ ସୁବିଧା?",
+   "options": [
+    "Merge & Center",
+    "Wrap Text",
+    "Freeze Panes",
+    "AutoFill"
+   ],
+   "correct_index": 0,
+   "explanation": "ଶୀର୍ଷକକୁ ଅନେକ ସ୍ତମ୍ଭ ଉପରେ ମଝିରେ ରଖିବାକୁ ଏହା ବ୍ୟବହୃତ ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "MS Officeରେ Undo କରାଯାଇଥିବା କାମକୁ ପୁଣି କରିବା (Redo) ପାଇଁ କେଉଁ ସର୍ଟକଟ?",
+   "options": [
+    "Ctrl + Z",
+    "Ctrl + X",
+    "Ctrl + Y",
+    "Ctrl + R"
+   ],
+   "correct_index": 2,
+   "explanation": "Ctrl + Z କାମ ଫେରାଏ, Ctrl + Y ତାହାକୁ ପୁଣି କରେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଗୋଟିଏ ଲେଖାର ଫଣ୍ଟ, ରଙ୍ଗ ଓ ଆକାରକୁ ଅନ୍ୟ ଲେଖାରେ ନକଲ କରିବା ପାଇଁ Wordରେ କ'ଣ ବ୍ୟବହୃତ ହୁଏ?",
+   "options": [
+    "Spell Check",
+    "Format Painter",
+    "Mail Merge",
+    "Track Changes"
+   ],
+   "correct_index": 1,
+   "explanation": "Format Painter କେବଳ ସଜ୍ଜାକୁ ନକଲ କରେ, ଲେଖାକୁ ନୁହେଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Excelରେ =MOD(17,5) ର ଫଳ କ'ଣ?",
+   "options": [
+    "3",
+    "3.4",
+    "5",
+    "2"
+   ],
+   "correct_index": 3,
+   "explanation": "MOD ଭାଗଶେଷ ଦିଏ; 17 = 5 × 3 + 2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Excelରେ =LEFT(\"ODISHA\",3) ର ଫଳ କ'ଣ?",
+   "options": [
+    "ODI",
+    "SHA",
+    "DIS",
+    "ODIS"
+   ],
+   "correct_index": 0,
+   "explanation": "LEFT ବାମ ପଟରୁ ଦିଆଯାଇଥିବା ସଂଖ୍ୟକ ଅକ୍ଷର ଫେରାଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Excelରେ ଗୋଟିଏ ସଂଖ୍ୟାକୁ ଶୂନ୍ୟ ଦ୍ୱାରା ଭାଗ କଲେ କେଉଁ ତ୍ରୁଟି ଦେଖାଯାଏ?",
+   "options": [
+    "#NAME?",
+    "#REF!",
+    "#DIV/0!",
+    "#N/A"
+   ],
+   "correct_index": 2,
+   "explanation": "#NAME? ଭୁଲ୍ ଫଙ୍କସନ ନାମ ଓ #REF! ଭୁଲ୍ ସେଲ ଠିକଣା ପାଇଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "PowerPointରେ ବର୍ତ୍ତମାନର ସ୍ଲାଇଡରୁ ସ୍ଲାଇଡ ସୋ ଆରମ୍ଭ କରିବାର ସର୍ଟକଟ କ'ଣ?",
+   "options": [
+    "Ctrl + F5",
+    "Shift + F5",
+    "F7",
+    "Alt + F4"
+   ],
+   "correct_index": 1,
+   "explanation": "କେବଳ F5 ପ୍ରଥମ ସ୍ଲାଇଡରୁ ଆରମ୍ଭ କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "PowerPoint 2007 ଓ ପରବର୍ତ୍ତୀ ସଂସ୍କରଣର ଡିଫଲ୍ଟ ଫାଇଲ ଏକ୍ସଟେନସନ କ'ଣ?",
+   "options": [
+    ".xlsx",
+    ".docx",
+    ".ppsm",
+    ".pptx"
+   ],
+   "correct_index": 3,
+   "explanation": ".xlsx Excel ର ଓ .docx Word ର ଫାଇଲ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Wordରେ ପ୍ରତି ପୃଷ୍ଠାର ତଳେ ଆପେ ଆପେ ପୃଷ୍ଠା ସଂଖ୍ୟା ଦେଖାଇବାକୁ ତାହାକୁ କେଉଁଠି ରଖାଯାଏ?",
+   "options": [
+    "Footer",
+    "Header",
+    "Endnote",
+    "Bookmark"
+   ],
+   "correct_index": 0,
+   "explanation": "Footer ପ୍ରତି ପୃଷ୍ଠାର ତଳ ଅଂଶ, Header ଉପର ଅଂଶ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଚଉଡ଼ା ସାରଣୀ ପାଇଁ ପୃଷ୍ଠାକୁ ଆଡ଼ କରି ରଖିବାକୁ କେଉଁ Orientation ବଛାଯାଏ?",
+   "options": [
+    "Portrait",
+    "Gutter",
+    "Landscape",
+    "Mirror"
+   ],
+   "correct_index": 2,
+   "explanation": "Landscapeରେ ପୃଷ୍ଠାର ଚଉଡ଼ା ଉଚ୍ଚତା ଠାରୁ ଅଧିକ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A1:A6 ରେ 5, 'କ', 7, ଖାଲି, 0, 'ଖ' ଅଛି। =COUNTA(A1:A6) ର ଫଳ କ'ଣ?",
+   "options": [
+    "3",
+    "5",
+    "6",
+    "4"
+   ],
+   "correct_index": 1,
+   "explanation": "COUNTA ଖାଲି ନ ଥିବା ସବୁ ସେଲ ଗଣେ; କେବଳ ଗୋଟିଏ ସେଲ ଖାଲି।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "40 ରୁ କମ୍ ନମ୍ବର ଥିବା ସେଲଗୁଡ଼ିକୁ ଆପେ ଆପେ ଲାଲ ଦେଖାଇବା ପାଇଁ Excelରେ କ'ଣ ବ୍ୟବହୃତ ହୁଏ?",
+   "options": [
+    "Data Validation",
+    "Goal Seek",
+    "Pivot Table",
+    "Conditional Formatting"
+   ],
+   "correct_index": 3,
+   "explanation": "ସର୍ତ୍ତ ପୂରଣ ହେଲେ ଏହା ସେଲର ସଜ୍ଜା ବଦଳାଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Excelରେ =10+6/2*3 ର ଫଳ କ'ଣ?",
+   "options": [
+    "19",
+    "24",
+    "11",
+    "48"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରଥମେ 6/2 = 3, ପରେ 3*3 = 9, ଶେଷରେ 10 + 9 = 19।",
+   "difficulty": "medium"
+  }
+ ]
+}

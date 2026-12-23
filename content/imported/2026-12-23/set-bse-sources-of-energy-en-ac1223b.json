@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "physical-science",
+ "topicId": "sources-of-energy",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Burning 4 kg of a fuel completely gives 1,80,000 kJ of heat. Its calorific value is:",
+   "options": [
+    "7,20,000 kJ/kg",
+    "45,000 kJ/kg",
+    "90,000 kJ/kg",
+    "18,000 kJ/kg"
+   ],
+   "correct_index": 1,
+   "explanation": "Calorific value = heat ÷ mass = 1,80,000 ÷ 4 = 45,000 kJ/kg.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Many solar cells are joined together in a solar panel because a single cell:",
+   "options": [
+    "produces alternating current",
+    "gives only a small voltage and power",
+    "cannot absorb sunlight",
+    "works only at night"
+   ],
+   "correct_index": 1,
+   "explanation": "One typical cell gives only about 0.5 to 1 V and less than 1 W, so many are combined.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The plane mirror fixed to the lid of a box-type solar cooker is used to:",
+   "options": [
+    "keep the food out of sight",
+    "cool the glass",
+    "reflect more sunlight into the box",
+    "let heat escape"
+   ],
+   "correct_index": 2,
+   "explanation": "The mirror directs extra sunlight into the box, which raises the temperature inside.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A common objection to building large dams is that they:",
+   "options": [
+    "submerge farmland and displace people",
+    "cause acid rain",
+    "make rivers radioactive",
+    "burn too much coal"
+   ],
+   "correct_index": 0,
+   "explanation": "The reservoir covers large areas of land and forest, and the people living there must move.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Burning coal and petroleum causes acid rain because it releases oxides of:",
+   "options": [
+    "iron and copper",
+    "calcium and sodium",
+    "sulphur and nitrogen",
+    "silicon and aluminium"
+   ],
+   "correct_index": 2,
+   "explanation": "These oxides dissolve in rainwater to form acids.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a biogas plant, dung slurry is broken down by bacteria that work:",
+   "options": [
+    "at temperatures above 500 °C",
+    "only in pure oxygen",
+    "only in bright sunlight",
+    "in the absence of oxygen"
+   ],
+   "correct_index": 3,
+   "explanation": "Anaerobic bacteria decompose the slurry in the closed digester and release methane and other gases.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these does NOT get its energy originally from the Sun?",
+   "options": [
+    "Nuclear energy",
+    "Hydro energy",
+    "Wind energy",
+    "Biomass energy"
+   ],
+   "correct_index": 0,
+   "explanation": "Wind, plants and the water cycle are all driven by the Sun. Nuclear energy comes from the nuclei of atoms.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "When hydrogen is burnt as a fuel, the main product is:",
+   "options": [
+    "carbon dioxide",
+    "water",
+    "carbon monoxide",
+    "sulphur dioxide"
+   ],
+   "correct_index": 1,
+   "explanation": "2H₂ + O₂ → 2H₂O. This is why hydrogen is called a clean fuel.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Solar cells are useful in remote places mainly because they:",
+   "options": [
+    "are the cheapest source to install",
+    "work better without sunlight",
+    "have no moving parts and need little maintenance",
+    "produce heat for cooking directly"
+   ],
+   "correct_index": 2,
+   "explanation": "They can run for long periods without fuel or much care, although their installation cost is high.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a coal-based thermal power plant, the turbine is turned directly by:",
+   "options": [
+    "steam",
+    "hot ash",
+    "falling water",
+    "burning coal dust"
+   ],
+   "correct_index": 0,
+   "explanation": "Heat from the coal boils water, and the high-pressure steam turns the turbine.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Regions of the Earth's crust where hot molten rock collects and heats underground water are called:",
+   "options": [
+    "oil wells",
+    "fault gauges",
+    "hot spots",
+    "black holes"
+   ],
+   "correct_index": 2,
+   "explanation": "Steam from such places can be piped out to run turbines and generate electricity.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Nuclear fusion is hard to carry out on Earth because it needs:",
+   "options": [
+    "a very low temperature",
+    "extremely high temperature and pressure",
+    "the absence of hydrogen",
+    "a large quantity of uranium"
+   ],
+   "correct_index": 1,
+   "explanation": "Positively charged nuclei repel each other and join only at millions of degrees and very high pressure.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A traditional mud chulha is an inefficient way to burn wood mainly because:",
+   "options": [
+    "wood has no carbon",
+    "the fire is too hot",
+    "it uses no oxygen",
+    "much of the heat is lost to the surroundings"
+   ],
+   "correct_index": 3,
+   "explanation": "Much heat escapes and combustion is incomplete, so a lot of smoke is formed. Improved smokeless chulhas reduce this.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A box-type solar cooker reaches about 100–140 °C. It is therefore NOT suitable for:",
+   "options": [
+    "frying",
+    "boiling vegetables",
+    "cooking dal",
+    "cooking rice"
+   ],
+   "correct_index": 0,
+   "explanation": "Frying needs hot oil at higher temperatures, usually above about 150 °C.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A wind farm needs about 2 hectares of land for each 1 MW. The land needed for a 25 MW wind farm is about:",
+   "options": [
+    "25 hectares",
+    "12.5 hectares",
+    "27 hectares",
+    "50 hectares"
+   ],
+   "correct_index": 3,
+   "explanation": "25 × 2 = 50 hectares. The need for a large area is one limitation of wind energy.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "physical-science",
+ "topicId": "human-eye-and-the-colourful-world",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "In an eye with uncorrected myopia, the image of a distant object is formed:",
+   "options": [
+    "behind the retina",
+    "on the retina",
+    "in front of the retina",
+    "on the cornea"
+   ],
+   "correct_index": 2,
+   "explanation": "The eye bends light too much or the eyeball is too long, so distant rays meet before reaching the retina.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Rina reads her book easily but cannot read the blackboard from the last bench. Her defect and the lens she needs are:",
+   "options": [
+    "hypermetropia, concave lens",
+    "myopia, concave lens",
+    "myopia, convex lens",
+    "hypermetropia, convex lens"
+   ],
+   "correct_index": 1,
+   "explanation": "She sees near objects clearly but not distant ones. This is myopia, corrected by a diverging (concave) lens.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A doctor prescribes a lens of power +2.5 D. Its focal length is:",
+   "options": [
+    "25 cm",
+    "2.5 cm",
+    "250 cm",
+    "40 cm"
+   ],
+   "correct_index": 3,
+   "explanation": "f = 1/P = 1/2.5 m = 0.4 m = 40 cm. The plus sign shows a convex lens.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The far point of a myopic eye is 2 m. The power of the correcting lens is:",
+   "options": [
+    "−0.5 D",
+    "+0.5 D",
+    "−2 D",
+    "+2 D"
+   ],
+   "correct_index": 0,
+   "explanation": "The lens must have f = −2 m, so P = 1/(−2) = −0.5 D.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The image formed on the retina of a normal eye is:",
+   "options": [
+    "real and inverted",
+    "real and erect",
+    "virtual and inverted",
+    "virtual and erect"
+   ],
+   "correct_index": 0,
+   "explanation": "The eye lens is a converging lens and forms a real, inverted image. The brain interprets it as upright.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which cells of the retina respond to bright light and help us see colours?",
+   "options": [
+    "Cells of the iris",
+    "Rod cells",
+    "Cone cells",
+    "Cells of the cornea"
+   ],
+   "correct_index": 2,
+   "explanation": "Cones work in bright light and detect colour. Rods work in dim light.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The optic nerve:",
+   "options": [
+    "controls the size of the pupil",
+    "carries electrical signals from the retina to the brain",
+    "changes the shape of the lens",
+    "focuses light on the retina"
+   ],
+   "correct_index": 1,
+   "explanation": "Light-sensitive cells of the retina produce electrical signals, which the optic nerve takes to the brain.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Newton placed a second identical prism upside down after the first. The light that came out was:",
+   "options": [
+    "white",
+    "a wider spectrum",
+    "only violet",
+    "only red"
+   ],
+   "correct_index": 0,
+   "explanation": "The inverted prism recombined the seven colours, showing that white light is made of these colours.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A ray leaving a glass prism is not parallel to the incident ray, unlike in a glass slab, because in a prism:",
+   "options": [
+    "no refraction takes place at the second face",
+    "the two refracting faces are inclined to each other",
+    "light travels faster",
+    "the glass is denser"
+   ],
+   "correct_index": 1,
+   "explanation": "In a slab the faces are parallel, so the bending cancels. In a prism the faces are inclined, so the ray is deviated.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "When a normal eye looks at a distant hill, the ciliary muscles are:",
+   "options": [
+    "contracted and the lens is thick",
+    "contracted and the lens is thin",
+    "relaxed and the lens is thick",
+    "relaxed and the lens is thin"
+   ],
+   "correct_index": 3,
+   "explanation": "Relaxed muscles make the lens thin, which increases its focal length for distant objects.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Clouds look white because their water droplets are large enough to:",
+   "options": [
+    "split light by reflection alone",
+    "scatter only blue light",
+    "absorb all colours",
+    "scatter all colours almost equally"
+   ],
+   "correct_index": 3,
+   "explanation": "Very fine particles scatter mainly blue light. Larger droplets scatter all wavelengths almost equally, so the light looks white.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "One advantage of having two eyes in front instead of one is that we can:",
+   "options": [
+    "judge depth and distance better",
+    "see objects behind us",
+    "see ultraviolet light",
+    "see without light"
+   ],
+   "correct_index": 0,
+   "explanation": "The two eyes see slightly different images, and the brain combines them to give a sense of depth.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Sun's disc looks slightly flattened at sunrise and sunset because of:",
+   "options": [
+    "dispersion in raindrops",
+    "total reflection from clouds",
+    "atmospheric refraction",
+    "the Tyndall effect"
+   ],
+   "correct_index": 2,
+   "explanation": "Light from the lower edge of the Sun is refracted more than that from the upper edge, so the disc looks flattened.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A star near the horizon appears slightly higher than its actual position because the air:",
+   "options": [
+    "scatters red light",
+    "becomes optically denser towards the ground and bends light downwards",
+    "is hotter near space",
+    "reflects the star's light"
+   ],
+   "correct_index": 1,
+   "explanation": "Starlight keeps bending towards the normal as the air gets denser, so the star appears higher than it is.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In the spectrum of white light, which colour lies between green and orange?",
+   "options": [
+    "Indigo",
+    "Blue",
+    "Yellow",
+    "Red"
+   ],
+   "correct_index": 2,
+   "explanation": "The order is violet, indigo, blue, green, yellow, orange, red.",
+   "difficulty": "easy"
+  }
+ ]
+}

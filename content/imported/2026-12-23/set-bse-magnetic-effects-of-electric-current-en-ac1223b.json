@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "physical-science",
+ "topicId": "magnetic-effects-of-electric-current",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Current flows vertically upwards in a straight wire. Seen from above, the magnetic field lines around it are:",
+   "options": [
+    "straight lines away from the wire",
+    "clockwise circles",
+    "anticlockwise circles",
+    "straight lines parallel to the wire"
+   ],
+   "correct_index": 2,
+   "explanation": "Point the right thumb up; the fingers curl anticlockwise as seen from above.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a drawing, magnetic field lines are crowded together near the poles of a magnet. This shows that there the field is:",
+   "options": [
+    "zero",
+    "strong",
+    "weak",
+    "uniform everywhere"
+   ],
+   "correct_index": 1,
+   "explanation": "The closeness of field lines shows the strength of the field.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A uniform magnetic field is represented by lines that are:",
+   "options": [
+    "spreading out from a point",
+    "parallel and equally spaced",
+    "crossing each other",
+    "circular"
+   ],
+   "correct_index": 1,
+   "explanation": "Equal spacing and the same direction mean the field has the same strength and direction everywhere.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An electron moves towards the east in a magnetic field directed towards the north. The force on it acts:",
+   "options": [
+    "vertically upwards",
+    "towards the south",
+    "vertically downwards",
+    "towards the west"
+   ],
+   "correct_index": 2,
+   "explanation": "The current is opposite to the electron's motion, that is, west. With the field north, Fleming's left-hand rule gives a downward force.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A proton moves parallel to a magnetic field. The magnetic force on it is:",
+   "options": [
+    "zero",
+    "opposite to its motion",
+    "maximum",
+    "along its motion"
+   ],
+   "correct_index": 0,
+   "explanation": "A magnetic force acts only when the motion has a component at right angles to the field.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Soft iron, and not steel, is used as the core of an electromagnet because soft iron:",
+   "options": [
+    "loses its magnetism when the current is switched off",
+    "does not conduct electricity",
+    "is a permanent magnet",
+    "cannot be magnetised"
+   ],
+   "correct_index": 0,
+   "explanation": "An electromagnet must work only while current flows. Steel would stay magnetised.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The distance of a point from a long straight current-carrying wire is doubled. The magnetic field there becomes:",
+   "options": [
+    "four times",
+    "double",
+    "one-fourth",
+    "half"
+   ],
+   "correct_index": 3,
+   "explanation": "The field of a long straight wire is inversely proportional to distance from it.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If the two slip rings of an AC generator are replaced by a split-ring commutator, the output becomes:",
+   "options": [
+    "direct current",
+    "alternating current of double the frequency",
+    "zero",
+    "static charge"
+   ],
+   "correct_index": 0,
+   "explanation": "The commutator reverses the connections every half turn, so current in the outer circuit flows in one direction.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a coil rotating in a uniform magnetic field, the direction of the induced current changes after every:",
+   "options": [
+    "quarter rotation",
+    "one full rotation",
+    "two rotations",
+    "half rotation"
+   ],
+   "correct_index": 3,
+   "explanation": "After each half turn the two arms exchange places, so the induced current reverses.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Household appliances are connected in parallel mainly so that each one:",
+   "options": [
+    "uses the same current",
+    "needs no fuse",
+    "gets a different frequency",
+    "gets the full supply voltage and can be switched on or off separately"
+   ],
+   "correct_index": 3,
+   "explanation": "In parallel, each appliance has the same voltage across it and works independently of the others.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A 220 V circuit has a 5 A fuse. Which appliance used alone will blow the fuse?",
+   "options": [
+    "A 500 W mixer",
+    "A 2,000 W oven",
+    "A 1,000 W iron",
+    "A 100 W television"
+   ],
+   "correct_index": 1,
+   "explanation": "The oven draws 2000/220 ≈ 9.1 A. The iron draws only about 4.5 A and the others less.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The metal body of a refrigerator is connected to the earth wire so that:",
+   "options": [
+    "it uses less electricity",
+    "it cools faster",
+    "leaked current passes to the ground and the user is not shocked",
+    "the voltage increases"
+   ],
+   "correct_index": 2,
+   "explanation": "The earth wire is a low-resistance path that keeps the metal body at the potential of the earth.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A bar magnet is pushed into a coil joined to a galvanometer, first slowly and then quickly. In the second case the deflection is:",
+   "options": [
+    "larger",
+    "the same",
+    "smaller",
+    "zero"
+   ],
+   "correct_index": 0,
+   "explanation": "The induced current depends on how fast the magnetic field through the coil changes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "When the magnet is pulled out of the coil instead of being pushed in, the galvanometer needle:",
+   "options": [
+    "does not move",
+    "deflects in the opposite direction",
+    "deflects in the same direction",
+    "stays at the maximum reading"
+   ],
+   "correct_index": 1,
+   "explanation": "The field through the coil now decreases instead of increasing, so the induced current reverses.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which medical technique uses magnetism to get images of the inside of the body?",
+   "options": [
+    "X-ray",
+    "ECG",
+    "MRI",
+    "Endoscopy"
+   ],
+   "correct_index": 2,
+   "explanation": "MRI stands for Magnetic Resonance Imaging.",
+   "difficulty": "easy"
+  }
+ ]
+}

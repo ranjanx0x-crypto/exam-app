@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.12.13 — 2026-12-23 — Class 10 complete at 3 per language; OSSC maths and computer third sets
+- 37 new sets (18 EN + 19 OR, +555 Q, 0 duplicate drops): Class 10 8 EN + 8 OR, OSSC CGL 10 EN + 11 OR.
+- Class 10: third sets for the last 8 topics. All Class 10 topics now have 3 sets per language.
+- OSSC CGL: third sets for number system, ratio and averages, profit and loss, interest, speed and distance, mensuration, algebra, time and work (OR only, EN had 3), MS Office, computer fundamentals, cyber security. Most arithmetic answers were recomputed by script before import.
+- Still missing for 3 per topic (EN / OR): Class 10 0 / 0, OSSC 29 / 28, Police SI 33 / 36, OSSSC 30 / 33, OCS 34 / 38.
+- Import note: file names given to `node src/local.js import` are resolved from `pipeline/`, so write `../content/inbox/<file>`.
+
 ## 0.12.12 — 2026-12-23 — Class 10 third sets, second run
 - 74 new Class 10 sets (37 EN + 37 OR, +1,106 Q, 4 duplicate drops): third sets for 37 topics, covering the rest of physical science, all life science, all geography and economics, constructions, English grammar and writing, and 8 history and civics topics.
 - Class 10 topics still at 2 per language (8): English reading comprehension, English prose and poetry, freedom movement in Odisha, formation of Odisha province, Directive Principles, Odia grammar, Odia literature, Odia essay and letter writing.

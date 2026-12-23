@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "language-odia-and-english",
+ "topicId": "reading-comprehension",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Read the passage and answer the question.\n\nFor years the town of Belpur sent its waste to a pit beside the river. When the pit filled, the council planned a bigger one. A young engineer asked for three months before the money was spent. She had each household keep wet and dry waste apart, and she paid waste pickers a fixed wage to collect them on different days. Wet waste became compost, which nearby farmers bought. Dry waste went to recyclers. After three months only one-fifth of the old quantity reached the pit, and the plan for a new one was dropped.\n\nQuestion: What did the council first plan to do when the pit filled?",
+   "options": [
+    "Close the town market",
+    "Dig a larger pit",
+    "Move the river",
+    "Hire more engineers"
+   ],
+   "correct_index": 1,
+   "explanation": "The passage says the council planned a bigger one.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Read the passage and answer the question.\n\nFor years the town of Belpur sent its waste to a pit beside the river. When the pit filled, the council planned a bigger one. A young engineer asked for three months before the money was spent. She had each household keep wet and dry waste apart, and she paid waste pickers a fixed wage to collect them on different days. Wet waste became compost, which nearby farmers bought. Dry waste went to recyclers. After three months only one-fifth of the old quantity reached the pit, and the plan for a new one was dropped.\n\nQuestion: What was the key change made by the engineer?",
+   "options": [
+    "Burning all waste",
+    "Sending waste to another town",
+    "Fining the farmers",
+    "Separating wet and dry waste at home"
+   ],
+   "correct_index": 3,
+   "explanation": "Separate collection made composting and recycling possible.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Read the passage and answer the question.\n\nFor years the town of Belpur sent its waste to a pit beside the river. When the pit filled, the council planned a bigger one. A young engineer asked for three months before the money was spent. She had each household keep wet and dry waste apart, and she paid waste pickers a fixed wage to collect them on different days. Wet waste became compost, which nearby farmers bought. Dry waste went to recyclers. After three months only one-fifth of the old quantity reached the pit, and the plan for a new one was dropped.\n\nQuestion: If the pit earlier received 50 tonnes a month, how much would it receive after the change?",
+   "options": [
+    "10 tonnes",
+    "40 tonnes",
+    "25 tonnes",
+    "5 tonnes"
+   ],
+   "correct_index": 0,
+   "explanation": "One-fifth of 50 is 10.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Read the passage and answer the question.\n\nFor years the town of Belpur sent its waste to a pit beside the river. When the pit filled, the council planned a bigger one. A young engineer asked for three months before the money was spent. She had each household keep wet and dry waste apart, and she paid waste pickers a fixed wage to collect them on different days. Wet waste became compost, which nearby farmers bought. Dry waste went to recyclers. After three months only one-fifth of the old quantity reached the pit, and the plan for a new one was dropped.\n\nQuestion: Why was the plan for a new pit dropped?",
+   "options": [
+    "The money was stolen",
+    "Farmers opposed it",
+    "Far less waste needed dumping",
+    "The river dried up"
+   ],
+   "correct_index": 2,
+   "explanation": "Only one-fifth of the old quantity reached the pit.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Read the passage and answer the question.\n\nFor years the town of Belpur sent its waste to a pit beside the river. When the pit filled, the council planned a bigger one. A young engineer asked for three months before the money was spent. She had each household keep wet and dry waste apart, and she paid waste pickers a fixed wage to collect them on different days. Wet waste became compost, which nearby farmers bought. Dry waste went to recyclers. After three months only one-fifth of the old quantity reached the pit, and the plan for a new one was dropped.\n\nQuestion: Which title suits the passage best?",
+   "options": [
+    "The Life of a River",
+    "Less Waste, No New Pit",
+    "Farming Without Water",
+    "How to Become an Engineer"
+   ],
+   "correct_index": 1,
+   "explanation": "The passage shows how cutting waste removed the need for a pit.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Read the passage and answer the question.\n\nA good map leaves things out. A map that showed every tree, stone and footpath would be as large as the land itself and quite useless. The mapmaker must decide what the traveller needs and be silent about the rest. The danger is that the reader forgets the silence. A village missing from a map is still there, and its people still need a road. Every summary, chart and report is a map in this sense: helpful because it is incomplete, and misleading when we forget that it is.\n\nQuestion: Why would a map showing everything be useless?",
+   "options": [
+    "It would be too cheap",
+    "It would have no colours",
+    "It would show only villages",
+    "It would be as large as the land"
+   ],
+   "correct_index": 3,
+   "explanation": "The second sentence gives this reason.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Read the passage and answer the question.\n\nA good map leaves things out. A map that showed every tree, stone and footpath would be as large as the land itself and quite useless. The mapmaker must decide what the traveller needs and be silent about the rest. The danger is that the reader forgets the silence. A village missing from a map is still there, and its people still need a road. Every summary, chart and report is a map in this sense: helpful because it is incomplete, and misleading when we forget that it is.\n\nQuestion: What does 'the reader forgets the silence' mean?",
+   "options": [
+    "The reader forgets that some things were left out",
+    "The reader dislikes quiet places",
+    "The reader stops talking",
+    "The reader loses the map"
+   ],
+   "correct_index": 0,
+   "explanation": "The 'silence' is what the mapmaker chose not to show.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Read the passage and answer the question.\n\nA good map leaves things out. A map that showed every tree, stone and footpath would be as large as the land itself and quite useless. The mapmaker must decide what the traveller needs and be silent about the rest. The danger is that the reader forgets the silence. A village missing from a map is still there, and its people still need a road. Every summary, chart and report is a map in this sense: helpful because it is incomplete, and misleading when we forget that it is.\n\nQuestion: What is the author's view of summaries and reports?",
+   "options": [
+    "They should be banned",
+    "They are always false",
+    "They are useful but always incomplete",
+    "They must include every detail"
+   ],
+   "correct_index": 2,
+   "explanation": "The last sentence says they help because they are incomplete.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Read the passage and answer the question.\n\nA good map leaves things out. A map that showed every tree, stone and footpath would be as large as the land itself and quite useless. The mapmaker must decide what the traveller needs and be silent about the rest. The danger is that the reader forgets the silence. A village missing from a map is still there, and its people still need a road. Every summary, chart and report is a map in this sense: helpful because it is incomplete, and misleading when we forget that it is.\n\nQuestion: The example of the missing village is used to show that:",
+   "options": [
+    "villages should be moved",
+    "leaving something out does not make it unimportant",
+    "maps are never needed",
+    "roads are too costly"
+   ],
+   "correct_index": 1,
+   "explanation": "The village and its needs exist even if the map omits them.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Read the passage and answer the question.\n\nA good map leaves things out. A map that showed every tree, stone and footpath would be as large as the land itself and quite useless. The mapmaker must decide what the traveller needs and be silent about the rest. The danger is that the reader forgets the silence. A village missing from a map is still there, and its people still need a road. Every summary, chart and report is a map in this sense: helpful because it is incomplete, and misleading when we forget that it is.\n\nQuestion: In the passage, 'misleading' is closest in meaning to:",
+   "options": [
+    "very helpful",
+    "easy to read",
+    "out of date",
+    "giving a wrong idea"
+   ],
+   "correct_index": 3,
+   "explanation": "Something misleading causes a false belief.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Read the passage and answer the question.\n\nMeera joined the bank as a clerk and was given the complaint desk, which nobody wanted. In her first week she noticed that most complaints were about the same form. Customers left one box blank because its label was unclear, and the form came back after ten days. She did not write a long report. She wrote a clearer label on a slip of paper, pasted it on the forms at her desk and counted. Returned forms fell from thirty a week to four. The bank then printed the new label in all its branches.\n\nQuestion: Why were the forms being returned?",
+   "options": [
+    "One box was left blank",
+    "The customers had no money",
+    "The bank was closed",
+    "The forms were torn"
+   ],
+   "correct_index": 0,
+   "explanation": "An unclear label made customers leave a box blank.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Read the passage and answer the question.\n\nMeera joined the bank as a clerk and was given the complaint desk, which nobody wanted. In her first week she noticed that most complaints were about the same form. Customers left one box blank because its label was unclear, and the form came back after ten days. She did not write a long report. She wrote a clearer label on a slip of paper, pasted it on the forms at her desk and counted. Returned forms fell from thirty a week to four. The bank then printed the new label in all its branches.\n\nQuestion: What did Meera do before the bank changed the form everywhere?",
+   "options": [
+    "Wrote a long report",
+    "Complained to the customers",
+    "Tested her idea and counted the results",
+    "Asked for a transfer"
+   ],
+   "correct_index": 2,
+   "explanation": "She pasted a slip on the forms at her desk and counted.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Read the passage and answer the question.\n\nMeera joined the bank as a clerk and was given the complaint desk, which nobody wanted. In her first week she noticed that most complaints were about the same form. Customers left one box blank because its label was unclear, and the form came back after ten days. She did not write a long report. She wrote a clearer label on a slip of paper, pasted it on the forms at her desk and counted. Returned forms fell from thirty a week to four. The bank then printed the new label in all its branches.\n\nQuestion: By how many did the number of returned forms fall each week at her desk?",
+   "options": [
+    "34",
+    "26",
+    "24",
+    "30"
+   ],
+   "correct_index": 1,
+   "explanation": "30 − 4 = 26.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Read the passage and answer the question.\n\nMeera joined the bank as a clerk and was given the complaint desk, which nobody wanted. In her first week she noticed that most complaints were about the same form. Customers left one box blank because its label was unclear, and the form came back after ten days. She did not write a long report. She wrote a clearer label on a slip of paper, pasted it on the forms at her desk and counted. Returned forms fell from thirty a week to four. The bank then printed the new label in all its branches.\n\nQuestion: Which quality of Meera does the passage highlight most?",
+   "options": [
+    "Love of paperwork",
+    "Fear of customers",
+    "Desire for a higher post",
+    "Careful observation and a practical approach"
+   ],
+   "correct_index": 3,
+   "explanation": "She noticed a pattern and tried a small fix.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Read the passage and answer the question.\n\nMeera joined the bank as a clerk and was given the complaint desk, which nobody wanted. In her first week she noticed that most complaints were about the same form. Customers left one box blank because its label was unclear, and the form came back after ten days. She did not write a long report. She wrote a clearer label on a slip of paper, pasted it on the forms at her desk and counted. Returned forms fell from thirty a week to four. The bank then printed the new label in all its branches.\n\nQuestion: What can be inferred about the complaint desk?",
+   "options": [
+    "Other staff saw it as an unpleasant job",
+    "It was the best-paid job",
+    "It had no work",
+    "It was run by the manager"
+   ],
+   "correct_index": 0,
+   "explanation": "The passage says nobody wanted it.",
+   "difficulty": "medium"
+  }
+ ]
+}

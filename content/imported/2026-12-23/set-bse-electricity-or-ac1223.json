@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "physical-science",
+ "topicId": "electricity",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "12 V ବିଭବାନ୍ତରରେ 3 A ସ୍ରୋତ ବହିଲେ ପ୍ରତିରୋଧ କେତେ?",
+   "options": [
+    "36 Ω",
+    "4 Ω",
+    "0.25 Ω",
+    "9 Ω"
+   ],
+   "correct_index": 1,
+   "explanation": "R = V/I = 12/3 = 4।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "6 Ω ଓ 12 Ω ପ୍ରତିରୋଧ ସମାନ୍ତର ସଂଯୋଗରେ ଥିଲେ ସମତୁଲ୍ୟ ପ୍ରତିରୋଧ କେତେ?",
+   "options": [
+    "18 Ω",
+    "9 Ω",
+    "2 Ω",
+    "4 Ω"
+   ],
+   "correct_index": 3,
+   "explanation": "(6 × 12)/(6 + 12) = 4।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଗୋଟିଏ ତାରର ପ୍ରତିରୋଧ 10 Ω। ତାହାକୁ ଟାଣି ଦୁଇଗୁଣ ଲମ୍ବ କଲେ ନୂଆ ପ୍ରତିରୋଧ କେତେ?",
+   "options": [
+    "40 Ω",
+    "20 Ω",
+    "5 Ω",
+    "10 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "ଲମ୍ବ 2 ଗୁଣ ଓ ପ୍ରସ୍ଥଚ୍ଛେଦ ଅଧା, ତେଣୁ R 4 ଗୁଣ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "1500 W ହିଟର ଦିନକୁ 2 ଘଣ୍ଟା ଲେଖାଏଁ 30 ଦିନ ଚାଲିଲେ କେତେ ୟୁନିଟ୍ (kWh) ଖର୍ଚ୍ଚ ହେବ?",
+   "options": [
+    "45",
+    "3",
+    "90",
+    "900"
+   ],
+   "correct_index": 2,
+   "explanation": "1.5 × 2 × 30 = 90।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "240 V ରେ 0.25 A ସ୍ରୋତ ନେଉଥିବା ପଙ୍ଖାର ପାୱାର୍ କେତେ?",
+   "options": [
+    "960 W",
+    "60 W",
+    "24 W",
+    "120 W"
+   ],
+   "correct_index": 1,
+   "explanation": "P = VI = 240 × 0.25 = 60।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "5 A ସ୍ରୋତ 2 ମିନିଟ୍ ବହିଲେ କେତେ ଚାର୍ଜ ପ୍ରବାହିତ ହେବ?",
+   "options": [
+    "10 C",
+    "300 C",
+    "2.5 C",
+    "600 C"
+   ],
+   "correct_index": 3,
+   "explanation": "Q = It = 5 × 120 = 600।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "4 Ω ପ୍ରତିରୋଧରେ 3 A ସ୍ରୋତ 10 ସେକେଣ୍ଡ ବହିଲେ କେତେ ତାପ ଉତ୍ପନ୍ନ ହେବ?",
+   "options": [
+    "360 J",
+    "120 J",
+    "480 J",
+    "90 J"
+   ],
+   "correct_index": 0,
+   "explanation": "H = I²Rt = 9 × 4 × 10 = 360।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ତିନୋଟି 9 Ω ପ୍ରତିରୋଧକୁ ସମାନ୍ତର ଭାବେ ଯୋଡ଼ିଲେ ସମତୁଲ୍ୟ ପ୍ରତିରୋଧ କେତେ?",
+   "options": [
+    "27 Ω",
+    "9 Ω",
+    "3 Ω",
+    "1 Ω"
+   ],
+   "correct_index": 2,
+   "explanation": "R/n = 9/3 = 3।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଭୋଲ୍ଟମିଟରକୁ ଏକ ପ୍ରତିରୋଧ ସହ କିପରି ଯୋଡ଼ାଯାଏ ଓ କାହିଁକି?",
+   "options": [
+    "ଶ୍ରେଣୀରେ, ସମସ୍ତ ସ୍ରୋତ ମାପିବାକୁ",
+    "ସମାନ୍ତରରେ, ଦୁଇ ମୁଣ୍ଡର ବିଭବାନ୍ତର ମାପିବାକୁ",
+    "ଶ୍ରେଣୀରେ, ପ୍ରତିରୋଧ କମାଇବାକୁ",
+    "ସମାନ୍ତରରେ, ସ୍ରୋତ ବଢ଼ାଇବାକୁ"
+   ],
+   "correct_index": 1,
+   "explanation": "ଭୋଲ୍ଟମିଟରର ପ୍ରତିରୋଧ ବହୁତ ଅଧିକ, ତେଣୁ ଏହା ଅଳ୍ପ ସ୍ରୋତ ନିଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପ୍ରତିରୋଧକତା (resistivity) ର SI ଏକକ କ'ଣ?",
+   "options": [
+    "Ω/m",
+    "Ω",
+    "Ω m²",
+    "Ω m"
+   ],
+   "correct_index": 3,
+   "explanation": "ρ = RA/l, ତେଣୁ Ω m²/m = Ω m।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2 Ω, 3 Ω ଓ 5 Ω ଶ୍ରେଣୀରେ 20 V ବ୍ୟାଟେରୀ ସହ ଅଛି। 3 Ω ର ଦୁଇ ମୁଣ୍ଡରେ ବିଭବାନ୍ତର କେତେ?",
+   "options": [
+    "6 V",
+    "20 V",
+    "4 V",
+    "10 V"
+   ],
+   "correct_index": 0,
+   "explanation": "I = 20/10 = 2 A; V = 2 × 3 = 6।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଘରର ବିଦ୍ୟୁତ୍ ଉପକରଣକୁ ସମାନ୍ତର ସଂଯୋଗରେ କାହିଁକି ରଖାଯାଏ?",
+   "options": [
+    "ମୋଟ ପ୍ରତିରୋଧ ବଢ଼େ",
+    "ସବୁଥିରେ ସମାନ ସ୍ରୋତ ବହେ",
+    "ପ୍ରତ୍ୟେକ ସମାନ ଭୋଲ୍ଟେଜ୍ ପାଏ ଓ ଅଲଗା ଚାଲେ",
+    "ତାର କମ୍ ଲାଗେ"
+   ],
+   "correct_index": 2,
+   "explanation": "ଗୋଟିଏ ବନ୍ଦ ହେଲେ ଅନ୍ୟଗୁଡ଼ିକ ଚାଲୁ ରହେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "200 V, 40 W ଚିହ୍ନିତ ବଲ୍‌ବର ପ୍ରତିରୋଧ କେତେ?",
+   "options": [
+    "5 Ω",
+    "1000 Ω",
+    "8000 Ω",
+    "200 Ω"
+   ],
+   "correct_index": 1,
+   "explanation": "R = V²/P = 40000/40 = 1000।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପରିବାହୀରେ ସ୍ରୋତ 3 ଗୁଣ ହେଲେ ସମାନ ସମୟରେ ଉତ୍ପନ୍ନ ତାପ କେତେ ଗୁଣ ହେବ?",
+   "options": [
+    "3 ଗୁଣ",
+    "6 ଗୁଣ",
+    "27 ଗୁଣ",
+    "9 ଗୁଣ"
+   ],
+   "correct_index": 3,
+   "explanation": "ତାପ I² ସହ ସମାନୁପାତୀ; 3² = 9।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଜୁଲ୍/କୁଲମ୍ବ କେଉଁ ଏକକ ସହ ସମାନ?",
+   "options": [
+    "ଭୋଲ୍ଟ",
+    "ଆମ୍ପିୟର",
+    "ଓମ୍",
+    "ୱାଟ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "V = W/Q।",
+   "difficulty": "easy"
+  }
+ ]
+}

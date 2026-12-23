@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "mathematics-geometry",
+ "topicId": "trigonometry",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ସୂକ୍ଷ୍ମକୋଣ A ପାଇଁ sin A = 5/13 ହେଲେ cos A = ?",
+   "options": [
+    "5/12",
+    "12/13",
+    "13/12",
+    "8/13"
+   ],
+   "correct_index": 1,
+   "explanation": "√(1 − 25/169) = 12/13।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କର: sin² 30° + cos² 60° = ?",
+   "options": [
+    "1",
+    "1/4",
+    "3/4",
+    "1/2"
+   ],
+   "correct_index": 3,
+   "explanation": "1/4 + 1/4 = 1/2।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କର: 2 sin 30° cos 30° = ?",
+   "options": [
+    "√3/2",
+    "1/2",
+    "√3",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 1/2 × √3/2 = √3/2।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କର: sin 38° / cos 52° = ?",
+   "options": [
+    "0",
+    "38/52",
+    "1",
+    "1/2"
+   ],
+   "correct_index": 2,
+   "explanation": "cos 52° = sin (90° − 52°) = sin 38°।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ସୂକ୍ଷ୍ମକୋଣ A ପାଇଁ sec A = 17/8 ହେଲେ tan A = ?",
+   "options": [
+    "8/15",
+    "15/8",
+    "15/17",
+    "8/17"
+   ],
+   "correct_index": 1,
+   "explanation": "√(17² − 8²) = 15, ତେଣୁ tan A = 15/8।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କର: (1 − sin² A) sec² A = ?",
+   "options": [
+    "0",
+    "tan² A",
+    "sin² A",
+    "1"
+   ],
+   "correct_index": 3,
+   "explanation": "cos² A × sec² A = 1।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "tan θ = cot (θ + 20°) ଓ ଉଭୟ କୋଣ ସୂକ୍ଷ୍ମ ହେଲେ θ = ?",
+   "options": [
+    "35°",
+    "45°",
+    "55°",
+    "25°"
+   ],
+   "correct_index": 0,
+   "explanation": "θ + θ + 20° = 90°, ତେଣୁ θ = 35°।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "0° ଓ 90° ମଧ୍ୟରେ sin θ = cos θ ହେଲେ θ = ?",
+   "options": [
+    "30°",
+    "60°",
+    "45°",
+    "75°"
+   ],
+   "correct_index": 2,
+   "explanation": "45° ରେ ଉଭୟର ମୂଲ୍ୟ 1/√2।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କର: 5 sec² θ − 5 tan² θ = ?",
+   "options": [
+    "1",
+    "5",
+    "0",
+    "10"
+   ],
+   "correct_index": 1,
+   "explanation": "sec² θ − tan² θ = 1।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସୂକ୍ଷ୍ମକୋଣ A ପାଇଁ 3 cot A = 4 ହେଲେ sin A = ?",
+   "options": [
+    "4/5",
+    "3/4",
+    "5/3",
+    "3/5"
+   ],
+   "correct_index": 3,
+   "explanation": "ଲମ୍ବ 3, ଭୂମି 4, କର୍ଣ୍ଣ 5।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କର: tan 25° × tan 65° = ?",
+   "options": [
+    "1",
+    "0",
+    "√3",
+    "tan 90°"
+   ],
+   "correct_index": 0,
+   "explanation": "tan 65° = cot 25°।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କର: 4 cos² 45° + tan² 60° = ?",
+   "options": [
+    "7",
+    "4",
+    "5",
+    "2 + √3"
+   ],
+   "correct_index": 2,
+   "explanation": "4 × 1/2 + 3 = 5।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କର: sin θ + cosec θ = 2 ହେଲେ sin² θ + cosec² θ = ?",
+   "options": [
+    "4",
+    "2",
+    "1",
+    "0"
+   ],
+   "correct_index": 1,
+   "explanation": "ବର୍ଗ କଲେ sin² θ + cosec² θ + 2 = 4।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କର: (sin θ + cos θ)² + (sin θ − cos θ)² = ?",
+   "options": [
+    "1",
+    "0",
+    "4 sin θ cos θ",
+    "2"
+   ],
+   "correct_index": 3,
+   "explanation": "2(sin² θ + cos² θ) = 2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କର: △ABC ରେ ∠B = 90°, AB = 7 ସେମି ଓ BC = 24 ସେମି। sin C = ?",
+   "options": [
+    "7/25",
+    "24/25",
+    "7/24",
+    "25/7"
+   ],
+   "correct_index": 0,
+   "explanation": "AC = 25; C ର ସମ୍ମୁଖ ବାହୁ AB = 7।",
+   "difficulty": "medium"
+  }
+ ]
+}

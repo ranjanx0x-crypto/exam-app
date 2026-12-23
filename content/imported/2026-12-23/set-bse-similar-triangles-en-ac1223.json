@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "mathematics-geometry",
+ "topicId": "similar-triangles",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "In △ABC, DE ∥ BC, AD = 3, DB = 5 and AE = 4.5. EC = ?",
+   "options": [
+    "6.5",
+    "7.5",
+    "2.7",
+    "8"
+   ],
+   "correct_index": 1,
+   "explanation": "AD/DB = AE/EC, so EC = 4.5 × 5/3 = 7.5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Corresponding sides of two similar triangles are in the ratio 4 : 7. What is the ratio of their areas?",
+   "options": [
+    "4 : 7",
+    "2 : √7",
+    "64 : 343",
+    "16 : 49"
+   ],
+   "correct_index": 3,
+   "explanation": "The ratio of areas is the square of the ratio of sides.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Two similar triangles have areas 81 cm² and 144 cm². A side of the smaller is 6 cm. What is the matching side of the larger?",
+   "options": [
+    "8 cm",
+    "9 cm",
+    "12 cm",
+    "10.7 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "The sides are in the ratio 9 : 12; 6 × 12/9 = 8.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A 5 m pole casts a 3 m shadow. At the same time a tower casts a 36 m shadow. How tall is the tower?",
+   "options": [
+    "21.6 m",
+    "38 m",
+    "60 m",
+    "108 m"
+   ],
+   "correct_index": 2,
+   "explanation": "5/3 = h/36, so h = 60.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which side lengths make a right-angled triangle?",
+   "options": [
+    "9, 12, 16",
+    "12, 35, 37",
+    "6, 7, 9",
+    "10, 15, 20"
+   ],
+   "correct_index": 1,
+   "explanation": "144 + 1225 = 1369 = 37².",
+   "difficulty": "medium"
+  },
+  {
+   "text": "△PQR ∼ △XYZ with PQ = 8, XY = 12 and QR = 10. YZ = ?",
+   "options": [
+    "14",
+    "6.7",
+    "18",
+    "15"
+   ],
+   "correct_index": 3,
+   "explanation": "YZ = 10 × 12/8 = 15.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "△ABC ∼ △DEF, ∠A = 47° and ∠E = 83°. ∠C = ?",
+   "options": [
+    "50°",
+    "47°",
+    "83°",
+    "60°"
+   ],
+   "correct_index": 0,
+   "explanation": "∠B = ∠E = 83°; 180 − 47 − 83 = 50.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The perpendicular from the right angle divides the hypotenuse into parts of 5 cm and 20 cm. How long is it?",
+   "options": [
+    "12.5 cm",
+    "15 cm",
+    "10 cm",
+    "25 cm"
+   ],
+   "correct_index": 2,
+   "explanation": "Perpendicular² = 5 × 20 = 100.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The line joining the midpoints of two sides of a triangle is what part of the third side?",
+   "options": [
+    "One third",
+    "Half",
+    "Equal",
+    "One quarter"
+   ],
+   "correct_index": 1,
+   "explanation": "It is parallel to the third side and half as long.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "D and E are the midpoints of AB and AC in △ABC. If the area of △ADE is 9 cm², what is the area of △ABC?",
+   "options": [
+    "18 cm²",
+    "27 cm²",
+    "81 cm²",
+    "36 cm²"
+   ],
+   "correct_index": 3,
+   "explanation": "The sides are 1 : 2, so the areas are 1 : 4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two similar triangles have perimeters 30 cm and 45 cm. A side of the first is 8 cm. What is the matching side of the second?",
+   "options": [
+    "12 cm",
+    "10 cm",
+    "15 cm",
+    "18 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "8 × 45/30 = 12.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An isosceles triangle has equal sides of 13 cm and a base of 10 cm. What is its height?",
+   "options": [
+    "11 cm",
+    "8 cm",
+    "12 cm",
+    "10 cm"
+   ],
+   "correct_index": 2,
+   "explanation": "√(169 − 25) = 12.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two poles 7 m and 16 m high stand 12 m apart. How far apart are their tops?",
+   "options": [
+    "21 m",
+    "15 m",
+    "13 m",
+    "9 m"
+   ],
+   "correct_index": 1,
+   "explanation": "√(12² + 9²) = 15.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which condition is NOT enough to prove two triangles similar?",
+   "options": [
+    "Two equal angles",
+    "Three proportional sides",
+    "Two proportional sides with the included angle equal",
+    "One equal angle"
+   ],
+   "correct_index": 3,
+   "explanation": "With only one equal angle the shapes can still differ.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In △ABC, AD bisects ∠A and meets BC at D. AB = 6, AC = 9 and BD = 4. DC = ?",
+   "options": [
+    "6",
+    "5",
+    "8",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "BD/DC = AB/AC = 6/9, so DC = 6.",
+   "difficulty": "hard"
+  }
+ ]
+}

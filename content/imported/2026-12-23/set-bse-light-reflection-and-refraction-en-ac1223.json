@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "physical-science",
+ "topicId": "light-reflection-and-refraction",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A convex mirror has a radius of curvature of 50 cm. What is its focal length?",
+   "options": [
+    "50 cm",
+    "25 cm",
+    "100 cm",
+    "12.5 cm"
+   ],
+   "correct_index": 1,
+   "explanation": "f = R/2 = 25.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the focal length of a lens of power +2.5 D?",
+   "options": [
+    "25 cm",
+    "2.5 cm",
+    "250 cm",
+    "40 cm"
+   ],
+   "correct_index": 3,
+   "explanation": "f = 1/2.5 = 0.4 m.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The refractive index of a medium is 1.2. What is the speed of light in it? (In vacuum: 3 × 10⁸ m/s)",
+   "options": [
+    "2.5 × 10⁸ m/s",
+    "3.6 × 10⁸ m/s",
+    "1.8 × 10⁸ m/s",
+    "1.2 × 10⁸ m/s"
+   ],
+   "correct_index": 0,
+   "explanation": "v = c/n = 3 × 10⁸/1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An object is 20 cm from a convex lens of focal length 10 cm. Where is the image formed?",
+   "options": [
+    "10 cm on the other side",
+    "At infinity",
+    "20 cm on the other side",
+    "20 cm on the same side"
+   ],
+   "correct_index": 2,
+   "explanation": "An object at 2F gives an image of equal size at 2F on the other side.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which mirror is placed behind the bulb in torches and headlights?",
+   "options": [
+    "Convex",
+    "Concave",
+    "Plane",
+    "No mirror"
+   ],
+   "correct_index": 1,
+   "explanation": "A bulb at the focus gives a parallel beam of light.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The magnification of a mirror is −2. What is the image like?",
+   "options": [
+    "Virtual, erect and enlarged",
+    "Real, inverted and smaller",
+    "Virtual, erect and smaller",
+    "Real, inverted and enlarged"
+   ],
+   "correct_index": 3,
+   "explanation": "The minus sign means a real, inverted image, and 2 means twice the size.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Lenses of +3 D and −5 D are placed in contact. How does the combination behave?",
+   "options": [
+    "As a concave lens of −2 D",
+    "As a convex lens of +2 D",
+    "As a convex lens of +8 D",
+    "As a plain glass plate"
+   ],
+   "correct_index": 0,
+   "explanation": "3 − 5 = −2, and a negative power means a concave lens.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What happens when light passes obliquely from air into water?",
+   "options": [
+    "It bends away from the normal",
+    "It goes straight",
+    "It bends towards the normal",
+    "It is fully reflected back"
+   ],
+   "correct_index": 2,
+   "explanation": "Water is optically denser, so light slows down.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Where should an object be placed before a concave mirror to get an erect, enlarged image?",
+   "options": [
+    "Between the focus and the centre of curvature",
+    "Between the pole and the focus",
+    "At the centre of curvature",
+    "At infinity"
+   ],
+   "correct_index": 1,
+   "explanation": "A shaving mirror works this way.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An object is 40 cm from a concave mirror of focal length 10 cm. What is the magnification?",
+   "options": [
+    "+1/3",
+    "−3",
+    "−1/4",
+    "−1/3"
+   ],
+   "correct_index": 3,
+   "explanation": "v = −40/3 cm, so m = −v/u = −1/3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In which is light slowest: diamond (2.42), water (1.33), glass (1.5) or ice (1.31)?",
+   "options": [
+    "Diamond",
+    "Water",
+    "Glass",
+    "Ice"
+   ],
+   "correct_index": 0,
+   "explanation": "The higher the refractive index, the lower the speed.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What kind of image does a concave lens always form of a real object?",
+   "options": [
+    "Real, inverted and smaller",
+    "Virtual, erect and larger",
+    "Virtual, erect and smaller",
+    "Real, erect and equal"
+   ],
+   "correct_index": 2,
+   "explanation": "A concave lens makes light rays spread out.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A ray strikes a mirror at 35° to the normal. What is the angle between the incident and reflected rays?",
+   "options": [
+    "35°",
+    "70°",
+    "55°",
+    "110°"
+   ],
+   "correct_index": 1,
+   "explanation": "The angles of incidence and reflection are equal; 35 + 35 = 70.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is the lens formula?",
+   "options": [
+    "1/v + 1/u = 1/f",
+    "v − u = f",
+    "1/f + 1/v = 1/u",
+    "1/v − 1/u = 1/f"
+   ],
+   "correct_index": 3,
+   "explanation": "1/v + 1/u = 1/f is for mirrors.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "An object is 20 cm from a convex mirror of focal length 20 cm. How far behind the mirror is the image?",
+   "options": [
+    "10 cm",
+    "20 cm",
+    "40 cm",
+    "Infinity"
+   ],
+   "correct_index": 0,
+   "explanation": "1/v = 1/20 + 1/20 = 1/10, so v = 10.",
+   "difficulty": "hard"
+  }
+ ]
+}

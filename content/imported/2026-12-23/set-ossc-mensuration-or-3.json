@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "arithmetic-ability",
+ "topicId": "mensuration",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "9 cm, 12 cm ଓ 15 cm ବାହୁ ବିଶିଷ୍ଟ ତ୍ରିଭୁଜର କ୍ଷେତ୍ରଫଳ କେତେ?",
+   "options": [
+    "90 cm²",
+    "108 cm²",
+    "67.5 cm²",
+    "54 cm²"
+   ],
+   "correct_index": 3,
+   "explanation": "9² + 12² = 15², ତେଣୁ ସମକୋଣୀ; ½ × 9 × 12 = 54।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2,500 m² ର ବର୍ଗାକାର ଜମିକୁ ମିଟର ପ୍ରତି ₹20 ଦରରେ ବାଡ଼ ଦେବାକୁ କେତେ ଖର୍ଚ୍ଚ?",
+   "options": [
+    "₹1,000",
+    "₹50,000",
+    "₹4,000",
+    "₹2,000"
+   ],
+   "correct_index": 2,
+   "explanation": "ବାହୁ 50 m, ପରିସୀମା 200 m; 200 × 20 = 4,000।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "8 m × 6 m ଓ 4 m ଉଚ୍ଚ ଘରର ଚାରି କାନ୍ଥର କ୍ଷେତ୍ରଫଳ କେତେ?",
+   "options": [
+    "192 m²",
+    "112 m²",
+    "56 m²",
+    "208 m²"
+   ],
+   "correct_index": 1,
+   "explanation": "2 × (8 + 6) × 4 = 112।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2 m × 1.5 m × 1 m ଟାଙ୍କିରେ କେତେ ଲିଟର ପାଣି ଧରିବ?",
+   "options": [
+    "3,000",
+    "300",
+    "4,500",
+    "30,000"
+   ],
+   "correct_index": 0,
+   "explanation": "ଆୟତନ 3 m³ ଓ 1 m³ = 1,000 ଲିଟର।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "7 cm ବ୍ୟାସାର୍ଦ୍ଧର ଅର୍ଦ୍ଧବୃତ୍ତାକାର ପାତର ସମ୍ପୂର୍ଣ୍ଣ ପରିସୀମା କେତେ? (π = 22/7)",
+   "options": [
+    "36 cm",
+    "22 cm",
+    "44 cm",
+    "29 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "ବକ୍ର ଅଂଶ 22 cm ଓ ବ୍ୟାସ 14 cm, ମୋଟ 36 cm।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "14 cm ବ୍ୟାସାର୍ଦ୍ଧ ବୃତ୍ତର 90° ବୃତ୍ତକଳାର କ୍ଷେତ୍ରଫଳ କେତେ? (π = 22/7)",
+   "options": [
+    "616 cm²",
+    "308 cm²",
+    "77 cm²",
+    "154 cm²"
+   ],
+   "correct_index": 3,
+   "explanation": "ପୂରା ବୃତ୍ତ 616 cm²; 90° ତାହାର ଏକ-ଚତୁର୍ଥାଂଶ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସିଲିଣ୍ଡରର ବ୍ୟାସାର୍ଦ୍ଧ ଦୁଇଗୁଣ ଓ ଉଚ୍ଚତା ଅଧା କଲେ ଆୟତନ କ'ଣ ହେବ?",
+   "options": [
+    "ସମାନ ରହିବ",
+    "4 ଗୁଣ",
+    "2 ଗୁଣ",
+    "ଅଧା"
+   ],
+   "correct_index": 2,
+   "explanation": "r² ଯୋଗୁଁ 4 ଗୁଣ ଓ h ଯୋଗୁଁ ½ ଗୁଣ, ମୋଟ 2 ଗୁଣ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "7 cm ବ୍ୟାସାର୍ଦ୍ଧ ଓ 12 cm ଉଚ୍ଚ କୋନର ଆୟତନ କେତେ? (π = 22/7)",
+   "options": [
+    "1,848 cm³",
+    "616 cm³",
+    "924 cm³",
+    "264 cm³"
+   ],
+   "correct_index": 1,
+   "explanation": "⅓ × 22/7 × 49 × 12 = 616।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସାମାନ୍ତରିକ କ୍ଷେତ୍ରର କ୍ଷେତ୍ରଫଳ 120 cm² ଓ ଭୂମି 15 cm। ଉଚ୍ଚତା କେତେ?",
+   "options": [
+    "16 cm",
+    "8 cm",
+    "4 cm",
+    "10 cm"
+   ],
+   "correct_index": 1,
+   "explanation": "କ୍ଷେତ୍ରଫଳ = ଭୂମି × ଉଚ୍ଚତା; 120 ÷ 15 = 8।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଏକ ଆୟତକ୍ଷେତ୍ରର କର୍ଣ୍ଣ 13 cm ଓ ଗୋଟିଏ ବାହୁ 5 cm। କ୍ଷେତ୍ରଫଳ କେତେ?",
+   "options": [
+    "60 cm²",
+    "65 cm²",
+    "30 cm²",
+    "34 cm²"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅନ୍ୟ ବାହୁ √(169 − 25) = 12; 12 × 5 = 60।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "6 cm ବାହୁ ଘନକର (cube) ଭିତର କର୍ଣ୍ଣର ଲମ୍ବ କେତେ?",
+   "options": [
+    "6√2 cm",
+    "18 cm",
+    "12 cm",
+    "6√3 cm"
+   ],
+   "correct_index": 3,
+   "explanation": "ଘନକର କର୍ଣ୍ଣ = ବାହୁ × √3।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "10 m ଲମ୍ବ, 2 m ଉଚ୍ଚ ଓ 20 cm ମୋଟା କାନ୍ଥ ପାଇଁ 25 × 10 × 8 cm ମାପର କେତୋଟି ଇଟା ଲାଗିବ? (ମସଲା ବାଦ୍)",
+   "options": [
+    "1,000",
+    "4,000",
+    "2,000",
+    "20,000"
+   ],
+   "correct_index": 2,
+   "explanation": "କାନ୍ଥ 4 m³ = 40,00,000 cm³; ଇଟା 2,000 cm³; ଭାଗଫଳ 2,000।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "11 cm ବାହୁ ବର୍ଗାକାର ତାରକୁ ମୋଡ଼ି ବୃତ୍ତ କଲେ ତାହାର କ୍ଷେତ୍ରଫଳ କେତେ? (π = 22/7)",
+   "options": [
+    "121 cm²",
+    "144 cm²",
+    "154 cm²",
+    "176 cm²"
+   ],
+   "correct_index": 2,
+   "explanation": "ତାର 44 cm = 2πr, ତେଣୁ r = 7 ଓ କ୍ଷେତ୍ରଫଳ 154।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "4 cm ବାହୁ ବିଶିଷ୍ଟ ସୁଷମ ଷଡ଼ଭୁଜର କ୍ଷେତ୍ରଫଳ କେତେ?",
+   "options": [
+    "16√3 cm²",
+    "24√3 cm²",
+    "12√3 cm²",
+    "96 cm²"
+   ],
+   "correct_index": 1,
+   "explanation": "ଏଥିରେ 4 cm ବାହୁର 6 ଟି ସମବାହୁ ତ୍ରିଭୁଜ ଅଛି; 6 × 4√3 = 24√3।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "2 ହେକ୍ଟର ଜମିରେ 5 cm ବର୍ଷା ହେଲେ ପାଣିର ଆୟତନ କେତେ? (1 ହେକ୍ଟର = 10,000 m²)",
+   "options": [
+    "1,000 m³",
+    "100 m³",
+    "10,000 m³",
+    "500 m³"
+   ],
+   "correct_index": 0,
+   "explanation": "20,000 m² × 0.05 m = 1,000 m³।",
+   "difficulty": "medium"
+  }
+ ]
+}

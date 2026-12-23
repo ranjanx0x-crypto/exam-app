@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "subjectId": "computer-awareness",
+ "topicId": "ms-office-and-internet",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "କପି କରାଯାଇଥିବା ଲେଖାକୁ ଅନ୍ୟ ସ୍ଥାନରେ ରଖିବା (Paste) ପାଇଁ କେଉଁ shortcut?",
+   "options": [
+    "Ctrl+C",
+    "Ctrl+V",
+    "Ctrl+X",
+    "Ctrl+P"
+   ],
+   "correct_index": 1,
+   "explanation": "Ctrl+C କପି, Ctrl+X କଟ୍ ଓ Ctrl+P ପ୍ରିଣ୍ଟ ପାଇଁ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଡକ୍ୟୁମେଣ୍ଟର ସବୁ ଲେଖାକୁ ଏକାଥରେ ବାଛିବା ପାଇଁ କେଉଁ shortcut?",
+   "options": [
+    "Ctrl+S",
+    "Ctrl+E",
+    "Ctrl+W",
+    "Ctrl+A"
+   ],
+   "correct_index": 3,
+   "explanation": "Ctrl+A ଅର୍ଥ Select All।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Excel ରେ C1 ରୁ C10 ମଧ୍ୟରୁ ସବୁଠାରୁ ଛୋଟ ସଂଖ୍ୟା ପାଇଁ କେଉଁ ସୂତ୍ର?",
+   "options": [
+    "=MIN(C1:C10)",
+    "=MAX(C1:C10)",
+    "=SMALL(C1:C10)",
+    "=LOW(C1:C10)"
+   ],
+   "correct_index": 0,
+   "explanation": "SMALL ପାଇଁ ଆଉ ଏକ ସଂଖ୍ୟା (k) ଦେବାକୁ ପଡ଼େ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Excel ରେ A1 = 10 ଓ B1 = 4। =A1-B1*2 ର ଫଳ କେତେ?",
+   "options": [
+    "12",
+    "6",
+    "2",
+    "18"
+   ],
+   "correct_index": 2,
+   "explanation": "ପ୍ରଥମେ ଗୁଣନ: 4 × 2 = 8, ପରେ 10 − 8 = 2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Excel ରେ A1:A4 ରେ 3, 'କ', 8, ଖାଲି ଅଛି। =COUNT(A1:A4) ର ଫଳ କେତେ?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "11"
+   ],
+   "correct_index": 1,
+   "explanation": "COUNT କେବଳ ସଂଖ୍ୟା ଥିବା ସେଲ ଗଣେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି ଏକ web browser?",
+   "options": [
+    "MS Excel",
+    "Windows 11",
+    "Photoshop",
+    "Mozilla Firefox"
+   ],
+   "correct_index": 3,
+   "explanation": "ବ୍ରାଉଜର ୱେବପୃଷ୍ଠା ଖୋଲିବା ପାଇଁ ବ୍ୟବହୃତ ହୁଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଅଚିହ୍ନା ବିଜ୍ଞାପନ ଭଳି ଅନାବଶ୍ୟକ ଇମେଲକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "Spam",
+    "Draft",
+    "Inbox",
+    "Signature"
+   ],
+   "correct_index": 0,
+   "explanation": "ସନ୍ଦେହଜନକ spam ମେଲର ଲିଙ୍କ ଖୋଲିବା ଉଚିତ ନୁହେଁ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ପ୍ରତି ଇମେଲ ଠିକଣାରେ କେଉଁ ଚିହ୍ନ ନିଶ୍ଚୟ ଥାଏ?",
+   "options": [
+    "#",
+    "&",
+    "@",
+    "%"
+   ],
+   "correct_index": 2,
+   "explanation": "@ ବ୍ୟବହାରକାରୀ ନାମ ଓ ଡୋମେନକୁ ଅଲଗା କରେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଇମେଲ ସହ ଫଟୋ ବା ଫାଇଲ ଯୋଡ଼ି ପଠାଇବାକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "Forward",
+    "Attachment",
+    "Download",
+    "Archive"
+   ],
+   "correct_index": 1,
+   "explanation": "Attachment ଚିହ୍ନ ସାଧାରଣତଃ ଏକ କାଗଜ କ୍ଲିପ୍।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "MS Word ରେ ଲେଖାକୁ ବାମ ଓ ଡାହାଣ ଉଭୟ ପାର୍ଶ୍ୱରେ ସମାନ ସଜାଇବାକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "Center",
+    "Left Align",
+    "Indent",
+    "Justify"
+   ],
+   "correct_index": 3,
+   "explanation": "ଏହାର shortcut Ctrl+J।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Excel 2007 ଓ ପରବର୍ତ୍ତୀ ସଂସ୍କରଣର ସାଧାରଣ ଫାଇଲ extension କ'ଣ?",
+   "options": [
+    ".xlsx",
+    ".docx",
+    ".pptx",
+    ".txt"
+   ],
+   "correct_index": 0,
+   "explanation": ".docx Word ଓ .pptx PowerPoint ପାଇଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "PowerPoint ରେ ଗୋଟିଏ slide ରୁ ଅନ୍ୟ slide କୁ ଯିବା ସମୟର ପ୍ରଭାବକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "Animation",
+    "Template",
+    "Transition",
+    "Layout"
+   ],
+   "correct_index": 2,
+   "explanation": "Animation slide ଭିତରର ଲେଖା ବା ଚିତ୍ର ପାଇଁ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Excel ରେ ନାମ ତାଲିକାକୁ A ରୁ Z କ୍ରମରେ ସଜାଇବାକୁ କେଉଁ ସୁବିଧା?",
+   "options": [
+    "Filter",
+    "Sort",
+    "Merge",
+    "Freeze"
+   ],
+   "correct_index": 1,
+   "explanation": "Filter କେବଳ ବଛା ଧାଡ଼ି ଦେଖାଏ, କ୍ରମ ବଦଳାଏ ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଇଣ୍ଟରନେଟରୁ ନିଜ କମ୍ପ୍ୟୁଟରକୁ ଫାଇଲ ଆଣିବାକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "Upload",
+    "Logout",
+    "Scan",
+    "Download"
+   ],
+   "correct_index": 3,
+   "explanation": "Upload ଅର୍ଥ ନିଜ କମ୍ପ୍ୟୁଟରରୁ ଇଣ୍ଟରନେଟକୁ ପଠାଇବା।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Excel ରେ A1 = 80, A2 = 60 ହେଲେ =AVERAGE(A1:A2)+10 ର ଫଳ କେତେ?",
+   "options": [
+    "80",
+    "70",
+    "150",
+    "75"
+   ],
+   "correct_index": 0,
+   "explanation": "ହାରାହାରି 70, ତା' ସହ 10 ଯୋଗ କଲେ 80।",
+   "difficulty": "hard"
+  }
+ ]
+}

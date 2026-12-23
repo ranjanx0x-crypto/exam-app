@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "subjectId": "reasoning",
+ "topicId": "non-verbal-reasoning",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A clock shows 5:20. What time does its image in a vertical mirror show?",
+   "options": [
+    "7:40",
+    "6:40",
+    "6:20",
+    "5:40"
+   ],
+   "correct_index": 1,
+   "explanation": "11:60 − 5:20 = 6:40.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The mirror image of a clock shows 9:50. What is the actual time?",
+   "options": [
+    "3:10",
+    "1:10",
+    "2:50",
+    "2:10"
+   ],
+   "correct_index": 3,
+   "explanation": "11:60 − 9:50 = 2:10.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the total number of faces, edges and corners of a cube?",
+   "options": [
+    "26",
+    "24",
+    "20",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "6 + 12 + 8 = 26.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A painted cube is cut into 125 equal small cubes. How many have no paint at all?",
+   "options": [
+    "8",
+    "64",
+    "27",
+    "54"
+   ],
+   "correct_index": 2,
+   "explanation": "The inner cube has edge 5 − 2 = 3, and 3³ = 27.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A painted cube is cut into 125 equal small cubes. How many have three painted faces?",
+   "options": [
+    "12",
+    "8",
+    "6",
+    "36"
+   ],
+   "correct_index": 1,
+   "explanation": "Only the corner cubes have three painted faces, whatever the size.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "How many squares of all sizes are there in a grid of 2 rows and 5 columns?",
+   "options": [
+    "10",
+    "12",
+    "15",
+    "14"
+   ],
+   "correct_index": 3,
+   "explanation": "10 small squares and 4 squares of size 2 × 2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Four equal squares are joined in a single row. How many rectangles (including squares) are there?",
+   "options": [
+    "10",
+    "4",
+    "7",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "4 + 3 + 2 + 1 = 10.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The three long diagonals of a regular hexagon are drawn through its centre. How many triangles are formed?",
+   "options": [
+    "3",
+    "8",
+    "6",
+    "12"
+   ],
+   "correct_index": 2,
+   "explanation": "They divide the hexagon into 6 equal triangles; joined parts are not triangles.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An arrow points North and turns 45° clockwise in each next figure. Which way does it point in the 8th figure?",
+   "options": [
+    "West",
+    "North-west",
+    "North",
+    "North-east"
+   ],
+   "correct_index": 1,
+   "explanation": "Seven turns make 315° clockwise from North.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A figure series has 1, 4, 10, 19 and 31 dots. How many dots are in the next figure?",
+   "options": [
+    "43",
+    "45",
+    "50",
+    "46"
+   ],
+   "correct_index": 3,
+   "explanation": "The increases are 3, 6, 9, 12 and then 15.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which letter looks the same both in a vertical mirror and in water?",
+   "options": [
+    "H",
+    "A",
+    "B",
+    "E"
+   ],
+   "correct_index": 0,
+   "explanation": "H is symmetric both ways; A only side to side, B and E only top to bottom.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How does the small letter 'b' look in its water image?",
+   "options": [
+    "d",
+    "q",
+    "p",
+    "b"
+   ],
+   "correct_index": 2,
+   "explanation": "Top and bottom are swapped, but left and right are not.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "On a die whose opposite faces add up to 7, the number 6 is on top. What is the sum of the four side faces?",
+   "options": [
+    "15",
+    "14",
+    "21",
+    "20"
+   ],
+   "correct_index": 1,
+   "explanation": "All faces add up to 21; removing 6 and 1 leaves 14.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The pattern ○, △, □, □ repeats. What is the 25th symbol?",
+   "options": [
+    "△",
+    "□",
+    "◇",
+    "○"
+   ],
+   "correct_index": 3,
+   "explanation": "25 ÷ 4 leaves remainder 1, so it is the first symbol.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A sheet is folded in half twice and 5 holes are punched through all layers. How many holes appear when it is unfolded?",
+   "options": [
+    "20",
+    "10",
+    "15",
+    "25"
+   ],
+   "correct_index": 0,
+   "explanation": "Two folds make 4 layers; 4 × 5 = 20.",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "reasoning",
+ "topicId": "non-verbal-reasoning",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A clock shows 7:10. What time does its image in a vertical mirror show?",
+   "options": [
+    "5:50",
+    "4:50",
+    "4:10",
+    "5:10"
+   ],
+   "correct_index": 1,
+   "explanation": "11:60 − 7:10 = 4:50.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The mirror image of a clock shows 1:25. What is the actual time?",
+   "options": [
+    "11:35",
+    "10:25",
+    "9:35",
+    "10:35"
+   ],
+   "correct_index": 3,
+   "explanation": "11:60 − 1:25 = 10:35.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A cube painted on all faces is cut into 343 equal small cubes. How many have exactly two painted faces?",
+   "options": [
+    "60",
+    "48",
+    "72",
+    "84"
+   ],
+   "correct_index": 0,
+   "explanation": "There are 7 cubes along an edge; 12 × (7 − 2) = 60.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A cube painted on all faces is cut into 1000 equal small cubes. How many have no painted face?",
+   "options": [
+    "488",
+    "729",
+    "512",
+    "600"
+   ],
+   "correct_index": 2,
+   "explanation": "The inner cube has edge 10 − 2 = 8, and 8³ = 512.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A 5 cm × 4 cm × 3 cm block is painted all over and cut into 1 cm cubes. How many cubes have no paint?",
+   "options": [
+    "12",
+    "6",
+    "8",
+    "24"
+   ],
+   "correct_index": 1,
+   "explanation": "(5 − 2)(4 − 2)(3 − 2) = 3 × 2 × 1 = 6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many squares of all sizes are there in a grid of 3 rows and 4 columns of equal squares?",
+   "options": [
+    "12",
+    "18",
+    "24",
+    "20"
+   ],
+   "correct_index": 3,
+   "explanation": "12 + 6 + 2 = 20.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many rectangles (including squares) are there in a 3 × 3 grid?",
+   "options": [
+    "36",
+    "14",
+    "27",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "Choose 2 of 4 lines each way: 6 × 6 = 36.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many diagonals can be drawn in an octagon?",
+   "options": [
+    "16",
+    "24",
+    "20",
+    "28"
+   ],
+   "correct_index": 2,
+   "explanation": "n(n − 3)/2 = 8 × 5 ÷ 2 = 20.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Five lines are drawn from the top vertex of a triangle to its base, making 6 parts. How many triangles are there in all?",
+   "options": [
+    "15",
+    "21",
+    "11",
+    "18"
+   ],
+   "correct_index": 1,
+   "explanation": "6 + 5 + 4 + 3 + 2 + 1 = 21.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An arrow points East in the first figure and turns 45° anticlockwise in each next figure. Which way does it point in the 6th figure?",
+   "options": [
+    "West",
+    "North-west",
+    "South",
+    "South-west"
+   ],
+   "correct_index": 3,
+   "explanation": "Five turns make 225° anticlockwise from East, which is South-west.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A figure series has 4, 7, 12 and 19 dots. How many dots are in the next figure?",
+   "options": [
+    "28",
+    "26",
+    "27",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "The increases are 3, 5, 7 and then 9.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which word looks the same in its water image?",
+   "options": [
+    "DESIRE",
+    "DIVIDE",
+    "DECIDE",
+    "DANCE"
+   ],
+   "correct_index": 2,
+   "explanation": "D, E, C and I are all symmetric about a horizontal line; S, R, V, A and N are not.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which word looks the same in a vertical mirror placed to its right?",
+   "options": [
+    "OREO",
+    "OTTO",
+    "ANNA",
+    "ELLE"
+   ],
+   "correct_index": 1,
+   "explanation": "O and T are symmetric about a vertical line and the word reads the same backwards.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Faces 2, 3, 5 and 6 of a die all touch face 1. Which number is opposite 1?",
+   "options": [
+    "2",
+    "5",
+    "6",
+    "4"
+   ],
+   "correct_index": 3,
+   "explanation": "Four faces touch face 1, so the remaining number 4 is opposite it.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A sheet is folded in half three times and 2 holes are punched through all layers. How many holes appear when it is unfolded?",
+   "options": [
+    "16",
+    "6",
+    "8",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "Three folds make 8 layers; 8 × 2 = 16.",
+   "difficulty": "medium"
+  }
+ ]
+}

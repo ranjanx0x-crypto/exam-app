@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "language-skills",
+ "topicId": "odia-grammar",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Split 'ବିଦ୍ୟାର୍ଥୀ' correctly.",
+   "options": [
+    "ବିଦ୍ୟ + ଆର୍ଥୀ",
+    "ବିଦ୍ୟା + ଅର୍ଥୀ",
+    "ବିଦ୍ + ଯାର୍ଥୀ",
+    "ବିଦ୍ୟାର + ଥୀ"
+   ],
+   "correct_index": 1,
+   "explanation": "ଆ + ଅ becomes ଆ; this is dirgha sandhi.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "'ମହୈଶ୍ୱର୍ଯ୍ୟ' (ମହା + ଐଶ୍ୱର୍ଯ୍ୟ) is an example of:",
+   "options": [
+    "Guna sandhi",
+    "Yan sandhi",
+    "Dirgha sandhi",
+    "Vriddhi sandhi"
+   ],
+   "correct_index": 3,
+   "explanation": "ଆ + ଐ becomes ଐ.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ଅଭ୍ୟାଗତ' is formed from:",
+   "options": [
+    "ଅଭି + ଆଗତ",
+    "ଅଭ୍ୟ + ଗତ",
+    "ଅଭା + ଗତ",
+    "ଅଭ୍ + ଆଗତ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଇ before ଆ becomes ଯ୍; this is yan sandhi.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ନାବିକ' is formed from:",
+   "options": [
+    "ନା + ବିକ",
+    "ନୋ + ଇକ",
+    "ନୌ + ଇକ",
+    "ନୈ + ଇକ"
+   ],
+   "correct_index": 2,
+   "explanation": "ଔ before a vowel becomes ଆବ୍; this is ayadi sandhi.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'ବାଗୀଶ' (ବାକ୍ + ଈଶ) belongs to which sandhi?",
+   "options": [
+    "Visarga sandhi",
+    "Vyanjana sandhi",
+    "Guna sandhi",
+    "Dirgha sandhi"
+   ],
+   "correct_index": 1,
+   "explanation": "The consonant କ୍ changes to ଗ୍ before a vowel.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Split 'ନମସ୍କାର' correctly.",
+   "options": [
+    "ନମ + ଆସ୍କାର",
+    "ନମସ + ଅକାର",
+    "ନ + ମସ୍କାର",
+    "ନମଃ + କାର"
+   ],
+   "correct_index": 3,
+   "explanation": "The visarga becomes ସ୍ before କ.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ପଥଭ୍ରଷ୍ଟ' (ପଥରୁ ଭ୍ରଷ୍ଟ) is which samasa?",
+   "options": [
+    "Panchami tatpurusha",
+    "Tritiya tatpurusha",
+    "Shashthi tatpurusha",
+    "Dvandva"
+   ],
+   "correct_index": 0,
+   "explanation": "The dropped 'ରୁ' (from) is the fifth case.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ଯୁଦ୍ଧକୁଶଳ' (ଯୁଦ୍ଧରେ କୁଶଳ) is which samasa?",
+   "options": [
+    "Dvitiya tatpurusha",
+    "Karmadharaya",
+    "Saptami tatpurusha",
+    "Dvigu"
+   ],
+   "correct_index": 2,
+   "explanation": "The dropped 'ରେ' (in) is the seventh case.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'ବଜ୍ରପାଣି', meaning Indra, is which samasa?",
+   "options": [
+    "Dvandva",
+    "Bahubrihi",
+    "Dvigu",
+    "Avyayibhava"
+   ],
+   "correct_index": 1,
+   "explanation": "It means 'one who has the thunderbolt in hand', so it points to another person.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ଜୟପରାଜୟ' (victory and defeat) is which samasa?",
+   "options": [
+    "Karmadharaya",
+    "Tatpurusha",
+    "Dvigu",
+    "Dvandva"
+   ],
+   "correct_index": 3,
+   "explanation": "Both words are of equal weight and are joined by 'and'.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "One word for 'ଯିଏ ଘଟଣାକୁ ନିଜ ଆଖିରେ ଦେଖିଛି':",
+   "options": [
+    "ପ୍ରତ୍ୟକ୍ଷଦର୍ଶୀ",
+    "ଦୂରଦର୍ଶୀ",
+    "ଅଭିଯୋଗକାରୀ",
+    "ଅଭିଯୁକ୍ତ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୂରଦର୍ଶୀ means a person with foresight.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Antonym of 'ଦଣ୍ଡ' (punishment) is:",
+   "options": [
+    "ଶାସ୍ତି",
+    "ଜରିମାନା",
+    "ପୁରସ୍କାର",
+    "କାରାବାସ"
+   ],
+   "correct_index": 2,
+   "explanation": "ପୁରସ୍କାର means reward; ଶାସ୍ତି is a synonym of ଦଣ୍ଡ.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which word is a synonym of 'ଶତ୍ରୁ'?",
+   "options": [
+    "ମିତ୍ର",
+    "ଅରି",
+    "ସଖା",
+    "ସୁହୃଦ"
+   ],
+   "correct_index": 1,
+   "explanation": "The other three all mean friend.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In 'ଅଧିକାରୀ ଥାନାରେ ଅଛନ୍ତି', the word 'ଥାନାରେ' is in which karaka?",
+   "options": [
+    "Karana",
+    "Apadana",
+    "Karma",
+    "Adhikarana"
+   ],
+   "correct_index": 3,
+   "explanation": "It shows the place where someone is.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which spelling is correct for the Odia word meaning 'blessing'?",
+   "options": [
+    "ଆଶୀର୍ବାଦ",
+    "ଆର୍ଶୀବାଦ",
+    "ଆଶିର୍ବାଦ",
+    "ଆସୀର୍ବାଦ"
+   ],
+   "correct_index": 0,
+   "explanation": "The word comes from ଆଶୀଃ + ବାଦ, so the ର୍ falls after ଶୀ.",
+   "difficulty": "hard"
+  }
+ ]
+}

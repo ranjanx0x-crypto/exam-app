@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "subjectId": "odia-language",
+ "topicId": "odia-grammar",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "'ଦେବାଳୟ' (ଦେବ + ଆଳୟ) is an example of which sandhi?",
+   "options": [
+    "Guna sandhi",
+    "Dirgha sandhi",
+    "Yan sandhi",
+    "Vriddhi sandhi"
+   ],
+   "correct_index": 1,
+   "explanation": "ଅ + ଆ becomes the long vowel ଆ.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "'ମତୈକ୍ୟ' (ମତ + ଐକ୍ୟ) is an example of which sandhi?",
+   "options": [
+    "Guna sandhi",
+    "Dirgha sandhi",
+    "Ayadi sandhi",
+    "Vriddhi sandhi"
+   ],
+   "correct_index": 3,
+   "explanation": "ଅ + ଐ becomes ଐ, which is vriddhi sandhi.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the correct split of 'ସ୍ୱଚ୍ଛ'?",
+   "options": [
+    "ସୁ + ଅଚ୍ଛ",
+    "ସ୍ୱ + ଛ",
+    "ସ + ଅଚ୍ଛ",
+    "ସ୍ୱଃ + ଚ୍ଛ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉ before ଅ becomes ୱ; this is yan sandhi.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'ସନ୍ତୋଷ' (ସମ୍ + ତୋଷ) belongs to which type of sandhi?",
+   "options": [
+    "Swara sandhi",
+    "Visarga sandhi",
+    "Vyanjana sandhi",
+    "Ayadi sandhi"
+   ],
+   "correct_index": 2,
+   "explanation": "The consonant ମ୍ changes to ନ୍ before ତ.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Split 'ଦୁର୍ବଳ' correctly.",
+   "options": [
+    "ଦୁର + ବଳ",
+    "ଦୁଃ + ବଳ",
+    "ଦୁ + ର୍ବଳ",
+    "ଦୂର + ବଳ"
+   ],
+   "correct_index": 1,
+   "explanation": "The visarga becomes ର୍ before ବ.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is an example of guna sandhi?",
+   "options": [
+    "ବିଦ୍ୟାଳୟ",
+    "ସ୍ୱଚ୍ଛ",
+    "ମତୈକ୍ୟ",
+    "ଗଣେଶ"
+   ],
+   "correct_index": 3,
+   "explanation": "ଗଣ + ଈଶ = ଗଣେଶ; ଅ + ଈ becomes ଏ.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ତ୍ରିଫଳା' (three fruits taken together) is which samasa?",
+   "options": [
+    "Dvigu",
+    "Dvandva",
+    "Karmadharaya",
+    "Avyayibhava"
+   ],
+   "correct_index": 0,
+   "explanation": "A number word comes first and a group is meant.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "'ଗଙ୍ଗାଜଳ' (water of the Ganga) is which samasa?",
+   "options": [
+    "Karmadharaya",
+    "Dvandva",
+    "Shashthi tatpurusha",
+    "Bahubrihi"
+   ],
+   "correct_index": 2,
+   "explanation": "The dropped marker 'ର' (of) is the sixth case.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ନୀଳାକାଶ' (a sky that is blue) is which samasa?",
+   "options": [
+    "Dvigu",
+    "Karmadharaya",
+    "Bahubrihi",
+    "Avyayibhava"
+   ],
+   "correct_index": 1,
+   "explanation": "An adjective describes the noun, and the noun is the main word.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ଲମ୍ବୋଦର', meaning Lord Ganesha, is which samasa?",
+   "options": [
+    "Dvigu",
+    "Dvandva",
+    "Tatpurusha",
+    "Bahubrihi"
+   ],
+   "correct_index": 3,
+   "explanation": "It means 'one who has a large belly', pointing to someone outside the compound.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the feminine form of 'ବିଦ୍ୱାନ'?",
+   "options": [
+    "ବିଦୁଷୀ",
+    "ବିଦ୍ୱାନୀ",
+    "ବିଦ୍ୟାବତୀ",
+    "ବିଦ୍ୱାନା"
+   ],
+   "correct_index": 0,
+   "explanation": "ବିଦୁଷୀ is the irregular feminine form.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Choose the antonym of 'ଅନୁକୂଳ'.",
+   "options": [
+    "ସହାୟକ",
+    "ଉପକୂଳ",
+    "ପ୍ରତିକୂଳ",
+    "ଅନୁରୂପ"
+   ],
+   "correct_index": 2,
+   "explanation": "ଅନୁକୂଳ means favourable; ପ୍ରତିକୂଳ means unfavourable.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which word is a synonym of 'ରାତି'?",
+   "options": [
+    "ଦିବସ",
+    "ନିଶା",
+    "ପ୍ରଭାତ",
+    "ଉଷା"
+   ],
+   "correct_index": 1,
+   "explanation": "ଉଷା and ପ୍ରଭାତ mean dawn or morning.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In 'ବାପା ଘରୁ ବାହାରିଲେ', the word 'ଘରୁ' is in which karaka?",
+   "options": [
+    "Karana",
+    "Adhikarana",
+    "Sampradana",
+    "Apadana"
+   ],
+   "correct_index": 3,
+   "explanation": "It is the point of separation, shown by 'ରୁ'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which upasarga (prefix) is used in 'ଉପଦେଶ'?",
+   "options": [
+    "ଉପ",
+    "ଉ",
+    "ଦେଶ",
+    "ପଦ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉପ + ଦେଶ = ଉପଦେଶ (advice).",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "reasoning-and-analytical-ability",
+ "topicId": "non-verbal-reasoning",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A wall clock shows 10:20. What time does its image in a vertical mirror show?",
+   "options": [
+    "2:40",
+    "1:40",
+    "1:20",
+    "12:40"
+   ],
+   "correct_index": 1,
+   "explanation": "11:60 − 10:20 = 1:40.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A clock seen in a mirror shows 6:35. What is the actual time?",
+   "options": [
+    "6:25",
+    "5:35",
+    "4:25",
+    "5:25"
+   ],
+   "correct_index": 3,
+   "explanation": "11:60 − 6:35 = 5:25.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A painted cube is cut into 216 equal small cubes. How many have exactly three painted faces?",
+   "options": [
+    "8",
+    "24",
+    "12",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "Only the 8 corner cubes have three painted faces.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "An 8 cm cube is painted on all faces and cut into 2 cm cubes. How many small cubes have exactly one painted face?",
+   "options": [
+    "16",
+    "32",
+    "24",
+    "48"
+   ],
+   "correct_index": 2,
+   "explanation": "There are 4 cubes along an edge; 6 × (4 − 2)² = 24.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Only the three faces meeting at one corner of a cube are painted. It is cut into 27 equal cubes. How many have no paint?",
+   "options": [
+    "1",
+    "8",
+    "12",
+    "6"
+   ],
+   "correct_index": 1,
+   "explanation": "Removing the three painted layers leaves a 2 × 2 × 2 block.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many squares of all sizes are there in a grid of 4 rows and 5 columns?",
+   "options": [
+    "20",
+    "30",
+    "32",
+    "40"
+   ],
+   "correct_index": 3,
+   "explanation": "20 + 12 + 6 + 2 = 40.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many rectangles (including squares) are there in a 2 × 2 grid of equal squares?",
+   "options": [
+    "9",
+    "5",
+    "6",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "4 single, 4 double and 1 full square.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many diagonals can be drawn in a seven-sided figure?",
+   "options": [
+    "21",
+    "7",
+    "14",
+    "12"
+   ],
+   "correct_index": 2,
+   "explanation": "n(n − 3)/2 = 7 × 4 ÷ 2 = 14.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "All the diagonals of a regular pentagon are drawn. How many triangles are there in all?",
+   "options": [
+    "10",
+    "35",
+    "20",
+    "25"
+   ],
+   "correct_index": 1,
+   "explanation": "The figure has 10 single-part triangles and 25 made of two or more parts, 35 in all.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An arrow points South. It turns 90° clockwise, then 45° anticlockwise, and repeats this. Which way does it point in the 5th figure?",
+   "options": [
+    "North",
+    "South-west",
+    "North-west",
+    "West"
+   ],
+   "correct_index": 3,
+   "explanation": "After four turns the net change is 90° clockwise, from South to West.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A figure series has 2, 3, 5, 8 and 12 dots. How many dots are in the next figure?",
+   "options": [
+    "17",
+    "16",
+    "18",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "The increases are 1, 2, 3, 4 and then 5.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In which word is every letter symmetric about a vertical line?",
+   "options": [
+    "BATH",
+    "PATH",
+    "MATH",
+    "MOST"
+   ],
+   "correct_index": 2,
+   "explanation": "M, A, T and H are symmetric side to side; B, P and S are not.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In one view of a die, 4 is next to 1 and 2. In another view, 4 is next to 3 and 5. Which number is opposite 4?",
+   "options": [
+    "1",
+    "6",
+    "3",
+    "5"
+   ],
+   "correct_index": 1,
+   "explanation": "1, 2, 3 and 5 all touch 4, so 6 is opposite it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The pattern A, B, B, C, C, C repeats. What is the 20th letter?",
+   "options": [
+    "A",
+    "C",
+    "D",
+    "B"
+   ],
+   "correct_index": 3,
+   "explanation": "20 ÷ 6 leaves remainder 2, so it is the second letter, B.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two identical 3 × 3 × 3 cubes made of small cubes are glued face to face. How many small cube faces are visible on the outside?",
+   "options": [
+    "90",
+    "108",
+    "99",
+    "81"
+   ],
+   "correct_index": 0,
+   "explanation": "Each cube shows 54 faces; gluing hides 9 on each, so 108 − 18 = 90.",
+   "difficulty": "hard"
+  }
+ ]
+}

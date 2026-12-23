@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "language-odia-and-english",
+ "topicId": "odia-grammar",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the correct sandhi split of 'ମହେନ୍ଦ୍ର'?",
+   "options": [
+    "ମହ + ଏନ୍ଦ୍ର",
+    "ମହା + ଇନ୍ଦ୍ର",
+    "ମହି + ଇନ୍ଦ୍ର",
+    "ମହେ + ନ୍ଦ୍ର"
+   ],
+   "correct_index": 1,
+   "explanation": "ଆ + ଇ becomes ଏ, which is guna sandhi.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "'ପ୍ରତ୍ୟେକ' (ପ୍ରତି + ଏକ) is an example of which sandhi?",
+   "options": [
+    "Guna sandhi",
+    "Dirgha sandhi",
+    "Visarga sandhi",
+    "Yan sandhi"
+   ],
+   "correct_index": 3,
+   "explanation": "ଇ before a different vowel changes to ଯ୍.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ଭବନ' is formed from which pair?",
+   "options": [
+    "ଭୋ + ଅନ",
+    "ଭବ + ନ",
+    "ଭୌ + ଅନ",
+    "ଭୈ + ଅନ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଓ before a vowel becomes ଅବ୍; this is ayadi sandhi.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Split 'ଦିଗନ୍ତ' correctly.",
+   "options": [
+    "ଦିଗ + ନ୍ତ",
+    "ଦି + ଗନ୍ତ",
+    "ଦିକ୍ + ଅନ୍ତ",
+    "ଦିଃ + ଅନ୍ତ"
+   ],
+   "correct_index": 2,
+   "explanation": "କ୍ before a vowel changes to ଗ୍; this is vyanjana sandhi.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ନିର୍ଜନ' (ନିଃ + ଜନ) shows which sandhi?",
+   "options": [
+    "Vyanjana sandhi",
+    "Visarga sandhi",
+    "Guna sandhi",
+    "Yan sandhi"
+   ],
+   "correct_index": 1,
+   "explanation": "The visarga changes to ର୍ before ଜ.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which two vowels combine in 'ମହର୍ଷି'?",
+   "options": [
+    "ଆ + ଇ",
+    "ଅ + ଈ",
+    "ଇ + ଋ",
+    "ଆ + ଋ"
+   ],
+   "correct_index": 3,
+   "explanation": "ମହା + ଋଷି = ମହର୍ଷି; ଆ + ଋ gives ଅର୍ (guna sandhi).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'ସପ୍ତାହ' (a group of seven days) is which samasa?",
+   "options": [
+    "Dvigu",
+    "Dvandva",
+    "Bahubrihi",
+    "Avyayibhava"
+   ],
+   "correct_index": 0,
+   "explanation": "The first word is a number and the whole shows a group.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "'ବିଦ୍ୟାହୀନ' (ବିଦ୍ୟା ଦ୍ୱାରା ହୀନ) is an example of:",
+   "options": [
+    "Dvitiya tatpurusha",
+    "Saptami tatpurusha",
+    "Tritiya tatpurusha",
+    "Karmadharaya"
+   ],
+   "correct_index": 2,
+   "explanation": "The dropped marker 'ଦ୍ୱାରା' belongs to the third case.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'ଭାଇଭଉଣୀ' belongs to which samasa?",
+   "options": [
+    "Dvigu",
+    "Dvandva",
+    "Karmadharaya",
+    "Tatpurusha"
+   ],
+   "correct_index": 1,
+   "explanation": "Both members, brother and sister, are equally important.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "'ପ୍ରତିବର୍ଷ' (every year) is an example of:",
+   "options": [
+    "Dvigu samasa",
+    "Bahubrihi samasa",
+    "Dvandva samasa",
+    "Avyayibhava samasa"
+   ],
+   "correct_index": 3,
+   "explanation": "The indeclinable 'ପ୍ରତି' comes first and carries the main sense.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the one-word Odia substitute for 'that which cannot be described'.",
+   "options": [
+    "ଅବର୍ଣ୍ଣନୀୟ",
+    "ଅବିଶ୍ୱସନୀୟ",
+    "ଅପରିହାର୍ଯ୍ୟ",
+    "ଅବିସ୍ମରଣୀୟ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅବିଶ୍ୱସନୀୟ means unbelievable and ଅବିସ୍ମରଣୀୟ means unforgettable.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Choose the antonym of 'ଉତ୍ଥାନ'.",
+   "options": [
+    "ଉନ୍ନତି",
+    "ଆରମ୍ଭ",
+    "ପତନ",
+    "ବୃଦ୍ଧି"
+   ],
+   "correct_index": 2,
+   "explanation": "ଉତ୍ଥାନ means rise; ପତନ means fall.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which word is a synonym of 'ପବନ'?",
+   "options": [
+    "ସଲିଳ",
+    "ସମୀର",
+    "ଅନଳ",
+    "ଅମ୍ବର"
+   ],
+   "correct_index": 1,
+   "explanation": "ସଲିଳ is water, ଅନଳ is fire and ଅମ୍ବର is sky.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In 'ମା ଛୁରୀରେ ଫଳ କାଟନ୍ତି', the word 'ଛୁରୀରେ' is in which karaka?",
+   "options": [
+    "Adhikarana",
+    "Apadana",
+    "Karma",
+    "Karana"
+   ],
+   "correct_index": 3,
+   "explanation": "The knife is the instrument of the action, so it is karana.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is the correct tadbhava form of 'ଦନ୍ତ'?",
+   "options": [
+    "ଦାନ୍ତ",
+    "ଦନ୍ତୀ",
+    "ଦନ୍ତକ",
+    "ଦଣ୍ଡ"
+   ],
+   "correct_index": 0,
+   "explanation": "The tatsama ଦନ୍ତ becomes ଦାନ୍ତ in everyday Odia.",
+   "difficulty": "easy"
+  }
+ ]
+}

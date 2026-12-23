@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "mathematics-geometry",
+ "topicId": "heights-and-distances",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The shadow of a pole is equal to its height. What is the angle of elevation of the sun?",
+   "options": [
+    "30°",
+    "45°",
+    "60°",
+    "90°"
+   ],
+   "correct_index": 1,
+   "explanation": "tan θ = 1, so θ = 45°.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A 14 m ladder leans on a wall and makes 60° with the ground. How high does it reach?",
+   "options": [
+    "7 m",
+    "14√3 m",
+    "28/√3 m",
+    "7√3 m"
+   ],
+   "correct_index": 3,
+   "explanation": "14 sin 60° = 7√3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "From a point 30 m from the foot of a tower, the angle of elevation of its top is 30°. What is its height?",
+   "options": [
+    "10√3 m",
+    "30√3 m",
+    "15 m",
+    "10 m"
+   ],
+   "correct_index": 0,
+   "explanation": "30 tan 30° = 30/√3 = 10√3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A 15 m pole casts a shadow 5√3 m long. What is the sun's angle of elevation?",
+   "options": [
+    "30°",
+    "45°",
+    "60°",
+    "75°"
+   ],
+   "correct_index": 2,
+   "explanation": "tan θ = 15/(5√3) = √3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A kite flies on an 80 m straight string that makes 30° with the ground. How high is the kite?",
+   "options": [
+    "40√3 m",
+    "40 m",
+    "80/√3 m",
+    "20 m"
+   ],
+   "correct_index": 1,
+   "explanation": "80 sin 30° = 40.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The top of a tower 50√3 m high is seen at an elevation of 60°. How far is the point from the foot?",
+   "options": [
+    "150 m",
+    "100 m",
+    "25 m",
+    "50 m"
+   ],
+   "correct_index": 3,
+   "explanation": "50√3 ÷ √3 = 50.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "From the top of a 100 m cliff, the angle of depression of a boat is 45°. How far is the boat from the foot?",
+   "options": [
+    "100 m",
+    "50 m",
+    "100√3 m",
+    "100√2 m"
+   ],
+   "correct_index": 0,
+   "explanation": "tan 45° = 1, so distance = height.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A boy 1.5 m tall stands 20 m from a tree and sees its top at an elevation of 45°. How tall is the tree?",
+   "options": [
+    "20 m",
+    "18.5 m",
+    "21.5 m",
+    "20√3 m"
+   ],
+   "correct_index": 2,
+   "explanation": "20 tan 45° + 1.5 = 21.5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "On walking 50 m towards a tower, the angle of elevation changes from 30° to 60°. What is its height?",
+   "options": [
+    "50√3 m",
+    "25√3 m",
+    "25 m",
+    "75 m"
+   ],
+   "correct_index": 1,
+   "explanation": "h√3 − h/√3 = 50 gives h = 25√3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A tree broken by a storm touches the ground 9 m from its foot, making 30° with the ground. What was its original height?",
+   "options": [
+    "18 m",
+    "9 m",
+    "18√3 m",
+    "9√3 m"
+   ],
+   "correct_index": 3,
+   "explanation": "The standing part is 9/√3 and the broken part 18/√3; total 27/√3 = 9√3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "From the top of a 60 m tower, the angle of depression of a car is 30°. How far is the car from the foot?",
+   "options": [
+    "60√3 m",
+    "20√3 m",
+    "120 m",
+    "30 m"
+   ],
+   "correct_index": 0,
+   "explanation": "60 ÷ tan 30° = 60√3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "From the roof of a 12 m building, the top of a 20 m building is seen at an elevation of 45°. How far apart are they?",
+   "options": [
+    "12 m",
+    "20 m",
+    "8 m",
+    "32 m"
+   ],
+   "correct_index": 2,
+   "explanation": "The difference in height is 8 and tan 45° = 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In the afternoon, as the sun's angle of elevation decreases, what happens to the length of a tree's shadow?",
+   "options": [
+    "It decreases",
+    "It increases",
+    "It stays the same",
+    "It first decreases, then stays the same"
+   ],
+   "correct_index": 1,
+   "explanation": "Shadow = height/tan θ, and tan θ falls as θ falls.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A 13 m ladder reaches 12 m up a wall. How far is its foot from the wall?",
+   "options": [
+    "1 m",
+    "7 m",
+    "6 m",
+    "5 m"
+   ],
+   "correct_index": 3,
+   "explanation": "√(169 − 144) = 5.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A 24 m tower is seen from a point 24√3 m from its foot. What is the angle of elevation of the top?",
+   "options": [
+    "30°",
+    "60°",
+    "45°",
+    "15°"
+   ],
+   "correct_index": 0,
+   "explanation": "tan θ = 24/(24√3) = 1/√3.",
+   "difficulty": "medium"
+  }
+ ]
+}

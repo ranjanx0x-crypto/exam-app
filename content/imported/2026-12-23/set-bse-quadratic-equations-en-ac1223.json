@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "mathematics-algebra",
+ "topicId": "quadratic-equations",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What are the roots of x² − 11x + 28 = 0?",
+   "options": [
+    "−4, −7",
+    "4, 7",
+    "2, 14",
+    "1, 28"
+   ],
+   "correct_index": 1,
+   "explanation": "4 + 7 = 11 and 4 × 7 = 28.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the discriminant of 3x² − 4x + 2 = 0?",
+   "options": [
+    "8",
+    "40",
+    "−24",
+    "−8"
+   ],
+   "correct_index": 3,
+   "explanation": "b² − 4ac = 16 − 24 = −8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the sum of the roots of 4x² − 12x + 5 = 0?",
+   "options": [
+    "3",
+    "−3",
+    "5/4",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "−b/a = 12/4 = 3.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the product of the roots of 3x² + 7x − 18 = 0?",
+   "options": [
+    "6",
+    "−7/3",
+    "−6",
+    "−18"
+   ],
+   "correct_index": 2,
+   "explanation": "c/a = −18/3 = −6.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If x² − kx + 49 = 0 has equal roots and k is positive, then k = ?",
+   "options": [
+    "7",
+    "14",
+    "49",
+    "28"
+   ],
+   "correct_index": 1,
+   "explanation": "k² = 4 × 49 = 196, so k = 14.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the nature of the roots of 2x² − 5x + 4 = 0?",
+   "options": [
+    "Equal real roots",
+    "Two different rational roots",
+    "Two different irrational roots",
+    "No real roots"
+   ],
+   "correct_index": 3,
+   "explanation": "The discriminant is 25 − 32 = −7, which is less than zero.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which quadratic equation has the roots 6 and −2?",
+   "options": [
+    "x² − 4x − 12 = 0",
+    "x² + 4x − 12 = 0",
+    "x² − 4x + 12 = 0",
+    "x² − 8x − 12 = 0"
+   ],
+   "correct_index": 0,
+   "explanation": "The sum is 4 and the product is −12.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The product of two consecutive positive integers is 182. What is the larger number?",
+   "options": [
+    "13",
+    "15",
+    "14",
+    "12"
+   ],
+   "correct_index": 2,
+   "explanation": "n(n + 1) = 182 gives n = 13; 13 × 14 = 182.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The length of a rectangle is 4 m more than its breadth and its area is 96 m². What is the breadth?",
+   "options": [
+    "12 m",
+    "8 m",
+    "6 m",
+    "10 m"
+   ],
+   "correct_index": 1,
+   "explanation": "b(b + 4) = 96 gives b = 8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If one root of x² − 9x + c = 0 is 2, then c = ?",
+   "options": [
+    "18",
+    "−14",
+    "7",
+    "14"
+   ],
+   "correct_index": 3,
+   "explanation": "4 − 18 + c = 0, so c = 14.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If α and β are the roots of x² − 8x + 5 = 0, then α² + β² = ?",
+   "options": [
+    "54",
+    "64",
+    "59",
+    "74"
+   ],
+   "correct_index": 0,
+   "explanation": "(α + β)² − 2αβ = 64 − 10 = 54.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The sum of a positive number and its reciprocal is 17/4. If the number is greater than 1, what is it?",
+   "options": [
+    "17",
+    "1/4",
+    "4",
+    "8"
+   ],
+   "correct_index": 2,
+   "explanation": "4 + 1/4 = 17/4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A train covers 240 km. At 20 km/h more it would take 1 hour less. What is its actual speed?",
+   "options": [
+    "80 km/h",
+    "60 km/h",
+    "48 km/h",
+    "40 km/h"
+   ],
+   "correct_index": 1,
+   "explanation": "240/60 = 4 hours and 240/80 = 3 hours.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If α and β are the roots of 2x² − 9x + 6 = 0, then 1/α + 1/β = ?",
+   "options": [
+    "2/3",
+    "9/2",
+    "3",
+    "3/2"
+   ],
+   "correct_index": 3,
+   "explanation": "(α + β)/αβ = (9/2) ÷ 3 = 3/2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these is a quadratic equation?",
+   "options": [
+    "x² + 3x = 2x² − 5",
+    "x(x + 3) = x² + 7",
+    "(x + 2)² = x² + 5",
+    "x³ − x = 0"
+   ],
+   "correct_index": 0,
+   "explanation": "It simplifies to x² − 3x − 5 = 0; in x(x + 3) = x² + 7 and (x + 2)² = x² + 5 the x² terms cancel.",
+   "difficulty": "hard"
+  }
+ ]
+}

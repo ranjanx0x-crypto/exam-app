@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "mathematics-algebra",
+ "topicId": "arithmetic-progression",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "4, 9, 14, ... ଶ୍ରେଣୀର 20ତମ ପଦ କେତେ?",
+   "options": [
+    "104",
+    "99",
+    "100",
+    "95"
+   ],
+   "correct_index": 1,
+   "explanation": "4 + 19 × 5 = 99।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ପ୍ରଥମ 25ଟି ଅଯୁଗ୍ମ ଗଣନ ସଂଖ୍ୟାର ଯୋଗଫଳ କେତେ?",
+   "options": [
+    "650",
+    "600",
+    "325",
+    "625"
+   ],
+   "correct_index": 3,
+   "explanation": "ପ୍ରଥମ n ଅଯୁଗ୍ମ ସଂଖ୍ୟାର ଯୋଗଫଳ n² = 625।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "7, 13, 19, ..., 157 ରେ କେତୋଟି ପଦ ଅଛି?",
+   "options": [
+    "26",
+    "25",
+    "27",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "(157 − 7)/6 + 1 = 26।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3, 7, 11, ... ଶ୍ରେଣୀର ପ୍ରଥମ 20 ପଦର ଯୋଗଫଳ କେତେ?",
+   "options": [
+    "780",
+    "860",
+    "820",
+    "800"
+   ],
+   "correct_index": 2,
+   "explanation": "20/2 × (2×3 + 19×4) = 10 × 82 = 820।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "k + 1, 2k + 3, 4k + 1 ସମାନ୍ତର ଶ୍ରେଣୀରେ ଥିଲେ k = ?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "2"
+   ],
+   "correct_index": 1,
+   "explanation": "2(2k + 3) = 5k + 2 ରୁ k = 4; ପଦଗୁଡ଼ିକ 5, 11, 17।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ AP ର 5ମ ପଦ 19 ଓ 9ମ ପଦ 35। ସାଧାରଣ ଅନ୍ତର କେତେ?",
+   "options": [
+    "16",
+    "3",
+    "5",
+    "4"
+   ],
+   "correct_index": 3,
+   "explanation": "4d = 35 − 19 = 16, ତେଣୁ d = 4।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1 ରୁ 100 ମଧ୍ୟରେ ଥିବା 6 ର ସବୁ ଗୁଣିତକର ଯୋଗଫଳ କେତେ?",
+   "options": [
+    "816",
+    "918",
+    "800",
+    "768"
+   ],
+   "correct_index": 0,
+   "explanation": "6 ରୁ 96 ପର୍ଯ୍ୟନ୍ତ 16 ପଦ; 16/2 × 102 = 816।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ AP ର ପ୍ରଥମ n ପଦର ଯୋଗଫଳ 2n² + 3n। 10ମ ପଦ କେତେ?",
+   "options": [
+    "230",
+    "43",
+    "41",
+    "39"
+   ],
+   "correct_index": 2,
+   "explanation": "S₁₀ − S₉ = 230 − 189 = 41।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "90, 84, 78, ... ର କେତେତମ ପଦ ପ୍ରଥମ ଋଣାତ୍ମକ ପଦ?",
+   "options": [
+    "16ତମ",
+    "17ତମ",
+    "15ତମ",
+    "18ତମ"
+   ],
+   "correct_index": 1,
+   "explanation": "16ତମ ପଦ 0, ତେଣୁ 17ତମ ପଦ −6।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ରୀତା ପ୍ରଥମ ସପ୍ତାହରେ 40 ଟଙ୍କା ଓ ପରେ ପ୍ରତି ସପ୍ତାହରେ 15 ଟଙ୍କା ଅଧିକ ସଞ୍ଚୟ କରେ। 10 ସପ୍ତାହରେ ମୋଟ ସଞ୍ଚୟ କେତେ?",
+   "options": [
+    "₹1,150",
+    "₹1,000",
+    "₹550",
+    "₹1,075"
+   ],
+   "correct_index": 3,
+   "explanation": "10/2 × (80 + 135) = 1,075।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସଭାଗୃହର ପ୍ରଥମ ଧାଡ଼ିରେ 18 ଆସନ ଓ ପ୍ରତି ପର ଧାଡ଼ିରେ 2 ଅଧିକ। 15 ଧାଡ଼ିରେ ମୋଟ କେତେ ଆସନ?",
+   "options": [
+    "480",
+    "465",
+    "510",
+    "450"
+   ],
+   "correct_index": 0,
+   "explanation": "15/2 × (36 + 28) = 480।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "AP ରେ ଥିବା ତିନି ସଂଖ୍ୟାର ଯୋଗଫଳ 27 ଓ ଗୁଣଫଳ 504। ସବୁଠାରୁ ବଡ଼ ସଂଖ୍ୟା କେତେ?",
+   "options": [
+    "12",
+    "18",
+    "14",
+    "16"
+   ],
+   "correct_index": 2,
+   "explanation": "ମଝି ପଦ 9; 81 − d² = 56 ରୁ d = 5, ସଂଖ୍ୟା 4, 9, 14।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "10, 16, 22, ... AP ରେ 11ଟି ପଦ ଅଛି। ମଝି ପଦ କେତେ?",
+   "options": [
+    "46",
+    "40",
+    "34",
+    "70"
+   ],
+   "correct_index": 1,
+   "explanation": "ମଝି ପଦ 6ଷ୍ଠ; 10 + 5 × 6 = 40।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "5, 8, 11, ..., 98 ରେ ଶେଷରୁ 10ମ ପଦ କେତେ?",
+   "options": [
+    "68",
+    "74",
+    "32",
+    "71"
+   ],
+   "correct_index": 3,
+   "explanation": "98 − 9 × 3 = 71।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁଟି ଏକ ସମାନ୍ତର ଶ୍ରେଣୀ?",
+   "options": [
+    "√2, √8, √18",
+    "1, 4, 9",
+    "2, 4, 8",
+    "1, 1/2, 1/3"
+   ],
+   "correct_index": 0,
+   "explanation": "√2, 2√2, 3√2 ରେ ଅନ୍ତର ସବୁବେଳେ √2।",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "computer-awareness",
+ "topicId": "computer-fundamentals",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the sum of the binary numbers 1011 and 110?",
+   "options": [
+    "1111",
+    "10001",
+    "10011",
+    "1121"
+   ],
+   "correct_index": 1,
+   "explanation": "In decimal 11 + 6 = 17, which is 10001 in binary.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many 4 MB photos fit on an empty 16 GB pen drive? (1 GB = 1024 MB, all space usable)",
+   "options": [
+    "4096",
+    "4000",
+    "1024",
+    "400"
+   ],
+   "correct_index": 0,
+   "explanation": "16 × 1024 ÷ 4 = 4096.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which order runs from the fastest to the slowest memory?",
+   "options": [
+    "RAM, cache, register, hard disk",
+    "Cache, register, hard disk, RAM",
+    "Hard disk, RAM, cache, register",
+    "Register, cache, RAM, hard disk"
+   ],
+   "correct_index": 3,
+   "explanation": "The closer a memory is to the CPU, the faster and smaller it is.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which technology turns a scanned printed page into editable text?",
+   "options": [
+    "MICR",
+    "OMR",
+    "OCR",
+    "RFID"
+   ],
+   "correct_index": 2,
+   "explanation": "OCR (Optical Character Recognition) recognises letters in an image. OMR reads only marks.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which technology reads the numbers printed in special ink at the bottom of a bank cheque?",
+   "options": [
+    "OMR",
+    "QR code",
+    "MICR",
+    "GPS"
+   ],
+   "correct_index": 2,
+   "explanation": "MICR stands for Magnetic Ink Character Recognition.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "When RAM runs short, the operating system uses part of the disk as if it were memory. This is called:",
+   "options": [
+    "Cache memory",
+    "Virtual memory",
+    "Flash memory",
+    "ROM"
+   ],
+   "correct_index": 1,
+   "explanation": "Virtual memory helps large programs to run but is slower than RAM.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which software lets the operating system communicate with a newly attached printer?",
+   "options": [
+    "Device driver",
+    "Spreadsheet",
+    "Compiler",
+    "Antivirus"
+   ],
+   "correct_index": 0,
+   "explanation": "A driver works as a translator between the hardware and the operating system.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Transistors were the main component of which generation of computers?",
+   "options": [
+    "First",
+    "Third",
+    "Fourth",
+    "Second"
+   ],
+   "correct_index": 3,
+   "explanation": "The first used vacuum tubes, the second transistors, the third ICs and the fourth microprocessors.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is an open-source operating system?",
+   "options": [
+    "Windows 11",
+    "macOS",
+    "MS Excel",
+    "Linux"
+   ],
+   "correct_index": 3,
+   "explanation": "The source code of Linux is open to all. Excel is not an operating system.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which is an impact printer that prints by striking pins against a ribbon?",
+   "options": [
+    "Laser",
+    "Inkjet",
+    "Dot matrix",
+    "Thermal"
+   ],
+   "correct_index": 2,
+   "explanation": "The pins of a dot matrix printer strike the ribbon, so it can also make carbon copies.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How is the decimal number 255 written in hexadecimal?",
+   "options": [
+    "F0",
+    "FF",
+    "EE",
+    "100"
+   ],
+   "correct_index": 1,
+   "explanation": "15 × 16 + 15 = 255, so it is FF.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the main reason an SSD is faster than a hard disk drive?",
+   "options": [
+    "It has no moving mechanical parts",
+    "It is larger in size",
+    "It can only be read",
+    "It works with light"
+   ],
+   "correct_index": 0,
+   "explanation": "An SSD uses flash memory, so there is no wait for a head to move.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Who designed the \"Analytical Engine\"?",
+   "options": [
+    "Charles Babbage",
+    "Alan Turing",
+    "Bill Gates",
+    "Blaise Pascal"
+   ],
+   "correct_index": 0,
+   "explanation": "Babbage is called the father of the computer for this 19th-century design.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "How many different values can be represented with 5 bits?",
+   "options": [
+    "10",
+    "25",
+    "31",
+    "32"
+   ],
+   "correct_index": 3,
+   "explanation": "2⁵ = 32, covering 0 to 31.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the correct order of the CPU instruction cycle?",
+   "options": [
+    "Decode, fetch, execute",
+    "Execute, fetch, decode",
+    "Fetch, decode, execute",
+    "Fetch, execute, decode"
+   ],
+   "correct_index": 2,
+   "explanation": "An instruction is first brought from memory, then interpreted and finally carried out.",
+   "difficulty": "medium"
+  }
+ ]
+}

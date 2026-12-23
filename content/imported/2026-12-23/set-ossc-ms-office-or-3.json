@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "computer-awareness",
+ "topicId": "ms-office",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Excel ରେ A1:A5 ରେ 5, 12, 10, 20, 8 ଅଛି। =SUMIF(A1:A5,\">10\") ର ଫଳ କେତେ?",
+   "options": [
+    "42",
+    "32",
+    "55",
+    "2"
+   ],
+   "correct_index": 1,
+   "explanation": "କେବଳ 10 ରୁ ବଡ଼ ସଂଖ୍ୟା 12 ଓ 20 ଯୋଗ ହୁଏ; 10 ନିଜେ ବାଦ୍ ପଡ଼େ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Excel ରେ =LEN(\"CUTTACK\") କ'ଣ ଦେବ?",
+   "options": [
+    "7",
+    "6",
+    "CUT",
+    "ତ୍ରୁଟି"
+   ],
+   "correct_index": 0,
+   "explanation": "LEN ଲେଖାର ଅକ୍ଷର ସଂଖ୍ୟା ଗଣେ; CUTTACK ରେ 7 ଅକ୍ଷର।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A1 ରେ ନାମ ଓ B1 ରେ ପଦବୀ ଅଛି। ମଝିରେ ଖାଲି ସ୍ଥାନ ରଖି ଦୁହିଁକୁ ଯୋଡ଼ିବାର ସୂତ୍ର କେଉଁଟି?",
+   "options": [
+    "=A1+B1",
+    "=SUM(A1,B1)",
+    "=A1:B1",
+    "=A1&\" \"&B1"
+   ],
+   "correct_index": 3,
+   "explanation": "& ଚିହ୍ନ ଲେଖାକୁ ଯୋଡ଼େ; + କେବଳ ସଂଖ୍ୟା ଯୋଗ ପାଇଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Excel ର B2 ସେଲରେ =$A2 ଅଛି। ଏହାକୁ C3 କୁ କପି କଲେ କ'ଣ ହେବ?",
+   "options": [
+    "=$B3",
+    "=$A2",
+    "=$A3",
+    "=B3"
+   ],
+   "correct_index": 2,
+   "explanation": "$ ଥିବାରୁ ସ୍ତମ୍ଭ A ସ୍ଥିର; ଧାଡ଼ି ଆପେକ୍ଷିକ ଥିବାରୁ 2 ରୁ 3 ହୁଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Excel ସେଲରେ ଆଜିର ତାରିଖ ଶୀଘ୍ର ଲେଖିବାର ସର୍ଟକଟ କେଉଁଟି?",
+   "options": [
+    "Ctrl + D",
+    "Ctrl + T",
+    "Ctrl + ;",
+    "Alt + D"
+   ],
+   "correct_index": 2,
+   "explanation": "Ctrl + ; ଚାପିଲେ ବର୍ତ୍ତମାନ ତାରିଖ ଏକ ସ୍ଥିର ମୂଲ୍ୟ ଭାବେ ବସେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Word ରେ ବନାନ ଓ ବ୍ୟାକରଣ ଯାଞ୍ଚ ଆରମ୍ଭ କରିବାର କି କେଉଁଟି?",
+   "options": [
+    "F5",
+    "F7",
+    "F1",
+    "F12"
+   ],
+   "correct_index": 1,
+   "explanation": "F7 Spelling and Grammar ଖୋଲେ; F1 Help ଓ F12 Save As ପାଇଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଖୋଲା ଥିବା Word ଫାଇଲକୁ ଅନ୍ୟ ନାମରେ ସଞ୍ଚୟ କରିବାକୁ ସିଧା \"Save As\" ଖୋଲୁଥିବା କି କେଉଁଟି?",
+   "options": [
+    "F12",
+    "F2",
+    "F9",
+    "F7"
+   ],
+   "correct_index": 0,
+   "explanation": "Windows ରେ F12 Save As ଡାଏଲଗ୍ ଖୋଲେ; ମୂଳ ଫାଇଲ ଅପରିବର୍ତ୍ତିତ ରହେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Word ରେ ବାଛିଥିବା ଅନୁଚ୍ଛେଦକୁ ମଝିରେ ସଜାଇବାର ସର୍ଟକଟ କେଉଁଟି?",
+   "options": [
+    "Ctrl + C",
+    "Ctrl + M",
+    "Ctrl + J",
+    "Ctrl + E"
+   ],
+   "correct_index": 3,
+   "explanation": "Ctrl + E ମଝି, Ctrl + L ବାମ, Ctrl + R ଡାହାଣ ଓ Ctrl + J ଉଭୟ ପଟ ସଜାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Word ରେ ଆପେ ଆପେ ସୂଚୀପତ୍ର (Table of Contents) ତିଆରି ପାଇଁ ଶୀର୍ଷକଗୁଡ଼ିକରେ କ'ଣ ଲଗାଇବା ଦରକାର?",
+   "options": [
+    "Bold ଓ Underline",
+    "ହାଇପରଲିଙ୍କ",
+    "ଟେବୁଲ୍ ବର୍ଡର",
+    "Heading ଶୈଳୀ"
+   ],
+   "correct_index": 3,
+   "explanation": "Word Heading 1, 2 ଆଦି ଶୈଳୀ ଦେଖି ସୂଚୀ ଓ ପୃଷ୍ଠା ସଂଖ୍ୟା ତିଆରି କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Print ଡାଏଲଗ୍‌ର Pages ଘରେ \"2,5-7\" ଲେଖିଲେ କେତୋଟି ପୃଷ୍ଠା ଛପାଯିବ?",
+   "options": [
+    "3",
+    "6",
+    "4",
+    "7"
+   ],
+   "correct_index": 2,
+   "explanation": "ପୃଷ୍ଠା 2, 5, 6 ଓ 7 ଛପାଯାଏ, ମୋଟ 4।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "PowerPoint ରେ ଗୋଟିଏ ସ୍ଲାଇଡରୁ ଅନ୍ୟ ସ୍ଲାଇଡକୁ ଯିବା ବେଳର ପ୍ରଭାବକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "Animation",
+    "Transition",
+    "Template",
+    "Layout"
+   ],
+   "correct_index": 1,
+   "explanation": "Transition ସ୍ଲାଇଡ ବଦଳ ପାଇଁ; Animation ସ୍ଲାଇଡ ଭିତରର ବସ୍ତୁ ପାଇଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସ୍ଲାଇଡ ସୋ ଚାଲିଥିବା ବେଳେ \"B\" ଚାପିଲେ କ'ଣ ହୁଏ?",
+   "options": [
+    "ପରଦା କଳା ହୋଇଯାଏ",
+    "ଲେଖା ମୋଟା ହୁଏ",
+    "ପଛ ସ୍ଲାଇଡକୁ ଯାଏ",
+    "ସୋ ବନ୍ଦ ହୁଏ"
+   ],
+   "correct_index": 0,
+   "explanation": "B ପରଦାକୁ କଳା କରେ; ପୁଣି ଚାପିଲେ ସ୍ଲାଇଡ ଫେରେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ହଜାର ହଜାର ଧାଡ଼ିର ବିକ୍ରି ତଥ୍ୟକୁ ଜିଲ୍ଲା ଓ ମାସ ଅନୁସାରେ ଶୀଘ୍ର ସାରାଂଶ କରିବାକୁ Excel ର କେଉଁ ସୁବିଧା?",
+   "options": [
+    "PivotTable",
+    "Goal Seek",
+    "Freeze Panes",
+    "Wrap Text"
+   ],
+   "correct_index": 0,
+   "explanation": "PivotTable ବଡ଼ ତଥ୍ୟକୁ ଧାଡ଼ି ଓ ସ୍ତମ୍ଭ ଅନୁସାରେ ଗୋଷ୍ଠୀ କରି ଯୋଗ ଦେଖାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Excel ସେଲରେ ସଂଖ୍ୟା ବଦଳରେ ##### ଦେଖାଗଲେ ସାଧାରଣତଃ କ'ଣ କରିବେ?",
+   "options": [
+    "ସୂତ୍ର ଲିଭାଇବେ",
+    "ଫାଇଲ ବନ୍ଦ କରିବେ",
+    "ଫଣ୍ଟ ରଙ୍ଗ ବଦଳାଇବେ",
+    "ସ୍ତମ୍ଭର ଓସାର ବଢ଼ାଇବେ"
+   ],
+   "correct_index": 3,
+   "explanation": "ସଂଖ୍ୟା ଦେଖାଇବାକୁ ସ୍ତମ୍ଭ ବହୁତ ସରୁ ହେଲେ ##### ଆସେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ତଳକୁ ସ୍କ୍ରୋଲ କଲେ ମଧ୍ୟ Excel ର ଶୀର୍ଷକ ଧାଡ଼ି ଦେଖାଯିବା ପାଇଁ କେଉଁ ସୁବିଧା?",
+   "options": [
+    "Merge & Center",
+    "Data Validation",
+    "Freeze Panes",
+    "Page Break"
+   ],
+   "correct_index": 2,
+   "explanation": "Freeze Panes ବଛା ଧାଡ଼ି ବା ସ୍ତମ୍ଭକୁ ସ୍ଥିର ରଖେ।",
+   "difficulty": "medium"
+  }
+ ]
+}

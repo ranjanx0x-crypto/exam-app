@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "computer-awareness",
+ "topicId": "ms-office",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Cells A1:A5 in Excel hold 5, 12, 10, 20 and 8. What does =SUMIF(A1:A5,\">10\") return?",
+   "options": [
+    "42",
+    "32",
+    "55",
+    "2"
+   ],
+   "correct_index": 1,
+   "explanation": "Only the numbers greater than 10 are added: 12 + 20. The value 10 itself is left out.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What does =LEN(\"CUTTACK\") return in Excel?",
+   "options": [
+    "7",
+    "6",
+    "CUT",
+    "An error"
+   ],
+   "correct_index": 0,
+   "explanation": "LEN counts the characters in a text, and CUTTACK has 7.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A1 holds a first name and B1 a surname. Which formula joins them with a space between?",
+   "options": [
+    "=A1+B1",
+    "=SUM(A1,B1)",
+    "=A1:B1",
+    "=A1&\" \"&B1"
+   ],
+   "correct_index": 3,
+   "explanation": "The & sign joins text, while + only adds numbers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Cell B2 in Excel contains =$A2. What does the formula become when copied to C3?",
+   "options": [
+    "=$B3",
+    "=$A2",
+    "=$A3",
+    "=B3"
+   ],
+   "correct_index": 2,
+   "explanation": "The $ fixes column A, but the row is relative and changes from 2 to 3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which shortcut quickly enters today's date in an Excel cell?",
+   "options": [
+    "Ctrl + D",
+    "Ctrl + T",
+    "Ctrl + ;",
+    "Alt + D"
+   ],
+   "correct_index": 2,
+   "explanation": "Ctrl + ; inserts the current date as a fixed value.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which key starts the spelling and grammar check in Word?",
+   "options": [
+    "F5",
+    "F7",
+    "F1",
+    "F12"
+   ],
+   "correct_index": 1,
+   "explanation": "F7 opens Spelling and Grammar. F1 is for Help and F12 for Save As.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which key directly opens \"Save As\", so that an open Word file can be saved under another name?",
+   "options": [
+    "F12",
+    "F2",
+    "F9",
+    "F7"
+   ],
+   "correct_index": 0,
+   "explanation": "In Windows, F12 opens the Save As dialog, and the original file stays unchanged.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which shortcut centres a selected paragraph in Word?",
+   "options": [
+    "Ctrl + C",
+    "Ctrl + M",
+    "Ctrl + J",
+    "Ctrl + E"
+   ],
+   "correct_index": 3,
+   "explanation": "Ctrl + E centres, Ctrl + L aligns left, Ctrl + R aligns right and Ctrl + J justifies.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What must be applied to the headings so that Word can build a Table of Contents automatically?",
+   "options": [
+    "Bold and underline",
+    "Hyperlinks",
+    "Table borders",
+    "Heading styles"
+   ],
+   "correct_index": 3,
+   "explanation": "Word reads the Heading 1, Heading 2 and similar styles to list headings with page numbers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many pages are printed if \"2,5-7\" is typed in the Pages box of the Print dialog?",
+   "options": [
+    "3",
+    "6",
+    "4",
+    "7"
+   ],
+   "correct_index": 2,
+   "explanation": "Pages 2, 5, 6 and 7 are printed.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In PowerPoint, the effect seen while moving from one slide to the next is called:",
+   "options": [
+    "Animation",
+    "Transition",
+    "Template",
+    "Layout"
+   ],
+   "correct_index": 1,
+   "explanation": "A transition applies to the change of slides, while an animation applies to objects on a slide.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What happens when the \"B\" key is pressed during a slide show?",
+   "options": [
+    "The screen turns black",
+    "The text becomes bold",
+    "The previous slide appears",
+    "The show ends"
+   ],
+   "correct_index": 0,
+   "explanation": "B blanks the screen to black, and pressing it again brings the slide back.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which Excel feature quickly summarises thousands of rows of sales data by district and month?",
+   "options": [
+    "PivotTable",
+    "Goal Seek",
+    "Freeze Panes",
+    "Wrap Text"
+   ],
+   "correct_index": 0,
+   "explanation": "A PivotTable groups large data by rows and columns and shows totals.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An Excel cell shows ##### in place of a number. What should you normally do?",
+   "options": [
+    "Delete the formula",
+    "Close the file",
+    "Change the font colour",
+    "Widen the column"
+   ],
+   "correct_index": 3,
+   "explanation": "##### appears when the column is too narrow to display the number.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which feature keeps the heading row of an Excel sheet visible while scrolling down?",
+   "options": [
+    "Merge & Center",
+    "Data Validation",
+    "Freeze Panes",
+    "Page Break"
+   ],
+   "correct_index": 2,
+   "explanation": "Freeze Panes holds chosen rows or columns in place.",
+   "difficulty": "medium"
+  }
+ ]
+}

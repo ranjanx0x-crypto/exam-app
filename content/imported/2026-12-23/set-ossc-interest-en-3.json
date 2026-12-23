@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "arithmetic-ability",
+ "topicId": "simple-and-compound-interest",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the simple interest on ₹4,500 at 8% per annum for 146 days? (1 year = 365 days)",
+   "options": [
+    "₹144",
+    "₹360",
+    "₹180",
+    "₹120"
+   ],
+   "correct_index": 0,
+   "explanation": "146/365 = 2/5 of a year, and 4,500 × 0.08 × 2/5 = 144.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "₹10,000 is lent at compound interest of 4% in the first year and 5% in the second. What is the amount?",
+   "options": [
+    "₹10,900",
+    "₹11,025",
+    "₹10,816",
+    "₹10,920"
+   ],
+   "correct_index": 3,
+   "explanation": "10,000 × 1.04 × 1.05 = 10,920.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A town has 50,000 people and grows by 4% a year. What will its population be after 2 years?",
+   "options": [
+    "54,000",
+    "52,000",
+    "54,080",
+    "58,000"
+   ],
+   "correct_index": 2,
+   "explanation": "50,000 × 1.04² = 54,080.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A machine worth ₹40,000 loses 10% of its value every year. What will it be worth after 3 years?",
+   "options": [
+    "₹28,000",
+    "₹29,160",
+    "₹32,400",
+    "₹30,000"
+   ],
+   "correct_index": 1,
+   "explanation": "40,000 × 0.9³ = 29,160.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Part of ₹9,000 is lent at 6% and the rest at 9% simple interest, giving ₹690 a year. How much is lent at 6%?",
+   "options": [
+    "₹5,000",
+    "₹4,000",
+    "₹3,000",
+    "₹4,500"
+   ],
+   "correct_index": 1,
+   "explanation": "All of it at 9% would give 810. The shortfall of 120 is 3% of 4,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The simple interest on a sum is one-fourth of the principal, and the number of years equals the rate. What is the rate?",
+   "options": [
+    "5%",
+    "4%",
+    "6%",
+    "25%"
+   ],
+   "correct_index": 0,
+   "explanation": "R × R/100 = 1/4, so R² = 25 and R = 5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A sum becomes three times itself in 20 years at simple interest. In how many years will it become five times itself?",
+   "options": [
+    "30",
+    "33⅓",
+    "50",
+    "40"
+   ],
+   "correct_index": 3,
+   "explanation": "Interest of 2 times the principal takes 20 years, so 4 times takes 40 years.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the compound interest on ₹16,000 at 10% per annum for 1½ years, compounded half-yearly?",
+   "options": [
+    "₹2,400",
+    "₹2,480",
+    "₹2,522",
+    "₹2,560"
+   ],
+   "correct_index": 2,
+   "explanation": "There are 3 periods at 5%: 16,000 × 1.05³ = 18,522, so the interest is 2,522.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "At compound interest ₹6,250 becomes ₹7,290 in 2 years. What is the annual rate?",
+   "options": [
+    "7%",
+    "8.32%",
+    "8%",
+    "16%"
+   ],
+   "correct_index": 2,
+   "explanation": "7,290/6,250 = 1.1664 = 1.08², so the rate is 8%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A man borrows ₹12,000 at 8% simple interest and lends it at 11% simple interest. What does he gain in 3 years?",
+   "options": [
+    "₹360",
+    "₹1,080",
+    "₹3,960",
+    "₹2,880"
+   ],
+   "correct_index": 1,
+   "explanation": "He gains 3%, or ₹360, a year, which is ₹1,080 in 3 years.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the rate of simple interest were 2% higher, a sum would earn ₹360 more in 3 years. What is the sum?",
+   "options": [
+    "₹6,000",
+    "₹5,400",
+    "₹3,600",
+    "₹18,000"
+   ],
+   "correct_index": 0,
+   "explanation": "The extra interest is 6% of the sum, and 360 ÷ 0.06 = 6,000.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the compound interest on ₹4,000 at 15% per annum for 2 years?",
+   "options": [
+    "₹1,200",
+    "₹1,245",
+    "₹1,320",
+    "₹1,290"
+   ],
+   "correct_index": 3,
+   "explanation": "4,000 × 1.15² = 5,290, so the interest is 1,290.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "₹8,000 is borrowed at 10% compound interest and ₹4,800 is repaid after one year. How much is due at the end of the second year?",
+   "options": [
+    "₹4,000",
+    "₹4,880",
+    "₹3,520",
+    "₹4,400"
+   ],
+   "correct_index": 3,
+   "explanation": "8,800 − 4,800 = 4,000, and 4,000 × 1.1 = 4,400.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the simple interest on ₹3,200 at 7.5% per annum for 2 years 3 months?",
+   "options": [
+    "₹480",
+    "₹552",
+    "₹540",
+    "₹600"
+   ],
+   "correct_index": 2,
+   "explanation": "The time is 2.25 years, and 3,200 × 0.075 × 2.25 = 540.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "At 8% compound interest the interest for the first year is ₹500. What is the interest for the second year alone?",
+   "options": [
+    "₹500",
+    "₹540",
+    "₹580",
+    "₹1,040"
+   ],
+   "correct_index": 1,
+   "explanation": "The second year's interest is 1.08 times the first year's: 500 × 1.08 = 540.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "arithmetic-ability",
+ "topicId": "number-system-and-simplification",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the smallest number by which 864 must be multiplied to give a perfect square?",
+   "options": [
+    "6",
+    "2",
+    "3",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "864 = 2⁵ × 3³, so one more 2 and one more 3 are needed: 2 × 3 = 6.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Three bells ring at intervals of 12, 18 and 30 minutes. If they ring together at 8 a.m., when will they next ring together?",
+   "options": [
+    "9:30 a.m.",
+    "10 a.m.",
+    "12 noon",
+    "11 a.m."
+   ],
+   "correct_index": 3,
+   "explanation": "The LCM of 12, 18 and 30 is 180 minutes, which is 3 hours.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A floor 5.6 m by 4.2 m is to be covered with the largest possible equal square tiles. How many tiles are needed?",
+   "options": [
+    "14",
+    "24",
+    "12",
+    "8"
+   ],
+   "correct_index": 2,
+   "explanation": "The HCF of 560 and 420 is 140 cm, so 4 × 3 = 12 tiles are needed.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many three-digit numbers are divisible by 9?",
+   "options": [
+    "99",
+    "100",
+    "111",
+    "101"
+   ],
+   "correct_index": 1,
+   "explanation": "There are 111 multiples up to 999 and 11 up to 99, so 111 − 11 = 100.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the number 4a6 is divisible by 9, what is the digit a?",
+   "options": [
+    "5",
+    "8",
+    "7",
+    "2"
+   ],
+   "correct_index": 1,
+   "explanation": "4 + a + 6 = 10 + a must be a multiple of 9, so a = 8.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A number leaves remainder 19 when divided by 36. What remainder does it leave when divided by 12?",
+   "options": [
+    "7",
+    "1",
+    "5",
+    "11"
+   ],
+   "correct_index": 0,
+   "explanation": "36 is a multiple of 12, so only 19 matters, and 19 leaves 7 when divided by 12.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Simplify: 36 − [18 − {14 − (15 − 4 ÷ 2 × 2)}]",
+   "options": [
+    "15",
+    "27",
+    "33",
+    "21"
+   ],
+   "correct_index": 3,
+   "explanation": "4 ÷ 2 × 2 = 4; 15 − 4 = 11; 14 − 11 = 3; 18 − 3 = 15; 36 − 15 = 21.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Three-fourths of a number is 45 more than three-eighths of it. What is the number?",
+   "options": [
+    "90",
+    "135",
+    "120",
+    "160"
+   ],
+   "correct_index": 2,
+   "explanation": "3/4 − 3/8 = 3/8, so the number is 45 × 8/3 = 120.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the sum of the first 20 odd numbers?",
+   "options": [
+    "210",
+    "380",
+    "400",
+    "420"
+   ],
+   "correct_index": 2,
+   "explanation": "The sum of the first n odd numbers is n², and 20² = 400.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which is the largest of 5/7, 7/9, 3/4 and 11/15?",
+   "options": [
+    "5/7",
+    "7/9",
+    "3/4",
+    "11/15"
+   ],
+   "correct_index": 1,
+   "explanation": "In decimals they are about 0.714, 0.778, 0.750 and 0.733.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the value of (2⁵ × 4³) ÷ 8³?",
+   "options": [
+    "4",
+    "2",
+    "8",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "In powers of 2 this is 2⁵⁺⁶⁻⁹ = 2² = 4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the square root of 0.0729?",
+   "options": [
+    "0.027",
+    "2.7",
+    "0.81",
+    "0.27"
+   ],
+   "correct_index": 3,
+   "explanation": "27² = 729, and four decimal places give two in the square root.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the smallest four-digit perfect square?",
+   "options": [
+    "1000",
+    "1016",
+    "1089",
+    "1024"
+   ],
+   "correct_index": 3,
+   "explanation": "31² = 961 has three digits, and 32² = 1024.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many zeros are there at the end of 50! (the product of 1 to 50)?",
+   "options": [
+    "10",
+    "11",
+    "12",
+    "5"
+   ],
+   "correct_index": 2,
+   "explanation": "Count the factors of 5: 50/5 + 50/25 = 10 + 2 = 12.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the least number to be subtracted from 2000 to leave a perfect cube?",
+   "options": [
+    "197",
+    "272",
+    "64",
+    "328"
+   ],
+   "correct_index": 1,
+   "explanation": "12³ = 1728 and 13³ = 2197, so 2000 − 1728 = 272.",
+   "difficulty": "hard"
+  }
+ ]
+}

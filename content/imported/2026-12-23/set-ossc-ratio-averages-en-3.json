@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "arithmetic-ability",
+ "topicId": "ratio-proportion-and-averages",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A 64-litre mixture has milk and water in the ratio 5 : 3. If 16 litres is removed and replaced with water, what is the new ratio?",
+   "options": [
+    "5 : 4",
+    "15 : 17",
+    "17 : 15",
+    "3 : 4"
+   ],
+   "correct_index": 1,
+   "explanation": "Milk is 40 − 10 = 30 and water is 24 − 6 + 16 = 34, so the ratio is 15 : 17.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A invests ₹6,000 for 12 months and B invests ₹8,000 for 6 months. What is A's share of a profit of ₹5,000?",
+   "options": [
+    "₹3,000",
+    "₹2,000",
+    "₹2,500",
+    "₹3,500"
+   ],
+   "correct_index": 0,
+   "explanation": "72,000 : 48,000 = 3 : 2, so A gets 3/5 of 5,000.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The average of 25 numbers was found to be 36, but 53 had been misread as 28. What is the correct average?",
+   "options": [
+    "35",
+    "36.5",
+    "38",
+    "37"
+   ],
+   "correct_index": 3,
+   "explanation": "The total was short by 53 − 28 = 25, so the average rises by 25/25 = 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The average of 7 consecutive numbers is 21. What is the largest of them?",
+   "options": [
+    "27",
+    "25",
+    "24",
+    "28"
+   ],
+   "correct_index": 2,
+   "explanation": "The average is the middle number, and three numbers follow it: 21 + 3 = 24.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A 40 kg alloy has zinc and copper in the ratio 3 : 5. How much copper must be added to make the ratio 1 : 2?",
+   "options": [
+    "10 kg",
+    "15 kg",
+    "5 kg",
+    "8 kg"
+   ],
+   "correct_index": 2,
+   "explanation": "Zinc is 15 kg, so copper must be 30 kg. There are 25 kg now.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If x : y = 5 : 3 and x − y = 16, what is x + y?",
+   "options": [
+    "40",
+    "64",
+    "48",
+    "80"
+   ],
+   "correct_index": 1,
+   "explanation": "2 parts are 16, so one part is 8 and 8 parts are 64.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a group of 12, a man of 58 kg is replaced by a new man and the average weight rises by 0.5 kg. What does the new man weigh?",
+   "options": [
+    "64 kg",
+    "58.5 kg",
+    "62 kg",
+    "70 kg"
+   ],
+   "correct_index": 0,
+   "explanation": "The total rises by 12 × 0.5 = 6 kg, so he weighs 58 + 6 = 64 kg.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Three classes of 20, 30 and 50 students have average marks of 60, 50 and 70. What is the average of all the students?",
+   "options": [
+    "60",
+    "65",
+    "58",
+    "62"
+   ],
+   "correct_index": 3,
+   "explanation": "(1,200 + 1,500 + 3,500) ÷ 100 = 62. The simple average of the three averages is wrong here.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the third proportional to 9 and 12?",
+   "options": [
+    "15",
+    "18",
+    "10.8",
+    "16"
+   ],
+   "correct_index": 3,
+   "explanation": "9 : 12 = 12 : x, so x = 144 ÷ 9 = 16.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "On a map with scale 1 : 50,000, two villages are 6 cm apart. What is the actual distance?",
+   "options": [
+    "30 km",
+    "0.3 km",
+    "3 km",
+    "12 km"
+   ],
+   "correct_index": 2,
+   "explanation": "6 × 50,000 = 3,00,000 cm = 3 km.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If 8 notebooks cost ₹200, what do 13 notebooks cost?",
+   "options": [
+    "₹300",
+    "₹325",
+    "₹312",
+    "₹350"
+   ],
+   "correct_index": 1,
+   "explanation": "One notebook costs ₹25, and 13 × 25 = ₹325.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Money is divided between A and B in the ratio 3 : 5, and A gets ₹240 less than B. What is the total?",
+   "options": [
+    "₹960",
+    "₹640",
+    "₹720",
+    "₹1,200"
+   ],
+   "correct_index": 0,
+   "explanation": "2 parts are 240, so one part is 120 and 8 parts are 960.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the average of the first 9 multiples of 4?",
+   "options": [
+    "20",
+    "18",
+    "16",
+    "36"
+   ],
+   "correct_index": 0,
+   "explanation": "The average of 1 to 9 is 5, and 4 × 5 = 20.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The average mark of 40 candidates is 33. Those who passed average 39 and those who failed average 15. How many passed?",
+   "options": [
+    "10",
+    "25",
+    "28",
+    "30"
+   ],
+   "correct_index": 3,
+   "explanation": "(33 − 15) : (39 − 33) = 18 : 6 = 3 : 1, and 3/4 of 40 is 30.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The ages of a father and son are in the ratio 7 : 2. After 10 years the ratio will be 9 : 4. What is the father's present age?",
+   "options": [
+    "42 years",
+    "28 years",
+    "35 years",
+    "49 years"
+   ],
+   "correct_index": 2,
+   "explanation": "4(7x + 10) = 9(2x + 10) gives x = 5, so the father is 35.",
+   "difficulty": "medium"
+  }
+ ]
+}

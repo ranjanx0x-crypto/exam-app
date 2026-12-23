@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "arithmetic-ability",
+ "topicId": "mensuration",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the area of a triangle with sides 9 cm, 12 cm and 15 cm?",
+   "options": [
+    "90 cm²",
+    "108 cm²",
+    "67.5 cm²",
+    "54 cm²"
+   ],
+   "correct_index": 3,
+   "explanation": "9² + 12² = 15², so it is right-angled and its area is ½ × 9 × 12 = 54.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What does it cost to fence a square field of area 2,500 m² at ₹20 per metre?",
+   "options": [
+    "₹1,000",
+    "₹50,000",
+    "₹4,000",
+    "₹2,000"
+   ],
+   "correct_index": 2,
+   "explanation": "The side is 50 m and the perimeter 200 m, so the cost is 200 × 20 = 4,000.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the area of the four walls of a room 8 m long, 6 m wide and 4 m high?",
+   "options": [
+    "192 m²",
+    "112 m²",
+    "56 m²",
+    "208 m²"
+   ],
+   "correct_index": 1,
+   "explanation": "2 × (8 + 6) × 4 = 112.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many litres of water can a tank 2 m × 1.5 m × 1 m hold?",
+   "options": [
+    "3,000",
+    "300",
+    "4,500",
+    "30,000"
+   ],
+   "correct_index": 0,
+   "explanation": "Its volume is 3 m³, and 1 m³ is 1,000 litres.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the full perimeter of a semicircular plate of radius 7 cm? (π = 22/7)",
+   "options": [
+    "36 cm",
+    "22 cm",
+    "44 cm",
+    "29 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "The curved part is 22 cm and the diameter 14 cm, which add up to 36 cm.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the area of a 90° sector of a circle of radius 14 cm? (π = 22/7)",
+   "options": [
+    "616 cm²",
+    "308 cm²",
+    "77 cm²",
+    "154 cm²"
+   ],
+   "correct_index": 3,
+   "explanation": "The whole circle is 616 cm², and 90° is one quarter of it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the radius of a cylinder is doubled and its height is halved, its volume becomes:",
+   "options": [
+    "Unchanged",
+    "4 times",
+    "2 times",
+    "Half"
+   ],
+   "correct_index": 2,
+   "explanation": "r² gives a factor of 4 and h gives ½, so the volume becomes 2 times.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the volume of a cone of radius 7 cm and height 12 cm? (π = 22/7)",
+   "options": [
+    "1,848 cm³",
+    "616 cm³",
+    "924 cm³",
+    "264 cm³"
+   ],
+   "correct_index": 1,
+   "explanation": "⅓ × 22/7 × 49 × 12 = 616.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A parallelogram has an area of 120 cm² and a base of 15 cm. What is its height?",
+   "options": [
+    "16 cm",
+    "8 cm",
+    "4 cm",
+    "10 cm"
+   ],
+   "correct_index": 1,
+   "explanation": "Area = base × height, so the height is 120 ÷ 15 = 8.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The diagonal of a rectangle is 13 cm and one side is 5 cm. What is its area?",
+   "options": [
+    "60 cm²",
+    "65 cm²",
+    "30 cm²",
+    "34 cm²"
+   ],
+   "correct_index": 0,
+   "explanation": "The other side is √(169 − 25) = 12, and 12 × 5 = 60.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the length of the body diagonal of a cube of side 6 cm?",
+   "options": [
+    "6√2 cm",
+    "18 cm",
+    "12 cm",
+    "6√3 cm"
+   ],
+   "correct_index": 3,
+   "explanation": "The body diagonal of a cube is its side × √3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many bricks of 25 × 10 × 8 cm are needed for a wall 10 m long, 2 m high and 20 cm thick? (Ignore mortar)",
+   "options": [
+    "1,000",
+    "4,000",
+    "2,000",
+    "20,000"
+   ],
+   "correct_index": 2,
+   "explanation": "The wall is 4 m³ = 40,00,000 cm³ and a brick is 2,000 cm³, which gives 2,000 bricks.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A wire in the shape of a square of side 11 cm is bent into a circle. What is the area of the circle? (π = 22/7)",
+   "options": [
+    "121 cm²",
+    "144 cm²",
+    "154 cm²",
+    "176 cm²"
+   ],
+   "correct_index": 2,
+   "explanation": "The wire is 44 cm = 2πr, so r = 7 and the area is 154.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the area of a regular hexagon of side 4 cm?",
+   "options": [
+    "16√3 cm²",
+    "24√3 cm²",
+    "12√3 cm²",
+    "96 cm²"
+   ],
+   "correct_index": 1,
+   "explanation": "It is made of 6 equilateral triangles of side 4 cm, and 6 × 4√3 = 24√3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "5 cm of rain falls on 2 hectares of land. What is the volume of water? (1 hectare = 10,000 m²)",
+   "options": [
+    "1,000 m³",
+    "100 m³",
+    "10,000 m³",
+    "500 m³"
+   ],
+   "correct_index": 0,
+   "explanation": "20,000 m² × 0.05 m = 1,000 m³.",
+   "difficulty": "medium"
+  }
+ ]
+}

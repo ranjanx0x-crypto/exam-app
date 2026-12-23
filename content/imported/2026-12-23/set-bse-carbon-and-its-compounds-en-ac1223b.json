@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "physical-science",
+ "topicId": "carbon-and-its-compounds",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The total number of covalent bonds in one molecule of pentane (C₅H₁₂) is:",
+   "options": [
+    "12",
+    "17",
+    "15",
+    "16"
+   ],
+   "correct_index": 3,
+   "explanation": "There are 12 C–H bonds and 4 C–C bonds, giving 16.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A small piece of sodium is dropped into ethanol. The gas given off is:",
+   "options": [
+    "hydrogen",
+    "ethene",
+    "carbon dioxide",
+    "oxygen"
+   ],
+   "correct_index": 0,
+   "explanation": "2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂. Sodium ethoxide and hydrogen are formed.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these hydrocarbons will show an addition reaction with hydrogen?",
+   "options": [
+    "C₄H₁₀",
+    "C₃H₆",
+    "C₃H₈",
+    "C₂H₆"
+   ],
+   "correct_index": 1,
+   "explanation": "C₃H₆ (propene) has a double bond. The others fit CₙH₂ₙ₊₂ and are saturated.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Cyclohexane is a saturated ring of six carbon atoms. Its molecular formula is:",
+   "options": [
+    "C₆H₁₂",
+    "C₆H₁₀",
+    "C₆H₆",
+    "C₆H₁₄"
+   ],
+   "correct_index": 0,
+   "explanation": "In the ring each carbon is joined to two carbons and two hydrogens, so there are 6 × 2 = 12 hydrogens.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Ethanoic acid is added to sodium hydrogencarbonate. The gas formed:",
+   "options": [
+    "relights a glowing splint",
+    "burns with a pop",
+    "is brown in colour",
+    "turns lime water milky"
+   ],
+   "correct_index": 3,
+   "explanation": "The gas is carbon dioxide, which turns lime water milky.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pure ethanoic acid is called glacial acetic acid because it:",
+   "options": [
+    "is found in glaciers",
+    "is always kept in ice",
+    "freezes to an ice-like solid in cold weather",
+    "is colder than water"
+   ],
+   "correct_index": 2,
+   "explanation": "Its melting point is about 290 K, so it often freezes in winter in cold places.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which pair belongs to the same homologous series?",
+   "options": [
+    "CH₄ and C₂H₄",
+    "C₂H₂ and C₂H₆",
+    "CH₃OH and CH₃COOH",
+    "CH₃OH and C₃H₇OH"
+   ],
+   "correct_index": 3,
+   "explanation": "Both are alcohols with the –OH group and differ by two –CH₂– units.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For welding, ethyne is burnt with pure oxygen rather than air because in air it:",
+   "options": [
+    "burns incompletely and gives a sooty, cooler flame",
+    "does not burn at all",
+    "turns into ethane",
+    "forms a liquid"
+   ],
+   "correct_index": 0,
+   "explanation": "Air has only about 21% oxygen. Pure oxygen gives complete combustion and a much hotter flame.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Detergents clean well even in hard water because their calcium and magnesium salts:",
+   "options": [
+    "are gases",
+    "are soluble in water",
+    "form scum",
+    "are acids"
+   ],
+   "correct_index": 1,
+   "explanation": "Detergents do not form insoluble scum with the calcium and magnesium ions of hard water.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Methane and chlorine react in sunlight to give CH₃Cl and HCl. This is a:",
+   "options": [
+    "neutralisation reaction",
+    "substitution reaction",
+    "polymerisation reaction",
+    "addition reaction"
+   ],
+   "correct_index": 1,
+   "explanation": "A chlorine atom takes the place of a hydrogen atom in methane.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Carbon does not form C⁴⁺ ions easily because:",
+   "options": [
+    "it has no electrons in its outer shell",
+    "its nucleus has four protons",
+    "removing four electrons needs a very large amount of energy",
+    "it is a gas"
+   ],
+   "correct_index": 2,
+   "explanation": "Carbon has four outer electrons, and pulling out all four needs too much energy. It shares electrons instead.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The IUPAC name of CH₃COCH₃ is:",
+   "options": [
+    "Propanone",
+    "Propanal",
+    "Propanoic acid",
+    "Propanol"
+   ],
+   "correct_index": 0,
+   "explanation": "It has three carbons with a ketone group (>C=O) in the middle, so it is propanone.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many pairs of electrons are shared in one molecule of carbon dioxide?",
+   "options": [
+    "8",
+    "2",
+    "4",
+    "3"
+   ],
+   "correct_index": 2,
+   "explanation": "CO₂ is O=C=O. Two double bonds mean four shared pairs.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Industrial ethanol is made unfit for drinking by adding a poisonous substance such as:",
+   "options": [
+    "sodium chloride",
+    "glucose",
+    "methanol",
+    "ethanoic acid"
+   ],
+   "correct_index": 2,
+   "explanation": "Ethanol with methanol added is called denatured alcohol. Methanol is poisonous.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "How many structural isomers does pentane (C₅H₁₂) have?",
+   "options": [
+    "5",
+    "3",
+    "4",
+    "2"
+   ],
+   "correct_index": 1,
+   "explanation": "They are the straight chain, the chain with one branch and the chain with two branches on the middle carbon.",
+   "difficulty": "hard"
+  }
+ ]
+}

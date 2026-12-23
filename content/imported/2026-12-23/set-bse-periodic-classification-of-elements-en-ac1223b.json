@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "physical-science",
+ "topicId": "periodic-classification-of-elements",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "An element M is in group 2 of the modern periodic table. The formula of its chloride is:",
+   "options": [
+    "M₂Cl",
+    "MCl₂",
+    "MCl₃",
+    "MCl"
+   ],
+   "correct_index": 1,
+   "explanation": "Group 2 elements have two valence electrons and form M²⁺, which combines with two Cl⁻ ions.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many valence electrons does an element of group 15 have?",
+   "options": [
+    "2",
+    "3",
+    "5",
+    "15"
+   ],
+   "correct_index": 2,
+   "explanation": "For groups 13 to 18, valence electrons = group number − 10, so 15 − 10 = 5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these atoms is the smallest: Li, Be, N or F?",
+   "options": [
+    "F",
+    "Be",
+    "Li",
+    "N"
+   ],
+   "correct_index": 0,
+   "explanation": "All are in period 2. Size decreases from left to right as nuclear charge grows, so F is the smallest.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The valency of the element with atomic number 16 is:",
+   "options": [
+    "4",
+    "1",
+    "2",
+    "6"
+   ],
+   "correct_index": 2,
+   "explanation": "Its configuration is 2, 8, 6. It needs 2 electrons to complete its octet, so its valency is 2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which ion has the same number of electrons as a neon atom?",
+   "options": [
+    "Cl⁻",
+    "Ca²⁺",
+    "K⁺",
+    "Na⁺"
+   ],
+   "correct_index": 3,
+   "explanation": "Neon has 10 electrons. Na⁺ has 11 − 1 = 10, while the other three ions have 18.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Why were isotopes a problem for Mendeleev's periodic law?",
+   "options": [
+    "They have different atomic masses but the same chemical properties",
+    "They have different atomic numbers",
+    "They are all noble gases",
+    "They have the same atomic mass but different properties"
+   ],
+   "correct_index": 0,
+   "explanation": "Arranged by atomic mass, isotopes would need separate places, though they are the same element.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Hydrogen has no fixed position in Mendeleev's table because it resembles both:",
+   "options": [
+    "noble gases and halogens",
+    "alkali metals and noble gases",
+    "alkali metals and halogens",
+    "metalloids and noble gases"
+   ],
+   "correct_index": 2,
+   "explanation": "It forms HCl and H₂O like alkali metals form NaCl and Na₂O, but it exists as H₂ like the halogens.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An atom has electrons in three shells. The element belongs to:",
+   "options": [
+    "period 3",
+    "period 2",
+    "group 3",
+    "group 13 always"
+   ],
+   "correct_index": 0,
+   "explanation": "The period number equals the number of occupied electron shells.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "How many elements are there in the second period?",
+   "options": [
+    "8",
+    "2",
+    "18",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "The second period runs from lithium (3) to neon (10), which is 8 elements.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The element Mendeleev called eka-silicon is now known as:",
+   "options": [
+    "scandium",
+    "germanium",
+    "tin",
+    "gallium"
+   ],
+   "correct_index": 1,
+   "explanation": "Eka-silicon was found later and named germanium. Gallium was eka-aluminium and scandium was eka-boron.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Cobalt (mass 58.9) is placed before nickel (mass 58.7). The modern table explains this because:",
+   "options": [
+    "cobalt is a noble gas",
+    "cobalt has more electrons",
+    "nickel has fewer protons",
+    "the atomic number of cobalt is less than that of nickel"
+   ],
+   "correct_index": 3,
+   "explanation": "Cobalt has atomic number 27 and nickel 28, and the modern table follows atomic number.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these period 3 oxides is the most acidic?",
+   "options": [
+    "SiO₂",
+    "Cl₂O₇",
+    "Na₂O",
+    "MgO"
+   ],
+   "correct_index": 1,
+   "explanation": "Non-metallic character, and so the acidic nature of oxides, increases from left to right across a period.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "X is an element of group 16. The formula of its compound with hydrogen is:",
+   "options": [
+    "H₄X",
+    "H₂X",
+    "HX",
+    "H₃X"
+   ],
+   "correct_index": 1,
+   "explanation": "A group 16 element has a valency of 2, so it combines with two hydrogen atoms.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ca, Sr and Ba form a Döbereiner triad. If Ca is 40 and Ba is 137, the expected mass of Sr is about:",
+   "options": [
+    "97",
+    "177",
+    "88.5",
+    "48.5"
+   ],
+   "correct_index": 2,
+   "explanation": "The middle element is close to the average: (40 + 137) ÷ 2 = 88.5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is the most reactive among F, Cl, Br and I?",
+   "options": [
+    "Cl",
+    "I",
+    "Br",
+    "F"
+   ],
+   "correct_index": 3,
+   "explanation": "Halogens react by gaining an electron. This becomes harder as the atom gets larger, so fluorine is the most reactive.",
+   "difficulty": "medium"
+  }
+ ]
+}

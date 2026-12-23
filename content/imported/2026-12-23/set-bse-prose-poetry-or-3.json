@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "english",
+ "topicId": "prose-and-poetry-textbook",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "'The kettle whistled and the clock ticked.' - ଏଠାରେ 'ticked' ଶବ୍ଦ କେଉଁ କୌଶଳର ଉଦାହରଣ?",
+   "options": [
+    "Simile",
+    "Onomatopoeia",
+    "Irony",
+    "Oxymoron"
+   ],
+   "correct_index": 1,
+   "explanation": "'tick' ଶବ୍ଦଟି ଘଣ୍ଟାର ଧ୍ୱନିକୁ ଅନୁକରଣ କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'Her voice was honey to his ears.' - ଏଠାରେ କବି କ'ଣ ବୁଝାଇଛନ୍ତି?",
+   "options": [
+    "ତାଙ୍କ ସ୍ୱର ମଧୁର ଲାଗିଲା",
+    "ସେ ମହୁ ବିକୁଥିଲେ",
+    "ତାଙ୍କ କାନରେ ମହୁ ପଡ଼ିଲା",
+    "ସେ ଧୀରେ କଥା କହିଲେ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା Metaphor; ସ୍ୱରର ମଧୁରତାକୁ ମହୁ ସହ ସିଧା ତୁଳନା କରାଯାଇଛି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'The pen is mightier than the sword.' - 'pen' ଏଠାରେ କାହାକୁ ବୁଝାଏ?",
+   "options": [
+    "ଲୁହାର କଲମ",
+    "ଯୁଦ୍ଧର ଅସ୍ତ୍ର",
+    "ବିଦ୍ୟାଳୟର ପିଲା",
+    "ଲେଖା ଓ ଚିନ୍ତାଧାରାର ଶକ୍ତି"
+   ],
+   "correct_index": 3,
+   "explanation": "ଏକ ବସ୍ତୁର ନାମରେ ତାହା ସହ ଜଡ଼ିତ ଭାବକୁ ବୁଝାଇବାକୁ Metonymy କୁହାଯାଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ତିନି ଧାଡ଼ିର କବିତାଂଶ (stanza) କୁ ଇଂରାଜୀରେ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "Couplet",
+    "Quatrain",
+    "Tercet",
+    "Sestet"
+   ],
+   "correct_index": 2,
+   "explanation": "Couplet ରେ 2, Tercet ରେ 3, Quatrain ରେ 4 ଓ Sestet ରେ 6 ଧାଡ଼ି ଥାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଧାଡ଼ି ଶେଷର ଶବ୍ଦ: \"hill\", \"sea\", \"still\", \"me\"। ମିତ୍ରାକ୍ଷର କ୍ରମ କେଉଁଟି?",
+   "options": [
+    "AABB",
+    "ABBA",
+    "ABAB",
+    "AAAB"
+   ],
+   "correct_index": 2,
+   "explanation": "hill-still ଏକ ମେଳ ଓ sea-me ଅନ୍ୟ ମେଳ, ଏକାନ୍ତର ଧାଡ଼ିରେ ଅଛି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ମିତ୍ରାକ୍ଷର ଓ ନିୟମିତ ଛନ୍ଦ ନ ଥିବା କବିତାକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "Sonnet",
+    "Free verse",
+    "Limerick",
+    "Ballad"
+   ],
+   "correct_index": 1,
+   "explanation": "Free verse ରେ ନିର୍ଦ୍ଦିଷ୍ଟ ଛନ୍ଦ ବା ମିତ୍ରାକ୍ଷର ନିୟମ ନ ଥାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଲୋକକାହାଣୀ ଢଙ୍ଗରେ ଏକ ଘଟଣା ବର୍ଣ୍ଣନା କରୁଥିବା ଗୀତିମୟ କବିତାକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "Ballad",
+    "Elegy",
+    "Ode",
+    "Sonnet"
+   ],
+   "correct_index": 0,
+   "explanation": "Ballad ସରଳ ଭାଷାରେ ଗୋଟିଏ କାହାଣୀ କହେ ଓ ପ୍ରାୟତଃ ଧ୍ରୁବପଦ ଥାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପଶୁପକ୍ଷୀ ଚରିତ୍ର ଥାଇ ଶେଷରେ ନୀତିଶିକ୍ଷା ଦେଉଥିବା ଛୋଟ କାହାଣୀ କେଉଁଟି?",
+   "options": [
+    "Biography",
+    "Novel",
+    "Travelogue",
+    "Fable"
+   ],
+   "correct_index": 3,
+   "explanation": "ପଞ୍ଚତନ୍ତ୍ର ଓ ଈଶପଙ୍କ କାହାଣୀ Fable ର ଉଦାହରଣ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "'ଝଡ଼ ଆସିବା ପୂର୍ବରୁ ପକ୍ଷୀମାନେ ଚୁପ୍ ହୋଇଗଲେ' - ଭବିଷ୍ୟତ ଘଟଣାର ଏପରି ସୂଚନାକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "Flashback",
+    "Dialogue",
+    "Rhyme",
+    "Foreshadowing"
+   ],
+   "correct_index": 3,
+   "explanation": "Foreshadowing ଆଗକୁ ଘଟିବାକୁ ଥିବା ଘଟଣାର ଇଙ୍ଗିତ ଦିଏ; Flashback ଅତୀତକୁ ନିଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ମୁଖ୍ୟ ଚରିତ୍ରର ବିରୋଧ କରୁଥିବା ଚରିତ୍ରକୁ ଇଂରାଜୀରେ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "Narrator",
+    "Playwright",
+    "Antagonist",
+    "Editor"
+   ],
+   "correct_index": 2,
+   "explanation": "Antagonist ମୁଖ୍ୟ ଚରିତ୍ର (Protagonist) ର ବାଟରେ ବାଧା ସୃଷ୍ଟି କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'She opened the letter with trembling hands.' - ଏଥିରୁ ତାଙ୍କ ମନର କେଉଁ ଅବସ୍ଥା ଜଣାଯାଏ?",
+   "options": [
+    "ବିରକ୍ତି",
+    "ଉଦ୍‌ବେଗ",
+    "ଆଳସ୍ୟ",
+    "ଅହଂକାର"
+   ],
+   "correct_index": 1,
+   "explanation": "ଥରୁଥିବା ହାତ ଭିତରର ଚିନ୍ତା ବା ଉଦ୍‌ବେଗକୁ ଦେଖାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'All hands on deck!' - 'hands' ଏଠାରେ କ'ଣ ବୁଝାଏ?",
+   "options": [
+    "ଜାହାଜର କର୍ମୀମାନେ",
+    "କେବଳ ହାତ",
+    "ଘଣ୍ଟାର କଣ୍ଟା",
+    "ଜାହାଜର ପାଲ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅଂଶ ଦ୍ୱାରା ସମଗ୍ରକୁ ବୁଝାଇବା Synecdoche ଅଟେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'The field was a green carpet.' ଓ 'The field was like a green carpet.' - ଦ୍ୱିତୀୟ ବାକ୍ୟଟି କାହିଁକି Simile?",
+   "options": [
+    "'like' ଦ୍ୱାରା ତୁଳନା କରାଯାଇଛି",
+    "ଏହା ଛୋଟ ବାକ୍ୟ",
+    "ଏଥିରେ ରଙ୍ଗର ନାମ ଅଛି",
+    "ଏହା ଅତିରଞ୍ଜନ"
+   ],
+   "correct_index": 0,
+   "explanation": "Simile ରେ 'like' ବା 'as' ଥାଏ; Metaphor ରେ ସିଧା ଏକ ବୋଲି କୁହାଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ନାଟକରେ ଜଣେ ଚରିତ୍ର ମଞ୍ଚରେ ଏକା ଥାଇ ନିଜ ମନର କଥା କହିବାକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "Dialogue",
+    "Chorus",
+    "Prologue",
+    "Soliloquy"
+   ],
+   "correct_index": 3,
+   "explanation": "Soliloquy ରେ ଦର୍ଶକ ଚରିତ୍ରର ଅନ୍ତରର ଚିନ୍ତା ଜାଣିପାରନ୍ତି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'Rain, rain, rain - the whole night rain.' - ଏଠାରେ 'rain' ବାରମ୍ବାର କହିବାର ପ୍ରଭାବ କ'ଣ?",
+   "options": [
+    "ବର୍ଷା ବନ୍ଦ ହେବା ଜଣାଏ",
+    "ହାସ୍ୟ ସୃଷ୍ଟି କରେ",
+    "ଲଗାତାର ବର୍ଷାର ଅନୁଭବ ଦିଏ",
+    "ଦୁଇ ବିପରୀତ ଭାବ ଯୋଡ଼େ"
+   ],
+   "correct_index": 2,
+   "explanation": "Repetition ଦ୍ୱାରା କବି ଏକ ଭାବକୁ ଜୋର ଦିଅନ୍ତି।",
+   "difficulty": "medium"
+  }
+ ]
+}

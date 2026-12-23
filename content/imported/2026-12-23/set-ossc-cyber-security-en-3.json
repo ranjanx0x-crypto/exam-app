@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "computer-awareness",
+ "topicId": "cyber-security-basics",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Watching over a person's shoulder at an ATM to learn the PIN is called:",
+   "options": [
+    "Pharming",
+    "Shoulder surfing",
+    "Spamming",
+    "Sniffing"
+   ],
+   "correct_index": 1,
+   "explanation": "The thief simply watches the victim, which is why the keypad should be covered by hand.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which preparation is most useful for recovering data after a ransomware attack?",
+   "options": [
+    "Regular backups kept disconnected from the computer",
+    "Lowering the screen brightness",
+    "Renaming the files",
+    "Keeping copies in another folder on the same disk"
+   ],
+   "correct_index": 0,
+   "explanation": "Copies that stay connected may also be encrypted, while a disconnected backup stays safe.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An unknown buyer says, \"Scan this QR and enter your UPI PIN to receive the money.\" Why is this a fraud?",
+   "options": [
+    "QR codes work only in banks",
+    "UPI does not work at night",
+    "The PIN is only for unlocking the screen",
+    "No PIN is needed to receive money through UPI"
+   ],
+   "correct_index": 3,
+   "explanation": "Entering the PIN sends money out of your account. It is not needed for receiving.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An SMS says, \"Your electricity will be cut today, open this link.\" This kind of attack is called:",
+   "options": [
+    "Vishing",
+    "Keylogging",
+    "Smishing",
+    "Brute force"
+   ],
+   "correct_index": 2,
+   "explanation": "Phishing through SMS is called smishing, while vishing is done by phone call.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A phone suddenly loses its network, and soon money is taken from the owner's account. Which fraud is most likely?",
+   "options": [
+    "DDoS",
+    "SQL injection",
+    "SIM swap",
+    "Adware"
+   ],
+   "correct_index": 2,
+   "explanation": "The fraudster gets a new SIM for the number and receives the OTPs, so the original SIM stops working.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Why should security patches for software be installed quickly?",
+   "options": [
+    "To increase disk space",
+    "To close weaknesses that have become known",
+    "To enlarge the screen",
+    "To erase passwords"
+   ],
+   "correct_index": 1,
+   "explanation": "Once a weakness is public, attackers target systems that still run the old version.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which statement about the Incognito mode of a browser is correct?",
+   "options": [
+    "It keeps no local history, but the ISP can still see activity",
+    "It blocks all viruses",
+    "It deletes the IP address",
+    "It makes the user completely invisible"
+   ],
+   "correct_index": 0,
+   "explanation": "It only avoids saving history and cookies on the device. It does not hide activity on the network.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Stealing data from a phone, or infecting it, through a public USB charging point is called:",
+   "options": [
+    "Clickjacking",
+    "Spoofing",
+    "Tailgating",
+    "Juice jacking"
+   ],
+   "correct_index": 3,
+   "explanation": "A USB cable carries data as well as power, so using your own adapter is safer.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In asymmetric encryption, which key is used to encrypt a secret message meant for Ravi?",
+   "options": [
+    "Ravi's private key",
+    "The sender's private key",
+    "The sender's public key",
+    "Ravi's public key"
+   ],
+   "correct_index": 3,
+   "explanation": "Only Ravi's private key can then decrypt the message.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How does a well-designed website store passwords in its database?",
+   "options": [
+    "As plain text",
+    "As pictures",
+    "As salted hashes",
+    "In reversed letters"
+   ],
+   "correct_index": 2,
+   "explanation": "Recovering a password from a salted hash is very hard in practice, which limits the damage if data is stolen.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which section of the Information Technology Act, 2000 deals with cyber terrorism?",
+   "options": [
+    "Section 66C",
+    "Section 66F",
+    "Section 66E",
+    "Section 43"
+   ],
+   "correct_index": 1,
+   "explanation": "Section 66C covers identity theft, 66E violation of privacy and 66F cyber terrorism.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Registering a fake domain that differs from a famous site by one letter is called:",
+   "options": [
+    "Typosquatting",
+    "Firewalling",
+    "Backing up",
+    "Caching"
+   ],
+   "correct_index": 0,
+   "explanation": "It takes advantage of typing mistakes, so the address should be read carefully.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A group of computers infected by malware and controlled by one attacker is called a:",
+   "options": [
+    "Botnet",
+    "Intranet",
+    "Ethernet",
+    "Subnet"
+   ],
+   "correct_index": 0,
+   "explanation": "Botnets are used to send spam and to carry out DDoS attacks.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is the national portal for online complaints of cyber crime in India?",
+   "options": [
+    "uidai.gov.in",
+    "incometax.gov.in",
+    "irctc.co.in",
+    "cybercrime.gov.in"
+   ],
+   "correct_index": 3,
+   "explanation": "It is the address of the National Cyber Crime Reporting Portal under the Ministry of Home Affairs.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Giving employees only the access they need for their own work follows the principle of:",
+   "options": [
+    "Open access",
+    "Single password",
+    "Least privilege",
+    "Full administration"
+   ],
+   "correct_index": 2,
+   "explanation": "If one account is stolen, the damage stays limited.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "life-science",
+ "topicId": "life-processes",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A variegated leaf (green and white) kept in sunlight is tested for starch with iodine. Only the green parts turn blue-black. This shows that photosynthesis needs:",
+   "options": [
+    "carbon dioxide",
+    "oxygen",
+    "chlorophyll",
+    "water"
+   ],
+   "correct_index": 2,
+   "explanation": "Both parts got the same light, water and air. Only the parts with chlorophyll made starch.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a photosynthesis experiment, potassium hydroxide is kept in the bell jar with the plant to:",
+   "options": [
+    "absorb oxygen",
+    "absorb carbon dioxide",
+    "supply water",
+    "give out light"
+   ],
+   "correct_index": 1,
+   "explanation": "Potassium hydroxide absorbs carbon dioxide, so the plant in that jar cannot make starch.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Before the iodine test, a leaf is boiled in alcohol in order to:",
+   "options": [
+    "make it green",
+    "add starch",
+    "remove chlorophyll",
+    "kill bacteria on it"
+   ],
+   "correct_index": 2,
+   "explanation": "Alcohol dissolves chlorophyll. The leaf becomes pale, so the blue-black colour can be seen clearly.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Many desert plants keep their stomata closed in the day. They take in carbon dioxide:",
+   "options": [
+    "through the roots in the day",
+    "only during rain",
+    "from the soil as carbonate",
+    "at night and store it as an acid"
+   ],
+   "correct_index": 3,
+   "explanation": "At night they take in CO₂ and make an intermediate acid, which is used in the day. This saves water.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Grass-eating animals have a longer small intestine than meat-eating animals because:",
+   "options": [
+    "meat has no protein",
+    "grass has more fat",
+    "they have no stomach",
+    "cellulose takes longer to digest"
+   ],
+   "correct_index": 3,
+   "explanation": "Cellulose in plant food is hard to digest, so a longer intestine is needed. Meat is easier to digest.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "One role of hydrochloric acid in the stomach is to:",
+   "options": [
+    "provide the acidic medium needed by pepsin",
+    "absorb glucose",
+    "break fats into droplets",
+    "digest starch"
+   ],
+   "correct_index": 0,
+   "explanation": "Pepsin digests proteins only in an acidic medium. The acid also kills many germs.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Even after we breathe out fully, some air remains in the lungs. This is useful because:",
+   "options": [
+    "it keeps the food warm",
+    "oxygen and carbon dioxide can keep being exchanged",
+    "it helps digestion",
+    "it stops the heart from beating fast"
+   ],
+   "correct_index": 1,
+   "explanation": "This residual air gives enough time for oxygen to be absorbed and carbon dioxide to be released.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Rings of cartilage in the wall of the windpipe:",
+   "options": [
+    "help in swallowing food",
+    "produce oxygen",
+    "keep the air passage from collapsing",
+    "filter blood"
+   ],
+   "correct_index": 2,
+   "explanation": "The rings keep the trachea open even when there is little air in it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fish breathe much faster than land animals because:",
+   "options": [
+    "water contains far less dissolved oxygen than air",
+    "water is colder than air",
+    "fish have no blood",
+    "fish do not need oxygen"
+   ],
+   "correct_index": 0,
+   "explanation": "The amount of oxygen dissolved in water is low compared with that in air, so fish must pass more water over the gills.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The wall of the left ventricle is thicker than that of the right ventricle because it:",
+   "options": [
+    "pumps blood to the whole body",
+    "stores blood",
+    "pumps blood to the lungs",
+    "receives blood from the lungs"
+   ],
+   "correct_index": 0,
+   "explanation": "The left ventricle must push blood to all parts of the body, which needs greater pressure.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Double circulation in humans means that:",
+   "options": [
+    "blood passes through the heart twice in one complete cycle",
+    "each artery carries two kinds of blood",
+    "the heart beats twice each second",
+    "there are two hearts"
+   ],
+   "correct_index": 0,
+   "explanation": "Blood goes heart → lungs → heart → body → heart, so it passes through the heart twice.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a tall tree on a sunny day, the main force that pulls water up the xylem is:",
+   "options": [
+    "gravity",
+    "transpiration pull",
+    "root pressure",
+    "the pressure of food in the phloem"
+   ],
+   "correct_index": 1,
+   "explanation": "Water evaporating from the leaves creates suction that pulls water up. Root pressure matters more at night.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a healthy person, glucose is present in the first filtrate of the nephron but not in urine. The reason is that glucose is:",
+   "options": [
+    "destroyed by urea",
+    "too large to be filtered",
+    "used up by the bladder",
+    "reabsorbed in the tubule"
+   ],
+   "correct_index": 3,
+   "explanation": "As the filtrate flows along the tubule, glucose, amino acids, salts and much of the water are taken back into the blood.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Veins have valves so that:",
+   "options": [
+    "blood pressure becomes very high",
+    "blood flows in one direction only, towards the heart",
+    "blood cells are made",
+    "oxygen enters the blood"
+   ],
+   "correct_index": 1,
+   "explanation": "Blood in veins is at low pressure, and the valves stop it from flowing back.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A small cut stops bleeding after a few minutes mainly because of the action of:",
+   "options": [
+    "red blood cells",
+    "haemoglobin",
+    "platelets",
+    "urea"
+   ],
+   "correct_index": 2,
+   "explanation": "Platelets help the blood to clot at the injury and plug the leak.",
+   "difficulty": "easy"
+  }
+ ]
+}

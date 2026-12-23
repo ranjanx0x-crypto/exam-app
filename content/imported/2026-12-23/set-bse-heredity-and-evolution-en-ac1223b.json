@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "life-science",
+ "topicId": "heredity-and-evolution",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A pure tall pea plant (TT) is crossed with a hybrid tall plant (Tt). What percentage of the offspring will be tall?",
+   "options": [
+    "75%",
+    "25%",
+    "50%",
+    "100%"
+   ],
+   "correct_index": 3,
+   "explanation": "The offspring are TT and Tt in equal numbers, and both are tall because T is dominant.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pea plants RRYY (round, yellow) and rryy (wrinkled, green) are crossed. The F₁ seeds are:",
+   "options": [
+    "half round-yellow and half wrinkled-green",
+    "all round and yellow",
+    "round, yellow, wrinkled and green in the ratio 9 : 3 : 3 : 1",
+    "all wrinkled and green"
+   ],
+   "correct_index": 1,
+   "explanation": "All F₁ seeds are RrYy, and both dominant traits show.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a dihybrid cross, 160 F₂ seeds are obtained. About how many will show both dominant traits?",
+   "options": [
+    "30",
+    "10",
+    "90",
+    "120"
+   ],
+   "correct_index": 2,
+   "explanation": "Both dominant traits appear in 9 out of 16 seeds: 160 × 9/16 = 90.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which sex chromosome does every human egg carry?",
+   "options": [
+    "Neither X nor Y",
+    "X",
+    "Either X or Y",
+    "Y"
+   ],
+   "correct_index": 1,
+   "explanation": "A woman has XX, so each egg gets an X. The sperm carries either X or Y.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A child who inherits the X chromosome from the father will be:",
+   "options": [
+    "a girl",
+    "either a boy or a girl",
+    "a boy",
+    "always left-handed"
+   ],
+   "correct_index": 0,
+   "explanation": "The mother always gives X. X from the father makes XX, which is a girl.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Among the tall plants of the F₂ generation of a TT × tt cross, what fraction is pure tall (TT)?",
+   "options": [
+    "1/2",
+    "1/4",
+    "1/3",
+    "3/4"
+   ],
+   "correct_index": 2,
+   "explanation": "F₂ has 1 TT : 2 Tt : 1 tt. Of the three tall plants, one is TT, so the fraction is 1/3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many different genotypes are possible among the offspring of Rr × Rr?",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "The possible genotypes are RR, Rr and rr.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A gene controls a trait mainly by carrying the information for making a:",
+   "options": [
+    "fat",
+    "sugar",
+    "mineral salt",
+    "protein"
+   ],
+   "correct_index": 3,
+   "explanation": "A section of DNA that has information for one protein is called the gene for that protein, and proteins control traits.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The forelimbs of a frog, a lizard, a bird and a human have the same basic bone plan. This suggests that they:",
+   "options": [
+    "live in the same place",
+    "are of the same age",
+    "had a common ancestor",
+    "eat the same food"
+   ],
+   "correct_index": 2,
+   "explanation": "Such homologous organs have the same basic structure but different functions, which points to common ancestry.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A river changes course and divides a beetle population into two groups that cannot meet. After a very long time they may become separate species mainly because of:",
+   "options": [
+    "geographical isolation",
+    "overeating",
+    "asexual reproduction",
+    "a fixed gene pool"
+   ],
+   "correct_index": 0,
+   "explanation": "No genes flow between the groups. Variation, drift and selection then make them different until they cannot interbreed.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A few beetles survive when an elephant tramples a bush, and by chance all survivors are blue. The population then becomes mostly blue. This change is due to:",
+   "options": [
+    "artificial selection",
+    "natural selection",
+    "acquired traits",
+    "genetic drift"
+   ],
+   "correct_index": 3,
+   "explanation": "Blue colour gave no survival advantage. The change in gene frequency came from an accident in a small population.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If the tails of mice are cut for many generations, the young ones are still born with tails because:",
+   "options": [
+    "cutting the tail does not change the genes of the germ cells",
+    "the mother repairs the genes",
+    "mice have no genes for tails",
+    "the tail grows from food"
+   ],
+   "correct_index": 0,
+   "explanation": "Changes in body tissues are not passed to the DNA of the reproductive cells.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A man has blood group A and his child has group O. The man's genotype must be:",
+   "options": [
+    "IᴬIᴮ",
+    "IᴬIᴼ",
+    "IᴼIᴼ",
+    "IᴬIᴬ"
+   ],
+   "correct_index": 1,
+   "explanation": "A child of group O is IᴼIᴼ and gets one Iᴼ from each parent. A group A father must therefore be IᴬIᴼ.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Scientists think that feathers may first have been useful for:",
+   "options": [
+    "swimming",
+    "keeping the body warm",
+    "catching light for food",
+    "digging"
+   ],
+   "correct_index": 1,
+   "explanation": "Some dinosaurs had feathers but could not fly. Feathers seem to have given insulation first and were used for flight later.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Studies of human evolution show that all humans living today:",
+   "options": [
+    "first appeared in Australia",
+    "belong to several species",
+    "belong to one species, Homo sapiens",
+    "evolved from present-day chimpanzees"
+   ],
+   "correct_index": 2,
+   "explanation": "Differences in skin colour do not make separate species. The earliest members of Homo sapiens have been traced to Africa.",
+   "difficulty": "medium"
+  }
+ ]
+}

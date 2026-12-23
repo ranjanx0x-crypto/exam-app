@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "physical-science",
+ "topicId": "chemical-reactions-and-equations",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "When Al + Fe₂O₃ → Al₂O₃ + Fe is balanced with the smallest whole numbers, the sum of all the coefficients is:",
+   "options": [
+    "6",
+    "4",
+    "5",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "The balanced equation is 2Al + Fe₂O₃ → Al₂O₃ + 2Fe, so the sum is 2 + 1 + 1 + 2 = 6.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In 2C₄H₁₀ + x O₂ → 8CO₂ + 10H₂O, the value of x is:",
+   "options": [
+    "9",
+    "18",
+    "26",
+    "13"
+   ],
+   "correct_index": 3,
+   "explanation": "The right side has 16 + 10 = 26 oxygen atoms, which come from 13 O₂ molecules.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these is a double displacement reaction in which no precipitate forms?",
+   "options": [
+    "AgNO₃ + NaCl → AgCl + NaNO₃",
+    "NaOH + HCl → NaCl + H₂O",
+    "2KClO₃ → 2KCl + 3O₂",
+    "Zn + H₂SO₄ → ZnSO₄ + H₂"
+   ],
+   "correct_index": 1,
+   "explanation": "NaOH and HCl exchange ions, and the salt formed stays dissolved. AgCl is an insoluble precipitate, and the other two are displacement and decomposition.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these pairs will NOT react when mixed?",
+   "options": [
+    "Zinc and copper sulphate solution",
+    "Copper and zinc sulphate solution",
+    "Iron and copper sulphate solution",
+    "Copper and silver nitrate solution"
+   ],
+   "correct_index": 1,
+   "explanation": "Copper is less reactive than zinc, so it cannot displace zinc from its salt solution.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Colourless solutions of lead nitrate and potassium iodide are mixed. What is seen?",
+   "options": [
+    "A yellow precipitate",
+    "A white precipitate",
+    "A brown gas",
+    "A blue solution"
+   ],
+   "correct_index": 0,
+   "explanation": "Lead iodide (PbI₂), which is yellow and insoluble, is formed by double displacement.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "10 g of pure CaCO₃ is heated until 5.6 g of CaO is left. The mass of CO₂ released is:",
+   "options": [
+    "4.4 g",
+    "5.6 g",
+    "10 g",
+    "15.6 g"
+   ],
+   "correct_index": 0,
+   "explanation": "Mass is conserved: 10 g − 5.6 g = 4.4 g.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In ZnO + C → Zn + CO, the reducing agent is:",
+   "options": [
+    "ZnO",
+    "CO",
+    "C",
+    "Zn"
+   ],
+   "correct_index": 2,
+   "explanation": "Carbon removes oxygen from ZnO and is itself oxidised to CO, so it is the reducing agent.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What mass of oxygen is obtained when 36 g of water is completely electrolysed? (H = 1, O = 16)",
+   "options": [
+    "32 g",
+    "4 g",
+    "16 g",
+    "18 g"
+   ],
+   "correct_index": 0,
+   "explanation": "18 g of water contains 16 g of oxygen, so 36 g contains 32 g.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Why are a few drops of dilute sulphuric acid added to water before its electrolysis?",
+   "options": [
+    "To stop hydrogen from burning",
+    "To cool the water",
+    "To make the water conduct electricity",
+    "To remove dissolved oxygen"
+   ],
+   "correct_index": 2,
+   "explanation": "Pure water is a very poor conductor. The acid supplies ions that carry the current.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which reaction is both a combination reaction and exothermic?",
+   "options": [
+    "CaCO₃ → CaO + CO₂",
+    "2AgBr → 2Ag + Br₂",
+    "2H₂O → 2H₂ + O₂",
+    "C + O₂ → CO₂"
+   ],
+   "correct_index": 3,
+   "explanation": "Carbon and oxygen join to form one product and heat is given out. The other three are decomposition reactions.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Copper powder heated in air turns black. Which gas, passed over the hot black solid, brings back the brown colour?",
+   "options": [
+    "Oxygen",
+    "Carbon dioxide",
+    "Hydrogen",
+    "Nitrogen"
+   ],
+   "correct_index": 2,
+   "explanation": "The black solid is CuO. Hydrogen removes its oxygen and reduces it to brown copper.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Barium hydroxide and ammonium chloride are mixed in a test tube, and the tube becomes cold. The reaction is:",
+   "options": [
+    "Exothermic",
+    "A combination reaction",
+    "A combustion reaction",
+    "Endothermic"
+   ],
+   "correct_index": 3,
+   "explanation": "The mixture absorbs heat from the tube and surroundings, so the reaction is endothermic.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In H₂S + Cl₂ → 2HCl + S, the substance oxidised is:",
+   "options": [
+    "Cl₂",
+    "H₂S",
+    "HCl",
+    "S"
+   ],
+   "correct_index": 1,
+   "explanation": "H₂S loses hydrogen to become sulphur. Loss of hydrogen is oxidation.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A whitewashed wall gets a shiny finish after two or three days because calcium hydroxide reacts with carbon dioxide to form:",
+   "options": [
+    "Calcium sulphate",
+    "Calcium carbonate",
+    "Calcium oxide",
+    "Calcium chloride"
+   ],
+   "correct_index": 1,
+   "explanation": "Ca(OH)₂ + CO₂ → CaCO₃ + H₂O. The thin layer of calcium carbonate gives the shine.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Iron ore is reduced as Fe₂O₃ + 3CO → 2Fe + 3CO₂. How many CO molecules are needed to reduce 4 Fe₂O₃ units?",
+   "options": [
+    "7",
+    "8",
+    "12",
+    "3"
+   ],
+   "correct_index": 2,
+   "explanation": "Each Fe₂O₃ needs 3 CO, so 4 units need 4 × 3 = 12.",
+   "difficulty": "medium"
+  }
+ ]
+}

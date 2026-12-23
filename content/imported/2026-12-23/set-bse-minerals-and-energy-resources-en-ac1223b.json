@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "geography-and-economics",
+ "topicId": "minerals-and-energy-resources",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Rocks from which a mineral can be extracted profitably are called:",
+   "options": [
+    "lava",
+    "sediments",
+    "ores",
+    "fossils"
+   ],
+   "correct_index": 2,
+   "explanation": "An ore has enough of the mineral to make its extraction worthwhile.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Small mineral-filled cracks in igneous and metamorphic rocks are called veins. The larger ones are called:",
+   "options": [
+    "lodes",
+    "beds",
+    "seams of coal",
+    "placers"
+   ],
+   "correct_index": 0,
+   "explanation": "Tin, copper, zinc and lead are often obtained from veins and lodes.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Minerals found in the sands of valley floors and at the base of hills, such as gold, are called:",
+   "options": [
+    "residual clay",
+    "bedded coal",
+    "lode deposits",
+    "placer deposits"
+   ],
+   "correct_index": 3,
+   "explanation": "These minerals do not corrode in water and collect as alluvial deposits.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Magnetite is valued in the electrical industry because it:",
+   "options": [
+    "is very light",
+    "has excellent magnetic qualities",
+    "is soluble in water",
+    "has no iron"
+   ],
+   "correct_index": 1,
+   "explanation": "Magnetite is the finest iron ore with up to about 70% iron and strong magnetic properties.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Copper is widely used in electric cables mainly because it is:",
+   "options": [
+    "very hard and brittle",
+    "magnetic",
+    "ductile and a good conductor",
+    "an insulator"
+   ],
+   "correct_index": 2,
+   "explanation": "Copper can be drawn into thin wires and carries current well.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Limestone is the basic raw material of the cement industry. In steel plants it is also needed for:",
+   "options": [
+    "cooling the steel",
+    "colouring the steel",
+    "making electricity",
+    "removing impurities in the blast furnace"
+   ],
+   "correct_index": 3,
+   "explanation": "Limestone acts as a flux and forms slag with the impurities in the ore.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Lignite is a low-grade coal. In India, large reserves of it are found at:",
+   "options": [
+    "Neyveli",
+    "Raniganj",
+    "Jharia",
+    "Talcher"
+   ],
+   "correct_index": 0,
+   "explanation": "Neyveli in Tamil Nadu is known for lignite, which is used to generate electricity.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Coal of the Gondwana period in India is found mainly in the valleys of the:",
+   "options": [
+    "Ganga, Yamuna and Kosi",
+    "Damodar, Mahanadi, Son and Godavari",
+    "Narmada, Tapi and Mahi",
+    "Luni and Sabarmati"
+   ],
+   "correct_index": 1,
+   "explanation": "Gondwana coal is over 200 million years old, and the Damodar valley has the largest fields.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Compared with coal, natural gas is considered environment-friendly mainly because it:",
+   "options": [
+    "gives lower carbon dioxide emission",
+    "leaves more ash",
+    "is renewable",
+    "is solid"
+   ],
+   "correct_index": 0,
+   "explanation": "Burning gas releases less CO₂ and no ash for the same energy.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Uranium and thorium are important minerals because they are used to produce:",
+   "options": [
+    "wind energy",
+    "tidal energy",
+    "biogas",
+    "nuclear energy"
+   ],
+   "correct_index": 3,
+   "explanation": "The monazite sands of Kerala are rich in thorium.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A 60 W bulb is used for 5 hours a day. The electricity used in 30 days is:",
+   "options": [
+    "30 units",
+    "1.8 units",
+    "9 units",
+    "90 units"
+   ],
+   "correct_index": 2,
+   "explanation": "60 × 5 × 30 = 9,000 Wh = 9 kWh, and 1 kWh is one unit.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Hazardous and unsafe digging of coal by families in narrow holes in Meghalaya is known as:",
+   "options": [
+    "rat-hole mining",
+    "drilling",
+    "shaft mining",
+    "open-cast mining"
+   ],
+   "correct_index": 0,
+   "explanation": "It is done in long narrow tunnels and has been declared illegal by the National Green Tribunal.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A windmill cluster near Nagercoil makes which state a well-known wind energy producer?",
+   "options": [
+    "Assam",
+    "Odisha",
+    "Tamil Nadu",
+    "Bihar"
+   ],
+   "correct_index": 2,
+   "explanation": "The wind farm cluster there extends from Nagercoil to Madurai.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Using scrap metal in place of ore helps mainly because it:",
+   "options": [
+    "needs more ore",
+    "saves minerals and energy",
+    "makes metals weaker",
+    "increases mining"
+   ],
+   "correct_index": 1,
+   "explanation": "Recycling reduces mining and usually needs less energy than making metal from ore.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The dust and fumes breathed in by miners most directly cause:",
+   "options": [
+    "scurvy",
+    "lung diseases",
+    "goitre",
+    "night blindness"
+   ],
+   "correct_index": 1,
+   "explanation": "Long exposure to mine dust can cause serious pulmonary diseases such as silicosis.",
+   "difficulty": "medium"
+  }
+ ]
+}

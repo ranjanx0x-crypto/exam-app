@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "quantitative-aptitude-advanced-maths",
+ "topicId": "algebra-and-surds",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଯଦି x + 1/x = 5, ତେବେ x² + 1/x² ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "23",
+    "25",
+    "27",
+    "21"
+   ],
+   "correct_index": 0,
+   "explanation": "ବର୍ଗ କଲେ x² + 1/x² + 2 = 25, ତେଣୁ x² + 1/x² = 23।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଯଦି x + 1/x = 4, ତେବେ x³ + 1/x³ ନିର୍ଣ୍ଣୟ କର।",
+   "options": [
+    "64",
+    "76",
+    "48",
+    "52"
+   ],
+   "correct_index": 3,
+   "explanation": "x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x) = 64 − 12 = 52।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯଦି a + b = 9 ଓ ab = 14, ତେବେ a³ + b³ କେତେ?",
+   "options": [
+    "729",
+    "603",
+    "351",
+    "407"
+   ],
+   "correct_index": 2,
+   "explanation": "a³ + b³ = (a + b)³ − 3ab(a + b) = 729 − 378 = 351।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯଦି x = 3 + 2√2, ତେବେ √x − 1/√x ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "2√2",
+    "2",
+    "1",
+    "√2"
+   ],
+   "correct_index": 1,
+   "explanation": "x = (√2 + 1)², ତେଣୁ √x = √2 + 1 ଓ 1/√x = √2 − 1। ଏହାର ଅନ୍ତର 2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସରଳ କର: √50 + √18 − √8",
+   "options": [
+    "8√2",
+    "6√2",
+    "4√2",
+    "10√2"
+   ],
+   "correct_index": 1,
+   "explanation": "√50 = 5√2, √18 = 3√2 ଓ √8 = 2√2, ତେଣୁ ଫଳ (5 + 3 − 2)√2 = 6√2।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ହରର ପରିମେୟକରଣ କଲେ 1/(√5 − √3) କାହା ସହ ସମାନ ହେବ?",
+   "options": [
+    "(√5 + √3)/2",
+    "(√5 − √3)/2",
+    "√5 + √3",
+    "(√5 + √3)/8"
+   ],
+   "correct_index": 0,
+   "explanation": "ଲବ ଓ ହରକୁ √5 + √3 ଦ୍ୱାରା ଗୁଣିଲେ ହର 5 − 3 = 2 ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯଦି a + b + c = 0 ଏବଂ a, b, c ଶୂନ ନୁହନ୍ତି, ତେବେ a²/(bc) + b²/(ca) + c²/(ab) କେତେ?",
+   "options": [
+    "0",
+    "1",
+    "−3",
+    "3"
+   ],
+   "correct_index": 3,
+   "explanation": "ରାଶିଟି (a³ + b³ + c³)/(abc) ସହ ସମାନ। a + b + c = 0 ହେଲେ a³ + b³ + c³ = 3abc, ତେଣୁ ମୂଲ୍ୟ 3।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯଦି a + b + c = 10 ଓ a² + b² + c² = 38, ତେବେ a³ + b³ + c³ − 3abc କେତେ?",
+   "options": [
+    "380",
+    "310",
+    "70",
+    "100"
+   ],
+   "correct_index": 2,
+   "explanation": "ab + bc + ca = (100 − 38)/2 = 31। ମୂଲ୍ୟ = 10 × (38 − 31) = 70।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "k ର କେଉଁ ଧନାତ୍ମକ ମୂଲ୍ୟ ପାଇଁ 4x² + kx + 25 ଏକ ପୂର୍ଣ୍ଣ ବର୍ଗ ହେବ?",
+   "options": [
+    "10",
+    "25",
+    "20",
+    "40"
+   ],
+   "correct_index": 2,
+   "explanation": "(2x + 5)² = 4x² + 20x + 25, ତେଣୁ k = 20।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅସୀମ ପର୍ଯ୍ୟନ୍ତ ଲମ୍ବିଥିବା √(6 + √(6 + √(6 + …))) ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "2",
+    "3",
+    "6",
+    "√6"
+   ],
+   "correct_index": 1,
+   "explanation": "ମୂଲ୍ୟକୁ x ଧର। ତେବେ x² = 6 + x, ଅର୍ଥାତ୍ (x − 3)(x + 2) = 0। x ଧନାତ୍ମକ, ତେଣୁ x = 3।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x³ − 4x² + 5x − 7 କୁ (x − 3) ଦ୍ୱାରା ଭାଗ କଲେ ଭାଗଶେଷ କେତେ?",
+   "options": [
+    "−1",
+    "1",
+    "5",
+    "−7"
+   ],
+   "correct_index": 0,
+   "explanation": "ଭାଗଶେଷ ଉପପାଦ୍ୟ ଅନୁସାରେ x = 3 ରଖିଲେ 27 − 36 + 15 − 7 = −1।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯଦି x = √3 + √2, ତେବେ x² + 1/x² ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "12",
+    "14",
+    "8",
+    "10"
+   ],
+   "correct_index": 3,
+   "explanation": "1/x = √3 − √2, ତେଣୁ x + 1/x = 2√3। ଅତଏବ x² + 1/x² = 12 − 2 = 10।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯଦି x² − 3x + 1 = 0, ତେବେ x⁴ + 1/x⁴ ନିର୍ଣ୍ଣୟ କର।",
+   "options": [
+    "49",
+    "51",
+    "81",
+    "47"
+   ],
+   "correct_index": 3,
+   "explanation": "x ଦ୍ୱାରା ଭାଗ କଲେ x + 1/x = 3। ତେଣୁ x² + 1/x² = 7 ଓ x⁴ + 1/x⁴ = 49 − 2 = 47।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏହି ସଂଖ୍ୟାମାନଙ୍କ ମଧ୍ୟରୁ କେଉଁଟି ସବୁଠାରୁ ବଡ଼?",
+   "options": [
+    "√2",
+    "∛3",
+    "⁴√5",
+    "⁶√7"
+   ],
+   "correct_index": 2,
+   "explanation": "ପ୍ରତ୍ୟେକର ଦ୍ୱାଦଶ ଘାତ ନେଲେ √2 ରୁ 64, ∛3 ରୁ 81, ⁴√5 ରୁ 125 ଓ ⁶√7 ରୁ 49 ମିଳେ। ତେଣୁ ⁴√5 ସବୁଠାରୁ ବଡ଼।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯଦି 2x + 3y = 13 ଓ 3x + 2y = 12, ତେବେ xy ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "5",
+    "6",
+    "12",
+    "8"
+   ],
+   "correct_index": 1,
+   "explanation": "ଯୋଗ କଲେ x + y = 5 ଓ ବିୟୋଗ କଲେ y − x = 1। ତେଣୁ x = 2, y = 3 ଓ xy = 6।",
+   "difficulty": "easy"
+  }
+ ]
+}

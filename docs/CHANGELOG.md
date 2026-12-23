@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.12.12 — 2026-12-23 — Class 10 third sets, second run
+- 74 new Class 10 sets (37 EN + 37 OR, +1,106 Q, 4 duplicate drops): third sets for 37 topics, covering the rest of physical science, all life science, all geography and economics, constructions, English grammar and writing, and 8 history and civics topics.
+- Class 10 topics still at 2 per language (8): English reading comprehension, English prose and poetry, freedom movement in Odisha, formation of Odisha province, Directive Principles, Odia grammar, Odia literature, Odia essay and letter writing.
+- Still missing for 3 per topic (EN / OR): Class 10 8 / 8, OSSC 39 / 39, Police SI 33 / 36, OSSSC 30 / 33, OCS 34 / 38.
+- Known overlap: about 10 questions in the third "Life processes" sets cover the same points as the second sets of "Nutrition and respiration" and "Transportation and excretion". The importer checks duplicates only within a topic.
+
 ## 0.12.11 — 2026-12-23 — Two sets per language everywhere; Class 10 third sets
 - Checked the answers of the 9 hard Police SI sets from commit 4783c12 (135 Q): no wrong answers found.
 - 75 new sets (+1,123 Q, 2 duplicate drops): OSSC CGL 17 OR + 3 EN, OSSSC 12 OR + 4 EN, Police SI 6 OR + 3 EN, OCS 2 OR, Class 10 14 OR + 14 EN. Every topic of the five target exams now has at least 2 EN and 2 OR sets.

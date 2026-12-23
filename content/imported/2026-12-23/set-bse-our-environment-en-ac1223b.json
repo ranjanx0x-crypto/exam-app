@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "life-science",
+ "topicId": "our-environment",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "About what share of the sunlight falling on their leaves do green plants convert into food energy?",
+   "options": [
+    "10%",
+    "1%",
+    "90%",
+    "50%"
+   ],
+   "correct_index": 1,
+   "explanation": "Green plants of a land ecosystem capture about 1% of the energy of sunlight that falls on their leaves.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the chain Grass → Deer → Lion, 10 J of energy reaches the lion. By the 10% law, the energy stored in the grass was about:",
+   "options": [
+    "1,000 J",
+    "10,000 J",
+    "1 J",
+    "100 J"
+   ],
+   "correct_index": 0,
+   "explanation": "Each step passes on 10%. The deer had 10 × 10 = 100 J and the grass 100 × 10 = 1,000 J.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An aquarium must be cleaned regularly but a natural pond need not be, because an aquarium:",
+   "options": [
+    "gets no light",
+    "does not have enough decomposers to break down waste",
+    "has too many plants",
+    "has no fish"
+   ],
+   "correct_index": 1,
+   "explanation": "A pond is a complete ecosystem in which decomposers recycle waste. An aquarium is artificial and incomplete.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a food chain, the arrows show the direction of:",
+   "options": [
+    "flow of water",
+    "movement of animals",
+    "flow of energy",
+    "evolution"
+   ],
+   "correct_index": 2,
+   "explanation": "The arrow points from the organism that is eaten to the one that eats it, showing where the energy goes.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A thinner ozone layer can harm people mainly by increasing cases of:",
+   "options": [
+    "anaemia",
+    "skin cancer",
+    "goitre",
+    "malaria"
+   ],
+   "correct_index": 1,
+   "explanation": "Less ozone lets more ultraviolet radiation reach the ground, and this can cause skin cancer.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In 1987, an agreement under the United Nations Environment Programme was reached to:",
+   "options": [
+    "stop all whaling",
+    "ban the use of coal",
+    "freeze the production of CFCs at 1986 levels",
+    "end the use of plastics"
+   ],
+   "correct_index": 2,
+   "explanation": "This step was taken to protect the ozone layer, which is damaged by chlorofluorocarbons.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bacteria can break down paper but not most plastics because:",
+   "options": [
+    "paper has no carbon",
+    "plastics contain living cells",
+    "plastics are too cold",
+    "their enzymes act only on particular substances"
+   ],
+   "correct_index": 3,
+   "explanation": "Enzymes are specific in action. Microbes generally have no enzymes that can break down man-made plastics.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is a correct food chain?",
+   "options": [
+    "Eagle → Snake → Rat → Paddy",
+    "Paddy → Snake → Rat → Eagle",
+    "Rat → Paddy → Snake → Eagle",
+    "Paddy → Rat → Snake → Eagle"
+   ],
+   "correct_index": 3,
+   "explanation": "A food chain begins with a producer. The rat eats paddy, the snake eats the rat and the eagle eats the snake.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "When a person eats rice and vegetables, the person is at which trophic level?",
+   "options": [
+    "Second",
+    "Fourth",
+    "First",
+    "Third"
+   ],
+   "correct_index": 0,
+   "explanation": "Plants are at the first level. Anyone who eats plants directly is a primary consumer, at the second level.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If farmers kill all the snakes in the paddy fields, the most likely result is that:",
+   "options": [
+    "rats disappear",
+    "the crop grows without water",
+    "eagles increase",
+    "rats increase and damage more crop"
+   ],
+   "correct_index": 3,
+   "explanation": "Snakes eat rats. Without them the number of rats rises and more grain is eaten.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Making compost from kitchen waste is useful because it:",
+   "options": [
+    "increases CFCs",
+    "destroys all bacteria",
+    "turns waste into manure and reduces the garbage to be dumped",
+    "produces plastic"
+   ],
+   "correct_index": 2,
+   "explanation": "Biodegradable waste is broken down by microbes into manure that improves the soil.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which statement about an ecosystem is correct?",
+   "options": [
+    "Neither energy nor materials move",
+    "Energy is recycled but materials flow in one direction",
+    "Materials are recycled but energy flows in one direction",
+    "Both energy and materials are recycled"
+   ],
+   "correct_index": 2,
+   "explanation": "Carbon, nitrogen and other materials are used again and again. Energy lost as heat does not return to the producers.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Used syringes and bandages from hospitals are usually burnt at a high temperature in a special furnace. This method is called:",
+   "options": [
+    "incineration",
+    "landfilling",
+    "composting",
+    "recycling"
+   ],
+   "correct_index": 0,
+   "explanation": "Incineration destroys harmful germs and reduces the volume of the waste.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Old batteries should not be thrown on soil mainly because they:",
+   "options": [
+    "release poisonous heavy metals",
+    "decay into manure",
+    "produce oxygen",
+    "absorb rainwater"
+   ],
+   "correct_index": 0,
+   "explanation": "Metals such as lead, mercury and cadmium can enter soil and water and then the food chain.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An ecosystem with a food web is more stable than one with a single food chain because:",
+   "options": [
+    "it has only one consumer",
+    "animals have alternative sources of food",
+    "it has no producers",
+    "energy is not lost as heat"
+   ],
+   "correct_index": 1,
+   "explanation": "If one species becomes scarce, its consumers can eat other species, so the system does not collapse easily.",
+   "difficulty": "hard"
+  }
+ ]
+}

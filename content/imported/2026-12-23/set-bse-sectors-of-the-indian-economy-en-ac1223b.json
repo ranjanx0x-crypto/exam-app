@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "geography-and-economics",
+ "topicId": "sectors-of-the-indian-economy",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A country's GDP is ₹250 lakh crore, of which the tertiary sector gives ₹135 lakh crore. The share of the tertiary sector is:",
+   "options": [
+    "54%",
+    "46%",
+    "60%",
+    "35%"
+   ],
+   "correct_index": 0,
+   "explanation": "135 ÷ 250 × 100 = 54%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is a secondary sector activity?",
+   "options": [
+    "Making sugar from sugarcane",
+    "Transporting sugar by truck",
+    "Growing sugarcane",
+    "Selling sugar in a shop"
+   ],
+   "correct_index": 0,
+   "explanation": "Sugar is manufactured from a natural product, so the activity belongs to the secondary sector.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Truck drivers go on strike and farmers cannot send vegetables to the cities. This shows that the:",
+   "options": [
+    "three sectors depend on one another",
+    "primary sector needs no other sector",
+    "tertiary sector produces no value",
+    "secondary sector is not important"
+   ],
+   "correct_index": 0,
+   "explanation": "The primary sector depends on transport, which is a tertiary activity.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The main aim of the public sector is:",
+   "options": [
+    "reducing production",
+    "helping foreign companies",
+    "public welfare",
+    "earning the highest profit"
+   ],
+   "correct_index": 2,
+   "explanation": "Private firms work mainly for profit. Government activities aim at the welfare of the people.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Disguised unemployment is called \"hidden\" because the person:",
+   "options": [
+    "works in another country",
+    "has no work and is seen looking for a job",
+    "is below the working age",
+    "appears to be working but adds little to output"
+   ],
+   "correct_index": 3,
+   "explanation": "In open unemployment, the person clearly has no job.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Dairy farming is placed in the primary sector because it:",
+   "options": [
+    "uses machines",
+    "provides transport",
+    "depends directly on natural processes",
+    "makes finished goods in a factory"
+   ],
+   "correct_index": 2,
+   "explanation": "We depend on the biological processes of animals and the availability of fodder.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In India, the work of measuring the GDP is done by:",
+   "options": [
+    "a central government ministry with help from the states",
+    "the World Bank",
+    "private companies",
+    "the Supreme Court"
+   ],
+   "correct_index": 0,
+   "explanation": "Government departments of all states and union territories supply the data on output and prices.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which group in cities most needs protection as part of the unorganised sector?",
+   "options": [
+    "Teachers of government schools",
+    "Railway employees",
+    "Officers of nationalised banks",
+    "Street vendors and casual construction workers"
+   ],
+   "correct_index": 3,
+   "explanation": "They have irregular work, low pay and little legal protection.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A company in Bhubaneswar writes software for foreign banks. It belongs to the:",
+   "options": [
+    "primary sector",
+    "agricultural sector",
+    "tertiary sector",
+    "secondary sector"
+   ],
+   "correct_index": 2,
+   "explanation": "Services based on information technology are part of the tertiary sector.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Under MGNREGA, if a rural household asks for work and does not get it within 15 days, it is entitled to:",
+   "options": [
+    "a pension",
+    "a government job",
+    "free land",
+    "an unemployment allowance"
+   ],
+   "correct_index": 3,
+   "explanation": "The Act makes the government responsible for providing work or paying the allowance.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A farmer sells wheat for ₹500, the miller sells the flour for ₹800 and the baker sells the bread for ₹1,400. The value added by the baker is:",
+   "options": [
+    "₹300",
+    "₹600",
+    "₹900",
+    "₹1,400"
+   ],
+   "correct_index": 1,
+   "explanation": "Value added = value of output − value of input bought = 1,400 − 800 = ₹600.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Sectors are divided into public and private on the basis of:",
+   "options": [
+    "the number of workers",
+    "who owns the assets and provides the services",
+    "the nature of the raw material",
+    "the place of work"
+   ],
+   "correct_index": 1,
+   "explanation": "In the public sector, the government owns most of the assets.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A new canal lets a farmer grow a second crop on the same field. The most direct effect on employment is that:",
+   "options": [
+    "all workers move to cities",
+    "more workers get work on the same land",
+    "fewer workers are needed",
+    "work is available only for one season"
+   ],
+   "correct_index": 1,
+   "explanation": "Irrigation gives work in another season as well, which reduces underemployment.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is NOT counted in GDP?",
+   "options": [
+    "A meal sold in a hotel",
+    "Unpaid cooking and cleaning done at home by family members",
+    "The fee charged by a doctor",
+    "A new car sold to a buyer"
+   ],
+   "correct_index": 1,
+   "explanation": "GDP counts goods and services that are sold. Unpaid household work has no market value recorded.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A workshop with 40 workers makes goods worth ₹2,00,000 a day. The average output per worker is:",
+   "options": [
+    "₹500",
+    "₹50,000",
+    "₹5,000",
+    "₹8,000"
+   ],
+   "correct_index": 2,
+   "explanation": "2,00,000 ÷ 40 = ₹5,000.",
+   "difficulty": "easy"
+  }
+ ]
+}

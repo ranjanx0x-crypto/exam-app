@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "odia",
+ "topicId": "odia-grammar",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The correct sandhi split of 'ବିଦ୍ୟାଳୟ' is:",
+   "options": [
+    "ବିଦ୍ୟା + ଆଳୟ",
+    "ବିଦ୍ୟ + ଳୟ",
+    "ବିଦ୍ + ଆଳୟ",
+    "ବିଦ୍ୟା + ଲୟ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଆ + ଆ = ଆ, so ବିଦ୍ୟା + ଆଳୟ = ବିଦ୍ୟାଳୟ. This is Dirgha sandhi.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In 'ପରମେଶ୍ୱର', which two vowels have joined to give 'ଏ'?",
+   "options": [
+    "ଅ + ଉ",
+    "ଆ + ଋ",
+    "ଇ + ଅ",
+    "ଅ + ଈ"
+   ],
+   "correct_index": 3,
+   "explanation": "ପରମ + ଈଶ୍ୱର: in Guna sandhi, ଅ followed by ଈ becomes ଏ.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The correct sandhi split of 'ସଜ୍ଜନ' is:",
+   "options": [
+    "ସଜ + ଜନ",
+    "ସଃ + ଜନ",
+    "ସତ୍ + ଜନ",
+    "ସମ୍ + ଜନ"
+   ],
+   "correct_index": 2,
+   "explanation": "ତ୍ changes to ଜ୍ before ଜ. This is a consonant (Byanjana) sandhi.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The correct sandhi split of 'ଗାୟକ' is:",
+   "options": [
+    "ଗା + ଅକ",
+    "ଗୈ + ଅକ",
+    "ଗେ + ଅକ",
+    "ଗାୟ + କ"
+   ],
+   "correct_index": 1,
+   "explanation": "ଐ becomes ଆୟ୍ before a vowel, so ଗୈ + ଅକ = ଗାୟକ.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'ଗିରୀଶ' (ଗିରି + ଈଶ) shows which vowel sandhi?",
+   "options": [
+    "Guna",
+    "Dirgha",
+    "Vriddhi",
+    "Yan"
+   ],
+   "correct_index": 1,
+   "explanation": "ଇ + ଈ = ଈ. Two similar vowels join into one long vowel in Dirgha sandhi.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ଚକ୍ରପାଣି' (one who has a discus in his hand, Vishnu) is which samasa?",
+   "options": [
+    "Bahubrihi",
+    "Dwandwa",
+    "Dwigu",
+    "Abyayibhava"
+   ],
+   "correct_index": 0,
+   "explanation": "The compound refers to neither the discus nor the hand but to a third person, Vishnu.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ଯଥାଶକ୍ତି' (according to one's strength) is an example of:",
+   "options": [
+    "Karmadharaya",
+    "Bahubrihi",
+    "Dwandwa",
+    "Abyayibhava"
+   ],
+   "correct_index": 3,
+   "explanation": "The first member ଯଥା is an indeclinable and its meaning is dominant.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ପଞ୍ଚବଟୀ' (a group of five banyan trees) is which samasa?",
+   "options": [
+    "Tatpurusa",
+    "Dwandwa",
+    "Dwigu",
+    "Abyayibhava"
+   ],
+   "correct_index": 2,
+   "explanation": "The first member is a number and the compound names a collection, so it is Dwigu.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In 'ମାଆ ଛୁରୀରେ ଫଳ କାଟନ୍ତି', the word 'ଛୁରୀରେ' is in which karaka?",
+   "options": [
+    "Adhikarana",
+    "Karta",
+    "Karana",
+    "Apadana"
+   ],
+   "correct_index": 2,
+   "explanation": "The knife is the instrument of cutting. The ending ରେ alone does not make it Adhikarana.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In 'ଗୋପାଳ ବହି ପଢ଼େ', the word 'ବହି' is in which karaka?",
+   "options": [
+    "Karta",
+    "Karma",
+    "Karana",
+    "Sampradana"
+   ],
+   "correct_index": 1,
+   "explanation": "ବହି answers the question \"reads what?\", so it is the object (Karma).",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which word is a synonym of 'ସୂର୍ଯ୍ୟ' (sun)?",
+   "options": [
+    "ଦିବାକର",
+    "ନିଶାକର",
+    "ଜଳଧର",
+    "ମହୀଧର"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦିବାକର means the maker of the day. ନିଶାକର is the moon, ଜଳଧର a cloud and ମହୀଧର a mountain.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "One word for 'a person who wishes to know' is:",
+   "options": [
+    "ପିପାସୁ",
+    "ମୁମୂର୍ଷୁ",
+    "ବିଜ୍ଞ",
+    "ଜିଜ୍ଞାସୁ"
+   ],
+   "correct_index": 3,
+   "explanation": "ଜିଜ୍ଞାସା is the wish to know. ପିପାସୁ means thirsty and ମୁମୂର୍ଷୁ means about to die.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which spelling of the Odia word for 'blessing' is correct?",
+   "options": [
+    "ଆଶିର୍ବାଦ",
+    "ଆର୍ଶୀବାଦ",
+    "ଆଶୀର୍ବାଧ",
+    "ଆଶୀର୍ବାଦ"
+   ],
+   "correct_index": 3,
+   "explanation": "The correct form has the long ଈ with ଶ and the repha on ବ.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ରାମ ଆସିଲା, କିନ୍ତୁ ଶ୍ୟାମ ଆସିଲା ନାହିଁ।' By structure this sentence is:",
+   "options": [
+    "Simple",
+    "Complex",
+    "Compound",
+    "Interrogative"
+   ],
+   "correct_index": 2,
+   "explanation": "Two independent clauses are joined by the conjunction କିନ୍ତୁ.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ଦିନ' and 'ଦୀନ' sound alike. What does 'ଦୀନ' mean?",
+   "options": [
+    "Day",
+    "Poor",
+    "Gift",
+    "Priest"
+   ],
+   "correct_index": 1,
+   "explanation": "ଦିନ with the short vowel means day, while ଦୀନ with the long vowel means poor or helpless.",
+   "difficulty": "medium"
+  }
+ ]
+}

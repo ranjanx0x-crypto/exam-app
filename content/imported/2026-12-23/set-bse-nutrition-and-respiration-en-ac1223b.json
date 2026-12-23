@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "life-science",
+ "topicId": "nutrition-and-respiration",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "To make one molecule of glucose in photosynthesis, a plant uses how many molecules of carbon dioxide?",
+   "options": [
+    "12",
+    "6",
+    "3",
+    "1"
+   ],
+   "correct_index": 1,
+   "explanation": "Glucose (C₆H₁₂O₆) has six carbon atoms, and each comes from one CO₂ molecule.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which event of photosynthesis happens first?",
+   "options": [
+    "Starch turns blue-black",
+    "Chlorophyll absorbs light energy",
+    "Carbon dioxide is reduced to carbohydrate",
+    "Glucose is stored as starch"
+   ],
+   "correct_index": 1,
+   "explanation": "Light is absorbed first. Its energy is then used to split water and later to reduce carbon dioxide.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Salivary amylase stops working after food reaches the stomach mainly because the stomach is:",
+   "options": [
+    "without any muscles",
+    "very cold",
+    "strongly acidic",
+    "full of oxygen"
+   ],
+   "correct_index": 2,
+   "explanation": "The enzyme works in a nearly neutral medium, and the acid of the stomach stops its action.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The inner lining of the stomach is normally protected from its own acid by:",
+   "options": [
+    "bile",
+    "saliva",
+    "mucus",
+    "starch"
+   ],
+   "correct_index": 2,
+   "explanation": "If the mucus layer is damaged, the acid may harm the stomach wall and cause ulcers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "When fats are completely digested, they are changed into:",
+   "options": [
+    "amino acids",
+    "glucose",
+    "lactic acid",
+    "fatty acids and glycerol"
+   ],
+   "correct_index": 3,
+   "explanation": "Enzymes convert carbohydrates to glucose, proteins to amino acids and fats to fatty acids and glycerol.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Food moves along the food pipe even when a person lies down because of:",
+   "options": [
+    "gravity alone",
+    "peristaltic movements",
+    "the pressure of air in the lungs",
+    "the pull of the heart"
+   ],
+   "correct_index": 1,
+   "explanation": "The muscles of the gut wall contract in a rhythm and push the food forward.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The release of food from the stomach into the small intestine in small amounts is controlled by a:",
+   "options": [
+    "valve of the heart",
+    "villus",
+    "bile duct",
+    "sphincter muscle"
+   ],
+   "correct_index": 3,
+   "explanation": "This ring of muscle opens and closes to let the food pass little by little.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Haemoglobin is well suited for carrying oxygen because it:",
+   "options": [
+    "is found in plants",
+    "is a hard solid",
+    "has a very high affinity for oxygen",
+    "digests glucose"
+   ],
+   "correct_index": 2,
+   "explanation": "It takes up oxygen in the lungs and gives it to tissues that are short of oxygen.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Carbon dioxide is carried in our blood mostly in dissolved form because it:",
+   "options": [
+    "is absorbed by platelets",
+    "is lighter than air",
+    "does not dissolve at all",
+    "is more soluble in water than oxygen"
+   ],
+   "correct_index": 3,
+   "explanation": "Oxygen is less soluble and so needs haemoglobin to carry it.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "When the end phosphate bond of ATP is broken with the help of water, the energy released is about:",
+   "options": [
+    "30.5 kJ/mol",
+    "2 kJ/mol",
+    "305 kJ/mol",
+    "3.05 kJ/mol"
+   ],
+   "correct_index": 0,
+   "explanation": "This energy is used for the activities that take place inside the cell.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Dental caries begins when bacteria act on sugars in the mouth and produce:",
+   "options": [
+    "acids that soften the enamel",
+    "vitamins",
+    "oxygen",
+    "bile"
+   ],
+   "correct_index": 0,
+   "explanation": "The acids demineralise the enamel. Brushing after meals removes the plaque.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Fine hair and mucus in the nose help breathing by:",
+   "options": [
+    "absorbing oxygen",
+    "trapping dust and germs from the air",
+    "making sound",
+    "producing haemoglobin"
+   ],
+   "correct_index": 1,
+   "explanation": "Cleaner air then passes to the lungs.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which statement about green plants is correct?",
+   "options": [
+    "They photosynthesise only at night",
+    "They never respire",
+    "They respire all the time but photosynthesise only in light",
+    "They respire only at night"
+   ],
+   "correct_index": 2,
+   "explanation": "Respiration goes on day and night because living cells always need energy.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bread mould and mushrooms feed by:",
+   "options": [
+    "breaking down food outside the body and then absorbing it",
+    "sucking blood from animals",
+    "making food from sunlight",
+    "swallowing solid food"
+   ],
+   "correct_index": 0,
+   "explanation": "They release enzymes on dead matter and absorb the digested food.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Stomata open when the guard cells:",
+   "options": [
+    "take in water and swell",
+    "divide into two",
+    "die",
+    "lose water and shrink"
+   ],
+   "correct_index": 0,
+   "explanation": "When water enters, the guard cells swell and curve apart, which opens the pore.",
+   "difficulty": "easy"
+  }
+ ]
+}

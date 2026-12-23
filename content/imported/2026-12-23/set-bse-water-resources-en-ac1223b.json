@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "geography-and-economics",
+ "topicId": "water-resources",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "About what part of the Earth's surface is covered by water?",
+   "options": [
+    "71%",
+    "29%",
+    "50%",
+    "90%"
+   ],
+   "correct_index": 0,
+   "explanation": "About three-fourths of the surface, close to 71%, is water. Most of it is salty.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Most of the Earth's fresh water is stored in:",
+   "options": [
+    "the air",
+    "ponds and tanks",
+    "rivers",
+    "ice sheets and glaciers"
+   ],
+   "correct_index": 3,
+   "explanation": "Nearly 70% of fresh water is locked up as ice. Rivers hold only a very small part.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "When a river deposits much silt behind a dam, the result is that:",
+   "options": [
+    "the water becomes salty",
+    "more electricity is always produced",
+    "the reservoir can store less water",
+    "the dam becomes taller"
+   ],
+   "correct_index": 2,
+   "explanation": "Sediment fills the reservoir bed, so its storage capacity and useful life are reduced.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A flat roof of 60 m² receives 50 mm of rain. If all of it is collected, the volume of water is:",
+   "options": [
+    "1,200 litres",
+    "3,000 litres",
+    "30,000 litres",
+    "300 litres"
+   ],
+   "correct_index": 1,
+   "explanation": "60 × 0.05 = 3 m³, and 1 m³ = 1,000 litres, so 3,000 litres.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A person needs 135 litres of water a day. A family of 5 needs in 30 days:",
+   "options": [
+    "2,025 litres",
+    "20,250 litres",
+    "675 litres",
+    "4,050 litres"
+   ],
+   "correct_index": 1,
+   "explanation": "135 × 5 × 30 = 20,250 litres.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the first century BC, Sringaverapura near Prayagraj had a water-harvesting system that channelled the flood water of the:",
+   "options": [
+    "Ganga",
+    "Godavari",
+    "Kaveri",
+    "Mahanadi"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a well-known example of ancient hydraulic engineering in India.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In the flood plains of Bengal, people irrigated their fields by building:",
+   "options": [
+    "inundation channels",
+    "kulhs",
+    "tankas",
+    "bamboo pipes"
+   ],
+   "correct_index": 0,
+   "explanation": "These channels carried the silt-laden flood water of rivers to the fields.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The Nagarjuna Sagar Dam is built on the river:",
+   "options": [
+    "Mahanadi",
+    "Krishna",
+    "Kaveri",
+    "Tapi"
+   ],
+   "correct_index": 1,
+   "explanation": "It stands on the Krishna between Telangana and Andhra Pradesh.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Tehri Dam in Uttarakhand is built on the river:",
+   "options": [
+    "Kosi",
+    "Yamuna",
+    "Bhagirathi",
+    "Satluj"
+   ],
+   "correct_index": 2,
+   "explanation": "The Bhagirathi joins the Alaknanda at Devprayag to form the Ganga.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In coastal villages, pumping out too much groundwater may make well water salty because:",
+   "options": [
+    "fresh water changes into salt",
+    "rain becomes salty",
+    "the pumps contain salt",
+    "sea water moves into the empty space underground"
+   ],
+   "correct_index": 3,
+   "explanation": "When the fresh water level falls, saline sea water enters the aquifer. This is called salt-water intrusion.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fertilisers washed into a pond cause thick growth of algae. As a result, fish may die because of:",
+   "options": [
+    "too much light",
+    "low temperature",
+    "extra oxygen",
+    "lack of dissolved oxygen"
+   ],
+   "correct_index": 3,
+   "explanation": "When the algae die and decay, bacteria use up the oxygen dissolved in the water.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Drinking groundwater with too much fluoride for a long time mainly damages:",
+   "options": [
+    "nails only",
+    "hair",
+    "teeth and bones",
+    "eyesight only"
+   ],
+   "correct_index": 2,
+   "explanation": "The disease is called fluorosis. It is found in several districts of India.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a rooftop rainwater recharge pit, layers of gravel and sand are used to:",
+   "options": [
+    "add salt to the water",
+    "filter the water",
+    "heat the water",
+    "colour the water"
+   ],
+   "correct_index": 1,
+   "explanation": "The layers hold back dust and leaves, so cleaner water goes down to the groundwater.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In western Rajasthan, \"palar pani\" is the local name for:",
+   "options": [
+    "well water that is salty",
+    "sea water",
+    "rainwater",
+    "river flood"
+   ],
+   "correct_index": 2,
+   "explanation": "Rainwater was considered the purest form of natural water and was stored in tankas.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Dams on rivers can harm fish mainly because they:",
+   "options": [
+    "block their movement to breeding places",
+    "make the river longer",
+    "remove all salt",
+    "increase the number of islands"
+   ],
+   "correct_index": 0,
+   "explanation": "Dams break up a river, so fish cannot move up or down to spawn.",
+   "difficulty": "medium"
+  }
+ ]
+}

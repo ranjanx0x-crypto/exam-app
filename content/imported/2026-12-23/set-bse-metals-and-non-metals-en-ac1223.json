@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "physical-science",
+ "topicId": "metals-and-non-metals",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which metal can be cut with a knife and is kept in kerosene?",
+   "options": [
+    "Copper",
+    "Sodium",
+    "Iron",
+    "Aluminium"
+   ],
+   "correct_index": 1,
+   "explanation": "It reacts very fast with air and water.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Arrange in order of decreasing reactivity: Fe, Na, Cu, Zn",
+   "options": [
+    "Na, Fe, Zn, Cu",
+    "Zn, Na, Fe, Cu",
+    "Cu, Fe, Zn, Na",
+    "Na, Zn, Fe, Cu"
+   ],
+   "correct_index": 3,
+   "explanation": "In the activity series Na is near the top and Cu is lower.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What happens when Na changes to Na⁺?",
+   "options": [
+    "It loses one electron",
+    "It gains one electron",
+    "It gains one proton",
+    "It loses one neutron"
+   ],
+   "correct_index": 0,
+   "explanation": "It goes from 2, 8, 1 to 2, 8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Why do silver ornaments turn black in air?",
+   "options": [
+    "Silver chloride forms",
+    "Carbon collects",
+    "Silver sulphide forms",
+    "The silver melts"
+   ],
+   "correct_index": 2,
+   "explanation": "It reacts with sulphur compounds in the air.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which metal is found free in nature?",
+   "options": [
+    "Sodium",
+    "Gold",
+    "Calcium",
+    "Aluminium"
+   ],
+   "correct_index": 1,
+   "explanation": "Gold is very unreactive.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Why is solder, an alloy of lead and tin, used to join electrical wires?",
+   "options": [
+    "It is very hard",
+    "It is magnetic",
+    "It does not conduct electricity",
+    "It has a low melting point"
+   ],
+   "correct_index": 3,
+   "explanation": "The alloy melts at a lower temperature than its metals.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Aqua regia, which dissolves gold, has concentrated HCl and HNO₃ in what ratio?",
+   "options": [
+    "3 : 1",
+    "1 : 3",
+    "1 : 1",
+    "2 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "It has three parts HCl to one part HNO₃.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Why does calcium float when dropped into water?",
+   "options": [
+    "It dissolves at once",
+    "The water freezes",
+    "Hydrogen bubbles stick to it",
+    "It gets covered in oil"
+   ],
+   "correct_index": 2,
+   "explanation": "Bubbles of the gas formed in the reaction lift it up.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Why are food cans coated with tin and not zinc?",
+   "options": [
+    "Zinc costs more",
+    "Zinc is more reactive than tin",
+    "Tin is heavier",
+    "Tin is magnetic"
+   ],
+   "correct_index": 1,
+   "explanation": "Zinc could react with acids in the food.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is mainly mixed with iron to make stainless steel?",
+   "options": [
+    "Copper and tin",
+    "Lead and zinc",
+    "Gold and silver",
+    "Chromium and nickel"
+   ],
+   "correct_index": 3,
+   "explanation": "This alloy does not rust.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which metal melts from the warmth of the palm?",
+   "options": [
+    "Gallium",
+    "Iron",
+    "Copper",
+    "Tungsten"
+   ],
+   "correct_index": 0,
+   "explanation": "It melts at about 30°C.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Why can carbon not reduce sodium oxide?",
+   "options": [
+    "Carbon is a gas",
+    "Sodium is a non-metal",
+    "Sodium holds oxygen more strongly than carbon does",
+    "Carbon does not burn"
+   ],
+   "correct_index": 2,
+   "explanation": "So sodium is obtained by electrolysis of its molten chloride.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Mg (2, 8, 2) and Cl (2, 8, 7) combine to form a compound of which formula?",
+   "options": [
+    "MgCl",
+    "MgCl₂",
+    "Mg₂Cl",
+    "MgCl₃"
+   ],
+   "correct_index": 1,
+   "explanation": "Mg gives one electron to each of two Cl atoms.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Why is tungsten suitable for the filament of a bulb?",
+   "options": [
+    "It is very light",
+    "It dissolves in water",
+    "It is a non-metal",
+    "It has a very high melting point"
+   ],
+   "correct_index": 3,
+   "explanation": "It melts at about 3400°C.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Most non-metal oxides that dissolve in water give what kind of solution?",
+   "options": [
+    "Acidic",
+    "Basic",
+    "Metallic",
+    "Salty"
+   ],
+   "correct_index": 0,
+   "explanation": "For example, SO₂ forms sulphurous acid in water.",
+   "difficulty": "medium"
+  }
+ ]
+}

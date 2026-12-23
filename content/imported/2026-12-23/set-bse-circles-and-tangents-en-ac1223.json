@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "mathematics-geometry",
+ "topicId": "circles-and-tangents",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The tangent from a point 17 cm from the centre is 15 cm long. What is the radius of the circle?",
+   "options": [
+    "2 cm",
+    "8 cm",
+    "16 cm",
+    "10 cm"
+   ],
+   "correct_index": 1,
+   "explanation": "√(289 − 225) = 8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "PA and PB are tangents from P and ∠APB = 48°. ∠PAB = ?",
+   "options": [
+    "48°",
+    "132°",
+    "42°",
+    "66°"
+   ],
+   "correct_index": 3,
+   "explanation": "PA = PB, so (180 − 48)/2 = 66.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two concentric circles have radii 10 cm and 26 cm. A chord of the larger touches the smaller. How long is the chord?",
+   "options": [
+    "48 cm",
+    "24 cm",
+    "36 cm",
+    "32 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "2√(676 − 100) = 2 × 24 = 48.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "All sides of quadrilateral ABCD touch a circle. AB = 7, BC = 9 and CD = 8. AD = ?",
+   "options": [
+    "8",
+    "10",
+    "6",
+    "7"
+   ],
+   "correct_index": 2,
+   "explanation": "AB + CD = BC + AD, so 15 − 9 = 6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two circles of radii 6 cm and 11 cm touch externally. How far apart are their centres?",
+   "options": [
+    "5 cm",
+    "17 cm",
+    "8.5 cm",
+    "66 cm"
+   ],
+   "correct_index": 1,
+   "explanation": "For external contact the distance is 6 + 11.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many common tangents do two externally touching circles have?",
+   "options": [
+    "2",
+    "4",
+    "1",
+    "3"
+   ],
+   "correct_index": 3,
+   "explanation": "Two direct tangents and one at the point of contact.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "From an outside point P, the tangent PT = 12 cm. A secant through P meets the circle at A and B with PA = 8 cm. PB = ?",
+   "options": [
+    "18 cm",
+    "20 cm",
+    "10 cm",
+    "15 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "PT² = PA × PB; 144/8 = 18.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two tangents from P are PA = 3x − 4 and PB = x + 10. PA = ?",
+   "options": [
+    "7",
+    "14",
+    "17",
+    "21"
+   ],
+   "correct_index": 2,
+   "explanation": "3x − 4 = x + 10 gives x = 7, so PA = 17.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "PA and PB are tangents to a circle of radius 5 cm and ∠APB = 60°. PA = ?",
+   "options": [
+    "10 cm",
+    "5√3 cm",
+    "5 cm",
+    "5/√3 cm"
+   ],
+   "correct_index": 1,
+   "explanation": "∠APO = 30°, so PA = 5/tan 30° = 5√3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The tangent lengths from A, B and C to the incircle of △ABC are 4, 5 and 6 cm. What is the perimeter?",
+   "options": [
+    "15 cm",
+    "24 cm",
+    "60 cm",
+    "30 cm"
+   ],
+   "correct_index": 3,
+   "explanation": "2(4 + 5 + 6) = 30.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two circles of radii 9 cm and 4 cm touch internally. How far apart are their centres?",
+   "options": [
+    "5 cm",
+    "13 cm",
+    "6.5 cm",
+    "36 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "For internal contact the distance is 9 − 4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The radius is 9 cm and a tangent from an outside point is 40 cm long. How far is the point from the centre?",
+   "options": [
+    "49 cm",
+    "31 cm",
+    "41 cm",
+    "39 cm"
+   ],
+   "correct_index": 2,
+   "explanation": "√(81 + 1600) = 41.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "PA is a tangent from P to a circle with centre O, and ∠POA = 55°. ∠OPA = ?",
+   "options": [
+    "55°",
+    "35°",
+    "125°",
+    "45°"
+   ],
+   "correct_index": 1,
+   "explanation": "∠OAP = 90°, so 90 − 55 = 35.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Quadrilateral ABCD is drawn around a circle with AB = 12 cm and CD = 14 cm. What is its perimeter?",
+   "options": [
+    "26 cm",
+    "40 cm",
+    "64 cm",
+    "52 cm"
+   ],
+   "correct_index": 3,
+   "explanation": "AB + CD = BC + AD = 26, so the total is 52.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A square is drawn around a circle of radius 5 cm so that every side touches it. What is the perimeter of the square?",
+   "options": [
+    "40 cm",
+    "20 cm",
+    "25 cm",
+    "80 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "The side of the square equals the diameter, 10.",
+   "difficulty": "easy"
+  }
+ ]
+}

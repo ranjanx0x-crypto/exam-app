@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "bse-odisha-class-10-hsc-examination",
+ "subjectId": "mathematics-geometry",
+ "topicId": "theorems-on-circles-chords-and-arcs",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A chord is 7 cm from the centre of a circle of radius 25 cm. How long is it?",
+   "options": [
+    "24 cm",
+    "48 cm",
+    "50 cm",
+    "36 cm"
+   ],
+   "correct_index": 1,
+   "explanation": "2√(625 − 49) = 48.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An arc makes 124° at the centre. What angle does it make at a point on the remaining part of the circle?",
+   "options": [
+    "124°",
+    "56°",
+    "248°",
+    "62°"
+   ],
+   "correct_index": 3,
+   "explanation": "The angle at the circle is half the angle at the centre.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In cyclic quadrilateral ABCD, ∠A = 3x and ∠C = 2x + 30°. ∠A = ?",
+   "options": [
+    "90°",
+    "30°",
+    "75°",
+    "108°"
+   ],
+   "correct_index": 0,
+   "explanation": "5x + 30 = 180, so x = 30 and ∠A = 90°.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In cyclic quadrilateral PQRS, ∠P = 74°. ∠R = ?",
+   "options": [
+    "74°",
+    "96°",
+    "106°",
+    "286°"
+   ],
+   "correct_index": 2,
+   "explanation": "Opposite angles add up to 180°.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the angle in a semicircle?",
+   "options": [
+    "A straight angle",
+    "A right angle",
+    "An acute angle",
+    "An obtuse angle"
+   ],
+   "correct_index": 1,
+   "explanation": "The angle at the centre is 180°, and half of it is 90°.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Chords AB and CD cross at P inside a circle. AP = 6, PB = 4 and CP = 3. PD = ?",
+   "options": [
+    "2",
+    "12",
+    "4.5",
+    "8"
+   ],
+   "correct_index": 3,
+   "explanation": "AP × PB = CP × PD; 24/3 = 8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A chord 24 cm long is 5 cm from the centre. What is the radius?",
+   "options": [
+    "13 cm",
+    "12 cm",
+    "17 cm",
+    "19 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "√(12² + 5²) = 13.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A chord equal to the radius makes what angle at a point on the major arc?",
+   "options": [
+    "60°",
+    "150°",
+    "30°",
+    "45°"
+   ],
+   "correct_index": 2,
+   "explanation": "It makes 60° at the centre, so 30° at the circle.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the length of an arc that makes 120° at the centre of a circle of radius 21 cm? (π = 22/7)",
+   "options": [
+    "22 cm",
+    "44 cm",
+    "88 cm",
+    "132 cm"
+   ],
+   "correct_index": 1,
+   "explanation": "120/360 × 2 × 22/7 × 21 = 44.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is true of two chords that are at equal distances from the centre?",
+   "options": [
+    "They are always parallel",
+    "They are diameters",
+    "They are perpendicular",
+    "They are equal in length"
+   ],
+   "correct_index": 3,
+   "explanation": "Equal distances with equal radii give equal half-chords.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Two angles in the same segment are 4x − 10° and 2x + 30°. How big is each angle?",
+   "options": [
+    "70°",
+    "20°",
+    "50°",
+    "80°"
+   ],
+   "correct_index": 0,
+   "explanation": "Angles in the same segment are equal; x = 20, so each is 70°.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The longest chord of a circle is 34 cm. How far from the centre is a chord 30 cm long?",
+   "options": [
+    "4 cm",
+    "16 cm",
+    "8 cm",
+    "2 cm"
+   ],
+   "correct_index": 2,
+   "explanation": "The radius is 17; √(289 − 225) = 8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "O is the centre of the circle through A, B and C, and ∠BAC = 40°. ∠OBC = ?",
+   "options": [
+    "40°",
+    "50°",
+    "80°",
+    "100°"
+   ],
+   "correct_index": 1,
+   "explanation": "∠BOC = 80°, so (180 − 80)/2 = 50°.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In cyclic quadrilateral ABCD, ∠A : ∠C = 4 : 5. ∠A = ?",
+   "options": [
+    "100°",
+    "40°",
+    "72°",
+    "80°"
+   ],
+   "correct_index": 3,
+   "explanation": "9 parts = 180°, so 4 parts = 80°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "AB is a chord of a circle with centre O and ∠AOB = 100°. ∠OAB = ?",
+   "options": [
+    "40°",
+    "50°",
+    "80°",
+    "100°"
+   ],
+   "correct_index": 0,
+   "explanation": "OA = OB, so (180 − 100)/2 = 40.",
+   "difficulty": "medium"
+  }
+ ]
+}

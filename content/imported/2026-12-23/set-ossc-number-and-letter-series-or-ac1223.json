@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "reasoning",
+ "topicId": "number-and-letter-series",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "5, 11, 23, 47, ? — ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା କେତେ?",
+   "options": [
+    "94",
+    "95",
+    "93",
+    "71"
+   ],
+   "correct_index": 1,
+   "explanation": "ନିୟମ ×2 + 1; 47 × 2 + 1 = 95।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2, 3, 5, 9, 17, ? — ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା କେତେ?",
+   "options": [
+    "31",
+    "34",
+    "25",
+    "33"
+   ],
+   "correct_index": 3,
+   "explanation": "ବୃଦ୍ଧି 1, 2, 4, 8, ତେଣୁ 16; 17 + 16 = 33।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "100, 96, 87, 71, ? — ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା କେତେ?",
+   "options": [
+    "46",
+    "55",
+    "50",
+    "45"
+   ],
+   "correct_index": 0,
+   "explanation": "ହ୍ରାସ 2², 3², 4², ତେଣୁ 5² = 25; 71 − 25 = 46।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "7, 14, 42, 168, ? — ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା କେତେ?",
+   "options": [
+    "672",
+    "504",
+    "840",
+    "1008"
+   ],
+   "correct_index": 2,
+   "explanation": "×2, ×3, ×4, ତେଣୁ ×5; 168 × 5 = 840।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "81, 27, 9, 3, ? — ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା କେତେ?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "1.5"
+   ],
+   "correct_index": 1,
+   "explanation": "ପ୍ରତି ପଦକୁ 3 ଦ୍ୱାରା ଭାଗ କରାଯାଇଛି।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "2, 5, 10, 17, 26, ? — ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା କେତେ?",
+   "options": [
+    "35",
+    "36",
+    "39",
+    "37"
+   ],
+   "correct_index": 3,
+   "explanation": "n² + 1; 6² + 1 = 37।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3, 5, 9, 15, 23, ? — ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା କେତେ?",
+   "options": [
+    "33",
+    "31",
+    "35",
+    "32"
+   ],
+   "correct_index": 0,
+   "explanation": "ବୃଦ୍ଧି 2, 4, 6, 8, ତେଣୁ 10; 23 + 10 = 33।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "6, 12, 24, 46, 96 ଶ୍ରେଣୀରେ ଭୁଲ ସଂଖ୍ୟା କେଉଁଟି?",
+   "options": [
+    "12",
+    "24",
+    "46",
+    "96"
+   ],
+   "correct_index": 2,
+   "explanation": "ପ୍ରତି ପଦ ଦୁଇଗୁଣ; 24 × 2 = 48 ହେବା କଥା।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "AZ, CX, EV, ? — ପରବର୍ତ୍ତୀ ଯୋଡ଼ି କେଉଁଟି?",
+   "options": [
+    "GS",
+    "GT",
+    "FT",
+    "HT"
+   ],
+   "correct_index": 1,
+   "explanation": "ପ୍ରଥମ ଅକ୍ଷର +2, ଦ୍ୱିତୀୟ ଅକ୍ଷର −2।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "B, E, H, K, ? — ପରବର୍ତ୍ତୀ ଅକ୍ଷର କେଉଁଟି?",
+   "options": [
+    "M",
+    "L",
+    "O",
+    "N"
+   ],
+   "correct_index": 3,
+   "explanation": "ପ୍ରତି ଥର 3 ଘର ଆଗକୁ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Z, X, U, Q, ? — ପରବର୍ତ୍ତୀ ଅକ୍ଷର କେଉଁଟି?",
+   "options": [
+    "L",
+    "M",
+    "K",
+    "N"
+   ],
+   "correct_index": 0,
+   "explanation": "ପଛକୁ 2, 3, 4, ତେଣୁ 5 ଘର; Q ରୁ L।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "2, 6, 4, 12, 10, 30, ? — ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା କେତେ?",
+   "options": [
+    "32",
+    "90",
+    "28",
+    "60"
+   ],
+   "correct_index": 2,
+   "explanation": "ପାଳି କରି ×3 ଓ −2; 30 − 2 = 28।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "1, 1, 2, 3, 5, 8, ? — ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା କେତେ?",
+   "options": [
+    "11",
+    "13",
+    "12",
+    "16"
+   ],
+   "correct_index": 1,
+   "explanation": "ପ୍ରତି ପଦ ପୂର୍ବ ଦୁଇ ପଦର ଯୋଗଫଳ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "D4, G7, J10, ? — ପରବର୍ତ୍ତୀ ପଦ କେଉଁଟି?",
+   "options": [
+    "L12",
+    "M12",
+    "N14",
+    "M13"
+   ],
+   "correct_index": 3,
+   "explanation": "ଅକ୍ଷର ଓ ତାହାର ସ୍ଥାନ ସଂଖ୍ୟା ଉଭୟ 3 ଲେଖାଏଁ ବଢ଼େ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3, 4, 8, 17, 33, ? — ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା କେତେ?",
+   "options": [
+    "58",
+    "49",
+    "54",
+    "66"
+   ],
+   "correct_index": 0,
+   "explanation": "ବୃଦ୍ଧି 1², 2², 3², 4², ତେଣୁ 5² = 25; 33 + 25 = 58।",
+   "difficulty": "hard"
+  }
+ ]
+}

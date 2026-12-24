@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "subjectId": "reasoning",
+ "topicId": "coding-decoding",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଯଦି LAMP କୁ MCPT ଲେଖାଯାଏ, ତେବେ CODE କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "EQFG",
+    "DPEF",
+    "DQHI",
+    "DQGI"
+   ],
+   "correct_index": 3,
+   "explanation": "ଅକ୍ଷରଗୁଡ଼ିକ +1, +2, +3, +4 ସ୍ଥାନ ଯାଏ: C → D, O → Q, D → G, E → I।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯଦି RIVER କୁ QHUDQ ଲେଖାଯାଏ, ତେବେ LAKE କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "MBLF",
+    "KZJD",
+    "KBJD",
+    "KZLD"
+   ],
+   "correct_index": 1,
+   "explanation": "ପ୍ରତ୍ୟେକ ଅକ୍ଷର ଏକ ସ୍ଥାନ ପଛକୁ ଯାଏ: L → K, A → Z, K → J, E → D।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯଦି DOG = 26 ଓ RAT = 39, ତେବେ HEN = ?",
+   "options": [
+    "27",
+    "25",
+    "29",
+    "31"
+   ],
+   "correct_index": 0,
+   "explanation": "ସଙ୍କେତ ହେଉଛି ଅକ୍ଷର ସ୍ଥାନର ଯୋଗଫଳ: 8 + 5 + 14 = 27।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯଦି STAR କୁ SBUT ଲେଖାଯାଏ, ତେବେ MOON କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "NOOM",
+    "OPPN",
+    "OPPM",
+    "NPPO"
+   ],
+   "correct_index": 1,
+   "explanation": "ଶବ୍ଦଟି ଓଲଟା କରି ପ୍ରତ୍ୟେକ ଅକ୍ଷର ଏକ ସ୍ଥାନ ଆଗକୁ ନିଆଯାଏ: MOON → NOOM → OPPN।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯଦି TABLE କୁ SBAKF ଲେଖାଯାଏ, ତେବେ CHAIR କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "BGZHQ",
+    "DIBJS",
+    "BGBJQ",
+    "BGBHQ"
+   ],
+   "correct_index": 2,
+   "explanation": "ସ୍ୱରବର୍ଣ୍ଣ ଏକ ସ୍ଥାନ ଆଗକୁ ଓ ବ୍ୟଞ୍ଜନବର୍ଣ୍ଣ ଏକ ସ୍ଥାନ ପଛକୁ ଯାଏ: C → B, H → G, A → B, I → J, R → Q।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତରେ 'ପାଚିଲା ଆମ୍ବ ମିଠା' = 'la mi zo', 'ଆମ୍ବ ଫଳ ଭଲ' = 'mi ke ra' ଏବଂ 'ମିଠା ଭଲ କ୍ଷୀର' = 'zo ra pu'। 'ପାଚିଲା' ର ସଙ୍କେତ କ'ଣ?",
+   "options": [
+    "la",
+    "ke",
+    "zo",
+    "mi"
+   ],
+   "correct_index": 0,
+   "explanation": "'mi' = ଆମ୍ବ ଓ 'zo' = ମିଠା, ତେଣୁ 'ପାଚିଲା' = 'la'।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତରେ 'ପାଚିଲା ଆମ୍ବ ମିଠା' = 'la mi zo', 'ଆମ୍ବ ଫଳ ଭଲ' = 'mi ke ra' ଏବଂ 'ମିଠା ଭଲ କ୍ଷୀର' = 'zo ra pu'। 'ra' କେଉଁ ଶବ୍ଦକୁ ବୁଝାଏ?",
+   "options": [
+    "ଫଳ",
+    "କ୍ଷୀର",
+    "ମିଠା",
+    "ଭଲ"
+   ],
+   "correct_index": 3,
+   "explanation": "'ra' ଦ୍ୱିତୀୟ ଓ ତୃତୀୟ ବାକ୍ୟରେ ଅଛି; ଉଭୟରେ ଥିବା ଶବ୍ଦ ହେଉଛି 'ଭଲ'।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତରେ 5 = L, 8 = R, 2 = K ଓ 9 = T। 8295 କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "RKTL",
+    "RKLT",
+    "KRTL",
+    "RTKL"
+   ],
+   "correct_index": 0,
+   "explanation": "8 → R, 2 → K, 9 → T, 5 → L; ତେଣୁ RKTL।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଯଦି TEAM ର ସଙ୍କେତ 4713 ଓ LOAD ର 5918, ତେବେ MODEL ର ସଙ୍କେତ କ'ଣ?",
+   "options": [
+    "39785",
+    "39875",
+    "38975",
+    "39815"
+   ],
+   "correct_index": 1,
+   "explanation": "M = 3, O = 9, D = 8, E = 7, L = 5; ତେଣୁ 39875।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯଦି TEAM ର ସଙ୍କେତ 4713 ଓ LOAD ର 5918, ତେବେ 8147 କେଉଁ ଶବ୍ଦର ସଙ୍କେତ?",
+   "options": [
+    "MATE",
+    "LATE",
+    "DATE",
+    "DEAL"
+   ],
+   "correct_index": 2,
+   "explanation": "8 = D, 1 = A, 4 = T, 7 = E; ଶବ୍ଦଟି DATE।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯଦି '+' ଅର୍ଥ '−', '−' ଅର୍ଥ '×', '×' ଅର୍ଥ '÷' ଓ '÷' ଅର୍ଥ '+' ହୁଏ, ତେବେ 18 × 6 − 4 + 5 ÷ 3 ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "14",
+    "20",
+    "4",
+    "10"
+   ],
+   "correct_index": 3,
+   "explanation": "ଏହା 18 ÷ 6 × 4 − 5 + 3 = 12 − 5 + 3 = 10 ହେବ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯଦି ଲାଲକୁ ସବୁଜ, ସବୁଜକୁ ନୀଳ, ନୀଳକୁ ହଳଦିଆ ଓ ହଳଦିଆକୁ ଧଳା କୁହାଯାଏ, ତେବେ ଦିନବେଳା ନିର୍ମଳ ଆକାଶର ରଙ୍ଗ କ'ଣ?",
+   "options": [
+    "ଧଳା",
+    "ହଳଦିଆ",
+    "ନୀଳ",
+    "ସବୁଜ"
+   ],
+   "correct_index": 1,
+   "explanation": "ନିର୍ମଳ ଆକାଶ ନୀଳ, ଏବଂ ଏଠାରେ ନୀଳକୁ ହଳଦିଆ କୁହାଯାଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଯଦି ପ୍ରତ୍ୟେକ ଅକ୍ଷର ବଦଳରେ ତା'ର ବିପରୀତ ଅକ୍ଷର (A ↔ Z, B ↔ Y, ...) ଲେଖାଯାଏ, ତେବେ INDIA ର ସଙ୍କେତ କ'ଣ?",
+   "options": [
+    "RNWRZ",
+    "SMWSZ",
+    "RMWRZ",
+    "RMXRZ"
+   ],
+   "correct_index": 2,
+   "explanation": "I ↔ R, N ↔ M, D ↔ W, I ↔ R, A ↔ Z; ତେଣୁ RMWRZ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯଦି 4 # 3 = 19 ଓ 5 # 2 = 27, ତେବେ 6 # 4 = ?",
+   "options": [
+    "34",
+    "24",
+    "52",
+    "40"
+   ],
+   "correct_index": 3,
+   "explanation": "ନିୟମ a # b = a² + b: 36 + 4 = 40।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯଦି FLOWER କୁ WERFLO ଲେଖାଯାଏ, ତେବେ GARDEN କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "DENRAG",
+    "RAGDEN",
+    "DENGAR",
+    "NEDRAG"
+   ],
+   "correct_index": 2,
+   "explanation": "ଶବ୍ଦର ଦୁଇ ଅଧା ସ୍ଥାନ ବଦଳାନ୍ତି: GAR + DEN ରୁ DENGAR ହୁଏ।",
+   "difficulty": "easy"
+  }
+ ]
+}

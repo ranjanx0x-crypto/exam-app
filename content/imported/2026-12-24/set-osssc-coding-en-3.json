@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "subjectId": "reasoning",
+ "topicId": "coding-decoding",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "If LAMP is coded as MCPT, how is CODE coded?",
+   "options": [
+    "EQFG",
+    "DPEF",
+    "DQHI",
+    "DQGI"
+   ],
+   "correct_index": 3,
+   "explanation": "The letters move +1, +2, +3, +4: C → D, O → Q, D → G, E → I.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If RIVER is coded as QHUDQ, how is LAKE coded?",
+   "options": [
+    "MBLF",
+    "KZJD",
+    "KBJD",
+    "KZLD"
+   ],
+   "correct_index": 1,
+   "explanation": "Each letter moves one place back: L → K, A → Z, K → J, E → D.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If DOG = 26 and RAT = 39, then HEN = ?",
+   "options": [
+    "27",
+    "25",
+    "29",
+    "31"
+   ],
+   "correct_index": 0,
+   "explanation": "The code is the sum of letter positions: 8 + 5 + 14 = 27.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If STAR is coded as SBUT, how is MOON coded?",
+   "options": [
+    "NOOM",
+    "OPPN",
+    "OPPM",
+    "NPPO"
+   ],
+   "correct_index": 1,
+   "explanation": "The word is reversed and each letter moves one place forward: MOON → NOOM → OPPN.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If TABLE is coded as SBAKF, how is CHAIR coded?",
+   "options": [
+    "BGZHQ",
+    "DIBJS",
+    "BGBJQ",
+    "BGBHQ"
+   ],
+   "correct_index": 2,
+   "explanation": "Vowels move one place forward and consonants one place back: C → B, H → G, A → B, I → J, R → Q.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a code, 'ripe mango sweet' is 'la mi zo', 'mango fruit good' is 'mi ke ra' and 'sweet good milk' is 'zo ra pu'. What is the code for 'ripe'?",
+   "options": [
+    "la",
+    "ke",
+    "zo",
+    "mi"
+   ],
+   "correct_index": 0,
+   "explanation": "'mi' is mango and 'zo' is sweet, so 'ripe' is 'la'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code, 'ripe mango sweet' is 'la mi zo', 'mango fruit good' is 'mi ke ra' and 'sweet good milk' is 'zo ra pu'. What does 'ra' stand for?",
+   "options": [
+    "fruit",
+    "milk",
+    "sweet",
+    "good"
+   ],
+   "correct_index": 3,
+   "explanation": "'ra' is common to the second and third sentences, and so is the word 'good'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code, 5 is L, 8 is R, 2 is K and 9 is T. How is 8295 written?",
+   "options": [
+    "RKTL",
+    "RKLT",
+    "KRTL",
+    "RTKL"
+   ],
+   "correct_index": 0,
+   "explanation": "8 → R, 2 → K, 9 → T, 5 → L gives RKTL.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If TEAM is coded as 4713 and LOAD as 5918, how is MODEL coded?",
+   "options": [
+    "39785",
+    "39875",
+    "38975",
+    "39815"
+   ],
+   "correct_index": 1,
+   "explanation": "M = 3, O = 9, D = 8, E = 7 and L = 5, so MODEL is 39875.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If TEAM is coded as 4713 and LOAD as 5918, which word is coded as 8147?",
+   "options": [
+    "MATE",
+    "LATE",
+    "DATE",
+    "DEAL"
+   ],
+   "correct_index": 2,
+   "explanation": "8 = D, 1 = A, 4 = T and 7 = E, so the word is DATE.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If '+' means '−', '−' means '×', '×' means '÷' and '÷' means '+', find 18 × 6 − 4 + 5 ÷ 3.",
+   "options": [
+    "14",
+    "20",
+    "4",
+    "10"
+   ],
+   "correct_index": 3,
+   "explanation": "It becomes 18 ÷ 6 × 4 − 5 + 3 = 12 − 5 + 3 = 10.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If red is called green, green is called blue, blue is called yellow and yellow is called white, what is the colour of a clear daytime sky?",
+   "options": [
+    "White",
+    "Yellow",
+    "Blue",
+    "Green"
+   ],
+   "correct_index": 1,
+   "explanation": "A clear sky is blue, and blue is called yellow here.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If each letter is replaced by its opposite (A ↔ Z, B ↔ Y, ...), how is INDIA coded?",
+   "options": [
+    "RNWRZ",
+    "SMWSZ",
+    "RMWRZ",
+    "RMXRZ"
+   ],
+   "correct_index": 2,
+   "explanation": "I ↔ R, N ↔ M, D ↔ W, I ↔ R, A ↔ Z gives RMWRZ.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If 4 # 3 = 19 and 5 # 2 = 27, then 6 # 4 = ?",
+   "options": [
+    "34",
+    "24",
+    "52",
+    "40"
+   ],
+   "correct_index": 3,
+   "explanation": "The rule is a # b = a² + b: 36 + 4 = 40.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If FLOWER is written as WERFLO, how is GARDEN written?",
+   "options": [
+    "DENRAG",
+    "RAGDEN",
+    "DENGAR",
+    "NEDRAG"
+   ],
+   "correct_index": 2,
+   "explanation": "The two halves of the word change places: GAR + DEN becomes DENGAR.",
+   "difficulty": "easy"
+  }
+ ]
+}

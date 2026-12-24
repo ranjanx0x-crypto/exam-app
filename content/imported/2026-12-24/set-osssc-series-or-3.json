@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "subjectId": "reasoning",
+ "topicId": "series-and-analogy",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ପରବର୍ତ୍ତୀ ପଦଟି ବାଛ: 3, 5, 10, 12, 24, 26, ?",
+   "options": [
+    "28",
+    "50",
+    "54",
+    "52"
+   ],
+   "correct_index": 3,
+   "explanation": "ପାଳି କରି +2 ଓ ×2 ହୁଏ: 26 × 2 = 52।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ପଦଟି ବାଛ: 480, 240, 80, 20, ?",
+   "options": [
+    "5",
+    "10",
+    "0",
+    "4"
+   ],
+   "correct_index": 3,
+   "explanation": "କ୍ରମରେ 2, 3, 4 ଓ 5 ଦ୍ୱାରା ଭାଗ ହୁଏ: 20 ÷ 5 = 4।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ପଦଟି ବାଛ: 7, 8, 12, 21, 37, ?",
+   "options": [
+    "73",
+    "58",
+    "53",
+    "62"
+   ],
+   "correct_index": 3,
+   "explanation": "ବ୍ୟବଧାନ 1, 4, 9, 16, 25 (ବର୍ଗ ସଂଖ୍ୟା): 37 + 25 = 62।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ପଦଟି ବାଛ: 2, 5, 7, 12, 19, 31, ?",
+   "options": [
+    "43",
+    "62",
+    "50",
+    "48"
+   ],
+   "correct_index": 2,
+   "explanation": "ପ୍ରତ୍ୟେକ ପଦ ତା' ପୂର୍ବ ଦୁଇ ପଦର ଯୋଗଫଳ: 19 + 31 = 50।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଛାଡ଼ ପଡ଼ିଥିବା ପଦଟି ବାଛ: 90, 72, 56, ?, 30, 20",
+   "options": [
+    "46",
+    "40",
+    "42",
+    "44"
+   ],
+   "correct_index": 2,
+   "explanation": "ବ୍ୟବଧାନ 18, 16, 14, 12, 10: 56 − 14 = 42।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଭୁଲ୍ ପଦଟି ବାଛ: 2, 9, 28, 65, 126, 215, 344",
+   "options": [
+    "65",
+    "215",
+    "126",
+    "344"
+   ],
+   "correct_index": 1,
+   "explanation": "ପଦଗୁଡ଼ିକ n³ + 1। ଷଷ୍ଠ ପଦ 216 + 1 = 217 ହେବା କଥା, 215 ନୁହେଁ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ପଦଟି ବାଛ: C, F, I, L, ?",
+   "options": [
+    "N",
+    "O",
+    "P",
+    "M"
+   ],
+   "correct_index": 1,
+   "explanation": "ପ୍ରତ୍ୟେକ ଅକ୍ଷର 3 ସ୍ଥାନ ଆଗକୁ ଯାଏ: L → O।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ପଦଟି ବାଛ: B, E, J, Q, ?",
+   "options": [
+    "W",
+    "Z",
+    "X",
+    "Y"
+   ],
+   "correct_index": 1,
+   "explanation": "ବ୍ୟବଧାନ 3, 5, 7 ଓ 9: Q (17) + 9 = 26, ଅର୍ଥାତ୍ Z।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ପଦଟି ବାଛ: BC, EF, HI, KL, ?",
+   "options": [
+    "NP",
+    "NO",
+    "OP",
+    "MN"
+   ],
+   "correct_index": 1,
+   "explanation": "ପ୍ରତ୍ୟେକ ଅକ୍ଷର 3 ସ୍ଥାନ ଆଗକୁ ଯାଏ: K → N, L → O।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ପଦଟି ବାଛ: C9, F36, I81, L144, ?",
+   "options": [
+    "O225",
+    "N225",
+    "P256",
+    "O196"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅକ୍ଷରର ସ୍ଥାନ 3, 6, 9, 12, 15 ଓ ସଂଖ୍ୟାଟି ତାହାର ବର୍ଗ: O = 15, 15² = 225।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସମ୍ପର୍କ ଦେଖି ଖାଲି ସ୍ଥାନ ପୂରଣ କର — 9 : 80 :: 12 : ?",
+   "options": [
+    "143",
+    "144",
+    "145",
+    "120"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦ୍ୱିତୀୟ ସଂଖ୍ୟା ପ୍ରଥମର ବର୍ଗରୁ 1 କମ୍: 144 − 1 = 143।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଲେଖକ : ବହି :: ମୂର୍ତ୍ତିକାର : ?",
+   "options": [
+    "ପଥର",
+    "ସଂଗ୍ରହାଳୟ",
+    "ମୂର୍ତ୍ତି",
+    "ନିହାଣ"
+   ],
+   "correct_index": 2,
+   "explanation": "ଲେଖକ ବହି ସୃଷ୍ଟି କରନ୍ତି; ମୂର୍ତ୍ତିକାର ମୂର୍ତ୍ତି ଗଢ଼ନ୍ତି।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ସମ୍ପର୍କ ଦେଖି ଉତ୍ତର ବାଛ — CAT : ECV :: DOG : ?",
+   "options": [
+    "EPH",
+    "FQH",
+    "GRJ",
+    "FQI"
+   ],
+   "correct_index": 3,
+   "explanation": "ପ୍ରତ୍ୟେକ ଅକ୍ଷର 2 ସ୍ଥାନ ଆଗକୁ ଯାଏ: D → F, O → Q, G → I।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "64, 125, 216, 300 ମଧ୍ୟରୁ କେଉଁଟି ଅନ୍ୟଗୁଡ଼ିକଠାରୁ ଅଲଗା?",
+   "options": [
+    "300",
+    "216",
+    "64",
+    "125"
+   ],
+   "correct_index": 0,
+   "explanation": "64, 125 ଓ 216 ହେଉଛି 4, 5 ଓ 6 ର ଘନ; 300 କୌଣସି ସଂଖ୍ୟାର ଘନ ନୁହେଁ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ପଦଟି ବାଛ: 6, 7, 16, 51, ?",
+   "options": [
+    "208",
+    "204",
+    "255",
+    "154"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମ ×1 + 1, ×2 + 2, ×3 + 3, ×4 + 4: 51 × 4 + 4 = 208।",
+   "difficulty": "hard"
+  }
+ ]
+}

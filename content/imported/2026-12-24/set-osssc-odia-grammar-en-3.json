@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "subjectId": "odia-language",
+ "topicId": "odia-grammar",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the correct sandhi split of 'ଅତ୍ୟାଚାର'?",
+   "options": [
+    "ଅତ୍ୟ + ଆଚାର",
+    "ଅତି + ଚାର",
+    "ଅତି + ଆଚାର",
+    "ଅତ + ଯାଚାର"
+   ],
+   "correct_index": 2,
+   "explanation": "ଇ followed by ଆ changes to the ya sound, which is yan sandhi.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Split 'ହିତୋପଦେଶ' correctly.",
+   "options": [
+    "ହିତ + ଉପଦେଶ",
+    "ହିତଃ + ଉପଦେଶ",
+    "ହିତୋ + ଉପଦେଶ",
+    "ହିତ + ଅପଦେଶ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅ + ଉ = ଓ, which is guna sandhi.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ସ୍ୱାଗତ' (ସୁ + ଆଗତ) is an example of which sandhi?",
+   "options": [
+    "Guna sandhi",
+    "Vriddhi sandhi",
+    "Dirgha sandhi",
+    "Yan sandhi"
+   ],
+   "correct_index": 3,
+   "explanation": "ଉ followed by a different vowel changes to the va sound.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How is the word 'ନାବିକ' formed?",
+   "options": [
+    "ନାବ + ଇକ",
+    "ନୌ + ଇକ",
+    "ନୋ + ଇକ",
+    "ନା + ବିକ"
+   ],
+   "correct_index": 1,
+   "explanation": "ଔ before a vowel changes to ଆବ୍, which is ayadi sandhi.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which sandhi is found in 'ନିରାକାର'?",
+   "options": [
+    "Vyanjana sandhi",
+    "Visarga sandhi",
+    "Guna sandhi",
+    "Vriddhi sandhi"
+   ],
+   "correct_index": 1,
+   "explanation": "ନିଃ + ଆକାର: the visarga changes to ର୍.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ପଞ୍ଚବଟୀ' (a group of five banyan trees) is which samasa?",
+   "options": [
+    "Dvandva",
+    "Bahubrihi",
+    "Avyayibhava",
+    "Dvigu"
+   ],
+   "correct_index": 3,
+   "explanation": "The first word is a number and the whole denotes a group.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "'ସୁଖଦୁଃଖ' is an example of which samasa?",
+   "options": [
+    "Dvandva",
+    "Dvigu",
+    "Karmadharaya",
+    "Tatpurusha"
+   ],
+   "correct_index": 0,
+   "explanation": "It means \"joy and sorrow\", and both parts are equally important.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "'ତୁଳସୀକୃତ' (ତୁଳସୀଙ୍କ ଦ୍ୱାରା କୃତ) is which samasa?",
+   "options": [
+    "Shashthi tatpurusha",
+    "Dvitiya tatpurusha",
+    "Tritiya tatpurusha",
+    "Saptami tatpurusha"
+   ],
+   "correct_index": 2,
+   "explanation": "The word ଦ୍ୱାରା (\"by\") shows the third (tritiya) case.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Choose the antonym of 'ଆଲୋକ'.",
+   "options": [
+    "ଅନ୍ଧକାର",
+    "ପ୍ରଭା",
+    "ଦୀପ୍ତି",
+    "କିରଣ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଆଲୋକ is light and ଅନ୍ଧକାର darkness. The other three are close in meaning to light.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which word is a synonym of 'ସମୁଦ୍ର'?",
+   "options": [
+    "ତଟିନୀ",
+    "ସିନ୍ଧୁ",
+    "ଗିରି",
+    "ଅଟବୀ"
+   ],
+   "correct_index": 1,
+   "explanation": "ତଟିନୀ is a river, ଗିରି a mountain and ଅଟବୀ a forest.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Choose the one-word Odia substitute for 'a child whose parents are no more'.",
+   "options": [
+    "ଅସହାୟ",
+    "ଅତିଥି",
+    "ଅନାଥ",
+    "ଅବିବାହିତ"
+   ],
+   "correct_index": 2,
+   "explanation": "ଅନାଥ means orphan; ଅସହାୟ means helpless.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the plural form of 'ପିଲା'?",
+   "options": [
+    "ପିଲାଟି",
+    "ପିଲାର",
+    "ପିଲାଠାରୁ",
+    "ପିଲାମାନେ"
+   ],
+   "correct_index": 3,
+   "explanation": "ମାନେ marks the plural, while ଟି marks the singular.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What does the idiom 'ଅନ୍ଧର ଲଉଡ଼ି' mean?",
+   "options": [
+    "A useless thing",
+    "A harsh punishment",
+    "A sudden danger",
+    "The only support"
+   ],
+   "correct_index": 3,
+   "explanation": "Just as a blind person depends on a stick, it means one's sole support.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the tadbhava form of the tatsama word 'ହସ୍ତ'?",
+   "options": [
+    "ହାତୀ",
+    "ହାଡ଼",
+    "ହାତ",
+    "ହସ"
+   ],
+   "correct_index": 2,
+   "explanation": "ହସ୍ତ (hand) changed over time into ହାତ.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In 'ରାମ ଭାତ ଖାଏ', the word 'ଭାତ' is in which karaka?",
+   "options": [
+    "Karma",
+    "Karta",
+    "Karana",
+    "Adhikarana"
+   ],
+   "correct_index": 0,
+   "explanation": "The thing on which the action falls is the karma (object).",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-civil-services-examination-ocs",
+ "subjectId": "geography",
+ "topicId": "climate-and-monsoon",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "During the retreating monsoon season (October-November), the low-pressure trough over north India:",
+   "options": [
+    "Becomes stronger",
+    "Weakens and shifts southward",
+    "Moves to Tibet",
+    "Stays fixed over Punjab"
+   ],
+   "correct_index": 1,
+   "explanation": "As the land cools, the trough weakens and moves south to the Bay of Bengal.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these cities has the smallest annual range of temperature?",
+   "options": [
+    "Delhi",
+    "Jaipur",
+    "Thiruvananthapuram",
+    "Amritsar"
+   ],
+   "correct_index": 2,
+   "explanation": "It is close to the equator and the sea, so summer and winter differ little.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Leh gets very little rain mainly because it:",
+   "options": [
+    "Lies in the rain shadow of the Himalayas",
+    "Is close to the Thar Desert",
+    "Is below sea level",
+    "Lies on the equator"
+   ],
+   "correct_index": 0,
+   "explanation": "The Himalayas block the moist monsoon winds, leaving Ladakh a cold desert.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Who first explained the monsoon as a large-scale land and sea breeze caused by unequal heating?",
+   "options": [
+    "Alfred Wegener",
+    "Wladimir Köppen",
+    "Gilbert Walker",
+    "Edmond Halley"
+   ],
+   "correct_index": 3,
+   "explanation": "Halley put forward this thermal explanation in 1686.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The temperature at which air becomes saturated and water vapour begins to condense is the:",
+   "options": [
+    "Boiling point",
+    "Dew point",
+    "Freezing point",
+    "Lapse rate"
+   ],
+   "correct_index": 1,
+   "explanation": "Cooling below the dew point produces dew, fog or cloud.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the weather like in the eye of a tropical cyclone?",
+   "options": [
+    "Heaviest rain and strongest winds",
+    "Snowfall",
+    "Calm, with very low pressure",
+    "High pressure and frost"
+   ],
+   "correct_index": 2,
+   "explanation": "The strongest winds and rain are in the eye wall around the calm centre.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Tropical cyclones generally need a sea surface temperature of at least about:",
+   "options": [
+    "26-27°C",
+    "10-12°C",
+    "15-18°C",
+    "35-37°C"
+   ],
+   "correct_index": 0,
+   "explanation": "Warm water supplies the moisture whose latent heat drives the storm.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The onset of the monsoon over north India is linked with the shift of the subtropical westerly jet stream:",
+   "options": [
+    "South, towards the equator",
+    "North of the Himalayas and Tibet",
+    "Over the Arabian Sea",
+    "Over Sri Lanka"
+   ],
+   "correct_index": 1,
+   "explanation": "In winter the southern branch of this jet flows south of the Himalayas; it withdraws northwards in early summer.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Cyclone Phailin (October 2013) made landfall near which place in Odisha?",
+   "options": [
+    "Chandipur",
+    "Paradip",
+    "Astaranga",
+    "Gopalpur"
+   ],
+   "correct_index": 3,
+   "explanation": "Phailin crossed the Ganjam coast near Gopalpur; large-scale evacuation kept deaths low.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In which of these areas does rainfall vary most from year to year?",
+   "options": [
+    "Kerala coast",
+    "Meghalaya hills",
+    "Western Rajasthan",
+    "Coastal Odisha"
+   ],
+   "correct_index": 2,
+   "explanation": "Variability is highest where rainfall is lowest.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The Southern Oscillation Index is based on the pressure difference between:",
+   "options": [
+    "Tahiti and Darwin",
+    "Mumbai and Muscat",
+    "Kolkata and Lhasa",
+    "Colombo and Perth"
+   ],
+   "correct_index": 0,
+   "explanation": "A strongly negative index usually goes with El Niño conditions.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Heavy rain on the western slopes of the Western Ghats is mainly of which type?",
+   "options": [
+    "Convectional",
+    "Orographic",
+    "Frontal",
+    "Cyclonic"
+   ],
+   "correct_index": 1,
+   "explanation": "Moist winds are forced to rise by the mountains, cool and shed rain.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A tropical cyclone weakens after crossing the coast mainly because:",
+   "options": [
+    "The Coriolis force becomes zero",
+    "The land is always colder than ice",
+    "Its winds change to trade winds",
+    "Its supply of moisture is cut off and friction increases"
+   ],
+   "correct_index": 3,
+   "explanation": "Without water vapour from the warm sea the storm loses its energy source.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In Köppen's scheme, the hot desert climate of western Rajasthan has the main symbol:",
+   "options": [
+    "Am",
+    "Cw",
+    "BW",
+    "ET"
+   ],
+   "correct_index": 2,
+   "explanation": "B stands for dry climates and W for desert.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Convectional rain, often in the afternoon with thunder, is most typical of:",
+   "options": [
+    "Equatorial regions",
+    "Polar regions",
+    "Cold deserts",
+    "Temperate west coasts in winter"
+   ],
+   "correct_index": 0,
+   "explanation": "Strong daily heating makes moist air rise, cool and form thunderclouds.",
+   "difficulty": "medium"
+  }
+ ]
+}

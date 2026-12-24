@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "reasoning",
+ "topicId": "syllogism",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Statements: All mangoes are fruits. All fruits are sweet. Conclusions: I. All mangoes are sweet. II. Some sweet things are mangoes.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 2,
+   "explanation": "Mangoes lie inside fruits and fruits inside sweet things, so both are true.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Statements: Some players are singers. All singers are dancers. Conclusions: I. Some players are dancers. II. All dancers are singers.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The players who sing are also dancers, but the reverse of the second statement is not given.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: No chair is a table. All tables are wooden things. Conclusions: I. No chair is a wooden thing. II. Some wooden things are not chairs.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 1,
+   "explanation": "Tables are wooden things that are not chairs, so II is true. I is not certain.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: All rivers are lakes. Some lakes are seas. Conclusions: I. Some rivers are seas. II. All lakes are rivers.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 3,
+   "explanation": "The lakes that are seas need not be rivers, and nothing says that all lakes are rivers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: All cows are animals. No animal is a stone. Conclusions: I. No cow is a stone. II. No stone is a cow.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 2,
+   "explanation": "Cows lie inside animals, which are separate from stones, so both are true.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Statements: Some students are clever. No clever person is lazy. Conclusions: I. Some students are not lazy. II. No student is lazy.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The clever students are not lazy, but nothing is known about the others.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: All buses are vehicles. All cars are vehicles. Conclusions: I. Some buses are cars. II. Some vehicles are buses.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 1,
+   "explanation": "The statements do not link buses with cars, but some vehicles are certainly buses.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: Some papers are files. Some files are bags. Conclusions: I. Some papers are bags. II. Some files are papers.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 1,
+   "explanation": "Two \"some\" statements do not give I. II is the first statement reversed.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: No city is a village. Some villages are market places. Conclusions: I. Some market places are not cities. II. No market place is a city.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The market places that are villages are not cities. The rest are unknown.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: All nurses are kind. Sita is not kind. Which conclusion is correct?",
+   "options": [
+    "Sita is a nurse",
+    "Sita is not a nurse",
+    "All kind people are nurses",
+    "Sita is a doctor"
+   ],
+   "correct_index": 1,
+   "explanation": "If Sita were a nurse, she would certainly be kind.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: All stars are bright. All bright things are hot. All hot things are far away. Conclusions: I. All stars are far away. II. Some far-away things are bright.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 2,
+   "explanation": "Both follow from the chain stars → bright → hot → far away.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: No phone is a radio. No radio is a television. Conclusions: I. No phone is a television. II. Some phones are televisions.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Either I or II follows"
+   ],
+   "correct_index": 3,
+   "explanation": "The link between phones and televisions is unknown, but the two conclusions contradict each other, so exactly one is true.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If the statement \"All leaders are honest\" is false, which must be true?",
+   "options": [
+    "No leader is honest",
+    "Some leaders are honest",
+    "All honest people are leaders",
+    "Some leaders are not honest"
+   ],
+   "correct_index": 3,
+   "explanation": "One dishonest leader is enough to make an \"all\" statement false.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: All gold ornaments are costly. Some costly things are heavy. Conclusions: I. Some heavy things are costly. II. Some gold ornaments are heavy.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "I is the second statement reversed. The heavy costly things need not be gold ornaments.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: All roads are bridges. Some bridges are tunnels. No tunnel is a park. Conclusions: I. Some bridges are not parks. II. No road is a park.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The bridges that are tunnels are not parks. The link between roads and parks is unknown.",
+   "difficulty": "hard"
+  }
+ ]
+}

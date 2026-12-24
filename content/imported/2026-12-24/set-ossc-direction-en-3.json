@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "reasoning",
+ "topicId": "direction-sense",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A man goes 12 km west and then 5 km south. How far is he from the start?",
+   "options": [
+    "13 km",
+    "17 km",
+    "7 km",
+    "15 km"
+   ],
+   "correct_index": 0,
+   "explanation": "√(12² + 5²) = √169 = 13 km.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A person facing north-east turns 90° clockwise. Which way does he face now?",
+   "options": [
+    "North-west",
+    "South-west",
+    "South-east",
+    "East"
+   ],
+   "correct_index": 2,
+   "explanation": "A right-angle turn to the right from north-east leads to south-east.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Just after sunrise Anil stands facing a pole, and the pole's shadow falls exactly to his right. Which way is he facing?",
+   "options": [
+    "North",
+    "South",
+    "East",
+    "West"
+   ],
+   "correct_index": 1,
+   "explanation": "Morning shadows fall to the west. With west on his right, he faces south.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Rina goes 20 m north, turns left and goes 15 m, then turns left again and goes 20 m. Where is she from the start?",
+   "options": [
+    "15 m east",
+    "20 m north",
+    "35 m west",
+    "15 m west"
+   ],
+   "correct_index": 3,
+   "explanation": "The north and south parts cancel, leaving 15 m to the west.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A car goes 30 km south, turns right and goes 40 km. How far and in which direction is it from the start?",
+   "options": [
+    "50 km, south-east",
+    "70 km, south-west",
+    "10 km, west",
+    "50 km, south-west"
+   ],
+   "correct_index": 3,
+   "explanation": "Right of south is west, and √(30² + 40²) = 50.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If south-east is called \"north\" and all directions are turned in the same way, what will west be called?",
+   "options": [
+    "North-east",
+    "South-east",
+    "South-west",
+    "East"
+   ],
+   "correct_index": 1,
+   "explanation": "Every direction shifts 135° anticlockwise, and west shifted by 135° becomes south-east.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Village P is 4 km north of Q and village R is 4 km east of Q. In which direction is P from R?",
+   "options": [
+    "North-east",
+    "South-west",
+    "North-west",
+    "South-east"
+   ],
+   "correct_index": 2,
+   "explanation": "From R, village P is 4 km to the west and 4 km to the north.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A clock is laid flat so that at exactly 6:00 its hour hand points north. Where does the minute hand point at 6:15?",
+   "options": [
+    "West",
+    "East",
+    "North",
+    "South"
+   ],
+   "correct_index": 0,
+   "explanation": "With the figure 6 to the north and 12 to the south, the figure 3 lies to the west.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Suman walks 2 km east, 3 km north and again 2 km east. What is her straight-line distance from the start?",
+   "options": [
+    "7 km",
+    "4 km",
+    "5 km",
+    "6 km"
+   ],
+   "correct_index": 2,
+   "explanation": "In all she goes 4 km east and 3 km north, and √(16 + 9) = 5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If you face the setting sun, in which direction is your left hand?",
+   "options": [
+    "North",
+    "East",
+    "West",
+    "South"
+   ],
+   "correct_index": 3,
+   "explanation": "When you face west, south is on the left and north on the right.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A person facing west turns 45° clockwise. Which way does he look now?",
+   "options": [
+    "North-west",
+    "South-west",
+    "North",
+    "South"
+   ],
+   "correct_index": 0,
+   "explanation": "North is to the right of west, and half-way to it is north-west.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The school is 3 km south of the house and the market is 3 km east of the school. In which direction is the market from the house?",
+   "options": [
+    "South-west",
+    "South-east",
+    "North-east",
+    "East"
+   ],
+   "correct_index": 1,
+   "explanation": "The market is equally far to the south and to the east of the house.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A child goes 10 m north, 6 m south and then 3 m east. How far is the child from the start?",
+   "options": [
+    "19 m",
+    "5 m",
+    "7 m",
+    "4 m"
+   ],
+   "correct_index": 1,
+   "explanation": "The net movement is 4 m north and 3 m east, so the distance is 5 m.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Sita faces south. She turns right, right again and then left. Which way does she face now?",
+   "options": [
+    "West",
+    "East",
+    "North",
+    "South"
+   ],
+   "correct_index": 0,
+   "explanation": "South → west → north → west.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A man goes 8 km north, turns left and goes 3 km, then turns left again and goes 4 km. In which direction is he from the start?",
+   "options": [
+    "North-east",
+    "South-west",
+    "North-west",
+    "West"
+   ],
+   "correct_index": 2,
+   "explanation": "The net movement is 4 km north and 3 km west.",
+   "difficulty": "medium"
+  }
+ ]
+}

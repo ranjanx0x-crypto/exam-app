@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "reasoning",
+ "topicId": "statement-and-conclusion",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Statement: All the shops in this market are closed every Tuesday. Today the shops are open. Conclusions: I. Today is not Tuesday. II. Today is Wednesday.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The shops are open, so it is not Tuesday, but it could be any other day.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Statement: Of 50 employees, 35 know Hindi and 30 know English, and each knows at least one of them. Conclusions: I. 20 know only English. II. 15 know both.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 1,
+   "explanation": "Both = 35 + 30 − 50 = 15, and only English = 30 − 15 = 15, not 20.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: If it rains, the match will be cancelled. The match was not cancelled. Conclusions: I. It did not rain. II. The match was played in the rain.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "Rain would have led to cancellation, so I is true and II goes against the statement.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: Only graduates' applications are accepted. Meena's application was accepted under the rules. Conclusions: I. All graduates have applied. II. Meena is a graduate.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 1,
+   "explanation": "Acceptance shows that Meena is a graduate. Nothing is said about all graduates applying.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: The bus fare rose from ₹20 to ₹25. Conclusions: I. The fare rose by 25%. II. The number of passengers will fall by 25%.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "5/20 = 25%. There is no information about passenger numbers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: No employee who came late got the bonus. Rakesh got the bonus. Conclusions: I. Everyone who came on time got the bonus. II. Rakesh did not come late.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 1,
+   "explanation": "Had Rakesh been late, he would not have got it. The others are unknown.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: A is heavier than B. C is lighter than B. Conclusions: I. C is the lightest of the three. II. A is the heaviest of the three.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 2,
+   "explanation": "The order is A > B > C, so both are true.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Statement: Some villages of the block have no bank. Conclusions: I. No village has a bank. II. Every village has a bank.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 3,
+   "explanation": "\"Some\" does not mean \"all\", and II contradicts the statement.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Statement: In a town, sales of electric scooters doubled while sales of petrol scooters stayed the same. Conclusions: I. More electric scooters are sold than petrol ones. II. The combined sales of the two kinds rose.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 1,
+   "explanation": "One rose and the other stayed the same, so the total rose. Which one sells more is not known.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: Every member who paid by the 10th got a discount. Sunil, a member, got no discount. Conclusions: I. Sunil had not paid by the 10th. II. Sunil will never pay.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "Payment in time would have given him the discount. Whether he pays later is unknown.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: The train reaches Cuttack at 6 p.m. when it is on time. Today it arrived there one hour late. Conclusions: I. The train is late every day. II. The train reached Cuttack at 7 p.m. today.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 1,
+   "explanation": "6 p.m. plus one hour is 7 p.m. Nothing is said about other days.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: The literacy rate is 80% in district A and 70% in district B. Conclusions: I. A has more literate people than B. II. A has a higher literacy rate than B.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 1,
+   "explanation": "Numbers of literate people cannot be compared without knowing the populations.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: All who scored 50 or more passed, and all who scored below 50 failed. Gita scored 50 and Hari 49. Conclusions: I. Gita passed. II. Hari failed.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 2,
+   "explanation": "A score of 50 is within the pass limit and 49 is below it.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Statement: Exactly one of Ram and Shyam will go to Delhi. Ram will not go. Conclusions: I. Nobody will go to Delhi. II. Shyam will go to Delhi.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 1,
+   "explanation": "Exactly one must go, so if Ram does not, Shyam will.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: Some medicines are bitter. Conclusions: I. All medicines are bitter. II. Some medicines are not bitter.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 3,
+   "explanation": "\"Some\" means at least some, so nothing certain can be said about the rest.",
+   "difficulty": "hard"
+  }
+ ]
+}

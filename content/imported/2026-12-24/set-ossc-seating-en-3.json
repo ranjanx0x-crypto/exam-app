@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "reasoning",
+ "topicId": "seating-arrangement-and-puzzles",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A, B, C, D and E sit in a row facing north. A is at the left end, B is second to the right of A, D is at the right end and E is just to the left of D. Who is in the middle?",
+   "options": [
+    "B",
+    "C",
+    "E",
+    "A"
+   ],
+   "correct_index": 0,
+   "explanation": "The order is A, C, B, E, D, so B is third.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a row Rahul is 14th from the left and 18th from the right. How many people are in the row?",
+   "options": [
+    "32",
+    "30",
+    "31",
+    "33"
+   ],
+   "correct_index": 2,
+   "explanation": "14 + 18 − 1 = 31.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In a row of 45 people Mina is 20th from the left. What is her position from the right?",
+   "options": [
+    "25th",
+    "26th",
+    "24th",
+    "27th"
+   ],
+   "correct_index": 1,
+   "explanation": "45 − 20 + 1 = 26.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In a row A is 10th from the left and B is 9th from the right. When they change places, A becomes 15th from the left. How many people are in the row?",
+   "options": [
+    "24",
+    "25",
+    "19",
+    "23"
+   ],
+   "correct_index": 3,
+   "explanation": "B's old seat is 15th from the left and 9th from the right, so 15 + 9 − 1 = 23.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Four boxes are piled up. The red box is above the blue, the green is below the blue and the yellow is above the red. Which is at the top?",
+   "options": [
+    "Red",
+    "Blue",
+    "Green",
+    "Yellow"
+   ],
+   "correct_index": 3,
+   "explanation": "From the top the order is yellow, red, blue, green.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Tina is older than Ravi, Ravi is older than Sonu, and Mita is younger than Sonu. Who is the youngest?",
+   "options": [
+    "Sonu",
+    "Mita",
+    "Ravi",
+    "Tina"
+   ],
+   "correct_index": 1,
+   "explanation": "By age: Tina > Ravi > Sonu > Mita.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A, B, C, D, E and F sit evenly around a round table. D is directly opposite A and E is opposite B. Who is opposite F?",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_index": 2,
+   "explanation": "Six people form three opposite pairs. After A–D and B–E, only C–F is left.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "One subject is taught each day from Monday to Friday. Physics is on Wednesday, Maths the day before it, English the day after it and History on the last day. When is Biology?",
+   "options": [
+    "Monday",
+    "Tuesday",
+    "Thursday",
+    "Friday"
+   ],
+   "correct_index": 0,
+   "explanation": "Tuesday has Maths, Wednesday Physics, Thursday English and Friday History, leaving Monday.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Asha, Bina, Chitra and Dipa are a doctor, a teacher, an engineer and a lawyer in some order. Bina is the lawyer. Asha is neither the doctor nor the engineer. Chitra is not the doctor. Who is the doctor?",
+   "options": [
+    "Asha",
+    "Chitra",
+    "Dipa",
+    "Bina"
+   ],
+   "correct_index": 2,
+   "explanation": "Asha must be the teacher and Chitra the engineer, so Dipa is the doctor.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "At a meeting 8 people each shake hands once with every other person. How many handshakes are there?",
+   "options": [
+    "56",
+    "64",
+    "36",
+    "28"
+   ],
+   "correct_index": 3,
+   "explanation": "8 × 7/2 = 28.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a queue Ramesh is 8th from the front and Suresh 5th from the back. Ramesh is ahead of Suresh, with 6 people between them. How many people are in the queue?",
+   "options": [
+    "19",
+    "18",
+    "20",
+    "13"
+   ],
+   "correct_index": 0,
+   "explanation": "8 + 6 + 5 = 19.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the day after tomorrow is Friday, what day was yesterday?",
+   "options": [
+    "Wednesday",
+    "Tuesday",
+    "Monday",
+    "Thursday"
+   ],
+   "correct_index": 1,
+   "explanation": "Today is Wednesday, so yesterday was Tuesday.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the 1st of a month is a Sunday, what day is the 26th?",
+   "options": [
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday"
+   ],
+   "correct_index": 1,
+   "explanation": "The 22nd is a Sunday, and four days later is a Thursday.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a row facing north, M is third to the left of N and O is second to the right of N. How many people sit between M and O?",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "There are 2 between M and N, N himself, and 1 between N and O.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A snail on a 9 m pole climbs 3 m each hour and then slips back 1 m. In which hour does it reach the top?",
+   "options": [
+    "5th",
+    "3rd",
+    "4th",
+    "9th"
+   ],
+   "correct_index": 2,
+   "explanation": "After 3 hours it is at 6 m, and in the 4th hour it climbs 3 m to reach 9 m.",
+   "difficulty": "hard"
+  }
+ ]
+}

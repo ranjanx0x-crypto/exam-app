@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "language-odia-and-english",
+ "topicId": "odia-grammar",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the correct sandhi split of 'ରବୀନ୍ଦ୍ର'?",
+   "options": [
+    "ରବି + ଇନ୍ଦ୍ର",
+    "ରବୀ + ନ୍ଦ୍ର",
+    "ରବ + ଇନ୍ଦ୍ର",
+    "ରବିନ୍ + ଦ୍ର"
+   ],
+   "correct_index": 0,
+   "explanation": "Two short ଇ sounds join to give the long ଈ, which is dirgha sandhi.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which sandhi is seen in 'ପରୋପକାର'?",
+   "options": [
+    "Dirgha sandhi",
+    "Vriddhi sandhi",
+    "Guna sandhi",
+    "Visarga sandhi"
+   ],
+   "correct_index": 2,
+   "explanation": "ପର + ଉପକାର: ଅ and ଉ join to give ଓ, which is guna sandhi.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which word is a synonym of 'ସୂର୍ଯ୍ୟ'?",
+   "options": [
+    "ଶଶୀ",
+    "ଆଦିତ୍ୟ",
+    "ଅନଳ",
+    "ଅର୍ଣ୍ଣବ"
+   ],
+   "correct_index": 1,
+   "explanation": "ଶଶୀ means the moon, ଅନଳ fire and ଅର୍ଣ୍ଣବ the sea.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Choose the antonym of 'ଅନୁରାଗ'.",
+   "options": [
+    "ସ୍ନେହ",
+    "ଆଗ୍ରହ",
+    "ପ୍ରୀତି",
+    "ବିରାଗ"
+   ],
+   "correct_index": 3,
+   "explanation": "ଅନୁରାଗ means attachment and ବିରାଗ means detachment.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the one-word Odia substitute for 'one who never dies'.",
+   "options": [
+    "ଅଜେୟ",
+    "ଅନାଥ",
+    "ଅକ୍ଷମ",
+    "ଅମର"
+   ],
+   "correct_index": 3,
+   "explanation": "ଅଜେୟ means one who cannot be defeated; ଅମର means immortal.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "'ରାଜପୁତ୍ର' (ରାଜାଙ୍କ ପୁତ୍ର) is an example of:",
+   "options": [
+    "Dvitiya tatpurusha",
+    "Shashthi tatpurusha",
+    "Tritiya tatpurusha",
+    "Saptami tatpurusha"
+   ],
+   "correct_index": 1,
+   "explanation": "The expanded form shows possession, which is the sixth (shashthi) case.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ଛାତ୍ରାବାସ' (ଛାତ୍ରଙ୍କ ନିମନ୍ତେ ଆବାସ) is which samasa?",
+   "options": [
+    "Panchami tatpurusha",
+    "Dvandva",
+    "Chaturthi tatpurusha",
+    "Avyayibhava"
+   ],
+   "correct_index": 2,
+   "explanation": "The sense of \"for the sake of\" (ନିମନ୍ତେ) belongs to the fourth (chaturthi) case.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In 'ସେ ବହି ପଢ଼ୁଛି', the word 'ସେ' is a:",
+   "options": [
+    "Pronoun (ସର୍ବନାମ)",
+    "Adjective (ବିଶେଷଣ)",
+    "Verb (କ୍ରିୟା)",
+    "Indeclinable (ଅବ୍ୟୟ)"
+   ],
+   "correct_index": 0,
+   "explanation": "A word used in place of a noun is a pronoun.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which word is the adjective in 'ବଗିଚାରେ ଲାଲ ଫୁଲ ଫୁଟିଛି'?",
+   "options": [
+    "ବଗିଚାରେ",
+    "ଫୁଲ",
+    "ଲାଲ",
+    "ଫୁଟିଛି"
+   ],
+   "correct_index": 2,
+   "explanation": "ଲାଲ (red) describes the flower.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the feminine form of 'ନାୟକ'?",
+   "options": [
+    "ନାୟକୀ",
+    "ନାୟକାଣୀ",
+    "ନାୟକିନୀ",
+    "ନାୟିକା"
+   ],
+   "correct_index": 3,
+   "explanation": "Words ending in ଅକ usually change to ଇକା, as in ବାଳକ–ବାଳିକା.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What does the idiom 'ହାତ ଟେକିଦେବା' mean?",
+   "options": [
+    "To admit helplessness and give up",
+    "To give a blessing",
+    "To go to hit someone",
+    "To offer help"
+   ],
+   "correct_index": 0,
+   "explanation": "It is used when a person shows that nothing more can be done.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In 'ପକ୍ଷୀ ଆକାଶରେ ଉଡ଼େ', the word 'ଆକାଶରେ' is in which karaka?",
+   "options": [
+    "Karana",
+    "Adhikarana",
+    "Apadana",
+    "Karma"
+   ],
+   "correct_index": 1,
+   "explanation": "The place where an action happens is in the adhikarana karaka.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the tense of the verb in 'ମୁଁ କାଲି ପୁରୀ ଯିବି'?",
+   "options": [
+    "Present",
+    "Future",
+    "Past",
+    "Habitual past"
+   ],
+   "correct_index": 1,
+   "explanation": "'ଯିବି' (will go) refers to an action yet to happen.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which spelling is correct?",
+   "options": [
+    "ଆଶୀର୍ବାଦ",
+    "ଆଶିର୍ବାଦ",
+    "ଆସୀର୍ବାଦ",
+    "ଆଶୀର୍ବାଧ"
+   ],
+   "correct_index": 0,
+   "explanation": "The word has ଶ with the long vowel sign ଈ and ends in ଦ.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the correct sandhi split of 'ଯଶୋଦା'?",
+   "options": [
+    "ଯଶ + ଉଦା",
+    "ଯଶୋ + ଆଦା",
+    "ଯଶଃ + ଦା",
+    "ଯଶା + ଦା"
+   ],
+   "correct_index": 2,
+   "explanation": "The visarga before ଦ turns ଅଃ into ଓ, which is visarga sandhi.",
+   "difficulty": "hard"
+  }
+ ]
+}

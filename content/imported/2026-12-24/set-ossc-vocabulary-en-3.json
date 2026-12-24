@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "language-odia-and-english",
+ "topicId": "english-vocabulary",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Choose the synonym of \"reluctant\".",
+   "options": [
+    "Unwilling",
+    "Eager",
+    "Honest",
+    "Careless"
+   ],
+   "correct_index": 0,
+   "explanation": "\"Reluctant\" means not willing, while \"eager\" is its opposite.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the antonym of \"scarcity\".",
+   "options": [
+    "Shortage",
+    "Poverty",
+    "Abundance",
+    "Absence"
+   ],
+   "correct_index": 2,
+   "explanation": "\"Scarcity\" is a lack of something, \"abundance\" is plenty of it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "\"To burn the midnight oil\" means:",
+   "options": [
+    "To waste money",
+    "To work or study late into the night",
+    "To set a house on fire",
+    "To wander at night"
+   ],
+   "correct_index": 1,
+   "explanation": "People once studied at night by the light of oil lamps.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "\"At the eleventh hour\" means:",
+   "options": [
+    "Early in the morning",
+    "For eleven hours",
+    "Well in advance",
+    "At the last possible moment"
+   ],
+   "correct_index": 3,
+   "explanation": "It is said of something done just before time runs out.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "One word for \"a person who can use both hands equally well\":",
+   "options": [
+    "Ambiguous",
+    "Amphibious",
+    "Ambitious",
+    "Ambidextrous"
+   ],
+   "correct_index": 3,
+   "explanation": "\"Amphibious\" means living on land and in water; \"ambiguous\" means having two meanings.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "One word for \"the study of insects\":",
+   "options": [
+    "Ornithology",
+    "Entomology",
+    "Etymology",
+    "Ecology"
+   ],
+   "correct_index": 1,
+   "explanation": "Ornithology is the study of birds and etymology that of word origins.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the correctly spelt word.",
+   "options": [
+    "Maintainance",
+    "Maintenence",
+    "Maintenance",
+    "Mantenance"
+   ],
+   "correct_index": 2,
+   "explanation": "The verb is \"maintain\", but the noun is \"maintenance\".",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which spelling is correct?",
+   "options": [
+    "Committee",
+    "Comittee",
+    "Commitee",
+    "Committe"
+   ],
+   "correct_index": 0,
+   "explanation": "The word has double m, double t and double e.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the synonym of \"frugal\".",
+   "options": [
+    "Wasteful",
+    "Fragile",
+    "Thrifty",
+    "Wealthy"
+   ],
+   "correct_index": 2,
+   "explanation": "A frugal person spends carefully.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the antonym of \"voluntary\".",
+   "options": [
+    "Willing",
+    "Free",
+    "Optional",
+    "Compulsory"
+   ],
+   "correct_index": 3,
+   "explanation": "A voluntary act is done by choice, a compulsory one must be done.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: The teacher gave me good ___.",
+   "options": [
+    "advice",
+    "advise",
+    "advices",
+    "advised"
+   ],
+   "correct_index": 0,
+   "explanation": "\"Advice\" is an uncountable noun; \"advise\" is a verb.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "\"To hit the nail on the head\" means:",
+   "options": [
+    "To make a wrong guess",
+    "To say exactly the right thing",
+    "To hurt someone",
+    "To leave work half done"
+   ],
+   "correct_index": 1,
+   "explanation": "It is used when someone identifies the exact point or cause.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "One word for \"a person who goes on foot along a road\":",
+   "options": [
+    "Passenger",
+    "Pedestrian",
+    "Pilgrim",
+    "Pioneer"
+   ],
+   "correct_index": 1,
+   "explanation": "A passenger travels in a vehicle and a pilgrim goes to a holy place.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The phrasal verb \"put off\" means:",
+   "options": [
+    "To postpone",
+    "To wear",
+    "To tolerate",
+    "To extinguish"
+   ],
+   "correct_index": 0,
+   "explanation": "\"Put on\" is to wear, \"put up with\" to tolerate and \"put out\" to extinguish.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which collective noun is used for ships?",
+   "options": [
+    "Herd",
+    "Bunch",
+    "Fleet",
+    "Swarm"
+   ],
+   "correct_index": 2,
+   "explanation": "We say a herd of cattle, a bunch of keys and a swarm of bees.",
+   "difficulty": "easy"
+  }
+ ]
+}

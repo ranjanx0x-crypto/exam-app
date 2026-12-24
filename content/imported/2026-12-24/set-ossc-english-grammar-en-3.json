@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "language-odia-and-english",
+ "topicId": "english-grammar",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Fill in the blank: He insisted ___ paying the bill.",
+   "options": [
+    "for",
+    "at",
+    "on",
+    "to"
+   ],
+   "correct_index": 2,
+   "explanation": "The verb \"insist\" is followed by \"on\".",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Fill in the blank: The train had left before we ___ the station.",
+   "options": [
+    "reached",
+    "had reached",
+    "reach",
+    "will reach"
+   ],
+   "correct_index": 0,
+   "explanation": "The earlier event takes the past perfect and the later one the simple past.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: I prefer tea ___ coffee.",
+   "options": [
+    "than",
+    "from",
+    "over than",
+    "to"
+   ],
+   "correct_index": 3,
+   "explanation": "\"Prefer\" takes \"to\", not \"than\".",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Find the part with an error: The furniture (A) / in this room (B) / are old. (C) / No error (D)",
+   "options": [
+    "A",
+    "C",
+    "B",
+    "D"
+   ],
+   "correct_index": 1,
+   "explanation": "\"Furniture\" is uncountable and singular, so it should be \"is old\".",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Change to the passive: Who broke the window?",
+   "options": [
+    "Who was broken by the window?",
+    "By whom was the window broken?",
+    "By whom is the window broken?",
+    "By whom the window was broken?"
+   ],
+   "correct_index": 1,
+   "explanation": "The simple past gives \"was broken\", and \"was\" comes before the subject in a question.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Change to indirect speech: He said to me, \"Where do you live?\"",
+   "options": [
+    "He asked me where did I live.",
+    "He asked me where I live.",
+    "He told me where do I live.",
+    "He asked me where I lived."
+   ],
+   "correct_index": 3,
+   "explanation": "A reported question uses statement word order, and the present tense changes to the past.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the correct question tag: Let us go home, ___?",
+   "options": [
+    "shall we",
+    "will we",
+    "do we",
+    "don't we"
+   ],
+   "correct_index": 0,
+   "explanation": "A suggestion with \"Let us\" takes the tag \"shall we\".",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: She is not only intelligent ___ hard-working.",
+   "options": [
+    "and also",
+    "or else",
+    "but also",
+    "as well"
+   ],
+   "correct_index": 2,
+   "explanation": "\"Not only\" is paired with \"but also\".",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Fill in the blank: He ran fast lest he ___ miss the bus.",
+   "options": [
+    "should",
+    "will",
+    "would not",
+    "does not"
+   ],
+   "correct_index": 0,
+   "explanation": "\"Lest\" already has a negative sense and is followed by \"should\".",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fill in the blank: Mathematics ___ my favourite subject.",
+   "options": [
+    "are",
+    "is",
+    "were",
+    "have been"
+   ],
+   "correct_index": 1,
+   "explanation": "The name of a subject is singular even when it ends in \"s\".",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which sentence means the same as \"Rina is the tallest girl in the class\"?",
+   "options": [
+    "Rina is as tall as other girls in the class.",
+    "Rina is taller than some girls in the class.",
+    "Rina is taller than any other girl in the class.",
+    "No girl in the class is shorter than Rina."
+   ],
+   "correct_index": 2,
+   "explanation": "A superlative becomes a comparative with \"than any other\".",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fill in the blank: My father is used to ___ early.",
+   "options": [
+    "get up",
+    "got up",
+    "gets up",
+    "getting up"
+   ],
+   "correct_index": 3,
+   "explanation": "\"Be used to\", meaning accustomed to, is followed by the -ing form.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the correct article: She works with ___ European company.",
+   "options": [
+    "an",
+    "the most",
+    "no article",
+    "a"
+   ],
+   "correct_index": 3,
+   "explanation": "\"European\" begins with a \"y\" sound, so it takes \"a\".",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: If you had told me, I ___ you.",
+   "options": [
+    "will help",
+    "would help",
+    "would have helped",
+    "had helped"
+   ],
+   "correct_index": 2,
+   "explanation": "In the third conditional, \"if + had + V3\" goes with \"would have + V3\".",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In \"He runs fast\", the word \"fast\" is:",
+   "options": [
+    "An adverb",
+    "An adjective",
+    "A noun",
+    "A preposition"
+   ],
+   "correct_index": 0,
+   "explanation": "It tells us how he runs, so it modifies the verb.",
+   "difficulty": "easy"
+  }
+ ]
+}

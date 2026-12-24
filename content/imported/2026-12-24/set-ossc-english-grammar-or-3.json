@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "language-odia-and-english",
+ "topicId": "english-grammar",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: He insisted ___ paying the bill.",
+   "options": [
+    "for",
+    "on",
+    "at",
+    "to"
+   ],
+   "correct_index": 1,
+   "explanation": "'Insist' କ୍ରିୟା ପରେ 'on' ବ୍ୟବହୃତ ହୁଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: The train had left before we ___ the station.",
+   "options": [
+    "had reached",
+    "reach",
+    "will reach",
+    "reached"
+   ],
+   "correct_index": 3,
+   "explanation": "ଆଗ ଘଟଣା past perfect ଓ ପର ଘଟଣା simple past ରେ ରହେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: I prefer tea ___ coffee.",
+   "options": [
+    "than",
+    "from",
+    "to",
+    "over than"
+   ],
+   "correct_index": 2,
+   "explanation": "'Prefer' ପରେ ତୁଳନା ପାଇଁ 'to' ଆସେ, 'than' ନୁହେଁ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଭୁଲ ଥିବା ଅଂଶ ଚିହ୍ନଟ କର: The furniture (A) / in this room (B) / are old. (C) / No error (D)",
+   "options": [
+    "C",
+    "A",
+    "B",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "'Furniture' ଅଗଣନୀୟ ଏକବଚନ, ତେଣୁ 'is old' ହେବ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Passive voiceକୁ ବଦଳାଅ: Who broke the window?",
+   "options": [
+    "By whom was the window broken?",
+    "Who was broken by the window?",
+    "By whom is the window broken?",
+    "By whom the window was broken?"
+   ],
+   "correct_index": 0,
+   "explanation": "Simple past ହେତୁ 'was broken' ହେବ ଏବଂ ପ୍ରଶ୍ନରେ 'was' କର୍ତ୍ତା ଆଗରେ ରହିବ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Indirect speechକୁ ବଦଳାଅ: He said to me, \"Where do you live?\"",
+   "options": [
+    "He asked me where did I live.",
+    "He asked me where I live.",
+    "He asked me where I lived.",
+    "He told me where do I live."
+   ],
+   "correct_index": 2,
+   "explanation": "ପରୋକ୍ଷ ପ୍ରଶ୍ନରେ 'did' ଆସେ ନାହିଁ ଏବଂ present tense past ହୋଇଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଠିକ୍ question tag ବାଛ: Let us go home, ___?",
+   "options": [
+    "will we",
+    "do we",
+    "don't we",
+    "shall we"
+   ],
+   "correct_index": 3,
+   "explanation": "'Let us' ଦ୍ୱାରା ପ୍ରସ୍ତାବ ଦେଲେ tag 'shall we' ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: She is not only intelligent ___ hard-working.",
+   "options": [
+    "and also",
+    "but also",
+    "or else",
+    "as well"
+   ],
+   "correct_index": 1,
+   "explanation": "'Not only' ସହ 'but also' ଯୋଡ଼ି ହୋଇ ବ୍ୟବହୃତ ହୁଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: He ran fast lest he ___ miss the bus.",
+   "options": [
+    "will",
+    "would not",
+    "does not",
+    "should"
+   ],
+   "correct_index": 3,
+   "explanation": "'Lest' ନିଜେ ନାସ୍ତିସୂଚକ, ତେଣୁ ପରେ 'should' ଆସେ, 'not' ଆସେ ନାହିଁ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: Mathematics ___ my favourite subject.",
+   "options": [
+    "is",
+    "are",
+    "were",
+    "have been"
+   ],
+   "correct_index": 0,
+   "explanation": "ବିଷୟର ନାମ 's' ରେ ଶେଷ ହେଲେ ମଧ୍ୟ ଏକବଚନ ଧରାଯାଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "କେଉଁ ବାକ୍ୟର ଅର୍ଥ \"Rina is the tallest girl in the class\" ସହ ସମାନ?",
+   "options": [
+    "Rina is as tall as other girls in the class.",
+    "Rina is taller than any other girl in the class.",
+    "Rina is taller than some girls in the class.",
+    "No girl in the class is shorter than Rina."
+   ],
+   "correct_index": 1,
+   "explanation": "Superlative କୁ comparative କଲେ 'than any other' ବ୍ୟବହୃତ ହୁଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: My father is used to ___ early.",
+   "options": [
+    "get up",
+    "got up",
+    "getting up",
+    "gets up"
+   ],
+   "correct_index": 2,
+   "explanation": "ଅଭ୍ୟସ୍ତ ଅର୍ଥରେ 'be used to' ପରେ -ing ରୂପ ଆସେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଠିକ୍ article ବାଛ: She works with ___ European company.",
+   "options": [
+    "an",
+    "the most",
+    "a",
+    "no article"
+   ],
+   "correct_index": 2,
+   "explanation": "'European' ର ଉଚ୍ଚାରଣ 'ୟୁ' ବ୍ୟଞ୍ଜନ ଧ୍ୱନିରୁ ଆରମ୍ଭ, ତେଣୁ 'a' ହେବ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: If you had told me, I ___ you.",
+   "options": [
+    "will help",
+    "would have helped",
+    "would help",
+    "had helped"
+   ],
+   "correct_index": 1,
+   "explanation": "Third conditional ରେ 'if + had + V3' ସହ 'would have + V3' ଆସେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'He runs fast' ବାକ୍ୟରେ 'fast' କେଉଁ part of speech?",
+   "options": [
+    "Adjective",
+    "Noun",
+    "Preposition",
+    "Adverb"
+   ],
+   "correct_index": 3,
+   "explanation": "'Fast' ଏଠାରେ କ୍ରିୟା 'runs' ର ରୀତି ବୁଝାଉଛି।",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "subjectId": "arithmetic",
+ "topicId": "time-speed-and-distance",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A speed of 5 m/s equals how many km/h?",
+   "options": [
+    "18",
+    "15",
+    "20",
+    "25"
+   ],
+   "correct_index": 0,
+   "explanation": "5 × 18/5 = 18.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A cyclist covers 45 km in 2 hours 30 minutes. What is the speed?",
+   "options": [
+    "20 km/h",
+    "15 km/h",
+    "18 km/h",
+    "22.5 km/h"
+   ],
+   "correct_index": 2,
+   "explanation": "45/2.5 = 18.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "How far will you go if you walk at 6 km/h for 50 minutes?",
+   "options": [
+    "6 km",
+    "5 km",
+    "4.5 km",
+    "3 km"
+   ],
+   "correct_index": 1,
+   "explanation": "6 × 50/60 = 5.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A 180 m long train passes a pole in 9 seconds. What is its speed?",
+   "options": [
+    "20 km/h",
+    "54 km/h",
+    "90 km/h",
+    "72 km/h"
+   ],
+   "correct_index": 3,
+   "explanation": "180/9 = 20 m/s = 72 km/h.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "On a 300 km trip, how much time is saved by raising the speed from 50 km/h to 60 km/h?",
+   "options": [
+    "30 minutes",
+    "2 hours",
+    "50 minutes",
+    "1 hour"
+   ],
+   "correct_index": 3,
+   "explanation": "6 hours − 5 hours = 1 hour.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A bus leaves at 9:20 a.m. and arrives at 12:50 p.m. If it runs at 60 km/h, what is the distance?",
+   "options": [
+    "180 km",
+    "210 km",
+    "200 km",
+    "240 km"
+   ],
+   "correct_index": 1,
+   "explanation": "The time is 3.5 hours, and 60 × 3.5 = 210.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two cyclists leave the same place in opposite directions at 12 km/h and 15 km/h. How far apart are they after 2 hours?",
+   "options": [
+    "27 km",
+    "6 km",
+    "54 km",
+    "30 km"
+   ],
+   "correct_index": 2,
+   "explanation": "(12 + 15) × 2 = 54.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Two cars start together in the same direction at 45 km/h and 60 km/h. How far apart are they after 3 hours?",
+   "options": [
+    "45 km",
+    "15 km",
+    "105 km",
+    "315 km"
+   ],
+   "correct_index": 0,
+   "explanation": "(60 − 45) × 3 = 45.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A boat's speed in still water is 12 km/h and the stream flows at 3 km/h. How many hours does it take to go 27 km upstream?",
+   "options": [
+    "1.8",
+    "2.25",
+    "3",
+    "9"
+   ],
+   "correct_index": 2,
+   "explanation": "The upstream speed is 9 km/h, and 27/9 = 3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A 250 m long train crosses a 350 m long bridge in 30 seconds. What is its speed?",
+   "options": [
+    "42 km/h",
+    "60 km/h",
+    "30 km/h",
+    "72 km/h"
+   ],
+   "correct_index": 3,
+   "explanation": "600/30 = 20 m/s = 72 km/h.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A bus runs at 60 km/h without stops and averages 50 km/h with stops. For how many minutes does it stop in an hour?",
+   "options": [
+    "10",
+    "12",
+    "6",
+    "15"
+   ],
+   "correct_index": 0,
+   "explanation": "It covers 10 km less, which is 10 minutes of travel at 60 km/h.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A man travels for 2 hours at 40 km/h and then for 3 hours at 60 km/h. What is his average speed?",
+   "options": [
+    "50 km/h",
+    "52 km/h",
+    "48 km/h",
+    "54 km/h"
+   ],
+   "correct_index": 1,
+   "explanation": "(80 + 180)/5 = 52.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The speeds of two people are in the ratio 4 : 5. If the first takes 25 minutes over a path, how long does the second take?",
+   "options": [
+    "31.25 minutes",
+    "20 minutes",
+    "24 minutes",
+    "15 minutes"
+   ],
+   "correct_index": 1,
+   "explanation": "The times are in the ratio 5 : 4, and 25 × 4/5 = 20.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Thunder is heard 5 seconds after lightning is seen. If sound travels at 340 m/s, how far away was the lightning?",
+   "options": [
+    "1,700 m",
+    "850 m",
+    "3,400 m",
+    "680 m"
+   ],
+   "correct_index": 0,
+   "explanation": "340 × 5 = 1,700 m.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a 100 m race, B is 10 m behind when A finishes. What is the ratio of the speeds of A and B?",
+   "options": [
+    "9 : 10",
+    "11 : 10",
+    "10 : 9",
+    "10 : 1"
+   ],
+   "correct_index": 2,
+   "explanation": "In the same time A covers 100 m and B 90 m.",
+   "difficulty": "hard"
+  }
+ ]
+}

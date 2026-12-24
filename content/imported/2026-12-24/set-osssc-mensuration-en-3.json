@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "subjectId": "arithmetic",
+ "topicId": "mensuration",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A rectangle has a perimeter of 50 m and a length of 15 m. What is its area?",
+   "options": [
+    "750 m²",
+    "375 m²",
+    "150 m²",
+    "100 m²"
+   ],
+   "correct_index": 2,
+   "explanation": "The breadth is 25 − 15 = 10 m, and 15 × 10 = 150.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "How far does a person go in 3 rounds of a square field of side 90 m?",
+   "options": [
+    "1,080 m",
+    "360 m",
+    "270 m",
+    "8,100 m"
+   ],
+   "correct_index": 0,
+   "explanation": "4 × 90 × 3 = 1,080.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The circumference of a circle is 88 cm. What is its radius? (π = 22/7)",
+   "options": [
+    "28 cm",
+    "7 cm",
+    "22 cm",
+    "14 cm"
+   ],
+   "correct_index": 3,
+   "explanation": "88 × 7/44 = 14.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many square tiles of side 25 cm are needed for a floor of 5 m × 4 m?",
+   "options": [
+    "80",
+    "320",
+    "200",
+    "500"
+   ],
+   "correct_index": 1,
+   "explanation": "20 m² ÷ 0.0625 m² = 320.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The parallel sides of a trapezium are 12 cm and 8 cm and its height is 5 cm. What is its area?",
+   "options": [
+    "100 cm²",
+    "50 cm²",
+    "480 cm²",
+    "25 cm²"
+   ],
+   "correct_index": 1,
+   "explanation": "½ × (12 + 8) × 5 = 50.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many litres of water does a tank of 2 m × 1.5 m × 1 m hold?",
+   "options": [
+    "300",
+    "4,500",
+    "30,000",
+    "3,000"
+   ],
+   "correct_index": 3,
+   "explanation": "The volume is 3 m³, and 1 m³ holds 1,000 litres.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the volume of a cone of radius 7 cm and height 12 cm? (π = 22/7)",
+   "options": [
+    "616 cm³",
+    "1,848 cm³",
+    "308 cm³",
+    "264 cm³"
+   ],
+   "correct_index": 0,
+   "explanation": "⅓ × 22/7 × 49 × 12 = 616.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If every edge of a cube is doubled, its volume becomes how many times as large?",
+   "options": [
+    "2",
+    "4",
+    "8",
+    "6"
+   ],
+   "correct_index": 2,
+   "explanation": "2³ = 8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the perimeter of a semicircle of radius 7 cm? (π = 22/7)",
+   "options": [
+    "36 cm",
+    "22 cm",
+    "44 cm",
+    "29 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "The arc is 22 cm and the diameter 14 cm, which add up to 36.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What does it cost to fence a 20 m × 15 m garden at ₹40 per metre?",
+   "options": [
+    "₹12,000",
+    "₹2,800",
+    "₹1,400",
+    "₹3,000"
+   ],
+   "correct_index": 1,
+   "explanation": "The perimeter is 70 m, and 70 × 40 = 2,800.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the area of a triangle with sides 13 cm, 14 cm and 15 cm?",
+   "options": [
+    "91 cm²",
+    "105 cm²",
+    "84 cm²",
+    "42 cm²"
+   ],
+   "correct_index": 2,
+   "explanation": "s = 21, and √(21 × 8 × 7 × 6) = √7056 = 84.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How far does a wheel of diameter 70 cm go in 500 turns? (π = 22/7)",
+   "options": [
+    "2,200 m",
+    "350 m",
+    "1,540 m",
+    "1,100 m"
+   ],
+   "correct_index": 3,
+   "explanation": "The circumference is 2.2 m, and 2.2 × 500 = 1,100.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the area of a parallelogram of base 18 cm and height 9 cm?",
+   "options": [
+    "81 cm²",
+    "54 cm²",
+    "27 cm²",
+    "162 cm²"
+   ],
+   "correct_index": 3,
+   "explanation": "Base × height = 18 × 9 = 162.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A cylinder and a cone have the same base and the same height. What is the ratio of their volumes?",
+   "options": [
+    "1 : 3",
+    "2 : 1",
+    "3 : 1",
+    "3 : 2"
+   ],
+   "correct_index": 2,
+   "explanation": "The cone has one-third of the cylinder's volume.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What does it cost to carpet a 6 m × 5 m room at ₹120 per square metre?",
+   "options": [
+    "₹3,600",
+    "₹2,640",
+    "₹3,000",
+    "₹1,320"
+   ],
+   "correct_index": 0,
+   "explanation": "30 × 120 = 3,600.",
+   "difficulty": "easy"
+  }
+ ]
+}

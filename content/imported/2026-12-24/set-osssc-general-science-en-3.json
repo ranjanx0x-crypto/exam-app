@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "subjectId": "general-knowledge",
+ "topicId": "general-science",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What are the main components of cooking gas (LPG)?",
+   "options": [
+    "Methane and hydrogen",
+    "Propane and butane",
+    "Ethylene and oxygen",
+    "Nitrogen and argon"
+   ],
+   "correct_index": 1,
+   "explanation": "CNG is mainly methane, while LPG is mainly propane and butane.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Night blindness is caused by a lack of:",
+   "options": [
+    "Vitamin C",
+    "Vitamin D",
+    "Vitamin K",
+    "Vitamin A"
+   ],
+   "correct_index": 3,
+   "explanation": "Carrots, papaya and green leafy vegetables supply vitamin A.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which metal is found in the haemoglobin of blood?",
+   "options": [
+    "Copper",
+    "Calcium",
+    "Iron",
+    "Zinc"
+   ],
+   "correct_index": 2,
+   "explanation": "A lack of iron lowers haemoglobin and causes anaemia.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which metal is liquid at ordinary temperature?",
+   "options": [
+    "Mercury",
+    "Gold",
+    "Aluminium",
+    "Lead"
+   ],
+   "correct_index": 0,
+   "explanation": "Mercury freezes only at about −39 °C.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the SI unit of power?",
+   "options": [
+    "Watt",
+    "Joule",
+    "Newton",
+    "Pascal"
+   ],
+   "correct_index": 0,
+   "explanation": "1 watt = 1 joule per second.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which disease can be caused by the bite of a mad dog?",
+   "options": [
+    "Cholera",
+    "Typhoid",
+    "Rabies",
+    "Polio"
+   ],
+   "correct_index": 2,
+   "explanation": "The wound should be washed with soap and water and the vaccine taken quickly.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A pair of scissors is an example of which simple machine?",
+   "options": [
+    "Pulley",
+    "Inclined plane",
+    "Screw",
+    "Lever"
+   ],
+   "correct_index": 3,
+   "explanation": "The pin in the middle of the scissors acts as the fulcrum.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is \"dry ice\"?",
+   "options": [
+    "Solid nitrogen",
+    "Solid carbon dioxide",
+    "Ice mixed with salt",
+    "Solid oxygen"
+   ],
+   "correct_index": 1,
+   "explanation": "It turns directly into gas without melting.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which organism causes malaria?",
+   "options": [
+    "A virus",
+    "A fungus",
+    "Salmonella",
+    "Plasmodium"
+   ],
+   "correct_index": 3,
+   "explanation": "This parasite is carried by the female Anopheles mosquito.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An object has a mass of 200 g and a volume of 50 cm³. What is its density?",
+   "options": [
+    "4 g/cm³",
+    "0.25 g/cm³",
+    "150 g/cm³",
+    "10 g/cm³"
+   ],
+   "correct_index": 0,
+   "explanation": "Density = mass/volume = 200/50 = 4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is a main cause of a rainbow?",
+   "options": [
+    "The shadow of the Moon",
+    "Dispersion of light in water drops",
+    "The colour of dust",
+    "The heat of lightning"
+   ],
+   "correct_index": 1,
+   "explanation": "Water drops act like prisms and split sunlight into seven colours.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which organ filters the blood and makes urine?",
+   "options": [
+    "Liver",
+    "Lung",
+    "Kidney",
+    "Stomach"
+   ],
+   "correct_index": 2,
+   "explanation": "The kidneys remove urea and extra water from the blood.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Brass is an alloy of which two metals?",
+   "options": [
+    "Copper and tin",
+    "Iron and carbon",
+    "Copper and zinc",
+    "Lead and tin"
+   ],
+   "correct_index": 2,
+   "explanation": "Copper and tin together make bronze.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Why does the Moon look bright?",
+   "options": [
+    "It burns",
+    "It reflects sunlight",
+    "Because of the heat of the stars",
+    "Because of the Earth's electricity"
+   ],
+   "correct_index": 1,
+   "explanation": "The Moon has no light of its own.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Why are electrical appliances at home connected in parallel?",
+   "options": [
+    "So that all switch off together",
+    "So that no electricity is used",
+    "Because no wires are needed",
+    "Each gets the full voltage and can work separately"
+   ],
+   "correct_index": 3,
+   "explanation": "If one bulb fails, the others still glow.",
+   "difficulty": "hard"
+  }
+ ]
+}

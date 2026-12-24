@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "subjectId": "arithmetic",
+ "topicId": "average",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The average of 8 numbers is 14. One of them, 20, is replaced by 36. What is the new average?",
+   "options": [
+    "15",
+    "18",
+    "16",
+    "14.5"
+   ],
+   "correct_index": 2,
+   "explanation": "The total rises by 16, and 16/8 = 2, so it becomes 16.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the average of the first 15 natural numbers?",
+   "options": [
+    "8",
+    "7.5",
+    "15",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "(1 + 15)/2 = 8.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The average of 7 consecutive numbers is 25. What is the smallest of them?",
+   "options": [
+    "21",
+    "19",
+    "23",
+    "22"
+   ],
+   "correct_index": 3,
+   "explanation": "The average is the middle (4th) number, and 25 − 3 = 22.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The average mark of 35 students is 48. Later it is found that one mark of 63 was read as 28. The correct average is:",
+   "options": [
+    "47",
+    "49",
+    "50",
+    "48.5"
+   ],
+   "correct_index": 1,
+   "explanation": "The total rises by 63 − 28 = 35, and 35/35 = 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A cow gives 12, 15, 10, 18 and 20 litres of milk on five days. What is the daily average?",
+   "options": [
+    "14 litres",
+    "15 litres",
+    "16 litres",
+    "12 litres"
+   ],
+   "correct_index": 1,
+   "explanation": "75/5 = 15.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The average age of A and B is 20 years, of B and C 19 years, and of A and C 21 years. How old is A?",
+   "options": [
+    "20 years",
+    "18 years",
+    "21 years",
+    "22 years"
+   ],
+   "correct_index": 3,
+   "explanation": "A + B + C = (40 + 38 + 42)/2 = 60, so A = 60 − 38 = 22.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The average temperature of Monday to Wednesday was 30° and of Tuesday to Thursday 31°. If Thursday was 34°, what was Monday's temperature?",
+   "options": [
+    "31°",
+    "30°",
+    "33°",
+    "29°"
+   ],
+   "correct_index": 0,
+   "explanation": "Thursday − Monday = 93 − 90 = 3, so Monday was 31°.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The average pay of 10 workers is ₹12,000. With the manager included it becomes ₹14,000. What is the manager's pay?",
+   "options": [
+    "₹32,000",
+    "₹26,000",
+    "₹34,000",
+    "₹36,000"
+   ],
+   "correct_index": 2,
+   "explanation": "11 × 14,000 − 1,20,000 = 34,000.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the average of the first four prime numbers?",
+   "options": [
+    "4.25",
+    "4",
+    "5",
+    "2.5"
+   ],
+   "correct_index": 0,
+   "explanation": "(2 + 3 + 5 + 7)/4 = 17/4 = 4.25.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A car runs for 3 hours at 50 km/h and for 2 hours at 60 km/h. What is its average speed?",
+   "options": [
+    "55 km/h",
+    "54 km/h",
+    "52 km/h",
+    "56 km/h"
+   ],
+   "correct_index": 1,
+   "explanation": "(150 + 120)/5 = 54.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The average of A and B is 15, and C = 24. What is the average of A, B and C?",
+   "options": [
+    "19.5",
+    "13",
+    "18",
+    "20"
+   ],
+   "correct_index": 2,
+   "explanation": "(30 + 24)/3 = 18.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The average age of a family of 5 is 24 years. What will the average age of the same members be after 4 years?",
+   "options": [
+    "24 years",
+    "44 years",
+    "25 years",
+    "28 years"
+   ],
+   "correct_index": 3,
+   "explanation": "Each age rises by 4, so the average also rises by 4.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the average of all the multiples of 6 from 6 to 60?",
+   "options": [
+    "30",
+    "36",
+    "27",
+    "33"
+   ],
+   "correct_index": 3,
+   "explanation": "(6 + 60)/2 = 33.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A batsman's average for 12 innings is 32. After the 13th innings it becomes 34. How many runs did he score in the 13th innings?",
+   "options": [
+    "60",
+    "34",
+    "58",
+    "56"
+   ],
+   "correct_index": 2,
+   "explanation": "13 × 34 − 12 × 32 = 442 − 384 = 58.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The average weight of 20 boys is 45 kg and that of 30 girls 40 kg. What is the average for all of them?",
+   "options": [
+    "42 kg",
+    "42.5 kg",
+    "43 kg",
+    "41 kg"
+   ],
+   "correct_index": 0,
+   "explanation": "(900 + 1,200)/50 = 42.",
+   "difficulty": "medium"
+  }
+ ]
+}

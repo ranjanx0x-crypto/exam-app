@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "subjectId": "arithmetic",
+ "topicId": "percentage",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the sum of 8% of 350 and 12% of 150?",
+   "options": [
+    "46",
+    "40",
+    "100",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "28 + 18 = 46.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "18 minutes is what percent of an hour?",
+   "options": [
+    "18%",
+    "25%",
+    "30%",
+    "33⅓%"
+   ],
+   "correct_index": 2,
+   "explanation": "18/60 = 30%.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which number is 30% more than 150?",
+   "options": [
+    "180",
+    "195",
+    "45",
+    "200"
+   ],
+   "correct_index": 1,
+   "explanation": "150 + 45 = 195.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A village has 3,200 people, of whom 55% are women. How many are men?",
+   "options": [
+    "1,760",
+    "1,600",
+    "1,280",
+    "1,440"
+   ],
+   "correct_index": 3,
+   "explanation": "45% of 3,200 is 1,440.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A candidate answers 85% of 40 questions correctly. How many are wrong or left out?",
+   "options": [
+    "34",
+    "8",
+    "15",
+    "6"
+   ],
+   "correct_index": 3,
+   "explanation": "15% of 40 is 6.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "60 kg of paddy loses 5% of its weight on drying. What does it weigh now?",
+   "options": [
+    "55 kg",
+    "57 kg",
+    "58 kg",
+    "54 kg"
+   ],
+   "correct_index": 1,
+   "explanation": "95% of 60 is 57.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A number falls by 25% and becomes 540. What was the number?",
+   "options": [
+    "675",
+    "700",
+    "720",
+    "565"
+   ],
+   "correct_index": 2,
+   "explanation": "540/0.75 = 720.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is 0.5% of 8,000?",
+   "options": [
+    "40",
+    "400",
+    "4",
+    "4,000"
+   ],
+   "correct_index": 0,
+   "explanation": "1% of 8,000 is 80, and half of that is 40.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "From a salary of ₹45,000, 12% is cut for provident fund. How much is left?",
+   "options": [
+    "₹40,500",
+    "₹38,250",
+    "₹39,600",
+    "₹44,460"
+   ],
+   "correct_index": 2,
+   "explanation": "The cut is 5,400, which leaves 39,600.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The price of petrol rises by 25%. By what percent must use be cut to keep the spending the same?",
+   "options": [
+    "25%",
+    "15%",
+    "30%",
+    "20%"
+   ],
+   "correct_index": 3,
+   "explanation": "Use must fall to 100/125 = 80%, a cut of 20%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The sum of 40% of a number and one-fourth of it is 130. The number is:",
+   "options": [
+    "200",
+    "325",
+    "180",
+    "260"
+   ],
+   "correct_index": 0,
+   "explanation": "40% + 25% = 65%, and 130/0.65 = 200.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A earns 10% less than B. By what percent does B earn more than A?",
+   "options": [
+    "10%",
+    "11 1/9%",
+    "9 1/11%",
+    "12%"
+   ],
+   "correct_index": 1,
+   "explanation": "If B earns 100, A earns 90, and 10/90 = 11 1/9%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A student needs 60% overall in three papers of 100 marks each. She scores 52 and 61 in the first two. How many marks does she need in the third?",
+   "options": [
+    "60",
+    "67",
+    "65",
+    "70"
+   ],
+   "correct_index": 1,
+   "explanation": "She needs 180 in all, and 180 − 113 = 67.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In an area 60% of 5,000 men and 40% of 3,000 women are literate. What is the overall literacy rate?",
+   "options": [
+    "52.5%",
+    "50%",
+    "55%",
+    "48%"
+   ],
+   "correct_index": 0,
+   "explanation": "3,000 + 1,200 = 4,200 are literate, and 4,200/8,000 = 52.5%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Out of 5,000 printed sheets, 2% are spoiled. How many are good?",
+   "options": [
+    "4,998",
+    "4,800",
+    "4,900",
+    "4,980"
+   ],
+   "correct_index": 2,
+   "explanation": "100 are spoiled, which leaves 4,900.",
+   "difficulty": "easy"
+  }
+ ]
+}

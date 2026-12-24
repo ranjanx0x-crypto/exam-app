@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "computer-awareness",
+ "topicId": "internet-and-cyber-security",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "An email that looks like it is from a bank asks the user to click a link and enter a password. What is this called?",
+   "options": [
+    "Caching",
+    "Hashing",
+    "Backing up",
+    "Phishing"
+   ],
+   "correct_index": 3,
+   "explanation": "Phishing uses fake messages or sites to steal personal details.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which of these is the strongest password?",
+   "options": [
+    "09081995",
+    "odisha",
+    "mT7#kr!29Lq",
+    "password123"
+   ],
+   "correct_index": 2,
+   "explanation": "It is long and mixes capital and small letters, digits and symbols, with no real word or date.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What does a firewall do?",
+   "options": [
+    "Prints documents",
+    "Filters network traffic going in and out",
+    "Cools the processor",
+    "Increases the screen size"
+   ],
+   "correct_index": 1,
+   "explanation": "It allows or blocks traffic according to security rules.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which malware can copy itself across a network without attaching to another file?",
+   "options": [
+    "Virus",
+    "Adware",
+    "Worm",
+    "Trojan"
+   ],
+   "correct_index": 2,
+   "explanation": "A virus needs a host file, but a worm spreads on its own.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A program secretly records every key a user presses. What is it called?",
+   "options": [
+    "Keylogger",
+    "Compiler",
+    "Firewall",
+    "Browser"
+   ],
+   "correct_index": 0,
+   "explanation": "Keyloggers are used to steal passwords and card numbers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A free game installs hidden software that opens the computer to attackers. This is an example of a:",
+   "options": [
+    "Trojan",
+    "Cookie",
+    "Patch",
+    "Router"
+   ],
+   "correct_index": 0,
+   "explanation": "A Trojan looks useful but carries harmful code.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which section of the IT Act, 2000 deals with cyber terrorism?",
+   "options": [
+    "Section 66F",
+    "Section 67",
+    "Section 66C",
+    "Section 43A"
+   ],
+   "correct_index": 0,
+   "explanation": "Section 66F allows punishment up to life imprisonment.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Secretly capturing and sending an image of a person's private area is punished under which section of the IT Act?",
+   "options": [
+    "Section 72",
+    "Section 66E",
+    "Section 66D",
+    "Section 65"
+   ],
+   "correct_index": 1,
+   "explanation": "66E is violation of privacy; 66D is cheating by personation using a computer.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which section of the IT Act punishes publishing material that shows children in sexually explicit acts?",
+   "options": [
+    "Section 66C",
+    "Section 70",
+    "Section 66A",
+    "Section 67B"
+   ],
+   "correct_index": 3,
+   "explanation": "67B covers children, 67A sexually explicit material in general and 67 obscene material.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The certificate for electronic evidence, once under section 65B of the Evidence Act, is now under which section of the BSA, 2023?",
+   "options": [
+    "Section 65B",
+    "Section 173",
+    "Section 23",
+    "Section 63"
+   ],
+   "correct_index": 3,
+   "explanation": "Section 63 of the Bharatiya Sakshya Adhiniyam covers admissibility of electronic records.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A group of infected computers controlled together by an attacker is called a:",
+   "options": [
+    "Hotspot",
+    "Database",
+    "Intranet",
+    "Botnet"
+   ],
+   "correct_index": 3,
+   "explanation": "Botnets are used for spam and DDoS attacks.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In an email, whose addresses are hidden from the other receivers?",
+   "options": [
+    "Those in Bcc",
+    "Those in To",
+    "The sender",
+    "Those in Cc"
+   ],
+   "correct_index": 0,
+   "explanation": "Bcc means blind carbon copy.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A caller on video, dressed as a police officer, tells a man that he is under 'digital arrest' and must transfer money. What should the man know?",
+   "options": [
+    "He must pay within an hour",
+    "No law provides for digital arrest; it is a fraud",
+    "He should share his bank PIN to prove innocence",
+    "He must stay on the call all night"
+   ],
+   "correct_index": 1,
+   "explanation": "No Indian agency arrests people over a video call or asks for money. He should cut the call and report it on 1930.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A buyer sends a UPI request and says, \"Enter your PIN to receive the money.\" Why is this a fraud?",
+   "options": [
+    "A PIN is only for ATM cards",
+    "UPI cannot be used by buyers",
+    "A PIN is needed only to pay, not to receive",
+    "UPI works only at night"
+   ],
+   "correct_index": 2,
+   "explanation": "Entering the PIN on such a request sends money out of the account.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Why should software updates be installed soon after release?",
+   "options": [
+    "They make the keyboard faster",
+    "They stop electricity use",
+    "They often fix security weaknesses",
+    "They delete all passwords"
+   ],
+   "correct_index": 2,
+   "explanation": "Attackers target known weaknesses that an update has already fixed.",
+   "difficulty": "easy"
+  }
+ ]
+}

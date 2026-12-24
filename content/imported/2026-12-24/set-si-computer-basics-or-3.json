@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "computer-awareness",
+ "topicId": "computer-basics",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "କେତୋଟି ବିଟ୍‌ରେ ଗୋଟିଏ ନିବଲ୍ (nibble) ହୁଏ?",
+   "options": [
+    "2",
+    "4",
+    "16",
+    "8"
+   ],
+   "correct_index": 1,
+   "explanation": "4 ବିଟ୍ = 1 ନିବଲ୍ ଏବଂ 2 ନିବଲ୍ = 1 ବାଇଟ୍।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1 ଟେରାବାଇଟ୍ (TB) କେତେ ଗିଗାବାଇଟ୍ (GB) ସହ ସମାନ?",
+   "options": [
+    "512",
+    "1024",
+    "100",
+    "1000000"
+   ],
+   "correct_index": 1,
+   "explanation": "ପ୍ରତି ବଡ଼ ଏକକ ପୂର୍ବ ଏକକର 1024 ଗୁଣ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ବାଇନାରୀ ସଂଖ୍ୟା 11110 ର ଦଶମିକ ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "28",
+    "15",
+    "30",
+    "31"
+   ],
+   "correct_index": 2,
+   "explanation": "ସମାଧାନ: 16 + 8 + 4 + 2 + 0 = 30।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦଶମିକ ସଂଖ୍ୟା 25 ର ବାଇନାରୀ ରୂପ କେଉଁଟି?",
+   "options": [
+    "11001",
+    "10011",
+    "10101",
+    "11011"
+   ],
+   "correct_index": 0,
+   "explanation": "25 = 16 + 8 + 1, ତେଣୁ 11001।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "CPU ଓ RAM ମଧ୍ୟରେ ରହି ବାରମ୍ବାର ବ୍ୟବହୃତ ତଥ୍ୟକୁ ଶୀଘ୍ର ଯୋଗାଉଥିବା ମେମୋରି କେଉଁଟି?",
+   "options": [
+    "ପେନ୍ ଡ୍ରାଇଭ୍",
+    "ରମ୍ (ROM)",
+    "ହାର୍ଡ ଡିସ୍କ",
+    "କ୍ୟାଶ୍ ମେମୋରି"
+   ],
+   "correct_index": 3,
+   "explanation": "କ୍ୟାଶ୍ ଛୋଟ କିନ୍ତୁ RAM ଠାରୁ ଦ୍ରୁତ ମେମୋରି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ହାର୍ଡ ଡିସ୍କ ତୁଳନାରେ SSD ର ମୁଖ୍ୟ ସୁବିଧା କ'ଣ?",
+   "options": [
+    "ଏହା ଏକ ଇନପୁଟ୍ ଡିଭାଇସ୍",
+    "ଏଥିରେ କେବଳ ଛବି ରହେ",
+    "ଘୂର୍ଣ୍ଣନ ଅଂଶ ନ ଥିବାରୁ ଅଧିକ ଦ୍ରୁତ",
+    "ବିଦ୍ୟୁତ୍ ବନ୍ଦ ହେଲେ ତଥ୍ୟ ଲିଭେ"
+   ],
+   "correct_index": 2,
+   "explanation": "SSD ଫ୍ଲାସ୍ ମେମୋରି ବ୍ୟବହାର କରେ, ତେଣୁ ତଥ୍ୟ ଶୀଘ୍ର ପଢ଼େ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପ୍ରଥମ ପିଢ଼ିର କମ୍ପ୍ୟୁଟରରେ କ'ଣ ବ୍ୟବହୃତ ହେଉଥିଲା?",
+   "options": [
+    "ମାଇକ୍ରୋପ୍ରୋସେସର",
+    "ଭାକ୍ୟୁମ୍ ଟ୍ୟୁବ୍",
+    "ଇଣ୍ଟିଗ୍ରେଟେଡ୍ ସର୍କିଟ୍",
+    "ଟ୍ରାଞ୍ଜିଷ୍ଟର"
+   ],
+   "correct_index": 1,
+   "explanation": "ଦ୍ୱିତୀୟ ପିଢ଼ିରେ ଟ୍ରାଞ୍ଜିଷ୍ଟର ଓ ତୃତୀୟରେ IC ଆସିଲା।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଉଚ୍ଚସ୍ତରୀୟ ଭାଷାର ପ୍ରୋଗ୍ରାମକୁ ଧାଡ଼ି ପରେ ଧାଡ଼ି ଅନୁବାଦ କରି ଚଳାଉଥିବା ସଫ୍ଟୱେୟାର କେଉଁଟି?",
+   "options": [
+    "ଲୋଡର",
+    "କମ୍ପାଇଲର",
+    "ଇଣ୍ଟରପ୍ରେଟର",
+    "ଆସେମ୍ବଲର"
+   ],
+   "correct_index": 2,
+   "explanation": "କମ୍ପାଇଲର ପୂରା ପ୍ରୋଗ୍ରାମକୁ ଏକାଥରେ ଅନୁବାଦ କରେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "GUI ର ପୂର୍ଣ୍ଣ ରୂପ କ'ଣ?",
+   "options": [
+    "Graphical User Interface",
+    "Global User Interface",
+    "Graphical Unit Input",
+    "General User Internet"
+   ],
+   "correct_index": 0,
+   "explanation": "GUI ରେ ଆଇକନ୍, ମେନୁ ଓ ମାଉସ୍ ଦ୍ୱାରା କାମ ହୁଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଭାରତରେ ବିକଶିତ ସୁପରକମ୍ପ୍ୟୁଟର ଶୃଙ୍ଖଳା କେଉଁଟି?",
+   "options": [
+    "UNIVAC",
+    "PARAM",
+    "ENIAC",
+    "Deep Blue"
+   ],
+   "correct_index": 1,
+   "explanation": "PARAM ଶୃଙ୍ଖଳା ପୁଣେର C-DAC ବିକଶିତ କରିଛି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଗୋଟିଏ ଥାନା କୋଠା ଭିତରର କମ୍ପ୍ୟୁଟରଗୁଡ଼ିକୁ ଯୋଡ଼ୁଥିବା ନେଟୱର୍କକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "GPS",
+    "MAN",
+    "WAN",
+    "LAN"
+   ],
+   "correct_index": 3,
+   "explanation": "LAN ଛୋଟ ଅଞ୍ଚଳ, MAN ସହର ଓ WAN ବଡ଼ ଭୌଗୋଳିକ ଅଞ୍ଚଳ ପାଇଁ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "କେଉଁଟି ଏକ ଓପନ୍-ସୋର୍ସ ଅପରେଟିଂ ସିଷ୍ଟମ୍?",
+   "options": [
+    "macOS",
+    "MS Office",
+    "Windows 11",
+    "Linux"
+   ],
+   "correct_index": 3,
+   "explanation": "Linux ର ସୋର୍ସ କୋଡ୍ ସମସ୍ତଙ୍କ ପାଇଁ ଖୋଲା। MS Office ଅପରେଟିଂ ସିଷ୍ଟମ୍ ନୁହେଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବିଦ୍ୟୁତ୍ ହଠାତ୍ ଚାଲିଗଲେ କମ୍ପ୍ୟୁଟରକୁ କିଛି ସମୟ ଚଳାଇ ରଖୁଥିବା ଯନ୍ତ୍ର କେଉଁଟି?",
+   "options": [
+    "UPS",
+    "USB",
+    "VGA",
+    "CPU"
+   ],
+   "correct_index": 0,
+   "explanation": "UPS ର ପୂର୍ଣ୍ଣ ରୂପ Uninterruptible Power Supply।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ବାଇନାରୀ ସଂଖ୍ୟା 1010 ଓ 0101 ର ଯୋଗଫଳ କେତେ?",
+   "options": [
+    "1011",
+    "10000",
+    "1111",
+    "1110"
+   ],
+   "correct_index": 2,
+   "explanation": "10 + 5 = 15, ଏବଂ 15 ର ବାଇନାରୀ ରୂପ 1111।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Windows ରେ ଅଚଳ ହୋଇଯାଇଥିବା ପ୍ରୋଗ୍ରାମକୁ ବନ୍ଦ କରିବାକୁ କେଉଁ ଟୁଲ୍ ବ୍ୟବହୃତ ହୁଏ?",
+   "options": [
+    "Paint",
+    "Calculator",
+    "Notepad",
+    "Task Manager"
+   ],
+   "correct_index": 3,
+   "explanation": "Ctrl + Shift + Esc ଦବାଇଲେ Task Manager ଖୋଲେ।",
+   "difficulty": "medium"
+  }
+ ]
+}

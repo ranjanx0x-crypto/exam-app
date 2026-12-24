@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "general-knowledge",
+ "topicId": "indian-polity-and-constitution",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which Article of the Constitution abolishes untouchability?",
+   "options": [
+    "Article 17",
+    "Article 14",
+    "Article 19",
+    "Article 25"
+   ],
+   "correct_index": 0,
+   "explanation": "Article 17 makes the practice of untouchability a punishable offence.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "\"Equality before the law\" is guaranteed by:",
+   "options": [
+    "Article 21",
+    "Article 32",
+    "Article 14",
+    "Article 44"
+   ],
+   "correct_index": 2,
+   "explanation": "Article 14 gives every person equality before the law and equal protection of the laws.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which statement about the Rajya Sabha is correct?",
+   "options": [
+    "It is dissolved every five years",
+    "About one-third of its members retire every two years",
+    "Its members serve for life",
+    "The Prime Minister is its chairman"
+   ],
+   "correct_index": 1,
+   "explanation": "It is a permanent House whose members have six-year terms.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the minimum age for becoming a member of the Rajya Sabha?",
+   "options": [
+    "21 years",
+    "25 years",
+    "35 years",
+    "30 years"
+   ],
+   "correct_index": 3,
+   "explanation": "It is 25 for the Lok Sabha, 30 for the Rajya Sabha and 35 for the office of President.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which writ asks by what authority a person holds a public office?",
+   "options": [
+    "Mandamus",
+    "Prohibition",
+    "Certiorari",
+    "Quo Warranto"
+   ],
+   "correct_index": 3,
+   "explanation": "It can be used to remove a person who holds a public office unlawfully.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "At what age does a High Court judge retire?",
+   "options": [
+    "58",
+    "62",
+    "60",
+    "65"
+   ],
+   "correct_index": 1,
+   "explanation": "High Court judges serve until 62 and Supreme Court judges until 65.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Who is the highest law officer of the Government of India?",
+   "options": [
+    "Law Secretary",
+    "Speaker of the Lok Sabha",
+    "Attorney General",
+    "Advocate General"
+   ],
+   "correct_index": 2,
+   "explanation": "The President appoints the Attorney General under Article 76. An Advocate General serves a state.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Who appoints the Chief Minister of a state?",
+   "options": [
+    "The Governor",
+    "The President",
+    "The Speaker of the Assembly",
+    "The Chief Justice of the High Court"
+   ],
+   "correct_index": 0,
+   "explanation": "The Governor makes this appointment under Article 164.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Under the Seventh Schedule, \"Police\" is a subject in the:",
+   "options": [
+    "Union List",
+    "Concurrent List",
+    "State List",
+    "None of the lists"
+   ],
+   "correct_index": 2,
+   "explanation": "Police and public order are both in the State List.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which Constitutional Amendment lowered the voting age from 21 to 18?",
+   "options": [
+    "42nd",
+    "52nd",
+    "73rd",
+    "61st"
+   ],
+   "correct_index": 3,
+   "explanation": "The 61st Amendment Act, 1988 changed Article 326.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which Article provides for the Election Commission?",
+   "options": [
+    "Article 324",
+    "Article 280",
+    "Article 315",
+    "Article 148"
+   ],
+   "correct_index": 0,
+   "explanation": "Article 280 covers the Finance Commission, 315 the Public Service Commissions and 148 the CAG.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which body recommends how tax revenue should be shared between the Centre and the states?",
+   "options": [
+    "Election Commission",
+    "Finance Commission",
+    "Union Public Service Commission",
+    "Reserve Bank of India"
+   ],
+   "correct_index": 1,
+   "explanation": "Under Article 280 the President normally sets up a Finance Commission every five years.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Union Council of Ministers is collectively responsible to the:",
+   "options": [
+    "Rajya Sabha",
+    "Lok Sabha",
+    "Supreme Court",
+    "NITI Aayog"
+   ],
+   "correct_index": 1,
+   "explanation": "Under Article 75 the whole Council must resign if the Lok Sabha passes a no-confidence motion.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many languages are listed in the Eighth Schedule?",
+   "options": [
+    "22",
+    "14",
+    "18",
+    "28"
+   ],
+   "correct_index": 0,
+   "explanation": "It began with 14 languages and reached 22 after the 92nd Amendment.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Who are the members of a Gram Sabha?",
+   "options": [
+    "Only the ward members",
+    "Only the Sarpanch and Naib-Sarpanch",
+    "All persons on the voters' list of the panchayat area",
+    "Only government employees"
+   ],
+   "correct_index": 2,
+   "explanation": "Under Article 243 it consists of the registered voters of the villages in the panchayat area.",
+   "difficulty": "medium"
+  }
+ ]
+}

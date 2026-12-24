@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "general-knowledge",
+ "topicId": "history-and-culture-of-odisha",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "In which city is the Barabati Fort?",
+   "options": [
+    "Puri",
+    "Sambalpur",
+    "Cuttack",
+    "Balasore"
+   ],
+   "correct_index": 2,
+   "explanation": "The remains of the fort stand at Cuttack near the Mahanadi.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which \"Adikabi\" wrote the Mahabharata in Odia?",
+   "options": [
+    "Sarala Das",
+    "Balaram Das",
+    "Jagannath Das",
+    "Upendra Bhanja"
+   ],
+   "correct_index": 0,
+   "explanation": "Sarala Das wrote the Odia Mahabharata in the fifteenth century.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Who among these was NOT one of the Panchasakha?",
+   "options": [
+    "Achyutananda Das",
+    "Jasobanta Das",
+    "Balaram Das",
+    "Upendra Bhanja"
+   ],
+   "correct_index": 3,
+   "explanation": "The five were Balaram, Jagannath, Jasobanta, Ananta and Achyutananda. Upendra Bhanja was a later poet.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which temple of Bhubaneswar is famous for its finely carved stone archway (torana)?",
+   "options": [
+    "Lingaraj Temple",
+    "Mukteswar Temple",
+    "Ananta Vasudeva Temple",
+    "Vaital Deul"
+   ],
+   "correct_index": 1,
+   "explanation": "The semicircular torana before the Mukteswar Temple is a fine example of Kalinga art.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Hirapur near Bhubaneswar is known for its:",
+   "options": [
+    "Jain caves",
+    "Chausath Yogini temple",
+    "Buddhist monastery",
+    "Sun temple"
+   ],
+   "correct_index": 1,
+   "explanation": "This circular, roofless temple holds images of the yoginis.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Who composed the \"Gita Govinda\"?",
+   "options": [
+    "Kalidasa",
+    "Vidyapati",
+    "Sarala Das",
+    "Jayadeva"
+   ],
+   "correct_index": 3,
+   "explanation": "Jayadeva, a twelfth-century poet, wrote it in Sanskrit.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The Nuakhai festival of western Odisha is linked with:",
+   "options": [
+    "Offering and eating the newly harvested rice",
+    "Floating new boats",
+    "Worship of cattle",
+    "Bathing in the sea"
+   ],
+   "correct_index": 0,
+   "explanation": "Food from the new crop is first offered to the local deity.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which activity is traditionally stopped during the Raja festival in mid-June?",
+   "options": [
+    "Playing on swings",
+    "Making cakes",
+    "Ploughing the land",
+    "Wearing new clothes"
+   ],
+   "correct_index": 2,
+   "explanation": "Mother Earth is believed to menstruate at this time, so the soil is given rest.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In which region did Veer Surendra Sai lead the struggle against the British?",
+   "options": [
+    "Sambalpur",
+    "Ganjam",
+    "Balasore",
+    "Koraput"
+   ],
+   "correct_index": 0,
+   "explanation": "A claimant to the Sambalpur throne, he went on fighting even after the revolt of 1857.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which young boatman was shot dead by the police in Dhenkanal in 1938?",
+   "options": [
+    "Laxman Nayak",
+    "Baji Rout",
+    "Chakhi Khuntia",
+    "Raghu Dibakar"
+   ],
+   "correct_index": 1,
+   "explanation": "He was shot for refusing to ferry the police across the river.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Who wrote the novel \"Chha Mana Atha Guntha\"?",
+   "options": [
+    "Gangadhar Meher",
+    "Radhanath Ray",
+    "Fakir Mohan Senapati",
+    "Gopinath Mohanty"
+   ],
+   "correct_index": 2,
+   "explanation": "The novel gives a realistic picture of exploitation by a landlord.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Inchudi, the main centre of the 1930 Salt Satyagraha in Odisha, is in which district?",
+   "options": [
+    "Puri",
+    "Ganjam",
+    "Jagatsinghpur",
+    "Balasore"
+   ],
+   "correct_index": 3,
+   "explanation": "Volunteers broke the salt law at Inchudi on the Balasore coast.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is special about the Gotipua dance?",
+   "options": [
+    "Masked dancers act out a battle",
+    "Only elderly women dance",
+    "It is performed on stilts",
+    "Boys dance dressed as girls"
+   ],
+   "correct_index": 3,
+   "explanation": "The Gotipua tradition played a large part in the growth of Odissi.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which tribal leader of the Koraput region was hanged in 1943 over an incident of the Quit India Movement?",
+   "options": [
+    "Dharanidhar Naik",
+    "Ratna Naik",
+    "Laxman Nayak",
+    "Rendo Majhi"
+   ],
+   "correct_index": 2,
+   "explanation": "He was convicted over the Mathili incident and hanged in Berhampur jail.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which city was the capital of Odisha before Bhubaneswar?",
+   "options": [
+    "Cuttack",
+    "Puri",
+    "Berhampur",
+    "Sambalpur"
+   ],
+   "correct_index": 0,
+   "explanation": "Cuttack was the capital until the new capital was founded at Bhubaneswar in 1948.",
+   "difficulty": "medium"
+  }
+ ]
+}

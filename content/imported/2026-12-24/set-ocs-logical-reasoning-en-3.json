@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-civil-services-examination-ocs",
+ "subjectId": "csat-aptitude",
+ "topicId": "logical-reasoning",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Find the next term: 7, 10, 16, 28, 52, ?",
+   "options": [
+    "76",
+    "96",
+    "104",
+    "100"
+   ],
+   "correct_index": 3,
+   "explanation": "The differences double: 3, 6, 12, 24, 48. So 52 + 48 = 100.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the next term: 3, 8, 15, 24, 35, ?",
+   "options": [
+    "46",
+    "48",
+    "50",
+    "45"
+   ],
+   "correct_index": 1,
+   "explanation": "The terms are n² − 1 for n = 2, 3, 4, ... so the next is 7² − 1 = 48.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If ROAD is coded as URDG, how is TRAIN coded?",
+   "options": [
+    "WUDLQ",
+    "WUDKQ",
+    "VTCKP",
+    "WTDLQ"
+   ],
+   "correct_index": 0,
+   "explanation": "Each letter moves three places forward: T-W, R-U, A-D, I-L, N-Q.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Sita walks 12 m east, turns left and walks 5 m. How far is she from the start in a straight line?",
+   "options": [
+    "17 m",
+    "7 m",
+    "13 m",
+    "15 m"
+   ],
+   "correct_index": 2,
+   "explanation": "The path makes a right angle, so the distance is √(144 + 25) = 13 m.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a row of 40 students, Anil is 14th from the left and Bina is 17th from the right. How many students are between them?",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "correct_index": 1,
+   "explanation": "Bina is 40 − 17 + 1 = 24th from the left. Between them are 24 − 14 − 1 = 9.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If the day before yesterday was Thursday, what day will it be the day after tomorrow?",
+   "options": [
+    "Saturday",
+    "Sunday",
+    "Tuesday",
+    "Monday"
+   ],
+   "correct_index": 3,
+   "explanation": "Today is Saturday, so the day after tomorrow is Monday.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pointing to a man, Rina says, \"His mother's only daughter is my mother.\" How is the man related to Rina?",
+   "options": [
+    "Maternal uncle",
+    "Father",
+    "Brother",
+    "Paternal uncle"
+   ],
+   "correct_index": 0,
+   "explanation": "Rina's mother and the man have the same mother, so he is her mother's brother.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the angle between the hands of a clock at 5:30?",
+   "options": [
+    "0°",
+    "30°",
+    "15°",
+    "22.5°"
+   ],
+   "correct_index": 2,
+   "explanation": "The hour hand is at 165° and the minute hand at 180°, a gap of 15°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ten people at a meeting shake hands once with each other. How many handshakes take place?",
+   "options": [
+    "90",
+    "45",
+    "50",
+    "55"
+   ],
+   "correct_index": 1,
+   "explanation": "The number of pairs is 10 × 9 / 2 = 45.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A cube painted on all faces is cut into 125 equal small cubes. How many small cubes have no painted face?",
+   "options": [
+    "8",
+    "64",
+    "27",
+    "36"
+   ],
+   "correct_index": 2,
+   "explanation": "The inner block is 3 × 3 × 3 = 27 cubes.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Of 60 people, 35 drink tea, 30 drink coffee and 10 drink neither. How many drink both?",
+   "options": [
+    "15",
+    "5",
+    "10",
+    "25"
+   ],
+   "correct_index": 0,
+   "explanation": "50 people drink at least one, so both = 35 + 30 − 50 = 15.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "\"If it rains, the match is cancelled.\" The match was not cancelled. What must be true?",
+   "options": [
+    "It rained",
+    "It may have rained",
+    "Nothing can be concluded",
+    "It did not rain"
+   ],
+   "correct_index": 3,
+   "explanation": "If it had rained, the match would have been cancelled, so it did not rain.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "\"Everyone who passes the test gets a certificate.\" Mohan did not pass the test. Which conclusion is valid?",
+   "options": [
+    "Mohan did not get a certificate",
+    "It cannot be said whether Mohan got a certificate",
+    "Mohan got a certificate",
+    "Only those who pass get certificates"
+   ],
+   "correct_index": 1,
+   "explanation": "The statement says nothing about those who do not pass; they might get one in another way.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A is taller than E but shorter than C. E is taller than B, and B is taller than D. Who is in the middle in height?",
+   "options": [
+    "A",
+    "B",
+    "E",
+    "C"
+   ],
+   "correct_index": 2,
+   "explanation": "The order is C > A > E > B > D, so E is third.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: All squares are rectangles. No rectangle is a circle. Conclusions: I. No square is a circle. II. Some circles are squares.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both follow",
+    "Neither follows"
+   ],
+   "correct_index": 0,
+   "explanation": "Squares lie wholly inside rectangles, which share nothing with circles. So I is true and II is false.",
+   "difficulty": "medium"
+  }
+ ]
+}

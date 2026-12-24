@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.12.14 — 2026-12-24 — OSSC CGL complete at 3 per language; most OSSSC CRE third sets
+- 100 new sets (49 EN + 51 OR, +1,495 Q, 5 duplicate drops): OSSC CGL 29 EN + 28 OR, OSSSC CRE 20 EN + 23 OR.
+- OSSC CGL: every topic now has 3 sets per language.
+- OSSSC CRE: third sets for all general knowledge, computer and Odia language topics, and all arithmetic except data interpretation. Still at 2 per language (10): data interpretation, English grammar, vocabulary, reading comprehension, and the 6 reasoning topics.
+- Still missing for 3 per topic (EN / OR): Class 10 0 / 0, OSSC 0 / 0, OSSSC 10 / 10, Police SI 33 / 36, OCS 34 / 38.
+- The English and Odia third sets of a topic mostly carry the same questions, one a translation of the other. Answers were worked out by hand while writing, not recomputed by script.
+
 ## 0.12.13 — 2026-12-23 — Class 10 complete at 3 per language; OSSC maths and computer third sets
 - 37 new sets (18 EN + 19 OR, +555 Q, 0 duplicate drops): Class 10 8 EN + 8 OR, OSSC CGL 10 EN + 11 OR.
 - Class 10: third sets for the last 8 topics. All Class 10 topics now have 3 sets per language.

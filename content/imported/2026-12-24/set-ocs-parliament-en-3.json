@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-civil-services-examination-ocs",
+ "subjectId": "polity-and-governance",
+ "topicId": "parliament-and-state-legislature",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A cut motion that asks for a demand for grants to be reduced to Re 1 is called a:",
+   "options": [
+    "Economy cut",
+    "Token cut",
+    "Policy cut",
+    "Guillotine"
+   ],
+   "correct_index": 2,
+   "explanation": "A policy cut disapproves the policy behind the demand. A token cut reduces the demand by Rs 100.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many members must support a no-confidence motion for it to be admitted in the Lok Sabha?",
+   "options": [
+    "25",
+    "100",
+    "50",
+    "55"
+   ],
+   "correct_index": 2,
+   "explanation": "Under the Lok Sabha rules, leave is granted if at least 50 members rise in support.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Public Accounts Committee has 22 members. How are they divided?",
+   "options": [
+    "15 from the Lok Sabha and 7 from the Rajya Sabha",
+    "All 22 from the Lok Sabha",
+    "20 from the Lok Sabha and 2 from the Rajya Sabha",
+    "11 from each House"
+   ],
+   "correct_index": 0,
+   "explanation": "The committee examines the CAG's audit reports. A minister cannot be a member.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The gap between two sessions of Parliament cannot be more than:",
+   "options": [
+    "6 months",
+    "1 year",
+    "4 months",
+    "3 months"
+   ],
+   "correct_index": 0,
+   "explanation": "Article 85 fixes this limit, so Parliament meets at least twice a year.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A vote on account, to meet spending until the Budget is passed, is provided under:",
+   "options": [
+    "Article 117",
+    "Article 116",
+    "Article 112",
+    "Article 110"
+   ],
+   "correct_index": 1,
+   "explanation": "Article 112 is the annual financial statement and 116 covers votes on account.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Who prorogues a session of Parliament?",
+   "options": [
+    "The Vice-President",
+    "The Prime Minister",
+    "The Speaker",
+    "The President"
+   ],
+   "correct_index": 3,
+   "explanation": "Adjournment is by the presiding officer; prorogation ends the session and is done by the President.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Speaker of the Lok Sabha sends a letter of resignation to the:",
+   "options": [
+    "Deputy Speaker",
+    "Chief Justice of India",
+    "President",
+    "Prime Minister"
+   ],
+   "correct_index": 0,
+   "explanation": "The Deputy Speaker in turn resigns to the Speaker (Article 94).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "When does the Speaker vote on an ordinary question in the House?",
+   "options": [
+    "Always, in the first instance",
+    "Only when there is a tie",
+    "Never",
+    "Only on Money Bills"
+   ],
+   "correct_index": 1,
+   "explanation": "Article 100 gives the presiding officer a casting vote in case of equality of votes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which Bill does NOT lapse when the Lok Sabha is dissolved?",
+   "options": [
+    "A Bill passed by the Lok Sabha and pending in the Rajya Sabha",
+    "A Bill pending in the Lok Sabha",
+    "A Bill pending in the Rajya Sabha that the Lok Sabha has not passed",
+    "A Money Bill pending in the Lok Sabha"
+   ],
+   "correct_index": 2,
+   "explanation": "Since the Rajya Sabha is permanent, a Bill that began there and has not reached the Lok Sabha survives.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The strength of a Legislative Council cannot exceed what share of the Legislative Assembly?",
+   "options": [
+    "One-fourth",
+    "One-third",
+    "Two-thirds",
+    "One-half"
+   ],
+   "correct_index": 1,
+   "explanation": "Article 171 also sets a minimum of 40 members.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many members does Odisha send to the Rajya Sabha?",
+   "options": [
+    "7",
+    "10",
+    "21",
+    "12"
+   ],
+   "correct_index": 1,
+   "explanation": "Odisha has 21 Lok Sabha seats and 10 Rajya Sabha seats.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What share of Rajya Sabha members retire every second year?",
+   "options": [
+    "One-sixth",
+    "One-half",
+    "One-fourth",
+    "One-third"
+   ],
+   "correct_index": 3,
+   "explanation": "This keeps the House permanent while each member serves six years.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Under Article 200, a Governor may reserve a Bill passed by the state legislature for the consideration of the:",
+   "options": [
+    "Prime Minister",
+    "Supreme Court",
+    "Rajya Sabha",
+    "President"
+   ],
+   "correct_index": 3,
+   "explanation": "The Governor may also assent, withhold assent or return a Bill that is not a Money Bill.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What does a starred question in Parliament get?",
+   "options": [
+    "An answer only from the President",
+    "No answer",
+    "An oral answer, with supplementary questions allowed",
+    "A written answer only"
+   ],
+   "correct_index": 2,
+   "explanation": "Unstarred questions get written answers, and no supplementary questions can follow.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which amendment ended the nomination of Anglo-Indian members to the Lok Sabha and state assemblies?",
+   "options": [
+    "104th Amendment",
+    "99th Amendment",
+    "103rd Amendment",
+    "101st Amendment"
+   ],
+   "correct_index": 0,
+   "explanation": "The 104th Amendment took effect in January 2020 and also extended SC and ST reservation in the legislatures to 2030.",
+   "difficulty": "hard"
+  }
+ ]
+}

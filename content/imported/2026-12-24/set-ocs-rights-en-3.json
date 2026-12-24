@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-civil-services-examination-ocs",
+ "subjectId": "polity-and-governance",
+ "topicId": "fundamental-rights-and-duties",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which Article declares that laws inconsistent with Fundamental Rights are void?",
+   "options": [
+    "Article 12",
+    "Article 35",
+    "Article 13",
+    "Article 32"
+   ],
+   "correct_index": 2,
+   "explanation": "Article 13 is the base for judicial review of laws under Part III.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For the purpose of Fundamental Rights, 'the State' is defined in:",
+   "options": [
+    "Article 13",
+    "Article 12",
+    "Article 36",
+    "Article 1"
+   ],
+   "correct_index": 1,
+   "explanation": "It covers the Government and Parliament of India, the states, local authorities and other authorities.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which Article abolishes titles, other than military and academic distinctions?",
+   "options": [
+    "Article 18",
+    "Article 17",
+    "Article 23",
+    "Article 16"
+   ],
+   "correct_index": 0,
+   "explanation": "Awards such as the Bharat Ratna are not titles and cannot be used before a name.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Article 15(4), allowing special provision for backward classes, was added by which amendment?",
+   "options": [
+    "Seventh Amendment, 1956",
+    "93rd Amendment, 2005",
+    "42nd Amendment, 1976",
+    "First Amendment, 1951"
+   ],
+   "correct_index": 3,
+   "explanation": "It followed the Champakam Dorairajan case. The 93rd Amendment added Article 15(5).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The right to freedom of religion under Article 25 is subject to:",
+   "options": [
+    "The wishes of the majority",
+    "Payment of a tax",
+    "Permission of the Governor",
+    "Public order, morality and health"
+   ],
+   "correct_index": 3,
+   "explanation": "It is also subject to the other provisions of Part III.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The right of minorities to set up and run educational institutions of their choice is in:",
+   "options": [
+    "Article 21",
+    "Article 26",
+    "Article 30",
+    "Article 28"
+   ],
+   "correct_index": 2,
+   "explanation": "Article 29 protects language, script and culture; Article 30 covers institutions.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Parliament may restrict the Fundamental Rights of members of the armed forces and police under:",
+   "options": [
+    "Article 33",
+    "Article 19",
+    "Article 34",
+    "Article 51"
+   ],
+   "correct_index": 0,
+   "explanation": "Article 33 aims to ensure discipline; Article 34 deals with martial law.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which committee recommended adding Fundamental Duties to the Constitution?",
+   "options": [
+    "Kothari Commission",
+    "Sarkaria Commission",
+    "Swaran Singh Committee",
+    "Balwant Rai Mehta Committee"
+   ],
+   "correct_index": 2,
+   "explanation": "The committee reported in 1976, and the 42nd Amendment followed.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is NOT a Fundamental Duty under Article 51A?",
+   "options": [
+    "Protecting the natural environment",
+    "Voting in elections",
+    "Respecting the National Flag",
+    "Safeguarding public property"
+   ],
+   "correct_index": 1,
+   "explanation": "Neither voting nor paying taxes is listed in Article 51A.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In which case did the Supreme Court hold that Parliament could not take away Fundamental Rights by amendment, a view later changed in 1973?",
+   "options": [
+    "Golaknath v. State of Punjab (1967)",
+    "A.K. Gopalan v. State of Madras (1950)",
+    "Maneka Gandhi v. Union of India (1978)",
+    "Minerva Mills v. Union of India (1980)"
+   ],
+   "correct_index": 0,
+   "explanation": "Kesavananda Bharati (1973) overruled Golaknath and laid down the basic structure limit.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which case held that harmony and balance between Fundamental Rights and Directive Principles is part of the basic structure?",
+   "options": [
+    "Shankari Prasad (1951)",
+    "Minerva Mills (1980)",
+    "Indra Sawhney (1992)",
+    "Berubari Union (1960)"
+   ],
+   "correct_index": 1,
+   "explanation": "The court struck down part of the 42nd Amendment that gave all Directive Principles priority.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Against whom can a writ of habeas corpus be issued?",
+   "options": [
+    "Courts only",
+    "Private persons only",
+    "Public authorities only",
+    "Both public authorities and private persons"
+   ],
+   "correct_index": 3,
+   "explanation": "The other writs lie mainly against public bodies, but habeas corpus also covers private detention.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A contractor forces villagers to work without pay. Which Fundamental Right is directly violated?",
+   "options": [
+    "Right to equality (Article 14)",
+    "Freedom of religion (Article 25)",
+    "Right against exploitation (Article 23)",
+    "Cultural rights (Article 29)"
+   ],
+   "correct_index": 2,
+   "explanation": "Article 23 bans traffic in human beings, begar and other forced labour.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The right to practise any profession or carry on any trade is guaranteed by:",
+   "options": [
+    "Article 19(1)(d)",
+    "Article 16(1)",
+    "Article 19(1)(a)",
+    "Article 19(1)(g)"
+   ],
+   "correct_index": 3,
+   "explanation": "Clause (a) is speech, (d) is free movement and (g) is occupation.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Are Fundamental Duties directly enforceable by the courts?",
+   "options": [
+    "No, but courts may use them to interpret laws",
+    "Yes, with a fixed jail term",
+    "Yes, through writs under Article 32",
+    "No, and courts may never refer to them"
+   ],
+   "correct_index": 0,
+   "explanation": "They are non-justiciable, though Parliament can back them with law.",
+   "difficulty": "medium"
+  }
+ ]
+}

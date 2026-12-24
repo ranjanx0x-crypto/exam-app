@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-civil-services-examination-ocs",
+ "subjectId": "polity-and-governance",
+ "topicId": "union-executive",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "To whom does the President of India address a letter of resignation?",
+   "options": [
+    "The Speaker",
+    "The Prime Minister",
+    "The Vice-President",
+    "The Chief Justice of India"
+   ],
+   "correct_index": 2,
+   "explanation": "The Vice-President must then tell the Speaker of the Lok Sabha (Article 56).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The President of India is elected by which method?",
+   "options": [
+    "Show of hands",
+    "First past the post",
+    "List system",
+    "Proportional representation by single transferable vote"
+   ],
+   "correct_index": 3,
+   "explanation": "The ballot is secret, and votes are transferred by preference.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Who decides disputes about the election of the President or Vice-President?",
+   "options": [
+    "The Delhi High Court",
+    "Parliament",
+    "The Election Commission",
+    "The Supreme Court"
+   ],
+   "correct_index": 3,
+   "explanation": "Article 71 makes the Supreme Court's decision final.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Who can vote in the election of the Vice-President but not in that of the President?",
+   "options": [
+    "Nominated members of Parliament",
+    "Elected MLAs",
+    "Elected Rajya Sabha members",
+    "Elected Lok Sabha members"
+   ],
+   "correct_index": 0,
+   "explanation": "All members of both Houses vote for the Vice-President, while MLAs do not.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A person who is not a member of either House is made a Union minister. Within what time must that person become a member?",
+   "options": [
+    "3 months",
+    "2 years",
+    "1 year",
+    "6 months"
+   ],
+   "correct_index": 3,
+   "explanation": "Article 75(5) ends the ministership if the person is not a member for six months in a row.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The duty of the Prime Minister to keep the President informed of Cabinet decisions is in:",
+   "options": [
+    "Article 77",
+    "Article 78",
+    "Article 74",
+    "Article 75"
+   ],
+   "correct_index": 1,
+   "explanation": "74 is about aid and advice, 75 about ministers and 77 about conduct of business.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which statement about removing the Vice-President is correct?",
+   "options": [
+    "An order of the President alone",
+    "A judgment of the Supreme Court",
+    "A Rajya Sabha resolution passed by a majority of all its then members, agreed to by the Lok Sabha",
+    "Impeachment by a two-thirds vote of both Houses"
+   ],
+   "correct_index": 2,
+   "explanation": "Article 67 needs 14 days' notice, and the resolution can begin only in the Rajya Sabha.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A motion to impeach the President needs notice signed by at least what share of the members of the House that starts it?",
+   "options": [
+    "One-tenth",
+    "One-fourth",
+    "One-third",
+    "One-half"
+   ],
+   "correct_index": 1,
+   "explanation": "It needs 14 days' notice and must pass by two-thirds of the total membership (Article 61).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which President used a 'pocket veto' on the Indian Post Office (Amendment) Bill, 1986?",
+   "options": [
+    "Zail Singh",
+    "N. Sanjiva Reddy",
+    "R. Venkataraman",
+    "Shankar Dayal Sharma"
+   ],
+   "correct_index": 0,
+   "explanation": "He neither gave nor refused assent; the Constitution sets no time limit for this.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Who was elected President of India unopposed in 1977?",
+   "options": [
+    "Zakir Husain",
+    "Fakhruddin Ali Ahmed",
+    "V. V. Giri",
+    "Neelam Sanjiva Reddy"
+   ],
+   "correct_index": 3,
+   "explanation": "He remains the only President elected without a contest.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these posts is NOT mentioned in the Constitution?",
+   "options": [
+    "Deputy Prime Minister",
+    "Attorney General",
+    "Vice-President",
+    "Comptroller and Auditor General"
+   ],
+   "correct_index": 0,
+   "explanation": "A Deputy Prime Minister takes the oath as a minister; the post rests on convention.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The President can issue an ordinance under Article 123 when:",
+   "options": [
+    "The Supreme Court approves it",
+    "Both Houses are sitting",
+    "At least one House of Parliament is not in session",
+    "A state government asks for it"
+   ],
+   "correct_index": 2,
+   "explanation": "Since both Houses are needed to pass a law, an ordinance is possible if either is not in session.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The executive power of the Union is vested in the President by:",
+   "options": [
+    "Article 53",
+    "Article 52",
+    "Article 72",
+    "Article 61"
+   ],
+   "correct_index": 0,
+   "explanation": "Article 52 says there shall be a President, and Article 53 vests executive power.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the Lok Sabha passes a no-confidence motion, who must resign?",
+   "options": [
+    "Only the Prime Minister",
+    "The whole Council of Ministers",
+    "Only the Finance Minister",
+    "Only ministers from the Lok Sabha"
+   ],
+   "correct_index": 1,
+   "explanation": "Collective responsibility means that ministers swim and sink together.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which statement about the Solicitor General of India is correct?",
+   "options": [
+    "The Solicitor General is a Cabinet minister",
+    "The post is created by Article 76",
+    "The post is not created by the Constitution",
+    "The Solicitor General is elected by Parliament"
+   ],
+   "correct_index": 2,
+   "explanation": "Article 76 covers only the Attorney General; the Solicitor General assists.",
+   "difficulty": "hard"
+  }
+ ]
+}

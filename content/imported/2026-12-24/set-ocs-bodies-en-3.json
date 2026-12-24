@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-civil-services-examination-ocs",
+ "subjectId": "polity-and-governance",
+ "topicId": "constitutional-and-statutory-bodies",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Who was the first Chief Election Commissioner of India?",
+   "options": [
+    "R. K. Trivedi",
+    "S. P. Sen Verma",
+    "T. N. Seshan",
+    "Sukumar Sen"
+   ],
+   "correct_index": 3,
+   "explanation": "He conducted the first two general elections, in 1951–52 and 1957.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A member of the UPSC holds office for:",
+   "options": [
+    "6 years or until the age of 65",
+    "6 years or until the age of 62",
+    "5 years or until the age of 65",
+    "5 years or until the age of 62"
+   ],
+   "correct_index": 0,
+   "explanation": "For State Public Service Commissions the age limit is 62.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Who can remove a member of a State Public Service Commission?",
+   "options": [
+    "The High Court",
+    "The President",
+    "The Chief Minister",
+    "The Governor"
+   ],
+   "correct_index": 1,
+   "explanation": "The Governor appoints, but only the President can remove (Article 317).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The Finance Commission consists of a chairman and how many other members?",
+   "options": [
+    "2",
+    "4",
+    "9",
+    "6"
+   ],
+   "correct_index": 1,
+   "explanation": "The President sets it up every five years or earlier.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which statement about the CAG of India is correct?",
+   "options": [
+    "The CAG audits spending but does not control the issue of money",
+    "The CAG is a member of the Union Cabinet",
+    "The CAG audits only defence spending",
+    "The CAG approves every payment in advance"
+   ],
+   "correct_index": 0,
+   "explanation": "In practice India's CAG is an Auditor General and not a Comptroller, unlike in Britain.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The Central Information Commission was set up under the:",
+   "options": [
+    "Right to Information Act, 2005",
+    "Lokpal Act, 2013",
+    "Official Secrets Act, 1923",
+    "IT Act, 2000"
+   ],
+   "correct_index": 0,
+   "explanation": "It hears second appeals and complaints about central public authorities.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The orders of the Delimitation Commission:",
+   "options": [
+    "Apply only to state assemblies",
+    "Can be changed by the Lok Sabha",
+    "Cannot be challenged in any court",
+    "Need approval by a referendum"
+   ],
+   "correct_index": 2,
+   "explanation": "They have the force of law and are laid before the House, which cannot modify them.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The Zonal Councils of India are:",
+   "options": [
+    "Statutory bodies under the States Reorganisation Act, 1956",
+    "Constitutional bodies under Article 263",
+    "Bodies set up by NITI Aayog",
+    "Private associations of states"
+   ],
+   "correct_index": 0,
+   "explanation": "There are five of them, and the Union Home Minister chairs each.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Who chairs the National Disaster Management Authority?",
+   "options": [
+    "The Defence Minister",
+    "The Prime Minister",
+    "The Cabinet Secretary",
+    "The Home Minister"
+   ],
+   "correct_index": 1,
+   "explanation": "State authorities under the Disaster Management Act, 2005 are chaired by Chief Ministers.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Who is the chairperson of the GST Council?",
+   "options": [
+    "The Prime Minister",
+    "The RBI Governor",
+    "The Revenue Secretary",
+    "The Union Finance Minister"
+   ],
+   "correct_index": 3,
+   "explanation": "State finance ministers are members. The Centre has one-third of the weight of votes and the states two-thirds.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Election Commission has worked as a permanent multi-member body since:",
+   "options": [
+    "1989",
+    "2003",
+    "1993",
+    "1950"
+   ],
+   "correct_index": 2,
+   "explanation": "It first had three members briefly in 1989–90, and again from October 1993.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The National Commission for Scheduled Tribes is provided for in:",
+   "options": [
+    "Article 340",
+    "Article 338B",
+    "Article 338A",
+    "Article 338"
+   ],
+   "correct_index": 2,
+   "explanation": "338 is for Scheduled Castes, 338A for Scheduled Tribes and 338B for Backward Classes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The CBI investigates cases under which law?",
+   "options": [
+    "Police Act, 1861",
+    "Delhi Special Police Establishment Act, 1946",
+    "CBI Act, 1963",
+    "NIA Act, 2008"
+   ],
+   "correct_index": 1,
+   "explanation": "The CBI itself was created by a 1963 resolution, not by a separate Act.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Who can create a Joint Public Service Commission for two or more states?",
+   "options": [
+    "The UPSC",
+    "The Supreme Court",
+    "The Governors, by joint order",
+    "Parliament, by law, on a request from the state legislatures"
+   ],
+   "correct_index": 3,
+   "explanation": "This makes a joint commission a statutory body (Article 315).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these is a statutory body?",
+   "options": [
+    "UPSC",
+    "Finance Commission",
+    "SEBI",
+    "Election Commission"
+   ],
+   "correct_index": 2,
+   "explanation": "SEBI rests on the SEBI Act, 1992. The others are created by the Constitution.",
+   "difficulty": "medium"
+  }
+ ]
+}

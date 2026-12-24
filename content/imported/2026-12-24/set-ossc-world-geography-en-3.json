@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "general-knowledge",
+ "topicId": "world-geography",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which strait joins the Atlantic Ocean and the Mediterranean Sea?",
+   "options": [
+    "Gibraltar",
+    "Malacca",
+    "Bering",
+    "Hormuz"
+   ],
+   "correct_index": 0,
+   "explanation": "The Strait of Gibraltar lies between Spain and Morocco.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is the longest mountain range on land?",
+   "options": [
+    "Himalayas",
+    "Rockies",
+    "Andes",
+    "Alps"
+   ],
+   "correct_index": 2,
+   "explanation": "The Andes stretch for about 7,000 km along western South America.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The Victoria Falls are on which river?",
+   "options": [
+    "Nile",
+    "Zambezi",
+    "Congo",
+    "Niger"
+   ],
+   "correct_index": 1,
+   "explanation": "They are on the Zambezi, on the border of Zambia and Zimbabwe.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is the world's largest archipelago country?",
+   "options": [
+    "Japan",
+    "Philippines",
+    "Maldives",
+    "Indonesia"
+   ],
+   "correct_index": 3,
+   "explanation": "Indonesia is made up of more than 17,000 islands.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is the smallest country in the world by area?",
+   "options": [
+    "Monaco",
+    "Maldives",
+    "Singapore",
+    "Vatican City"
+   ],
+   "correct_index": 3,
+   "explanation": "Vatican City, inside Rome, covers less than one square kilometre.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The Prairies are grasslands of:",
+   "options": [
+    "Africa",
+    "North America",
+    "Australia",
+    "Asia"
+   ],
+   "correct_index": 1,
+   "explanation": "They are a wheat-growing region of the United States and Canada.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "When it is 3 p.m. at Greenwich, what is the local time at 45° W?",
+   "options": [
+    "6 p.m.",
+    "9 a.m.",
+    "12 noon",
+    "2 p.m."
+   ],
+   "correct_index": 2,
+   "explanation": "45 × 4 = 180 minutes, or 3 hours. Places to the west are behind, so it is 12 noon.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The extremely dry Atacama Desert lies mainly in:",
+   "options": [
+    "Chile",
+    "Egypt",
+    "China",
+    "Namibia"
+   ],
+   "correct_index": 0,
+   "explanation": "It lies on the Pacific side of South America, mainly in Chile.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is the largest freshwater lake in the world by surface area?",
+   "options": [
+    "Lake Baikal",
+    "Lake Victoria",
+    "Lake Superior",
+    "Lake Michigan"
+   ],
+   "correct_index": 2,
+   "explanation": "Superior has the largest surface, while Baikal leads in depth and volume of water.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "London stands on which river?",
+   "options": [
+    "Seine",
+    "Danube",
+    "Rhine",
+    "Thames"
+   ],
+   "correct_index": 3,
+   "explanation": "Paris is on the Seine and London on the Thames.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The latitude 23.5° S is called the:",
+   "options": [
+    "Tropic of Capricorn",
+    "Tropic of Cancer",
+    "Antarctic Circle",
+    "Equator"
+   ],
+   "correct_index": 0,
+   "explanation": "23.5° N is the Tropic of Cancer and 23.5° S the Tropic of Capricorn.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which of these is a warm ocean current?",
+   "options": [
+    "Labrador Current",
+    "Gulf Stream",
+    "California Current",
+    "Benguela Current"
+   ],
+   "correct_index": 1,
+   "explanation": "The Gulf Stream carries warm water into the North Atlantic. The other three are cold.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which is the largest inland body of water in the world?",
+   "options": [
+    "Aral Sea",
+    "Caspian Sea",
+    "Dead Sea",
+    "Black Sea"
+   ],
+   "correct_index": 1,
+   "explanation": "The Caspian Sea is surrounded by land and its water is salty.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the main cause of the seasons on Earth?",
+   "options": [
+    "Revolution around the Sun with a tilted axis",
+    "Rotation on its axis alone",
+    "The pull of the Moon",
+    "The weight of the atmosphere"
+   ],
+   "correct_index": 0,
+   "explanation": "The 23.5° tilt makes each hemisphere get more sunlight at different times of the year.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Kilimanjaro, the highest mountain in Africa, is in:",
+   "options": [
+    "Kenya",
+    "Ethiopia",
+    "Tanzania",
+    "South Africa"
+   ],
+   "correct_index": 2,
+   "explanation": "It is a volcanic mountain in Tanzania, about 5,895 m high.",
+   "difficulty": "medium"
+  }
+ ]
+}

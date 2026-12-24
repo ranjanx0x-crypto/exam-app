@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "reasoning-and-analytical-ability",
+ "topicId": "syllogism",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Statements: All constables are runners. Some runners are swimmers. Conclusions: I. Some constables are swimmers. II. Some swimmers are runners.",
+   "options": [
+    "Only I follows",
+    "Neither I nor II follows",
+    "Both I and II follow",
+    "Only II follows"
+   ],
+   "correct_index": 3,
+   "explanation": "The runners who swim need not be constables, but some swimmers are certainly runners.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: All lawyers are graduates. No graduates are farmers. Conclusions: I. No lawyers are farmers. II. No farmers are lawyers.",
+   "options": [
+    "Only II follows",
+    "Only I follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 2,
+   "explanation": "Lawyers are inside graduates, who are apart from farmers. 'No' statements can be reversed.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: Some judges are writers. No writers are liars. Conclusions: I. Some judges are not liars. II. No judges are liars.",
+   "options": [
+    "Neither I nor II follows",
+    "Both I and II follow",
+    "Only I follows",
+    "Only II follows"
+   ],
+   "correct_index": 2,
+   "explanation": "The judges who are writers are not liars. Nothing is known about the other judges.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: No cooks are tailors. Some tailors are painters. Conclusions: I. Some painters are not cooks. II. Some cooks are not painters.",
+   "options": [
+    "Only I follows",
+    "Both I and II follow",
+    "Only II follows",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The painters who are tailors are not cooks. All cooks could still be painters.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: All roses are plants. All plants are organisms. Conclusions: I. Some organisms are roses. II. All organisms are plants.",
+   "options": [
+    "Only I follows",
+    "Both I and II follow",
+    "Neither I nor II follows",
+    "Only II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "All roses are organisms, so some organisms are roses. The reverse of 'all plants are organisms' is not given.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Statements: Some drivers are singers. All singers are players. Conclusions: I. Some players are drivers. II. All drivers are players.",
+   "options": [
+    "Neither I nor II follows",
+    "Both I and II follow",
+    "Only II follows",
+    "Only I follows"
+   ],
+   "correct_index": 3,
+   "explanation": "The drivers who are singers are players. Other drivers may not be.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: All crows are birds. All parrots are birds. Conclusions: I. Some crows are parrots. II. No crows are parrots.",
+   "options": [
+    "Either I or II follows",
+    "Only II follows",
+    "Neither I nor II follows",
+    "Only I follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The statements do not settle it, but one of 'some are' and 'none are' must be true.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: Some boats are ships. Some ships are planes. Conclusions: I. Some boats are planes. II. No boats are planes.",
+   "options": [
+    "Neither I nor II follows",
+    "Either I or II follows",
+    "Only I follows",
+    "Only II follows"
+   ],
+   "correct_index": 1,
+   "explanation": "Boats and planes may or may not overlap, but exactly one of the two conclusions holds.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: All soldiers are citizens. No citizens are aliens. Some aliens are doctors. Conclusions: I. Some doctors are not soldiers. II. No doctors are soldiers.",
+   "options": [
+    "Both I and II follow",
+    "Only I follows",
+    "Neither I nor II follows",
+    "Only II follows"
+   ],
+   "correct_index": 1,
+   "explanation": "The doctors who are aliens are not citizens, so they are not soldiers. Other doctors could be soldiers.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: No pots are pans. No pans are cups. Conclusions: I. No pots are cups. II. Some pots are cups.",
+   "options": [
+    "Only II follows",
+    "Only I follows",
+    "Either I or II follows",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 2,
+   "explanation": "Two negative statements give no link, yet one of these two opposite conclusions must be true.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: All thieves are criminals. Some criminals are liars. Conclusions: I. Some thieves are liars. II. All liars are criminals.",
+   "options": [
+    "Only I follows",
+    "Neither I nor II follows",
+    "Both I and II follow",
+    "Only II follows"
+   ],
+   "correct_index": 1,
+   "explanation": "The criminals who lie need not be thieves, and only some liars are known to be criminals.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: Some teachers are not dancers. All dancers are singers. Conclusions: I. Some teachers are not singers. II. Some singers are dancers.",
+   "options": [
+    "Only II follows",
+    "Only I follows",
+    "Neither I nor II follows",
+    "Both I and II follow"
+   ],
+   "correct_index": 0,
+   "explanation": "All dancers are singers, so some singers are dancers. The teachers who do not dance may still sing.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: All kings are rulers. Some kings are poets. Conclusions: I. Some poets are rulers. II. Some rulers are kings.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Neither I nor II follows",
+    "Both I and II follow"
+   ],
+   "correct_index": 3,
+   "explanation": "The poets who are kings are rulers, and since all kings are rulers, some rulers are kings.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Statements: Some farmers are traders. No traders are clerks. All clerks are officers. Conclusions: I. Some officers are not traders. II. Some farmers are not clerks.",
+   "options": [
+    "Only II follows",
+    "Only I follows",
+    "Neither I nor II follows",
+    "Both I and II follow"
+   ],
+   "correct_index": 3,
+   "explanation": "The officers who are clerks are not traders, and the farmers who are traders are not clerks.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: All pups are dogs. No dogs are cats. All kittens are cats. Conclusions: I. No pups are kittens. II. Some kittens are dogs.",
+   "options": [
+    "Neither I nor II follows",
+    "Both I and II follow",
+    "Only I follows",
+    "Only II follows"
+   ],
+   "correct_index": 2,
+   "explanation": "Pups are inside dogs and kittens inside cats, and these two groups are apart.",
+   "difficulty": "medium"
+  }
+ ]
+}

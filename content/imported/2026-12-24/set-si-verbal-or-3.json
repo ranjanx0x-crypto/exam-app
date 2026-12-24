@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "reasoning-and-analytical-ability",
+ "topicId": "verbal-reasoning",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଡାକ୍ତର : ରୋଗୀ :: ଶିକ୍ଷକ : ?",
+   "options": [
+    "କଲମ",
+    "ବହି",
+    "ବିଦ୍ୟାଳୟ",
+    "ଛାତ୍ର"
+   ],
+   "correct_index": 3,
+   "explanation": "ଡାକ୍ତର ରୋଗୀଙ୍କ ସେବା କରନ୍ତି; ଶିକ୍ଷକ ଛାତ୍ରଙ୍କୁ ପଢ଼ାନ୍ତି।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଅଲଗାଟି ବାଛ: ଗୋଲାପ, ପଦ୍ମ, ମଲ୍ଲୀ, ଆମ୍ବ",
+   "options": [
+    "ପଦ୍ମ",
+    "ଆମ୍ବ",
+    "ଗୋଲାପ",
+    "ମଲ୍ଲୀ"
+   ],
+   "correct_index": 1,
+   "explanation": "ଆମ୍ବ ଏକ ଫଳ; ଅନ୍ୟଗୁଡ଼ିକ ଫୁଲ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଆଜି ବୁଧବାର ହେଲେ 45 ଦିନ ପରେ କେଉଁ ବାର ହେବ?",
+   "options": [
+    "ବୁଧବାର",
+    "ଶନିବାର",
+    "ଶୁକ୍ରବାର",
+    "ରବିବାର"
+   ],
+   "correct_index": 1,
+   "explanation": "45 କୁ 7 ଦ୍ୱାରା ଭାଗ କଲେ ଭାଗଶେଷ 3; ବୁଧବାର + 3 ଦିନ = ଶନିବାର।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Police, Pole, Poll ଓ Polite ଶବ୍ଦକୁ ଇଂରାଜୀ ଅଭିଧାନ କ୍ରମରେ ସଜାଇଲେ ତୃତୀୟ ଶବ୍ଦ କେଉଁଟି?",
+   "options": [
+    "Police",
+    "Poll",
+    "Polite",
+    "Pole"
+   ],
+   "correct_index": 2,
+   "explanation": "କ୍ରମ: Pole, Police, Polite, Poll।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "50 ଜଣଙ୍କ ଧାଡ଼ିରେ ଅନିଲ ବାମରୁ 18ଶ। ଡାହାଣରୁ ତାଙ୍କ ସ୍ଥାନ କେତେ?",
+   "options": [
+    "33",
+    "31",
+    "32",
+    "34"
+   ],
+   "correct_index": 0,
+   "explanation": "ସମାଧାନ: 50 − 18 + 1 = 33।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "CONSTABLE ଶବ୍ଦର ଅକ୍ଷରରୁ କେଉଁ ଶବ୍ଦଟି ଗଢ଼ି ହେବ ନାହିଁ?",
+   "options": [
+    "NOBLE",
+    "STONE",
+    "COASTER",
+    "BLAST"
+   ],
+   "correct_index": 2,
+   "explanation": "CONSTABLE ରେ R ଅକ୍ଷର ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା ବାଛ: 5, 9, 16, 29, 54, ?",
+   "options": [
+    "104",
+    "98",
+    "103",
+    "108"
+   ],
+   "correct_index": 2,
+   "explanation": "ଦୁଇଗୁଣ କରି କ୍ରମରେ 1, 2, 3, 4, 5 କମାଯାଏ: 54 × 2 − 5 = 103।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯଦି HOME କୁ IPNF ଲେଖାଯାଏ, ତେବେ BEAT କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "DGCV",
+    "ADZS",
+    "CFBV",
+    "CFBU"
+   ],
+   "correct_index": 3,
+   "explanation": "ପ୍ରତ୍ୟେକ ଅକ୍ଷର 1 ସ୍ଥାନ ଆଗକୁ ଯାଏ: B → C, E → F, A → B, T → U।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "କେଉଁ ବର୍ଷଟି ଅଧିବର୍ଷ (leap year) ନୁହେଁ?",
+   "options": [
+    "2000",
+    "2100",
+    "2032",
+    "2024"
+   ],
+   "correct_index": 1,
+   "explanation": "ଶତାବ୍ଦୀ ବର୍ଷ 400 ଦ୍ୱାରା ବିଭାଜ୍ୟ ହେଲେ ହିଁ ଅଧିବର୍ଷ ହୁଏ; 2100 ନୁହେଁ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "4:00 ବେଳେ ଘଣ୍ଟା କଣ୍ଟା ଓ ମିନିଟ୍ କଣ୍ଟା ମଧ୍ୟର କୋଣ କେତେ?",
+   "options": [
+    "150°",
+    "100°",
+    "90°",
+    "120°"
+   ],
+   "correct_index": 3,
+   "explanation": "ପ୍ରତି ଘଣ୍ଟା ଚିହ୍ନ 30°; 4 × 30° = 120°।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A ର ବୟସ B ର ଦୁଇଗୁଣ। 10 ବର୍ଷ ପୂର୍ବେ ଏହା ତିନିଗୁଣ ଥିଲା। B ର ବର୍ତ୍ତମାନ ବୟସ କେତେ?",
+   "options": [
+    "20 ବର୍ଷ",
+    "30 ବର୍ଷ",
+    "25 ବର୍ଷ",
+    "15 ବର୍ଷ"
+   ],
+   "correct_index": 0,
+   "explanation": "2b − 10 = 3(b − 10), ତେଣୁ b = 20।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯୁକ୍ତିଯୁକ୍ତ କ୍ରମରେ ସଜାଅ: 1. FIR 2. ଅପରାଧ 3. ବିଚାର 4. ତଦନ୍ତ 5. ରାୟ",
+   "options": [
+    "1, 2, 4, 3, 5",
+    "2, 1, 4, 3, 5",
+    "2, 4, 1, 3, 5",
+    "2, 1, 3, 4, 5"
+   ],
+   "correct_index": 1,
+   "explanation": "ଅପରାଧ → FIR → ତଦନ୍ତ → ବିଚାର → ରାୟ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଘଣ୍ଟା : ସମୟ :: ସ୍କେଲ : ?",
+   "options": [
+    "ଦୈର୍ଘ୍ୟ",
+    "ତାପ",
+    "ଶବ୍ଦ",
+    "ଓଜନ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଘଣ୍ଟା ସମୟ ଓ ସ୍କେଲ ଦୈର୍ଘ୍ୟ ମାପେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଅଲଗାଟି ବାଛ: ମାର୍ଚ୍ଚ, ମଇ, ଜୁନ୍, ଜୁଲାଇ",
+   "options": [
+    "ଜୁଲାଇ",
+    "ମାର୍ଚ୍ଚ",
+    "ମଇ",
+    "ଜୁନ୍"
+   ],
+   "correct_index": 3,
+   "explanation": "ଜୁନ୍ ମାସରେ 30 ଦିନ; ଅନ୍ୟଗୁଡ଼ିକରେ 31 ଦିନ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "5 7 3 5 5 7 8 5 7 7 5 କ୍ରମରେ କେତୋଟି 5 ର ଠିକ୍ ପରେ 7 ଅଛି?",
+   "options": [
+    "5",
+    "2",
+    "3",
+    "4"
+   ],
+   "correct_index": 2,
+   "explanation": "5 7, 5 7 ଓ 5 7 — ମୋଟ ତିନି ଥର।",
+   "difficulty": "medium"
+  }
+ ]
+}

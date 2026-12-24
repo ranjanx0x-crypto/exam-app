@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "reasoning-and-analytical-ability",
+ "topicId": "series-and-analogy",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Find the next term: 8, 15, 29, 57, 113, ?",
+   "options": [
+    "225",
+    "227",
+    "226",
+    "169"
+   ],
+   "correct_index": 0,
+   "explanation": "Each term is double the last minus 1: 226 − 1 = 225.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the next term: 3, 5, 8, 13, 22, ?",
+   "options": [
+    "38",
+    "35",
+    "31",
+    "39"
+   ],
+   "correct_index": 3,
+   "explanation": "The gaps are 2, 3, 5, 9, 17 (each is double the last minus 1): 22 + 17 = 39.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the next term: 162, 54, 18, 6, ?",
+   "options": [
+    "0",
+    "2",
+    "3",
+    "1"
+   ],
+   "correct_index": 1,
+   "explanation": "Each term is one-third of the last: 6 ÷ 3 = 2.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Find the next term: 2, 12, 36, 80, 150, ?",
+   "options": [
+    "252",
+    "240",
+    "258",
+    "216"
+   ],
+   "correct_index": 0,
+   "explanation": "The rule is n³ + n²: 216 + 36 = 252.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the next term: 17, 19, 23, 29, ?",
+   "options": [
+    "35",
+    "37",
+    "31",
+    "33"
+   ],
+   "correct_index": 2,
+   "explanation": "These are prime numbers in order; 31 follows 29.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Find the wrong term: 3, 7, 15, 31, 62, 127",
+   "options": [
+    "15",
+    "62",
+    "31",
+    "127"
+   ],
+   "correct_index": 1,
+   "explanation": "Each term is double the last plus 1: 31 × 2 + 1 = 63, not 62.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the next term: 10, 100, 12, 90, 14, 80, ?",
+   "options": [
+    "70",
+    "16",
+    "18",
+    "15"
+   ],
+   "correct_index": 1,
+   "explanation": "Two series alternate: 10, 12, 14, 16 and 100, 90, 80.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the next term: A, D, I, P, ?",
+   "options": [
+    "X",
+    "Y",
+    "W",
+    "V"
+   ],
+   "correct_index": 1,
+   "explanation": "The positions are the squares 1, 4, 9, 16, 25; the 25th letter is Y.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the next term: AB, DE, GH, JK, ?",
+   "options": [
+    "NO",
+    "LM",
+    "MN",
+    "MO"
+   ],
+   "correct_index": 2,
+   "explanation": "Each pair starts 3 letters after the last.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Find the next term: A1, C3, E5, G7, ?",
+   "options": [
+    "J9",
+    "I8",
+    "I9",
+    "H8"
+   ],
+   "correct_index": 2,
+   "explanation": "Letters move by 2, and the number is the letter's position: I = 9.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Constable : Police :: Soldier : ?",
+   "options": [
+    "War",
+    "Court",
+    "Rifle",
+    "Army"
+   ],
+   "correct_index": 3,
+   "explanation": "A constable serves in the police; a soldier serves in the army.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Thermometer : Temperature :: Barometer : ?",
+   "options": [
+    "Rainfall",
+    "Humidity",
+    "Speed",
+    "Air pressure"
+   ],
+   "correct_index": 3,
+   "explanation": "A barometer measures air pressure; a hygrometer measures humidity.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "5 : 124 :: 7 : ?",
+   "options": [
+    "343",
+    "344",
+    "336",
+    "342"
+   ],
+   "correct_index": 3,
+   "explanation": "The second number is the cube minus 1: 343 − 1 = 342.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the odd one out:  Guitar, Flute, Violin, Sitar",
+   "options": [
+    "Flute",
+    "Guitar",
+    "Sitar",
+    "Violin"
+   ],
+   "correct_index": 0,
+   "explanation": "The flute is a wind instrument; the others have strings.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the odd one out: 121, 144, 169, 190",
+   "options": [
+    "190",
+    "121",
+    "169",
+    "144"
+   ],
+   "correct_index": 0,
+   "explanation": "The others are the squares of 11, 12 and 13.",
+   "difficulty": "easy"
+  }
+ ]
+}

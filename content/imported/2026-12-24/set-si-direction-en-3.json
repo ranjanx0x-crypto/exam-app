@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "reasoning-and-analytical-ability",
+ "topicId": "direction-sense",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A police jeep goes 24 km north and then 7 km west. How far is it from the start in a straight line?",
+   "options": [
+    "31 km",
+    "17 km",
+    "26 km",
+    "25 km"
+   ],
+   "correct_index": 3,
+   "explanation": "√(24² + 7²) = √625 = 25 km.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A guard facing north-west turns 90° anticlockwise. Which way does he face now?",
+   "options": [
+    "West",
+    "South-east",
+    "North-east",
+    "South-west"
+   ],
+   "correct_index": 3,
+   "explanation": "Anticlockwise from north-west: west, then south-west.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A constable facing west turns 45° clockwise. Which way does he face now?",
+   "options": [
+    "South",
+    "North",
+    "North-west",
+    "South-west"
+   ],
+   "correct_index": 2,
+   "explanation": "Clockwise from west comes north-west.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Hari walks 30 m south, turns left and walks 40 m. In which direction is he from the start?",
+   "options": [
+    "East",
+    "North-east",
+    "South-east",
+    "South-west"
+   ],
+   "correct_index": 2,
+   "explanation": "Left of south is east, so he is south-east of the start.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Mina walks 4 km north, 4 km west and then 4 km south. Where is she from the start?",
+   "options": [
+    "4 km west",
+    "4 km north",
+    "4 km east",
+    "At the start"
+   ],
+   "correct_index": 0,
+   "explanation": "The north and south walks cancel, leaving 4 km west.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "At sunrise a guard faces the sun and then turns right. Which way is he facing?",
+   "options": [
+    "East",
+    "West",
+    "South",
+    "North"
+   ],
+   "correct_index": 2,
+   "explanation": "The rising sun is in the east; the right of east is south.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A police station is 3 km north of the court, and a hospital is 3 km east of the court. In which direction is the hospital from the police station?",
+   "options": [
+    "South-east",
+    "North-west",
+    "South-west",
+    "North-east"
+   ],
+   "correct_index": 0,
+   "explanation": "From the station one goes 3 km south and 3 km east.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A clock is laid flat so that at 6:00 its hour hand points east. Where does the minute hand point?",
+   "options": [
+    "East",
+    "West",
+    "North",
+    "South"
+   ],
+   "correct_index": 1,
+   "explanation": "At 6:00 the two hands point in opposite directions.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A patrol goes 5 km east, turns left for 3 km, turns left for 5 km and turns left for 7 km. Where is it from the start?",
+   "options": [
+    "4 km north",
+    "10 km south",
+    "4 km south",
+    "2 km west"
+   ],
+   "correct_index": 2,
+   "explanation": "East and west cancel. It went 3 km north and 7 km south, so it is 4 km south.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A man walks 10 m north, turns right for 10 m and turns right again for 20 m. In which direction is he from the start?",
+   "options": [
+    "South",
+    "North-east",
+    "South-west",
+    "South-east"
+   ],
+   "correct_index": 3,
+   "explanation": "He is 10 m east and 10 m south of the start.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A wind blows from the north-west. Towards which direction does it carry smoke?",
+   "options": [
+    "South-east",
+    "South-west",
+    "North-west",
+    "North-east"
+   ],
+   "correct_index": 0,
+   "explanation": "Smoke moves to the side opposite to where the wind comes from.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If south-east is called east, and all directions shift in the same way, what is north-west called?",
+   "options": [
+    "North",
+    "West",
+    "South",
+    "South-west"
+   ],
+   "correct_index": 1,
+   "explanation": "Each direction shifts 45° anticlockwise, so north-west becomes west.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Four friends sit around a square table, one on each side, facing the centre. Hari faces north, and Sita sits to his right. Which way does Sita face?",
+   "options": [
+    "North",
+    "West",
+    "South",
+    "East"
+   ],
+   "correct_index": 1,
+   "explanation": "Hari is on the south side; his right is east. Sita sits on the east side and faces west.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A van going east turns left three times, one turn after another. Which way is it going now?",
+   "options": [
+    "East",
+    "West",
+    "North",
+    "South"
+   ],
+   "correct_index": 3,
+   "explanation": "East → north → west → south.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "One evening Asha and Rina stand facing each other. Asha's shadow falls to her left. Which way is Rina facing?",
+   "options": [
+    "North",
+    "East",
+    "South",
+    "West"
+   ],
+   "correct_index": 0,
+   "explanation": "Evening shadows fall to the east. East is on Asha's left, so she faces south, and Rina faces north.",
+   "difficulty": "hard"
+  }
+ ]
+}

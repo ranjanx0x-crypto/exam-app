@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "language-skills",
+ "topicId": "odia-grammar",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Split 'ହିମାଳୟ' correctly.",
+   "options": [
+    "ହିମ + ଅଳୟ",
+    "ହିମ + ଆଳୟ",
+    "ହିମା + ଳୟ",
+    "ହିମି + ଆଳୟ"
+   ],
+   "correct_index": 1,
+   "explanation": "ଅ + ଆ becomes ଆ: ହିମ + ଆଳୟ, the home of snow.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which sandhi is found in 'ସୂର୍ଯ୍ୟୋଦୟ' (ସୂର୍ଯ୍ୟ + ଉଦୟ)?",
+   "options": [
+    "Yan sandhi",
+    "Dirgha sandhi",
+    "Vriddhi sandhi",
+    "Guna sandhi"
+   ],
+   "correct_index": 3,
+   "explanation": "ଅ + ଉ becomes ଓ, which is guna sandhi.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which sandhi is found in 'ସଦୈବ' (ସଦା + ଏବ)?",
+   "options": [
+    "Vriddhi sandhi",
+    "Guna sandhi",
+    "Ayadi sandhi",
+    "Dirgha sandhi"
+   ],
+   "correct_index": 0,
+   "explanation": "ଆ + ଏ becomes ଐ, which is vriddhi sandhi.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which sandhi is found in 'ଇତ୍ୟାଦି' (ଇତି + ଆଦି)?",
+   "options": [
+    "Yan sandhi",
+    "Vyanjana sandhi",
+    "Dirgha sandhi",
+    "Guna sandhi"
+   ],
+   "correct_index": 0,
+   "explanation": "ଇ before a different vowel becomes ଯ୍, which is yan sandhi.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which sandhi is found in 'ଜଗନ୍ନାଥ' (ଜଗତ୍ + ନାଥ)?",
+   "options": [
+    "Dirgha sandhi",
+    "Guna sandhi",
+    "Visarga sandhi",
+    "Vyanjana sandhi"
+   ],
+   "correct_index": 3,
+   "explanation": "The consonant ତ୍ becomes ନ୍ before ନ, which is vyanjana sandhi.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which sandhi is found in 'ପବନ' (ପୋ + ଅନ)?",
+   "options": [
+    "Yan sandhi",
+    "Vriddhi sandhi",
+    "Ayadi sandhi",
+    "Visarga sandhi"
+   ],
+   "correct_index": 2,
+   "explanation": "ଓ before a vowel becomes ଅବ୍, which is ayadi sandhi.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'ନୀଳକଣ୍ଠ' (meaning Shiva) is an example of which samasa?",
+   "options": [
+    "Dvigu",
+    "Karmadharaya",
+    "Bahubrihi",
+    "Tatpurusha"
+   ],
+   "correct_index": 2,
+   "explanation": "The word points to someone else, the one whose throat is blue.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ମାତାପିତା' (mother and father) is an example of which samasa?",
+   "options": [
+    "Dvandva",
+    "Avyayibhava",
+    "Tatpurusha",
+    "Dvigu"
+   ],
+   "correct_index": 0,
+   "explanation": "Both parts are equally important, joined by 'and'.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "'ପ୍ରତିଦିନ' (every day) is an example of which samasa?",
+   "options": [
+    "Karmadharaya",
+    "Avyayibhava",
+    "Dvigu",
+    "Dvandva"
+   ],
+   "correct_index": 1,
+   "explanation": "It begins with the indeclinable 'ପ୍ରତି', which is the main part.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ନୀଳୋତ୍ପଳ' (a lotus that is blue) is an example of which samasa?",
+   "options": [
+    "Avyayibhava",
+    "Bahubrihi",
+    "Karmadharaya",
+    "Dvandva"
+   ],
+   "correct_index": 2,
+   "explanation": "An adjective and the noun it describes are joined.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'ତ୍ରିଭୁବନ' (the three worlds taken together) is an example of which samasa?",
+   "options": [
+    "Tatpurusha",
+    "Dvandva",
+    "Bahubrihi",
+    "Dvigu"
+   ],
+   "correct_index": 3,
+   "explanation": "The first part is a number and the whole shows a group.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the antonym of 'ଉଦୟ'?",
+   "options": [
+    "ଆଲୋକ",
+    "ଉଦିତ",
+    "ଅସ୍ତ",
+    "ଆରମ୍ଭ"
+   ],
+   "correct_index": 2,
+   "explanation": "ଉଦୟ is rising and ଅସ୍ତ is setting.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which word is a synonym of 'ସୂର୍ଯ୍ୟ'?",
+   "options": [
+    "ନିଶାକର",
+    "ଭୂଧର",
+    "ଜଳଧର",
+    "ଦିବାକର"
+   ],
+   "correct_index": 3,
+   "explanation": "ନିଶାକର is the moon, ଜଳଧର a cloud and ଭୂଧର a mountain.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Give one word for 'ଯାହା ପୂର୍ବରୁ କେବେ ହୋଇନାହିଁ'.",
+   "options": [
+    "ଅଭୂତପୂର୍ବ",
+    "ଅତୁଳନୀୟ",
+    "ଅସମ୍ଭବ",
+    "ଅନନ୍ତ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅଭୂତପୂର୍ବ means something that never happened before.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the feminine form of 'ବିଦ୍ୱାନ'?",
+   "options": [
+    "ବିଦ୍ୟାବାନ",
+    "ବିଦୁଷୀ",
+    "ବିଦ୍ୱତୀ",
+    "ବିଦ୍ୱାନୀ"
+   ],
+   "correct_index": 1,
+   "explanation": "A learned man is ବିଦ୍ୱାନ and a learned woman is ବିଦୁଷୀ.",
+   "difficulty": "hard"
+  }
+ ]
+}

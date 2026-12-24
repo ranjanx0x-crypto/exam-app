@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "language-skills",
+ "topicId": "english-grammar",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Fill in the blank: He met ___ European tourist near the temple.",
+   "options": [
+    "a",
+    "an",
+    "the two",
+    "some of"
+   ],
+   "correct_index": 0,
+   "explanation": "'European' begins with a 'y' sound, so it takes 'a'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: The thief broke ___ the house at midnight.",
+   "options": [
+    "off",
+    "into",
+    "up",
+    "out"
+   ],
+   "correct_index": 1,
+   "explanation": "'Break into' means to enter by force.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Fill in the blank: Many people died ___ cholera that year.",
+   "options": [
+    "with",
+    "of",
+    "for",
+    "by"
+   ],
+   "correct_index": 1,
+   "explanation": "We say 'die of' a disease.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: Either the driver or the passengers ___ to blame.",
+   "options": [
+    "are",
+    "is",
+    "was",
+    "has"
+   ],
+   "correct_index": 0,
+   "explanation": "With 'either ... or', the verb agrees with the nearer subject, 'passengers'.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Change into indirect speech: The inspector said to the guard, \"Shut the gate.\"",
+   "options": [
+    "The inspector said the guard that shut the gate.",
+    "The inspector ordered the guard to shut the gate.",
+    "The inspector ordered the guard shut the gate.",
+    "The inspector asked the guard if he shut the gate."
+   ],
+   "correct_index": 1,
+   "explanation": "A command is reported with 'ordered' and an infinitive.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Change into passive voice: Close the door.",
+   "options": [
+    "Let the door closed.",
+    "The door is closed.",
+    "The door was closed.",
+    "Let the door be closed."
+   ],
+   "correct_index": 3,
+   "explanation": "An order takes the form 'Let + object + be + past participle'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: If I ___ enough time, I would help you.",
+   "options": [
+    "will have",
+    "had",
+    "has",
+    "have"
+   ],
+   "correct_index": 1,
+   "explanation": "An unreal present condition takes the simple past.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: Scarcely had he left the room ___ the phone rang.",
+   "options": [
+    "after",
+    "than",
+    "when",
+    "then"
+   ],
+   "correct_index": 2,
+   "explanation": "'Scarcely' and 'hardly' pair with 'when'; 'no sooner' pairs with 'than'.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fill in the blank: You ___ wear a helmet; it is the law.",
+   "options": [
+    "might",
+    "would",
+    "may",
+    "must"
+   ],
+   "correct_index": 3,
+   "explanation": "'Must' shows a duty that has to be followed.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Find the part with an error: He gave me / an advice / about the test. / No error",
+   "options": [
+    "about the test",
+    "He gave me",
+    "an advice",
+    "No error"
+   ],
+   "correct_index": 2,
+   "explanation": "'Advice' is uncountable: say 'some advice' or 'a piece of advice'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: This is the ___ of the two routes.",
+   "options": [
+    "more short",
+    "short",
+    "shortest",
+    "shorter"
+   ],
+   "correct_index": 3,
+   "explanation": "The comparative is used for two things.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The phrasal verb 'put off' in \"The trial was put off\" means:",
+   "options": [
+    "started",
+    "cancelled for ever",
+    "watched",
+    "postponed"
+   ],
+   "correct_index": 3,
+   "explanation": "To put off is to move something to a later time.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the correct question tag: He never tells lies, ___?",
+   "options": [
+    "does he",
+    "isn't he",
+    "doesn't he",
+    "did he"
+   ],
+   "correct_index": 0,
+   "explanation": "'Never' makes the sentence negative, so the tag is positive.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fill in the blank: The man ___ near the gate is my uncle.",
+   "options": [
+    "stands",
+    "is standing",
+    "standing",
+    "stood"
+   ],
+   "correct_index": 2,
+   "explanation": "The present participle 'standing' describes the man.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the sentence with the same meaning: He is too weak to walk.",
+   "options": [
+    "He walks because he is weak.",
+    "He is so weak that he can walk.",
+    "He is so weak that he cannot walk.",
+    "He is weak but he walks."
+   ],
+   "correct_index": 2,
+   "explanation": "'Too ... to' equals 'so ... that ... cannot'.",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "reasoning-and-analytical-ability",
+ "topicId": "logical-deduction",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "\"If he had held the knife, his fingerprints would be on it.\" His fingerprints are not on the knife. If the statement is true, what follows?",
+   "options": [
+    "Nothing can be said",
+    "He held the knife",
+    "He did not hold the knife",
+    "He wiped the knife"
+   ],
+   "correct_index": 2,
+   "explanation": "When 'if P then Q' is true and Q is false, P must be false.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "\"All pass holders may enter.\" Mohan has no pass. What follows for certain?",
+   "options": [
+    "Mohan may enter",
+    "Mohan will buy a pass",
+    "Mohan may not enter",
+    "Nothing certain about whether Mohan may enter"
+   ],
+   "correct_index": 3,
+   "explanation": "The rule covers pass holders only; it does not say that others may not enter.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "\"Only pass holders entered the hall.\" Mohan entered the hall. What follows?",
+   "options": [
+    "All pass holders entered",
+    "Mohan is an officer",
+    "Mohan has a pass",
+    "Mohan has no pass"
+   ],
+   "correct_index": 2,
+   "explanation": "'Only pass holders entered' means everyone who entered had a pass.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the negation of 'Some officers are late'?",
+   "options": [
+    "Some officers are not late",
+    "Most officers are late",
+    "All officers are late",
+    "No officer is late"
+   ],
+   "correct_index": 3,
+   "explanation": "'Some are' is false only when none are.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If P > Q, Q ≥ R and R = S, which is definitely true?",
+   "options": [
+    "P > S",
+    "Q = S",
+    "Q > S",
+    "S > P"
+   ],
+   "correct_index": 0,
+   "explanation": "P > Q ≥ R = S gives P > S, while Q may equal S.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A notice says, \"Use the footbridge for your safety.\" What does the notice assume?",
+   "options": [
+    "Crossing the road elsewhere may be dangerous",
+    "Vehicles use the footbridge",
+    "The footbridge is new",
+    "No one uses the footbridge"
+   ],
+   "correct_index": 0,
+   "explanation": "Advice given for safety assumes that the other way carries a risk.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Should helmets be compulsory for two-wheeler riders? Which is the strongest argument?",
+   "options": [
+    "No, some people do not like them",
+    "Yes, they greatly cut the risk of head injury",
+    "Yes, they look smart",
+    "No, helmets come in few colours"
+   ],
+   "correct_index": 1,
+   "explanation": "It is directly related to the purpose of the rule and is based on fact.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "(A) It rained heavily in the hills for three days. (B) The river overflowed its banks. How are A and B related?",
+   "options": [
+    "B is the cause and A the effect",
+    "A is the cause and B the effect",
+    "Both are effects of a road accident",
+    "They cannot be related"
+   ],
+   "correct_index": 1,
+   "explanation": "Heavy rain upstream raises the river.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Gold is in one of three boxes. Box 1 says 'The gold is here.' Box 2 says 'The gold is not here.' Box 3 says 'The gold is not in Box 1.' Only one label is true. Where is the gold?",
+   "options": [
+    "Box 1",
+    "Cannot be determined",
+    "Box 2",
+    "Box 3"
+   ],
+   "correct_index": 2,
+   "explanation": "If it is in Box 2, labels 1 and 2 are false and only label 3 is true. The other two cases give two true labels.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "One of A, B and C stole a watch. A says, 'B did it.' B says, 'I did not do it.' C says, 'I did not do it.' Only one of them speaks the truth. Who is the thief?",
+   "options": [
+    "Cannot be determined",
+    "B",
+    "A",
+    "C"
+   ],
+   "correct_index": 3,
+   "explanation": "If C is the thief, only B's statement is true. If A or B were the thief, two statements would be true.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If the statement 'Some witnesses are honest' is false, which must be true?",
+   "options": [
+    "All witnesses are honest",
+    "Most witnesses are honest",
+    "No witness is honest",
+    "Some witnesses are not present"
+   ],
+   "correct_index": 2,
+   "explanation": "If not even one witness is honest, then none are.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The key is either in the drawer or in the bag. It is not in the bag. Where is it?",
+   "options": [
+    "In neither place",
+    "In the drawer",
+    "Cannot be determined",
+    "In the bag"
+   ],
+   "correct_index": 1,
+   "explanation": "When one of two choices is ruled out, the other must hold.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If the alarm rings, the guard wakes. If the guard wakes, he calls the police. The police were not called. What follows?",
+   "options": [
+    "The alarm rang",
+    "The guard was absent",
+    "The guard woke",
+    "The alarm did not ring"
+   ],
+   "correct_index": 3,
+   "explanation": "No call means the guard did not wake, and so the alarm did not ring.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Many accidents happen at night at a junction with no street lights. Which action deals with the cause?",
+   "options": [
+    "Close all roads at night",
+    "Install lights and signals at the junction",
+    "Ignore it, as accidents happen everywhere",
+    "Ban all vehicles in the town"
+   ],
+   "correct_index": 1,
+   "explanation": "It is practical and removes the cause, which is poor visibility.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In a race of five, P finished before Q, Q before S and S before R, and T came last. Who came third?",
+   "options": [
+    "S",
+    "R",
+    "Q",
+    "P"
+   ],
+   "correct_index": 0,
+   "explanation": "The order is P, Q, S, R, T.",
+   "difficulty": "easy"
+  }
+ ]
+}

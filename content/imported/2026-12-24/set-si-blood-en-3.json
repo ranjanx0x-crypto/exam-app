@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "reasoning-and-analytical-ability",
+ "topicId": "blood-relations",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A is the son of B, a man. C is B's mother and D is C's husband. How is D related to A?",
+   "options": [
+    "Father's brother",
+    "Father",
+    "Father's father",
+    "Mother's father"
+   ],
+   "correct_index": 2,
+   "explanation": "B is A's father, C is B's mother and D is B's father, so D is A's paternal grandfather.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Sunil's sister has one daughter and one son. How is the son related to Sunil?",
+   "options": [
+    "Nephew",
+    "Cousin",
+    "Brother",
+    "Grandson"
+   ],
+   "correct_index": 0,
+   "explanation": "A sister's son is a nephew.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A @ B means A is the wife of B, and A # B means A is the father of B. In P @ Q # R, how is P related to R?",
+   "options": [
+    "Aunt",
+    "Mother",
+    "Grandmother",
+    "Sister"
+   ],
+   "correct_index": 1,
+   "explanation": "P is the wife of Q, and Q is the father of R, so P is R's mother.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pointing to a boy, Ashok says, \"He is the son of my wife's only brother.\" How is Ashok's wife related to the boy?",
+   "options": [
+    "Sister",
+    "Mother",
+    "Mother's sister",
+    "Father's sister"
+   ],
+   "correct_index": 3,
+   "explanation": "The boy's father is her brother, so she is his father's sister.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "P and Q are a couple, and P is the husband. R (a son) and S (a daughter) are their children. T is R's wife and U is T's son. How is U related to P?",
+   "options": [
+    "Nephew",
+    "Son-in-law",
+    "Son",
+    "Grandson"
+   ],
+   "correct_index": 3,
+   "explanation": "U is the son of P's son R.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "R (a son) and S (a daughter) are the children of P and Q. T is R's wife. How is S related to T?",
+   "options": [
+    "Husband's sister",
+    "Mother-in-law",
+    "Sister",
+    "Brother's wife"
+   ],
+   "correct_index": 0,
+   "explanation": "S is the sister of T's husband R.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ravi has 3 brothers, and each brother has 2 sisters. How many children are there in the family?",
+   "options": [
+    "10",
+    "6",
+    "5",
+    "9"
+   ],
+   "correct_index": 1,
+   "explanation": "There are 4 boys, including Ravi, and the same 2 sisters: 6 in all.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Who is the only brother of the only daughter of my mother's mother, if that daughter is my mother?",
+   "options": [
+    "Grandfather",
+    "Mother's brother",
+    "Father",
+    "Father's brother"
+   ],
+   "correct_index": 1,
+   "explanation": "The only daughter is my mother, and her brother is my maternal uncle.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "K is the mother of L and M. L is the wife of N. How is K related to N?",
+   "options": [
+    "Aunt",
+    "Mother",
+    "Sister-in-law",
+    "Mother-in-law"
+   ],
+   "correct_index": 3,
+   "explanation": "K is the mother of N's wife.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "D's daughter is the wife of E. How is E related to D?",
+   "options": [
+    "Brother-in-law",
+    "Son-in-law",
+    "Son",
+    "Nephew"
+   ],
+   "correct_index": 1,
+   "explanation": "A daughter's husband is a son-in-law.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "How is the sister of my son's son related to me?",
+   "options": [
+    "Granddaughter",
+    "Daughter-in-law",
+    "Daughter",
+    "Niece"
+   ],
+   "correct_index": 0,
+   "explanation": "My son's son is my grandson, and his sister is my granddaughter.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "G is the son of I, who is a woman. J is I's sister. How is J related to G?",
+   "options": [
+    "Cousin",
+    "Grandmother",
+    "Father's sister",
+    "Mother's sister"
+   ],
+   "correct_index": 3,
+   "explanation": "I is G's mother, so her sister is G's maternal aunt.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A × B means A is the husband of B, and A + B means A is the mother of B. In M × N + O, how is M related to O?",
+   "options": [
+    "Father",
+    "Brother",
+    "Son",
+    "Uncle"
+   ],
+   "correct_index": 0,
+   "explanation": "M is the husband of N, and N is O's mother, so M is O's father.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Gita is the only daughter of Rohan's father's mother. How is Gita related to Rohan?",
+   "options": [
+    "Grandmother",
+    "Mother",
+    "Father's sister",
+    "Mother's sister"
+   ],
+   "correct_index": 2,
+   "explanation": "She is the sister of Rohan's father.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A is the father of B, but B is not the son of A. What must be true?",
+   "options": [
+    "B is the wife of A",
+    "A is the uncle of B",
+    "B is the daughter of A",
+    "B is the mother of A"
+   ],
+   "correct_index": 2,
+   "explanation": "A child who is not a son is a daughter.",
+   "difficulty": "medium"
+  }
+ ]
+}

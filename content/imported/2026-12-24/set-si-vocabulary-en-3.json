@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "language-skills",
+ "topicId": "english-vocabulary",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Choose the synonym of 'VIGILANT'.",
+   "options": [
+    "Lazy",
+    "Visible",
+    "Watchful",
+    "Violent"
+   ],
+   "correct_index": 2,
+   "explanation": "A vigilant guard keeps careful watch.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Choose the antonym of 'GUILTY'.",
+   "options": [
+    "Criminal",
+    "Accused",
+    "Ashamed",
+    "Innocent"
+   ],
+   "correct_index": 3,
+   "explanation": "Guilty means having done wrong; innocent means not having done it.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Choose the synonym of 'COERCE'.",
+   "options": [
+    "Reward",
+    "Advise",
+    "Force",
+    "Request"
+   ],
+   "correct_index": 2,
+   "explanation": "To coerce is to make someone act by threats or pressure.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Choose the antonym of 'LENIENT'.",
+   "options": [
+    "Kind",
+    "Gentle",
+    "Loose",
+    "Strict"
+   ],
+   "correct_index": 3,
+   "explanation": "Lenient means not severe.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the synonym of 'AUTHENTIC'.",
+   "options": [
+    "Ancient",
+    "Genuine",
+    "Fake",
+    "Official"
+   ],
+   "correct_index": 1,
+   "explanation": "An authentic document is real, not forged.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "One word for 'a person who has seen an event with his own eyes':",
+   "options": [
+    "Plaintiff",
+    "Spokesman",
+    "Eyewitness",
+    "Approver"
+   ],
+   "correct_index": 2,
+   "explanation": "An eyewitness can tell the court what he saw.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "One word for 'an accomplice who is pardoned and gives evidence for the prosecution':",
+   "options": [
+    "Approver",
+    "Defendant",
+    "Juror",
+    "Bailiff"
+   ],
+   "correct_index": 0,
+   "explanation": "The approver turns into a witness against the other accused.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "One word for 'a written statement made on oath':",
+   "options": [
+    "Manifesto",
+    "Invoice",
+    "Memoir",
+    "Affidavit"
+   ],
+   "correct_index": 3,
+   "explanation": "An affidavit is sworn before an authorised person.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "One word for 'the killing of a king':",
+   "options": [
+    "Regicide",
+    "Suicide",
+    "Homicide",
+    "Genocide"
+   ],
+   "correct_index": 0,
+   "explanation": "Homicide is the killing of any person, and genocide of a whole group.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The idiom 'to be caught red-handed' means:",
+   "options": [
+    "To be praised in public",
+    "To be caught while doing wrong",
+    "To be hurt in a fight",
+    "To have painted hands"
+   ],
+   "correct_index": 1,
+   "explanation": "It is used when a person is found in the very act.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The idiom 'to spill the beans' means:",
+   "options": [
+    "To make a mess",
+    "To waste food",
+    "To give away a secret",
+    "To start a quarrel"
+   ],
+   "correct_index": 2,
+   "explanation": "The suspect who spills the beans tells what was hidden.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the correct spelling of the word meaning 'close watch'.",
+   "options": [
+    "Surviellance",
+    "Surveilance",
+    "Survellance",
+    "Surveillance"
+   ],
+   "correct_index": 3,
+   "explanation": "The word is spelt s-u-r-v-e-i-l-l-a-n-c-e.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Choose the correct spelling of the military rank.",
+   "options": [
+    "Lieutenant",
+    "Leutenant",
+    "Lieutenent",
+    "Leiutenant"
+   ],
+   "correct_index": 0,
+   "explanation": "The word begins with 'lieu' and ends with 'tenant'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: The accused was kept in police ___ for two days.",
+   "options": [
+    "custom",
+    "custody",
+    "curtsy",
+    "costume"
+   ],
+   "correct_index": 1,
+   "explanation": "'Custody' means being held by the police.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Fill in the blank: His ___ was that he had been in Puri on the night of the crime.",
+   "options": [
+    "alibi",
+    "alias",
+    "allergy",
+    "ally"
+   ],
+   "correct_index": 0,
+   "explanation": "An alibi is a claim of having been elsewhere. An alias is a false name.",
+   "difficulty": "medium"
+  }
+ ]
+}

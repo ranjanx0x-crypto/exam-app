@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "subjectId": "reasoning",
+ "topicId": "syllogism",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Statements: All painters are artists. No artists are robots. Conclusions: I. No painters are robots. II. Some artists are painters.",
+   "options": [
+    "Both I and II follow",
+    "Neither I nor II follows",
+    "Only I follows",
+    "Only II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "Painters lie inside artists, and artists are apart from robots, so both follow.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: Some farmers are teachers. All teachers are voters. Conclusions: I. All farmers are voters. II. Some voters are teachers.",
+   "options": [
+    "Only II follows",
+    "Only I follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "All teachers are voters, so some voters are teachers. Only some farmers are known to be voters.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: No trains are ships. All ships are boats. Conclusions: I. Some boats are not trains. II. No boats are trains.",
+   "options": [
+    "Neither I nor II follows",
+    "Only I follows",
+    "Both I and II follow",
+    "Only II follows"
+   ],
+   "correct_index": 1,
+   "explanation": "The boats that are ships are not trains. Other boats could be trains, so II is not certain.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: All mangoes are fruits. All guavas are fruits. Conclusions: I. Some mangoes are guavas. II. No mangoes are guavas.",
+   "options": [
+    "Only II follows",
+    "Neither I nor II follows",
+    "Either I or II follows",
+    "Only I follows"
+   ],
+   "correct_index": 2,
+   "explanation": "Neither is certain alone, but 'some are' and 'none are' cannot both be false, so one of them must be true.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: Some clerks are singers. Some singers are dancers. Conclusions: I. Some clerks are dancers. II. All dancers are singers.",
+   "options": [
+    "Both I and II follow",
+    "Neither I nor II follows",
+    "Only I follows",
+    "Only II follows"
+   ],
+   "correct_index": 1,
+   "explanation": "Two 'some' statements give no fixed link between clerks and dancers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: All doors are windows. All windows are walls. No walls are roofs. Conclusions: I. No doors are roofs. II. Some walls are doors.",
+   "options": [
+    "Neither I nor II follows",
+    "Only II follows",
+    "Only I follows",
+    "Both I and II follow"
+   ],
+   "correct_index": 3,
+   "explanation": "Doors are inside walls, and walls are apart from roofs, so both follow.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: Some coins are notes. No notes are cheques. Conclusions: I. Some coins are not cheques. II. Some cheques are not coins.",
+   "options": [
+    "Only II follows",
+    "Neither I nor II follows",
+    "Only I follows",
+    "Both I and II follow"
+   ],
+   "correct_index": 2,
+   "explanation": "The coins that are notes cannot be cheques. All cheques could still be coins, so II is not certain.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: All poets are dreamers. Some poets are teachers. Conclusions: I. All teachers are dreamers. II. Some teachers are dreamers.",
+   "options": [
+    "Only I follows",
+    "Both I and II follow",
+    "Neither I nor II follows",
+    "Only II follows"
+   ],
+   "correct_index": 3,
+   "explanation": "The teachers who are poets are dreamers; nothing is known about the other teachers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: No pens are knives. No knives are spoons. Conclusions: I. No pens are spoons. II. Some spoons are not knives.",
+   "options": [
+    "Only I follows",
+    "Both I and II follow",
+    "Only II follows",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 2,
+   "explanation": "No spoon is a knife, so some spoons are not knives. Two negative statements do not link pens and spoons.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: All ponds are lakes. Some lakes are wells. Conclusions: I. Some ponds are wells. II. No ponds are wells.",
+   "options": [
+    "Either I or II follows",
+    "Only II follows",
+    "Neither I nor II follows",
+    "Only I follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The wells may or may not include ponds, but exactly one of the two conclusions must be true.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: All drivers are workers. No workers are children. Some children are players. Conclusions: I. Some players are not drivers. II. No players are workers.",
+   "options": [
+    "Both I and II follow",
+    "Only II follows",
+    "Neither I nor II follows",
+    "Only I follows"
+   ],
+   "correct_index": 3,
+   "explanation": "The players who are children are not workers, so they are not drivers. Other players could be workers.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: Some shops are houses. All houses are buildings. All buildings are structures. Conclusions: I. Some shops are structures. II. Some structures are houses.",
+   "options": [
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows",
+    "Only I follows"
+   ],
+   "correct_index": 1,
+   "explanation": "Houses are inside buildings and buildings inside structures, so the shops that are houses are structures too.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: All bees are insects. Some insects are birds. Conclusions: I. All birds are insects. II. Some bees are birds.",
+   "options": [
+    "Only I follows",
+    "Both I and II follow",
+    "Neither I nor II follows",
+    "Only II follows"
+   ],
+   "correct_index": 2,
+   "explanation": "Only some insects are birds, and these need not be bees.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Statements: Some dancers are not singers. All dancers are artists. Conclusions: I. Some artists are not singers. II. No singers are artists.",
+   "options": [
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows",
+    "Only I follows"
+   ],
+   "correct_index": 3,
+   "explanation": "The dancers who are not singers are artists, so some artists are not singers. II is not certain.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: All nurses are helpers. All helpers are citizens. Some citizens are voters. Conclusions: I. Some nurses are voters. II. All nurses are citizens.",
+   "options": [
+    "Only II follows",
+    "Both I and II follow",
+    "Only I follows",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "Nurses are helpers and helpers are citizens. The citizens who vote need not be nurses.",
+   "difficulty": "easy"
+  }
+ ]
+}

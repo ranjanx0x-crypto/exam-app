@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "subjectId": "general-english",
+ "topicId": "grammar-and-usage",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: He is senior ___ me by three years.",
+   "options": [
+    "from",
+    "of",
+    "than",
+    "to"
+   ],
+   "correct_index": 3,
+   "explanation": "'senior', 'junior', 'superior' ପରେ 'than' ନୁହେଁ, 'to' ବସେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: ___ Mahanadi flows into the Bay of Bengal.",
+   "options": [
+    "The",
+    "A",
+    "An",
+    "No article"
+   ],
+   "correct_index": 0,
+   "explanation": "ନଦୀର ନାମ ପୂର୍ବରୁ 'the' ବସେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: The news ___ read at nine every night.",
+   "options": [
+    "are",
+    "is",
+    "were",
+    "have"
+   ],
+   "correct_index": 1,
+   "explanation": "'news' ବହୁବଚନ ପରି ଦେଖାଯାଏ, କିନ୍ତୁ ଏହା ସହ ଏକବଚନ କ୍ରିୟା ବସେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ତ୍ରୁଟିଥିବା ଅଂଶ ଚିହ୍ନଟ କର: The scenery here / are very / beautiful. / No error",
+   "options": [
+    "The scenery here",
+    "are very",
+    "beautiful",
+    "No error"
+   ],
+   "correct_index": 1,
+   "explanation": "'scenery' ଅଗଣନୀୟ, ତେଣୁ କ୍ରିୟା 'is' ହେବ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Passive Voice ରେ ବଦଳାଅ: Who wrote this letter?",
+   "options": [
+    "By whom is this letter written?",
+    "By whom this letter was written?",
+    "Who was this letter written?",
+    "By whom was this letter written?"
+   ],
+   "correct_index": 3,
+   "explanation": "Passive ରେ 'who' ବଦଳି 'by whom' ହୁଏ ଏବଂ past tense ପାଇଁ 'was ... written' ବସେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Indirect Speech ରେ ବଦଳାଅ: She said to me, \"Where do you live?\"",
+   "options": [
+    "She asked me that where I lived.",
+    "She told me where I live.",
+    "She asked me where I lived.",
+    "She asked me where did I live."
+   ],
+   "correct_index": 2,
+   "explanation": "ପରୋକ୍ଷ ପ୍ରଶ୍ନରେ ସାଧାରଣ ବାକ୍ୟର କ୍ରମ ରହେ, 'that' ବସେ ନାହିଁ ଓ କ୍ରିୟା past ହୁଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: I would rather walk ___ wait for the bus.",
+   "options": [
+    "to",
+    "from",
+    "then",
+    "than"
+   ],
+   "correct_index": 3,
+   "explanation": "'would rather' ସହ ତୁଳନା ପାଇଁ 'than' ବସେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: You had better ___ a doctor.",
+   "options": [
+    "to see",
+    "seeing",
+    "see",
+    "saw"
+   ],
+   "correct_index": 2,
+   "explanation": "'had better' ପରେ କ୍ରିୟାର ମୂଳ ରୂପ ବସେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଠିକ୍ Question Tag ବାଛ: She can swim, ___?",
+   "options": [
+    "can't she",
+    "isn't she",
+    "doesn't she",
+    "can she"
+   ],
+   "correct_index": 0,
+   "explanation": "'can' ଥିବା ସକାରାତ୍ମକ ବାକ୍ୟର tag 'can't' ହୁଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "'bad' ର Superlative ରୂପ କ'ଣ?",
+   "options": [
+    "most bad",
+    "worse",
+    "worst",
+    "baddest"
+   ],
+   "correct_index": 2,
+   "explanation": "ରୂପଗୁଡ଼ିକ ହେଉଛି bad, worse, worst।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: The guard prevented us ___ entering the hall.",
+   "options": [
+    "for",
+    "to",
+    "of",
+    "from"
+   ],
+   "correct_index": 3,
+   "explanation": "'prevent' ପରେ 'from' + -ing ରୂପ ବସେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: By the time we arrived, the film ___.",
+   "options": [
+    "has begun",
+    "begins",
+    "had begun",
+    "will begin"
+   ],
+   "correct_index": 2,
+   "explanation": "ଅତୀତର ଦୁଇଟି କାମ ମଧ୍ୟରୁ ଯାହା ଆଗ ଘଟିଥାଏ, ସେଥିରେ past perfect ବସେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: Unless you ___ hard, you will not pass.",
+   "options": [
+    "don't work",
+    "work",
+    "worked",
+    "will work"
+   ],
+   "correct_index": 1,
+   "explanation": "'unless' ର ଅର୍ଥ 'if not', ତେଣୁ ଆଉ not ବସେ ନାହିଁ; ଏଠାରେ simple present ହୁଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କର: My uncle gave me ___ useful advice.",
+   "options": [
+    "an",
+    "some",
+    "many",
+    "a few"
+   ],
+   "correct_index": 1,
+   "explanation": "'advice' ଅଗଣନୀୟ, ତେଣୁ କେବଳ 'some' ଠିକ୍।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "\"He runs fast\" ବାକ୍ୟରେ 'fast' ଶବ୍ଦଟି କ'ଣ?",
+   "options": [
+    "an adverb",
+    "a noun",
+    "a verb",
+    "an adjective"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା କିପରି ଦୌଡ଼େ ତାହା କହେ, ଅର୍ଥାତ୍ କ୍ରିୟାକୁ ବିଶେଷିତ କରେ; ତେଣୁ adverb।",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "reasoning",
+ "topicId": "analogy-and-classification",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ମୋଚି : ଜୋତା :: କୁମ୍ଭାର : ?",
+   "options": [
+    "ଲୁଗା",
+    "ଗହଣା",
+    "ଇଟାଭାଟି",
+    "ମାଠିଆ"
+   ],
+   "correct_index": 3,
+   "explanation": "ମୋଚି ଜୋତା ତିଆରି କରେ, କୁମ୍ଭାର ମାଠିଆ ତିଆରି କରେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "8 : 81 :: 6 : ?",
+   "options": [
+    "36",
+    "49",
+    "64",
+    "42"
+   ],
+   "correct_index": 1,
+   "explanation": "ନିୟମ (n + 1)²: (8 + 1)² = 81, (6 + 1)² = 49।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କିଲୋଗ୍ରାମ : ବସ୍ତୁତ୍ୱ :: ସେକେଣ୍ଡ : ?",
+   "options": [
+    "ସମୟ",
+    "ବେଗ",
+    "ଦୂରତା",
+    "ତାପ"
+   ],
+   "correct_index": 0,
+   "explanation": "କିଲୋଗ୍ରାମ ବସ୍ତୁତ୍ୱର ଏବଂ ସେକେଣ୍ଡ ସମୟର ଏକକ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଓଡ଼ିଶା : ଭୁବନେଶ୍ୱର :: ଝାଡ଼ଖଣ୍ଡ : ?",
+   "options": [
+    "ଜାମସେଦପୁର",
+    "ରାୟପୁର",
+    "ରାଞ୍ଚି",
+    "ପାଟନା"
+   ],
+   "correct_index": 2,
+   "explanation": "ସମ୍ବନ୍ଧ ହେଉଛି ରାଜ୍ୟ ଓ ତାହାର ରାଜଧାନୀ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ସାଂସଦ : ସଂସଦ :: ବିଧାୟକ : ?",
+   "options": [
+    "ପଞ୍ଚାୟତ",
+    "ଅଦାଲତ",
+    "ବିଧାନସଭା",
+    "ସଚିବାଳୟ"
+   ],
+   "correct_index": 2,
+   "explanation": "ସାଂସଦ ସଂସଦର ଏବଂ ବିଧାୟକ ବିଧାନସଭାର ସଦସ୍ୟ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ପାଠାଗାର : ବହି :: ଅମାର : ?",
+   "options": [
+    "ଶସ୍ୟ",
+    "ପାଣି",
+    "ଔଷଧ",
+    "କାଠ"
+   ],
+   "correct_index": 0,
+   "explanation": "ପାଠାଗାରରେ ବହି ଓ ଅମାରରେ ଶସ୍ୟ ରଖାଯାଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "25 : 36 :: 49 : ?",
+   "options": [
+    "56",
+    "64",
+    "81",
+    "50"
+   ],
+   "correct_index": 1,
+   "explanation": "କ୍ରମାଗତ ବର୍ଗ: 5², 6² ଏବଂ 7², 8²।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "BDG : CEH :: KMP : ?",
+   "options": [
+    "LNR",
+    "JLO",
+    "LOQ",
+    "LNQ"
+   ],
+   "correct_index": 3,
+   "explanation": "ପ୍ରତ୍ୟେକ ଅକ୍ଷର ଏକ ସ୍ଥାନ ଆଗକୁ ଯାଏ: K→L, M→N, P→Q।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅଲଗା ପ୍ରକାରର ଶବ୍ଦଟି ବାଛ: ମହାନଦୀ, ବ୍ରାହ୍ମଣୀ, ବୈତରଣୀ, ଚିଲିକା",
+   "options": [
+    "ମହାନଦୀ",
+    "ଚିଲିକା",
+    "ବ୍ରାହ୍ମଣୀ",
+    "ବୈତରଣୀ"
+   ],
+   "correct_index": 1,
+   "explanation": "ଚିଲିକା ଏକ ହ୍ରଦ, ଅନ୍ୟ ତିନୋଟି ନଦୀ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଅଲଗା ପ୍ରକାରର ସଂଖ୍ୟାଟି ବାଛ: 17, 23, 29, 33",
+   "options": [
+    "17",
+    "23",
+    "33",
+    "29"
+   ],
+   "correct_index": 2,
+   "explanation": "33 = 3 × 11, ଅନ୍ୟ ତିନୋଟି ମୌଳିକ ସଂଖ୍ୟା।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅଲଗା ପ୍ରକାରର ଉପକରଣଟି ବାଛ: କିବୋର୍ଡ, ମାଉସ୍, ସ୍କାନର, ପ୍ରିଣ୍ଟର",
+   "options": [
+    "କିବୋର୍ଡ",
+    "ମାଉସ୍",
+    "ସ୍କାନର",
+    "ପ୍ରିଣ୍ଟର"
+   ],
+   "correct_index": 3,
+   "explanation": "ପ୍ରିଣ୍ଟର ଆଉଟପୁଟ୍ ଉପକରଣ, ଅନ୍ୟ ତିନୋଟି ଇନପୁଟ୍ ଉପକରଣ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅଲଗା ପ୍ରକାରର ସଂଖ୍ୟାଟି ବାଛ: 24, 36, 48, 62",
+   "options": [
+    "62",
+    "24",
+    "36",
+    "48"
+   ],
+   "correct_index": 0,
+   "explanation": "62 କୁ 12 ଦ୍ୱାରା ଭାଗ କଲେ ଅବଶିଷ୍ଟ ରହେ, ଅନ୍ୟମାନେ 12 ର ଗୁଣିତକ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅଲଗା ପ୍ରକାରର ଅକ୍ଷର-ଗୁଚ୍ଛଟି ବାଛ: BCD, KLM, PQR, TUW",
+   "options": [
+    "TUW",
+    "BCD",
+    "KLM",
+    "PQR"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅନ୍ୟ ଗୁଚ୍ଛରେ ତିନୋଟି କ୍ରମାଗତ ଅକ୍ଷର ଅଛି, TUW ରେ V ଛାଡ଼ି ଯାଇଛି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅଲଗା ପ୍ରକାରର ସଂଖ୍ୟାଟି ବାଛ: 144, 169, 196, 215",
+   "options": [
+    "144",
+    "169",
+    "196",
+    "215"
+   ],
+   "correct_index": 3,
+   "explanation": "144, 169 ଓ 196 ହେଉଛି 12, 13 ଓ 14 ର ବର୍ଗ; 215 ପୂର୍ଣ୍ଣ ବର୍ଗ ନୁହେଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ମଞ୍ଜି : ଗଛ :: ଅଣ୍ଡା : ?",
+   "options": [
+    "ବସା",
+    "ପକ୍ଷୀ",
+    "ପର",
+    "ଖୋଳପା"
+   ],
+   "correct_index": 1,
+   "explanation": "ମଞ୍ଜିରୁ ଗଛ ଏବଂ ଅଣ୍ଡାରୁ ପକ୍ଷୀ ବାହାରେ।",
+   "difficulty": "easy"
+  }
+ ]
+}

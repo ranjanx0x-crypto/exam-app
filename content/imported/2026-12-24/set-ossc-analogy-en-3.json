@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "reasoning",
+ "topicId": "analogy-and-classification",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Cobbler : Shoes :: Potter : ?",
+   "options": [
+    "Pots",
+    "Clothes",
+    "Jewellery",
+    "Kiln"
+   ],
+   "correct_index": 0,
+   "explanation": "A cobbler makes shoes and a potter makes pots.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "8 : 81 :: 6 : ?",
+   "options": [
+    "36",
+    "64",
+    "49",
+    "42"
+   ],
+   "correct_index": 2,
+   "explanation": "The rule is (n + 1)²: (8 + 1)² = 81 and (6 + 1)² = 49.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Kilogram : Mass :: Second : ?",
+   "options": [
+    "Speed",
+    "Time",
+    "Distance",
+    "Heat"
+   ],
+   "correct_index": 1,
+   "explanation": "The kilogram is the unit of mass and the second the unit of time.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Odisha : Bhubaneswar :: Jharkhand : ?",
+   "options": [
+    "Jamshedpur",
+    "Raipur",
+    "Patna",
+    "Ranchi"
+   ],
+   "correct_index": 3,
+   "explanation": "The pair is a state and its capital.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "MP : Parliament :: MLA : ?",
+   "options": [
+    "Panchayat",
+    "Court",
+    "Secretariat",
+    "Legislative Assembly"
+   ],
+   "correct_index": 3,
+   "explanation": "An MP is a member of Parliament and an MLA of the Legislative Assembly.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Library : Books :: Granary : ?",
+   "options": [
+    "Water",
+    "Grain",
+    "Medicine",
+    "Timber"
+   ],
+   "correct_index": 1,
+   "explanation": "Books are kept in a library and grain in a granary.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "25 : 36 :: 49 : ?",
+   "options": [
+    "56",
+    "81",
+    "64",
+    "50"
+   ],
+   "correct_index": 2,
+   "explanation": "They are squares of consecutive numbers: 5², 6² and 7², 8².",
+   "difficulty": "medium"
+  },
+  {
+   "text": "BDG : CEH :: KMP : ?",
+   "options": [
+    "LNQ",
+    "LNR",
+    "JLO",
+    "LOQ"
+   ],
+   "correct_index": 0,
+   "explanation": "Each letter moves one place forward: K→L, M→N, P→Q.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the odd one out: Mahanadi, Brahmani, Baitarani, Chilika",
+   "options": [
+    "Mahanadi",
+    "Brahmani",
+    "Chilika",
+    "Baitarani"
+   ],
+   "correct_index": 2,
+   "explanation": "Chilika is a lake; the other three are rivers.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Find the odd one out: 17, 23, 29, 33",
+   "options": [
+    "17",
+    "23",
+    "29",
+    "33"
+   ],
+   "correct_index": 3,
+   "explanation": "33 = 3 × 11, while the others are prime numbers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the odd one out: Keyboard, Mouse, Scanner, Printer",
+   "options": [
+    "Printer",
+    "Keyboard",
+    "Mouse",
+    "Scanner"
+   ],
+   "correct_index": 0,
+   "explanation": "A printer is an output device; the other three are input devices.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the odd one out: 24, 36, 48, 62",
+   "options": [
+    "24",
+    "62",
+    "36",
+    "48"
+   ],
+   "correct_index": 1,
+   "explanation": "The others are multiples of 12, but 62 is not.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the odd one out: BCD, KLM, PQR, TUW",
+   "options": [
+    "BCD",
+    "TUW",
+    "KLM",
+    "PQR"
+   ],
+   "correct_index": 1,
+   "explanation": "The others have three letters in a row, while TUW leaves out V.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the odd one out: 144, 169, 196, 215",
+   "options": [
+    "215",
+    "144",
+    "169",
+    "196"
+   ],
+   "correct_index": 0,
+   "explanation": "The others are the squares of 12, 13 and 14. 215 is not a perfect square.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Seed : Plant :: Egg : ?",
+   "options": [
+    "Nest",
+    "Feather",
+    "Bird",
+    "Shell"
+   ],
+   "correct_index": 2,
+   "explanation": "A plant grows from a seed and a bird hatches from an egg.",
+   "difficulty": "easy"
+  }
+ ]
+}

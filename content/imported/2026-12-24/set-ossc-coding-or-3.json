@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "reasoning",
+ "topicId": "coding-decoding",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଯଦି TRAIN କୁ WUDLQ ଲେଖାଯାଏ, ତେବେ BUS କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "DWU",
+    "EXU",
+    "FYW",
+    "EXV"
+   ],
+   "correct_index": 3,
+   "explanation": "ପ୍ରତ୍ୟେକ ଅକ୍ଷର 3 ସ୍ଥାନ ଆଗକୁ: B→E, U→X, S→V।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯଦି MONDAY କୁ OMDNYA ଲେଖାଯାଏ, ତେବେ FRIDAY କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "RFIDYA",
+    "RFDIYA",
+    "YADIRF",
+    "FRDIYA"
+   ],
+   "correct_index": 1,
+   "explanation": "ଦୁଇ ଦୁଇ ଅକ୍ଷର ସ୍ଥାନ ବଦଳାନ୍ତି: FR→RF, ID→DI, AY→YA।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତରେ CAB = 12 ହେଲେ FAN = ?",
+   "options": [
+    "42",
+    "21",
+    "40",
+    "44"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅକ୍ଷର ସ୍ଥାନର ଯୋଗଫଳର ଦୁଇ ଗୁଣ: (6 + 1 + 14) × 2 = 42।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯଦି HEAT = 34 (ଅକ୍ଷର ସ୍ଥାନର ଯୋଗଫଳ), ତେବେ COLD = ?",
+   "options": [
+    "32",
+    "36",
+    "34",
+    "30"
+   ],
+   "correct_index": 2,
+   "explanation": "3 + 15 + 12 + 4 = 34।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯଦି A = 26, B = 25, … Z = 1, ତେବେ BAD ର ଅକ୍ଷର ମୂଲ୍ୟର ଯୋଗଫଳ କେତେ?",
+   "options": [
+    "7",
+    "75",
+    "74",
+    "73"
+   ],
+   "correct_index": 2,
+   "explanation": "B = 25, A = 26, D = 23; ଯୋଗଫଳ 74।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ଭାଷାରେ 'ko li ma' ଅର୍ଥ 'ଥଣ୍ଡା ପାଣି ଆଣ', 'li ra to' ଅର୍ଥ 'ଥଣ୍ଡା ଶୀତ ରାତି' ଓ 'ma su pa' ଅର୍ଥ 'ପାଣି ଗଛରେ ଦିଅ'। 'ଆଣ' ପାଇଁ ସଙ୍କେତ କେଉଁଟି?",
+   "options": [
+    "ko",
+    "li",
+    "ma",
+    "su"
+   ],
+   "correct_index": 0,
+   "explanation": "li = ଥଣ୍ଡା ଏବଂ ma = ପାଣି, ତେଣୁ ପ୍ରଥମ ବାକ୍ୟର ବାକି ko = ଆଣ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯଦି '+' ଅର୍ଥ −, '−' ଅର୍ଥ ×, '×' ଅର୍ଥ ÷ ଓ '÷' ଅର୍ଥ +, ତେବେ 12 × 3 − 2 ÷ 5 + 4 = ?",
+   "options": [
+    "7",
+    "9",
+    "13",
+    "17"
+   ],
+   "correct_index": 1,
+   "explanation": "12 ÷ 3 × 2 + 5 − 4 = 8 + 5 − 4 = 9।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯଦି 2 # 3 = 11 ଓ 4 # 5 = 29, ତେବେ 3 # 6 = ?",
+   "options": [
+    "18",
+    "24",
+    "45",
+    "27"
+   ],
+   "correct_index": 3,
+   "explanation": "ନିୟମ a × b + (a + b): 18 + 9 = 27।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯଦି 'ଗଛ'କୁ 'ଘର', 'ଘର'କୁ 'ରାସ୍ତା', 'ରାସ୍ତା'କୁ 'ନଦୀ' ଓ 'ନଦୀ'କୁ 'ବହି' କୁହାଯାଏ, ତେବେ ଗାଡ଼ି କେଉଁଠି ଚାଲେ?",
+   "options": [
+    "ରାସ୍ତା",
+    "ନଦୀ",
+    "ଘର",
+    "ବହି"
+   ],
+   "correct_index": 1,
+   "explanation": "ଗାଡ଼ି ରାସ୍ତାରେ ଚାଲେ, ଏବଂ ଏଠାରେ ରାସ୍ତାକୁ 'ନଦୀ' କୁହାଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯଦି HOME କୁ GPLF ଲେଖାଯାଏ, ତେବେ NAME କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "OBNF",
+    "MBNF",
+    "MBLF",
+    "MZLD"
+   ],
+   "correct_index": 2,
+   "explanation": "ବ୍ୟଞ୍ଜନ ଏକ ସ୍ଥାନ ପଛକୁ ଓ ସ୍ୱର ଏକ ସ୍ଥାନ ଆଗକୁ: N→M, A→B, M→L, E→F।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯଦି TEAM କୁ 5231 ଓ MEAT କୁ 1235 ଲେଖାଯାଏ, ତେବେ TAME କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "5321",
+    "5132",
+    "5213",
+    "5312"
+   ],
+   "correct_index": 3,
+   "explanation": "T = 5, E = 2, A = 3, M = 1; ତେଣୁ TAME = 5312।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଯଦି Z = 1, Y = 2, … A = 26, ତେବେ 24-26-7 କେଉଁ ଶବ୍ଦ?",
+   "options": [
+    "CAT",
+    "BAT",
+    "CAR",
+    "DAY"
+   ],
+   "correct_index": 0,
+   "explanation": "24 = C, 26 = A ଓ 7 = T।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯଦି ACE କୁ BDF ଲେଖାଯାଏ, ତେବେ MOQ କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "NPR",
+    "LNP",
+    "NPQ",
+    "OQS"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତ୍ୟେକ ଅକ୍ଷର ଏକ ସ୍ଥାନ ଆଗକୁ ଯାଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଯଦି FAST କୁ 6-1-19-20 ଲେଖାଯାଏ, ତେବେ SLOW କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "19-11-15-23",
+    "18-12-15-22",
+    "19-12-14-23",
+    "19-12-15-23"
+   ],
+   "correct_index": 3,
+   "explanation": "ବର୍ଣ୍ଣମାଳାରେ S = 19, L = 12, O = 15, W = 23।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଯଦି BAT କୁ UBC ଲେଖାଯାଏ, ତେବେ PEN କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "QFO",
+    "OFQ",
+    "NEP",
+    "MDO"
+   ],
+   "correct_index": 1,
+   "explanation": "ଶବ୍ଦକୁ ଓଲଟାଇ (NEP) ପ୍ରତ୍ୟେକ ଅକ୍ଷର ଏକ ସ୍ଥାନ ଆଗକୁ: OFQ।",
+   "difficulty": "hard"
+  }
+ ]
+}

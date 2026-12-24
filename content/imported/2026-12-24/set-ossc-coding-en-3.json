@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "reasoning",
+ "topicId": "coding-decoding",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "If TRAIN is written as WUDLQ, how is BUS written?",
+   "options": [
+    "EXV",
+    "DWU",
+    "EXU",
+    "FYW"
+   ],
+   "correct_index": 0,
+   "explanation": "Each letter moves 3 places forward: B→E, U→X, S→V.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If MONDAY is written as OMDNYA, how is FRIDAY written?",
+   "options": [
+    "RFIDYA",
+    "YADIRF",
+    "RFDIYA",
+    "FRDIYA"
+   ],
+   "correct_index": 2,
+   "explanation": "Letters change places in pairs: FR→RF, ID→DI, AY→YA.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code CAB = 12. Then FAN = ?",
+   "options": [
+    "21",
+    "42",
+    "40",
+    "44"
+   ],
+   "correct_index": 1,
+   "explanation": "The value is twice the sum of the letter positions: (6 + 1 + 14) × 2 = 42.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If HEAT = 34 (sum of the letter positions), then COLD = ?",
+   "options": [
+    "32",
+    "36",
+    "30",
+    "34"
+   ],
+   "correct_index": 3,
+   "explanation": "3 + 15 + 12 + 4 = 34.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If A = 26, B = 25, … Z = 1, what is the sum of the letter values of BAD?",
+   "options": [
+    "7",
+    "75",
+    "73",
+    "74"
+   ],
+   "correct_index": 3,
+   "explanation": "B = 25, A = 26 and D = 23, which add up to 74.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a language \"ko li ma\" means \"bring cold water\", \"li ra to\" means \"cold winter night\" and \"ma su pa\" means \"water the plants\". Which is the code for \"bring\"?",
+   "options": [
+    "li",
+    "ko",
+    "ma",
+    "su"
+   ],
+   "correct_index": 1,
+   "explanation": "li stands for cold and ma for water, so ko is left for \"bring\".",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If + means −, − means ×, × means ÷ and ÷ means +, then 12 × 3 − 2 ÷ 5 + 4 = ?",
+   "options": [
+    "7",
+    "13",
+    "9",
+    "17"
+   ],
+   "correct_index": 2,
+   "explanation": "12 ÷ 3 × 2 + 5 − 4 = 8 + 5 − 4 = 9.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If 2 # 3 = 11 and 4 # 5 = 29, then 3 # 6 = ?",
+   "options": [
+    "27",
+    "18",
+    "24",
+    "45"
+   ],
+   "correct_index": 0,
+   "explanation": "The rule is a × b + (a + b), so 18 + 9 = 27.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If \"tree\" is called \"house\", \"house\" is called \"road\", \"road\" is called \"river\" and \"river\" is called \"book\", where do vehicles run?",
+   "options": [
+    "Road",
+    "House",
+    "River",
+    "Book"
+   ],
+   "correct_index": 2,
+   "explanation": "Vehicles run on a road, and here a road is called \"river\".",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If HOME is written as GPLF, how is NAME written?",
+   "options": [
+    "OBNF",
+    "MBNF",
+    "MZLD",
+    "MBLF"
+   ],
+   "correct_index": 3,
+   "explanation": "Consonants move one place back and vowels one place forward: N→M, A→B, M→L, E→F.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If TEAM is written as 5231 and MEAT as 1235, how is TAME written?",
+   "options": [
+    "5312",
+    "5321",
+    "5132",
+    "5213"
+   ],
+   "correct_index": 0,
+   "explanation": "T = 5, E = 2, A = 3 and M = 1, so TAME = 5312.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If Z = 1, Y = 2, … A = 26, which word is 24-26-7?",
+   "options": [
+    "BAT",
+    "CAT",
+    "CAR",
+    "DAY"
+   ],
+   "correct_index": 1,
+   "explanation": "24 is C, 26 is A and 7 is T.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If ACE is written as BDF, how is MOQ written?",
+   "options": [
+    "LNP",
+    "NPR",
+    "NPQ",
+    "OQS"
+   ],
+   "correct_index": 1,
+   "explanation": "Each letter moves one place forward.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If FAST is written as 6-1-19-20, how is SLOW written?",
+   "options": [
+    "19-12-15-23",
+    "19-11-15-23",
+    "18-12-15-22",
+    "19-12-14-23"
+   ],
+   "correct_index": 0,
+   "explanation": "In the alphabet S = 19, L = 12, O = 15 and W = 23.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If BAT is written as UBC, how is PEN written?",
+   "options": [
+    "QFO",
+    "NEP",
+    "OFQ",
+    "MDO"
+   ],
+   "correct_index": 2,
+   "explanation": "Reverse the word (NEP) and move each letter one place forward: OFQ.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-civil-services-examination-ocs",
+ "subjectId": "economy",
+ "topicId": "basics-of-indian-economy",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A country has a national income of ₹24,000 crore and a population of 2 crore. Its per capita income is:",
+   "options": [
+    "₹1,200",
+    "₹12,000",
+    "₹48,000",
+    "₹1,20,000"
+   ],
+   "correct_index": 1,
+   "explanation": "₹24,000 crore ÷ 2 crore = ₹12,000 per person.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which of these is a transfer payment and so is not counted in GDP?",
+   "options": [
+    "A teacher's salary",
+    "Sale of new cars",
+    "Old-age pension paid by the government",
+    "Fees paid to a doctor"
+   ],
+   "correct_index": 2,
+   "explanation": "A transfer payment is made without any good or service being produced in return.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is an intermediate good?",
+   "options": [
+    "Flour bought by a bakery",
+    "Bread bought by a family",
+    "A tractor bought by a farmer",
+    "A shirt bought by a student"
+   ],
+   "correct_index": 0,
+   "explanation": "Flour is used up in making bread, so only the final bread is counted in GDP.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Mill workers lose their jobs because new machines need skills they do not have. This is:",
+   "options": [
+    "Seasonal unemployment",
+    "Frictional unemployment",
+    "Disguised unemployment",
+    "Structural unemployment"
+   ],
+   "correct_index": 3,
+   "explanation": "Structural unemployment comes from a mismatch between workers' skills and the jobs available.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "When the price of a good rises by 10%, its demand falls by 20%. Demand for the good is:",
+   "options": [
+    "Inelastic",
+    "Elastic",
+    "Unit elastic",
+    "Perfectly inelastic"
+   ],
+   "correct_index": 1,
+   "explanation": "Elasticity is 20/10 = 2, which is greater than 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "National defence is called a public good because it is:",
+   "options": [
+    "Paid for by foreign aid",
+    "Always profitable",
+    "Non-rival and non-excludable",
+    "Sold only to citizens"
+   ],
+   "correct_index": 2,
+   "explanation": "One person's use does not reduce another's, and nobody can be kept out of its benefit.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The value of the next best alternative given up when a choice is made is called:",
+   "options": [
+    "Opportunity cost",
+    "Fixed cost",
+    "Sunk cost",
+    "Marginal revenue"
+   ],
+   "correct_index": 0,
+   "explanation": "Using land for rice, for example, costs the pulses that could have been grown there.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "An economy in which both the public and private sectors play important roles is called a:",
+   "options": [
+    "Capitalist economy",
+    "Socialist economy",
+    "Traditional economy",
+    "Mixed economy"
+   ],
+   "correct_index": 3,
+   "explanation": "India adopted a mixed economy after independence.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A farmer sells wheat for ₹100 to a miller, who sells flour for ₹150 to a baker, who sells bread for ₹240 to consumers. The contribution to GDP is:",
+   "options": [
+    "₹490",
+    "₹240",
+    "₹390",
+    "₹140"
+   ],
+   "correct_index": 1,
+   "explanation": "Only the final product counts: value added is 100 + 50 + 90 = ₹240.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A market with only a few large sellers, who watch each other's prices, is called:",
+   "options": [
+    "Monopoly",
+    "Perfect competition",
+    "Oligopoly",
+    "Monopsony"
+   ],
+   "correct_index": 2,
+   "explanation": "Telecom and airlines are common examples of oligopoly.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "According to Engel's law, as a family's income rises, the share of income spent on food:",
+   "options": [
+    "Falls",
+    "Rises",
+    "Stays the same",
+    "Becomes zero"
+   ],
+   "correct_index": 0,
+   "explanation": "Spending on food may rise in rupees, but it takes a smaller part of a larger income.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The balance of trade is the difference between a country's:",
+   "options": [
+    "Tax revenue and spending",
+    "Savings and investment",
+    "Foreign loans and repayments",
+    "Exports and imports of goods"
+   ],
+   "correct_index": 3,
+   "explanation": "Services, income and transfers are added to it to get the current account balance.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the rupee depreciates against the dollar, then, other things being equal:",
+   "options": [
+    "Imports become cheaper",
+    "Indian exports become cheaper for foreign buyers",
+    "Foreign travel becomes cheaper for Indians",
+    "Oil import bills fall"
+   ],
+   "correct_index": 1,
+   "explanation": "A dollar buys more rupees' worth of Indian goods, while imports cost more rupees.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Goods whose demand rises when their price rises because they form the staple of very poor consumers are called:",
+   "options": [
+    "Luxury goods",
+    "Capital goods",
+    "Giffen goods",
+    "Complementary goods"
+   ],
+   "correct_index": 2,
+   "explanation": "A price rise makes the poor cut costlier foods and buy even more of the staple.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Purchasing power parity (PPP) is used to compare incomes across countries because it:",
+   "options": [
+    "Allows for differences in price levels",
+    "Ignores population",
+    "Counts only exports",
+    "Uses only gold prices"
+   ],
+   "correct_index": 0,
+   "explanation": "The same money buys more in a low-price country, so market exchange rates understate its real income.",
+   "difficulty": "hard"
+  }
+ ]
+}

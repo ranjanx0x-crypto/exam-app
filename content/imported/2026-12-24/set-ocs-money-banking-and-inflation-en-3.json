@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-civil-services-examination-ocs",
+ "subjectId": "economy",
+ "topicId": "money-banking-and-inflation",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A bank has deposits of ₹500 crore. If the CRR is 4%, how much must it keep with the RBI?",
+   "options": [
+    "₹4 crore",
+    "₹20 crore",
+    "₹40 crore",
+    "₹125 crore"
+   ],
+   "correct_index": 1,
+   "explanation": "4% of ₹500 crore is ₹20 crore.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If banks must hold 10% of deposits as reserves and lend out the rest, the maximum deposit multiplier is:",
+   "options": [
+    "5",
+    "9",
+    "10",
+    "20"
+   ],
+   "correct_index": 2,
+   "explanation": "The multiplier is 1 ÷ 0.10 = 10, assuming no cash leaks out and no excess reserves are held.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A bank loan is generally classed as a non-performing asset when interest or principal is overdue for more than:",
+   "options": [
+    "90 days",
+    "30 days",
+    "180 days",
+    "One year"
+   ],
+   "correct_index": 0,
+   "explanation": "Crop loans follow a crop-season rule instead.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "NABARD, the apex bank for agriculture and rural credit, was set up in:",
+   "options": [
+    "1969",
+    "1975",
+    "1990",
+    "1982"
+   ],
+   "correct_index": 3,
+   "explanation": "It was set up on the recommendation of the Shivaraman Committee.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Narrow money (M1) consists mainly of:",
+   "options": [
+    "Fixed deposits with banks",
+    "Currency with the public and demand deposits",
+    "Gold and foreign currency",
+    "Only notes held by banks"
+   ],
+   "correct_index": 1,
+   "explanation": "M1 also includes 'other deposits' with the RBI, which are small; time deposits come in M3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'Bad money drives good money out of circulation' is the statement of:",
+   "options": [
+    "Gresham's law",
+    "Say's law",
+    "Okun's law",
+    "Engel's law"
+   ],
+   "correct_index": 0,
+   "explanation": "People spend the money of lower real value and hoard the better one.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Core inflation leaves out changes in the prices of:",
+   "options": [
+    "Clothing and housing",
+    "Health and education",
+    "Food and fuel",
+    "Transport and rent"
+   ],
+   "correct_index": 2,
+   "explanation": "Food and fuel prices swing sharply, so core inflation shows the underlying trend.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Wholesale Price Index in India is released by the:",
+   "options": [
+    "Reserve Bank of India",
+    "NITI Aayog",
+    "National Statistics Office",
+    "Office of the Economic Adviser, DPIIT"
+   ],
+   "correct_index": 3,
+   "explanation": "DPIIT is a department of the Ministry of Commerce and Industry; the CPI comes from the NSO.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A price index rises from 160 to 168 in a year. The rate of inflation is:",
+   "options": [
+    "8%",
+    "5%",
+    "4.8%",
+    "6%"
+   ],
+   "correct_index": 1,
+   "explanation": "8/160 × 100 = 5%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Money removes the main problem of barter, which is the need for:",
+   "options": [
+    "Double coincidence of wants",
+    "Written contracts",
+    "Government approval",
+    "Gold reserves"
+   ],
+   "correct_index": 0,
+   "explanation": "In barter each side must want exactly what the other offers.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What are the shares of the Centre, the state and the sponsor bank in the capital of a Regional Rural Bank?",
+   "options": [
+    "40%, 30%, 30%",
+    "51%, 24%, 25%",
+    "50%, 15%, 35%",
+    "60%, 10%, 30%"
+   ],
+   "correct_index": 2,
+   "explanation": "The Regional Rural Banks Act, 1976 fixed this 50 : 15 : 35 pattern.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Who gains from unexpected inflation?",
+   "options": [
+    "Lenders at fixed interest",
+    "Borrowers at fixed interest",
+    "Pensioners on a fixed pension",
+    "People holding cash"
+   ],
+   "correct_index": 1,
+   "explanation": "They repay in money that buys less than when they borrowed.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Unified Payments Interface (UPI) was developed by:",
+   "options": [
+    "SEBI",
+    "SIDBI",
+    "State Bank of India",
+    "National Payments Corporation of India"
+   ],
+   "correct_index": 3,
+   "explanation": "NPCI launched UPI in 2016 to allow instant transfers between bank accounts.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Treasury bills of the Government of India are:",
+   "options": [
+    "Short-term, issued at a discount and redeemed at face value",
+    "Long-term bonds with yearly interest",
+    "Shares of public companies",
+    "Loans from the World Bank"
+   ],
+   "correct_index": 0,
+   "explanation": "They have maturities of 91, 182 and 364 days and pay no separate interest.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The Narasimham Committees of 1991 and 1998 are linked with reforms in:",
+   "options": [
+    "Railways",
+    "Agriculture",
+    "Banking",
+    "Elections"
+   ],
+   "correct_index": 2,
+   "explanation": "They advised lower reserve ratios, stronger capital norms and more bank autonomy.",
+   "difficulty": "medium"
+  }
+ ]
+}

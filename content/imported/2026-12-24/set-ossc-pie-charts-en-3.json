@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "data-interpretation",
+ "topicId": "pie-charts",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Pie chart — 5,400 books in a library: Stories 96°, Science 80°, Children's 72°, History 64°, Reference 48°.\nHow many science books are there?",
+   "options": [
+    "1,080",
+    "960",
+    "1,200",
+    "1,440"
+   ],
+   "correct_index": 2,
+   "explanation": "Each degree stands for 5,400/360 = 15 books, so 80 × 15 = 1,200.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pie chart — 5,400 books in a library: Stories 96°, Science 80°, Children's 72°, History 64°, Reference 48°.\nChildren's books are what percent of all the books?",
+   "options": [
+    "20%",
+    "18%",
+    "24%",
+    "72%"
+   ],
+   "correct_index": 0,
+   "explanation": "72/360 = 20%.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Pie chart — 5,400 books in a library: Stories 96°, Science 80°, Children's 72°, History 64°, Reference 48°.\nBy how many do story books exceed history books?",
+   "options": [
+    "320",
+    "420",
+    "540",
+    "480"
+   ],
+   "correct_index": 3,
+   "explanation": "The difference is 32°, and 32 × 15 = 480.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pie chart — 5,400 books in a library: Stories 96°, Science 80°, Children's 72°, History 64°, Reference 48°.\nWhat is the ratio of story books to reference books?",
+   "options": [
+    "3 : 2",
+    "2 : 1",
+    "4 : 3",
+    "5 : 2"
+   ],
+   "correct_index": 1,
+   "explanation": "96 : 48 = 2 : 1.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Pie chart — 5,400 books in a library: Stories 96°, Science 80°, Children's 72°, History 64°, Reference 48°.\nIf 10% of the history books are torn, how many usable history books are left?",
+   "options": [
+    "960",
+    "864",
+    "950",
+    "576"
+   ],
+   "correct_index": 1,
+   "explanation": "There are 64 × 15 = 960 history books, and 90% of 960 is 864.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Pie chart — A panchayat's budget of ₹80 lakh: Roads 35%, Drinking water 20%, Sanitation 18%, Education 15%, Others 12%.\nHow much is set aside for roads?",
+   "options": [
+    "₹35 lakh",
+    "₹24 lakh",
+    "₹30 lakh",
+    "₹28 lakh"
+   ],
+   "correct_index": 3,
+   "explanation": "35% of ₹80 lakh is ₹28 lakh.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Pie chart — A panchayat's budget of ₹80 lakh: Roads 35%, Drinking water 20%, Sanitation 18%, Education 15%, Others 12%.\nWhat is the central angle for sanitation?",
+   "options": [
+    "64.8°",
+    "18°",
+    "72°",
+    "60°"
+   ],
+   "correct_index": 0,
+   "explanation": "18 × 3.6 = 64.8°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pie chart — A panchayat's budget of ₹80 lakh: Roads 35%, Drinking water 20%, Sanitation 18%, Education 15%, Others 12%.\nBy what percent is spending on drinking water more than spending on education?",
+   "options": [
+    "5%",
+    "25%",
+    "33⅓%",
+    "20%"
+   ],
+   "correct_index": 2,
+   "explanation": "The difference is 5 points on a base of 15, and 5/15 = 33⅓%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Pie chart — A panchayat's budget of ₹80 lakh: Roads 35%, Drinking water 20%, Sanitation 18%, Education 15%, Others 12%.\nIf ₹4 lakh is moved from Others to drinking water, the share of drinking water becomes:",
+   "options": [
+    "25%",
+    "24%",
+    "22%",
+    "30%"
+   ],
+   "correct_index": 0,
+   "explanation": "₹4 lakh is 5% of the budget, so the share is 20% + 5% = 25%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Pie chart — A panchayat's budget of ₹80 lakh: Roads 35%, Drinking water 20%, Sanitation 18%, Education 15%, Others 12%.\nWhat is the ratio of spending on roads to spending on Others?",
+   "options": [
+    "7 : 3",
+    "35 : 12",
+    "12 : 35",
+    "7 : 4"
+   ],
+   "correct_index": 1,
+   "explanation": "The shares are 35% and 12%.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Two pie charts — 12,000 applicants in an exam: District A 30%, B 25%, C 20%, D 15%, E 10%. Of the 600 selected: A 25%, B 30%, C 15%, D 20%, E 10%.\nHow many candidates were selected from district B?",
+   "options": [
+    "150",
+    "120",
+    "180",
+    "300"
+   ],
+   "correct_index": 2,
+   "explanation": "30% of 600 is 180.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Two pie charts — 12,000 applicants in an exam: District A 30%, B 25%, C 20%, D 15%, E 10%. Of the 600 selected: A 25%, B 30%, C 15%, D 20%, E 10%.\nWhat percent of the applicants from district D were selected?",
+   "options": [
+    "5%",
+    "20%",
+    "7.5%",
+    "6⅔%"
+   ],
+   "correct_index": 3,
+   "explanation": "There were 1,800 applicants and 120 were selected, which is 6⅔%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two pie charts — 12,000 applicants in an exam: District A 30%, B 25%, C 20%, D 15%, E 10%. Of the 600 selected: A 25%, B 30%, C 15%, D 20%, E 10%.\nHow many applicants from district C were not selected?",
+   "options": [
+    "2,400",
+    "2,280",
+    "2,300",
+    "2,310"
+   ],
+   "correct_index": 3,
+   "explanation": "2,400 applied and 90 were selected, leaving 2,310.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two pie charts — 12,000 applicants in an exam: District A 30%, B 25%, C 20%, D 15%, E 10%. Of the 600 selected: A 25%, B 30%, C 15%, D 20%, E 10%.\nFor district E, what is the ratio of applicants to selected candidates?",
+   "options": [
+    "10 : 1",
+    "12 : 1",
+    "20 : 1",
+    "1 : 1"
+   ],
+   "correct_index": 2,
+   "explanation": "1,200 : 60 = 20 : 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two pie charts — 12,000 applicants in an exam: District A 30%, B 25%, C 20%, D 15%, E 10%. Of the 600 selected: A 25%, B 30%, C 15%, D 20%, E 10%.\nWhich district had the lowest success rate?",
+   "options": [
+    "C",
+    "A",
+    "B",
+    "E"
+   ],
+   "correct_index": 0,
+   "explanation": "C had 90/2,400 = 3.75%, against about 4.17% in A, 6% in B and 5% in E.",
+   "difficulty": "hard"
+  }
+ ]
+}

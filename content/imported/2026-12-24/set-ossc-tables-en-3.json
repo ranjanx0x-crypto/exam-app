@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "data-interpretation",
+ "topicId": "tables",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Table — Patients in four departments of a hospital (Mon / Tue / Wed): Medicine 120 / 150 / 135; Surgery 60 / 45 / 75; Eye 40 / 50 / 60; Child 80 / 100 / 90.\nWhich department had the highest percentage rise in patients from Monday to Wednesday?",
+   "options": [
+    "Eye",
+    "Surgery",
+    "Medicine",
+    "Child"
+   ],
+   "correct_index": 0,
+   "explanation": "Eye rose from 40 to 60, which is 50%. Surgery rose 25% and the other two 12.5%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table — Patients in four departments of a hospital (Mon / Tue / Wed): Medicine 120 / 150 / 135; Surgery 60 / 45 / 75; Eye 40 / 50 / 60; Child 80 / 100 / 90.\nWhat share of Monday's patients went to Medicine?",
+   "options": [
+    "30%",
+    "25%",
+    "40%",
+    "45%"
+   ],
+   "correct_index": 2,
+   "explanation": "Monday's total is 300, and 120/300 = 40%.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Table — Patients in four departments of a hospital (Mon / Tue / Wed): Medicine 120 / 150 / 135; Surgery 60 / 45 / 75; Eye 40 / 50 / 60; Child 80 / 100 / 90.\nBy what percent was Wednesday's total higher than Monday's?",
+   "options": [
+    "15%",
+    "20%",
+    "60%",
+    "25%"
+   ],
+   "correct_index": 1,
+   "explanation": "The totals are 300 and 360, so the rise is 60/300 = 20%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table — Patients in four departments of a hospital (Mon / Tue / Wed): Medicine 120 / 150 / 135; Surgery 60 / 45 / 75; Eye 40 / 50 / 60; Child 80 / 100 / 90.\nWhat is the ratio of the three-day totals of Surgery and Eye?",
+   "options": [
+    "5 : 6",
+    "3 : 2",
+    "4 : 3",
+    "6 : 5"
+   ],
+   "correct_index": 3,
+   "explanation": "Surgery had 180 and Eye 150, which gives 6 : 5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table — Patients in four departments of a hospital (Mon / Tue / Wed): Medicine 120 / 150 / 135; Surgery 60 / 45 / 75; Eye 40 / 50 / 60; Child 80 / 100 / 90.\nWhat was the average number of patients per day in the Child department?",
+   "options": [
+    "85",
+    "95",
+    "100",
+    "90"
+   ],
+   "correct_index": 3,
+   "explanation": "(80 + 100 + 90)/3 = 90.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Table — Area sown (hectares) and yield (quintals per hectare) of a farmers' group: Paddy 50, 40; Ragi 30, 18; Groundnut 20, 25; Potato 10, 200.\nWhich two crops had the same total production?",
+   "options": [
+    "Ragi and groundnut",
+    "Paddy and potato",
+    "Paddy and ragi",
+    "Potato and groundnut"
+   ],
+   "correct_index": 1,
+   "explanation": "Paddy gave 50 × 40 = 2000 and potato 10 × 200 = 2000 quintals.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table — Area sown (hectares) and yield (quintals per hectare) of a farmers' group: Paddy 50, 40; Ragi 30, 18; Groundnut 20, 25; Potato 10, 200.\nWhat was the total production of ragi in quintals?",
+   "options": [
+    "480",
+    "500",
+    "540",
+    "600"
+   ],
+   "correct_index": 2,
+   "explanation": "30 × 18 = 540 quintals.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Table — Area sown (hectares) and yield (quintals per hectare) of a farmers' group: Paddy 50, 40; Ragi 30, 18; Groundnut 20, 25; Potato 10, 200.\nIf groundnut sells at ₹6,000 per quintal, how much does the whole groundnut crop fetch?",
+   "options": [
+    "₹30 lakh",
+    "₹12 lakh",
+    "₹15 lakh",
+    "₹3 lakh"
+   ],
+   "correct_index": 0,
+   "explanation": "Production is 500 quintals, and 500 × 6,000 = ₹30 lakh.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table — Area sown (hectares) and yield (quintals per hectare) of a farmers' group: Paddy 50, 40; Ragi 30, 18; Groundnut 20, 25; Potato 10, 200.\nTaking the ragi and groundnut fields together, what is the average yield in quintals per hectare?",
+   "options": [
+    "21.5",
+    "22",
+    "20.8",
+    "19.6"
+   ],
+   "correct_index": 2,
+   "explanation": "Production is 540 + 500 = 1040 quintals from 50 hectares, giving 20.8.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Table — Area sown (hectares) and yield (quintals per hectare) of a farmers' group: Paddy 50, 40; Ragi 30, 18; Groundnut 20, 25; Potato 10, 200.\nThe yield per hectare of potato is how many times that of paddy?",
+   "options": [
+    "4",
+    "8",
+    "10",
+    "5"
+   ],
+   "correct_index": 3,
+   "explanation": "200 ÷ 40 = 5.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Table — Distance and time of four trains: A 240 km, 4 h; B 360 km, 5 h; C 450 km, 6 h; D 275 km, 5 h.\nWhich train has the highest average speed?",
+   "options": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "The speeds are 60, 72, 75 and 55 km/h, so C is the fastest.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Table — Distance and time of four trains: A 240 km, 4 h; B 360 km, 5 h; C 450 km, 6 h; D 275 km, 5 h.\nWhat is the difference in speed between the fastest and the slowest train?",
+   "options": [
+    "15 km/h",
+    "20 km/h",
+    "17 km/h",
+    "12 km/h"
+   ],
+   "correct_index": 1,
+   "explanation": "C runs at 75 km/h and D at 55 km/h.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table — Distance and time of four trains: A 240 km, 4 h; B 360 km, 5 h; C 450 km, 6 h; D 275 km, 5 h.\nHow long will train B take to cover 540 km at the same speed?",
+   "options": [
+    "7 hours",
+    "7.5 hours",
+    "8 hours",
+    "6.5 hours"
+   ],
+   "correct_index": 1,
+   "explanation": "B runs at 72 km/h, and 540/72 = 7.5 hours.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table — Distance and time of four trains: A 240 km, 4 h; B 360 km, 5 h; C 450 km, 6 h; D 275 km, 5 h.\nIf the speed of train A is raised by 25%, how long will it take to cover 240 km?",
+   "options": [
+    "3 h 12 min",
+    "3 h",
+    "3 h 20 min",
+    "3 h 30 min"
+   ],
+   "correct_index": 0,
+   "explanation": "The new speed is 75 km/h, and 240/75 = 3.2 hours = 3 h 12 min.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Table — Distance and time of four trains: A 240 km, 4 h; B 360 km, 5 h; C 450 km, 6 h; D 275 km, 5 h.\nWhat is the average speed of trains A and B over their combined distance and time?",
+   "options": [
+    "66 km/h",
+    "65 km/h",
+    "66⅔ km/h",
+    "68⅓ km/h"
+   ],
+   "correct_index": 2,
+   "explanation": "Together they cover 600 km in 9 hours, and 600/9 = 66⅔.",
+   "difficulty": "hard"
+  }
+ ]
+}

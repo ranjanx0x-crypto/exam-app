@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "data-interpretation",
+ "topicId": "bar-and-line-graphs",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Line graph — Rainfall in a town (mm): June 200, July 320, August 360, September 240, October 80.\nWhat was the average monthly rainfall over the five months?",
+   "options": [
+    "240 mm",
+    "250 mm",
+    "230 mm",
+    "300 mm"
+   ],
+   "correct_index": 0,
+   "explanation": "The total is 1,200 mm, and 1,200/5 = 240.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Line graph — Rainfall in a town (mm): June 200, July 320, August 360, September 240, October 80.\nBetween which two consecutive months did rainfall drop the most?",
+   "options": [
+    "August and September",
+    "July and August",
+    "September and October",
+    "June and July"
+   ],
+   "correct_index": 2,
+   "explanation": "It fell by 160 mm, from 240 to 80. The August–September drop was 120 mm.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Line graph — Rainfall in a town (mm): June 200, July 320, August 360, September 240, October 80.\nBy what percent did rainfall rise from June to July?",
+   "options": [
+    "37.5%",
+    "60%",
+    "120%",
+    "40%"
+   ],
+   "correct_index": 1,
+   "explanation": "The rise is 120 on a base of 200, which is 60%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Line graph — Rainfall in a town (mm): June 200, July 320, August 360, September 240, October 80.\nWhat share of the total rainfall came in August?",
+   "options": [
+    "36%",
+    "25%",
+    "33⅓%",
+    "30%"
+   ],
+   "correct_index": 3,
+   "explanation": "360/1,200 = 30%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Line graph — Rainfall in a town (mm): June 200, July 320, August 360, September 240, October 80.\nIn how many months was rainfall above the five-month average?",
+   "options": [
+    "1",
+    "3",
+    "4",
+    "2"
+   ],
+   "correct_index": 3,
+   "explanation": "The average is 240. Only July and August are above it; September equals it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bar graph — Exports / imports of a company (₹ crore): 2020: 50 / 40; 2021: 60 / 45; 2022: 54 / 60; 2023: 72 / 64; 2024: 90 / 70.\nIn which year were imports more than exports?",
+   "options": [
+    "2020",
+    "2022",
+    "2021",
+    "2023"
+   ],
+   "correct_index": 1,
+   "explanation": "In 2022 exports were 54 and imports 60.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Bar graph — Exports / imports of a company (₹ crore): 2020: 50 / 40; 2021: 60 / 45; 2022: 54 / 60; 2023: 72 / 64; 2024: 90 / 70.\nWhat were the total exports of the five years, in ₹ crore?",
+   "options": [
+    "279",
+    "316",
+    "326",
+    "336"
+   ],
+   "correct_index": 2,
+   "explanation": "50 + 60 + 54 + 72 + 90 = 326.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bar graph — Exports / imports of a company (₹ crore): 2020: 50 / 40; 2021: 60 / 45; 2022: 54 / 60; 2023: 72 / 64; 2024: 90 / 70.\nIn which year did exports exceed imports by the largest amount?",
+   "options": [
+    "2024",
+    "2021",
+    "2020",
+    "2023"
+   ],
+   "correct_index": 0,
+   "explanation": "The gap was 20 in 2024, 15 in 2021, 10 in 2020 and 8 in 2023.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bar graph — Exports / imports of a company (₹ crore): 2020: 50 / 40; 2021: 60 / 45; 2022: 54 / 60; 2023: 72 / 64; 2024: 90 / 70.\nBy what percent were imports in 2023 higher than in 2020?",
+   "options": [
+    "24%",
+    "37.5%",
+    "60%",
+    "64%"
+   ],
+   "correct_index": 2,
+   "explanation": "They rose from 40 to 64, and 24/40 = 60%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bar graph — Exports / imports of a company (₹ crore): 2020: 50 / 40; 2021: 60 / 45; 2022: 54 / 60; 2023: 72 / 64; 2024: 90 / 70.\nWhat is the ratio of exports in 2023 to exports in 2024?",
+   "options": [
+    "5 : 4",
+    "3 : 4",
+    "8 : 9",
+    "4 : 5"
+   ],
+   "correct_index": 3,
+   "explanation": "72 : 90 = 4 : 5.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Line graph — Total distance covered by a car since its start: 40 km after 1 hour, 100 after 2, 100 after 3, 150 after 4 and 180 after 5 hours.\nWhen was the car standing still?",
+   "options": [
+    "From the end of hour 2 to the end of hour 3",
+    "From the end of hour 1 to the end of hour 2",
+    "From the end of hour 3 to the end of hour 4",
+    "From the end of hour 4 to the end of hour 5"
+   ],
+   "correct_index": 0,
+   "explanation": "The distance stays at 100 km in this period, so the car did not move.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Line graph — Total distance covered by a car since its start: 40 km after 1 hour, 100 after 2, 100 after 3, 150 after 4 and 180 after 5 hours.\nIn which hour was the car fastest?",
+   "options": [
+    "First hour",
+    "Second hour",
+    "Fourth hour",
+    "Fifth hour"
+   ],
+   "correct_index": 1,
+   "explanation": "It covered 60 km in the second hour, against 40, 50 and 30 km in the others.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Line graph — Total distance covered by a car since its start: 40 km after 1 hour, 100 after 2, 100 after 3, 150 after 4 and 180 after 5 hours.\nWhat was the average speed for the whole trip?",
+   "options": [
+    "45 km/h",
+    "36 km/h",
+    "40 km/h",
+    "30 km/h"
+   ],
+   "correct_index": 1,
+   "explanation": "180 km ÷ 5 hours = 36 km/h.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Line graph — Total distance covered by a car since its start: 40 km after 1 hour, 100 after 2, 100 after 3, 150 after 4 and 180 after 5 hours.\nWhat was the average speed if the halt is left out?",
+   "options": [
+    "45 km/h",
+    "36 km/h",
+    "60 km/h",
+    "50 km/h"
+   ],
+   "correct_index": 0,
+   "explanation": "The car moved for 4 hours, and 180/4 = 45 km/h.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Line graph — Total distance covered by a car since its start: 40 km after 1 hour, 100 after 2, 100 after 3, 150 after 4 and 180 after 5 hours.\nHow far did the car travel from the end of hour 2 to the end of hour 5?",
+   "options": [
+    "100 km",
+    "180 km",
+    "80 km",
+    "50 km"
+   ],
+   "correct_index": 2,
+   "explanation": "180 − 100 = 80 km.",
+   "difficulty": "medium"
+  }
+ ]
+}

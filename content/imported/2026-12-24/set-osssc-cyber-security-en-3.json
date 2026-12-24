@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "subjectId": "computer-awareness",
+ "topicId": "cyber-security-basics",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Stealing data from a phone through a public USB charging port is called:",
+   "options": [
+    "Juice jacking",
+    "Skimming",
+    "Pharming",
+    "Spamming"
+   ],
+   "correct_index": 0,
+   "explanation": "It is safer to use your own charger with an ordinary power socket.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Is your UPI PIN needed to receive money from someone?",
+   "options": [
+    "Yes, always",
+    "Yes, but only at night",
+    "No, the PIN is needed only to send money",
+    "Yes, when the amount is large"
+   ],
+   "correct_index": 2,
+   "explanation": "Anyone who says \"enter your PIN to receive money\" is a cheat.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the CVV of a debit or credit card?",
+   "options": [
+    "The address of the branch",
+    "A secret security number printed on the card",
+    "The balance in the account",
+    "The holder's date of birth"
+   ],
+   "correct_index": 1,
+   "explanation": "It is used in online shopping and should not be told to anyone.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which of these is best avoided on the free Wi-Fi of a railway station?",
+   "options": [
+    "Reading the news",
+    "Checking train times",
+    "Checking the weather",
+    "Banking transactions"
+   ],
+   "correct_index": 3,
+   "explanation": "On an unsafe network someone else may see your data.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What does the \"3-2-1\" rule of backup say?",
+   "options": [
+    "1 file, 2 times in 3 days",
+    "3 passwords, 2 phones, 1 email",
+    "2 copies to 3 people once",
+    "3 copies, 2 kinds of media, 1 kept elsewhere"
+   ],
+   "correct_index": 3,
+   "explanation": "Data can then be recovered even after fire, theft or ransomware.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these is a biometric identity check?",
+   "options": [
+    "Password",
+    "Fingerprint",
+    "OTP",
+    "PIN"
+   ],
+   "correct_index": 1,
+   "explanation": "Fingerprints, the face and the iris are features of the body itself.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Looking from behind to learn someone's PIN at an ATM is called:",
+   "options": [
+    "Vishing",
+    "Keylogging",
+    "Shoulder surfing",
+    "Hashing"
+   ],
+   "correct_index": 2,
+   "explanation": "Cover the keypad with your hand while typing the PIN.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An unknown loan app asks to see all your contacts and photos. What should you do?",
+   "options": [
+    "Refuse and remove the app",
+    "Allow it quickly",
+    "Give your PIN too",
+    "Send it to friends"
+   ],
+   "correct_index": 0,
+   "explanation": "A cheating app may later use this data to threaten you.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the purpose of a CAPTCHA on a website?",
+   "options": [
+    "To measure internet speed",
+    "To improve photos",
+    "To check whether the user is a human or an automatic program",
+    "To change the password"
+   ],
+   "correct_index": 2,
+   "explanation": "It stops bots from filling in thousands of forms.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What does a digital signature mainly confirm?",
+   "options": [
+    "The colour of the document",
+    "That the file is small",
+    "The speed of the internet",
+    "Who signed and that the document has not been changed"
+   ],
+   "correct_index": 3,
+   "explanation": "If the document is altered after signing, the check fails.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An unknown caller claiming to be \"customer care\" asks you to install a screen-sharing app. What should you do?",
+   "options": [
+    "Refuse and end the call",
+    "Install it and tell the code",
+    "Give the OTP as well",
+    "Allow it for a short time"
+   ],
+   "correct_index": 0,
+   "explanation": "With such an app a cheat can see your screen and your OTPs.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which section of the IT Act, 2000 punishes identity theft, such as cheating with another person's password?",
+   "options": [
+    "Section 66F",
+    "Section 66C",
+    "Section 67B",
+    "Section 43A"
+   ],
+   "correct_index": 1,
+   "explanation": "Section 66F deals with cyber terrorism and 67B with obscene material involving children.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which number is used to block a stolen mobile phone on all networks?",
+   "options": [
+    "PAN",
+    "IMEI",
+    "IFSC",
+    "PNR"
+   ],
+   "correct_index": 1,
+   "explanation": "The CEIR facility on the Sanchar Saathi portal blocks phones by IMEI.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the best clue that an email in a bank's name may be fake?",
+   "options": [
+    "The domain in the sender's address is not the bank's",
+    "It came in the morning",
+    "It has a logo",
+    "It is short"
+   ],
+   "correct_index": 0,
+   "explanation": "A logo is easy to copy, so check the address and the links.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Sending repeated threats or insults on social media is called:",
+   "options": [
+    "Encryption",
+    "Blogging",
+    "Cyberbullying",
+    "Streaming"
+   ],
+   "correct_index": 2,
+   "explanation": "Keep the messages as proof, then block and report the sender.",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "subjectId": "computer-awareness",
+ "topicId": "ms-office-and-internet",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which shortcut brings back an action that was undone (Redo)?",
+   "options": [
+    "Ctrl+Z",
+    "Ctrl+R",
+    "Ctrl+Y",
+    "Ctrl+X"
+   ],
+   "correct_index": 2,
+   "explanation": "Ctrl+Z steps back and Ctrl+Y steps forward again.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the result of =MAX(5,9,3)+1 in Excel?",
+   "options": [
+    "10",
+    "9",
+    "18",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "The largest number is 9, and 9 + 1 = 10.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which Excel feature shows only the rows that meet a condition and hides the rest?",
+   "options": [
+    "Merge",
+    "Wrap Text",
+    "Freeze Panes",
+    "Filter"
+   ],
+   "correct_index": 3,
+   "explanation": "A filter does not delete data; it only hides the other rows for the time being.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is used in Word to show the same text at the top of every page?",
+   "options": [
+    "Footer",
+    "Header",
+    "Margin",
+    "Bullet"
+   ],
+   "correct_index": 1,
+   "explanation": "A footer appears at the bottom of the page.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which page orientation is best for printing a wide table?",
+   "options": [
+    "Portrait",
+    "Landscape",
+    "Justify",
+    "Preview"
+   ],
+   "correct_index": 1,
+   "explanation": "In landscape the page is wider than it is tall.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which Excel chart best shows the share of each part in the total spending?",
+   "options": [
+    "Line chart",
+    "Scatter chart",
+    "Stock chart",
+    "Pie chart"
+   ],
+   "correct_index": 3,
+   "explanation": "A pie chart shows parts of a whole. A line chart suits changes over time.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which shortcut adds a new slide in PowerPoint?",
+   "options": [
+    "Ctrl+M",
+    "Ctrl+N",
+    "Ctrl+S",
+    "F5"
+   ],
+   "correct_index": 0,
+   "explanation": "Ctrl+N opens a new presentation file and F5 starts the show.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Saving the address of a favourite website in the browser is called making a:",
+   "options": [
+    "Cookie",
+    "Attachment",
+    "Bookmark",
+    "Spam"
+   ],
+   "correct_index": 2,
+   "explanation": "The site can then be opened from the bookmark without typing the address.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In Excel, A1 holds \"Od\" and B1 holds \"isha\". What does =A1&B1 give?",
+   "options": [
+    "Odisha",
+    "Od isha",
+    "0",
+    "#VALUE!"
+   ],
+   "correct_index": 0,
+   "explanation": "The & sign joins two pieces of text without a space.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the main advantage of sending an application form as a PDF?",
+   "options": [
+    "Nobody can read it",
+    "It looks the same on almost every device",
+    "It cannot hold photos",
+    "It is sent without internet"
+   ],
+   "correct_index": 1,
+   "explanation": "Fonts and layout do not change in a PDF.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How do you search for an exact phrase in a search engine?",
+   "options": [
+    "Type it all in capital letters",
+    "Add .com at the end",
+    "Put the phrase inside \" \" marks",
+    "Type the words in reverse"
+   ],
+   "correct_index": 2,
+   "explanation": "With quotation marks the words are searched in that exact order.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which column comes after column Z in Excel?",
+   "options": [
+    "Z1",
+    "A1",
+    "ZA",
+    "AA"
+   ],
+   "correct_index": 3,
+   "explanation": "After Z the columns run AA, AB, AC and so on.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What does =ROUND(12.567,1) give in Excel?",
+   "options": [
+    "12.5",
+    "12.57",
+    "13",
+    "12.6"
+   ],
+   "correct_index": 3,
+   "explanation": "Rounded to one decimal place, 12.567 becomes 12.6.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which Word feature sets the 2 in H₂O small and below the line?",
+   "options": [
+    "Superscript",
+    "Italic",
+    "Subscript",
+    "Strikethrough"
+   ],
+   "correct_index": 2,
+   "explanation": "Superscript raises a character, as in x².",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which key reloads (refreshes) the open web page in a browser?",
+   "options": [
+    "F5",
+    "F1",
+    "F2",
+    "F12"
+   ],
+   "correct_index": 0,
+   "explanation": "F1 usually opens Help.",
+   "difficulty": "easy"
+  }
+ ]
+}

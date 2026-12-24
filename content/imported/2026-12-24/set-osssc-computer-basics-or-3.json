@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "subjectId": "computer-awareness",
+ "topicId": "computer-basics",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଦ୍ୱିଆଧାରୀ ସଂଖ୍ୟା 10110 ର ଦଶମିକ ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "20",
+    "26",
+    "18",
+    "22"
+   ],
+   "correct_index": 3,
+   "explanation": "16 + 4 + 2 = 22।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "GUI ଥିବା ଅପରେଟିଂ ସିଷ୍ଟମର ବିଶେଷତ୍ୱ କ'ଣ?",
+   "options": [
+    "କେବଳ ଲେଖା କମାଣ୍ଡ ଚାଲେ",
+    "ଆଇକନ୍ ଓ ମେନୁରେ କ୍ଲିକ୍ କରି କାମ କରାଯାଏ",
+    "ସ୍କ୍ରିନ୍ ଦରକାର ହୁଏ ନାହିଁ",
+    "କେବଳ ଇଣ୍ଟରନେଟରେ ଚାଲେ"
+   ],
+   "correct_index": 1,
+   "explanation": "GUI ଅର୍ଥ Graphical User Interface।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "UPS ର କାମ କ'ଣ?",
+   "options": [
+    "ବିଦ୍ୟୁତ୍ ଗଲେ କିଛି ସମୟ ବିଦ୍ୟୁତ୍ ଯୋଗାଇବା",
+    "ଇଣ୍ଟରନେଟ୍ ବେଗ ବଢ଼ାଇବା",
+    "ଭାଇରସ୍ ହଟାଇବା",
+    "କାଗଜ ଛାପିବା"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହି ସମୟରେ କାମ ସେଭ୍ କରି କମ୍ପ୍ୟୁଟର ଠିକ୍ ଭାବେ ବନ୍ଦ କରାଯାଇପାରେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "USB ର ପୂର୍ଣ୍ଣ ରୂପ କ'ଣ?",
+   "options": [
+    "United System Board",
+    "Universal Storage Box",
+    "Universal Serial Bus",
+    "User Service Bus"
+   ],
+   "correct_index": 2,
+   "explanation": "ପେନ୍ ଡ୍ରାଇଭ୍, କିବୋର୍ଡ ଓ ପ୍ରିଣ୍ଟର USB ପୋର୍ଟରେ ଲାଗେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ୱିଣ୍ଡୋଜରେ .exe ଫାଇଲ୍ ସାଧାରଣତଃ କ'ଣ?",
+   "options": [
+    "ଫଟୋ",
+    "ଗୀତ",
+    "ଚଳାଯାଇପାରୁଥିବା ପ୍ରୋଗ୍ରାମ",
+    "ଲେଖା ଡକ୍ୟୁମେଣ୍ଟ"
+   ],
+   "correct_index": 2,
+   "explanation": "exe ଅର୍ଥ executable; ଅଜଣା ଉତ୍ସରୁ ଆସିଥିବା exe ଖୋଲିବା ବିପଜ୍ଜନକ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ୱିଣ୍ଡୋଜରେ ଡିଲିଟ୍ ହୋଇଥିବା ଫାଇଲ୍ ସାଧାରଣତଃ ପ୍ରଥମେ କେଉଁଠି ଯାଏ?",
+   "options": [
+    "Recycle Bin",
+    "Control Panel",
+    "Task Manager",
+    "Clipboard"
+   ],
+   "correct_index": 0,
+   "explanation": "ସେଠାରୁ ଫାଇଲକୁ Restore କରି ଫେରାଇ ହୁଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ହାର୍ଡ ଡିସ୍କ (HDD) ତୁଳନାରେ SSD କାହିଁକି ଦ୍ରୁତ?",
+   "options": [
+    "ଏଥିରେ ଅଧିକ ଘୂର୍ଣ୍ଣନ ହୁଏ",
+    "ଏଥିରେ ଘୂରୁଥିବା ଯାନ୍ତ୍ରିକ ଅଂଶ ନାହିଁ",
+    "ଏହା କାଗଜରେ ଲେଖେ",
+    "ଏହା ବିଦ୍ୟୁତ୍ ବିନା ଚାଲେ"
+   ],
+   "correct_index": 1,
+   "explanation": "SSD ଫ୍ଲାସ୍ ମେମୋରୀ ବ୍ୟବହାର କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2 GB = କେତେ MB?",
+   "options": [
+    "2000",
+    "1024",
+    "200",
+    "2048"
+   ],
+   "correct_index": 3,
+   "explanation": "1 GB = 1024 MB, ତେଣୁ 2 × 1024 = 2048।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଦୋକାନରେ ଜିନିଷ ପ୍ୟାକେଟର ଗାର ଗାର ଚିହ୍ନ ପଢ଼ୁଥିବା ଇନପୁଟ୍ ଉପକରଣ କେଉଁଟି?",
+   "options": [
+    "ଜୟଷ୍ଟିକ୍",
+    "ବାରକୋଡ୍ ରିଡର",
+    "ପ୍ଲଟର",
+    "ପ୍ରୋଜେକ୍ଟର"
+   ],
+   "correct_index": 1,
+   "explanation": "ବାରକୋଡ୍ ରିଡର ଆଲୋକ ସାହାଯ୍ୟରେ କୋଡ୍ ପଢ଼ି କମ୍ପ୍ୟୁଟରକୁ ପଠାଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "କେଉଁଟି ଏକ ମୁକ୍ତ ଉତ୍ସ (open source) ଅପରେଟିଂ ସିଷ୍ଟମ୍?",
+   "options": [
+    "ୱିଣ୍ଡୋଜ୍ 11",
+    "macOS",
+    "ଲିନକ୍ସ",
+    "MS Word"
+   ],
+   "correct_index": 2,
+   "explanation": "ଲିନକ୍ସର ସୋର୍ସ କୋଡ୍ ଯେକେହି ଦେଖି ବଦଳାଇ ପାରନ୍ତି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'କମ୍ପ୍ୟୁଟରର ଜନକ' କାହାକୁ କୁହାଯାଏ?",
+   "options": [
+    "ବିଲ୍ ଗେଟ୍ସ",
+    "ଆଲାନ୍ ଟୁରିଂ",
+    "ଟିମ୍ ବର୍ଣ୍ଣର୍ସ-ଲି",
+    "ଚାର୍ଲସ୍ ବ୍ୟାବେଜ୍"
+   ],
+   "correct_index": 3,
+   "explanation": "ବ୍ୟାବେଜ୍ 'ଆନାଲିଟିକାଲ୍ ଇଞ୍ଜିନ୍'ର ପରିକଳ୍ପନା କରିଥିଲେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ତୃତୀୟ ପିଢ଼ିର କମ୍ପ୍ୟୁଟରରେ ମୁଖ୍ୟତଃ କ'ଣ ବ୍ୟବହୃତ ହେଉଥିଲା?",
+   "options": [
+    "ଇଣ୍ଟିଗ୍ରେଟେଡ୍ ସର୍କିଟ୍ (IC)",
+    "ଭାକ୍ୟୁମ୍ ଟ୍ୟୁବ୍",
+    "ଟ୍ରାନଜିଷ୍ଟର",
+    "ମାଇକ୍ରୋପ୍ରୋସେସର"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରଥମ ପିଢ଼ିରେ ଭାକ୍ୟୁମ୍ ଟ୍ୟୁବ୍, ଦ୍ୱିତୀୟରେ ଟ୍ରାନଜିଷ୍ଟର, ଚତୁର୍ଥରେ ମାଇକ୍ରୋପ୍ରୋସେସର।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କାଗଜରେ ଛାପା ହୋଇଥିବା ଆଉଟପୁଟକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "ହାର୍ଡ କପି",
+    "ସଫ୍ଟ କପି",
+    "ବ୍ୟାକଅପ୍",
+    "କ୍ୟାଶ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ସ୍କ୍ରିନରେ ଦେଖାଯାଉଥିବା ଆଉଟପୁଟ୍ ସଫ୍ଟ କପି।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ପ୍ରିଣ୍ଟରର 'dpi' କ'ଣ ବୁଝାଏ?",
+   "options": [
+    "ମିନିଟକୁ ପୃଷ୍ଠା ସଂଖ୍ୟା",
+    "କାଗଜର ଓଜନ",
+    "କାଳିର ଦାମ",
+    "ଛପା କେତେ ସ୍ପଷ୍ଟ (ଇଞ୍ଚ ପ୍ରତି ବିନ୍ଦୁ)"
+   ],
+   "correct_index": 3,
+   "explanation": "dpi ଅର୍ଥ dots per inch; ପୃଷ୍ଠା ସଂଖ୍ୟା ppm ରେ ମପାଯାଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ୱିଣ୍ଡୋଜରେ ଖୋଲା ଥିବା ଗୋଟିଏ ପ୍ରୋଗ୍ରାମରୁ ଅନ୍ୟକୁ ଯିବା ପାଇଁ କେଉଁ shortcut?",
+   "options": [
+    "Ctrl+S",
+    "Alt+Tab",
+    "Alt+F4",
+    "Ctrl+C"
+   ],
+   "correct_index": 1,
+   "explanation": "Alt+F4 ଚାଲୁଥିବା ୱିଣ୍ଡୋକୁ ବନ୍ଦ କରେ।",
+   "difficulty": "medium"
+  }
+ ]
+}

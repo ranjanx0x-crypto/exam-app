@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "subjectId": "computer-awareness",
+ "topicId": "computer-basics",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the decimal value of the binary number 10110?",
+   "options": [
+    "22",
+    "20",
+    "26",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "16 + 4 + 2 = 22.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is special about an operating system with a GUI?",
+   "options": [
+    "Only typed commands work",
+    "It needs no screen",
+    "Work is done by clicking icons and menus",
+    "It runs only on the internet"
+   ],
+   "correct_index": 2,
+   "explanation": "GUI stands for Graphical User Interface.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What does a UPS do?",
+   "options": [
+    "Speeds up the internet",
+    "Supplies power for a while when the mains fail",
+    "Removes viruses",
+    "Prints paper"
+   ],
+   "correct_index": 1,
+   "explanation": "It gives time to save work and shut down the computer properly.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "USB stands for:",
+   "options": [
+    "United System Board",
+    "Universal Storage Box",
+    "User Service Bus",
+    "Universal Serial Bus"
+   ],
+   "correct_index": 3,
+   "explanation": "Pen drives, keyboards and printers connect to USB ports.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In Windows, a file ending in .exe is usually:",
+   "options": [
+    "A photo",
+    "A song",
+    "A text document",
+    "A program that can be run"
+   ],
+   "correct_index": 3,
+   "explanation": "\"exe\" is short for executable. Opening one from an unknown source is risky.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Where does a deleted file normally go first in Windows?",
+   "options": [
+    "Control Panel",
+    "Recycle Bin",
+    "Task Manager",
+    "Clipboard"
+   ],
+   "correct_index": 1,
+   "explanation": "The file can be brought back from there with Restore.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Why is an SSD faster than a hard disk (HDD)?",
+   "options": [
+    "It spins faster",
+    "It writes on paper",
+    "It has no spinning mechanical parts",
+    "It runs without electricity"
+   ],
+   "correct_index": 2,
+   "explanation": "An SSD uses flash memory.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2 GB equals how many MB?",
+   "options": [
+    "2048",
+    "2000",
+    "1024",
+    "200"
+   ],
+   "correct_index": 0,
+   "explanation": "1 GB = 1024 MB, so 2 × 1024 = 2048.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which input device reads the striped code on packets in a shop?",
+   "options": [
+    "Joystick",
+    "Plotter",
+    "Barcode reader",
+    "Projector"
+   ],
+   "correct_index": 2,
+   "explanation": "It reads the code with light and sends it to the computer.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which of these is an open-source operating system?",
+   "options": [
+    "Windows 11",
+    "macOS",
+    "MS Word",
+    "Linux"
+   ],
+   "correct_index": 3,
+   "explanation": "Anyone can view and change the source code of Linux.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Who is called the \"father of the computer\"?",
+   "options": [
+    "Charles Babbage",
+    "Bill Gates",
+    "Alan Turing",
+    "Tim Berners-Lee"
+   ],
+   "correct_index": 0,
+   "explanation": "Babbage designed the Analytical Engine.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What was mainly used in third-generation computers?",
+   "options": [
+    "Vacuum tubes",
+    "Integrated circuits (ICs)",
+    "Transistors",
+    "Microprocessors"
+   ],
+   "correct_index": 1,
+   "explanation": "The first generation used vacuum tubes, the second transistors and the fourth microprocessors.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Output printed on paper is called:",
+   "options": [
+    "Soft copy",
+    "Hard copy",
+    "Backup",
+    "Cache"
+   ],
+   "correct_index": 1,
+   "explanation": "Output seen on the screen is soft copy.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What does \"dpi\" tell you about a printer?",
+   "options": [
+    "How sharp the print is (dots per inch)",
+    "Pages printed per minute",
+    "The weight of the paper",
+    "The price of the ink"
+   ],
+   "correct_index": 0,
+   "explanation": "Printing speed is measured in ppm, pages per minute.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which shortcut switches between open programs in Windows?",
+   "options": [
+    "Ctrl+S",
+    "Alt+F4",
+    "Alt+Tab",
+    "Ctrl+C"
+   ],
+   "correct_index": 2,
+   "explanation": "Alt+F4 closes the active window.",
+   "difficulty": "medium"
+  }
+ ]
+}

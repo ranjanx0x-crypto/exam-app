@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "law-and-policing",
+ "topicId": "evidence-law-basics",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Words shouted by a bystander during an assault are admitted because they form part of the same transaction. This principle is called:",
+   "options": [
+    "Alibi",
+    "Estoppel",
+    "Res judicata",
+    "Res gestae"
+   ],
+   "correct_index": 3,
+   "explanation": "Res gestae makes facts that are part of the same transaction relevant.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the main purpose of a test identification parade?",
+   "options": [
+    "To find stolen property",
+    "To check whether a witness can identify the suspect",
+    "To punish the suspect",
+    "To record a confession"
+   ],
+   "correct_index": 1,
+   "explanation": "It tests the witness's memory and helps the police confirm they are on the right track.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which statement about confessions and admissions is correct?",
+   "options": [
+    "Every admission is a confession",
+    "They are exactly the same",
+    "Every confession is an admission, but not every admission is a confession",
+    "Neither can ever be used in court"
+   ],
+   "correct_index": 2,
+   "explanation": "A confession is an admission of guilt by an accused. An admission may be about any fact in issue.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An accused claims he was in another town when the crime took place. Who must prove this claim?",
+   "options": [
+    "The investigating officer",
+    "The accused",
+    "The judge",
+    "The prosecution"
+   ],
+   "correct_index": 1,
+   "explanation": "The burden of proving a plea of alibi lies on the person who raises it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A man is found travelling in a train without a ticket. On whom is the burden of proving that he had a ticket?",
+   "options": [
+    "On the ticket examiner",
+    "On the railway station master",
+    "On the other passengers",
+    "On the man himself"
+   ],
+   "correct_index": 3,
+   "explanation": "A fact especially within a person's own knowledge must be proved by that person.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If a person has not been heard of by those who would naturally have heard of him, death may be presumed after:",
+   "options": [
+    "7 years",
+    "3 years",
+    "12 years",
+    "30 years"
+   ],
+   "correct_index": 0,
+   "explanation": "After seven years, the burden of proving that he is alive shifts to the one who says so.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A woman is shown to have faced dowry cruelty soon before her unnatural death within seven years of marriage. In a dowry death case, the court:",
+   "options": [
+    "Shall presume that the person caused the dowry death",
+    "Must ask for an eyewitness",
+    "Cannot presume anything",
+    "Must acquit the husband"
+   ],
+   "correct_index": 0,
+   "explanation": "The law uses 'shall presume', and the accused must then rebut it.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Can a seven-year-old child be a witness?",
+   "options": [
+    "Yes, if the child understands questions and can give rational answers",
+    "Only if a parent answers for the child",
+    "No, never",
+    "Only with permission of the police"
+   ],
+   "correct_index": 0,
+   "explanation": "There is no minimum age; competence depends on understanding.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A witness who cannot speak gives evidence in open court by signs. The law treats this as:",
+   "options": [
+    "Documentary evidence",
+    "Oral evidence",
+    "Hearsay evidence",
+    "No evidence"
+   ],
+   "correct_index": 1,
+   "explanation": "Evidence given in open court by writing or signs is deemed to be oral evidence.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "While giving evidence, an officer looks at notes written by him at the time of the event. This is allowed in order to:",
+   "options": [
+    "Replace all other evidence",
+    "Avoid cross-examination",
+    "Refresh his memory",
+    "Change his earlier statement"
+   ],
+   "correct_index": 2,
+   "explanation": "A witness may refresh memory from a writing made at the time or soon after, and the other side may see it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many witnesses does the law require to prove a fact?",
+   "options": [
+    "At least five",
+    "At least two",
+    "No particular number",
+    "At least three"
+   ],
+   "correct_index": 2,
+   "explanation": "Evidence is weighed, not counted. Even one reliable witness can be enough.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A certified copy of a sale deed is an example of:",
+   "options": [
+    "Oral evidence",
+    "Primary evidence",
+    "Secondary evidence",
+    "Circumstantial evidence"
+   ],
+   "correct_index": 2,
+   "explanation": "The original is primary evidence; certified copies are secondary evidence.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In general, what one spouse tells the other during marriage is:",
+   "options": [
+    "A public document",
+    "Privileged, and cannot be disclosed without consent",
+    "Always open to disclosure",
+    "Treated as a confession to police"
+   ],
+   "correct_index": 1,
+   "explanation": "Marital communications are protected, except in suits between spouses or prosecutions for crimes against each other.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A confession is obtained by promising the accused a benefit in the case. In court it is:",
+   "options": [
+    "Accepted if two officers sign it",
+    "Conclusive proof",
+    "Accepted if it is long and detailed",
+    "Irrelevant"
+   ],
+   "correct_index": 3,
+   "explanation": "A confession caused by inducement, threat, coercion or promise relating to the charge is irrelevant.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The court may presume that a document coming from proper custody was duly signed if it is at least how old?",
+   "options": [
+    "50 years",
+    "10 years",
+    "12 years",
+    "30 years"
+   ],
+   "correct_index": 3,
+   "explanation": "This is the 'ancient document' rule.",
+   "difficulty": "medium"
+  }
+ ]
+}

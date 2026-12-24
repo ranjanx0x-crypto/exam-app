@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "general-awareness",
+ "topicId": "indian-constitution",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which Article guarantees equality before the law to all persons?",
+   "options": [
+    "Article 19",
+    "Article 25",
+    "Article 44",
+    "Article 14"
+   ],
+   "correct_index": 3,
+   "explanation": "Article 14 covers citizens and non-citizens alike.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which of these rights is available only to citizens of India?",
+   "options": [
+    "Article 21",
+    "Article 22",
+    "Article 19",
+    "Article 14"
+   ],
+   "correct_index": 2,
+   "explanation": "The freedoms in Article 19 belong to citizens; Articles 14, 21 and 22 protect every person, though 22 excludes enemy aliens.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Who decides whether a Bill is a Money Bill?",
+   "options": [
+    "The Chairman of the Rajya Sabha",
+    "The Finance Minister",
+    "The Speaker of the Lok Sabha",
+    "The President"
+   ],
+   "correct_index": 2,
+   "explanation": "Under Article 110, the Speaker's decision is final.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Who presides over a joint sitting of the two Houses of Parliament?",
+   "options": [
+    "The President",
+    "The Prime Minister",
+    "The Speaker of the Lok Sabha",
+    "The Vice-President"
+   ],
+   "correct_index": 2,
+   "explanation": "The President calls the joint sitting, but the Speaker presides over it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many Fundamental Duties are listed in Article 51A at present?",
+   "options": [
+    "12",
+    "11",
+    "8",
+    "10"
+   ],
+   "correct_index": 1,
+   "explanation": "The 42nd Amendment added ten, and the 86th Amendment (2002) added the eleventh.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many members can the President nominate to the Rajya Sabha?",
+   "options": [
+    "14",
+    "2",
+    "10",
+    "12"
+   ],
+   "correct_index": 3,
+   "explanation": "They are persons with special knowledge or experience in literature, science, art and social service.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Who is the highest law officer of the Government of India?",
+   "options": [
+    "Chief Justice of India",
+    "Solicitor General",
+    "Attorney General",
+    "Law Minister"
+   ],
+   "correct_index": 2,
+   "explanation": "The Attorney General is appointed under Article 76.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A national emergency on the ground of war or armed rebellion is proclaimed under:",
+   "options": [
+    "Article 356",
+    "Article 352",
+    "Article 360",
+    "Article 370"
+   ],
+   "correct_index": 1,
+   "explanation": "352 is national emergency, 356 President's Rule and 360 financial emergency.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The enforcement of which rights cannot be suspended even during a national emergency?",
+   "options": [
+    "Articles 25 and 26",
+    "Articles 20 and 21",
+    "Articles 14 and 19",
+    "Articles 19 and 22"
+   ],
+   "correct_index": 1,
+   "explanation": "The 44th Amendment (1978) put Articles 20 and 21 beyond suspension.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'Criminal law' and 'criminal procedure' are placed in which list of the Seventh Schedule?",
+   "options": [
+    "Concurrent List",
+    "Union List",
+    "None of the lists",
+    "State List"
+   ],
+   "correct_index": 0,
+   "explanation": "Both Parliament and the states can make laws on them, while 'police' is in the State List.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A person holds a public office without being qualified for it. Which writ challenges this?",
+   "options": [
+    "Quo warranto",
+    "Mandamus",
+    "Habeas corpus",
+    "Certiorari"
+   ],
+   "correct_index": 0,
+   "explanation": "Quo warranto asks 'by what authority' a person holds a public office.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which Part of the Constitution deals with Panchayats?",
+   "options": [
+    "Part XX",
+    "Part IV",
+    "Part V",
+    "Part IX"
+   ],
+   "correct_index": 3,
+   "explanation": "Part IX was added by the 73rd Amendment; Part XX deals with amendment of the Constitution.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Comptroller and Auditor General of India is appointed under:",
+   "options": [
+    "Article 148",
+    "Article 280",
+    "Article 324",
+    "Article 76"
+   ],
+   "correct_index": 0,
+   "explanation": "148 is the CAG, 76 the Attorney General, 280 the Finance Commission and 324 the Election Commission.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "At present, the right to property in India is:",
+   "options": [
+    "A Directive Principle",
+    "A Fundamental Right under Article 31",
+    "A Fundamental Duty",
+    "A constitutional right under Article 300A"
+   ],
+   "correct_index": 3,
+   "explanation": "The 44th Amendment removed it from the Fundamental Rights and placed it in Article 300A.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The Tenth Schedule of the Constitution deals with:",
+   "options": [
+    "Disqualification for defection",
+    "Allocation of Rajya Sabha seats",
+    "Languages",
+    "Oaths and affirmations"
+   ],
+   "correct_index": 0,
+   "explanation": "The anti-defection law was added by the 52nd Amendment in 1985. The Eighth Schedule lists languages.",
+   "difficulty": "medium"
+  }
+ ]
+}

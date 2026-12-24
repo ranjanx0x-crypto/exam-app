@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "law-and-policing",
+ "topicId": "criminal-law-basics",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Ramu takes a bicycle from a neighbour's yard without consent, meaning to keep it. No force is used. What offence is this?",
+   "options": [
+    "Cheating",
+    "Theft",
+    "Extortion",
+    "Robbery"
+   ],
+   "correct_index": 1,
+   "explanation": "Dishonestly moving movable property out of a person's possession without consent is theft.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A man threatens to publish a private photograph unless he is paid. Out of fear, the victim hands over the money. What offence is this?",
+   "options": [
+    "Criminal breach of trust",
+    "Cheating",
+    "Theft",
+    "Extortion"
+   ],
+   "correct_index": 3,
+   "explanation": "In extortion the victim is put in fear and is thereby induced to deliver property.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A cashier who is entrusted with office money secretly spends it on himself. Which offence fits best?",
+   "options": [
+    "Criminal breach of trust",
+    "Mischief",
+    "Theft",
+    "Robbery"
+   ],
+   "correct_index": 0,
+   "explanation": "The money was lawfully entrusted to the cashier first and then dishonestly misused.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A trader sells polished brass as gold, and the buyer pays believing him. What offence is this?",
+   "options": [
+    "Cheating",
+    "Theft",
+    "Criminal intimidation",
+    "Extortion"
+   ],
+   "correct_index": 0,
+   "explanation": "Deceiving a person and so dishonestly inducing delivery of property is cheating.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "When several persons do a criminal act in furtherance of their common intention, each of them is:",
+   "options": [
+    "Liable only for his own part",
+    "Liable for half the punishment",
+    "Liable as if he had done it alone",
+    "Not liable unless he struck a blow"
+   ],
+   "correct_index": 2,
+   "explanation": "Under the rule of common intention, each person is liable for the whole act.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the minimum number of persons needed to form an unlawful assembly?",
+   "options": [
+    "3",
+    "10",
+    "2",
+    "5"
+   ],
+   "correct_index": 3,
+   "explanation": "An assembly of five or more persons with an unlawful common object is an unlawful assembly.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two men fight in a crowded market and disturb the public peace. What is this offence called?",
+   "options": [
+    "Rioting",
+    "Affray",
+    "Mischief",
+    "Dacoity"
+   ],
+   "correct_index": 1,
+   "explanation": "An affray needs two or more persons fighting in a public place. Rioting needs an unlawful assembly of five.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A shopkeeper locks a customer inside a room so that he cannot leave at all. What offence is this?",
+   "options": [
+    "Abduction",
+    "Wrongful confinement",
+    "Wrongful restraint only",
+    "Kidnapping"
+   ],
+   "correct_index": 1,
+   "explanation": "Keeping a person within fixed limits on all sides is wrongful confinement.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A person blocks a public path so that Hari cannot go in the direction he has a right to go, though he can turn back. What offence is this?",
+   "options": [
+    "Assault",
+    "Wrongful confinement",
+    "Criminal trespass",
+    "Wrongful restraint"
+   ],
+   "correct_index": 3,
+   "explanation": "Stopping movement in one direction is restraint; closing all directions is confinement.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Under the BNS, taking a child out of the keeping of the lawful guardian without consent is kidnapping if the child is below:",
+   "options": [
+    "14 years",
+    "16 years",
+    "21 years",
+    "18 years"
+   ],
+   "correct_index": 3,
+   "explanation": "The BNS uses the single word 'child', defined as a person below 18, for boys and girls alike.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "At the time of an act, the accused was of unsound mind and could not know what he was doing. In law, the act is:",
+   "options": [
+    "A civil wrong only",
+    "Not an offence",
+    "An offence punishable only with a fine",
+    "An offence with half punishment"
+   ],
+   "correct_index": 1,
+   "explanation": "Unsoundness of mind that removes knowledge of the nature of the act is a general exception.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a quarrel, A hits B with a stick and breaks B's arm bone. The injury is classed as:",
+   "options": [
+    "Attempt to murder in every case",
+    "Assault only",
+    "Grievous hurt",
+    "Simple hurt"
+   ],
+   "correct_index": 2,
+   "explanation": "Fracture or dislocation of a bone or tooth is listed as grievous hurt.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In criminal law, 'actus reus' means:",
+   "options": [
+    "The place of the crime",
+    "The guilty mind",
+    "The guilty act",
+    "The final judgment"
+   ],
+   "correct_index": 2,
+   "explanation": "Most offences need both a guilty act (actus reus) and a guilty mind (mens rea).",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A criminal conspiracy requires an agreement between at least how many persons?",
+   "options": [
+    "2",
+    "3",
+    "7",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "One person cannot conspire alone; an agreement between two or more is needed.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An accused says, \"I did not know that this act was banned by law.\" What is the general rule?",
+   "options": [
+    "He must be acquitted",
+    "He gets only a warning",
+    "Ignorance of the law is no excuse",
+    "The case becomes non-cognizable"
+   ],
+   "correct_index": 2,
+   "explanation": "A mistake of fact made in good faith can be a defence, but a mistake of law is not.",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "osssc-combined-recruitment-examination-cre",
+ "subjectId": "arithmetic",
+ "topicId": "simple-and-compound-interest",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the simple interest on ₹4,500 at 6% per annum for 2 years?",
+   "options": [
+    "₹540",
+    "₹270",
+    "₹556",
+    "₹600"
+   ],
+   "correct_index": 0,
+   "explanation": "4,500 × 6 × 2/100 = 540.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "₹1,500 becomes ₹1,860 in 3 years at simple interest. The yearly rate is:",
+   "options": [
+    "12%",
+    "6%",
+    "8%",
+    "10%"
+   ],
+   "correct_index": 2,
+   "explanation": "The interest is 360, and 360 × 100/(1,500 × 3) = 8%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the simple interest on ₹10,000 at 5% per annum for 73 days? (1 year = 365 days)",
+   "options": [
+    "₹500",
+    "₹100",
+    "₹73",
+    "₹125"
+   ],
+   "correct_index": 1,
+   "explanation": "73 days is 1/5 of a year, and 500/5 = 100.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the compound interest on ₹5,000 at 8% per annum for 2 years?",
+   "options": [
+    "₹800",
+    "₹864",
+    "₹816",
+    "₹832"
+   ],
+   "correct_index": 3,
+   "explanation": "5,000 × 1.08² = 5,832, so the interest is 832.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "On what sum is the simple interest for 4 years at 5% equal to ₹700?",
+   "options": [
+    "₹2,800",
+    "₹14,000",
+    "₹3,000",
+    "₹3,500"
+   ],
+   "correct_index": 3,
+   "explanation": "700 × 100/(5 × 4) = 3,500.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In how many years will a sum become three times itself at 10% simple interest?",
+   "options": [
+    "30",
+    "20",
+    "10",
+    "15"
+   ],
+   "correct_index": 1,
+   "explanation": "The interest must be 200% of the sum, and 200/10 = 20 years.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the difference between compound and simple interest on ₹15,000 for 2 years at 4%?",
+   "options": [
+    "₹48",
+    "₹60",
+    "₹24",
+    "₹12"
+   ],
+   "correct_index": 2,
+   "explanation": "P(r/100)² = 15,000 × 0.0016 = 24.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "₹800 is lent for 3 years at simple interest. How much more interest would it earn if the rate were 2% higher?",
+   "options": [
+    "₹48",
+    "₹16",
+    "₹24",
+    "₹96"
+   ],
+   "correct_index": 0,
+   "explanation": "800 × 2 × 3/100 = 48.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the interest on ₹10,000 for 1 year at 20% per annum compounded half-yearly?",
+   "options": [
+    "₹2,000",
+    "₹4,400",
+    "₹2,100",
+    "₹2,200"
+   ],
+   "correct_index": 2,
+   "explanation": "It is 10% for each of two half-years: 10,000 × 1.21 = 12,100.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "At simple interest a sum becomes ₹2,300 in 2 years and ₹2,750 in 5 years. The sum is:",
+   "options": [
+    "₹2,150",
+    "₹1,850",
+    "₹2,100",
+    "₹2,000"
+   ],
+   "correct_index": 3,
+   "explanation": "Three years' interest is 450, or 150 a year, and 2,300 − 300 = 2,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What will ₹4,000 amount to in 3 years at 10% compound interest?",
+   "options": [
+    "₹5,324",
+    "₹5,200",
+    "₹5,300",
+    "₹5,400"
+   ],
+   "correct_index": 0,
+   "explanation": "4,000 × 1.331 = 5,324.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If 6% yearly simple interest on ₹20,000 is paid monthly, how much is paid each month?",
+   "options": [
+    "₹120",
+    "₹100",
+    "₹1,200",
+    "₹200"
+   ],
+   "correct_index": 1,
+   "explanation": "The yearly interest is 1,200, which is 100 a month.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "For the same sum and rate, what is the ratio of the simple interest for 2 years to that for 5 years?",
+   "options": [
+    "5 : 2",
+    "2 : 5",
+    "4 : 25",
+    "1 : 1"
+   ],
+   "correct_index": 1,
+   "explanation": "Simple interest is proportional to time.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In how many years will ₹2,400 earn ₹600 at 5% simple interest?",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "It earns 120 a year, and 600/120 = 5.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "On ₹1,000 at 10% compound interest, what is the interest for the second year alone?",
+   "options": [
+    "₹100",
+    "₹210",
+    "₹110",
+    "₹121"
+   ],
+   "correct_index": 2,
+   "explanation": "The second year's interest is charged on 1,100, which gives 110.",
+   "difficulty": "medium"
+  }
+ ]
+}

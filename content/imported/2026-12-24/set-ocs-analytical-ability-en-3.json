@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-civil-services-examination-ocs",
+ "subjectId": "csat-aptitude",
+ "topicId": "analytical-ability",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Find the next term: 4, 9, 19, 39, 79, ?",
+   "options": [
+    "149",
+    "159",
+    "158",
+    "169"
+   ],
+   "correct_index": 1,
+   "explanation": "Each term is twice the previous one plus 1, so 79 × 2 + 1 = 159.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the next letter: Z, X, V, T, ?",
+   "options": [
+    "S",
+    "Q",
+    "P",
+    "R"
+   ],
+   "correct_index": 3,
+   "explanation": "The letters go back two places each time.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "1 March 2024 was a Friday. What day was 1 March 2025?",
+   "options": [
+    "Friday",
+    "Sunday",
+    "Saturday",
+    "Thursday"
+   ],
+   "correct_index": 2,
+   "explanation": "There are 365 days between the dates, because 29 February 2024 had already passed. The day moves on by one.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the smaller angle between the hands of a clock at 9:30?",
+   "options": [
+    "105°",
+    "90°",
+    "120°",
+    "75°"
+   ],
+   "correct_index": 0,
+   "explanation": "The hour hand is at 285° and the minute hand at 180°, a gap of 105°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Facing east, Mohan turns 90° clockwise, then 180°, then 45° anticlockwise. Which way does he face now?",
+   "options": [
+    "North-east",
+    "North-west",
+    "South-east",
+    "South-west"
+   ],
+   "correct_index": 1,
+   "explanation": "East to south, then to north, then 45° anticlockwise gives north-west.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A is twice as old as B. In 10 years the sum of their ages will be 80. How old is A now?",
+   "options": [
+    "20",
+    "30",
+    "50",
+    "40"
+   ],
+   "correct_index": 3,
+   "explanation": "The present sum is 80 − 20 = 60, so B is 20 and A is 40.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many squares of all sizes are there in a 4 × 4 grid of small squares?",
+   "options": [
+    "16",
+    "20",
+    "30",
+    "25"
+   ],
+   "correct_index": 2,
+   "explanation": "16 + 9 + 4 + 1 = 30.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Lata is 8th from the top and 23rd from the bottom in her class. How many students are there?",
+   "options": [
+    "30",
+    "31",
+    "29",
+    "32"
+   ],
+   "correct_index": 0,
+   "explanation": "8 + 23 − 1 = 30, since Lata is counted twice.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x is a whole number. Is x even? I. 3x is even. II. x + 5 is odd.",
+   "options": [
+    "Only statement I is enough",
+    "Only statement II is enough",
+    "Both together are needed",
+    "Either statement alone is enough"
+   ],
+   "correct_index": 3,
+   "explanation": "If 3x is even, x must be even. If x + 5 is odd, x must also be even.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which number does not belong with the others: 8, 27, 64, 100, 125?",
+   "options": [
+    "64",
+    "100",
+    "8",
+    "125"
+   ],
+   "correct_index": 1,
+   "explanation": "The others are cubes of 2, 3, 4 and 5; 100 is not a cube.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Six friends A, B, C, D, E and F sit at equal distances around a round table. A is opposite D and B is opposite E. Who is opposite C?",
+   "options": [
+    "A",
+    "B",
+    "F",
+    "E"
+   ],
+   "correct_index": 2,
+   "explanation": "The three opposite pairs are A-D, B-E and the only two left, C-F.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A month of 31 days begins on a Friday. Which days occur five times in that month?",
+   "options": [
+    "Friday, Saturday and Sunday",
+    "Thursday, Friday and Saturday",
+    "Only Friday",
+    "Sunday, Monday and Tuesday"
+   ],
+   "correct_index": 0,
+   "explanation": "31 = 4 weeks + 3 days, so the first three days of the month occur five times.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a knockout tournament with 32 players, each match removes one player. How many matches are needed to find the winner?",
+   "options": [
+    "16",
+    "31",
+    "32",
+    "63"
+   ],
+   "correct_index": 1,
+   "explanation": "31 players must be knocked out, one in each match.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "3 pens and 2 pencils cost ₹40, and 2 pens and 3 pencils cost ₹35. What do 1 pen and 1 pencil cost together?",
+   "options": [
+    "₹12",
+    "₹13",
+    "₹17",
+    "₹15"
+   ],
+   "correct_index": 3,
+   "explanation": "Adding, 5 pens and 5 pencils cost ₹75, so one of each costs ₹15.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If + means −, − means ×, × means ÷ and ÷ means +, then 12 × 4 − 5 ÷ 6 + 3 = ?",
+   "options": [
+    "12",
+    "15",
+    "18",
+    "21"
+   ],
+   "correct_index": 2,
+   "explanation": "It becomes 12 ÷ 4 × 5 + 6 − 3 = 15 + 6 − 3 = 18.",
+   "difficulty": "hard"
+  }
+ ]
+}

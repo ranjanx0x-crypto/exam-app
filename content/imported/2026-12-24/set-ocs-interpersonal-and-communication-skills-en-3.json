@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-civil-services-examination-ocs",
+ "subjectId": "csat-aptitude",
+ "topicId": "interpersonal-and-communication-skills",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which of these is an open-ended question?",
+   "options": [
+    "Did you fill in the form?",
+    "Is this your signature?",
+    "What problems did you face with the form?",
+    "Are you from Puri?"
+   ],
+   "correct_index": 2,
+   "explanation": "It cannot be answered by 'yes' or 'no', so it invites the person to explain.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An order sent by a Collector to the tahsildars of the district is an example of:",
+   "options": [
+    "Downward communication",
+    "Upward communication",
+    "Horizontal communication",
+    "Grapevine"
+   ],
+   "correct_index": 0,
+   "explanation": "The message moves from a higher level to lower levels of the organisation.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Two officers of the same rank in different departments share data about a joint project. This is:",
+   "options": [
+    "Upward communication",
+    "Downward communication",
+    "Mass communication",
+    "Horizontal communication"
+   ],
+   "correct_index": 3,
+   "explanation": "Horizontal communication takes place between people at the same level.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Proxemics is the study of how people communicate through:",
+   "options": [
+    "Tone of voice",
+    "The use of space and distance",
+    "Written words",
+    "Colours"
+   ],
+   "correct_index": 1,
+   "explanation": "For example, standing very close to a stranger can make that person uneasy.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Kinesics deals with communication through:",
+   "options": [
+    "Printed text",
+    "Silence only",
+    "Body movements and gestures",
+    "Radio signals"
+   ],
+   "correct_index": 2,
+   "explanation": "Posture, gestures and facial movement are all part of kinesics.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In the communication process, 'encoding' means:",
+   "options": [
+    "Turning an idea into words, signs or pictures",
+    "Receiving a message",
+    "Keeping a message secret",
+    "Correcting the listener"
+   ],
+   "correct_index": 0,
+   "explanation": "The sender encodes the message and the receiver decodes it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The 1995 book that made the term 'emotional intelligence' widely known was written by:",
+   "options": [
+    "Abraham Maslow",
+    "Sigmund Freud",
+    "Dale Carnegie",
+    "Daniel Goleman"
+   ],
+   "correct_index": 3,
+   "explanation": "Goleman described skills such as self-awareness, self-control and empathy.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "When you make an official telephone call, you should begin by:",
+   "options": [
+    "Asking the other person to guess who you are",
+    "Giving your name, your office and the purpose of the call",
+    "Complaining about the delay",
+    "Asking for a favour"
+   ],
+   "correct_index": 1,
+   "explanation": "It tells the listener at once who is calling and why.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "You need to tell only one colleague about a small error in a mail that was sent to fifty people. You should:",
+   "options": [
+    "Use 'reply all'",
+    "Post it on the notice board",
+    "Reply to that colleague alone",
+    "Send fifty separate mails"
+   ],
+   "correct_index": 2,
+   "explanation": "A private reply avoids needless mail and saves the colleague from embarrassment.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a 'win-win' negotiation, the parties mainly try to:",
+   "options": [
+    "Find a solution that meets the main interests of both sides",
+    "Make the other side give up",
+    "Delay the decision",
+    "Let a third party take all the gains"
+   ],
+   "correct_index": 0,
+   "explanation": "Looking at interests rather than fixed positions often reveals such solutions.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An officer writes 'the matter may be disposed of', and a villager thinks the file will be thrown away. This is a:",
+   "options": [
+    "Physical barrier",
+    "Technical fault",
+    "Time barrier",
+    "Semantic barrier"
+   ],
+   "correct_index": 3,
+   "explanation": "The same words carry different meanings for the sender and the receiver.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which reply is assertive rather than passive or aggressive?",
+   "options": [
+    "Fine, I will stay, I never have a choice",
+    "I cannot stay late today, but I can finish it by noon tomorrow",
+    "Do it yourself, it is not my job",
+    "You always give me too much work"
+   ],
+   "correct_index": 1,
+   "explanation": "It states a limit clearly, respects the other person and offers a solution.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An interviewer likes a candidate's handwriting and so rates all the candidate's other skills highly. This is called the:",
+   "options": [
+    "Echo effect",
+    "Domino effect",
+    "Halo effect",
+    "Greenhouse effect"
+   ],
+   "correct_index": 2,
+   "explanation": "One good feature colours the judgement of unrelated qualities.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Villagers leave a meeting confused because an officer gave forty details about a scheme at one go. The best correction is to:",
+   "options": [
+    "Give the few key points first and a simple leaflet",
+    "Repeat all forty details faster",
+    "Cancel the scheme",
+    "Ask only educated people to attend"
+   ],
+   "correct_index": 0,
+   "explanation": "Too much information at once is a barrier; key points and a leaflet make it easier to follow.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "You realise that you spoke rudely to a visitor who had only asked for directions. What is best?",
+   "options": [
+    "Avoid the visitor",
+    "Apologise briefly and help with the directions",
+    "Explain that you are a busy officer",
+    "Ask a peon to send the visitor away"
+   ],
+   "correct_index": 1,
+   "explanation": "A sincere apology with help repairs the relationship and the image of the office.",
+   "difficulty": "medium"
+  }
+ ]
+}

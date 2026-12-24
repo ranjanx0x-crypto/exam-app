@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "arithmetic-ability",
+ "topicId": "geometry-and-trigonometry-basics",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The supplement of an angle is four times its complement. The angle is:",
+   "options": [
+    "60°",
+    "45°",
+    "30°",
+    "72°"
+   ],
+   "correct_index": 0,
+   "explanation": "180 − x = 4(90 − x) gives 3x = 180, so x = 60°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many diagonals does a polygon with 10 sides have?",
+   "options": [
+    "45",
+    "40",
+    "35",
+    "70"
+   ],
+   "correct_index": 2,
+   "explanation": "The number of diagonals is n(n − 3)/2 = 10 × 7/2 = 35.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a cyclic quadrilateral PQRS, ∠P = (2x + 10)° and ∠R = (3x + 20)°. Find ∠P.",
+   "options": [
+    "110°",
+    "70°",
+    "30°",
+    "80°"
+   ],
+   "correct_index": 1,
+   "explanation": "Opposite angles add up to 180°, so 5x + 30 = 180, x = 30 and ∠P = 70°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A 10 m ladder leans against a wall and makes 60° with the ground. How high does it reach on the wall?",
+   "options": [
+    "5 m",
+    "10√3 m",
+    "5√2 m",
+    "5√3 m"
+   ],
+   "correct_index": 3,
+   "explanation": "Height = 10 sin 60° = 10 × √3/2 = 5√3 m.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The value of tan 25° × tan 65° is:",
+   "options": [
+    "0",
+    "√3",
+    "1/2",
+    "1"
+   ],
+   "correct_index": 3,
+   "explanation": "tan 65° = cot 25°, and tan 25° × cot 25° = 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If 13 sin θ = 5 and θ is acute, then sec θ + tan θ = ?",
+   "options": [
+    "2/3",
+    "3/2",
+    "18/13",
+    "5/4"
+   ],
+   "correct_index": 1,
+   "explanation": "cos θ = 12/13, so sec θ + tan θ = 13/12 + 5/12 = 18/12 = 3/2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A line cuts two parallel lines. Two interior angles on the same side are in the ratio 4 : 5. The larger one is:",
+   "options": [
+    "80°",
+    "120°",
+    "100°",
+    "90°"
+   ],
+   "correct_index": 2,
+   "explanation": "These angles add up to 180°, so the larger is 5/9 × 180° = 100°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The sides of a triangle are 7 cm, 24 cm and 25 cm. The radius of its circumcircle is:",
+   "options": [
+    "12.5 cm",
+    "3 cm",
+    "12 cm",
+    "25 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a right triangle as 7² + 24² = 25², so the circumradius is half the hypotenuse.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these lengths (in cm) cannot be the sides of a triangle?",
+   "options": [
+    "4, 5, 8",
+    "7, 7, 13",
+    "5, 6, 12",
+    "6, 8, 10"
+   ],
+   "correct_index": 2,
+   "explanation": "Two sides together must be longer than the third, but 5 + 6 = 11 is less than 12.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "An exterior angle of a triangle is 110° and one of the interior opposite angles is 45°. The other interior opposite angle is:",
+   "options": [
+    "70°",
+    "55°",
+    "25°",
+    "65°"
+   ],
+   "correct_index": 3,
+   "explanation": "The exterior angle equals the sum of the two interior opposite angles, so 110° − 45° = 65°.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The diagonals of a rhombus are 10 cm and 24 cm. Each side is:",
+   "options": [
+    "13 cm",
+    "17 cm",
+    "12 cm",
+    "26 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "The diagonals bisect at right angles, so side = √(5² + 12²) = 13 cm.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An arc subtends 130° at the centre of a circle. What angle does it subtend at a point on the remaining part of the circle?",
+   "options": [
+    "130°",
+    "65°",
+    "50°",
+    "260°"
+   ],
+   "correct_index": 1,
+   "explanation": "The angle at the centre is twice the angle at the remaining part of the circle.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "sin² 20° + sin² 70° + tan² 45° = ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "0"
+   ],
+   "correct_index": 1,
+   "explanation": "sin 70° = cos 20°, so the first two terms add up to 1, and tan² 45° = 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two circles have radii 8 cm and 3 cm, and their centres are 13 cm apart. The length of their direct common tangent is:",
+   "options": [
+    "12 cm",
+    "10 cm",
+    "13 cm",
+    "11 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "Length = √(13² − (8 − 3)²) = √144 = 12 cm.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "From a point 30 m away from the foot of a tower, the angle of elevation of its top is 30°. The height of the tower is:",
+   "options": [
+    "30√3 m",
+    "15 m",
+    "10√3 m",
+    "15√3 m"
+   ],
+   "correct_index": 2,
+   "explanation": "Height = 30 tan 30° = 30/√3 = 10√3 m.",
+   "difficulty": "medium"
+  }
+ ]
+}

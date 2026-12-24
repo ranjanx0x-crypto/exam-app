@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "computer-awareness",
+ "topicId": "internet-email-and-networking",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "In an email address, the @ sign separates which two parts?",
+   "options": [
+    "The password and the name",
+    "The subject and the message",
+    "The city and the country",
+    "The user name and the domain name"
+   ],
+   "correct_index": 3,
+   "explanation": "The user name comes before @ and the domain of the mail service comes after it.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which of these is a valid IPv4 address?",
+   "options": [
+    "192.168.300.1",
+    "192.168.1.25",
+    "10.5.2",
+    "256.1.1.1"
+   ],
+   "correct_index": 1,
+   "explanation": "IPv4 has four parts, and each must lie between 0 and 255.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "About how long will a 100 MB file take to download on a 20 Mbps connection?",
+   "options": [
+    "40 seconds",
+    "5 seconds",
+    "20 seconds",
+    "80 seconds"
+   ],
+   "correct_index": 0,
+   "explanation": "100 MB is 800 megabits, and 800 ÷ 20 = 40 seconds.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A standard MAC address of a network card has how many bits?",
+   "options": [
+    "32",
+    "64",
+    "48",
+    "128"
+   ],
+   "correct_index": 2,
+   "explanation": "A MAC address has 48 bits, usually written as 12 hexadecimal digits.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which cable carries data as light signals?",
+   "options": [
+    "Twisted pair",
+    "Coaxial cable",
+    "Optical fibre",
+    "Telephone wire"
+   ],
+   "correct_index": 2,
+   "explanation": "Light travels through the glass strands of optical fibre; the others carry electrical signals.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which of these is a search engine?",
+   "options": [
+    "Bing",
+    "Firefox",
+    "Gmail",
+    "Windows"
+   ],
+   "correct_index": 0,
+   "explanation": "Bing finds web pages; Firefox is a browser, Gmail an email service and Windows an operating system.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A video is too large to attach to an email. What is the most suitable solution?",
+   "options": [
+    "Give the file a shorter name",
+    "Upload it to cloud storage and send the link",
+    "Leave the subject line blank",
+    "Send it using Bcc"
+   ],
+   "correct_index": 1,
+   "explanation": "Mail services limit attachment size, but a link to the file is not affected by that limit.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What does an ISP do?",
+   "options": [
+    "Manufactures computers",
+    "Removes viruses",
+    "Prints documents",
+    "Provides internet connections to customers"
+   ],
+   "correct_index": 3,
+   "explanation": "ISP stands for Internet Service Provider.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In a full mesh network of 5 computers, each is directly linked to every other. How many links are needed?",
+   "options": [
+    "5",
+    "10",
+    "20",
+    "25"
+   ],
+   "correct_index": 1,
+   "explanation": "The number of links is n(n − 1)/2 = 5 × 4/2 = 10.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A private network that uses web technology and is open only to an organisation's own staff is called:",
+   "options": [
+    "The internet",
+    "Bluetooth",
+    "An intranet",
+    "Telnet"
+   ],
+   "correct_index": 2,
+   "explanation": "An intranet belongs to the organisation and is not open to the public.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the small text file that a website stores in the browser to remember a login or preference?",
+   "options": [
+    "Plug-in",
+    "Firewall",
+    "Spam",
+    "Cookie"
+   ],
+   "correct_index": 3,
+   "explanation": "A cookie lets the site recognise the browser on the next visit.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many bits does an IPv6 address have?",
+   "options": [
+    "128",
+    "32",
+    "64",
+    "48"
+   ],
+   "correct_index": 0,
+   "explanation": "IPv6 uses 128 bits, which gives far more addresses than IPv4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which command is used to check whether another computer on the network responds?",
+   "options": [
+    "ping",
+    "copy",
+    "format",
+    "dir"
+   ],
+   "correct_index": 0,
+   "explanation": "ping sends small packets and shows how long the replies take.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An email that is not finished and not yet sent is kept in which folder?",
+   "options": [
+    "Sent",
+    "Spam",
+    "Inbox",
+    "Drafts"
+   ],
+   "correct_index": 3,
+   "explanation": "Unfinished mail stays in Drafts and can be opened and sent later.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "To answer a group email so that the sender and all visible recipients get it, choose:",
+   "options": [
+    "Reply",
+    "Reply All",
+    "Forward",
+    "Archive"
+   ],
+   "correct_index": 1,
+   "explanation": "Reply All sends the answer to the sender and everyone in the To and Cc fields.",
+   "difficulty": "medium"
+  }
+ ]
+}

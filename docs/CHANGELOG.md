@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.12.15 — 2026-12-24 — OSSSC CRE and Police SI complete at 3 per language; OCS polity and history
+- 115 new sets (55 EN + 60 OR, +1,722 Q, 3 duplicate drops): OSSSC CRE 10 EN + 10 OR, Police SI 33 EN + 36 OR, OCS 12 EN + 14 OR.
+- OSSSC CRE and Police SI: every topic now has 3 sets per language. With Class 10 and OSSC CGL, four of the five target exams are complete.
+- OCS: third sets for all polity and history topics. Still missing 22 EN + 24 OR: all CSAT, economy, environment and science, and geography topics (basic numeracy and physical geography need OR only).
+- The English and Odia third sets of a topic mostly carry the same questions, one a translation of the other.
+- Checks: syllogism answers were computed by script, and about half of the arithmetic and coding answers were script-checked. Law, polity, history and other fact questions were written from knowledge and not looked up in a source; the BNS, BNSS and BSA section numbers are the ones most worth a spot check.
+
 ## 0.12.14 — 2026-12-24 — OSSC CGL complete at 3 per language; most OSSSC CRE third sets
 - 100 new sets (49 EN + 51 OR, +1,495 Q, 5 duplicate drops): OSSC CGL 29 EN + 28 OR, OSSSC CRE 20 EN + 23 OR.
 - OSSC CGL: every topic now has 3 sets per language.

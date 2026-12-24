@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-civil-services-examination-ocs",
+ "subjectId": "environment-and-science",
+ "topicId": "ecology-and-biodiversity",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which is a correct grassland food chain?",
+   "options": [
+    "Snake → frog → grasshopper → grass",
+    "Grass → grasshopper → frog → snake",
+    "Grasshopper → grass → snake → frog",
+    "Grass → snake → frog → grasshopper"
+   ],
+   "correct_index": 1,
+   "explanation": "Energy passes from the producer to the herbivore and then to the carnivores.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Project Tiger was launched in India in:",
+   "options": [
+    "1973",
+    "1986",
+    "1992",
+    "2005"
+   ],
+   "correct_index": 0,
+   "explanation": "It began in 1973 with nine reserves, Simlipal among them.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An orchid growing on the branch of a mango tree without harming it is an example of:",
+   "options": [
+    "Parasitism",
+    "Predation",
+    "Commensalism",
+    "Competition"
+   ],
+   "correct_index": 2,
+   "explanation": "The orchid gains support and light, while the tree is neither helped nor harmed.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The role of a species in its ecosystem, including what it eats and when it is active, is its:",
+   "options": [
+    "Habitat",
+    "Biome",
+    "Population",
+    "Niche"
+   ],
+   "correct_index": 3,
+   "explanation": "Habitat is the address of a species; niche is its way of life.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A high biochemical oxygen demand (BOD) in a river shows that the water:",
+   "options": [
+    "Is very pure",
+    "Has much organic pollution",
+    "Is rich in fish",
+    "Has no bacteria"
+   ],
+   "correct_index": 1,
+   "explanation": "Microbes use up more oxygen when there is more organic waste to break down.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these are decomposers?",
+   "options": [
+    "Grasses",
+    "Deer",
+    "Fungi",
+    "Eagles"
+   ],
+   "correct_index": 2,
+   "explanation": "Fungi and bacteria break down dead matter and return nutrients to the soil.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The book 'Silent Spring', which warned about pesticides, was written by:",
+   "options": [
+    "Rachel Carson",
+    "Jane Goodall",
+    "Wangari Maathai",
+    "Vandana Shiva"
+   ],
+   "correct_index": 0,
+   "explanation": "The 1962 book described the harm done by DDT to birds and other life.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Chipko movement, in which villagers hugged trees, began in the 1970s in the hills of present-day:",
+   "options": [
+    "Himachal Pradesh",
+    "Sikkim",
+    "Kerala",
+    "Uttarakhand"
+   ],
+   "correct_index": 3,
+   "explanation": "It began in Chamoli district; Gaura Devi and Chandi Prasad Bhatt were among its leaders.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Great Indian Bustard, a critically endangered bird, lives mainly in:",
+   "options": [
+    "Mangrove swamps",
+    "Dry grasslands of western India",
+    "Himalayan snowfields",
+    "Evergreen rainforest"
+   ],
+   "correct_index": 1,
+   "explanation": "Most of the surviving birds are in Rajasthan.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which was the first biosphere reserve set up in India (1986)?",
+   "options": [
+    "Nanda Devi",
+    "Sundarbans",
+    "Nilgiri",
+    "Simlipal"
+   ],
+   "correct_index": 2,
+   "explanation": "The Nilgiri reserve covers parts of Tamil Nadu, Kerala and Karnataka.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Keibul Lamjao, known as a floating national park and home of the sangai deer, is in:",
+   "options": [
+    "Manipur",
+    "Assam",
+    "Mizoram",
+    "Tripura"
+   ],
+   "correct_index": 0,
+   "explanation": "It lies on Loktak Lake, on floating mats of vegetation called phumdis.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Water hyacinth in Indian ponds is a problem because it is:",
+   "options": [
+    "A rare endemic plant",
+    "A parasite of fish",
+    "A source of ozone",
+    "An invasive plant that covers the water and lowers oxygen"
+   ],
+   "correct_index": 3,
+   "explanation": "It came from South America and spreads very fast.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Gross primary production of a forest is 20,000 units and plants use 8,000 units in respiration. Net primary production is:",
+   "options": [
+    "28,000 units",
+    "12,000 units",
+    "8,000 units",
+    "2,000 units"
+   ],
+   "correct_index": 1,
+   "explanation": "NPP = GPP − respiration = 12,000 units.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The pneumatophores of mangrove plants help them mainly to:",
+   "options": [
+    "Store food",
+    "Attract insects",
+    "Take in air in waterlogged soil",
+    "Absorb salt from the sea"
+   ],
+   "correct_index": 2,
+   "explanation": "These upright roots grow out of the oxygen-poor mud for gas exchange.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The National Green Tribunal was set up under an Act passed in:",
+   "options": [
+    "2010",
+    "1986",
+    "1995",
+    "2002"
+   ],
+   "correct_index": 0,
+   "explanation": "It handles cases on environmental protection and forest conservation.",
+   "difficulty": "medium"
+  }
+ ]
+}

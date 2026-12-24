@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "general-knowledge",
+ "topicId": "art-and-culture-of-india",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Bihu is the main festival of which state?",
+   "options": [
+    "Assam",
+    "Punjab",
+    "Gujarat",
+    "Kerala"
+   ],
+   "correct_index": 0,
+   "explanation": "Bihu is held three times a year in Assam and is closely linked with farming.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Kalamkari textile painting is a famous art of:",
+   "options": [
+    "Rajasthan",
+    "Punjab",
+    "Andhra Pradesh",
+    "Nagaland"
+   ],
+   "correct_index": 2,
+   "explanation": "Srikalahasti and Machilipatnam are its two well-known centres.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Who is credited with writing the \"Natya Shastra\"?",
+   "options": [
+    "Panini",
+    "Bharata Muni",
+    "Kalidasa",
+    "Patanjali"
+   ],
+   "correct_index": 1,
+   "explanation": "This ancient work on dance, drama and music is attributed to Bharata Muni.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pandit Birju Maharaj was associated with which dance?",
+   "options": [
+    "Kathakali",
+    "Odissi",
+    "Manipuri",
+    "Kathak"
+   ],
+   "correct_index": 3,
+   "explanation": "He was a leading artist of the Lucknow gharana of Kathak.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Garba, danced during Navaratri, belongs to:",
+   "options": [
+    "Bihar",
+    "Tamil Nadu",
+    "Sikkim",
+    "Gujarat"
+   ],
+   "correct_index": 3,
+   "explanation": "In Gujarat, Garba is danced in circles during Navaratri.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Pandit Ravi Shankar was world famous for playing the:",
+   "options": [
+    "Tabla",
+    "Sitar",
+    "Flute",
+    "Santoor"
+   ],
+   "correct_index": 1,
+   "explanation": "Zakir Hussain is linked with the tabla, Hariprasad Chaurasia with the flute and Shivkumar Sharma with the santoor.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "At which of these places is the Kumbh Mela NOT held?",
+   "options": [
+    "Prayagraj",
+    "Nashik",
+    "Varanasi",
+    "Ujjain"
+   ],
+   "correct_index": 2,
+   "explanation": "It is held at Prayagraj, Haridwar, Nashik and Ujjain.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In which city is the Golden Temple (Harmandir Sahib) of the Sikhs?",
+   "options": [
+    "Amritsar",
+    "Ludhiana",
+    "Patna",
+    "Chandigarh"
+   ],
+   "correct_index": 0,
+   "explanation": "It stands in the middle of a sacred pool at Amritsar in Punjab.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The Gol Gumbaz, known for its huge dome, is at:",
+   "options": [
+    "Hyderabad",
+    "Agra",
+    "Bijapur (Vijayapura)",
+    "Delhi"
+   ],
+   "correct_index": 2,
+   "explanation": "It is the tomb of Mohammed Adil Shah at Bijapur in Karnataka.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bhimbetka, known for prehistoric rock paintings, is in:",
+   "options": [
+    "Bihar",
+    "Rajasthan",
+    "Karnataka",
+    "Madhya Pradesh"
+   ],
+   "correct_index": 3,
+   "explanation": "Bhimbetka, near Bhopal, is a UNESCO World Heritage Site.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Onam, celebrated in memory of King Mahabali, is a festival of:",
+   "options": [
+    "Kerala",
+    "Telangana",
+    "Assam",
+    "Goa"
+   ],
+   "correct_index": 0,
+   "explanation": "Flower patterns (pookkalam) and boat races are part of Onam.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "\"Phulkari\" embroidery is a speciality of:",
+   "options": [
+    "Odisha",
+    "Punjab",
+    "West Bengal",
+    "Kerala"
+   ],
+   "correct_index": 1,
+   "explanation": "Flower designs are worked on cloth with coloured silk thread.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Manipuri dance is mainly based on which theme?",
+   "options": [
+    "The Mahabharata war",
+    "The Raslila of Radha and Krishna",
+    "The life of the Buddha",
+    "Hunting stories"
+   ],
+   "correct_index": 1,
+   "explanation": "Devotional Raslila and gentle movements are typical of Manipuri dance.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which Mughal emperor built the city of Fatehpur Sikri?",
+   "options": [
+    "Akbar",
+    "Babur",
+    "Shah Jahan",
+    "Aurangzeb"
+   ],
+   "correct_index": 0,
+   "explanation": "Akbar built it near Agra as his capital. The Buland Darwaza stands there.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "\"Sangam literature\" was composed in which language?",
+   "options": [
+    "Telugu",
+    "Sanskrit",
+    "Tamil",
+    "Pali"
+   ],
+   "correct_index": 2,
+   "explanation": "It is a collection of ancient Tamil poetry from south India.",
+   "difficulty": "medium"
+  }
+ ]
+}

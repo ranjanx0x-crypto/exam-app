@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "general-knowledge",
+ "topicId": "general-science",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which two things are needed for iron to rust?",
+   "options": [
+    "Oxygen and water",
+    "Nitrogen and light",
+    "Hydrogen and oil",
+    "Carbon dioxide alone"
+   ],
+   "correct_index": 0,
+   "explanation": "Paint or oil keeps oxygen and water away from the iron, so it does not rust.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A lack of iodine in food causes:",
+   "options": [
+    "Anaemia",
+    "Night blindness",
+    "Goitre",
+    "Beriberi"
+   ],
+   "correct_index": 2,
+   "explanation": "The thyroid needs iodine to make its hormone and swells when iodine is lacking.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A speed of 72 km/h equals how many metres per second?",
+   "options": [
+    "36",
+    "20",
+    "18",
+    "25"
+   ],
+   "correct_index": 1,
+   "explanation": "72 × 5/18 = 20 m/s.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Why is it easier to float in the sea than in a river?",
+   "options": [
+    "Sea water is colder",
+    "There is no gravity at sea",
+    "Sea water is lighter",
+    "Salt water has a higher density"
+   ],
+   "correct_index": 3,
+   "explanation": "Denser water gives a larger upward buoyant force.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these turns blue litmus paper red?",
+   "options": [
+    "Lime water",
+    "Soap solution",
+    "Salt solution",
+    "Lemon juice"
+   ],
+   "correct_index": 3,
+   "explanation": "Lemon juice contains citric acid, and acids turn blue litmus red.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Dengue fever is spread by which insect?",
+   "options": [
+    "Female Anopheles mosquito",
+    "Aedes mosquito",
+    "Culex mosquito",
+    "Sandfly"
+   ],
+   "correct_index": 1,
+   "explanation": "Aedes mosquitoes carry the dengue virus, while Anopheles spreads malaria.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which blood component plays the main part in clotting after a cut?",
+   "options": [
+    "Red blood cells",
+    "White blood cells",
+    "Platelets",
+    "Haemoglobin"
+   ],
+   "correct_index": 2,
+   "explanation": "Platelets collect at the wound and start the clotting process.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which strong-smelling substance is added to LPG so that leaks can be noticed?",
+   "options": [
+    "Ethyl mercaptan",
+    "Methane",
+    "Ethanol",
+    "Argon"
+   ],
+   "correct_index": 0,
+   "explanation": "LPG has almost no smell of its own, so ethyl mercaptan is added.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The power of a convex lens of focal length 50 cm is:",
+   "options": [
+    "−2 D",
+    "+0.5 D",
+    "+2 D",
+    "+5 D"
+   ],
+   "correct_index": 2,
+   "explanation": "Power = 1/f in metres = 1/0.5 = +2 dioptres.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Why does food cook faster in a pressure cooker?",
+   "options": [
+    "Water boils at a lower temperature",
+    "There is no air inside",
+    "The metal does not absorb heat",
+    "High pressure raises the boiling point of water"
+   ],
+   "correct_index": 3,
+   "explanation": "Water boils above 100 °C, so the food is cooked at a higher temperature.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which property must an electric fuse wire have?",
+   "options": [
+    "A low melting point",
+    "A very high melting point",
+    "Magnetism",
+    "No electrical conductivity"
+   ],
+   "correct_index": 0,
+   "explanation": "When the current is too high, the wire melts quickly and breaks the circuit.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is called the \"master gland\" because it controls many other glands?",
+   "options": [
+    "Thyroid",
+    "Pituitary",
+    "Pancreas",
+    "Adrenal"
+   ],
+   "correct_index": 1,
+   "explanation": "Hormones of the pituitary, found below the brain, direct other glands.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An echo from a cliff is heard 2 seconds after a shout. If sound travels at 340 m/s, how far is the cliff?",
+   "options": [
+    "680 m",
+    "340 m",
+    "170 m",
+    "1360 m"
+   ],
+   "correct_index": 1,
+   "explanation": "Sound covers 680 m going and returning, so the cliff is 340 m away.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Plaster of Paris is made from:",
+   "options": [
+    "Gypsum",
+    "Limestone",
+    "Common salt",
+    "Bauxite"
+   ],
+   "correct_index": 0,
+   "explanation": "Heating gypsum to about 100 °C (373 K) drives off part of its water.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which plant tissue carries water from the roots to the leaves?",
+   "options": [
+    "Phloem",
+    "Cambium",
+    "Xylem",
+    "Epidermis"
+   ],
+   "correct_index": 2,
+   "explanation": "Xylem carries water and minerals, while phloem carries prepared food.",
+   "difficulty": "medium"
+  }
+ ]
+}

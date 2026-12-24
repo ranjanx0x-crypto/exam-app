@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "subjectId": "general-knowledge",
+ "topicId": "environment-and-climate-change",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "When was Project Tiger launched in India?",
+   "options": [
+    "1952",
+    "1986",
+    "1973",
+    "1992"
+   ],
+   "correct_index": 2,
+   "explanation": "It began in 1973 because the number of tigers had fallen sharply.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In which movement did villagers hug trees to save them from being cut?",
+   "options": [
+    "Chipko Movement",
+    "Narmada Bachao Andolan",
+    "Bhoodan Movement",
+    "Swadeshi Movement"
+   ],
+   "correct_index": 0,
+   "explanation": "It took place in the 1970s in what is now Uttarakhand, with women in a leading role.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which of these is a non-renewable source of energy?",
+   "options": [
+    "Wind",
+    "Solar energy",
+    "Tidal energy",
+    "Natural gas"
+   ],
+   "correct_index": 3,
+   "explanation": "Natural gas takes millions of years to form, so it cannot be replaced quickly.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Why are PM2.5 particles in the air especially harmful?",
+   "options": [
+    "They affect only the eyes",
+    "They are small enough to go deep into the lungs",
+    "They are heavy and settle at once",
+    "They stop rainfall"
+   ],
+   "correct_index": 1,
+   "explanation": "Their diameter is 2.5 micrometres or less, so the nose cannot filter them out.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "When household waste is sorted, wet waste such as vegetable peels goes into which bin?",
+   "options": [
+    "Blue",
+    "Green",
+    "Red",
+    "Black"
+   ],
+   "correct_index": 1,
+   "explanation": "The green bin is for wet, biodegradable waste and the blue bin for dry waste.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which of these is a decomposer that returns nutrients from dead matter to the soil?",
+   "options": [
+    "Grass",
+    "Deer",
+    "Hawk",
+    "Fungus"
+   ],
+   "correct_index": 3,
+   "explanation": "Fungi and bacteria are decomposers. Grass is a producer; deer and hawks are consumers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is a \"carbon sink\"?",
+   "options": [
+    "A system such as a forest or ocean that absorbs more carbon than it releases",
+    "A coal store",
+    "A factory chimney",
+    "A petrol pump"
+   ],
+   "correct_index": 0,
+   "explanation": "Forests, soils and oceans take in carbon dioxide and slow down warming.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which was the first biosphere reserve of India?",
+   "options": [
+    "Simlipal",
+    "Sundarbans",
+    "Nilgiri",
+    "Nanda Devi"
+   ],
+   "correct_index": 2,
+   "explanation": "Nilgiri was declared in 1986 and spreads over Tamil Nadu, Kerala and Karnataka.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which body publishes assessment reports on the science of climate change?",
+   "options": [
+    "IPCC",
+    "WTO",
+    "UNICEF",
+    "ILO"
+   ],
+   "correct_index": 0,
+   "explanation": "The IPCC was set up in 1988 by the WMO and UNEP.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Apart from melting ice, what is the other main reason for sea-level rise in a warming world?",
+   "options": [
+    "Growth in the number of fish",
+    "Expansion of sea water as it warms",
+    "Weaker tides",
+    "Increase in salt"
+   ],
+   "correct_index": 1,
+   "explanation": "Water takes up more volume when heated, which is called thermal expansion.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Van Mahotsav, the tree-planting festival, is held in the first week of:",
+   "options": [
+    "January",
+    "October",
+    "July",
+    "December"
+   ],
+   "correct_index": 2,
+   "explanation": "Saplings grow well as the rains begin. K. M. Munshi started it in 1950.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which is the national aquatic animal of India?",
+   "options": [
+    "Irrawaddy dolphin",
+    "Olive Ridley turtle",
+    "Gharial",
+    "Gangetic dolphin"
+   ],
+   "correct_index": 3,
+   "explanation": "The freshwater Gangetic river dolphin has been declared the national aquatic animal.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Silent Valley, saved after protests against a hydroelectric project, is in:",
+   "options": [
+    "Himachal Pradesh",
+    "Goa",
+    "Meghalaya",
+    "Kerala"
+   ],
+   "correct_index": 3,
+   "explanation": "This rainforest in Palakkad district later became a national park.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Among the \"3 Rs\" of waste management, which first step is best for the environment?",
+   "options": [
+    "Recycle",
+    "Burn",
+    "Reduce",
+    "Bury"
+   ],
+   "correct_index": 2,
+   "explanation": "Using less prevents waste from being created. Reuse and recycling come after it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What does \"COP\" stand for in climate meetings?",
+   "options": [
+    "Conference of the Parties",
+    "Council of Pollution",
+    "Control of Plastics",
+    "Committee on Power"
+   ],
+   "correct_index": 0,
+   "explanation": "It is the meeting of the countries that have joined the UNFCCC.",
+   "difficulty": "medium"
+  }
+ ]
+}

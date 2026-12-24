@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-civil-services-examination-ocs",
+ "subjectId": "environment-and-science",
+ "topicId": "general-science",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which metal is liquid at ordinary room temperature?",
+   "options": [
+    "Sodium",
+    "Lead",
+    "Mercury",
+    "Zinc"
+   ],
+   "correct_index": 2,
+   "explanation": "Mercury melts at about −39°C.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A car moving at 20 m/s is brought to rest in 4 s. Its retardation is:",
+   "options": [
+    "4 m/s²",
+    "5 m/s²",
+    "16 m/s²",
+    "80 m/s²"
+   ],
+   "correct_index": 1,
+   "explanation": "Change of speed ÷ time = 20/4 = 5 m/s².",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Washing soda is chemically:",
+   "options": [
+    "Sodium hydroxide",
+    "Sodium bicarbonate",
+    "Calcium carbonate",
+    "Hydrated sodium carbonate"
+   ],
+   "correct_index": 3,
+   "explanation": "Its formula is Na₂CO₃·10H₂O; baking soda is NaHCO₃.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Dentists use a concave mirror because, when held close to a tooth, it gives:",
+   "options": [
+    "An enlarged, upright image",
+    "A small, inverted image",
+    "A real image on a screen",
+    "An image of the same size"
+   ],
+   "correct_index": 0,
+   "explanation": "An object between the pole and the focus of a concave mirror has a virtual, erect and magnified image.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Sound waves with a frequency above 20,000 Hz are called:",
+   "options": [
+    "Infrasonic",
+    "Supersonic",
+    "Ultrasonic",
+    "Subsonic"
+   ],
+   "correct_index": 2,
+   "explanation": "Humans cannot hear them, but they are used in SONAR and medical scans.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The sting of an ant contains which acid?",
+   "options": [
+    "Citric acid",
+    "Formic acid",
+    "Lactic acid",
+    "Tartaric acid"
+   ],
+   "correct_index": 1,
+   "explanation": "A mild base such as baking soda paste gives relief.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A person who cannot see distant objects clearly needs spectacles with:",
+   "options": [
+    "Convex lenses",
+    "Cylindrical lenses",
+    "Plane glass",
+    "Concave lenses"
+   ],
+   "correct_index": 3,
+   "explanation": "In myopia the image forms in front of the retina; a concave lens moves it back.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Galvanisation protects iron from rust by coating it with:",
+   "options": [
+    "Zinc",
+    "Copper",
+    "Silver",
+    "Lead"
+   ],
+   "correct_index": 0,
+   "explanation": "Zinc corrodes in preference to iron, so protection lasts even when the coat is scratched.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A fuse wire in an electric circuit should have:",
+   "options": [
+    "A high melting point and very low resistance",
+    "No resistance at all",
+    "A low melting point",
+    "A thick rubber coating"
+   ],
+   "correct_index": 2,
+   "explanation": "It must melt and break the circuit when the current becomes too large.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Water has its greatest density at about:",
+   "options": [
+    "0°C",
+    "4°C",
+    "25°C",
+    "100°C"
+   ],
+   "correct_index": 1,
+   "explanation": "This is why lakes freeze from the top while fish survive in the denser water below.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Thunder is heard 3 seconds after the lightning is seen. If sound travels at 340 m/s, the lightning was about how far away?",
+   "options": [
+    "113 m",
+    "340 m",
+    "680 m",
+    "1,020 m"
+   ],
+   "correct_index": 3,
+   "explanation": "Light arrives almost at once, so distance = 340 × 3 = 1,020 m.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Ethyl mercaptan is added to LPG in order to:",
+   "options": [
+    "Give it a smell so that leaks are noticed",
+    "Make it burn hotter",
+    "Turn it into a liquid",
+    "Give it a colour"
+   ],
+   "correct_index": 0,
+   "explanation": "LPG has almost no smell of its own.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Plaster of Paris is made by heating:",
+   "options": [
+    "Limestone",
+    "Marble",
+    "Gypsum",
+    "Quartz"
+   ],
+   "correct_index": 2,
+   "explanation": "Gypsum heated to about 373 K loses part of its water and forms calcium sulphate hemihydrate.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A porter walks on a level platform with a load on his head. The work done by him against gravity on the load is:",
+   "options": [
+    "Maximum",
+    "Zero",
+    "Negative",
+    "Equal to the weight of the load"
+   ],
+   "correct_index": 1,
+   "explanation": "The displacement is horizontal, at right angles to the vertical force.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A transformer works on the principle of:",
+   "options": [
+    "Heating effect of current",
+    "Static electricity",
+    "Chemical effect of current",
+    "Mutual induction"
+   ],
+   "correct_index": 3,
+   "explanation": "A changing current in one coil induces a voltage in the other, so it works only with alternating current.",
+   "difficulty": "hard"
+  }
+ ]
+}

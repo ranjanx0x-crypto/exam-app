@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-civil-services-examination-ocs",
+ "subjectId": "environment-and-science",
+ "topicId": "science-and-technology",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ISRO's main launch centre, the Satish Dhawan Space Centre, is at:",
+   "options": [
+    "Thumba",
+    "Chandipur",
+    "Sriharikota",
+    "Bengaluru"
+   ],
+   "correct_index": 2,
+   "explanation": "It lies on an island off the coast of Andhra Pradesh.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The BrahMos cruise missile was developed jointly by India and:",
+   "options": [
+    "France",
+    "Russia",
+    "Israel",
+    "The United States"
+   ],
+   "correct_index": 1,
+   "explanation": "Its name joins the Brahmaputra and Moskva rivers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In 1980 the Rohini satellite became the first to be put in orbit by an Indian-made rocket. That rocket was:",
+   "options": [
+    "PSLV",
+    "ASLV",
+    "GSLV",
+    "SLV-3"
+   ],
+   "correct_index": 3,
+   "explanation": "A. P. J. Abdul Kalam was the project director of SLV-3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Tejas is the name of an Indian:",
+   "options": [
+    "Light combat aircraft",
+    "Nuclear submarine",
+    "Weather satellite",
+    "Battle tank"
+   ],
+   "correct_index": 0,
+   "explanation": "It was designed by the Aeronautical Development Agency and is built by HAL.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "National Science Day is observed on 28 February to mark the discovery of the:",
+   "options": [
+    "Zero",
+    "Boson",
+    "Raman effect",
+    "Structure of DNA"
+   ],
+   "correct_index": 2,
+   "explanation": "C. V. Raman announced the effect on 28 February 1928 and won the Nobel Prize in 1930.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "India's first nuclear research reactor, which started in 1956, was named:",
+   "options": [
+    "Dhruva",
+    "Apsara",
+    "Kamini",
+    "Cirus"
+   ],
+   "correct_index": 1,
+   "explanation": "It was a swimming-pool type reactor at Trombay.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The Integrated Test Range used for missile trials at Chandipur is in which district of Odisha?",
+   "options": [
+    "Puri",
+    "Bhadrak",
+    "Ganjam",
+    "Balasore"
+   ],
+   "correct_index": 3,
+   "explanation": "DRDO also uses Abdul Kalam Island off the Bhadrak coast.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a hydrogen fuel cell that makes electricity, the main by-product is:",
+   "options": [
+    "Water",
+    "Carbon monoxide",
+    "Methane",
+    "Sulphur dioxide"
+   ],
+   "correct_index": 0,
+   "explanation": "Hydrogen combines with oxygen, giving electricity, heat and water.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "To find its position in three dimensions, a GPS receiver needs signals from at least:",
+   "options": [
+    "One satellite",
+    "Two satellites",
+    "Four satellites",
+    "Ten satellites"
+   ],
+   "correct_index": 2,
+   "explanation": "Three fix the position and the fourth corrects the receiver's clock error.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'Golden Rice' is a genetically modified rice that is rich in:",
+   "options": [
+    "Iron",
+    "Beta-carotene",
+    "Vitamin C",
+    "Iodine"
+   ],
+   "correct_index": 1,
+   "explanation": "The body turns beta-carotene into vitamin A.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A network of everyday devices that collect and share data over the internet is called:",
+   "options": [
+    "Cloud seeding",
+    "Virtual reality",
+    "Quantum computing",
+    "The Internet of Things"
+   ],
+   "correct_index": 3,
+   "explanation": "Smart meters and connected watches are common examples.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Below a certain critical temperature, a superconductor shows:",
+   "options": [
+    "Zero electrical resistance",
+    "Very high resistance",
+    "No magnetic behaviour of any kind",
+    "Radioactivity"
+   ],
+   "correct_index": 0,
+   "explanation": "It also expels magnetic fields, which is called the Meissner effect.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "NISER, a national institute for science education and research, is located at:",
+   "options": [
+    "Rourkela",
+    "Berhampur",
+    "Jatni, near Bhubaneswar",
+    "Sambalpur"
+   ],
+   "correct_index": 2,
+   "explanation": "NISER works under the Department of Atomic Energy.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The rechargeable batteries used in most electric cars and mobile phones today are:",
+   "options": [
+    "Lead-acid",
+    "Zinc-carbon",
+    "Nickel-iron",
+    "Lithium-ion"
+   ],
+   "correct_index": 3,
+   "explanation": "They store much energy for their weight; their development won the 2019 Nobel Prize in Chemistry.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3D printing is also called additive manufacturing because it:",
+   "options": [
+    "Adds colour to paper prints",
+    "Builds an object layer by layer",
+    "Cuts a shape out of a solid block",
+    "Joins ready-made parts with glue"
+   ],
+   "correct_index": 1,
+   "explanation": "Traditional machining removes material; 3D printing adds only what is needed.",
+   "difficulty": "medium"
+  }
+ ]
+}

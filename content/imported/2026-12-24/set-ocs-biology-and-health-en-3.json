@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-civil-services-examination-ocs",
+ "subjectId": "environment-and-science",
+ "topicId": "biology-and-health",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Night blindness is caused by a lack of:",
+   "options": [
+    "Vitamin A",
+    "Vitamin B12",
+    "Vitamin C",
+    "Vitamin K"
+   ],
+   "correct_index": 0,
+   "explanation": "Vitamin A is needed to make rhodopsin, the pigment used for seeing in dim light.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which ABO blood group can receive red cells of any ABO group?",
+   "options": [
+    "O",
+    "A",
+    "AB",
+    "B"
+   ],
+   "correct_index": 2,
+   "explanation": "AB blood has no anti-A or anti-B antibodies in its plasma.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Penicillin, the first widely used antibiotic, was discovered in 1928 by:",
+   "options": [
+    "Louis Pasteur",
+    "Alexander Fleming",
+    "Robert Koch",
+    "Edward Jenner"
+   ],
+   "correct_index": 1,
+   "explanation": "Fleming saw that a Penicillium mould killed bacteria on his culture plate.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Edward Jenner used material from which disease to protect people against smallpox?",
+   "options": [
+    "Chickenpox",
+    "Measles",
+    "Rabies",
+    "Cowpox"
+   ],
+   "correct_index": 3,
+   "explanation": "The word 'vaccine' comes from the Latin 'vacca', meaning cow.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Tablets given to pregnant women to prevent anaemia contain mainly:",
+   "options": [
+    "Iron and folic acid",
+    "Calcium and vitamin D",
+    "Iodine and zinc",
+    "Vitamins C and E"
+   ],
+   "correct_index": 0,
+   "explanation": "Iron is needed for haemoglobin and folic acid for making new cells.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The HbA1c test shows a person's:",
+   "options": [
+    "Kidney function",
+    "Cholesterol level",
+    "Average blood sugar over the past two to three months",
+    "Blood group"
+   ],
+   "correct_index": 2,
+   "explanation": "Glucose sticks to haemoglobin during the life of red cells, so the test shows a long-term average.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In India, lymphatic filariasis is spread mainly by which mosquito?",
+   "options": [
+    "Aedes",
+    "Culex",
+    "Anopheles",
+    "None; it spreads by flies"
+   ],
+   "correct_index": 1,
+   "explanation": "Culex quinquefasciatus breeds in dirty, stagnant water.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "India was certified free of wild polio, along with the WHO South-East Asia Region, in:",
+   "options": [
+    "1998",
+    "2005",
+    "2011",
+    "2014"
+   ],
+   "correct_index": 3,
+   "explanation": "The last wild polio case in India was reported in January 2011, and certification came after three years.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Oral rehydration solution (ORS) works because glucose:",
+   "options": [
+    "Helps the intestine absorb sodium and water",
+    "Kills the germs that cause diarrhoea",
+    "Stops all bowel movement",
+    "Replaces lost blood"
+   ],
+   "correct_index": 0,
+   "explanation": "It prevents death from dehydration but does not itself kill the germs.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Cholera spreads mainly through:",
+   "options": [
+    "Mosquito bites",
+    "Coughing",
+    "Contaminated water and food",
+    "Dog bites"
+   ],
+   "correct_index": 2,
+   "explanation": "It is caused by the bacterium Vibrio cholerae.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these can spread through infected blood and unsafe injections?",
+   "options": [
+    "Hepatitis A",
+    "Hepatitis B",
+    "Typhoid",
+    "Cholera"
+   ],
+   "correct_index": 1,
+   "explanation": "Hepatitis A, typhoid and cholera spread through contaminated food and water.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which chamber of the human heart has the thickest wall?",
+   "options": [
+    "Right atrium",
+    "Left atrium",
+    "Right ventricle",
+    "Left ventricle"
+   ],
+   "correct_index": 3,
+   "explanation": "It must pump blood to the whole body, while the right ventricle pumps only to the lungs.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In the human body, the digestion of protein begins in the:",
+   "options": [
+    "Mouth",
+    "Stomach",
+    "Large intestine",
+    "Liver"
+   ],
+   "correct_index": 1,
+   "explanation": "Pepsin acts on protein in the acidic gastric juice.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Breathing carbon monoxide is dangerous because it:",
+   "options": [
+    "Binds to haemoglobin far more strongly than oxygen does",
+    "Turns into acid in the lungs",
+    "Destroys white blood cells",
+    "Raises the blood sugar"
+   ],
+   "correct_index": 0,
+   "explanation": "The blood then cannot carry enough oxygen to the tissues.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A person weighs 64 kg and is 1.6 m tall. The body mass index (BMI) is:",
+   "options": [
+    "20",
+    "22.5",
+    "25",
+    "40"
+   ],
+   "correct_index": 2,
+   "explanation": "BMI = 64 ÷ (1.6 × 1.6) = 64 ÷ 2.56 = 25.",
+   "difficulty": "hard"
+  }
+ ]
+}

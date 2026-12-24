@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-civil-services-examination-ocs",
+ "subjectId": "environment-and-science",
+ "topicId": "climate-change",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Before the Industrial Revolution, the carbon dioxide level in the air was about:",
+   "options": [
+    "180 ppm",
+    "280 ppm",
+    "350 ppm",
+    "420 ppm"
+   ],
+   "correct_index": 1,
+   "explanation": "It has since risen past 400 ppm, mainly from burning fossil fuels and clearing forests.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The first Conference of the Parties (COP1) to the UNFCCC was held in 1995 at:",
+   "options": [
+    "Kyoto",
+    "Rio de Janeiro",
+    "Geneva",
+    "Berlin"
+   ],
+   "correct_index": 3,
+   "explanation": "The Berlin Mandate agreed there led to the Kyoto Protocol two years later.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Without the natural greenhouse effect, the Earth's average surface temperature would be about:",
+   "options": [
+    "−18°C",
+    "0°C",
+    "10°C",
+    "15°C"
+   ],
+   "correct_index": 0,
+   "explanation": "The natural effect keeps the average near 15°C, which makes life possible.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The principle that all countries must act on climate change but rich countries should do more is called:",
+   "options": [
+    "Polluter's pardon",
+    "Carbon neutrality",
+    "Common but differentiated responsibilities",
+    "Free and prior consent"
+   ],
+   "correct_index": 2,
+   "explanation": "It is a founding principle of the UNFCCC and reflects past emissions and capacity.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is an example of adaptation to climate change, not mitigation?",
+   "options": [
+    "Replacing coal plants with solar power",
+    "Growing salt-tolerant rice in coastal areas",
+    "Using electric buses",
+    "Improving engine efficiency"
+   ],
+   "correct_index": 1,
+   "explanation": "Adaptation adjusts to the effects; mitigation cuts the emissions that cause them.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Thawing of permafrost in the Arctic is a concern because it:",
+   "options": [
+    "Raises the ozone level",
+    "Cools the oceans",
+    "Increases snowfall at the equator",
+    "Releases stored methane and carbon dioxide"
+   ],
+   "correct_index": 3,
+   "explanation": "Frozen soil holds large amounts of old organic carbon, which microbes break down once it thaws.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The Keeling Curve is a record of:",
+   "options": [
+    "Carbon dioxide levels measured at Mauna Loa",
+    "Sea level at Chennai",
+    "Arctic ice thickness",
+    "Global rainfall"
+   ],
+   "correct_index": 0,
+   "explanation": "Charles Keeling began the measurements in Hawaii in 1958.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Mission LiFE, promoted by India, asks people to:",
+   "options": [
+    "Move to cities",
+    "Plant only cash crops",
+    "Adopt environment-friendly lifestyles",
+    "Stop using all electricity"
+   ],
+   "correct_index": 2,
+   "explanation": "LiFE stands for Lifestyle for Environment, an idea India put forward at COP26.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The Green Climate Fund, which helps developing countries, has its headquarters in:",
+   "options": [
+    "Switzerland",
+    "South Korea",
+    "Kenya",
+    "Germany"
+   ],
+   "correct_index": 1,
+   "explanation": "Its office is in Songdo, Incheon.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these is NOT a greenhouse gas?",
+   "options": [
+    "Methane",
+    "Nitrous oxide",
+    "Water vapour",
+    "Nitrogen"
+   ],
+   "correct_index": 3,
+   "explanation": "Nitrogen (N₂) makes up most of the air but does not absorb the Earth's heat radiation.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If methane's global warming potential is taken as 28, then 2 tonnes of methane equal how many tonnes of CO₂ equivalent?",
+   "options": [
+    "14",
+    "30",
+    "56",
+    "280"
+   ],
+   "correct_index": 2,
+   "explanation": "2 × 28 = 56 tonnes of CO₂ equivalent.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "REDD+ is a mechanism that rewards developing countries for:",
+   "options": [
+    "Reducing emissions from deforestation and forest degradation",
+    "Building nuclear plants",
+    "Raising coal output",
+    "Reducing the use of plastic"
+   ],
+   "correct_index": 0,
+   "explanation": "It also covers conservation and sustainable management of forests.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which practice in paddy farming helps to cut methane emissions?",
+   "options": [
+    "Keeping fields flooded all season",
+    "Alternate wetting and drying of fields",
+    "Adding more fresh straw to flooded soil",
+    "Growing three wet crops a year"
+   ],
+   "correct_index": 1,
+   "explanation": "Methane forms in waterlogged soil without oxygen; drying lets air in.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which surface has the highest albedo, that is, reflects the most sunlight?",
+   "options": [
+    "Ocean water",
+    "Dense forest",
+    "Black soil",
+    "Fresh snow"
+   ],
+   "correct_index": 3,
+   "explanation": "Fresh snow reflects about 80-90% of sunlight, so losing snow cover adds to warming.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is NOT one of the eight missions under India's National Action Plan on Climate Change (2008)?",
+   "options": [
+    "National Solar Mission",
+    "National Water Mission",
+    "National Rural Livelihoods Mission",
+    "National Mission for a Green India"
+   ],
+   "correct_index": 2,
+   "explanation": "The livelihoods mission is a poverty programme of the Ministry of Rural Development.",
+   "difficulty": "hard"
+  }
+ ]
+}

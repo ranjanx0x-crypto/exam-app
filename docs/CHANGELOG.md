@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.12.16 — 2026-12-24 — OCS complete; all five target exams at 3 sets per language
+- 46 new OCS sets (22 EN + 24 OR, +690 Q, 0 duplicate drops): third sets for all CSAT, economy, environment and science, and geography topics.
+- Class 10, OSSC CGL, OSSSC CRE, Police SI and OCS now have 3 EN and 3 OR sets in every topic; `gap.mjs` lists no gaps.
+- Except for basic numeracy and physical geography (OR only), the English and Odia third sets of a topic carry the same questions, one a translation of the other.
+- Checks: numeric and reasoning answers were worked out by hand, not by script; fact questions were written from knowledge and not looked up in a source.
+- Known overlap: a few third-set questions repeat a point from another topic or an older set, e.g. "students between Anil and Bina" in logical reasoning matches one in the analytical ability hard set. The importer checks duplicates only within a topic.
+
 ## 0.12.15 — 2026-12-24 — OSSSC CRE and Police SI complete at 3 per language; OCS polity and history
 - 115 new sets (55 EN + 60 OR, +1,722 Q, 3 duplicate drops): OSSSC CRE 10 EN + 10 OR, Police SI 33 EN + 36 OR, OCS 12 EN + 14 OR.
 - OSSSC CRE and Police SI: every topic now has 3 sets per language. With Class 10 and OSSC CGL, four of the five target exams are complete.

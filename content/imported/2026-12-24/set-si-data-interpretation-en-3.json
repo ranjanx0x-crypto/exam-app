@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "quantitative-aptitude",
+ "topicId": "data-interpretation",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Cases registered/solved at four police stations: A 120/90, B 150/105, C 80/64, D 200/130. How many cases in all are still unsolved?",
+   "options": [
+    "161",
+    "389",
+    "151",
+    "171"
+   ],
+   "correct_index": 0,
+   "explanation": "550 − 389 = 161",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Cases registered/solved at four police stations: A 120/90, B 150/105, C 80/64, D 200/130. Which station has the highest rate of solving cases?",
+   "options": [
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "A 75%, B 70%, C 80%, D 65%",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Cases registered/solved at four police stations: A 120/90, B 150/105, C 80/64, D 200/130. How many more unsolved cases does D have than A?",
+   "options": [
+    "30",
+    "80",
+    "70",
+    "40"
+   ],
+   "correct_index": 3,
+   "explanation": "(200 − 130) − (120 − 90) = 70 − 30 = 40",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Cases registered/solved at four police stations: A 120/90, B 150/105, C 80/64, D 200/130. What is the ratio of cases registered at A to those at B?",
+   "options": [
+    "6 : 7",
+    "5 : 4",
+    "4 : 5",
+    "3 : 5"
+   ],
+   "correct_index": 2,
+   "explanation": "120 : 150 = 4 : 5",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Cases registered/solved at four police stations: A 120/90, B 150/105, C 80/64, D 200/130. If B solves 15 more cases, what will its solving rate be?",
+   "options": [
+    "78%",
+    "85%",
+    "80%",
+    "75%"
+   ],
+   "correct_index": 2,
+   "explanation": "(105 + 15) ÷ 150 × 100 = 80",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Road accidents in a district: Jan 45, Feb 60, Mar 50, Apr 35, May 40, Jun 70. What is the monthly average?",
+   "options": [
+    "50",
+    "55",
+    "52",
+    "48"
+   ],
+   "correct_index": 0,
+   "explanation": "300 ÷ 6 = 50",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Road accidents in a district: Jan 45, Feb 60, Mar 50, Apr 35, May 40, Jun 70. By what percentage did accidents rise from April to June?",
+   "options": [
+    "100%",
+    "200%",
+    "35%",
+    "50%"
+   ],
+   "correct_index": 0,
+   "explanation": "(70 − 35) ÷ 35 × 100 = 100",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Road accidents in a district: Jan 45, Feb 60, Mar 50, Apr 35, May 40, Jun 70. In a pie chart of the six months, what angle will June have?",
+   "options": [
+    "90°",
+    "70°",
+    "72°",
+    "84°"
+   ],
+   "correct_index": 3,
+   "explanation": "70 ÷ 300 × 360 = 84",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Road accidents in a district: Jan 45, Feb 60, Mar 50, Apr 35, May 40, Jun 70. In how many months was the number above the six-month average?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "3"
+   ],
+   "correct_index": 1,
+   "explanation": "300 ÷ 6 = 50; 60 > 50, 70 > 50",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Road accidents in a district: Jan 45, Feb 60, Mar 50, Apr 35, May 40, Jun 70. In which month was the fall from the previous month the largest?",
+   "options": [
+    "March",
+    "May",
+    "April",
+    "June"
+   ],
+   "correct_index": 2,
+   "explanation": "Mar −10, Apr −15",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The 90 staff of a police unit: Constables 54, Head Constables 18, ASIs 9, SIs 6, Inspectors 3. What percentage of the staff are Constables?",
+   "options": [
+    "54%",
+    "60%",
+    "50%",
+    "65%"
+   ],
+   "correct_index": 1,
+   "explanation": "54 ÷ 90 × 100 = 60",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The 90 staff of a police unit: Constables 54, Head Constables 18, ASIs 9, SIs 6, Inspectors 3. What angle will Head Constables have in a pie chart?",
+   "options": [
+    "80°",
+    "65°",
+    "72°",
+    "18°"
+   ],
+   "correct_index": 2,
+   "explanation": "18 ÷ 90 × 360 = 72",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The 90 staff of a police unit: Constables 54, Head Constables 18, ASIs 9, SIs 6, Inspectors 3. What is the ratio of Constables to SIs?",
+   "options": [
+    "6 : 1",
+    "3 : 1",
+    "18 : 1",
+    "9 : 1"
+   ],
+   "correct_index": 3,
+   "explanation": "54 : 6 = 9 : 1",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The 90 staff of a police unit: Constables 54, Head Constables 18, ASIs 9, SIs 6, Inspectors 3. If 10 new Constables join, what percentage of the staff will be Constables?",
+   "options": [
+    "71%",
+    "64%",
+    "70%",
+    "60%"
+   ],
+   "correct_index": 1,
+   "explanation": "(54 + 10) ÷ (90 + 10) × 100 = 64",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The 90 staff of a police unit: Constables 54, Head Constables 18, ASIs 9, SIs 6, Inspectors 3. What percentage of the staff hold a rank above ASI?",
+   "options": [
+    "9%",
+    "10%",
+    "20%",
+    "15%"
+   ],
+   "correct_index": 1,
+   "explanation": "(6 + 3) ÷ 90 × 100 = 10",
+   "difficulty": "medium"
+  }
+ ]
+}

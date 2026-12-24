@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "quantitative-aptitude",
+ "topicId": "profit-and-loss",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A man buys an old scooter for ₹18,000, spends ₹2,000 on repairs and sells it for ₹23,000. What is his profit percentage?",
+   "options": [
+    "27.8%",
+    "13%",
+    "15%",
+    "16.7%"
+   ],
+   "correct_index": 2,
+   "explanation": "3000 ÷ 20000 × 100 = 15",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the profit is one-fifth of the selling price, what is the profit percentage on cost?",
+   "options": [
+    "30%",
+    "16.7%",
+    "25%",
+    "20%"
+   ],
+   "correct_index": 2,
+   "explanation": "5 − 1 = 4; 1 ÷ 4 × 100 = 25",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A bag marked ₹1,500 is sold for ₹1,275. What is the discount percentage?",
+   "options": [
+    "15%",
+    "20%",
+    "17.6%",
+    "12.5%"
+   ],
+   "correct_index": 0,
+   "explanation": "225 ÷ 1500 × 100 = 15",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A trader sells two-thirds of his stock at 12% profit and the rest at 6% loss. What is the overall result?",
+   "options": [
+    "3% profit",
+    "9% profit",
+    "6% profit",
+    "6% loss"
+   ],
+   "correct_index": 2,
+   "explanation": "(2 × 12 − 6) ÷ 3 = 6",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Pens are bought at 8 for ₹120 and sold at 5 for ₹90. What is the profit percentage?",
+   "options": [
+    "30%",
+    "16.7%",
+    "20%",
+    "25%"
+   ],
+   "correct_index": 2,
+   "explanation": "120 ÷ 8 = 15; 90 ÷ 5 = 18; 3 ÷ 15 × 100 = 20",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An article costing ₹650 is sold at a loss of 12%. What is the selling price?",
+   "options": [
+    "₹638",
+    "₹562",
+    "₹578",
+    "₹572"
+   ],
+   "correct_index": 3,
+   "explanation": "650 × 0.88 = 572",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Goods are marked 60% above cost and sold at a 25% discount. What is the profit percentage?",
+   "options": [
+    "15%",
+    "20%",
+    "25%",
+    "35%"
+   ],
+   "correct_index": 1,
+   "explanation": "1.60 × 0.75 = 1.20",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the selling price of an article is doubled, the profit becomes three times. What is the profit percentage?",
+   "options": [
+    "100%",
+    "200%",
+    "66.7%",
+    "50%"
+   ],
+   "correct_index": 0,
+   "explanation": "2S − C = 3(S − C); S = 2C",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A shop offers 'buy 2, get 1 free'. What discount percentage is this equal to?",
+   "options": [
+    "33 1/3%",
+    "25%",
+    "50%",
+    "30%"
+   ],
+   "correct_index": 0,
+   "explanation": "1 ÷ 3 × 100 = 33 1/3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A trader buys 50 kg of rice at ₹36 per kg. He sells 20 kg at ₹40 and 30 kg at ₹45 per kg. What is his profit?",
+   "options": [
+    "₹250",
+    "₹450",
+    "₹400",
+    "₹350"
+   ],
+   "correct_index": 3,
+   "explanation": "20 × 40 + 30 × 45 − 50 × 36 = 800 + 1350 − 1800 = 350",
+   "difficulty": "medium"
+  },
+  {
+   "text": "100 kg of fruit is bought at ₹40 per kg. 10 kg rots and the rest is sold at ₹50 per kg. What is the profit percentage?",
+   "options": [
+    "25%",
+    "10%",
+    "15%",
+    "12.5%"
+   ],
+   "correct_index": 3,
+   "explanation": "90 × 50 = 4500; 500 ÷ 4000 × 100 = 12.5",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A bill of ₹2,500 attracts 18% GST. What amount is payable?",
+   "options": [
+    "₹2,900",
+    "₹2,950",
+    "₹2,518",
+    "₹3,050"
+   ],
+   "correct_index": 1,
+   "explanation": "2500 × 1.18 = 2950",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The difference between selling an article at 5% loss and at 10% gain is ₹90. What is its cost price?",
+   "options": [
+    "₹450",
+    "₹600",
+    "₹1,800",
+    "₹900"
+   ],
+   "correct_index": 1,
+   "explanation": "90 ÷ 15 × 100 = 600",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the final price of an article marked ₹2,000 after successive discounts of 30% and 10%?",
+   "options": [
+    "₹1,280",
+    "₹1,260",
+    "₹1,400",
+    "₹1,200"
+   ],
+   "correct_index": 1,
+   "explanation": "2000 × 0.70 × 0.90 = 1260",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2 kg of rice at ₹30 per kg is mixed with 3 kg at ₹40 per kg, and the mixture is sold at ₹45 per kg. What is the profit percentage?",
+   "options": [
+    "20%",
+    "28.6%",
+    "12.5%",
+    "25%"
+   ],
+   "correct_index": 3,
+   "explanation": "(60 + 120) ÷ 5 = 36; 9 ÷ 36 × 100 = 25",
+   "difficulty": "hard"
+  }
+ ]
+}

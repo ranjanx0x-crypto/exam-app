@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "quantitative-aptitude",
+ "topicId": "time-and-work",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A can finish a report in 6 days and B in 12 days. How long will they take together?",
+   "options": [
+    "9 days",
+    "5 days",
+    "3 days",
+    "4 days"
+   ],
+   "correct_index": 3,
+   "explanation": "1/6 + 1/12 = 1/4",
+   "difficulty": "easy"
+  },
+  {
+   "text": "20 constables clear a site in 9 days. How long will 15 constables take?",
+   "options": [
+    "6.75 days",
+    "10 days",
+    "15 days",
+    "12 days"
+   ],
+   "correct_index": 3,
+   "explanation": "20 × 9 ÷ 15 = 12",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A can do a job in 24 days. He leaves after 6 days, and B finishes the rest in 15 days. How long would B take alone for the whole job?",
+   "options": [
+    "18 days",
+    "20 days",
+    "30 days",
+    "25 days"
+   ],
+   "correct_index": 1,
+   "explanation": "1 − 6/24 = 3/4; 15 ÷ 3/4 = 20",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two pipes fill a tank in 12 and 15 hours, and a waste pipe empties it in 10 hours. If all three are open, how long does the empty tank take to fill?",
+   "options": [
+    "15 hours",
+    "20 hours",
+    "30 hours",
+    "18 hours"
+   ],
+   "correct_index": 1,
+   "explanation": "1/12 + 1/15 − 1/10 = 3/60 = 1/20",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A works three times as fast as B and takes 20 days fewer for a job. How long does A take alone?",
+   "options": [
+    "5 days",
+    "10 days",
+    "15 days",
+    "30 days"
+   ],
+   "correct_index": 1,
+   "explanation": "3x − x = 20; x = 10",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A and B together finish a job in 18 days, and A is twice as efficient as B. How long would B take alone?",
+   "options": [
+    "27 days",
+    "45 days",
+    "36 days",
+    "54 days"
+   ],
+   "correct_index": 3,
+   "explanation": "(2 + 1) × 18 = 54",
+   "difficulty": "medium"
+  },
+  {
+   "text": "10 men working 6 hours a day finish a wall in 18 days. How many days will 12 men take working 9 hours a day?",
+   "options": [
+    "15 days",
+    "8 days",
+    "10 days",
+    "12 days"
+   ],
+   "correct_index": 2,
+   "explanation": "10 × 6 × 18 ÷ (12 × 9) = 1080 ÷ 108 = 10",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A can do a job in 12 days and B in 8 days. They do it together for ₹2,000. What is A's fair share?",
+   "options": [
+    "₹1,000",
+    "₹1,200",
+    "₹800",
+    "₹900"
+   ],
+   "correct_index": 2,
+   "explanation": "1/12 : 1/8 = 2 : 3; 2000 × 2/5 = 800",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A finishes 60% of a job in 9 days. How long does the whole job take him?",
+   "options": [
+    "15 days",
+    "14 days",
+    "12 days",
+    "16 days"
+   ],
+   "correct_index": 0,
+   "explanation": "9 ÷ 0.6 = 15",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A man does twice as much work as a boy. 4 men and 4 boys finish a job in 5 days. How long would one boy take alone?",
+   "options": [
+    "40 days",
+    "60 days",
+    "80 days",
+    "30 days"
+   ],
+   "correct_index": 1,
+   "explanation": "4 × 2 + 4 = 12; 12 × 5 = 60",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A can do a job in 15 days and B in 10 days. They work together for 3 days and then B leaves. How many more days does A need?",
+   "options": [
+    "7.5 days",
+    "5 days",
+    "9 days",
+    "6 days"
+   ],
+   "correct_index": 0,
+   "explanation": "3 × (1/15 + 1/10) = 1/2; 15 × 1/2 = 7.5",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A tank is half full. Two pipes that can fill the whole tank in 8 and 24 hours are opened together. How long will it take to fill the rest?",
+   "options": [
+    "4 hours",
+    "6 hours",
+    "2 hours",
+    "3 hours"
+   ],
+   "correct_index": 3,
+   "explanation": "1/8 + 1/24 = 1/6; 1/2 ÷ 1/6 = 3",
+   "difficulty": "hard"
+  },
+  {
+   "text": "4 typists type 4 pages in 4 minutes. How long will 8 typists take to type 16 pages?",
+   "options": [
+    "4 minutes",
+    "2 minutes",
+    "8 minutes",
+    "16 minutes"
+   ],
+   "correct_index": 2,
+   "explanation": "4 × 4 ÷ 4 = 4; 16 × 4 ÷ 8 = 8",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A camp has food for 60 recruits for 20 days. After 5 days, 15 more recruits join. For how many more days will the food last?",
+   "options": [
+    "10 days",
+    "15 days",
+    "12 days",
+    "16 days"
+   ],
+   "correct_index": 2,
+   "explanation": "60 × 15 ÷ 75 = 12",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A, B and C together finish a job in 4 days. A alone takes 8 days and B alone 24 days. How long does C take alone?",
+   "options": [
+    "12 days",
+    "10 days",
+    "16 days",
+    "6 days"
+   ],
+   "correct_index": 0,
+   "explanation": "1/4 − 1/8 − 1/24 = 2/24 = 1/12",
+   "difficulty": "hard"
+  }
+ ]
+}

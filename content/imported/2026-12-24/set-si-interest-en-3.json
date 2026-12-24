@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "quantitative-aptitude",
+ "topicId": "simple-and-compound-interest",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the simple interest on ₹7,500 at 6% per annum for 4 years?",
+   "options": [
+    "₹1,800",
+    "₹1,500",
+    "₹1,950",
+    "₹450"
+   ],
+   "correct_index": 0,
+   "explanation": "7500 × 6 × 4 ÷ 100 = 1800",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the simple interest on ₹10,000 at 10% per annum for 73 days?",
+   "options": [
+    "₹730",
+    "₹100",
+    "₹200",
+    "₹250"
+   ],
+   "correct_index": 2,
+   "explanation": "73/365 = 1/5; 10000 × 10/100 × 1/5 = 200",
+   "difficulty": "medium"
+  },
+  {
+   "text": "At what rate of simple interest does ₹4,000 amount to ₹5,200 in 3 years?",
+   "options": [
+    "10%",
+    "30%",
+    "12%",
+    "8%"
+   ],
+   "correct_index": 0,
+   "explanation": "1200 × 100 ÷ (4000 × 3) = 10",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the compound interest on ₹15,625 at 4% per annum for 3 years?",
+   "options": [
+    "₹1,976",
+    "₹1,875",
+    "₹1,951",
+    "₹1,925"
+   ],
+   "correct_index": 2,
+   "explanation": "15625 × (26/25)³ = 17576; 17576 − 15625 = 1951",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The difference between compound and simple interest on a sum for 2 years at 6% per annum is ₹36. What is the sum?",
+   "options": [
+    "₹12,000",
+    "₹9,600",
+    "₹10,000",
+    "₹6,000"
+   ],
+   "correct_index": 2,
+   "explanation": "P × (6/100)² = 36; P = 36 ÷ 0.0036 = 10000",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A sum becomes three times itself in 20 years at simple interest. What is the rate per annum?",
+   "options": [
+    "12%",
+    "10%",
+    "5%",
+    "15%"
+   ],
+   "correct_index": 1,
+   "explanation": "2P × 100 ÷ (P × 20) = 10",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A motorcycle worth ₹80,000 loses 10% of its value each year. What is it worth after 2 years?",
+   "options": [
+    "₹64,800",
+    "₹72,000",
+    "₹64,000",
+    "₹66,400"
+   ],
+   "correct_index": 0,
+   "explanation": "80000 × 0.9 × 0.9 = 64800",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The simple interest on a sum is 4/25 of the sum, and the rate per cent equals the number of years. What is the rate?",
+   "options": [
+    "5%",
+    "4%",
+    "8%",
+    "16%"
+   ],
+   "correct_index": 1,
+   "explanation": "R × R ÷ 100 = 4/25; R² = 16; R = 4",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the compound interest on ₹5,000 for 1 year at 20% per annum, compounded half-yearly?",
+   "options": [
+    "₹1,000",
+    "₹1,050",
+    "₹2,200",
+    "₹1,100"
+   ],
+   "correct_index": 1,
+   "explanation": "5000 × 1.1 × 1.1 = 6050; 6050 − 5000 = 1050",
+   "difficulty": "medium"
+  },
+  {
+   "text": "₹2,000 for 3 years and ₹3,000 for 2 years, at the same rate of simple interest, earn ₹960 in all. What is the rate?",
+   "options": [
+    "8%",
+    "6%",
+    "10%",
+    "9%"
+   ],
+   "correct_index": 0,
+   "explanation": "60R + 60R = 960; R = 8",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For 2 years, the simple interest on a sum is ₹800 and the compound interest is ₹840 at the same rate. What is the rate?",
+   "options": [
+    "4%",
+    "8%",
+    "5%",
+    "10%"
+   ],
+   "correct_index": 3,
+   "explanation": "800 ÷ 2 = 400; 40 ÷ 400 × 100 = 10",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A sum earns ₹800 as simple interest in 2 years at 10% per annum. What is the sum?",
+   "options": [
+    "₹1,600",
+    "₹4,000",
+    "₹8,000",
+    "₹5,000"
+   ],
+   "correct_index": 1,
+   "explanation": "800 × 100 ÷ (10 × 2) = 4000",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A bank pays 10% per annum compounded half-yearly. What is the effective yearly rate?",
+   "options": [
+    "11%",
+    "10.5%",
+    "10.25%",
+    "10%"
+   ],
+   "correct_index": 2,
+   "explanation": "1.05 × 1.05 = 1.1025",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A man borrows ₹6,000 at 5% simple interest and lends it at 8%. What does he gain in 2 years?",
+   "options": [
+    "₹600",
+    "₹180",
+    "₹960",
+    "₹360"
+   ],
+   "correct_index": 3,
+   "explanation": "6000 × (8 − 5) × 2 ÷ 100 = 360",
+   "difficulty": "medium"
+  },
+  {
+   "text": "At compound interest a sum becomes 4 times itself in 10 years. In how many years did it double?",
+   "options": [
+    "2.5 years",
+    "6 years",
+    "4 years",
+    "5 years"
+   ],
+   "correct_index": 3,
+   "explanation": "4 = 2²; 10 ÷ 2 = 5",
+   "difficulty": "medium"
+  }
+ ]
+}

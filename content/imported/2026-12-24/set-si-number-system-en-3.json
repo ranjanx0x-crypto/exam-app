@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "subjectId": "quantitative-aptitude",
+ "topicId": "number-system",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the greatest number that divides 62, 132 and 237 leaving the same remainder each time?",
+   "options": [
+    "15",
+    "25",
+    "35",
+    "70"
+   ],
+   "correct_index": 2,
+   "explanation": "132 − 62 = 70; 237 − 132 = 105; HCF(70, 105) = 35",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What least number must be added to 2,497 so that the sum is divisible by 3, 4, 5 and 6?",
+   "options": [
+    "3",
+    "13",
+    "37",
+    "23"
+   ],
+   "correct_index": 3,
+   "explanation": "LCM = 60; 2497 = 60 × 41 + 37; 60 − 37 = 23",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What least number must be subtracted from 1,000 to leave a perfect square?",
+   "options": [
+    "100",
+    "39",
+    "31",
+    "24"
+   ],
+   "correct_index": 1,
+   "explanation": "31² = 961; 1000 − 961 = 39",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the unit digit of 2⁴³?",
+   "options": [
+    "4",
+    "6",
+    "8",
+    "2"
+   ],
+   "correct_index": 2,
+   "explanation": "43 = 4 × 10 + 3; 2³ = 8",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What digit should replace * so that 57*43 is divisible by 9?",
+   "options": [
+    "9",
+    "8",
+    "1",
+    "6"
+   ],
+   "correct_index": 1,
+   "explanation": "5 + 7 + 4 + 3 = 19; 19 + 8 = 27",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the sum of the first 15 odd natural numbers?",
+   "options": [
+    "210",
+    "240",
+    "120",
+    "225"
+   ],
+   "correct_index": 3,
+   "explanation": "n² = 15² = 225",
+   "difficulty": "easy"
+  },
+  {
+   "text": "How many factors does 360 have?",
+   "options": [
+    "20",
+    "18",
+    "24",
+    "12"
+   ],
+   "correct_index": 2,
+   "explanation": "360 = 2³ × 3² × 5; (3+1)(2+1)(1+1) = 24",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the remainder when 3²¹ is divided by 8?",
+   "options": [
+    "3",
+    "1",
+    "7",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "3² = 9 = 8 + 1; 3²¹ = 9¹⁰ × 3 → 1 × 3 = 3",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The sum of three consecutive even numbers is 78. What is the largest of them?",
+   "options": [
+    "28",
+    "24",
+    "26",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "78 ÷ 3 = 26; 26 + 2 = 28",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the HCF of 2/3 and 4/9?",
+   "options": [
+    "4/9",
+    "2/9",
+    "4/3",
+    "2/3"
+   ],
+   "correct_index": 1,
+   "explanation": "HCF(2, 4) ÷ LCM(3, 9) = 2/9",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the square root of 7,056?",
+   "options": [
+    "76",
+    "86",
+    "94",
+    "84"
+   ],
+   "correct_index": 3,
+   "explanation": "84 × 84 = 7056",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For a parade, 1,296 constables stand so that the number of rows equals the number in each row. How many rows are there?",
+   "options": [
+    "38",
+    "46",
+    "36",
+    "34"
+   ],
+   "correct_index": 2,
+   "explanation": "36 × 36 = 1296",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the least number greater than 3 that leaves remainder 3 when divided by 8, 12 or 15?",
+   "options": [
+    "117",
+    "123",
+    "120",
+    "63"
+   ],
+   "correct_index": 1,
+   "explanation": "LCM(8, 12, 15) = 120; 120 + 3 = 123",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the difference between the place value and the face value of 6 in 46,829?",
+   "options": [
+    "0",
+    "594",
+    "6,000",
+    "5,994"
+   ],
+   "correct_index": 3,
+   "explanation": "6000 − 6 = 5994",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The digits of a two-digit number add up to 9. Reversing the digits increases the number by 27. What is the number?",
+   "options": [
+    "36",
+    "27",
+    "63",
+    "45"
+   ],
+   "correct_index": 0,
+   "explanation": "63 − 36 = 27; 3 + 6 = 9",
+   "difficulty": "hard"
+  }
+ ]
+}

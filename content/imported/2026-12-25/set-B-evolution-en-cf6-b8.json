@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-12-examination",
+ "subjectId": "biology",
+ "topicId": "evolution",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Who proposed the theory of natural selection?",
+   "options": [
+    "Charles Darwin",
+    "Lamarck",
+    "Hugo de Vries",
+    "Oparin"
+   ],
+   "correct_index": 0,
+   "explanation": "Wallace reached a similar idea.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The forelimbs of whales, bats and humans are:",
+   "options": [
+    "homologous organs",
+    "analogous organs",
+    "vestigial organs",
+    "identical organs"
+   ],
+   "correct_index": 0,
+   "explanation": "Same basic plan, different uses",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Miller's experiment (1953) produced from simple gases:",
+   "options": [
+    "amino acids",
+    "living cells",
+    "DNA",
+    "viruses"
+   ],
+   "correct_index": 0,
+   "explanation": "CH₄, NH₃, H₂ and water vapour were used.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Darwin's finches are an example of:",
+   "options": [
+    "adaptive radiation",
+    "genetic drift",
+    "convergent evolution",
+    "mutation only"
+   ],
+   "correct_index": 0,
+   "explanation": "Many beak types arose from one seed-eating form.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a population at Hardy–Weinberg equilibrium 16% show the recessive trait. The frequency of heterozygotes is:",
+   "options": [
+    "0.48",
+    "0.36",
+    "0.24",
+    "0.84"
+   ],
+   "correct_index": 0,
+   "explanation": "q = 0.4, p = 0.6; 2pq = 0.48",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The wings of a butterfly and of a bird are:",
+   "options": [
+    "analogous organs",
+    "homologous organs",
+    "vestigial organs",
+    "fossil organs"
+   ],
+   "correct_index": 0,
+   "explanation": "Same use, different origin",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Lamarck explained evolution by:",
+   "options": [
+    "use and disuse of organs",
+    "natural selection",
+    "mutation",
+    "genetic drift"
+   ],
+   "correct_index": 0,
+   "explanation": "The giraffe's neck was his example.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The rise of dark moths in industrial England shows:",
+   "options": [
+    "natural selection",
+    "genetic drift",
+    "artificial selection",
+    "gene flow"
+   ],
+   "correct_index": 0,
+   "explanation": "On sooty trunks birds could see white moths easily.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which human ancestor had a brain of about 650–800 cc and is called 'handy man'?",
+   "options": [
+    "Homo habilis",
+    "Homo erectus",
+    "Neanderthal",
+    "Ramapithecus"
+   ],
+   "correct_index": 0,
+   "explanation": "Homo erectus had about 900 cc.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A change in allele frequency by chance in a small population is:",
+   "options": [
+    "genetic drift",
+    "gene flow",
+    "speciation",
+    "selection"
+   ],
+   "correct_index": 0,
+   "explanation": "The founder effect is one case.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which factor does NOT disturb Hardy–Weinberg equilibrium?",
+   "options": [
+    "random mating",
+    "mutation",
+    "gene migration",
+    "natural selection"
+   ],
+   "correct_index": 0,
+   "explanation": "Equilibrium assumes random mating.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Selection that favours both extremes over the average is:",
+   "options": [
+    "disruptive",
+    "stabilising",
+    "directional",
+    "artificial"
+   ],
+   "correct_index": 0,
+   "explanation": "Two peaks form in the distribution.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The Tasmanian wolf and the placental wolf look alike because of:",
+   "options": [
+    "convergent evolution",
+    "divergent evolution",
+    "genetic drift",
+    "inbreeding"
+   ],
+   "correct_index": 0,
+   "explanation": "Similar habitats shaped unrelated animals alike.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Darwin travelled on which ship?",
+   "options": [
+    "HMS Beagle",
+    "HMS Victory",
+    "Mayflower",
+    "Santa Maria"
+   ],
+   "correct_index": 0,
+   "explanation": "The voyage included the Galapagos Islands.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The study of fossils is called:",
+   "options": [
+    "palaeontology",
+    "embryology",
+    "ecology",
+    "cytology"
+   ],
+   "correct_index": 0,
+   "explanation": "Fossils in layers show past life forms.",
+   "difficulty": "easy"
+  }
+ ]
+}

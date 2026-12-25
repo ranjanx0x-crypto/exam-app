@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "biology",
+ "topicId": "sexual-reproduction-in-flowering-plants",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The male gametophyte of a flowering plant is the:",
+   "options": [
+    "pollen grain",
+    "ovule",
+    "anther",
+    "embryo sac"
+   ],
+   "correct_index": 0,
+   "explanation": "The embryo sac is the female one.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Pollination by wind is called:",
+   "options": [
+    "anemophily",
+    "hydrophily",
+    "entomophily",
+    "ornithophily"
+   ],
+   "correct_index": 0,
+   "explanation": "Maize is an example.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A mature embryo sac of an angiosperm is typically:",
+   "options": [
+    "8-nucleate, 7-celled",
+    "7-nucleate, 8-celled",
+    "8-nucleate, 8-celled",
+    "4-nucleate, 4-celled"
+   ],
+   "correct_index": 0,
+   "explanation": "The central cell has two polar nuclei.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In double fertilisation, the endosperm nucleus is:",
+   "options": [
+    "triploid",
+    "diploid",
+    "haploid",
+    "tetraploid"
+   ],
+   "correct_index": 0,
+   "explanation": "One male gamete joins two polar nuclei.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The outer wall of pollen is very resistant because it has:",
+   "options": [
+    "sporopollenin",
+    "cellulose",
+    "pectin",
+    "lignin"
+   ],
+   "correct_index": 0,
+   "explanation": "No known enzyme breaks it down.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Transfer of pollen to the stigma of another flower on the same plant is:",
+   "options": [
+    "geitonogamy",
+    "autogamy",
+    "xenogamy",
+    "cleistogamy"
+   ],
+   "correct_index": 0,
+   "explanation": "Genetically it is like self-pollination.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Removing anthers from a bud before they burst is called:",
+   "options": [
+    "emasculation",
+    "bagging",
+    "grafting",
+    "tapping"
+   ],
+   "correct_index": 0,
+   "explanation": "It is used in artificial hybridisation.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many meiotic divisions are needed to form 100 seeds in a flowering plant?",
+   "options": [
+    "125",
+    "100",
+    "200",
+    "150"
+   ],
+   "correct_index": 0,
+   "explanation": "100 for eggs + 25 for pollen",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Formation of seed without fertilisation is called:",
+   "options": [
+    "apomixis",
+    "parthenocarpy",
+    "polyembryony",
+    "syngamy"
+   ],
+   "correct_index": 0,
+   "explanation": "Parthenocarpy gives fruit without seed.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If the endosperm cells of a plant have 36 chromosomes, its root cells have:",
+   "options": [
+    "24",
+    "12",
+    "36",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "3n = 36 → 2n = 24",
+   "difficulty": "hard"
+  },
+  {
+   "text": "After fertilisation the ovary becomes the:",
+   "options": [
+    "fruit",
+    "seed",
+    "embryo",
+    "petal"
+   ],
+   "correct_index": 0,
+   "explanation": "The ovule becomes the seed.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Coconut water is:",
+   "options": [
+    "free-nuclear endosperm",
+    "embryo",
+    "cotyledon",
+    "seed coat"
+   ],
+   "correct_index": 0,
+   "explanation": "The white kernel is the cellular endosperm.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The filiform apparatus is present in the:",
+   "options": [
+    "synergids",
+    "antipodals",
+    "egg cell",
+    "central cell"
+   ],
+   "correct_index": 0,
+   "explanation": "It guides the pollen tube.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which flowers always give assured seed set even without pollinators?",
+   "options": [
+    "Cleistogamous",
+    "Chasmogamous",
+    "Unisexual",
+    "Dioecious"
+   ],
+   "correct_index": 0,
+   "explanation": "They never open.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The innermost layer of the anther wall that feeds pollen is the:",
+   "options": [
+    "tapetum",
+    "epidermis",
+    "endothecium",
+    "exine"
+   ],
+   "correct_index": 0,
+   "explanation": "Its cells have dense cytoplasm.",
+   "difficulty": "easy"
+  }
+ ]
+}

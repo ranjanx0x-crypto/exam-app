@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-12-examination",
+ "subjectId": "biology",
+ "topicId": "human-health-and-diseases",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which test confirms typhoid?",
+   "options": [
+    "Widal test",
+    "ELISA for HIV",
+    "Mantoux test",
+    "Biopsy"
+   ],
+   "correct_index": 0,
+   "explanation": "The cause is Salmonella typhi.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The malaria parasite enters humans through the bite of a female:",
+   "options": [
+    "Anopheles",
+    "Aedes",
+    "Culex",
+    "sandfly"
+   ],
+   "correct_index": 0,
+   "explanation": "It enters as sporozoites.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "HIV mainly destroys which cells?",
+   "options": [
+    "Helper T-lymphocytes",
+    "Red blood cells",
+    "Platelets",
+    "Nerve cells only"
+   ],
+   "correct_index": 0,
+   "explanation": "The body then cannot fight other infections.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ready-made antibodies given against snake venom are an example of:",
+   "options": [
+    "passive immunity",
+    "active immunity",
+    "innate immunity",
+    "auto-immunity"
+   ],
+   "correct_index": 0,
+   "explanation": "The body does not make them itself.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which antibody is most common in allergic reactions?",
+   "options": [
+    "IgE",
+    "IgG",
+    "IgA",
+    "IgM"
+   ],
+   "correct_index": 0,
+   "explanation": "Mast cells then release histamine.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which is a viral disease?",
+   "options": [
+    "Common cold",
+    "Typhoid",
+    "Ringworm",
+    "Amoebiasis"
+   ],
+   "correct_index": 0,
+   "explanation": "Rhinoviruses cause it.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Filariasis (elephantiasis) is caused by:",
+   "options": [
+    "Wuchereria",
+    "Ascaris",
+    "Entamoeba",
+    "Plasmodium"
+   ],
+   "correct_index": 0,
+   "explanation": "The worm blocks the lymph vessels.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Morphine is obtained from which plant?",
+   "options": [
+    "Opium poppy",
+    "Tobacco",
+    "Cannabis",
+    "Coca"
+   ],
+   "correct_index": 0,
+   "explanation": "It is taken from the latex of Papaver somniferum.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which organs are primary lymphoid organs?",
+   "options": [
+    "Bone marrow and thymus",
+    "Spleen and tonsils",
+    "Lymph nodes and spleen",
+    "Liver and kidney"
+   ],
+   "correct_index": 0,
+   "explanation": "Lymphocytes mature there.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The spread of cancer cells to new sites through blood is called:",
+   "options": [
+    "metastasis",
+    "contact inhibition",
+    "mitosis",
+    "apoptosis"
+   ],
+   "correct_index": 0,
+   "explanation": "Malignant tumours show it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An antibody molecule has:",
+   "options": [
+    "two light and two heavy chains",
+    "four light chains",
+    "one light and one heavy chain",
+    "three heavy chains"
+   ],
+   "correct_index": 0,
+   "explanation": "It is written as H₂L₂.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Kidney graft rejection is mainly due to:",
+   "options": [
+    "cell-mediated immunity",
+    "humoral immunity only",
+    "innate barriers",
+    "passive immunity"
+   ],
+   "correct_index": 0,
+   "explanation": "T-lymphocytes attack the graft.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Haemozoin, which causes the chill and fever of malaria, is released when:",
+   "options": [
+    "red blood cells burst",
+    "the mosquito bites",
+    "liver cells divide",
+    "gametes fuse"
+   ],
+   "correct_index": 0,
+   "explanation": "The fever returns every 3 to 4 days.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Colostrum protects a newborn mainly because it has much:",
+   "options": [
+    "IgA",
+    "IgE",
+    "haemoglobin",
+    "insulin"
+   ],
+   "correct_index": 0,
+   "explanation": "It is passive immunity from the mother.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In which disease does the body attack its own joints?",
+   "options": [
+    "Rheumatoid arthritis",
+    "Pneumonia",
+    "Dengue",
+    "Ascariasis"
+   ],
+   "correct_index": 0,
+   "explanation": "It is an auto-immune disease.",
+   "difficulty": "medium"
+  }
+ ]
+}

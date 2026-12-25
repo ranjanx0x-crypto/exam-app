@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-12-examination",
+ "subjectId": "biology",
+ "topicId": "principles-of-inheritance-and-variation",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Mendel worked mainly on which plant?",
+   "options": [
+    "Garden pea",
+    "Maize",
+    "Wheat",
+    "Snapdragon"
+   ],
+   "correct_index": 0,
+   "explanation": "He studied seven pairs of traits.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The phenotypic ratio in F₂ of a monohybrid cross is:",
+   "options": [
+    "3 : 1",
+    "1 : 2 : 1",
+    "9 : 3 : 3 : 1",
+    "1 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "The genotypic ratio is 1 : 2 : 1.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A test cross of a heterozygous tall plant (Tt × tt) gives tall : dwarf =",
+   "options": [
+    "1 : 1",
+    "3 : 1",
+    "1 : 2",
+    "all tall"
+   ],
+   "correct_index": 0,
+   "explanation": "½ Tt, ½ tt",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pink flowers in F₁ of red and white snapdragons show:",
+   "options": [
+    "incomplete dominance",
+    "codominance",
+    "epistasis",
+    "linkage"
+   ],
+   "correct_index": 0,
+   "explanation": "The F₂ ratio is 1 : 2 : 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Parents of blood groups A (IᴬI⁰) and B (IᴮI⁰) can have children of:",
+   "options": [
+    "A, B, AB and O",
+    "A and B only",
+    "AB only",
+    "AB and O only"
+   ],
+   "correct_index": 0,
+   "explanation": "Each group has a 1/4 chance.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many types of gametes does AaBbCc form (genes unlinked)?",
+   "options": [
+    "8",
+    "6",
+    "4",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "2³ = 8",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A colour-blind man marries a woman with normal vision and no family history. Their sons will be:",
+   "options": [
+    "all normal",
+    "all colour-blind",
+    "half colour-blind",
+    "carriers"
+   ],
+   "correct_index": 0,
+   "explanation": "Sons get their X from the mother.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Down's syndrome is caused by an extra copy of chromosome:",
+   "options": [
+    "21",
+    "18",
+    "13",
+    "X"
+   ],
+   "correct_index": 0,
+   "explanation": "It is trisomy 21.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "From AaBb × AaBb, the fraction of offspring that are aabb is:",
+   "options": [
+    "1/16",
+    "1/4",
+    "3/16",
+    "9/16"
+   ],
+   "correct_index": 0,
+   "explanation": "1/4 × 1/4",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Turner's syndrome has the karyotype:",
+   "options": [
+    "45, X0",
+    "47, XXY",
+    "47, XYY",
+    "46, XX"
+   ],
+   "correct_index": 0,
+   "explanation": "Klinefelter's is 47, XXY.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two genes show 12% recombination. Their distance on the map (in cM) is:",
+   "options": [
+    "12",
+    "6",
+    "24",
+    "88"
+   ],
+   "correct_index": 0,
+   "explanation": "1% = 1 cM",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Alternative forms of the same gene are called:",
+   "options": [
+    "alleles",
+    "gametes",
+    "chromatids",
+    "codons"
+   ],
+   "correct_index": 0,
+   "explanation": "T and t are an example.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Sickle-cell anaemia results when, in the β-globin chain, glutamic acid is replaced by:",
+   "options": [
+    "valine",
+    "lysine",
+    "glycine",
+    "proline"
+   ],
+   "correct_index": 0,
+   "explanation": "The change is at the sixth position.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two carriers of thalassaemia marry. The chance that a child is affected is:",
+   "options": [
+    "25%",
+    "50%",
+    "75%",
+    "100%"
+   ],
+   "correct_index": 0,
+   "explanation": "Autosomal recessive",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In humans, the sex of a child depends on the:",
+   "options": [
+    "type of sperm",
+    "type of egg",
+    "mother's age",
+    "blood group"
+   ],
+   "correct_index": 0,
+   "explanation": "Sperms carry X or Y; all eggs carry X.",
+   "difficulty": "easy"
+  }
+ ]
+}

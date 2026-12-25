@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "data-sufficiency",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is x? I. x + y = 10. II. y = 4.",
+   "options": [
+    "Both I and II together are needed",
+    "I alone is enough",
+    "II alone is enough",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "x = 10 − 4 = 6",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the area of a square? I. Its perimeter is 20 cm. II. Its diagonal is 5√2 cm.",
+   "options": [
+    "Either I or II alone is enough",
+    "Only I alone is enough",
+    "Both together are needed",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "Each gives side 5 cm.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Who is older, A or B? I. A is older than C. II. C is younger than B.",
+   "options": [
+    "Even both are not enough",
+    "I alone is enough",
+    "II alone is enough",
+    "Both together are needed"
+   ],
+   "correct_index": 0,
+   "explanation": "Both are older than C only.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Is the integer n even? I. n² is even. II. 3n is even.",
+   "options": [
+    "Either I or II alone is enough",
+    "Only II alone is enough",
+    "Both together are needed",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "Each forces n to be even.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the speed of a train? I. It passes a pole in 10 s. II. It is 200 m long.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough",
+    "II alone is enough",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "200/10 = 20 m/s",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the value of x? I. x² = 25. II. x is negative.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough",
+    "II alone is enough",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "x = −5",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the profit per cent? I. The cost price is ₹400. II. The selling price is 5/4 of the cost price.",
+   "options": [
+    "II alone is enough",
+    "I alone is enough",
+    "Both together are needed",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "1/4 = 25%",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How is P related to Q? I. P is the only son of R. II. Q is R's daughter.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough",
+    "II alone is enough",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "P is Q's brother.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the two-digit number? I. The sum of its digits is 9. II. The difference of its digits is 3.",
+   "options": [
+    "Even both are not enough",
+    "Both together are needed",
+    "I alone is enough",
+    "II alone is enough"
+   ],
+   "correct_index": 0,
+   "explanation": "It can be 63 or 36.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Is ab > 0? I. a + b > 0. II. a − b > 0.",
+   "options": [
+    "Even both are not enough",
+    "Both together are needed",
+    "I alone is enough",
+    "II alone is enough"
+   ],
+   "correct_index": 0,
+   "explanation": "(3, 1) gives yes, (3, −1) gives no.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In how many days can A alone do a job? I. A and B together take 12 days. II. B is half as fast as A.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough",
+    "II alone is enough",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "12 × 3/2 = 18",
+   "difficulty": "hard"
+  },
+  {
+   "text": "On which day is Rita's birthday? I. It is after Tuesday but before Friday. II. It is after Wednesday but before Saturday.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough",
+    "II alone is enough",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "Only Thursday fits both.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the average of a, b and c? I. a + b = 14. II. b + c = 16.",
+   "options": [
+    "Even both are not enough",
+    "Both together are needed",
+    "I alone is enough",
+    "II alone is enough"
+   ],
+   "correct_index": 0,
+   "explanation": "a + b + c is not fixed.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the radius of a circle? I. Its circumference is 44 cm. II. It is drawn on paper.",
+   "options": [
+    "I alone is enough",
+    "II alone is enough",
+    "Both together are needed",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "r = 44/2π",
+   "difficulty": "easy"
+  },
+  {
+   "text": "How many students are in the class? I. Mina is 12th from the top. II. Mina is 20th from the bottom.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough",
+    "II alone is enough",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "12 + 20 − 1 = 31",
+   "difficulty": "medium"
+  }
+ ]
+}

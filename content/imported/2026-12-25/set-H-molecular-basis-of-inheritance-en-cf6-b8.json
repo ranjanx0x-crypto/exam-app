@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "biology-botany",
+ "topicId": "molecular-basis-of-inheritance",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "In DNA, adenine pairs with:",
+   "options": [
+    "thymine",
+    "guanine",
+    "cytosine",
+    "uracil"
+   ],
+   "correct_index": 0,
+   "explanation": "By two hydrogen bonds",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The making of RNA from DNA is called:",
+   "options": [
+    "transcription",
+    "translation",
+    "replication",
+    "transformation"
+   ],
+   "correct_index": 0,
+   "explanation": "RNA polymerase does it.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Semi-conservative replication of DNA was proved by:",
+   "options": [
+    "Meselson and Stahl",
+    "Watson and Crick",
+    "Hershey and Chase",
+    "Jacob and Monod"
+   ],
+   "correct_index": 0,
+   "explanation": "They used ¹⁵N in E. coli.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The start codon AUG codes for:",
+   "options": [
+    "methionine",
+    "valine",
+    "tryptophan",
+    "serine"
+   ],
+   "correct_index": 0,
+   "explanation": "UAA, UAG and UGA are stop codons.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many codons code for amino acids?",
+   "options": [
+    "61",
+    "64",
+    "20",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "64 − 3 = 61",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The enzyme that joins Okazaki fragments is:",
+   "options": [
+    "DNA ligase",
+    "helicase",
+    "DNA polymerase",
+    "primase"
+   ],
+   "correct_index": 0,
+   "explanation": "They form on the lagging strand.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the lac operon, the inducer is:",
+   "options": [
+    "lactose",
+    "glucose",
+    "galactose",
+    "tryptophan"
+   ],
+   "correct_index": 0,
+   "explanation": "It binds the repressor (as allolactose).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A double-stranded DNA has 1000 base pairs and 300 adenines. The number of cytosines is:",
+   "options": [
+    "700",
+    "300",
+    "200",
+    "400"
+   ],
+   "correct_index": 0,
+   "explanation": "(2000 − 600)/2 = 700",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The mRNA made from the template strand 3′-TACGGA-5′ is:",
+   "options": [
+    "5′-AUGCCU-3′",
+    "5′-ATGCCT-3′",
+    "3′-AUGCCU-5′",
+    "5′-UACGGA-3′"
+   ],
+   "correct_index": 0,
+   "explanation": "Complementary, antiparallel, with U for T",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How long is DNA of 6.6 × 10⁹ base pairs (0.34 nm per bp), in m, approximately?",
+   "options": [
+    "2.2",
+    "0.22",
+    "22",
+    "6.6"
+   ],
+   "correct_index": 0,
+   "explanation": "6.6 × 10⁹ × 0.34 × 10⁻⁹",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which experiment proved finally that DNA is the genetic material?",
+   "options": [
+    "Hershey–Chase",
+    "Griffith",
+    "Miller–Urey",
+    "Mendel"
+   ],
+   "correct_index": 0,
+   "explanation": "³²P entered the bacteria, not ³⁵S.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The RNA that carries amino acids to the ribosome is:",
+   "options": [
+    "tRNA",
+    "mRNA",
+    "rRNA",
+    "hnRNA"
+   ],
+   "correct_index": 0,
+   "explanation": "Its anticodon reads the codon.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The coding sequences that stay in mature mRNA are called:",
+   "options": [
+    "exons",
+    "introns",
+    "promoters",
+    "operators"
+   ],
+   "correct_index": 0,
+   "explanation": "Introns are removed by splicing.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "DNA fingerprinting is based on:",
+   "options": [
+    "variable repeats in DNA",
+    "finger skin lines",
+    "blood group",
+    "protein colour"
+   ],
+   "correct_index": 0,
+   "explanation": "Alec Jeffreys developed it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Histones are rich in the amino acids:",
+   "options": [
+    "lysine and arginine",
+    "glycine and alanine",
+    "valine and leucine",
+    "serine and proline"
+   ],
+   "correct_index": 0,
+   "explanation": "Their + charge holds the negative DNA.",
+   "difficulty": "easy"
+  }
+ ]
+}

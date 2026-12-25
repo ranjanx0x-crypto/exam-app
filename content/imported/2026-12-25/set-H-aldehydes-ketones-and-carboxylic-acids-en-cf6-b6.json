@@ -1,0 +1,130 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "chemistry",
+ "topicId": "aldehydes-ketones-and-carboxylic-acids",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which reagent tells aldehydes from ketones?",
+   "options": [
+    "Tollens' reagent",
+    "2,4-DNP",
+    "Lucas reagent",
+    "Bromine water"
+   ],
+   "correct_index": 0,
+   "explanation": "Aldehydes give a silver mirror.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which compound gives a positive iodoform test?",
+   "options": [
+    "Propanone",
+    "Methanal",
+    "Benzaldehyde",
+    "Pentan-3-one"
+   ],
+   "correct_index": 0,
+   "explanation": "It has a CH₃CO– group.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which undergoes the Cannizzaro reaction?",
+   "options": [
+    "Benzaldehyde",
+    "Ethanal",
+    "Propanal",
+    "Propanone"
+   ],
+   "correct_index": 0,
+   "explanation": "It has no α-hydrogen.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two molecules of ethanal with dilute NaOH give:",
+   "options": [
+    "3-hydroxybutanal",
+    "butan-2-one",
+    "ethyl ethanoate",
+    "butanoic acid"
+   ],
+   "correct_index": 0,
+   "explanation": "This is the aldol reaction.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ketones are reduced to alkanes with Zn–Hg and conc. HCl in the:",
+   "options": [
+    "Clemmensen reduction",
+    "Wolff–Kishner reduction",
+    "Rosenmund reduction",
+    "Stephen reaction"
+   ],
+   "correct_index": 0,
+   "explanation": "Wolff–Kishner uses hydrazine and base.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The order of acid strength is:",
+   "options": [
+    "FCH₂COOH > ClCH₂COOH > CH₃COOH",
+    "CH₃COOH > ClCH₂COOH > FCH₂COOH",
+    "ClCH₂COOH > FCH₂COOH > CH₃COOH",
+    "CH₃COOH > FCH₂COOH > ClCH₂COOH"
+   ],
+   "correct_index": 0,
+   "explanation": "Fluorine withdraws electrons most.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Carboxylic acids react with sodium hydrogencarbonate to give off:",
+   "options": [
+    "CO₂",
+    "H₂",
+    "O₂",
+    "CO"
+   ],
+   "correct_index": 0,
+   "explanation": "Phenol does not do this.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Acetic acid and ethanol with conc. H₂SO₄ give:",
+   "options": [
+    "ethyl ethanoate",
+    "ethanal",
+    "ethoxyethane",
+    "ethanoic anhydride"
+   ],
+   "correct_index": 0,
+   "explanation": "This is esterification.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is most reactive towards nucleophilic addition?",
+   "options": [
+    "Methanal",
+    "Ethanal",
+    "Propanone",
+    "Benzophenone"
+   ],
+   "correct_index": 0,
+   "explanation": "It has the least crowding and no +I group.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Acid chlorides are changed to aldehydes by H₂ over Pd–BaSO₄. This is the:",
+   "options": [
+    "Rosenmund reduction",
+    "Etard reaction",
+    "Gattermann reaction",
+    "HVZ reaction"
+   ],
+   "correct_index": 0,
+   "explanation": "The catalyst is partly poisoned.",
+   "difficulty": "hard"
+  }
+ ]
+}

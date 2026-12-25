@@ -1,0 +1,130 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "chemistry",
+ "topicId": "alcohols-phenols-and-ethers",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Phenol is more acidic than ethanol because:",
+   "options": [
+    "the phenoxide ion is stabilised by resonance",
+    "phenol is a solid",
+    "ethanol has no OH",
+    "phenol has more hydrogen atoms"
+   ],
+   "correct_index": 0,
+   "explanation": "The negative charge spreads over the ring.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which alcohol gives turbidity at once with Lucas reagent?",
+   "options": [
+    "2-Methylpropan-2-ol",
+    "Butan-1-ol",
+    "Butan-2-ol",
+    "Methanol"
+   ],
+   "correct_index": 0,
+   "explanation": "Tertiary alcohols react fastest.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Phenol with bromine water gives a white precipitate of:",
+   "options": [
+    "2,4,6-tribromophenol",
+    "2-bromophenol",
+    "4-bromophenol",
+    "bromobenzene"
+   ],
+   "correct_index": 0,
+   "explanation": "OH strongly activates ortho and para positions.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Salicylaldehyde is made from phenol by the:",
+   "options": [
+    "Reimer–Tiemann reaction",
+    "Kolbe reaction",
+    "Williamson synthesis",
+    "Cannizzaro reaction"
+   ],
+   "correct_index": 0,
+   "explanation": "CHCl₃ and aqueous NaOH are used.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ethers are best made by reacting sodium alkoxide with a:",
+   "options": [
+    "primary alkyl halide",
+    "tertiary alkyl halide",
+    "aryl halide",
+    "ketone"
+   ],
+   "correct_index": 0,
+   "explanation": "Tertiary halides give alkenes instead.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ethanol heated with conc. H₂SO₄ at 443 K gives:",
+   "options": [
+    "ethene",
+    "ethoxyethane",
+    "ethanal",
+    "ethane"
+   ],
+   "correct_index": 0,
+   "explanation": "At 413 K the ether is the main product.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Anisole with hot HI gives:",
+   "options": [
+    "phenol and iodomethane",
+    "iodobenzene and methanol",
+    "phenol and methanol",
+    "iodobenzene and iodomethane"
+   ],
+   "correct_index": 0,
+   "explanation": "The phenyl–O bond is stronger.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Alcohols boil higher than alkanes of similar mass because of:",
+   "options": [
+    "hydrogen bonding",
+    "ionic bonding",
+    "metallic bonding",
+    "low density"
+   ],
+   "correct_index": 0,
+   "explanation": "O–H groups link the molecules.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which is the strongest acid?",
+   "options": [
+    "4-Nitrophenol",
+    "Phenol",
+    "4-Methylphenol",
+    "4-Methoxyphenol"
+   ],
+   "correct_index": 0,
+   "explanation": "NO₂ withdraws electrons.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An alcohol C₄H₁₀O is not oxidised easily by acidified K₂Cr₂O₇. It is:",
+   "options": [
+    "2-methylpropan-2-ol",
+    "butan-1-ol",
+    "butan-2-ol",
+    "2-methylpropan-1-ol"
+   ],
+   "correct_index": 0,
+   "explanation": "It has no H on the carbon bearing OH.",
+   "difficulty": "hard"
+  }
+ ]
+}

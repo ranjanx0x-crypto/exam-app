@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "chemistry",
+ "topicId": "haloalkanes-and-haloarenes",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The IUPAC name of (CH₃)₃CBr is:",
+   "options": [
+    "2-Bromo-2-methylpropane",
+    "1-Bromo-2-methylpropane",
+    "2-Bromobutane",
+    "1-Bromobutane"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a tertiary bromide.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which bond is the weakest?",
+   "options": [
+    "C–I",
+    "C–Br",
+    "C–Cl",
+    "C–F"
+   ],
+   "correct_index": 0,
+   "explanation": "Iodine is the largest atom here.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The order of reactivity in S_N2 reactions is:",
+   "options": [
+    "CH₃X > 1° > 2° > 3°",
+    "3° > 2° > 1° > CH₃X",
+    "2° > 3° > 1° > CH₃X",
+    "1° > CH₃X > 3° > 2°"
+   ],
+   "correct_index": 0,
+   "explanation": "Crowding slows the back-side attack.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "S_N1 reaction of an optically active halide mostly gives:",
+   "options": [
+    "racemisation",
+    "complete inversion",
+    "complete retention",
+    "no reaction"
+   ],
+   "correct_index": 0,
+   "explanation": "The carbocation is planar.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2-Bromobutane with alcoholic KOH mainly gives:",
+   "options": [
+    "but-2-ene",
+    "but-1-ene",
+    "butan-2-ol",
+    "butane"
+   ],
+   "correct_index": 0,
+   "explanation": "Saytzeff's rule",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Alkyl halides react with sodium in dry ether to give alkanes in the:",
+   "options": [
+    "Wurtz reaction",
+    "Fittig reaction",
+    "Finkelstein reaction",
+    "Swarts reaction"
+   ],
+   "correct_index": 0,
+   "explanation": "2RX + 2Na → R–R + 2NaX",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ethyl bromide with KCN (alcoholic) gives mainly:",
+   "options": [
+    "CH₃CH₂CN",
+    "CH₃CH₂NC",
+    "CH₃CH₂OH",
+    "CH₂=CH₂"
+   ],
+   "correct_index": 0,
+   "explanation": "With AgCN the isocyanide forms.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Chlorobenzene is less reactive to nucleophiles than chloromethane because:",
+   "options": [
+    "its C–Cl bond has partial double bond character",
+    "it is a gas",
+    "chlorine is absent from the ring",
+    "its C–Cl bond is longer"
+   ],
+   "correct_index": 0,
+   "explanation": "A lone pair on Cl is shared with the ring.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which halide undergoes S_N1 fastest?",
+   "options": [
+    "C₆H₅CH(C₆H₅)Br",
+    "C₆H₅CH₂Br",
+    "CH₃CH₂Br",
+    "(CH₃)₂CHBr"
+   ],
+   "correct_index": 0,
+   "explanation": "Two phenyl rings stabilise the carbocation.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Chloroform is stored in dark bottles to prevent the formation of:",
+   "options": [
+    "phosgene",
+    "methane",
+    "chlorobenzene",
+    "formic acid"
+   ],
+   "correct_index": 0,
+   "explanation": "Air and light oxidise it to poisonous COCl₂.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The reaction R–Cl + NaI (in acetone) → R–I + NaCl is called:",
+   "options": [
+    "Finkelstein reaction",
+    "Sandmeyer reaction",
+    "Wurtz reaction",
+    "Swarts reaction"
+   ],
+   "correct_index": 0,
+   "explanation": "NaCl does not dissolve in acetone.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which compound is optically active?",
+   "options": [
+    "2-Bromobutane",
+    "1-Bromobutane",
+    "2-Bromopropane",
+    "2-Bromo-2-methylpropane"
+   ],
+   "correct_index": 0,
+   "explanation": "C-2 has four different groups.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Addition of HBr to propene in the presence of peroxide gives:",
+   "options": [
+    "1-bromopropane",
+    "2-bromopropane",
+    "1,2-dibromopropane",
+    "3-bromopropene"
+   ],
+   "correct_index": 0,
+   "explanation": "Anti-Markovnikov addition",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A Grignard reagent has the general formula:",
+   "options": [
+    "RMgX",
+    "R₂Mg₂",
+    "RNaX",
+    "RZnX"
+   ],
+   "correct_index": 0,
+   "explanation": "It is made from RX and Mg in dry ether.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "DDT is an example of:",
+   "options": [
+    "a polyhalogen compound",
+    "an alcohol",
+    "an amine",
+    "an ether"
+   ],
+   "correct_index": 0,
+   "explanation": "It was used as an insecticide.",
+   "difficulty": "easy"
+  }
+ ]
+}

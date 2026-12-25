@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-12-examination",
+ "subjectId": "chemistry",
+ "topicId": "solutions",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Molality is the number of moles of solute per:",
+   "options": [
+    "kilogram of solvent",
+    "litre of solution",
+    "kilogram of solution",
+    "litre of solvent"
+   ],
+   "correct_index": 0,
+   "explanation": "It does not change with temperature.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which is a colligative property?",
+   "options": [
+    "Osmotic pressure",
+    "Viscosity",
+    "Surface tension",
+    "Refractive index"
+   ],
+   "correct_index": 0,
+   "explanation": "It depends only on the number of particles.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The molality of 18 g glucose (M = 180) in 500 g water is:",
+   "options": [
+    "0.2",
+    "0.1",
+    "0.5",
+    "0.36"
+   ],
+   "correct_index": 0,
+   "explanation": "0.1/0.5",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The boiling point rise of a 0.5 m urea solution (K_b = 0.52 K kg/mol) in K is:",
+   "options": [
+    "0.26",
+    "0.52",
+    "1.04",
+    "0.13"
+   ],
+   "correct_index": 0,
+   "explanation": "K_b m = 0.52 × 0.5",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The van't Hoff factor for complete dissociation of K₂SO₄ is:",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "2K⁺ + SO₄²⁻",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The solubility of a gas in a liquid rises with:",
+   "options": [
+    "higher pressure and lower temperature",
+    "lower pressure and higher temperature",
+    "higher pressure and higher temperature",
+    "lower pressure and lower temperature"
+   ],
+   "correct_index": 0,
+   "explanation": "Henry's law; dissolving releases heat.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which 0.1 m aqueous solution has the lowest freezing point?",
+   "options": [
+    "Al₂(SO₄)₃",
+    "NaCl",
+    "Glucose",
+    "BaCl₂"
+   ],
+   "correct_index": 0,
+   "explanation": "i = 5, the largest",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A mixture of chloroform and acetone shows:",
+   "options": [
+    "negative deviation from Raoult's law",
+    "positive deviation from Raoult's law",
+    "no deviation",
+    "two separate layers"
+   ],
+   "correct_index": 0,
+   "explanation": "New hydrogen bonds form between them.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The osmotic pressure of 0.1 M NaCl at 300 K (R = 0.083 L bar/K mol, i = 2) in bar is about:",
+   "options": [
+    "4.98",
+    "2.49",
+    "9.96",
+    "1.25"
+   ],
+   "correct_index": 0,
+   "explanation": "iCRT = 2 × 0.1 × 0.083 × 300",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The vapour pressure of water falls from 20 to 19 mm on adding a non-volatile solute. The mole fraction of solute is:",
+   "options": [
+    "0.05",
+    "0.95",
+    "0.1",
+    "0.5"
+   ],
+   "correct_index": 0,
+   "explanation": "(20 − 19)/20",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Red blood cells placed in pure water will:",
+   "options": [
+    "swell and burst",
+    "shrink",
+    "stay the same",
+    "dissolve as salt"
+   ],
+   "correct_index": 0,
+   "explanation": "Water enters by osmosis.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Azeotropes are liquid mixtures that:",
+   "options": [
+    "boil at a constant temperature without changing composition",
+    "cannot boil",
+    "always obey Raoult's law",
+    "separate on standing"
+   ],
+   "correct_index": 0,
+   "explanation": "Fractional distillation cannot separate them.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Solutions having equal osmotic pressure at the same temperature are called:",
+   "options": [
+    "isotonic",
+    "hypertonic",
+    "hypotonic",
+    "ideal"
+   ],
+   "correct_index": 0,
+   "explanation": "0.9% (m/V) saline is isotonic with blood cells.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The best colligative property for finding the molar mass of proteins is:",
+   "options": [
+    "osmotic pressure",
+    "boiling point rise",
+    "freezing point fall",
+    "vapour pressure fall"
+   ],
+   "correct_index": 0,
+   "explanation": "It is large enough to measure at room temperature.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Acetic acid in benzene shows a molar mass near 120 instead of 60 because it:",
+   "options": [
+    "forms dimers",
+    "ionises fully",
+    "evaporates",
+    "reacts with benzene"
+   ],
+   "correct_index": 0,
+   "explanation": "Hydrogen bonding makes i about 0.5.",
+   "difficulty": "hard"
+  }
+ ]
+}

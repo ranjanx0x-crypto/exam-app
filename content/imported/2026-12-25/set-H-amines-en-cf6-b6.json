@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "chemistry",
+ "topicId": "amines",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which is a secondary amine?",
+   "options": [
+    "(CH₃)₂NH",
+    "CH₃NH₂",
+    "(CH₃)₃N",
+    "(CH₃)₂CHNH₂"
+   ],
+   "correct_index": 0,
+   "explanation": "N is joined to two carbon groups.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Aniline is a weaker base than methylamine because:",
+   "options": [
+    "its lone pair is spread into the ring",
+    "it has no nitrogen",
+    "it is a solid",
+    "it has more hydrogen"
+   ],
+   "correct_index": 0,
+   "explanation": "Less of it is free to take up H⁺.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The foul smell in the carbylamine test is due to an:",
+   "options": [
+    "isocyanide",
+    "nitrile",
+    "amide",
+    "ester"
+   ],
+   "correct_index": 0,
+   "explanation": "Only primary amines give it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Hofmann bromamide reaction changes RCONH₂ into:",
+   "options": [
+    "RNH₂",
+    "RCH₂NH₂",
+    "RCOOH",
+    "RCN"
+   ],
+   "correct_index": 0,
+   "explanation": "The amine has one carbon fewer.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Aniline with NaNO₂ and HCl at 273–278 K gives:",
+   "options": [
+    "benzenediazonium chloride",
+    "chlorobenzene",
+    "nitrobenzene",
+    "phenol"
+   ],
+   "correct_index": 0,
+   "explanation": "This is diazotisation.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Hinsberg's reagent is:",
+   "options": [
+    "benzenesulphonyl chloride",
+    "benzoyl chloride",
+    "acetyl chloride",
+    "benzene diazonium chloride"
+   ],
+   "correct_index": 0,
+   "explanation": "It separates 1°, 2° and 3° amines.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The basic strength in water of methyl amines is:",
+   "options": [
+    "(CH₃)₂NH > CH₃NH₂ > (CH₃)₃N > NH₃",
+    "(CH₃)₃N > (CH₃)₂NH > CH₃NH₂ > NH₃",
+    "CH₃NH₂ > (CH₃)₂NH > NH₃ > (CH₃)₃N",
+    "NH₃ > CH₃NH₂ > (CH₃)₂NH > (CH₃)₃N"
+   ],
+   "correct_index": 0,
+   "explanation": "Inductive effect, solvation and crowding act together.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Benzenediazonium chloride couples with phenol in mild alkali to give a dye that is:",
+   "options": [
+    "orange",
+    "green",
+    "blue",
+    "black"
+   ],
+   "correct_index": 0,
+   "explanation": "p-Hydroxyazobenzene forms.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Gabriel phthalimide synthesis is used to make:",
+   "options": [
+    "primary aliphatic amines",
+    "aniline",
+    "tertiary amines",
+    "amides"
+   ],
+   "correct_index": 0,
+   "explanation": "Aryl halides do not react with the phthalimide ion.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Direct nitration of aniline also gives a large amount of the meta product because in acid it forms:",
+   "options": [
+    "the anilinium ion",
+    "a diazonium ion",
+    "acetanilide",
+    "nitrosobenzene"
+   ],
+   "correct_index": 0,
+   "explanation": "–NH₃⁺ is meta-directing.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "C₆H₅N₂Cl warmed with H₃PO₂ and water gives:",
+   "options": [
+    "benzene",
+    "phenol",
+    "chlorobenzene",
+    "aniline"
+   ],
+   "correct_index": 0,
+   "explanation": "The N₂Cl group is replaced by H.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Reduction of nitrobenzene with Sn and HCl gives:",
+   "options": [
+    "aniline",
+    "phenol",
+    "benzene",
+    "benzamide"
+   ],
+   "correct_index": 0,
+   "explanation": "–NO₂ becomes –NH₂.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which does NOT undergo acetylation with acetyl chloride?",
+   "options": [
+    "(C₂H₅)₃N",
+    "C₂H₅NH₂",
+    "(C₂H₅)₂NH",
+    "C₆H₅NH₂"
+   ],
+   "correct_index": 0,
+   "explanation": "It has no H on nitrogen.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The Sandmeyer reaction changes a diazonium salt to aryl chloride using:",
+   "options": [
+    "Cu₂Cl₂/HCl",
+    "AlCl₃",
+    "FeCl₃",
+    "NaCl"
+   ],
+   "correct_index": 0,
+   "explanation": "Gattermann's method uses copper powder.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The shape around N in ammonia and amines is:",
+   "options": [
+    "pyramidal",
+    "planar",
+    "linear",
+    "square"
+   ],
+   "correct_index": 0,
+   "explanation": "N is sp³ with one lone pair.",
+   "difficulty": "easy"
+  }
+ ]
+}

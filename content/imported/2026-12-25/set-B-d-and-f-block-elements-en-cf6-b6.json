@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-12-examination",
+ "subjectId": "chemistry",
+ "topicId": "d-and-f-block-elements",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The general outer configuration of d-block elements is:",
+   "options": [
+    "(n−1)d¹⁻¹⁰ ns¹⁻²",
+    "ns² np¹⁻⁶",
+    "(n−2)f¹⁻¹⁴ ns²",
+    "nd¹⁻¹⁰ ns²"
+   ],
+   "correct_index": 0,
+   "explanation": "The last electron enters the (n−1)d subshell.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which of these ions is colourless in water?",
+   "options": [
+    "Zn²⁺",
+    "Cu²⁺",
+    "Ni²⁺",
+    "Fe³⁺"
+   ],
+   "correct_index": 0,
+   "explanation": "3d¹⁰ has no d–d transition.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The spin-only magnetic moment of Mn²⁺ (3d⁵) in BM is about:",
+   "options": [
+    "5.92",
+    "4.90",
+    "3.87",
+    "2.83"
+   ],
+   "correct_index": 0,
+   "explanation": "√(5 × 7)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Chromium (Z = 24) has the ground-state configuration:",
+   "options": [
+    "[Ar] 3d⁵ 4s¹",
+    "[Ar] 3d⁴ 4s²",
+    "[Ar] 3d⁶",
+    "[Ar] 3d³ 4s² 4p¹"
+   ],
+   "correct_index": 0,
+   "explanation": "A half-filled d subshell is more stable.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The steady fall in size from La³⁺ to Lu³⁺ is called:",
+   "options": [
+    "lanthanoid contraction",
+    "inert pair effect",
+    "shielding",
+    "actinoid contraction"
+   ],
+   "correct_index": 0,
+   "explanation": "4f electrons shield the nucleus poorly.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Because of lanthanoid contraction, which pair has nearly equal radii?",
+   "options": [
+    "Zr and Hf",
+    "Ti and Zr",
+    "Sc and Y",
+    "Cu and Ag"
+   ],
+   "correct_index": 0,
+   "explanation": "About 160 and 159 pm",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The most common oxidation state of lanthanoids is:",
+   "options": [
+    "+3",
+    "+2",
+    "+4",
+    "+5"
+   ],
+   "correct_index": 0,
+   "explanation": "Ce also shows +4 and Eu +2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "When acid is added to yellow sodium chromate solution, it turns:",
+   "options": [
+    "orange",
+    "green",
+    "blue",
+    "colourless"
+   ],
+   "correct_index": 0,
+   "explanation": "CrO₄²⁻ changes to Cr₂O₇²⁻.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In acidic medium 1 mole of Cr₂O₇²⁻ gains how many moles of electrons?",
+   "options": [
+    "6",
+    "3",
+    "5",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × (6 − 3)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Why is Cu⁺ unstable in water?",
+   "options": [
+    "It disproportionates to Cu²⁺ and Cu",
+    "It is oxidised by H⁺ to Cu³⁺",
+    "It has unpaired electrons",
+    "It forms CuO at once"
+   ],
+   "correct_index": 0,
+   "explanation": "2Cu⁺ → Cu²⁺ + Cu",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which metal is liquid at room temperature?",
+   "options": [
+    "Mercury",
+    "Zinc",
+    "Silver",
+    "Tungsten"
+   ],
+   "correct_index": 0,
+   "explanation": "Its 5d¹⁰6s² shells give weak metallic bonds.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Transition metals are good catalysts mainly because of their:",
+   "options": [
+    "variable oxidation states",
+    "low melting points",
+    "softness",
+    "low density"
+   ],
+   "correct_index": 0,
+   "explanation": "They form unstable intermediates easily.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The highest oxidation state shown by a 3d element is by:",
+   "options": [
+    "Mn",
+    "Cr",
+    "Fe",
+    "V"
+   ],
+   "correct_index": 0,
+   "explanation": "+7 in KMnO₄",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Brass is an alloy of:",
+   "options": [
+    "copper and zinc",
+    "copper and tin",
+    "iron and nickel",
+    "lead and tin"
+   ],
+   "correct_index": 0,
+   "explanation": "Copper with tin is bronze.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which has the largest number of unpaired electrons?",
+   "options": [
+    "Fe³⁺",
+    "Fe²⁺",
+    "Co²⁺",
+    "Cr³⁺"
+   ],
+   "correct_index": 0,
+   "explanation": "3d⁵ has 5; the others 4, 3, 3.",
+   "difficulty": "hard"
+  }
+ ]
+}

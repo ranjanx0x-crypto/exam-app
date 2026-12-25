@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "inorganic-chemistry",
+ "topicId": "coordination-compounds",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The coordination number of Co in [Co(NH₃)₆]Cl₃ is:",
+   "options": [
+    "6",
+    "3",
+    "9",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "Six NH₃ ligands",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which is a bidentate ligand?",
+   "options": [
+    "Ethane-1,2-diamine",
+    "Ammonia",
+    "Chloride",
+    "Water"
+   ],
+   "correct_index": 0,
+   "explanation": "It binds through two N atoms.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The oxidation state of Fe in K₄[Fe(CN)₆] is:",
+   "options": [
+    "+2",
+    "+3",
+    "+4",
+    "+6"
+   ],
+   "correct_index": 0,
+   "explanation": "4 + x − 6 = 0",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many ions does [Co(NH₃)₅Cl]Cl₂ give in water?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "[Co(NH₃)₅Cl]²⁺ + 2Cl⁻",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The IUPAC name of [Ni(CO)₄] is:",
+   "options": [
+    "Tetracarbonylnickel(0)",
+    "Tetracarbonylnickel(II)",
+    "Nickel tetracarbonate",
+    "Tetracarbonylnickelate(0)"
+   ],
+   "correct_index": 0,
+   "explanation": "CO is neutral, so Ni is 0.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "[Ni(CN)₄]²⁻ is square planar and diamagnetic. The hybridisation of Ni is:",
+   "options": [
+    "dsp²",
+    "sp³",
+    "d²sp³",
+    "sp³d²"
+   ],
+   "correct_index": 0,
+   "explanation": "CN⁻ pairs up the 3d⁸ electrons.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The spin-only magnetic moment of [CoF₆]³⁻ (high spin d⁶) in BM is about:",
+   "options": [
+    "4.90",
+    "0",
+    "5.92",
+    "2.83"
+   ],
+   "correct_index": 0,
+   "explanation": "4 unpaired: √24",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which ligand produces the largest crystal field splitting?",
+   "options": [
+    "CO",
+    "H₂O",
+    "F⁻",
+    "Cl⁻"
+   ],
+   "correct_index": 0,
+   "explanation": "CO is a strong-field ligand.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many geometrical isomers does [Pt(NH₃)₂Cl₂] have?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "cis and trans",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which complex shows optical isomerism?",
+   "options": [
+    "[Co(en)₃]³⁺",
+    "[Co(NH₃)₆]³⁺",
+    "trans-[Co(en)₂Cl₂]⁺",
+    "[Ni(CN)₄]²⁻"
+   ],
+   "correct_index": 0,
+   "explanation": "Its mirror image cannot be superimposed.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The crystal field stabilisation energy of a high-spin d⁴ octahedral ion (without pairing) is:",
+   "options": [
+    "−0.6 Δ₀",
+    "−1.6 Δ₀",
+    "−0.4 Δ₀",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "3(−0.4) + 0.6 = −0.6",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The metal present in chlorophyll is:",
+   "options": [
+    "magnesium",
+    "iron",
+    "cobalt",
+    "copper"
+   ],
+   "correct_index": 0,
+   "explanation": "Haemoglobin has iron and vitamin B₁₂ cobalt.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The complex used as an anticancer drug is:",
+   "options": [
+    "cis-[PtCl₂(NH₃)₂]",
+    "trans-[PtCl₂(NH₃)₂]",
+    "[Ni(CO)₄]",
+    "K₄[Fe(CN)₆]"
+   ],
+   "correct_index": 0,
+   "explanation": "It is called cisplatin.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "[Co(NH₃)₅NO₂]Cl₂ and [Co(NH₃)₅ONO]Cl₂ are:",
+   "options": [
+    "linkage isomers",
+    "ionisation isomers",
+    "optical isomers",
+    "hydrate isomers"
+   ],
+   "correct_index": 0,
+   "explanation": "NO₂⁻ binds through N or O.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For the same metal and ligands, Δₜ equals about:",
+   "options": [
+    "(4/9) Δ₀",
+    "(9/4) Δ₀",
+    "Δ₀",
+    "(1/2) Δ₀"
+   ],
+   "correct_index": 0,
+   "explanation": "Tetrahedral splitting is smaller.",
+   "difficulty": "medium"
+  }
+ ]
+}

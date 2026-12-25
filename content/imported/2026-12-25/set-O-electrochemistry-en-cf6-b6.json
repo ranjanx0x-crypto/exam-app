@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "chemistry",
+ "topicId": "electrochemistry",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "In a galvanic cell, oxidation takes place at the:",
+   "options": [
+    "anode",
+    "cathode",
+    "salt bridge",
+    "voltmeter"
+   ],
+   "correct_index": 0,
+   "explanation": "Electrons leave from the anode.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The oxidation number of Mn in KMnO₄ is:",
+   "options": [
+    "+7",
+    "+6",
+    "+5",
+    "+4"
+   ],
+   "correct_index": 0,
+   "explanation": "1 + x − 8 = 0",
+   "difficulty": "easy"
+  },
+  {
+   "text": "For the Daniell cell E°(Cu²⁺/Cu) = +0.34 V and E°(Zn²⁺/Zn) = −0.76 V. E°cell (in V) is:",
+   "options": [
+    "1.10",
+    "0.42",
+    "−1.10",
+    "0.55"
+   ],
+   "correct_index": 0,
+   "explanation": "0.34 + 0.76",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many faradays are needed to deposit 1 mole of Al from Al³⁺?",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "27"
+   ],
+   "correct_index": 0,
+   "explanation": "Al³⁺ + 3e⁻ → Al",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What mass of silver (M = 108) is deposited by 9650 C (in g, F = 96500)?",
+   "options": [
+    "10.8",
+    "1.08",
+    "108",
+    "5.4"
+   ],
+   "correct_index": 0,
+   "explanation": "0.1 F × 108",
+   "difficulty": "medium"
+  },
+  {
+   "text": "On dilution, the molar conductivity of a weak electrolyte:",
+   "options": [
+    "rises sharply",
+    "falls",
+    "stays constant",
+    "becomes zero"
+   ],
+   "correct_index": 0,
+   "explanation": "Its degree of dissociation rises.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The relation between ΔG° and E°cell is:",
+   "options": [
+    "ΔG° = −nFE°",
+    "ΔG° = nFE°",
+    "ΔG° = −E°/nF",
+    "ΔG° = nF/E°"
+   ],
+   "correct_index": 0,
+   "explanation": "A positive E° means a spontaneous reaction.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Λ°m for NaCl, HCl and CH₃COONa are 126, 426 and 91 S cm²/mol. Λ°m for CH₃COOH is:",
+   "options": [
+    "391",
+    "461",
+    "209",
+    "517"
+   ],
+   "correct_index": 0,
+   "explanation": "91 + 426 − 126",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The potential of a hydrogen electrode at pH 3 and 1 bar, 298 K (in V) is about:",
+   "options": [
+    "−0.177",
+    "+0.177",
+    "−0.059",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "−0.059 × 3",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Electrolysis of aqueous NaCl with inert electrodes gives which product at the cathode?",
+   "options": [
+    "Hydrogen",
+    "Sodium",
+    "Chlorine",
+    "Oxygen"
+   ],
+   "correct_index": 0,
+   "explanation": "Water is reduced more easily than Na⁺.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which acts as the electrolyte in a lead storage battery?",
+   "options": [
+    "Dilute H₂SO₄",
+    "KOH",
+    "NH₄Cl paste",
+    "NaCl"
+   ],
+   "correct_index": 0,
+   "explanation": "About 38% H₂SO₄ is used.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Coating iron with zinc to stop rusting is called:",
+   "options": [
+    "galvanisation",
+    "anodising",
+    "tinning",
+    "smelting"
+   ],
+   "correct_index": 0,
+   "explanation": "Zinc is oxidised in place of iron.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The strongest oxidising agent among the halogens is:",
+   "options": [
+    "F₂",
+    "Cl₂",
+    "Br₂",
+    "I₂"
+   ],
+   "correct_index": 0,
+   "explanation": "It has the highest reduction potential.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O, the volume of 0.02 M KMnO₄ needed for 20 mL of 0.1 M Fe²⁺ (in mL) is:",
+   "options": [
+    "20",
+    "100",
+    "10",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "2 mmol ÷ 5 = 0.4 mmol; 0.4/0.02",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A fuel cell using H₂ and O₂ gives which product?",
+   "options": [
+    "Water",
+    "CO₂",
+    "H₂O₂",
+    "Ozone"
+   ],
+   "correct_index": 0,
+   "explanation": "2H₂ + O₂ → 2H₂O",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "inorganic-chemistry",
+ "topicId": "coordination-compounds",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "[Co(NH₃)₆]Cl₃ ରେ Co ର ସମନ୍ୱୟ ସଂଖ୍ୟା:",
+   "options": [
+    "6",
+    "3",
+    "9",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "ଛଅଟି NH₃ ଲିଗାଣ୍ଡ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "କେଉଁଟି ଦ୍ୱିଦନ୍ତୀ ଲିଗାଣ୍ଡ?",
+   "options": [
+    "ଇଥେନ୍-1,2-ଡାଇଆମାଇନ୍",
+    "ଆମୋନିଆ",
+    "କ୍ଲୋରାଇଡ୍",
+    "ପାଣି"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ଦୁଇଟି N ପରମାଣୁ ଦ୍ୱାରା ଯୋଡ଼େ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "K₄[Fe(CN)₆] ରେ Fe ର ଜାରଣ ଅବସ୍ଥା:",
+   "options": [
+    "+2",
+    "+3",
+    "+4",
+    "+6"
+   ],
+   "correct_index": 0,
+   "explanation": "4 + x − 6 = 0",
+   "difficulty": "medium"
+  },
+  {
+   "text": "[Co(NH₃)₅Cl]Cl₂ ପାଣିରେ କେତୋଟି ଆୟନ୍ ଦିଏ?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "[Co(NH₃)₅Cl]²⁺ + 2Cl⁻",
+   "difficulty": "medium"
+  },
+  {
+   "text": "[Ni(CO)₄] ର IUPAC ନାମ:",
+   "options": [
+    "Tetracarbonylnickel(0)",
+    "Tetracarbonylnickel(II)",
+    "Nickel tetracarbonate",
+    "Tetracarbonylnickelate(0)"
+   ],
+   "correct_index": 0,
+   "explanation": "CO ନିରପେକ୍ଷ, ତେଣୁ Ni = 0।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "[Ni(CN)₄]²⁻ ସମତଳ ବର୍ଗାକାର ଓ ଡାୟାମାଗ୍ନେଟିକ୍। Ni ର ସଂକରଣ:",
+   "options": [
+    "dsp²",
+    "sp³",
+    "d²sp³",
+    "sp³d²"
+   ],
+   "correct_index": 0,
+   "explanation": "CN⁻, 3d⁸ ଇଲେକ୍ଟ୍ରନକୁ ଯୁଗ୍ମ କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "[CoF₆]³⁻ (ଉଚ୍ଚ ସ୍ପିନ୍ d⁶) ର ସ୍ପିନ୍-ମାତ୍ର ଚୁମ୍ବକୀୟ ମୋମେଣ୍ଟ (BM):",
+   "options": [
+    "4.90",
+    "0",
+    "5.92",
+    "2.83"
+   ],
+   "correct_index": 0,
+   "explanation": "4 ଅଯୁଗ୍ମ: √24",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କେଉଁ ଲିଗାଣ୍ଡ ସର୍ବାଧିକ କ୍ରିଷ୍ଟାଲ୍ ଫିଲ୍ଡ ବିଭାଜନ କରେ?",
+   "options": [
+    "CO",
+    "H₂O",
+    "F⁻",
+    "Cl⁻"
+   ],
+   "correct_index": 0,
+   "explanation": "CO ଏକ ପ୍ରବଳ-କ୍ଷେତ୍ର ଲିଗାଣ୍ଡ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "[Pt(NH₃)₂Cl₂] ର କେତୋଟି ଜ୍ୟାମିତିକ ଆଇସୋମର?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "cis ଓ trans",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କେଉଁ ଯୌଗିକ ଆଲୋକୀୟ ଆଇସୋମେରିଜିମ୍ ଦେଖାଏ?",
+   "options": [
+    "[Co(en)₃]³⁺",
+    "[Co(NH₃)₆]³⁺",
+    "trans-[Co(en)₂Cl₂]⁺",
+    "[Ni(CN)₄]²⁻"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହାର ଦର୍ପଣ ପ୍ରତିବିମ୍ବ ସମାପତିତ ହୁଏ ନାହିଁ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଉଚ୍ଚ-ସ୍ପିନ୍ d⁴ ଅଷ୍ଟଫଳକୀୟ ଆୟନର CFSE:",
+   "options": [
+    "−0.6 Δ₀",
+    "−1.6 Δ₀",
+    "−0.4 Δ₀",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "3(−0.4) + 0.6 = −0.6",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କ୍ଲୋରୋଫିଲରେ ଥିବା ଧାତୁ:",
+   "options": [
+    "ମାଗ୍ନେସିୟମ୍",
+    "ଲୁହା",
+    "କୋବାଲ୍ଟ",
+    "ତମ୍ବା"
+   ],
+   "correct_index": 0,
+   "explanation": "ହିମୋଗ୍ଲୋବିନରେ ଲୁହା ଓ ଭିଟାମିନ୍ B₁₂ ରେ କୋବାଲ୍ଟ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "କର୍କଟ ଚିକିତ୍ସାରେ ବ୍ୟବହୃତ ଯୌଗିକ:",
+   "options": [
+    "cis-[PtCl₂(NH₃)₂]",
+    "trans-[PtCl₂(NH₃)₂]",
+    "[Ni(CO)₄]",
+    "K₄[Fe(CN)₆]"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହାକୁ ସିସ୍‌ପ୍ଲାଟିନ୍ କୁହାଯାଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "[Co(NH₃)₅NO₂]Cl₂ ଓ [Co(NH₃)₅ONO]Cl₂ ହେଉଛନ୍ତି:",
+   "options": [
+    "ଲିଙ୍କେଜ୍ ଆଇସୋମର",
+    "ଆୟନୀକରଣ ଆଇସୋମର",
+    "ଆଲୋକୀୟ ଆଇସୋମର",
+    "ହାଇଡ୍ରେଟ୍ ଆଇସୋମର"
+   ],
+   "correct_index": 0,
+   "explanation": "NO₂⁻, N କିମ୍ବା O ଦ୍ୱାରା ଯୋଡ଼େ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସମାନ ଧାତୁ ଓ ଲିଗାଣ୍ଡ ପାଇଁ Δₜ ପ୍ରାୟ:",
+   "options": [
+    "(4/9) Δ₀",
+    "(9/4) Δ₀",
+    "Δ₀",
+    "(1/2) Δ₀"
+   ],
+   "correct_index": 0,
+   "explanation": "ଚତୁଃଫଳକୀୟ ବିଭାଜନ କମ୍।",
+   "difficulty": "medium"
+  }
+ ]
+}

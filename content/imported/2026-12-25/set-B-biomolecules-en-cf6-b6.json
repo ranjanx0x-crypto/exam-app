@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-12-examination",
+ "subjectId": "chemistry",
+ "topicId": "biomolecules",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Sucrose on hydrolysis gives:",
+   "options": [
+    "glucose and fructose",
+    "glucose only",
+    "glucose and galactose",
+    "fructose only"
+   ],
+   "correct_index": 0,
+   "explanation": "Lactose gives glucose and galactose.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The building blocks of proteins are:",
+   "options": [
+    "amino acids",
+    "sugars",
+    "fatty acids",
+    "nucleotides"
+   ],
+   "correct_index": 0,
+   "explanation": "They join by peptide bonds.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which base is found in RNA but not in DNA?",
+   "options": [
+    "Uracil",
+    "Thymine",
+    "Adenine",
+    "Guanine"
+   ],
+   "correct_index": 0,
+   "explanation": "DNA has thymine instead.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "At its isoelectric point an amino acid exists mainly as a:",
+   "options": [
+    "zwitterion",
+    "cation",
+    "anion",
+    "free radical"
+   ],
+   "correct_index": 0,
+   "explanation": "It has equal + and − charges.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The α-helix of a protein is held by:",
+   "options": [
+    "hydrogen bonds",
+    "ionic bonds only",
+    "glycosidic bonds",
+    "ester bonds"
+   ],
+   "correct_index": 0,
+   "explanation": "They link C=O and N–H of the chain.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which vitamin is water soluble?",
+   "options": [
+    "Vitamin C",
+    "Vitamin A",
+    "Vitamin D",
+    "Vitamin E"
+   ],
+   "correct_index": 0,
+   "explanation": "A, D, E and K dissolve in fat.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is a non-reducing sugar?",
+   "options": [
+    "Sucrose",
+    "Glucose",
+    "Maltose",
+    "Lactose"
+   ],
+   "correct_index": 0,
+   "explanation": "Both reducing groups are used in the glycosidic bond.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Glucose is oxidised by bromine water to:",
+   "options": [
+    "gluconic acid",
+    "saccharic acid",
+    "n-hexane",
+    "sorbitol"
+   ],
+   "correct_index": 0,
+   "explanation": "This shows an aldehyde group.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a DNA sample adenine is 30%. The percentage of cytosine is:",
+   "options": [
+    "20",
+    "30",
+    "40",
+    "70"
+   ],
+   "correct_index": 0,
+   "explanation": "A = T = 30, G + C = 40",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The only naturally occurring amino acid that is not optically active is:",
+   "options": [
+    "glycine",
+    "alanine",
+    "valine",
+    "lysine"
+   ],
+   "correct_index": 0,
+   "explanation": "Its α-carbon has two H atoms.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Lack of vitamin C causes:",
+   "options": [
+    "scurvy",
+    "rickets",
+    "beriberi",
+    "night blindness"
+   ],
+   "correct_index": 0,
+   "explanation": "Gums bleed in scurvy.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "During denaturation of a protein, which structure stays unchanged?",
+   "options": [
+    "Primary",
+    "Secondary",
+    "Tertiary",
+    "Quaternary"
+   ],
+   "correct_index": 0,
+   "explanation": "Peptide bonds are not broken.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Cellulose is a polymer of:",
+   "options": [
+    "β-D-glucose",
+    "α-D-glucose",
+    "β-D-fructose",
+    "α-D-galactose"
+   ],
+   "correct_index": 0,
+   "explanation": "Starch is made of α-D-glucose.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A nucleoside differs from a nucleotide in not having a:",
+   "options": [
+    "phosphate group",
+    "sugar",
+    "base",
+    "nitrogen atom"
+   ],
+   "correct_index": 0,
+   "explanation": "Nucleoside = base + sugar",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Enzymes are mostly:",
+   "options": [
+    "proteins",
+    "fats",
+    "carbohydrates",
+    "minerals"
+   ],
+   "correct_index": 0,
+   "explanation": "They work as biological catalysts.",
+   "difficulty": "easy"
+  }
+ ]
+}

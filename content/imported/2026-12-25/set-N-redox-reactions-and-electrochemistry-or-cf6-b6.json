@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physical-chemistry",
+ "topicId": "redox-reactions-and-electrochemistry",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଗାଲଭାନିକ୍ ସେଲରେ ଜାରଣ କେଉଁଠି ହୁଏ?",
+   "options": [
+    "ଆନୋଡ୍",
+    "କ୍ୟାଥୋଡ୍",
+    "ଲୁଣ ସେତୁ",
+    "ଭୋଲ୍ଟମିଟର"
+   ],
+   "correct_index": 0,
+   "explanation": "ଆନୋଡରୁ ଇଲେକ୍ଟ୍ରନ୍ ବାହାରେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "KMnO₄ ରେ Mn ର ଜାରଣ ସଂଖ୍ୟା:",
+   "options": [
+    "+7",
+    "+6",
+    "+5",
+    "+4"
+   ],
+   "correct_index": 0,
+   "explanation": "1 + x − 8 = 0",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଡାନିଏଲ୍ ସେଲରେ E°(Cu²⁺/Cu) = +0.34 V, E°(Zn²⁺/Zn) = −0.76 V। E°cell (V):",
+   "options": [
+    "1.10",
+    "0.42",
+    "−1.10",
+    "0.55"
+   ],
+   "correct_index": 0,
+   "explanation": "0.34 + 0.76",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Al³⁺ ରୁ 1 ମୋଲ୍ Al ଜମା କରିବାକୁ କେତେ ଫାରାଡେ ଦରକାର?",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "27"
+   ],
+   "correct_index": 0,
+   "explanation": "Al³⁺ + 3e⁻ → Al",
+   "difficulty": "medium"
+  },
+  {
+   "text": "9650 C ଦ୍ୱାରା କେତେ ରୂପା (M = 108) ଜମା ହେବ (ଗ୍ରା, F = 96500)?",
+   "options": [
+    "10.8",
+    "1.08",
+    "108",
+    "5.4"
+   ],
+   "correct_index": 0,
+   "explanation": "0.1 F × 108",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଲଘୁକରଣରେ ଦୁର୍ବଳ ଇଲେକ୍ଟ୍ରୋଲାଇଟର ମୋଲାର ପରିବାହିତା:",
+   "options": [
+    "ତୀବ୍ର ଭାବେ ବଢ଼େ",
+    "କମେ",
+    "ସ୍ଥିର ରହେ",
+    "ଶୂନ ହୁଏ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହାର ବିଯୋଜନ ମାତ୍ରା ବଢ଼େ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ΔG° ଓ E°cell ମଧ୍ୟରେ ସମ୍ବନ୍ଧ:",
+   "options": [
+    "ΔG° = −nFE°",
+    "ΔG° = nFE°",
+    "ΔG° = −E°/nF",
+    "ΔG° = nF/E°"
+   ],
+   "correct_index": 0,
+   "explanation": "ଧନାତ୍ମକ E° ଅର୍ଥ ସ୍ୱତଃସ୍ଫୂର୍ତ୍ତ ପ୍ରତିକ୍ରିୟା।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "NaCl, HCl ଓ CH₃COONa ର Λ°m 126, 426 ଓ 91 S cm²/mol। CH₃COOH ର Λ°m:",
+   "options": [
+    "391",
+    "461",
+    "209",
+    "517"
+   ],
+   "correct_index": 0,
+   "explanation": "91 + 426 − 126",
+   "difficulty": "hard"
+  },
+  {
+   "text": "pH 3, 1 bar, 298 K ରେ ହାଇଡ୍ରୋଜେନ୍ ଇଲେକ୍ଟ୍ରୋଡର ବିଭବ (V) ପ୍ରାୟ:",
+   "options": [
+    "−0.177",
+    "+0.177",
+    "−0.059",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "−0.059 × 3",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ନିଷ୍କ୍ରିୟ ଇଲେକ୍ଟ୍ରୋଡରେ ଜଳୀୟ NaCl ର ବିଦ୍ୟୁତ୍ ବିଶ୍ଳେଷଣରେ କ୍ୟାଥୋଡରେ କ'ଣ ମିଳେ?",
+   "options": [
+    "ହାଇଡ୍ରୋଜେନ୍",
+    "ସୋଡ଼ିୟମ୍",
+    "କ୍ଲୋରିନ୍",
+    "ଅକ୍ସିଜେନ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "Na⁺ ଅପେକ୍ଷା ପାଣି ସହଜରେ ବିଜାରିତ ହୁଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସୀସା ବ୍ୟାଟେରୀରେ ଇଲେକ୍ଟ୍ରୋଲାଇଟ୍ କ'ଣ?",
+   "options": [
+    "ଲଘୁ H₂SO₄",
+    "KOH",
+    "NH₄Cl ପେଷ୍ଟ",
+    "NaCl"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରାୟ 38% H₂SO₄ ବ୍ୟବହୃତ ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କଳଙ୍କି ରୋକିବାକୁ ଲୁହା ଉପରେ ଦସ୍ତା ଆସ୍ତରଣକୁ କୁହାଯାଏ:",
+   "options": [
+    "ଗାଲଭାନାଇଜେସନ୍",
+    "ଆନୋଡାଇଜିଂ",
+    "କଲେଇ",
+    "ପ୍ରଗଳନ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଲୁହା ବଦଳରେ ଦସ୍ତା ଜାରିତ ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ହାଲୋଜେନ୍ ମଧ୍ୟରେ ସବୁଠାରୁ ଶକ୍ତିଶାଳୀ ଜାରକ:",
+   "options": [
+    "F₂",
+    "Cl₂",
+    "Br₂",
+    "I₂"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହାର ବିଜାରଣ ବିଭବ ସର୍ବାଧିକ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଏହି ପ୍ରତିକ୍ରିୟାରେ 20 mL 0.1 M Fe²⁺ ପାଇଁ 0.02 M KMnO₄ କେତେ mL ଦରକାର: MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O?",
+   "options": [
+    "20",
+    "100",
+    "10",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "2 mmol ÷ 5 = 0.4 mmol; 0.4/0.02",
+   "difficulty": "hard"
+  },
+  {
+   "text": "H₂ ଓ O₂ ବ୍ୟବହାର କରୁଥିବା ଇନ୍ଧନ ସେଲରୁ କ'ଣ ମିଳେ?",
+   "options": [
+    "ପାଣି",
+    "CO₂",
+    "H₂O₂",
+    "ଓଜୋନ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "2H₂ + O₂ → 2H₂O",
+   "difficulty": "easy"
+  }
+ ]
+}

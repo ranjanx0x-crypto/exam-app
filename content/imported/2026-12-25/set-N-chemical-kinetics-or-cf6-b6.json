@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physical-chemistry",
+ "topicId": "chemical-kinetics",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ପ୍ରଥମ-କ୍ରମ ପ୍ରତିକ୍ରିୟାର ହାର ସ୍ଥିରାଙ୍କର ଏକକ:",
+   "options": [
+    "s⁻¹",
+    "mol L⁻¹ s⁻¹",
+    "L mol⁻¹ s⁻¹",
+    "mol s⁻¹"
+   ],
+   "correct_index": 0,
+   "explanation": "rate = k[A]",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଉତ୍ପ୍ରେରକ କ'ଣ କମାଇ ପ୍ରତିକ୍ରିୟାକୁ ଦ୍ରୁତ କରେ?",
+   "options": [
+    "ସକ୍ରିୟଣ ଶକ୍ତି",
+    "ଏନ୍ଥାଲପି ପରିବର୍ତ୍ତନ",
+    "ସନ୍ତୁଳନ ସ୍ଥିରାଙ୍କ",
+    "ତାପମାତ୍ରା"
+   ],
+   "correct_index": 0,
+   "explanation": "ΔH ସମାନ ରହେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "k = 0.0693 min⁻¹ ର ପ୍ରଥମ-କ୍ରମ ପ୍ରତିକ୍ରିୟାର ଅର୍ଦ୍ଧାୟୁ (ମିନିଟ୍):",
+   "options": [
+    "10",
+    "0.1",
+    "6.93",
+    "100"
+   ],
+   "correct_index": 0,
+   "explanation": "0.693/k",
+   "difficulty": "medium"
+  },
+  {
+   "text": "rate = k[A]²[B] ରେ ଉଭୟ ସାନ୍ଦ୍ରତା ଦୁଇଗୁଣ କଲେ ହାର ହୁଏ:",
+   "options": [
+    "8 ଗୁଣ",
+    "4 ଗୁଣ",
+    "6 ଗୁଣ",
+    "2 ଗୁଣ"
+   ],
+   "correct_index": 0,
+   "explanation": "2² × 2 = 8",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶୂନ-କ୍ରମ ପ୍ରତିକ୍ରିୟାର ଅର୍ଦ୍ଧାୟୁ କାହା ସହ ସମାନୁପାତୀ?",
+   "options": [
+    "[A]₀",
+    "1/[A]₀",
+    "[A]₀²",
+    "[A]₀⁰ (ନିର୍ଭର ନୁହେଁ)"
+   ],
+   "correct_index": 0,
+   "explanation": "t½ = [A]₀/2k",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପ୍ରଥମ-କ୍ରମ ପ୍ରତିକ୍ରିୟା 60 ମିନିଟରେ 75% ଶେଷ ହୁଏ। ଅର୍ଦ୍ଧାୟୁ (ମିନିଟ୍):",
+   "options": [
+    "30",
+    "20",
+    "45",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "75% = ଦୁଇ ଅର୍ଦ୍ଧାୟୁ",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପ୍ରଥମ-କ୍ରମ ପ୍ରତିକ୍ରିୟାର 99.9% ଶେଷ ହେବାକୁ ପ୍ରାୟ କେତେ ଅର୍ଦ୍ଧାୟୁ ଲାଗେ?",
+   "options": [
+    "10",
+    "5",
+    "3",
+    "100"
+   ],
+   "correct_index": 0,
+   "explanation": "(1/2)¹⁰ ≈ 0.001",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ln k ବନାମ 1/T ଲେଖର ଢାଲୁ:",
+   "options": [
+    "−Eₐ/R",
+    "Eₐ/R",
+    "−R/Eₐ",
+    "ln A"
+   ],
+   "correct_index": 0,
+   "explanation": "ln k = ln A − Eₐ/RT",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅଧିକ ପାଣିରେ ଏଷ୍ଟରର ଜଳ ବିଶ୍ଳେଷଣ ହେଉଛି:",
+   "options": [
+    "ଛଦ୍ମ ପ୍ରଥମ-କ୍ରମ ପ୍ରତିକ୍ରିୟା",
+    "ଶୂନ-କ୍ରମ ପ୍ରତିକ୍ରିୟା",
+    "ତୃତୀୟ-କ୍ରମ ପ୍ରତିକ୍ରିୟା",
+    "ପ୍ରକୃତ ଦ୍ୱିତୀୟ-କ୍ରମ ପ୍ରତିକ୍ରିୟା"
+   ],
+   "correct_index": 0,
+   "explanation": "ପାଣିର ସାନ୍ଦ୍ରତା ପ୍ରାୟ ବଦଳେ ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2A → ଉତ୍ପାଦ ପାଇଁ [A] 10 ମିନିଟରେ 0.5 ରୁ 0.4 mol/L ହୁଏ। ପ୍ରତିକ୍ରିୟାର ହାର (mol L⁻¹ min⁻¹):",
+   "options": [
+    "0.005",
+    "0.01",
+    "0.02",
+    "0.05"
+   ],
+   "correct_index": 0,
+   "explanation": "½ × 0.1/10",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପ୍ରତି 10°C ରେ ହାର ଦୁଇଗୁଣ ହେଲେ, 20°C ରୁ 60°C ରେ କେତେ ଗୁଣ ହୁଏ?",
+   "options": [
+    "16",
+    "8",
+    "4",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "2⁴",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପ୍ରତିକ୍ରିୟାର ଆଣବିକତା କେବେ ହୋଇପାରେ ନାହିଁ:",
+   "options": [
+    "ଶୂନ କିମ୍ବା ଭଗ୍ନାଂଶ",
+    "ଏକ",
+    "ଦୁଇ",
+    "ତିନି"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ଧକ୍କା ହେଉଥିବା ଅଣୁର ସଂଖ୍ୟା।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦସ୍ତା ଖଣ୍ଡ ଅପେକ୍ଷା ଗୁଣ୍ଡ ଏସିଡ୍ ସହ ଶୀଘ୍ର ପ୍ରତିକ୍ରିୟା କରେ କାରଣ ଏହାର ଅଧିକ:",
+   "options": [
+    "ପୃଷ୍ଠତଳ",
+    "ବସ୍ତୁତ୍ୱ",
+    "ଘନତ୍ୱ",
+    "ଶୁଦ୍ଧତା"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅଧିକ କଣ ଏସିଡ୍ ସଂସ୍ପର୍ଶରେ ଆସେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "k ର ଏକକ L² mol⁻² s⁻¹। ପ୍ରତିକ୍ରିୟାର କ୍ରମ:",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "(mol/L)^(1−n) s⁻¹ with n = 3",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସମସ୍ତ ପ୍ରାକୃତିକ ତେଜସ୍କ୍ରିୟ କ୍ଷୟ କେଉଁ କ୍ରମ ଅନୁସରଣ କରେ?",
+   "options": [
+    "ପ୍ରଥମ",
+    "ଶୂନ",
+    "ଦ୍ୱିତୀୟ",
+    "ତୃତୀୟ"
+   ],
+   "correct_index": 0,
+   "explanation": "ହାର ବଳକା ନାଭି ସଂଖ୍ୟା ଉପରେ ନିର୍ଭର କରେ।",
+   "difficulty": "easy"
+  }
+ ]
+}

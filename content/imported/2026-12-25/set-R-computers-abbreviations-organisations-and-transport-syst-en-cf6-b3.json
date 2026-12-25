@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-awareness",
+ "topicId": "computers-abbreviations-organisations-and-transport-syst",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "CPU stands for:",
+   "options": [
+    "Central Processing Unit",
+    "Central Program Unit",
+    "Computer Processing Unit",
+    "Control Processing Unit"
+   ],
+   "correct_index": 0,
+   "explanation": "It is called the brain of the computer.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which of these is an output device?",
+   "options": [
+    "Printer",
+    "Scanner",
+    "Mouse",
+    "Keyboard"
+   ],
+   "correct_index": 0,
+   "explanation": "The other three send data in.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The headquarters of the World Health Organization is in:",
+   "options": [
+    "Geneva",
+    "New York",
+    "Paris",
+    "Rome"
+   ],
+   "correct_index": 0,
+   "explanation": "UNESCO is in Paris and FAO in Rome.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The first passenger train in India ran in 1853 between:",
+   "options": [
+    "Bombay and Thane",
+    "Howrah and Hooghly",
+    "Delhi and Agra",
+    "Madras and Arcot"
+   ],
+   "correct_index": 0,
+   "explanation": "It ran on 16 April 1853.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which memory loses its contents when the power is switched off?",
+   "options": [
+    "RAM",
+    "ROM",
+    "Hard disk",
+    "DVD"
+   ],
+   "correct_index": 0,
+   "explanation": "RAM is volatile.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "HTTP stands for:",
+   "options": [
+    "HyperText Transfer Protocol",
+    "HyperText Transmission Process",
+    "High Transfer Text Protocol",
+    "HyperText Terminal Protocol"
+   ],
+   "correct_index": 0,
+   "explanation": "HTTPS is its secure form.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The headquarters of East Coast Railway zone is at:",
+   "options": [
+    "Bhubaneswar",
+    "Kolkata",
+    "Visakhapatnam",
+    "Bilaspur"
+   ],
+   "correct_index": 0,
+   "explanation": "Bilaspur is the headquarters of South East Central Railway.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many kilobytes make one megabyte in the binary system?",
+   "options": [
+    "1024",
+    "1000",
+    "512",
+    "2048"
+   ],
+   "correct_index": 0,
+   "explanation": "2¹⁰ = 1024",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Golden Quadrilateral highway joins Delhi, Mumbai, Kolkata and:",
+   "options": [
+    "Chennai",
+    "Hyderabad",
+    "Bengaluru",
+    "Kochi"
+   ],
+   "correct_index": 0,
+   "explanation": "It passes through Odisha on the Kolkata–Chennai side.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "SAARC has its secretariat in:",
+   "options": [
+    "Kathmandu",
+    "Dhaka",
+    "Colombo",
+    "New Delhi"
+   ],
+   "correct_index": 0,
+   "explanation": "SAARC was founded at Dhaka in 1985.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many permanent members does the UN Security Council have?",
+   "options": [
+    "5",
+    "10",
+    "15",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "China, France, Russia, UK, USA; there are 10 non-permanent members.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The binary number 10110 equals which decimal number?",
+   "options": [
+    "22",
+    "20",
+    "26",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "16 + 4 + 2 = 22",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which Indian port is mainly known for tidal operation and was built to take traffic lost to Karachi?",
+   "options": [
+    "Kandla",
+    "Paradip",
+    "Mormugao",
+    "Tuticorin"
+   ],
+   "correct_index": 0,
+   "explanation": "It is now called Deendayal Port, in Gujarat.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The shortcut Ctrl + V is used to:",
+   "options": [
+    "Paste",
+    "Copy",
+    "Cut",
+    "Undo"
+   ],
+   "correct_index": 0,
+   "explanation": "Copy is Ctrl + C and cut Ctrl + X.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Broad gauge on Indian Railways has a width of:",
+   "options": [
+    "1,676 mm",
+    "1,435 mm",
+    "1,000 mm",
+    "762 mm"
+   ],
+   "correct_index": 0,
+   "explanation": "1,435 is standard gauge and 1,000 metre gauge.",
+   "difficulty": "hard"
+  }
+ ]
+}

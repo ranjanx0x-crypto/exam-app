@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-awareness",
+ "topicId": "general-science-and-life-science-up-to-class-10",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the SI unit of force?",
+   "options": [
+    "Newton",
+    "Joule",
+    "Pascal",
+    "Watt"
+   ],
+   "correct_index": 0,
+   "explanation": "1 N = 1 kg·m/s²",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which vitamin is made in the skin in sunlight?",
+   "options": [
+    "Vitamin D",
+    "Vitamin A",
+    "Vitamin C",
+    "Vitamin K"
+   ],
+   "correct_index": 0,
+   "explanation": "Its lack causes rickets in children.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the chemical name of baking soda?",
+   "options": [
+    "Sodium hydrogencarbonate",
+    "Sodium carbonate",
+    "Calcium carbonate",
+    "Sodium hydroxide"
+   ],
+   "correct_index": 0,
+   "explanation": "Its formula is NaHCO₃.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which part of the cell is called its powerhouse?",
+   "options": [
+    "Mitochondria",
+    "Ribosome",
+    "Lysosome",
+    "Golgi body"
+   ],
+   "correct_index": 0,
+   "explanation": "It makes ATP during respiration.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The image formed on the retina of the human eye is:",
+   "options": [
+    "real and inverted",
+    "real and erect",
+    "virtual and erect",
+    "virtual and inverted"
+   ],
+   "correct_index": 0,
+   "explanation": "The brain interprets it as upright.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A body of mass 5 kg moves at 6 m/s. What is its kinetic energy (in J)?",
+   "options": [
+    "90",
+    "30",
+    "180",
+    "60"
+   ],
+   "correct_index": 0,
+   "explanation": "1/2 × 5 × 36 = 90",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which gas is evolved when zinc reacts with dilute sulphuric acid?",
+   "options": [
+    "Hydrogen",
+    "Oxygen",
+    "Sulphur dioxide",
+    "Carbon dioxide"
+   ],
+   "correct_index": 0,
+   "explanation": "Zn + H₂SO₄ → ZnSO₄ + H₂",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Insulin is secreted by which gland?",
+   "options": [
+    "Pancreas",
+    "Thyroid",
+    "Adrenal",
+    "Pituitary"
+   ],
+   "correct_index": 0,
+   "explanation": "It lowers blood sugar.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Three resistors of 6 Ω each are joined in parallel. What is the total resistance (in Ω)?",
+   "options": [
+    "2",
+    "18",
+    "3",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "6 ÷ 3 = 2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which blood group is called the universal donor of red cells?",
+   "options": [
+    "O negative",
+    "AB positive",
+    "A negative",
+    "B positive"
+   ],
+   "correct_index": 0,
+   "explanation": "O negative cells have no A, B or Rh D antigen.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A stone is dropped from a height of 45 m. How long does it take to reach the ground (in s, g = 10 m/s²)?",
+   "options": [
+    "3",
+    "4.5",
+    "9",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "t = √(2 × 45/10) = 3",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An atom has 17 protons and 18 neutrons. To which group of the modern periodic table does it belong?",
+   "options": [
+    "17",
+    "7",
+    "18",
+    "15"
+   ],
+   "correct_index": 0,
+   "explanation": "It is chlorine, 2, 8, 7, a halogen.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which acid is present in vinegar?",
+   "options": [
+    "Acetic acid",
+    "Citric acid",
+    "Lactic acid",
+    "Tartaric acid"
+   ],
+   "correct_index": 0,
+   "explanation": "Vinegar is a 5–8% solution of acetic acid.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which disease is caused by a protozoan?",
+   "options": [
+    "Malaria",
+    "Typhoid",
+    "Dengue",
+    "Tuberculosis"
+   ],
+   "correct_index": 0,
+   "explanation": "It is caused by Plasmodium; typhoid and TB are bacterial, dengue is viral.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A lens has power −2.5 D. What are its type and focal length?",
+   "options": [
+    "Concave, 40 cm",
+    "Convex, 40 cm",
+    "Concave, 25 cm",
+    "Convex, 25 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "f = 1/(−2.5) = −0.4 m",
+   "difficulty": "hard"
+  }
+ ]
+}

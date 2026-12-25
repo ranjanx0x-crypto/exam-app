@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physics-ii-electricity-optics-and-modern-physics",
+ "topicId": "optics",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The focal length of a concave mirror of radius of curvature 40 cm (in cm, size only) is:",
+   "options": [
+    "20",
+    "40",
+    "80",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "R/2",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Optical fibres work on the principle of:",
+   "options": [
+    "total internal reflection",
+    "diffraction",
+    "polarisation",
+    "dispersion"
+   ],
+   "correct_index": 0,
+   "explanation": "The core has a higher index than the cladding.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The critical angle for a medium of refractive index 2 in air is:",
+   "options": [
+    "30°",
+    "45°",
+    "60°",
+    "90°"
+   ],
+   "correct_index": 0,
+   "explanation": "sin C = 1/2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Lenses of power +5 D and −3 D are in contact. The focal length of the pair (in cm) is:",
+   "options": [
+    "50",
+    "20",
+    "12.5",
+    "200"
+   ],
+   "correct_index": 0,
+   "explanation": "P = 2 D; f = 0.5 m",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An object is 30 cm from a convex lens of focal length 20 cm. The image distance (in cm) is:",
+   "options": [
+    "60",
+    "12",
+    "30",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "1/v = 1/20 − 1/30",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A prism of angle 60° has minimum deviation 30°. Its refractive index is:",
+   "options": [
+    "√2",
+    "√3",
+    "1.5",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "sin 45°/sin 30°",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In normal adjustment an astronomical telescope has f₀ = 100 cm and fₑ = 5 cm. Its tube length (in cm) and magnifying power are:",
+   "options": [
+    "105, 20",
+    "95, 20",
+    "105, 500",
+    "100, 5"
+   ],
+   "correct_index": 0,
+   "explanation": "L = f₀ + fₑ; m = f₀/fₑ",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A glass lens (n = 1.5) of focal length 20 cm in air is put in water (n = 4/3). Its focal length (in cm) becomes:",
+   "options": [
+    "80",
+    "20",
+    "40",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "(1.5 − 1)/(1.125 − 1) = 4; 4 × 20",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The sky looks blue because of:",
+   "options": [
+    "scattering",
+    "reflection",
+    "interference",
+    "absorption"
+   ],
+   "correct_index": 0,
+   "explanation": "Scattering ∝ 1/λ⁴",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A coin lies under 12 cm of water (n = 4/3). Its apparent depth (in cm) is:",
+   "options": [
+    "9",
+    "16",
+    "8",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "12 ÷ 4/3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two light sources give steady interference only if they are:",
+   "options": [
+    "coherent",
+    "very bright",
+    "of different colours",
+    "far apart"
+   ],
+   "correct_index": 0,
+   "explanation": "They must have a constant phase difference.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In Young's experiment λ = 600 nm, D = 1 m and d = 1 mm. The fringe width (in mm) is:",
+   "options": [
+    "0.6",
+    "6",
+    "0.06",
+    "1.2"
+   ],
+   "correct_index": 0,
+   "explanation": "λD/d",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the whole double-slit apparatus is put in water, the fringe width:",
+   "options": [
+    "decreases",
+    "increases",
+    "stays the same",
+    "becomes zero"
+   ],
+   "correct_index": 0,
+   "explanation": "λ becomes λ/n",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Polarisation shows that light waves are:",
+   "options": [
+    "transverse",
+    "longitudinal",
+    "mechanical",
+    "particles"
+   ],
+   "correct_index": 0,
+   "explanation": "Longitudinal waves cannot be polarised.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Unpolarised light of intensity I passes through two polaroids whose axes are at 60°. The final intensity is:",
+   "options": [
+    "I/8",
+    "I/4",
+    "I/2",
+    "3I/8"
+   ],
+   "correct_index": 0,
+   "explanation": "(I/2) cos² 60°",
+   "difficulty": "hard"
+  }
+ ]
+}

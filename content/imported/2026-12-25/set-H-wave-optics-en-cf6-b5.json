@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "physics",
+ "topicId": "wave-optics",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Two light sources give steady interference only if they are:",
+   "options": [
+    "coherent",
+    "very bright",
+    "of different colours",
+    "far apart"
+   ],
+   "correct_index": 0,
+   "explanation": "They must have a constant phase difference.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In Young's experiment λ = 600 nm, D = 1 m and d = 1 mm. The fringe width (in mm) is:",
+   "options": [
+    "0.6",
+    "6",
+    "0.06",
+    "1.2"
+   ],
+   "correct_index": 0,
+   "explanation": "λD/d",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the whole double-slit apparatus is put in water, the fringe width:",
+   "options": [
+    "decreases",
+    "increases",
+    "stays the same",
+    "becomes zero"
+   ],
+   "correct_index": 0,
+   "explanation": "λ becomes λ/n",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Polarisation shows that light waves are:",
+   "options": [
+    "transverse",
+    "longitudinal",
+    "mechanical",
+    "particles"
+   ],
+   "correct_index": 0,
+   "explanation": "Longitudinal waves cannot be polarised.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Unpolarised light of intensity I passes through two polaroids whose axes are at 60°. The final intensity is:",
+   "options": [
+    "I/8",
+    "I/4",
+    "I/2",
+    "3I/8"
+   ],
+   "correct_index": 0,
+   "explanation": "(I/2) cos² 60°",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Huygens' principle treats each point of a wavefront as a source of:",
+   "options": [
+    "secondary wavelets",
+    "photons",
+    "electrons",
+    "heat"
+   ],
+   "correct_index": 0,
+   "explanation": "Their envelope is the new wavefront.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The wavefront from a point source is:",
+   "options": [
+    "spherical",
+    "plane",
+    "cylindrical",
+    "elliptical"
+   ],
+   "correct_index": 0,
+   "explanation": "At great distance it looks plane.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "For constructive interference the path difference must be:",
+   "options": [
+    "nλ",
+    "(2n + 1)λ/2",
+    "(2n + 1)λ/4",
+    "nλ/2"
+   ],
+   "correct_index": 0,
+   "explanation": "n = 0, 1, 2 …",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The central maximum in single-slit diffraction has angular width:",
+   "options": [
+    "2λ/a",
+    "λ/a",
+    "λ/2a",
+    "4λ/a"
+   ],
+   "correct_index": 0,
+   "explanation": "First minima at ±λ/a",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two waves with intensities in the ratio 9 : 1 interfere. The ratio of maximum to minimum intensity is:",
+   "options": [
+    "4 : 1",
+    "9 : 1",
+    "3 : 1",
+    "10 : 8"
+   ],
+   "correct_index": 0,
+   "explanation": "(3 + 1)²/(3 − 1)²",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a double-slit experiment the 4th bright fringe of 600 nm falls on the 5th bright fringe of wavelength (in nm):",
+   "options": [
+    "480",
+    "750",
+    "500",
+    "450"
+   ],
+   "correct_index": 0,
+   "explanation": "4 × 600 = 5λ",
+   "difficulty": "hard"
+  },
+  {
+   "text": "When light goes from air into glass, which stays the same?",
+   "options": [
+    "Frequency",
+    "Speed",
+    "Wavelength",
+    "Speed and wavelength"
+   ],
+   "correct_index": 0,
+   "explanation": "The source fixes the frequency.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the slit separation is halved and the screen distance doubled, the fringe width becomes:",
+   "options": [
+    "4 times",
+    "2 times",
+    "unchanged",
+    "half"
+   ],
+   "correct_index": 0,
+   "explanation": "β = λD/d",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two coherent waves of equal intensity I meet with phase difference 60°. The resultant intensity is:",
+   "options": [
+    "3I",
+    "2I",
+    "4I",
+    "I"
+   ],
+   "correct_index": 0,
+   "explanation": "4I cos² 30°",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Diffraction is easily seen when the slit width is about the size of the:",
+   "options": [
+    "wavelength",
+    "amplitude",
+    "screen distance",
+    "source size"
+   ],
+   "correct_index": 0,
+   "explanation": "Bending is large only then.",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "physics",
+ "topicId": "dual-nature-of-matter-and-radiation",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The photoelectric effect shows that light has:",
+   "options": [
+    "particle nature",
+    "wave nature",
+    "transverse nature",
+    "no energy"
+   ],
+   "correct_index": 0,
+   "explanation": "Einstein explained it with photons.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The de Broglie wavelength of a particle of momentum p is:",
+   "options": [
+    "h/p",
+    "p/h",
+    "hp",
+    "h/p²"
+   ],
+   "correct_index": 0,
+   "explanation": "λ = h/mv",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Light of photon energy 5 eV falls on a metal of work function 2 eV. The stopping potential (in V) is:",
+   "options": [
+    "3",
+    "7",
+    "2.5",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "5 − 2 = 3 eV",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Doubling the intensity of light above the threshold frequency doubles the:",
+   "options": [
+    "photoelectric current",
+    "stopping potential",
+    "maximum kinetic energy",
+    "work function"
+   ],
+   "correct_index": 0,
+   "explanation": "More photons free more electrons.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The energy of a photon of wavelength 620 nm (in eV, hc = 1240 eV·nm) is:",
+   "options": [
+    "2",
+    "0.5",
+    "4",
+    "1.24"
+   ],
+   "correct_index": 0,
+   "explanation": "1240/620",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The de Broglie wavelength of an electron accelerated through 100 V (in nm) is about:",
+   "options": [
+    "0.123",
+    "1.23",
+    "0.0123",
+    "12.3"
+   ],
+   "correct_index": 0,
+   "explanation": "1.227/√100 nm",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The threshold wavelength of a metal is 400 nm. The greatest kinetic energy of electrons for 200 nm light (in eV, hc = 1240) is:",
+   "options": [
+    "3.1",
+    "6.2",
+    "1.55",
+    "9.3"
+   ],
+   "correct_index": 0,
+   "explanation": "6.2 − 3.1",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An electron and a proton have the same kinetic energy. Which has the longer de Broglie wavelength?",
+   "options": [
+    "Electron",
+    "Proton",
+    "Both equal",
+    "It depends on charge"
+   ],
+   "correct_index": 0,
+   "explanation": "λ = h/√(2mK)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The slope of the graph of stopping potential against frequency is:",
+   "options": [
+    "h/e",
+    "h",
+    "e/h",
+    "he"
+   ],
+   "correct_index": 0,
+   "explanation": "eV₀ = hν − φ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Light of frequency 1.5 times the threshold falls on a metal. If the frequency is halved and intensity doubled, the photocurrent is:",
+   "options": [
+    "zero",
+    "doubled",
+    "halved",
+    "four times"
+   ],
+   "correct_index": 0,
+   "explanation": "0.75 ν₀ is below the threshold.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The minimum energy needed to remove an electron from a metal surface is the:",
+   "options": [
+    "work function",
+    "binding energy",
+    "ionisation energy",
+    "threshold frequency"
+   ],
+   "correct_index": 0,
+   "explanation": "φ = hν₀",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The momentum of a photon of energy E is:",
+   "options": [
+    "E/c",
+    "Ec",
+    "E/c²",
+    "c/E"
+   ],
+   "correct_index": 0,
+   "explanation": "p = h/λ = E/c",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the kinetic energy of a particle becomes 4 times, its de Broglie wavelength becomes:",
+   "options": [
+    "half",
+    "double",
+    "one-fourth",
+    "four times"
+   ],
+   "correct_index": 0,
+   "explanation": "λ ∝ 1/√K",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which experiment showed the wave nature of electrons?",
+   "options": [
+    "Davisson–Germer",
+    "Rutherford scattering",
+    "Millikan's oil drop",
+    "Photoelectric effect"
+   ],
+   "correct_index": 0,
+   "explanation": "Electrons were diffracted by a nickel crystal.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The rest mass of a photon is:",
+   "options": [
+    "zero",
+    "equal to that of an electron",
+    "hν/c²",
+    "1.67 × 10⁻²⁷ kg"
+   ],
+   "correct_index": 0,
+   "explanation": "It always moves at c in vacuum.",
+   "difficulty": "easy"
+  }
+ ]
+}

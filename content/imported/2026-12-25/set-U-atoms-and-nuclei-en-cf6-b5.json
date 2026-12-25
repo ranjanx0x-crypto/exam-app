@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "physics",
+ "topicId": "atoms-and-nuclei",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The energy of the ground state of hydrogen (in eV) is:",
+   "options": [
+    "−13.6",
+    "−3.4",
+    "+13.6",
+    "−1.51"
+   ],
+   "correct_index": 0,
+   "explanation": "E = −13.6/n²",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Isotopes of an element have the same number of:",
+   "options": [
+    "protons",
+    "neutrons",
+    "nucleons",
+    "neutrons and protons"
+   ],
+   "correct_index": 0,
+   "explanation": "Same Z, different A",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The radius of the second Bohr orbit of hydrogen (first = 0.53 Å) in Å is:",
+   "options": [
+    "2.12",
+    "1.06",
+    "0.265",
+    "4.24"
+   ],
+   "correct_index": 0,
+   "explanation": "n² × 0.53",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Balmer series of hydrogen lies mainly in which region?",
+   "options": [
+    "Visible",
+    "Ultraviolet",
+    "Infrared",
+    "X-ray"
+   ],
+   "correct_index": 0,
+   "explanation": "Lyman is in the ultraviolet.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A sample's half-life is 10 days. What fraction remains after 30 days?",
+   "options": [
+    "1/8",
+    "1/3",
+    "1/4",
+    "1/6"
+   ],
+   "correct_index": 0,
+   "explanation": "(1/2)³",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The energy equivalent of 1 u (in MeV) is about:",
+   "options": [
+    "931.5",
+    "0.511",
+    "13.6",
+    "1.6"
+   ],
+   "correct_index": 0,
+   "explanation": "E = mc²",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The binding energy per nucleon is highest near mass number:",
+   "options": [
+    "56",
+    "4",
+    "120",
+    "238"
+   ],
+   "correct_index": 0,
+   "explanation": "Iron nuclei are the most stable.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The wavelength of the photon emitted when hydrogen falls from n = 3 to n = 2 (in nm, hc = 1240 eV·nm) is about:",
+   "options": [
+    "656",
+    "486",
+    "122",
+    "1875"
+   ],
+   "correct_index": 0,
+   "explanation": "13.6 × (1/4 − 1/9) = 1.89 eV",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The ratio of the radii of nuclei with mass numbers 27 and 125 is:",
+   "options": [
+    "3 : 5",
+    "27 : 125",
+    "9 : 25",
+    "5 : 3"
+   ],
+   "correct_index": 0,
+   "explanation": "R ∝ A^(1/3)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The ionisation energy of He⁺ (in eV) is:",
+   "options": [
+    "54.4",
+    "27.2",
+    "13.6",
+    "24.6"
+   ],
+   "correct_index": 0,
+   "explanation": "13.6 × Z² = 13.6 × 4",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In alpha decay the atomic number changes by:",
+   "options": [
+    "−2",
+    "+1",
+    "−4",
+    "−1"
+   ],
+   "correct_index": 0,
+   "explanation": "Mass number falls by 4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many spectral lines can be emitted by hydrogen atoms in the state n = 4?",
+   "options": [
+    "6",
+    "3",
+    "4",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "n(n − 1)/2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Rutherford's alpha-scattering experiment led to the discovery of the:",
+   "options": [
+    "nucleus",
+    "electron",
+    "neutron",
+    "photon"
+   ],
+   "correct_index": 0,
+   "explanation": "A few alpha particles bounced back.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The mass defect of a nucleus is 0.03 u. Its binding energy (in MeV) is about:",
+   "options": [
+    "27.9",
+    "2.79",
+    "93.1",
+    "31"
+   ],
+   "correct_index": 0,
+   "explanation": "0.03 × 931.5",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The source of the Sun's energy is:",
+   "options": [
+    "nuclear fusion",
+    "nuclear fission",
+    "chemical burning",
+    "radioactive decay"
+   ],
+   "correct_index": 0,
+   "explanation": "Hydrogen nuclei join to form helium.",
+   "difficulty": "medium"
+  }
+ ]
+}

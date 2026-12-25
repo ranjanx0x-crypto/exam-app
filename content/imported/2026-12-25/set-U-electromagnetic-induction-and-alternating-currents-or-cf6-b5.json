@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "physics",
+ "topicId": "electromagnetic-induction-and-alternating-currents",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଲେଞ୍ଜଙ୍କ ନିୟମ କାହାର ସଂରକ୍ଷଣରୁ ଆସେ?",
+   "options": [
+    "ଶକ୍ତି",
+    "ଚାର୍ଜ",
+    "ସଂବେଗ",
+    "ବସ୍ତୁତ୍ୱ"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରେରିତ ବିଦ୍ୟୁତ୍ ନିଜ କାରଣକୁ ବିରୋଧ କରେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ସ୍ୱ-ପ୍ରେରଣତାର SI ଏକକ:",
+   "options": [
+    "ହେନେରୀ",
+    "ୱେବର",
+    "ଫାରାଡ୍",
+    "ଟେସଲା"
+   ],
+   "correct_index": 0,
+   "explanation": "1 H = 1 V·s/A",
+   "difficulty": "easy"
+  },
+  {
+   "text": "100 ଘେରାର କୁଣ୍ଡଳୀରେ ଫ୍ଲକ୍ସ 0.1 ସେକେଣ୍ଡରେ 0.02 Wb ବଦଳେ। ପ୍ରେରିତ emf (V):",
+   "options": [
+    "20",
+    "2",
+    "0.2",
+    "200"
+   ],
+   "correct_index": 0,
+   "explanation": "100 × 0.02/0.1",
+   "difficulty": "medium"
+  },
+  {
+   "text": "10 A ଶିଖର ମୂଲ୍ୟର ପ୍ରତ୍ୟାବର୍ତ୍ତୀ ପ୍ରବାହର rms ମୂଲ୍ୟ (A) ପ୍ରାୟ:",
+   "options": [
+    "7.07",
+    "5",
+    "14.1",
+    "6.37"
+   ],
+   "correct_index": 0,
+   "explanation": "10/√2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶ୍ରେଣୀ LCR ପରିପଥରେ ଅନୁନାଦ ସମୟରେ ପ୍ରତିବାଧା:",
+   "options": [
+    "R ସହ ସମାନ",
+    "ଶୂନ",
+    "ଅସୀମ",
+    "X_L ସହ ସମାନ"
+   ],
+   "correct_index": 0,
+   "explanation": "X_L = X_C କଟିଯାଏ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଟ୍ରାନ୍ସଫର୍ମରର ପ୍ରାଥମିକ 200 ଓ ଦ୍ୱିତୀୟକ 1000 ଘେରା। ଇନପୁଟ୍ 220 V ହେଲେ ଆଉଟପୁଟ୍ (V):",
+   "options": [
+    "1100",
+    "44",
+    "220",
+    "2200"
+   ],
+   "correct_index": 0,
+   "explanation": "220 × 5",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1 ମି ଲମ୍ବା ଛଡ଼ 0.4 T କ୍ଷେତ୍ରକୁ ଲମ୍ବ ଭାବେ 5 ମି/ସେ ରେ ଗତି କରେ। ପ୍ରେରିତ emf (V):",
+   "options": [
+    "2",
+    "0.4",
+    "20",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "Blv = 0.4 × 1 × 5",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶ୍ରେଣୀ ପରିପଥରେ R = 30 Ω, X_L = 80 Ω, X_C = 40 Ω। ପାୱାର ଫ୍ୟାକ୍ଟର:",
+   "options": [
+    "0.6",
+    "0.8",
+    "0.5",
+    "0.75"
+   ],
+   "correct_index": 0,
+   "explanation": "Z = √(30² + 40²) = 50; 30/50",
+   "difficulty": "hard"
+  },
+  {
+   "text": "AC ଉତ୍ସ ସହ ଯୋଡ଼ା ବିଶୁଦ୍ଧ ପ୍ରେରକରେ ହାରାହାରି ପାୱାର ବ୍ୟୟ:",
+   "options": [
+    "ଶୂନ",
+    "V_rms I_rms",
+    "½ V_rms I_rms",
+    "I²X_L"
+   ],
+   "correct_index": 0,
+   "explanation": "cos 90° = 0",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଟ୍ରାନ୍ସଫର୍ମରର କୋର୍ ପରସ୍ତ ପରସ୍ତ ହେବା ଦ୍ୱାରା କ'ଣ କମେ?",
+   "options": [
+    "ଏଡି କରେଣ୍ଟ",
+    "ତମ୍ବା କ୍ଷୟ",
+    "ଫ୍ଲକ୍ସ ନିର୍ଗମ",
+    "ହିଷ୍ଟେରେସିସ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ପତଳା ଅପରିବାହୀ ପରସ୍ତ ପ୍ରତିରୋଧ ବଢ଼ାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0.5 H କୁଣ୍ଡଳୀରେ ପ୍ରବାହ 0.1 ସେକେଣ୍ଡରେ 4 A ରୁ 0 ହୁଏ। ହାରାହାରି ପ୍ରେରିତ emf (V):",
+   "options": [
+    "20",
+    "2",
+    "0.2",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "0.5 × 4/0.1",
+   "difficulty": "hard"
+  },
+  {
+   "text": "AC ଆବୃତ୍ତି ଦୁଇଗୁଣ କଲେ ଧାରକର ପ୍ରତିଘାତ ହୁଏ:",
+   "options": [
+    "ଅଧା",
+    "ଦୁଇଗୁଣ",
+    "ଚାରିଗୁଣ",
+    "ଅପରିବର୍ତ୍ତିତ"
+   ],
+   "correct_index": 0,
+   "explanation": "X_C = 1/(2πfC)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3 A ବହୁଥିବା 2 H ପ୍ରେରକରେ ସଞ୍ଚିତ ଶକ୍ତି (J):",
+   "options": [
+    "9",
+    "6",
+    "18",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "½LI² = ½ × 2 × 9",
+   "difficulty": "hard"
+  },
+  {
+   "text": "AC ଜେନେରେଟର ବଦଳାଏ:",
+   "options": [
+    "ଯାନ୍ତ୍ରିକ ଶକ୍ତିକୁ ବିଦ୍ୟୁତ୍ ଶକ୍ତିରେ",
+    "ବିଦ୍ୟୁତ୍ ଶକ୍ତିକୁ ଯାନ୍ତ୍ରିକ ଶକ୍ତିରେ",
+    "ତାପକୁ ଆଲୋକରେ",
+    "AC କୁ DC ରେ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ବିଦ୍ୟୁତ୍‌ଚୁମ୍ବକୀୟ ପ୍ରେରଣରେ କାମ କରେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "L = 0.1 H ଓ C = 10 μF ର ଅନୁନାଦୀ କୋଣୀୟ ଆବୃତ୍ତି (rad/s):",
+   "options": [
+    "1000",
+    "100",
+    "10000",
+    "159"
+   ],
+   "correct_index": 0,
+   "explanation": "1/√(LC) = 1/√10⁻⁶",
+   "difficulty": "hard"
+  }
+ ]
+}

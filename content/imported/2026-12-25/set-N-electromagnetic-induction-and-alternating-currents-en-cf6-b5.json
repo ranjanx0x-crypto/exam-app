@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physics-ii-electricity-optics-and-modern-physics",
+ "topicId": "electromagnetic-induction-and-alternating-currents",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Lenz's law follows from conservation of:",
+   "options": [
+    "energy",
+    "charge",
+    "momentum",
+    "mass"
+   ],
+   "correct_index": 0,
+   "explanation": "The induced current opposes its cause.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The SI unit of self-inductance is:",
+   "options": [
+    "henry",
+    "weber",
+    "farad",
+    "tesla"
+   ],
+   "correct_index": 0,
+   "explanation": "1 H = 1 V·s/A",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The flux through a coil of 100 turns changes by 0.02 Wb in 0.1 s. The induced emf (in V) is:",
+   "options": [
+    "20",
+    "2",
+    "0.2",
+    "200"
+   ],
+   "correct_index": 0,
+   "explanation": "100 × 0.02/0.1",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The rms value of a current with peak value 10 A (in A) is about:",
+   "options": [
+    "7.07",
+    "5",
+    "14.1",
+    "6.37"
+   ],
+   "correct_index": 0,
+   "explanation": "10/√2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "At resonance in a series LCR circuit, the impedance is:",
+   "options": [
+    "equal to R",
+    "zero",
+    "infinite",
+    "equal to X_L"
+   ],
+   "correct_index": 0,
+   "explanation": "X_L = X_C cancel out",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A transformer has 200 primary and 1000 secondary turns. If the input is 220 V, the output (in V) is:",
+   "options": [
+    "1100",
+    "44",
+    "220",
+    "2200"
+   ],
+   "correct_index": 0,
+   "explanation": "220 × 5",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A rod 1 m long moves at 5 m/s at right angles to a field of 0.4 T. The emf induced (in V) is:",
+   "options": [
+    "2",
+    "0.4",
+    "20",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "Blv = 0.4 × 1 × 5",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a series circuit R = 30 Ω, X_L = 80 Ω and X_C = 40 Ω. The power factor is:",
+   "options": [
+    "0.6",
+    "0.8",
+    "0.5",
+    "0.75"
+   ],
+   "correct_index": 0,
+   "explanation": "Z = √(30² + 40²) = 50; 30/50",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The average power used in a pure inductor joined to an AC source is:",
+   "options": [
+    "zero",
+    "V_rms I_rms",
+    "½ V_rms I_rms",
+    "I²X_L"
+   ],
+   "correct_index": 0,
+   "explanation": "cos 90° = 0",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The core of a transformer is laminated to reduce:",
+   "options": [
+    "eddy currents",
+    "copper loss",
+    "flux leakage",
+    "hysteresis"
+   ],
+   "correct_index": 0,
+   "explanation": "Thin insulated sheets raise the resistance to them.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The current in a 0.5 H coil falls from 4 A to 0 in 0.1 s. The average induced emf (in V) is:",
+   "options": [
+    "20",
+    "2",
+    "0.2",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "0.5 × 4/0.1",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The reactance of a capacitor on doubling the AC frequency becomes:",
+   "options": [
+    "half",
+    "double",
+    "four times",
+    "unchanged"
+   ],
+   "correct_index": 0,
+   "explanation": "X_C = 1/(2πfC)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The energy stored in a 2 H inductor carrying 3 A (in J) is:",
+   "options": [
+    "9",
+    "6",
+    "18",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "½LI² = ½ × 2 × 9",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An AC generator changes:",
+   "options": [
+    "mechanical energy into electrical energy",
+    "electrical energy into mechanical energy",
+    "heat into light",
+    "AC into DC"
+   ],
+   "correct_index": 0,
+   "explanation": "It works by electromagnetic induction.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The resonant angular frequency of L = 0.1 H and C = 10 μF (in rad/s) is:",
+   "options": [
+    "1000",
+    "100",
+    "10000",
+    "159"
+   ],
+   "correct_index": 0,
+   "explanation": "1/√(LC) = 1/√10⁻⁶",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-12-examination",
+ "subjectId": "physics",
+ "topicId": "magnetic-effects-of-current-and-magnetism",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The SI unit of magnetic field is:",
+   "options": [
+    "tesla",
+    "weber",
+    "henry",
+    "gauss"
+   ],
+   "correct_index": 0,
+   "explanation": "1 T = 1 Wb/m²",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A charge moving parallel to a magnetic field feels a force of:",
+   "options": [
+    "zero",
+    "qvB",
+    "qvB/2",
+    "qE"
+   ],
+   "correct_index": 0,
+   "explanation": "F = qvB sin 0° = 0",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The field at the centre of a circular loop of radius R with current I is:",
+   "options": [
+    "μ₀I/2R",
+    "μ₀I/2πR",
+    "μ₀I/4πR",
+    "μ₀IR/2"
+   ],
+   "correct_index": 0,
+   "explanation": "Biot–Savart law",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two long parallel wires carry currents in the same direction. They:",
+   "options": [
+    "attract each other",
+    "repel each other",
+    "have no force",
+    "rotate"
+   ],
+   "correct_index": 0,
+   "explanation": "Opposite currents repel.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The time period of a charged particle in a cyclotron does not depend on its:",
+   "options": [
+    "speed",
+    "mass",
+    "charge",
+    "field B"
+   ],
+   "correct_index": 0,
+   "explanation": "T = 2πm/qB",
+   "difficulty": "medium"
+  },
+  {
+   "text": "To convert a galvanometer into an ammeter, one connects a:",
+   "options": [
+    "low resistance in parallel",
+    "high resistance in series",
+    "high resistance in parallel",
+    "low resistance in series"
+   ],
+   "correct_index": 0,
+   "explanation": "This is called a shunt.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A galvanometer of 100 Ω gives full deflection at 1 mA. The series resistance to read 10 V (in Ω) is:",
+   "options": [
+    "9900",
+    "10000",
+    "990",
+    "10100"
+   ],
+   "correct_index": 0,
+   "explanation": "10/0.001 − 100",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The field inside a long solenoid of 1000 turns per metre with 2 A (in T) is about:",
+   "options": [
+    "2.5 × 10⁻³",
+    "2.5 × 10⁻⁴",
+    "1.25 × 10⁻³",
+    "5 × 10⁻³"
+   ],
+   "correct_index": 0,
+   "explanation": "μ₀nI = 4π × 10⁻⁷ × 2000",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which material is weakly repelled by a magnet?",
+   "options": [
+    "Bismuth",
+    "Aluminium",
+    "Iron",
+    "Nickel"
+   ],
+   "correct_index": 0,
+   "explanation": "Bismuth is diamagnetic.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A proton and an alpha particle with equal kinetic energy enter the same field at right angles. The ratio of their radii is:",
+   "options": [
+    "1 : 1",
+    "1 : 2",
+    "2 : 1",
+    "1 : √2"
+   ],
+   "correct_index": 0,
+   "explanation": "r = √(2mK)/qB; √m/q is equal",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A wire of length L carrying current I is bent into one circular turn. Its magnetic moment is:",
+   "options": [
+    "IL²/4π",
+    "IL²/2π",
+    "IL²/π",
+    "πIL²"
+   ],
+   "correct_index": 0,
+   "explanation": "R = L/2π; m = IπR²",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Above the Curie temperature a ferromagnetic material becomes:",
+   "options": [
+    "paramagnetic",
+    "diamagnetic",
+    "superconducting",
+    "non-magnetic in all fields"
+   ],
+   "correct_index": 0,
+   "explanation": "Its domains break up.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The force per metre between two parallel wires 10 cm apart carrying 5 A each (in N/m) is:",
+   "options": [
+    "5 × 10⁻⁵",
+    "2.5 × 10⁻⁵",
+    "5 × 10⁻⁶",
+    "1 × 10⁻⁴"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 10⁻⁷ × 25/0.1",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Magnetic field lines always form:",
+   "options": [
+    "closed loops",
+    "open curves",
+    "straight lines",
+    "crossing lines"
+   ],
+   "correct_index": 0,
+   "explanation": "Magnetic monopoles have not been found.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The torque on a coil of 50 turns, area 0.02 m², with 2 A in a field of 0.5 T parallel to its plane (in N·m) is:",
+   "options": [
+    "1",
+    "0.5",
+    "2",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "NIAB = 50 × 2 × 0.02 × 0.5",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "physics",
+ "topicId": "ray-optics-and-optical-instruments",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "40 ସେମି ବକ୍ରତା ବ୍ୟାସାର୍ଦ୍ଧର ଅବତଳ ଦର୍ପଣର ଫୋକସ୍ ଦୂରତା (ସେମି, ପରିମାଣ):",
+   "options": [
+    "20",
+    "40",
+    "80",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "R/2",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଅପ୍ଟିକାଲ୍ ଫାଇବର କେଉଁ ନୀତିରେ କାମ କରେ?",
+   "options": [
+    "ପୂର୍ଣ୍ଣ ଆଭ୍ୟନ୍ତରୀଣ ପ୍ରତିଫଳନ",
+    "ବିବର୍ତ୍ତନ",
+    "ଧ୍ରୁବଣ",
+    "ବିଚ୍ଛୁରଣ"
+   ],
+   "correct_index": 0,
+   "explanation": "କୋରର ପ୍ରତିସରଣାଙ୍କ କ୍ଲାଡିଂ ଠାରୁ ଅଧିକ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ପ୍ରତିସରଣାଙ୍କ 2 ମାଧ୍ୟମର ବାୟୁ ପାଇଁ ସଙ୍କଟ କୋଣ:",
+   "options": [
+    "30°",
+    "45°",
+    "60°",
+    "90°"
+   ],
+   "correct_index": 0,
+   "explanation": "sin C = 1/2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "+5 D ଓ −3 D ର ଲେନ୍ସ ସଂଲଗ୍ନ। ଯୋଡ଼ିର ଫୋକସ୍ ଦୂରତା (ସେମି):",
+   "options": [
+    "50",
+    "20",
+    "12.5",
+    "200"
+   ],
+   "correct_index": 0,
+   "explanation": "P = 2 D; f = 0.5 m",
+   "difficulty": "medium"
+  },
+  {
+   "text": "20 ସେମି ଫୋକସ୍ ଦୂରତାର ଉତ୍ତଳ ଲେନ୍ସରୁ ବସ୍ତୁ 30 ସେମି ଦୂରରେ। ପ୍ରତିବିମ୍ବ ଦୂରତା (ସେମି):",
+   "options": [
+    "60",
+    "12",
+    "30",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "1/v = 1/20 − 1/30",
+   "difficulty": "medium"
+  },
+  {
+   "text": "60° ପ୍ରିଜମର ସର୍ବନିମ୍ନ ବିଚ୍ୟୁତି 30°। ପ୍ରତିସରଣାଙ୍କ:",
+   "options": [
+    "√2",
+    "√3",
+    "1.5",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "sin 45°/sin 30°",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସାଧାରଣ ସମାୟୋଜନରେ ଦୂରବୀକ୍ଷଣର f₀ = 100 ସେମି, fₑ = 5 ସେମି। ନଳୀର ଲମ୍ବ (ସେମି) ଓ ବର୍ଦ୍ଧନ:",
+   "options": [
+    "105, 20",
+    "95, 20",
+    "105, 500",
+    "100, 5"
+   ],
+   "correct_index": 0,
+   "explanation": "L = f₀ + fₑ; m = f₀/fₑ",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ବାୟୁରେ 20 ସେମି ଫୋକସ୍ ଦୂରତାର କାଚ ଲେନ୍ସ (n = 1.5) ପାଣିରେ (n = 4/3) ରଖିଲେ ଫୋକସ୍ ଦୂରତା (ସେମି):",
+   "options": [
+    "80",
+    "20",
+    "40",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "(1.5 − 1)/(1.125 − 1) = 4; 4 × 20",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଆକାଶ ନୀଳ ଦେଖାଯିବାର କାରଣ:",
+   "options": [
+    "ବିକିରଣ (scattering)",
+    "ପ୍ରତିଫଳନ",
+    "ବ୍ୟତିକରଣ",
+    "ଶୋଷଣ"
+   ],
+   "correct_index": 0,
+   "explanation": "Scattering ∝ 1/λ⁴",
+   "difficulty": "easy"
+  },
+  {
+   "text": "12 ସେମି ପାଣି (n = 4/3) ତଳେ ଏକ ମୁଦ୍ରା ଅଛି। ଆଭାସୀ ଗଭୀରତା (ସେମି):",
+   "options": [
+    "9",
+    "16",
+    "8",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "12 ÷ 4/3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସମତଳ ଦର୍ପଣର ବର୍ଦ୍ଧନ:",
+   "options": [
+    "+1",
+    "−1",
+    "0",
+    "+2"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତିବିମ୍ବ ଆଭାସୀ, ସିଧା ଓ ସମାନ ଆକାରର।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "15 ସେମି ଫୋକସ୍ ଦୂରତାର ଅବତଳ ଦର୍ପଣରୁ 10 ସେମି ଦୂରର ବସ୍ତୁର ପ୍ରତିବିମ୍ବ:",
+   "options": [
+    "ଆଭାସୀ, ସିଧା, 3 ଗୁଣ",
+    "ବାସ୍ତବ, ଓଲଟା, 3 ଗୁଣ",
+    "ଆଭାସୀ, ସିଧା, ଅଧା",
+    "ବାସ୍ତବ, ଓଲଟା, ସମାନ"
+   ],
+   "correct_index": 0,
+   "explanation": "v = +30 cm; m = 3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ନିକଟଦୃଷ୍ଟି (myopia) ଥିବା ବ୍ୟକ୍ତିଙ୍କୁ କେଉଁ ଲେନ୍ସ ଦରକାର?",
+   "options": [
+    "ଅବତଳ ଲେନ୍ସ",
+    "ଉତ୍ତଳ ଲେନ୍ସ",
+    "ସିଲିଣ୍ଡ୍ରିକାଲ୍ ଲେନ୍ସ",
+    "ସମତଳ କାଚ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ପ୍ରତିବିମ୍ବକୁ ରେଟିନା ଉପରକୁ ଆଣେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଆଲୋକ କାଚ (n = 1.5) ରୁ ବାୟୁକୁ 30° କୋଣରେ ଯାଏ। ବାୟୁରେ କୋଣର ସାଇନ୍:",
+   "options": [
+    "0.75",
+    "0.33",
+    "0.5",
+    "0.87"
+   ],
+   "correct_index": 0,
+   "explanation": "1.5 × 0.5",
+   "difficulty": "hard"
+  },
+  {
+   "text": "f = 5 ସେମି ସରଳ ଅଣୁବୀକ୍ଷଣର 25 ସେମି ପ୍ରତିବିମ୍ବ ପାଇଁ ବର୍ଦ୍ଧନ:",
+   "options": [
+    "6",
+    "5",
+    "4",
+    "25"
+   ],
+   "correct_index": 0,
+   "explanation": "1 + 25/5",
+   "difficulty": "hard"
+  }
+ ]
+}

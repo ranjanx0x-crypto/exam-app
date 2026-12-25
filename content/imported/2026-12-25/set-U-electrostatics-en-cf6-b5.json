@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "physics",
+ "topicId": "electrostatics",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The SI unit of electric flux is:",
+   "options": [
+    "N·m²/C",
+    "N/C",
+    "C/m²",
+    "N·m/C"
+   ],
+   "correct_index": 0,
+   "explanation": "Φ = E·A",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Two charges repel with force F. If the distance is halved, the force is:",
+   "options": [
+    "4F",
+    "2F",
+    "F/2",
+    "F/4"
+   ],
+   "correct_index": 0,
+   "explanation": "F ∝ 1/r²",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Capacitors of 6 μF and 3 μF are joined in series. The equivalent capacitance (in μF) is:",
+   "options": [
+    "2",
+    "9",
+    "4.5",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "6 × 3/9 = 2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The energy stored in a 10 μF capacitor charged to 200 V (in J) is:",
+   "options": [
+    "0.2",
+    "0.4",
+    "2",
+    "0.1"
+   ],
+   "correct_index": 0,
+   "explanation": "½CV² = ½ × 10⁻⁵ × 4 × 10⁴",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The electric field inside a charged conductor in electrostatic equilibrium is:",
+   "options": [
+    "zero",
+    "σ/ε₀",
+    "σ/2ε₀",
+    "infinite"
+   ],
+   "correct_index": 0,
+   "explanation": "Free charges move until E = 0 inside.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An electric dipole of moment p in a uniform field E has maximum torque when the angle between p and E is:",
+   "options": [
+    "90°",
+    "0°",
+    "45°",
+    "180°"
+   ],
+   "correct_index": 0,
+   "explanation": "τ = pE sin θ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The work done in moving a 2 C charge between two points of an equipotential surface at 50 V (in J) is:",
+   "options": [
+    "0",
+    "100",
+    "25",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "W = qΔV = 0",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Charges +4 μC and +1 μC are 30 cm apart. At what distance from the +4 μC charge is the field zero (in cm)?",
+   "options": [
+    "20",
+    "10",
+    "15",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "4/x² = 1/(30 − x)² → x = 20",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A dielectric slab (K = 4) fills a capacitor after the battery is disconnected. The stored energy becomes:",
+   "options": [
+    "1/4 of the first value",
+    "4 times",
+    "unchanged",
+    "1/16 of the first value"
+   ],
+   "correct_index": 0,
+   "explanation": "U = Q²/2C with Q fixed",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Eight equal drops each at potential 10 V join into one big drop. Its potential (in V) is:",
+   "options": [
+    "40",
+    "80",
+    "20",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "V' = n^(2/3) V = 4 × 10",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The field due to a uniformly charged infinite plane sheet:",
+   "options": [
+    "does not depend on distance",
+    "varies as 1/r",
+    "varies as 1/r²",
+    "varies as r"
+   ],
+   "correct_index": 0,
+   "explanation": "E = σ/2ε₀",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A cube encloses a charge q at its centre. The flux through one face is:",
+   "options": [
+    "q/6ε₀",
+    "q/ε₀",
+    "q/4ε₀",
+    "6q/ε₀"
+   ],
+   "correct_index": 0,
+   "explanation": "Total q/ε₀ shared by 6 faces",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many electrons make a charge of −1.6 C (e = 1.6 × 10⁻¹⁹ C)?",
+   "options": [
+    "10¹⁹",
+    "10¹⁸",
+    "1.6 × 10¹⁹",
+    "6.25 × 10¹⁸"
+   ],
+   "correct_index": 0,
+   "explanation": "n = q/e",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The potential at the centre of a square of side √2 m with charges +2, −1, +3, −2 nC at its corners (in V, k = 9 × 10⁹) is:",
+   "options": [
+    "18",
+    "9",
+    "36",
+    "72"
+   ],
+   "correct_index": 0,
+   "explanation": "r = 1 m; V = 9 × 10⁹ × 2 × 10⁻⁹ = 18",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Equipotential surfaces are always ____ to the electric field lines.",
+   "options": [
+    "perpendicular",
+    "parallel",
+    "at 45°",
+    "tangential"
+   ],
+   "correct_index": 0,
+   "explanation": "No work is done along the surface.",
+   "difficulty": "medium"
+  }
+ ]
+}

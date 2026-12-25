@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "physics",
+ "topicId": "semiconductor-electronics",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which impurity makes silicon an n-type semiconductor?",
+   "options": [
+    "Phosphorus",
+    "Boron",
+    "Aluminium",
+    "Indium"
+   ],
+   "correct_index": 0,
+   "explanation": "It has 5 valence electrons.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The majority carriers in a p-type semiconductor are:",
+   "options": [
+    "holes",
+    "electrons",
+    "protons",
+    "ions"
+   ],
+   "correct_index": 0,
+   "explanation": "Trivalent impurities create holes.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The energy gap of silicon at room temperature (in eV) is about:",
+   "options": [
+    "1.1",
+    "0.7",
+    "5.4",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "Germanium's is about 0.7 eV.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In reverse bias the depletion layer of a p–n junction:",
+   "options": [
+    "becomes wider",
+    "becomes thinner",
+    "vanishes",
+    "does not change"
+   ],
+   "correct_index": 0,
+   "explanation": "Carriers are pulled away from the junction.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A full-wave rectifier fed with 50 Hz gives an output ripple of (in Hz):",
+   "options": [
+    "100",
+    "50",
+    "25",
+    "200"
+   ],
+   "correct_index": 0,
+   "explanation": "Two pulses per cycle",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A diode is mainly used as a:",
+   "options": [
+    "rectifier",
+    "amplifier",
+    "transformer",
+    "capacitor bank"
+   ],
+   "correct_index": 0,
+   "explanation": "It conducts easily only in forward bias.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which device changes light into electrical energy?",
+   "options": [
+    "Solar cell",
+    "LED",
+    "Zener diode",
+    "Transistor"
+   ],
+   "correct_index": 0,
+   "explanation": "An LED does the reverse.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In an intrinsic semiconductor nᵢ = 1.5 × 10¹⁶ m⁻³. After doping n_e = 4.5 × 10²² m⁻³. The hole density (in m⁻³) is:",
+   "options": [
+    "5 × 10⁹",
+    "3 × 10⁶",
+    "5 × 10¹⁰",
+    "1.5 × 10⁹"
+   ],
+   "correct_index": 0,
+   "explanation": "nᵢ²/n_e = 2.25 × 10³²/4.5 × 10²²",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A silicon diode (drop 0.7 V) is in series with 1 kΩ and a 5 V battery in forward bias. The current (in mA) is:",
+   "options": [
+    "4.3",
+    "5",
+    "5.7",
+    "0.7"
+   ],
+   "correct_index": 0,
+   "explanation": "(5 − 0.7)/1000",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An LED emits photons of 1.9 eV. The wavelength (in nm, hc = 1240 eV·nm) is about:",
+   "options": [
+    "653",
+    "1240",
+    "530",
+    "400"
+   ],
+   "correct_index": 0,
+   "explanation": "1240/1.9",
+   "difficulty": "hard"
+  },
+  {
+   "text": "At absolute zero, a pure semiconductor behaves like:",
+   "options": [
+    "an insulator",
+    "a metal",
+    "a superconductor",
+    "a magnet"
+   ],
+   "correct_index": 0,
+   "explanation": "No electron can reach the conduction band.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "An n-type semiconductor as a whole is electrically:",
+   "options": [
+    "neutral",
+    "negative",
+    "positive",
+    "negative only when heated"
+   ],
+   "correct_index": 0,
+   "explanation": "Donor atoms are neutral when added.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two ideal diodes face opposite ways in two parallel branches of 10 Ω each. With 5 V applied, the current drawn (in A) is:",
+   "options": [
+    "0.5",
+    "1",
+    "0.25",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "Only one branch conducts: 5/10",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The forward-bias barrier potential of germanium (in V) is about:",
+   "options": [
+    "0.3",
+    "0.7",
+    "1.1",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "Silicon needs about 0.7 V.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is an elemental semiconductor?",
+   "options": [
+    "Germanium",
+    "GaAs",
+    "CdS",
+    "Copper"
+   ],
+   "correct_index": 0,
+   "explanation": "GaAs and CdS are compounds.",
+   "difficulty": "easy"
+  }
+ ]
+}

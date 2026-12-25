@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "physics",
+ "topicId": "ray-optics-and-optical-instruments",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The focal length of a concave mirror of radius of curvature 40 cm (in cm, size only) is:",
+   "options": [
+    "20",
+    "40",
+    "80",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "R/2",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Optical fibres work on the principle of:",
+   "options": [
+    "total internal reflection",
+    "diffraction",
+    "polarisation",
+    "dispersion"
+   ],
+   "correct_index": 0,
+   "explanation": "The core has a higher index than the cladding.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The critical angle for a medium of refractive index 2 in air is:",
+   "options": [
+    "30°",
+    "45°",
+    "60°",
+    "90°"
+   ],
+   "correct_index": 0,
+   "explanation": "sin C = 1/2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Lenses of power +5 D and −3 D are in contact. The focal length of the pair (in cm) is:",
+   "options": [
+    "50",
+    "20",
+    "12.5",
+    "200"
+   ],
+   "correct_index": 0,
+   "explanation": "P = 2 D; f = 0.5 m",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An object is 30 cm from a convex lens of focal length 20 cm. The image distance (in cm) is:",
+   "options": [
+    "60",
+    "12",
+    "30",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "1/v = 1/20 − 1/30",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A prism of angle 60° has minimum deviation 30°. Its refractive index is:",
+   "options": [
+    "√2",
+    "√3",
+    "1.5",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "sin 45°/sin 30°",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In normal adjustment an astronomical telescope has f₀ = 100 cm and fₑ = 5 cm. Its tube length (in cm) and magnifying power are:",
+   "options": [
+    "105, 20",
+    "95, 20",
+    "105, 500",
+    "100, 5"
+   ],
+   "correct_index": 0,
+   "explanation": "L = f₀ + fₑ; m = f₀/fₑ",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A glass lens (n = 1.5) of focal length 20 cm in air is put in water (n = 4/3). Its focal length (in cm) becomes:",
+   "options": [
+    "80",
+    "20",
+    "40",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "(1.5 − 1)/(1.125 − 1) = 4; 4 × 20",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The sky looks blue because of:",
+   "options": [
+    "scattering",
+    "reflection",
+    "interference",
+    "absorption"
+   ],
+   "correct_index": 0,
+   "explanation": "Scattering ∝ 1/λ⁴",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A coin lies under 12 cm of water (n = 4/3). Its apparent depth (in cm) is:",
+   "options": [
+    "9",
+    "16",
+    "8",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "12 ÷ 4/3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The magnification of a plane mirror is:",
+   "options": [
+    "+1",
+    "−1",
+    "0",
+    "+2"
+   ],
+   "correct_index": 0,
+   "explanation": "The image is virtual, erect and of equal size.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An object 10 cm from a concave mirror of focal length 15 cm forms an image that is:",
+   "options": [
+    "virtual, erect, 3 times larger",
+    "real, inverted, 3 times larger",
+    "virtual, erect, half size",
+    "real, inverted, equal"
+   ],
+   "correct_index": 0,
+   "explanation": "v = +30 cm; m = 3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A person with short sight (myopia) needs a:",
+   "options": [
+    "concave lens",
+    "convex lens",
+    "cylindrical lens",
+    "plane glass"
+   ],
+   "correct_index": 0,
+   "explanation": "It moves the image back on to the retina.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Light goes from glass (n = 1.5) into air at 30° to the normal. The sine of the angle in air is:",
+   "options": [
+    "0.75",
+    "0.33",
+    "0.5",
+    "0.87"
+   ],
+   "correct_index": 0,
+   "explanation": "1.5 × 0.5",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The magnifying power of a simple microscope of f = 5 cm for the image at 25 cm is:",
+   "options": [
+    "6",
+    "5",
+    "4",
+    "25"
+   ],
+   "correct_index": 0,
+   "explanation": "1 + 25/5",
+   "difficulty": "hard"
+  }
+ ]
+}

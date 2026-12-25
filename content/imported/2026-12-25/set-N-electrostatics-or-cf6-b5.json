@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physics-ii-electricity-optics-and-modern-physics",
+ "topicId": "electrostatics",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ବୈଦ୍ୟୁତିକ ଫ୍ଲକ୍ସର SI ଏକକ:",
+   "options": [
+    "N·m²/C",
+    "N/C",
+    "C/m²",
+    "N·m/C"
+   ],
+   "correct_index": 0,
+   "explanation": "Φ = E·A",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଦୁଇ ଚାର୍ଜ F ବଳରେ ବିକର୍ଷଣ କରନ୍ତି। ଦୂରତା ଅଧା କଲେ ବଳ:",
+   "options": [
+    "4F",
+    "2F",
+    "F/2",
+    "F/4"
+   ],
+   "correct_index": 0,
+   "explanation": "F ∝ 1/r²",
+   "difficulty": "easy"
+  },
+  {
+   "text": "6 μF ଓ 3 μF ଧାରକ ଶ୍ରେଣୀରେ ଯୋଡ଼ିଲେ ସମତୁଲ୍ୟ ଧାରକତା (μF):",
+   "options": [
+    "2",
+    "9",
+    "4.5",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "6 × 3/9 = 2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "200 V କୁ ଚାର୍ଜିତ 10 μF ଧାରକରେ ସଞ୍ଚିତ ଶକ୍ତି (J):",
+   "options": [
+    "0.2",
+    "0.4",
+    "2",
+    "0.1"
+   ],
+   "correct_index": 0,
+   "explanation": "½CV² = ½ × 10⁻⁵ × 4 × 10⁴",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସ୍ଥିତିବିଦ୍ୟୁତ ସନ୍ତୁଳନରେ ଚାର୍ଜିତ ପରିବାହୀ ଭିତରେ ବୈଦ୍ୟୁତିକ କ୍ଷେତ୍ର:",
+   "options": [
+    "ଶୂନ",
+    "σ/ε₀",
+    "σ/2ε₀",
+    "ଅସୀମ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଭିତରେ E = 0 ହେବା ଯାଏ ମୁକ୍ତ ଚାର୍ଜ ଗତି କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସମାନ କ୍ଷେତ୍ର E ରେ p ମୋମେଣ୍ଟର ଡାଇପୋଲ୍ ଉପରେ ଟର୍କ ସର୍ବାଧିକ ହୁଏ ଯେତେବେଳେ p ଓ E ମଧ୍ୟସ୍ଥ କୋଣ:",
+   "options": [
+    "90°",
+    "0°",
+    "45°",
+    "180°"
+   ],
+   "correct_index": 0,
+   "explanation": "τ = pE sin θ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "50 V ର ସମବିଭବ ପୃଷ୍ଠର ଦୁଇ ବିନ୍ଦୁ ମଧ୍ୟରେ 2 C ଚାର୍ଜ ନେବାରେ କାର୍ଯ୍ୟ (J):",
+   "options": [
+    "0",
+    "100",
+    "25",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "W = qΔV = 0",
+   "difficulty": "medium"
+  },
+  {
+   "text": "+4 μC ଓ +1 μC ଚାର୍ଜ 30 ସେମି ଦୂରରେ ଅଛନ୍ତି। +4 μC ରୁ କେତେ ଦୂରରେ କ୍ଷେତ୍ର ଶୂନ (ସେମି)?",
+   "options": [
+    "20",
+    "10",
+    "15",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "4/x² = 1/(30 − x)² → x = 20",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ବ୍ୟାଟେରୀ ଖୋଲିବା ପରେ ଧାରକରେ K = 4 ର ଡାଇଇଲେକ୍ଟ୍ରିକ୍ ଭର୍ତ୍ତି କଲେ ସଞ୍ଚିତ ଶକ୍ତି ହୁଏ:",
+   "options": [
+    "ପ୍ରଥମର 1/4",
+    "4 ଗୁଣ",
+    "ଅପରିବର୍ତ୍ତିତ",
+    "ପ୍ରଥମର 1/16"
+   ],
+   "correct_index": 0,
+   "explanation": "Q ସ୍ଥିର, U = Q²/2C",
+   "difficulty": "hard"
+  },
+  {
+   "text": "10 V ବିଭବର ଆଠଟି ସମାନ ବୁନ୍ଦା ମିଶି ଏକ ବଡ଼ ବୁନ୍ଦା ହେଲା। ତାର ବିଭବ (V):",
+   "options": [
+    "40",
+    "80",
+    "20",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "V' = n^(2/3) V = 4 × 10",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସମାନ ଚାର୍ଜିତ ଅସୀମ ସମତଳ ଚାଦରର କ୍ଷେତ୍ର:",
+   "options": [
+    "ଦୂରତା ଉପରେ ନିର୍ଭର କରେ ନାହିଁ",
+    "1/r ଅନୁସାରେ ବଦଳେ",
+    "1/r² ଅନୁସାରେ ବଦଳେ",
+    "r ଅନୁସାରେ ବଦଳେ"
+   ],
+   "correct_index": 0,
+   "explanation": "E = σ/2ε₀",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ଘନର କେନ୍ଦ୍ରରେ q ଚାର୍ଜ ଅଛି। ଗୋଟିଏ ପାର୍ଶ୍ୱ ଦେଇ ଫ୍ଲକ୍ସ:",
+   "options": [
+    "q/6ε₀",
+    "q/ε₀",
+    "q/4ε₀",
+    "6q/ε₀"
+   ],
+   "correct_index": 0,
+   "explanation": "ମୋଟ q/ε₀, 6 ପାର୍ଶ୍ୱରେ ବଣ୍ଟା",
+   "difficulty": "medium"
+  },
+  {
+   "text": "−1.6 C ଚାର୍ଜରେ କେତୋଟି ଇଲେକ୍ଟ୍ରନ୍ (e = 1.6 × 10⁻¹⁹ C)?",
+   "options": [
+    "10¹⁹",
+    "10¹⁸",
+    "1.6 × 10¹⁹",
+    "6.25 × 10¹⁸"
+   ],
+   "correct_index": 0,
+   "explanation": "n = q/e",
+   "difficulty": "easy"
+  },
+  {
+   "text": "√2 ମି ବାହୁର ବର୍ଗର କୋଣରେ +2, −1, +3, −2 nC ଚାର୍ଜ ଅଛି। କେନ୍ଦ୍ରରେ ବିଭବ (V, k = 9 × 10⁹):",
+   "options": [
+    "18",
+    "9",
+    "36",
+    "72"
+   ],
+   "correct_index": 0,
+   "explanation": "r = 1 m; V = 9 × 10⁹ × 2 × 10⁻⁹ = 18",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସମବିଭବ ପୃଷ୍ଠ ସର୍ବଦା ବୈଦ୍ୟୁତିକ କ୍ଷେତ୍ର ରେଖା ପ୍ରତି:",
+   "options": [
+    "ଲମ୍ବ",
+    "ସମାନ୍ତର",
+    "45° ରେ",
+    "ସ୍ପର୍ଶକ"
+   ],
+   "correct_index": 0,
+   "explanation": "ପୃଷ୍ଠରେ କୌଣସି କାର୍ଯ୍ୟ ହୁଏ ନାହିଁ।",
+   "difficulty": "medium"
+  }
+ ]
+}

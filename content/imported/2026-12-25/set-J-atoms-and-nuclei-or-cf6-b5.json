@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-electricity-optics-and-modern-physics",
+ "topicId": "atoms-and-nuclei",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ହାଇଡ୍ରୋଜେନର ମୂଳ ଅବସ୍ଥାର ଶକ୍ତି (eV):",
+   "options": [
+    "−13.6",
+    "−3.4",
+    "+13.6",
+    "−1.51"
+   ],
+   "correct_index": 0,
+   "explanation": "E = −13.6/n²",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଏକ ମୌଳିକର ଆଇସୋଟୋପରେ କାହାର ସଂଖ୍ୟା ସମାନ?",
+   "options": [
+    "ପ୍ରୋଟନ୍",
+    "ନ୍ୟୁଟ୍ରନ୍",
+    "ନ୍ୟୁକ୍ଲିଅନ୍",
+    "ନ୍ୟୁଟ୍ରନ୍ ଓ ପ୍ରୋଟନ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "Z ସମାନ, A ଭିନ୍ନ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ହାଇଡ୍ରୋଜେନର ଦ୍ୱିତୀୟ ବୋର୍ କକ୍ଷର ବ୍ୟାସାର୍ଦ୍ଧ (ପ୍ରଥମ = 0.53 Å), Å ରେ:",
+   "options": [
+    "2.12",
+    "1.06",
+    "0.265",
+    "4.24"
+   ],
+   "correct_index": 0,
+   "explanation": "n² × 0.53",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ହାଇଡ୍ରୋଜେନର ବାମର ଶ୍ରେଣୀ ମୁଖ୍ୟତଃ କେଉଁ ଅଞ୍ଚଳରେ?",
+   "options": [
+    "ଦୃଶ୍ୟ",
+    "ଅତିବାଇଗଣି",
+    "ଅବଲୋହିତ",
+    "ଏକ୍ସ-ରେ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଲାଇମାନ୍ ଅତିବାଇଗଣିରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ନମୁନାର ଅର୍ଦ୍ଧାୟୁ 10 ଦିନ। 30 ଦିନ ପରେ କେତେ ଅଂଶ ରହିବ?",
+   "options": [
+    "1/8",
+    "1/3",
+    "1/4",
+    "1/6"
+   ],
+   "correct_index": 0,
+   "explanation": "(1/2)³",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1 u ର ସମତୁଲ୍ୟ ଶକ୍ତି (MeV) ପ୍ରାୟ:",
+   "options": [
+    "931.5",
+    "0.511",
+    "13.6",
+    "1.6"
+   ],
+   "correct_index": 0,
+   "explanation": "E = mc²",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପ୍ରତି ନ୍ୟୁକ୍ଲିଅନ୍ ବନ୍ଧନ ଶକ୍ତି କେଉଁ ବସ୍ତୁତ୍ୱ ସଂଖ୍ୟା ନିକଟରେ ସର୍ବାଧିକ?",
+   "options": [
+    "56",
+    "4",
+    "120",
+    "238"
+   ],
+   "correct_index": 0,
+   "explanation": "ଲୌହ ନାଭି ସବୁଠାରୁ ସ୍ଥିର।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ହାଇଡ୍ରୋଜେନ୍ n = 3 ରୁ n = 2 କୁ ଆସିଲେ ଫୋଟନର ତରଙ୍ଗ ଦୈର୍ଘ୍ୟ (nm, hc = 1240) ପ୍ରାୟ:",
+   "options": [
+    "656",
+    "486",
+    "122",
+    "1875"
+   ],
+   "correct_index": 0,
+   "explanation": "13.6 × (1/4 − 1/9) = 1.89 eV",
+   "difficulty": "hard"
+  },
+  {
+   "text": "27 ଓ 125 ବସ୍ତୁତ୍ୱ ସଂଖ୍ୟାର ନାଭିର ବ୍ୟାସାର୍ଦ୍ଧର ଅନୁପାତ:",
+   "options": [
+    "3 : 5",
+    "27 : 125",
+    "9 : 25",
+    "5 : 3"
+   ],
+   "correct_index": 0,
+   "explanation": "R ∝ A^(1/3)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "He⁺ ର ଆୟନୀକରଣ ଶକ୍ତି (eV):",
+   "options": [
+    "54.4",
+    "27.2",
+    "13.6",
+    "24.6"
+   ],
+   "correct_index": 0,
+   "explanation": "13.6 × Z² = 13.6 × 4",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଆଲଫା କ୍ଷୟରେ ପରମାଣୁ କ୍ରମାଙ୍କ କେତେ ବଦଳେ?",
+   "options": [
+    "−2",
+    "+1",
+    "−4",
+    "−1"
+   ],
+   "correct_index": 0,
+   "explanation": "ବସ୍ତୁତ୍ୱ ସଂଖ୍ୟା 4 କମେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "n = 4 ଅବସ୍ଥାର ହାଇଡ୍ରୋଜେନ୍ ପରମାଣୁମାନେ କେତୋଟି ବର୍ଣ୍ଣାଳୀ ରେଖା ଦେଇପାରନ୍ତି?",
+   "options": [
+    "6",
+    "3",
+    "4",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "n(n − 1)/2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ରଦରଫୋର୍ଡଙ୍କ ଆଲଫା ବିଚ୍ଛୁରଣ ପରୀକ୍ଷାରୁ କାହାର ଆବିଷ୍କାର ହେଲା?",
+   "options": [
+    "ନାଭି",
+    "ଇଲେକ୍ଟ୍ରନ୍",
+    "ନ୍ୟୁଟ୍ରନ୍",
+    "ଫୋଟନ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "କିଛି ଆଲଫା କଣ ପଛକୁ ଫେରିଲେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଏକ ନାଭିର ବସ୍ତୁତ୍ୱ ହ୍ରାସ 0.03 u। ବନ୍ଧନ ଶକ୍ତି (MeV) ପ୍ରାୟ:",
+   "options": [
+    "27.9",
+    "2.79",
+    "93.1",
+    "31"
+   ],
+   "correct_index": 0,
+   "explanation": "0.03 × 931.5",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସୂର୍ଯ୍ୟର ଶକ୍ତିର ଉତ୍ସ:",
+   "options": [
+    "ନାଭିକୀୟ ସଂଯୋଜନ",
+    "ନାଭିକୀୟ ବିଖଣ୍ଡନ",
+    "ରାସାୟନିକ ଦହନ",
+    "ତେଜସ୍କ୍ରିୟ କ୍ଷୟ"
+   ],
+   "correct_index": 0,
+   "explanation": "ହାଇଡ୍ରୋଜେନ୍ ନାଭି ମିଶି ହିଲିୟମ୍ ହୁଏ।",
+   "difficulty": "medium"
+  }
+ ]
+}

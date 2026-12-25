@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "physics",
+ "topicId": "electromagnetic-waves",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which electromagnetic wave has the shortest wavelength?",
+   "options": [
+    "Gamma rays",
+    "X-rays",
+    "Ultraviolet",
+    "Microwaves"
+   ],
+   "correct_index": 0,
+   "explanation": "They have the highest frequency.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Electromagnetic waves are:",
+   "options": [
+    "transverse",
+    "longitudinal",
+    "sound waves",
+    "stationary only"
+   ],
+   "correct_index": 0,
+   "explanation": "E, B and the direction of travel are at right angles.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The displacement current was introduced by:",
+   "options": [
+    "Maxwell",
+    "Faraday",
+    "Hertz",
+    "Ampere"
+   ],
+   "correct_index": 0,
+   "explanation": "It corrected Ampere's law.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In an electromagnetic wave E₀ = 60 V/m. The amplitude B₀ (in T) is:",
+   "options": [
+    "2 × 10⁻⁷",
+    "2 × 10⁻⁸",
+    "1.8 × 10¹⁰",
+    "5 × 10⁻⁶"
+   ],
+   "correct_index": 0,
+   "explanation": "E₀/c = 60/(3 × 10⁸)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which waves are used in remote controls of TV sets?",
+   "options": [
+    "Infrared",
+    "X-rays",
+    "Ultraviolet",
+    "Gamma rays"
+   ],
+   "correct_index": 0,
+   "explanation": "They are also called heat waves.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The speed of light in vacuum in terms of μ₀ and ε₀ is:",
+   "options": [
+    "1/√(μ₀ε₀)",
+    "√(μ₀ε₀)",
+    "μ₀ε₀",
+    "√(μ₀/ε₀)"
+   ],
+   "correct_index": 0,
+   "explanation": "c = 3 × 10⁸ m/s",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The wavelength of a 100 MHz radio wave (in m) is:",
+   "options": [
+    "3",
+    "30",
+    "0.3",
+    "300"
+   ],
+   "correct_index": 0,
+   "explanation": "3 × 10⁸/10⁸",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Light of intensity I falls normally on a perfectly reflecting surface. The radiation pressure is:",
+   "options": [
+    "2I/c",
+    "I/c",
+    "I/2c",
+    "Ic"
+   ],
+   "correct_index": 0,
+   "explanation": "Momentum change is doubled on reflection.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If E is along +x and B is along +y, the wave travels along:",
+   "options": [
+    "+z",
+    "−z",
+    "+x",
+    "−y"
+   ],
+   "correct_index": 0,
+   "explanation": "E × B",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The ratio of the average energy densities of the electric and magnetic fields in the wave is:",
+   "options": [
+    "1 : 1",
+    "2 : 1",
+    "c : 1",
+    "1 : c"
+   ],
+   "correct_index": 0,
+   "explanation": "½ε₀E² = B²/2μ₀",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which waves are used for cooking in an oven that heats water molecules?",
+   "options": [
+    "Microwaves",
+    "Radio waves",
+    "X-rays",
+    "Visible light"
+   ],
+   "correct_index": 0,
+   "explanation": "Water molecules absorb their energy.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The displacement current in a capacitor being charged equals:",
+   "options": [
+    "ε₀ dΦ_E/dt",
+    "μ₀ dΦ_E/dt",
+    "ε₀ dΦ_B/dt",
+    "dΦ_B/dt"
+   ],
+   "correct_index": 0,
+   "explanation": "It equals the conduction current in the wires.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which is the correct order of increasing frequency?",
+   "options": [
+    "Radio, infrared, ultraviolet, X-rays",
+    "X-rays, ultraviolet, infrared, radio",
+    "Infrared, radio, X-rays, ultraviolet",
+    "Radio, ultraviolet, infrared, X-rays"
+   ],
+   "correct_index": 0,
+   "explanation": "Frequency rises as wavelength falls.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A plane wave has B = 2 × 10⁻⁷ sin(500x + 1.5 × 10¹¹ t) T. Its speed (in m/s) is:",
+   "options": [
+    "3 × 10⁸",
+    "1.5 × 10⁸",
+    "7.5 × 10¹³",
+    "2 × 10⁸"
+   ],
+   "correct_index": 0,
+   "explanation": "ω/k = 1.5 × 10¹¹/500",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The source of electromagnetic waves is:",
+   "options": [
+    "an accelerated charge",
+    "a charge at rest",
+    "a charge in uniform motion",
+    "a steady current"
+   ],
+   "correct_index": 0,
+   "explanation": "An oscillating charge is one example.",
+   "difficulty": "medium"
+  }
+ ]
+}

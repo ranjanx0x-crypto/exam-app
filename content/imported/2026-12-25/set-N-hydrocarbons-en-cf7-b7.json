@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "organic-chemistry",
+ "topicId": "hydrocarbons",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The number of structural isomers of C₅H₁₂ is:",
+   "options": [
+    "3",
+    "2",
+    "5",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "n-, iso-, neo-pentane",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Propene with HBr (no peroxide) mainly gives:",
+   "options": [
+    "2-bromopropane",
+    "1-bromopropane",
+    "1,2-dibromopropane",
+    "propane"
+   ],
+   "correct_index": 0,
+   "explanation": "Markovnikov's rule",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Propene with HBr in the presence of peroxide mainly gives:",
+   "options": [
+    "1-bromopropane",
+    "2-bromopropane",
+    "1,3-dibromopropane",
+    "propyne"
+   ],
+   "correct_index": 0,
+   "explanation": "Free-radical addition",
+   "difficulty": "medium"
+  },
+  {
+   "text": "But-2-ene on ozonolysis (Zn/H₂O) gives:",
+   "options": [
+    "ethanal only",
+    "propanone only",
+    "methanal and propanal",
+    "ethanoic acid only"
+   ],
+   "correct_index": 0,
+   "explanation": "2 CH₃CHO",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which reacts with ammoniacal AgNO₃?",
+   "options": [
+    "But-1-yne",
+    "But-2-yne",
+    "But-1-ene",
+    "Butane"
+   ],
+   "correct_index": 0,
+   "explanation": "Acidic terminal H",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ethyne passed through a red-hot iron tube gives:",
+   "options": [
+    "benzene",
+    "ethane",
+    "cyclohexane",
+    "toluene"
+   ],
+   "correct_index": 0,
+   "explanation": "3C₂H₂ → C₆H₆",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Benzene mainly undergoes:",
+   "options": [
+    "electrophilic substitution",
+    "nucleophilic addition",
+    "electrophilic addition",
+    "elimination"
+   ],
+   "correct_index": 0,
+   "explanation": "Keeps aromaticity",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which group is meta-directing?",
+   "options": [
+    "–NO₂",
+    "–OH",
+    "–CH₃",
+    "–NH₂"
+   ],
+   "correct_index": 0,
+   "explanation": "Electron withdrawing",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Friedel–Crafts alkylation of benzene with CH₃Cl uses the catalyst:",
+   "options": [
+    "anhydrous AlCl₃",
+    "Ni",
+    "dilute H₂SO₄",
+    "KMnO₄"
+   ],
+   "correct_index": 0,
+   "explanation": "Makes CH₃⁺",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The most stable conformation of ethane is:",
+   "options": [
+    "staggered",
+    "eclipsed",
+    "gauche",
+    "boat"
+   ],
+   "correct_index": 0,
+   "explanation": "Least repulsion",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which shows geometrical isomerism?",
+   "options": [
+    "But-2-ene",
+    "But-1-ene",
+    "Propene",
+    "2-Methylpropene"
+   ],
+   "correct_index": 0,
+   "explanation": "Each C= has two different groups.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Sodium ethanoate heated with soda lime gives:",
+   "options": [
+    "methane",
+    "ethane",
+    "ethene",
+    "ethyne"
+   ],
+   "correct_index": 0,
+   "explanation": "Decarboxylation: loses CO₂",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is aromatic?",
+   "options": [
+    "Cyclopentadienyl anion",
+    "Cyclopentadienyl cation",
+    "Cyclooctatetraene",
+    "Cyclobutadiene"
+   ],
+   "correct_index": 0,
+   "explanation": "6 π electrons",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Wurtz reaction of a mixture of CH₃Br and C₂H₅Br gives how many alkanes?",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "Ethane, propane, butane",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An alkene gives only propanone on ozonolysis. It is:",
+   "options": [
+    "2,3-dimethylbut-2-ene",
+    "but-2-ene",
+    "2-methylbut-2-ene",
+    "hex-3-ene"
+   ],
+   "correct_index": 0,
+   "explanation": "(CH₃)₂C=C(CH₃)₂",
+   "difficulty": "hard"
+  }
+ ]
+}

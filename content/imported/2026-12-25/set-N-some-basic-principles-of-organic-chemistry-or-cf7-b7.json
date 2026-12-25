@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "organic-chemistry",
+ "topicId": "some-basic-principles-of-organic-chemistry",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "CH₃–CH(OH)–CH₂–CH₃ ର IUPAC ନାମ:",
+   "options": [
+    "butan-2-ol",
+    "butan-3-ol",
+    "2-methylpropan-1-ol",
+    "butan-1-ol"
+   ],
+   "correct_index": 0,
+   "explanation": "–OH କୁ ସର୍ବନିମ୍ନ ସଂଖ୍ୟା",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ସର୍ବାଧିକ ସ୍ଥିର କାର୍ବୋକ୍ୟାଟାୟନ:",
+   "options": [
+    "(CH₃)₃C⁺",
+    "(CH₃)₂CH⁺",
+    "CH₃CH₂⁺",
+    "CH₃⁺"
+   ],
+   "correct_index": 0,
+   "explanation": "+I ପ୍ରଭାବ ଓ ହାଇପରକଞ୍ଜୁଗେସନ୍",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁଟି ଇଲେକ୍ଟ୍ରୋଫାଇଲ୍?",
+   "options": [
+    "NO₂⁺",
+    "CN⁻",
+    "NH₃",
+    "OH⁻"
+   ],
+   "correct_index": 0,
+   "explanation": "ଇଲେକ୍ଟ୍ରନ୍ ଅଭାବୀ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବ୍ୟୁଟାନ୍-1-ଅଲ୍ ଓ ଇଥକ୍ସିଇଥେନ୍:",
+   "options": [
+    "କ୍ରିୟାତ୍ମକ ସମାବୟବୀ",
+    "ଶୃଙ୍ଖଳ ସମାବୟବୀ",
+    "ସ୍ଥାନ ସମାବୟବୀ",
+    "ଆଲୋକୀୟ ସମାବୟବୀ"
+   ],
+   "correct_index": 0,
+   "explanation": "Both C₄H₁₀O",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସହସଂଯୋଜୀ ବନ୍ଧର ହୋମୋଲିଟିକ୍ ଭଙ୍ଗ ଦିଏ:",
+   "options": [
+    "ମୁକ୍ତ ରାଡିକାଲ",
+    "କାର୍ବୋକ୍ୟାଟାୟନ",
+    "କାର୍ବାନାୟନ",
+    "କେବଳ ଉଦାସୀନ ଅଣୁ"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତି ପରମାଣୁ ଗୋଟିଏ ଇଲେକ୍ଟ୍ରନ୍ ରଖେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଆଇସୋପ୍ରୋପାଇଲ୍ କ୍ୟାଟାୟନରେ α-ହାଇଡ୍ରୋଜେନ୍ ସଂଖ୍ୟା:",
+   "options": [
+    "6",
+    "3",
+    "9",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୁଇ CH₃",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଚାରି ଭିନ୍ନ ଗୋଷ୍ଠୀ ଯୁକ୍ତ କାର୍ବନ୍:",
+   "options": [
+    "କାଇରାଲ୍",
+    "ଆରୋମାଟିକ୍",
+    "ଚତୁର୍ଥକ",
+    "sp²"
+   ],
+   "correct_index": 0,
+   "explanation": "ଆଲୋକୀୟ ସମାବୟବୀ ଦିଏ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁଟି ସର୍ବାଧିକ ତୀବ୍ର ଅମ୍ଳ?",
+   "options": [
+    "CF₃COOH",
+    "CH₃COOH",
+    "ClCH₂COOH",
+    "HCOOH"
+   ],
+   "correct_index": 0,
+   "explanation": "3 F ର ପ୍ରବଳ −I ପ୍ରଭାବ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବିଦ୍ୟୁତ୍ଋଣାତ୍ମକ ପରମାଣୁ ଯୋଗୁଁ ଶୃଙ୍ଖଳରେ σ ଇଲେକ୍ଟ୍ରନ୍ ବିସ୍ଥାପନ:",
+   "options": [
+    "ପ୍ରେରକ ପ୍ରଭାବ",
+    "ଅନୁନାଦ ପ୍ରଭାବ",
+    "ଇଲେକ୍ଟ୍ରୋମେରିକ୍ ପ୍ରଭାବ",
+    "ହାଇପରକଞ୍ଜୁଗେସନ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ସ୍ଥାୟୀ, ଦୂରତା ସହ କମେ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "C₆H₆ ର ଅସମ୍ପୃକ୍ତତା କୋଟି:",
+   "options": [
+    "4",
+    "3",
+    "6",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "(2 × 6 + 2 − 6)/2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "CH₃CH(OH)CH(OH)COOH ର ତ୍ରିବିମ ସମାବୟବୀ ସଂଖ୍ୟା:",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "2², ଦୁଇ ଭିନ୍ନ କାଇରାଲ୍ କାର୍ବନ୍",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଟାର୍ଟାରିକ୍ ଏସିଡ୍‌ର ତ୍ରିବିମ ସମାବୟବୀ ସଂଖ୍ୟା:",
+   "options": [
+    "3",
+    "4",
+    "2",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "d, l ଓ ମେସୋ",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସର୍ବାଧିକ ସ୍ଥିର କାର୍ବାନାୟନ:",
+   "options": [
+    "CH₃⁻",
+    "CH₃CH₂⁻",
+    "(CH₃)₂CH⁻",
+    "(CH₃)₃C⁻"
+   ],
+   "correct_index": 0,
+   "explanation": "+I ଗୋଷ୍ଠୀ ଏହାକୁ ଅସ୍ଥିର କରେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଜଳରେ ସର୍ବାଧିକ ତୀବ୍ର କ୍ଷାରକ:",
+   "options": [
+    "(CH₃)₂NH",
+    "NH₃",
+    "C₆H₅NH₂",
+    "CH₃NH₂"
+   ],
+   "correct_index": 0,
+   "explanation": "ଜଳରେ ଦ୍ୱିତୀୟକ ମିଥାଇଲାମିନ୍ ଆଗୁଆ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କେଉଁ ଗୋଷ୍ଠୀ –M ପ୍ରଭାବ ଦେଖାଏ?",
+   "options": [
+    "–CHO",
+    "–OCH₃",
+    "–NH₂",
+    "–OH"
+   ],
+   "correct_index": 0,
+   "explanation": "π ଇଲେକ୍ଟ୍ରନ୍ ଟାଣେ",
+   "difficulty": "medium"
+  }
+ ]
+}

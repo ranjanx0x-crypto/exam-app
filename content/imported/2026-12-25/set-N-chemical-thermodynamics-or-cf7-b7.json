@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physical-chemistry",
+ "topicId": "chemical-thermodynamics",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "କେଉଁଟି ଅବସ୍ଥା ଫଳନ?",
+   "options": [
+    "ଏନଥାଲ୍ପି",
+    "କାର୍ଯ୍ୟ",
+    "ତାପ",
+    "ପଥ ଦୈର୍ଘ୍ୟ"
+   ],
+   "correct_index": 0,
+   "explanation": "ପଥ ଉପରେ ନିର୍ଭର କରେ ନାହିଁ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "N₂ + 3H₂ → 2NH₃ ପାଇଁ ΔH − ΔU =",
+   "options": [
+    "−2RT",
+    "2RT",
+    "−RT",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "Δn = 2 − 4",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ΔH = −40 kJ, ΔS = −100 J/K। କେଉଁ ତାପମାତ୍ରା (K) ତଳେ ସ୍ୱତଃ?",
+   "options": [
+    "400",
+    "4,000",
+    "40",
+    "250"
+   ],
+   "correct_index": 0,
+   "explanation": "T = ΔH/ΔS",
+   "difficulty": "medium"
+  },
+  {
+   "text": "C + O₂ → CO₂, −394 kJ; CO + ½O₂ → CO₂, −283 kJ। C + ½O₂ → CO ର ΔH (kJ):",
+   "options": [
+    "−111",
+    "−677",
+    "111",
+    "−283"
+   ],
+   "correct_index": 0,
+   "explanation": "ହେସ୍‌ଙ୍କ ନିୟମ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ତୀବ୍ର ଅମ୍ଳ ଓ ତୀବ୍ର କ୍ଷାରର ପ୍ରଶମନ ଏନଥାଲ୍ପି ପ୍ରାୟ (kJ/mol):",
+   "options": [
+    "−57.1",
+    "−13.7",
+    "−100",
+    "57.1"
+   ],
+   "correct_index": 0,
+   "explanation": "H⁺ + OH⁻ → H₂O",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପୃଥକ ତନ୍ତ୍ରରେ ସ୍ୱତଃ ପରିବର୍ତ୍ତନରେ ଏଣ୍ଟ୍ରୋପି:",
+   "options": [
+    "ବଢ଼େ",
+    "କମେ",
+    "ସ୍ଥିର ରହେ",
+    "ଶୂନ ହୁଏ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦ୍ୱିତୀୟ ନିୟମ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ସ୍ଥିର T ଓ P ରେ ସନ୍ତୁଳନରେ:",
+   "options": [
+    "ΔG = 0",
+    "ΔG° = 0",
+    "ΔH = 0",
+    "ΔS = 0"
+   ],
+   "correct_index": 0,
+   "explanation": "ΔG° = −RT ln K",
+   "difficulty": "medium"
+  },
+  {
+   "text": "T ରେ 2 ମୋଲ ଆଦର୍ଶ ଗ୍ୟାସ୍ V ରୁ 10V କୁ ସମତାପୀ ପ୍ରତିବର୍ତ୍ତୀ ପ୍ରସାରଣ। w =",
+   "options": [
+    "−4.606RT",
+    "−2.303RT",
+    "4.606RT",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "w = −nRT ln 10",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବନ୍ଧ ଶକ୍ତି H–H = 436, Cl–Cl = 242, H–Cl = 431 kJ/mol। H₂ + Cl₂ → 2HCl ର ΔH (kJ):",
+   "options": [
+    "−184",
+    "184",
+    "−92",
+    "247"
+   ],
+   "correct_index": 0,
+   "explanation": "678 − 862",
+   "difficulty": "hard"
+  },
+  {
+   "text": "373 K ରେ 36 g ଜଳ ଫୁଟିବାରେ ଏଣ୍ଟ୍ରୋପି ପରିବର୍ତ୍ତନ (ΔH = 40.7 kJ/mol), J/K:",
+   "options": [
+    "218",
+    "109",
+    "54.6",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 40,700/373",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶୂନସ୍ଥାନକୁ ଆଦର୍ଶ ଗ୍ୟାସ୍‌ର ମୁକ୍ତ ପ୍ରସାରଣରେ କେଉଁଟି ଠିକ୍?",
+   "options": [
+    "q = 0, w = 0, ΔU = 0",
+    "q > 0, w < 0, ΔU = 0",
+    "q = 0, w < 0, ΔU < 0",
+    "q < 0, w = 0, ΔU < 0"
+   ],
+   "correct_index": 0,
+   "explanation": "ବାହ୍ୟ ଚାପ ଶୂନ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କାହାର ମାନକ ଗଠନ ଏନଥାଲ୍ପି ଶୂନ?",
+   "options": [
+    "O₂(g)",
+    "O₃(g)",
+    "H₂O(l)",
+    "CO₂(g)"
+   ],
+   "correct_index": 0,
+   "explanation": "ମାନକ ଅବସ୍ଥାର ମୌଳିକ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "298 K ରେ K = 10। ΔG° (2.303RT = 5.7 kJ/mol), kJ/mol:",
+   "options": [
+    "−5.7",
+    "5.7",
+    "−57",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "−2.303RT log 10",
+   "difficulty": "hard"
+  },
+  {
+   "text": "100 g ଜଳକୁ 10 K ଗରମ କରିବା ତାପ (c = 4.18 J/g·K), kJ:",
+   "options": [
+    "4.18",
+    "41.8",
+    "0.418",
+    "418"
+   ],
+   "correct_index": 0,
+   "explanation": "mcΔT",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ΔH > 0 ଓ ΔS > 0 ପ୍ରତିକ୍ରିୟା ସ୍ୱତଃ ହୁଏ:",
+   "options": [
+    "କେବଳ ଅଧିକ ତାପମାତ୍ରାରେ",
+    "କେବଳ କମ୍ ତାପମାତ୍ରାରେ",
+    "ସବୁ ତାପମାତ୍ରାରେ",
+    "କେବେ ନୁହେଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "TΔS > ΔH ଦରକାର।",
+   "difficulty": "medium"
+  }
+ ]
+}

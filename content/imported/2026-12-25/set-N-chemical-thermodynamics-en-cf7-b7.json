@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physical-chemistry",
+ "topicId": "chemical-thermodynamics",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which is a state function?",
+   "options": [
+    "Enthalpy",
+    "Work",
+    "Heat",
+    "Path length"
+   ],
+   "correct_index": 0,
+   "explanation": "Independent of path",
+   "difficulty": "easy"
+  },
+  {
+   "text": "For N₂ + 3H₂ → 2NH₃, ΔH − ΔU equals:",
+   "options": [
+    "−2RT",
+    "2RT",
+    "−RT",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "Δn = 2 − 4",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ΔH = −40 kJ and ΔS = −100 J/K. The reaction is spontaneous below (in K):",
+   "options": [
+    "400",
+    "4,000",
+    "40",
+    "250"
+   ],
+   "correct_index": 0,
+   "explanation": "T = ΔH/ΔS",
+   "difficulty": "medium"
+  },
+  {
+   "text": "C + O₂ → CO₂, −394 kJ; CO + ½O₂ → CO₂, −283 kJ. ΔH of C + ½O₂ → CO (in kJ) is:",
+   "options": [
+    "−111",
+    "−677",
+    "111",
+    "−283"
+   ],
+   "correct_index": 0,
+   "explanation": "Hess's law",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The enthalpy of neutralisation of a strong acid by a strong base is about (in kJ/mol):",
+   "options": [
+    "−57.1",
+    "−13.7",
+    "−100",
+    "57.1"
+   ],
+   "correct_index": 0,
+   "explanation": "H⁺ + OH⁻ → H₂O",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For an isolated system, a spontaneous change makes the entropy:",
+   "options": [
+    "increase",
+    "decrease",
+    "stay fixed",
+    "become zero"
+   ],
+   "correct_index": 0,
+   "explanation": "Second law",
+   "difficulty": "easy"
+  },
+  {
+   "text": "At equilibrium at constant T and P:",
+   "options": [
+    "ΔG = 0",
+    "ΔG° = 0",
+    "ΔH = 0",
+    "ΔS = 0"
+   ],
+   "correct_index": 0,
+   "explanation": "ΔG° = −RT ln K",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Work done when 2 mol of an ideal gas expands isothermally and reversibly from V to 10V at T is:",
+   "options": [
+    "−4.606RT",
+    "−2.303RT",
+    "4.606RT",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "w = −nRT ln 10",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The bond energies H–H = 436, Cl–Cl = 242, H–Cl = 431 kJ/mol. ΔH of H₂ + Cl₂ → 2HCl (in kJ) is:",
+   "options": [
+    "−184",
+    "184",
+    "−92",
+    "247"
+   ],
+   "correct_index": 0,
+   "explanation": "678 − 862",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The entropy change when 36 g of water boils at 373 K (ΔH = 40.7 kJ/mol), in J/K, is about:",
+   "options": [
+    "218",
+    "109",
+    "54.6",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 40,700/373",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For a free expansion of an ideal gas into vacuum, which is correct?",
+   "options": [
+    "q = 0, w = 0, ΔU = 0",
+    "q > 0, w < 0, ΔU = 0",
+    "q = 0, w < 0, ΔU < 0",
+    "q < 0, w = 0, ΔU < 0"
+   ],
+   "correct_index": 0,
+   "explanation": "External pressure is zero.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The standard enthalpy of formation is zero for:",
+   "options": [
+    "O₂(g)",
+    "O₃(g)",
+    "H₂O(l)",
+    "CO₂(g)"
+   ],
+   "correct_index": 0,
+   "explanation": "Element in its standard state",
+   "difficulty": "easy"
+  },
+  {
+   "text": "K = 10 at 298 K. ΔG° (2.303RT = 5.7 kJ/mol), in kJ/mol, is:",
+   "options": [
+    "−5.7",
+    "5.7",
+    "−57",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "−2.303RT log 10",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Heat needed to raise 100 g of water by 10 K (c = 4.18 J/g·K), in kJ, is:",
+   "options": [
+    "4.18",
+    "41.8",
+    "0.418",
+    "418"
+   ],
+   "correct_index": 0,
+   "explanation": "mcΔT",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A reaction with ΔH > 0 and ΔS > 0 is spontaneous:",
+   "options": [
+    "only at high temperature",
+    "only at low temperature",
+    "at all temperatures",
+    "never"
+   ],
+   "correct_index": 0,
+   "explanation": "TΔS must exceed ΔH.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physical-chemistry",
+ "topicId": "equilibrium",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "N₂ + 3H₂ ⇌ 2NH₃ ପାଇଁ Kp =",
+   "options": [
+    "Kc(RT)⁻²",
+    "Kc(RT)²",
+    "Kc",
+    "Kc(RT)⁻¹"
+   ],
+   "correct_index": 0,
+   "explanation": "Δn = −2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A ⇌ B ର K = 4। 2B ⇌ 2A ର K:",
+   "options": [
+    "1/16",
+    "1/4",
+    "16",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "(1/4)²",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0.001 M HCl ର pH:",
+   "options": [
+    "3",
+    "1",
+    "11",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "−log 10⁻³",
+   "difficulty": "easy"
+  },
+  {
+   "text": "25 °C ରେ 0.005 M Ca(OH)₂ ର pH:",
+   "options": [
+    "12",
+    "2",
+    "11.7",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "[OH⁻] = 0.01",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ka = 10⁻⁵ ର 0.1 M ଦୁର୍ବଳ ଅମ୍ଳର pH:",
+   "options": [
+    "3",
+    "1",
+    "5",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "√(Ka·C) = 10⁻³",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସମାନ ଗାଢ଼ତାର ଏସିଟିକ୍ ଏସିଡ୍ (pKa 4.74) ଓ ସୋଡିୟମ୍ ଏସିଟେଟ୍ ବଫରର pH:",
+   "options": [
+    "4.74",
+    "7",
+    "9.26",
+    "2.37"
+   ],
+   "correct_index": 0,
+   "explanation": "log 1 = 0",
+   "difficulty": "medium"
+  },
+  {
+   "text": "N₂ + 3H₂ ⇌ 2NH₃ ରେ ଚାପ ବଢ଼ାଇଲେ ଏହା ଯାଏ:",
+   "options": [
+    "NH₃ ଆଡ଼କୁ",
+    "N₂ ଓ H₂ ଆଡ଼କୁ",
+    "କୁଆଡ଼େ ନୁହେଁ",
+    "କଠିନ ଆଡ଼କୁ"
+   ],
+   "correct_index": 0,
+   "explanation": "କମ୍ ଗ୍ୟାସ୍ ମୋଲ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0.1 M NaCl ରେ AgCl (Ksp = 1.6 × 10⁻¹⁰) ର ଦ୍ରବଣୀୟତା (mol/L):",
+   "options": [
+    "1.6 × 10⁻⁹",
+    "1.26 × 10⁻⁵",
+    "1.6 × 10⁻¹¹",
+    "1.6 × 10⁻¹⁰"
+   ],
+   "correct_index": 0,
+   "explanation": "Ksp/0.1",
+   "difficulty": "medium"
+  },
+  {
+   "text": "CaF₂ ର ଦ୍ରବଣୀୟତା s ହେଲେ Ksp:",
+   "options": [
+    "4s³",
+    "s²",
+    "27s⁴",
+    "2s³"
+   ],
+   "correct_index": 0,
+   "explanation": "s(2s)²",
+   "difficulty": "medium"
+  },
+  {
+   "text": "H₂PO₄⁻ ର ସଂଯୁଗ୍ମୀ କ୍ଷାରକ:",
+   "options": [
+    "HPO₄²⁻",
+    "H₃PO₄",
+    "PO₄³⁻",
+    "OH⁻"
+   ],
+   "correct_index": 0,
+   "explanation": "ଗୋଟିଏ H⁺ ଛାଡ଼େ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "କେଉଁଟି ଲୁଇସ୍ ଅମ୍ଳ?",
+   "options": [
+    "BF₃",
+    "NH₃",
+    "H₂O",
+    "F⁻"
+   ],
+   "correct_index": 0,
+   "explanation": "ଇଲେକ୍ଟ୍ରନ୍ ଯୋଡ଼ା ନିଏ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "NH₄Cl ର ଜଳୀୟ ଦ୍ରବଣ:",
+   "options": [
+    "ଅମ୍ଳୀୟ",
+    "କ୍ଷାରୀୟ",
+    "ଉଦାସୀନ",
+    "ଏକ ବଫର"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୁର୍ବଳ କ୍ଷାର ଓ ତୀବ୍ର ଅମ୍ଳର ଲବଣ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1 L ରେ 1 ମୋଲ PCl₅ 50% ବିଘଟିତ: PCl₅ ⇌ PCl₃ + Cl₂। Kc:",
+   "options": [
+    "0.5",
+    "0.25",
+    "1",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "0.5 × 0.5/0.5",
+   "difficulty": "hard"
+  },
+  {
+   "text": "pH 2 ଓ pH 4 ର ସମାନ ଆୟତନ HCl ମିଶାଇଲେ pH ପ୍ରାୟ:",
+   "options": [
+    "2.3",
+    "3",
+    "2",
+    "3.3"
+   ],
+   "correct_index": 0,
+   "explanation": "(10⁻² + 10⁻⁴)/2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "H₂ + I₂ ⇌ 2HI, K = 64। 1 L ରେ 1 ମୋଲ କରି ନେଲେ ସନ୍ତୁଳନରେ HI (ମୋଲ):",
+   "options": [
+    "1.6",
+    "0.8",
+    "0.2",
+    "1.8"
+   ],
+   "correct_index": 0,
+   "explanation": "2x/(1 − x) = 8 → x = 0.8",
+   "difficulty": "hard"
+  }
+ ]
+}

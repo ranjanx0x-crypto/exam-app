@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "inorganic-chemistry",
+ "topicId": "classification-of-elements-and-periodicity-in-properties",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "According to the modern periodic law, the properties of elements are a periodic function of their:",
+   "options": [
+    "Atomic number",
+    "Atomic mass",
+    "Number of neutrons",
+    "Mass number"
+   ],
+   "correct_index": 0,
+   "explanation": "Moseley showed that atomic number, not atomic mass, is the fundamental property; the modern periodic law is based on it.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which element has the highest electronegativity on the Pauling scale?",
+   "options": [
+    "Fluorine",
+    "Oxygen",
+    "Chlorine",
+    "Nitrogen"
+   ],
+   "correct_index": 0,
+   "explanation": "Fluorine is the most electronegative element (about 4.0 on the Pauling scale).",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which of the following oxides is amphoteric?",
+   "options": [
+    "Al2O3",
+    "Na2O",
+    "SO3",
+    "MgO"
+   ],
+   "correct_index": 0,
+   "explanation": "Al2O3 reacts with both acids and bases, so it is amphoteric; Na2O and MgO are basic and SO3 is acidic.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Lithium shows a diagonal relationship with:",
+   "options": [
+    "Magnesium",
+    "Sodium",
+    "Beryllium",
+    "Boron"
+   ],
+   "correct_index": 0,
+   "explanation": "Li and Mg have similar charge/radius ratios and so resemble each other diagonally across the periodic table.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The correct order of first ionisation enthalpy of B, C, N and O is:",
+   "options": [
+    "B < C < O < N",
+    "B < C < N < O",
+    "C < B < O < N",
+    "B < O < C < N"
+   ],
+   "correct_index": 0,
+   "explanation": "N has a stable half-filled 2p3 configuration, so its IE exceeds that of O; B has the lowest because its 2p electron is easily removed.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which element has the most negative electron gain enthalpy?",
+   "options": [
+    "Cl",
+    "F",
+    "O",
+    "S"
+   ],
+   "correct_index": 0,
+   "explanation": "Cl has a more negative electron gain enthalpy than F because the added electron in the small 2p shell of F faces strong electron-electron repulsion.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Among the isoelectronic species N3-, O2-, F- and Na+, the largest ionic radius is that of:",
+   "options": [
+    "N3-",
+    "Na+",
+    "F-",
+    "O2-"
+   ],
+   "correct_index": 0,
+   "explanation": "For isoelectronic species, radius increases as nuclear charge decreases; N3- has the fewest protons (7) for 10 electrons.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The IUPAC systematic name of the element with atomic number 120 is:",
+   "options": [
+    "Unbinilium",
+    "Unbiunium",
+    "Ununnilium",
+    "Binilnilium"
+   ],
+   "correct_index": 0,
+   "explanation": "Using the roots un = 1, bi = 2, nil = 0 with the suffix -ium, 120 becomes unbinilium (symbol Ubn).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An element with the outer electronic configuration [Ar] 3d10 4s2 4p3 belongs to:",
+   "options": [
+    "Period 4, group 15",
+    "Period 4, group 13",
+    "Period 3, group 15",
+    "Period 4, group 5"
+   ],
+   "correct_index": 0,
+   "explanation": "The highest shell is n = 4 (period 4) and it has 2 + 3 = 5 valence electrons in s and p, i.e., group 15 (this is arsenic).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which element has the highest second ionisation enthalpy?",
+   "options": [
+    "Na",
+    "Mg",
+    "Al",
+    "Si"
+   ],
+   "correct_index": 0,
+   "explanation": "After losing one electron Na+ has a noble-gas (neon) configuration, so removing a second electron needs a very large amount of energy.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of the following elements has a positive (endothermic) electron gain enthalpy?",
+   "options": [
+    "Ne",
+    "Cl",
+    "O",
+    "S"
+   ],
+   "correct_index": 0,
+   "explanation": "Noble gases have completely filled shells, so the added electron must enter a new shell and energy has to be supplied.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The correct order of first ionisation enthalpy of Na, Mg, Al and Si is:",
+   "options": [
+    "Na < Al < Mg < Si",
+    "Na < Mg < Al < Si",
+    "Al < Na < Mg < Si",
+    "Na < Al < Si < Mg"
+   ],
+   "correct_index": 0,
+   "explanation": "IE generally rises across period 3, but Al is lower than Mg because Al loses a 3p electron that is shielded by the filled 3s subshell.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The correct order of atomic radii of the group 13 elements B, Al, Ga and In is:",
+   "options": [
+    "B < Ga < Al < In",
+    "B < Al < Ga < In",
+    "Ga < B < Al < In",
+    "B < Al < In < Ga"
+   ],
+   "correct_index": 0,
+   "explanation": "Ga is slightly smaller than Al because the ten 3d electrons shield poorly, so the effective nuclear charge on its outer electrons is higher.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Zirconium (Zr) and hafnium (Hf) have almost identical atomic radii. This is mainly due to:",
+   "options": [
+    "Lanthanoid contraction",
+    "Inert pair effect",
+    "Diagonal relationship",
+    "Higher shielding by 4f electrons"
+   ],
+   "correct_index": 0,
+   "explanation": "The poor shielding by 4f electrons causes the lanthanoid contraction, which cancels the expected size increase from Zr (period 5) to Hf (period 6).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The correct order of increasing acidic character of the oxides is:",
+   "options": [
+    "Na2O < MgO < Al2O3 < P4O10",
+    "MgO < Na2O < Al2O3 < P4O10",
+    "Na2O < Al2O3 < MgO < P4O10",
+    "P4O10 < Al2O3 < MgO < Na2O"
+   ],
+   "correct_index": 0,
+   "explanation": "Across period 3, oxides change from strongly basic (Na2O) through amphoteric (Al2O3) to strongly acidic (P4O10).",
+   "difficulty": "hard"
+  }
+ ]
+}

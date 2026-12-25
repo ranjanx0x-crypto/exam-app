@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "organic-chemistry",
+ "topicId": "purification-and-characterisation-of-organic-compounds",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A mixture of two miscible liquids with close boiling points is separated by:",
+   "options": [
+    "fractional distillation",
+    "filtration",
+    "sublimation",
+    "decantation"
+   ],
+   "correct_index": 0,
+   "explanation": "Uses a fractionating column",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Naphthalene is best purified from a non-volatile solid by:",
+   "options": [
+    "sublimation",
+    "steam distillation of the solid",
+    "centrifuging",
+    "chlorination"
+   ],
+   "correct_index": 0,
+   "explanation": "Solid goes straight to vapour.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Aniline is purified by:",
+   "options": [
+    "steam distillation",
+    "sublimation",
+    "crystallisation from water",
+    "filtration"
+   ],
+   "correct_index": 0,
+   "explanation": "Steam volatile, insoluble in water",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Glycerol, which decomposes near its boiling point, is purified by:",
+   "options": [
+    "distillation under reduced pressure",
+    "simple distillation",
+    "sublimation",
+    "paper chromatography"
+   ],
+   "correct_index": 0,
+   "explanation": "It boils at a lower temperature.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In paper chromatography, the solvent front moves 10 cm and a spot 4 cm. Rf is:",
+   "options": [
+    "0.4",
+    "2.5",
+    "0.6",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "4/10",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In Lassaigne's test, nitrogen gives which colour?",
+   "options": [
+    "Prussian blue",
+    "yellow",
+    "violet",
+    "white"
+   ],
+   "correct_index": 0,
+   "explanation": "Fe₄[Fe(CN)₆]₃",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Sulphur in sodium extract gives which colour with sodium nitroprusside?",
+   "options": [
+    "violet",
+    "green",
+    "white",
+    "brown"
+   ],
+   "correct_index": 0,
+   "explanation": "Test for S²⁻",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Before testing for halogens, the sodium extract is boiled with HNO₃ to remove:",
+   "options": [
+    "cyanide and sulphide",
+    "chloride",
+    "sodium",
+    "water"
+   ],
+   "correct_index": 0,
+   "explanation": "They too precipitate with AgNO₃.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0.2 g of a compound gave 0.44 g of CO₂. The percentage of carbon is:",
+   "options": [
+    "60",
+    "44",
+    "22",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "(12/44) × 0.44/0.2 × 100",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In Dumas' method 0.3 g of a compound gave 56 mL of N₂ at STP. The percentage of N is about:",
+   "options": [
+    "23.3",
+    "11.7",
+    "46.7",
+    "28"
+   ],
+   "correct_index": 0,
+   "explanation": "28 × 56/(22,400 × 0.3) × 100",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In Kjeldahl's method, NH₃ from 0.5 g of a compound neutralised 10 mL of 1 M H₂SO₄. The percentage of N is:",
+   "options": [
+    "56",
+    "28",
+    "14",
+    "70"
+   ],
+   "correct_index": 0,
+   "explanation": "1.4 × 1 × 2 × 10/0.5",
+   "difficulty": "hard"
+  },
+  {
+   "text": "0.15 g of a compound gave 0.12 g of AgBr (M = 188) by Carius' method. The percentage of Br is about:",
+   "options": [
+    "34",
+    "68",
+    "17",
+    "80"
+   ],
+   "correct_index": 0,
+   "explanation": "(80/188) × 0.12/0.15 × 100",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Kjeldahl's method fails for:",
+   "options": [
+    "nitrobenzene",
+    "urea",
+    "glycine",
+    "acetamide"
+   ],
+   "correct_index": 0,
+   "explanation": "Nitro N does not become (NH₄)₂SO₄.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Column chromatography is based on differences in:",
+   "options": [
+    "adsorption",
+    "colour",
+    "density",
+    "boiling point"
+   ],
+   "correct_index": 0,
+   "explanation": "Silica gel or alumina is the adsorbent.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A solid is purified by crystallisation using a solvent in which it is:",
+   "options": [
+    "very soluble when hot, little when cold",
+    "equally soluble hot and cold",
+    "insoluble at all times",
+    "decomposed"
+   ],
+   "correct_index": 0,
+   "explanation": "Crystals form on cooling.",
+   "difficulty": "easy"
+  }
+ ]
+}

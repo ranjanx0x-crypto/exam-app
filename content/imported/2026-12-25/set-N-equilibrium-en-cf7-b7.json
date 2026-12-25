@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physical-chemistry",
+ "topicId": "equilibrium",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "For N₂ + 3H₂ ⇌ 2NH₃, Kp and Kc are related by Kp =",
+   "options": [
+    "Kc(RT)⁻²",
+    "Kc(RT)²",
+    "Kc",
+    "Kc(RT)⁻¹"
+   ],
+   "correct_index": 0,
+   "explanation": "Δn = −2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "K for A ⇌ B is 4. For 2B ⇌ 2A it is:",
+   "options": [
+    "1/16",
+    "1/4",
+    "16",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "(1/4)²",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The pH of 0.001 M HCl is:",
+   "options": [
+    "3",
+    "1",
+    "11",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "−log 10⁻³",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The pH of 0.005 M Ca(OH)₂ at 25 °C is:",
+   "options": [
+    "12",
+    "2",
+    "11.7",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "[OH⁻] = 0.01",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The pH of 0.1 M weak acid with Ka = 10⁻⁵ is:",
+   "options": [
+    "3",
+    "1",
+    "5",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "√(Ka·C) = 10⁻³",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A buffer has equal concentrations of acetic acid (pKa 4.74) and sodium acetate. Its pH is:",
+   "options": [
+    "4.74",
+    "7",
+    "9.26",
+    "2.37"
+   ],
+   "correct_index": 0,
+   "explanation": "log 1 = 0",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Raising the pressure on N₂ + 3H₂ ⇌ 2NH₃ shifts it:",
+   "options": [
+    "towards NH₃",
+    "towards N₂ and H₂",
+    "nowhere",
+    "towards solids"
+   ],
+   "correct_index": 0,
+   "explanation": "Fewer gas moles",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The solubility of AgCl (Ksp = 1.6 × 10⁻¹⁰) in 0.1 M NaCl (in mol/L) is:",
+   "options": [
+    "1.6 × 10⁻⁹",
+    "1.26 × 10⁻⁵",
+    "1.6 × 10⁻¹¹",
+    "1.6 × 10⁻¹⁰"
+   ],
+   "correct_index": 0,
+   "explanation": "Ksp/0.1",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the solubility of CaF₂ is s, its Ksp is:",
+   "options": [
+    "4s³",
+    "s²",
+    "27s⁴",
+    "2s³"
+   ],
+   "correct_index": 0,
+   "explanation": "s(2s)²",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The conjugate base of H₂PO₄⁻ is:",
+   "options": [
+    "HPO₄²⁻",
+    "H₃PO₄",
+    "PO₄³⁻",
+    "OH⁻"
+   ],
+   "correct_index": 0,
+   "explanation": "Loses one H⁺",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which is a Lewis acid?",
+   "options": [
+    "BF₃",
+    "NH₃",
+    "H₂O",
+    "F⁻"
+   ],
+   "correct_index": 0,
+   "explanation": "Accepts an electron pair",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The aqueous solution of NH₄Cl is:",
+   "options": [
+    "acidic",
+    "basic",
+    "neutral",
+    "a buffer"
+   ],
+   "correct_index": 0,
+   "explanation": "Salt of weak base, strong acid",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1 mol of PCl₅ in 1 L is 50% dissociated: PCl₅ ⇌ PCl₃ + Cl₂. Kc is:",
+   "options": [
+    "0.5",
+    "0.25",
+    "1",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "0.5 × 0.5/0.5",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Equal volumes of HCl of pH 2 and pH 4 are mixed. The pH is about:",
+   "options": [
+    "2.3",
+    "3",
+    "2",
+    "3.3"
+   ],
+   "correct_index": 0,
+   "explanation": "(10⁻² + 10⁻⁴)/2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For H₂ + I₂ ⇌ 2HI, K = 64. Starting with 1 mol each in 1 L, HI at equilibrium (in mol) is:",
+   "options": [
+    "1.6",
+    "0.8",
+    "0.2",
+    "1.8"
+   ],
+   "correct_index": 0,
+   "explanation": "2x/(1 − x) = 8 → x = 0.8",
+   "difficulty": "hard"
+  }
+ ]
+}

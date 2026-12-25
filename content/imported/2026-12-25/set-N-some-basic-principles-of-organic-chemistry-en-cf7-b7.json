@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "organic-chemistry",
+ "topicId": "some-basic-principles-of-organic-chemistry",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The IUPAC name of CH₃–CH(OH)–CH₂–CH₃ is:",
+   "options": [
+    "butan-2-ol",
+    "butan-3-ol",
+    "2-methylpropan-1-ol",
+    "butan-1-ol"
+   ],
+   "correct_index": 0,
+   "explanation": "Lowest number for –OH",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The most stable carbocation is:",
+   "options": [
+    "(CH₃)₃C⁺",
+    "(CH₃)₂CH⁺",
+    "CH₃CH₂⁺",
+    "CH₃⁺"
+   ],
+   "correct_index": 0,
+   "explanation": "+I effect and hyperconjugation",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is an electrophile?",
+   "options": [
+    "NO₂⁺",
+    "CN⁻",
+    "NH₃",
+    "OH⁻"
+   ],
+   "correct_index": 0,
+   "explanation": "Electron poor",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Butan-1-ol and ethoxyethane are:",
+   "options": [
+    "functional isomers",
+    "chain isomers",
+    "position isomers",
+    "optical isomers"
+   ],
+   "correct_index": 0,
+   "explanation": "Both C₄H₁₀O",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Homolytic fission of a covalent bond produces:",
+   "options": [
+    "free radicals",
+    "carbocations",
+    "carbanions",
+    "only neutral molecules"
+   ],
+   "correct_index": 0,
+   "explanation": "Each atom keeps one electron.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The number of hyperconjugative (α) hydrogens in the isopropyl cation is:",
+   "options": [
+    "6",
+    "3",
+    "9",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "Two CH₃ groups",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A carbon atom attached to four different groups is called:",
+   "options": [
+    "chiral",
+    "aromatic",
+    "quaternary",
+    "sp²"
+   ],
+   "correct_index": 0,
+   "explanation": "Gives optical isomers",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is the strongest acid?",
+   "options": [
+    "CF₃COOH",
+    "CH₃COOH",
+    "ClCH₂COOH",
+    "HCOOH"
+   ],
+   "correct_index": 0,
+   "explanation": "Strong −I effect of 3 F",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The displacement of σ electrons along a chain by an electronegative atom is the:",
+   "options": [
+    "inductive effect",
+    "resonance effect",
+    "electromeric effect",
+    "hyperconjugation"
+   ],
+   "correct_index": 0,
+   "explanation": "Permanent, falls with distance",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The degree of unsaturation of C₆H₆ is:",
+   "options": [
+    "4",
+    "3",
+    "6",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "(2 × 6 + 2 − 6)/2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The number of stereoisomers of CH₃CH(OH)CH(OH)COOH is:",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "2², two unlike chiral carbons",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of stereoisomers of tartaric acid is:",
+   "options": [
+    "3",
+    "4",
+    "2",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "d, l and meso",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The most stable carbanion is:",
+   "options": [
+    "CH₃⁻",
+    "CH₃CH₂⁻",
+    "(CH₃)₂CH⁻",
+    "(CH₃)₃C⁻"
+   ],
+   "correct_index": 0,
+   "explanation": "+I groups destabilise it.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The strongest base in water among these is:",
+   "options": [
+    "(CH₃)₂NH",
+    "NH₃",
+    "C₆H₅NH₂",
+    "CH₃NH₂"
+   ],
+   "correct_index": 0,
+   "explanation": "Secondary methylamine leads in water.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which carbon attached group gives a –M effect?",
+   "options": [
+    "–CHO",
+    "–OCH₃",
+    "–NH₂",
+    "–OH"
+   ],
+   "correct_index": 0,
+   "explanation": "Pulls π electrons",
+   "difficulty": "medium"
+  }
+ ]
+}

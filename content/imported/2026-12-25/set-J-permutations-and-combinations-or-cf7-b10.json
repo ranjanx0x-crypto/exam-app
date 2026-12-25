@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-algebra",
+ "topicId": "permutations-and-combinations",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "'DELHI' ଶବ୍ଦର ଅକ୍ଷର ସଜାଇବା ଉପାୟ:",
+   "options": [
+    "120",
+    "60",
+    "24",
+    "720"
+   ],
+   "correct_index": 0,
+   "explanation": "5!",
+   "difficulty": "easy"
+  },
+  {
+   "text": "'BANANA' ର ଅକ୍ଷର ସଜ୍ଜା ସଂଖ୍ୟା:",
+   "options": [
+    "60",
+    "720",
+    "120",
+    "360"
+   ],
+   "correct_index": 0,
+   "explanation": "6!/(3!·2!)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "5 ପୁରୁଷ ଓ 4 ମହିଳାରୁ 3 ପୁରୁଷ, 2 ମହିଳାଙ୍କ କମିଟି କେତେ ପ୍ରକାରେ?",
+   "options": [
+    "60",
+    "40",
+    "16",
+    "126"
+   ],
+   "correct_index": 0,
+   "explanation": "10 × 6",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦଶଭୁଜର କର୍ଣ୍ଣ ସଂଖ୍ୟା:",
+   "options": [
+    "35",
+    "45",
+    "20",
+    "70"
+   ],
+   "correct_index": 0,
+   "explanation": "C(10, 2) − 10",
+   "difficulty": "medium"
+  },
+  {
+   "text": "6 ଜଣ ଗୋଲ ଟେବୁଲ ଚାରିପାଖେ କେତେ ପ୍ରକାରେ ବସିବେ?",
+   "options": [
+    "120",
+    "720",
+    "60",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "(6 − 1)!",
+   "difficulty": "medium"
+  },
+  {
+   "text": "C(n, 8) = C(n, 12) ହେଲେ n:",
+   "options": [
+    "20",
+    "4",
+    "96",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "8 + 12",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1, 2, 3, 4, 5 ରୁ ପୁନରାବୃତ୍ତି ବିନା 4-ଅଙ୍କ ଯୁଗ୍ମ ସଂଖ୍ୟା:",
+   "options": [
+    "48",
+    "24",
+    "60",
+    "120"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 4 × 3 × 2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "4 ଭିନ୍ନ ଚିଠିକୁ 3 ବାକ୍ସରେ ପକାଇବା ଉପାୟ:",
+   "options": [
+    "81",
+    "64",
+    "12",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "3⁴",
+   "difficulty": "medium"
+  },
+  {
+   "text": "10 ସମାନ ମିଠା 4 ପିଲାଙ୍କୁ, ପ୍ରତ୍ୟେକଙ୍କୁ ଅତିକମରେ ଗୋଟିଏ, ଦେବା ଉପାୟ:",
+   "options": [
+    "84",
+    "286",
+    "210",
+    "126"
+   ],
+   "correct_index": 0,
+   "explanation": "C(9, 3)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "5 ଚିଠି ସବୁ ଭୁଲ ଲଫାପାକୁ ଯିବା ଉପାୟ:",
+   "options": [
+    "44",
+    "120",
+    "24",
+    "76"
+   ],
+   "correct_index": 0,
+   "explanation": "Derangement D₅",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'RANK' ଶବ୍ଦର ସବୁ ସଜ୍ଜାର ଅଭିଧାନ କ୍ରମରେ ସ୍ଥାନ:",
+   "options": [
+    "20",
+    "19",
+    "21",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "A, K, N: 18; RAKN 19; RANK 20",
+   "difficulty": "hard"
+  },
+  {
+   "text": "3 ଝିଅ ଓ 4 ପୁଅ ଧାଡ଼ିରେ ବସନ୍ତି, ଦୁଇ ଝିଅ ପାଖାପାଖି ନୁହଁନ୍ତି। କେତେ ପ୍ରକାର?",
+   "options": [
+    "1,440",
+    "720",
+    "5,040",
+    "144"
+   ],
+   "correct_index": 0,
+   "explanation": "4! × P(5, 3)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "10 ବିନ୍ଦୁ, 4ଟି ଏକରେଖୀ। ତ୍ରିଭୁଜ ସଂଖ୍ୟା:",
+   "options": [
+    "116",
+    "120",
+    "84",
+    "100"
+   ],
+   "correct_index": 0,
+   "explanation": "C(10, 3) − C(4, 3)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "360 ର ଗୁଣନୀୟକ ସଂଖ୍ୟା:",
+   "options": [
+    "24",
+    "12",
+    "18",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "2³·3²·5",
+   "difficulty": "medium"
+  },
+  {
+   "text": "P(6, 2) =",
+   "options": [
+    "30",
+    "15",
+    "12",
+    "36"
+   ],
+   "correct_index": 0,
+   "explanation": "6 × 5",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "mathematics",
+ "topicId": "sequence-and-series",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The sum of the infinite GP 9 + 3 + 1 + … is:",
+   "options": [
+    "13.5",
+    "13",
+    "12",
+    "27"
+   ],
+   "correct_index": 0,
+   "explanation": "9/(1 − 1/3)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The 8th term of the GP 2, 4, 8, … is:",
+   "options": [
+    "256",
+    "128",
+    "512",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "2⁸",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The arithmetic mean of two numbers is 10 and their geometric mean is 8. The numbers are:",
+   "options": [
+    "16 and 4",
+    "12 and 8",
+    "18 and 2",
+    "10 and 10"
+   ],
+   "correct_index": 0,
+   "explanation": "Sum 20, product 64",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1² + 2² + … + 10² is:",
+   "options": [
+    "385",
+    "55",
+    "3,025",
+    "285"
+   ],
+   "correct_index": 0,
+   "explanation": "n(n + 1)(2n + 1)/6",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1³ + 2³ + … + 8³ is:",
+   "options": [
+    "1,296",
+    "204",
+    "36",
+    "2,025"
+   ],
+   "correct_index": 0,
+   "explanation": "36²",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Three arithmetic means between 3 and 19 are:",
+   "options": [
+    "7, 11, 15",
+    "6, 9, 12",
+    "8, 12, 16",
+    "5, 10, 15"
+   ],
+   "correct_index": 0,
+   "explanation": "d = 16/4 = 4",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The harmonic mean of 4 and 12 is:",
+   "options": [
+    "6",
+    "8",
+    "√48",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "2ab/(a + b)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In an AP the sum of the first 10 terms is 155 and the first term is 2. The common difference is:",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "5(4 + 9d) = 155",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The sum 1/(1·2) + 1/(2·3) + … + 1/(99·100) is:",
+   "options": [
+    "99/100",
+    "1",
+    "98/99",
+    "1/100"
+   ],
+   "correct_index": 0,
+   "explanation": "Telescoping: 1 − 1/100",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The sum of the infinite series 1 + 2x + 3x² + … at x = 1/2 is:",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "1/(1 − x)²",
+   "difficulty": "hard"
+  },
+  {
+   "text": "a, b, c are in GP with a = 2 and b = 6. Then c is:",
+   "options": [
+    "18",
+    "12",
+    "10",
+    "36"
+   ],
+   "correct_index": 0,
+   "explanation": "b²/a",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The minimum value of 4x + 9/x for x > 0 is:",
+   "options": [
+    "12",
+    "13",
+    "6",
+    "36"
+   ],
+   "correct_index": 0,
+   "explanation": "AM ≥ GM: 2√36",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The sum of the first n terms is 3n² + 5n. Which term is 164?",
+   "options": [
+    "27th",
+    "26th",
+    "28th",
+    "24th"
+   ],
+   "correct_index": 0,
+   "explanation": "aₙ = 6n + 2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The product of the first 5 terms of a GP whose third term is 4 is:",
+   "options": [
+    "1,024",
+    "256",
+    "20",
+    "4,096"
+   ],
+   "correct_index": 0,
+   "explanation": "a₃⁵",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0.777… as a fraction is:",
+   "options": [
+    "7/9",
+    "7/10",
+    "77/100",
+    "7/99"
+   ],
+   "correct_index": 0,
+   "explanation": "0.7/(1 − 0.1)",
+   "difficulty": "medium"
+  }
+ ]
+}

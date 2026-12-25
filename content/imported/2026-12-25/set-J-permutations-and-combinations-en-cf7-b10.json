@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-algebra",
+ "topicId": "permutations-and-combinations",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The number of ways to arrange the letters of the word 'DELHI' is:",
+   "options": [
+    "120",
+    "60",
+    "24",
+    "720"
+   ],
+   "correct_index": 0,
+   "explanation": "5!",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The number of arrangements of the letters of 'BANANA' is:",
+   "options": [
+    "60",
+    "720",
+    "120",
+    "360"
+   ],
+   "correct_index": 0,
+   "explanation": "6!/(3!·2!)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A committee of 3 men and 2 women from 5 men and 4 women can be formed in how many ways?",
+   "options": [
+    "60",
+    "40",
+    "16",
+    "126"
+   ],
+   "correct_index": 0,
+   "explanation": "10 × 6",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The number of diagonals of a decagon is:",
+   "options": [
+    "35",
+    "45",
+    "20",
+    "70"
+   ],
+   "correct_index": 0,
+   "explanation": "C(10, 2) − 10",
+   "difficulty": "medium"
+  },
+  {
+   "text": "6 people can sit round a table in how many ways?",
+   "options": [
+    "120",
+    "720",
+    "60",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "(6 − 1)!",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If C(n, 8) = C(n, 12), then n is:",
+   "options": [
+    "20",
+    "4",
+    "96",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "8 + 12",
+   "difficulty": "medium"
+  },
+  {
+   "text": "4-digit even numbers from 1, 2, 3, 4, 5 without repetition number:",
+   "options": [
+    "48",
+    "24",
+    "60",
+    "120"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 4 × 3 × 2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ways to put 4 different letters in 3 boxes are:",
+   "options": [
+    "81",
+    "64",
+    "12",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "3⁴",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The number of ways of giving 10 identical sweets to 4 children, each getting at least one, is:",
+   "options": [
+    "84",
+    "286",
+    "210",
+    "126"
+   ],
+   "correct_index": 0,
+   "explanation": "C(9, 3)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of ways 5 letters can all go into wrong envelopes is:",
+   "options": [
+    "44",
+    "120",
+    "24",
+    "76"
+   ],
+   "correct_index": 0,
+   "explanation": "Derangement D₅",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The rank of the word 'RANK' in dictionary order of its arrangements is:",
+   "options": [
+    "20",
+    "19",
+    "21",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "A, K, N: 18; RAKN 19; RANK 20",
+   "difficulty": "hard"
+  },
+  {
+   "text": "3 girls and 4 boys sit in a row with no two girls together in how many ways?",
+   "options": [
+    "1,440",
+    "720",
+    "5,040",
+    "144"
+   ],
+   "correct_index": 0,
+   "explanation": "4! × P(5, 3)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of triangles from 10 points of which 4 are collinear is:",
+   "options": [
+    "116",
+    "120",
+    "84",
+    "100"
+   ],
+   "correct_index": 0,
+   "explanation": "C(10, 3) − C(4, 3)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The number of factors of 360 is:",
+   "options": [
+    "24",
+    "12",
+    "18",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "2³·3²·5",
+   "difficulty": "medium"
+  },
+  {
+   "text": "P(6, 2) is:",
+   "options": [
+    "30",
+    "15",
+    "12",
+    "36"
+   ],
+   "correct_index": 0,
+   "explanation": "6 × 5",
+   "difficulty": "easy"
+  }
+ ]
+}

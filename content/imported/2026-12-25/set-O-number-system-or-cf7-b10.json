@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "mathematics",
+ "topicId": "number-system",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "i⁴³ =",
+   "options": [
+    "−i",
+    "i",
+    "1",
+    "−1"
+   ],
+   "correct_index": 0,
+   "explanation": "43 = 4 × 10 + 3",
+   "difficulty": "easy"
+  },
+  {
+   "text": "5 − 12i ର ମଡ୍ୟୁଲସ୍:",
+   "options": [
+    "13",
+    "7",
+    "17",
+    "−7"
+   ],
+   "correct_index": 0,
+   "explanation": "√(25 + 144)",
+   "difficulty": "easy"
+  },
+  {
+   "text": "(1 + i)⁸ =",
+   "options": [
+    "16",
+    "16i",
+    "−16",
+    "256"
+   ],
+   "correct_index": 0,
+   "explanation": "(2i)⁴",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(1 + i)/(1 − i) =",
+   "options": [
+    "i",
+    "1",
+    "−i",
+    "−1"
+   ],
+   "correct_index": 0,
+   "explanation": "(1 + i)/(1 + i) ଗୁଣନ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ω, 1 ର ଜଟିଳ ଘନମୂଳ ହେଲେ (1 + ω − ω²)³ =",
+   "options": [
+    "−8",
+    "8",
+    "0",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "(−2ω²)³",
+   "difficulty": "medium"
+  },
+  {
+   "text": "−1 + i√3 ର ଆର୍ଗ୍ୟୁମେଣ୍ଟ:",
+   "options": [
+    "2π/3",
+    "π/3",
+    "−π/3",
+    "5π/6"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦ୍ୱିତୀୟ ପାଦ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x² − px + 36 = 0 ର ମୂଳ ସମାନ ଓ p > 0 ହେଲେ p:",
+   "options": [
+    "12",
+    "6",
+    "36",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "p² = 144",
+   "difficulty": "medium"
+  },
+  {
+   "text": "α, β, x² − 5x + 6 = 0 ର ମୂଳ ହେଲେ α³ + β³:",
+   "options": [
+    "35",
+    "125",
+    "19",
+    "91"
+   ],
+   "correct_index": 0,
+   "explanation": "8 + 27",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2 + √3 ଓ 2 − √3 ମୂଳ ଥିବା ସମୀକରଣ:",
+   "options": [
+    "x² − 4x + 1 = 0",
+    "x² + 4x + 1 = 0",
+    "x² − 4x − 1 = 0",
+    "x² − 2x + 1 = 0"
+   ],
+   "correct_index": 0,
+   "explanation": "ଯୋଗ 4, ଗୁଣଫଳ 1",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବାସ୍ତବ x ପାଇଁ x² − 6x + 13 ର ସର୍ବନିମ୍ନ ମୂଲ୍ୟ:",
+   "options": [
+    "4",
+    "13",
+    "3",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "(x − 3)² + 4",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x² + bx + 12 = 0 ର ମୂଳର ପାର୍ଥକ୍ୟ 1 ଓ b < 0 ହେଲେ b:",
+   "options": [
+    "−7",
+    "−8",
+    "−13",
+    "−1"
+   ],
+   "correct_index": 0,
+   "explanation": "b² − 48 = 1",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x² − 3·√(x²) + 2 = 0 ର ବାସ୍ତବ ମୂଳ ସଂଖ୍ୟା:",
+   "options": [
+    "4",
+    "2",
+    "1",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "√(x²) = 1 or 2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "z = x + iy, z² = −3 + 4i ହେଲେ x² + y²:",
+   "options": [
+    "5",
+    "7",
+    "25",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "z² ର ମଡ୍ୟୁଲସ୍",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କେଉଁ k ପାଇଁ x² + kx + 1 = 0 ର ବାସ୍ତବ ମୂଳ ନାହିଁ?",
+   "options": [
+    "−2 < k < 2",
+    "k > 2",
+    "k < −2",
+    "k = ±2"
+   ],
+   "correct_index": 0,
+   "explanation": "k² − 4 < 0",
+   "difficulty": "hard"
+  },
+  {
+   "text": "3 − 4i ର ସଂଯୁଗ୍ମୀ:",
+   "options": [
+    "3 + 4i",
+    "−3 + 4i",
+    "−3 − 4i",
+    "4 − 3i"
+   ],
+   "correct_index": 0,
+   "explanation": "i ର ଚିହ୍ନ ବଦଳାନ୍ତୁ",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "mathematics",
+ "topicId": "trigonometry",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "sin 75° =",
+   "options": [
+    "(√6 + √2)/4",
+    "(√6 − √2)/4",
+    "√3/2",
+    "(√3 + 1)/2"
+   ],
+   "correct_index": 0,
+   "explanation": "sin(45° + 30°)",
+   "difficulty": "easy"
+  },
+  {
+   "text": "sin θ = 3/5 (θ ସୂକ୍ଷ୍ମ) ହେଲେ sin 2θ:",
+   "options": [
+    "24/25",
+    "6/5",
+    "7/25",
+    "12/25"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 3/5 × 4/5",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3 sin x + 4 cos x ର ସର୍ବାଧିକ ମୂଲ୍ୟ:",
+   "options": [
+    "5",
+    "7",
+    "4",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "√(9 + 16)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "cos 20° cos 40° cos 80° =",
+   "options": [
+    "1/8",
+    "1/4",
+    "1/2",
+    "√3/8"
+   ],
+   "correct_index": 0,
+   "explanation": "sin 160°/(8 sin 20°)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "tan 15° =",
+   "options": [
+    "2 − √3",
+    "2 + √3",
+    "√3 − 1",
+    "1/√3"
+   ],
+   "correct_index": 0,
+   "explanation": "tan(45° − 30°)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "[0, 2π] ରେ 2 sin x = 1 ର ସମାଧାନ ସଂଖ୍ୟା:",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "π/6, 5π/6",
+   "difficulty": "medium"
+  },
+  {
+   "text": "tan x = 1 ର ସାଧାରଣ ସମାଧାନ:",
+   "options": [
+    "nπ + π/4",
+    "2nπ + π/4",
+    "nπ ± π/4",
+    "nπ/4"
+   ],
+   "correct_index": 0,
+   "explanation": "ଆବର୍ତ୍ତକାଳ π",
+   "difficulty": "medium"
+  },
+  {
+   "text": "sin⁻¹(1/2) + cos⁻¹(1/2) =",
+   "options": [
+    "π/2",
+    "π/3",
+    "π/6",
+    "π"
+   ],
+   "correct_index": 0,
+   "explanation": "[−1, 1] ର ପ୍ରତି x ପାଇଁ ସତ୍ୟ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "tan⁻¹(1/2) + tan⁻¹(1/3) =",
+   "options": [
+    "π/4",
+    "π/3",
+    "π/6",
+    "π/2"
+   ],
+   "correct_index": 0,
+   "explanation": "(5/6)/(5/6) = 1",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ତ୍ରିଭୁଜ ABC ରେ a = 7, b = 5, c = 8। କୋଣ A:",
+   "options": [
+    "60°",
+    "90°",
+    "45°",
+    "120°"
+   ],
+   "correct_index": 0,
+   "explanation": "cos A = (25 + 64 − 49)/80",
+   "difficulty": "hard"
+  },
+  {
+   "text": "sin x + cos x = 1/2 ହେଲେ sin 2x:",
+   "options": [
+    "−3/4",
+    "3/4",
+    "−1/4",
+    "1/4"
+   ],
+   "correct_index": 0,
+   "explanation": "1 + sin 2x = 1/4",
+   "difficulty": "hard"
+  },
+  {
+   "text": "tan A = 1/7, tan B = 1/3 ହେଲେ A + 2B (ସୂକ୍ଷ୍ମ କୋଣ):",
+   "options": [
+    "45°",
+    "60°",
+    "30°",
+    "90°"
+   ],
+   "correct_index": 0,
+   "explanation": "tan 2B = 3/4",
+   "difficulty": "hard"
+  },
+  {
+   "text": "cos⁴15° − sin⁴15° =",
+   "options": [
+    "√3/2",
+    "1/2",
+    "1",
+    "√3/4"
+   ],
+   "correct_index": 0,
+   "explanation": "= cos 30°",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ତ୍ରିଭୁଜର ବାହୁ 13, 14, 15। ଅନ୍ତଃବୃତ୍ତ ବ୍ୟାସାର୍ଦ୍ଧ:",
+   "options": [
+    "4",
+    "8.125",
+    "6",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "Area 84, s = 21",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ବିନ୍ଦୁରୁ ସ୍ତମ୍ଭର ଉନ୍ନତି କୋଣ 30°; 40 m ଆଗକୁ ଗଲେ 60°। ଉଚ୍ଚତା (m):",
+   "options": [
+    "20√3",
+    "40√3",
+    "20",
+    "60"
+   ],
+   "correct_index": 0,
+   "explanation": "h(√3 − 1/√3) = 40",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-algebra",
+ "topicId": "sets-relations-and-functions",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "5 ଉପାଦାନର ସେଟ୍‌ର ଉପସେଟ୍ ସଂଖ୍ୟା:",
+   "options": [
+    "32",
+    "25",
+    "10",
+    "31"
+   ],
+   "correct_index": 0,
+   "explanation": "2⁵",
+   "difficulty": "easy"
+  },
+  {
+   "text": "n(A) = 20, n(B) = 15, n(A ∪ B) = 28। n(A ∩ B):",
+   "options": [
+    "7",
+    "13",
+    "35",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "35 − 28",
+   "difficulty": "medium"
+  },
+  {
+   "text": "f(x) = √(9 − x²) ର ପ୍ରାନ୍ତ (domain):",
+   "options": [
+    "[−3, 3]",
+    "(−3, 3)",
+    "[0, 3]",
+    "(−∞, 3]"
+   ],
+   "correct_index": 0,
+   "explanation": "9 − x² ≥ 0",
+   "difficulty": "medium"
+  },
+  {
+   "text": "n(A) = 2, n(B) = 3 ହେଲେ A ରୁ B ସମ୍ବନ୍ଧ ସଂଖ୍ୟା:",
+   "options": [
+    "64",
+    "6",
+    "8",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "2^(2×3)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3 ଉପାଦାନରୁ 5 ଉପାଦାନ ସେଟ୍‌କୁ ଏକୈକୀ ଫଳନ ସଂଖ୍ୟା:",
+   "options": [
+    "60",
+    "125",
+    "243",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "5 × 4 × 3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "f(x) = 2x + 3, g(x) = x² ହେଲେ f(g(2)):",
+   "options": [
+    "11",
+    "49",
+    "14",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 4 + 3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପ୍ରାକୃତିକ ସଂଖ୍ୟାରେ \"ଭାଗ କରେ\" ସମ୍ବନ୍ଧ କ'ଣ ନୁହେଁ?",
+   "options": [
+    "ସମମିତ",
+    "ସ୍ୱତୁଲ୍ୟ",
+    "ସଂକ୍ରମଣୀୟ",
+    "ପ୍ରତିସମମିତ"
+   ],
+   "correct_index": 0,
+   "explanation": "2, 4 କୁ ଭାଗ କରେ; 4, 2 କୁ ନୁହେଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "f(x) = (3x − 5)/2 ର ପ୍ରତିଲୋମ:",
+   "options": [
+    "(2x + 5)/3",
+    "(2x − 5)/3",
+    "(3x + 5)/2",
+    "2/(3x − 5)"
+   ],
+   "correct_index": 0,
+   "explanation": "x ପାଇଁ ସମାଧାନ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବାସ୍ତବ x ପାଇଁ f(x) = x/(1 + x²) ର ପରିସର:",
+   "options": [
+    "[−1/2, 1/2]",
+    "[−1, 1]",
+    "(−∞, ∞)",
+    "[0, 1/2]"
+   ],
+   "correct_index": 0,
+   "explanation": "yx² − x + y = 0 → 1 − 4y² ≥ 0",
+   "difficulty": "hard"
+  },
+  {
+   "text": "4 ଉପାଦାନରୁ 2 ଉପାଦାନ ସେଟ୍‌କୁ ଆଚ୍ଛାଦକ (onto) ଫଳନ ସଂଖ୍ୟା:",
+   "options": [
+    "14",
+    "16",
+    "12",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "2⁴ − 2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "3 ଉପାଦାନ ସେଟ୍‌ରେ ସମତୁଲ୍ୟ ସମ୍ବନ୍ଧ ସଂଖ୍ୟା:",
+   "options": [
+    "5",
+    "8",
+    "3",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "3 ଉପାଦାନର ବିଭାଜନ",
+   "difficulty": "hard"
+  },
+  {
+   "text": "100 ଜଣରେ 60 ଚା', 50 କଫି, 40 କ୍ଷୀର; ଚା'-କଫି 30, କଫି-କ୍ଷୀର 20, ଚା'-କ୍ଷୀର 25; ତିନୋଟି 10। କିଛି ନୁହେଁ କେତେ?",
+   "options": [
+    "15",
+    "85",
+    "25",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "150 − 75 + 10 = 85",
+   "difficulty": "hard"
+  },
+  {
+   "text": "f(x) = sin 3x ର ଆବର୍ତ୍ତକାଳ:",
+   "options": [
+    "2π/3",
+    "3π",
+    "π/3",
+    "6π"
+   ],
+   "correct_index": 0,
+   "explanation": "2π/3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "f(x) + 2f(1/x) = 3x (x ≠ 0) ହେଲେ f(2):",
+   "options": [
+    "−1",
+    "1",
+    "2",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "f(x) = 2/x − x",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A ରେ 3 ଉପାଦାନ। A × A × A ରେ ଉପାଦାନ ସଂଖ୍ୟା:",
+   "options": [
+    "27",
+    "9",
+    "81",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "3³",
+   "difficulty": "medium"
+  }
+ ]
+}

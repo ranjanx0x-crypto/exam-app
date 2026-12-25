@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "mathematics",
+ "topicId": "number-system",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "i⁴³ equals:",
+   "options": [
+    "−i",
+    "i",
+    "1",
+    "−1"
+   ],
+   "correct_index": 0,
+   "explanation": "43 = 4 × 10 + 3",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The modulus of 5 − 12i is:",
+   "options": [
+    "13",
+    "7",
+    "17",
+    "−7"
+   ],
+   "correct_index": 0,
+   "explanation": "√(25 + 144)",
+   "difficulty": "easy"
+  },
+  {
+   "text": "(1 + i)⁸ is:",
+   "options": [
+    "16",
+    "16i",
+    "−16",
+    "256"
+   ],
+   "correct_index": 0,
+   "explanation": "(2i)⁴",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(1 + i)/(1 − i) is:",
+   "options": [
+    "i",
+    "1",
+    "−i",
+    "−1"
+   ],
+   "correct_index": 0,
+   "explanation": "Multiply by (1 + i)/(1 + i)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If ω is a complex cube root of 1, (1 + ω − ω²)³ is:",
+   "options": [
+    "−8",
+    "8",
+    "0",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "(−2ω²)³",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The argument of −1 + i√3 is:",
+   "options": [
+    "2π/3",
+    "π/3",
+    "−π/3",
+    "5π/6"
+   ],
+   "correct_index": 0,
+   "explanation": "Second quadrant",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the roots of x² − px + 36 = 0 are equal and p > 0, p is:",
+   "options": [
+    "12",
+    "6",
+    "36",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "p² = 144",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If α, β are roots of x² − 5x + 6 = 0, then α³ + β³ is:",
+   "options": [
+    "35",
+    "125",
+    "19",
+    "91"
+   ],
+   "correct_index": 0,
+   "explanation": "8 + 27",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The equation whose roots are 2 + √3 and 2 − √3 is:",
+   "options": [
+    "x² − 4x + 1 = 0",
+    "x² + 4x + 1 = 0",
+    "x² − 4x − 1 = 0",
+    "x² − 2x + 1 = 0"
+   ],
+   "correct_index": 0,
+   "explanation": "Sum 4, product 1",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The least value of x² − 6x + 13 for real x is:",
+   "options": [
+    "4",
+    "13",
+    "3",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "(x − 3)² + 4",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If the roots of x² + bx + 12 = 0 differ by 1 and b < 0, then b is:",
+   "options": [
+    "−7",
+    "−8",
+    "−13",
+    "−1"
+   ],
+   "correct_index": 0,
+   "explanation": "b² − 48 = 1",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of real roots of x² − 3·√(x²) + 2 = 0 is:",
+   "options": [
+    "4",
+    "2",
+    "1",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "√(x²) = 1 or 2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If z = x + iy and z² = −3 + 4i, then x² + y² is:",
+   "options": [
+    "5",
+    "7",
+    "25",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "modulus of z²",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For which k does x² + kx + 1 = 0 have no real root?",
+   "options": [
+    "−2 < k < 2",
+    "k > 2",
+    "k < −2",
+    "k = ±2"
+   ],
+   "correct_index": 0,
+   "explanation": "k² − 4 < 0",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The conjugate of 3 − 4i is:",
+   "options": [
+    "3 + 4i",
+    "−3 + 4i",
+    "−3 − 4i",
+    "4 − 3i"
+   ],
+   "correct_index": 0,
+   "explanation": "Change the sign of i",
+   "difficulty": "easy"
+  }
+ ]
+}

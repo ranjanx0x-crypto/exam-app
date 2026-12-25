@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physics-i-mechanics-heat-and-waves",
+ "topicId": "physics-and-measurement",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ପ୍ଲାଙ୍କ ସ୍ଥିରାଙ୍କର ବିମୀୟ ସୂତ୍ର:",
+   "options": [
+    "[ML²T⁻¹]",
+    "[MLT⁻¹]",
+    "[ML²T⁻²]",
+    "[ML²T⁻³]"
+   ],
+   "correct_index": 0,
+   "explanation": "h = E/ν",
+   "difficulty": "easy"
+  },
+  {
+   "text": "କେଉଁ ଯୋଡ଼ିର ବିମା ସମାନ?",
+   "options": [
+    "କାର୍ଯ୍ୟ ଓ ଟର୍କ",
+    "ବଳ ଓ ଆବେଗ",
+    "ପାୱାର ଓ ଶକ୍ତି",
+    "ଷ୍ଟ୍ରେସ୍ ଓ ଷ୍ଟ୍ରେନ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉଭୟ [ML²T⁻²]",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଗୋଲକର ବ୍ୟାସାର୍ଦ୍ଧ ମାପରେ ତ୍ରୁଟି 2%। ଆୟତନରେ ତ୍ରୁଟି (%):",
+   "options": [
+    "6",
+    "2",
+    "4",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "3 × 2%",
+   "difficulty": "medium"
+  },
+  {
+   "text": "P = a³b²/(√c·d)। a, b, c, d ରେ ତ୍ରୁଟି 1%, 3%, 4%, 2%। P ରେ ତ୍ରୁଟି (%):",
+   "options": [
+    "13",
+    "10",
+    "7",
+    "15"
+   ],
+   "correct_index": 0,
+   "explanation": "3 + 6 + 2 + 2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଭର୍ନିୟରର 1 ମୁଖ୍ୟ ଭାଗ = 1 mm, 10 ଭର୍ନିୟର ଭାଗ = 9 ମୁଖ୍ୟ ଭାଗ। ଲଘୁତମ ମାପ (cm):",
+   "options": [
+    "0.01",
+    "0.1",
+    "0.001",
+    "0.09"
+   ],
+   "correct_index": 0,
+   "explanation": "1 mm − 0.9 mm = 0.1 mm",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସ୍କ୍ରୁ ଗେଜ୍‌ର ପିଚ୍ 0.5 mm, ବୃତ୍ତାକାର ଭାଗ 50। ଲଘୁତମ ମାପ (mm):",
+   "options": [
+    "0.01",
+    "0.1",
+    "0.05",
+    "0.001"
+   ],
+   "correct_index": 0,
+   "explanation": "0.5/50",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0.06900 ରେ ସାର୍ଥକ ଅଙ୍କ ସଂଖ୍ୟା:",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "6, 9, 0, 0",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଠିକ୍ ସାର୍ଥକ ଅଙ୍କରେ 12.0 × 2.35:",
+   "options": [
+    "28.2",
+    "28.20",
+    "28",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "3 ଅଙ୍କ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1/√(μ₀ε₀) ର ବିମା କାହା ସହ ସମାନ?",
+   "options": [
+    "ବେଗ",
+    "ସମୟ",
+    "ଚାର୍ଜ",
+    "ବଳ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା c ସହ ସମାନ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(P + a/V²)(V − b) = RT ରେ a ର ବିମା:",
+   "options": [
+    "[ML⁵T⁻²]",
+    "[ML⁻¹T⁻²]",
+    "[L³]",
+    "[ML²T⁻²]"
+   ],
+   "correct_index": 0,
+   "explanation": "a = PV²",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ବଳ F, ଦୈର୍ଘ୍ୟ L ଓ ସମୟ T ମୂଳ ରାଶି ହେଲେ ବସ୍ତୁତ୍ୱର ବିମା:",
+   "options": [
+    "[FL⁻¹T²]",
+    "[FLT⁻²]",
+    "[FL⁻¹T⁻²]",
+    "[FL²T]"
+   ],
+   "correct_index": 0,
+   "explanation": "m = F/a",
+   "difficulty": "hard"
+  },
+  {
+   "text": "1 ଜୁଲ୍ = କେତେ ଅର୍ଗ?",
+   "options": [
+    "10⁷",
+    "10⁵",
+    "10³",
+    "10⁹"
+   ],
+   "correct_index": 0,
+   "explanation": "10³ g × (10² cm)²",
+   "difficulty": "medium"
+  },
+  {
+   "text": "20 ଦୋଳନର ସମୟ 40.0 s, ଘଡ଼ିର ଲଘୁତମ ମାପ 0.2 s। ଆବର୍ତ୍ତ କାଳରେ ଶତକଡ଼ା ତ୍ରୁଟି:",
+   "options": [
+    "0.5",
+    "1",
+    "0.2",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "0.2/40 × 100",
+   "difficulty": "medium"
+  },
+  {
+   "text": "T = 2π√(l/g) ରୁ g ମାପାଯାଏ। l ଓ T ରେ ତ୍ରୁଟି 1% ଓ 2%। g ରେ ସର୍ବାଧିକ ତ୍ରୁଟି (%):",
+   "options": [
+    "5",
+    "3",
+    "4",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "1 + 2 × 2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକକ ଅଛି କିନ୍ତୁ ବିମା ନାହିଁ, ଏପରି ରାଶି:",
+   "options": [
+    "ସମତଳ କୋଣ",
+    "ଷ୍ଟ୍ରେନ୍",
+    "ସାନ୍ଦ୍ରତା",
+    "ଦ୍ରୁତି"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏକକ ରେଡିଆନ୍",
+   "difficulty": "easy"
+  }
+ ]
+}

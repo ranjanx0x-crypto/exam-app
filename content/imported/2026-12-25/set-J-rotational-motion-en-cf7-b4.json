@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-mechanics-heat-and-waves",
+ "topicId": "rotational-motion",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The moment of inertia of a uniform disc about its axis through the centre is:",
+   "options": [
+    "MR²/2",
+    "MR²",
+    "2MR²/5",
+    "MR²/4"
+   ],
+   "correct_index": 0,
+   "explanation": "Standard result",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A thin rod of mass 3 kg and length 2 m has moment of inertia about one end (in kg·m²):",
+   "options": [
+    "4",
+    "1",
+    "12",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "ML²/3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A torque of 10 N·m acts on a wheel of I = 2 kg·m² from rest. Its angular speed after 3 s (in rad/s) is:",
+   "options": [
+    "15",
+    "5",
+    "30",
+    "60"
+   ],
+   "correct_index": 0,
+   "explanation": "ω = τt/I",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A skater folds her arms so that I becomes half. Her rotational kinetic energy becomes:",
+   "options": [
+    "2 times",
+    "half",
+    "unchanged",
+    "4 times"
+   ],
+   "correct_index": 0,
+   "explanation": "L is constant; K = L²/2I",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A solid sphere rolls without slipping. The fraction of its energy that is rotational is:",
+   "options": [
+    "2/7",
+    "2/5",
+    "1/3",
+    "5/7"
+   ],
+   "correct_index": 0,
+   "explanation": "(2/5)/(1 + 2/5)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A ring, a disc and a solid sphere roll from rest down the same incline. Which reaches the bottom first?",
+   "options": [
+    "Solid sphere",
+    "Disc",
+    "Ring",
+    "All together"
+   ],
+   "correct_index": 0,
+   "explanation": "Smallest k²/R²",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The centre of mass of 2 kg at x = 0 and 3 kg at x = 5 m is at (in m):",
+   "options": [
+    "3",
+    "2.5",
+    "2",
+    "3.5"
+   ],
+   "correct_index": 0,
+   "explanation": "15/5",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The acceleration of a solid cylinder rolling down a 30° incline (g = 10), in m/s², is:",
+   "options": [
+    "10/3",
+    "5",
+    "2.5",
+    "20/3"
+   ],
+   "correct_index": 0,
+   "explanation": "(2/3) g sin 30°",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The torque of F = 2i N acting at r = 3j m about the origin (in N·m) is:",
+   "options": [
+    "−6k",
+    "6k",
+    "6i",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "j × i = −k",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The radius of gyration of a ring about its own axis is:",
+   "options": [
+    "R",
+    "R/√2",
+    "R/2",
+    "√2R"
+   ],
+   "correct_index": 0,
+   "explanation": "I = MR²",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The moment of inertia of a disc about a tangent in its plane is:",
+   "options": [
+    "5MR²/4",
+    "3MR²/2",
+    "MR²/4",
+    "5MR²/2"
+   ],
+   "correct_index": 0,
+   "explanation": "MR²/4 + MR²",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If no external torque acts, which quantity stays constant?",
+   "options": [
+    "Angular momentum",
+    "Angular velocity",
+    "Moment of inertia",
+    "Kinetic energy"
+   ],
+   "correct_index": 0,
+   "explanation": "τ = dL/dt",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A wheel slows from 20 rad/s to rest in 10 s uniformly. The angle turned (in rad) is:",
+   "options": [
+    "100",
+    "200",
+    "50",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "½ × 20 × 10",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A rod of length 1.2 m stands upright and falls without its foot slipping. The speed of its top on hitting the floor (g = 10), in m/s, is:",
+   "options": [
+    "6",
+    "√24",
+    "12",
+    "√12"
+   ],
+   "correct_index": 0,
+   "explanation": "v = √(3gL) = √36",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The rotational equivalent of mass is:",
+   "options": [
+    "moment of inertia",
+    "torque",
+    "angular momentum",
+    "angular speed"
+   ],
+   "correct_index": 0,
+   "explanation": "τ = Iα",
+   "difficulty": "easy"
+  }
+ ]
+}

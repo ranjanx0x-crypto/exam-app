@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-mechanics-heat-and-waves",
+ "topicId": "work-energy-and-power",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A 10 N force moves a body 5 m at 60° to the force. The work (in J) is:",
+   "options": [
+    "25",
+    "50",
+    "43.3",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "Fd cos θ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If momentum increases by 20%, kinetic energy increases by (in %):",
+   "options": [
+    "44",
+    "20",
+    "40",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "1.2² = 1.44",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The kinetic energy of a 2 kg body with momentum 6 kg·m/s (in J) is:",
+   "options": [
+    "9",
+    "18",
+    "36",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "p²/2m",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A force F = 3x² N acts from x = 0 to x = 2 m. The work (in J) is:",
+   "options": [
+    "8",
+    "12",
+    "6",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "x³ from 0 to 2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A pump lifts 300 kg of water by 10 m in 1 minute (g = 10). Its power (in W) is:",
+   "options": [
+    "500",
+    "3,000",
+    "30,000",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "30,000/60",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A spring of k = 200 N/m is stretched by 10 cm. The stored energy (in J) is:",
+   "options": [
+    "1",
+    "2",
+    "10",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "½kx²",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A ball falls from 20 m and rebounds to 5 m. The coefficient of restitution is:",
+   "options": [
+    "0.5",
+    "0.25",
+    "0.75",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "√(5/20)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A 1 kg ball at 6 m/s sticks to a 2 kg ball at rest. The energy lost (in J) is:",
+   "options": [
+    "12",
+    "18",
+    "6",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "18 − ½ × 3 × 2²",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The least speed at the bottom for a bob on a 0.5 m string to complete a vertical circle (g = 10), in m/s, is:",
+   "options": [
+    "5",
+    "√5",
+    "2.5",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "√(5gr)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two equal masses collide head-on elastically, one at rest. The moving mass then:",
+   "options": [
+    "stops",
+    "moves back with the same speed",
+    "keeps its speed",
+    "moves at half speed"
+   ],
+   "correct_index": 0,
+   "explanation": "They exchange velocities.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For a conservative force, the work done in a closed path is:",
+   "options": [
+    "zero",
+    "positive",
+    "negative",
+    "dependent on the path"
+   ],
+   "correct_index": 0,
+   "explanation": "e.g. gravity",
+   "difficulty": "medium"
+  },
+  {
+   "text": "U(x) = x² − 4x (J). The position of stable equilibrium (in m) is:",
+   "options": [
+    "2",
+    "4",
+    "0",
+    "−2"
+   ],
+   "correct_index": 0,
+   "explanation": "dU/dx = 2x − 4 = 0",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An engine of constant power moves a body from rest. Its speed varies with time as:",
+   "options": [
+    "t^(1/2)",
+    "t",
+    "t²",
+    "t^(3/2)"
+   ],
+   "correct_index": 0,
+   "explanation": "½mv² = Pt",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A 1,000 kg car at 20 m/s stops in 50 m. The average braking force (in N) is:",
+   "options": [
+    "4,000",
+    "2,000",
+    "8,000",
+    "400"
+   ],
+   "correct_index": 0,
+   "explanation": "½mv²/d",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A chain of mass 4 kg and length 2 m lies with a quarter hanging off a smooth table. The work to pull it up (g = 10), in J, is:",
+   "options": [
+    "2.5",
+    "5",
+    "10",
+    "1.25"
+   ],
+   "correct_index": 0,
+   "explanation": "1 kg × 10 × 0.25 m",
+   "difficulty": "hard"
+  }
+ ]
+}

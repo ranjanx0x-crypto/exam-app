@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physics-i-mechanics-heat-and-waves",
+ "topicId": "rotational-motion",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "କେନ୍ଦ୍ର ଅକ୍ଷରେ ସମାନ ଚକତିର ଜଡ଼ତା ଆଘୂର୍ଣ୍ଣ:",
+   "options": [
+    "MR²/2",
+    "MR²",
+    "2MR²/5",
+    "MR²/4"
+   ],
+   "correct_index": 0,
+   "explanation": "ମାନକ ଫଳ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "3 kg, 2 m ସରୁ ଦଣ୍ଡର ଏକ ପ୍ରାନ୍ତ ଚାରିପାଖେ ଜଡ଼ତା ଆଘୂର୍ଣ୍ଣ (kg·m²):",
+   "options": [
+    "4",
+    "1",
+    "12",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "ML²/3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସ୍ଥିର ଚକା (I = 2 kg·m²) ଉପରେ 10 N·m ଟର୍କ। 3 s ପରେ କୌଣିକ ଦ୍ରୁତି (rad/s):",
+   "options": [
+    "15",
+    "5",
+    "30",
+    "60"
+   ],
+   "correct_index": 0,
+   "explanation": "ω = τt/I",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସ୍କେଟର୍ ହାତ ଗୁଡ଼େଇଲେ I ଅଧା ହୁଏ। ଘୂର୍ଣ୍ଣନ ଗତିଜ ଶକ୍ତି ହୁଏ:",
+   "options": [
+    "2 ଗୁଣ",
+    "ଅଧା",
+    "ଅପରିବର୍ତ୍ତିତ",
+    "4 ଗୁଣ"
+   ],
+   "correct_index": 0,
+   "explanation": "L ସ୍ଥିର; K = L²/2I",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଘନ ଗୋଲକ ନ ଖସି ଗଡ଼େ। ଘୂର୍ଣ୍ଣନ ଶକ୍ତିର ଅଂଶ:",
+   "options": [
+    "2/7",
+    "2/5",
+    "1/3",
+    "5/7"
+   ],
+   "correct_index": 0,
+   "explanation": "(2/5)/(1 + 2/5)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ବଳୟ, ଚକତି ଓ ଘନ ଗୋଲକ ଏକ ଢାଲରେ ଗଡ଼ନ୍ତି। କିଏ ପ୍ରଥମେ ତଳେ ପହଞ୍ଚେ?",
+   "options": [
+    "ଘନ ଗୋଲକ",
+    "ଚକତି",
+    "ବଳୟ",
+    "ସମସ୍ତେ ଏକାଠି"
+   ],
+   "correct_index": 0,
+   "explanation": "ସର୍ବନିମ୍ନ k²/R²",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x = 0 ରେ 2 kg ଓ x = 5 m ରେ 3 kg ର ବସ୍ତୁତ୍ୱ କେନ୍ଦ୍ର (m):",
+   "options": [
+    "3",
+    "2.5",
+    "2",
+    "3.5"
+   ],
+   "correct_index": 0,
+   "explanation": "15/5",
+   "difficulty": "medium"
+  },
+  {
+   "text": "30° ଢାଲରେ ଗଡ଼ୁଥିବା ଘନ ସିଲିଣ୍ଡରର ତ୍ୱରଣ (m/s², g = 10):",
+   "options": [
+    "10/3",
+    "5",
+    "2.5",
+    "20/3"
+   ],
+   "correct_index": 0,
+   "explanation": "(2/3) g sin 30°",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ମୂଳବିନ୍ଦୁ ଚାରିପାଖେ r = 3j m ରେ F = 2i N ର ଟର୍କ (N·m):",
+   "options": [
+    "−6k",
+    "6k",
+    "6i",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "j × i = −k",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ନିଜ ଅକ୍ଷରେ ବଳୟର ଘୂର୍ଣ୍ଣନ ବ୍ୟାସାର୍ଦ୍ଧ:",
+   "options": [
+    "R",
+    "R/√2",
+    "R/2",
+    "√2R"
+   ],
+   "correct_index": 0,
+   "explanation": "I = MR²",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଚକତିର ନିଜ ସମତଳରେ ଥିବା ସ୍ପର୍ଶକ ଚାରିପାଖେ ଜଡ଼ତା ଆଘୂର୍ଣ୍ଣ:",
+   "options": [
+    "5MR²/4",
+    "3MR²/2",
+    "MR²/4",
+    "5MR²/2"
+   ],
+   "correct_index": 0,
+   "explanation": "MR²/4 + MR²",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ବାହ୍ୟ ଟର୍କ ନ ଥିଲେ କେଉଁ ରାଶି ସ୍ଥିର ରହେ?",
+   "options": [
+    "କୌଣିକ ସଂବେଗ",
+    "କୌଣିକ ବେଗ",
+    "ଜଡ଼ତା ଆଘୂର୍ଣ୍ଣ",
+    "ଗତିଜ ଶକ୍ତି"
+   ],
+   "correct_index": 0,
+   "explanation": "τ = dL/dt",
+   "difficulty": "medium"
+  },
+  {
+   "text": "20 rad/s ଚକା ସମାନ ହାରରେ 10 s ରେ ଅଟକେ। ଘୂରିଥିବା କୋଣ (rad):",
+   "options": [
+    "100",
+    "200",
+    "50",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "½ × 20 × 10",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1.2 m ଲମ୍ବା ସିଧା ଦଣ୍ଡ ପାଦ ନ ଖସି ପଡ଼େ। ତଳେ ବାଜିବା ବେଳେ ଉପର ପ୍ରାନ୍ତର ଦ୍ରୁତି (m/s, g = 10):",
+   "options": [
+    "6",
+    "√24",
+    "12",
+    "√12"
+   ],
+   "correct_index": 0,
+   "explanation": "v = √(3gL) = √36",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଘୂର୍ଣ୍ଣନରେ ବସ୍ତୁତ୍ୱର ସମତୁଲ୍ୟ:",
+   "options": [
+    "ଜଡ଼ତା ଆଘୂର୍ଣ୍ଣ",
+    "ଟର୍କ",
+    "କୌଣିକ ସଂବେଗ",
+    "କୌଣିକ ଦ୍ରୁତି"
+   ],
+   "correct_index": 0,
+   "explanation": "τ = Iα",
+   "difficulty": "easy"
+  }
+ ]
+}

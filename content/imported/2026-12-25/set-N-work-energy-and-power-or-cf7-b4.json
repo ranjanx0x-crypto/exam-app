@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physics-i-mechanics-heat-and-waves",
+ "topicId": "work-energy-and-power",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "10 N ବଳ ସହ 60° ରେ ବସ୍ତୁ 5 m ଯାଏ। କାର୍ଯ୍ୟ (J):",
+   "options": [
+    "25",
+    "50",
+    "43.3",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "Fd cos θ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ସଂବେଗ 20% ବଢ଼ିଲେ ଗତିଜ ଶକ୍ତି ବଢ଼େ (%):",
+   "options": [
+    "44",
+    "20",
+    "40",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "1.2² = 1.44",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2 kg ବସ୍ତୁର ସଂବେଗ 6 kg·m/s। ଗତିଜ ଶକ୍ତି (J):",
+   "options": [
+    "9",
+    "18",
+    "36",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "p²/2m",
+   "difficulty": "medium"
+  },
+  {
+   "text": "F = 3x² N ବଳ x = 0 ରୁ 2 m ଯାଏ ଲାଗେ। କାର୍ଯ୍ୟ (J):",
+   "options": [
+    "8",
+    "12",
+    "6",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "x³ from 0 to 2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପମ୍ପ 1 ମିନିଟ୍‌ରେ 300 kg ପାଣି 10 m ଉଠାଏ (g = 10)। ପାୱାର (W):",
+   "options": [
+    "500",
+    "3,000",
+    "30,000",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "30,000/60",
+   "difficulty": "medium"
+  },
+  {
+   "text": "k = 200 N/m ର ସ୍ପ୍ରିଙ୍ଗ୍ 10 cm ଟଣାଗଲା। ସଞ୍ଚିତ ଶକ୍ତି (J):",
+   "options": [
+    "1",
+    "2",
+    "10",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "½kx²",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବଲ୍ 20 m ରୁ ପଡ଼ି 5 m ଉଠେ। ପ୍ରତ୍ୟାବସ୍ଥାନ ଗୁଣାଙ୍କ (e):",
+   "options": [
+    "0.5",
+    "0.25",
+    "0.75",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "√(5/20)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "6 m/s ର 1 kg ବଲ୍ ସ୍ଥିର 2 kg ବଲ୍‌ରେ ଲାଗିରହେ। ଶକ୍ତି କ୍ଷୟ (J):",
+   "options": [
+    "12",
+    "18",
+    "6",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "18 − ½ × 3 × 2²",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0.5 m ସୂତାରେ ବବ୍ ଉଲ୍ଲମ୍ବ ବୃତ୍ତ ପୂରଣ ପାଇଁ ତଳେ ସର୍ବନିମ୍ନ ଦ୍ରୁତି (m/s, g = 10):",
+   "options": [
+    "5",
+    "√5",
+    "2.5",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "√(5gr)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଦୁଇ ସମାନ ବସ୍ତୁତ୍ୱର ସ୍ଥିତିସ୍ଥାପକ ମୁହାଁମୁହିଁ ସଂଘାତ, ଗୋଟିଏ ସ୍ଥିର। ଗତିଶୀଳଟି ପରେ:",
+   "options": [
+    "ଅଟକେ",
+    "ସମାନ ଦ୍ରୁତିରେ ଫେରେ",
+    "ଦ୍ରୁତି ରଖେ",
+    "ଅଧା ଦ୍ରୁତିରେ ଯାଏ"
+   ],
+   "correct_index": 0,
+   "explanation": "ବେଗ ଅଦଳବଦଳ ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସଂରକ୍ଷୀ ବଳର ବନ୍ଦ ପଥରେ କାର୍ଯ୍ୟ:",
+   "options": [
+    "ଶୂନ",
+    "ଧନାତ୍ମକ",
+    "ଋଣାତ୍ମକ",
+    "ପଥ ଉପରେ ନିର୍ଭରଶୀଳ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଯଥା ମାଧ୍ୟାକର୍ଷଣ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "U(x) = x² − 4x (J)। ସ୍ଥିର ସନ୍ତୁଳନ ସ୍ଥାନ (m):",
+   "options": [
+    "2",
+    "4",
+    "0",
+    "−2"
+   ],
+   "correct_index": 0,
+   "explanation": "dU/dx = 2x − 4 = 0",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସ୍ଥିର ପାୱାରର ଇଞ୍ଜିନ୍ ବସ୍ତୁକୁ ସ୍ଥିରରୁ ଚଳାଏ। ଦ୍ରୁତି ସମୟ ସହ ବଦଳେ:",
+   "options": [
+    "t^(1/2)",
+    "t",
+    "t²",
+    "t^(3/2)"
+   ],
+   "correct_index": 0,
+   "explanation": "½mv² = Pt",
+   "difficulty": "hard"
+  },
+  {
+   "text": "20 m/s ର 1,000 kg କାର୍ 50 m ରେ ଅଟକେ। ହାରାହାରି ବ୍ରେକ୍ ବଳ (N):",
+   "options": [
+    "4,000",
+    "2,000",
+    "8,000",
+    "400"
+   ],
+   "correct_index": 0,
+   "explanation": "½mv²/d",
+   "difficulty": "medium"
+  },
+  {
+   "text": "4 kg, 2 m ଲମ୍ବା ଶିକୁଳିର ଚତୁର୍ଥାଂଶ ମସୃଣ ଟେବୁଲରୁ ଝୁଲୁଛି। ଉପରକୁ ଟାଣିବା କାର୍ଯ୍ୟ (J, g = 10):",
+   "options": [
+    "2.5",
+    "5",
+    "10",
+    "1.25"
+   ],
+   "correct_index": 0,
+   "explanation": "1 kg × 10 × 0.25 m",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-mechanics-heat-and-waves",
+ "topicId": "laws-of-motion",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "5 kg ବସ୍ତୁ ଉପରେ 20 N ବଳ ଓ 5 N ଘର୍ଷଣ। ତ୍ୱରଣ (m/s²):",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "15/5",
+   "difficulty": "easy"
+  },
+  {
+   "text": "60 kg ଲୋକ 2 m/s² ତ୍ୱରଣରେ ଉପରକୁ ଯାଉଥିବା ଲିଫ୍ଟରେ (g = 10)। ଓଜନ ମାପ (N):",
+   "options": [
+    "720",
+    "600",
+    "480",
+    "120"
+   ],
+   "correct_index": 0,
+   "explanation": "m(g + a)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଘର୍ଷଣହୀନ ପୁଲିରେ 6 kg ଓ 4 kg ଝୁଲୁଛି (g = 10)। ତ୍ୱରଣ (m/s²):",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "(m₁ − m₂)g/(m₁ + m₂)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସେହି 6 kg ଓ 4 kg ବ୍ୟବସ୍ଥାରେ (g = 10) ସୂତାର ଟାଣ (N):",
+   "options": [
+    "48",
+    "50",
+    "40",
+    "60"
+   ],
+   "correct_index": 0,
+   "explanation": "2m₁m₂g/(m₁ + m₂)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "30° ଆନତ ତଳରେ ବ୍ଲକ୍ ଖସିବା ଆରମ୍ଭ କରେ। ସ୍ଥିର ଘର୍ଷଣ ଗୁଣାଙ୍କ:",
+   "options": [
+    "1/√3",
+    "√3",
+    "1/2",
+    "√3/2"
+   ],
+   "correct_index": 0,
+   "explanation": "μ = tan 30°",
+   "difficulty": "medium"
+  },
+  {
+   "text": "20 m/s ର 0.15 kg ବଲ୍ 30 m/s ରେ ସିଧା ଫେରେ। ଆବେଗ (N·s):",
+   "options": [
+    "7.5",
+    "1.5",
+    "4.5",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "0.15 × 50",
+   "difficulty": "medium"
+  },
+  {
+   "text": "50 m ବ୍ୟାସାର୍ଦ୍ଧର ସମତଳ ମୋଡ଼ରେ μ = 0.5 (g = 10) ପାଇଁ ସୁରକ୍ଷିତ ସର୍ବାଧିକ ଦ୍ରୁତି (m/s) ପ୍ରାୟ:",
+   "options": [
+    "15.8",
+    "25",
+    "10",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "√(μrg) = √250",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ମସୃଣ ତଳରେ 2 kg ଓ 3 kg ବ୍ଲକ୍ ଲାଗିଛି। 2 kg କୁ 10 N ଠେଲେ। ସମ୍ପର୍କ ବଳ (N):",
+   "options": [
+    "6",
+    "4",
+    "10",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "a = 2; 3 × 2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ରକେଟ୍ 2,000 m/s ଆପେକ୍ଷିକ ବେଗରେ 50 kg/s ଗ୍ୟାସ୍ ଛାଡ଼େ। ଥ୍ରଷ୍ଟ (N):",
+   "options": [
+    "10⁵",
+    "10⁴",
+    "40",
+    "2 × 10⁵"
+   ],
+   "correct_index": 0,
+   "explanation": "v dm/dt",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ବସ୍ ହଠାତ୍ ଅଟକିଲେ ଯାତ୍ରୀ ଆଗକୁ ଝୁଙ୍କନ୍ତି କାରଣ:",
+   "options": [
+    "ଗତିର ଜଡ଼ତା",
+    "ସ୍ଥିତିର ଜଡ଼ତା",
+    "ମାଧ୍ୟାକର୍ଷଣ",
+    "ବାୟୁ ଘର୍ଷଣ"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିଉଟନଙ୍କ ପ୍ରଥମ ନିୟମ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "କ୍ରିୟା ଓ ପ୍ରତିକ୍ରିୟା କଟିଯାଏ ନାହିଁ କାରଣ ଏମାନେ:",
+   "options": [
+    "ଭିନ୍ନ ବସ୍ତୁ ଉପରେ କାମ କରନ୍ତି",
+    "ଅସମାନ",
+    "ଭିନ୍ନ ସମୟରେ କାମ କରନ୍ତି",
+    "ସମାନ ଦିଗରେ"
+   ],
+   "correct_index": 0,
+   "explanation": "ତୃତୀୟ ନିୟମ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2 kg ବ୍ଲକ୍ ଖଦଡ଼ା ତଳରେ, μₛ = 0.4 (g = 10)। 5 N ଭୂସମାନ୍ତର ବଳ ଲାଗେ। ଘର୍ଷଣ (N):",
+   "options": [
+    "5",
+    "8",
+    "3",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "ସୀମା 8 N, ତେଣୁ ବ୍ଲକ୍ ସ୍ଥିର।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "4 kg ବନ୍ଧୁକରୁ 10 g ଗୁଳି 400 m/s ରେ ବାହାରେ। ପଛକୁ ଦ୍ରୁତି (m/s):",
+   "options": [
+    "1",
+    "0.1",
+    "10",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "0.01 × 400/4",
+   "difficulty": "medium"
+  },
+  {
+   "text": "40 m ବ୍ୟାସାର୍ଦ୍ଧ ଓ 20 m/s ପାଇଁ ଘର୍ଷଣ ବିନା ରାସ୍ତାର ଢାଲ କୋଣ (g = 10):",
+   "options": [
+    "45°",
+    "30°",
+    "60°",
+    "37°"
+   ],
+   "correct_index": 0,
+   "explanation": "tan θ = v²/rg = 1",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସ୍ଥିର 2 kg ବସ୍ତୁ ଉପରେ F = 6t N ଲାଗେ। t = 2 s ରେ ଦ୍ରୁତି (m/s):",
+   "options": [
+    "6",
+    "12",
+    "3",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "∫6t dt/2 = 12/2",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.12.17 — 2026-12-25 — SSC mock tests; five unreadable sets repaired
+- SSC CGL and SSC CHSL now have an exam guide and a Tier-I mock (100 Q, 60 min, -0.50), taken from the official 2026 notices on ssc.gov.in. The real exam's 15-minute timer per subject is shown as a note; the app uses one 60-minute timer.
+- Fixed live data: 5 EN sets patched by hand on 2026-12-14 had no question ids, so the app could not open them (english-grammar en-1 for OSSC CGL and Police SI, grammar-and-usage en-1 for OSSSC, grammar en-1 for BSE, blood-relations en-1 for OSSC CGL). Added ids q1-q15 only.
+- Checked with the app's own core code against live data: 1,494 of 1,494 sets readable, no dead links, and full mocks build in EN and OR for all 7 exams that have a guide.
+- CI: rules job now uses fixed versions (firebase-tools 15.39.0, firebase 12.19.0, rules-unit-testing 5.0.2). It failed on 2026-12-18 although the rules had not changed; the log was not readable, so the exact cause is unconfirmed.
+- Still without a guide or mock: CBSE 10, CBSE 12, CHSE +2 Science, CUET, JEE Main, NEET, OJEE, IBPS PO, RRB NTPC (too few questions yet).
+
 ## 0.12.16 — 2026-12-24 — OCS complete; all five target exams at 3 sets per language
 - 46 new OCS sets (22 EN + 24 OR, +690 Q, 0 duplicate drops): third sets for all CSAT, economy, environment and science, and geography topics.
 - Class 10, OSSC CGL, OSSSC CRE, Police SI and OCS now have 3 EN and 3 OR sets in every topic; `gap.mjs` lists no gaps.

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "english-language",
+ "topicId": "choosing-the-correct-word",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Fill in the blank: She has been working in this bank ____ 2019.",
+   "options": [
+    "since",
+    "for",
+    "by",
+    "from"
+   ],
+   "correct_index": 0,
+   "explanation": "'Since' is used with a point of time such as a year; 'for' is used with a length of time.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Fill in the blank: The old man was too weak ____ walk without help.",
+   "options": [
+    "to",
+    "that",
+    "for",
+    "so"
+   ],
+   "correct_index": 0,
+   "explanation": "The pattern is 'too + adjective + to + verb', meaning so weak that he could not walk.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Fill in the blank: Hardly had I reached home ____ it started raining.",
+   "options": [
+    "when",
+    "than",
+    "then",
+    "until"
+   ],
+   "correct_index": 0,
+   "explanation": "'Hardly' is followed by 'when' (or 'before'), not 'than'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: The committee was asked to ____ the proposal before the final meeting.",
+   "options": [
+    "scrutinise",
+    "scrape",
+    "scatter",
+    "scramble"
+   ],
+   "correct_index": 0,
+   "explanation": "To scrutinise means to examine carefully, which fits checking a proposal.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: He is ____ honest man; everyone trusts him.",
+   "options": [
+    "an",
+    "a",
+    "no article",
+    "the"
+   ],
+   "correct_index": 0,
+   "explanation": "'Honest' begins with a vowel sound because the 'h' is silent, so 'an' is used.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Fill in the blank: If she ____ harder, she would have cleared the exam.",
+   "options": [
+    "had studied",
+    "studied",
+    "has studied",
+    "would study"
+   ],
+   "correct_index": 0,
+   "explanation": "A past unreal condition uses 'had + past participle' in the if-clause and 'would have + past participle' in the main clause.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: Despite repeated warnings, the villagers remained ____ to the danger of the flood.",
+   "options": [
+    "oblivious",
+    "obvious",
+    "obligatory",
+    "oblique"
+   ],
+   "correct_index": 0,
+   "explanation": "Oblivious means unaware, which matches ignoring repeated warnings.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fill in the blank: Neither the players nor the coach ____ happy with the result.",
+   "options": [
+    "was",
+    "were",
+    "are",
+    "have been"
+   ],
+   "correct_index": 0,
+   "explanation": "With 'neither ... nor', the verb agrees with the nearer subject, 'the coach', which is singular.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: The manager insisted ____ seeing the documents himself.",
+   "options": [
+    "on",
+    "at",
+    "for",
+    "to"
+   ],
+   "correct_index": 0,
+   "explanation": "The correct phrase is 'insist on doing something'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: The speech was so ____ that many people in the audience fell asleep.",
+   "options": [
+    "monotonous",
+    "riveting",
+    "inspiring",
+    "eloquent"
+   ],
+   "correct_index": 0,
+   "explanation": "Monotonous means dull and unvarying, which explains why people fell asleep.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Cloze: Regular exercise keeps the body fit. It also ____ (1) stress and improves sleep. Choose the word for blank (1).",
+   "options": [
+    "reduces",
+    "raises",
+    "requires",
+    "repeats"
+   ],
+   "correct_index": 0,
+   "explanation": "The passage lists benefits of exercise; 'reduces stress' fits that positive meaning.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: The thief managed to ____ the police by hiding in the forest.",
+   "options": [
+    "elude",
+    "delude",
+    "allude",
+    "illude"
+   ],
+   "correct_index": 0,
+   "explanation": "To elude means to escape from or avoid; 'allude' means to refer indirectly.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fill in the blank: I would rather you ____ the work today itself.",
+   "options": [
+    "finished",
+    "finish",
+    "have finished",
+    "will finish"
+   ],
+   "correct_index": 0,
+   "explanation": "'Would rather + subject' is followed by the past tense to express a present or future preference.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fill in the blank: The two brothers are always quarrelling ____ each other.",
+   "options": [
+    "with",
+    "against",
+    "between",
+    "among"
+   ],
+   "correct_index": 0,
+   "explanation": "We quarrel with a person and about a thing.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: His ____ remarks hurt the feelings of everyone present.",
+   "options": [
+    "caustic",
+    "tactful",
+    "courteous",
+    "soothing"
+   ],
+   "correct_index": 0,
+   "explanation": "Caustic means sharply critical or sarcastic, which would hurt feelings; the other options are positive.",
+   "difficulty": "hard"
+  }
+ ]
+}

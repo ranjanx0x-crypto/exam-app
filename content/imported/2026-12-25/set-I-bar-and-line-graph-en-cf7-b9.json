@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "data-analysis-and-interpretation",
+ "topicId": "bar-and-line-graph",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "Bar graph – factory production (thousand units): 2019: 40, 2020: 48, 2021: 36, 2022: 54, 2023: 60, 2024: 72. What is the percentage increase in production from 2023 to 2024?",
+   "options": [
+    "20%",
+    "12%",
+    "16.67%",
+    "25%"
+   ],
+   "correct_index": 0,
+   "explanation": "(72 − 60)/60 × 100 = 20%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bar graph – factory production (thousand units): 2019: 40, 2020: 48, 2021: 36, 2022: 54, 2023: 60, 2024: 72. What is the average annual production over the six years?",
+   "options": [
+    "51.67 thousand",
+    "50 thousand",
+    "52.5 thousand",
+    "54 thousand"
+   ],
+   "correct_index": 0,
+   "explanation": "Total = 310; 310 ÷ 6 ≈ 51.67 thousand.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bar graph – factory production (thousand units): 2019: 40, 2020: 48, 2021: 36, 2022: 54, 2023: 60, 2024: 72. In which year was the percentage increase over the previous year the highest?",
+   "options": [
+    "2022",
+    "2024",
+    "2020",
+    "2023"
+   ],
+   "correct_index": 0,
+   "explanation": "2020: 20%, 2021: −25%, 2022: 50%, 2023: 11.1%, 2024: 20%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bar graph – factory production (thousand units): 2019: 40, 2020: 48, 2021: 36, 2022: 54, 2023: 60, 2024: 72. What is the ratio of the combined production of 2019 and 2021 to the production of 2023?",
+   "options": [
+    "19 : 15",
+    "15 : 19",
+    "4 : 3",
+    "6 : 5"
+   ],
+   "correct_index": 0,
+   "explanation": "(40 + 36) : 60 = 76 : 60 = 19 : 15.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bar graph – factory production (thousand units): 2019: 40, 2020: 48, 2021: 36, 2022: 54, 2023: 60, 2024: 72. By what percentage did production fall from 2020 to 2021?",
+   "options": [
+    "25%",
+    "12%",
+    "33.33%",
+    "20%"
+   ],
+   "correct_index": 0,
+   "explanation": "(48 − 36)/48 × 100 = 25%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bar graph – factory production (thousand units): 2019: 40, 2020: 48, 2021: 36, 2022: 54, 2023: 60, 2024: 72. Production in 2024 is approximately what percentage of the total production of 2019–2021?",
+   "options": [
+    "≈ 58%",
+    "≈ 62%",
+    "≈ 54%",
+    "≈ 48%"
+   ],
+   "correct_index": 0,
+   "explanation": "72 ÷ (40 + 48 + 36) = 72 ÷ 124 ≈ 58%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bar graph – factory production (thousand units): 2019: 40, 2020: 48, 2021: 36, 2022: 54, 2023: 60, 2024: 72. In how many years was production above the six-year average?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "Average ≈ 51.67; 2022, 2023 and 2024 are above it.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Line graph – sales (₹ lakh) of companies A and B: 2020: A 30, B 25; 2021: A 35, B 40; 2022: A 45, B 40; 2023: A 50, B 60; 2024: A 40, B 55. In which year was the difference between the sales of A and B the greatest?",
+   "options": [
+    "2024",
+    "2023",
+    "2021",
+    "2020"
+   ],
+   "correct_index": 0,
+   "explanation": "Differences: 5, 5, 5, 10, 15 — largest in 2024.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Line graph – sales (₹ lakh) of companies A and B: 2020: A 30, B 25; 2021: A 35, B 40; 2022: A 45, B 40; 2023: A 50, B 60; 2024: A 40, B 55. By how much do the total five-year sales of B exceed those of A?",
+   "options": [
+    "₹20 lakh",
+    "₹15 lakh",
+    "₹25 lakh",
+    "₹10 lakh"
+   ],
+   "correct_index": 0,
+   "explanation": "A = 200, B = 220; difference = ₹20 lakh.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Line graph – sales (₹ lakh) of companies A and B: 2020: A 30, B 25; 2021: A 35, B 40; 2022: A 45, B 40; 2023: A 50, B 60; 2024: A 40, B 55. What is the percentage growth in the sales of B from 2020 to 2023?",
+   "options": [
+    "140%",
+    "35%",
+    "240%",
+    "58.3%"
+   ],
+   "correct_index": 0,
+   "explanation": "(60 − 25)/25 × 100 = 140%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Line graph – sales (₹ lakh) of companies A and B: 2020: A 30, B 25; 2021: A 35, B 40; 2022: A 45, B 40; 2023: A 50, B 60; 2024: A 40, B 55. What are the average annual sales of company A?",
+   "options": [
+    "₹40 lakh",
+    "₹42 lakh",
+    "₹44 lakh",
+    "₹38 lakh"
+   ],
+   "correct_index": 0,
+   "explanation": "200 ÷ 5 = ₹40 lakh.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Line graph – sales (₹ lakh) of companies A and B: 2020: A 30, B 25; 2021: A 35, B 40; 2022: A 45, B 40; 2023: A 50, B 60; 2024: A 40, B 55. In how many years did the sales of B exceed those of A?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "2021, 2023 and 2024.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Line graph – sales (₹ lakh) of companies A and B: 2020: A 30, B 25; 2021: A 35, B 40; 2022: A 45, B 40; 2023: A 50, B 60; 2024: A 40, B 55. What is the ratio of A's sales in 2022 to B's sales in 2024?",
+   "options": [
+    "9 : 11",
+    "11 : 9",
+    "8 : 11",
+    "9 : 10"
+   ],
+   "correct_index": 0,
+   "explanation": "45 : 55 = 9 : 11.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Line graph – sales (₹ lakh) of companies A and B: 2020: A 30, B 25; 2021: A 35, B 40; 2022: A 45, B 40; 2023: A 50, B 60; 2024: A 40, B 55. By what percentage did A's sales fall from 2023 to 2024?",
+   "options": [
+    "20%",
+    "10%",
+    "25%",
+    "16.67%"
+   ],
+   "correct_index": 0,
+   "explanation": "(50 − 40)/50 × 100 = 20%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Line graph – sales (₹ lakh) of companies A and B: 2020: A 30, B 25; 2021: A 35, B 40; 2022: A 45, B 40; 2023: A 50, B 60; 2024: A 40, B 55. The combined sales of A and B in 2023 are what percentage more than their combined sales in 2020?",
+   "options": [
+    "100%",
+    "50%",
+    "110%",
+    "200%"
+   ],
+   "correct_index": 0,
+   "explanation": "110 vs 55: (110 − 55)/55 × 100 = 100%.",
+   "difficulty": "hard"
+  }
+ ]
+}

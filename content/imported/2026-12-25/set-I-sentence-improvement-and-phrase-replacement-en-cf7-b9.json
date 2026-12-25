@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "english-language",
+ "topicId": "sentence-improvement-and-phrase-replacement",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Find the part with an error: (A) Each of the students / (B) have submitted / (C) their project / (D) on time.",
+   "options": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "'Each of' takes a singular verb, so 'have submitted' should be 'has submitted'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the part with an error: (A) She is senior / (B) than me / (C) in the office / (D) by two years.",
+   "options": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "Latin comparatives like senior, junior and superior take 'to', not 'than': 'senior to me'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the part with an error: (A) The furnitures / (B) in this room / (C) are made / (D) of teak.",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "'Furniture' is uncountable and has no plural; the sentence should read 'The furniture in this room is made of teak'.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Improve the underlined part: He has been living here *since five years*.",
+   "options": [
+    "for five years",
+    "from five years",
+    "before five years",
+    "No improvement"
+   ],
+   "correct_index": 0,
+   "explanation": "'For' is used with a period of time; 'since' is used with a point of time (since 2020).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the part with an error: (A) No sooner had he reached / (B) the station / (C) when the train / (D) left.",
+   "options": [
+    "C",
+    "A",
+    "B",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "'No sooner' is followed by 'than', not 'when': 'No sooner had he reached the station than the train left'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Improve the underlined part: I *am knowing* the answer to this question.",
+   "options": [
+    "know",
+    "have been knowing",
+    "was knowing",
+    "No improvement"
+   ],
+   "correct_index": 0,
+   "explanation": "Stative verbs such as know, believe and understand are not normally used in continuous tenses.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Find the part with an error: (A) Neither the manager / (B) nor his assistants / (C) was present / (D) at the meeting.",
+   "options": [
+    "C",
+    "A",
+    "B",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "With neither…nor the verb agrees with the nearer subject; 'assistants' is plural, so 'were present'.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Improve the underlined part: If I *was* you, I would accept the offer.",
+   "options": [
+    "were",
+    "am",
+    "had been",
+    "No improvement"
+   ],
+   "correct_index": 0,
+   "explanation": "In imaginary conditions the subjunctive 'were' is used for all persons: 'If I were you'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the part with an error: (A) He gave me / (B) an advice / (C) which I found / (D) very useful.",
+   "options": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "'Advice' is uncountable and cannot take 'an'; say 'a piece of advice' or 'some advice'.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Find the part with an error: (A) One of my friend / (B) is going / (C) to Bhubaneswar / (D) tomorrow.",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "'One of' is followed by a plural noun: 'One of my friends'.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Improve the underlined part: Hardly *I had left* the house when it began to rain.",
+   "options": [
+    "had I left",
+    "I left",
+    "did I leave",
+    "No improvement"
+   ],
+   "correct_index": 0,
+   "explanation": "When a sentence begins with 'Hardly', the auxiliary comes before the subject: 'Hardly had I left…when…'.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the part with an error: (A) The police has / (B) arrested the thief / (C) who broke into / (D) the shop.",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "'Police' is always plural: 'The police have arrested…'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Improve the underlined part: We *discussed about* the plan for an hour.",
+   "options": [
+    "discussed",
+    "discussed on",
+    "discussed over",
+    "No improvement"
+   ],
+   "correct_index": 0,
+   "explanation": "'Discuss' is a transitive verb and takes a direct object without 'about'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the part with an error: (A) Unless you do not work hard, / (B) you will not / (C) pass / (D) the examination.",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "'Unless' already means 'if not', so 'do not' must be removed: 'Unless you work hard…'.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the part with an error: (A) The quality of these mangoes / (B) are not / (C) as good as / (D) last year's.",
+   "options": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "The subject is 'quality' (singular), so the verb should be 'is', not 'are'.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "reasoning-ability",
+ "topicId": "seating-arrangement",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "Six people C, A, E, F, D, B sit in a row facing north. C is third from the left. A is immediately right of C. E is immediately left of C. F sits at one end and is not next to B. B sits somewhere to the right of D. Who sits at the right end?",
+   "options": [
+    "B",
+    "D",
+    "F",
+    "A"
+   ],
+   "correct_index": 0,
+   "explanation": "E, C, A take seats 2, 3, 4. If F is at seat 6, seat 5 cannot be B, so D is 5 and B is 1, but B must be right of D. So F is at seat 1, and D, B take 5, 6: F E C A D B.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "P, Q, R, S, T, U sit around a circular table facing the centre. P is opposite S. Q sits between P and R. T is opposite Q. U is not next to R. Who sits opposite R?",
+   "options": [
+    "U",
+    "P",
+    "T",
+    "S"
+   ],
+   "correct_index": 0,
+   "explanation": "Place P and S opposite. Q is next to P and R next to Q, so T takes the seat opposite Q and U the last seat. In both mirror arrangements U ends up opposite R.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Five people K, L, M, N, O live on floors 1 to 5 (1 is the lowest). Exactly two floors lie between M and L. N lives above L. K lives immediately above O. O is not on floor 1. M lives below K. Who lives on floor 3?",
+   "options": [
+    "K",
+    "O",
+    "L",
+    "N"
+   ],
+   "correct_index": 0,
+   "explanation": "Only M on 1 and L on 4 fits all clues: N goes to 5, then O on 2 and K on 3. Every other M–L placement breaks a clue.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Among A, B, C, D, E: D is taller than only C. A is taller than B. E is shorter than B. Who is the third tallest?",
+   "options": [
+    "E",
+    "B",
+    "D",
+    "A"
+   ],
+   "correct_index": 0,
+   "explanation": "C is shortest and D second shortest. A > B > E, and E must be taller than D. Order: A, B, E, D, C, so E is third.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a row of 40 students facing north, Ravi is 12th from the left and Sita is 25th from the right. How many students sit between them?",
+   "options": [
+    "3",
+    "4",
+    "2",
+    "13"
+   ],
+   "correct_index": 0,
+   "explanation": "Sita is 40 − 25 + 1 = 16th from the left. Between positions 12 and 16 there are 3 students.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a queue Amit is 15th from the front and Bina is 22nd from the back. Amit is ahead of Bina and exactly 6 people stand between them. How many people are in the queue?",
+   "options": [
+    "43",
+    "42",
+    "37",
+    "44"
+   ],
+   "correct_index": 0,
+   "explanation": "Bina is 15 + 7 = 22nd from the front and 22nd from the back, so the queue has 22 + 22 − 1 = 43 people.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Eight people A to H sit around a circle facing the centre. A is opposite E. B sits between A and C. G is opposite C. H is next to A. D is next to E. F is next to G. Who sits opposite H?",
+   "options": [
+    "D",
+    "F",
+    "B",
+    "C"
+   ],
+   "correct_index": 0,
+   "explanation": "With A at seat 0 and E at 4: B at 1, C at 2, G at 6, H at 7, F at 5, D at 3. D (3) is opposite H (7); the mirror arrangement gives the same answer.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "X, Y and Z each like a different drink (tea, coffee, milk) and live in different cities (Puri, Cuttack, Sambalpur). X likes neither tea nor milk. Y does not like tea. The coffee lover lives in Puri. Z does not live in Cuttack. Who likes milk and where does that person live?",
+   "options": [
+    "Y – Cuttack",
+    "Y – Sambalpur",
+    "Z – Cuttack",
+    "X – Puri"
+   ],
+   "correct_index": 0,
+   "explanation": "X likes coffee and lives in Puri; Y likes milk; Z likes tea. Z is not in Cuttack, so Z is in Sambalpur and Y is in Cuttack.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Five boxes P, Q, R, S, T are stacked one above another. Q is at the bottom. Exactly one box is between P and Q. T is immediately above P. R is somewhere above S. How many boxes are between R and S?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "From the top: Q is 5th, P is 3rd, T is 2nd. R and S fill 1st and 4th with R above, so two boxes (T, P) lie between them.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "J, K, L, M, N sit in a row facing north. L is in the middle. J is at the left end. N is somewhere right of M. K is not next to N. Who is second from the right?",
+   "options": [
+    "M",
+    "K",
+    "N",
+    "L"
+   ],
+   "correct_index": 0,
+   "explanation": "If M were 2nd, K would end up next to N. So M is 4th, N is 5th and K is 2nd: J K L M N.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Five lectures (Physics, Chemistry, Biology, Maths, English) are held one per day from Monday to Friday. Chemistry is on Wednesday. Physics is the day after Chemistry. Biology is on Friday. Maths is before English. Which lecture is on Tuesday?",
+   "options": [
+    "English",
+    "Maths",
+    "Physics",
+    "Biology"
+   ],
+   "correct_index": 0,
+   "explanation": "Wednesday Chemistry, Thursday Physics, Friday Biology. Maths and English take Monday and Tuesday with Maths first.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A, B, C, D sit one on each side of a square table facing the centre. A is opposite C. B is to the immediate right of A. Who is to the immediate left of A?",
+   "options": [
+    "D",
+    "B",
+    "C",
+    "Cannot be determined"
+   ],
+   "correct_index": 0,
+   "explanation": "C is opposite A and B is on A's right, so the only remaining side, on A's left, belongs to D.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Among P, Q, R, S, T: Q is heavier than only T. S is heavier than P but lighter than R. Who is the heaviest?",
+   "options": [
+    "R",
+    "S",
+    "P",
+    "Q"
+   ],
+   "correct_index": 0,
+   "explanation": "T is lightest and Q fourth. R > S > P fill the top three, so R is heaviest.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Mina is 9th from the top and 28th from the bottom in her class ranking. Four students were absent and not ranked. How many students are in the class?",
+   "options": [
+    "40",
+    "36",
+    "37",
+    "41"
+   ],
+   "correct_index": 0,
+   "explanation": "Ranked students = 9 + 28 − 1 = 36; adding the 4 absentees gives 40.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Five people sit in a row facing north. Ravi is right of Hari but left of Gita. Mohan is left of Hari. Sohan is at the right end. Who sits in the middle?",
+   "options": [
+    "Ravi",
+    "Hari",
+    "Gita",
+    "Mohan"
+   ],
+   "correct_index": 0,
+   "explanation": "Mohan < Hari < Ravi < Gita fill seats 1–4 and Sohan takes 5, so Ravi is in seat 3.",
+   "difficulty": "hard"
+  }
+ ]
+}

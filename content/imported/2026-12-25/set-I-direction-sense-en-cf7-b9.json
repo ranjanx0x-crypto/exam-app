@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "reasoning-ability",
+ "topicId": "direction-sense",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A walks 5 km north, turns right and walks 3 km, then turns right and walks 9 km. How far is he from the start?",
+   "options": [
+    "5 km",
+    "4 km",
+    "7 km",
+    "3 km"
+   ],
+   "correct_index": 0,
+   "explanation": "Net 4 km south and 3 km east → √(16 + 9) = 5 km.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A walks 5 km north, turns right and walks 3 km, then turns right and walks 9 km. In which direction is he from the start?",
+   "options": [
+    "South-east",
+    "North-east",
+    "South-west",
+    "North-west"
+   ],
+   "correct_index": 0,
+   "explanation": "He ends 4 km south and 3 km east of the start.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A man faces north, turns 90° clockwise, then 180° anticlockwise, then 45° clockwise. He now faces:",
+   "options": [
+    "North-west",
+    "North-east",
+    "South-west",
+    "West"
+   ],
+   "correct_index": 0,
+   "explanation": "North → East → West → 45° clockwise from West = North-west.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In the evening a man's shadow falls to his right. He is facing:",
+   "options": [
+    "North",
+    "South",
+    "East",
+    "West"
+   ],
+   "correct_index": 0,
+   "explanation": "Evening sun is in the west, so the shadow points east; east is on the right when facing north.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In the morning A's shadow falls exactly to A's left. A is facing:",
+   "options": [
+    "South",
+    "North",
+    "East",
+    "West"
+   ],
+   "correct_index": 0,
+   "explanation": "Morning shadow points west; west is on the left when facing south.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "B is 10 m south of A, C is 10 m east of B, and D is 10 m north of C. Where is D with respect to A?",
+   "options": [
+    "10 m east",
+    "10 m west",
+    "20 m east",
+    "10√2 m north-east"
+   ],
+   "correct_index": 0,
+   "explanation": "A(0,0), B(0,−10), C(10,−10), D(10,0): D is 10 m east of A.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Ravi walks 10 m west, turns left and walks 20 m, turns left and walks 10 m, then turns right and walks 10 m. His distance from the start is:",
+   "options": [
+    "30 m",
+    "20 m",
+    "40 m",
+    "10√5 m"
+   ],
+   "correct_index": 0,
+   "explanation": "West 10, south 20, east 10, south 10 → 30 m due south.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A man walks 3 km east, 4 km north and then 3 km west. Where is he relative to the start?",
+   "options": [
+    "4 km north",
+    "7 km north-east",
+    "5 km north",
+    "4 km south"
+   ],
+   "correct_index": 0,
+   "explanation": "East and west cancel; he is 4 km north.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "R is 4 km east of Q, and P is 3 km north of R. In which direction is Q from P?",
+   "options": [
+    "South-west",
+    "North-east",
+    "South-east",
+    "North-west"
+   ],
+   "correct_index": 0,
+   "explanation": "Q is west and south of P → south-west.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "On a clock the hour hand points east at 3:00. At 9:30 the minute hand points:",
+   "options": [
+    "South",
+    "North",
+    "East",
+    "West"
+   ],
+   "correct_index": 0,
+   "explanation": "If 3 is east, 12 is north and 6 is south; at :30 the minute hand is on 6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Town A is 12 km north of B, and C is 5 km east of B. The straight-line distance from A to C is:",
+   "options": [
+    "13 km",
+    "17 km",
+    "12 km",
+    "15 km"
+   ],
+   "correct_index": 0,
+   "explanation": "√(144 + 25) = 13 km.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A man facing south-east turns 135° anticlockwise. He now faces:",
+   "options": [
+    "North",
+    "East",
+    "North-east",
+    "West"
+   ],
+   "correct_index": 0,
+   "explanation": "SE → E (45°) → NE (90°) → N (135°).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A woman walks 6 km south, turns left and walks 4 km, turns left and walks 3 km, then turns left and walks 4 km. Where is she relative to the start?",
+   "options": [
+    "3 km south",
+    "3 km north",
+    "4 km east",
+    "7 km south"
+   ],
+   "correct_index": 0,
+   "explanation": "South 6, east 4, north 3, west 4 → 3 km south of start.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two people start from one point; one walks 6 km north and the other 8 km west. The distance between them is:",
+   "options": [
+    "10 km",
+    "14 km",
+    "12 km",
+    "2 km"
+   ],
+   "correct_index": 0,
+   "explanation": "√(36 + 64) = 10 km.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Sunita faces west, turns left and walks 10 m, then turns right and walks 5 m. Which way is she facing now?",
+   "options": [
+    "West",
+    "South",
+    "East",
+    "North"
+   ],
+   "correct_index": 0,
+   "explanation": "West → left = South → right = West.",
+   "difficulty": "hard"
+  }
+ ]
+}

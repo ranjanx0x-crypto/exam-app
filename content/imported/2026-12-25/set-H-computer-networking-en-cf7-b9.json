@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "information-technology",
+ "topicId": "computer-networking",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What does LAN stand for?",
+   "options": [
+    "Local Area Network",
+    "Large Area Network",
+    "Linked Access Node",
+    "Long Area Network"
+   ],
+   "correct_index": 0,
+   "explanation": "A LAN (Local Area Network) connects devices within a small area such as an office or building.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which device connects different networks and forwards data packets between them using IP addresses?",
+   "options": [
+    "Router",
+    "Hub",
+    "Repeater",
+    "Bridge"
+   ],
+   "correct_index": 0,
+   "explanation": "A router works at the network layer and forwards packets between networks; hubs and repeaters only pass signals on.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In which network topology are all devices connected to a single central hub or switch?",
+   "options": [
+    "Star",
+    "Bus",
+    "Ring",
+    "Mesh"
+   ],
+   "correct_index": 0,
+   "explanation": "In a star topology every node has its own link to a central device.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A MAC address is how many bits long?",
+   "options": [
+    "48",
+    "32",
+    "64",
+    "128"
+   ],
+   "correct_index": 0,
+   "explanation": "A MAC (hardware) address is 48 bits, usually written as six pairs of hexadecimal digits.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the main purpose of a firewall?",
+   "options": [
+    "To monitor and filter incoming and outgoing network traffic",
+    "To increase internet speed",
+    "To store backup copies of files",
+    "To cool the processor"
+   ],
+   "correct_index": 0,
+   "explanation": "A firewall allows or blocks traffic according to security rules, protecting a network from unauthorised access.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which malicious program copies itself and spreads across a network on its own, without attaching to a host file?",
+   "options": [
+    "Worm",
+    "Trojan horse",
+    "Spyware",
+    "Adware"
+   ],
+   "correct_index": 0,
+   "explanation": "A worm is self-replicating and spreads by itself; a virus needs a host file and a Trojan needs the user to run it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Malware that encrypts a victim's files and demands payment to unlock them is called:",
+   "options": [
+    "Ransomware",
+    "Adware",
+    "Rootkit",
+    "Keylogger"
+   ],
+   "correct_index": 0,
+   "explanation": "Ransomware holds data 'to ransom' by encrypting it and demanding payment for the key.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A Trojan horse is malware that:",
+   "options": [
+    "pretends to be useful or legitimate software",
+    "spreads only through USB drives",
+    "slows down the monitor",
+    "only affects mobile phones"
+   ],
+   "correct_index": 0,
+   "explanation": "Like the story it is named after, a Trojan hides harmful code inside something that looks harmless.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many layers does the OSI reference model have?",
+   "options": [
+    "7",
+    "5",
+    "4",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "The OSI model has 7 layers: Physical, Data Link, Network, Transport, Session, Presentation and Application.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "At which layer of the OSI model does IP addressing and routing take place?",
+   "options": [
+    "Network layer",
+    "Data Link layer",
+    "Transport layer",
+    "Session layer"
+   ],
+   "correct_index": 0,
+   "explanation": "The Network layer (layer 3) handles logical (IP) addressing and routing; MAC addressing is at the Data Link layer.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the default port number for HTTPS?",
+   "options": [
+    "443",
+    "80",
+    "21",
+    "25"
+   ],
+   "correct_index": 0,
+   "explanation": "HTTPS uses port 443; HTTP uses 80, FTP 21 and SMTP 25.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two-factor authentication means:",
+   "options": [
+    "verifying identity with two different kinds of proof, such as a password and an OTP",
+    "using two different passwords for the same account",
+    "logging in from two devices",
+    "changing the password twice a year"
+   ],
+   "correct_index": 0,
+   "explanation": "2FA combines two different factors, e.g. something you know (password) and something you have (phone OTP).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A network that covers an entire city is called a:",
+   "options": [
+    "MAN",
+    "LAN",
+    "PAN",
+    "WAN"
+   ],
+   "correct_index": 0,
+   "explanation": "A Metropolitan Area Network spans a city; a WAN covers countries or continents and a PAN a few metres.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "An attack in which many compromised computers flood a server with traffic so that real users cannot reach it is a:",
+   "options": [
+    "DDoS attack",
+    "Phishing attack",
+    "SQL injection",
+    "Brute-force attack"
+   ],
+   "correct_index": 0,
+   "explanation": "A Distributed Denial of Service attack overwhelms a target with traffic from many sources.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which Indian law primarily deals with cyber crime and electronic records?",
+   "options": [
+    "Information Technology Act, 2000",
+    "Indian Telegraph Act, 1885",
+    "Copyright Act, 1957",
+    "Companies Act, 2013"
+   ],
+   "correct_index": 0,
+   "explanation": "The IT Act, 2000 gives legal recognition to electronic records and defines cyber offences and penalties.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "english-language",
+ "topicId": "reading-comprehension-factual-passages",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଅନୁଚ୍ଛେଦ: \"Every winter, thousands of migratory birds fly from Siberia to Chilika lake. They travel over 5,000 km, guided by the sun, the stars and the earth's magnetic field. Their arrival is a boon for the local economy, as tourists come to watch them. However, illegal hunting and shrinking wetlands now threaten their visit.\"\nପକ୍ଷୀମାନେ କେଉଁଠାରୁ ଆସନ୍ତି?",
+   "options": [
+    "ସାଇବେରିଆ",
+    "ଚିଲିକା",
+    "ଭିତରକନିକା",
+    "ହିମାଳୟ"
+   ],
+   "correct_index": 0,
+   "explanation": "'fly from Siberia to Chilika lake'।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଅନୁଚ୍ଛେଦ: \"Every winter, thousands of migratory birds fly from Siberia to Chilika lake. They travel over 5,000 km, guided by the sun, the stars and the earth's magnetic field. Their arrival is a boon for the local economy, as tourists come to watch them. However, illegal hunting and shrinking wetlands now threaten their visit.\"\nପକ୍ଷୀମାନେ ବାଟ ଚିହ୍ନିବା ପାଇଁ କେଉଁଟି ବ୍ୟବହାର କରନ୍ତି ବୋଲି ଅନୁଚ୍ଛେଦରେ କୁହାଯାଇ ନାହିଁ?",
+   "options": [
+    "ସମୁଦ୍ରର ଗନ୍ଧ",
+    "ସୂର୍ଯ୍ୟ",
+    "ତାରା",
+    "ପୃଥିବୀର ଚୁମ୍ବକୀୟ କ୍ଷେତ୍ର"
+   ],
+   "correct_index": 0,
+   "explanation": "କେବଳ ସୂର୍ଯ୍ୟ, ତାରା ଓ ଚୁମ୍ବକୀୟ କ୍ଷେତ୍ରର ଉଲ୍ଲେଖ ଅଛି।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଅନୁଚ୍ଛେଦ: \"Every winter, thousands of migratory birds fly from Siberia to Chilika lake. They travel over 5,000 km, guided by the sun, the stars and the earth's magnetic field. Their arrival is a boon for the local economy, as tourists come to watch them. However, illegal hunting and shrinking wetlands now threaten their visit.\"\nଅନୁଚ୍ଛେଦରେ 'boon' ଶବ୍ଦର ନିକଟତମ ଅର୍ଥ କ'ଣ?",
+   "options": [
+    "blessing (ଆଶୀର୍ବାଦ/ଲାଭ)",
+    "burden (ବୋଝ)",
+    "puzzle (ସମସ୍ୟା)",
+    "warning (ଚେତାବନୀ)"
+   ],
+   "correct_index": 0,
+   "explanation": "ପର୍ଯ୍ୟଟନ ଅର୍ଥନୀତିକୁ ସାହାଯ୍ୟ କରେ, ତେଣୁ boon = ଲାଭ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅନୁଚ୍ଛେଦ: \"Every winter, thousands of migratory birds fly from Siberia to Chilika lake. They travel over 5,000 km, guided by the sun, the stars and the earth's magnetic field. Their arrival is a boon for the local economy, as tourists come to watch them. However, illegal hunting and shrinking wetlands now threaten their visit.\"\nଶେଷ ବାକ୍ୟରେ ଲେଖକଙ୍କ ମନୋଭାବ କିପରି?",
+   "options": [
+    "ଚିନ୍ତା (concern)",
+    "ଉତ୍ସବ",
+    "ଉଦାସୀନତା",
+    "ହାସ୍ୟ"
+   ],
+   "correct_index": 0,
+   "explanation": "'threaten their visit' — ବିପଦ ପ୍ରତି ଚିନ୍ତା।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅନୁଚ୍ଛେଦ: \"Every winter, thousands of migratory birds fly from Siberia to Chilika lake. They travel over 5,000 km, guided by the sun, the stars and the earth's magnetic field. Their arrival is a boon for the local economy, as tourists come to watch them. However, illegal hunting and shrinking wetlands now threaten their visit.\"\nଅନୁଚ୍ଛେଦ ପାଇଁ ସବୁଠୁ ଉପଯୁକ୍ତ ଶୀର୍ଷକ କେଉଁଟି?",
+   "options": [
+    "Winter Guests of Chilika and the Threats They Face",
+    "How to Hunt Birds",
+    "The Economy of Siberia",
+    "Stars and Navigation"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅନୁଚ୍ଛେଦ ପକ୍ଷୀଙ୍କ ଯାତ୍ରା, ମୂଲ୍ୟ ଓ ବିପଦ ବିଷୟରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅନୁଚ୍ଛେଦ: \"Many people believe that multitasking saves time. Research suggests the opposite. When we switch between tasks, the brain needs a moment to refocus, and these moments add up. Errors also rise, because attention is divided. The most productive workers, it turns out, finish one task before starting the next.\"\nଗବେଷଣା multitasking ବିଷୟରେ କ'ଣ କହେ?",
+   "options": [
+    "ଏହା ସମୟ ନଷ୍ଟ କରେ",
+    "ଏହା ସମୟ ବଞ୍ଚାଏ",
+    "ଏହା ଭୁଲ କମାଏ",
+    "ଏହା ସ୍ମୃତି ବଢ଼ାଏ"
+   ],
+   "correct_index": 0,
+   "explanation": "'Research suggests the opposite' — ସମୟ ବଞ୍ଚେ ନାହିଁ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଅନୁଚ୍ଛେଦ: \"Many people believe that multitasking saves time. Research suggests the opposite. When we switch between tasks, the brain needs a moment to refocus, and these moments add up. Errors also rise, because attention is divided. The most productive workers, it turns out, finish one task before starting the next.\"\nMultitasking ବେଳେ ଭୁଲ କାହିଁକି ବଢ଼େ?",
+   "options": [
+    "ଧ୍ୟାନ ବିଭକ୍ତ ହୁଏ",
+    "କାମ ସହଜ ହୁଏ",
+    "ମସ୍ତିଷ୍କ ବିଶ୍ରାମ ନିଏ",
+    "କର୍ମଚାରୀ ଗୋଟିଏ କାମରେ ବିରକ୍ତ"
+   ],
+   "correct_index": 0,
+   "explanation": "'because attention is divided'।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଅନୁଚ୍ଛେଦ: \"Many people believe that multitasking saves time. Research suggests the opposite. When we switch between tasks, the brain needs a moment to refocus, and these moments add up. Errors also rise, because attention is divided. The most productive workers, it turns out, finish one task before starting the next.\"\n'these moments add up' ର ଅର୍ଥ କ'ଣ?",
+   "options": [
+    "ଛୋଟ ଛୋଟ ବିଳମ୍ବ ମିଶି ବଡ଼ କ୍ଷତି ହୁଏ",
+    "ମସ୍ତିଷ୍କ କାମ ଗଣେ",
+    "କାମ ତାଲିକାରେ ଯୋଡ଼ାଯାଏ",
+    "କର୍ମଚାରୀ ଅଧିକ କାମ ନିଅନ୍ତି"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତି ଥର ଧ୍ୟାନ ଫେରାଇବାର ବିଳମ୍ବ ଛୋଟ, କିନ୍ତୁ ସମୁଦାୟ ବଡ଼।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅନୁଚ୍ଛେଦ: \"Many people believe that multitasking saves time. Research suggests the opposite. When we switch between tasks, the brain needs a moment to refocus, and these moments add up. Errors also rise, because attention is divided. The most productive workers, it turns out, finish one task before starting the next.\"\nଅନୁଚ୍ଛେଦରୁ କେଉଁ ସିଦ୍ଧାନ୍ତ ନିଆଯାଇପାରେ?",
+   "options": [
+    "ଗୋଟିଏ ବେଳେ ଗୋଟିଏ ବିଷୟ ପଢ଼ୁଥିବା ଛାତ୍ର ଅଧିକ ଦକ୍ଷତାରେ ଶିଖିବେ",
+    "ମସ୍ତିଷ୍କ ପାଇଁ multitasking ଅସମ୍ଭବ",
+    "ଦକ୍ଷ କର୍ମଚାରୀ ଜୀବନରେ କେବେ କାମ ବଦଳାନ୍ତି ନାହିଁ",
+    "ଏହି ଗବେଷଣା ଭରସାଯୋଗ୍ୟ ନୁହେଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅନୁଚ୍ଛେଦ ଗୋଟିଏ କାମ ଶେଷ କରି ପରଟି ଆରମ୍ଭ କରିବାକୁ ସମର୍ଥନ କରେ; ଅନ୍ୟ ବିକଳ୍ପ ଅତିରଞ୍ଜିତ ବା ବିପରୀତ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଅନୁଚ୍ଛେଦ: \"Many people believe that multitasking saves time. Research suggests the opposite. When we switch between tasks, the brain needs a moment to refocus, and these moments add up. Errors also rise, because attention is divided. The most productive workers, it turns out, finish one task before starting the next.\"\nଅନୁଚ୍ଛେଦର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ କ'ଣ?",
+   "options": [
+    "ଏକ ପ୍ରଚଳିତ ଧାରଣାକୁ ସଂଶୋଧନ କରିବା",
+    "multitasking ର ପ୍ରଶଂସା",
+    "ମସ୍ତିଷ୍କ ଗଠନ ବର୍ଣ୍ଣନା",
+    "ଏକ ଉତ୍ପାଦର ବିଜ୍ଞାପନ"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରଚଳିତ ବିଶ୍ୱାସରୁ ଆରମ୍ଭ କରି ଗବେଷଣା ତାହାକୁ ଖଣ୍ଡନ କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅନୁଚ୍ଛେଦ: \"The Konark Sun Temple was designed as a giant chariot of the Sun god, with twenty-four carved wheels pulled by seven horses. The wheels are not mere decoration: their spokes cast shadows that can be read to tell the time of day. Though parts of the temple have collapsed over the centuries, it remains a UNESCO World Heritage Site and a symbol of Odisha's skill in stone.\"\nମନ୍ଦିରରେ କେତୋଟି ଚକ ଅଛି?",
+   "options": [
+    "24",
+    "7",
+    "12",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "'twenty-four carved wheels'।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଅନୁଚ୍ଛେଦ: \"The Konark Sun Temple was designed as a giant chariot of the Sun god, with twenty-four carved wheels pulled by seven horses. The wheels are not mere decoration: their spokes cast shadows that can be read to tell the time of day. Though parts of the temple have collapsed over the centuries, it remains a UNESCO World Heritage Site and a symbol of Odisha's skill in stone.\"\nଅନୁଚ୍ଛେଦ ଅନୁସାରେ ଚକଗୁଡ଼ିକ ଆଉ କେଉଁ କାମ କରେ?",
+   "options": [
+    "ସୂର୍ଯ୍ୟଘଡ଼ି (sundial)",
+    "ପାଣି ଚକ",
+    "କବାଟ",
+    "ବାଦ୍ୟଯନ୍ତ୍ର"
+   ],
+   "correct_index": 0,
+   "explanation": "ଛାଇରୁ ଦିନର ସମୟ ଜଣାପଡ଼େ, ଅର୍ଥାତ୍ ସୂର୍ଯ୍ୟଘଡ଼ି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅନୁଚ୍ଛେଦ: \"The Konark Sun Temple was designed as a giant chariot of the Sun god, with twenty-four carved wheels pulled by seven horses. The wheels are not mere decoration: their spokes cast shadows that can be read to tell the time of day. Though parts of the temple have collapsed over the centuries, it remains a UNESCO World Heritage Site and a symbol of Odisha's skill in stone.\"\nଅନୁଚ୍ଛେଦରେ 'mere' ଶବ୍ଦର ନିକଟତମ ଅର୍ଥ କ'ଣ?",
+   "options": [
+    "only (କେବଳ)",
+    "beautiful (ସୁନ୍ଦର)",
+    "ancient (ପ୍ରାଚୀନ)",
+    "broken (ଭଙ୍ଗା)"
+   ],
+   "correct_index": 0,
+   "explanation": "'not mere decoration' = କେବଳ ସାଜସଜ୍ଜା ନୁହେଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅନୁଚ୍ଛେଦ: \"The Konark Sun Temple was designed as a giant chariot of the Sun god, with twenty-four carved wheels pulled by seven horses. The wheels are not mere decoration: their spokes cast shadows that can be read to tell the time of day. Though parts of the temple have collapsed over the centuries, it remains a UNESCO World Heritage Site and a symbol of Odisha's skill in stone.\"\nଅନୁଚ୍ଛେଦ ଅନୁସାରେ କେଉଁ ଉକ୍ତି ଠିକ୍?",
+   "options": [
+    "ମନ୍ଦିର ଆଂଶିକ ଭଙ୍ଗା ହେଲେ ବି ସମ୍ମାନିତ",
+    "ମନ୍ଦିର ସମ୍ପୂର୍ଣ୍ଣ ଅକ୍ଷତ",
+    "ମନ୍ଦିରରେ ସାତୋଟି ଚକ",
+    "ମନ୍ଦିର ଦୁର୍ଗ ଭାବେ ନିର୍ମିତ"
+   ],
+   "correct_index": 0,
+   "explanation": "'parts... have collapsed' ତଥାପି 'remains a UNESCO World Heritage Site'।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଅନୁଚ୍ଛେଦ: \"The Konark Sun Temple was designed as a giant chariot of the Sun god, with twenty-four carved wheels pulled by seven horses. The wheels are not mere decoration: their spokes cast shadows that can be read to tell the time of day. Though parts of the temple have collapsed over the centuries, it remains a UNESCO World Heritage Site and a symbol of Odisha's skill in stone.\"\nଶେଷ ବାକ୍ୟରେ 'Though' କେଉଁ ସମ୍ପର୍କ ଦର୍ଶାଏ?",
+   "options": [
+    "ବିରୋଧ (contrast)",
+    "କାରଣ",
+    "ସମୟ",
+    "ଯୋଗ"
+   ],
+   "correct_index": 0,
+   "explanation": "କ୍ଷତି ଓ ମନ୍ଦିରର ସ୍ଥାୟୀ ମର୍ଯ୍ୟାଦା ମଧ୍ୟରେ ବିରୋଧ ଦର୍ଶାଏ।",
+   "difficulty": "hard"
+  }
+ ]
+}

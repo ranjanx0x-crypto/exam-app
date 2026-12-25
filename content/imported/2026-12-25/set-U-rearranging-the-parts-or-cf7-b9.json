@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "english-language",
+ "topicId": "rearranging-the-parts",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଅର୍ଥପୂର୍ଣ୍ଣ ବାକ୍ୟ ଗଠନ ପାଇଁ ଅଂଶଗୁଡ଼ିକୁ ସଜାନ୍ତୁ: P: to the station / Q: we hurried / R: to catch / S: the early train",
+   "options": [
+    "QPRS",
+    "QRSP",
+    "PQRS",
+    "RSQP"
+   ],
+   "correct_index": 0,
+   "explanation": "'We hurried to the station to catch the early train.' = Q P R S।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ସଜାନ୍ତୁ: P: has been / Q: the library / R: closed for repairs / S: since Monday",
+   "options": [
+    "QPRS",
+    "QRPS",
+    "PQSR",
+    "SQPR"
+   ],
+   "correct_index": 0,
+   "explanation": "'The library has been closed for repairs since Monday.' = Q P R S।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ସଜାନ୍ତୁ: P: if you / Q: you will pass / R: work hard / S: the examination",
+   "options": [
+    "PRQS",
+    "QSPR",
+    "PQRS",
+    "RPQS"
+   ],
+   "correct_index": 0,
+   "explanation": "'If you work hard, you will pass the examination.' — ସର୍ତ୍ତ ପ୍ରଥମେ: P R Q S।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ସଜାନ୍ତୁ: P: who had lost his wallet / Q: the old man / R: thanked the boy / S: for returning it",
+   "options": [
+    "QPRS",
+    "QRPS",
+    "PQRS",
+    "RQPS"
+   ],
+   "correct_index": 0,
+   "explanation": "'The old man who had lost his wallet thanked the boy for returning it.' — relative clause 'who' ବିଶେଷ୍ୟ ପରେ: Q P R S।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସଜାନ୍ତୁ: P: the committee / Q: after a long debate / R: the proposal / S: finally approved",
+   "options": [
+    "QPSR",
+    "PSRQ",
+    "RSPQ",
+    "QRPS"
+   ],
+   "correct_index": 0,
+   "explanation": "'After a long debate, the committee finally approved the proposal.' = Q P S R।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବାକ୍ୟଗୁଡ଼ିକୁ ସଜାଇ ଅନୁଚ୍ଛେଦ ଗଠନ କରନ୍ତୁ। 1: Rani planted a mango sapling. P: She watered it every morning. Q: Years later it gave sweet fruit. R: Soon it grew into a small tree. S: Her neighbours shared the harvest.",
+   "options": [
+    "PRQS",
+    "RPQS",
+    "PQRS",
+    "QPRS"
+   ],
+   "correct_index": 0,
+   "explanation": "ଚାରା ଲଗାଇବା → ପାଣି ଦେବା (P) → ବଢ଼ିବା (R) → ଫଳ (Q) → ବାଣ୍ଟିବା (S)।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ସଜାନ୍ତୁ: P: which was built / Q: the temple / R: in the twelfth century / S: attracts many pilgrims",
+   "options": [
+    "QPRS",
+    "QSPR",
+    "PRQS",
+    "QRPS"
+   ],
+   "correct_index": 0,
+   "explanation": "'The temple, which was built in the twelfth century, attracts many pilgrims.' = Q P R S।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସଜାନ୍ତୁ: P: had we reached home / Q: when it started raining / R: hardly",
+   "options": [
+    "RPQ",
+    "PRQ",
+    "RQP",
+    "QRP"
+   ],
+   "correct_index": 0,
+   "explanation": "'Hardly' ପରେ inversion ('had we') ଓ 'when' ଯୋଡ଼ି: R P Q।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସୁସଙ୍ଗତ ଅନୁଚ୍ଛେଦ ପାଇଁ ସଜାନ୍ତୁ: P: As a result, crop yields fell sharply. Q: The monsoon arrived three weeks late last year. R: The government then announced relief for farmers. S: Many farmers could not sow on time.",
+   "options": [
+    "QSPR",
+    "SQPR",
+    "QPSR",
+    "PQSR"
+   ],
+   "correct_index": 0,
+   "explanation": "କାରଣ (Q) → ବୁଣିବାରେ ପ୍ରଭାବ (S) → ଫଳାଫଳ 'As a result' (P) → ସରକାରୀ ପଦକ୍ଷେପ (R)।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସଜାନ୍ତୁ: P: Plastic waste blocks drains and harms animals. Q: Therefore, many cities have banned single-use bags. R: It also takes centuries to break down. S: Cloth and jute bags are being promoted instead.",
+   "options": [
+    "PRQS",
+    "PQRS",
+    "RPQS",
+    "PRSQ"
+   ],
+   "correct_index": 0,
+   "explanation": "ସମସ୍ୟା (P) → 'also' ଅତିରିକ୍ତ ସମସ୍ୟା (R) → 'Therefore' ନିଷେଧ (Q) → ବିକଳ୍ପ (S)।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସଜାନ୍ତୁ: P: Yet he refused to give up. Q: His first two attempts at the exam failed. R: On the third attempt he topped the state. S: He changed his study method and practised mock tests daily.",
+   "options": [
+    "QPSR",
+    "QSPR",
+    "PQSR",
+    "QPRS"
+   ],
+   "correct_index": 0,
+   "explanation": "ବିଫଳତା (Q) → 'Yet' ଦୃଢ଼ତା (P) → ନୂଆ ପଦ୍ଧତି (S) → ସଫଳତା (R)।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସଜାନ୍ତୁ: P: This, however, is only part of the story. Q: Most people think the Chilika lake is famous only for its birds. R: It also supports thousands of fishing families. S: Its brackish water is home to the rare Irrawaddy dolphin.",
+   "options": [
+    "QPRS",
+    "QRPS",
+    "PQRS",
+    "QPSR"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରଚଳିତ ଧାରଣା (Q) → 'however' ସଂଶୋଧନ (P) → 'also' ମତ୍ସ୍ୟଜୀବୀ (R) → ଅଧିକ ତଥ୍ୟ (S)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସଜାନ୍ତୁ: P: Such a habit, once formed, is hard to break. Q: Children who read for pleasure tend to score higher in every subject. R: Parents should therefore keep books, not just screens, at home. S: Reading builds vocabulary and the patience to follow long arguments.",
+   "options": [
+    "QSPR",
+    "SQPR",
+    "QPSR",
+    "QSRP"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦାବି (Q) → କାରଣ (S) → 'Such a habit' ପଢ଼ିବାକୁ ବୁଝାଏ (P) → 'therefore' ସିଦ୍ଧାନ୍ତ (R)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସଜାନ୍ତୁ: P: They found that the bridge's steel had rusted from inside. Q: Engineers were called in after cracks appeared. R: The bridge was closed and rebuilt within a year. S: Salt from the sea air had seeped through the concrete.",
+   "options": [
+    "QPSR",
+    "QSPR",
+    "PQSR",
+    "QPRS"
+   ],
+   "correct_index": 0,
+   "explanation": "ଘଟଣା (Q) → ଆବିଷ୍କାର (P) → କଳଙ୍କିର କାରଣ (S) → ପଦକ୍ଷେପ (R)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସଜାନ୍ତୁ: P: The answer, surprisingly, lies in sleep. Q: Students often wonder why facts learnt at night seem clearer next morning. R: Skipping sleep before an exam therefore does more harm than good. S: During deep sleep the brain replays and stores the day's learning.",
+   "options": [
+    "QPSR",
+    "QSPR",
+    "PQSR",
+    "QPRS"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରଶ୍ନ (Q) → ଉତ୍ତର (P) → ପ୍ରକ୍ରିୟା (S) → ବ୍ୟାବହାରିକ ସିଦ୍ଧାନ୍ତ (R)।",
+   "difficulty": "hard"
+  }
+ ]
+}

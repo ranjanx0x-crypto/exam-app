@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "general-aptitude-test",
+ "topicId": "logical-and-analytical-reasoning",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "Statements: Some doctors are teachers. All teachers are poets. Conclusions: I. Some doctors are poets. II. All poets are doctors.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both follow",
+    "Neither follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The doctors who are teachers are poets, so I follows. II does not.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "P, Q, R, S, T sit in a row facing north. R is in the middle, Q is immediately left of R, T is at the right end and S is not next to Q. Who is at the left end?",
+   "options": [
+    "P",
+    "S",
+    "Q",
+    "T"
+   ],
+   "correct_index": 0,
+   "explanation": "R = 3rd, Q = 2nd, T = 5th. S cannot be 1st (next to Q), so S = 4th and P = 1st.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If + means ×, × means −, − means ÷ and ÷ means +, then 18 − 3 + 4 ÷ 6 × 5 = ?",
+   "options": [
+    "25",
+    "24",
+    "29",
+    "19"
+   ],
+   "correct_index": 0,
+   "explanation": "18 ÷ 3 × 4 + 6 − 5 = 24 + 6 − 5 = 25.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a code, 'sky is blue' = 'la mo pa', 'blue is deep' = 'mo pa ri' and 'blue water' = 'pa tu'. What is the code for 'is'?",
+   "options": [
+    "mo",
+    "la",
+    "pa",
+    "ri"
+   ],
+   "correct_index": 0,
+   "explanation": "blue = pa (common to 1st, 2nd, 3rd). 'is' and 'blue' are mo/pa → is = mo.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Assertion (A): Iron rusts faster in humid air. Reason (R): Rusting needs both oxygen and moisture.",
+   "options": [
+    "Both true and R explains A",
+    "A is true, R is false",
+    "Both true but R does not explain A",
+    "A is false, R is true"
+   ],
+   "correct_index": 0,
+   "explanation": "More moisture speeds the reaction that needs water and oxygen, so R explains A.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "1 January 2025 was a Wednesday. What day was 1 January 2028?",
+   "options": [
+    "Saturday",
+    "Friday",
+    "Sunday",
+    "Thursday"
+   ],
+   "correct_index": 0,
+   "explanation": "2025, 2026, 2027 are ordinary years: +1 day each → Saturday.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: \"The government should raise fines for traffic offences.\" Assumptions: I. Higher fines deter violations. II. Current fines are too high.",
+   "options": [
+    "Only I is implicit",
+    "Only II is implicit",
+    "Both are implicit",
+    "Neither is implicit"
+   ],
+   "correct_index": 0,
+   "explanation": "The suggestion assumes fines deter (I). II contradicts the suggestion.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Ravi is 9th from the top and 38th from the bottom of his class. How many students are in the class?",
+   "options": [
+    "46",
+    "47",
+    "45",
+    "48"
+   ],
+   "correct_index": 0,
+   "explanation": "9 + 38 − 1 = 46.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A cube painted on all faces is cut into 64 equal small cubes. How many small cubes have exactly two painted faces?",
+   "options": [
+    "24",
+    "16",
+    "8",
+    "32"
+   ],
+   "correct_index": 0,
+   "explanation": "Side 4: each of 12 edges has (4 − 2) = 2 such cubes → 24.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A + B means A is the father of B; A − B means A is the wife of B; A × B means A is the brother of B. If P − Q + R × S, how is P related to S?",
+   "options": [
+    "Mother",
+    "Aunt",
+    "Sister",
+    "Grandmother"
+   ],
+   "correct_index": 0,
+   "explanation": "P is Q's wife; Q is R's father; R is S's brother → Q is S's father, so P is S's mother.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: No cat is a dog. All dogs are animals. Conclusions: I. Some animals are not cats. II. No animal is a cat.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Neither follows",
+    "Both follow"
+   ],
+   "correct_index": 0,
+   "explanation": "Dogs are animals and none is a cat, so some animals are not cats (I). II does not follow.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the next term: 1, 4, 27, 256, ?",
+   "options": [
+    "3125",
+    "625",
+    "1024",
+    "3025"
+   ],
+   "correct_index": 0,
+   "explanation": "nⁿ: 1¹, 2², 3³, 4⁴, 5⁵ = 3125.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: Many students in a district fail mathematics. Courses of action: I. Train mathematics teachers. II. Remove mathematics from the syllabus.",
+   "options": [
+    "Only I follows",
+    "Neither follows",
+    "Only II follows",
+    "Both follow"
+   ],
+   "correct_index": 0,
+   "explanation": "Training teachers addresses the cause; dropping the subject is not a practical remedy.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A clock seen in a mirror shows 4:20. The actual time is:",
+   "options": [
+    "7:40",
+    "8:40",
+    "7:20",
+    "8:20"
+   ],
+   "correct_index": 0,
+   "explanation": "Actual = 11:60 − 4:20 = 7:40.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is A's age? I. A is 5 years older than B. II. The sum of A's and B's ages is 45.",
+   "options": [
+    "Both together are needed",
+    "I alone is sufficient",
+    "II alone is sufficient",
+    "Not sufficient even together"
+   ],
+   "correct_index": 0,
+   "explanation": "Together: A − B = 5, A + B = 45 → A = 25. Neither alone is enough.",
+   "difficulty": "hard"
+  }
+ ]
+}

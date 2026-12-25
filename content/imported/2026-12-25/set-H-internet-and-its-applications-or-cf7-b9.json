@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "information-technology",
+ "topicId": "internet-and-its-applications",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ୱର୍ଲଡ ୱାଇଡ ୱେବ (WWW) କିଏ ଉଦ୍ଭାବନ କରିଥିଲେ?",
+   "options": [
+    "ଟିମ ବର୍ନର୍ସ-ଲି",
+    "ଭିଣ୍ଟ ସର୍ଫ",
+    "ବିଲ ଗେଟ୍ସ",
+    "ଚାର୍ଲସ ବାବେଜ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଟିମ ବର୍ନର୍ସ-ଲି 1989–91 ମଧ୍ୟରେ CERN ରେ ୱର୍ଲଡ ୱାଇଡ ୱେବ ପ୍ରସ୍ତାବ ଓ ନିର୍ମାଣ କରିଥିଲେ ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "HTTP ର ପୂର୍ଣ୍ଣରୂପ କ'ଣ?",
+   "options": [
+    "HyperText Transfer Protocol",
+    "High Transfer Text Protocol",
+    "HyperText Transmission Process",
+    "Hyperlink Text Transfer Protocol"
+   ],
+   "correct_index": 0,
+   "explanation": "HTTP ହେଉଛି HyperText Transfer Protocol, ଯାହା ୱେବ ପୃଷ୍ଠା ସ୍ଥାନାନ୍ତର ପାଇଁ ବ୍ୟବହୃତ ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "କ୍ଲାଏଣ୍ଟରୁ ମେଲ ସର୍ଭରକୁ ଇ-ମେଲ ପଠାଇବା ପାଇଁ କେଉଁ ପ୍ରୋଟୋକଲ ବ୍ୟବହୃତ ହୁଏ?",
+   "options": [
+    "SMTP",
+    "FTP",
+    "POP3",
+    "HTTP"
+   ],
+   "correct_index": 0,
+   "explanation": "SMTP (Simple Mail Transfer Protocol) ମେଲ ପଠାଏ; POP3 ଓ IMAP ମେଲ ଗ୍ରହଣ ପାଇଁ ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଇ-ମେଲରେ କେଉଁ ଫିଲ୍ଡରେ ଯୋଡ଼ାଯାଇଥିବା ପ୍ରାପକଙ୍କ ଠିକଣା ଅନ୍ୟ ପ୍ରାପକମାନଙ୍କଠାରୁ ଲୁଚି ରହେ?",
+   "options": [
+    "BCC",
+    "To",
+    "Subject",
+    "CC"
+   ],
+   "correct_index": 0,
+   "explanation": "BCC (blind carbon copy) ପ୍ରାପକ ଅନ୍ୟମାନଙ୍କୁ ଦେଖାଯାଆନ୍ତି ନାହିଁ; CC ଠିକଣା ସମସ୍ତେ ଦେଖନ୍ତି ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "URL ର ପୂର୍ଣ୍ଣରୂପ କ'ଣ?",
+   "options": [
+    "Uniform Resource Locator",
+    "Universal Resource Link",
+    "Uniform Retrieval Locator",
+    "Universal Routing Locator"
+   ],
+   "correct_index": 0,
+   "explanation": "URL ଅର୍ଥ Uniform Resource Locator, ୱେବରେ କୌଣସି ସମ୍ବଳର ଠିକଣା ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "NEFT ର ପୂର୍ଣ୍ଣରୂପ କ'ଣ?",
+   "options": [
+    "National Electronic Funds Transfer",
+    "Net Electronic Fund Transaction",
+    "National Exchange Fund Transfer",
+    "New Electronic Financial Transfer"
+   ],
+   "correct_index": 0,
+   "explanation": "NEFT ହେଉଛି National Electronic Funds Transfer, ବ୍ୟାଙ୍କ ମଧ୍ୟରେ ଟଙ୍କା ପଠାଇବା ପାଇଁ RBI ପରିଚାଳିତ ବ୍ୟବସ୍ଥା ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବ୍ୟାଙ୍କିଙ୍ଗରେ RTGS ର ପୂର୍ଣ୍ଣରୂପ କ'ଣ?",
+   "options": [
+    "Real Time Gross Settlement",
+    "Rapid Transfer Gross System",
+    "Real Time General Settlement",
+    "Reserve Transfer Gross Settlement"
+   ],
+   "correct_index": 0,
+   "explanation": "RTGS ହେଉଛି Real Time Gross Settlement: ପ୍ରତ୍ୟେକ ଟ୍ରାନ୍ସଫର ଅଲଗା ଅଲଗା ଓ ତୁରନ୍ତ ସମାଧାନ ହୁଏ ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଭାରତୀୟ ବ୍ୟାଙ୍କ ଶାଖାର IFSC କୋଡରେ କେତୋଟି ଅକ୍ଷର ଥାଏ?",
+   "options": [
+    "11",
+    "9",
+    "10",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "IFSC ରେ 11 ଅକ୍ଷର: ବ୍ୟାଙ୍କ ପାଇଁ 4 ଅକ୍ଷର, ଗୋଟିଏ 0, ଓ ଶାଖା ପାଇଁ 6 ଅକ୍ଷର ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ୟୁନିଫାଏଡ ପେମେଣ୍ଟସ ଇଣ୍ଟରଫେସ (UPI) କିଏ ବିକଶିତ କରିଥିଲା?",
+   "options": [
+    "ନ୍ୟାସନାଲ ପେମେଣ୍ଟସ କର୍ପୋରେସନ ଅଫ ଇଣ୍ଡିଆ",
+    "ଭାରତୀୟ ରିଜର୍ଭ ବ୍ୟାଙ୍କ",
+    "ଭାରତୀୟ ଷ୍ଟେଟ ବ୍ୟାଙ୍କ",
+    "SEBI"
+   ],
+   "correct_index": 0,
+   "explanation": "UPI କୁ ନ୍ୟାସନାଲ ପେମେଣ୍ଟସ କର୍ପୋରେସନ ଅଫ ଇଣ୍ଡିଆ (NPCI) ବିକଶିତ ଓ ପରିଚାଳନା କରେ ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବ୍ରାଉଜରର ଠିକଣା ବାରରେ ତାଲା ଚିହ୍ନ ଓ 'https' କ'ଣ ସୂଚାଏ?",
+   "options": [
+    "ୱେବସାଇଟ ସହ ସଂଯୋଗ ଏନକ୍ରିପ୍ଟେଡ",
+    "ୱେବସାଇଟଟି ସରକାରୀ",
+    "ୱେବସାଇଟରେ ବିଜ୍ଞାପନ ନାହିଁ",
+    "ୱେବସାଇଟ ମାଗଣା"
+   ],
+   "correct_index": 0,
+   "explanation": "HTTPS ବ୍ରାଉଜର ଓ ସର୍ଭର ମଧ୍ୟରେ TLS ଏନକ୍ରିପସନ ବ୍ୟବହାର କରେ; ଏହା ସାଇଟର ମାଲିକ କିଏ ତାହା ନିଶ୍ଚିତ କରେ ନାହିଁ ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ବ୍ୟାଙ୍କ ନାମରେ ଆସି ଆପଣଙ୍କ ପାସୱାର୍ଡ 'ଯାଞ୍ଚ' କରିବାକୁ କହୁଥିବା ନକଲି ଇ-ମେଲ କେଉଁଥିର ଉଦାହରଣ?",
+   "options": [
+    "ଫିସିଙ୍ଗ",
+    "ସ୍ପାମିଙ୍ଗ",
+    "ସର୍ଭର ହ୍ୟାକିଙ୍ଗ",
+    "କୁକିଜ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଫିସିଙ୍ଗରେ ଠକାମି ବାର୍ତ୍ତା ଦ୍ୱାରା ଲୋକଙ୍କଠାରୁ ପାସୱାର୍ଡ, OTP ବା କାର୍ଡ ବିବରଣୀ ହାସଲ କରାଯାଏ ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି ୱେବ ବ୍ରାଉଜର?",
+   "options": [
+    "Mozilla Firefox",
+    "Bing",
+    "Gmail",
+    "Java"
+   ],
+   "correct_index": 0,
+   "explanation": "Firefox ବ୍ରାଉଜର; Bing ସର୍ଚ୍ଚ ଇଞ୍ଜିନ, Gmail ଇ-ମେଲ ସେବା ଓ Java ପ୍ରୋଗ୍ରାମିଂ ଭାଷା ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଗୋଟିଏ IPv4 ଠିକଣା କେତେ ବିଟରେ ଗଠିତ?",
+   "options": [
+    "32",
+    "16",
+    "64",
+    "128"
+   ],
+   "correct_index": 0,
+   "explanation": "IPv4 ଠିକଣା 32 ବିଟ (ଚାରୋଟି 8-ବିଟ ସଂଖ୍ୟା); IPv6 ଠିକଣା 128 ବିଟ ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଇଣ୍ଟରନେଟରେ DNS ର ମୁଖ୍ୟ କାର୍ଯ୍ୟ କ'ଣ?",
+   "options": [
+    "ଡୋମେନ ନାମକୁ IP ଠିକଣାରେ ପରିବର୍ତ୍ତନ କରିବା",
+    "ଇ-ମେଲ ଏନକ୍ରିପ୍ଟ କରିବା",
+    "ଉପକରଣକୁ MAC ଠିକଣା ଦେବା",
+    "କମ୍ପ୍ୟୁଟର ଭାଇରସ ଅଟକାଇବା"
+   ],
+   "correct_index": 0,
+   "explanation": "Domain Name System ମଣିଷ ପଢ଼ିପାରୁଥିବା ନାମ (ଯେପରି example.com) କୁ ସାଂଖ୍ୟିକ IP ଠିକଣା ସହ ଯୋଡ଼େ ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "student@example.org ଇ-ମେଲ ଠିକଣାରେ @ ପରର ଅଂଶ କ'ଣ?",
+   "options": [
+    "ଡୋମେନ ନାମ",
+    "ୟୁଜର ନାମ",
+    "ପ୍ରୋଟୋକଲ",
+    "ପୋର୍ଟ ନମ୍ବର"
+   ],
+   "correct_index": 0,
+   "explanation": "@ ପୂର୍ବ ଅଂଶ ୟୁଜର ନାମ ଓ @ ପରର ଅଂଶ ମେଲ ସର୍ଭରର ଡୋମେନ ।",
+   "difficulty": "hard"
+  }
+ ]
+}

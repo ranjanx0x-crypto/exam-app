@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "reasoning-ability",
+ "topicId": "puzzles",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "Six persons P, Q, R, S, T, U sit in a row facing north. Q is third from the left end. R is immediately right of Q. S is second to the right of R. P is at one of the ends. T is not next to P.\nWho sits at the right end?",
+   "options": [
+    "S",
+    "T",
+    "P",
+    "U"
+   ],
+   "correct_index": 0,
+   "explanation": "Q = 3, R = 4, S = 6, so P = 1. T cannot be 2, so T = 5, U = 2. Order: P U Q R T S.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Six persons P, Q, R, S, T, U sit in a row facing north. Q is third from the left end. R is immediately right of Q. S is second to the right of R. P is at one of the ends. T is not next to P.\nWho sits between U and R?",
+   "options": [
+    "Q",
+    "T",
+    "P",
+    "S"
+   ],
+   "correct_index": 0,
+   "explanation": "Order P U Q R T S: Q is between U and R.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Six persons P, Q, R, S, T, U sit in a row facing north. Q is third from the left end. R is immediately right of Q. S is second to the right of R. P is at one of the ends. T is not next to P.\nHow many persons sit between P and T?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "P = 1, T = 5: U, Q, R sit between them.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Six persons P, Q, R, S, T, U sit in a row facing north. Q is third from the left end. R is immediately right of Q. S is second to the right of R. P is at one of the ends. T is not next to P.\nWho is immediately left of T?",
+   "options": [
+    "R",
+    "S",
+    "Q",
+    "U"
+   ],
+   "correct_index": 0,
+   "explanation": "Order P U Q R T S: R is at 4, T at 5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Six persons P, Q, R, S, T, U sit in a row facing north. Q is third from the left end. R is immediately right of Q. S is second to the right of R. P is at one of the ends. T is not next to P.\nIf U and T swap seats, who is immediately right of U?",
+   "options": [
+    "S",
+    "R",
+    "Q",
+    "P"
+   ],
+   "correct_index": 0,
+   "explanation": "After the swap U is at 5, so S (at 6) is to U's right.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Eight persons A–H sit around a round table facing the centre. B is second to the right of A. C is opposite A. D is immediately left of C. E is opposite B. F sits between A and E. G is immediately right of C.\nWho sits opposite F?",
+   "options": [
+    "D",
+    "G",
+    "H",
+    "B"
+   ],
+   "correct_index": 0,
+   "explanation": "Clockwise from A: A, F, E, G, C, D, B, H. F (seat 2) is opposite D (seat 6).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Eight persons A–H sit around a round table facing the centre. B is second to the right of A. C is opposite A. D is immediately left of C. E is opposite B. F sits between A and E. G is immediately right of C.\nWho is immediately right of A?",
+   "options": [
+    "H",
+    "F",
+    "B",
+    "E"
+   ],
+   "correct_index": 0,
+   "explanation": "Facing the centre, right is anticlockwise. Clockwise order A, F, E, G, C, D, B, H, so H is on A's right.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Eight persons A–H sit around a round table facing the centre. B is second to the right of A. C is opposite A. D is immediately left of C. E is opposite B. F sits between A and E. G is immediately right of C.\nWho sits opposite G?",
+   "options": [
+    "H",
+    "A",
+    "B",
+    "F"
+   ],
+   "correct_index": 0,
+   "explanation": "Clockwise A, F, E, G, C, D, B, H: G (seat 4) faces H (seat 8).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Eight persons A–H sit around a round table facing the centre. B is second to the right of A. C is opposite A. D is immediately left of C. E is opposite B. F sits between A and E. G is immediately right of C.\nGoing clockwise from E to B, how many persons sit between them?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "E → G, C, D → B: three persons.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Eight persons A–H sit around a round table facing the centre. B is second to the right of A. C is opposite A. D is immediately left of C. E is opposite B. F sits between A and E. G is immediately right of C.\nWhich pair sits opposite each other?",
+   "options": [
+    "G and H",
+    "F and G",
+    "E and D",
+    "B and H"
+   ],
+   "correct_index": 0,
+   "explanation": "Opposite pairs: A–C, F–D, E–B, G–H.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "J, K, L, M, N live on floors 1 (bottom) to 5, one per floor. M lives on floor 4. J lives immediately below M. N lives above K. L does not live on an even floor. K does not live on floor 1.\nWho lives on the top floor?",
+   "options": [
+    "N",
+    "K",
+    "L",
+    "M"
+   ],
+   "correct_index": 0,
+   "explanation": "J = 3. Left: 1, 2, 5. L odd → 1 or 5; K ≠ 1; N above K forces K = 2, N = 5, L = 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "J, K, L, M, N live on floors 1 (bottom) to 5, one per floor. M lives on floor 4. J lives immediately below M. N lives above K. L does not live on an even floor. K does not live on floor 1.\nWho lives immediately above K?",
+   "options": [
+    "J",
+    "M",
+    "L",
+    "N"
+   ],
+   "correct_index": 0,
+   "explanation": "Floors: 1 L, 2 K, 3 J, 4 M, 5 N.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "J, K, L, M, N live on floors 1 (bottom) to 5, one per floor. M lives on floor 4. J lives immediately below M. N lives above K. L does not live on an even floor. K does not live on floor 1.\nHow many persons live between L and M?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "None"
+   ],
+   "correct_index": 0,
+   "explanation": "L = 1, M = 4: K and J live between.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "J, K, L, M, N live on floors 1 (bottom) to 5, one per floor. M lives on floor 4. J lives immediately below M. N lives above K. L does not live on an even floor. K does not live on floor 1.\nWho lives on floor 2?",
+   "options": [
+    "K",
+    "L",
+    "J",
+    "N"
+   ],
+   "correct_index": 0,
+   "explanation": "Floors: 1 L, 2 K, 3 J, 4 M, 5 N.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "J, K, L, M, N live on floors 1 (bottom) to 5, one per floor. M lives on floor 4. J lives immediately below M. N lives above K. L does not live on an even floor. K does not live on floor 1.\nWhich statement is true?",
+   "options": [
+    "L lives on the lowest floor",
+    "J lives above M",
+    "N lives immediately above J",
+    "K lives on an odd floor"
+   ],
+   "correct_index": 0,
+   "explanation": "L = floor 1. J is below M, M (not N) is above J, and K is on floor 2.",
+   "difficulty": "hard"
+  }
+ ]
+}

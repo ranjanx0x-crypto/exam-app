@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "statement-conclusion-courses-of-action-and-decision-maki",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "Statement: All candidates must carry a valid photo ID to the exam hall. Conclusions: I. Candidates without a valid photo ID may not be allowed to sit the exam. II. Photo IDs are easily forged.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "I follows from the rule; II is unrelated to the statement.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: The government has raised the minimum support price of paddy by 7%. Conclusions: I. Paddy farmers' income may rise. II. The government wants to support paddy farmers.",
+   "options": [
+    "Both I and II follow",
+    "Only I follows",
+    "Only II follows",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "A higher MSP can raise farm income, and the move shows intent to support farmers; both follow.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: \"Use our toothpaste — nine out of ten dentists recommend it.\" Conclusions: I. The advertiser expects people to trust dentists' opinions. II. Dentists use no other toothpaste.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The ad relies on trust in dentists (I). \"Recommend\" does not mean they use only this brand (II).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: Of 120 students in a class, 70 passed Mathematics and 80 passed Science. Conclusions: I. At least 30 students passed both subjects. II. Some students failed both subjects.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "70 + 80 − 120 = 30, so at least 30 passed both. It is possible that nobody failed both, so II does not follow.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: Chilika Lake in Odisha is the largest brackish-water lagoon in India. Conclusions: I. Chilika contains a mix of sea water and fresh water. II. There is no other lagoon in India.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "Brackish water means a mix of salt and fresh water (I). \"Largest\" implies others exist, so II is false.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: No doctor is a lawyer. Some lawyers are judges. Conclusions: I. Some judges are not doctors. II. No judge is a doctor.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The judges who are lawyers cannot be doctors, so I follows. Other judges may be doctors, so II does not.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: All pens are blue. Some blue things are costly. Conclusions: I. Some pens are costly. II. Some costly things are blue.",
+   "options": [
+    "Only II follows",
+    "Only I follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The costly blue things may not be pens, so I does not follow. II is the converse of \"some blue things are costly\", so it follows.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: Since a new flyover opened, travel time between Station Square and the airport has fallen from 40 to 15 minutes. Conclusions: I. The flyover has reduced congestion on that route. II. All traffic problems in the city have been solved.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "I is a reasonable inference; II is an over-generalisation.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: A is taller than B; B is taller than C; D is shorter than C. Conclusions: I. A is taller than D. II. D is the shortest of the four.",
+   "options": [
+    "Both I and II follow",
+    "Only I follows",
+    "Only II follows",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "Order: A > B > C > D, so both follow.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: Some books are pens. All pens are chairs. Conclusions: I. Some books are chairs. II. All chairs are books.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The books that are pens are chairs (I). Nothing says every chair is a book (II).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: Onion prices rose sharply after untimely rain destroyed crops in the major producing states. Conclusions: I. The supply of onions fell. II. Untimely rain can affect crop prices.",
+   "options": [
+    "Both I and II follow",
+    "Only I follows",
+    "Only II follows",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "Crop loss reduced supply (I), and the statement itself shows rain affecting prices (II).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: Either the meeting will be held on Monday or it will be postponed to next week. It was not held on Monday. Conclusions: I. The meeting has been postponed to next week. II. The meeting has been cancelled.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "With only two possibilities and the first ruled out, I follows; cancellation is not one of the options.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: Every club member who plays chess also plays carrom. Rina is a club member who does not play carrom. Conclusions: I. Rina does not play chess. II. Rina plays cricket.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "If Rina played chess she would play carrom, so I follows. Nothing is said about cricket.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: Some cats are dogs. No dog is a rat. Conclusions: I. Some cats are not rats. II. Some rats are cats.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The cats that are dogs are not rats (I). Whether any rat is a cat is unknown (II).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: The state government has launched a scheme giving free bicycles to girl students of Class 9. Conclusions: I. All girls in the state will now come to school by bicycle. II. The government does not care about boys.",
+   "options": [
+    "Neither I nor II follows",
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow"
+   ],
+   "correct_index": 0,
+   "explanation": "Both are extreme and cannot be drawn from the statement.",
+   "difficulty": "hard"
+  }
+ ]
+}

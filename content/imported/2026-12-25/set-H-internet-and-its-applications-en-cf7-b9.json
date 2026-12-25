@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "information-technology",
+ "topicId": "internet-and-its-applications",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Who invented the World Wide Web?",
+   "options": [
+    "Tim Berners-Lee",
+    "Vint Cerf",
+    "Bill Gates",
+    "Charles Babbage"
+   ],
+   "correct_index": 0,
+   "explanation": "Tim Berners-Lee proposed and built the World Wide Web at CERN in 1989–91.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What does HTTP stand for?",
+   "options": [
+    "HyperText Transfer Protocol",
+    "High Transfer Text Protocol",
+    "HyperText Transmission Process",
+    "Hyperlink Text Transfer Protocol"
+   ],
+   "correct_index": 0,
+   "explanation": "HTTP is the HyperText Transfer Protocol used to transfer web pages.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which protocol is used to send e-mail from a client to a mail server?",
+   "options": [
+    "SMTP",
+    "FTP",
+    "POP3",
+    "HTTP"
+   ],
+   "correct_index": 0,
+   "explanation": "SMTP (Simple Mail Transfer Protocol) sends mail; POP3 and IMAP are used to receive it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In an e-mail, which field lets you add recipients whose addresses are hidden from the other recipients?",
+   "options": [
+    "BCC",
+    "To",
+    "Subject",
+    "CC"
+   ],
+   "correct_index": 0,
+   "explanation": "BCC (blind carbon copy) recipients are not shown to others; CC addresses are visible to everyone.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the full form of URL?",
+   "options": [
+    "Uniform Resource Locator",
+    "Universal Resource Link",
+    "Uniform Retrieval Locator",
+    "Universal Routing Locator"
+   ],
+   "correct_index": 0,
+   "explanation": "URL means Uniform Resource Locator, the address of a resource on the web.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the full form of NEFT?",
+   "options": [
+    "National Electronic Funds Transfer",
+    "Net Electronic Fund Transaction",
+    "National Exchange Fund Transfer",
+    "New Electronic Financial Transfer"
+   ],
+   "correct_index": 0,
+   "explanation": "NEFT is National Electronic Funds Transfer, an RBI-run system for transferring money between banks.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In banking, RTGS stands for:",
+   "options": [
+    "Real Time Gross Settlement",
+    "Rapid Transfer Gross System",
+    "Real Time General Settlement",
+    "Reserve Transfer Gross Settlement"
+   ],
+   "correct_index": 0,
+   "explanation": "RTGS is Real Time Gross Settlement: each transfer is settled individually and immediately.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many characters does an Indian bank branch IFSC code have?",
+   "options": [
+    "11",
+    "9",
+    "10",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "IFSC is 11 characters: 4 letters for the bank, a 0, and 6 characters for the branch.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Unified Payments Interface (UPI) was developed by:",
+   "options": [
+    "National Payments Corporation of India",
+    "Reserve Bank of India",
+    "State Bank of India",
+    "SEBI"
+   ],
+   "correct_index": 0,
+   "explanation": "UPI was developed and is operated by the National Payments Corporation of India (NPCI).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A padlock icon and 'https' in a browser's address bar indicate that:",
+   "options": [
+    "the connection to the website is encrypted",
+    "the website is owned by the government",
+    "the website has no advertisements",
+    "the website is free to use"
+   ],
+   "correct_index": 0,
+   "explanation": "HTTPS uses TLS encryption between the browser and the server; it does not guarantee who owns the site.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A fake e-mail that pretends to be from a bank and asks you to 'verify' your password is an example of:",
+   "options": [
+    "Phishing",
+    "Spamming",
+    "Hacking a server",
+    "Cookies"
+   ],
+   "correct_index": 0,
+   "explanation": "Phishing uses deceptive messages to trick people into revealing passwords, OTPs or card details.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of the following is a web browser?",
+   "options": [
+    "Mozilla Firefox",
+    "Bing",
+    "Gmail",
+    "Java"
+   ],
+   "correct_index": 0,
+   "explanation": "Firefox is a browser; Bing is a search engine, Gmail an e-mail service and Java a programming language.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An IPv4 address is made up of how many bits?",
+   "options": [
+    "32",
+    "16",
+    "64",
+    "128"
+   ],
+   "correct_index": 0,
+   "explanation": "IPv4 addresses are 32 bits (four 8-bit numbers); IPv6 addresses are 128 bits.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the main function of DNS on the Internet?",
+   "options": [
+    "Translating domain names into IP addresses",
+    "Encrypting e-mail messages",
+    "Assigning MAC addresses to devices",
+    "Blocking computer viruses"
+   ],
+   "correct_index": 0,
+   "explanation": "The Domain Name System maps human-readable names such as example.com to numeric IP addresses.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In the e-mail address student@example.org, the part after the @ symbol is the:",
+   "options": [
+    "domain name",
+    "user name",
+    "protocol",
+    "port number"
+   ],
+   "correct_index": 0,
+   "explanation": "The part before @ is the user name and the part after @ is the domain of the mail server.",
+   "difficulty": "hard"
+  }
+ ]
+}

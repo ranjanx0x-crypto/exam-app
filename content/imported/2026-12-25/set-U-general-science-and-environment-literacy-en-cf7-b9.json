@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "general-aptitude-test",
+ "topicId": "general-science-and-environment-literacy",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "CRISPR-Cas9, often in the news, is a technology used for:",
+   "options": [
+    "Gene editing",
+    "Satellite navigation",
+    "Quantum computing",
+    "Nuclear fusion"
+   ],
+   "correct_index": 0,
+   "explanation": "CRISPR-Cas9 lets scientists cut and edit DNA at precise locations.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "mRNA vaccines work by:",
+   "options": [
+    "Giving cells instructions to make a viral protein that triggers immunity",
+    "Injecting live weakened virus",
+    "Changing the person's DNA",
+    "Supplying ready-made antibodies"
+   ],
+   "correct_index": 0,
+   "explanation": "mRNA instructs cells to make an antigen (e.g., spike protein); it does not enter the nucleus or alter DNA.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which isotope is commonly used as fuel in nuclear power reactors?",
+   "options": [
+    "Uranium-235",
+    "Uranium-238",
+    "Carbon-14",
+    "Cobalt-60"
+   ],
+   "correct_index": 0,
+   "explanation": "U-235 is fissile. U-238 is the common isotope; Co-60 is used in radiotherapy; C-14 in dating.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Antibiotics are effective against:",
+   "options": [
+    "Bacteria",
+    "Viruses",
+    "Both bacteria and viruses",
+    "Fungi only"
+   ],
+   "correct_index": 0,
+   "explanation": "Antibiotics target bacterial structures and processes; they do not work on viruses.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A geostationary satellite orbits at about what height above the equator?",
+   "options": [
+    "36,000 km",
+    "400 km",
+    "2,000 km",
+    "3,84,000 km"
+   ],
+   "correct_index": 0,
+   "explanation": "About 35,786 km; its period equals one day, so it appears fixed. 400 km is the ISS altitude.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these is a greenhouse gas with much higher global warming potential per molecule than CO₂?",
+   "options": [
+    "Methane",
+    "Nitrogen",
+    "Oxygen",
+    "Argon"
+   ],
+   "correct_index": 0,
+   "explanation": "Methane traps far more heat per molecule than CO₂ (about 28 times over 100 years).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The 'Higgs boson' is associated with:",
+   "options": [
+    "Giving particles mass",
+    "Holding the nucleus together",
+    "Carrying the electromagnetic force",
+    "Radioactive decay"
+   ],
+   "correct_index": 0,
+   "explanation": "The Higgs field gives elementary particles mass; the boson was observed at CERN in 2012.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Insulin is produced by which cells?",
+   "options": [
+    "Beta cells of the islets of Langerhans",
+    "Alpha cells of the pancreas",
+    "Liver hepatocytes",
+    "Adrenal cortex"
+   ],
+   "correct_index": 0,
+   "explanation": "Beta cells make insulin; alpha cells make glucagon.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which element is used in solar cells most commonly?",
+   "options": [
+    "Silicon",
+    "Copper",
+    "Lead",
+    "Sodium"
+   ],
+   "correct_index": 0,
+   "explanation": "Most photovoltaic cells use crystalline silicon, a semiconductor.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In LED lighting, light is produced by:",
+   "options": [
+    "Electroluminescence in a semiconductor",
+    "Heating a filament",
+    "Gas discharge in mercury vapour",
+    "Chemical combustion"
+   ],
+   "correct_index": 0,
+   "explanation": "Electrons recombine with holes at a p-n junction, releasing photons.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which disease is caused by a protozoan?",
+   "options": [
+    "Malaria",
+    "Tuberculosis",
+    "Polio",
+    "Typhoid"
+   ],
+   "correct_index": 0,
+   "explanation": "Malaria is caused by Plasmodium (protozoan). TB and typhoid are bacterial; polio is viral.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The 'Chandrayaan-3' mission (2023) achieved a soft landing near the Moon's:",
+   "options": [
+    "South polar region",
+    "North pole",
+    "Equator",
+    "Far side"
+   ],
+   "correct_index": 0,
+   "explanation": "Vikram landed near the lunar south pole on 23 August 2023, a first for any country.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Hard water does not lather easily with soap because of dissolved:",
+   "options": [
+    "Calcium and magnesium salts",
+    "Sodium and potassium salts",
+    "Iron oxides only",
+    "Carbon dioxide"
+   ],
+   "correct_index": 0,
+   "explanation": "Ca²⁺ and Mg²⁺ ions form insoluble scum with soap.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which blood cells are mainly responsible for clotting?",
+   "options": [
+    "Platelets",
+    "RBCs",
+    "WBCs",
+    "Lymphocytes"
+   ],
+   "correct_index": 0,
+   "explanation": "Platelets (thrombocytes) start clot formation.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Optical fibres carry signals using the principle of:",
+   "options": [
+    "Total internal reflection",
+    "Refraction only",
+    "Diffraction",
+    "Polarisation"
+   ],
+   "correct_index": 0,
+   "explanation": "Light is trapped inside the core by repeated total internal reflection.",
+   "difficulty": "hard"
+  }
+ ]
+}

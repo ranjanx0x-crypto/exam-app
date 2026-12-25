@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "reasoning-ability",
+ "topicId": "data-sufficiency-and-logical-reasoning",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Statement: 'Use only our brand of filter to get safe drinking water.' Assumptions: I. People want safe drinking water. II. Other filters are of no use at all.",
+   "options": [
+    "Only I is implicit",
+    "Only II is implicit",
+    "Both are implicit",
+    "Neither is implicit"
+   ],
+   "correct_index": 0,
+   "explanation": "The advert assumes people want safe water. Claiming superiority does not assume all other filters are useless.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: The city council has decided to plant 10,000 trees along the highways this monsoon. Assumptions: I. Saplings planted in the monsoon are likely to survive. II. The council has the resources to plant them.",
+   "options": [
+    "Both are implicit",
+    "Only I is implicit",
+    "Only II is implicit",
+    "Neither is implicit"
+   ],
+   "correct_index": 0,
+   "explanation": "Choosing the monsoon assumes better survival; deciding to do it assumes the means exist.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: Attendance in the town's government schools rose sharply after free mid-day meals were introduced. Which inference is most strongly supported?",
+   "options": [
+    "The meals were probably one reason for the rise",
+    "Teachers improved at the same time",
+    "Private schools closed down",
+    "Children had no food at home"
+   ],
+   "correct_index": 0,
+   "explanation": "The timing suggests a link; the other options add facts not in the statement.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: 'Applicants must be below 32 years of age on 1 January.' Ravi turned 32 on 15 December last year. Conclusion: I. Ravi is eligible. II. Ravi is not eligible.",
+   "options": [
+    "Only II follows",
+    "Only I follows",
+    "Either I or II",
+    "Neither follows"
+   ],
+   "correct_index": 0,
+   "explanation": "On 1 January Ravi is already 32, which is not below 32.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Statement: Most road accidents in the district happen between 10 p.m. and 2 a.m. Course of action: I. Increase night patrolling on accident-prone roads. II. Ban all vehicles at night.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both follow",
+    "Neither follows"
+   ],
+   "correct_index": 0,
+   "explanation": "I is practical and targeted; II is extreme and would stop essential transport.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Argument: 'Mobile phones should be banned in schools because some students use them to cheat.' Which statement most weakens this argument?",
+   "options": [
+    "Schools can block cheating with phone lockers during exams only",
+    "Many students own phones",
+    "Phones are expensive",
+    "Cheating also happened before phones"
+   ],
+   "correct_index": 0,
+   "explanation": "If the cheating problem can be solved without a full ban, the reason for the ban is weakened.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: The price of onions doubled within a week after heavy rain damaged crops in major producing states. Cause and effect: I. Crop damage. II. Price rise.",
+   "options": [
+    "I is the cause and II is its effect",
+    "II is the cause and I is its effect",
+    "Both are independent causes",
+    "Both are effects of a common cause"
+   ],
+   "correct_index": 0,
+   "explanation": "Damage cut supply, which raised the price.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Statement: All candidates who cleared the written test were called for the interview. Meena was not called for the interview. Which conclusion definitely follows?",
+   "options": [
+    "Meena did not clear the written test",
+    "Meena did not apply",
+    "Meena failed the interview",
+    "Meena cleared the test but was absent"
+   ],
+   "correct_index": 0,
+   "explanation": "Clearing the test ⇒ called. Not called ⇒ did not clear (contrapositive).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Argument: 'Our sales rose 20% after we changed the logo, so the new logo caused the rise.' What is the main flaw?",
+   "options": [
+    "It ignores other factors that may have raised sales",
+    "It uses percentages",
+    "It praises the logo",
+    "It does not mention the old logo"
+   ],
+   "correct_index": 0,
+   "explanation": "Something happening after a change does not prove the change caused it (festive season, discounts etc.).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: 'If it rains, the match will be cancelled.' The match was not cancelled. What can be concluded?",
+   "options": [
+    "It did not rain",
+    "It rained",
+    "The match was postponed",
+    "Nothing can be concluded"
+   ],
+   "correct_index": 0,
+   "explanation": "Rain ⇒ cancelled; not cancelled ⇒ no rain (contrapositive).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: 'If it rains, the match will be cancelled.' The match was cancelled. What can be concluded?",
+   "options": [
+    "Nothing definite about rain",
+    "It rained",
+    "It did not rain",
+    "The match will be replayed"
+   ],
+   "correct_index": 0,
+   "explanation": "The match may have been cancelled for another reason; affirming the result does not prove the cause.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: A survey of 200 people at a gym found that 90% exercise daily. Conclusion: 90% of the city's people exercise daily. The conclusion is:",
+   "options": [
+    "Invalid, because the sample is not representative",
+    "Valid, because 200 is a large number",
+    "Valid, because surveys are reliable",
+    "Invalid, because 90% is too high to be true"
+   ],
+   "correct_index": 0,
+   "explanation": "People at a gym are not a fair sample of the whole city.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: The government will provide free coaching for competitive exams to students from low-income families. Assumption: I. Such students may not afford private coaching. II. Coaching helps in competitive exams.",
+   "options": [
+    "Both are implicit",
+    "Only I is implicit",
+    "Only II is implicit",
+    "Neither is implicit"
+   ],
+   "correct_index": 0,
+   "explanation": "The scheme targets those who cannot pay and assumes coaching is useful.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is a fact rather than an opinion?",
+   "options": [
+    "The Mahanadi flows into the Bay of Bengal",
+    "Odia food is the tastiest in India",
+    "Puri beach is the most beautiful beach",
+    "Winter is the best season to visit Odisha"
+   ],
+   "correct_index": 0,
+   "explanation": "Only the first can be checked as true or false; the others are judgements.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Statement: No honest person takes bribes. Some officers take bribes. Which conclusion definitely follows?",
+   "options": [
+    "Some officers are not honest",
+    "All officers are dishonest",
+    "No officer is honest",
+    "Some honest people are officers"
+   ],
+   "correct_index": 0,
+   "explanation": "The officers who take bribes cannot be honest, so some officers are not honest. Nothing is known about the rest.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "english-language",
+ "topicId": "error-detection",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Identify the segment that contains a grammatical error: Neither of the two answers / are correct / for this question. / No error",
+   "options": [
+    "are correct",
+    "Neither of the two answers",
+    "for this question",
+    "No error"
+   ],
+   "correct_index": 0,
+   "explanation": "'Neither' is singular, so it takes 'is', not 'are'.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Identify the segment that contains a grammatical error: He has been living / in this town / since five years. / No error",
+   "options": [
+    "since five years",
+    "He has been living",
+    "in this town",
+    "No error"
+   ],
+   "correct_index": 0,
+   "explanation": "'Since' is used with a point of time; for a period of time use 'for five years'.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Identify the segment that contains a grammatical error: The news that you brought / are very encouraging / for all of us. / No error",
+   "options": [
+    "are very encouraging",
+    "The news that you brought",
+    "for all of us",
+    "No error"
+   ],
+   "correct_index": 0,
+   "explanation": "'News' is an uncountable noun and takes a singular verb: 'is very encouraging'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Identify the segment that contains a grammatical error: Despite of the heavy rain, / the match / continued as planned. / No error",
+   "options": [
+    "Despite of the heavy rain",
+    "the match",
+    "continued as planned",
+    "No error"
+   ],
+   "correct_index": 0,
+   "explanation": "'Despite' is never followed by 'of'; use 'Despite the heavy rain' or 'In spite of the heavy rain'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Identify the segment that contains a grammatical error: She has been working / at the bank / for ten years. / No error",
+   "options": [
+    "No error",
+    "She has been working",
+    "at the bank",
+    "for ten years"
+   ],
+   "correct_index": 0,
+   "explanation": "The present perfect continuous with 'for ten years' is correct, so the sentence has no error.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Identify the segment that contains a grammatical error: If I was you, / I would accept / the offer. / No error",
+   "options": [
+    "If I was you",
+    "I would accept",
+    "the offer",
+    "No error"
+   ],
+   "correct_index": 0,
+   "explanation": "For an imaginary condition the subjunctive 'were' is used: 'If I were you'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Identify the segment that contains a grammatical error: The captain, along with his players, / were present / at the ceremony. / No error",
+   "options": [
+    "were present",
+    "The captain, along with his players,",
+    "at the ceremony",
+    "No error"
+   ],
+   "correct_index": 0,
+   "explanation": "With 'along with', the verb agrees with the first subject 'The captain', so it should be 'was present'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the best improvement for the underlined part: He did not came to school yesterday. (underlined: did not came)",
+   "options": [
+    "did not come",
+    "does not came",
+    "not came",
+    "No improvement"
+   ],
+   "correct_index": 0,
+   "explanation": "After the auxiliary 'did', the base form of the verb is used: 'did not come'.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Choose the best improvement for the underlined part: Hardly had he reached the station when the train left. (underlined: when the train left)",
+   "options": [
+    "No improvement",
+    "than the train left",
+    "then the train left",
+    "but the train left"
+   ],
+   "correct_index": 0,
+   "explanation": "'Hardly ... when' is the correct pair, so the sentence needs no change.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the best improvement for the underlined part: I am looking forward to meet you. (underlined: to meet you)",
+   "options": [
+    "to meeting you",
+    "for meeting you",
+    "to meet with you",
+    "No improvement"
+   ],
+   "correct_index": 0,
+   "explanation": "In 'look forward to', 'to' is a preposition, so it is followed by a gerund: 'to meeting you'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the best improvement for the underlined part: The more you practise, better you become. (underlined: better you become)",
+   "options": [
+    "the better you become",
+    "more better you become",
+    "best you become",
+    "No improvement"
+   ],
+   "correct_index": 0,
+   "explanation": "The 'the + comparative ..., the + comparative' structure needs 'the' in both parts.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the best improvement for the underlined part: Scarcely had I left the house than it began to rain. (underlined: than it began)",
+   "options": [
+    "when it began",
+    "that it began",
+    "then it began",
+    "No improvement"
+   ],
+   "correct_index": 0,
+   "explanation": "'Scarcely' pairs with 'when'; 'than' is used only with 'no sooner'.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Choose the best improvement for the underlined part: He is senior than me by two years. (underlined: senior than me)",
+   "options": [
+    "senior to me",
+    "senior from me",
+    "senior over me",
+    "No improvement"
+   ],
+   "correct_index": 0,
+   "explanation": "Latin comparatives such as senior, junior, superior and inferior take 'to', not 'than'.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Choose the best improvement for the underlined part: Unless you do not work hard, you will not pass. (underlined: Unless you do not work hard)",
+   "options": [
+    "Unless you work hard",
+    "Until you do not work hard",
+    "Unless you will work hard",
+    "No improvement"
+   ],
+   "correct_index": 0,
+   "explanation": "'Unless' already means 'if not', so adding 'do not' creates a double negative.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Identify the segment that contains a grammatical error: Mathematics are / my favourite subject / at school. / No error",
+   "options": [
+    "Mathematics are",
+    "my favourite subject",
+    "at school",
+    "No error"
+   ],
+   "correct_index": 0,
+   "explanation": "Names of subjects ending in -s, like Mathematics and Physics, take a singular verb: 'Mathematics is'.",
+   "difficulty": "hard"
+  }
+ ]
+}

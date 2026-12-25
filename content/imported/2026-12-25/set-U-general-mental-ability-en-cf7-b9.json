@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "general-aptitude-test",
+ "topicId": "general-mental-ability",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "P, Q, R, S and T sit in a row facing north. R is in the middle. P is immediately to the left of R. T is at the right end. Q is not next to P. Who is at the left end?",
+   "options": [
+    "S",
+    "Q",
+    "P",
+    "T"
+   ],
+   "correct_index": 0,
+   "explanation": "R is 3rd, P 2nd, T 5th. Q cannot be 1st or 3rd (next to P), so Q is 4th and S is 1st.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the next term: 1, 2, 6, 15, 31, 56, ?",
+   "options": [
+    "92",
+    "87",
+    "91",
+    "81"
+   ],
+   "correct_index": 0,
+   "explanation": "Differences are 1, 4, 9, 16, 25, so the next is 36: 56 + 36 = 92.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a code, COMPUTER is written as RFUVQNPC. How is MEDICINE written in that code?",
+   "options": [
+    "EOJDJEFM",
+    "EOJDJFEM",
+    "FOJDJEFN",
+    "EOJCJEFM"
+   ],
+   "correct_index": 0,
+   "explanation": "Reverse the word (RETUPMOC), keep the first and last letters, and shift the inner letters by +1. MEDICINE reversed is ENICIDEM, which gives E OJDJEF M.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: All pens are books. Some books are bags. No bag is a box. Conclusions: I. Some pens are bags. II. Some books are not boxes.",
+   "options": [
+    "Only II follows",
+    "Only I follows",
+    "Both follow",
+    "Neither follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The books that are bags cannot be boxes, so II follows. Pens and bags have no definite link, so I does not follow.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the angle between the hour and minute hands of a clock at 7:20?",
+   "options": [
+    "100°",
+    "110°",
+    "90°",
+    "95°"
+   ],
+   "correct_index": 0,
+   "explanation": "Angle = |30H - 5.5M| = |210 - 110| = 100°.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "1 January 2025 was a Wednesday. What day of the week was 15 August 2025?",
+   "options": [
+    "Friday",
+    "Thursday",
+    "Saturday",
+    "Wednesday"
+   ],
+   "correct_index": 0,
+   "explanation": "Days from 1 Jan to 15 Aug = 31+28+31+30+31+30+31+14 = 226; 226 mod 7 = 2, so Wednesday + 2 = Friday.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Pointing to a man, Rina said, 'His mother is the only daughter of my mother.' How is Rina related to the man?",
+   "options": [
+    "Mother",
+    "Aunt",
+    "Sister",
+    "Grandmother"
+   ],
+   "correct_index": 0,
+   "explanation": "The only daughter of Rina's mother is Rina herself, so Rina is the man's mother.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A man walks 10 m north, turns right and walks 6 m, turns right and walks 26 m, then turns left and walks 6 m. How far and in which direction is he from the start?",
+   "options": [
+    "20 m south-east",
+    "20 m south-west",
+    "28 m south-east",
+    "16 m south"
+   ],
+   "correct_index": 0,
+   "explanation": "Net: 12 m east and 16 m south. Distance = sqrt(144 + 256) = 20 m, towards the south-east.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Five boxes V, W, X, Y, Z have different weights. W is heavier than X but lighter than Z. V is lighter than X. Y is heavier than Z. Which box is the third heaviest?",
+   "options": [
+    "W",
+    "Z",
+    "X",
+    "Y"
+   ],
+   "correct_index": 0,
+   "explanation": "Order: Y > Z > W > X > V, so W is third.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: No teacher is a lawyer. All lawyers are doctors. Conclusions: I. Some doctors are not teachers. II. No doctor is a teacher.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both follow",
+    "Neither follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The doctors who are lawyers are not teachers, so I follows. Other doctors may be teachers, so II does not follow.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which number does not belong with the others: 37, 53, 71, 91, 113?",
+   "options": [
+    "91",
+    "53",
+    "113",
+    "71"
+   ],
+   "correct_index": 0,
+   "explanation": "All are primes except 91 = 7 x 13.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the missing number. Row 1: 3, 4, 25. Row 2: 5, 12, 169. Row 3: 8, 15, ?",
+   "options": [
+    "289",
+    "529",
+    "225",
+    "361"
+   ],
+   "correct_index": 0,
+   "explanation": "Third number = a² + b²: 64 + 225 = 289.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is R's age? Statement I: R is 4 years older than S. Statement II: The sum of the ages of R and S is 30.",
+   "options": [
+    "Both statements together are needed",
+    "Statement I alone is sufficient",
+    "Statement II alone is sufficient",
+    "Even both together are not sufficient"
+   ],
+   "correct_index": 0,
+   "explanation": "Together: R - S = 4 and R + S = 30 give R = 17. Neither statement alone is enough.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a row of 40 students, Amit is 14th from the left and Bina is 17th from the right. How many students are between them?",
+   "options": [
+    "9",
+    "10",
+    "8",
+    "11"
+   ],
+   "correct_index": 0,
+   "explanation": "Bina is 40 - 17 + 1 = 24th from the left. Between them: 24 - 14 - 1 = 9.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A cube painted on all faces is cut into 64 equal smaller cubes. How many small cubes have exactly two faces painted?",
+   "options": [
+    "24",
+    "8",
+    "16",
+    "32"
+   ],
+   "correct_index": 0,
+   "explanation": "n = 4 cubes per edge; cubes with two painted faces = 12(n - 2) = 24.",
+   "difficulty": "hard"
+  }
+ ]
+}

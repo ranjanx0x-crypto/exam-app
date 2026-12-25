@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "english-language",
+ "topicId": "error-detection",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ବ୍ୟାକରଣଗତ ତ୍ରୁଟି ଥିବା ଅଂଶ ଚିହ୍ନଟ କରନ୍ତୁ: Neither of the two answers / are correct / for this question. / No error",
+   "options": [
+    "are correct",
+    "Neither of the two answers",
+    "for this question",
+    "No error"
+   ],
+   "correct_index": 0,
+   "explanation": "'Neither' ଏକବଚନ, ତେଣୁ 'are' ବଦଳରେ 'is' ହେବ ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ବ୍ୟାକରଣଗତ ତ୍ରୁଟି ଥିବା ଅଂଶ ଚିହ୍ନଟ କରନ୍ତୁ: He has been living / in this town / since five years. / No error",
+   "options": [
+    "since five years",
+    "He has been living",
+    "in this town",
+    "No error"
+   ],
+   "correct_index": 0,
+   "explanation": "'Since' ନିର୍ଦ୍ଦିଷ୍ଟ ସମୟ ବିନ୍ଦୁ ସହ ବ୍ୟବହୃତ; ସମୟର ଅବଧି ପାଇଁ 'for five years' ହେବ ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ବ୍ୟାକରଣଗତ ତ୍ରୁଟି ଥିବା ଅଂଶ ଚିହ୍ନଟ କରନ୍ତୁ: The news that you brought / are very encouraging / for all of us. / No error",
+   "options": [
+    "are very encouraging",
+    "The news that you brought",
+    "for all of us",
+    "No error"
+   ],
+   "correct_index": 0,
+   "explanation": "'News' ଅଗଣନୀୟ ବିଶେଷ୍ୟ, ଏହା ସହ ଏକବଚନ କ୍ରିୟା 'is' ବସେ ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବ୍ୟାକରଣଗତ ତ୍ରୁଟି ଥିବା ଅଂଶ ଚିହ୍ନଟ କରନ୍ତୁ: Despite of the heavy rain, / the match / continued as planned. / No error",
+   "options": [
+    "Despite of the heavy rain",
+    "the match",
+    "continued as planned",
+    "No error"
+   ],
+   "correct_index": 0,
+   "explanation": "'Despite' ପରେ 'of' ବସେ ନାହିଁ; 'Despite the heavy rain' ବା 'In spite of the heavy rain' ଠିକ ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବ୍ୟାକରଣଗତ ତ୍ରୁଟି ଥିବା ଅଂଶ ଚିହ୍ନଟ କରନ୍ତୁ: She has been working / at the bank / for ten years. / No error",
+   "options": [
+    "No error",
+    "She has been working",
+    "at the bank",
+    "for ten years"
+   ],
+   "correct_index": 0,
+   "explanation": "'for ten years' ସହ Present Perfect Continuous ଠିକ ଅଛି, ତେଣୁ ବାକ୍ୟରେ କୌଣସି ତ୍ରୁଟି ନାହିଁ ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବ୍ୟାକରଣଗତ ତ୍ରୁଟି ଥିବା ଅଂଶ ଚିହ୍ନଟ କରନ୍ତୁ: If I was you, / I would accept / the offer. / No error",
+   "options": [
+    "If I was you",
+    "I would accept",
+    "the offer",
+    "No error"
+   ],
+   "correct_index": 0,
+   "explanation": "କାଳ୍ପନିକ ସର୍ତ୍ତ ପାଇଁ 'were' ବ୍ୟବହୃତ ହୁଏ: 'If I were you' ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବ୍ୟାକରଣଗତ ତ୍ରୁଟି ଥିବା ଅଂଶ ଚିହ୍ନଟ କରନ୍ତୁ: The captain, along with his players, / were present / at the ceremony. / No error",
+   "options": [
+    "were present",
+    "The captain, along with his players,",
+    "at the ceremony",
+    "No error"
+   ],
+   "correct_index": 0,
+   "explanation": "'along with' ଥିଲେ କ୍ରିୟା ପ୍ରଥମ କର୍ତ୍ତା 'The captain' ଅନୁସାରେ ହୁଏ, ତେଣୁ 'was present' ହେବ ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ରେଖାଙ୍କିତ ଅଂଶର ସର୍ବୋତ୍ତମ ସଂଶୋଧନ ବାଛନ୍ତୁ: He did not came to school yesterday. (ରେଖାଙ୍କିତ: did not came)",
+   "options": [
+    "did not come",
+    "does not came",
+    "not came",
+    "No improvement"
+   ],
+   "correct_index": 0,
+   "explanation": "ସହାୟକ କ୍ରିୟା 'did' ପରେ କ୍ରିୟାର ମୂଳ ରୂପ ବସେ: 'did not come' ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ରେଖାଙ୍କିତ ଅଂଶର ସର୍ବୋତ୍ତମ ସଂଶୋଧନ ବାଛନ୍ତୁ: Hardly had he reached the station when the train left. (ରେଖାଙ୍କିତ: when the train left)",
+   "options": [
+    "No improvement",
+    "than the train left",
+    "then the train left",
+    "but the train left"
+   ],
+   "correct_index": 0,
+   "explanation": "'Hardly ... when' ଠିକ ଯୋଡ଼ି, ତେଣୁ ବାକ୍ୟରେ କୌଣସି ପରିବର୍ତ୍ତନ ଦରକାର ନାହିଁ ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ରେଖାଙ୍କିତ ଅଂଶର ସର୍ବୋତ୍ତମ ସଂଶୋଧନ ବାଛନ୍ତୁ: I am looking forward to meet you. (ରେଖାଙ୍କିତ: to meet you)",
+   "options": [
+    "to meeting you",
+    "for meeting you",
+    "to meet with you",
+    "No improvement"
+   ],
+   "correct_index": 0,
+   "explanation": "'look forward to' ରେ 'to' ଏକ ଅବ୍ୟୟ (preposition), ତେଣୁ ପରେ gerund ବସେ: 'to meeting you' ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ରେଖାଙ୍କିତ ଅଂଶର ସର୍ବୋତ୍ତମ ସଂଶୋଧନ ବାଛନ୍ତୁ: The more you practise, better you become. (ରେଖାଙ୍କିତ: better you become)",
+   "options": [
+    "the better you become",
+    "more better you become",
+    "best you become",
+    "No improvement"
+   ],
+   "correct_index": 0,
+   "explanation": "'the + comparative ..., the + comparative' ଗଠନରେ ଦୁଇ ଅଂଶରେ 'the' ଦରକାର ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ରେଖାଙ୍କିତ ଅଂଶର ସର୍ବୋତ୍ତମ ସଂଶୋଧନ ବାଛନ୍ତୁ: Scarcely had I left the house than it began to rain. (ରେଖାଙ୍କିତ: than it began)",
+   "options": [
+    "when it began",
+    "that it began",
+    "then it began",
+    "No improvement"
+   ],
+   "correct_index": 0,
+   "explanation": "'Scarcely' ସହ 'when' ବସେ; 'than' କେବଳ 'no sooner' ସହ ବ୍ୟବହୃତ ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ରେଖାଙ୍କିତ ଅଂଶର ସର୍ବୋତ୍ତମ ସଂଶୋଧନ ବାଛନ୍ତୁ: He is senior than me by two years. (ରେଖାଙ୍କିତ: senior than me)",
+   "options": [
+    "senior to me",
+    "senior from me",
+    "senior over me",
+    "No improvement"
+   ],
+   "correct_index": 0,
+   "explanation": "senior, junior, superior, inferior ଭଳି ଲାଟିନ ତୁଳନାତ୍ମକ ଶବ୍ଦ ସହ 'than' ନୁହେଁ, 'to' ବସେ ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ରେଖାଙ୍କିତ ଅଂଶର ସର୍ବୋତ୍ତମ ସଂଶୋଧନ ବାଛନ୍ତୁ: Unless you do not work hard, you will not pass. (ରେଖାଙ୍କିତ: Unless you do not work hard)",
+   "options": [
+    "Unless you work hard",
+    "Until you do not work hard",
+    "Unless you will work hard",
+    "No improvement"
+   ],
+   "correct_index": 0,
+   "explanation": "'Unless' ର ଅର୍ଥ ହିଁ 'if not', ତେଣୁ 'do not' ଯୋଡ଼ିଲେ ଦ୍ୱିଗୁଣ ନକାରାତ୍ମକ ହୁଏ ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ବ୍ୟାକରଣଗତ ତ୍ରୁଟି ଥିବା ଅଂଶ ଚିହ୍ନଟ କରନ୍ତୁ: Mathematics are / my favourite subject / at school. / No error",
+   "options": [
+    "Mathematics are",
+    "my favourite subject",
+    "at school",
+    "No error"
+   ],
+   "correct_index": 0,
+   "explanation": "-s ରେ ଶେଷ ହେଉଥିବା ବିଷୟର ନାମ (Mathematics, Physics) ସହ ଏକବଚନ କ୍ରିୟା ବସେ: 'Mathematics is' ।",
+   "difficulty": "hard"
+  }
+ ]
+}

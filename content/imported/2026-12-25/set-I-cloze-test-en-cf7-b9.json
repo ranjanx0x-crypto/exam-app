@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "english-language",
+ "topicId": "cloze-test",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Fill in the blank: He ran fast ______ he should miss the train.",
+   "options": [
+    "lest",
+    "unless",
+    "until",
+    "since"
+   ],
+   "correct_index": 0,
+   "explanation": "\"Lest\" means \"for fear that\" and is followed by \"should\"; the others do not express this purpose.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: She is senior ______ me by three years.",
+   "options": [
+    "to",
+    "than",
+    "from",
+    "over"
+   ],
+   "correct_index": 0,
+   "explanation": "Latin comparatives such as senior, junior, superior and prior take \"to\", not \"than\".",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Fill in the blank: Hardly had we reached the station ______ the train left.",
+   "options": [
+    "when",
+    "than",
+    "then",
+    "that"
+   ],
+   "correct_index": 0,
+   "explanation": "\"Hardly\" is followed by \"when\" (or \"before\"), never \"than\".",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: No sooner did the bell ring ______ the students rushed out.",
+   "options": [
+    "than",
+    "when",
+    "then",
+    "and"
+   ],
+   "correct_index": 0,
+   "explanation": "\"No sooner\" is always paired with \"than\".",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: The jury ______ divided in their opinions.",
+   "options": [
+    "were",
+    "was",
+    "is",
+    "has"
+   ],
+   "correct_index": 0,
+   "explanation": "When a collective noun acts as separate individuals (here divided, \"their opinions\"), it takes a plural verb in the past: \"were\".",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fill in the blank: He insisted ______ paying the bill himself.",
+   "options": [
+    "on",
+    "for",
+    "at",
+    "to"
+   ],
+   "correct_index": 0,
+   "explanation": "The verb \"insist\" takes the preposition \"on\".",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Fill in the blank: The doctor advised him to abstain ______ alcohol.",
+   "options": [
+    "from",
+    "of",
+    "against",
+    "with"
+   ],
+   "correct_index": 0,
+   "explanation": "\"Abstain from\" means to keep away from something.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: Despite repeated warnings, the contractor continued to ______ the safety norms.",
+   "options": [
+    "flout",
+    "flaunt",
+    "float",
+    "flatter"
+   ],
+   "correct_index": 0,
+   "explanation": "\"Flout\" means to openly disregard a rule; \"flaunt\" means to show off.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fill in the blank: The speech was so ______ that half the audience fell asleep.",
+   "options": [
+    "soporific",
+    "stimulating",
+    "riveting",
+    "scintillating"
+   ],
+   "correct_index": 0,
+   "explanation": "\"Soporific\" means causing sleep; the other options mean interesting or exciting.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fill in the blank: If I ______ you, I would accept the offer.",
+   "options": [
+    "were",
+    "was",
+    "am",
+    "had been"
+   ],
+   "correct_index": 0,
+   "explanation": "An imaginary present condition uses \"were\" for all persons in formal English.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Fill in the blank: By the time the police arrived, the robbers ______.",
+   "options": [
+    "had escaped",
+    "escaped",
+    "have escaped",
+    "were escaping"
+   ],
+   "correct_index": 0,
+   "explanation": "The earlier of two past actions takes the past perfect: \"had escaped\".",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Cloze: Regular exercise strengthens the heart and ______ the risk of many diseases.",
+   "options": [
+    "reduces",
+    "raises",
+    "invites",
+    "ignores"
+   ],
+   "correct_index": 0,
+   "explanation": "Strengthening the heart is a benefit, so the parallel benefit is that exercise reduces disease risk.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Cloze: The new policy is aimed at ______ corruption in public offices.",
+   "options": [
+    "curbing",
+    "fostering",
+    "abetting",
+    "condoning"
+   ],
+   "correct_index": 0,
+   "explanation": "\"Curbing\" means controlling or restraining, which fits the aim of a policy against corruption.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fill in the blank: Neither the teacher nor the students ______ aware of the change in schedule.",
+   "options": [
+    "were",
+    "was",
+    "is",
+    "has been"
+   ],
+   "correct_index": 0,
+   "explanation": "With \"neither ... nor\", the verb agrees with the nearer subject; \"students\" is plural, so \"were\".",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fill in the blank: It is high time we ______ the matter seriously.",
+   "options": [
+    "took",
+    "take",
+    "taken",
+    "will take"
+   ],
+   "correct_index": 0,
+   "explanation": "\"It is high time\" is followed by the simple past to show that the action is already late.",
+   "difficulty": "hard"
+  }
+ ]
+}

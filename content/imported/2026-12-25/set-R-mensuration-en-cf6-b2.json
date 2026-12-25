@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "mathematics",
+ "topicId": "mensuration",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The perimeter of a square is 52 cm. What is its area (in cm²)?",
+   "options": [
+    "169",
+    "144",
+    "196",
+    "208"
+   ],
+   "correct_index": 0,
+   "explanation": "13² = 169",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the area of a circle of diameter 14 cm (in cm², π = 22/7)?",
+   "options": [
+    "154",
+    "616",
+    "44",
+    "308"
+   ],
+   "correct_index": 0,
+   "explanation": "22/7 × 49 = 154",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The sides of a triangle are 13, 14 and 15 cm. What is its area (in cm²)?",
+   "options": [
+    "84",
+    "91",
+    "105",
+    "78"
+   ],
+   "correct_index": 0,
+   "explanation": "s = 21; √(21 × 8 × 7 × 6) = 84",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A rectangular garden 40 m by 25 m has a path 2.5 m wide all round it outside. What is the area of the path (in m²)?",
+   "options": [
+    "350",
+    "325",
+    "375",
+    "300"
+   ],
+   "correct_index": 0,
+   "explanation": "45 × 30 − 1000 = 350",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many cubes of side 3 cm can be cut from a cube of side 12 cm?",
+   "options": [
+    "64",
+    "16",
+    "48",
+    "81"
+   ],
+   "correct_index": 0,
+   "explanation": "(12/3)³ = 64",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the volume of a cylinder of radius 7 cm and height 10 cm (in cm³, π = 22/7)?",
+   "options": [
+    "1540",
+    "440",
+    "1450",
+    "770"
+   ],
+   "correct_index": 0,
+   "explanation": "22/7 × 49 × 10 = 1540",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The diagonals of a rhombus are 16 cm and 30 cm. What is its perimeter (in cm)?",
+   "options": [
+    "68",
+    "60",
+    "92",
+    "64"
+   ],
+   "correct_index": 0,
+   "explanation": "√(8² + 15²) = 17; 4 × 17 = 68",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A metal sphere of radius 6 cm is melted into a wire of radius 0.2 cm. What is the length of the wire (in m)?",
+   "options": [
+    "72",
+    "36",
+    "144",
+    "48"
+   ],
+   "correct_index": 0,
+   "explanation": "(4/3)(216)/0.04 = 7200 cm = 72 m",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A cone of radius 5 cm has slant height 13 cm. What is its volume (in cm³)?",
+   "options": [
+    "100π",
+    "65π",
+    "325π/3",
+    "300π"
+   ],
+   "correct_index": 0,
+   "explanation": "h = 12; (1/3)π × 25 × 12 = 100π",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A wheel of radius 35 cm makes how many turns to cover 1.1 km (π = 22/7)?",
+   "options": [
+    "500",
+    "250",
+    "1000",
+    "550"
+   ],
+   "correct_index": 0,
+   "explanation": "Circumference 2.2 m; 1100 ÷ 2.2 = 500",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the total surface area of a cube of side 5 cm (in cm²)?",
+   "options": [
+    "150",
+    "125",
+    "100",
+    "175"
+   ],
+   "correct_index": 0,
+   "explanation": "6 × 25 = 150",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The parallel sides of a trapezium are 18 cm and 12 cm and its height is 8 cm. What is its area (in cm²)?",
+   "options": [
+    "120",
+    "240",
+    "108",
+    "96"
+   ],
+   "correct_index": 0,
+   "explanation": "1/2 × 30 × 8 = 120",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the radius of a cylinder is doubled and its height halved, how does the volume change?",
+   "options": [
+    "It doubles",
+    "It stays the same",
+    "It becomes four times",
+    "It is halved"
+   ],
+   "correct_index": 0,
+   "explanation": "2² × 1/2 = 2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A room is 12 m long, 9 m wide and 8 m high. What is the length of the longest rod it can hold (in m)?",
+   "options": [
+    "17",
+    "15",
+    "21",
+    "19"
+   ],
+   "correct_index": 0,
+   "explanation": "√(144 + 81 + 64) = 17",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The area of an equilateral triangle is 36√3 cm². What is its perimeter (in cm)?",
+   "options": [
+    "36",
+    "24",
+    "18",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "a²/4 = 36 → a = 12; 3a = 36",
+   "difficulty": "medium"
+  }
+ ]
+}

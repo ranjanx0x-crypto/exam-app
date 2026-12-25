@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "mathematics",
+ "topicId": "lcm-and-hcf",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the HCF of 84 and 126?",
+   "options": [
+    "42",
+    "21",
+    "14",
+    "63"
+   ],
+   "correct_index": 0,
+   "explanation": "84 = 2 × 42, 126 = 3 × 42",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the LCM of 12, 18 and 30?",
+   "options": [
+    "180",
+    "90",
+    "360",
+    "120"
+   ],
+   "correct_index": 0,
+   "explanation": "2² × 3² × 5 = 180",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The HCF of two numbers is 12 and their LCM is 360. If one number is 72, what is the other?",
+   "options": [
+    "60",
+    "48",
+    "36",
+    "90"
+   ],
+   "correct_index": 0,
+   "explanation": "12 × 360 ÷ 72 = 60",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Three bells ring at intervals of 9, 12 and 15 minutes. If they ring together at 8 a.m., when will they next ring together?",
+   "options": [
+    "11 a.m.",
+    "10 a.m.",
+    "12 noon",
+    "10:30 a.m."
+   ],
+   "correct_index": 0,
+   "explanation": "LCM = 180 min = 3 h",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the largest number that divides 62, 132 and 237 leaving the same remainder each time?",
+   "options": [
+    "35",
+    "21",
+    "14",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "Differences 70, 105, 175; HCF = 35",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the least number which leaves remainder 5 when divided by 8, 12 and 18?",
+   "options": [
+    "77",
+    "72",
+    "149",
+    "67"
+   ],
+   "correct_index": 0,
+   "explanation": "72 + 5 = 77",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the HCF of 2/3, 8/9 and 10/27?",
+   "options": [
+    "2/27",
+    "2/3",
+    "80/27",
+    "2/9"
+   ],
+   "correct_index": 0,
+   "explanation": "HCF(2, 8, 10)/LCM(3, 9, 27) = 2/27",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the least number which when divided by 6, 7, 8 and 9 leaves remainders 5, 6, 7 and 8 respectively?",
+   "options": [
+    "503",
+    "504",
+    "505",
+    "499"
+   ],
+   "correct_index": 0,
+   "explanation": "LCM 504 − 1 = 503",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two numbers are in the ratio 3 : 4 and their LCM is 180. What is the sum of the numbers?",
+   "options": [
+    "105",
+    "84",
+    "140",
+    "120"
+   ],
+   "correct_index": 0,
+   "explanation": "12x = 180 → x = 15; 7 × 15 = 105",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A floor 5.25 m by 3.75 m is to be covered with equal square tiles without cutting. What is the largest tile side (in cm)?",
+   "options": [
+    "75",
+    "25",
+    "50",
+    "125"
+   ],
+   "correct_index": 0,
+   "explanation": "HCF(525, 375) = 75",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the largest 4-digit number divisible by 12, 15 and 20?",
+   "options": [
+    "9960",
+    "9980",
+    "9900",
+    "9990"
+   ],
+   "correct_index": 0,
+   "explanation": "LCM 60; 60 × 166 = 9960",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two numbers are co-prime and their product is 143. What is their LCM?",
+   "options": [
+    "143",
+    "1",
+    "13",
+    "11"
+   ],
+   "correct_index": 0,
+   "explanation": "HCF = 1, so LCM = product",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which pair of numbers is co-prime?",
+   "options": [
+    "16, 25",
+    "15, 35",
+    "14, 49",
+    "18, 27"
+   ],
+   "correct_index": 0,
+   "explanation": "16 and 25 share no factor other than 1",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The HCF of two numbers is 15 and their sum is 90. Which pair can they be?",
+   "options": [
+    "15, 75",
+    "30, 60",
+    "45, 45",
+    "20, 70"
+   ],
+   "correct_index": 0,
+   "explanation": "15 × 1 and 15 × 5 are the only co-prime split of 6",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Three runners circle a track in 48, 60 and 72 seconds. If they start together, after how many minutes will they next meet at the start?",
+   "options": [
+    "12",
+    "10",
+    "15",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "LCM = 720 s = 12 min",
+   "difficulty": "medium"
+  }
+ ]
+}

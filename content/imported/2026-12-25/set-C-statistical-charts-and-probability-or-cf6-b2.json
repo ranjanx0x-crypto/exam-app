@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "quantitative-aptitude-advanced-maths",
+ "topicId": "statistical-charts-and-probability",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "7, 12, 5, 18, 9, 15, 11 ର ମଧ୍ୟମା କେତେ?",
+   "options": [
+    "11",
+    "9",
+    "12",
+    "11.5"
+   ],
+   "correct_index": 0,
+   "explanation": "5, 7, 9, 11, 12, 15, 18 → 11",
+   "difficulty": "easy"
+  },
+  {
+   "text": "4, 6, 7, 6, 8, 6, 4, 9 ର ଗରିଷ୍ଠକ (mode) କେତେ?",
+   "options": [
+    "6",
+    "4",
+    "7",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "6 ତିନିଥର ଅଛି",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଏକ ଲୁଡୁ ଗୋଟି ଥରେ ପକାଇଲେ 4 ରୁ ବଡ଼ ସଂଖ୍ୟା ପଡ଼ିବାର ସମ୍ଭାବନା କେତେ?",
+   "options": [
+    "1/3",
+    "1/2",
+    "2/3",
+    "1/6"
+   ],
+   "correct_index": 0,
+   "explanation": "{5, 6} → 2/6",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଦୁଇଟି ଲୁଡୁ ଗୋଟି ପକାଇଲେ ଯୋଗଫଳ 9 ହେବାର ସମ୍ଭାବନା କେତେ?",
+   "options": [
+    "1/9",
+    "1/12",
+    "5/36",
+    "1/6"
+   ],
+   "correct_index": 0,
+   "explanation": "(3,6), (4,5), (5,4), (6,3) → 4/36",
+   "difficulty": "medium"
+  },
+  {
+   "text": "52 ତାସରୁ ଗୋଟିଏ ଟଣାଗଲା। ଏହା ନାଲି ରାଜା କିମ୍ବା କଳା ରାଣୀ ହେବାର ସମ୍ଭାବନା କେତେ?",
+   "options": [
+    "1/13",
+    "2/13",
+    "1/26",
+    "4/13"
+   ],
+   "correct_index": 0,
+   "explanation": "(2 + 2)/52 = 1/13",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ତଥ୍ୟର ହାରାହାରି = 24 ଓ ମଧ୍ୟମା = 26। ଅନୁଭବମୂଳକ ସୂତ୍ର ଅନୁଯାୟୀ ଗରିଷ୍ଠକ କେତେ?",
+   "options": [
+    "30",
+    "28",
+    "25",
+    "22"
+   ],
+   "correct_index": 0,
+   "explanation": "3 × 26 − 2 × 24 = 30",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ପାଇ ଚାର୍ଟରେ ଘରଭଡ଼ାର କୋଣ 54°। ମୋଟ ଖର୍ଚ୍ଚ ₹40,000 ହେଲେ ଘରଭଡ଼ା କେତେ (₹ ରେ)?",
+   "options": [
+    "6000",
+    "5400",
+    "7200",
+    "8000"
+   ],
+   "correct_index": 0,
+   "explanation": "40000 × 54/360 = 6000",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଥଳିରେ 5 ନାଲି, 4 ନୀଳ ଓ 3 ସବୁଜ ବଲ୍ ଅଛି। ଗୋଟିଏ ବଲ୍ ନୀଳ ନ ହେବାର ସମ୍ଭାବନା କେତେ?",
+   "options": [
+    "2/3",
+    "1/3",
+    "3/4",
+    "7/12"
+   ],
+   "correct_index": 0,
+   "explanation": "8/12 = 2/3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "6, 8, x, 12 ଓ 14 ର ହାରାହାରି 11। x କେତେ?",
+   "options": [
+    "15",
+    "13",
+    "11",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "55 − 40 = 15",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ହିଷ୍ଟୋଗ୍ରାମର ଶ୍ରେଣୀ 0–10, 10–20, 20–30, 30–40 ର ବାରମ୍ବାରତା 5, 8, 12, 5। ସୂତ୍ର ଅନୁଯାୟୀ ଗରିଷ୍ଠକ କେତେ (ଏକ ଦଶମିକ ସ୍ଥାନ)?",
+   "options": [
+    "23.6",
+    "25.0",
+    "24.6",
+    "26.4"
+   ],
+   "correct_index": 0,
+   "explanation": "20 + 10 × (12 − 8)/(24 − 8 − 5) = 23.6",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ତିନୋଟି ମୁଦ୍ରା ଟସ୍ କଲେ ଅତି କମ୍‌ରେ ଦୁଇଟି ହେଡ୍ ପଡ଼ିବାର ସମ୍ଭାବନା କେତେ?",
+   "options": [
+    "1/2",
+    "3/8",
+    "5/8",
+    "1/4"
+   ],
+   "correct_index": 0,
+   "explanation": "(3 + 1)/8 = 1/2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ବର୍ଗୀକୃତ ତଥ୍ୟର ମଧ୍ୟମା ସିଧାସଳଖ କେଉଁ ଲେଖରୁ ମିଳେ?",
+   "options": [
+    "ଓଜାଇଭ୍ (ସଞ୍ଚୟୀ ବାରମ୍ବାରତା ବକ୍ର)",
+    "ହିଷ୍ଟୋଗ୍ରାମ",
+    "ପାଇ ଚାର୍ଟ",
+    "ସ୍ତମ୍ଭ ଲେଖ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଓଜାଇଭ୍ ଯେଉଁଠି n/2 ଛୁଏଁ, ସେଠାରୁ ମଧ୍ୟମା ପଢ଼ାଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଆସନ୍ତାକାଲି ବର୍ଷା ହେବାର ସମ୍ଭାବନା 0.35। ବର୍ଷା ନ ହେବାର ସମ୍ଭାବନା କେତେ?",
+   "options": [
+    "0.65",
+    "0.35",
+    "0.55",
+    "1.35"
+   ],
+   "correct_index": 0,
+   "explanation": "1 − 0.35 = 0.65",
+   "difficulty": "easy"
+  },
+  {
+   "text": "1 ରୁ 50 ମଧ୍ୟରୁ ଯାଦୃଚ୍ଛିକ ଭାବେ ବଛା ସଂଖ୍ୟାଟି 3 କିମ୍ବା 5 ର ଗୁଣିତକ ହେବାର ସମ୍ଭାବନା କେତେ?",
+   "options": [
+    "23/50",
+    "13/25",
+    "2/5",
+    "12/25"
+   ],
+   "correct_index": 0,
+   "explanation": "16 + 10 − 3 = 23",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ବାରମ୍ବାରତା ବଣ୍ଟନରେ Σf = 40 ଓ Σfx = 960। ହାରାହାରି କେତେ?",
+   "options": [
+    "24",
+    "22",
+    "26",
+    "48"
+   ],
+   "correct_index": 0,
+   "explanation": "960 ÷ 40 = 24",
+   "difficulty": "medium"
+  }
+ ]
+}

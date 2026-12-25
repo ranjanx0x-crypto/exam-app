@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "mathematics",
+ "topicId": "polynomials",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "x² − 5x + 6 ର ଶୂନ୍ୟକ (zeroes) କ'ଣ?",
+   "options": [
+    "2, 3",
+    "−2, −3",
+    "1, 6",
+    "−1, 6"
+   ],
+   "correct_index": 0,
+   "explanation": "(x − 2)(x − 3)",
+   "difficulty": "easy"
+  },
+  {
+   "text": "4x³ − 2x⁵ + 7 ବହୁପଦର ଘାତ (degree) କେତେ?",
+   "options": [
+    "5",
+    "3",
+    "4",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "ସର୍ବୋଚ୍ଚ ଘାତ 5।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "3x² − 12x + 7 ର ଶୂନ୍ୟକଗୁଡ଼ିକର ଯୋଗଫଳ:",
+   "options": [
+    "4",
+    "−4",
+    "7/3",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "−b/a = 12/3 = 4",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଶୂନ୍ୟକଗୁଡ଼ିକର ଯୋଗଫଳ −3 ଓ ଗୁଣଫଳ 2 ଥିବା ଦ୍ୱିଘାତ ବହୁପଦ:",
+   "options": [
+    "x² + 3x + 2",
+    "x² − 3x + 2",
+    "x² + 3x − 2",
+    "x² − 2x + 3"
+   ],
+   "correct_index": 0,
+   "explanation": "x² − (ଯୋଗଫଳ)x + ଗୁଣଫଳ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x² + kx − 12 ର ଗୋଟିଏ ଶୂନ୍ୟକ 3 ହେଲେ, k କେତେ?",
+   "options": [
+    "1",
+    "−1",
+    "4",
+    "−4"
+   ],
+   "correct_index": 0,
+   "explanation": "9 + 3k − 12 = 0 → k = 1",
+   "difficulty": "medium"
+  },
+  {
+   "text": "y = p(x) ର ଲେଖ x-ଅକ୍ଷକୁ 3ଟି ବିନ୍ଦୁରେ କାଟେ। p(x) ର କେତୋଟି ଶୂନ୍ୟକ ଅଛି?",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତି ଛେଦ ବିନ୍ଦୁ ଗୋଟିଏ ଶୂନ୍ୟକ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "α ଓ β, x² − 6x + 4 ର ଶୂନ୍ୟକ ହେଲେ, 1/α + 1/β କେତେ?",
+   "options": [
+    "3/2",
+    "2/3",
+    "6",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "(α + β)/αβ = 6/4",
+   "difficulty": "medium"
+  },
+  {
+   "text": "α ଓ β, x² − 6x + 4 ର ଶୂନ୍ୟକ ହେଲେ, α² + β² କେତେ?",
+   "options": [
+    "28",
+    "36",
+    "44",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "36 − 8 = 28",
+   "difficulty": "hard"
+  },
+  {
+   "text": "2x² + 5x + k ର ଶୂନ୍ୟକ ପରସ୍ପରର ବ୍ୟୁତ୍କ୍ରମ ହେଲେ, k କେତେ?",
+   "options": [
+    "2",
+    "5",
+    "1/2",
+    "−2"
+   ],
+   "correct_index": 0,
+   "explanation": "k/2 = 1 → k = 2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x² − px + 24 ର ଧନାତ୍ମକ ଶୂନ୍ୟକ ଦୁଇଟିର ପାର୍ଥକ୍ୟ 2 ହେଲେ, p କେତେ?",
+   "options": [
+    "10",
+    "11",
+    "14",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "4 × 6 = 24; 4 + 6 = 10",
+   "difficulty": "hard"
+  },
+  {
+   "text": "4x² − 9 ର ଶୂନ୍ୟକ:",
+   "options": [
+    "3/2, −3/2",
+    "9/4, −9/4",
+    "2/3, −2/3",
+    "3, −3"
+   ],
+   "correct_index": 0,
+   "explanation": "x² = 9/4",
+   "difficulty": "medium"
+  },
+  {
+   "text": "y = −x² + 4 ର ଲେଖ ଏକ ପାରାବୋଲା ଯାହା:",
+   "options": [
+    "ତଳକୁ ଖୋଲେ",
+    "ଉପରକୁ ଖୋଲେ",
+    "ଡାହାଣକୁ ଖୋଲେ",
+    "x-ଅକ୍ଷକୁ କାଟେ ନାହିଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "x² ର ସହଗ ଋଣାତ୍ମକ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ax² + bx + c (a ≠ 0) ର ଶୂନ୍ୟକ ସମାନ ହେଲେ:",
+   "options": [
+    "b² = 4ac",
+    "b² > 4ac",
+    "b² < 4ac",
+    "b = 0"
+   ],
+   "correct_index": 0,
+   "explanation": "ଡିସ୍କ୍ରିମିନାଣ୍ଟ୍ ଶୂନ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x = 2 ରେ p(x) = 2x² − 3x + 1 ର ମୂଲ୍ୟ:",
+   "options": [
+    "3",
+    "1",
+    "5",
+    "15"
+   ],
+   "correct_index": 0,
+   "explanation": "8 − 6 + 1 = 3",
+   "difficulty": "easy"
+  },
+  {
+   "text": "(k − 1)x² + kx + 1 ର ଗୋଟିଏ ଶୂନ୍ୟକ −3 ହେଲେ, k କେତେ?",
+   "options": [
+    "4/3",
+    "−4/3",
+    "2/3",
+    "3/4"
+   ],
+   "correct_index": 0,
+   "explanation": "9k − 9 − 3k + 1 = 0 → k = 8/6",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "quantitative-aptitude-arithmetic",
+ "topicId": "number-system",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "1,000 ରେ ସବୁଠାରୁ ସାନ କେଉଁ ସଂଖ୍ୟା ଯୋଗ କଲେ ଏହା 23 ଦ୍ୱାରା ବିଭାଜ୍ୟ ହେବ?",
+   "options": [
+    "12",
+    "11",
+    "13",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "23 × 44 = 1012",
+   "difficulty": "easy"
+  },
+  {
+   "text": "7^95 ର ଏକକ ଅଙ୍କ କେତେ?",
+   "options": [
+    "3",
+    "7",
+    "9",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "7 ର ଚକ୍ର 7, 9, 3, 1; 95 ÷ 4 ର ଭାଗଶେଷ 3 → 3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁ ଭଗ୍ନାଂଶଟି ସବୁଠାରୁ ବଡ଼?",
+   "options": [
+    "7/8",
+    "5/6",
+    "11/13",
+    "6/7"
+   ],
+   "correct_index": 0,
+   "explanation": "0.875 > 0.857 > 0.846 > 0.833",
+   "difficulty": "medium"
+  },
+  {
+   "text": "360 ର କେତୋଟି ଗୁଣନୀୟକ ଅଛି?",
+   "options": [
+    "24",
+    "18",
+    "20",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "360 = 2³ × 3² × 5 → 4 × 3 × 2 = 24",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଆବୃତ୍ତ ଦଶମିକ 0.363636… ଭଗ୍ନାଂଶରେ କେତେ?",
+   "options": [
+    "4/11",
+    "36/100",
+    "9/25",
+    "11/30"
+   ],
+   "correct_index": 0,
+   "explanation": "36/99 = 4/11",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସଂଖ୍ୟାକୁ 56 ଦ୍ୱାରା ଭାଗ କଲେ 29 ବଳେ। 8 ଦ୍ୱାରା ଭାଗ କଲେ କେତେ ବଳିବ?",
+   "options": [
+    "5",
+    "3",
+    "7",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "29 = 8 × 3 + 5",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x କେତେ ହେଲେ 4x732 ସଂଖ୍ୟାଟି 9 ଦ୍ୱାରା ବିଭାଜ୍ୟ?",
+   "options": [
+    "2",
+    "1",
+    "5",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "4 + x + 7 + 3 + 2 = 16 + x = 18",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0.25 × 0.04 ÷ 0.5 କେତେ?",
+   "options": [
+    "0.02",
+    "0.2",
+    "0.002",
+    "0.05"
+   ],
+   "correct_index": 0,
+   "explanation": "0.01 ÷ 0.5 = 0.02",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଏମାନଙ୍କ ମଧ୍ୟରୁ କେଉଁଟି ମୌଳିକ ସଂଖ୍ୟା?",
+   "options": [
+    "97",
+    "91",
+    "87",
+    "119"
+   ],
+   "correct_index": 0,
+   "explanation": "91 = 7 × 13, 87 = 3 × 29, 119 = 7 × 17",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଦୁଇଟି ସଂଖ୍ୟାର ଯୋଗଫଳ 45 ଓ ବିୟୋଗଫଳ 11। ଗୁଣଫଳ କେତେ?",
+   "options": [
+    "476",
+    "495",
+    "506",
+    "468"
+   ],
+   "correct_index": 0,
+   "explanation": "28 × 17 = 476",
+   "difficulty": "medium"
+  },
+  {
+   "text": "50! ର ଶେଷରେ କେତୋଟି ଶୂନ ଅଛି?",
+   "options": [
+    "12",
+    "10",
+    "11",
+    "14"
+   ],
+   "correct_index": 0,
+   "explanation": "50/5 + 50/25 = 10 + 2 = 12",
+   "difficulty": "hard"
+  },
+  {
+   "text": "1 ରୁ 60 ପର୍ଯ୍ୟନ୍ତ ସମସ୍ତ ସ୍ୱାଭାବିକ ସଂଖ୍ୟାର ଯୋଗଫଳ କେତେ?",
+   "options": [
+    "1830",
+    "1800",
+    "1860",
+    "1770"
+   ],
+   "correct_index": 0,
+   "explanation": "60 × 61 ÷ 2 = 1830",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2^100 କୁ 7 ଦ୍ୱାରା ଭାଗ କଲେ ଭାଗଶେଷ କେତେ?",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "2³ = 8 ≡ 1; 100 = 3 × 33 + 1 → 2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "720 ର 5/9 ର 3/4 କେତେ?",
+   "options": [
+    "300",
+    "400",
+    "360",
+    "270"
+   ],
+   "correct_index": 0,
+   "explanation": "720 × 5/9 = 400; × 3/4 = 300",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଏକ ଦୁଇ ଅଙ୍କ ବିଶିଷ୍ଟ ସଂଖ୍ୟା ତାହାର ଅଙ୍କ ଯୋଗଫଳର 4 ଗୁଣ। 18 ଯୋଗ କଲେ ଅଙ୍କଦ୍ୱୟ ଓଲଟିଯାଏ। ସଂଖ୍ୟାଟି କେତେ?",
+   "options": [
+    "24",
+    "12",
+    "36",
+    "48"
+   ],
+   "correct_index": 0,
+   "explanation": "24 = 4 × 6; 24 + 18 = 42",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "mathematics",
+ "topicId": "elementary-algebra-geometry-and-trigonometry",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "x + 1/x = 5 ହେଲେ, x² + 1/x² କେତେ?",
+   "options": [
+    "23",
+    "25",
+    "27",
+    "21"
+   ],
+   "correct_index": 0,
+   "explanation": "25 − 2 = 23",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଏକ ତ୍ରିଭୁଜର ଦୁଇଟି କୋଣ 48° ଓ 67°। ତୃତୀୟ କୋଣ କେତେ?",
+   "options": [
+    "65°",
+    "75°",
+    "55°",
+    "115°"
+   ],
+   "correct_index": 0,
+   "explanation": "180 − 115 = 65",
+   "difficulty": "easy"
+  },
+  {
+   "text": "a + b = 9 ଓ ab = 14 ହେଲେ, a³ + b³ କେତେ?",
+   "options": [
+    "351",
+    "729",
+    "343",
+    "378"
+   ],
+   "correct_index": 0,
+   "explanation": "729 − 3 × 14 × 9 = 351",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x² − 7x + 12 = 0 ର ମୂଳ କ'ଣ?",
+   "options": [
+    "3, 4",
+    "2, 6",
+    "−3, −4",
+    "1, 12"
+   ],
+   "correct_index": 0,
+   "explanation": "(x − 3)(x − 4) = 0",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସମକୋଣୀ ତ୍ରିଭୁଜର କର୍ଣ୍ଣ 25 ସେମି ଓ ଗୋଟିଏ ବାହୁ 7 ସେମି। ଅନ୍ୟ ବାହୁ କେତେ (ସେମି)?",
+   "options": [
+    "24",
+    "18",
+    "20",
+    "22"
+   ],
+   "correct_index": 0,
+   "explanation": "√(625 − 49) = 24",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦୁଇଟି ସଦୃଶ ତ୍ରିଭୁଜର ଅନୁରୂପ ବାହୁର ଅନୁପାତ 3 : 5। କ୍ଷେତ୍ରଫଳର ଅନୁପାତ କେତେ?",
+   "options": [
+    "9 : 25",
+    "3 : 5",
+    "27 : 125",
+    "6 : 10"
+   ],
+   "correct_index": 0,
+   "explanation": "3² : 5²",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2 sin 30° cos 60° ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "1/2",
+    "1",
+    "√3/2",
+    "1/4"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 1/2 × 1/2 = 1/2",
+   "difficulty": "easy"
+  },
+  {
+   "text": "2x + 3y = 16 ଓ x − y = 3 ହେଲେ, x କେତେ?",
+   "options": [
+    "5",
+    "2",
+    "4",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "2x + 3x − 9 = 16 → x = 5",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସୁଷମ ବହୁଭୁଜର ପ୍ରତ୍ୟେକ ଅନ୍ତଃକୋଣ 144°। ବାହୁ ସଂଖ୍ୟା କେତେ?",
+   "options": [
+    "10",
+    "8",
+    "12",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "360 ÷ 36 = 10",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ବୃତ୍ତର କେନ୍ଦ୍ରରୁ 5 ସେମି ଦୂରରେ 24 ସେମି ଲମ୍ବା ଏକ ଜ୍ୟା ଅଛି। ବ୍ୟାସାର୍ଦ୍ଧ କେତେ (ସେମି)?",
+   "options": [
+    "13",
+    "12",
+    "14.5",
+    "17"
+   ],
+   "correct_index": 0,
+   "explanation": "√(12² + 5²) = 13",
+   "difficulty": "hard"
+  },
+  {
+   "text": "tan θ + cot θ = 2 ହେଲେ, tan² θ + cot² θ କେତେ?",
+   "options": [
+    "2",
+    "4",
+    "1",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "4 − 2 = 2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x³ − 2x² + 5 କୁ x − 3 ଦ୍ୱାରା ଭାଗ କଲେ ଭାଗଶେଷ କେତେ?",
+   "options": [
+    "14",
+    "5",
+    "9",
+    "11"
+   ],
+   "correct_index": 0,
+   "explanation": "27 − 18 + 5 = 14",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x − 1/x = 4 ହେଲେ, x³ − 1/x³ କେତେ?",
+   "options": [
+    "76",
+    "64",
+    "52",
+    "68"
+   ],
+   "correct_index": 0,
+   "explanation": "64 + 3 × 4 = 76",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଅର୍ଦ୍ଧବୃତ୍ତସ୍ଥ କୋଣର ପରିମାଣ:",
+   "options": [
+    "90°",
+    "60°",
+    "45°",
+    "180°"
+   ],
+   "correct_index": 0,
+   "explanation": "ବ୍ୟାସ ଦ୍ୱାରା ଉତ୍ପନ୍ନ କୋଣ ସମକୋଣ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଦୁଇଟି କ୍ରମିକ ଧନାତ୍ମକ ଅଯୁଗ୍ମ ସଂଖ୍ୟାର ବର୍ଗର ଯୋଗଫଳ 290। ବଡ଼ ସଂଖ୍ୟାଟି କେତେ?",
+   "options": [
+    "13",
+    "11",
+    "15",
+    "17"
+   ],
+   "correct_index": 0,
+   "explanation": "121 + 169 = 290",
+   "difficulty": "hard"
+  }
+ ]
+}

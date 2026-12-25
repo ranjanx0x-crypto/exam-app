@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "mathematics",
+ "topicId": "real-numbers",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "If HCF(a, 8) = 4 and LCM(a, 8) = 24, what is a?",
+   "options": [
+    "12",
+    "8",
+    "10",
+    "14"
+   ],
+   "correct_index": 0,
+   "explanation": "4 × 24 ÷ 8 = 12",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which of these is irrational?",
+   "options": [
+    "√7",
+    "√49",
+    "0.333…",
+    "22/7"
+   ],
+   "correct_index": 0,
+   "explanation": "7 is not a perfect square; 22/7 is a ratio of integers.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The prime factorisation of 1,764 is:",
+   "options": [
+    "2² × 3² × 7²",
+    "2³ × 3 × 7²",
+    "2² × 3³ × 7",
+    "2 × 3² × 7²"
+   ],
+   "correct_index": 0,
+   "explanation": "42² = 1764",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If n is a natural number, 6ⁿ can never end with the digit:",
+   "options": [
+    "0",
+    "6 only when n is odd",
+    "6 only when n is even",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "6ⁿ has no factor 5, so it cannot end in 0.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the HCF of the smallest prime number and the smallest composite number?",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "HCF(2, 4) = 2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which statement about the number (3 + √5) is correct?",
+   "options": [
+    "It is irrational",
+    "It is rational",
+    "It is an integer",
+    "It is a natural number"
+   ],
+   "correct_index": 0,
+   "explanation": "A rational plus an irrational is irrational.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(√5 + √2)(√5 − √2) is:",
+   "options": [
+    "3, a rational number",
+    "√3, an irrational number",
+    "7, a rational number",
+    "2√10, an irrational number"
+   ],
+   "correct_index": 0,
+   "explanation": "5 − 2 = 3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two numbers have HCF 18 and product 12,960. What is their LCM?",
+   "options": [
+    "720",
+    "420",
+    "360",
+    "600"
+   ],
+   "correct_index": 0,
+   "explanation": "12960 ÷ 18 = 720",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If p and q are primes with a = p²q³ and b = p³q, what is HCF(a, b)?",
+   "options": [
+    "p²q",
+    "p³q³",
+    "pq",
+    "p²q³"
+   ],
+   "correct_index": 0,
+   "explanation": "Take the lowest powers.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The LCM of two numbers cannot be which of these if their HCF is 14?",
+   "options": [
+    "100",
+    "84",
+    "140",
+    "28"
+   ],
+   "correct_index": 0,
+   "explanation": "LCM must be a multiple of the HCF.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A school has 104 boys and 91 girls to be placed in rows with equal numbers and only one kind in a row. What is the largest number per row?",
+   "options": [
+    "13",
+    "7",
+    "8",
+    "26"
+   ],
+   "correct_index": 0,
+   "explanation": "HCF(104, 91) = 13",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the exponent of 2 in the prime factorisation of 144?",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "144 = 2⁴ × 3²",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The number 7 × 11 × 13 + 13 is:",
+   "options": [
+    "composite",
+    "prime",
+    "irrational",
+    "odd and prime"
+   ],
+   "correct_index": 0,
+   "explanation": "13 × 78",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the least number divisible by every number from 1 to 10?",
+   "options": [
+    "2520",
+    "1260",
+    "5040",
+    "840"
+   ],
+   "correct_index": 0,
+   "explanation": "2³ × 3² × 5 × 7 = 2520",
+   "difficulty": "hard"
+  },
+  {
+   "text": "To prove that √2 is irrational we assume √2 = a/b, where a and b are:",
+   "options": [
+    "co-prime integers with b ≠ 0",
+    "both prime numbers",
+    "both even integers",
+    "irrational numbers"
+   ],
+   "correct_index": 0,
+   "explanation": "Both turn out to be even, which contradicts co-primality.",
+   "difficulty": "medium"
+  }
+ ]
+}

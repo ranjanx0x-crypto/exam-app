@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "quantitative-aptitude-advanced-maths",
+ "topicId": "trigonometry-and-heights-and-distances",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "sin 30° + cos 60° ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "1",
+    "0",
+    "√3",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "1/2 + 1/2 = 1",
+   "difficulty": "easy"
+  },
+  {
+   "text": "tan A = 3/4 ଏବଂ A ସୂକ୍ଷ୍ମକୋଣ ହେଲେ, sin A କେତେ?",
+   "options": [
+    "3/5",
+    "4/5",
+    "3/4",
+    "5/3"
+   ],
+   "correct_index": 0,
+   "explanation": "3² + 4² = 5² → sin A = 3/5",
+   "difficulty": "easy"
+  },
+  {
+   "text": "(sin 35°/cos 55°) + (tan 20° × tan 70°) ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "1 + 1 = 2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "sin θ + cos θ = √2 ହେଲେ, sin θ cos θ କେତେ?",
+   "options": [
+    "1/2",
+    "1",
+    "√2",
+    "1/4"
+   ],
+   "correct_index": 0,
+   "explanation": "1 + 2 sin θ cos θ = 2 → 1/2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "60 ମିଟର ଦୂରରୁ ଏକ ଟାୱାର ଶୀର୍ଷର କୌଣିକ ଉନ୍ନତି 30°। ଉଚ୍ଚତା କେତେ (ମିଟର)?",
+   "options": [
+    "20√3",
+    "60√3",
+    "30",
+    "30√3"
+   ],
+   "correct_index": 0,
+   "explanation": "60/√3 = 20√3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(1 + tan² θ)(1 − sin² θ) ସମାନ:",
+   "options": [
+    "1",
+    "0",
+    "sec² θ",
+    "sin² θ"
+   ],
+   "correct_index": 0,
+   "explanation": "sec² θ × cos² θ = 1",
+   "difficulty": "medium"
+  },
+  {
+   "text": "sec θ + tan θ = 3 ହେଲେ, sec θ − tan θ କେତେ?",
+   "options": [
+    "1/3",
+    "3",
+    "−3",
+    "2/3"
+   ],
+   "correct_index": 0,
+   "explanation": "sec² θ − tan² θ = 1 → 1/3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "sec θ + tan θ = 3 ହେଲେ, sin θ କେତେ?",
+   "options": [
+    "4/5",
+    "3/5",
+    "5/4",
+    "1/3"
+   ],
+   "correct_index": 0,
+   "explanation": "sec θ = 5/3, tan θ = 4/3 → sin θ = 4/5",
+   "difficulty": "hard"
+  },
+  {
+   "text": "90 ମିଟର ଉଚ୍ଚ ପାହାଡ଼ ଶୀର୍ଷରୁ ଏକା ପଟେ ଥିବା ଦୁଇଟି ଡଙ୍ଗାର କୌଣିକ ଅବନତି 45° ଓ 30°। ଡଙ୍ଗା ଦୁଇଟିର ଦୂରତା କେତେ (ମିଟର)?",
+   "options": [
+    "90(√3 − 1)",
+    "90(√3 + 1)",
+    "90√3",
+    "45√3"
+   ],
+   "correct_index": 0,
+   "explanation": "90√3 − 90",
+   "difficulty": "hard"
+  },
+  {
+   "text": "tan 45° + sin 90° − cos 0° କେତେ?",
+   "options": [
+    "1",
+    "2",
+    "0",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "1 + 1 − 1 = 1",
+   "difficulty": "easy"
+  },
+  {
+   "text": "θ ସୂକ୍ଷ୍ମକୋଣ ଓ 5 sin θ = 4 ହେଲେ, (1 + cos θ)/(1 − cos θ) କେତେ?",
+   "options": [
+    "4",
+    "2",
+    "1/4",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "cos θ = 3/5; (8/5)/(2/5) = 4",
+   "difficulty": "medium"
+  },
+  {
+   "text": "15 ମିଟରର ଏକ ଗଛ ପବନରେ ଭାଙ୍ଗି ଶୀର୍ଷ ଭୂମିକୁ 30° କୋଣରେ ଛୁଇଁଲା। କେତେ ଉଚ୍ଚତାରେ ଭାଙ୍ଗିଥିଲା (ମିଟର)?",
+   "options": [
+    "5",
+    "7.5",
+    "10",
+    "5√3"
+   ],
+   "correct_index": 0,
+   "explanation": "h/(15 − h) = sin 30° = 1/2 → h = 5",
+   "difficulty": "hard"
+  },
+  {
+   "text": "6 ମିଟର ଖୁଣ୍ଟର ଛାଇ 2√3 ମିଟର। ସୂର୍ଯ୍ୟର କୌଣିକ ଉନ୍ନତି କେତେ?",
+   "options": [
+    "60°",
+    "30°",
+    "45°",
+    "75°"
+   ],
+   "correct_index": 0,
+   "explanation": "tan θ = 6/(2√3) = √3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "cos² 10° + cos² 80° ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "1",
+    "2",
+    "0",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "cos² 80° = sin² 10°",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ଟାୱାରର ମୂଳରୁ ଏକା ରେଖାରେ 4 ମି ଓ 9 ମି ଦୂରରୁ କୌଣିକ ଉନ୍ନତି ପରସ୍ପର ପରିପୂରକ। ଉଚ୍ଚତା କେତେ (ମିଟର)?",
+   "options": [
+    "6",
+    "6.5",
+    "13",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "h² = 4 × 9 → h = 6",
+   "difficulty": "hard"
+  }
+ ]
+}

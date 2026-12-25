@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "mathematics",
+ "topicId": "real-numbers",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "HCF(a, 8) = 4 ଓ LCM(a, 8) = 24 ହେଲେ, a କେତେ?",
+   "options": [
+    "12",
+    "8",
+    "10",
+    "14"
+   ],
+   "correct_index": 0,
+   "explanation": "4 × 24 ÷ 8 = 12",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଏମାନଙ୍କ ମଧ୍ୟରୁ କେଉଁଟି ଅପରିମେୟ?",
+   "options": [
+    "√7",
+    "√49",
+    "0.333…",
+    "22/7"
+   ],
+   "correct_index": 0,
+   "explanation": "7 ପୂର୍ଣ୍ଣ ବର୍ଗ ନୁହେଁ; 22/7 ଦୁଇ ପୂର୍ଣ୍ଣସଂଖ୍ୟାର ଅନୁପାତ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "1,764 ର ମୌଳିକ ଗୁଣନୀୟକ ବିଶ୍ଳେଷଣ:",
+   "options": [
+    "2² × 3² × 7²",
+    "2³ × 3 × 7²",
+    "2² × 3³ × 7",
+    "2 × 3² × 7²"
+   ],
+   "correct_index": 0,
+   "explanation": "42² = 1764",
+   "difficulty": "medium"
+  },
+  {
+   "text": "n ସ୍ୱାଭାବିକ ସଂଖ୍ୟା ହେଲେ, 6ⁿ କେଉଁ ଅଙ୍କରେ କେବେ ଶେଷ ହୋଇପାରିବ ନାହିଁ?",
+   "options": [
+    "0",
+    "କେବଳ n ଅଯୁଗ୍ମ ହେଲେ 6",
+    "କେବଳ n ଯୁଗ୍ମ ହେଲେ 6",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "6ⁿ ର ଗୁଣନୀୟକ 5 ନୁହେଁ, ତେଣୁ 0 ରେ ଶେଷ ହେବ ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କ୍ଷୁଦ୍ରତମ ମୌଳିକ ଓ କ୍ଷୁଦ୍ରତମ ଯୌଗିକ ସଂଖ୍ୟାର HCF କେତେ?",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "HCF(2, 4) = 2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(3 + √5) ବିଷୟରେ କେଉଁ କଥା ଠିକ୍?",
+   "options": [
+    "ଏହା ଅପରିମେୟ",
+    "ଏହା ପରିମେୟ",
+    "ଏହା ପୂର୍ଣ୍ଣସଂଖ୍ୟା",
+    "ଏହା ସ୍ୱାଭାବିକ ସଂଖ୍ୟା"
+   ],
+   "correct_index": 0,
+   "explanation": "ପରିମେୟ ଓ ଅପରିମେୟର ଯୋଗଫଳ ଅପରିମେୟ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(√5 + √2)(√5 − √2) ହେଉଛି:",
+   "options": [
+    "3, ଏକ ପରିମେୟ ସଂଖ୍ୟା",
+    "√3, ଏକ ଅପରିମେୟ ସଂଖ୍ୟା",
+    "7, ଏକ ପରିମେୟ ସଂଖ୍ୟା",
+    "2√10, ଏକ ଅପରିମେୟ ସଂଖ୍ୟା"
+   ],
+   "correct_index": 0,
+   "explanation": "5 − 2 = 3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦୁଇଟି ସଂଖ୍ୟାର HCF 18 ଓ ଗୁଣଫଳ 12,960। LCM କେତେ?",
+   "options": [
+    "720",
+    "420",
+    "360",
+    "600"
+   ],
+   "correct_index": 0,
+   "explanation": "12960 ÷ 18 = 720",
+   "difficulty": "hard"
+  },
+  {
+   "text": "p ଓ q ମୌଳିକ, a = p²q³ ଓ b = p³q ହେଲେ, HCF(a, b) କେତେ?",
+   "options": [
+    "p²q",
+    "p³q³",
+    "pq",
+    "p²q³"
+   ],
+   "correct_index": 0,
+   "explanation": "ସର୍ବନିମ୍ନ ଘାତ ନିଅନ୍ତୁ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଦୁଇଟି ସଂଖ୍ୟାର HCF 14 ହେଲେ, LCM କେଉଁଟି ହୋଇପାରିବ ନାହିଁ?",
+   "options": [
+    "100",
+    "84",
+    "140",
+    "28"
+   ],
+   "correct_index": 0,
+   "explanation": "LCM, HCF ର ଗୁଣିତକ ହେବା ଦରକାର।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "104 ବାଳକ ଓ 91 ବାଳିକାଙ୍କୁ ସମାନ ସଂଖ୍ୟାର ଧାଡ଼ିରେ (ପ୍ରତି ଧାଡ଼ିରେ କେବଳ ଏକ ବର୍ଗ) ରଖାଯିବ। ଧାଡ଼ି ପିଛା ସର୍ବାଧିକ କେତେ?",
+   "options": [
+    "13",
+    "7",
+    "8",
+    "26"
+   ],
+   "correct_index": 0,
+   "explanation": "HCF(104, 91) = 13",
+   "difficulty": "medium"
+  },
+  {
+   "text": "144 ର ମୌଳିକ ଗୁଣନୀୟକରେ 2 ର ଘାତ କେତେ?",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "144 = 2⁴ × 3²",
+   "difficulty": "easy"
+  },
+  {
+   "text": "7 × 11 × 13 + 13 ସଂଖ୍ୟାଟି:",
+   "options": [
+    "ଯୌଗିକ",
+    "ମୌଳିକ",
+    "ଅପରିମେୟ",
+    "ଅଯୁଗ୍ମ ଓ ମୌଳିକ"
+   ],
+   "correct_index": 0,
+   "explanation": "13 × 78",
+   "difficulty": "hard"
+  },
+  {
+   "text": "1 ରୁ 10 ପର୍ଯ୍ୟନ୍ତ ସମସ୍ତ ସଂଖ୍ୟା ଦ୍ୱାରା ବିଭାଜ୍ୟ କ୍ଷୁଦ୍ରତମ ସଂଖ୍ୟା କେତେ?",
+   "options": [
+    "2520",
+    "1260",
+    "5040",
+    "840"
+   ],
+   "correct_index": 0,
+   "explanation": "2³ × 3² × 5 × 7 = 2520",
+   "difficulty": "hard"
+  },
+  {
+   "text": "√2 ଅପରିମେୟ ବୋଲି ପ୍ରମାଣ କରିବାକୁ √2 = a/b ଧରାଯାଏ, ଯେଉଁଠି a ଓ b:",
+   "options": [
+    "ପରସ୍ପର ମୌଳିକ ପୂର୍ଣ୍ଣସଂଖ୍ୟା, b ≠ 0",
+    "ଉଭୟ ମୌଳିକ ସଂଖ୍ୟା",
+    "ଉଭୟ ଯୁଗ୍ମ ସଂଖ୍ୟା",
+    "ଅପରିମେୟ ସଂଖ୍ୟା"
+   ],
+   "correct_index": 0,
+   "explanation": "ପରେ ଉଭୟ ଯୁଗ୍ମ ବାହାରନ୍ତି, ଯାହା ବିରୋଧ ସୃଷ୍ଟି କରେ।",
+   "difficulty": "medium"
+  }
+ ]
+}

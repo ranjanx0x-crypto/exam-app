@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "social-science",
+ "topicId": "development",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "National income is ₹6,00,000 crore and population is 5 crore. Per capita income is:",
+   "options": [
+    "₹1,20,000",
+    "₹12,000",
+    "₹1,200",
+    "₹30,00,000"
+   ],
+   "correct_index": 0,
+   "explanation": "6,00,000 ÷ 5 = 1,20,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The Human Development Index is based on:",
+   "options": [
+    "Health, education and income",
+    "Agriculture, industry and services",
+    "Population, area and army",
+    "Exports, imports and debt"
+   ],
+   "correct_index": 0,
+   "explanation": "It is published by the UNDP.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Per capita income of a country is obtained by dividing its total income by its:",
+   "options": [
+    "total population",
+    "area",
+    "number of banks",
+    "number of workers"
+   ],
+   "correct_index": 0,
+   "explanation": "It is also called average income and is used to compare countries.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Per capita income alone is not a full measure of development because it:",
+   "options": [
+    "does not show how income is distributed or the state of health and education",
+    "cannot be calculated",
+    "is the same for all countries",
+    "counts only gold"
+   ],
+   "correct_index": 0,
+   "explanation": "Two countries with the same average income may differ widely in equality, schooling and health.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Of 1,000 children born alive in a state in a year, 32 died before the age of one. The figure 32 is the:",
+   "options": [
+    "infant mortality rate",
+    "birth rate",
+    "net attendance ratio",
+    "literacy rate"
+   ],
+   "correct_index": 0,
+   "explanation": "Infant mortality rate is the number of children who die before one year per 1,000 live births.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which body publishes the Human Development Index (HDI)?",
+   "options": [
+    "UNDP",
+    "WTO",
+    "IMF",
+    "WHO"
+   ],
+   "correct_index": 0,
+   "explanation": "The index appears in the UNDP's Human Development Report.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A region has a yearly income of ₹5,000 crore and a population of 2 crore. Its per capita income is:",
+   "options": [
+    "₹2,500",
+    "₹250",
+    "₹10,000",
+    "₹25,000"
+   ],
+   "correct_index": 0,
+   "explanation": "Total income ÷ population = 5,000 crore ÷ 2 crore = ₹2,500.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For a landless rural labourer, the most likely development goal is:",
+   "options": [
+    "more days of work and better wages",
+    "a higher price for their crop",
+    "cheap labour",
+    "more factories to own"
+   ],
+   "correct_index": 0,
+   "explanation": "Different people have different goals.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Development of one group may harm another. An example is:",
+   "options": [
+    "a dam that displaces tribal families",
+    "a school open to all",
+    "clean drinking water",
+    "free vaccination"
+   ],
+   "correct_index": 0,
+   "explanation": "Industrialists want power; farmers lose land.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The World Bank classifies countries mainly by:",
+   "options": [
+    "per capita income",
+    "area",
+    "army size",
+    "number of schools"
+   ],
+   "correct_index": 0,
+   "explanation": "UNDP also uses education and health.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Five families earn ₹4,000, ₹5,000, ₹6,000, ₹7,000 and ₹28,000 a month. Their average income (in ₹) is:",
+   "options": [
+    "10,000",
+    "6,000",
+    "12,500",
+    "50,000"
+   ],
+   "correct_index": 0,
+   "explanation": "₹50,000/5; the average hides the gap",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Kerala has a lower infant mortality rate than many richer states mainly because of:",
+   "options": [
+    "better basic health and education",
+    "higher rainfall",
+    "more industries",
+    "less population"
+   ],
+   "correct_index": 0,
+   "explanation": "Public facilities matter more than income alone.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Development that meets present needs without harming future generations is:",
+   "options": [
+    "sustainable development",
+    "rapid development",
+    "unequal development",
+    "colonial development"
+   ],
+   "correct_index": 0,
+   "explanation": "Overused groundwater is an unsustainable case.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "BMI, used to check if an adult is undernourished, is weight in kg divided by:",
+   "options": [
+    "square of height in metres",
+    "height in metres",
+    "age in years",
+    "waist in metres"
+   ],
+   "correct_index": 0,
+   "explanation": "Below 18.5 is undernourished.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The ratio of children of age 14 and 15 attending school to all children of that age is the:",
+   "options": [
+    "net attendance ratio",
+    "literacy rate",
+    "infant mortality rate",
+    "gross national income"
+   ],
+   "correct_index": 0,
+   "explanation": "Usually shown as a percentage",
+   "difficulty": "hard"
+  }
+ ]
+}

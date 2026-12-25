@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "social-science",
+ "topicId": "money-and-credit",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A bank has deposits of ₹20,000 and must keep 15% as cash. The most it can lend is:",
+   "options": [
+    "₹17,000",
+    "₹3,000",
+    "₹15,000",
+    "₹20,000"
+   ],
+   "correct_index": 0,
+   "explanation": "20,000 − 3,000 = 17,000.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Property pledged by a borrower to get a loan is called:",
+   "options": [
+    "Collateral",
+    "Share capital",
+    "Premium",
+    "Subsidy"
+   ],
+   "correct_index": 0,
+   "explanation": "The lender can sell it if the loan is not repaid.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is a formal source of credit?",
+   "options": [
+    "Cooperative bank",
+    "Moneylender",
+    "Trader",
+    "Friend"
+   ],
+   "correct_index": 0,
+   "explanation": "Formal sources follow rules; informal lenders often charge more.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A self-help group of 15 members saves ₹100 each per month. Their total savings after 2 years, without interest, are:",
+   "options": [
+    "₹36,000",
+    "₹18,000",
+    "₹3,000",
+    "₹24,000"
+   ],
+   "correct_index": 0,
+   "explanation": "15 × 100 × 24 = 36,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The main benefit of a self-help group is:",
+   "options": [
+    "Small loans without collateral",
+    "Tax exemption",
+    "The right to print notes",
+    "Foreign exchange trade"
+   ],
+   "correct_index": 0,
+   "explanation": "The group itself takes responsibility for repayment.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Deposits that can be withdrawn at any time by cheque are called:",
+   "options": [
+    "Demand deposits",
+    "Fixed deposits",
+    "Shares",
+    "Insurance"
+   ],
+   "correct_index": 0,
+   "explanation": "They are accepted like cash, so they count as money.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A bank pays 4% on deposits and charges 10% on loans. For the bank the difference is:",
+   "options": [
+    "The main source of income",
+    "A government tax",
+    "A bonus for customers",
+    "A budget deficit"
+   ],
+   "correct_index": 0,
+   "explanation": "The spread between the two rates is its main income.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A 'debt trap' means:",
+   "options": [
+    "Taking new loans to repay old ones again and again",
+    "A loan at low interest",
+    "Large savings in a bank",
+    "A loan waiver"
+   ],
+   "correct_index": 0,
+   "explanation": "Crop failure and high interest make it hard to escape.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A cheque is a paper that instructs the bank to:",
+   "options": [
+    "pay a certain amount from the account to the named person",
+    "print notes",
+    "open a new branch",
+    "give a new loan"
+   ],
+   "correct_index": 0,
+   "explanation": "The amount is paid out of the account holder's deposits.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The interest rate, collateral, documents needed and mode of repayment are together called the:",
+   "options": [
+    "terms of credit",
+    "poverty line",
+    "rate of exchange",
+    "balance of trade"
+   ],
+   "correct_index": 0,
+   "explanation": "The terms differ from one lender and borrower to another.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Salim takes a loan to buy leather for a shoe order, delivers the shoes, repays and earns a profit. This shows that credit can:",
+   "options": [
+    "increase earnings when used well",
+    "reduce production",
+    "always push a person into debt",
+    "replace money"
+   ],
+   "correct_index": 0,
+   "explanation": "Here credit played a positive role by meeting the working capital need.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is an informal source of credit?",
+   "options": [
+    "Moneylender",
+    "Cooperative bank",
+    "State Bank of India",
+    "Regional rural bank"
+   ],
+   "correct_index": 0,
+   "explanation": "Moneylenders, traders, employers, relatives and friends are informal sources. Nobody supervises their lending.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The idea of the Grameen Bank, which gives small loans mainly to poor women, was started in:",
+   "options": [
+    "Bangladesh",
+    "Nepal",
+    "Sri Lanka",
+    "Bhutan"
+   ],
+   "correct_index": 0,
+   "explanation": "It was begun in the 1970s by Professor Muhammad Yunus.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a self-help group, most decisions about savings and loans are taken by:",
+   "options": [
+    "the group members",
+    "the village moneylender",
+    "the Reserve Bank",
+    "the State Government"
+   ],
+   "correct_index": 0,
+   "explanation": "The group decides the purpose, amount, interest and repayment of loans.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A borrower takes ₹50,000 from a moneylender at 5% per month simple interest. The interest for one year is:",
+   "options": [
+    "₹30,000",
+    "₹5,000",
+    "₹2,500",
+    "₹25,000"
+   ],
+   "correct_index": 0,
+   "explanation": "5% of 50,000 is ₹2,500 a month, so for 12 months it is ₹30,000.",
+   "difficulty": "hard"
+  }
+ ]
+}

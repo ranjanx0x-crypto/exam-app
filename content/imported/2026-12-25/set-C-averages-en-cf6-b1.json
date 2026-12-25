@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "quantitative-aptitude-arithmetic",
+ "topicId": "averages",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The average of five numbers is 27. If one number is removed, the average becomes 25. What is the removed number?",
+   "options": [
+    "35",
+    "30",
+    "32",
+    "37"
+   ],
+   "correct_index": 0,
+   "explanation": "5 × 27 − 4 × 25 = 35",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the average of the first 20 even natural numbers?",
+   "options": [
+    "21",
+    "20",
+    "22",
+    "10.5"
+   ],
+   "correct_index": 0,
+   "explanation": "n + 1 = 21",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The average of 7 consecutive integers is 43. What is the largest?",
+   "options": [
+    "46",
+    "47",
+    "49",
+    "45"
+   ],
+   "correct_index": 0,
+   "explanation": "43 + 3 = 46",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A batsman scores 87 in his 17th innings and raises his average by 3. What is his average after the 17th innings?",
+   "options": [
+    "39",
+    "36",
+    "42",
+    "37"
+   ],
+   "correct_index": 0,
+   "explanation": "16a + 87 = 17(a + 3) → a = 36; 36 + 3 = 39",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The average age of 30 students is 14 years. When the teacher's age is included, the average rises by 1 year. What is the teacher's age?",
+   "options": [
+    "45",
+    "44",
+    "31",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "31 × 15 − 30 × 14 = 45",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The average weight of 8 persons rises by 2.5 kg when a new person replaces one weighing 56 kg. What is the new person's weight (in kg)?",
+   "options": [
+    "76",
+    "72",
+    "74",
+    "58.5"
+   ],
+   "correct_index": 0,
+   "explanation": "56 + 8 × 2.5 = 76",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The average of 50 numbers was found to be 38. Later it was seen that 45 had been wrongly read as 95. What is the correct average?",
+   "options": [
+    "37",
+    "39",
+    "36",
+    "37.5"
+   ],
+   "correct_index": 0,
+   "explanation": "38 − (95 − 45)/50 = 37",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Section A has 40 students with average marks 60 and section B has 60 students with average marks 70. What is the combined average?",
+   "options": [
+    "66",
+    "65",
+    "64",
+    "67"
+   ],
+   "correct_index": 0,
+   "explanation": "(2400 + 4200)/100 = 66",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The average of 11 results is 50. The average of the first six is 49 and of the last six is 52. What is the sixth result?",
+   "options": [
+    "56",
+    "50",
+    "52",
+    "60"
+   ],
+   "correct_index": 0,
+   "explanation": "6 × 49 + 6 × 52 − 550 = 56",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The average monthly salary in an office is ₹12,000. The average of 7 technicians is ₹15,000 and of the rest is ₹11,000. How many employees are there in all?",
+   "options": [
+    "28",
+    "21",
+    "24",
+    "35"
+   ],
+   "correct_index": 0,
+   "explanation": "7 × 3000 = n × 1000 → n = 21; 21 + 7 = 28",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Three years ago the average age of a family of 5 was 17 years. A baby was born since, and the average is still 17 years today. What is the baby's age now?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "1.5"
+   ],
+   "correct_index": 0,
+   "explanation": "6 × 17 − (85 + 15) = 2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The average of three numbers is 28. The first is twice the second and the second is twice the third. What is the first number?",
+   "options": [
+    "48",
+    "24",
+    "36",
+    "56"
+   ],
+   "correct_index": 0,
+   "explanation": "4x + 2x + x = 84 → x = 12; 4x = 48",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The average temperature from Monday to Wednesday was 37°C and from Tuesday to Thursday 34°C. If Thursday's temperature was 4/5 of Monday's, what was Thursday's temperature (in °C)?",
+   "options": [
+    "36",
+    "45",
+    "34",
+    "38"
+   ],
+   "correct_index": 0,
+   "explanation": "M − Th = 111 − 102 = 9; M/5 = 9 → M = 45, Th = 36",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The average of 12, 18, x and 30 is 21. What is x?",
+   "options": [
+    "24",
+    "21",
+    "22",
+    "26"
+   ],
+   "correct_index": 0,
+   "explanation": "84 − 60 = 24",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If every number in a list of 15 numbers with average 24 is multiplied by 3 and then reduced by 2, what is the new average?",
+   "options": [
+    "70",
+    "72",
+    "66",
+    "74"
+   ],
+   "correct_index": 0,
+   "explanation": "3 × 24 − 2 = 70",
+   "difficulty": "medium"
+  }
+ ]
+}

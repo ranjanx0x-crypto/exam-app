@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "mathematics",
+ "topicId": "time-and-distance",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A car covers 210 km in 3.5 hours. What is its speed (in km/h)?",
+   "options": [
+    "60",
+    "65",
+    "55",
+    "70"
+   ],
+   "correct_index": 0,
+   "explanation": "210 ÷ 3.5 = 60",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A speed of 72 km/h is how many metres per second?",
+   "options": [
+    "20",
+    "18",
+    "25",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "72 × 5/18 = 20",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A train 150 m long passes a pole in 9 seconds. What is its speed (in km/h)?",
+   "options": [
+    "60",
+    "54",
+    "72",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "150/9 × 18/5 = 60",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A train 180 m long at 54 km/h crosses a platform in 30 seconds. What is the length of the platform (in m)?",
+   "options": [
+    "270",
+    "450",
+    "300",
+    "240"
+   ],
+   "correct_index": 0,
+   "explanation": "15 × 30 − 180 = 270",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A man goes to his office at 30 km/h and returns by the same road at 45 km/h. What is his average speed (in km/h)?",
+   "options": [
+    "36",
+    "37.5",
+    "35",
+    "38"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 30 × 45 ÷ 75 = 36",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Walking at 4/5 of his usual speed, a boy is 6 minutes late. What is his usual time (in minutes)?",
+   "options": [
+    "24",
+    "30",
+    "20",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "5t/4 − t = 6 → t = 24",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two trains 120 m and 130 m long run in opposite directions at 40 km/h and 50 km/h. In how many seconds do they cross each other?",
+   "options": [
+    "10",
+    "12",
+    "9",
+    "15"
+   ],
+   "correct_index": 0,
+   "explanation": "250 ÷ (90 × 5/18) = 10",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A boat goes 12 km/h in still water and the stream flows at 3 km/h. How long does it take to go 45 km downstream (in hours)?",
+   "options": [
+    "3",
+    "5",
+    "3.75",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "45 ÷ 15 = 3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A boat goes 24 km upstream in 6 hours and 24 km downstream in 4 hours. What is the speed of the stream (in km/h)?",
+   "options": [
+    "1",
+    "2",
+    "1.5",
+    "0.5"
+   ],
+   "correct_index": 0,
+   "explanation": "(6 − 4)/2 = 1",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A thief runs away at 8 km/h. A policeman starts 15 minutes later and chases at 10 km/h. After how many hours does the policeman catch him?",
+   "options": [
+    "1",
+    "1.25",
+    "0.75",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "Gap 2 km ÷ 2 km/h = 1",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Cuttack and a town are 300 km apart. A train leaves Cuttack at 8 a.m. at 60 km/h and another leaves the town at 9 a.m. at 60 km/h towards Cuttack. When do they meet?",
+   "options": [
+    "11:00 a.m.",
+    "10:30 a.m.",
+    "11:30 a.m.",
+    "12 noon"
+   ],
+   "correct_index": 0,
+   "explanation": "240 km left at 9 a.m.; 240 ÷ 120 = 2 h",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a 100 m race A beats B by 20 m. If A runs at 5 m/s, what is B's speed (in m/s)?",
+   "options": [
+    "4",
+    "4.5",
+    "3",
+    "4.2"
+   ],
+   "correct_index": 0,
+   "explanation": "80 m in 20 s = 4",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A bus covers a distance at 40 km/h and is 11 minutes late; at 50 km/h it is 5 minutes late. What is the distance (in km)?",
+   "options": [
+    "20",
+    "25",
+    "18",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "d/40 − d/50 = 6/60 → d/200 = 0.1 → d = 20",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How far does a cyclist go in 40 minutes at 18 km/h (in km)?",
+   "options": [
+    "12",
+    "10",
+    "15",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "18 × 40/60 = 12",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Without stoppages a bus runs at 54 km/h and with stoppages at 45 km/h. For how many minutes does it stop per hour?",
+   "options": [
+    "10",
+    "9",
+    "12",
+    "15"
+   ],
+   "correct_index": 0,
+   "explanation": "9/54 × 60 = 10",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "mathematics",
+ "topicId": "simple-and-compound-interest-profit-and-loss",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the simple interest on ₹7,500 at 8% per annum for 3 years (in ₹)?",
+   "options": [
+    "1800",
+    "1500",
+    "2400",
+    "1600"
+   ],
+   "correct_index": 0,
+   "explanation": "7500 × 8 × 3 ÷ 100 = 1800",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the compound interest on ₹10,000 at 10% per annum for 2 years, compounded annually (in ₹)?",
+   "options": [
+    "2100",
+    "2000",
+    "2200",
+    "1210"
+   ],
+   "correct_index": 0,
+   "explanation": "10000 × 1.21 − 10000 = 2100",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A sum doubles itself in 8 years at simple interest. In how many years will it become four times?",
+   "options": [
+    "24",
+    "16",
+    "32",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "Interest = P in 8 years, so 3P in 24 years",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A sum doubles itself in 5 years at compound interest. In how many years will it become eight times?",
+   "options": [
+    "15",
+    "20",
+    "35",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "8 = 2³ → 3 × 5 = 15",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The difference between compound and simple interest on a sum for 2 years at 5% per annum is ₹20. What is the sum (in ₹)?",
+   "options": [
+    "8000",
+    "4000",
+    "10000",
+    "6000"
+   ],
+   "correct_index": 0,
+   "explanation": "P × (0.05)² = 20 → P = 8000",
+   "difficulty": "medium"
+  },
+  {
+   "text": "At what rate of simple interest per annum will ₹6,000 amount to ₹7,620 in 3 years?",
+   "options": [
+    "9%",
+    "8%",
+    "10%",
+    "7.5%"
+   ],
+   "correct_index": 0,
+   "explanation": "1620 × 100 ÷ (6000 × 3) = 9",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A sum amounts to ₹5,200 in 2 years and ₹5,800 in 4 years at simple interest. What is the principal (in ₹)?",
+   "options": [
+    "4600",
+    "4800",
+    "4400",
+    "5000"
+   ],
+   "correct_index": 0,
+   "explanation": "2-year interest = 600; 5200 − 600 = 4600",
+   "difficulty": "medium"
+  },
+  {
+   "text": "₹16,000 is invested at 10% per annum compounded half-yearly for 1 year. What is the interest (in ₹)?",
+   "options": [
+    "1640",
+    "1600",
+    "1680",
+    "3360"
+   ],
+   "correct_index": 0,
+   "explanation": "16000 × 1.05² − 16000 = 1640",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An article bought for ₹640 is sold for ₹736. What is the profit per cent?",
+   "options": [
+    "15%",
+    "13%",
+    "12.5%",
+    "16%"
+   ],
+   "correct_index": 0,
+   "explanation": "96 ÷ 640 × 100 = 15",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A shirt marked ₹1,200 is sold at a 15% discount. What is the selling price (in ₹)?",
+   "options": [
+    "1020",
+    "1000",
+    "1050",
+    "1185"
+   ],
+   "correct_index": 0,
+   "explanation": "1200 × 0.85 = 1020",
+   "difficulty": "easy"
+  },
+  {
+   "text": "By selling a fan for ₹1,380 a trader loses 8%. At what price should it be sold to gain 12% (in ₹)?",
+   "options": [
+    "1680",
+    "1656",
+    "1545.6",
+    "1700"
+   ],
+   "correct_index": 0,
+   "explanation": "CP = 1380 ÷ 0.92 = 1500; 1500 × 1.12 = 1680",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What single discount is equal to successive discounts of 20% and 15%?",
+   "options": [
+    "32%",
+    "35%",
+    "30%",
+    "33%"
+   ],
+   "correct_index": 0,
+   "explanation": "1 − 0.8 × 0.85 = 0.32",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The cost price of 15 pens equals the selling price of 12 pens. What is the profit per cent?",
+   "options": [
+    "25%",
+    "20%",
+    "15%",
+    "30%"
+   ],
+   "correct_index": 0,
+   "explanation": "3/12 × 100 = 25",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A trader marks goods 40% above cost and gives a 25% discount. What is the profit per cent?",
+   "options": [
+    "5%",
+    "15%",
+    "10%",
+    "8%"
+   ],
+   "correct_index": 0,
+   "explanation": "1.4 × 0.75 = 1.05",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A dishonest dealer sells rice at cost price but uses a weight of 800 g for 1 kg. What is the gain per cent?",
+   "options": [
+    "25%",
+    "20%",
+    "22.5%",
+    "12.5%"
+   ],
+   "correct_index": 0,
+   "explanation": "200/800 × 100 = 25",
+   "difficulty": "hard"
+  }
+ ]
+}

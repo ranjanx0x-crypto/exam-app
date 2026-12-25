@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "organic-chemistry",
+ "topicId": "principles-related-to-practical-chemistry",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The indicator used in titrating a strong acid with a strong base can be:",
+   "options": [
+    "phenolphthalein",
+    "starch",
+    "KMnO₄",
+    "AgNO₃"
+   ],
+   "correct_index": 0,
+   "explanation": "Changes near pH 8–10",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In titrating KMnO₄ against oxalic acid, the indicator is:",
+   "options": [
+    "KMnO₄ itself",
+    "methyl orange",
+    "litmus",
+    "starch"
+   ],
+   "correct_index": 0,
+   "explanation": "Self-indicator, pink at the end",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The acid used in KMnO₄ titrations is:",
+   "options": [
+    "dilute H₂SO₄",
+    "HCl",
+    "HNO₃",
+    "concentrated H₂SO₄"
+   ],
+   "correct_index": 0,
+   "explanation": "HCl is oxidised; HNO₃ is an oxidiser.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The oxalic acid solution is warmed to 60–70 °C in this titration because the reaction is:",
+   "options": [
+    "slow when cold",
+    "explosive when cold",
+    "reversible",
+    "colourless"
+   ],
+   "correct_index": 0,
+   "explanation": "Mn²⁺ then speeds it up.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A brown ring with FeSO₄ and concentrated H₂SO₄ shows:",
+   "options": [
+    "nitrate",
+    "chloride",
+    "sulphate",
+    "carbonate"
+   ],
+   "correct_index": 0,
+   "explanation": "[Fe(H₂O)₅NO]²⁺",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A white precipitate with BaCl₂, insoluble in dilute HCl, shows:",
+   "options": [
+    "SO₄²⁻",
+    "CO₃²⁻",
+    "NO₃⁻",
+    "CH₃COO⁻"
+   ],
+   "correct_index": 0,
+   "explanation": "BaSO₄",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The chromyl chloride test is for:",
+   "options": [
+    "Cl⁻",
+    "Br⁻",
+    "I⁻",
+    "S²⁻"
+   ],
+   "correct_index": 0,
+   "explanation": "Red vapour CrO₂Cl₂",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The group reagent for Al³⁺ and Fe³⁺ is:",
+   "options": [
+    "NH₄OH with NH₄Cl",
+    "H₂S in dilute HCl",
+    "dilute HCl",
+    "(NH₄)₂CO₃"
+   ],
+   "correct_index": 0,
+   "explanation": "Group III",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Cu²⁺ with excess NH₄OH gives a solution that is:",
+   "options": [
+    "deep blue",
+    "green",
+    "colourless",
+    "yellow"
+   ],
+   "correct_index": 0,
+   "explanation": "[Cu(NH₃)₄]²⁺",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fe³⁺ with potassium thiocyanate gives which colour?",
+   "options": [
+    "blood red",
+    "blue",
+    "white",
+    "green"
+   ],
+   "correct_index": 0,
+   "explanation": "[Fe(SCN)]²⁺",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Tollens test is given by:",
+   "options": [
+    "ethanal",
+    "propanone",
+    "ethanol",
+    "benzene"
+   ],
+   "correct_index": 0,
+   "explanation": "Aldehydes give a silver mirror.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Phenol gives which colour with neutral FeCl₃?",
+   "options": [
+    "violet",
+    "yellow",
+    "white",
+    "orange"
+   ],
+   "correct_index": 0,
+   "explanation": "Test for phenolic –OH",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The carbylamine test identifies:",
+   "options": [
+    "primary amines",
+    "tertiary amines",
+    "ketones",
+    "esters"
+   ],
+   "correct_index": 0,
+   "explanation": "Foul-smelling isocyanide",
+   "difficulty": "medium"
+  },
+  {
+   "text": "20 mL of 0.05 M oxalic acid needs 10 mL of KMnO₄ (2 MnO₄⁻ : 5 C₂O₄²⁻). The molarity of KMnO₄ is:",
+   "options": [
+    "0.04",
+    "0.1",
+    "0.25",
+    "0.02"
+   ],
+   "correct_index": 0,
+   "explanation": "1 mmol × 2/5 ÷ 10 mL",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A salt gives a golden yellow flame and with dilute HCl a gas that turns lime water milky. It is:",
+   "options": [
+    "Na₂CO₃",
+    "K₂CO₃",
+    "NaCl",
+    "CaCO₃"
+   ],
+   "correct_index": 0,
+   "explanation": "Na⁺ flame, CO₂ gas",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "physics",
+ "topicId": "motion-in-a-plane-work-energy-and-power",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "For equal ranges with the same speed, one projection angle is 35°. The other is:",
+   "options": [
+    "55°",
+    "45°",
+    "65°",
+    "70°"
+   ],
+   "correct_index": 0,
+   "explanation": "Sum is 90°",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A projectile's range is 4√3 times its maximum height. The angle of projection is:",
+   "options": [
+    "30°",
+    "45°",
+    "60°",
+    "15°"
+   ],
+   "correct_index": 0,
+   "explanation": "tan θ = 4H/R = 1/√3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A particle moves in a circle of radius 2 m at 4 m/s. Its centripetal acceleration (in m/s²) is:",
+   "options": [
+    "8",
+    "2",
+    "16",
+    "32"
+   ],
+   "correct_index": 0,
+   "explanation": "v²/r",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Masses 6 kg and 4 kg hang over a smooth pulley (g = 10). The acceleration (in m/s²) is:",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "(m₁ − m₂)g/(m₁ + m₂)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In that arrangement of 6 kg and 4 kg (g = 10), the string tension (in N) is:",
+   "options": [
+    "48",
+    "50",
+    "40",
+    "60"
+   ],
+   "correct_index": 0,
+   "explanation": "2m₁m₂g/(m₁ + m₂)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A block just slides down a plane inclined at 30°. The coefficient of static friction is:",
+   "options": [
+    "1/√3",
+    "√3",
+    "1/2",
+    "√3/2"
+   ],
+   "correct_index": 0,
+   "explanation": "μ = tan 30°",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The safe maximum speed on a level curve of radius 50 m with μ = 0.5 (g = 10), in m/s, is about:",
+   "options": [
+    "15.8",
+    "25",
+    "10",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "√(μrg) = √250",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The banking angle for a road of radius 40 m at 20 m/s without friction (g = 10) is:",
+   "options": [
+    "45°",
+    "30°",
+    "60°",
+    "37°"
+   ],
+   "correct_index": 0,
+   "explanation": "tan θ = v²/rg = 1",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If momentum increases by 20%, kinetic energy increases by (in %):",
+   "options": [
+    "44",
+    "20",
+    "40",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "1.2² = 1.44",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A force F = 3x² N acts from x = 0 to x = 2 m. The work (in J) is:",
+   "options": [
+    "8",
+    "12",
+    "6",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "x³ from 0 to 2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A ball falls from 20 m and rebounds to 5 m. The coefficient of restitution is:",
+   "options": [
+    "0.5",
+    "0.25",
+    "0.75",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "√(5/20)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A 1 kg ball at 6 m/s sticks to a 2 kg ball at rest. The energy lost (in J) is:",
+   "options": [
+    "12",
+    "18",
+    "6",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "18 − ½ × 3 × 2²",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The least speed at the bottom for a bob on a 0.5 m string to complete a vertical circle (g = 10), in m/s, is:",
+   "options": [
+    "5",
+    "√5",
+    "2.5",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "√(5gr)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A torque of 10 N·m acts on a wheel of I = 2 kg·m² from rest. Its angular speed after 3 s (in rad/s) is:",
+   "options": [
+    "15",
+    "5",
+    "30",
+    "60"
+   ],
+   "correct_index": 0,
+   "explanation": "ω = τt/I",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A solid sphere rolls without slipping. The fraction of its energy that is rotational is:",
+   "options": [
+    "2/7",
+    "2/5",
+    "1/3",
+    "5/7"
+   ],
+   "correct_index": 0,
+   "explanation": "(2/5)/(1 + 2/5)",
+   "difficulty": "hard"
+  }
+ ]
+}

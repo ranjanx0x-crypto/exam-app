@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-mechanics-heat-and-waves",
+ "topicId": "kinetic-theory-of-gases",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଗ୍ୟାସ୍ ଅଣୁର rms ବେଗ କାହା ସହ ସମାନୁପାତୀ?",
+   "options": [
+    "√T",
+    "T",
+    "T²",
+    "1/T"
+   ],
+   "correct_index": 0,
+   "explanation": "√(3RT/M)",
+   "difficulty": "easy"
+  },
+  {
+   "text": "କେଉଁ ତାପମାତ୍ରାରେ rms ବେଗ 300 K ର ଦୁଇଗୁଣ (K)?",
+   "options": [
+    "1,200",
+    "600",
+    "900",
+    "424"
+   ],
+   "correct_index": 0,
+   "explanation": "v² ∝ T",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଆଦର୍ଶ ଗ୍ୟାସ୍ ଅଣୁର ହାରାହାରି ସ୍ଥାନାନ୍ତର ଗତିଜ ଶକ୍ତି:",
+   "options": [
+    "3kT/2",
+    "kT/2",
+    "kT",
+    "5kT/2"
+   ],
+   "correct_index": 0,
+   "explanation": "3 ସ୍ୱାତନ୍ତ୍ର୍ୟ କୋଟି",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦୃଢ଼ ଦ୍ୱିପରମାଣୁକ ଅଣୁର ସ୍ୱାତନ୍ତ୍ର୍ୟ କୋଟି:",
+   "options": [
+    "5",
+    "3",
+    "6",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "3 + 2",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଏକପରମାଣୁକ ଗ୍ୟାସ୍ ପାଇଁ γ:",
+   "options": [
+    "5/3",
+    "7/5",
+    "4/3",
+    "9/7"
+   ],
+   "correct_index": 0,
+   "explanation": "1 + 2/3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସମାନ ତାପମାତ୍ରାରେ H₂ ଓ O₂ ର rms ବେଗ ଅନୁପାତ:",
+   "options": [
+    "4 : 1",
+    "16 : 1",
+    "1 : 4",
+    "2 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "√(32/2)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସ୍ଥିର T ରେ ଅଣୁର ମଧ୍ୟମାନ ମୁକ୍ତ ପଥ ଚାପ ସହ ବଦଳେ:",
+   "options": [
+    "1/P",
+    "P",
+    "√P",
+    "P²"
+   ],
+   "correct_index": 0,
+   "explanation": "λ = kT/(√2πd²P)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1 ମୋଲ He ଓ 1 ମୋଲ O₂ (ଦୃଢ଼) ମିଶ୍ରଣର Cv:",
+   "options": [
+    "2R",
+    "1.5R",
+    "2.5R",
+    "3R"
+   ],
+   "correct_index": 0,
+   "explanation": "(1.5R + 2.5R)/2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "27 °C ରେ 2 L ଗ୍ୟାସ୍ ସ୍ଥିର ଚାପରେ 327 °C କଲେ ଆୟତନ (L):",
+   "options": [
+    "4",
+    "24",
+    "1",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 600/300",
+   "difficulty": "medium"
+  },
+  {
+   "text": "T ତାପମାତ୍ରାରେ 2 ମୋଲ ଏକପରମାଣୁକ ଗ୍ୟାସ୍‌ର ଅନ୍ତର୍ନିହିତ ଶକ୍ତି:",
+   "options": [
+    "3RT",
+    "3RT/2",
+    "5RT",
+    "2RT"
+   ],
+   "correct_index": 0,
+   "explanation": "n × 3RT/2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଚାରି ଅଣୁର ବେଗ 1, 3, 5, 1 km/s। rms ବେଗ (km/s):",
+   "options": [
+    "3",
+    "2.5",
+    "9",
+    "3.5"
+   ],
+   "correct_index": 0,
+   "explanation": "√(36/4)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଆଦର୍ଶ ଗ୍ୟାସ୍‌ର ଚାପ ଓ ଏକକ ଆୟତନ ଗତିଜ ଶକ୍ତି E ର ସମ୍ବନ୍ଧ:",
+   "options": [
+    "P = 2E/3",
+    "P = 3E/2",
+    "P = E",
+    "P = E/3"
+   ],
+   "correct_index": 0,
+   "explanation": "P = ⅓ρv²",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବାସ୍ତବ ଗ୍ୟାସ୍ କେଉଁଠାରେ ଆଦର୍ଶ ପରି ବ୍ୟବହାର କରେ?",
+   "options": [
+    "କମ୍ ଚାପ, ଅଧିକ ତାପମାତ୍ରା",
+    "ଅଧିକ ଚାପ, କମ୍ ତାପମାତ୍ରା",
+    "ଅଧିକ ଚାପ, ଅଧିକ ତାପମାତ୍ରା",
+    "କମ୍ ଚାପ, କମ୍ ତାପମାତ୍ରା"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅଣୁଗୁଡ଼ିକ ଦୂରରେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "300 K ପାତ୍ରରୁ ଅଧା ଗ୍ୟାସ୍ ବାହାରିଗଲା, ପରେ 600 K କରାଗଲା। ଚାପ:",
+   "options": [
+    "ପ୍ରଥମ ସହ ସମାନ",
+    "ଦୁଇଗୁଣ",
+    "ଅଧା",
+    "ଚାରିଗୁଣ"
+   ],
+   "correct_index": 0,
+   "explanation": "P ∝ nT",
+   "difficulty": "hard"
+  },
+  {
+   "text": "rms, ହାରାହାରି ଓ ସର୍ବାଧିକ ସମ୍ଭାବ୍ୟ ବେଗର କ୍ରମ:",
+   "options": [
+    "rms > ହାରାହାରି > ସମ୍ଭାବ୍ୟ",
+    "ହାରାହାରି > rms > ସମ୍ଭାବ୍ୟ",
+    "ସମ୍ଭାବ୍ୟ > ହାରାହାରି > rms",
+    "ସବୁ ସମାନ"
+   ],
+   "correct_index": 0,
+   "explanation": "√3 > √(8/π) > √2",
+   "difficulty": "medium"
+  }
+ ]
+}

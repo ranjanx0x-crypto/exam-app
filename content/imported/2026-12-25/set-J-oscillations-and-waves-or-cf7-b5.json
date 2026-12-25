@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-mechanics-heat-and-waves",
+ "topicId": "oscillations-and-waves",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ସରଳ ଦୋଳକର ଆବର୍ତ୍ତ କାଳ ଦୁଇଗୁଣ ପାଇଁ ଲମ୍ବ ହେବ:",
+   "options": [
+    "4 ଗୁଣ",
+    "2 ଗୁଣ",
+    "ଅଧା",
+    "√2 ଗୁଣ"
+   ],
+   "correct_index": 0,
+   "explanation": "T ∝ √l",
+   "difficulty": "easy"
+  },
+  {
+   "text": "x = 5 sin(4πt) cm। ଆବୃତ୍ତି (Hz):",
+   "options": [
+    "2",
+    "4",
+    "0.5",
+    "4π"
+   ],
+   "correct_index": 0,
+   "explanation": "ω/2π",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A ଆୟାମର SHM ରେ ଗତିଜ ଓ ସ୍ଥିତିଜ ଶକ୍ତି ସମାନ ହୁଏ x =",
+   "options": [
+    "A/√2",
+    "A/2",
+    "A",
+    "A/4"
+   ],
+   "correct_index": 0,
+   "explanation": "x² = A²/2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "k = 200 N/m ସ୍ପ୍ରିଙ୍ଗ୍‌ରେ 0.5 kg ର କୌଣିକ ଆବୃତ୍ତି (rad/s):",
+   "options": [
+    "20",
+    "10",
+    "400",
+    "100"
+   ],
+   "correct_index": 0,
+   "explanation": "√(k/m)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "y = 0.02 sin(10πx − 200πt) (SI)। ତରଙ୍ଗ ବେଗ (m/s):",
+   "options": [
+    "20",
+    "2,000",
+    "10",
+    "0.05"
+   ],
+   "correct_index": 0,
+   "explanation": "ω/k",
+   "difficulty": "medium"
+  },
+  {
+   "text": "256 Hz ଓ 260 Hz ର ଦୁଇ ସ୍ୱରକାଣ୍ଟା ଏକାଠି ବାଜେ। ପ୍ରତି ସେକେଣ୍ଡ ବିଟ୍:",
+   "options": [
+    "4",
+    "258",
+    "2",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "ପାର୍ଥକ୍ୟ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "25 cm ବନ୍ଦ ନଳୀ (v = 340 m/s) ର ମୂଳ ଆବୃତ୍ତି (Hz):",
+   "options": [
+    "340",
+    "680",
+    "170",
+    "1,360"
+   ],
+   "correct_index": 0,
+   "explanation": "v/4L",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଖୋଲା ନଳୀ କେଉଁ ହାର୍ମୋନିକ୍ ଦିଏ?",
+   "options": [
+    "ସବୁ",
+    "କେବଳ ଅଯୁଗ୍ମ",
+    "କେବଳ ଯୁଗ୍ମ",
+    "କେବଳ ପ୍ରଥମ"
+   ],
+   "correct_index": 0,
+   "explanation": "f = nv/2L",
+   "difficulty": "medium"
+  },
+  {
+   "text": "34 m/s ର ଟ୍ରେନ୍ 600 Hz ବଜାଇ ସ୍ଥିର ଲୋକ ଆଡ଼କୁ ଆସେ (v = 340 m/s)। ସେ ଶୁଣନ୍ତି ପ୍ରାୟ (Hz):",
+   "options": [
+    "667",
+    "545",
+    "660",
+    "634"
+   ],
+   "correct_index": 0,
+   "explanation": "600 × 340/306",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ତାରର ଟାଣ 9 ଗୁଣ କଲେ ତରଙ୍ଗ ବେଗ ହୁଏ:",
+   "options": [
+    "3 ଗୁଣ",
+    "9 ଗୁଣ",
+    "81 ଗୁଣ",
+    "1/3"
+   ],
+   "correct_index": 0,
+   "explanation": "v = √(T/μ)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "SHM କଣିକାର ବେଗ x = 3 cm ରେ 8 cm/s ଓ x = 4 cm ରେ 6 cm/s। ଆୟାମ (cm):",
+   "options": [
+    "5",
+    "7",
+    "10",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "ω² = 28/7 = 4; A² = 9 + 16",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ବାୟୁରେ ଶବ୍ଦ ତରଙ୍ଗ:",
+   "options": [
+    "ଅନୁଦୈର୍ଘ୍ୟ",
+    "ଅନୁପ୍ରସ୍ଥ",
+    "ବିଦ୍ୟୁତ୍ ଚୁମ୍ବକୀୟ",
+    "କେବଳ ସ୍ଥାବର"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହାକୁ ଧ୍ରୁବିତ କରି ହେବ ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2 s ଆବର୍ତ୍ତ କାଳର ଦୋଳକ g/4 ତ୍ୱରଣରେ ଉପରକୁ ଯାଉଥିବା ଲିଫ୍ଟରେ। ଆବର୍ତ୍ତ କାଳ (s) ପ୍ରାୟ:",
+   "options": [
+    "1.79",
+    "2.24",
+    "1.6",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "2√(4/5)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ନୋଡ୍ ଓ ପରବର୍ତ୍ତୀ ଆଣ୍ଟିନୋଡ୍ ଦୂରତା:",
+   "options": [
+    "λ/4",
+    "λ/2",
+    "λ",
+    "2λ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୁଇ ନୋଡ୍ ଦୂରତା λ/2।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "k ସ୍ଥିରାଙ୍କର ସ୍ପ୍ରିଙ୍ଗ୍ ଦୁଇ ସମାନ ଖଣ୍ଡ ହେଲେ ପ୍ରତି ଖଣ୍ଡର ସ୍ଥିରାଙ୍କ:",
+   "options": [
+    "2k",
+    "k/2",
+    "k",
+    "4k"
+   ],
+   "correct_index": 0,
+   "explanation": "k ∝ 1/length",
+   "difficulty": "hard"
+  }
+ ]
+}

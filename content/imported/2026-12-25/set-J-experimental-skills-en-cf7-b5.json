@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-electricity-optics-and-modern-physics",
+ "topicId": "experimental-skills",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A vernier has 1 main division = 1 mm and 10 vernier divisions = 9 main divisions. Its least count (in cm) is:",
+   "options": [
+    "0.01",
+    "0.1",
+    "0.001",
+    "0.09"
+   ],
+   "correct_index": 0,
+   "explanation": "1 mm − 0.9 mm = 0.1 mm",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A screw gauge has pitch 0.5 mm and 50 circular divisions. Its least count (in mm) is:",
+   "options": [
+    "0.01",
+    "0.1",
+    "0.05",
+    "0.001"
+   ],
+   "correct_index": 0,
+   "explanation": "0.5/50",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The time for 20 oscillations is 40.0 s with a clock of least count 0.2 s. The percentage error in the period is:",
+   "options": [
+    "0.5",
+    "1",
+    "0.2",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "0.2/40 × 100",
+   "difficulty": "medium"
+  },
+  {
+   "text": "g is found from T = 2π√(l/g). Errors in l and T are 1% and 2%. The maximum error in g (in %) is:",
+   "options": [
+    "5",
+    "3",
+    "4",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "1 + 2 × 2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A vernier has least count 0.1 mm and zero error +0.3 mm. The reading is 12.4 mm. The true length (in mm) is:",
+   "options": [
+    "12.1",
+    "12.7",
+    "12.4",
+    "11.4"
+   ],
+   "correct_index": 0,
+   "explanation": "Reading − zero error",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A screw gauge (least count 0.01 mm) shows main scale 2 mm and circular scale 35. The diameter (in mm) is:",
+   "options": [
+    "2.35",
+    "2.035",
+    "5.5",
+    "2.7"
+   ],
+   "correct_index": 0,
+   "explanation": "2 + 35 × 0.01",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a metre bridge the null point is at 40 cm with R in the left gap and 30 Ω in the right gap. R (in Ω) is:",
+   "options": [
+    "20",
+    "45",
+    "12",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "30 × 40/60",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a resonance tube the first two resonances are at 17 cm and 51 cm for a 500 Hz fork. The speed of sound (in m/s) is:",
+   "options": [
+    "340",
+    "170",
+    "510",
+    "680"
+   ],
+   "correct_index": 0,
+   "explanation": "2f(l₂ − l₁)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For a convex lens, a graph of 1/v against 1/u cuts the axes at a distance from the origin equal to:",
+   "options": [
+    "1/f",
+    "f",
+    "2f",
+    "1/2f"
+   ],
+   "correct_index": 0,
+   "explanation": "1/v + 1/u = 1/f (sizes)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the simple pendulum experiment, the graph of l against T² is a:",
+   "options": [
+    "straight line through the origin",
+    "parabola",
+    "circle",
+    "hyperbola"
+   ],
+   "correct_index": 0,
+   "explanation": "l = gT²/4π²",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The graph of the angle of deviation against the angle of incidence for a prism has at least deviation:",
+   "options": [
+    "i = e",
+    "i = 0",
+    "e = 90°",
+    "i = 2e"
+   ],
+   "correct_index": 0,
+   "explanation": "Ray passes symmetrically.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A galvanometer of resistance 100 Ω shows full scale at 1 mA. To make a 10 V voltmeter, the series resistance (in Ω) is:",
+   "options": [
+    "9,900",
+    "10,100",
+    "900",
+    "99,000"
+   ],
+   "correct_index": 0,
+   "explanation": "10/0.001 − 100",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the I–V curve of a forward-biased silicon diode, the knee voltage is about:",
+   "options": [
+    "0.7 V",
+    "0.3 V",
+    "7 V",
+    "1.4 V"
+   ],
+   "correct_index": 0,
+   "explanation": "Germanium: about 0.3 V",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the method of mixtures 100 g of metal at 100 °C is put in 100 g of water at 20 °C; the final temperature is 28 °C. The specific heat of the metal (cal/g°C, ignoring the calorimeter) is about:",
+   "options": [
+    "0.11",
+    "0.08",
+    "0.28",
+    "0.36"
+   ],
+   "correct_index": 0,
+   "explanation": "8/72",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Searle's apparatus is used to find:",
+   "options": [
+    "Young's modulus of a wire",
+    "surface tension",
+    "speed of sound",
+    "focal length"
+   ],
+   "correct_index": 0,
+   "explanation": "From load and extension",
+   "difficulty": "easy"
+  }
+ ]
+}

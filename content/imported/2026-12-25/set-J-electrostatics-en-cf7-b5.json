@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-electricity-optics-and-modern-physics",
+ "topicId": "electrostatics",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "Capacitors of 6 μF and 3 μF are joined in series. The equivalent capacitance (in μF) is:",
+   "options": [
+    "2",
+    "9",
+    "4.5",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "6 × 3/9 = 2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The energy stored in a 10 μF capacitor charged to 200 V (in J) is:",
+   "options": [
+    "0.2",
+    "0.4",
+    "2",
+    "0.1"
+   ],
+   "correct_index": 0,
+   "explanation": "½CV² = ½ × 10⁻⁵ × 4 × 10⁴",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An electric dipole of moment p in a uniform field E has maximum torque when the angle between p and E is:",
+   "options": [
+    "90°",
+    "0°",
+    "45°",
+    "180°"
+   ],
+   "correct_index": 0,
+   "explanation": "τ = pE sin θ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Charges +4 μC and +1 μC are 30 cm apart. At what distance from the +4 μC charge is the field zero (in cm)?",
+   "options": [
+    "20",
+    "10",
+    "15",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "4/x² = 1/(30 − x)² → x = 20",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A dielectric slab (K = 4) fills a capacitor after the battery is disconnected. The stored energy becomes:",
+   "options": [
+    "1/4 of the first value",
+    "4 times",
+    "unchanged",
+    "1/16 of the first value"
+   ],
+   "correct_index": 0,
+   "explanation": "U = Q²/2C with Q fixed",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Eight equal drops each at potential 10 V join into one big drop. Its potential (in V) is:",
+   "options": [
+    "40",
+    "80",
+    "20",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "V' = n^(2/3) V = 4 × 10",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A cube encloses a charge q at its centre. The flux through one face is:",
+   "options": [
+    "q/6ε₀",
+    "q/ε₀",
+    "q/4ε₀",
+    "6q/ε₀"
+   ],
+   "correct_index": 0,
+   "explanation": "Total q/ε₀ shared by 6 faces",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The potential at the centre of a square of side √2 m with charges +2, −1, +3, −2 nC at its corners (in V, k = 9 × 10⁹) is:",
+   "options": [
+    "18",
+    "9",
+    "36",
+    "72"
+   ],
+   "correct_index": 0,
+   "explanation": "r = 1 m; V = 9 × 10⁹ × 2 × 10⁻⁹ = 18",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The electric field inside a charged conductor in electrostatic equilibrium is:",
+   "options": [
+    "zero",
+    "σ/ε₀",
+    "σ/2ε₀",
+    "infinite"
+   ],
+   "correct_index": 0,
+   "explanation": "Free charges move until E = 0 inside.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The work done in moving a 2 C charge between two points of an equipotential surface at 50 V (in J) is:",
+   "options": [
+    "0",
+    "100",
+    "25",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "W = qΔV = 0",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The field due to a uniformly charged infinite plane sheet:",
+   "options": [
+    "does not depend on distance",
+    "varies as 1/r",
+    "varies as 1/r²",
+    "varies as r"
+   ],
+   "correct_index": 0,
+   "explanation": "E = σ/2ε₀",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The field at the centre of a uniformly charged ring of charge q and radius R, and the potential there, are:",
+   "options": [
+    "0 and kq/R",
+    "kq/R² and 0",
+    "0 and 0",
+    "kq/R² and kq/R"
+   ],
+   "correct_index": 0,
+   "explanation": "Fields cancel, potentials add.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Capacitors 2 μF at 100 V and 3 μF uncharged are joined in parallel. The heat lost (in mJ) is:",
+   "options": [
+    "6",
+    "10",
+    "4",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "½ × (6/5) × 10⁻⁶ × 10⁴",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Charge q is at each of three corners of an equilateral triangle of side a. The charge at the centroid that keeps all in equilibrium is:",
+   "options": [
+    "−q/√3",
+    "−q",
+    "−q/3",
+    "+q/√3"
+   ],
+   "correct_index": 0,
+   "explanation": "√3kq²/a² = kqQ/(a/√3)²",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Plates of a capacitor (area A, gap d) have a metal slab of thickness d/2 between them. The capacitance is:",
+   "options": [
+    "2ε₀A/d",
+    "ε₀A/d",
+    "ε₀A/2d",
+    "4ε₀A/d"
+   ],
+   "correct_index": 0,
+   "explanation": "Gap left is d/2",
+   "difficulty": "hard"
+  }
+ ]
+}

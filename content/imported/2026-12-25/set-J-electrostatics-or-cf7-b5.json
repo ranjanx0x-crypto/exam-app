@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-electricity-optics-and-modern-physics",
+ "topicId": "electrostatics",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "6 μF ଓ 3 μF ଧାରକ ଶ୍ରେଣୀରେ ଯୋଡ଼ିଲେ ସମତୁଲ୍ୟ ଧାରକତା (μF):",
+   "options": [
+    "2",
+    "9",
+    "4.5",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "6 × 3/9 = 2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "200 V କୁ ଚାର୍ଜିତ 10 μF ଧାରକରେ ସଞ୍ଚିତ ଶକ୍ତି (J):",
+   "options": [
+    "0.2",
+    "0.4",
+    "2",
+    "0.1"
+   ],
+   "correct_index": 0,
+   "explanation": "½CV² = ½ × 10⁻⁵ × 4 × 10⁴",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସମାନ କ୍ଷେତ୍ର E ରେ p ମୋମେଣ୍ଟର ଡାଇପୋଲ୍ ଉପରେ ଟର୍କ ସର୍ବାଧିକ ହୁଏ ଯେତେବେଳେ p ଓ E ମଧ୍ୟସ୍ଥ କୋଣ:",
+   "options": [
+    "90°",
+    "0°",
+    "45°",
+    "180°"
+   ],
+   "correct_index": 0,
+   "explanation": "τ = pE sin θ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "+4 μC ଓ +1 μC ଚାର୍ଜ 30 ସେମି ଦୂରରେ ଅଛନ୍ତି। +4 μC ରୁ କେତେ ଦୂରରେ କ୍ଷେତ୍ର ଶୂନ (ସେମି)?",
+   "options": [
+    "20",
+    "10",
+    "15",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "4/x² = 1/(30 − x)² → x = 20",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ବ୍ୟାଟେରୀ ଖୋଲିବା ପରେ ଧାରକରେ K = 4 ର ଡାଇଇଲେକ୍ଟ୍ରିକ୍ ଭର୍ତ୍ତି କଲେ ସଞ୍ଚିତ ଶକ୍ତି ହୁଏ:",
+   "options": [
+    "ପ୍ରଥମର 1/4",
+    "4 ଗୁଣ",
+    "ଅପରିବର୍ତ୍ତିତ",
+    "ପ୍ରଥମର 1/16"
+   ],
+   "correct_index": 0,
+   "explanation": "Q ସ୍ଥିର, U = Q²/2C",
+   "difficulty": "hard"
+  },
+  {
+   "text": "10 V ବିଭବର ଆଠଟି ସମାନ ବୁନ୍ଦା ମିଶି ଏକ ବଡ଼ ବୁନ୍ଦା ହେଲା। ତାର ବିଭବ (V):",
+   "options": [
+    "40",
+    "80",
+    "20",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "V' = n^(2/3) V = 4 × 10",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ଘନର କେନ୍ଦ୍ରରେ q ଚାର୍ଜ ଅଛି। ଗୋଟିଏ ପାର୍ଶ୍ୱ ଦେଇ ଫ୍ଲକ୍ସ:",
+   "options": [
+    "q/6ε₀",
+    "q/ε₀",
+    "q/4ε₀",
+    "6q/ε₀"
+   ],
+   "correct_index": 0,
+   "explanation": "ମୋଟ q/ε₀, 6 ପାର୍ଶ୍ୱରେ ବଣ୍ଟା",
+   "difficulty": "medium"
+  },
+  {
+   "text": "√2 ମି ବାହୁର ବର୍ଗର କୋଣରେ +2, −1, +3, −2 nC ଚାର୍ଜ ଅଛି। କେନ୍ଦ୍ରରେ ବିଭବ (V, k = 9 × 10⁹):",
+   "options": [
+    "18",
+    "9",
+    "36",
+    "72"
+   ],
+   "correct_index": 0,
+   "explanation": "r = 1 m; V = 9 × 10⁹ × 2 × 10⁻⁹ = 18",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସ୍ଥିତିବିଦ୍ୟୁତ ସନ୍ତୁଳନରେ ଚାର୍ଜିତ ପରିବାହୀ ଭିତରେ ବୈଦ୍ୟୁତିକ କ୍ଷେତ୍ର:",
+   "options": [
+    "ଶୂନ",
+    "σ/ε₀",
+    "σ/2ε₀",
+    "ଅସୀମ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଭିତରେ E = 0 ହେବା ଯାଏ ମୁକ୍ତ ଚାର୍ଜ ଗତି କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "50 V ର ସମବିଭବ ପୃଷ୍ଠର ଦୁଇ ବିନ୍ଦୁ ମଧ୍ୟରେ 2 C ଚାର୍ଜ ନେବାରେ କାର୍ଯ୍ୟ (J):",
+   "options": [
+    "0",
+    "100",
+    "25",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "W = qΔV = 0",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସମାନ ଚାର୍ଜିତ ଅସୀମ ସମତଳ ଚାଦରର କ୍ଷେତ୍ର:",
+   "options": [
+    "ଦୂରତା ଉପରେ ନିର୍ଭର କରେ ନାହିଁ",
+    "1/r ଅନୁସାରେ ବଦଳେ",
+    "1/r² ଅନୁସାରେ ବଦଳେ",
+    "r ଅନୁସାରେ ବଦଳେ"
+   ],
+   "correct_index": 0,
+   "explanation": "E = σ/2ε₀",
+   "difficulty": "medium"
+  },
+  {
+   "text": "q ଚାର୍ଜ, R ବ୍ୟାସାର୍ଦ୍ଧର ସମାନ ଚାର୍ଜିତ ବଳୟର କେନ୍ଦ୍ରରେ କ୍ଷେତ୍ର ଓ ବିଭବ:",
+   "options": [
+    "0 ଓ kq/R",
+    "kq/R² ଓ 0",
+    "0 ଓ 0",
+    "kq/R² ଓ kq/R"
+   ],
+   "correct_index": 0,
+   "explanation": "କ୍ଷେତ୍ର କଟେ, ବିଭବ ଯୋଡ଼େ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "100 V ର 2 μF ଓ ଅଚାର୍ଜିତ 3 μF ସମାନ୍ତରାଳରେ ଯୋଡ଼ାଗଲା। ତାପ କ୍ଷୟ (mJ):",
+   "options": [
+    "6",
+    "10",
+    "4",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "½ × (6/5) × 10⁻⁶ × 10⁴",
+   "difficulty": "hard"
+  },
+  {
+   "text": "a ବାହୁର ସମବାହୁ ତ୍ରିଭୁଜର ତିନି କୋଣରେ q। ସମସ୍ତଙ୍କ ସନ୍ତୁଳନ ପାଇଁ କେନ୍ଦ୍ରକରେ ଚାର୍ଜ:",
+   "options": [
+    "−q/√3",
+    "−q",
+    "−q/3",
+    "+q/√3"
+   ],
+   "correct_index": 0,
+   "explanation": "√3kq²/a² = kqQ/(a/√3)²",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A କ୍ଷେତ୍ରଫଳ, d ବ୍ୟବଧାନର ଧାରକରେ d/2 ମୋଟା ଧାତୁ ପଟା ରଖାଗଲା। ଧାରକତା:",
+   "options": [
+    "2ε₀A/d",
+    "ε₀A/d",
+    "ε₀A/2d",
+    "4ε₀A/d"
+   ],
+   "correct_index": 0,
+   "explanation": "ବାକି ବ୍ୟବଧାନ d/2",
+   "difficulty": "hard"
+  }
+ ]
+}

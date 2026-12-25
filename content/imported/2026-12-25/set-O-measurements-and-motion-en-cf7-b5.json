@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "physics",
+ "topicId": "measurements-and-motion",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The dimensional formula of Planck's constant is:",
+   "options": [
+    "[ML²T⁻¹]",
+    "[MLT⁻¹]",
+    "[ML²T⁻²]",
+    "[ML²T⁻³]"
+   ],
+   "correct_index": 0,
+   "explanation": "h = E/ν",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which pair has the same dimensions?",
+   "options": [
+    "Work and torque",
+    "Force and impulse",
+    "Power and energy",
+    "Stress and strain"
+   ],
+   "correct_index": 0,
+   "explanation": "Both [ML²T⁻²]",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The error in measuring the radius of a sphere is 2%. The error in its volume (in %) is:",
+   "options": [
+    "6",
+    "2",
+    "4",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "3 × 2%",
+   "difficulty": "medium"
+  },
+  {
+   "text": "P = a³b²/(√c·d). Errors in a, b, c, d are 1%, 3%, 4%, 2%. The error in P (in %) is:",
+   "options": [
+    "13",
+    "10",
+    "7",
+    "15"
+   ],
+   "correct_index": 0,
+   "explanation": "3 + 6 + 2 + 2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The dimensions of 1/√(μ₀ε₀) are those of:",
+   "options": [
+    "velocity",
+    "time",
+    "charge",
+    "force"
+   ],
+   "correct_index": 0,
+   "explanation": "It equals c.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If force F, length L and time T are the base quantities, the dimensions of mass are:",
+   "options": [
+    "[FL⁻¹T²]",
+    "[FLT⁻²]",
+    "[FL⁻¹T⁻²]",
+    "[FL²T]"
+   ],
+   "correct_index": 0,
+   "explanation": "m = F/a",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A car starts from rest with acceleration 4 m/s². The distance covered in the 5th second (in m) is:",
+   "options": [
+    "18",
+    "50",
+    "20",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "a(2n − 1)/2",
+   "difficulty": "easy"
+  },
+  {
+   "text": "x = 3t² − 2t³ (m). The velocity is maximum at t (in s) =",
+   "options": [
+    "0.5",
+    "1",
+    "1.5",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "a = 6 − 12t = 0",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A ball thrown up returns in 6 s. The maximum height (in m, g = 10) is:",
+   "options": [
+    "45",
+    "90",
+    "180",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "½ × 10 × 3²",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Rain falls vertically at 4 m/s. To a man walking at 3 m/s it seems to come with speed (in m/s):",
+   "options": [
+    "5",
+    "7",
+    "1",
+    "3.5"
+   ],
+   "correct_index": 0,
+   "explanation": "√(16 + 9)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "v = √(9 + 4x) in SI units for a particle on a line. Its acceleration (in m/s²) is:",
+   "options": [
+    "2",
+    "4",
+    "1",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "v² = 9 + 4x → 2a = 4",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The slope of a velocity-time graph gives:",
+   "options": [
+    "acceleration",
+    "displacement",
+    "speed",
+    "momentum"
+   ],
+   "correct_index": 0,
+   "explanation": "a = dv/dt",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A body covers half the distance at 40 km/h and the other half at 60 km/h. The average speed (in km/h) is:",
+   "options": [
+    "48",
+    "50",
+    "52",
+    "45"
+   ],
+   "correct_index": 0,
+   "explanation": "2uv/(u + v)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A stone is dropped from a tower. It falls 25 m in the last second (g = 10). The height of the tower (in m) is:",
+   "options": [
+    "45",
+    "80",
+    "25",
+    "125"
+   ],
+   "correct_index": 0,
+   "explanation": "5(2n − 1) = 25 → n = 3",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Vectors A and B satisfy: magnitude of A + B = magnitude of A − B. The angle between them is:",
+   "options": [
+    "90°",
+    "0°",
+    "180°",
+    "45°"
+   ],
+   "correct_index": 0,
+   "explanation": "4AB cos θ = 0",
+   "difficulty": "medium"
+  }
+ ]
+}

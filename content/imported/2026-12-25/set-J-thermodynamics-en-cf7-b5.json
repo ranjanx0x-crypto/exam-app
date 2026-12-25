@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-mechanics-heat-and-waves",
+ "topicId": "thermodynamics",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The first law of thermodynamics is a form of conservation of:",
+   "options": [
+    "energy",
+    "mass",
+    "momentum",
+    "entropy"
+   ],
+   "correct_index": 0,
+   "explanation": "ΔQ = ΔU + ΔW",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A gas takes 500 J of heat and does 200 J of work. Its internal energy changes by (in J):",
+   "options": [
+    "300",
+    "700",
+    "−300",
+    "200"
+   ],
+   "correct_index": 0,
+   "explanation": "ΔU = Q − W",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A Carnot engine works between 500 K and 300 K. Its efficiency (in %) is:",
+   "options": [
+    "40",
+    "60",
+    "66.7",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "1 − 300/500",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In an isothermal change of an ideal gas, which stays zero?",
+   "options": [
+    "Change in internal energy",
+    "Work done",
+    "Heat exchanged",
+    "Change in volume"
+   ],
+   "correct_index": 0,
+   "explanation": "U depends only on T.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In an adiabatic expansion a gas:",
+   "options": [
+    "cools",
+    "warms",
+    "keeps its temperature",
+    "absorbs heat"
+   ],
+   "correct_index": 0,
+   "explanation": "ΔQ = 0, so ΔU = −W",
+   "difficulty": "medium"
+  },
+  {
+   "text": "At constant pressure of 10⁵ Pa a gas expands by 2 × 10⁻³ m³. The work (in J) is:",
+   "options": [
+    "200",
+    "20",
+    "2,000",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "PΔV",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A monatomic gas gets heat Q at constant pressure. The part that raises internal energy is:",
+   "options": [
+    "3/5",
+    "2/5",
+    "5/7",
+    "1/3"
+   ],
+   "correct_index": 0,
+   "explanation": "Cv/Cp = 3/5",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A diatomic gas (γ = 1.4) at pressure P is suddenly compressed to 1/32 of its volume. The pressure becomes:",
+   "options": [
+    "128P",
+    "32P",
+    "64P",
+    "16P"
+   ],
+   "correct_index": 0,
+   "explanation": "32^1.4 = 2⁷",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For one mole of an ideal gas, Cp − Cv equals:",
+   "options": [
+    "R",
+    "2R",
+    "R/2",
+    "3R/2"
+   ],
+   "correct_index": 0,
+   "explanation": "Mayer's relation",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A refrigerator works between 250 K and 300 K ideally. Its coefficient of performance is:",
+   "options": [
+    "5",
+    "6",
+    "1.2",
+    "0.17"
+   ],
+   "correct_index": 0,
+   "explanation": "T₂/(T₁ − T₂)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The area under a P–V curve gives:",
+   "options": [
+    "work done",
+    "heat lost",
+    "temperature",
+    "entropy"
+   ],
+   "correct_index": 0,
+   "explanation": "W = ∫P dV",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two bodies each in thermal equilibrium with a third are in equilibrium with each other. This is the:",
+   "options": [
+    "zeroth law",
+    "first law",
+    "second law",
+    "third law"
+   ],
+   "correct_index": 0,
+   "explanation": "It defines temperature.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A Carnot engine has efficiency 50% with its sink at 300 K. To make it 60%, the source must be raised by (in K):",
+   "options": [
+    "150",
+    "100",
+    "750",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "600 K → 750 K",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a cyclic process the change in internal energy is:",
+   "options": [
+    "zero",
+    "equal to the heat",
+    "equal to the work",
+    "always positive"
+   ],
+   "correct_index": 0,
+   "explanation": "U is a state function.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The slope of an adiabatic P–V curve is how many times that of the isothermal at the same point?",
+   "options": [
+    "γ",
+    "1/γ",
+    "γ − 1",
+    "γ²"
+   ],
+   "correct_index": 0,
+   "explanation": "−γP/V against −P/V",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-electricity-optics-and-modern-physics",
+ "topicId": "experimental-skills",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଭର୍ନିୟରର 1 ମୁଖ୍ୟ ଭାଗ = 1 mm, 10 ଭର୍ନିୟର ଭାଗ = 9 ମୁଖ୍ୟ ଭାଗ। ଲଘୁତମ ମାପ (cm):",
+   "options": [
+    "0.01",
+    "0.1",
+    "0.001",
+    "0.09"
+   ],
+   "correct_index": 0,
+   "explanation": "1 mm − 0.9 mm = 0.1 mm",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସ୍କ୍ରୁ ଗେଜ୍‌ର ପିଚ୍ 0.5 mm, ବୃତ୍ତାକାର ଭାଗ 50। ଲଘୁତମ ମାପ (mm):",
+   "options": [
+    "0.01",
+    "0.1",
+    "0.05",
+    "0.001"
+   ],
+   "correct_index": 0,
+   "explanation": "0.5/50",
+   "difficulty": "medium"
+  },
+  {
+   "text": "20 ଦୋଳନର ସମୟ 40.0 s, ଘଡ଼ିର ଲଘୁତମ ମାପ 0.2 s। ଆବର୍ତ୍ତ କାଳରେ ଶତକଡ଼ା ତ୍ରୁଟି:",
+   "options": [
+    "0.5",
+    "1",
+    "0.2",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "0.2/40 × 100",
+   "difficulty": "medium"
+  },
+  {
+   "text": "T = 2π√(l/g) ରୁ g ମାପାଯାଏ। l ଓ T ରେ ତ୍ରୁଟି 1% ଓ 2%। g ରେ ସର୍ବାଧିକ ତ୍ରୁଟି (%):",
+   "options": [
+    "5",
+    "3",
+    "4",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "1 + 2 × 2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଭର୍ନିୟରର ଶୂନ ତ୍ରୁଟି +0.3 mm। ପାଠ୍ୟାଙ୍କ 12.4 mm। ପ୍ରକୃତ ଲମ୍ବ (mm):",
+   "options": [
+    "12.1",
+    "12.7",
+    "12.4",
+    "11.4"
+   ],
+   "correct_index": 0,
+   "explanation": "ପାଠ୍ୟାଙ୍କ − ଶୂନ ତ୍ରୁଟି",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସ୍କ୍ରୁ ଗେଜ୍ (ଲଘୁତମ ମାପ 0.01 mm): ମୁଖ୍ୟ ସ୍କେଲ 2 mm, ବୃତ୍ତୀୟ 35। ବ୍ୟାସ (mm):",
+   "options": [
+    "2.35",
+    "2.035",
+    "5.5",
+    "2.7"
+   ],
+   "correct_index": 0,
+   "explanation": "2 + 35 × 0.01",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ମିଟର ବ୍ରିଜ୍‌ରେ ବାମରେ R, ଡାହାଣରେ 30 Ω, ଶୂନ ବିନ୍ଦୁ 40 cm। R (Ω):",
+   "options": [
+    "20",
+    "45",
+    "12",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "30 × 40/60",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅନୁନାଦ ନଳୀରେ 500 Hz ପାଇଁ ପ୍ରଥମ ଦୁଇ ଅନୁନାଦ 17 cm ଓ 51 cm। ଶବ୍ଦର ବେଗ (m/s):",
+   "options": [
+    "340",
+    "170",
+    "510",
+    "680"
+   ],
+   "correct_index": 0,
+   "explanation": "2f(l₂ − l₁)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଉତ୍ତଳ ଲେନ୍ସ ପାଇଁ 1/v ଓ 1/u ଲେଖ ଅକ୍ଷକୁ ମୂଳବିନ୍ଦୁରୁ କେତେ ଦୂରରେ କାଟେ?",
+   "options": [
+    "1/f",
+    "f",
+    "2f",
+    "1/2f"
+   ],
+   "correct_index": 0,
+   "explanation": "(ମାନ)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସରଳ ଦୋଳକ ପରୀକ୍ଷାରେ l ଓ T² ର ଲେଖ:",
+   "options": [
+    "ମୂଳବିନ୍ଦୁ ଦେଇ ସରଳରେଖା",
+    "ପାରାବୋଲା",
+    "ବୃତ୍ତ",
+    "ହାଇପରବୋଲା"
+   ],
+   "correct_index": 0,
+   "explanation": "l = gT²/4π²",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ପ୍ରିଜମ୍‌ର ବିଚ୍ୟୁତି-ଆପତନ ଲେଖରେ ସର୍ବନିମ୍ନ ବିଚ୍ୟୁତିରେ:",
+   "options": [
+    "i = e",
+    "i = 0",
+    "e = 90°",
+    "i = 2e"
+   ],
+   "correct_index": 0,
+   "explanation": "ରଶ୍ମି ସମମିତ ଭାବେ ଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "100 Ω ଗ୍ୟାଲଭାନୋମିଟର 1 mA ରେ ପୂର୍ଣ୍ଣ ବିଚ୍ୟୁତି। 10 V ଭୋଲ୍ଟମିଟର ପାଇଁ ଶ୍ରେଣୀ ପ୍ରତିରୋଧ (Ω):",
+   "options": [
+    "9,900",
+    "10,100",
+    "900",
+    "99,000"
+   ],
+   "correct_index": 0,
+   "explanation": "10/0.001 − 100",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅଗ୍ର ଅଭିନତ ସିଲିକନ୍ ଡାୟୋଡ୍‌ର I–V ଲେଖରେ ନୀ (knee) ଭୋଲ୍ଟେଜ୍ ପ୍ରାୟ:",
+   "options": [
+    "0.7 V",
+    "0.3 V",
+    "7 V",
+    "1.4 V"
+   ],
+   "correct_index": 0,
+   "explanation": "ଜର୍ମାନିୟମ୍: ପ୍ରାୟ 0.3 V",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ମିଶ୍ରଣ ପଦ୍ଧତିରେ 100 °C ର 100 g ଧାତୁ 20 °C ର 100 g ଜଳରେ ପକାଇଲେ ଶେଷ ତାପମାତ୍ରା 28 °C। ଧାତୁର ଆପେକ୍ଷିକ ତାପ (cal/g°C, କ୍ୟାଲୋରିମିଟର ବାଦ) ପ୍ରାୟ:",
+   "options": [
+    "0.11",
+    "0.08",
+    "0.28",
+    "0.36"
+   ],
+   "correct_index": 0,
+   "explanation": "8/72",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସର୍ଲଙ୍କ ଯନ୍ତ୍ରରେ ମାପାଯାଏ:",
+   "options": [
+    "ତାରର ୟଙ୍ଗ ଗୁଣାଙ୍କ",
+    "ପୃଷ୍ଠଟାଣ",
+    "ଶବ୍ଦର ବେଗ",
+    "ଫୋକସ ଦୂରତା"
+   ],
+   "correct_index": 0,
+   "explanation": "ଭାର ଓ ପ୍ରସାରଣରୁ",
+   "difficulty": "easy"
+  }
+ ]
+}

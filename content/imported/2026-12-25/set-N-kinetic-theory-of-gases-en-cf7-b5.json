@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physics-i-mechanics-heat-and-waves",
+ "topicId": "kinetic-theory-of-gases",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The rms speed of gas molecules is proportional to:",
+   "options": [
+    "√T",
+    "T",
+    "T²",
+    "1/T"
+   ],
+   "correct_index": 0,
+   "explanation": "√(3RT/M)",
+   "difficulty": "easy"
+  },
+  {
+   "text": "At what temperature is the rms speed double that at 300 K (in K)?",
+   "options": [
+    "1,200",
+    "600",
+    "900",
+    "424"
+   ],
+   "correct_index": 0,
+   "explanation": "v² ∝ T",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The average kinetic energy of a molecule of an ideal gas (translation) is:",
+   "options": [
+    "3kT/2",
+    "kT/2",
+    "kT",
+    "5kT/2"
+   ],
+   "correct_index": 0,
+   "explanation": "3 degrees of freedom",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A rigid diatomic molecule has how many degrees of freedom?",
+   "options": [
+    "5",
+    "3",
+    "6",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "3 + 2",
+   "difficulty": "easy"
+  },
+  {
+   "text": "γ for a monatomic gas is:",
+   "options": [
+    "5/3",
+    "7/5",
+    "4/3",
+    "9/7"
+   ],
+   "correct_index": 0,
+   "explanation": "1 + 2/3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The rms speeds of H₂ and O₂ at the same temperature are in the ratio:",
+   "options": [
+    "4 : 1",
+    "16 : 1",
+    "1 : 4",
+    "2 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "√(32/2)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The mean free path of gas molecules varies with pressure (T fixed) as:",
+   "options": [
+    "1/P",
+    "P",
+    "√P",
+    "P²"
+   ],
+   "correct_index": 0,
+   "explanation": "λ = kT/(√2πd²P)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1 mole of He and 1 mole of O₂ (rigid) are mixed. Cv of the mixture is:",
+   "options": [
+    "2R",
+    "1.5R",
+    "2.5R",
+    "3R"
+   ],
+   "correct_index": 0,
+   "explanation": "(1.5R + 2.5R)/2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A gas of 2 L at 27 °C is heated to 327 °C at constant pressure. Its volume (in L) is:",
+   "options": [
+    "4",
+    "24",
+    "1",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 600/300",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The internal energy of 2 moles of a monatomic gas at T is:",
+   "options": [
+    "3RT",
+    "3RT/2",
+    "5RT",
+    "2RT"
+   ],
+   "correct_index": 0,
+   "explanation": "n × 3RT/2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Speeds of four molecules are 1, 3, 5, 1 km/s. The rms speed (in km/s) is:",
+   "options": [
+    "3",
+    "2.5",
+    "9",
+    "3.5"
+   ],
+   "correct_index": 0,
+   "explanation": "√(36/4)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The pressure of an ideal gas and its translational energy per unit volume E are related as:",
+   "options": [
+    "P = 2E/3",
+    "P = 3E/2",
+    "P = E",
+    "P = E/3"
+   ],
+   "correct_index": 0,
+   "explanation": "P = ⅓ρv²",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Real gases behave most like ideal gases at:",
+   "options": [
+    "low pressure, high temperature",
+    "high pressure, low temperature",
+    "high pressure, high temperature",
+    "low pressure, low temperature"
+   ],
+   "correct_index": 0,
+   "explanation": "Molecules are far apart.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A vessel of gas at 300 K leaks until half the mass is left; it is then heated to 600 K. The pressure is:",
+   "options": [
+    "the same as at first",
+    "doubled",
+    "halved",
+    "four times"
+   ],
+   "correct_index": 0,
+   "explanation": "P ∝ nT",
+   "difficulty": "hard"
+  },
+  {
+   "text": "v(rms) : v(average) : v(most probable) are in the order:",
+   "options": [
+    "rms > average > most probable",
+    "average > rms > most probable",
+    "most probable > average > rms",
+    "all equal"
+   ],
+   "correct_index": 0,
+   "explanation": "√3 > √(8/π) > √2",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-algebra",
+ "topicId": "binomial-theorem-and-its-simple-applications",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The number of terms in (x + y)¹² is:",
+   "options": [
+    "13",
+    "12",
+    "11",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "n + 1",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The coefficient of x³ in (1 + 2x)⁵ is:",
+   "options": [
+    "80",
+    "40",
+    "10",
+    "32"
+   ],
+   "correct_index": 0,
+   "explanation": "10 × 8",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The term free of x in (x + 1/x)⁸ is:",
+   "options": [
+    "70",
+    "56",
+    "28",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "C(8, 4)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The sum of the coefficients in (3x − 1)⁶ is:",
+   "options": [
+    "64",
+    "729",
+    "1",
+    "4,096"
+   ],
+   "correct_index": 0,
+   "explanation": "Put x = 1: 2⁶",
+   "difficulty": "medium"
+  },
+  {
+   "text": "C(10, 0) + C(10, 1) + … + C(10, 10) is:",
+   "options": [
+    "1,024",
+    "1,000",
+    "512",
+    "2,048"
+   ],
+   "correct_index": 0,
+   "explanation": "2¹⁰",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The greatest binomial coefficient in (1 + x)¹⁰ is:",
+   "options": [
+    "252",
+    "210",
+    "120",
+    "1,024"
+   ],
+   "correct_index": 0,
+   "explanation": "C(10, 5)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "C(9, 1) + C(9, 3) + C(9, 5) + C(9, 7) + C(9, 9) is:",
+   "options": [
+    "256",
+    "512",
+    "255",
+    "128"
+   ],
+   "correct_index": 0,
+   "explanation": "2⁸",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the coefficients of the 5th and 13th terms of (1 + x)ⁿ are equal, n is:",
+   "options": [
+    "16",
+    "18",
+    "17",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "4 + 12",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The remainder when 7¹⁰⁰ is divided by 48 is:",
+   "options": [
+    "1",
+    "7",
+    "47",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "49⁵⁰ = (48 + 1)⁵⁰",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The term free of x in (2x² − 1/x)⁶ is:",
+   "options": [
+    "60",
+    "−60",
+    "15",
+    "240"
+   ],
+   "correct_index": 0,
+   "explanation": "C(6, 4)·2²",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of rational terms in (√2 + ∛3)¹² is:",
+   "options": [
+    "3",
+    "5",
+    "13",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "r = 0, 6, 12",
+   "difficulty": "hard"
+  },
+  {
+   "text": "C(8, 1) + 2·C(8, 2) + … + 8·C(8, 8) is:",
+   "options": [
+    "1,024",
+    "2,048",
+    "256",
+    "512"
+   ],
+   "correct_index": 0,
+   "explanation": "n·2ⁿ⁻¹",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The last two digits of 11²⁰ are:",
+   "options": [
+    "01",
+    "21",
+    "11",
+    "91"
+   ],
+   "correct_index": 0,
+   "explanation": "1 + 20 × 10 = 201 mod 100",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The coefficient of x⁴ in (1 + x)⁵(1 − x)⁵ is:",
+   "options": [
+    "10",
+    "−10",
+    "5",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "(1 − x²)⁵",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(√2 + 1)⁴ + (√2 − 1)⁴ is:",
+   "options": [
+    "34",
+    "17",
+    "24√2",
+    "32"
+   ],
+   "correct_index": 0,
+   "explanation": "2(4 + 12 + 1)",
+   "difficulty": "medium"
+  }
+ ]
+}

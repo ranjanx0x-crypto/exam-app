@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-calculus-geometry-and-others",
+ "topicId": "integral-calculus",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "Find: ∫ x³ dx =",
+   "options": [
+    "x⁴/4 + C",
+    "3x² + C",
+    "x⁴ + C",
+    "x³/3 + C"
+   ],
+   "correct_index": 0,
+   "explanation": "Power rule",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Find: ∫ sec² x dx =",
+   "options": [
+    "tan x + C",
+    "sec x + C",
+    "cot x + C",
+    "2 sec x + C"
+   ],
+   "correct_index": 0,
+   "explanation": "d(tan x)/dx = sec² x",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Find: ∫ from 0 to 2 of 3x² dx =",
+   "options": [
+    "8",
+    "12",
+    "6",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "2³ = 8",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Find: ∫ 1/(1 + x²) dx from 0 to 1 =",
+   "options": [
+    "π/4",
+    "π/2",
+    "1",
+    "π"
+   ],
+   "correct_index": 0,
+   "explanation": "tan⁻¹ 1 = π/4",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find: ∫ x e^x dx =",
+   "options": [
+    "(x − 1)e^x + C",
+    "x e^x + C",
+    "(x + 1)e^x + C",
+    "x²e^x/2 + C"
+   ],
+   "correct_index": 0,
+   "explanation": "By parts",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find: ∫ (cos x)/(1 + sin x) dx =",
+   "options": [
+    "log(1 + sin x) + C",
+    "1/(1 + sin x) + C",
+    "−log(1 + sin x) + C",
+    "sin x + C"
+   ],
+   "correct_index": 0,
+   "explanation": "Put t = 1 + sin x",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find: ∫ from −1 to 1 of x³ cos x dx =",
+   "options": [
+    "0",
+    "2",
+    "1",
+    "−1"
+   ],
+   "correct_index": 0,
+   "explanation": "Odd function",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The area under y = x² from x = 0 to x = 3 (in square units) is:",
+   "options": [
+    "9",
+    "27",
+    "3",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "27/3 = 9",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find: ∫ from 0 to π/2 of sin x/(sin x + cos x) dx =",
+   "options": [
+    "π/4",
+    "π/2",
+    "0",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "f(x) + f(π/2 − x) = 1",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The area between y² = 4x and its latus rectum x = 1 (in square units) is:",
+   "options": [
+    "8/3",
+    "4/3",
+    "16/3",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "2∫2√x dx = 8/3",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The area of the ellipse x²/16 + y²/9 = 1 (in square units) is:",
+   "options": [
+    "12π",
+    "144π",
+    "25π",
+    "7π"
+   ],
+   "correct_index": 0,
+   "explanation": "πab = π × 4 × 3",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find: ∫ from 0 to π of sin x dx =",
+   "options": [
+    "2",
+    "0",
+    "1",
+    "π"
+   ],
+   "correct_index": 0,
+   "explanation": "−cos π + cos 0 = 2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "∫₀^(π/2) sin x/(sin x + cos x) dx is:",
+   "options": [
+    "π/4",
+    "π/2",
+    "1",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "Add the integral with x → π/2 − x",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The area between y = x² and y = x (in square units) is:",
+   "options": [
+    "1/6",
+    "1/3",
+    "1/2",
+    "1/12"
+   ],
+   "correct_index": 0,
+   "explanation": "1/2 − 1/3",
+   "difficulty": "hard"
+  },
+  {
+   "text": "∫₀² (greatest integer ≤ x²) dx is:",
+   "options": [
+    "5 − √2 − √3",
+    "3 − √2",
+    "4 − √3",
+    "5 − √3"
+   ],
+   "correct_index": 0,
+   "explanation": "(√2 − 1) + 2(√3 − √2) + 3(2 − √3)",
+   "difficulty": "hard"
+  }
+ ]
+}

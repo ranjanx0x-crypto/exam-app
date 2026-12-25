@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-calculus-geometry-and-others",
+ "topicId": "coordinate-geometry",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "3x + 4y = 5 ଓ 3x + 4y = 20 ରେଖା ମଧ୍ୟ ଦୂରତା:",
+   "options": [
+    "3",
+    "15",
+    "5",
+    "7.5"
+   ],
+   "correct_index": 0,
+   "explanation": "15/5",
+   "difficulty": "easy"
+  },
+  {
+   "text": "(2, 3) ଦେଇ 2x − y = 1 ପ୍ରତି ଲମ୍ବ ରେଖା:",
+   "options": [
+    "x + 2y = 8",
+    "2x + y = 7",
+    "x − 2y = −4",
+    "2x − y = 1"
+   ],
+   "correct_index": 0,
+   "explanation": "ଢାଲ −1/2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x² + y² − 4x + 6y − 12 = 0 ର ବ୍ୟାସାର୍ଦ୍ଧ:",
+   "options": [
+    "5",
+    "25",
+    "√12",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "√(4 + 9 + 12)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "y² = 12x ର ନାଭି:",
+   "options": [
+    "(3, 0)",
+    "(0, 3)",
+    "(12, 0)",
+    "(−3, 0)"
+   ],
+   "correct_index": 0,
+   "explanation": "4a = 12",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x²/25 + y²/16 = 1 ର ଉତ୍କେନ୍ଦ୍ରତା:",
+   "options": [
+    "3/5",
+    "4/5",
+    "5/3",
+    "9/25"
+   ],
+   "correct_index": 0,
+   "explanation": "√(1 − 16/25)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x²/9 − y²/16 = 1 ର ଉତ୍କେନ୍ଦ୍ରତା:",
+   "options": [
+    "5/3",
+    "5/4",
+    "4/3",
+    "√7/3"
+   ],
+   "correct_index": 0,
+   "explanation": "√(1 + 16/9)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(0, 0), (4, 0), (0, 6) ଶୀର୍ଷର ତ୍ରିଭୁଜ କ୍ଷେତ୍ରଫଳ:",
+   "options": [
+    "12",
+    "24",
+    "10",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "½ × 4 × 6",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x²/16 + y²/9 = 1 ର ନାଭିଲମ୍ବ ଦୈର୍ଘ୍ୟ:",
+   "options": [
+    "9/2",
+    "9/4",
+    "32/3",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "2b²/a",
+   "difficulty": "medium"
+  },
+  {
+   "text": "y = 2x + c, y² = 8x କୁ ସ୍ପର୍ଶ କରେ ଯଦି c:",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "c = a/m = 2/2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(5, 1) ରୁ x² + y² + 6x − 4y − 3 = 0 କୁ ସ୍ପର୍ଶକର ଦୈର୍ଘ୍ୟ:",
+   "options": [
+    "7",
+    "49",
+    "√29",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "√(25 + 1 + 30 − 4 − 3)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x + y = 5 ରେଖାରେ (1, 2) ର ପ୍ରତିବିମ୍ବ:",
+   "options": [
+    "(3, 4)",
+    "(2, 3)",
+    "(4, 3)",
+    "(4, 1)"
+   ],
+   "correct_index": 0,
+   "explanation": "ମଧ୍ୟବିନ୍ଦୁ (2, 3) ରେଖା ଉପରେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x² + y² = 4 ଓ (x − 6)² + y² = 9 ର ସାଧାରଣ ସ୍ପର୍ଶକ ସଂଖ୍ୟା:",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "6 > 2 + 3",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(0, 0), (3, 0), (0, 4) ତ୍ରିଭୁଜର ଲମ୍ବକେନ୍ଦ୍ର:",
+   "options": [
+    "(0, 0)",
+    "(1, 4/3)",
+    "(1.5, 2)",
+    "(3, 4)"
+   ],
+   "correct_index": 0,
+   "explanation": "ସମକୋଣ ଶୀର୍ଷ",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x² + y² = 25 ର (1, 2) ମଧ୍ୟବିନ୍ଦୁ ଥିବା ଜ୍ୟାର ଦୈର୍ଘ୍ୟ:",
+   "options": [
+    "4√5",
+    "2√5",
+    "10",
+    "√20"
+   ],
+   "correct_index": 0,
+   "explanation": "2√(25 − 5)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "2 ଓ 1/3 ଢାଲର ରେଖା ମଧ୍ୟସ୍ଥ କୋଣ:",
+   "options": [
+    "45°",
+    "60°",
+    "30°",
+    "90°"
+   ],
+   "correct_index": 0,
+   "explanation": "(5/3)/(5/3) = 1",
+   "difficulty": "medium"
+  }
+ ]
+}

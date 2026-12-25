@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "chemistry",
+ "topicId": "organic-chemistry-aliphatic-and-aromatic-compounds",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Propene with HBr (no peroxide) mainly gives:",
+   "options": [
+    "2-bromopropane",
+    "1-bromopropane",
+    "1,2-dibromopropane",
+    "propane"
+   ],
+   "correct_index": 0,
+   "explanation": "Markovnikov's rule",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Propene with HBr in the presence of peroxide mainly gives:",
+   "options": [
+    "1-bromopropane",
+    "2-bromopropane",
+    "1,3-dibromopropane",
+    "propyne"
+   ],
+   "correct_index": 0,
+   "explanation": "Free-radical addition",
+   "difficulty": "medium"
+  },
+  {
+   "text": "But-2-ene on ozonolysis (Zn/H₂O) gives:",
+   "options": [
+    "ethanal only",
+    "propanone only",
+    "methanal and propanal",
+    "ethanoic acid only"
+   ],
+   "correct_index": 0,
+   "explanation": "2 CH₃CHO",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which reacts with ammoniacal AgNO₃?",
+   "options": [
+    "But-1-yne",
+    "But-2-yne",
+    "But-1-ene",
+    "Butane"
+   ],
+   "correct_index": 0,
+   "explanation": "Acidic terminal H",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ethyne passed through a red-hot iron tube gives:",
+   "options": [
+    "benzene",
+    "ethane",
+    "cyclohexane",
+    "toluene"
+   ],
+   "correct_index": 0,
+   "explanation": "3C₂H₂ → C₆H₆",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Benzene mainly undergoes:",
+   "options": [
+    "electrophilic substitution",
+    "nucleophilic addition",
+    "electrophilic addition",
+    "elimination"
+   ],
+   "correct_index": 0,
+   "explanation": "Keeps aromaticity",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which group is meta-directing?",
+   "options": [
+    "–NO₂",
+    "–OH",
+    "–CH₃",
+    "–NH₂"
+   ],
+   "correct_index": 0,
+   "explanation": "Electron withdrawing",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Friedel–Crafts alkylation of benzene with CH₃Cl uses the catalyst:",
+   "options": [
+    "anhydrous AlCl₃",
+    "Ni",
+    "dilute H₂SO₄",
+    "KMnO₄"
+   ],
+   "correct_index": 0,
+   "explanation": "Makes CH₃⁺",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The IUPAC name of CH₃–CH(OH)–CH₂–CH₃ is:",
+   "options": [
+    "butan-2-ol",
+    "butan-3-ol",
+    "2-methylpropan-1-ol",
+    "butan-1-ol"
+   ],
+   "correct_index": 0,
+   "explanation": "Lowest number for –OH",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The most stable carbocation is:",
+   "options": [
+    "(CH₃)₃C⁺",
+    "(CH₃)₂CH⁺",
+    "CH₃CH₂⁺",
+    "CH₃⁺"
+   ],
+   "correct_index": 0,
+   "explanation": "+I effect and hyperconjugation",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is an electrophile?",
+   "options": [
+    "NO₂⁺",
+    "CN⁻",
+    "NH₃",
+    "OH⁻"
+   ],
+   "correct_index": 0,
+   "explanation": "Electron poor",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Butan-1-ol and ethoxyethane are:",
+   "options": [
+    "functional isomers",
+    "chain isomers",
+    "position isomers",
+    "optical isomers"
+   ],
+   "correct_index": 0,
+   "explanation": "Both C₄H₁₀O",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A carbon atom attached to four different groups is called:",
+   "options": [
+    "chiral",
+    "aromatic",
+    "quaternary",
+    "sp²"
+   ],
+   "correct_index": 0,
+   "explanation": "Gives optical isomers",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is the strongest acid?",
+   "options": [
+    "CF₃COOH",
+    "CH₃COOH",
+    "ClCH₂COOH",
+    "HCOOH"
+   ],
+   "correct_index": 0,
+   "explanation": "Strong −I effect of 3 F",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The degree of unsaturation of C₆H₆ is:",
+   "options": [
+    "4",
+    "3",
+    "6",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "(2 × 6 + 2 − 6)/2",
+   "difficulty": "medium"
+  }
+ ]
+}

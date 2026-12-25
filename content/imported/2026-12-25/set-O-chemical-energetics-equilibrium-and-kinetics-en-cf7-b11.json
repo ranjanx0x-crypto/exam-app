@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "chemistry",
+ "topicId": "chemical-energetics-equilibrium-and-kinetics",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "For N₂ + 3H₂ → 2NH₃, ΔH − ΔU equals:",
+   "options": [
+    "−2RT",
+    "2RT",
+    "−RT",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "Δn = 2 − 4",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ΔH = −40 kJ and ΔS = −100 J/K. The reaction is spontaneous below (in K):",
+   "options": [
+    "400",
+    "4,000",
+    "40",
+    "250"
+   ],
+   "correct_index": 0,
+   "explanation": "T = ΔH/ΔS",
+   "difficulty": "medium"
+  },
+  {
+   "text": "C + O₂ → CO₂, −394 kJ; CO + ½O₂ → CO₂, −283 kJ. ΔH of C + ½O₂ → CO (in kJ) is:",
+   "options": [
+    "−111",
+    "−677",
+    "111",
+    "−283"
+   ],
+   "correct_index": 0,
+   "explanation": "Hess's law",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Work done when 2 mol of an ideal gas expands isothermally and reversibly from V to 10V at T is:",
+   "options": [
+    "−4.606RT",
+    "−2.303RT",
+    "4.606RT",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "w = −nRT ln 10",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The bond energies H–H = 436, Cl–Cl = 242, H–Cl = 431 kJ/mol. ΔH of H₂ + Cl₂ → 2HCl (in kJ) is:",
+   "options": [
+    "−184",
+    "184",
+    "−92",
+    "247"
+   ],
+   "correct_index": 0,
+   "explanation": "678 − 862",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For N₂ + 3H₂ ⇌ 2NH₃, Kp and Kc are related by Kp =",
+   "options": [
+    "Kc(RT)⁻²",
+    "Kc(RT)²",
+    "Kc",
+    "Kc(RT)⁻¹"
+   ],
+   "correct_index": 0,
+   "explanation": "Δn = −2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The pH of 0.001 M HCl is:",
+   "options": [
+    "3",
+    "1",
+    "11",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "−log 10⁻³",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The pH of 0.1 M weak acid with Ka = 10⁻⁵ is:",
+   "options": [
+    "3",
+    "1",
+    "5",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "√(Ka·C) = 10⁻³",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Raising the pressure on N₂ + 3H₂ ⇌ 2NH₃ shifts it:",
+   "options": [
+    "towards NH₃",
+    "towards N₂ and H₂",
+    "nowhere",
+    "towards solids"
+   ],
+   "correct_index": 0,
+   "explanation": "Fewer gas moles",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The solubility of AgCl (Ksp = 1.6 × 10⁻¹⁰) in 0.1 M NaCl (in mol/L) is:",
+   "options": [
+    "1.6 × 10⁻⁹",
+    "1.26 × 10⁻⁵",
+    "1.6 × 10⁻¹¹",
+    "1.6 × 10⁻¹⁰"
+   ],
+   "correct_index": 0,
+   "explanation": "Ksp/0.1",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The half-life of a first-order reaction with k = 0.0693 min⁻¹ (in min) is:",
+   "options": [
+    "10",
+    "0.1",
+    "6.93",
+    "100"
+   ],
+   "correct_index": 0,
+   "explanation": "0.693/k",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For rate = k[A]²[B], doubling both concentrations makes the rate:",
+   "options": [
+    "8 times",
+    "4 times",
+    "6 times",
+    "2 times"
+   ],
+   "correct_index": 0,
+   "explanation": "2² × 2 = 8",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A first-order reaction is 75% complete in 60 min. Its half-life (in min) is:",
+   "options": [
+    "30",
+    "20",
+    "45",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "75% = two half-lives",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If the rate doubles for each 10°C rise, how many times does it grow from 20°C to 60°C?",
+   "options": [
+    "16",
+    "8",
+    "4",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "2⁴",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The unit of k is L² mol⁻² s⁻¹. The order of the reaction is:",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "(mol/L)^(1−n) s⁻¹ with n = 3",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "chemistry",
+ "topicId": "atomic-structure-and-chemical-bonding",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The energy of the electron in He⁺ in the ground state (in eV) is:",
+   "options": [
+    "−54.4",
+    "−13.6",
+    "−27.2",
+    "−3.4"
+   ],
+   "correct_index": 0,
+   "explanation": "−13.6Z²/n²",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The radius of the third Bohr orbit of hydrogen (a₀ = 0.53 Å), in Å, is:",
+   "options": [
+    "4.77",
+    "1.59",
+    "2.12",
+    "0.53"
+   ],
+   "correct_index": 0,
+   "explanation": "9a₀",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The number of radial nodes of a 3p orbital is:",
+   "options": [
+    "1",
+    "2",
+    "0",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "n − l − 1",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The spin-only magnetic moment of Fe³⁺ (Z = 26), in BM, is about:",
+   "options": [
+    "5.92",
+    "4.90",
+    "3.87",
+    "1.73"
+   ],
+   "correct_index": 0,
+   "explanation": "5 unpaired: √35",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The electronic configuration of Cr (Z = 24) is:",
+   "options": [
+    "[Ar] 3d⁵ 4s¹",
+    "[Ar] 3d⁴ 4s²",
+    "[Ar] 3d⁶",
+    "[Ar] 3d⁵ 4s²"
+   ],
+   "correct_index": 0,
+   "explanation": "Half-filled d is stable.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The number of spectral lines when electrons fall from n = 5 to n = 1 (all paths) is:",
+   "options": [
+    "10",
+    "4",
+    "5",
+    "15"
+   ],
+   "correct_index": 0,
+   "explanation": "n(n − 1)/2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The wavelength of the first Lyman line of H is λ. The first Lyman line of He⁺ has wavelength:",
+   "options": [
+    "λ/4",
+    "λ/2",
+    "4λ",
+    "2λ"
+   ],
+   "correct_index": 0,
+   "explanation": "1/λ ∝ Z²",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two particles A and B have masses m and 4m and the same kinetic energy. The ratio of de Broglie wavelengths A : B is:",
+   "options": [
+    "2 : 1",
+    "1 : 2",
+    "4 : 1",
+    "1 : 4"
+   ],
+   "correct_index": 0,
+   "explanation": "λ = h/√(2mK)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The bond order of O₂ is:",
+   "options": [
+    "2",
+    "1",
+    "2.5",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "(10 − 6)/2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is paramagnetic?",
+   "options": [
+    "O₂",
+    "N₂",
+    "F₂",
+    "C₂"
+   ],
+   "correct_index": 0,
+   "explanation": "2 unpaired π* electrons",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which molecule has zero dipole moment?",
+   "options": [
+    "BF₃",
+    "NF₃",
+    "H₂O",
+    "SO₂"
+   ],
+   "correct_index": 0,
+   "explanation": "Symmetric planar",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The number of σ and π bonds in C₂H₄ is:",
+   "options": [
+    "5σ, 1π",
+    "4σ, 2π",
+    "6σ, 0π",
+    "3σ, 2π"
+   ],
+   "correct_index": 0,
+   "explanation": "4 C–H + C=C",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The hybridisation of S in SF₆ is:",
+   "options": [
+    "sp³d²",
+    "sp³d",
+    "sp³",
+    "dsp²"
+   ],
+   "correct_index": 0,
+   "explanation": "Octahedral",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The shape of XeF₂ is:",
+   "options": [
+    "linear",
+    "bent",
+    "square planar",
+    "tetrahedral"
+   ],
+   "correct_index": 0,
+   "explanation": "3 lone pairs at the equator",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The order of bond length in O₂, O₂⁺ and O₂⁻ is:",
+   "options": [
+    "O₂⁻ > O₂ > O₂⁺",
+    "O₂⁺ > O₂ > O₂⁻",
+    "O₂ > O₂⁺ > O₂⁻",
+    "O₂⁻ > O₂⁺ > O₂"
+   ],
+   "correct_index": 0,
+   "explanation": "Bond orders 1.5, 2, 2.5",
+   "difficulty": "hard"
+  }
+ ]
+}

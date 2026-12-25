@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-calculus-geometry-and-others",
+ "topicId": "integral-calculus",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କରନ୍ତୁ: ∫ x³ dx =",
+   "options": [
+    "x⁴/4 + C",
+    "3x² + C",
+    "x⁴ + C",
+    "x³/3 + C"
+   ],
+   "correct_index": 0,
+   "explanation": "ଘାତ ନିୟମ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କରନ୍ତୁ: ∫ sec² x dx =",
+   "options": [
+    "tan x + C",
+    "sec x + C",
+    "cot x + C",
+    "2 sec x + C"
+   ],
+   "correct_index": 0,
+   "explanation": "d(tan x)/dx = sec² x",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କରନ୍ତୁ: ∫ from 0 to 2 of 3x² dx =",
+   "options": [
+    "8",
+    "12",
+    "6",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "2³ = 8",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କରନ୍ତୁ: ∫ 1/(1 + x²) dx from 0 to 1 =",
+   "options": [
+    "π/4",
+    "π/2",
+    "1",
+    "π"
+   ],
+   "correct_index": 0,
+   "explanation": "tan⁻¹ 1 = π/4",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କରନ୍ତୁ: ∫ x e^x dx =",
+   "options": [
+    "(x − 1)e^x + C",
+    "x e^x + C",
+    "(x + 1)e^x + C",
+    "x²e^x/2 + C"
+   ],
+   "correct_index": 0,
+   "explanation": "ଖଣ୍ଡ ସମାକଳନ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କରନ୍ତୁ: ∫ (cos x)/(1 + sin x) dx =",
+   "options": [
+    "log(1 + sin x) + C",
+    "1/(1 + sin x) + C",
+    "−log(1 + sin x) + C",
+    "sin x + C"
+   ],
+   "correct_index": 0,
+   "explanation": "t = 1 + sin x",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କରନ୍ତୁ: ∫ from −1 to 1 of x³ cos x dx =",
+   "options": [
+    "0",
+    "2",
+    "1",
+    "−1"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅଯୁଗ୍ମ ଫଳନ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x = 0 ରୁ x = 3 ପର୍ଯ୍ୟନ୍ତ y = x² ତଳେ କ୍ଷେତ୍ରଫଳ (ବର୍ଗ ଏକକ):",
+   "options": [
+    "9",
+    "27",
+    "3",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "27/3 = 9",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କରନ୍ତୁ: ∫ from 0 to π/2 of sin x/(sin x + cos x) dx =",
+   "options": [
+    "π/4",
+    "π/2",
+    "0",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "f(x) + f(π/2 − x) = 1",
+   "difficulty": "hard"
+  },
+  {
+   "text": "y² = 4x ଓ ତାହାର ଲାଟସ୍ ରେକ୍ଟମ୍ x = 1 ମଧ୍ୟସ୍ଥ କ୍ଷେତ୍ରଫଳ (ବର୍ଗ ଏକକ):",
+   "options": [
+    "8/3",
+    "4/3",
+    "16/3",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "2∫2√x dx = 8/3",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଦୀର୍ଘବୃତ୍ତ x²/16 + y²/9 = 1 ର କ୍ଷେତ୍ରଫଳ (ବର୍ଗ ଏକକ):",
+   "options": [
+    "12π",
+    "144π",
+    "25π",
+    "7π"
+   ],
+   "correct_index": 0,
+   "explanation": "πab = π × 4 × 3",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କରନ୍ତୁ: ∫ from 0 to π of sin x dx =",
+   "options": [
+    "2",
+    "0",
+    "1",
+    "π"
+   ],
+   "correct_index": 0,
+   "explanation": "−cos π + cos 0 = 2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "∫₀^(π/2) sin x/(sin x + cos x) dx =",
+   "options": [
+    "π/4",
+    "π/2",
+    "1",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "x → π/2 − x ସହ ଯୋଡ଼ନ୍ତୁ",
+   "difficulty": "hard"
+  },
+  {
+   "text": "y = x² ଓ y = x ମଧ୍ୟର କ୍ଷେତ୍ରଫଳ (ବର୍ଗ ଏକକ):",
+   "options": [
+    "1/6",
+    "1/3",
+    "1/2",
+    "1/12"
+   ],
+   "correct_index": 0,
+   "explanation": "1/2 − 1/3",
+   "difficulty": "hard"
+  },
+  {
+   "text": "∫₀² (x² ଠାରୁ ଅନଧିକ ବୃହତ୍ତମ ପୂର୍ଣ୍ଣ ସଂଖ୍ୟା) dx =",
+   "options": [
+    "5 − √2 − √3",
+    "3 − √2",
+    "4 − √3",
+    "5 − √3"
+   ],
+   "correct_index": 0,
+   "explanation": "(√2 − 1) + 2(√3 − √2) + 3(2 − √3)",
+   "difficulty": "hard"
+  }
+ ]
+}

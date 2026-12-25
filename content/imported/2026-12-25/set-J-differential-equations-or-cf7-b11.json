@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-calculus-geometry-and-others",
+ "topicId": "differential-equations",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "d²y/dx² + (dy/dx)³ + y = 0 ର କ୍ରମ (order):",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "ସର୍ବୋଚ୍ଚ ଅବକଳଜ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "(d²y/dx²)³ + (dy/dx)⁴ = x ର ଘାତ (degree):",
+   "options": [
+    "3",
+    "4",
+    "2",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "ସର୍ବୋଚ୍ଚ ଅବକଳଜର ଘାତ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "dy/dx = y ର ସମାଧାନ:",
+   "options": [
+    "y = Ce^x",
+    "y = x + C",
+    "y = Ce^(−x)",
+    "y = x²/2 + C"
+   ],
+   "correct_index": 0,
+   "explanation": "log y = x + c",
+   "difficulty": "easy"
+  },
+  {
+   "text": "dy/dx = x/y ର ସମାଧାନ:",
+   "options": [
+    "y² − x² = C",
+    "y² + x² = C",
+    "y = Cx",
+    "xy = C"
+   ],
+   "correct_index": 0,
+   "explanation": "∫y dy = ∫x dx",
+   "difficulty": "medium"
+  },
+  {
+   "text": "dy/dx + 2y = e^x ର ସମାକଳନ ଗୁଣକ:",
+   "options": [
+    "e^(2x)",
+    "e^x",
+    "2x",
+    "e^(−2x)"
+   ],
+   "correct_index": 0,
+   "explanation": "e^(∫2 dx)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x dy/dx + y = x² (x > 0) ର ସମାକଳନ ଗୁଣକ:",
+   "options": [
+    "x",
+    "1/x",
+    "e^x",
+    "x²"
+   ],
+   "correct_index": 0,
+   "explanation": "e^(∫dx/x) = x",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ତୃତୀୟ କ୍ରମର ସମୀକରଣର ସାଧାରଣ ସମାଧାନରେ ସ୍ୱେଚ୍ଛ ସ୍ଥିରାଙ୍କ ସଂଖ୍ୟା:",
+   "options": [
+    "3",
+    "0",
+    "1",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "କ୍ରମ ସହ ସମାନ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ମୂଳ ବିନ୍ଦୁ ଦେଇ ଯାଉଥିବା ସମସ୍ତ ରେଖାର ଅବକଳ ସମୀକରଣ:",
+   "options": [
+    "x dy/dx = y",
+    "dy/dx = x",
+    "y dy/dx = x",
+    "dy/dx + y = 0"
+   ],
+   "correct_index": 0,
+   "explanation": "y = mx, m = dy/dx",
+   "difficulty": "medium"
+  },
+  {
+   "text": "dy/dx = 2xy ଓ y(0) = 3 ହେଲେ, y =",
+   "options": [
+    "3e^(x²)",
+    "e^(x²) + 2",
+    "3e^(2x)",
+    "3x²"
+   ],
+   "correct_index": 0,
+   "explanation": "log y = x² + log 3",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଜନସଂଖ୍ୟା ନିଜ ସମାନୁପାତୀ ହାରରେ ବଢ଼ି 20 ବର୍ଷରେ ଦୁଇଗୁଣ ହୁଏ। କେତେ ବର୍ଷରେ 8 ଗୁଣ ହେବ?",
+   "options": [
+    "60",
+    "80",
+    "40",
+    "160"
+   ],
+   "correct_index": 0,
+   "explanation": "8 = 2³",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସମଘାତୀ ସମୀକରଣ dy/dx = f(y/x) ପାଇଁ କେଉଁ ପ୍ରତିସ୍ଥାପନ?",
+   "options": [
+    "y = vx",
+    "y = v + x",
+    "x = v²",
+    "y = v/x²"
+   ],
+   "correct_index": 0,
+   "explanation": "dy/dx = v + x dv/dx",
+   "difficulty": "medium"
+  },
+  {
+   "text": "dy/dx + y/x = x, y(1) = 1 ର ସମାଧାନ:",
+   "options": [
+    "y = x²/3 + 2/(3x)",
+    "y = x²/3 + 1/x",
+    "y = x²",
+    "y = x/3 + 2/3"
+   ],
+   "correct_index": 0,
+   "explanation": "xy = x³/3 + 2/3",
+   "difficulty": "hard"
+  },
+  {
+   "text": "dy/dx + (2/x)y = x² ର ସମାକଳନ ଗୁଣାଙ୍କ:",
+   "options": [
+    "x²",
+    "2/x",
+    "e^x",
+    "1/x²"
+   ],
+   "correct_index": 0,
+   "explanation": "e^(2 ln x)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "dy/dx = y + 3, y(0) = 2 ହେଲେ y(ln 2):",
+   "options": [
+    "7",
+    "5",
+    "13",
+    "−2"
+   ],
+   "correct_index": 0,
+   "explanation": "y + 3 = 5e^x",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(1 + (y′)²)^(3/2) = y″ ର କ୍ରମ ଓ ଘାତ:",
+   "options": [
+    "2, 2",
+    "2, 1",
+    "1, 3",
+    "2, 3"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉଭୟ ପାର୍ଶ୍ୱ ବର୍ଗ କରନ୍ତୁ।",
+   "difficulty": "hard"
+  }
+ ]
+}

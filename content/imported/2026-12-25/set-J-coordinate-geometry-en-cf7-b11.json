@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-calculus-geometry-and-others",
+ "topicId": "coordinate-geometry",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The distance between the lines 3x + 4y = 5 and 3x + 4y = 20 is:",
+   "options": [
+    "3",
+    "15",
+    "5",
+    "7.5"
+   ],
+   "correct_index": 0,
+   "explanation": "15/5",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The line through (2, 3) perpendicular to 2x − y = 1 is:",
+   "options": [
+    "x + 2y = 8",
+    "2x + y = 7",
+    "x − 2y = −4",
+    "2x − y = 1"
+   ],
+   "correct_index": 0,
+   "explanation": "Slope −1/2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The radius of x² + y² − 4x + 6y − 12 = 0 is:",
+   "options": [
+    "5",
+    "25",
+    "√12",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "√(4 + 9 + 12)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The focus of y² = 12x is:",
+   "options": [
+    "(3, 0)",
+    "(0, 3)",
+    "(12, 0)",
+    "(−3, 0)"
+   ],
+   "correct_index": 0,
+   "explanation": "4a = 12",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The eccentricity of x²/25 + y²/16 = 1 is:",
+   "options": [
+    "3/5",
+    "4/5",
+    "5/3",
+    "9/25"
+   ],
+   "correct_index": 0,
+   "explanation": "√(1 − 16/25)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The eccentricity of x²/9 − y²/16 = 1 is:",
+   "options": [
+    "5/3",
+    "5/4",
+    "4/3",
+    "√7/3"
+   ],
+   "correct_index": 0,
+   "explanation": "√(1 + 16/9)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The area of the triangle with vertices (0, 0), (4, 0), (0, 6) is:",
+   "options": [
+    "12",
+    "24",
+    "10",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "½ × 4 × 6",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The length of the latus rectum of x²/16 + y²/9 = 1 is:",
+   "options": [
+    "9/2",
+    "9/4",
+    "32/3",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "2b²/a",
+   "difficulty": "medium"
+  },
+  {
+   "text": "y = 2x + c touches y² = 8x if c is:",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "c = a/m = 2/2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The length of the tangent from (5, 1) to x² + y² + 6x − 4y − 3 = 0 is:",
+   "options": [
+    "7",
+    "49",
+    "√29",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "√(25 + 1 + 30 − 4 − 3)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The image of (1, 2) in the line x + y = 5 is:",
+   "options": [
+    "(3, 4)",
+    "(2, 3)",
+    "(4, 3)",
+    "(4, 1)"
+   ],
+   "correct_index": 0,
+   "explanation": "Midpoint (2, 3) is on the line.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of common tangents of x² + y² = 4 and (x − 6)² + y² = 9 is:",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "6 > 2 + 3",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The orthocentre of the triangle (0, 0), (3, 0), (0, 4) is:",
+   "options": [
+    "(0, 0)",
+    "(1, 4/3)",
+    "(1.5, 2)",
+    "(3, 4)"
+   ],
+   "correct_index": 0,
+   "explanation": "Right-angled vertex",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The chord of x² + y² = 25 with midpoint (1, 2) has length:",
+   "options": [
+    "4√5",
+    "2√5",
+    "10",
+    "√20"
+   ],
+   "correct_index": 0,
+   "explanation": "2√(25 − 5)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The angle between lines of slopes 2 and 1/3 is:",
+   "options": [
+    "45°",
+    "60°",
+    "30°",
+    "90°"
+   ],
+   "correct_index": 0,
+   "explanation": "(5/3)/(5/3) = 1",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-calculus-geometry-and-others",
+ "topicId": "limit-continuity-and-differentiability",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "sin(x²) ର ଅବକଳଜ:",
+   "options": [
+    "2x cos(x²)",
+    "cos(x²)",
+    "x² cos(x²)",
+    "2x sin(x²)"
+   ],
+   "correct_index": 0,
+   "explanation": "ଶୃଙ୍ଖଳ ନିୟମ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "x = 0 ରେ e^(3x) ର ଅବକଳଜ:",
+   "options": [
+    "3",
+    "1",
+    "0",
+    "e³"
+   ],
+   "correct_index": 0,
+   "explanation": "3e⁰ = 3",
+   "difficulty": "easy"
+  },
+  {
+   "text": "କେଉଁ ଫଳନ x = 0 ରେ ସନ୍ତତ କିନ୍ତୁ ଅବକଳନୀୟ ନୁହେଁ?",
+   "options": [
+    "√(x²)",
+    "x²",
+    "sin x",
+    "e^x"
+   ],
+   "correct_index": 0,
+   "explanation": "√(x²) ହେଉଛି x ର ପରମ ମାନ; 0 ରେ କୋଣ ଅଛି।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "x ≠ 3 ପାଇଁ f(x) = (x² − 9)/(x − 3) ଓ f(3) = k ସନ୍ତତ ହେଲେ, k =",
+   "options": [
+    "6",
+    "3",
+    "0",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "x + 3 ର ସୀମା",
+   "difficulty": "medium"
+  },
+  {
+   "text": "y = x^x ହେଲେ, dy/dx =",
+   "options": [
+    "x^x (1 + log x)",
+    "x·x^(x−1)",
+    "x^x log x",
+    "x^x (1 − log x)"
+   ],
+   "correct_index": 0,
+   "explanation": "log y = x log x",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x = at², y = 2at ହେଲେ, dy/dx =",
+   "options": [
+    "1/t",
+    "t",
+    "2a/t",
+    "1/t²"
+   ],
+   "correct_index": 0,
+   "explanation": "2a/2at",
+   "difficulty": "medium"
+  },
+  {
+   "text": "y = log(sin x) ହେଲେ, dy/dx =",
+   "options": [
+    "cot x",
+    "tan x",
+    "1/sin x",
+    "−cot x"
+   ],
+   "correct_index": 0,
+   "explanation": "cos x/sin x",
+   "difficulty": "medium"
+  },
+  {
+   "text": "y = sin x ହେଲେ, ଦ୍ୱିତୀୟ ଅବକଳଜ d²y/dx² =",
+   "options": [
+    "−y",
+    "y",
+    "cos x",
+    "−cos x"
+   ],
+   "correct_index": 0,
+   "explanation": "−sin x",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x ≤ 5 ପାଇଁ f(x) = kx + 1 ଓ x > 5 ପାଇଁ 3x − 5; x = 5 ରେ ସନ୍ତତ ହେଲେ, k =",
+   "options": [
+    "9/5",
+    "5/9",
+    "2",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "5k + 1 = 10",
+   "difficulty": "hard"
+  },
+  {
+   "text": "f(x) = x² − 4x + 6 କେଉଁଠି ବର୍ଦ୍ଧିଷ୍ଣୁ?",
+   "options": [
+    "(2, ∞)",
+    "(−∞, 2)",
+    "(−2, 2)",
+    "(0, 2)"
+   ],
+   "correct_index": 0,
+   "explanation": "2x − 4 > 0",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x² − 6x + 13 ର ସର୍ବନିମ୍ନ ମୂଲ୍ୟ:",
+   "options": [
+    "4",
+    "13",
+    "3",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "(x − 3)² + 4",
+   "difficulty": "medium"
+  },
+  {
+   "text": "lim (x → 0) (1 − cos 2x)/x² =",
+   "options": [
+    "2",
+    "1",
+    "1/2",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "2 sin²x/x²",
+   "difficulty": "hard"
+  },
+  {
+   "text": "lim (x → ∞) (1 + 2/x)^(3x) =",
+   "options": [
+    "e⁶",
+    "e²",
+    "e³",
+    "e^(2/3)"
+   ],
+   "correct_index": 0,
+   "explanation": "e^(2 × 3)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "[0, 3] ରେ x³ − 3x ର ସର୍ବାଧିକ ମୂଲ୍ୟ:",
+   "options": [
+    "18",
+    "2",
+    "−2",
+    "27"
+   ],
+   "correct_index": 0,
+   "explanation": "27 − 9",
+   "difficulty": "hard"
+  },
+  {
+   "text": "f(x) = (sin 5x)/x (x ≠ 0), f(0) = k, 0 ରେ ଅବିଚ୍ଛିନ୍ନ ହେଲେ k:",
+   "options": [
+    "5",
+    "1",
+    "0",
+    "1/5"
+   ],
+   "correct_index": 0,
+   "explanation": "ସୀମା 5",
+   "difficulty": "hard"
+  }
+ ]
+}

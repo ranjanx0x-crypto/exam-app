@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "chemistry",
+ "topicId": "chemical-energetics-equilibrium-and-kinetics",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "N₂ + 3H₂ → 2NH₃ ପାଇଁ ΔH − ΔU =",
+   "options": [
+    "−2RT",
+    "2RT",
+    "−RT",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "Δn = 2 − 4",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ΔH = −40 kJ, ΔS = −100 J/K। କେଉଁ ତାପମାତ୍ରା (K) ତଳେ ସ୍ୱତଃ?",
+   "options": [
+    "400",
+    "4,000",
+    "40",
+    "250"
+   ],
+   "correct_index": 0,
+   "explanation": "T = ΔH/ΔS",
+   "difficulty": "medium"
+  },
+  {
+   "text": "C + O₂ → CO₂, −394 kJ; CO + ½O₂ → CO₂, −283 kJ। C + ½O₂ → CO ର ΔH (kJ):",
+   "options": [
+    "−111",
+    "−677",
+    "111",
+    "−283"
+   ],
+   "correct_index": 0,
+   "explanation": "ହେସ୍‌ଙ୍କ ନିୟମ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "T ରେ 2 ମୋଲ ଆଦର୍ଶ ଗ୍ୟାସ୍ V ରୁ 10V କୁ ସମତାପୀ ପ୍ରତିବର୍ତ୍ତୀ ପ୍ରସାରଣ। w =",
+   "options": [
+    "−4.606RT",
+    "−2.303RT",
+    "4.606RT",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "w = −nRT ln 10",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବନ୍ଧ ଶକ୍ତି H–H = 436, Cl–Cl = 242, H–Cl = 431 kJ/mol। H₂ + Cl₂ → 2HCl ର ΔH (kJ):",
+   "options": [
+    "−184",
+    "184",
+    "−92",
+    "247"
+   ],
+   "correct_index": 0,
+   "explanation": "678 − 862",
+   "difficulty": "hard"
+  },
+  {
+   "text": "N₂ + 3H₂ ⇌ 2NH₃ ପାଇଁ Kp =",
+   "options": [
+    "Kc(RT)⁻²",
+    "Kc(RT)²",
+    "Kc",
+    "Kc(RT)⁻¹"
+   ],
+   "correct_index": 0,
+   "explanation": "Δn = −2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0.001 M HCl ର pH:",
+   "options": [
+    "3",
+    "1",
+    "11",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "−log 10⁻³",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Ka = 10⁻⁵ ର 0.1 M ଦୁର୍ବଳ ଅମ୍ଳର pH:",
+   "options": [
+    "3",
+    "1",
+    "5",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "√(Ka·C) = 10⁻³",
+   "difficulty": "medium"
+  },
+  {
+   "text": "N₂ + 3H₂ ⇌ 2NH₃ ରେ ଚାପ ବଢ଼ାଇଲେ ଏହା ଯାଏ:",
+   "options": [
+    "NH₃ ଆଡ଼କୁ",
+    "N₂ ଓ H₂ ଆଡ଼କୁ",
+    "କୁଆଡ଼େ ନୁହେଁ",
+    "କଠିନ ଆଡ଼କୁ"
+   ],
+   "correct_index": 0,
+   "explanation": "କମ୍ ଗ୍ୟାସ୍ ମୋଲ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0.1 M NaCl ରେ AgCl (Ksp = 1.6 × 10⁻¹⁰) ର ଦ୍ରବଣୀୟତା (mol/L):",
+   "options": [
+    "1.6 × 10⁻⁹",
+    "1.26 × 10⁻⁵",
+    "1.6 × 10⁻¹¹",
+    "1.6 × 10⁻¹⁰"
+   ],
+   "correct_index": 0,
+   "explanation": "Ksp/0.1",
+   "difficulty": "medium"
+  },
+  {
+   "text": "k = 0.0693 min⁻¹ ର ପ୍ରଥମ-କ୍ରମ ପ୍ରତିକ୍ରିୟାର ଅର୍ଦ୍ଧାୟୁ (ମିନିଟ୍):",
+   "options": [
+    "10",
+    "0.1",
+    "6.93",
+    "100"
+   ],
+   "correct_index": 0,
+   "explanation": "0.693/k",
+   "difficulty": "medium"
+  },
+  {
+   "text": "rate = k[A]²[B] ରେ ଉଭୟ ସାନ୍ଦ୍ରତା ଦୁଇଗୁଣ କଲେ ହାର ହୁଏ:",
+   "options": [
+    "8 ଗୁଣ",
+    "4 ଗୁଣ",
+    "6 ଗୁଣ",
+    "2 ଗୁଣ"
+   ],
+   "correct_index": 0,
+   "explanation": "2² × 2 = 8",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପ୍ରଥମ-କ୍ରମ ପ୍ରତିକ୍ରିୟା 60 ମିନିଟରେ 75% ଶେଷ ହୁଏ। ଅର୍ଦ୍ଧାୟୁ (ମିନିଟ୍):",
+   "options": [
+    "30",
+    "20",
+    "45",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "75% = ଦୁଇ ଅର୍ଦ୍ଧାୟୁ",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପ୍ରତି 10°C ରେ ହାର ଦୁଇଗୁଣ ହେଲେ, 20°C ରୁ 60°C ରେ କେତେ ଗୁଣ ହୁଏ?",
+   "options": [
+    "16",
+    "8",
+    "4",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "2⁴",
+   "difficulty": "hard"
+  },
+  {
+   "text": "k ର ଏକକ L² mol⁻² s⁻¹। ପ୍ରତିକ୍ରିୟାର କ୍ରମ:",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "(mol/L)^(1−n) s⁻¹ with n = 3",
+   "difficulty": "hard"
+  }
+ ]
+}

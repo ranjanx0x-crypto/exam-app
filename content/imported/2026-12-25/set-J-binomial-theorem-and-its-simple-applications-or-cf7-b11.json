@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-algebra",
+ "topicId": "binomial-theorem-and-its-simple-applications",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "(x + y)¹² ରେ ପଦ ସଂଖ୍ୟା:",
+   "options": [
+    "13",
+    "12",
+    "11",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "n + 1",
+   "difficulty": "easy"
+  },
+  {
+   "text": "(1 + 2x)⁵ ରେ x³ ର ଗୁଣାଙ୍କ:",
+   "options": [
+    "80",
+    "40",
+    "10",
+    "32"
+   ],
+   "correct_index": 0,
+   "explanation": "10 × 8",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(x + 1/x)⁸ ରେ x-ମୁକ୍ତ ପଦ:",
+   "options": [
+    "70",
+    "56",
+    "28",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "C(8, 4)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(3x − 1)⁶ ର ଗୁଣାଙ୍କ ଯୋଗଫଳ:",
+   "options": [
+    "64",
+    "729",
+    "1",
+    "4,096"
+   ],
+   "correct_index": 0,
+   "explanation": "Put x = 1: 2⁶",
+   "difficulty": "medium"
+  },
+  {
+   "text": "C(10, 0) + C(10, 1) + … + C(10, 10) =",
+   "options": [
+    "1,024",
+    "1,000",
+    "512",
+    "2,048"
+   ],
+   "correct_index": 0,
+   "explanation": "2¹⁰",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(1 + x)¹⁰ ର ବୃହତ୍ତମ ଦ୍ୱିପଦ ଗୁଣାଙ୍କ:",
+   "options": [
+    "252",
+    "210",
+    "120",
+    "1,024"
+   ],
+   "correct_index": 0,
+   "explanation": "C(10, 5)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "C(9, 1) + C(9, 3) + C(9, 5) + C(9, 7) + C(9, 9) =",
+   "options": [
+    "256",
+    "512",
+    "255",
+    "128"
+   ],
+   "correct_index": 0,
+   "explanation": "2⁸",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(1 + x)ⁿ ର 5ମ ଓ 13ଶ ପଦର ଗୁଣାଙ୍କ ସମାନ ହେଲେ n:",
+   "options": [
+    "16",
+    "18",
+    "17",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "4 + 12",
+   "difficulty": "medium"
+  },
+  {
+   "text": "7¹⁰⁰ କୁ 48 ରେ ଭାଗ କଲେ ଭାଗଶେଷ:",
+   "options": [
+    "1",
+    "7",
+    "47",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "49⁵⁰ = (48 + 1)⁵⁰",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(2x² − 1/x)⁶ ରେ x-ମୁକ୍ତ ପଦ:",
+   "options": [
+    "60",
+    "−60",
+    "15",
+    "240"
+   ],
+   "correct_index": 0,
+   "explanation": "C(6, 4)·2²",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(√2 + ∛3)¹² ରେ ପରିମେୟ ପଦ ସଂଖ୍ୟା:",
+   "options": [
+    "3",
+    "5",
+    "13",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "r = 0, 6, 12",
+   "difficulty": "hard"
+  },
+  {
+   "text": "C(8, 1) + 2·C(8, 2) + … + 8·C(8, 8) =",
+   "options": [
+    "1,024",
+    "2,048",
+    "256",
+    "512"
+   ],
+   "correct_index": 0,
+   "explanation": "n·2ⁿ⁻¹",
+   "difficulty": "hard"
+  },
+  {
+   "text": "11²⁰ ର ଶେଷ ଦୁଇ ଅଙ୍କ:",
+   "options": [
+    "01",
+    "21",
+    "11",
+    "91"
+   ],
+   "correct_index": 0,
+   "explanation": "1 + 20 × 10 = 201 mod 100",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(1 + x)⁵(1 − x)⁵ ରେ x⁴ ର ଗୁଣାଙ୍କ:",
+   "options": [
+    "10",
+    "−10",
+    "5",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "(1 − x²)⁵",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(√2 + 1)⁴ + (√2 − 1)⁴ =",
+   "options": [
+    "34",
+    "17",
+    "24√2",
+    "32"
+   ],
+   "correct_index": 0,
+   "explanation": "2(4 + 12 + 1)",
+   "difficulty": "medium"
+  }
+ ]
+}

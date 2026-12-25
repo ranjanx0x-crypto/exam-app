@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "biology",
+ "topicId": "human-physiology",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ମଣିଷ ହୃଦୟର ପେସମେକର୍:",
+   "options": [
+    "SA ନୋଡ୍",
+    "AV ନୋଡ୍",
+    "ହିସ୍ ବଣ୍ଡଲ୍",
+    "ପର୍କିଞ୍ଜି ତନ୍ତୁ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦକ୍ଷିଣ ଅଳିନ୍ଦରେ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "72 ସ୍ପନ୍ଦନ/ମିନିଟ୍ ଓ 70 mL ଷ୍ଟ୍ରୋକ୍ ଆୟତନରେ ହୃଦ୍ ନିର୍ଗମ (L/min):",
+   "options": [
+    "5.04",
+    "7.2",
+    "0.97",
+    "50.4"
+   ],
+   "correct_index": 0,
+   "explanation": "72 × 0.07",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ECG ରେ QRS କମ୍ପ୍ଲେକ୍ସ ଦର୍ଶାଏ:",
+   "options": [
+    "ନିଳୟର ଡିପୋଲାରାଇଜେସନ୍",
+    "ଅଳିନ୍ଦର ଡିପୋଲାରାଇଜେସନ୍",
+    "ନିଳୟର ରିପୋଲାରାଇଜେସନ୍",
+    "ଫୁସଫୁସ ବନ୍ଦ"
+   ],
+   "correct_index": 0,
+   "explanation": "P ଅଳିନ୍ଦ, T ନିଳୟ ରିପୋଲାରାଇଜେସନ୍।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସର୍ବଦାତା ରକ୍ତ ଗ୍ରୁପ୍:",
+   "options": [
+    "O",
+    "AB",
+    "A",
+    "B"
+   ],
+   "correct_index": 0,
+   "explanation": "A, B ଆଣ୍ଟିଜେନ୍ ନାହିଁ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଏରିଥ୍ରୋବ୍ଲାଷ୍ଟୋସିସ୍ ଫିଟାଲିସ୍ ହୋଇପାରେ ଯଦି ମା' ଓ ଭ୍ରୂଣ:",
+   "options": [
+    "Rh− ଓ Rh+",
+    "Rh+ ଓ Rh−",
+    "ଉଭୟ Rh−",
+    "ଉଭୟ Rh+"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରାୟ ଦ୍ୱିତୀୟ ଗର୍ଭରେ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ରକ୍ତରେ ଅଧିକାଂଶ CO₂ କେଉଁ ରୂପରେ ଯାଏ?",
+   "options": [
+    "ବାଇକାର୍ବୋନେଟ୍",
+    "କାର୍ବାମିନୋହିମୋଗ୍ଲୋବିନ୍",
+    "ଦ୍ରବୀଭୂତ ଗ୍ୟାସ୍",
+    "କାର୍ବନିକ୍ ଅକ୍ସାଇଡ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରାୟ 70%",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବୃକ୍କର ଗଠନ ଓ କାର୍ଯ୍ୟର ଏକକ:",
+   "options": [
+    "ନେଫ୍ରନ୍",
+    "ନ୍ୟୁରନ୍",
+    "ଆଲଭିଓଲସ୍",
+    "ଭିଲସ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତି ବୃକ୍କରେ ପ୍ରାୟ ଦଶ ଲକ୍ଷ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ସାଧାରଣ ଗ୍ଲୋମେରୁଲାର୍ ଛାଣିବା ହାର ପ୍ରାୟ:",
+   "options": [
+    "125 mL/min",
+    "12.5 mL/min",
+    "1,100 mL/min",
+    "1.5 mL/min"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦିନକୁ 180 L",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ADH ମୁଖ୍ୟତଃ କେଉଁଠାରେ ଜଳ ପୁନଃଶୋଷଣ ବଢ଼ାଏ?",
+   "options": [
+    "ଡିଷ୍ଟାଲ୍ ଟ୍ୟୁବୁଲ୍ ଓ ସଂଗ୍ରାହକ ନଳୀ",
+    "ଗ୍ଲୋମେରୁଲସ୍",
+    "ବୋମାନ୍ କ୍ୟାପସୁଲ୍",
+    "ୟୁରେଟର"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅଭାବରେ ଡାଇବେଟିସ୍ ଇନ୍‌ସିପିଡସ୍।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ରେନିନ୍ କ୍ଷରଣ କରେ:",
+   "options": [
+    "ଜକ୍ସଟାଗ୍ଲୋମେରୁଲାର୍ କୋଷ",
+    "ଯକୃତ କୋଷ",
+    "ଆଲଫା କୋଷ",
+    "ପାରାଇଟାଲ୍ କୋଷ"
+   ],
+   "correct_index": 0,
+   "explanation": "GFR କମିଲେ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦୁଇ Z ରେଖା ମଧ୍ୟର ପେଶୀ ଏକକ:",
+   "options": [
+    "ସାର୍କୋମିୟର",
+    "ସାର୍କୋଲେମା",
+    "ମାୟୋଗ୍ଲୋବିନ୍",
+    "ଆକ୍ସନ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ସଂକୋଚନରେ I ବ୍ୟାଣ୍ଡ ଛୋଟ ହୁଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Ca²⁺ କାହା ସହ ଯୋଡ଼ି ହେଲେ ପେଶୀ ସଂକୋଚନ ଆରମ୍ଭ ହୁଏ?",
+   "options": [
+    "ଟ୍ରୋପୋନିନ୍",
+    "ମାୟୋସିନ୍ ଲାଞ୍ଜ",
+    "କୋଲାଜେନ୍",
+    "କେରାଟିନ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ଆକ୍ଟିନ୍ ସ୍ଥାନ ଖୋଲେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବିଶ୍ରାମ ଅବସ୍ଥାରେ ଆକ୍ସନ୍ ଝିଲ୍ଲୀ କାହା ପାଇଁ ଅଧିକ ଭେଦ୍ୟ?",
+   "options": [
+    "K⁺",
+    "Na⁺",
+    "Ca²⁺",
+    "ଋଣାତ୍ମକ ପ୍ରୋଟିନ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "Na⁺ ପାଇଁ ପ୍ରାୟ ଅଭେଦ୍ୟ",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଅଗ୍ନ୍ୟାଶୟର କେଉଁ କୋଷ ଗ୍ଲୁକାଗନ୍ କ୍ଷରଣ କରେ?",
+   "options": [
+    "ଆଲଫା କୋଷ",
+    "ବିଟା କୋଷ",
+    "ଡେଲଟା କୋଷ",
+    "ଏସିନାର୍ କୋଷ"
+   ],
+   "correct_index": 0,
+   "explanation": "ରକ୍ତ ଗ୍ଲୁକୋଜ୍ ବଢ଼ାଏ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅକ୍ସିଜେନ୍ ବିଘଟନ ବକ୍ରରେଖା ଡାହାଣକୁ ଯାଏ:",
+   "options": [
+    "ଅଧିକ pCO₂ ରେ",
+    "ଅଧିକ pH ରେ",
+    "କମ୍ ତାପମାତ୍ରାରେ",
+    "କମ୍ H⁺ ରେ"
+   ],
+   "correct_index": 0,
+   "explanation": "ବୋହର୍ ପ୍ରଭାବ",
+   "difficulty": "hard"
+  }
+ ]
+}

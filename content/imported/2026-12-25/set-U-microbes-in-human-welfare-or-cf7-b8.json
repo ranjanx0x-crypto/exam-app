@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "biology",
+ "topicId": "microbes-in-human-welfare",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "କ୍ଷୀରକୁ ଦହି କରୁଥିବା ଜୀବାଣୁ:",
+   "options": [
+    "Lactobacillus",
+    "Rhizobium",
+    "Clostridium",
+    "Salmonella"
+   ],
+   "correct_index": 0,
+   "explanation": "ଲାକ୍ଟିକ୍ ଏସିଡ୍ ଜୀବାଣୁ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ସ୍ୱିସ୍ ଚିଜ୍‌ର ବଡ଼ କଣା କାହାର CO₂ ଯୋଗୁଁ?",
+   "options": [
+    "Propionibacterium sharmanii",
+    "Penicillium roqueforti",
+    "Saccharomyces cerevisiae",
+    "Aspergillus niger"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏକ ଜୀବାଣୁ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ପେନିସିଲିନ୍ କିଏ ଆବିଷ୍କାର କଲେ?",
+   "options": [
+    "ଆଲେକଜାଣ୍ଡର୍ ଫ୍ଲେମିଂ",
+    "ଲୁଇ ପାଶ୍ଚର",
+    "ରବର୍ଟ କଚ୍",
+    "ଏଡୱାର୍ଡ ଜେନର"
+   ],
+   "correct_index": 0,
+   "explanation": "Penicillium notatum ରୁ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ବାଣିଜ୍ୟିକ ଭାବେ ସାଇଟ୍ରିକ୍ ଏସିଡ୍ ତିଆରି କରେ:",
+   "options": [
+    "Aspergillus niger",
+    "Acetobacter aceti",
+    "Lactobacillus",
+    "Clostridium butylicum"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏକ କବକ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପ୍ରତିରକ୍ଷା ଦମନକାରୀ ସାଇକ୍ଲୋସ୍ପୋରିନ୍ A ମିଳେ:",
+   "options": [
+    "Trichoderma polysporum",
+    "Monascus purpureus",
+    "Streptococcus",
+    "Saccharomyces"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅଙ୍ଗ ପ୍ରତିରୋପଣରେ ବ୍ୟବହୃତ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କୋଲେଷ୍ଟ୍ରୋଲ୍ କମାଉଥିବା ଷ୍ଟାଟିନ୍ ମିଳେ:",
+   "options": [
+    "Monascus purpureus",
+    "Trichoderma polysporum",
+    "Rhizopus",
+    "Nostoc"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏକ ଇଷ୍ଟ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବର୍ଜ୍ୟ ଜଳର BOD ଯେତେ ଅଧିକ:",
+   "options": [
+    "ସେତେ ଅଧିକ ପ୍ରଦୂଷିତ",
+    "ସେତେ ସଫା",
+    "ସେତେ ଥଣ୍ଡା",
+    "ସେତେ କମ୍ ଜୈବ ପଦାର୍ଥ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅଧିକ ଜୈବ ପଦାର୍ଥ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ସ୍ୱରେଜର ପ୍ରାଥମିକ ଉପଚାର ମୁଖ୍ୟତଃ:",
+   "options": [
+    "ଭୌତିକ: ଛାଣିବା ଓ ଥିତାଇବା",
+    "ଜୈବିକ: ଫ୍ଲକ୍ ବ୍ୟବହାର",
+    "ରାସାୟନିକ: କେବଳ କ୍ଲୋରିନେସନ୍",
+    "ବିକିରଣ ଦ୍ୱାରା"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦ୍ୱିତୀୟ ଉପଚାର ଜୈବିକ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବାୟୋଗ୍ୟାସ୍‌ର ମୁଖ୍ୟ ଗ୍ୟାସ୍:",
+   "options": [
+    "ମିଥେନ୍",
+    "ହାଇଡ୍ରୋଜେନ୍",
+    "ବ୍ୟୁଟେନ୍",
+    "କାର୍ବନ୍ ମୋନୋକ୍ସାଇଡ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ମିଥାନୋଜେନ୍‌ରୁ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଗୋରୁରେ Methanobacterium ଥାଏ:",
+   "options": [
+    "ରୁମେନ୍",
+    "ଫୁସଫୁସ",
+    "ଯକୃତ",
+    "ରକ୍ତ"
+   ],
+   "correct_index": 0,
+   "explanation": "ସେଲୁଲୋଜ୍ ହଜମରେ ସହାୟକ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଜୈବିକ ନିୟନ୍ତ୍ରଣରେ ବ୍ୟବହୃତ ବାକୁଲୋଭାଇରସ୍‌ର ବଂଶ:",
+   "options": [
+    "Nucleopolyhedrovirus",
+    "Lentivirus",
+    "Rhinovirus",
+    "Adenovirus"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିର୍ଦ୍ଦିଷ୍ଟ କୀଟନାଶକ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁଟି ମୁକ୍ତଜୀବୀ ନାଇଟ୍ରୋଜେନ୍ ସ୍ଥିରୀକରଣ ଜୀବାଣୁ?",
+   "options": [
+    "Azotobacter",
+    "Rhizobium",
+    "Glomus",
+    "Lactobacillus"
+   ],
+   "correct_index": 0,
+   "explanation": "Rhizobium ସହଜୀବୀ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Glomus ପରି ମାଇକୋରାଇଜା କବକ ମୁଖ୍ୟତଃ କ'ଣ ଶୋଷଣରେ ସାହାଯ୍ୟ କରେ?",
+   "options": [
+    "ଫସଫରସ୍",
+    "ଅମ୍ଳଜାନ",
+    "କାର୍ବନ୍ ଡାଇଅକ୍ସାଇଡ୍",
+    "ଆଲୋକ"
+   ],
+   "correct_index": 0,
+   "explanation": "ମାଟିରୁ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଷ୍ଟ୍ରେପ୍ଟୋକାଇନେଜ୍ କେଉଁ ରୋଗୀଙ୍କ ପାଇଁ ବ୍ୟବହୃତ?",
+   "options": [
+    "ହୃଦ୍‌ଘାତ",
+    "ମଧୁମେହ",
+    "ମ୍ୟାଲେରିଆ",
+    "ଗଳଗଣ୍ଡ"
+   ],
+   "correct_index": 0,
+   "explanation": "Streptococcus ରୁ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସ୍ୱରେଜ୍ ଉପଚାରରେ ଫ୍ଲକ୍ ହେଉଛି:",
+   "options": [
+    "କବକ ସୂତ୍ର ସହ ଜଡ଼ିତ ଜୀବାଣୁ",
+    "ପ୍ଲାଷ୍ଟିକ୍ ଖଣ୍ଡ",
+    "ଲୁଣ ସ୍ଫଟିକ",
+    "କେବଳ ମୃତ ଶୈବାଳ"
+   ],
+   "correct_index": 0,
+   "explanation": "ବାୟବୀୟ ଜୀବାଣୁ ଜୈବ ପଦାର୍ଥ ଖାଆନ୍ତି।",
+   "difficulty": "hard"
+  }
+ ]
+}

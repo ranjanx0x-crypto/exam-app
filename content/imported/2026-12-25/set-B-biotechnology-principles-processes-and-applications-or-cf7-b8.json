@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-12-examination",
+ "subjectId": "biology",
+ "topicId": "biotechnology-principles-processes-and-applications",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ନିର୍ଦ୍ଦିଷ୍ଟ କ୍ରମରେ DNA କାଟୁଥିବା ଏନଜାଇମ୍:",
+   "options": [
+    "ରେଷ୍ଟ୍ରିକ୍ସନ୍ ଏଣ୍ଡୋନ୍ୟୁକ୍ଲିଏଜ୍",
+    "ଲାଇଗେଜ୍",
+    "ପଲିମରେଜ୍",
+    "ପ୍ରୋଟିଏଜ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ଯଥା EcoRI",
+   "difficulty": "easy"
+  },
+  {
+   "text": "EcoRI ର ଚିହ୍ନଟ କ୍ରମ:",
+   "options": [
+    "5′-GAATTC-3′",
+    "5′-GGATCC-3′",
+    "5′-AAGCTT-3′",
+    "5′-CCCGGG-3′"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏକ ପାଲିଣ୍ଡ୍ରୋମ୍",
+   "difficulty": "easy"
+  },
+  {
+   "text": "DNA ଖଣ୍ଡକୁ ଯୋଡ଼େ:",
+   "options": [
+    "DNA ଲାଇଗେଜ୍",
+    "ହେଲିକେଜ୍",
+    "EcoRI",
+    "ଲାଇସୋଜାଇମ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ଫସଫୋଡାଇଏଷ୍ଟର୍ ବନ୍ଧ ଗଢ଼େ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଜେଲ୍ ଇଲେକ୍ଟ୍ରୋଫୋରେସିସ୍‌ରେ DNA ଯାଏ:",
+   "options": [
+    "ଆନୋଡ୍ ଆଡ଼କୁ, କାରଣ ଏହା ଋଣାତ୍ମକ",
+    "କ୍ୟାଥୋଡ୍ ଆଡ଼କୁ, କାରଣ ଏହା ଧନାତ୍ମକ",
+    "ଆନୋଡ୍ ଆଡ଼କୁ, କାରଣ ଏହା ଧନାତ୍ମକ",
+    "କୁଆଡ଼େ ନୁହେଁ, କାରଣ ଏହା ଉଦାସୀନ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଛୋଟ ଖଣ୍ଡ ଅଧିକ ଦୂର ଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "PCR ର ତିନି ସୋପାନର କ୍ରମ:",
+   "options": [
+    "ଡିନାଚୁରେସନ୍, ଆନିଲିଂ, ଏକ୍ସଟେନସନ୍",
+    "ଆନିଲିଂ, ଏକ୍ସଟେନସନ୍, ଡିନାଚୁରେସନ୍",
+    "ଏକ୍ସଟେନସନ୍, ଡିନାଚୁରେସନ୍, ଆନିଲିଂ",
+    "ଡିନାଚୁରେସନ୍, ଏକ୍ସଟେନସନ୍, ଆନିଲିଂ"
+   ],
+   "correct_index": 0,
+   "explanation": "Taq ପଲିମରେଜ୍ ଲାଗେ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ତାପସ୍ଥିର Taq ପଲିମରେଜ୍ ମିଳେ:",
+   "options": [
+    "Thermus aquaticus",
+    "Escherichia coli",
+    "Bacillus thuringiensis",
+    "Agrobacterium tumefaciens"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉଷ୍ଣ ପ୍ରସ୍ରବଣରୁ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "pBR322 ରେ ampR ଓ tetR ହେଉଛି:",
+   "options": [
+    "ସିଲେକ୍ଟେବଲ୍ ମାର୍କର୍",
+    "ପ୍ରତିଲିପିକରଣ ଉତ୍ପତ୍ତି ସ୍ଥଳ",
+    "ଇନସୁଲିନ୍ ପ୍ରୋମୋଟର",
+    "ରାଇବୋସୋମ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ଆଣ୍ଟିବାୟୋଟିକ୍ ପ୍ରତିରୋଧୀ ଜିନ୍",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bt କପା କାହା ପ୍ରତିରୋଧୀ?",
+   "options": [
+    "ବଲୱର୍ମ",
+    "ତୁଷାର",
+    "ଘାସପତ୍ର",
+    "ବନ୍ୟା"
+   ],
+   "correct_index": 0,
+   "explanation": "Bacillus thuringiensis ର cry ଜିନ୍",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Bt ଟକ୍ସିନ୍ ନିଜ ଜୀବାଣୁକୁ ମାରେ ନାହିଁ କାରଣ ସେଠାରେ ଏହା:",
+   "options": [
+    "ନିଷ୍କ୍ରିୟ ପ୍ରୋଟକ୍ସିନ୍",
+    "ଏକ RNA",
+    "ନ ଥାଏ",
+    "ଏକ ଶର୍କରା"
+   ],
+   "correct_index": 0,
+   "explanation": "କୀଟର କ୍ଷାରୀୟ ଅନ୍ତନଳୀ ସକ୍ରିୟ କରେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ତମାଖୁକୁ Meloidogyne incognita ନେମାଟୋଡ୍‌ରୁ ରକ୍ଷା କଲା:",
+   "options": [
+    "RNA ଇଣ୍ଟରଫେରେନ୍ସ",
+    "PCR",
+    "ଜିନ୍ ଚିକିତ୍ସା",
+    "ELISA"
+   ],
+   "correct_index": 0,
+   "explanation": "dsRNA, mRNA କୁ ନିଷ୍କ୍ରିୟ କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପ୍ରଥମ ଜିନ୍ ଚିକିତ୍ସା (1990) କେଉଁ ଅଭାବ ପାଇଁ ହେଲା?",
+   "options": [
+    "ଆଡେନୋସିନ୍ ଡିଆମିନେଜ୍",
+    "ଇନସୁଲିନ୍",
+    "ହିମୋଗ୍ଲୋବିନ୍",
+    "ଭିଟାମିନ୍ C"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତିରକ୍ଷା ପାଇଁ ADA ଦରକାର।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଜିନ୍ ଇଞ୍ଜିନିୟରିଂର ମାନବ ଇନସୁଲିନ୍‌ର A ଓ B ଶୃଙ୍ଖଳକୁ ଯୋଡ଼େ:",
+   "options": [
+    "ଡାଇସଲଫାଇଡ୍ ବନ୍ଧ",
+    "କେବଳ ହାଇଡ୍ରୋଜେନ୍ ବନ୍ଧ",
+    "C ପେପ୍ଟାଇଡ୍",
+    "ଫସଫେଟ୍ ଗୋଷ୍ଠୀ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏଲି ଲିଲି, 1983",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଭାରତରେ GM ଗବେଷଣାର ସୁରକ୍ଷା ଉପରେ ନିଷ୍ପତ୍ତି ନିଏ:",
+   "options": [
+    "GEAC",
+    "ICMR",
+    "ISRO",
+    "FCI"
+   ],
+   "correct_index": 0,
+   "explanation": "Genetic Engineering Appraisal Committee",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ti ପ୍ଲାଜମିଡ୍ ଥିବା ଉଦ୍ଭିଦର ପ୍ରାକୃତିକ ଜିନ୍ ଇଞ୍ଜିନିୟର:",
+   "options": [
+    "Agrobacterium tumefaciens",
+    "Escherichia coli",
+    "Rhizobium",
+    "Azotobacter"
+   ],
+   "correct_index": 0,
+   "explanation": "T-DNA ପଠାଏ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "5 ଚକ୍ର PCR ପରେ ଗୋଟିଏ DNA ରୁ କେତେ କପି?",
+   "options": [
+    "32",
+    "10",
+    "25",
+    "64"
+   ],
+   "correct_index": 0,
+   "explanation": "2⁵",
+   "difficulty": "hard"
+  }
+ ]
+}

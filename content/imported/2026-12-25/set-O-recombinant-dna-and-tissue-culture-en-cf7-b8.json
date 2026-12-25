@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "biology-botany",
+ "topicId": "recombinant-dna-and-tissue-culture",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Enzymes that cut DNA at specific sequences are:",
+   "options": [
+    "restriction endonucleases",
+    "ligases",
+    "polymerases",
+    "proteases"
+   ],
+   "correct_index": 0,
+   "explanation": "e.g. EcoRI",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The recognition sequence of EcoRI is:",
+   "options": [
+    "5′-GAATTC-3′",
+    "5′-GGATCC-3′",
+    "5′-AAGCTT-3′",
+    "5′-CCCGGG-3′"
+   ],
+   "correct_index": 0,
+   "explanation": "A palindrome",
+   "difficulty": "easy"
+  },
+  {
+   "text": "DNA fragments are joined by:",
+   "options": [
+    "DNA ligase",
+    "helicase",
+    "EcoRI",
+    "lysozyme"
+   ],
+   "correct_index": 0,
+   "explanation": "Forms phosphodiester bonds",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In gel electrophoresis, DNA moves towards the:",
+   "options": [
+    "anode, as it is negative",
+    "cathode, as it is positive",
+    "anode, as it is positive",
+    "neither, as it is neutral"
+   ],
+   "correct_index": 0,
+   "explanation": "Smaller pieces move farther.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The three steps of PCR in order are:",
+   "options": [
+    "denaturation, annealing, extension",
+    "annealing, extension, denaturation",
+    "extension, denaturation, annealing",
+    "denaturation, extension, annealing"
+   ],
+   "correct_index": 0,
+   "explanation": "Uses Taq polymerase",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Taq polymerase, stable to heat, comes from:",
+   "options": [
+    "Thermus aquaticus",
+    "Escherichia coli",
+    "Bacillus thuringiensis",
+    "Agrobacterium tumefaciens"
+   ],
+   "correct_index": 0,
+   "explanation": "From hot springs",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In pBR322, ampR and tetR act as:",
+   "options": [
+    "selectable markers",
+    "origins of replication",
+    "promoters of insulin",
+    "ribosomes"
+   ],
+   "correct_index": 0,
+   "explanation": "Antibiotic resistance genes",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bt cotton is resistant to:",
+   "options": [
+    "bollworms",
+    "frost",
+    "weeds",
+    "floods"
+   ],
+   "correct_index": 0,
+   "explanation": "cry genes from Bacillus thuringiensis",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The Bt toxin does not kill the bacterium because in it the toxin is:",
+   "options": [
+    "an inactive protoxin",
+    "an RNA",
+    "absent",
+    "a sugar"
+   ],
+   "correct_index": 0,
+   "explanation": "Alkaline insect gut activates it.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Tobacco was protected from the nematode Meloidogyne incognita by:",
+   "options": [
+    "RNA interference",
+    "PCR",
+    "gene therapy",
+    "ELISA"
+   ],
+   "correct_index": 0,
+   "explanation": "dsRNA silences the mRNA.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The first clinical gene therapy (1990) treated deficiency of:",
+   "options": [
+    "adenosine deaminase",
+    "insulin",
+    "haemoglobin",
+    "vitamin C"
+   ],
+   "correct_index": 0,
+   "explanation": "ADA is needed for immunity.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Human insulin made by genetic engineering has chains A and B joined by:",
+   "options": [
+    "disulphide bonds",
+    "hydrogen bonds only",
+    "C peptide",
+    "phosphate groups"
+   ],
+   "correct_index": 0,
+   "explanation": "Eli Lilly, 1983",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The body in India that decides on the safety of GM research and release is:",
+   "options": [
+    "GEAC",
+    "ICMR",
+    "ISRO",
+    "FCI"
+   ],
+   "correct_index": 0,
+   "explanation": "Genetic Engineering Appraisal Committee",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The natural genetic engineer of plants, with a Ti plasmid, is:",
+   "options": [
+    "Agrobacterium tumefaciens",
+    "Escherichia coli",
+    "Rhizobium",
+    "Azotobacter"
+   ],
+   "correct_index": 0,
+   "explanation": "Transfers T-DNA",
+   "difficulty": "medium"
+  },
+  {
+   "text": "After 5 cycles of PCR, one double-stranded DNA gives how many copies?",
+   "options": [
+    "32",
+    "10",
+    "25",
+    "64"
+   ],
+   "correct_index": 0,
+   "explanation": "2⁵",
+   "difficulty": "hard"
+  }
+ ]
+}

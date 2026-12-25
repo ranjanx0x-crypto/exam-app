@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "mathematics",
+ "topicId": "vectors-and-three-dimensional-geometry",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The magnitude of 2i − 3j + 6k is:",
+   "options": [
+    "7",
+    "5",
+    "11",
+    "√11"
+   ],
+   "correct_index": 0,
+   "explanation": "√(4 + 9 + 36)",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Two non-zero vectors are perpendicular when a · b =",
+   "options": [
+    "0",
+    "1",
+    "−1",
+    "ab"
+   ],
+   "correct_index": 0,
+   "explanation": "cos 90° = 0",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The direction cosines l, m, n of a line satisfy l² + m² + n² =",
+   "options": [
+    "1",
+    "0",
+    "3",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "Standard identity",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If a = i + 2j + 3k and b = 2i − j + k, then a · b =",
+   "options": [
+    "3",
+    "7",
+    "5",
+    "−3"
+   ],
+   "correct_index": 0,
+   "explanation": "2 − 2 + 3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For which λ are 2i + λj + k and i − 2j + 3k perpendicular?",
+   "options": [
+    "5/2",
+    "−5/2",
+    "2",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "2 − 2λ + 3 = 0",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The area of the parallelogram with sides i + j and j + k (in square units) is:",
+   "options": [
+    "√3",
+    "√2",
+    "3",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "a × b = i − j + k",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The distance of the point (1, 2, 2) from the origin is:",
+   "options": [
+    "3",
+    "5",
+    "9",
+    "√5"
+   ],
+   "correct_index": 0,
+   "explanation": "√(1 + 4 + 4)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The projection of 2i + 3j + 2k on i + 2j + 2k is:",
+   "options": [
+    "4",
+    "12",
+    "3",
+    "4/3"
+   ],
+   "correct_index": 0,
+   "explanation": "(2 + 6 + 4)/3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If a, b are unit vectors at an angle of 60°, the magnitude of a + b is:",
+   "options": [
+    "√3",
+    "1",
+    "√2",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "√(1 + 1 + 1)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The angle between the lines with direction ratios 1, 1, 0 and 0, 1, 1 is:",
+   "options": [
+    "60°",
+    "45°",
+    "90°",
+    "30°"
+   ],
+   "correct_index": 0,
+   "explanation": "cos θ = 1/2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two lines parallel to the z-axis pass through (1, 0, 0) and (0, 1, 0). The distance between them is:",
+   "options": [
+    "√2",
+    "1",
+    "2",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "√(1 + 1)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The unit vector along 3i + 4j is:",
+   "options": [
+    "(3i + 4j)/5",
+    "(3i + 4j)/7",
+    "(4i − 3j)/5",
+    "3i/5 − 4j/5"
+   ],
+   "correct_index": 0,
+   "explanation": "Magnitude 5",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If a + b + c = 0 with magnitudes 3, 5 and 7, the angle between a and b is:",
+   "options": [
+    "60°",
+    "120°",
+    "30°",
+    "45°"
+   ],
+   "correct_index": 0,
+   "explanation": "49 = 9 + 25 + 30 cos θ",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find: i × j =",
+   "options": [
+    "k",
+    "−k",
+    "0",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "Right-hand rule",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The line (x − 1)/2 = (y + 3)/4 = z/5 passes through:",
+   "options": [
+    "(1, −3, 0)",
+    "(−1, 3, 0)",
+    "(2, 4, 5)",
+    "(1, 3, 5)"
+   ],
+   "correct_index": 0,
+   "explanation": "All parts are 0 there.",
+   "difficulty": "medium"
+  }
+ ]
+}

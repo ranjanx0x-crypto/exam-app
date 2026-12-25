@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "mathematics",
+ "topicId": "probability",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A ଓ B ସ୍ୱାଧୀନ, P(A) = 0.4, P(B) = 0.5 ହେଲେ, P(A ∩ B) =",
+   "options": [
+    "0.2",
+    "0.9",
+    "0.7",
+    "0.1"
+   ],
+   "correct_index": 0,
+   "explanation": "0.4 × 0.5",
+   "difficulty": "easy"
+  },
+  {
+   "text": "B ଘଟିଥିଲେ A ର ସର୍ତ୍ତମୂଳକ ସମ୍ଭାବନା:",
+   "options": [
+    "P(A ∩ B)/P(B)",
+    "P(A ∩ B)/P(A)",
+    "P(A)P(B)",
+    "P(A)/P(B)"
+   ],
+   "correct_index": 0,
+   "explanation": "P(B) ≠ 0",
+   "difficulty": "easy"
+  },
+  {
+   "text": "P(A) = 0.6, P(B) = 0.3, P(A ∩ B) = 0.2 ହେଲେ, P(A ∪ B) =",
+   "options": [
+    "0.7",
+    "0.9",
+    "0.5",
+    "1.1"
+   ],
+   "correct_index": 0,
+   "explanation": "0.6 + 0.3 − 0.2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "52 ତାସରୁ ଫେରସ୍ତ ନ ଦେଇ ଦୁଇଟି ଟଣାଗଲା। ଉଭୟ ଏସ୍ ହେବାର ସମ୍ଭାବନା:",
+   "options": [
+    "1/221",
+    "1/169",
+    "2/13",
+    "1/26"
+   ],
+   "correct_index": 0,
+   "explanation": "(4/52)(3/51)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ମୁଦ୍ରା 4 ଥର ଟସ୍ କଲେ ଠିକ୍ 2 ହେଡ୍ ର ସମ୍ଭାବନା:",
+   "options": [
+    "3/8",
+    "1/2",
+    "1/4",
+    "1/16"
+   ],
+   "correct_index": 0,
+   "explanation": "6/16",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A ଓ B ଏକ ପ୍ରଶ୍ନ ସମାଧାନ କରିବାର ସମ୍ଭାବନା 1/2 ଓ 1/3। ପ୍ରଶ୍ନ ସମାଧାନ ହେବାର ସମ୍ଭାବନା:",
+   "options": [
+    "2/3",
+    "5/6",
+    "1/6",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "1 − (1/2)(2/3)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯାଦୃଚ୍ଛିକ ଚଳ 0, 1, 2 ର ସମ୍ଭାବନା 1/4, 1/2, 1/4। ହାରାହାରି:",
+   "options": [
+    "1",
+    "0.5",
+    "1.5",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "0 + 1/2 + 1/2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଥଳି I ରେ 3 ନାଲି 4 କଳା; ଥଳି II ରେ 5 ନାଲି 6 କଳା ବଲ୍। ଯାଦୃଚ୍ଛିକ ଥଳିରୁ ନାଲି ବଲ୍ ମିଳିଲା। ଏହା ଥଳି II ର ହେବାର ସମ୍ଭାବନା:",
+   "options": [
+    "35/68",
+    "33/68",
+    "5/11",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "(5/11)/(3/7 + 5/11)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପରୀକ୍ଷା 90% ରୋଗୀଙ୍କୁ ଚିହ୍ନଟ କରେ ଓ 5% ମିଥ୍ୟା ପଜିଟିଭ୍ ଦିଏ। 1% ଲୋକଙ୍କର ରୋଗ ଥିଲେ, ପଜିଟିଭ୍ ବ୍ୟକ୍ତିଙ୍କର ରୋଗ ଥିବାର ସମ୍ଭାବନା ପ୍ରାୟ:",
+   "options": [
+    "15%",
+    "90%",
+    "50%",
+    "85%"
+   ],
+   "correct_index": 0,
+   "explanation": "0.009/(0.009 + 0.0495) = 0.154",
+   "difficulty": "hard"
+  },
+  {
+   "text": "P(A) = 1/2, P(B) = 1/3, P(A ∪ B) = 2/3 ହେଲେ, A ଓ B:",
+   "options": [
+    "ସ୍ୱାଧୀନ",
+    "ପରସ୍ପର ବହିର୍ଭୂତ",
+    "ସମାନ",
+    "ସମ୍ପୂର୍ଣ୍ଣ"
+   ],
+   "correct_index": 0,
+   "explanation": "P(A ∩ B) = 1/6 = P(A)P(B)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସମ୍ଭାବନା ବଣ୍ଟନରେ ସମସ୍ତ ସମ୍ଭାବନାର ଯୋଗଫଳ:",
+   "options": [
+    "1",
+    "0",
+    "100",
+    "ତଥ୍ୟ ଉପରେ ନିର୍ଭର"
+   ],
+   "correct_index": 0,
+   "explanation": "ଗୋଟିଏ ମୂଲ୍ୟ ନିଶ୍ଚୟ ଘଟିବ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଗୋଟି ଦୁଇ ଥର ପକାଗଲା। ପ୍ରଥମଟି 3 ହୋଇଥିଲେ ଯୋଗଫଳ 7 ହେବାର ସମ୍ଭାବନା:",
+   "options": [
+    "1/6",
+    "1/36",
+    "1/3",
+    "7/36"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦ୍ୱିତୀୟଟି 4 ହେବା ଦରକାର।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "X = 1, 2, 3, 4 ପାଇଁ P(X) = k, 2k, 3k, 4k ହେଲେ, k =",
+   "options": [
+    "1/10",
+    "1/4",
+    "1/5",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "10k = 1",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ତିନି ଜଣଙ୍କ ଲକ୍ଷ୍ୟଭେଦ ସମ୍ଭାବନା 1/2, 1/3, 1/4। ଠିକ୍ ଜଣେ ଲକ୍ଷ୍ୟଭେଦ କରିବାର ସମ୍ଭାବନା:",
+   "options": [
+    "11/24",
+    "1/4",
+    "3/4",
+    "1/24"
+   ],
+   "correct_index": 0,
+   "explanation": "(6 + 3 + 2)/24",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକା ସମୟରେ ଘଟି ପାରୁନଥିବା ଦୁଇ ଘଟଣାକୁ କୁହାଯାଏ:",
+   "options": [
+    "ପରସ୍ପର ବହିର୍ଭୂତ",
+    "ସ୍ୱାଧୀନ",
+    "ସମସମ୍ଭାବ୍ୟ",
+    "ନିଶ୍ଚିତ ଘଟଣା"
+   ],
+   "correct_index": 0,
+   "explanation": "P(A ∩ B) = 0",
+   "difficulty": "easy"
+  }
+ ]
+}

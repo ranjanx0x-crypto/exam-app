@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "mathematics",
+ "topicId": "matrices-and-determinants",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A ର କ୍ରମ 2 × 3 ଓ B ର 3 × 4 ହେଲେ, AB ର କ୍ରମ:",
+   "options": [
+    "2 × 4",
+    "3 × 3",
+    "4 × 2",
+    "ପରିଭାଷିତ ନୁହେଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "A ର ଧାଡ଼ି × B ର ସ୍ତମ୍ଭ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "[[3, 2], [4, 5]] ର ସାରଣିକ:",
+   "options": [
+    "7",
+    "23",
+    "15",
+    "−7"
+   ],
+   "correct_index": 0,
+   "explanation": "15 − 8 = 7",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Aᵀ = −A ହେଉଥିବା ବର୍ଗ ମାଟ୍ରିକ୍ସକୁ କୁହାଯାଏ:",
+   "options": [
+    "ବିଷମ ସମମିତ",
+    "ସମମିତ",
+    "ବିକର୍ଣ୍ଣ",
+    "ଅଭେଦ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହାର ବିକର୍ଣ୍ଣ ଉପାଦାନ ଶୂନ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A ଏକ 3 × 3 ମାଟ୍ରିକ୍ସ ଓ ସାରଣିକ 4 ହେଲେ, 2A ର ସାରଣିକ:",
+   "options": [
+    "32",
+    "8",
+    "16",
+    "64"
+   ],
+   "correct_index": 0,
+   "explanation": "2³ × 4 = 32",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A ଏକ 3 × 3 ମାଟ୍ରିକ୍ସ ଓ ସାରଣିକ 5 ହେଲେ, adj A ର ସାରଣିକ:",
+   "options": [
+    "25",
+    "5",
+    "125",
+    "15"
+   ],
+   "correct_index": 0,
+   "explanation": "det(A)^(n − 1) = 5²",
+   "difficulty": "medium"
+  },
+  {
+   "text": "k କେତେ ହେଲେ [[2, k], [3, 6]] ଅବ୍ୟୁତ୍କ୍ରମଣୀୟ (singular)?",
+   "options": [
+    "4",
+    "9",
+    "−4",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "12 − 3k = 0",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0 କିମ୍ବା 1 ଉପାଦାନ ଥିବା 2 × 2 ମାଟ୍ରିକ୍ସର ସଂଖ୍ୟା:",
+   "options": [
+    "16",
+    "8",
+    "4",
+    "81"
+   ],
+   "correct_index": 0,
+   "explanation": "2⁴ = 16",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(0, 0), (4, 0) ଓ (0, 3) ଶୀର୍ଷ ତ୍ରିଭୁଜର କ୍ଷେତ୍ରଫଳ (ବର୍ଗ ଏକକ):",
+   "options": [
+    "6",
+    "12",
+    "7",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "½ × 12 = 6",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A² = I ହେଲେ, A⁻¹ =",
+   "options": [
+    "A",
+    "I",
+    "କେବଳ −A",
+    "A²"
+   ],
+   "correct_index": 0,
+   "explanation": "A·A = I",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A² − 5A + 7I = 0 ହେଲେ, A⁻¹ =",
+   "options": [
+    "(5I − A)/7",
+    "(A − 5I)/7",
+    "(5I + A)/7",
+    "7(5I − A)"
+   ],
+   "correct_index": 0,
+   "explanation": "A⁻¹ ଦ୍ୱାରା ଗୁଣନ: A − 5I + 7A⁻¹ = 0",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x + y = 3, 2x + 2y = k ର ଅସୀମ ସମାଧାନ ହୁଏ ଯେତେବେଳେ k =",
+   "options": [
+    "6",
+    "3",
+    "0",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦ୍ୱିତୀୟ ସମୀକରଣ ପ୍ରଥମର ଦୁଇଗୁଣ ହେବା ଦରକାର।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A ଓ B ସମାନ କ୍ରମର ବ୍ୟୁତ୍କ୍ରମଣୀୟ ମାଟ୍ରିକ୍ସ ହେଲେ, (AB)⁻¹ =",
+   "options": [
+    "B⁻¹A⁻¹",
+    "A⁻¹B⁻¹",
+    "AB",
+    "(BA)⁻¹"
+   ],
+   "correct_index": 0,
+   "explanation": "(AB)(B⁻¹A⁻¹) = I",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3 କ୍ରମର ବିଷମ ସମମିତ ମାଟ୍ରିକ୍ସର ସାରଣିକ:",
+   "options": [
+    "0",
+    "1",
+    "−1",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅଯୁଗ୍ମ କ୍ରମ ପାଇଁ det A = −det A",
+   "difficulty": "hard"
+  },
+  {
+   "text": "[[x, 2], [18, x]] ଓ [[6, 2], [18, 6]] ର ସାରଣିକ ସମାନ ହେଲେ, x =",
+   "options": [
+    "±6",
+    "କେବଳ 6",
+    "±36",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "x² − 36 = 0",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦୁଇଟି ସମାନ ଧାଡ଼ି ଥିବା ସାରଣିକର ମୂଲ୍ୟ:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "−1"
+   ],
+   "correct_index": 0,
+   "explanation": "ସେଗୁଡ଼ିକୁ ବଦଳାଇଲେ ଚିହ୍ନ ବଦଳେ, ମୂଲ୍ୟ ନୁହେଁ।",
+   "difficulty": "easy"
+  }
+ ]
+}

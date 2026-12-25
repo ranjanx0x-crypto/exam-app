@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "mathematics",
+ "topicId": "differential-equations",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The order of d²y/dx² + (dy/dx)³ + y = 0 is:",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "Highest derivative",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The degree of (d²y/dx²)³ + (dy/dx)⁴ = x is:",
+   "options": [
+    "3",
+    "4",
+    "2",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "Power of the highest derivative",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The solution of dy/dx = y is:",
+   "options": [
+    "y = Ce^x",
+    "y = x + C",
+    "y = Ce^(−x)",
+    "y = x²/2 + C"
+   ],
+   "correct_index": 0,
+   "explanation": "log y = x + c",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The solution of dy/dx = x/y is:",
+   "options": [
+    "y² − x² = C",
+    "y² + x² = C",
+    "y = Cx",
+    "xy = C"
+   ],
+   "correct_index": 0,
+   "explanation": "∫y dy = ∫x dx",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The integrating factor of dy/dx + 2y = e^x is:",
+   "options": [
+    "e^(2x)",
+    "e^x",
+    "2x",
+    "e^(−2x)"
+   ],
+   "correct_index": 0,
+   "explanation": "e^(∫2 dx)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The integrating factor of x dy/dx + y = x² (x > 0) is:",
+   "options": [
+    "x",
+    "1/x",
+    "e^x",
+    "x²"
+   ],
+   "correct_index": 0,
+   "explanation": "e^(∫dx/x) = x",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The number of arbitrary constants in the general solution of a third-order equation is:",
+   "options": [
+    "3",
+    "0",
+    "1",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "Equal to the order",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The differential equation of all lines through the origin is:",
+   "options": [
+    "x dy/dx = y",
+    "dy/dx = x",
+    "y dy/dx = x",
+    "dy/dx + y = 0"
+   ],
+   "correct_index": 0,
+   "explanation": "y = mx, m = dy/dx",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If dy/dx = 2xy and y(0) = 3, then y =",
+   "options": [
+    "3e^(x²)",
+    "e^(x²) + 2",
+    "3e^(2x)",
+    "3x²"
+   ],
+   "correct_index": 0,
+   "explanation": "log y = x² + log 3",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A population grows at a rate proportional to itself and doubles in 20 years. It becomes 8 times in how many years?",
+   "options": [
+    "60",
+    "80",
+    "40",
+    "160"
+   ],
+   "correct_index": 0,
+   "explanation": "8 = 2³",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which substitution solves the homogeneous equation dy/dx = f(y/x)?",
+   "options": [
+    "y = vx",
+    "y = v + x",
+    "x = v²",
+    "y = v/x²"
+   ],
+   "correct_index": 0,
+   "explanation": "dy/dx = v + x dv/dx",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The solution of dy/dx + y/x = x with y(1) = 1 is:",
+   "options": [
+    "y = x²/3 + 2/(3x)",
+    "y = x²/3 + 1/x",
+    "y = x²",
+    "y = x/3 + 2/3"
+   ],
+   "correct_index": 0,
+   "explanation": "xy = x³/3 + 2/3",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The solution of dy/dx = e^(x − y) is:",
+   "options": [
+    "e^y = e^x + C",
+    "e^(−y) = e^x + C",
+    "y = x + C e^x",
+    "e^y = −e^x + C"
+   ],
+   "correct_index": 0,
+   "explanation": "e^y dy = e^x dx",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The degree of the equation dy/dx + sin(dy/dx) = 0 is:",
+   "options": [
+    "not defined",
+    "1",
+    "2",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "It is not a polynomial in dy/dx.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "y = A cos x + B sin x satisfies:",
+   "options": [
+    "y″ + y = 0",
+    "y″ − y = 0",
+    "y′ + y = 0",
+    "y″ = 0"
+   ],
+   "correct_index": 0,
+   "explanation": "y″ = −y",
+   "difficulty": "easy"
+  }
+ ]
+}

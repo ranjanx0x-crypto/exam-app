@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "mathematics",
+ "topicId": "continuity-and-differentiability",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The derivative of sin(x²) is:",
+   "options": [
+    "2x cos(x²)",
+    "cos(x²)",
+    "x² cos(x²)",
+    "2x sin(x²)"
+   ],
+   "correct_index": 0,
+   "explanation": "Chain rule",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The derivative of e^(3x) at x = 0 is:",
+   "options": [
+    "3",
+    "1",
+    "0",
+    "e³"
+   ],
+   "correct_index": 0,
+   "explanation": "3e⁰ = 3",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which function is continuous but not differentiable at x = 0?",
+   "options": [
+    "√(x²)",
+    "x²",
+    "sin x",
+    "e^x"
+   ],
+   "correct_index": 0,
+   "explanation": "√(x²) is the modulus of x, with a corner at 0.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If f(x) = (x² − 9)/(x − 3) for x ≠ 3 and f(3) = k is continuous, then k =",
+   "options": [
+    "6",
+    "3",
+    "0",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "limit of x + 3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If y = x^x, then dy/dx =",
+   "options": [
+    "x^x (1 + log x)",
+    "x·x^(x−1)",
+    "x^x log x",
+    "x^x (1 − log x)"
+   ],
+   "correct_index": 0,
+   "explanation": "Take logs: log y = x log x",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If x = at², y = 2at, then dy/dx =",
+   "options": [
+    "1/t",
+    "t",
+    "2a/t",
+    "1/t²"
+   ],
+   "correct_index": 0,
+   "explanation": "2a/2at",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If y = log(sin x), then dy/dx =",
+   "options": [
+    "cot x",
+    "tan x",
+    "1/sin x",
+    "−cot x"
+   ],
+   "correct_index": 0,
+   "explanation": "cos x/sin x",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If y = sin x, the second derivative d²y/dx² is:",
+   "options": [
+    "−y",
+    "y",
+    "cos x",
+    "−cos x"
+   ],
+   "correct_index": 0,
+   "explanation": "−sin x",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If f(x) = kx + 1 for x ≤ 5 and 3x − 5 for x > 5 is continuous at 5, then k =",
+   "options": [
+    "9/5",
+    "5/9",
+    "2",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "5k + 1 = 10",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If x² + xy + y² = 7, then dy/dx at (1, 2) is:",
+   "options": [
+    "−4/5",
+    "4/5",
+    "−5/4",
+    "−1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "−(2x + y)/(x + 2y) = −4/5",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The derivative of tan⁻¹(2x/(1 − x²)) for −1 < x < 1 is:",
+   "options": [
+    "2/(1 + x²)",
+    "1/(1 + x²)",
+    "2/(1 − x²)",
+    "−2/(1 + x²)"
+   ],
+   "correct_index": 0,
+   "explanation": "It equals 2 tan⁻¹ x.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The value of lim(x→0) (sin 5x)/x is:",
+   "options": [
+    "5",
+    "1",
+    "0",
+    "1/5"
+   ],
+   "correct_index": 0,
+   "explanation": "5 × 1",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The function f(x) = [x] (greatest integer) is discontinuous at:",
+   "options": [
+    "every integer",
+    "x = 0 only",
+    "no point",
+    "every real number"
+   ],
+   "correct_index": 0,
+   "explanation": "It jumps by 1 at each integer.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If y = 5 cos x − 3 sin x, then d²y/dx² + y =",
+   "options": [
+    "0",
+    "2y",
+    "1",
+    "−y"
+   ],
+   "correct_index": 0,
+   "explanation": "y'' = −y",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The derivative of a constant function is:",
+   "options": [
+    "0",
+    "1",
+    "the constant",
+    "x"
+   ],
+   "correct_index": 0,
+   "explanation": "Its rate of change is zero.",
+   "difficulty": "easy"
+  }
+ ]
+}

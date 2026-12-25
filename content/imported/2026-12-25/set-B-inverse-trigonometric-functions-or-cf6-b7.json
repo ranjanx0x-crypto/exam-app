@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-12-examination",
+ "subjectId": "mathematics",
+ "topicId": "inverse-trigonometric-functions",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "sin⁻¹(1/2) ର ମୁଖ୍ୟ ମାନ:",
+   "options": [
+    "π/6",
+    "π/3",
+    "π/4",
+    "5π/6"
+   ],
+   "correct_index": 0,
+   "explanation": "sin π/6 = 1/2",
+   "difficulty": "easy"
+  },
+  {
+   "text": "cos⁻¹ x ର ମୁଖ୍ୟ ମାନର ବିସ୍ତାର:",
+   "options": [
+    "[0, π]",
+    "[−π/2, π/2]",
+    "(0, π)",
+    "(−π/2, π/2)"
+   ],
+   "correct_index": 0,
+   "explanation": "ସଂଜ୍ଞା ଅନୁଯାୟୀ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "−1 ≤ x ≤ 1 ପାଇଁ sin⁻¹ x + cos⁻¹ x =",
+   "options": [
+    "π/2",
+    "π",
+    "0",
+    "2π"
+   ],
+   "correct_index": 0,
+   "explanation": "ପରିପୂରକ କୋଣ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "cos⁻¹(−1/2) ର ମୁଖ୍ୟ ମାନ:",
+   "options": [
+    "2π/3",
+    "−π/3",
+    "π/3",
+    "5π/6"
+   ],
+   "correct_index": 0,
+   "explanation": "π − π/3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "tan⁻¹ 1 + tan⁻¹ 2 + tan⁻¹ 3 =",
+   "options": [
+    "π",
+    "π/2",
+    "3π/4",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "tan⁻¹ 2 + tan⁻¹ 3 = 3π/4",
+   "difficulty": "medium"
+  },
+  {
+   "text": "sin(cos⁻¹(3/5)) ର ମୂଲ୍ୟ:",
+   "options": [
+    "4/5",
+    "3/4",
+    "3/5",
+    "5/4"
+   ],
+   "correct_index": 0,
+   "explanation": "√(1 − 9/25)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "sin⁻¹(sin 2π/3) ର ମୂଲ୍ୟ:",
+   "options": [
+    "π/3",
+    "2π/3",
+    "−π/3",
+    "π/6"
+   ],
+   "correct_index": 0,
+   "explanation": "2π/3, [−π/2, π/2] ବାହାରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "tan⁻¹(1/2) + tan⁻¹(1/3) =",
+   "options": [
+    "π/4",
+    "π/3",
+    "π/6",
+    "tan⁻¹(5/6) + π"
+   ],
+   "correct_index": 0,
+   "explanation": "(5/6)/(5/6) = 1",
+   "difficulty": "medium"
+  },
+  {
+   "text": "tan⁻¹ x + tan⁻¹ y = π/4 ହେଲେ, x + y + xy =",
+   "options": [
+    "1",
+    "0",
+    "−1",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "(x + y)/(1 − xy) = 1",
+   "difficulty": "hard"
+  },
+  {
+   "text": "cos(2 cos⁻¹(1/3)) ର ମୂଲ୍ୟ:",
+   "options": [
+    "−7/9",
+    "7/9",
+    "2/3",
+    "−1/9"
+   ],
+   "correct_index": 0,
+   "explanation": "2/9 − 1 = −7/9",
+   "difficulty": "hard"
+  },
+  {
+   "text": "tan(½ cos⁻¹(3/5)) ର ମୂଲ୍ୟ:",
+   "options": [
+    "1/2",
+    "1/3",
+    "2",
+    "3/4"
+   ],
+   "correct_index": 0,
+   "explanation": "√((1 − 0.6)/(1 + 0.6)) = 1/2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "sin⁻¹(2x) ର ପରିସର (domain):",
+   "options": [
+    "[−1/2, 1/2]",
+    "[−1, 1]",
+    "[−2, 2]",
+    "[0, 1/2]"
+   ],
+   "correct_index": 0,
+   "explanation": "−1 ≤ 2x ≤ 1",
+   "difficulty": "medium"
+  },
+  {
+   "text": "cos⁻¹(−x) =",
+   "options": [
+    "π − cos⁻¹ x",
+    "−cos⁻¹ x",
+    "cos⁻¹ x",
+    "π/2 − cos⁻¹ x"
+   ],
+   "correct_index": 0,
+   "explanation": "cos(π − θ) = −cos θ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "sin⁻¹ x = 2 sin⁻¹(1/3) ହେଲେ, x =",
+   "options": [
+    "4√2/9",
+    "2/3",
+    "2√2/9",
+    "4/9"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × (1/3) × (2√2/3)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "tan⁻¹(−√3) ର ମୁଖ୍ୟ ମାନ:",
+   "options": [
+    "−π/3",
+    "2π/3",
+    "π/3",
+    "−π/6"
+   ],
+   "correct_index": 0,
+   "explanation": "tan ଏକ ଅଯୁଗ୍ମ ଫଳନ।",
+   "difficulty": "medium"
+  }
+ ]
+}

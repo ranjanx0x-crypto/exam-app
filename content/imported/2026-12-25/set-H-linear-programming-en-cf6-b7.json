@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "mathematics",
+ "topicId": "linear-programming",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The function to be maximised or minimised in linear programming is the:",
+   "options": [
+    "objective function",
+    "constraint",
+    "feasible region",
+    "corner point"
+   ],
+   "correct_index": 0,
+   "explanation": "Written as Z = ax + by",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The conditions x ≥ 0, y ≥ 0 are called:",
+   "options": [
+    "non-negativity constraints",
+    "objective functions",
+    "optimal values",
+    "slack variables"
+   ],
+   "correct_index": 0,
+   "explanation": "They keep the region in the first quadrant.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The optimum of a bounded LPP occurs at:",
+   "options": [
+    "a corner point",
+    "the origin always",
+    "the centre of the region",
+    "a point outside the region"
+   ],
+   "correct_index": 0,
+   "explanation": "Corner point theorem",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The maximum of Z = 3x + 4y with x + y ≤ 4, x, y ≥ 0 is:",
+   "options": [
+    "16",
+    "12",
+    "28",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "At (0, 4)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The corner points are (0, 0), (5, 0), (3, 4), (0, 5). The maximum of Z = 2x + 3y is:",
+   "options": [
+    "18",
+    "15",
+    "10",
+    "21"
+   ],
+   "correct_index": 0,
+   "explanation": "At (3, 4): 6 + 12",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The feasible region of an LPP is always a:",
+   "options": [
+    "convex set",
+    "circle",
+    "concave set",
+    "triangle"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a meeting of half-planes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The minimum of Z = 5x + 7y with x + y ≥ 6, x ≥ 2, y ≥ 1 is:",
+   "options": [
+    "32",
+    "38",
+    "30",
+    "42"
+   ],
+   "correct_index": 0,
+   "explanation": "At (5, 1): 25 + 7",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If Z = px + qy (p, q > 0) is greatest at both (3, 4) and (0, 5), then:",
+   "options": [
+    "q = 3p",
+    "p = 3q",
+    "p = q",
+    "q = 2p"
+   ],
+   "correct_index": 0,
+   "explanation": "3p + 4q = 5q",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A shop makes x chairs (₹50 profit) and y tables (₹80 profit) with x + 2y ≤ 20 and x ≤ 8. The greatest profit (in ₹) is:",
+   "options": [
+    "880",
+    "800",
+    "960",
+    "400"
+   ],
+   "correct_index": 0,
+   "explanation": "(8, 6): 400 + 480 = 880",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which point satisfies 2x + y ≤ 6?",
+   "options": [
+    "(1, 3)",
+    "(3, 2)",
+    "(2, 4)",
+    "(4, 0)"
+   ],
+   "correct_index": 0,
+   "explanation": "2 + 3 = 5 ≤ 6",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If the constraints have no common region, the LPP has:",
+   "options": [
+    "no feasible solution",
+    "one solution",
+    "infinite solutions",
+    "the solution (0, 0)"
+   ],
+   "correct_index": 0,
+   "explanation": "Example: x ≤ 1 and x ≥ 3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'At least 10 units' of x is written as:",
+   "options": [
+    "x ≥ 10",
+    "x ≤ 10",
+    "x > 11",
+    "x = 10"
+   ],
+   "correct_index": 0,
+   "explanation": "At least means 10 or more.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The corner points of x + y ≤ 5, x + 2y ≤ 8, x, y ≥ 0 other than the origin are:",
+   "options": [
+    "(5, 0), (2, 3), (0, 4)",
+    "(8, 0), (2, 3), (0, 5)",
+    "(5, 0), (3, 2), (0, 4)",
+    "(5, 0), (0, 5), (0, 8)"
+   ],
+   "correct_index": 0,
+   "explanation": "x + y = 5 and x + 2y = 8 meet at (2, 3).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If two corner points give the same maximum, the LPP has:",
+   "options": [
+    "infinitely many optimal solutions",
+    "exactly two optimal solutions",
+    "no solution",
+    "one optimal solution"
+   ],
+   "correct_index": 0,
+   "explanation": "Every point of the joining segment works.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The graph of 3x + 4y = 12 cuts the axes at:",
+   "options": [
+    "(4, 0), (0, 3)",
+    "(3, 0), (0, 4)",
+    "(12, 0), (0, 12)",
+    "(4, 3), (0, 0)"
+   ],
+   "correct_index": 0,
+   "explanation": "Put y = 0, then x = 0.",
+   "difficulty": "easy"
+  }
+ ]
+}

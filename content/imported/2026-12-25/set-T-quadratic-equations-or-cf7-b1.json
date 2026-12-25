@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "mathematics",
+ "topicId": "quadratic-equations",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "x² − 11x + 28 = 0 ର ମୂଳଦ୍ୱୟ କେତେ?",
+   "options": [
+    "4, 7",
+    "−4, −7",
+    "2, 14",
+    "1, 28"
+   ],
+   "correct_index": 0,
+   "explanation": "4 + 7 = 11 ଓ 4 × 7 = 28।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "3x² − 4x + 2 = 0 ର ପ୍ରଭେଦକ (discriminant) କେତେ?",
+   "options": [
+    "−8",
+    "8",
+    "40",
+    "−24"
+   ],
+   "correct_index": 0,
+   "explanation": "b² − 4ac = 16 − 24 = −8।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "4x² − 12x + 5 = 0 ର ମୂଳଦ୍ୱୟର ଯୋଗଫଳ କେତେ?",
+   "options": [
+    "3",
+    "−3",
+    "5/4",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "−b/a = 12/4 = 3।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "3x² + 7x − 18 = 0 ର ମୂଳଦ୍ୱୟର ଗୁଣଫଳ କେତେ?",
+   "options": [
+    "−6",
+    "6",
+    "−7/3",
+    "−18"
+   ],
+   "correct_index": 0,
+   "explanation": "c/a = −18/3 = −6।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "x² − kx + 49 = 0 ର ମୂଳଦ୍ୱୟ ସମାନ ଓ k ଧନାତ୍ମକ ହେଲେ k = ?",
+   "options": [
+    "14",
+    "7",
+    "49",
+    "28"
+   ],
+   "correct_index": 0,
+   "explanation": "k² = 4 × 49 = 196, ତେଣୁ k = 14।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2x² − 5x + 4 = 0 ର ମୂଳର ପ୍ରକୃତି କ'ଣ?",
+   "options": [
+    "ବାସ୍ତବ ମୂଳ ନାହିଁ",
+    "ସମାନ ବାସ୍ତବ ମୂଳ",
+    "ଦୁଇ ଅସମାନ ପରିମେୟ ମୂଳ",
+    "ଦୁଇ ଅସମାନ ଅପରିମେୟ ମୂଳ"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରଭେଦକ 25 − 32 = −7, ଯାହା ଶୂନ୍ୟଠାରୁ କମ୍।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "6 ଓ −2 ମୂଳ ଥିବା ଦ୍ୱିଘାତ ସମୀକରଣ କେଉଁଟି?",
+   "options": [
+    "x² − 4x − 12 = 0",
+    "x² + 4x − 12 = 0",
+    "x² − 4x + 12 = 0",
+    "x² − 8x − 12 = 0"
+   ],
+   "correct_index": 0,
+   "explanation": "ଯୋଗଫଳ 4 ଓ ଗୁଣଫଳ −12।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦୁଇଟି କ୍ରମିକ ଧନାତ୍ମକ ପୂର୍ଣ୍ଣସଂଖ୍ୟାର ଗୁଣଫଳ 182। ବଡ଼ ସଂଖ୍ୟାଟି କେତେ?",
+   "options": [
+    "14",
+    "13",
+    "15",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "n(n + 1) = 182 ରୁ n = 13; 13 × 14 = 182।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ଆୟତକ୍ଷେତ୍ରର ଦୈର୍ଘ୍ୟ ପ୍ରସ୍ଥଠାରୁ 4 ମି ଅଧିକ ଓ କ୍ଷେତ୍ରଫଳ 96 ବର୍ଗ ମି। ପ୍ରସ୍ଥ କେତେ?",
+   "options": [
+    "8 ମି",
+    "12 ମି",
+    "6 ମି",
+    "10 ମି"
+   ],
+   "correct_index": 0,
+   "explanation": "b(b + 4) = 96 ରୁ b = 8।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x² − 9x + c = 0 ର ଗୋଟିଏ ମୂଳ 2 ହେଲେ c = ?",
+   "options": [
+    "14",
+    "18",
+    "−14",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "4 − 18 + c = 0, ତେଣୁ c = 14।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "α ଓ β, x² − 8x + 5 = 0 ର ମୂଳ ହେଲେ α² + β² = ?",
+   "options": [
+    "54",
+    "64",
+    "59",
+    "74"
+   ],
+   "correct_index": 0,
+   "explanation": "(α + β)² − 2αβ = 64 − 10 = 54।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ଧନାତ୍ମକ ସଂଖ୍ୟା ଓ ତାହାର ବ୍ୟୁତ୍କ୍ରମର ଯୋଗଫଳ 17/4। ସଂଖ୍ୟାଟି 1 ରୁ ବଡ଼ ହେଲେ ତାହା କେତେ?",
+   "options": [
+    "4",
+    "17",
+    "1/4",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "4 + 1/4 = 17/4।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ଟ୍ରେନ୍ 240 କିମି ଯାଏ। ବେଗ ଘଣ୍ଟାକୁ 20 କିମି ଅଧିକ ହୋଇଥିଲେ 1 ଘଣ୍ଟା କମ୍ ଲାଗନ୍ତା। ପ୍ରକୃତ ବେଗ କେତେ?",
+   "options": [
+    "60 କିମି/ଘଣ୍ଟା",
+    "80 କିମି/ଘଣ୍ଟା",
+    "48 କିମି/ଘଣ୍ଟା",
+    "40 କିମି/ଘଣ୍ଟା"
+   ],
+   "correct_index": 0,
+   "explanation": "240/60 = 4 ଘଣ୍ଟା ଓ 240/80 = 3 ଘଣ୍ଟା।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "α ଓ β, 2x² − 9x + 6 = 0 ର ମୂଳ ହେଲେ 1/α + 1/β = ?",
+   "options": [
+    "3/2",
+    "2/3",
+    "9/2",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "(α + β)/αβ = (9/2) ÷ 3 = 3/2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କେଉଁଟି ଦ୍ୱିଘାତ ସମୀକରଣ?",
+   "options": [
+    "x² + 3x = 2x² − 5",
+    "x(x + 3) = x² + 7",
+    "(x + 2)² = x² + 5",
+    "x³ − x = 0"
+   ],
+   "correct_index": 0,
+   "explanation": "ସରଳ କଲେ x² − 3x − 5 = 0 ମିଳେ; x(x + 3) = x² + 7 ଓ (x + 2)² = x² + 5 ରେ x² କଟିଯାଏ।",
+   "difficulty": "hard"
+  }
+ ]
+}

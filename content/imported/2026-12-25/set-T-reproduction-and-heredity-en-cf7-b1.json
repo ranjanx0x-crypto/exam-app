@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "science",
+ "topicId": "reproduction-and-heredity",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "After fertilisation, the ovary and the ovules become respectively:",
+   "options": [
+    "Fruit and seeds",
+    "Seeds and fruit",
+    "Flower and leaves",
+    "Root and stem"
+   ],
+   "correct_index": 0,
+   "explanation": "The ovary ripens into the fruit and ovules become seeds.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Some papaya plants bear flowers with only stamens. Such flowers are called:",
+   "options": [
+    "Unisexual",
+    "Bisexual",
+    "Asexual",
+    "Self-pollinated"
+   ],
+   "correct_index": 0,
+   "explanation": "Hibiscus and mustard have bisexual flowers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The testes lie outside the abdominal cavity because sperm formation needs:",
+   "options": [
+    "A temperature lower than body temperature",
+    "A higher temperature",
+    "More light",
+    "More urine"
+   ],
+   "correct_index": 0,
+   "explanation": "The scrotum is about 2-3°C cooler than the body.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the egg is not fertilised, the thick lining of the uterus:",
+   "options": [
+    "Is shed as menstruation",
+    "Becomes an embryo",
+    "Becomes the placenta",
+    "Returns to the ovary"
+   ],
+   "correct_index": 0,
+   "explanation": "The cycle repeats roughly every 28 days.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In vasectomy the vas deferens is blocked in order to:",
+   "options": [
+    "Prevent transfer of sperms",
+    "Stop hormone secretion",
+    "Prevent sexually transmitted infection",
+    "Stop urination"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a contraceptive method and does not protect against infections.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which contraceptive method also reduces the risk of sexually transmitted infections?",
+   "options": [
+    "Condom",
+    "Oral pills",
+    "Copper-T",
+    "Tubectomy"
+   ],
+   "correct_index": 0,
+   "explanation": "A condom is a mechanical barrier.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "New plants growing from the 'eyes' of a potato show:",
+   "options": [
+    "Vegetative propagation",
+    "Sexual reproduction",
+    "Spore formation",
+    "Binary fission"
+   ],
+   "correct_index": 0,
+   "explanation": "The potato is a modified stem that carries buds.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Transfer of pollen from a flower to the stigma of a flower on another plant of the same kind is:",
+   "options": [
+    "Cross-pollination",
+    "Self-pollination",
+    "Fertilisation",
+    "Germination"
+   ],
+   "correct_index": 0,
+   "explanation": "Wind, water and insects help cross-pollination.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A pure tall pea plant (TT) is crossed with a hybrid tall plant (Tt). What percentage of the offspring will be tall?",
+   "options": [
+    "100%",
+    "75%",
+    "25%",
+    "50%"
+   ],
+   "correct_index": 0,
+   "explanation": "The offspring are TT and Tt in equal numbers, and both are tall because T is dominant.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pea plants RRYY (round, yellow) and rryy (wrinkled, green) are crossed. The F₁ seeds are:",
+   "options": [
+    "all round and yellow",
+    "half round-yellow and half wrinkled-green",
+    "round, yellow, wrinkled and green in the ratio 9 : 3 : 3 : 1",
+    "all wrinkled and green"
+   ],
+   "correct_index": 0,
+   "explanation": "All F₁ seeds are RrYy, and both dominant traits show.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a dihybrid cross, 160 F₂ seeds are obtained. About how many will show both dominant traits?",
+   "options": [
+    "90",
+    "30",
+    "10",
+    "120"
+   ],
+   "correct_index": 0,
+   "explanation": "Both dominant traits appear in 9 out of 16 seeds: 160 × 9/16 = 90.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which sex chromosome does every human egg carry?",
+   "options": [
+    "X",
+    "Neither X nor Y",
+    "Either X or Y",
+    "Y"
+   ],
+   "correct_index": 0,
+   "explanation": "A woman has XX, so each egg gets an X. The sperm carries either X or Y.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Among the tall plants of the F₂ generation of a TT × tt cross, what fraction is pure tall (TT)?",
+   "options": [
+    "1/3",
+    "1/2",
+    "1/4",
+    "3/4"
+   ],
+   "correct_index": 0,
+   "explanation": "F₂ has 1 TT : 2 Tt : 1 tt. Of the three tall plants, one is TT, so the fraction is 1/3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many different genotypes are possible among the offspring of Rr × Rr?",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "The possible genotypes are RR, Rr and rr.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A man has blood group A and his child has group O. The man's genotype must be:",
+   "options": [
+    "IᴬIᴼ",
+    "IᴬIᴮ",
+    "IᴼIᴼ",
+    "IᴬIᴬ"
+   ],
+   "correct_index": 0,
+   "explanation": "A child of group O is IᴼIᴼ and gets one Iᴼ from each parent. A group A father must therefore be IᴬIᴼ.",
+   "difficulty": "hard"
+  }
+ ]
+}

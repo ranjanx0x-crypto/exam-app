@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "mathematics",
+ "topicId": "circles-and-areas-related-to-circles",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The tangent from a point 17 cm from the centre is 15 cm long. What is the radius of the circle?",
+   "options": [
+    "8 cm",
+    "2 cm",
+    "16 cm",
+    "10 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "√(289 − 225) = 8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "PA and PB are tangents from P and ∠APB = 48°. ∠PAB = ?",
+   "options": [
+    "66°",
+    "48°",
+    "132°",
+    "42°"
+   ],
+   "correct_index": 0,
+   "explanation": "PA = PB, so (180 − 48)/2 = 66.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two concentric circles have radii 10 cm and 26 cm. A chord of the larger touches the smaller. How long is the chord?",
+   "options": [
+    "48 cm",
+    "24 cm",
+    "36 cm",
+    "32 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "2√(676 − 100) = 2 × 24 = 48.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "All sides of quadrilateral ABCD touch a circle. AB = 7, BC = 9 and CD = 8. AD = ?",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "AB + CD = BC + AD, so 15 − 9 = 6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two tangents from P are PA = 3x − 4 and PB = x + 10. PA = ?",
+   "options": [
+    "17",
+    "7",
+    "14",
+    "21"
+   ],
+   "correct_index": 0,
+   "explanation": "3x − 4 = x + 10 gives x = 7, so PA = 17.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "PA and PB are tangents to a circle of radius 5 cm and ∠APB = 60°. PA = ?",
+   "options": [
+    "5√3 cm",
+    "10 cm",
+    "5 cm",
+    "5/√3 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "∠APO = 30°, so PA = 5/tan 30° = 5√3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The radius is 9 cm and a tangent from an outside point is 40 cm long. How far is the point from the centre?",
+   "options": [
+    "41 cm",
+    "49 cm",
+    "31 cm",
+    "39 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "√(81 + 1600) = 41.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "PA is a tangent from P to a circle with centre O, and ∠POA = 55°. ∠OPA = ?",
+   "options": [
+    "35°",
+    "55°",
+    "125°",
+    "45°"
+   ],
+   "correct_index": 0,
+   "explanation": "∠OAP = 90°, so 90 − 55 = 35.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the area of a 60° sector of a circle of radius 12 cm?",
+   "options": [
+    "24π cm²",
+    "12π cm²",
+    "4π cm²",
+    "48π cm²"
+   ],
+   "correct_index": 0,
+   "explanation": "60/360 × π × 144 = 24π.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The length of an arc of angle 60° in a circle of radius 21 cm (π = 22/7), in cm, is:",
+   "options": [
+    "22",
+    "44",
+    "11",
+    "66"
+   ],
+   "correct_index": 0,
+   "explanation": "(60/360) × 2 × 22/7 × 21 = 22",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The minute hand of a clock is 14 cm long. The area it sweeps in 5 minutes (π = 22/7), in cm², is:",
+   "options": [
+    "154/3",
+    "154",
+    "308/3",
+    "77"
+   ],
+   "correct_index": 0,
+   "explanation": "30° sector: 616/12 = 154/3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The area of a quadrant of a circle whose circumference is 22 cm (π = 22/7), in cm², is:",
+   "options": [
+    "77/8",
+    "77/2",
+    "77/4",
+    "154"
+   ],
+   "correct_index": 0,
+   "explanation": "r = 3.5; πr²/4 = 38.5/4 = 77/8",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A wheel has diameter 84 cm. How many turns does it make to cover 792 m (π = 22/7)?",
+   "options": [
+    "300",
+    "150",
+    "600",
+    "264"
+   ],
+   "correct_index": 0,
+   "explanation": "79,200/264 = 300",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A chord of a circle of radius 10 cm subtends 90° at the centre. The area of the minor segment (π = 3.14), in cm², is:",
+   "options": [
+    "28.5",
+    "78.5",
+    "50",
+    "21.5"
+   ],
+   "correct_index": 0,
+   "explanation": "78.5 − 50 = 28.5",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The area of a sector is 1/6 of the circle. Its angle at the centre is:",
+   "options": [
+    "60°",
+    "30°",
+    "90°",
+    "45°"
+   ],
+   "correct_index": 0,
+   "explanation": "360°/6",
+   "difficulty": "medium"
+  }
+ ]
+}

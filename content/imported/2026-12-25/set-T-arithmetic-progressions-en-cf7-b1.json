@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "mathematics",
+ "topicId": "arithmetic-progressions",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the 20th term of 4, 9, 14, ...?",
+   "options": [
+    "99",
+    "104",
+    "100",
+    "95"
+   ],
+   "correct_index": 0,
+   "explanation": "4 + 19 × 5 = 99.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the sum of the first 25 odd natural numbers?",
+   "options": [
+    "625",
+    "650",
+    "600",
+    "325"
+   ],
+   "correct_index": 0,
+   "explanation": "The sum of the first n odd numbers is n² = 625.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many terms are there in 7, 13, 19, ..., 157?",
+   "options": [
+    "26",
+    "25",
+    "27",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "(157 − 7)/6 + 1 = 26.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the sum of the first 20 terms of 3, 7, 11, ...?",
+   "options": [
+    "820",
+    "780",
+    "860",
+    "800"
+   ],
+   "correct_index": 0,
+   "explanation": "20/2 × (2×3 + 19×4) = 10 × 82 = 820.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If k + 1, 2k + 3 and 4k + 1 are in AP, then k = ?",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "2(2k + 3) = 5k + 2 gives k = 4; the terms are 5, 11, 17.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The 5th term of an AP is 19 and the 9th term is 35. What is the common difference?",
+   "options": [
+    "4",
+    "16",
+    "3",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "4d = 35 − 19 = 16, so d = 4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the sum of all multiples of 6 between 1 and 100?",
+   "options": [
+    "816",
+    "918",
+    "800",
+    "768"
+   ],
+   "correct_index": 0,
+   "explanation": "There are 16 terms from 6 to 96; 16/2 × 102 = 816.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The sum of the first n terms of an AP is 2n² + 3n. What is the 10th term?",
+   "options": [
+    "41",
+    "230",
+    "43",
+    "39"
+   ],
+   "correct_index": 0,
+   "explanation": "S₁₀ − S₉ = 230 − 189 = 41.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which term of 90, 84, 78, ... is the first negative term?",
+   "options": [
+    "17th",
+    "16th",
+    "15th",
+    "18th"
+   ],
+   "correct_index": 0,
+   "explanation": "The 16th term is 0, so the 17th term is −6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Rita saves ₹40 in the first week and ₹15 more each week after that. How much does she save in 10 weeks?",
+   "options": [
+    "₹1,075",
+    "₹1,150",
+    "₹1,000",
+    "₹550"
+   ],
+   "correct_index": 0,
+   "explanation": "10/2 × (80 + 135) = 1,075.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The first row of a hall has 18 seats and each next row has 2 more. How many seats are there in 15 rows?",
+   "options": [
+    "480",
+    "465",
+    "510",
+    "450"
+   ],
+   "correct_index": 0,
+   "explanation": "15/2 × (36 + 28) = 480.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Three numbers in AP have sum 27 and product 504. What is the largest number?",
+   "options": [
+    "14",
+    "12",
+    "18",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "The middle term is 9; 81 − d² = 56 gives d = 5, so they are 4, 9, 14.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The AP 10, 16, 22, ... has 11 terms. What is the middle term?",
+   "options": [
+    "40",
+    "46",
+    "34",
+    "70"
+   ],
+   "correct_index": 0,
+   "explanation": "The middle term is the 6th; 10 + 5 × 6 = 40.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the 10th term from the end of 5, 8, 11, ..., 98?",
+   "options": [
+    "71",
+    "68",
+    "74",
+    "32"
+   ],
+   "correct_index": 0,
+   "explanation": "98 − 9 × 3 = 71.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is an AP?",
+   "options": [
+    "√2, √8, √18",
+    "1, 4, 9",
+    "2, 4, 8",
+    "1, 1/2, 1/3"
+   ],
+   "correct_index": 0,
+   "explanation": "The terms are √2, 2√2, 3√2, with a constant difference √2.",
+   "difficulty": "hard"
+  }
+ ]
+}

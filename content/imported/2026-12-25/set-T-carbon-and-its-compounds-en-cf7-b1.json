@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "science",
+ "topicId": "carbon-and-its-compounds",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The ability of carbon atoms to link with each other to form long chains is called:",
+   "options": [
+    "Catenation",
+    "Isomerism",
+    "Oxidation",
+    "Hydrogenation"
+   ],
+   "correct_index": 0,
+   "explanation": "Catenation gives carbon a huge number of compounds.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Diamond and graphite are:",
+   "options": [
+    "Allotropes of carbon",
+    "Isotopes of carbon",
+    "Compounds of carbon",
+    "Ores of carbon"
+   ],
+   "correct_index": 0,
+   "explanation": "Both are pure carbon with different atomic arrangements.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The general formula of alkanes is:",
+   "options": [
+    "CₙH₂ₙ₊₂",
+    "CₙH₂ₙ",
+    "CₙH₂ₙ₋₂",
+    "CₙHₙ"
+   ],
+   "correct_index": 0,
+   "explanation": "For n = 1 it gives CH₄.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Saturated hydrocarbons contain:",
+   "options": [
+    "Only single bonds between carbon atoms",
+    "Double bonds",
+    "Triple bonds",
+    "Ionic bonds"
+   ],
+   "correct_index": 0,
+   "explanation": "Alkanes are saturated; alkenes and alkynes are unsaturated.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Soaps are:",
+   "options": [
+    "Sodium or potassium salts of long-chain fatty acids",
+    "Esters of alcohol",
+    "Hydrocarbons",
+    "Acids"
+   ],
+   "correct_index": 0,
+   "explanation": "Their molecules have a water-loving head and an oil-loving tail.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The reaction of a carboxylic acid with an alcohol to form a sweet-smelling compound is called:",
+   "options": [
+    "Esterification",
+    "Saponification",
+    "Hydrogenation",
+    "Combustion"
+   ],
+   "correct_index": 0,
+   "explanation": "The product is an ester, used in perfumes.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Buckminsterfullerene is an allotrope of carbon with the formula:",
+   "options": [
+    "C₆₀",
+    "C₂₀",
+    "C₁₂",
+    "C₄"
+   ],
+   "correct_index": 0,
+   "explanation": "Its 60 atoms form a football-like shape.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Soap does not lather well in hard water because:",
+   "options": [
+    "Calcium and magnesium salts form scum with soap",
+    "Hard water is too hot",
+    "Soap dissolves too fast",
+    "Hard water has no ions"
+   ],
+   "correct_index": 0,
+   "explanation": "Detergents work better in hard water.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many covalent bonds are there in a molecule of ethane, C₂H₆?",
+   "options": [
+    "7",
+    "6",
+    "8",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "6 C–H + 1 C–C",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Vegetable oil is changed into vanaspati ghee by adding:",
+   "options": [
+    "hydrogen, with a nickel catalyst",
+    "oxygen, with a copper catalyst",
+    "chlorine in sunlight",
+    "carbon dioxide under pressure"
+   ],
+   "correct_index": 0,
+   "explanation": "Hydrogenation of double bonds",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ethanol heated with excess concentrated H₂SO₄ at 443 K gives:",
+   "options": [
+    "ethene",
+    "ethane",
+    "ethanoic acid",
+    "methane"
+   ],
+   "correct_index": 0,
+   "explanation": "Dehydration: C₂H₅OH → C₂H₄ + H₂O",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two neighbouring members of a homologous series differ by:",
+   "options": [
+    "CH₂",
+    "CH₃",
+    "CH",
+    "C₂H₂"
+   ],
+   "correct_index": 0,
+   "explanation": "14 u each step",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which of these can show an addition reaction with bromine?",
+   "options": [
+    "C₃H₆",
+    "C₃H₈",
+    "CH₄",
+    "C₂H₆"
+   ],
+   "correct_index": 0,
+   "explanation": "C₃H₆ is unsaturated.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The name of CH₃COCH₃ is:",
+   "options": [
+    "propanone",
+    "propanal",
+    "propanol",
+    "propanoic acid"
+   ],
+   "correct_index": 0,
+   "explanation": "A ketone with 3 carbons",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a soap micelle in water, the hydrocarbon tails point:",
+   "options": [
+    "inwards, towards the oil",
+    "outwards, towards the water",
+    "in no fixed direction",
+    "along the surface"
+   ],
+   "correct_index": 0,
+   "explanation": "The tail is water-repelling.",
+   "difficulty": "hard"
+  }
+ ]
+}

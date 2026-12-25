@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "social-science",
+ "topicId": "sectors-of-the-indian-economy",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Wheat is sold for ₹20, flour made from it for ₹28 and the final bread for ₹50. How much is counted in GDP?",
+   "options": [
+    "₹50",
+    "₹98",
+    "₹78",
+    "₹20"
+   ],
+   "correct_index": 0,
+   "explanation": "Only the final good is counted, to avoid double counting.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "GDP is made up of ₹20 (primary), ₹30 (secondary) and ₹50 (tertiary) lakh crore. The tertiary share is:",
+   "options": [
+    "50%",
+    "30%",
+    "20%",
+    "100%"
+   ],
+   "correct_index": 0,
+   "explanation": "50 ÷ 100 × 100.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Five family members work on a farm. Two leave, but output stays the same. This shows that:",
+   "options": [
+    "Two were in disguised unemployment",
+    "All five were fully employed",
+    "There was seasonal unemployment",
+    "There was educated unemployment"
+   ],
+   "correct_index": 0,
+   "explanation": "The extra workers added nothing to output.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A factory that dries and packs fish belongs to the:",
+   "options": [
+    "Secondary sector",
+    "Primary sector",
+    "Tertiary sector",
+    "Informal credit sector"
+   ],
+   "correct_index": 0,
+   "explanation": "Fishing is primary, processing secondary, selling tertiary.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In which group do all belong to the tertiary sector?",
+   "options": [
+    "Teacher, doctor, bank clerk",
+    "Farmer, fisherman, teacher",
+    "Weaver, potter, doctor",
+    "Miner, tailor, driver"
+   ],
+   "correct_index": 0,
+   "explanation": "The tertiary sector provides services.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Workers in the organised sector usually get:",
+   "options": [
+    "Paid leave and provident fund",
+    "Uncertain work",
+    "Long hours without rules",
+    "No appointment letter"
+   ],
+   "correct_index": 0,
+   "explanation": "The organised sector follows government rules.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A government hospital is an example of the:",
+   "options": [
+    "Public and tertiary sectors",
+    "Private and primary sectors",
+    "Private and secondary sectors",
+    "Public and primary sectors"
+   ],
+   "correct_index": 0,
+   "explanation": "It is owned by the government and gives a service.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Agriculture employs 45% of workers but gives 18% of GDP. This means that:",
+   "options": [
+    "Output per farm worker is below the average",
+    "Farm workers are the richest",
+    "Farms lack workers",
+    "Farming is not counted in GDP"
+   ],
+   "correct_index": 0,
+   "explanation": "18 ÷ 45 = 0.4 of the average productivity.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Farm labourers without work after the harvest face:",
+   "options": [
+    "Seasonal unemployment",
+    "Disguised unemployment",
+    "Educated unemployment",
+    "Technological unemployment"
+   ],
+   "correct_index": 0,
+   "explanation": "Work is available only in some months.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How do cold storages and irrigation in villages increase employment?",
+   "options": [
+    "They create more farming, transport and marketing work",
+    "They stop farming",
+    "They reduce production",
+    "They only raise imports"
+   ],
+   "correct_index": 0,
+   "explanation": "Jobs grow in both primary and tertiary sectors.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "With development, the leading sector in GDP usually shifts in the order:",
+   "options": [
+    "Primary → secondary → tertiary",
+    "Tertiary → secondary → primary",
+    "Secondary → primary → tertiary",
+    "Tertiary → primary → secondary"
+   ],
+   "correct_index": 0,
+   "explanation": "This pattern is seen in the history of many developed countries.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Governments build village schools and roads even without profit because:",
+   "options": [
+    "The public sector aims at people's welfare",
+    "They will be sold to companies",
+    "They are for export",
+    "They end taxes"
+   ],
+   "correct_index": 0,
+   "explanation": "Essential services must reach people at low cost.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Collecting honey belongs to the:",
+   "options": [
+    "Primary sector",
+    "Secondary sector",
+    "Tertiary sector",
+    "None of these"
+   ],
+   "correct_index": 0,
+   "explanation": "It takes a product directly from nature.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "GDP rises from ₹200 lakh crore to ₹214 lakh crore. The growth rate is:",
+   "options": [
+    "7%",
+    "14%",
+    "6.5%",
+    "1.07%"
+   ],
+   "correct_index": 0,
+   "explanation": "14 ÷ 200 × 100 = 7.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is NOT a reason for growth of the tertiary sector?",
+   "options": [
+    "Increase in farm land",
+    "Demand for tourism and education as incomes rise",
+    "Need for transport and banking",
+    "Spread of information technology"
+   ],
+   "correct_index": 0,
+   "explanation": "More land relates to the primary sector.",
+   "difficulty": "hard"
+  }
+ ]
+}

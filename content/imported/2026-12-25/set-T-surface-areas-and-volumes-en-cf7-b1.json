@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "mathematics",
+ "topicId": "surface-areas-and-volumes",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the volume of a cone of radius 7 cm and height 15 cm? (π = 22/7)",
+   "options": [
+    "770 cm³",
+    "2310 cm³",
+    "1155 cm³",
+    "330 cm³"
+   ],
+   "correct_index": 0,
+   "explanation": "1/3 × 22/7 × 49 × 15 = 770.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the surface area of a sphere of radius 7 cm? (π = 22/7)",
+   "options": [
+    "616 cm²",
+    "154 cm²",
+    "462 cm²",
+    "308 cm²"
+   ],
+   "correct_index": 0,
+   "explanation": "4 × 22/7 × 49 = 616.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the curved surface area of a cylinder of radius 3.5 cm and height 12 cm? (π = 22/7)",
+   "options": [
+    "264 cm²",
+    "132 cm²",
+    "462 cm²",
+    "341 cm²"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 22/7 × 3.5 × 12 = 264.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the curved surface area of a cone of radius 7 cm and height 24 cm? (π = 22/7)",
+   "options": [
+    "550 cm²",
+    "528 cm²",
+    "704 cm²",
+    "1232 cm²"
+   ],
+   "correct_index": 0,
+   "explanation": "The slant height is 25; 22/7 × 7 × 25 = 550.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The volume of a cube is 512 cm³. What is its total surface area?",
+   "options": [
+    "384 cm²",
+    "256 cm²",
+    "64 cm²",
+    "512 cm²"
+   ],
+   "correct_index": 0,
+   "explanation": "The edge is 8; 6 × 64 = 384.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A metal sphere of radius 6 cm is melted into balls of radius 1 cm. How many balls are made?",
+   "options": [
+    "216",
+    "36",
+    "72",
+    "144"
+   ],
+   "correct_index": 0,
+   "explanation": "The volumes are in the ratio 6³ : 1³ = 216.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the ratio of the volumes of a hemisphere of radius r and a cone of radius r and height r?",
+   "options": [
+    "2 : 1",
+    "1 : 2",
+    "3 : 1",
+    "4 : 3"
+   ],
+   "correct_index": 0,
+   "explanation": "⅔πr³ : ⅓πr³ = 2 : 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The radii of two spheres are in the ratio 2 : 5. What is the ratio of their surface areas?",
+   "options": [
+    "4 : 25",
+    "2 : 5",
+    "8 : 125",
+    "4 : 5"
+   ],
+   "correct_index": 0,
+   "explanation": "Surface area is proportional to r².",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the total surface area of a 10 cm × 8 cm × 5 cm cuboid?",
+   "options": [
+    "340 cm²",
+    "400 cm²",
+    "170 cm²",
+    "260 cm²"
+   ],
+   "correct_index": 0,
+   "explanation": "2(80 + 40 + 50) = 340.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the radius of a cylinder is doubled and its height is halved, its volume becomes how many times the original?",
+   "options": [
+    "2 times",
+    "1 time (the same)",
+    "4 times",
+    "½ times"
+   ],
+   "correct_index": 0,
+   "explanation": "2² × ½ = 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the volume of a hemispherical bowl of radius 10.5 cm? (π = 22/7)",
+   "options": [
+    "2425.5 cm³",
+    "4851 cm³",
+    "1212.75 cm³",
+    "693 cm³"
+   ],
+   "correct_index": 0,
+   "explanation": "2/3 × 22/7 × 10.5³ = 2425.5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A cone has slant height 20 cm and height 16 cm. What is the radius of its base?",
+   "options": [
+    "12 cm",
+    "4 cm",
+    "18 cm",
+    "36 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "√(400 − 256) = √144 = 12.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Three cubes of edge 6 cm are joined in a row. What is the surface area of the cuboid formed?",
+   "options": [
+    "504 cm²",
+    "648 cm²",
+    "576 cm²",
+    "432 cm²"
+   ],
+   "correct_index": 0,
+   "explanation": "14 square faces remain outside; 14 × 36 = 504.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A well is 7 m across and 20 m deep. How much earth was dug out? (π = 22/7)",
+   "options": [
+    "770 m³",
+    "3080 m³",
+    "440 m³",
+    "1540 m³"
+   ],
+   "correct_index": 0,
+   "explanation": "22/7 × 3.5² × 20 = 770.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A solid is a cone on a hemisphere, both of radius 7 cm; the cone is 9 cm high. Its volume (π = 22/7), in cm³, is about:",
+   "options": [
+    "1180.67",
+    "462",
+    "718.67",
+    "1437.33"
+   ],
+   "correct_index": 0,
+   "explanation": "462 + 718.67",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "mathematics",
+ "topicId": "triangles-and-coordinate-geometry",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "In △ABC, DE ∥ BC, AD = 3, DB = 5 and AE = 4.5. EC = ?",
+   "options": [
+    "7.5",
+    "6.5",
+    "2.7",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "AD/DB = AE/EC, so EC = 4.5 × 5/3 = 7.5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two similar triangles have areas 81 cm² and 144 cm². A side of the smaller is 6 cm. What is the matching side of the larger?",
+   "options": [
+    "8 cm",
+    "9 cm",
+    "12 cm",
+    "10.7 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "The sides are in the ratio 9 : 12; 6 × 12/9 = 8.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A 5 m pole casts a 3 m shadow. At the same time a tower casts a 36 m shadow. How tall is the tower?",
+   "options": [
+    "60 m",
+    "21.6 m",
+    "38 m",
+    "108 m"
+   ],
+   "correct_index": 0,
+   "explanation": "5/3 = h/36, so h = 60.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The perpendicular from the right angle divides the hypotenuse into parts of 5 cm and 20 cm. How long is it?",
+   "options": [
+    "10 cm",
+    "12.5 cm",
+    "15 cm",
+    "25 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "Perpendicular² = 5 × 20 = 100.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "D and E are the midpoints of AB and AC in △ABC. If the area of △ADE is 9 cm², what is the area of △ABC?",
+   "options": [
+    "36 cm²",
+    "18 cm²",
+    "27 cm²",
+    "81 cm²"
+   ],
+   "correct_index": 0,
+   "explanation": "The sides are 1 : 2, so the areas are 1 : 4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two similar triangles have perimeters 30 cm and 45 cm. A side of the first is 8 cm. What is the matching side of the second?",
+   "options": [
+    "12 cm",
+    "10 cm",
+    "15 cm",
+    "18 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "8 × 45/30 = 12.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two poles 7 m and 16 m high stand 12 m apart. How far apart are their tops?",
+   "options": [
+    "15 m",
+    "21 m",
+    "13 m",
+    "9 m"
+   ],
+   "correct_index": 0,
+   "explanation": "√(12² + 9²) = 15.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In △ABC, AD bisects ∠A and meets BC at D. AB = 6, AC = 9 and BD = 4. DC = ?",
+   "options": [
+    "6",
+    "5",
+    "8",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "BD/DC = AB/AC = 6/9, so DC = 6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The distance between (2, 3) and (5, 7) is:",
+   "options": [
+    "5",
+    "7",
+    "√7",
+    "25"
+   ],
+   "correct_index": 0,
+   "explanation": "√(3² + 4²) = 5",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The midpoint of the segment joining (−4, 6) and (8, 2) is:",
+   "options": [
+    "(2, 4)",
+    "(4, 8)",
+    "(6, 2)",
+    "(2, 2)"
+   ],
+   "correct_index": 0,
+   "explanation": "((−4 + 8)/2, (6 + 2)/2)",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The point dividing the join of (1, 3) and (6, 13) internally in the ratio 2 : 3 is:",
+   "options": [
+    "(3, 7)",
+    "(4, 9)",
+    "(3.5, 8)",
+    "(2, 5)"
+   ],
+   "correct_index": 0,
+   "explanation": "x = (2·6 + 3·1)/5 = 3, y = (2·13 + 3·3)/5 = 7",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In what ratio does the x-axis divide the join of (3, −4) and (5, 6)?",
+   "options": [
+    "2 : 3",
+    "3 : 2",
+    "3 : 5",
+    "1 : 2"
+   ],
+   "correct_index": 0,
+   "explanation": "y = 0: (6k − 4)/(k + 1) = 0 → k = 2/3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the point (x, 0) is equidistant from (2, −5) and (−2, 9), then x = ?",
+   "options": [
+    "−7",
+    "7",
+    "−4",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "(x − 2)² + 25 = (x + 2)² + 81 → −8x = 56",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Three vertices of a parallelogram in order are (1, 2), (4, 3) and (6, 6). The fourth is:",
+   "options": [
+    "(3, 5)",
+    "(5, 3)",
+    "(9, 7)",
+    "(2, 4)"
+   ],
+   "correct_index": 0,
+   "explanation": "D = A + C − B = (1 + 6 − 4, 2 + 6 − 3)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The distance of the point (−6, 8) from the origin is:",
+   "options": [
+    "10",
+    "14",
+    "2",
+    "100"
+   ],
+   "correct_index": 0,
+   "explanation": "√(36 + 64) = 10",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "science",
+ "topicId": "control-and-coordination",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A hand jerks away from a hot pan. What is the correct path of the signal?",
+   "options": [
+    "Receptor → sensory neuron → spinal cord → motor neuron → muscle",
+    "Receptor → motor neuron → spinal cord → sensory neuron → muscle",
+    "Muscle → sensory neuron → brain → motor neuron → receptor",
+    "Receptor → muscle → spinal cord → brain → motor neuron"
+   ],
+   "correct_index": 0,
+   "explanation": "This pathway is called the reflex arc.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a neuron, an electrical impulse normally travels from:",
+   "options": [
+    "Dendrite → cell body → axon → nerve ending",
+    "Axon → cell body → dendrite",
+    "Cell body → dendrite → axon",
+    "Nerve ending → axon → dendrite"
+   ],
+   "correct_index": 0,
+   "explanation": "Dendrites receive the signal and the axon carries it forward.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Why does a signal cross a synapse in only one direction?",
+   "options": [
+    "The chemical messenger is released only from the axon end",
+    "Dendrites are dead cells",
+    "Blood pushes the signal",
+    "Synapses contain bone"
+   ],
+   "correct_index": 0,
+   "explanation": "The neurotransmitter leaves the axon ending and acts on the next neuron's dendrite.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Why are some diabetic patients given insulin injections?",
+   "options": [
+    "To lower the blood sugar level",
+    "To raise blood pressure",
+    "To make bones grow",
+    "To increase digestive juice"
+   ],
+   "correct_index": 0,
+   "explanation": "Insulin helps cells take up glucose; it would be digested if swallowed.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Blood sugar rises after a meal and insulin secretion rises; when sugar falls, secretion falls. This is an example of:",
+   "options": [
+    "Feedback control",
+    "A reflex action",
+    "Phototropism",
+    "Voluntary action"
+   ],
+   "correct_index": 0,
+   "explanation": "Feedback mechanisms regulate the timing and amount of hormone released.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Deficiency of growth hormone in childhood causes:",
+   "options": [
+    "Dwarfism",
+    "Goitre",
+    "Diabetes",
+    "Gigantism"
+   ],
+   "correct_index": 0,
+   "explanation": "The pituitary gland secretes growth hormone; an excess causes gigantism.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is a voluntary action?",
+   "options": [
+    "Kicking a football",
+    "Beating of the heart",
+    "Secretion of bile",
+    "Movement of food in the stomach"
+   ],
+   "correct_index": 0,
+   "explanation": "Voluntary actions are controlled by the fore-brain.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The growth of a pollen tube towards the ovule is an example of:",
+   "options": [
+    "Chemotropism",
+    "Phototropism",
+    "Geotropism",
+    "Hydrotropism"
+   ],
+   "correct_index": 0,
+   "explanation": "The tube grows towards chemicals released by the ovule.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "When light falls on one side of a shoot, auxin:",
+   "options": [
+    "Collects on the shaded side and makes its cells longer",
+    "Collects on the lit side and makes its cells longer",
+    "Spreads evenly and keeps the shoot straight",
+    "Is destroyed and stops all growth"
+   ],
+   "correct_index": 0,
+   "explanation": "The shaded side grows more, so the shoot bends towards light.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which plant hormone, abundant in fruits and seeds, promotes cell division?",
+   "options": [
+    "Cytokinin",
+    "Abscisic acid",
+    "Insulin",
+    "Thyroxine"
+   ],
+   "correct_index": 0,
+   "explanation": "Cytokinins are found where cells divide rapidly.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The deepening of a boy's voice at puberty is mainly due to:",
+   "options": [
+    "Testosterone",
+    "Oestrogen",
+    "Insulin",
+    "Adrenaline"
+   ],
+   "correct_index": 0,
+   "explanation": "Testosterone from the testes brings about secondary sexual characters.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which bony structure protects the brain?",
+   "options": [
+    "Cranium",
+    "Vertebral column",
+    "Rib cage",
+    "Pelvis"
+   ],
+   "correct_index": 0,
+   "explanation": "A fluid-filled covering inside also absorbs shocks.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Compared with nerve signals, hormone signals are:",
+   "options": [
+    "Slower, but carried by blood to the whole body",
+    "Faster and electrical",
+    "Sent only to the brain",
+    "Found only in plants"
+   ],
+   "correct_index": 0,
+   "explanation": "Hormones are chemical messengers with slower, longer-lasting effects.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The immediate cause of the folding of touch-me-not leaves is:",
+   "options": [
+    "Change in the amount of water in cells",
+    "Contraction of leaf muscles",
+    "Division of leaf cells",
+    "Presence of nerves in leaves"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a growth-independent movement caused by loss of water from certain cells.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is NOT an effect of adrenaline during fear?",
+   "options": [
+    "More blood flows to the digestive system",
+    "The heart beats faster",
+    "Breathing rate increases",
+    "More blood goes to skeletal muscles"
+   ],
+   "correct_index": 0,
+   "explanation": "Adrenaline reduces blood flow to the digestive system and skin.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "science",
+ "topicId": "life-processes",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Before the iodine test, a leaf is boiled in alcohol in order to:",
+   "options": [
+    "Remove chlorophyll",
+    "Remove starch",
+    "Make it greener",
+    "Supply oxygen"
+   ],
+   "correct_index": 0,
+   "explanation": "Without the green colour, the blue-black colour of the test is clearly seen.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Why is potassium hydroxide kept with a plant under a bell jar?",
+   "options": [
+    "To absorb carbon dioxide",
+    "To supply oxygen",
+    "To supply water",
+    "To reduce light"
+   ],
+   "correct_index": 0,
+   "explanation": "The set-up shows that carbon dioxide is needed for photosynthesis.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The role of hydrochloric acid in the stomach is to:",
+   "options": [
+    "Make the medium acidic so that pepsin works",
+    "Emulsify fats",
+    "Digest starch",
+    "Absorb glucose"
+   ],
+   "correct_index": 0,
+   "explanation": "It also kills germs; mucus protects the stomach wall.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bile has no enzymes. How does it still help digestion?",
+   "options": [
+    "It breaks fat into small droplets and makes the medium alkaline",
+    "It turns protein into amino acids",
+    "It turns starch into sugar",
+    "It makes vitamins"
+   ],
+   "correct_index": 0,
+   "explanation": "Emulsification gives lipase a larger surface to act on.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Trypsin of pancreatic juice digests:",
+   "options": [
+    "Proteins",
+    "Fats",
+    "Starch",
+    "Cellulose"
+   ],
+   "correct_index": 0,
+   "explanation": "Lipase digests fats and amylase digests starch.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "During inhalation:",
+   "options": [
+    "The ribs rise and the diaphragm flattens",
+    "The ribs fall and the diaphragm rises",
+    "The chest volume decreases",
+    "The lungs shrink"
+   ],
+   "correct_index": 0,
+   "explanation": "A larger volume lowers the pressure, so air enters.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A person breathes 15 times a minute, 500 mL each time. How much air is breathed in 1 hour?",
+   "options": [
+    "450 litres",
+    "7.5 litres",
+    "45 litres",
+    "4,500 litres"
+   ],
+   "correct_index": 0,
+   "explanation": "15 × 0.5 × 60 = 450 litres.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is the correct path of blood?",
+   "options": [
+    "Vena cava → right atrium → right ventricle → lungs",
+    "Right ventricle → right atrium → aorta",
+    "Lungs → right atrium → left ventricle",
+    "Aorta → left ventricle → lungs"
+   ],
+   "correct_index": 0,
+   "explanation": "From the lungs, blood returns to the left atrium, then left ventricle and aorta.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The left ventricle has the thickest wall because it:",
+   "options": [
+    "Pumps blood to the whole body at high pressure",
+    "Pumps blood only to the lungs",
+    "Stores blood",
+    "Has no valve"
+   ],
+   "correct_index": 0,
+   "explanation": "The right ventricle pumps only to the nearby lungs.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How do veins differ from arteries?",
+   "options": [
+    "They have thinner walls and valves",
+    "They have thicker walls and no valves",
+    "They carry blood away from the heart",
+    "They carry blood at higher pressure"
+   ],
+   "correct_index": 0,
+   "explanation": "Valves stop blood from flowing backwards at low pressure.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The main force that pulls water up a tall tree in the daytime is:",
+   "options": [
+    "Transpiration pull",
+    "Root pressure",
+    "Phloem pressure",
+    "Gravity"
+   ],
+   "correct_index": 0,
+   "explanation": "Root pressure is more important at night.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which statement about transport of food in phloem is correct?",
+   "options": [
+    "It uses ATP and can go up or down",
+    "It goes only upwards",
+    "It needs no energy",
+    "It takes place in dead cells"
+   ],
+   "correct_index": 0,
+   "explanation": "This process is called translocation.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a nephron, blood is filtered at the:",
+   "options": [
+    "Glomerulus and Bowman's capsule",
+    "Urinary bladder",
+    "Ureter",
+    "Collecting duct"
+   ],
+   "correct_index": 0,
+   "explanation": "Glucose, salts and water are later reabsorbed in the tubule.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The kidneys form 180 litres of filtrate a day but only 1.8 litres of urine. What percentage is reabsorbed?",
+   "options": [
+    "99%",
+    "90%",
+    "98.2%",
+    "1%"
+   ],
+   "correct_index": 0,
+   "explanation": "178.2 ÷ 180 × 100 = 99%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Urea is formed in the:",
+   "options": [
+    "Liver",
+    "Kidney",
+    "Lungs",
+    "Spleen"
+   ],
+   "correct_index": 0,
+   "explanation": "The liver changes toxic ammonia into urea; kidneys filter it out.",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "science",
+ "topicId": "electricity-and-magnetic-effects-of-current",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Current flows vertically upwards in a straight wire. Seen from above, the magnetic field lines around it are:",
+   "options": [
+    "anticlockwise circles",
+    "straight lines away from the wire",
+    "clockwise circles",
+    "straight lines parallel to the wire"
+   ],
+   "correct_index": 0,
+   "explanation": "Point the right thumb up; the fingers curl anticlockwise as seen from above.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a drawing, magnetic field lines are crowded together near the poles of a magnet. This shows that there the field is:",
+   "options": [
+    "strong",
+    "zero",
+    "weak",
+    "uniform everywhere"
+   ],
+   "correct_index": 0,
+   "explanation": "The closeness of field lines shows the strength of the field.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "An electron moves towards the east in a magnetic field directed towards the north. The force on it acts:",
+   "options": [
+    "vertically downwards",
+    "vertically upwards",
+    "towards the south",
+    "towards the west"
+   ],
+   "correct_index": 0,
+   "explanation": "The current is opposite to the electron's motion, that is, west. With the field north, Fleming's left-hand rule gives a downward force.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The distance of a point from a long straight current-carrying wire is doubled. The magnetic field there becomes:",
+   "options": [
+    "half",
+    "four times",
+    "double",
+    "one-fourth"
+   ],
+   "correct_index": 0,
+   "explanation": "The field of a long straight wire is inversely proportional to distance from it.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Household appliances are connected in parallel mainly so that each one:",
+   "options": [
+    "gets the full supply voltage and can be switched on or off separately",
+    "uses the same current",
+    "needs no fuse",
+    "gets a different frequency"
+   ],
+   "correct_index": 0,
+   "explanation": "In parallel, each appliance has the same voltage across it and works independently of the others.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A 220 V circuit has a 5 A fuse. Which appliance used alone will blow the fuse?",
+   "options": [
+    "A 2,000 W oven",
+    "A 500 W mixer",
+    "A 1,000 W iron",
+    "A 100 W television"
+   ],
+   "correct_index": 0,
+   "explanation": "The oven draws 2000/220 ≈ 9.1 A. The iron draws only about 4.5 A and the others less.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The metal body of a refrigerator is connected to the earth wire so that:",
+   "options": [
+    "leaked current passes to the ground and the user is not shocked",
+    "it uses less electricity",
+    "it cools faster",
+    "the voltage increases"
+   ],
+   "correct_index": 0,
+   "explanation": "The earth wire is a low-resistance path that keeps the metal body at the potential of the earth.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A bulb draws 0.5 A at 220 V. Its power is:",
+   "options": [
+    "110 W",
+    "440 W",
+    "220 W",
+    "55 W"
+   ],
+   "correct_index": 0,
+   "explanation": "P = VI = 110 W.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1 kWh equals:",
+   "options": [
+    "3.6 × 10⁶ J",
+    "3.6 × 10³ J",
+    "1000 J",
+    "3600 J"
+   ],
+   "correct_index": 0,
+   "explanation": "1000 W × 3600 s.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A 1,000 W heater used for 3 hours consumes:",
+   "options": [
+    "3 units",
+    "30 units",
+    "0.3 units",
+    "300 units"
+   ],
+   "correct_index": 0,
+   "explanation": "1 kW × 3 h = 3 kWh.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Resistors of 6 Ω and 3 Ω in parallel are joined in series with 4 Ω across 12 V. The current from the battery (in A) is:",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "12/13"
+   ],
+   "correct_index": 0,
+   "explanation": "R = 2 + 4 = 6 Ω",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A wire of resistance 20 Ω is cut into 4 equal pieces joined in parallel. The resistance (in Ω) is:",
+   "options": [
+    "1.25",
+    "5",
+    "80",
+    "2.5"
+   ],
+   "correct_index": 0,
+   "explanation": "R/n² = 20/16",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How much charge flows in 2 minutes when the current is 0.5 A (in C)?",
+   "options": [
+    "60",
+    "1",
+    "30",
+    "240"
+   ],
+   "correct_index": 0,
+   "explanation": "Q = It = 0.5 × 120",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A 100 W, 220 V bulb is used on 110 V. The power it takes (in W) is:",
+   "options": [
+    "25",
+    "50",
+    "100",
+    "75"
+   ],
+   "correct_index": 0,
+   "explanation": "P ∝ V², so 100/4",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A wire is stretched to twice its length. Its resistance becomes:",
+   "options": [
+    "4 times",
+    "2 times",
+    "half",
+    "the same"
+   ],
+   "correct_index": 0,
+   "explanation": "Length doubles and area halves.",
+   "difficulty": "medium"
+  }
+ ]
+}

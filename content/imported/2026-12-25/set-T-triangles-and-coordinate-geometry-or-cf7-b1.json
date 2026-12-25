@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "mathematics",
+ "topicId": "triangles-and-coordinate-geometry",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "△ABC ରେ DE ∥ BC, AD = 3, DB = 5 ଓ AE = 4.5 ହେଲେ EC = ?",
+   "options": [
+    "7.5",
+    "6.5",
+    "2.7",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "AD/DB = AE/EC, ତେଣୁ EC = 4.5 × 5/3 = 7.5।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦୁଇ ସଦୃଶ ତ୍ରିଭୁଜର କ୍ଷେତ୍ରଫଳ 81 ଓ 144 ବର୍ଗ ସେମି। ଛୋଟଟିର ଏକ ବାହୁ 6 ସେମି ହେଲେ ବଡ଼ର ଅନୁରୂପ ବାହୁ କେତେ?",
+   "options": [
+    "8 ସେମି",
+    "9 ସେମି",
+    "12 ସେମି",
+    "10.7 ସେମି"
+   ],
+   "correct_index": 0,
+   "explanation": "ବାହୁ ଅନୁପାତ 9 : 12; 6 × 12/9 = 8।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "5 ମି ଖୁଣ୍ଟର ଛାଇ 3 ମି। ସେହି ସମୟରେ ଏକ ସ୍ତମ୍ଭର ଛାଇ 36 ମି ହେଲେ ତାହାର ଉଚ୍ଚତା କେତେ?",
+   "options": [
+    "60 ମି",
+    "21.6 ମି",
+    "38 ମି",
+    "108 ମି"
+   ],
+   "correct_index": 0,
+   "explanation": "5/3 = h/36, h = 60।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସମକୋଣୀ ତ୍ରିଭୁଜରେ ସମକୋଣରୁ କର୍ଣ୍ଣ ପ୍ରତି ଲମ୍ବ କର୍ଣ୍ଣକୁ 5 ଓ 20 ସେମିରେ ଭାଗ କରେ। ଲମ୍ବର ଦୈର୍ଘ୍ୟ କେତେ?",
+   "options": [
+    "10 ସେମି",
+    "12.5 ସେମି",
+    "15 ସେମି",
+    "25 ସେମି"
+   ],
+   "correct_index": 0,
+   "explanation": "ଲମ୍ବ² = 5 × 20 = 100।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "△ABC ରେ D ଓ E, AB ଓ AC ର ମଧ୍ୟବିନ୍ଦୁ। △ADE ର କ୍ଷେତ୍ରଫଳ 9 ବର୍ଗ ସେମି ହେଲେ △ABC ର କେତେ?",
+   "options": [
+    "36 ବର୍ଗ ସେମି",
+    "18 ବର୍ଗ ସେମି",
+    "27 ବର୍ଗ ସେମି",
+    "81 ବର୍ଗ ସେମି"
+   ],
+   "correct_index": 0,
+   "explanation": "ବାହୁ ଅନୁପାତ 1 : 2, କ୍ଷେତ୍ରଫଳ 1 : 4।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସଦୃଶ ତ୍ରିଭୁଜଦ୍ୱୟର ପରିସୀମା 30 ଓ 45 ସେମି। ପ୍ରଥମର ଏକ ବାହୁ 8 ସେମି ହେଲେ ଦ୍ୱିତୀୟର ଅନୁରୂପ ବାହୁ କେତେ?",
+   "options": [
+    "12 ସେମି",
+    "10 ସେମି",
+    "15 ସେମି",
+    "18 ସେମି"
+   ],
+   "correct_index": 0,
+   "explanation": "8 × 45/30 = 12।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦୁଇ ଖୁଣ୍ଟର ଉଚ୍ଚତା 7 ଓ 16 ମି, ଦୂରତା 12 ମି। ଦୁଇ ଶୀର୍ଷ ମଧ୍ୟରେ ଦୂରତା କେତେ?",
+   "options": [
+    "15 ମି",
+    "21 ମି",
+    "13 ମି",
+    "9 ମି"
+   ],
+   "correct_index": 0,
+   "explanation": "√(12² + 9²) = 15।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "△ABC ରେ AD, ∠A ର ସମଦ୍ୱିଖଣ୍ଡକ ଓ BC କୁ D ରେ ଛେଦ କରେ। AB = 6, AC = 9, BD = 4 ହେଲେ DC = ?",
+   "options": [
+    "6",
+    "5",
+    "8",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "BD/DC = AB/AC = 6/9, ତେଣୁ DC = 6।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(2, 3) ଓ (5, 7) ମଧ୍ୟରେ ଦୂରତା:",
+   "options": [
+    "5",
+    "7",
+    "√7",
+    "25"
+   ],
+   "correct_index": 0,
+   "explanation": "√(3² + 4²) = 5",
+   "difficulty": "easy"
+  },
+  {
+   "text": "(−4, 6) ଓ (8, 2) କୁ ଯୋଡ଼ୁଥିବା ରେଖାଖଣ୍ଡର ମଧ୍ୟବିନ୍ଦୁ:",
+   "options": [
+    "(2, 4)",
+    "(4, 8)",
+    "(6, 2)",
+    "(2, 2)"
+   ],
+   "correct_index": 0,
+   "explanation": "((−4 + 8)/2, (6 + 2)/2)",
+   "difficulty": "easy"
+  },
+  {
+   "text": "(1, 3) ଓ (6, 13) ର ସଂଯୋଗକୁ 2 : 3 ଅନୁପାତରେ ଅନ୍ତର୍ବିଭାଜନ କରୁଥିବା ବିନ୍ଦୁ:",
+   "options": [
+    "(3, 7)",
+    "(4, 9)",
+    "(3.5, 8)",
+    "(2, 5)"
+   ],
+   "correct_index": 0,
+   "explanation": "x = (2·6 + 3·1)/5 = 3, y = (2·13 + 3·3)/5 = 7",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x-ଅକ୍ଷ (3, −4) ଓ (5, 6) ର ସଂଯୋଗକୁ କେଉଁ ଅନୁପାତରେ ଭାଗ କରେ?",
+   "options": [
+    "2 : 3",
+    "3 : 2",
+    "3 : 5",
+    "1 : 2"
+   ],
+   "correct_index": 0,
+   "explanation": "y = 0: (6k − 4)/(k + 1) = 0 → k = 2/3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(x, 0) ବିନ୍ଦୁ (2, −5) ଓ (−2, 9) ରୁ ସମଦୂର ହେଲେ x = ?",
+   "options": [
+    "−7",
+    "7",
+    "−4",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "(x − 2)² + 25 = (x + 2)² + 81 → −8x = 56",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ସାମନ୍ତରିକ କ୍ଷେତ୍ରର କ୍ରମାନ୍ୱୟରେ ତିନି ଶୀର୍ଷ (1, 2), (4, 3) ଓ (6, 6)। ଚତୁର୍ଥଟି:",
+   "options": [
+    "(3, 5)",
+    "(5, 3)",
+    "(9, 7)",
+    "(2, 4)"
+   ],
+   "correct_index": 0,
+   "explanation": "D = A + C − B = (1 + 6 − 4, 2 + 6 − 3)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ମୂଳବିନ୍ଦୁରୁ (−6, 8) ବିନ୍ଦୁର ଦୂରତା:",
+   "options": [
+    "10",
+    "14",
+    "2",
+    "100"
+   ],
+   "correct_index": 0,
+   "explanation": "√(36 + 64) = 10",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "science",
+ "topicId": "light-human-eye-and-the-colourful-world",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A convex mirror has a radius of curvature of 50 cm. What is its focal length?",
+   "options": [
+    "25 cm",
+    "50 cm",
+    "100 cm",
+    "12.5 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "f = R/2 = 25.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the focal length of a lens of power +2.5 D?",
+   "options": [
+    "40 cm",
+    "25 cm",
+    "2.5 cm",
+    "250 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "f = 1/2.5 = 0.4 m.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The refractive index of a medium is 1.2. What is the speed of light in it? (In vacuum: 3 × 10⁸ m/s)",
+   "options": [
+    "2.5 × 10⁸ m/s",
+    "3.6 × 10⁸ m/s",
+    "1.8 × 10⁸ m/s",
+    "1.2 × 10⁸ m/s"
+   ],
+   "correct_index": 0,
+   "explanation": "v = c/n = 3 × 10⁸/1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An object is 20 cm from a convex lens of focal length 10 cm. Where is the image formed?",
+   "options": [
+    "20 cm on the other side",
+    "10 cm on the other side",
+    "At infinity",
+    "20 cm on the same side"
+   ],
+   "correct_index": 0,
+   "explanation": "An object at 2F gives an image of equal size at 2F on the other side.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The magnification of a mirror is −2. What is the image like?",
+   "options": [
+    "Real, inverted and enlarged",
+    "Virtual, erect and enlarged",
+    "Real, inverted and smaller",
+    "Virtual, erect and smaller"
+   ],
+   "correct_index": 0,
+   "explanation": "The minus sign means a real, inverted image, and 2 means twice the size.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Lenses of +3 D and −5 D are placed in contact. How does the combination behave?",
+   "options": [
+    "As a concave lens of −2 D",
+    "As a convex lens of +2 D",
+    "As a convex lens of +8 D",
+    "As a plain glass plate"
+   ],
+   "correct_index": 0,
+   "explanation": "3 − 5 = −2, and a negative power means a concave lens.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What happens when light passes obliquely from air into water?",
+   "options": [
+    "It bends towards the normal",
+    "It bends away from the normal",
+    "It goes straight",
+    "It is fully reflected back"
+   ],
+   "correct_index": 0,
+   "explanation": "Water is optically denser, so light slows down.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Where should an object be placed before a concave mirror to get an erect, enlarged image?",
+   "options": [
+    "Between the pole and the focus",
+    "Between the focus and the centre of curvature",
+    "At the centre of curvature",
+    "At infinity"
+   ],
+   "correct_index": 0,
+   "explanation": "A shaving mirror works this way.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An object is 40 cm from a concave mirror of focal length 10 cm. What is the magnification?",
+   "options": [
+    "−1/3",
+    "+1/3",
+    "−3",
+    "−1/4"
+   ],
+   "correct_index": 0,
+   "explanation": "v = −40/3 cm, so m = −v/u = −1/3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What kind of image does a concave lens always form of a real object?",
+   "options": [
+    "Virtual, erect and smaller",
+    "Real, inverted and smaller",
+    "Virtual, erect and larger",
+    "Real, erect and equal"
+   ],
+   "correct_index": 0,
+   "explanation": "A concave lens makes light rays spread out.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The eye's ability to change the focal length of its lens is called accommodation. It is done by the:",
+   "options": [
+    "Ciliary muscles",
+    "Pupil",
+    "Optic nerve",
+    "Cornea"
+   ],
+   "correct_index": 0,
+   "explanation": "They change the curvature of the lens.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Myopia (short-sightedness) is corrected using a:",
+   "options": [
+    "Concave lens",
+    "Convex lens",
+    "Bifocal lens only",
+    "Plane glass"
+   ],
+   "correct_index": 0,
+   "explanation": "A concave lens spreads light so the image falls on the retina.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A rainbow is formed by:",
+   "options": [
+    "Dispersion, refraction and internal reflection in water droplets",
+    "Reflection only",
+    "Scattering by dust",
+    "Absorption of light"
+   ],
+   "correct_index": 0,
+   "explanation": "Droplets act like tiny prisms.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The sky appears blue because of:",
+   "options": [
+    "Scattering of light by air molecules",
+    "Reflection from the sea",
+    "Dispersion by clouds",
+    "Absorption of red light by air"
+   ],
+   "correct_index": 0,
+   "explanation": "Shorter blue wavelengths scatter more.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Stars twinkle because of:",
+   "options": [
+    "Atmospheric refraction",
+    "Reflection from the Moon",
+    "Dispersion in space",
+    "Their own flickering"
+   ],
+   "correct_index": 0,
+   "explanation": "Changing air layers keep bending starlight slightly.",
+   "difficulty": "hard"
+  }
+ ]
+}

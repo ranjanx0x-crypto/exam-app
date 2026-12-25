@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "science",
+ "topicId": "acids-bases-and-salts",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The H⁺ ion concentration of a solution of pH 4 is reduced to 1/100 of its value. The new pH is:",
+   "options": [
+    "6",
+    "8",
+    "2",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "Each tenfold fall in H⁺ raises the pH by 1. A hundredfold fall raises it by 2, from 4 to 6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fresh milk has a pH of about 6. When it turns into curd, its pH:",
+   "options": [
+    "falls, because lactic acid is formed",
+    "rises, because a base is formed",
+    "becomes exactly 7",
+    "stays the same"
+   ],
+   "correct_index": 0,
+   "explanation": "Bacteria change milk sugar into lactic acid, so the pH drops.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A milkman adds a pinch of baking soda to fresh milk. The milk then takes longer to set as curd because:",
+   "options": [
+    "the lactic acid formed is first neutralised by the base",
+    "baking soda turns milk sugar into salt",
+    "the milk becomes more acidic at once",
+    "baking soda cools the milk"
+   ],
+   "correct_index": 0,
+   "explanation": "Baking soda makes the milk slightly basic, so extra lactic acid must form before the milk can set.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Plaster of Paris is stored in moisture-proof bags because with water it:",
+   "options": [
+    "sets into hard gypsum",
+    "gives off chlorine",
+    "catches fire",
+    "turns into quicklime"
+   ],
+   "correct_index": 0,
+   "explanation": "CaSO₄·½H₂O takes up water and becomes the hard solid gypsum, CaSO₄·2H₂O.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these salts gives a basic solution in water?",
+   "options": [
+    "Sodium carbonate",
+    "Sodium chloride",
+    "Ammonium chloride",
+    "Potassium nitrate"
+   ],
+   "correct_index": 0,
+   "explanation": "Sodium carbonate is a salt of a strong base (NaOH) and a weak acid (H₂CO₃), so its solution is basic.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Glucose contains hydrogen but is not an acid because in water it:",
+   "options": [
+    "does not form H⁺ ions",
+    "turns into a salt",
+    "forms OH⁻ ions",
+    "does not dissolve"
+   ],
+   "correct_index": 0,
+   "explanation": "Only substances that release H⁺ ions in water behave as acids. Glucose dissolves without ionising.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Rainwater conducts electricity but distilled water hardly does, because rainwater:",
+   "options": [
+    "contains ions from dissolved substances such as carbon dioxide",
+    "is colder",
+    "has a pH of exactly 7",
+    "contains no gases"
+   ],
+   "correct_index": 0,
+   "explanation": "Carbon dioxide dissolves in rain to form carbonic acid, which gives ions that carry current.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Equal magnesium strips are put in HCl and acetic acid of the same concentration. Fizzing is faster in HCl because HCl:",
+   "options": [
+    "produces more H⁺ ions in water",
+    "is an organic acid",
+    "has a higher pH",
+    "contains oxygen"
+   ],
+   "correct_index": 0,
+   "explanation": "HCl is a strong acid and ionises almost fully, while acetic acid ionises only partly.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Black copper oxide is stirred with dilute HCl. The solution turns blue-green because of:",
+   "options": [
+    "copper chloride",
+    "chlorine gas",
+    "copper metal",
+    "copper sulphate"
+   ],
+   "correct_index": 0,
+   "explanation": "CuO + 2HCl → CuCl₂ + H₂O. The copper chloride gives the blue-green colour.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Zinc granules are warmed with sodium hydroxide solution. The products are:",
+   "options": [
+    "sodium zincate and hydrogen",
+    "sodium oxide and water",
+    "zinc chloride and hydrogen",
+    "zinc hydroxide and oxygen"
+   ],
+   "correct_index": 0,
+   "explanation": "Zn + 2NaOH → Na₂ZnO₂ + H₂. Zinc is one of the metals that react with a strong base.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Why is tartaric acid present in baking powder along with baking soda?",
+   "options": [
+    "It prevents the bitter taste of sodium carbonate",
+    "It absorbs carbon dioxide",
+    "It gives a yellow colour",
+    "It makes the cake salty"
+   ],
+   "correct_index": 0,
+   "explanation": "Heating baking soda alone leaves bitter sodium carbonate. The acid reacts with the soda, so this does not remain.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the chlor-alkali process, the substances formed at or near the cathode are:",
+   "options": [
+    "hydrogen and sodium hydroxide",
+    "chlorine and hydrogen",
+    "chlorine and sodium hydroxide",
+    "oxygen and sodium"
+   ],
+   "correct_index": 0,
+   "explanation": "Hydrogen gas is released at the cathode and NaOH solution forms near it. Chlorine forms at the anode.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which compound is used to remove the permanent hardness of water?",
+   "options": [
+    "Washing soda",
+    "Plaster of Paris",
+    "Baking powder",
+    "Common salt"
+   ],
+   "correct_index": 0,
+   "explanation": "Sodium carbonate precipitates calcium and magnesium ions as carbonates.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Blue copper sulphate crystals are heated in a dry tube. They turn white because they lose:",
+   "options": [
+    "water of crystallisation",
+    "oxygen",
+    "copper",
+    "sulphur dioxide"
+   ],
+   "correct_index": 0,
+   "explanation": "CuSO₄·5H₂O loses its water and becomes white CuSO₄. Adding water brings back the blue colour.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Vanilla essence can be used as an olfactory indicator because its smell:",
+   "options": [
+    "disappears in a base but stays in an acid",
+    "disappears in an acid but stays in a base",
+    "stays the same in both",
+    "changes to that of vinegar in water"
+   ],
+   "correct_index": 0,
+   "explanation": "Olfactory indicators change their smell in acid or base. The smell of vanilla is not noticed in sodium hydroxide solution.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.12.18 — 2026-12-26 — First sets for nine exams, part 2
+- 369 new sets (184 EN + 185 OR, 5,532 Q live, 3 duplicate drops), as EN / OR: CBSE Class 10 40 / 41, JEE Main 39 / 39, NEET 26 / 26, OJEE 24 / 24, IBPS PO 19 / 19, CUET 14 / 14, CHSE +2 Science 13 / 13, CBSE Class 12 7 / 7, RRB NTPC 2 / 2.
+- CBSE Class 10 now has a set in every topic. Still without one: JEE Main 1 topic, RRB NTPC 1 (current events), NEET 5, IBPS PO 12, CBSE 12 12, OJEE 15, CHSE 17, CUET 23.
+- **Shared and reused:** about 750 questions are new; the rest are copies. CBSE 10 reuses many BSE Class 10 questions, and its four broad social science topics repeat questions from its own chapter topics. JEE Main and NEET share most physics and chemistry sets. IBPS PO, CUET general test and CHSE English/IT sets are copies of SSC, OSSC and OCS sets, so IBPS PO is easier than the real exam.
+- Checks: a script compared the marked answer with a formula for 274 of the new questions; other new ones were written from knowledge and not looked up. Reused CBSE 10 questions were re-read in English. The 32 topics filled with whole copied sets were only sampled, not re-checked in full.
+- Two sets do not fit their topic exactly: an extra OJEE three-dimensional geometry set also has vector questions, and the IBPS number series set also has analogies.
+
 ## 0.12.17 — 2026-12-25 — First sets for ten more exams
 - 387 new sets (192 EN + 195 OR, 5,743 Q live, 2 duplicate drops), as EN / OR: CHSL 7 / 10, RRB NTPC 27 / 27, CHSE +2 Science 35 / 35, OJEE 11 / 11, CBSE Class 10 4 / 4, CBSE Class 12 34 / 34, CUET 34 / 34, NEET 19 / 19, JEE Main 11 / 11, IBPS PO 10 / 10.
 - **Shared sets:** only 1,015 different questions were written, each in English and Odia. Exams with the same syllabus topic got the same set (e.g. electrostatics in CHSE, CBSE 12, CUET and NEET), so a student preparing for two of them will see repeats. JEE Main, NEET and IBPS PO sets are therefore closer to class 12 / SSC level than to those exams' hardest questions.

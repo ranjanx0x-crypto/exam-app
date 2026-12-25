@@ -1,0 +1,215 @@
+{
+ "kind": "guide",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "officialSourceFound": true,
+ "sources": [
+  "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsl_2026.pdf"
+ ],
+ "overview_en": "The Staff Selection Commission holds CHSL to recruit clerks (LDC/JSA) and data entry operators for central government offices. It has two computer-based tiers.",
+ "overview_or": "କେନ୍ଦ୍ର ସରକାରୀ କାର୍ଯ୍ୟାଳୟରେ କ୍ଲର୍କ (LDC/JSA) ଓ ଡାଟା ଏଣ୍ଟ୍ରି ଅପରେଟର ନିଯୁକ୍ତି ପାଇଁ ଷ୍ଟାଫ୍ ସିଲେକ୍ସନ୍ କମିଶନ (SSC) CHSL ପରୀକ୍ଷା କରେ। ଏଥିରେ ଦୁଇଟି କମ୍ପ୍ୟୁଟର ଆଧାରିତ ଟିୟର ଅଛି।",
+ "eligibility": [
+  {
+   "label_en": "Qualification",
+   "label_or": "ଯୋଗ୍ୟତା",
+   "value_en": "Class 12 pass. Some data entry operator posts need Science with Mathematics.",
+   "value_or": "ଦ୍ୱାଦଶ ପାସ। କିଛି ଡାଟା ଏଣ୍ଟ୍ରି ଅପରେଟର ପଦ ପାଇଁ ଗଣିତ ସହ ବିଜ୍ଞାନ ଦରକାର।"
+  },
+  {
+   "label_en": "Age",
+   "label_or": "ବୟସ",
+   "value_en": "18-27 years. Reserved categories get relaxation in the upper limit.",
+   "value_or": "18-27 ବର୍ଷ। ସଂରକ୍ଷିତ ବର୍ଗ ପାଇଁ ସର୍ବାଧିକ ବୟସରେ କୋହଳ ଅଛି।"
+  },
+  {
+   "label_en": "Minimum marks",
+   "label_or": "ସର୍ବନିମ୍ନ ନମ୍ବର",
+   "value_en": "UR 30%, OBC/EWS 25%, all other categories 20%. The real cut-off is usually higher.",
+   "value_or": "UR 30%, OBC/EWS 25%, ଅନ୍ୟ ସବୁ ବର୍ଗ 20%। ପ୍ରକୃତ କଟ୍-ଅଫ୍ ସାଧାରଣତଃ ଅଧିକ ଥାଏ।"
+  },
+  {
+   "label_en": "Note",
+   "label_or": "ଟୀକା",
+   "value_en": "From the official 2026 notice; check the latest notice before you apply.",
+   "value_or": "2026 ର ସରକାରୀ ବିଜ୍ଞପ୍ତି ଅନୁସାରେ; ଆବେଦନ ପୂର୍ବରୁ ନୂଆ ବିଜ୍ଞପ୍ତି ଦେଖନ୍ତୁ।"
+  }
+ ],
+ "stages": [
+  {
+   "name_en": "Tier-I",
+   "name_or": "ଟିୟର-I",
+   "detail_en": "100 questions in 1 hour. Used to shortlist candidates for Tier-II.",
+   "detail_or": "1 ଘଣ୍ଟାରେ 100 ପ୍ରଶ୍ନ। ଟିୟର-II ପାଇଁ ପ୍ରାର୍ଥୀ ବାଛିବାରେ ବ୍ୟବହାର ହୁଏ।"
+  },
+  {
+   "name_en": "Tier-II",
+   "name_or": "ଟିୟର-II",
+   "detail_en": "Three objective sections, then a skill or typing test on the same day.",
+   "detail_or": "ତିନୋଟି ବସ୍ତୁନିଷ୍ଠ ଭାଗ, ତା'ପରେ ସେହି ଦିନ ସ୍କିଲ୍ କିମ୍ବା ଟାଇପିଂ ଟେଷ୍ଟ।"
+  },
+  {
+   "name_en": "Merit and documents",
+   "name_or": "ମେରିଟ୍ ଓ ଦଲିଲ",
+   "detail_en": "Merit uses Sections I and II of Tier-II. Computer and typing are qualifying.",
+   "detail_or": "ଟିୟର-II ର ଭାଗ I ଓ II ରୁ ମେରିଟ୍ ହୁଏ। କମ୍ପ୍ୟୁଟର ଓ ଟାଇପିଂରେ କେବଳ ପାସ ଦରକାର।"
+  }
+ ],
+ "papers": [
+  {
+   "name_en": "Tier-I",
+   "name_or": "ଟିୟର-I",
+   "duration_minutes": 60,
+   "total_marks": 200,
+   "negative_en": "0.50 mark cut for each wrong answer",
+   "negative_or": "ପ୍ରତି ଭୁଲ ଉତ୍ତର ପାଇଁ 0.50 ନମ୍ବର କଟିବ",
+   "note_en": "Each subject has its own 15-minute timer in the real exam.",
+   "note_or": "ପ୍ରକୃତ ପରୀକ୍ଷାରେ ପ୍ରତି ବିଷୟ ପାଇଁ ଅଲଗା 15 ମିନିଟ ସମୟ ଥାଏ।",
+   "sections": [
+    {
+     "name_en": "General Intelligence and Reasoning",
+     "name_or": "ସାଧାରଣ ବୁଦ୍ଧିମତା ଓ ରିଜନିଂ",
+     "questions": 25,
+     "marks": 50
+    },
+    {
+     "name_en": "General Awareness",
+     "name_or": "ସାଧାରଣ ଜ୍ଞାନ",
+     "questions": 25,
+     "marks": 50
+    },
+    {
+     "name_en": "Quantitative Aptitude",
+     "name_or": "ଗାଣିତିକ ଦକ୍ଷତା",
+     "questions": 25,
+     "marks": 50
+    },
+    {
+     "name_en": "English Language",
+     "name_or": "ଇଂରାଜୀ ଭାଷା",
+     "questions": 25,
+     "marks": 50
+    }
+   ]
+  },
+  {
+   "name_en": "Tier-II",
+   "name_or": "ଟିୟର-II",
+   "duration_minutes": 135,
+   "total_marks": 405,
+   "negative_en": "1 mark cut for each wrong answer",
+   "negative_or": "ପ୍ରତି ଭୁଲ ଉତ୍ତର ପାଇଁ 1 ନମ୍ବର କଟିବ",
+   "note_en": "A skill test (15 minutes) or typing test (10 minutes) follows.",
+   "note_or": "ଏହା ପରେ ସ୍କିଲ୍ ଟେଷ୍ଟ (15 ମିନିଟ) କିମ୍ବା ଟାଇପିଂ ଟେଷ୍ଟ (10 ମିନିଟ) ହୁଏ।",
+   "sections": [
+    {
+     "name_en": "Mathematical Abilities",
+     "name_or": "ଗାଣିତିକ ସାମର୍ଥ୍ୟ",
+     "questions": 30,
+     "marks": 90
+    },
+    {
+     "name_en": "Reasoning and General Intelligence",
+     "name_or": "ରିଜନିଂ ଓ ସାଧାରଣ ବୁଦ୍ଧିମତା",
+     "questions": 30,
+     "marks": 90
+    },
+    {
+     "name_en": "English Language and Comprehension",
+     "name_or": "ଇଂରାଜୀ ଭାଷା ଓ ବୋଧ",
+     "questions": 40,
+     "marks": 120
+    },
+    {
+     "name_en": "General Awareness",
+     "name_or": "ସାଧାରଣ ଜ୍ଞାନ",
+     "questions": 20,
+     "marks": 60
+    },
+    {
+     "name_en": "Computer Knowledge (qualifying)",
+     "name_or": "କମ୍ପ୍ୟୁଟର ଜ୍ଞାନ (କେବଳ ପାସ ଦରକାର)",
+     "questions": 15,
+     "marks": 45
+    }
+   ]
+  }
+ ],
+ "focus": [
+  {
+   "subjectId": "general-intelligence-and-reasoning",
+   "note_en": "Analogy, series, coding-decoding, Venn diagrams, paper folding.",
+   "note_or": "ସାଦୃଶ୍ୟ, ଶ୍ରେଣୀ, କୋଡିଂ-ଡିକୋଡିଂ, ଭେନ୍ ଚିତ୍ର, କାଗଜ ଭାଙ୍ଗିବା।"
+  },
+  {
+   "subjectId": "general-awareness",
+   "note_en": "History, geography, polity, economy and general science.",
+   "note_or": "ଇତିହାସ, ଭୂଗୋଳ, ରାଜନୀତି ବିଜ୍ଞାନ, ଅର୍ଥନୀତି ଓ ସାଧାରଣ ବିଜ୍ଞାନ।"
+  },
+  {
+   "subjectId": "quantitative-aptitude-arithmetic",
+   "note_en": "Percentage, ratio, profit and loss, interest, time and work. Practise for speed.",
+   "note_or": "ଶତକଡ଼ା, ଅନୁପାତ, ଲାଭ-କ୍ଷତି, ସୁଧ, ସମୟ ଓ କାର୍ଯ୍ୟ। ଶୀଘ୍ର ସମାଧାନ ଅଭ୍ୟାସ କରନ୍ତୁ।"
+  },
+  {
+   "subjectId": "quantitative-aptitude-advanced-maths",
+   "note_en": "Algebra, geometry, trigonometry, mensuration and data interpretation.",
+   "note_or": "ବୀଜଗଣିତ, ଜ୍ୟାମିତି, ତ୍ରିକୋଣମିତି, ପରିମିତି ଓ ତଥ୍ୟ ବିଶ୍ଳେଷଣ।"
+  },
+  {
+   "subjectId": "english-language-and-comprehension",
+   "note_en": "Error spotting, vocabulary, idioms, cloze and reading comprehension.",
+   "note_or": "ଭୁଲ ଚିହ୍ନଟ, ଶବ୍ଦ ଜ୍ଞାନ, ଇଡିୟମ୍, କ୍ଲୋଜ୍ ଓ ପଠନ ବୋଧ।"
+  },
+  {
+   "subjectId": "computer-knowledge",
+   "note_en": "Asked in Tier-II only. You must qualify in it.",
+   "note_or": "କେବଳ ଟିୟର-II ରେ ଆସେ। ଏଥିରେ ପାସ ହେବା ବାଧ୍ୟତାମୂଳକ।"
+  }
+ ],
+ "mock": {
+  "name_en": "SSC CHSL Tier-I mock",
+  "name_or": "SSC CHSL ଟିୟର-I ମକ",
+  "duration_minutes": 60,
+  "marks_per_question": 2,
+  "negative_mark": 0.5,
+  "difficulty": {
+   "easy": 25,
+   "medium": 45,
+   "hard": 30
+  },
+  "sections": [
+   {
+    "name_en": "General Intelligence and Reasoning",
+    "name_or": "ସାଧାରଣ ବୁଦ୍ଧିମତା ଓ ରିଜନିଂ",
+    "questions": 25,
+    "subjectIds": [
+     "general-intelligence-and-reasoning"
+    ]
+   },
+   {
+    "name_en": "General Awareness",
+    "name_or": "ସାଧାରଣ ଜ୍ଞାନ",
+    "questions": 25,
+    "subjectIds": [
+     "general-awareness"
+    ]
+   },
+   {
+    "name_en": "Quantitative Aptitude",
+    "name_or": "ଗାଣିତିକ ଦକ୍ଷତା",
+    "questions": 25,
+    "subjectIds": [
+     "quantitative-aptitude-arithmetic",
+     "quantitative-aptitude-advanced-maths"
+    ]
+   },
+   {
+    "name_en": "English Language",
+    "name_or": "ଇଂରାଜୀ ଭାଷା",
+    "questions": 25,
+    "subjectIds": [
+     "english-language-and-comprehension"
+    ]
+   }
+  ]
+ }
+}

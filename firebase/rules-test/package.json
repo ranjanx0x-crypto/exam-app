@@ -7,7 +7,7 @@
     "test:emu": "firebase emulators:exec --only firestore --project demo-exam-app \"node --test\""
   },
   "devDependencies": {
-    "@firebase/rules-unit-testing": "*",
-    "firebase": "*"
+    "@firebase/rules-unit-testing": "5.0.2",
+    "firebase": "12.19.0"
   }
 }

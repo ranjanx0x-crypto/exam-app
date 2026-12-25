@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "physics",
+ "topicId": "properties-of-materials-and-liquids",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A wire is stretched. The ratio of stress to longitudinal strain is:",
+   "options": [
+    "Young's modulus",
+    "bulk modulus",
+    "shear modulus",
+    "Poisson's ratio"
+   ],
+   "correct_index": 0,
+   "explanation": "Y = stress/strain",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Wires A and B of one material carry equal loads. A has twice the length and twice the radius of B. The ratio of extensions A : B is:",
+   "options": [
+    "1 : 2",
+    "2 : 1",
+    "1 : 1",
+    "1 : 4"
+   ],
+   "correct_index": 0,
+   "explanation": "ΔL ∝ L/r² = 2/4",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Water flows at 2 m/s in a pipe of diameter 4 cm. In a part of diameter 2 cm its speed (in m/s) is:",
+   "options": [
+    "8",
+    "4",
+    "1",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "Av constant",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Water leaves a small hole 5 m below the surface of an open tank (g = 10) with speed (in m/s):",
+   "options": [
+    "10",
+    "5",
+    "50",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "√(2gh)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The excess pressure in a soap bubble of radius R and surface tension T is:",
+   "options": [
+    "4T/R",
+    "2T/R",
+    "T/R",
+    "8T/R"
+   ],
+   "correct_index": 0,
+   "explanation": "Two surfaces",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Eight equal drops falling at 5 cm/s merge. The big drop's terminal speed (in cm/s) is:",
+   "options": [
+    "20",
+    "10",
+    "40",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "v ∝ r², r doubles",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A block floats in water with 1/4 of its volume above. Its density (in kg/m³) is:",
+   "options": [
+    "750",
+    "250",
+    "500",
+    "1,000"
+   ],
+   "correct_index": 0,
+   "explanation": "0.75 × 1000",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bernoulli's theorem expresses the conservation of:",
+   "options": [
+    "energy",
+    "mass",
+    "momentum",
+    "charge"
+   ],
+   "correct_index": 0,
+   "explanation": "For ideal streamline flow",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Work to blow a soap bubble from radius R to 2R (surface tension T) is:",
+   "options": [
+    "24πR²T",
+    "8πR²T",
+    "12πR²T",
+    "32πR²T"
+   ],
+   "correct_index": 0,
+   "explanation": "T × 2 × 4π(4R² − R²)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a hydraulic lift the pistons have areas 10 cm² and 500 cm². A force of 40 N on the small one lifts (in N):",
+   "options": [
+    "2,000",
+    "400",
+    "800",
+    "20,000"
+   ],
+   "correct_index": 0,
+   "explanation": "40 × 50",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Water rises 4 cm in a capillary. In a tube of half the radius it rises (in cm):",
+   "options": [
+    "8",
+    "2",
+    "4",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "h ∝ 1/r",
+   "difficulty": "hard"
+  },
+  {
+   "text": "At what height above Earth (radius R) is g one-fourth of its surface value?",
+   "options": [
+    "R",
+    "2R",
+    "R/2",
+    "4R"
+   ],
+   "correct_index": 0,
+   "explanation": "(R/(R + h))² = 1/4",
+   "difficulty": "medium"
+  },
+  {
+   "text": "At depth R/2 inside a uniform Earth, the weight of a 100 N body (in N) is:",
+   "options": [
+    "50",
+    "25",
+    "100",
+    "75"
+   ],
+   "correct_index": 0,
+   "explanation": "g(1 − d/R)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The escape speed from Earth is 11.2 km/s. For a planet with 4 times the mass and the same radius it is (in km/s):",
+   "options": [
+    "22.4",
+    "44.8",
+    "11.2",
+    "5.6"
+   ],
+   "correct_index": 0,
+   "explanation": "vₑ ∝ √M",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The total energy of a satellite of mass m in a circular orbit of radius r is:",
+   "options": [
+    "−GMm/2r",
+    "−GMm/r",
+    "GMm/2r",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "K = GMm/2r, U = −GMm/r",
+   "difficulty": "hard"
+  }
+ ]
+}

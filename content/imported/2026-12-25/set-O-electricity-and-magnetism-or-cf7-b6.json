@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "physics",
+ "topicId": "electricity-and-magnetism",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "6 μF ଓ 3 μF ଧାରକ ଶ୍ରେଣୀରେ ଯୋଡ଼ିଲେ ସମତୁଲ୍ୟ ଧାରକତା (μF):",
+   "options": [
+    "2",
+    "9",
+    "4.5",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "6 × 3/9 = 2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସମାନ କ୍ଷେତ୍ର E ରେ p ମୋମେଣ୍ଟର ଡାଇପୋଲ୍ ଉପରେ ଟର୍କ ସର୍ବାଧିକ ହୁଏ ଯେତେବେଳେ p ଓ E ମଧ୍ୟସ୍ଥ କୋଣ:",
+   "options": [
+    "90°",
+    "0°",
+    "45°",
+    "180°"
+   ],
+   "correct_index": 0,
+   "explanation": "τ = pE sin θ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "+4 μC ଓ +1 μC ଚାର୍ଜ 30 ସେମି ଦୂରରେ ଅଛନ୍ତି। +4 μC ରୁ କେତେ ଦୂରରେ କ୍ଷେତ୍ର ଶୂନ (ସେମି)?",
+   "options": [
+    "20",
+    "10",
+    "15",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "4/x² = 1/(30 − x)² → x = 20",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ବ୍ୟାଟେରୀ ଖୋଲିବା ପରେ ଧାରକରେ K = 4 ର ଡାଇଇଲେକ୍ଟ୍ରିକ୍ ଭର୍ତ୍ତି କଲେ ସଞ୍ଚିତ ଶକ୍ତି ହୁଏ:",
+   "options": [
+    "ପ୍ରଥମର 1/4",
+    "4 ଗୁଣ",
+    "ଅପରିବର୍ତ୍ତିତ",
+    "ପ୍ରଥମର 1/16"
+   ],
+   "correct_index": 0,
+   "explanation": "Q ସ୍ଥିର, U = Q²/2C",
+   "difficulty": "hard"
+  },
+  {
+   "text": "10 V ବିଭବର ଆଠଟି ସମାନ ବୁନ୍ଦା ମିଶି ଏକ ବଡ଼ ବୁନ୍ଦା ହେଲା। ତାର ବିଭବ (V):",
+   "options": [
+    "40",
+    "80",
+    "20",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "V' = n^(2/3) V = 4 × 10",
+   "difficulty": "hard"
+  },
+  {
+   "text": "5 Ω ର ତାରକୁ ଟାଣି ଦୁଇଗୁଣ ଲମ୍ବ କଲେ ନୂଆ ପ୍ରତିରୋଧ (Ω):",
+   "options": [
+    "20",
+    "10",
+    "2.5",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "ସ୍ଥିର ଆୟତନରେ R ∝ l²",
+   "difficulty": "medium"
+  },
+  {
+   "text": "12 V emf ଓ 1 Ω ଆଭ୍ୟନ୍ତରୀଣ ପ୍ରତିରୋଧର ସେଲ୍ 5 Ω ସହ ଯୋଡ଼ା। ଟର୍ମିନାଲ ବିଭବ (V):",
+   "options": [
+    "10",
+    "12",
+    "2",
+    "11"
+   ],
+   "correct_index": 0,
+   "explanation": "I = 2 A; V = 12 − 2 = 10",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସନ୍ତୁଳିତ ହ୍ୱିଟଷ୍ଟୋନ୍ ବ୍ରିଜରେ P = 10 Ω, Q = 20 Ω, R = 15 Ω। P/Q = R/S ହେଲେ S (Ω):",
+   "options": [
+    "30",
+    "7.5",
+    "25",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "S = 20 × 15/10",
+   "difficulty": "medium"
+  },
+  {
+   "text": "6 Ω ର ବାରଟି ସମାନ ତାରରେ ଏକ ଘନ ଗଠିତ। ମୁଖ୍ୟ କର୍ଣ୍ଣର ଦୁଇ ପ୍ରାନ୍ତ ମଧ୍ୟରେ ପ୍ରତିରୋଧ (Ω):",
+   "options": [
+    "5",
+    "6",
+    "3.5",
+    "4.5"
+   ],
+   "correct_index": 0,
+   "explanation": "5R/6",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ତାରର ପ୍ରତିରୋଧ 20°C ରେ 50 Ω ଓ 70°C ରେ 60 Ω। 20°C ଆଧାରରେ ତାପମାତ୍ରା ଗୁଣାଙ୍କ (ପ୍ରତି °C):",
+   "options": [
+    "0.004",
+    "0.04",
+    "0.002",
+    "0.005"
+   ],
+   "correct_index": 0,
+   "explanation": "10/(50 × 50)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଦୁଇଟି ଲମ୍ବା ସମାନ୍ତର ତାରରେ ଏକା ଦିଗରେ ବିଦ୍ୟୁତ୍ ବହେ। ସେମାନେ:",
+   "options": [
+    "ପରସ୍ପରକୁ ଆକର୍ଷଣ କରନ୍ତି",
+    "ବିକର୍ଷଣ କରନ୍ତି",
+    "କୌଣସି ବଳ ନାହିଁ",
+    "ଘୂରନ୍ତି"
+   ],
+   "correct_index": 0,
+   "explanation": "ବିପରୀତ ପ୍ରବାହ ବିକର୍ଷଣ କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "100 Ω ର ଗାଲଭାନୋମିଟର 1 mA ରେ ପୂର୍ଣ୍ଣ ବିକ୍ଷେପ ଦିଏ। 10 V ମାପିବାକୁ ଶ୍ରେଣୀ ପ୍ରତିରୋଧ (Ω):",
+   "options": [
+    "9900",
+    "10000",
+    "990",
+    "10100"
+   ],
+   "correct_index": 0,
+   "explanation": "10/0.001 − 100",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ମିଟର ପ୍ରତି 1000 ଘେରା ଓ 2 A ର ଲମ୍ବା ସୋଲେନଏଡ୍ ଭିତରେ କ୍ଷେତ୍ର (T) ପ୍ରାୟ:",
+   "options": [
+    "2.5 × 10⁻³",
+    "2.5 × 10⁻⁴",
+    "1.25 × 10⁻³",
+    "5 × 10⁻³"
+   ],
+   "correct_index": 0,
+   "explanation": "μ₀nI = 4π × 10⁻⁷ × 2000",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସମାନ ଗତିଜ ଶକ୍ତିର ପ୍ରୋଟନ୍ ଓ ଆଲଫା କଣ ସମାନ କ୍ଷେତ୍ରରେ ଲମ୍ବ ଭାବେ ପ୍ରବେଶ କଲେ ବ୍ୟାସାର୍ଦ୍ଧର ଅନୁପାତ:",
+   "options": [
+    "1 : 1",
+    "1 : 2",
+    "2 : 1",
+    "1 : √2"
+   ],
+   "correct_index": 0,
+   "explanation": "r = √(2mK)/qB; √m/q ସମାନ",
+   "difficulty": "hard"
+  },
+  {
+   "text": "50 ଘେରା, 0.02 ମି² କୁଣ୍ଡଳୀରେ 2 A; 0.5 T କ୍ଷେତ୍ର ତାର ତଳ ସହ ସମାନ୍ତର। ଟର୍କ (N·m):",
+   "options": [
+    "1",
+    "0.5",
+    "2",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "NIAB = 50 × 2 × 0.02 × 0.5",
+   "difficulty": "medium"
+  }
+ ]
+}

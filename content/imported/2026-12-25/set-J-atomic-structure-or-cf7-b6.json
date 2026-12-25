@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physical-chemistry",
+ "topicId": "atomic-structure",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "n = 3 କକ୍ଷରେ ଅର୍ବିଟାଲ ସଂଖ୍ୟା:",
+   "options": [
+    "9",
+    "3",
+    "6",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "n²",
+   "difficulty": "easy"
+  },
+  {
+   "text": "4d ଇଲେକ୍ଟ୍ରନ୍ ପାଇଁ n ଓ l:",
+   "options": [
+    "4, 2",
+    "4, 3",
+    "4, 1",
+    "3, 2"
+   ],
+   "correct_index": 0,
+   "explanation": "l = 2 for d",
+   "difficulty": "easy"
+  },
+  {
+   "text": "He⁺ ର ଭୂମି ଅବସ୍ଥାରେ ଇଲେକ୍ଟ୍ରନ୍ ଶକ୍ତି (eV):",
+   "options": [
+    "−54.4",
+    "−13.6",
+    "−27.2",
+    "−3.4"
+   ],
+   "correct_index": 0,
+   "explanation": "−13.6Z²/n²",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ହାଇଡ୍ରୋଜେନ୍‌ର ତୃତୀୟ ବୋର୍ କକ୍ଷର ବ୍ୟାସାର୍ଦ୍ଧ (a₀ = 0.53 Å), Å:",
+   "options": [
+    "4.77",
+    "1.59",
+    "2.12",
+    "0.53"
+   ],
+   "correct_index": 0,
+   "explanation": "9a₀",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3p ଅର୍ବିଟାଲର ରେଡିଆଲ୍ ନୋଡ୍ ସଂଖ୍ୟା:",
+   "options": [
+    "1",
+    "2",
+    "0",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "n − l − 1",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fe³⁺ (Z = 26) ର ସ୍ପିନ୍-ଓନ୍ଲି ଚୁମ୍ବକୀୟ ମୋମେଣ୍ଟ (BM) ପ୍ରାୟ:",
+   "options": [
+    "5.92",
+    "4.90",
+    "3.87",
+    "1.73"
+   ],
+   "correct_index": 0,
+   "explanation": "5 unpaired: √35",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Cr (Z = 24) ର ଇଲେକ୍ଟ୍ରନିକ୍ ବିନ୍ୟାସ:",
+   "options": [
+    "[Ar] 3d⁵ 4s¹",
+    "[Ar] 3d⁴ 4s²",
+    "[Ar] 3d⁶",
+    "[Ar] 3d⁵ 4s²"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅର୍ଦ୍ଧପୂର୍ଣ୍ଣ d ସ୍ଥିର।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ହାଇଡ୍ରୋଜେନ୍‌ର ବାମର୍ ଶ୍ରେଣୀ ମୁଖ୍ୟତଃ କେଉଁ ଅଞ୍ଚଳରେ?",
+   "options": [
+    "ଦୃଶ୍ୟ",
+    "ଅତିବାଇଗଣୀ",
+    "ଅବଲୋହିତ",
+    "ଏକ୍ସ-ରେ"
+   ],
+   "correct_index": 0,
+   "explanation": "n₁ = 2",
+   "difficulty": "easy"
+  },
+  {
+   "text": "n = 5 ରୁ n = 1 କୁ (ସବୁ ପଥ) ଆସିଲେ ବର୍ଣ୍ଣାଳୀ ରେଖା ସଂଖ୍ୟା:",
+   "options": [
+    "10",
+    "4",
+    "5",
+    "15"
+   ],
+   "correct_index": 0,
+   "explanation": "n(n − 1)/2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅନିଶ୍ଚିତତା ନିୟମ ଅନୁସାରେ ଏକାସାଙ୍ଗେ ସଠିକ ଜାଣି ହୁଏ ନାହିଁ:",
+   "options": [
+    "ସ୍ଥାନ ଓ ସଂବେଗ",
+    "ବସ୍ତୁତ୍ୱ ଓ ଚାର୍ଜ",
+    "ସ୍ପିନ୍ ଓ ଚାର୍ଜ",
+    "ଶକ୍ତି ଓ ବସ୍ତୁତ୍ୱ"
+   ],
+   "correct_index": 0,
+   "explanation": "Δx·Δp ≥ h/4π",
+   "difficulty": "medium"
+  },
+  {
+   "text": "H ର ପ୍ରଥମ ଲାଇମାନ୍ ରେଖା λ। He⁺ ର ପ୍ରଥମ ଲାଇମାନ୍ ରେଖା:",
+   "options": [
+    "λ/4",
+    "λ/2",
+    "4λ",
+    "2λ"
+   ],
+   "correct_index": 0,
+   "explanation": "1/λ ∝ Z²",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A ଓ B ର ବସ୍ତୁତ୍ୱ m ଓ 4m, ଗତିଜ ଶକ୍ତି ସମାନ। ଡି ବ୍ରଗ୍ଲି ତରଙ୍ଗଦୈର୍ଘ୍ୟ A : B:",
+   "options": [
+    "2 : 1",
+    "1 : 2",
+    "4 : 1",
+    "1 : 4"
+   ],
+   "correct_index": 0,
+   "explanation": "λ = h/√(2mK)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କେଉଁଟି Ne ସହ ସମଇଲେକ୍ଟ୍ରନିକ୍?",
+   "options": [
+    "Mg²⁺",
+    "Mg",
+    "Cl⁻",
+    "Li⁺"
+   ],
+   "correct_index": 0,
+   "explanation": "10 ଇଲେକ୍ଟ୍ରନ୍",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3 eV କାର୍ଯ୍ୟ ଫଳନର ଧାତୁରେ 5 eV ଆଲୋକ। ନିରୋଧ ବିଭବ (V):",
+   "options": [
+    "2",
+    "8",
+    "5",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "5 − 3",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସମଶକ୍ତି ଅର୍ବିଟାଲ୍‌ରେ ଇଲେକ୍ଟ୍ରନ୍ ପ୍ରଥମେ ଏକା ଏକା ଭର୍ତ୍ତି ହେବା ନିୟମ:",
+   "options": [
+    "ହୁଣ୍ଡଙ୍କ ନିୟମ",
+    "ପାଉଲିଙ୍କ ନିୟମ",
+    "ଆଉଫବାଉ ନିୟମ",
+    "ହାଇଜେନବର୍ଗଙ୍କ ନିୟମ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଯଥା ନାଇଟ୍ରୋଜେନ୍ 2p³",
+   "difficulty": "medium"
+  }
+ ]
+}

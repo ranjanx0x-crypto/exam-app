@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-electricity-optics-and-modern-physics",
+ "topicId": "current-electricity",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A wire of resistance 5 Ω is stretched to twice its length. Its new resistance (in Ω) is:",
+   "options": [
+    "20",
+    "10",
+    "2.5",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "R ∝ l² at constant volume",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A cell of emf 12 V and internal resistance 1 Ω is joined to a 5 Ω resistor. The terminal voltage (in V) is:",
+   "options": [
+    "10",
+    "12",
+    "2",
+    "11"
+   ],
+   "correct_index": 0,
+   "explanation": "I = 2 A; V = 12 − 2 = 10",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a balanced Wheatstone bridge P = 10 Ω, Q = 20 Ω and R = 15 Ω. If P/Q = R/S, S (in Ω) is:",
+   "options": [
+    "30",
+    "7.5",
+    "25",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "S = 20 × 15/10",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The drift velocity of electrons in a wire carrying a fixed current varies with area A as:",
+   "options": [
+    "1/A",
+    "A",
+    "A²",
+    "1/A²"
+   ],
+   "correct_index": 0,
+   "explanation": "v = I/(neA)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two bulbs 60 W and 100 W (both 220 V) are joined in series across 220 V. Which glows brighter?",
+   "options": [
+    "60 W",
+    "100 W",
+    "Both the same",
+    "Neither glows"
+   ],
+   "correct_index": 0,
+   "explanation": "Same I; the 60 W bulb has the larger R.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A battery gives maximum power to an external resistance R when R equals:",
+   "options": [
+    "r",
+    "2r",
+    "r/2",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "r = internal resistance",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Twelve equal wires of 6 Ω each form a cube. The resistance across a body diagonal (in Ω) is:",
+   "options": [
+    "5",
+    "6",
+    "3.5",
+    "4.5"
+   ],
+   "correct_index": 0,
+   "explanation": "5R/6",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Three cells of 1.5 V and 0.5 Ω each in series drive a current through 3 Ω. The current (in A) is:",
+   "options": [
+    "1",
+    "1.5",
+    "0.5",
+    "1.3"
+   ],
+   "correct_index": 0,
+   "explanation": "4.5/(3 + 1.5) = 1",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ohm's law is NOT obeyed by:",
+   "options": [
+    "a diode",
+    "a copper wire",
+    "a silver wire",
+    "a manganin wire"
+   ],
+   "correct_index": 0,
+   "explanation": "Its V–I graph is not a straight line.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The resistance of a wire is 50 Ω at 20°C and 60 Ω at 70°C. Its temperature coefficient referred to 20°C (per °C) is:",
+   "options": [
+    "0.004",
+    "0.04",
+    "0.002",
+    "0.005"
+   ],
+   "correct_index": 0,
+   "explanation": "10/(50 × 50)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A cell gives 0.5 A through 5 Ω and 0.25 A through 11 Ω. Its internal resistance (in Ω) is:",
+   "options": [
+    "1",
+    "2",
+    "0.5",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "0.5(5 + r) = 0.25(11 + r)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number density of electrons is 8 × 10²⁸ /m³. A wire of area 10⁻⁶ m² carries 1.28 A. The drift speed (in 10⁻⁴ m/s) is:",
+   "options": [
+    "1",
+    "10",
+    "0.1",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "I/neA",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Cells of 2 V, 1 Ω and 4 V, 1 Ω are joined in parallel with like poles together. The equivalent emf (in V) is:",
+   "options": [
+    "3",
+    "6",
+    "2",
+    "1.5"
+   ],
+   "correct_index": 0,
+   "explanation": "(2/1 + 4/1)/(1 + 1)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An infinite ladder has 1 Ω in series and 2 Ω in parallel in each step. Its resistance (in Ω) is:",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "1.5"
+   ],
+   "correct_index": 0,
+   "explanation": "x = 1 + 2x/(2 + x) → x = 2",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The potentiometer is preferred to a voltmeter for emf because at balance it draws:",
+   "options": [
+    "no current from the cell",
+    "a large current",
+    "alternating current",
+    "half the current"
+   ],
+   "correct_index": 0,
+   "explanation": "True emf is read.",
+   "difficulty": "medium"
+  }
+ ]
+}

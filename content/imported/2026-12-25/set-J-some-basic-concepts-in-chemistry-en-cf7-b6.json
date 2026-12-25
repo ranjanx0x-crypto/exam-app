@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physical-chemistry",
+ "topicId": "some-basic-concepts-in-chemistry",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The number of molecules in 9 g of water (N_A = 6 × 10²³) is:",
+   "options": [
+    "3 × 10²³",
+    "6 × 10²³",
+    "1.2 × 10²⁴",
+    "9 × 10²³"
+   ],
+   "correct_index": 0,
+   "explanation": "9/18 mol",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The volume of 8 g of O₂ at STP (22.4 L/mol), in L, is:",
+   "options": [
+    "5.6",
+    "11.2",
+    "2.8",
+    "22.4"
+   ],
+   "correct_index": 0,
+   "explanation": "¼ mol",
+   "difficulty": "easy"
+  },
+  {
+   "text": "4 g of NaOH is dissolved to make 250 mL of solution. The molarity is:",
+   "options": [
+    "0.4",
+    "0.1",
+    "4",
+    "1.6"
+   ],
+   "correct_index": 0,
+   "explanation": "0.1/0.25",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A compound has C 40%, H 6.67%, O 53.33% and molar mass 180. Its molecular formula is:",
+   "options": [
+    "C₆H₁₂O₆",
+    "CH₂O",
+    "C₂H₄O₂",
+    "C₁₂H₂₂O₁₁"
+   ],
+   "correct_index": 0,
+   "explanation": "(CH₂O)₆",
+   "difficulty": "medium"
+  },
+  {
+   "text": "10 g of H₂ reacts with 64 g of O₂. The water formed (in g) is:",
+   "options": [
+    "72",
+    "90",
+    "74",
+    "36"
+   ],
+   "correct_index": 0,
+   "explanation": "O₂ (2 mol) is limiting → 4 mol H₂O",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The mole fraction of ethanol in a mix of 46 g C₂H₅OH and 54 g water is:",
+   "options": [
+    "0.25",
+    "0.75",
+    "0.46",
+    "0.33"
+   ],
+   "correct_index": 0,
+   "explanation": "1/(1 + 3)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The mass of CaCO₃ needed to give 11.2 L of CO₂ at STP (in g) is:",
+   "options": [
+    "50",
+    "100",
+    "25",
+    "44"
+   ],
+   "correct_index": 0,
+   "explanation": "0.5 mol × 100",
+   "difficulty": "medium"
+  },
+  {
+   "text": "C and O form CO and CO₂. This illustrates the law of:",
+   "options": [
+    "multiple proportions",
+    "definite proportions",
+    "conservation of mass",
+    "reciprocal proportions"
+   ],
+   "correct_index": 0,
+   "explanation": "O masses are 1 : 2.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "100 mL of 0.5 M HCl is diluted to 500 mL. The new molarity is:",
+   "options": [
+    "0.1",
+    "0.25",
+    "2.5",
+    "0.05"
+   ],
+   "correct_index": 0,
+   "explanation": "M₁V₁ = M₂V₂",
+   "difficulty": "medium"
+  },
+  {
+   "text": "H₂SO₄ is 98% by mass with density 1.84 g/mL. Its molarity is:",
+   "options": [
+    "18.4",
+    "9.2",
+    "1.84",
+    "36.8"
+   ],
+   "correct_index": 0,
+   "explanation": "10 × 98 × 1.84/98",
+   "difficulty": "hard"
+  },
+  {
+   "text": "10 mL of a gaseous hydrocarbon needs 50 mL of O₂ and gives 30 mL of CO₂. It is:",
+   "options": [
+    "C₃H₈",
+    "C₃H₆",
+    "C₂H₆",
+    "C₃H₄"
+   ],
+   "correct_index": 0,
+   "explanation": "x = 3; 3 + y/4 = 5",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The molality of a solution with mole fraction of solute 0.2 in water is about:",
+   "options": [
+    "13.9",
+    "11.1",
+    "0.25",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "0.2 × 1000/(0.8 × 18)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The volume of 0.1 M NaOH to neutralise 25 mL of 0.1 M H₂SO₄ (in mL) is:",
+   "options": [
+    "50",
+    "25",
+    "12.5",
+    "100"
+   ],
+   "correct_index": 0,
+   "explanation": "2 mol NaOH per mol acid",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Chlorine has ³⁵Cl (75%) and ³⁷Cl (25%). Its average atomic mass is:",
+   "options": [
+    "35.5",
+    "36",
+    "36.5",
+    "35"
+   ],
+   "correct_index": 0,
+   "explanation": "0.75 × 35 + 0.25 × 37",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which has the greatest number of atoms?",
+   "options": [
+    "1 g of H₂",
+    "1 g of He",
+    "1 g of O₂",
+    "1 g of Na"
+   ],
+   "correct_index": 0,
+   "explanation": "1 mol of H atoms",
+   "difficulty": "medium"
+  }
+ ]
+}

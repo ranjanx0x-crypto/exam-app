@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "physics",
+ "topicId": "properties-of-materials-and-liquids",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ତାରରେ ଷ୍ଟ୍ରେସ୍ ଓ ଅନୁଦୈର୍ଘ୍ୟ ଷ୍ଟ୍ରେନ୍‌ର ଅନୁପାତ:",
+   "options": [
+    "ୟଙ୍ଗ ଗୁଣାଙ୍କ",
+    "ବଲ୍କ ଗୁଣାଙ୍କ",
+    "ସିୟର ଗୁଣାଙ୍କ",
+    "ପଏସନ୍ ଅନୁପାତ"
+   ],
+   "correct_index": 0,
+   "explanation": "Y = stress/strain",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ସମାନ ପଦାର୍ଥର ତାର A ଓ B ରେ ସମାନ ଭାର। A ର ଲମ୍ବ ଓ ବ୍ୟାସାର୍ଦ୍ଧ B ର ଦୁଇଗୁଣ। ପ୍ରସାରଣ A : B:",
+   "options": [
+    "1 : 2",
+    "2 : 1",
+    "1 : 1",
+    "1 : 4"
+   ],
+   "correct_index": 0,
+   "explanation": "ΔL ∝ L/r² = 2/4",
+   "difficulty": "medium"
+  },
+  {
+   "text": "4 cm ବ୍ୟାସର ପାଇପ୍‌ରେ ଜଳର ବେଗ 2 m/s। 2 cm ବ୍ୟାସ ଅଂଶରେ (m/s):",
+   "options": [
+    "8",
+    "4",
+    "1",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "Av ସ୍ଥିର",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଖୋଲା ଟାଙ୍କିରେ ଜଳପୃଷ୍ଠରୁ 5 m ତଳ ଛିଦ୍ରରୁ ଜଳ ବାହାରେ (g = 10), ବେଗ (m/s):",
+   "options": [
+    "10",
+    "5",
+    "50",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "√(2gh)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "R ବ୍ୟାସାର୍ଦ୍ଧ ଓ T ପୃଷ୍ଠଟାଣର ସାବୁନ ବବଲ୍‌ରେ ଅତିରିକ୍ତ ଚାପ:",
+   "options": [
+    "4T/R",
+    "2T/R",
+    "T/R",
+    "8T/R"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୁଇ ପୃଷ୍ଠ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "5 cm/s ରେ ପଡ଼ୁଥିବା ଆଠ ସମାନ ବୁନ୍ଦା ମିଶିଲେ ବଡ଼ ବୁନ୍ଦାର ଅନ୍ତିମ ବେଗ (cm/s):",
+   "options": [
+    "20",
+    "10",
+    "40",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "v ∝ r², r doubles",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ବ୍ଲକ୍‌ର 1/4 ଆୟତନ ଜଳ ଉପରେ ରହି ଭାସେ। ସାନ୍ଦ୍ରତା (kg/m³):",
+   "options": [
+    "750",
+    "250",
+    "500",
+    "1,000"
+   ],
+   "correct_index": 0,
+   "explanation": "0.75 × 1000",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବର୍ଣ୍ଣୁଲିଙ୍କ ଉପପାଦ୍ୟ କାହାର ସଂରକ୍ଷଣ?",
+   "options": [
+    "ଶକ୍ତି",
+    "ବସ୍ତୁତ୍ୱ",
+    "ସଂବେଗ",
+    "ଚାର୍ଜ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଆଦର୍ଶ ଧାରା ପ୍ରବାହ ପାଇଁ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ସାବୁନ ବବଲ୍‌କୁ R ରୁ 2R କରିବା କାର୍ଯ୍ୟ (ପୃଷ୍ଠଟାଣ T):",
+   "options": [
+    "24πR²T",
+    "8πR²T",
+    "12πR²T",
+    "32πR²T"
+   ],
+   "correct_index": 0,
+   "explanation": "T × 2 × 4π(4R² − R²)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ହାଇଡ୍ରୋଲିକ୍ ଲିଫ୍ଟର ପିଷ୍ଟନ 10 cm² ଓ 500 cm²। ଛୋଟରେ 40 N ଦେଲେ ଉଠେ (N):",
+   "options": [
+    "2,000",
+    "400",
+    "800",
+    "20,000"
+   ],
+   "correct_index": 0,
+   "explanation": "40 × 50",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କୈଶିକ ନଳୀରେ ଜଳ 4 cm ଉଠେ। ଅଧା ବ୍ୟାସାର୍ଦ୍ଧର ନଳୀରେ (cm):",
+   "options": [
+    "8",
+    "2",
+    "4",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "h ∝ 1/r",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପୃଥିବୀ (ବ୍ୟାସାର୍ଦ୍ଧ R) ଉପରେ କେଉଁ ଉଚ୍ଚତାରେ g ପୃଷ୍ଠର ଚତୁର୍ଥାଂଶ?",
+   "options": [
+    "R",
+    "2R",
+    "R/2",
+    "4R"
+   ],
+   "correct_index": 0,
+   "explanation": "(R/(R + h))² = 1/4",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସମାନ ପୃଥିବୀରେ R/2 ଗଭୀରତାରେ 100 N ବସ୍ତୁର ଓଜନ (N):",
+   "options": [
+    "50",
+    "25",
+    "100",
+    "75"
+   ],
+   "correct_index": 0,
+   "explanation": "g(1 − d/R)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପୃଥିବୀର ପଳାୟନ ବେଗ 11.2 km/s। 4 ଗୁଣ ବସ୍ତୁତ୍ୱ ଓ ସମାନ ବ୍ୟାସାର୍ଦ୍ଧର ଗ୍ରହରେ (km/s):",
+   "options": [
+    "22.4",
+    "44.8",
+    "11.2",
+    "5.6"
+   ],
+   "correct_index": 0,
+   "explanation": "vₑ ∝ √M",
+   "difficulty": "medium"
+  },
+  {
+   "text": "r ବ୍ୟାସାର୍ଦ୍ଧର ବୃତ୍ତ କକ୍ଷରେ m ବସ୍ତୁତ୍ୱର ଉପଗ୍ରହର ମୋଟ ଶକ୍ତି:",
+   "options": [
+    "−GMm/2r",
+    "−GMm/r",
+    "GMm/2r",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "K = GMm/2r, U = −GMm/r",
+   "difficulty": "hard"
+  }
+ ]
+}

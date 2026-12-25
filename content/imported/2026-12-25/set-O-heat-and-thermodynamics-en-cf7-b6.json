@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "physics",
+ "topicId": "heat-and-thermodynamics",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The first law of thermodynamics is a form of conservation of:",
+   "options": [
+    "energy",
+    "mass",
+    "momentum",
+    "entropy"
+   ],
+   "correct_index": 0,
+   "explanation": "ΔQ = ΔU + ΔW",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A gas takes 500 J of heat and does 200 J of work. Its internal energy changes by (in J):",
+   "options": [
+    "300",
+    "700",
+    "−300",
+    "200"
+   ],
+   "correct_index": 0,
+   "explanation": "ΔU = Q − W",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A Carnot engine works between 500 K and 300 K. Its efficiency (in %) is:",
+   "options": [
+    "40",
+    "60",
+    "66.7",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "1 − 300/500",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In an isothermal change of an ideal gas, which stays zero?",
+   "options": [
+    "Change in internal energy",
+    "Work done",
+    "Heat exchanged",
+    "Change in volume"
+   ],
+   "correct_index": 0,
+   "explanation": "U depends only on T.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In an adiabatic expansion a gas:",
+   "options": [
+    "cools",
+    "warms",
+    "keeps its temperature",
+    "absorbs heat"
+   ],
+   "correct_index": 0,
+   "explanation": "ΔQ = 0, so ΔU = −W",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A monatomic gas gets heat Q at constant pressure. The part that raises internal energy is:",
+   "options": [
+    "3/5",
+    "2/5",
+    "5/7",
+    "1/3"
+   ],
+   "correct_index": 0,
+   "explanation": "Cv/Cp = 3/5",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A diatomic gas (γ = 1.4) at pressure P is suddenly compressed to 1/32 of its volume. The pressure becomes:",
+   "options": [
+    "128P",
+    "32P",
+    "64P",
+    "16P"
+   ],
+   "correct_index": 0,
+   "explanation": "32^1.4 = 2⁷",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A refrigerator works between 250 K and 300 K ideally. Its coefficient of performance is:",
+   "options": [
+    "5",
+    "6",
+    "1.2",
+    "0.17"
+   ],
+   "correct_index": 0,
+   "explanation": "T₂/(T₁ − T₂)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "At what temperature is the rms speed double that at 300 K (in K)?",
+   "options": [
+    "1,200",
+    "600",
+    "900",
+    "424"
+   ],
+   "correct_index": 0,
+   "explanation": "v² ∝ T",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The average kinetic energy of a molecule of an ideal gas (translation) is:",
+   "options": [
+    "3kT/2",
+    "kT/2",
+    "kT",
+    "5kT/2"
+   ],
+   "correct_index": 0,
+   "explanation": "3 degrees of freedom",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The rms speeds of H₂ and O₂ at the same temperature are in the ratio:",
+   "options": [
+    "4 : 1",
+    "16 : 1",
+    "1 : 4",
+    "2 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "√(32/2)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A steel rail of 10 m warms by 50 °C (α = 1.2 × 10⁻⁵ /°C). Its expansion (in mm) is:",
+   "options": [
+    "6",
+    "0.6",
+    "60",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "LαΔT",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two rods of equal size with conductivities K and 3K are joined end to end between 100 °C (K end) and 0 °C. The junction is at (in °C):",
+   "options": [
+    "25",
+    "75",
+    "50",
+    "33"
+   ],
+   "correct_index": 0,
+   "explanation": "K(100 − θ) = 3Kθ",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A black body's temperature rises from 300 K to 600 K. The power radiated becomes:",
+   "options": [
+    "16 times",
+    "2 times",
+    "4 times",
+    "8 times"
+   ],
+   "correct_index": 0,
+   "explanation": "P ∝ T⁴",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Heat to turn 10 g of ice at 0 °C into water at 20 °C (L = 80 cal/g), in cal, is:",
+   "options": [
+    "1,000",
+    "800",
+    "200",
+    "1,600"
+   ],
+   "correct_index": 0,
+   "explanation": "800 + 200",
+   "difficulty": "medium"
+  }
+ ]
+}

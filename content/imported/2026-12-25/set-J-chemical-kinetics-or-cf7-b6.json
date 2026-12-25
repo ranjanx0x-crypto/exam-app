@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physical-chemistry",
+ "topicId": "chemical-kinetics",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "k = 0.0693 min⁻¹ ର ପ୍ରଥମ-କ୍ରମ ପ୍ରତିକ୍ରିୟାର ଅର୍ଦ୍ଧାୟୁ (ମିନିଟ୍):",
+   "options": [
+    "10",
+    "0.1",
+    "6.93",
+    "100"
+   ],
+   "correct_index": 0,
+   "explanation": "0.693/k",
+   "difficulty": "medium"
+  },
+  {
+   "text": "rate = k[A]²[B] ରେ ଉଭୟ ସାନ୍ଦ୍ରତା ଦୁଇଗୁଣ କଲେ ହାର ହୁଏ:",
+   "options": [
+    "8 ଗୁଣ",
+    "4 ଗୁଣ",
+    "6 ଗୁଣ",
+    "2 ଗୁଣ"
+   ],
+   "correct_index": 0,
+   "explanation": "2² × 2 = 8",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶୂନ-କ୍ରମ ପ୍ରତିକ୍ରିୟାର ଅର୍ଦ୍ଧାୟୁ କାହା ସହ ସମାନୁପାତୀ?",
+   "options": [
+    "[A]₀",
+    "1/[A]₀",
+    "[A]₀²",
+    "[A]₀⁰ (ନିର୍ଭର ନୁହେଁ)"
+   ],
+   "correct_index": 0,
+   "explanation": "t½ = [A]₀/2k",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପ୍ରଥମ-କ୍ରମ ପ୍ରତିକ୍ରିୟା 60 ମିନିଟରେ 75% ଶେଷ ହୁଏ। ଅର୍ଦ୍ଧାୟୁ (ମିନିଟ୍):",
+   "options": [
+    "30",
+    "20",
+    "45",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "75% = ଦୁଇ ଅର୍ଦ୍ଧାୟୁ",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପ୍ରଥମ-କ୍ରମ ପ୍ରତିକ୍ରିୟାର 99.9% ଶେଷ ହେବାକୁ ପ୍ରାୟ କେତେ ଅର୍ଦ୍ଧାୟୁ ଲାଗେ?",
+   "options": [
+    "10",
+    "5",
+    "3",
+    "100"
+   ],
+   "correct_index": 0,
+   "explanation": "(1/2)¹⁰ ≈ 0.001",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ln k ବନାମ 1/T ଲେଖର ଢାଲୁ:",
+   "options": [
+    "−Eₐ/R",
+    "Eₐ/R",
+    "−R/Eₐ",
+    "ln A"
+   ],
+   "correct_index": 0,
+   "explanation": "ln k = ln A − Eₐ/RT",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅଧିକ ପାଣିରେ ଏଷ୍ଟରର ଜଳ ବିଶ୍ଳେଷଣ ହେଉଛି:",
+   "options": [
+    "ଛଦ୍ମ ପ୍ରଥମ-କ୍ରମ ପ୍ରତିକ୍ରିୟା",
+    "ଶୂନ-କ୍ରମ ପ୍ରତିକ୍ରିୟା",
+    "ତୃତୀୟ-କ୍ରମ ପ୍ରତିକ୍ରିୟା",
+    "ପ୍ରକୃତ ଦ୍ୱିତୀୟ-କ୍ରମ ପ୍ରତିକ୍ରିୟା"
+   ],
+   "correct_index": 0,
+   "explanation": "ପାଣିର ସାନ୍ଦ୍ରତା ପ୍ରାୟ ବଦଳେ ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2A → ଉତ୍ପାଦ ପାଇଁ [A] 10 ମିନିଟରେ 0.5 ରୁ 0.4 mol/L ହୁଏ। ପ୍ରତିକ୍ରିୟାର ହାର (mol L⁻¹ min⁻¹):",
+   "options": [
+    "0.005",
+    "0.01",
+    "0.02",
+    "0.05"
+   ],
+   "correct_index": 0,
+   "explanation": "½ × 0.1/10",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପ୍ରତି 10°C ରେ ହାର ଦୁଇଗୁଣ ହେଲେ, 20°C ରୁ 60°C ରେ କେତେ ଗୁଣ ହୁଏ?",
+   "options": [
+    "16",
+    "8",
+    "4",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "2⁴",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପ୍ରତିକ୍ରିୟାର ଆଣବିକତା କେବେ ହୋଇପାରେ ନାହିଁ:",
+   "options": [
+    "ଶୂନ କିମ୍ବା ଭଗ୍ନାଂଶ",
+    "ଏକ",
+    "ଦୁଇ",
+    "ତିନି"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ଧକ୍କା ହେଉଥିବା ଅଣୁର ସଂଖ୍ୟା।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "k ର ଏକକ L² mol⁻² s⁻¹। ପ୍ରତିକ୍ରିୟାର କ୍ରମ:",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "(mol/L)^(1−n) s⁻¹ with n = 3",
+   "difficulty": "hard"
+  },
+  {
+   "text": "500 K ରେ k = 0.02 s⁻¹ ଓ 550 K ରେ 0.08 s⁻¹। Eₐ (R = 8.314, ln 4 = 1.386), kJ/mol ପ୍ରାୟ:",
+   "options": [
+    "63.4",
+    "31.7",
+    "126.8",
+    "6.3"
+   ],
+   "correct_index": 0,
+   "explanation": "ln(k₂/k₁) = (Eₐ/R)(1/500 − 1/550)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପ୍ରଥମ କ୍ରମ A → B ରେ 10 ମିନିଟ୍‌ରେ 20% ପ୍ରତିକ୍ରିୟା ହୁଏ। 20 ମିନିଟ୍ ପରେ ବାକି ଅଂଶ:",
+   "options": [
+    "0.64",
+    "0.60",
+    "0.80",
+    "0.36"
+   ],
+   "correct_index": 0,
+   "explanation": "0.8²",
+   "difficulty": "hard"
+  },
+  {
+   "text": "[A] ଦୁଇଗୁଣ କଲେ ହାର 4 ଗୁଣ; [B] ଦୁଇଗୁଣ କଲେ ବଦଳେ ନାହିଁ। k ର ଏକକ:",
+   "options": [
+    "L mol⁻¹ s⁻¹",
+    "s⁻¹",
+    "mol L⁻¹ s⁻¹",
+    "L² mol⁻² s⁻¹"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦ୍ୱିତୀୟ କ୍ରମ",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Eₐ(ଅଗ୍ର) = 80 kJ, ΔH = −30 kJ। Eₐ(ପଛ), kJ:",
+   "options": [
+    "110",
+    "50",
+    "80",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "Eₐ(b) = Eₐ(f) − ΔH",
+   "difficulty": "hard"
+  }
+ ]
+}

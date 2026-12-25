@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-electricity-optics-and-modern-physics",
+ "topicId": "optics",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "ପ୍ରତିସରଣାଙ୍କ 2 ମାଧ୍ୟମର ବାୟୁ ପାଇଁ ସଙ୍କଟ କୋଣ:",
+   "options": [
+    "30°",
+    "45°",
+    "60°",
+    "90°"
+   ],
+   "correct_index": 0,
+   "explanation": "sin C = 1/2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "+5 D ଓ −3 D ର ଲେନ୍ସ ସଂଲଗ୍ନ। ଯୋଡ଼ିର ଫୋକସ୍ ଦୂରତା (ସେମି):",
+   "options": [
+    "50",
+    "20",
+    "12.5",
+    "200"
+   ],
+   "correct_index": 0,
+   "explanation": "P = 2 D; f = 0.5 m",
+   "difficulty": "medium"
+  },
+  {
+   "text": "20 ସେମି ଫୋକସ୍ ଦୂରତାର ଉତ୍ତଳ ଲେନ୍ସରୁ ବସ୍ତୁ 30 ସେମି ଦୂରରେ। ପ୍ରତିବିମ୍ବ ଦୂରତା (ସେମି):",
+   "options": [
+    "60",
+    "12",
+    "30",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "1/v = 1/20 − 1/30",
+   "difficulty": "medium"
+  },
+  {
+   "text": "60° ପ୍ରିଜମର ସର୍ବନିମ୍ନ ବିଚ୍ୟୁତି 30°। ପ୍ରତିସରଣାଙ୍କ:",
+   "options": [
+    "√2",
+    "√3",
+    "1.5",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "sin 45°/sin 30°",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସାଧାରଣ ସମାୟୋଜନରେ ଦୂରବୀକ୍ଷଣର f₀ = 100 ସେମି, fₑ = 5 ସେମି। ନଳୀର ଲମ୍ବ (ସେମି) ଓ ବର୍ଦ୍ଧନ:",
+   "options": [
+    "105, 20",
+    "95, 20",
+    "105, 500",
+    "100, 5"
+   ],
+   "correct_index": 0,
+   "explanation": "L = f₀ + fₑ; m = f₀/fₑ",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ବାୟୁରେ 20 ସେମି ଫୋକସ୍ ଦୂରତାର କାଚ ଲେନ୍ସ (n = 1.5) ପାଣିରେ (n = 4/3) ରଖିଲେ ଫୋକସ୍ ଦୂରତା (ସେମି):",
+   "options": [
+    "80",
+    "20",
+    "40",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "(1.5 − 1)/(1.125 − 1) = 4; 4 × 20",
+   "difficulty": "hard"
+  },
+  {
+   "text": "12 ସେମି ପାଣି (n = 4/3) ତଳେ ଏକ ମୁଦ୍ରା ଅଛି। ଆଭାସୀ ଗଭୀରତା (ସେମି):",
+   "options": [
+    "9",
+    "16",
+    "8",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "12 ÷ 4/3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ୟଙ୍ଗଙ୍କ ପରୀକ୍ଷାରେ λ = 600 nm, D = 1 ମି, d = 1 ମିମି। ଫ୍ରିଞ୍ଜ ଓସାର (ମିମି):",
+   "options": [
+    "0.6",
+    "6",
+    "0.06",
+    "1.2"
+   ],
+   "correct_index": 0,
+   "explanation": "λD/d",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦ୍ୱି-ଛିଦ୍ର ଉପକରଣକୁ ପାଣିରେ ରଖିଲେ ଫ୍ରିଞ୍ଜ ଓସାର:",
+   "options": [
+    "କମେ",
+    "ବଢ଼େ",
+    "ସମାନ ରହେ",
+    "ଶୂନ ହୁଏ"
+   ],
+   "correct_index": 0,
+   "explanation": "λ ହୁଏ λ/n",
+   "difficulty": "medium"
+  },
+  {
+   "text": "I ତୀବ୍ରତାର ଅଧ୍ରୁବିତ ଆଲୋକ 60° କୋଣରେ ଥିବା ଦୁଇଟି ପୋଲାରଏଡ୍ ଦେଇ ଯାଏ। ଶେଷ ତୀବ୍ରତା:",
+   "options": [
+    "I/8",
+    "I/4",
+    "I/2",
+    "3I/8"
+   ],
+   "correct_index": 0,
+   "explanation": "(I/2) cos² 60°",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଦ୍ୱି-ଛିଦ୍ର ପରୀକ୍ଷାରେ ତୀବ୍ରତା ଅନୁପାତ 9 : 1। I(max)/I(min):",
+   "options": [
+    "4",
+    "9",
+    "3",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "(3 + 1)²/(3 − 1)²",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ-ଛିଦ୍ର ବିବର୍ତ୍ତନ: a = 0.1 mm, λ = 500 nm, D = 1 m। କେନ୍ଦ୍ରୀୟ ଉଚ୍ଚିଷ୍ଠର ଓସାର (mm):",
+   "options": [
+    "10",
+    "5",
+    "2.5",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "2λD/a",
+   "difficulty": "hard"
+  },
+  {
+   "text": "n = √3 କାଚର ଧ୍ରୁବଣ କୋଣ:",
+   "options": [
+    "60°",
+    "30°",
+    "45°",
+    "53°"
+   ],
+   "correct_index": 0,
+   "explanation": "tan i = n",
+   "difficulty": "hard"
+  },
+  {
+   "text": "f = 15 cm ଅବତଳ ଦର୍ପଣରେ ବାସ୍ତବ ପ୍ରତିବିମ୍ବ 3 ଗୁଣ ବଡ଼। ବସ୍ତୁ ଦୂରତା (cm):",
+   "options": [
+    "20",
+    "10",
+    "45",
+    "60"
+   ],
+   "correct_index": 0,
+   "explanation": "v = 3u: 4/(3u) = 1/15",
+   "difficulty": "hard"
+  },
+  {
+   "text": "6 μm ମୋଟା, n = 1.5 ଚାଦର ଗୋଟିଏ ଛିଦ୍ର ଢାଙ୍କେ; λ = 600 nm। ଫ୍ରିଞ୍ଜ୍ ଘୁଞ୍ଚେ (ସଂଖ୍ୟା):",
+   "options": [
+    "5",
+    "10",
+    "3",
+    "15"
+   ],
+   "correct_index": 0,
+   "explanation": "(n − 1)t/λ",
+   "difficulty": "hard"
+  }
+ ]
+}

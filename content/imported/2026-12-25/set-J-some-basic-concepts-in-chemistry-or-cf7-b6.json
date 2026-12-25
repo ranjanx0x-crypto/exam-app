@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physical-chemistry",
+ "topicId": "some-basic-concepts-in-chemistry",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "9 g ଜଳରେ ଅଣୁ ସଂଖ୍ୟା (N_A = 6 × 10²³):",
+   "options": [
+    "3 × 10²³",
+    "6 × 10²³",
+    "1.2 × 10²⁴",
+    "9 × 10²³"
+   ],
+   "correct_index": 0,
+   "explanation": "9/18 mol",
+   "difficulty": "easy"
+  },
+  {
+   "text": "STP (22.4 L/mol) ରେ 8 g O₂ ର ଆୟତନ (L):",
+   "options": [
+    "5.6",
+    "11.2",
+    "2.8",
+    "22.4"
+   ],
+   "correct_index": 0,
+   "explanation": "¼ mol",
+   "difficulty": "easy"
+  },
+  {
+   "text": "4 g NaOH ରୁ 250 mL ଦ୍ରବଣ। ମୋଲାରିଟି:",
+   "options": [
+    "0.4",
+    "0.1",
+    "4",
+    "1.6"
+   ],
+   "correct_index": 0,
+   "explanation": "0.1/0.25",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯୌଗିକରେ C 40%, H 6.67%, O 53.33%, ମୋଲାର ବସ୍ତୁତ୍ୱ 180। ଆଣବିକ ସୂତ୍ର:",
+   "options": [
+    "C₆H₁₂O₆",
+    "CH₂O",
+    "C₂H₄O₂",
+    "C₁₂H₂₂O₁₁"
+   ],
+   "correct_index": 0,
+   "explanation": "(CH₂O)₆",
+   "difficulty": "medium"
+  },
+  {
+   "text": "10 g H₂ ଓ 64 g O₂ ପ୍ରତିକ୍ରିୟାରେ ଜଳ (g):",
+   "options": [
+    "72",
+    "90",
+    "74",
+    "36"
+   ],
+   "correct_index": 0,
+   "explanation": "O₂ (2 mol) ସୀମିତ → 4 mol H₂O",
+   "difficulty": "medium"
+  },
+  {
+   "text": "46 g C₂H₅OH ଓ 54 g ଜଳ ମିଶ୍ରଣରେ ଇଥାନଲର ମୋଲ ଭଗ୍ନାଂଶ:",
+   "options": [
+    "0.25",
+    "0.75",
+    "0.46",
+    "0.33"
+   ],
+   "correct_index": 0,
+   "explanation": "1/(1 + 3)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "STP ରେ 11.2 L CO₂ ପାଇଁ CaCO₃ (g):",
+   "options": [
+    "50",
+    "100",
+    "25",
+    "44"
+   ],
+   "correct_index": 0,
+   "explanation": "0.5 mol × 100",
+   "difficulty": "medium"
+  },
+  {
+   "text": "C ଓ O ରୁ CO ଓ CO₂ ହେବା କେଉଁ ନିୟମ ଦର୍ଶାଏ?",
+   "options": [
+    "ଗୁଣିତ ଅନୁପାତ",
+    "ସ୍ଥିର ଅନୁପାତ",
+    "ବସ୍ତୁତ୍ୱ ସଂରକ୍ଷଣ",
+    "ବ୍ୟୁତକ୍ରମ ଅନୁପାତ"
+   ],
+   "correct_index": 0,
+   "explanation": "O ବସ୍ତୁତ୍ୱ 1 : 2।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "100 mL 0.5 M HCl କୁ 500 mL କଲେ ମୋଲାରିଟି:",
+   "options": [
+    "0.1",
+    "0.25",
+    "2.5",
+    "0.05"
+   ],
+   "correct_index": 0,
+   "explanation": "M₁V₁ = M₂V₂",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବସ୍ତୁତ୍ୱରେ 98% H₂SO₄, ସାନ୍ଦ୍ରତା 1.84 g/mL। ମୋଲାରିଟି:",
+   "options": [
+    "18.4",
+    "9.2",
+    "1.84",
+    "36.8"
+   ],
+   "correct_index": 0,
+   "explanation": "10 × 98 × 1.84/98",
+   "difficulty": "hard"
+  },
+  {
+   "text": "10 mL ଗ୍ୟାସୀୟ ହାଇଡ୍ରୋକାର୍ବନ୍‌କୁ 50 mL O₂ ଲାଗେ ଓ 30 mL CO₂ ମିଳେ। ଏହା:",
+   "options": [
+    "C₃H₈",
+    "C₃H₆",
+    "C₂H₆",
+    "C₃H₄"
+   ],
+   "correct_index": 0,
+   "explanation": "x = 3; 3 + y/4 = 5",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଜଳରେ ଦ୍ରାବର ମୋଲ ଭଗ୍ନାଂଶ 0.2 ହେଲେ ମୋଲାଲିଟି ପ୍ରାୟ:",
+   "options": [
+    "13.9",
+    "11.1",
+    "0.25",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "0.2 × 1000/(0.8 × 18)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "25 mL 0.1 M H₂SO₄ କୁ ପ୍ରଶମିତ କରିବାକୁ 0.1 M NaOH (mL):",
+   "options": [
+    "50",
+    "25",
+    "12.5",
+    "100"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତି ମୋଲ ଏସିଡ୍ 2 ମୋଲ NaOH",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କ୍ଲୋରିନ୍‌ରେ ³⁵Cl (75%) ଓ ³⁷Cl (25%)। ହାରାହାରି ପାରମାଣବିକ ବସ୍ତୁତ୍ୱ:",
+   "options": [
+    "35.5",
+    "36",
+    "36.5",
+    "35"
+   ],
+   "correct_index": 0,
+   "explanation": "0.75 × 35 + 0.25 × 37",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁଥିରେ ପରମାଣୁ ସଂଖ୍ୟା ସର୍ବାଧିକ?",
+   "options": [
+    "1 g of H₂",
+    "1 g of He",
+    "1 g of O₂",
+    "1 g of Na"
+   ],
+   "correct_index": 0,
+   "explanation": "1 ମୋଲ H ପରମାଣୁ",
+   "difficulty": "medium"
+  }
+ ]
+}

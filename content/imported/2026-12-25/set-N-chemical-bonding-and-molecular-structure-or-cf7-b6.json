@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physical-chemistry",
+ "topicId": "chemical-bonding-and-molecular-structure",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "NH₃ ର ଆକୃତି:",
+   "options": [
+    "ତ୍ରିକୋଣ ପିରାମିଡ୍",
+    "ତ୍ରିକୋଣ ସମତଳ",
+    "ଚତୁଷ୍ଫଳକ",
+    "T-ଆକାର"
+   ],
+   "correct_index": 0,
+   "explanation": "3 ବନ୍ଧ, 1 ଏକକ ଯୋଡ଼ା",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଇଥାଇନ୍‌ରେ କାର୍ବନ୍‌ର ସଂକରଣ:",
+   "options": [
+    "sp",
+    "sp²",
+    "sp³",
+    "sp³d"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୁଇ σ ବନ୍ଧ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "O₂ ର ବନ୍ଧ କ୍ରମ:",
+   "options": [
+    "2",
+    "1",
+    "2.5",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "(10 − 6)/2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁଟି ପାରାମ୍ୟାଗ୍ନେଟିକ୍?",
+   "options": [
+    "O₂",
+    "N₂",
+    "F₂",
+    "C₂"
+   ],
+   "correct_index": 0,
+   "explanation": "2 ଅଯୁଗ୍ମ π* ଇଲେକ୍ଟ୍ରନ୍",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁ ଅଣୁର ଡାଇପୋଲ୍ ମୋମେଣ୍ଟ ଶୂନ?",
+   "options": [
+    "BF₃",
+    "NF₃",
+    "H₂O",
+    "SO₂"
+   ],
+   "correct_index": 0,
+   "explanation": "ସମମିତ ସମତଳ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "C₂H₄ ରେ σ ଓ π ବନ୍ଧ ସଂଖ୍ୟା:",
+   "options": [
+    "5σ, 1π",
+    "4σ, 2π",
+    "6σ, 0π",
+    "3σ, 2π"
+   ],
+   "correct_index": 0,
+   "explanation": "4 C–H + C=C",
+   "difficulty": "medium"
+  },
+  {
+   "text": "SF₆ ରେ S ର ସଂକରଣ:",
+   "options": [
+    "sp³d²",
+    "sp³d",
+    "sp³",
+    "dsp²"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅଷ୍ଟଫଳକ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "XeF₂ ର ଆକୃତି:",
+   "options": [
+    "ସରଳରୈଖିକ",
+    "ବଙ୍କା",
+    "ବର୍ଗ ସମତଳ",
+    "ଚତୁଷ୍ଫଳକ"
+   ],
+   "correct_index": 0,
+   "explanation": "ବିଷୁବରେ 3 ଏକକ ଯୋଡ଼ା",
+   "difficulty": "medium"
+  },
+  {
+   "text": "O₂, O₂⁺ ଓ O₂⁻ ର ବନ୍ଧ ଦୈର୍ଘ୍ୟ କ୍ରମ:",
+   "options": [
+    "O₂⁻ > O₂ > O₂⁺",
+    "O₂⁺ > O₂ > O₂⁻",
+    "O₂ > O₂⁺ > O₂⁻",
+    "O₂⁻ > O₂⁺ > O₂"
+   ],
+   "correct_index": 0,
+   "explanation": "ବନ୍ଧ କ୍ରମ 1.5, 2, 2.5",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ବନ୍ଧ କୋଣ କମିବା କ୍ରମ:",
+   "options": [
+    "CH₄ > NH₃ > H₂O",
+    "H₂O > NH₃ > CH₄",
+    "NH₃ > CH₄ > H₂O",
+    "CH₄ > H₂O > NH₃"
+   ],
+   "correct_index": 0,
+   "explanation": "109.5°, 107°, 104.5°",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଜଳର ସ୍ଫୁଟନାଙ୍କ H₂S ଠାରୁ ବହୁତ ଅଧିକ କାରଣ:",
+   "options": [
+    "ହାଇଡ୍ରୋଜେନ୍ ବନ୍ଧ",
+    "ଅଧିକ ବସ୍ତୁତ୍ୱ",
+    "ଆୟନିକ ବନ୍ଧ",
+    "ଧାତବ ବନ୍ଧ"
+   ],
+   "correct_index": 0,
+   "explanation": "O ଛୋଟ ଓ ବିଦ୍ୟୁତ୍ଋଣାତ୍ମକ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "କେଉଁ ଯୌଗିକର ସହସଂଯୋଜୀ ଗୁଣ ସର୍ବାଧିକ?",
+   "options": [
+    "LiI",
+    "LiF",
+    "LiCl",
+    "LiBr"
+   ],
+   "correct_index": 0,
+   "explanation": "ଫାଜାନ୍: ବଡ଼ ଆନାୟନ",
+   "difficulty": "hard"
+  },
+  {
+   "text": "XeF₄ ରେ Xe ଉପରେ ଏକକ ଯୋଡ଼ା ସଂଖ୍ୟା:",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "4 ଇଲେକ୍ଟ୍ରନ୍",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କେଉଁ ଯୋଡ଼ିର ଆକୃତି ସମାନ?",
+   "options": [
+    "CO₂ ଓ N₂O",
+    "CO₂ ଓ SO₂",
+    "BF₃ ଓ NH₃",
+    "CH₄ ଓ SF₄"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉଭୟ ସରଳରୈଖିକ",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କାହାର ଜାଲକ ଶକ୍ତି ସର୍ବାଧିକ?",
+   "options": [
+    "MgO",
+    "NaCl",
+    "KCl",
+    "NaF"
+   ],
+   "correct_index": 0,
+   "explanation": "ଚାର୍ଜ 2+ ଓ 2−",
+   "difficulty": "medium"
+  }
+ ]
+}

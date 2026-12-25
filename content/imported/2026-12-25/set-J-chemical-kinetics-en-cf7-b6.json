@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physical-chemistry",
+ "topicId": "chemical-kinetics",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The half-life of a first-order reaction with k = 0.0693 min⁻¹ (in min) is:",
+   "options": [
+    "10",
+    "0.1",
+    "6.93",
+    "100"
+   ],
+   "correct_index": 0,
+   "explanation": "0.693/k",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For rate = k[A]²[B], doubling both concentrations makes the rate:",
+   "options": [
+    "8 times",
+    "4 times",
+    "6 times",
+    "2 times"
+   ],
+   "correct_index": 0,
+   "explanation": "2² × 2 = 8",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The half-life of a zero-order reaction is proportional to:",
+   "options": [
+    "[A]₀",
+    "1/[A]₀",
+    "[A]₀²",
+    "[A]₀⁰ (no dependence)"
+   ],
+   "correct_index": 0,
+   "explanation": "t½ = [A]₀/2k",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A first-order reaction is 75% complete in 60 min. Its half-life (in min) is:",
+   "options": [
+    "30",
+    "20",
+    "45",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "75% = two half-lives",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The time for 99.9% completion of a first-order reaction is about how many half-lives?",
+   "options": [
+    "10",
+    "5",
+    "3",
+    "100"
+   ],
+   "correct_index": 0,
+   "explanation": "(1/2)¹⁰ ≈ 0.001",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The slope of a plot of ln k against 1/T is:",
+   "options": [
+    "−Eₐ/R",
+    "Eₐ/R",
+    "−R/Eₐ",
+    "ln A"
+   ],
+   "correct_index": 0,
+   "explanation": "ln k = ln A − Eₐ/RT",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Hydrolysis of an ester in excess water is a:",
+   "options": [
+    "pseudo first-order reaction",
+    "zero-order reaction",
+    "third-order reaction",
+    "true second-order reaction"
+   ],
+   "correct_index": 0,
+   "explanation": "The water concentration hardly changes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For 2A → products, [A] falls from 0.5 to 0.4 mol/L in 10 min. The rate of reaction (in mol L⁻¹ min⁻¹) is:",
+   "options": [
+    "0.005",
+    "0.01",
+    "0.02",
+    "0.05"
+   ],
+   "correct_index": 0,
+   "explanation": "½ × 0.1/10",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If the rate doubles for each 10°C rise, how many times does it grow from 20°C to 60°C?",
+   "options": [
+    "16",
+    "8",
+    "4",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "2⁴",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The molecularity of a reaction can never be:",
+   "options": [
+    "zero or a fraction",
+    "one",
+    "two",
+    "three"
+   ],
+   "correct_index": 0,
+   "explanation": "It counts the molecules that collide.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The unit of k is L² mol⁻² s⁻¹. The order of the reaction is:",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "(mol/L)^(1−n) s⁻¹ with n = 3",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The rate constant is 0.02 s⁻¹ at 500 K and 0.08 s⁻¹ at 550 K. Eₐ (R = 8.314, ln 4 = 1.386), in kJ/mol, is about:",
+   "options": [
+    "63.4",
+    "31.7",
+    "126.8",
+    "6.3"
+   ],
+   "correct_index": 0,
+   "explanation": "ln(k₂/k₁) = (Eₐ/R)(1/500 − 1/550)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For A → B of first order, 20% reacts in 10 min. After 20 min the fraction left is:",
+   "options": [
+    "0.64",
+    "0.60",
+    "0.80",
+    "0.36"
+   ],
+   "correct_index": 0,
+   "explanation": "0.8²",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Doubling [A] makes the rate 4 times; doubling [B] leaves it unchanged. The unit of k is:",
+   "options": [
+    "L mol⁻¹ s⁻¹",
+    "s⁻¹",
+    "mol L⁻¹ s⁻¹",
+    "L² mol⁻² s⁻¹"
+   ],
+   "correct_index": 0,
+   "explanation": "Second order",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For a reaction Eₐ(forward) = 80 kJ and ΔH = −30 kJ. Eₐ(backward), in kJ, is:",
+   "options": [
+    "110",
+    "50",
+    "80",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "Eₐ(b) = Eₐ(f) − ΔH",
+   "difficulty": "hard"
+  }
+ ]
+}

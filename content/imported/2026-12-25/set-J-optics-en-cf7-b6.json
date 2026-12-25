@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-electricity-optics-and-modern-physics",
+ "topicId": "optics",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The critical angle for a medium of refractive index 2 in air is:",
+   "options": [
+    "30°",
+    "45°",
+    "60°",
+    "90°"
+   ],
+   "correct_index": 0,
+   "explanation": "sin C = 1/2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Lenses of power +5 D and −3 D are in contact. The focal length of the pair (in cm) is:",
+   "options": [
+    "50",
+    "20",
+    "12.5",
+    "200"
+   ],
+   "correct_index": 0,
+   "explanation": "P = 2 D; f = 0.5 m",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An object is 30 cm from a convex lens of focal length 20 cm. The image distance (in cm) is:",
+   "options": [
+    "60",
+    "12",
+    "30",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "1/v = 1/20 − 1/30",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A prism of angle 60° has minimum deviation 30°. Its refractive index is:",
+   "options": [
+    "√2",
+    "√3",
+    "1.5",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "sin 45°/sin 30°",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In normal adjustment an astronomical telescope has f₀ = 100 cm and fₑ = 5 cm. Its tube length (in cm) and magnifying power are:",
+   "options": [
+    "105, 20",
+    "95, 20",
+    "105, 500",
+    "100, 5"
+   ],
+   "correct_index": 0,
+   "explanation": "L = f₀ + fₑ; m = f₀/fₑ",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A glass lens (n = 1.5) of focal length 20 cm in air is put in water (n = 4/3). Its focal length (in cm) becomes:",
+   "options": [
+    "80",
+    "20",
+    "40",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "(1.5 − 1)/(1.125 − 1) = 4; 4 × 20",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A coin lies under 12 cm of water (n = 4/3). Its apparent depth (in cm) is:",
+   "options": [
+    "9",
+    "16",
+    "8",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "12 ÷ 4/3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In Young's experiment λ = 600 nm, D = 1 m and d = 1 mm. The fringe width (in mm) is:",
+   "options": [
+    "0.6",
+    "6",
+    "0.06",
+    "1.2"
+   ],
+   "correct_index": 0,
+   "explanation": "λD/d",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the whole double-slit apparatus is put in water, the fringe width:",
+   "options": [
+    "decreases",
+    "increases",
+    "stays the same",
+    "becomes zero"
+   ],
+   "correct_index": 0,
+   "explanation": "λ becomes λ/n",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Unpolarised light of intensity I passes through two polaroids whose axes are at 60°. The final intensity is:",
+   "options": [
+    "I/8",
+    "I/4",
+    "I/2",
+    "3I/8"
+   ],
+   "correct_index": 0,
+   "explanation": "(I/2) cos² 60°",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a double-slit experiment the intensities are in the ratio 9 : 1. I(max)/I(min) is:",
+   "options": [
+    "4",
+    "9",
+    "3",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "(3 + 1)²/(3 − 1)²",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In single-slit diffraction with a = 0.1 mm, λ = 500 nm and D = 1 m, the width of the central maximum (in mm) is:",
+   "options": [
+    "10",
+    "5",
+    "2.5",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "2λD/a",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The polarising angle for glass of n = √3 is:",
+   "options": [
+    "60°",
+    "30°",
+    "45°",
+    "53°"
+   ],
+   "correct_index": 0,
+   "explanation": "tan i = n",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The real image of an object by a concave mirror of f = 15 cm is 3 times enlarged. The object distance (in cm) is:",
+   "options": [
+    "20",
+    "10",
+    "45",
+    "60"
+   ],
+   "correct_index": 0,
+   "explanation": "v = 3u: 4/(3u) = 1/15",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A sheet of thickness 6 μm and n = 1.5 covers one slit; λ = 600 nm. The fringes shift by (in fringes):",
+   "options": [
+    "5",
+    "10",
+    "3",
+    "15"
+   ],
+   "correct_index": 0,
+   "explanation": "(n − 1)t/λ",
+   "difficulty": "hard"
+  }
+ ]
+}

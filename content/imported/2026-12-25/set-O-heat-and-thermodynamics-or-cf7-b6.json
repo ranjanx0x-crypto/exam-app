@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "physics",
+ "topicId": "heat-and-thermodynamics",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ତାପଗତିକ ପ୍ରଥମ ନିୟମ କାହାର ସଂରକ୍ଷଣ?",
+   "options": [
+    "ଶକ୍ତି",
+    "ବସ୍ତୁତ୍ୱ",
+    "ସଂବେଗ",
+    "ଏଣ୍ଟ୍ରୋପି"
+   ],
+   "correct_index": 0,
+   "explanation": "ΔQ = ΔU + ΔW",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଗ୍ୟାସ୍ 500 J ତାପ ନେଇ 200 J କାର୍ଯ୍ୟ କରେ। ଅନ୍ତର୍ନିହିତ ଶକ୍ତି ବଦଳ (J):",
+   "options": [
+    "300",
+    "700",
+    "−300",
+    "200"
+   ],
+   "correct_index": 0,
+   "explanation": "ΔU = Q − W",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କାର୍ଣ୍ଣୋ ଇଞ୍ଜିନ୍ 500 K ଓ 300 K ମଧ୍ୟରେ। ଦକ୍ଷତା (%):",
+   "options": [
+    "40",
+    "60",
+    "66.7",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "1 − 300/500",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଆଦର୍ଶ ଗ୍ୟାସ୍‌ର ସମତାପୀ ପରିବର୍ତ୍ତନରେ କ'ଣ ଶୂନ?",
+   "options": [
+    "ଅନ୍ତର୍ନିହିତ ଶକ୍ତିର ପରିବର୍ତ୍ତନ",
+    "କାର୍ଯ୍ୟ",
+    "ତାପ ବିନିମୟ",
+    "ଆୟତନ ପରିବର୍ତ୍ତନ"
+   ],
+   "correct_index": 0,
+   "explanation": "U କେବଳ T ଉପରେ ନିର୍ଭର।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଆଡିଆବାଟିକ୍ ପ୍ରସାରଣରେ ଗ୍ୟାସ୍:",
+   "options": [
+    "ଥଣ୍ଡା ହୁଏ",
+    "ଗରମ ହୁଏ",
+    "ତାପମାତ୍ରା ରଖେ",
+    "ତାପ ଶୋଷେ"
+   ],
+   "correct_index": 0,
+   "explanation": "ΔQ = 0, so ΔU = −W",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକପରମାଣୁକ ଗ୍ୟାସ୍ ସ୍ଥିର ଚାପରେ Q ତାପ ପାଏ। ଅନ୍ତର୍ନିହିତ ଶକ୍ତି ବଢ଼ାଉଥିବା ଅଂଶ:",
+   "options": [
+    "3/5",
+    "2/5",
+    "5/7",
+    "1/3"
+   ],
+   "correct_index": 0,
+   "explanation": "Cv/Cp = 3/5",
+   "difficulty": "hard"
+  },
+  {
+   "text": "P ଚାପର ଦ୍ୱିପରମାଣୁକ ଗ୍ୟାସ୍ (γ = 1.4) ହଠାତ୍ 1/32 ଆୟତନକୁ ଚାପାଗଲା। ଚାପ ହୁଏ:",
+   "options": [
+    "128P",
+    "32P",
+    "64P",
+    "16P"
+   ],
+   "correct_index": 0,
+   "explanation": "32^1.4 = 2⁷",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଆଦର୍ଶ ରେଫ୍ରିଜରେଟର 250 K ଓ 300 K ମଧ୍ୟରେ। ଏହାର ଦକ୍ଷତା ଗୁଣାଙ୍କ (COP):",
+   "options": [
+    "5",
+    "6",
+    "1.2",
+    "0.17"
+   ],
+   "correct_index": 0,
+   "explanation": "T₂/(T₁ − T₂)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କେଉଁ ତାପମାତ୍ରାରେ rms ବେଗ 300 K ର ଦୁଇଗୁଣ (K)?",
+   "options": [
+    "1,200",
+    "600",
+    "900",
+    "424"
+   ],
+   "correct_index": 0,
+   "explanation": "v² ∝ T",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଆଦର୍ଶ ଗ୍ୟାସ୍ ଅଣୁର ହାରାହାରି ସ୍ଥାନାନ୍ତର ଗତିଜ ଶକ୍ତି:",
+   "options": [
+    "3kT/2",
+    "kT/2",
+    "kT",
+    "5kT/2"
+   ],
+   "correct_index": 0,
+   "explanation": "3 ସ୍ୱାତନ୍ତ୍ର୍ୟ କୋଟି",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସମାନ ତାପମାତ୍ରାରେ H₂ ଓ O₂ ର rms ବେଗ ଅନୁପାତ:",
+   "options": [
+    "4 : 1",
+    "16 : 1",
+    "1 : 4",
+    "2 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "√(32/2)",
+   "difficulty": "medium"
+  },
+  {
+   "text": "10 m ଇସ୍ପାତ ରେଳ 50 °C ଗରମ ହୁଏ (α = 1.2 × 10⁻⁵ /°C)। ପ୍ରସାରଣ (mm):",
+   "options": [
+    "6",
+    "0.6",
+    "60",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "LαΔT",
+   "difficulty": "medium"
+  },
+  {
+   "text": "K ଓ 3K ପରିବାହିତାର ଦୁଇ ସମାନ ଦଣ୍ଡ 100 °C (K ପ୍ରାନ୍ତ) ଓ 0 °C ମଧ୍ୟରେ ଯୋଡ଼ା। ସଂଯୋଗ ସ୍ଥଳର ତାପମାତ୍ରା (°C):",
+   "options": [
+    "25",
+    "75",
+    "50",
+    "33"
+   ],
+   "correct_index": 0,
+   "explanation": "K(100 − θ) = 3Kθ",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କୃଷ୍ଣ ବସ୍ତୁର ତାପମାତ୍ରା 300 K ରୁ 600 K ହେଲେ ବିକିରିତ ପାୱାର ହୁଏ:",
+   "options": [
+    "16 ଗୁଣ",
+    "2 ଗୁଣ",
+    "4 ଗୁଣ",
+    "8 ଗୁଣ"
+   ],
+   "correct_index": 0,
+   "explanation": "P ∝ T⁴",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0 °C ର 10 g ବରଫକୁ 20 °C ଜଳ କରିବା ତାପ (L = 80 cal/g), cal:",
+   "options": [
+    "1,000",
+    "800",
+    "200",
+    "1,600"
+   ],
+   "correct_index": 0,
+   "explanation": "800 + 200",
+   "difficulty": "medium"
+  }
+ ]
+}

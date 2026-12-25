@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physical-chemistry",
+ "topicId": "chemical-bonding-and-molecular-structure",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The shape of NH₃ is:",
+   "options": [
+    "trigonal pyramidal",
+    "trigonal planar",
+    "tetrahedral",
+    "T-shaped"
+   ],
+   "correct_index": 0,
+   "explanation": "3 bonds, 1 lone pair",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The hybridisation of carbon in ethyne is:",
+   "options": [
+    "sp",
+    "sp²",
+    "sp³",
+    "sp³d"
+   ],
+   "correct_index": 0,
+   "explanation": "Two σ bonds",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The bond order of O₂ is:",
+   "options": [
+    "2",
+    "1",
+    "2.5",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "(10 − 6)/2",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is paramagnetic?",
+   "options": [
+    "O₂",
+    "N₂",
+    "F₂",
+    "C₂"
+   ],
+   "correct_index": 0,
+   "explanation": "2 unpaired π* electrons",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which molecule has zero dipole moment?",
+   "options": [
+    "BF₃",
+    "NF₃",
+    "H₂O",
+    "SO₂"
+   ],
+   "correct_index": 0,
+   "explanation": "Symmetric planar",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The number of σ and π bonds in C₂H₄ is:",
+   "options": [
+    "5σ, 1π",
+    "4σ, 2π",
+    "6σ, 0π",
+    "3σ, 2π"
+   ],
+   "correct_index": 0,
+   "explanation": "4 C–H + C=C",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The hybridisation of S in SF₆ is:",
+   "options": [
+    "sp³d²",
+    "sp³d",
+    "sp³",
+    "dsp²"
+   ],
+   "correct_index": 0,
+   "explanation": "Octahedral",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The shape of XeF₂ is:",
+   "options": [
+    "linear",
+    "bent",
+    "square planar",
+    "tetrahedral"
+   ],
+   "correct_index": 0,
+   "explanation": "3 lone pairs at the equator",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The order of bond length in O₂, O₂⁺ and O₂⁻ is:",
+   "options": [
+    "O₂⁻ > O₂ > O₂⁺",
+    "O₂⁺ > O₂ > O₂⁻",
+    "O₂ > O₂⁺ > O₂⁻",
+    "O₂⁻ > O₂⁺ > O₂"
+   ],
+   "correct_index": 0,
+   "explanation": "Bond orders 1.5, 2, 2.5",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The bond angles decrease in the order:",
+   "options": [
+    "CH₄ > NH₃ > H₂O",
+    "H₂O > NH₃ > CH₄",
+    "NH₃ > CH₄ > H₂O",
+    "CH₄ > H₂O > NH₃"
+   ],
+   "correct_index": 0,
+   "explanation": "109.5°, 107°, 104.5°",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The boiling point of water is far above that of H₂S because of:",
+   "options": [
+    "hydrogen bonding",
+    "larger mass",
+    "ionic bonding",
+    "metallic bonding"
+   ],
+   "correct_index": 0,
+   "explanation": "O is small and electronegative.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which compound has the most covalent character?",
+   "options": [
+    "LiI",
+    "LiF",
+    "LiCl",
+    "LiBr"
+   ],
+   "correct_index": 0,
+   "explanation": "Fajans: large anion",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of lone pairs on Xe in XeF₄ is:",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "8 − 4 = 4 electrons",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which pair has the same shape?",
+   "options": [
+    "CO₂ and N₂O",
+    "CO₂ and SO₂",
+    "BF₃ and NH₃",
+    "CH₄ and SF₄"
+   ],
+   "correct_index": 0,
+   "explanation": "Both linear",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which has the greatest lattice energy?",
+   "options": [
+    "MgO",
+    "NaCl",
+    "KCl",
+    "NaF"
+   ],
+   "correct_index": 0,
+   "explanation": "Charges 2+ and 2−",
+   "difficulty": "medium"
+  }
+ ]
+}

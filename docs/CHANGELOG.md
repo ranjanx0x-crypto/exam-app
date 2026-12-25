@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.12.17 — 2026-12-25 — First sets for ten more exams
+- 387 new sets (192 EN + 195 OR, 5,743 Q live, 2 duplicate drops), as EN / OR: CHSL 7 / 10, RRB NTPC 27 / 27, CHSE +2 Science 35 / 35, OJEE 11 / 11, CBSE Class 10 4 / 4, CBSE Class 12 34 / 34, CUET 34 / 34, NEET 19 / 19, JEE Main 11 / 11, IBPS PO 10 / 10.
+- **Shared sets:** only 1,015 different questions were written, each in English and Odia. Exams with the same syllabus topic got the same set (e.g. electrostatics in CHSE, CBSE 12, CUET and NEET), so a student preparing for two of them will see repeats. JEE Main, NEET and IBPS PO sets are therefore closer to class 12 / SSC level than to those exams' hardest questions.
+- CHSL now has a set in every topic. RRB NTPC lacks only current events, statement and conclusion, and maps and graphs. Second sets were not started.
+- Alcohols/phenols/ethers and aldehydes/ketones/acids have 10 questions per set, not 15 (CHSE, CBSE 12, CUET).
+- Checks: a script compared the marked answer with a formula for 386 of the 1,015 questions. The rest, including all history, polity, biology and most chemistry facts, were written from knowledge and not looked up in a source.
+
 ## 0.12.17 — 2026-12-25 — SSC mock tests; five unreadable sets repaired
 - SSC CGL and SSC CHSL now have an exam guide and a Tier-I mock (100 Q, 60 min, -0.50), taken from the official 2026 notices on ssc.gov.in. The real exam's 15-minute timer per subject is shown as a note; the app uses one 60-minute timer.
 - Fixed live data: 5 EN sets patched by hand on 2026-12-14 had no question ids, so the app could not open them (english-grammar en-1 for OSSC CGL and Police SI, grammar-and-usage en-1 for OSSSC, grammar en-1 for BSE, blood-relations en-1 for OSSC CGL). Added ids q1-q15 only.

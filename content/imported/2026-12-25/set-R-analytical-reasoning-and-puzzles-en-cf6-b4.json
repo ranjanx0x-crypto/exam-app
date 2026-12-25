@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "analytical-reasoning-and-puzzles",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Five friends stand in a line. Ravi is ahead of Sita, Sita is ahead of Tapan, and Ravi is behind Uma. Vani is last. Who is first?",
+   "options": [
+    "Uma",
+    "Ravi",
+    "Sita",
+    "Tapan"
+   ],
+   "correct_index": 0,
+   "explanation": "Uma, Ravi, Sita, Tapan, Vani",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In a row of 25 students Asha is 9th from the left. What is her place from the right?",
+   "options": [
+    "17",
+    "16",
+    "18",
+    "15"
+   ],
+   "correct_index": 0,
+   "explanation": "25 − 9 + 1 = 17",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A man walks 6 km north, then 8 km east. How far is he from the start (in km)?",
+   "options": [
+    "10",
+    "14",
+    "12",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "√(36 + 64) = 10",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Rina faces east, turns right, then turns right again and then left. Which way does she face now?",
+   "options": [
+    "South",
+    "North",
+    "West",
+    "East"
+   ],
+   "correct_index": 0,
+   "explanation": "East → south → west → south",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If 1 January is a Thursday in an ordinary year, what day is 1 February?",
+   "options": [
+    "Sunday",
+    "Saturday",
+    "Monday",
+    "Thursday"
+   ],
+   "correct_index": 0,
+   "explanation": "31 days = 4 weeks + 3 days",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the angle between the hands of a clock at 3:30 (in degrees)?",
+   "options": [
+    "75",
+    "90",
+    "105",
+    "60"
+   ],
+   "correct_index": 0,
+   "explanation": "180 − 105 = 75",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A, B, C, D are of different heights. A is taller than B but shorter than C. D is the tallest. Who is the shortest?",
+   "options": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "D > C > A > B",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a row, Amit is 12th from the left and Bina 18th from the right. After they swap places Amit becomes 20th from the left. How many people are in the row?",
+   "options": [
+    "37",
+    "38",
+    "36",
+    "29"
+   ],
+   "correct_index": 0,
+   "explanation": "20 + 18 − 1 = 37",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Six people A–F sit round a table facing the centre. A is opposite D, B is to the immediate right of A, and C is opposite B. Who sits opposite E?",
+   "options": [
+    "F",
+    "C",
+    "A",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "Opposite pairs: A–D, B–C, so E–F",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which day was 15 August 1947?",
+   "options": [
+    "Friday",
+    "Thursday",
+    "Saturday",
+    "Sunday"
+   ],
+   "correct_index": 0,
+   "explanation": "1946 years give 2 odd days and 227 days of 1947 give 3; 2 + 3 = 5 = Friday",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Four boxes P, Q, R, S are stacked. Q is just above R, P is not at the top or bottom, and S is at the bottom. Which box is at the top?",
+   "options": [
+    "Q",
+    "R",
+    "P",
+    "S"
+   ],
+   "correct_index": 0,
+   "explanation": "Top to bottom: Q, R, P, S",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a class of 40, 22 play cricket, 18 play football and 7 play both. How many play neither?",
+   "options": [
+    "7",
+    "0",
+    "5",
+    "11"
+   ],
+   "correct_index": 0,
+   "explanation": "40 − (22 + 18 − 7) = 7",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If the day before yesterday was Monday, what day is tomorrow?",
+   "options": [
+    "Thursday",
+    "Wednesday",
+    "Friday",
+    "Tuesday"
+   ],
+   "correct_index": 0,
+   "explanation": "Today is Wednesday.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A father is 4 times as old as his son. In 20 years he will be twice as old. What is the son's age now?",
+   "options": [
+    "10",
+    "8",
+    "12",
+    "15"
+   ],
+   "correct_index": 0,
+   "explanation": "4x + 20 = 2x + 40 → x = 10",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many times do the hands of a clock coincide in 24 hours?",
+   "options": [
+    "22",
+    "24",
+    "12",
+    "23"
+   ],
+   "correct_index": 0,
+   "explanation": "11 times in 12 hours",
+   "difficulty": "hard"
+  }
+ ]
+}

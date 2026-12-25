@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "reasoning-ability",
+ "topicId": "blood-relations",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Your mother's brother is your:",
+   "options": [
+    "Maternal uncle",
+    "Paternal uncle",
+    "Cousin",
+    "Nephew"
+   ],
+   "correct_index": 0,
+   "explanation": "Mother's side",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A is B's father and C is A's father. How is C related to B?",
+   "options": [
+    "Grandfather",
+    "Uncle",
+    "Brother",
+    "Father-in-law"
+   ],
+   "correct_index": 0,
+   "explanation": "C → A → B",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Pointing to a photo, Ravi says, 'She is the only daughter of my mother.' How is the girl related to Ravi?",
+   "options": [
+    "Sister",
+    "Mother",
+    "Daughter",
+    "Cousin"
+   ],
+   "correct_index": 0,
+   "explanation": "Mother's daughter is his sister.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "P is Q's brother, Q is R's sister and R is S's father. How is P related to S?",
+   "options": [
+    "Uncle",
+    "Father",
+    "Brother",
+    "Grandfather"
+   ],
+   "correct_index": 0,
+   "explanation": "P is the father's brother.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A woman says of a man, 'His mother is the only daughter of my father.' How is the woman related to the man?",
+   "options": [
+    "Mother",
+    "Sister",
+    "Aunt",
+    "Grandmother"
+   ],
+   "correct_index": 0,
+   "explanation": "The only daughter of her father is herself.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If A + B means A is the father of B and A × B means A is the sister of B, what does P × Q + R mean?",
+   "options": [
+    "P is R's paternal aunt",
+    "P is R's mother",
+    "P is R's sister",
+    "P is R's niece"
+   ],
+   "correct_index": 0,
+   "explanation": "P is the sister of R's father.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Mohan's father has only one sister, Sita. Sita's son is Hari. How is Hari related to Mohan?",
+   "options": [
+    "Cousin",
+    "Nephew",
+    "Uncle",
+    "Brother-in-law"
+   ],
+   "correct_index": 0,
+   "explanation": "Father's sister's son",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A family has 6 members: A and B are a couple; C and D are their children; E is C's wife; F is E's son. How is F related to A, who is male?",
+   "options": [
+    "Grandson",
+    "Son",
+    "Nephew",
+    "Son-in-law"
+   ],
+   "correct_index": 0,
+   "explanation": "F is the son of A's son C.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Introducing a man, a girl said, 'His brother's father is the only son of my grandfather.' How is the man related to the girl?",
+   "options": [
+    "Brother",
+    "Father",
+    "Uncle",
+    "Cousin"
+   ],
+   "correct_index": 0,
+   "explanation": "The grandfather's only son is the girl's father.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Your father's sister's husband is your:",
+   "options": [
+    "Uncle (pisa)",
+    "Grandfather",
+    "Brother-in-law",
+    "Cousin"
+   ],
+   "correct_index": 0,
+   "explanation": "Father's sister is the paternal aunt.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "X is the son of Y's son. Y is a woman. How is Y related to X?",
+   "options": [
+    "Grandmother",
+    "Mother",
+    "Aunt",
+    "Sister"
+   ],
+   "correct_index": 0,
+   "explanation": "Son's son is a grandson.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A is the mother of B. B is the sister of C, a man. D is C's son, E is D's brother and F is E's mother. How is F related to A?",
+   "options": [
+    "Daughter-in-law",
+    "Daughter",
+    "Sister",
+    "Granddaughter"
+   ],
+   "correct_index": 0,
+   "explanation": "C is A's son and F is C's wife.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Anil's wife is the only daughter-in-law of Gopal. How is Gopal related to Anil?",
+   "options": [
+    "Father",
+    "Father-in-law",
+    "Brother",
+    "Uncle"
+   ],
+   "correct_index": 0,
+   "explanation": "A daughter-in-law is a son's wife.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "There are two fathers, two sons and one grandfather in a room. What is the least number of people?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "Grandfather, father, son",
+   "difficulty": "hard"
+  },
+  {
+   "text": "L is M's daughter and N's sister. N is a boy. How is N related to M?",
+   "options": [
+    "Son",
+    "Brother",
+    "Father",
+    "Nephew"
+   ],
+   "correct_index": 0,
+   "explanation": "N is the brother of M's child.",
+   "difficulty": "medium"
+  }
+ ]
+}

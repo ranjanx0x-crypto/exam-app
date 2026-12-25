@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "analogies-similarities-and-differences",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Pen : Write :: Knife : ?",
+   "options": [
+    "Cut",
+    "Sharp",
+    "Steel",
+    "Kitchen"
+   ],
+   "correct_index": 0,
+   "explanation": "The second word is the use of the first.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Complete the pair: 16 : 4 :: 81 : ?",
+   "options": [
+    "9",
+    "27",
+    "8",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "√81 = 9",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Find the odd one out.",
+   "options": [
+    "Whale",
+    "Shark",
+    "Rohu",
+    "Tuna"
+   ],
+   "correct_index": 0,
+   "explanation": "A whale is a mammal; the others are fish.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Complete the pair: 6 : 42 :: 9 : ?",
+   "options": [
+    "90",
+    "81",
+    "72",
+    "99"
+   ],
+   "correct_index": 0,
+   "explanation": "n(n + 1): 9 × 10 = 90",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the odd number: 27, 64, 125, 144.",
+   "options": [
+    "144",
+    "27",
+    "64",
+    "125"
+   ],
+   "correct_index": 0,
+   "explanation": "The others are perfect cubes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Complete the pair: BDF : GIK :: LNP : ?",
+   "options": [
+    "QSU",
+    "QRS",
+    "RTV",
+    "PRT"
+   ],
+   "correct_index": 0,
+   "explanation": "Each letter moves 5 places.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Odisha : Bhubaneswar :: Assam : ?",
+   "options": [
+    "Dispur",
+    "Guwahati",
+    "Shillong",
+    "Agartala"
+   ],
+   "correct_index": 0,
+   "explanation": "State and its capital.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which letter group is different: ACE, KMO, PRT, UWZ?",
+   "options": [
+    "UWZ",
+    "ACE",
+    "KMO",
+    "PRT"
+   ],
+   "correct_index": 0,
+   "explanation": "The others have gaps +2, +2; UWZ has +2, +3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Thermometer : Temperature :: Barometer : ?",
+   "options": [
+    "Atmospheric pressure",
+    "Humidity",
+    "Wind speed",
+    "Rainfall"
+   ],
+   "correct_index": 0,
+   "explanation": "Instrument and what it measures.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(4, 20, 6) follows a rule. Which set follows the same rule?",
+   "options": [
+    "(7, 30, 8)",
+    "(5, 24, 9)",
+    "(8, 32, 6)",
+    "(9, 40, 10)"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × (first + third): 2 × 10 = 20, 2 × 15 = 30",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the odd pair: 7–50, 9–82, 11–122, 13–168.",
+   "options": [
+    "13–168",
+    "7–50",
+    "9–82",
+    "11–122"
+   ],
+   "correct_index": 0,
+   "explanation": "n² + 1: 13² + 1 = 170",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Complete the pair: MASTER : OCUVGT :: LABOUR : ?",
+   "options": [
+    "NCDQWT",
+    "NBDQWT",
+    "NCDRWT",
+    "MCDQWS"
+   ],
+   "correct_index": 0,
+   "explanation": "Each letter + 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the odd one out.",
+   "options": [
+    "Tomato",
+    "Carrot",
+    "Radish",
+    "Beetroot"
+   ],
+   "correct_index": 0,
+   "explanation": "A tomato is a fruit; the others are roots.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In what way are gold, silver and copper alike?",
+   "options": [
+    "All are metals",
+    "All are alloys",
+    "All are liquids",
+    "All are non-metals"
+   ],
+   "correct_index": 0,
+   "explanation": "They are metallic elements.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Complete the pair: 8 : 28 :: 27 : ?",
+   "options": [
+    "65",
+    "63",
+    "60",
+    "126"
+   ],
+   "correct_index": 0,
+   "explanation": "2³ : 3³ + 1; 3³ : 4³ + 1 = 65",
+   "difficulty": "hard"
+  }
+ ]
+}

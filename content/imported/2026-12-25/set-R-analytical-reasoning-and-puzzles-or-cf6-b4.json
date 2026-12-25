@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "analytical-reasoning-and-puzzles",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ପାଞ୍ଚ ବନ୍ଧୁ ଧାଡ଼ିରେ ଅଛନ୍ତି। ରବି ସୀତାଙ୍କ ଆଗରେ, ସୀତା ତପନଙ୍କ ଆଗରେ ଓ ରବି ଉମାଙ୍କ ପଛରେ। ବାଣୀ ଶେଷରେ। ପ୍ରଥମ କିଏ?",
+   "options": [
+    "ଉମା",
+    "ରବି",
+    "ସୀତା",
+    "ତପନ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉମା, ରବି, ସୀତା, ତପନ, ବାଣୀ",
+   "difficulty": "easy"
+  },
+  {
+   "text": "25 ଛାତ୍ରଙ୍କ ଧାଡ଼ିରେ ଆଶା ବାମରୁ 9ମ। ଡାହାଣରୁ କେତେତମ?",
+   "options": [
+    "17",
+    "16",
+    "18",
+    "15"
+   ],
+   "correct_index": 0,
+   "explanation": "25 − 9 + 1 = 17",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଜଣେ 6 କିମି ଉତ୍ତର ଓ 8 କିମି ପୂର୍ବକୁ ଗଲେ। ଆରମ୍ଭ ସ୍ଥାନରୁ କେତେ ଦୂର (କିମି)?",
+   "options": [
+    "10",
+    "14",
+    "12",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "√(36 + 64) = 10",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ରୀନା ପୂର୍ବକୁ ମୁହଁ କରି ଡାହାଣକୁ, ପୁଣି ଡାହାଣକୁ ଓ ତା'ପରେ ବାମକୁ ବୁଲିଲେ। ଏବେ କେଉଁ ଦିଗକୁ ମୁହଁ?",
+   "options": [
+    "ଦକ୍ଷିଣ",
+    "ଉତ୍ତର",
+    "ପଶ୍ଚିମ",
+    "ପୂର୍ବ"
+   ],
+   "correct_index": 0,
+   "explanation": "ପୂର୍ବ → ଦକ୍ଷିଣ → ପଶ୍ଚିମ → ଦକ୍ଷିଣ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସାଧାରଣ ବର୍ଷରେ 1 ଜାନୁଆରୀ ଗୁରୁବାର ହେଲେ, 1 ଫେବୃଆରୀ କେଉଁ ବାର?",
+   "options": [
+    "ରବିବାର",
+    "ଶନିବାର",
+    "ସୋମବାର",
+    "ଗୁରୁବାର"
+   ],
+   "correct_index": 0,
+   "explanation": "31 ଦିନ = 4 ସପ୍ତାହ + 3 ଦିନ",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3:30 ବେଳେ ଘଣ୍ଟାର ଦୁଇ କଣ୍ଟା ମଧ୍ୟରେ କୋଣ କେତେ (ଡିଗ୍ରୀ)?",
+   "options": [
+    "75",
+    "90",
+    "105",
+    "60"
+   ],
+   "correct_index": 0,
+   "explanation": "180 − 105 = 75",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A, B, C, D ଭିନ୍ନ ଉଚ୍ଚତାର। A, B ଠାରୁ ଡେଙ୍ଗା କିନ୍ତୁ C ଠାରୁ ଗେଡ଼ା। D ସବୁଠାରୁ ଡେଙ୍ଗା। ସବୁଠାରୁ ଗେଡ଼ା କିଏ?",
+   "options": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "D > C > A > B",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଧାଡ଼ିରେ ଅମିତ ବାମରୁ 12ତମ ଓ ବୀଣା ଡାହାଣରୁ 18ତମ। ସ୍ଥାନ ବଦଳାଇବା ପରେ ଅମିତ ବାମରୁ 20ତମ ହେଲେ। ଧାଡ଼ିରେ କେତେ ଜଣ?",
+   "options": [
+    "37",
+    "38",
+    "36",
+    "29"
+   ],
+   "correct_index": 0,
+   "explanation": "20 + 18 − 1 = 37",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A–F ଛଅ ଜଣ ଗୋଲ ଟେବୁଲରେ କେନ୍ଦ୍ରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। A, D ର ସାମ୍ନାରେ; B, A ର ଠିକ୍ ଡାହାଣରେ; C, B ର ସାମ୍ନାରେ। E ର ସାମ୍ନାରେ କିଏ?",
+   "options": [
+    "F",
+    "C",
+    "A",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "ସାମ୍ନା ଯୋଡ଼ି: A–D, B–C, ତେଣୁ E–F",
+   "difficulty": "hard"
+  },
+  {
+   "text": "15 ଅଗଷ୍ଟ 1947 କେଉଁ ବାର ଥିଲା?",
+   "options": [
+    "ଶୁକ୍ରବାର",
+    "ଗୁରୁବାର",
+    "ଶନିବାର",
+    "ରବିବାର"
+   ],
+   "correct_index": 0,
+   "explanation": "1946 ବର୍ଷରୁ 2 ଓ 1947 ର 227 ଦିନରୁ 3 ବିଜୋଡ଼ ଦିନ; 2 + 3 = 5 = ଶୁକ୍ରବାର",
+   "difficulty": "hard"
+  },
+  {
+   "text": "P, Q, R, S ଚାରି ବାକ୍ସ ଥାକ ହୋଇଛି। Q ଠିକ୍ R ଉପରେ, S ସବା ତଳେ ଓ P ଉପରେ କିମ୍ବା ତଳେ ନୁହେଁ। ସବା ଉପରେ କେଉଁଟି?",
+   "options": [
+    "Q",
+    "R",
+    "P",
+    "S"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉପରୁ ତଳ: Q, R, P, S",
+   "difficulty": "hard"
+  },
+  {
+   "text": "40 ଜଣଙ୍କ ଶ୍ରେଣୀରେ 22 କ୍ରିକେଟ୍, 18 ଫୁଟବଲ୍ ଓ 7 ଉଭୟ ଖେଳନ୍ତି। କେତେ ଜଣ କୌଣସିଟି ଖେଳନ୍ତି ନାହିଁ?",
+   "options": [
+    "7",
+    "0",
+    "5",
+    "11"
+   ],
+   "correct_index": 0,
+   "explanation": "40 − (22 + 18 − 7) = 7",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଗତ ପଅରଦିନ ସୋମବାର ଥିଲେ, ଆସନ୍ତାକାଲି କେଉଁ ବାର?",
+   "options": [
+    "ଗୁରୁବାର",
+    "ବୁଧବାର",
+    "ଶୁକ୍ରବାର",
+    "ମଙ୍ଗଳବାର"
+   ],
+   "correct_index": 0,
+   "explanation": "ଆଜି ବୁଧବାର।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ବାପାଙ୍କ ବୟସ ପୁଅର 4 ଗୁଣ। 20 ବର୍ଷ ପରେ 2 ଗୁଣ ହେବ। ପୁଅର ବର୍ତ୍ତମାନ ବୟସ କେତେ?",
+   "options": [
+    "10",
+    "8",
+    "12",
+    "15"
+   ],
+   "correct_index": 0,
+   "explanation": "4x + 20 = 2x + 40 → x = 10",
+   "difficulty": "medium"
+  },
+  {
+   "text": "24 ଘଣ୍ଟାରେ ଘଣ୍ଟାର ଦୁଇ କଣ୍ଟା କେତେ ଥର ମିଶନ୍ତି?",
+   "options": [
+    "22",
+    "24",
+    "12",
+    "23"
+   ],
+   "correct_index": 0,
+   "explanation": "12 ଘଣ୍ଟାରେ 11 ଥର",
+   "difficulty": "hard"
+  }
+ ]
+}

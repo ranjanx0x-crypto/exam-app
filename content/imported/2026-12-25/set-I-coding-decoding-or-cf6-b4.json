@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "reasoning-ability",
+ "topicId": "coding-decoding",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "CAT ର ସଙ୍କେତ DBU ହେଲେ, DOG ର ସଙ୍କେତ କ'ଣ?",
+   "options": [
+    "EPH",
+    "EOH",
+    "CNF",
+    "FPH"
+   ],
+   "correct_index": 0,
+   "explanation": "+1",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A = 1, B = 2, … ହେଲେ BAD ର ଯୋଗଫଳ କେତେ?",
+   "options": [
+    "7",
+    "8",
+    "6",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "2 + 1 + 4 = 7",
+   "difficulty": "easy"
+  },
+  {
+   "text": "TRAIN ର ସଙ୍କେତ WUDLQ ହେଲେ, PLANE ର ସଙ୍କେତ କ'ଣ?",
+   "options": [
+    "SODQH",
+    "SODPH",
+    "RODQH",
+    "SOCQH"
+   ],
+   "correct_index": 0,
+   "explanation": "+3",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପ୍ରତି ଅକ୍ଷରକୁ ତାର ବିପରୀତ (A↔Z, B↔Y) ଦ୍ୱାରା ବଦଳାଇଲେ RAIL ର ସଙ୍କେତ କ'ଣ?",
+   "options": [
+    "IZRO",
+    "IZSO",
+    "JZRO",
+    "IYRO"
+   ],
+   "correct_index": 0,
+   "explanation": "R↔I, A↔Z, I↔R, L↔O",
+   "difficulty": "medium"
+  },
+  {
+   "text": "MOTHER ର ସଙ୍କେତ REHTOM ହେଲେ, SISTER ର ସଙ୍କେତ କ'ଣ?",
+   "options": [
+    "RETSIS",
+    "RETSSI",
+    "RESTIS",
+    "SETRIS"
+   ],
+   "correct_index": 0,
+   "explanation": "ଓଲଟା",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ma pa ta' ର ଅର୍ଥ 'boys play well', 'pa sa na' ର ଅର୍ଥ 'girls play here'। 'play' ର ସଙ୍କେତ କ'ଣ?",
+   "options": [
+    "pa",
+    "ma",
+    "sa",
+    "ta"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉଭୟରେ 'pa' ଓ 'play' ସାଧାରଣ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "RED = 27 ଓ BLUE = 40 (A = 1 …) ହେଲେ, GREEN କେତେ?",
+   "options": [
+    "49",
+    "48",
+    "50",
+    "47"
+   ],
+   "correct_index": 0,
+   "explanation": "7 + 18 + 5 + 5 + 14 = 49",
+   "difficulty": "medium"
+  },
+  {
+   "text": "N, T, R, A, I ଅକ୍ଷର ସଜାଇଲେ କେଉଁ ଶବ୍ଦ ମିଳିବ?",
+   "options": [
+    "TRAIN",
+    "TRUCK",
+    "TRAMS",
+    "PAINT"
+   ],
+   "correct_index": 0,
+   "explanation": "N, T, R, A, I → TRAIN",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ଆକାଶ'କୁ 'ସମୁଦ୍ର', 'ସମୁଦ୍ର'କୁ 'ପାଣି', 'ପାଣି'କୁ 'ପବନ' ଓ 'ପବନ'କୁ 'ମେଘ' କୁହାଗଲେ, ଆମେ କ'ଣ ପିଉ?",
+   "options": [
+    "ପବନ",
+    "ପାଣି",
+    "ସମୁଦ୍ର",
+    "ମେଘ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଆମେ ପାଣି ପିଉ, ଯାହାକୁ ପବନ କୁହାଯାଉଛି।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "FRIEND ର ସଙ୍କେତ HUMJTK ହେଲେ, CANDLE ର ସଙ୍କେତ କ'ଣ?",
+   "options": [
+    "EDRIRL",
+    "DCQHQK",
+    "ESJFME",
+    "EDRJRL"
+   ],
+   "correct_index": 0,
+   "explanation": "+2, +3, +4, +5, +6, +7",
+   "difficulty": "hard"
+  },
+  {
+   "text": "1 = K, 2 = L ଓ 3 = M ହେଲେ, 321 କେଉଁ ଅକ୍ଷର ସମୂହ?",
+   "options": [
+    "MLK",
+    "KLM",
+    "MKL",
+    "LMK"
+   ],
+   "correct_index": 0,
+   "explanation": "3 = M, 2 = L, 1 = K",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତରେ 'come here now' = 214 ଓ 'now go' = 45। 'go' ର ସଙ୍କେତ କେତେ?",
+   "options": [
+    "5",
+    "4",
+    "2",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "'now' = 4 (ସାଧାରଣ), ତେଣୁ 'go' = 5",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A = 1, B = 2 … ହେଲେ, 2 21 19 କେଉଁ ଶବ୍ଦ?",
+   "options": [
+    "BUS",
+    "BUT",
+    "CUT",
+    "BUD"
+   ],
+   "correct_index": 0,
+   "explanation": "2 = B, 21 = U, 19 = S",
+   "difficulty": "medium"
+  },
+  {
+   "text": "PAPER ର ସଙ୍କେତ OZODQ ହେଲେ, କେଉଁ ଶବ୍ଦର ସଙ୍କେତ RSNQD?",
+   "options": [
+    "STORE",
+    "STONE",
+    "SHORE",
+    "SCORE"
+   ],
+   "correct_index": 0,
+   "explanation": "ସଙ୍କେତ −1, ତେଣୁ 1 ଯୋଗ: S T O R E",
+   "difficulty": "hard"
+  },
+  {
+   "text": "R, A, T, E, W ରୁ କେଉଁ ଇଂରାଜୀ ଶବ୍ଦ ଗଠନ ହୋଇପାରିବ?",
+   "options": [
+    "WATER",
+    "WRITE",
+    "TOWER",
+    "WASTE"
+   ],
+   "correct_index": 0,
+   "explanation": "W, A, T, E, R",
+   "difficulty": "medium"
+  }
+ ]
+}

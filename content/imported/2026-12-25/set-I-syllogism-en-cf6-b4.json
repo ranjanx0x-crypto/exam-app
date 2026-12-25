@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "reasoning-ability",
+ "topicId": "syllogism",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "All pens are books. All books are bags. Which conclusion follows?",
+   "options": [
+    "All pens are bags",
+    "All bags are pens",
+    "No pen is a bag",
+    "All bags are books"
+   ],
+   "correct_index": 0,
+   "explanation": "Pens lie inside books, which lie inside bags.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "No cat is a dog. All dogs are animals. Which conclusion follows?",
+   "options": [
+    "Some animals are not cats",
+    "No cat is an animal",
+    "All cats are animals",
+    "All animals are dogs"
+   ],
+   "correct_index": 0,
+   "explanation": "The animals that are dogs are not cats.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Some teachers are poets. All poets are singers. Conclusions: I. Some teachers are singers. II. All singers are poets.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both follow",
+    "Neither follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The teacher-poets are singers; II reverses the statement.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Some cups are plates. Some plates are spoons. Conclusions: I. Some cups are spoons. II. No cup is a spoon.",
+   "options": [
+    "Either I or II follows",
+    "Only I follows",
+    "Only II follows",
+    "Both follow"
+   ],
+   "correct_index": 0,
+   "explanation": "Neither is certain alone, but one of the two must be true.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "All roses are flowers. No flower is a stone. Which conclusion follows?",
+   "options": [
+    "No rose is a stone",
+    "Some roses are stones",
+    "All flowers are roses",
+    "Some stones are flowers"
+   ],
+   "correct_index": 0,
+   "explanation": "Roses are inside flowers, which are apart from stones.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which group is best shown by three circles one inside another?",
+   "options": [
+    "Odisha, India, Asia",
+    "Cat, Dog, Animal",
+    "Doctor, Woman, Singer",
+    "Sun, Moon, Table"
+   ],
+   "correct_index": 0,
+   "explanation": "Odisha is in India, and India is in Asia.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which diagram suits 'Doctors, Women, Singers'?",
+   "options": [
+    "Three circles that all overlap",
+    "Three separate circles",
+    "Three circles one inside another",
+    "Two inside one"
+   ],
+   "correct_index": 0,
+   "explanation": "A person can be any one, two or all three.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a survey of 100, 60 read English papers, 50 read Odia papers and 20 read both. How many read only Odia papers?",
+   "options": [
+    "30",
+    "50",
+    "40",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "50 − 20 = 30",
+   "difficulty": "medium"
+  },
+  {
+   "text": "All A are B. Some B are C. No C is D. Which conclusion follows?",
+   "options": [
+    "Some B are not D",
+    "Some A are C",
+    "No A is D",
+    "All B are A"
+   ],
+   "correct_index": 0,
+   "explanation": "The B that are C cannot be D.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Some keys are locks. No lock is a door. Conclusions: I. Some keys are not doors. II. No key is a door.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both follow",
+    "Neither follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The keys that are locks are not doors; nothing is known of the rest.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If 'All birds fly' were true and a penguin is a bird, then it would follow that:",
+   "options": [
+    "A penguin flies",
+    "A penguin does not fly",
+    "Some birds do not fly",
+    "A penguin is not a bird"
+   ],
+   "correct_index": 0,
+   "explanation": "We accept the statements as given.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Of 80 people, 45 like tea, 40 like coffee and 10 like neither. How many like both?",
+   "options": [
+    "15",
+    "5",
+    "25",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "45 + 40 − 70 = 15",
+   "difficulty": "hard"
+  },
+  {
+   "text": "All chairs are wood. Some wood is black. Conclusions: I. Some chairs are black. II. Some black things are wood.",
+   "options": [
+    "Only II follows",
+    "Only I follows",
+    "Both follow",
+    "Neither follows"
+   ],
+   "correct_index": 0,
+   "explanation": "II is the converse of 'some wood is black'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "No P is Q. All R are Q. Which conclusion follows?",
+   "options": [
+    "No R is P",
+    "All P are R",
+    "Some R are P",
+    "All Q are R"
+   ],
+   "correct_index": 0,
+   "explanation": "R lies inside Q, and Q is apart from P.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which group is shown by two separate circles inside a bigger one?",
+   "options": [
+    "Cows, Horses, Animals",
+    "Men, Fathers, Doctors",
+    "Day, Week, Month",
+    "Girls, Students, Players"
+   ],
+   "correct_index": 0,
+   "explanation": "No cow is a horse, and both are animals.",
+   "difficulty": "medium"
+  }
+ ]
+}

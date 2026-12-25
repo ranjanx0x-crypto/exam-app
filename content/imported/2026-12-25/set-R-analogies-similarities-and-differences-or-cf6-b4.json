@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "analogies-similarities-and-differences",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "କଲମ : ଲେଖିବା :: ଛୁରୀ : ?",
+   "options": [
+    "କାଟିବା",
+    "ଧାରୁଆ",
+    "ଇସ୍ପାତ",
+    "ରୋଷେଇଘର"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦ୍ୱିତୀୟଟି ପ୍ରଥମର ବ୍ୟବହାର।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଯୋଡ଼ି ପୂରଣ କରନ୍ତୁ: 16 : 4 :: 81 : ?",
+   "options": [
+    "9",
+    "27",
+    "8",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "√81 = 9",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଅଲଗାଟି ବାଛନ୍ତୁ।",
+   "options": [
+    "ତିମି",
+    "ସାର୍କ",
+    "ରୋହି",
+    "ଟୁନା"
+   ],
+   "correct_index": 0,
+   "explanation": "ତିମି ସ୍ତନ୍ୟପାୟୀ; ଅନ୍ୟମାନେ ମାଛ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଯୋଡ଼ି ପୂରଣ କରନ୍ତୁ: 6 : 42 :: 9 : ?",
+   "options": [
+    "90",
+    "81",
+    "72",
+    "99"
+   ],
+   "correct_index": 0,
+   "explanation": "n(n + 1): 9 × 10 = 90",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅଲଗା ସଂଖ୍ୟା ବାଛନ୍ତୁ: 27, 64, 125, 144।",
+   "options": [
+    "144",
+    "27",
+    "64",
+    "125"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅନ୍ୟଗୁଡ଼ିକ ପୂର୍ଣ୍ଣ ଘନ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯୋଡ଼ି ପୂରଣ କରନ୍ତୁ: BDF : GIK :: LNP : ?",
+   "options": [
+    "QSU",
+    "QRS",
+    "RTV",
+    "PRT"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତି ଅକ୍ଷର 5 ସ୍ଥାନ ଆଗକୁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଓଡ଼ିଶା : ଭୁବନେଶ୍ୱର :: ଆସାମ : ?",
+   "options": [
+    "ଦିସପୁର",
+    "ଗୁଆହାଟୀ",
+    "ସିଲଂ",
+    "ଅଗରତଲା"
+   ],
+   "correct_index": 0,
+   "explanation": "ରାଜ୍ୟ ଓ ତାହାର ରାଜଧାନୀ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁ ଅକ୍ଷର ଗୁଚ୍ଛ ଅଲଗା: ACE, KMO, PRT, UWZ?",
+   "options": [
+    "UWZ",
+    "ACE",
+    "KMO",
+    "PRT"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅନ୍ୟଗୁଡ଼ିକରେ +2, +2; UWZ ରେ +2, +3।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଥର୍ମୋମିଟର : ତାପମାତ୍ରା :: ବାରୋମିଟର : ?",
+   "options": [
+    "ବାୟୁମଣ୍ଡଳୀୟ ଚାପ",
+    "ଆର୍ଦ୍ରତା",
+    "ପବନ ବେଗ",
+    "ବର୍ଷା"
+   ],
+   "correct_index": 0,
+   "explanation": "ଯନ୍ତ୍ର ଓ ଏହା ମାପୁଥିବା ରାଶି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(4, 20, 6) ଏକ ନିୟମ ମାନେ। କେଉଁ ସମୂହ ସେହି ନିୟମ ମାନେ?",
+   "options": [
+    "(7, 30, 8)",
+    "(5, 24, 9)",
+    "(8, 32, 6)",
+    "(9, 40, 10)"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × (ପ୍ରଥମ + ତୃତୀୟ): 2 × 10 = 20, 2 × 15 = 30",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଅଲଗା ଯୋଡ଼ି ବାଛନ୍ତୁ: 7–50, 9–82, 11–122, 13–168।",
+   "options": [
+    "13–168",
+    "7–50",
+    "9–82",
+    "11–122"
+   ],
+   "correct_index": 0,
+   "explanation": "n² + 1: 13² + 1 = 170",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯୋଡ଼ି ପୂରଣ କରନ୍ତୁ: MASTER : OCUVGT :: LABOUR : ?",
+   "options": [
+    "NCDQWT",
+    "NBDQWT",
+    "NCDRWT",
+    "MCDQWS"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତି ଅକ୍ଷର + 2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଅଲଗାଟି ବାଛନ୍ତୁ।",
+   "options": [
+    "ଟମାଟୋ",
+    "ଗାଜର",
+    "ମୂଳା",
+    "ବିଟ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ଟମାଟୋ ଫଳ; ଅନ୍ୟମାନେ ମୂଳ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ସୁନା, ରୂପା ଓ ତମ୍ବା କେଉଁ ଦୃଷ୍ଟିରୁ ସମାନ?",
+   "options": [
+    "ସମସ୍ତେ ଧାତୁ",
+    "ସମସ୍ତେ ମିଶ୍ରଧାତୁ",
+    "ସମସ୍ତେ ତରଳ",
+    "ସମସ୍ତେ ଅଧାତୁ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏମାନେ ଧାତବ ମୌଳିକ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯୋଡ଼ି ପୂରଣ କରନ୍ତୁ: 8 : 28 :: 27 : ?",
+   "options": [
+    "65",
+    "63",
+    "60",
+    "126"
+   ],
+   "correct_index": 0,
+   "explanation": "2³ : 3³ + 1; 3³ : 4³ + 1 = 65",
+   "difficulty": "hard"
+  }
+ ]
+}

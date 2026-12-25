@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "mathematical-operations",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "+ ର ଅର୍ଥ ×, × ର ଅର୍ଥ −, − ର ଅର୍ଥ ÷ ଓ ÷ ର ଅର୍ଥ + ହେଲେ, 8 + 3 × 4 କେତେ?",
+   "options": [
+    "20",
+    "24",
+    "28",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "8 × 3 − 4 = 20",
+   "difficulty": "easy"
+  },
+  {
+   "text": "36 ÷ 6 × 2 + 5 କେତେ?",
+   "options": [
+    "17",
+    "8",
+    "42",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "6 × 2 + 5 = 17",
+   "difficulty": "easy"
+  },
+  {
+   "text": "− ର ଅର୍ଥ +, + ର ଅର୍ଥ ÷, ÷ ର ଅର୍ଥ × ଓ × ର ଅର୍ଥ − ହେଲେ, 24 + 6 − 5 ÷ 3 × 2 କେତେ?",
+   "options": [
+    "17",
+    "25",
+    "13",
+    "19"
+   ],
+   "correct_index": 0,
+   "explanation": "24 ÷ 6 + 5 × 3 − 2 = 17",
+   "difficulty": "medium"
+  },
+  {
+   "text": "+ ଓ ÷ କୁ ପରସ୍ପର ବଦଳାଇଲେ 12 + 6 ÷ 3 × 2 ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "8",
+    "16",
+    "10",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "12 ÷ 6 + 3 × 2 = 8",
+   "difficulty": "medium"
+  },
+  {
+   "text": "5 * 3 = 34 ଓ 4 * 2 = 20 ହେଲେ, 6 * 1 କେତେ?",
+   "options": [
+    "37",
+    "36",
+    "35",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "a² + b²",
+   "difficulty": "medium"
+  },
+  {
+   "text": "7 # 4 = 33 ଓ 9 # 5 = 56 ହେଲେ, 8 # 3 କେତେ?",
+   "options": [
+    "55",
+    "24",
+    "57",
+    "49"
+   ],
+   "correct_index": 0,
+   "explanation": "a² − b²",
+   "difficulty": "medium"
+  },
+  {
+   "text": "9 _ 3 _ 6 = 9 ଠିକ୍ କରିବାକୁ କ୍ରମରେ କେଉଁ ଚିହ୍ନ ବସିବ?",
+   "options": [
+    "÷, +",
+    "+, −",
+    "×, −",
+    "−, ×"
+   ],
+   "correct_index": 0,
+   "explanation": "9 ÷ 3 + 6 = 9",
+   "difficulty": "medium"
+  },
+  {
+   "text": "X = 8 × 3 + 6 − 4 ଓ Y = 16 + 2 × 5 ର ତୁଳନା କରନ୍ତୁ।",
+   "options": [
+    "X = Y",
+    "X > Y",
+    "X < Y",
+    "Y = 2X"
+   ],
+   "correct_index": 0,
+   "explanation": "26 = 26",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A = +, B = −, C = × ଓ D = ÷ ହେଲେ, 18 D 3 A 5 C 2 B 4 କେତେ?",
+   "options": [
+    "12",
+    "18",
+    "14",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "6 + 10 − 4 = 12",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3 @ 4 = 49 ଓ 5 @ 1 = 36 ହେଲେ, 6 @ 3 କେତେ?",
+   "options": [
+    "81",
+    "45",
+    "63",
+    "72"
+   ],
+   "correct_index": 0,
+   "explanation": "(a + b)² = 9² = 81",
+   "difficulty": "hard"
+  },
+  {
+   "text": "15 − [8 − (5 − 3)] କେତେ?",
+   "options": [
+    "9",
+    "5",
+    "13",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "15 − 6 = 9",
+   "difficulty": "easy"
+  },
+  {
+   "text": "P + Q ର ଅର୍ଥ P² + Q ଓ P × Q ର ଅର୍ଥ P + Q² ହେଲେ, (2 + 3) × 2 କେତେ?",
+   "options": [
+    "11",
+    "10",
+    "14",
+    "49"
+   ],
+   "correct_index": 0,
+   "explanation": "2² + 3 = 7; 7 + 2² = 11",
+   "difficulty": "hard"
+  },
+  {
+   "text": "5,827 ର ଅଙ୍କଗୁଡ଼ିକୁ ବଡ଼ରୁ ସାନ କ୍ରମରେ ସଜାଇଲେ ନୂଆ ଓ ପୁରୁଣା ସଂଖ୍ୟାର ପାର୍ଥକ୍ୟ କେତେ?",
+   "options": [
+    "2,925",
+    "2,935",
+    "2,825",
+    "3,025"
+   ],
+   "correct_index": 0,
+   "explanation": "8752 − 5827 = 2925",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ଗ୍ରିଡ୍‌ରେ c = a × b − (a + b)। a = 7 ଓ b = 5 ହେଲେ, c କେତେ?",
+   "options": [
+    "23",
+    "35",
+    "12",
+    "47"
+   ],
+   "correct_index": 0,
+   "explanation": "35 − 12 = 23",
+   "difficulty": "hard"
+  },
+  {
+   "text": "72 ÷ ? = 48 ÷ 6 ରେ ? ସ୍ଥାନରେ କେଉଁ ସଂଖ୍ୟା ହେବ?",
+   "options": [
+    "9",
+    "8",
+    "12",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "72 ÷ 8 = 9",
+   "difficulty": "easy"
+  }
+ ]
+}

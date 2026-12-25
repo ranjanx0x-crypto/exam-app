@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "number-and-alphabetical-series",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What comes in place of ? — 3, 7, 11, 15, ?",
+   "options": [
+    "19",
+    "18",
+    "20",
+    "21"
+   ],
+   "correct_index": 0,
+   "explanation": "+4",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What comes in place of ? — 2, 6, 18, 54, ?",
+   "options": [
+    "162",
+    "108",
+    "152",
+    "216"
+   ],
+   "correct_index": 0,
+   "explanation": "×3",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What comes in place of ? — A, D, G, J, ?",
+   "options": [
+    "M",
+    "L",
+    "N",
+    "K"
+   ],
+   "correct_index": 0,
+   "explanation": "+3",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What comes in place of ? — 4, 9, 19, 39, 79, ?",
+   "options": [
+    "159",
+    "158",
+    "149",
+    "169"
+   ],
+   "correct_index": 0,
+   "explanation": "×2 + 1",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What comes in place of ? — 1, 4, 9, 16, 25, ?, 49",
+   "options": [
+    "36",
+    "35",
+    "30",
+    "42"
+   ],
+   "correct_index": 0,
+   "explanation": "6² = 36",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What comes in place of ? — AZ, BY, CX, ?",
+   "options": [
+    "DW",
+    "DV",
+    "EW",
+    "DX"
+   ],
+   "correct_index": 0,
+   "explanation": "First +1, second −1",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What comes in place of ? — 5, 11, 23, 47, ?",
+   "options": [
+    "95",
+    "94",
+    "93",
+    "96"
+   ],
+   "correct_index": 0,
+   "explanation": "×2 + 1",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What comes in place of ? — 120, 99, 80, 63, 48, ?",
+   "options": [
+    "35",
+    "36",
+    "33",
+    "38"
+   ],
+   "correct_index": 0,
+   "explanation": "−21, −19, −17, −15, −13",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the wrong term: 2, 5, 10, 17, 28, 37.",
+   "options": [
+    "28",
+    "17",
+    "10",
+    "37"
+   ],
+   "correct_index": 0,
+   "explanation": "n² + 1: 5² + 1 = 26",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What comes in place of ? — B, E, I, N, ?",
+   "options": [
+    "T",
+    "S",
+    "U",
+    "R"
+   ],
+   "correct_index": 0,
+   "explanation": "+3, +4, +5, +6",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What comes in place of ? — 3, 5, 9, 17, 33, ?",
+   "options": [
+    "65",
+    "64",
+    "66",
+    "63"
+   ],
+   "correct_index": 0,
+   "explanation": "+2, +4, +8, +16, +32",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What comes in place of ? — 7, 8, 18, 57, ?",
+   "options": [
+    "232",
+    "228",
+    "230",
+    "174"
+   ],
+   "correct_index": 0,
+   "explanation": "×1 + 1, ×2 + 2, ×3 + 3, ×4 + 4",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What comes in place of ? — 2A11, 4D13, 12G17, ?",
+   "options": [
+    "48J23",
+    "36J21",
+    "48J21",
+    "48I23"
+   ],
+   "correct_index": 0,
+   "explanation": "×2, ×3, ×4; +3 letters; +2, +4, +6",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fill the blanks: a b _ a _ c a b _",
+   "options": [
+    "c b c",
+    "a b c",
+    "c c b",
+    "b c c"
+   ],
+   "correct_index": 0,
+   "explanation": "abc repeats",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many letters are there between G and R in the English alphabet?",
+   "options": [
+    "10",
+    "11",
+    "9",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "18 − 7 − 1 = 10",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "data-analysis-and-interpretation",
+ "topicId": "missing-and-mixed-data-interpretation",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Table – new accounts (some values are missing): Branch P – savings accounts 174, current accounts 84; Branch Q – savings accounts ?, current accounts 60; Branch R – savings accounts 198, current accounts 102; Branch S – savings accounts 240, current accounts ?; Branch T – savings accounts 168, current accounts 66. The average of savings accounts is 202.8, and the total of current accounts is 390. What is the savings accounts of Branch Q?",
+   "options": [
+    "234",
+    "240",
+    "228",
+    "202.8"
+   ],
+   "correct_index": 0,
+   "explanation": "5 × 202.8 − 780 = 234.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table – new accounts (some values are missing): Branch P – savings accounts 174, current accounts 84; Branch Q – savings accounts ?, current accounts 60; Branch R – savings accounts 198, current accounts 102; Branch S – savings accounts 240, current accounts ?; Branch T – savings accounts 168, current accounts 66. The average of savings accounts is 202.8, and the total of current accounts is 390. In Branch Q, by what per cent is the figure for savings accounts more than that for current accounts?",
+   "options": [
+    "290%",
+    "74.36%",
+    "174%",
+    "232%"
+   ],
+   "correct_index": 0,
+   "explanation": "Missing: savings accounts of Branch Q = 234, current accounts of Branch S = 78. (234 − 60) ÷ 60 × 100 = 290%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table – new accounts (some values are missing): Branch P – savings accounts 174, current accounts 84; Branch Q – savings accounts ?, current accounts 60; Branch R – savings accounts 198, current accounts 102; Branch S – savings accounts 240, current accounts ?; Branch T – savings accounts 168, current accounts 66. The average of savings accounts is 202.8, and the total of current accounts is 390. What is the ratio of savings accounts of Branch Q to current accounts of Branch S?",
+   "options": [
+    "3 : 1",
+    "1 : 3",
+    "4 : 1",
+    "39 : 10"
+   ],
+   "correct_index": 0,
+   "explanation": "Missing: savings accounts of Branch Q = 234, current accounts of Branch S = 78. 234 : 78 = 3 : 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table – new accounts (some values are missing): Branch P – savings accounts 174, current accounts 84; Branch Q – savings accounts ?, current accounts 60; Branch R – savings accounts 198, current accounts 102; Branch S – savings accounts 240, current accounts ?; Branch T – savings accounts 168, current accounts 66. The average of savings accounts is 202.8, and the total of current accounts is 390. In Branch R, the figure for current accounts is what per cent of the total of both?",
+   "options": [
+    "34%",
+    "66%",
+    "51.52%",
+    "44%"
+   ],
+   "correct_index": 0,
+   "explanation": "Missing: savings accounts of Branch Q = 234, current accounts of Branch S = 78. 102 ÷ 300 × 100 = 34%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Table – new accounts (some values are missing): Branch P – savings accounts 174, current accounts 84; Branch Q – savings accounts ?, current accounts 60; Branch R – savings accounts 198, current accounts 102; Branch S – savings accounts 240, current accounts ?; Branch T – savings accounts 168, current accounts 66. The average of savings accounts is 202.8, and the total of current accounts is 390. Where is the difference between savings accounts and current accounts the greatest?",
+   "options": [
+    "Branch Q",
+    "Branch T",
+    "Branch S",
+    "Branch R"
+   ],
+   "correct_index": 0,
+   "explanation": "Missing: savings accounts of Branch Q = 234, current accounts of Branch S = 78. The difference is 174 in Branch Q, the greatest.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table – new accounts (some values are missing): Branch P – savings accounts 174, current accounts 84; Branch Q – savings accounts ?, current accounts 60; Branch R – savings accounts 198, current accounts 102; Branch S – savings accounts 240, current accounts ?; Branch T – savings accounts 168, current accounts 66. The average of savings accounts is 202.8, and the total of current accounts is 390. By what per cent is the total of savings accounts more than the total of current accounts?",
+   "options": [
+    "160%",
+    "61.54%",
+    "80%",
+    "155%"
+   ],
+   "correct_index": 0,
+   "explanation": "Missing: savings accounts of Branch Q = 234, current accounts of Branch S = 78. (1014 − 390) ÷ 390 × 100 = 160%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Table – new accounts (some values are missing): Branch P – savings accounts 174, current accounts 84; Branch Q – savings accounts ?, current accounts 60; Branch R – savings accounts 198, current accounts 102; Branch S – savings accounts 240, current accounts ?; Branch T – savings accounts 168, current accounts 66. The average of savings accounts is 202.8, and the total of current accounts is 390. What is the sum of savings accounts of Branch S and current accounts of Branch R?",
+   "options": [
+    "342",
+    "276",
+    "348",
+    "330"
+   ],
+   "correct_index": 0,
+   "explanation": "Missing: savings accounts of Branch Q = 234, current accounts of Branch S = 78. 240 + 102 = 342.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Table – students (some values are missing): School J – boys 620, girls 300; School K – boys ?, girls 640; School L – boys 540, girls 360; School M – boys 560, girls ?; School N – boys 300, girls 580. The average of boys is 520, and the total of girls is 2080. What is the boys of School K?",
+   "options": [
+    "580",
+    "600",
+    "560",
+    "520"
+   ],
+   "correct_index": 0,
+   "explanation": "5 × 520 − 2020 = 580.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table – students (some values are missing): School J – boys 620, girls 300; School K – boys ?, girls 640; School L – boys 540, girls 360; School M – boys 560, girls ?; School N – boys 300, girls 580. The average of boys is 520, and the total of girls is 2080. In School M, by what per cent is the figure for boys more than that for girls?",
+   "options": [
+    "180%",
+    "64.29%",
+    "360%",
+    "175%"
+   ],
+   "correct_index": 0,
+   "explanation": "Missing: boys of School K = 580, girls of School M = 200. (560 − 200) ÷ 200 × 100 = 180%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table – students (some values are missing): School J – boys 620, girls 300; School K – boys ?, girls 640; School L – boys 540, girls 360; School M – boys 560, girls ?; School N – boys 300, girls 580. The average of boys is 520, and the total of girls is 2080. What is the ratio of boys of School M to girls of School J?",
+   "options": [
+    "28 : 15",
+    "15 : 28",
+    "31 : 10",
+    "14 : 5"
+   ],
+   "correct_index": 0,
+   "explanation": "Missing: boys of School K = 580, girls of School M = 200. 560 : 300 = 28 : 15.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table – students (some values are missing): School J – boys 620, girls 300; School K – boys ?, girls 640; School L – boys 540, girls 360; School M – boys 560, girls ?; School N – boys 300, girls 580. The average of boys is 520, and the total of girls is 2080. In School L, the figure for girls is what per cent of the total of both?",
+   "options": [
+    "40%",
+    "60%",
+    "66.67%",
+    "32%"
+   ],
+   "correct_index": 0,
+   "explanation": "Missing: boys of School K = 580, girls of School M = 200. 360 ÷ 900 × 100 = 40%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Table – students (some values are missing): School J – boys 620, girls 300; School K – boys ?, girls 640; School L – boys 540, girls 360; School M – boys 560, girls ?; School N – boys 300, girls 580. The average of boys is 520, and the total of girls is 2080. Where is the difference between boys and girls the greatest?",
+   "options": [
+    "School M",
+    "School L",
+    "School J",
+    "School K"
+   ],
+   "correct_index": 0,
+   "explanation": "Missing: boys of School K = 580, girls of School M = 200. The difference is 360 in School M, the greatest.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table – students (some values are missing): School J – boys 620, girls 300; School K – boys ?, girls 640; School L – boys 540, girls 360; School M – boys 560, girls ?; School N – boys 300, girls 580. The average of boys is 520, and the total of girls is 2080. By what per cent is the total of boys more than the total of girls?",
+   "options": [
+    "25%",
+    "20%",
+    "12.5%",
+    "28%"
+   ],
+   "correct_index": 0,
+   "explanation": "Missing: boys of School K = 580, girls of School M = 200. (2600 − 2080) ÷ 2080 × 100 = 25%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Table – students (some values are missing): School J – boys 620, girls 300; School K – boys ?, girls 640; School L – boys 540, girls 360; School M – boys 560, girls ?; School N – boys 300, girls 580. The average of boys is 520, and the total of girls is 2080. What is the sum of boys of School M and girls of School L?",
+   "options": [
+    "920",
+    "740",
+    "940",
+    "880"
+   ],
+   "correct_index": 0,
+   "explanation": "Missing: boys of School K = 580, girls of School M = 200. 560 + 360 = 920.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Pie chart – how students come to a college (total 5,400): bus 10%, train 10%, car 35%, cycle 30%, walking 15%. The value for walking is what per cent more than that for train?",
+   "options": [
+    "50%",
+    "5%",
+    "33.33%",
+    "60%"
+   ],
+   "correct_index": 0,
+   "explanation": "(15 − 10) ÷ 10 × 100 = 50%.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "data-analysis-and-interpretation",
+ "topicId": "table-data-interpretation",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Table – accounts opened in a month: Branch P – savings accounts 272, current accounts 344; Branch Q – savings accounts 184, current accounts 88; Branch R – savings accounts 88, current accounts 128; Branch S – savings accounts 344, current accounts 328; Branch T – savings accounts 336, current accounts 112. What is the average of savings accounts?",
+   "options": [
+    "244.8",
+    "200",
+    "252.8",
+    "236.8"
+   ],
+   "correct_index": 0,
+   "explanation": "1224 ÷ 5 = 244.8.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Table – accounts opened in a month: Branch P – savings accounts 272, current accounts 344; Branch Q – savings accounts 184, current accounts 88; Branch R – savings accounts 88, current accounts 128; Branch S – savings accounts 344, current accounts 328; Branch T – savings accounts 336, current accounts 112. In Branch T, by what per cent is the figure for savings accounts more than that for current accounts?",
+   "options": [
+    "200%",
+    "66.67%",
+    "224%",
+    "220%"
+   ],
+   "correct_index": 0,
+   "explanation": "(336 − 112) ÷ 112 × 100 = 200%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table – accounts opened in a month: Branch P – savings accounts 272, current accounts 344; Branch Q – savings accounts 184, current accounts 88; Branch R – savings accounts 88, current accounts 128; Branch S – savings accounts 344, current accounts 328; Branch T – savings accounts 336, current accounts 112. What is the ratio of savings accounts of Branch T to current accounts of Branch Q?",
+   "options": [
+    "42 : 11",
+    "11 : 42",
+    "23 : 14",
+    "3 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "336 : 88 = 42 : 11.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table – accounts opened in a month: Branch P – savings accounts 272, current accounts 344; Branch Q – savings accounts 184, current accounts 88; Branch R – savings accounts 88, current accounts 128; Branch S – savings accounts 344, current accounts 328; Branch T – savings accounts 336, current accounts 112. In Branch T, the figure for current accounts is what per cent of the total of both?",
+   "options": [
+    "25%",
+    "75%",
+    "33.33%",
+    "20%"
+   ],
+   "correct_index": 0,
+   "explanation": "112 ÷ 448 × 100 = 25%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Table – accounts opened in a month: Branch P – savings accounts 272, current accounts 344; Branch Q – savings accounts 184, current accounts 88; Branch R – savings accounts 88, current accounts 128; Branch S – savings accounts 344, current accounts 328; Branch T – savings accounts 336, current accounts 112. Where is the difference between savings accounts and current accounts the greatest?",
+   "options": [
+    "Branch T",
+    "Branch Q",
+    "Branch R",
+    "Branch P"
+   ],
+   "correct_index": 0,
+   "explanation": "The difference is 224 in Branch T, the greatest.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table – accounts opened in a month: Branch P – savings accounts 272, current accounts 344; Branch Q – savings accounts 184, current accounts 88; Branch R – savings accounts 88, current accounts 128; Branch S – savings accounts 344, current accounts 328; Branch T – savings accounts 336, current accounts 112. By what per cent is the total of savings accounts more than the total of current accounts?",
+   "options": [
+    "22.4%",
+    "18.3%",
+    "11.2%",
+    "17.4%"
+   ],
+   "correct_index": 0,
+   "explanation": "(1224 − 1000) ÷ 1000 × 100 = 22.4%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Table – accounts opened in a month: Branch P – savings accounts 272, current accounts 344; Branch Q – savings accounts 184, current accounts 88; Branch R – savings accounts 88, current accounts 128; Branch S – savings accounts 344, current accounts 328; Branch T – savings accounts 336, current accounts 112. What is the sum of savings accounts of Branch P and current accounts of Branch T?",
+   "options": [
+    "384",
+    "680",
+    "392",
+    "368"
+   ],
+   "correct_index": 0,
+   "explanation": "272 + 112 = 384.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Table – crop output (thousand tonnes): Puri – paddy 84, pulses 168; Cuttack – paddy 312, pulses 72; Ganjam – paddy 216, pulses 72; Bargarh – paddy 264, pulses 336; Angul – paddy 168, pulses 252. What is the average of paddy?",
+   "options": [
+    "208.8",
+    "180",
+    "220.8",
+    "196.8"
+   ],
+   "correct_index": 0,
+   "explanation": "1044 ÷ 5 = 208.8.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Table – crop output (thousand tonnes): Puri – paddy 84, pulses 168; Cuttack – paddy 312, pulses 72; Ganjam – paddy 216, pulses 72; Bargarh – paddy 264, pulses 336; Angul – paddy 168, pulses 252. In Ganjam, by what per cent is the figure for paddy more than that for pulses?",
+   "options": [
+    "200%",
+    "66.67%",
+    "144%",
+    "220%"
+   ],
+   "correct_index": 0,
+   "explanation": "(216 − 72) ÷ 72 × 100 = 200%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table – crop output (thousand tonnes): Puri – paddy 84, pulses 168; Cuttack – paddy 312, pulses 72; Ganjam – paddy 216, pulses 72; Bargarh – paddy 264, pulses 336; Angul – paddy 168, pulses 252. What is the ratio of paddy of Ganjam to pulses of Angul?",
+   "options": [
+    "6 : 7",
+    "7 : 6",
+    "7 : 3",
+    "3 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "216 : 252 = 6 : 7.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table – crop output (thousand tonnes): Puri – paddy 84, pulses 168; Cuttack – paddy 312, pulses 72; Ganjam – paddy 216, pulses 72; Bargarh – paddy 264, pulses 336; Angul – paddy 168, pulses 252. In Ganjam, the figure for pulses is what per cent of the total of both?",
+   "options": [
+    "25%",
+    "75%",
+    "33.33%",
+    "28%"
+   ],
+   "correct_index": 0,
+   "explanation": "72 ÷ 288 × 100 = 25%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Table – crop output (thousand tonnes): Puri – paddy 84, pulses 168; Cuttack – paddy 312, pulses 72; Ganjam – paddy 216, pulses 72; Bargarh – paddy 264, pulses 336; Angul – paddy 168, pulses 252. Where is the difference between paddy and pulses the greatest?",
+   "options": [
+    "Cuttack",
+    "Angul",
+    "Ganjam",
+    "Puri"
+   ],
+   "correct_index": 0,
+   "explanation": "The difference is 240 in Cuttack, the greatest.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table – crop output (thousand tonnes): Puri – paddy 84, pulses 168; Cuttack – paddy 312, pulses 72; Ganjam – paddy 216, pulses 72; Bargarh – paddy 264, pulses 336; Angul – paddy 168, pulses 252. By what per cent is the total of paddy more than the total of pulses?",
+   "options": [
+    "16%",
+    "13.79%",
+    "8%",
+    "18%"
+   ],
+   "correct_index": 0,
+   "explanation": "(1044 − 900) ÷ 900 × 100 = 16%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Table – crop output (thousand tonnes): Puri – paddy 84, pulses 168; Cuttack – paddy 312, pulses 72; Ganjam – paddy 216, pulses 72; Bargarh – paddy 264, pulses 336; Angul – paddy 168, pulses 252. What is the sum of paddy of Bargarh and pulses of Ganjam?",
+   "options": [
+    "336",
+    "552",
+    "348",
+    "312"
+   ],
+   "correct_index": 0,
+   "explanation": "264 + 72 = 336.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Table – ATM withdrawals in a week (₹ lakh): Branch P 96, Branch Q 36, Branch R 76, Branch S 40, Branch T 112. What is the average withdrawal?",
+   "options": [
+    "72",
+    "80",
+    "68",
+    "76"
+   ],
+   "correct_index": 0,
+   "explanation": "360 ÷ 5 = 72.",
+   "difficulty": "easy"
+  }
+ ]
+}

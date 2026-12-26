@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "data-analysis-and-interpretation",
+ "topicId": "pie-chart",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Pie chart – staff of a bank by department (total 3,600): Sales 25%, Accounts 35%, IT 20%, HR 10%, Legal 10%. What is the value for HR?",
+   "options": [
+    "360",
+    "720",
+    "540",
+    "180"
+   ],
+   "correct_index": 0,
+   "explanation": "3,600 × 10% = 360.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Pie chart – staff of a bank by department (total 3,600): Sales 25%, Accounts 35%, IT 20%, HR 10%, Legal 10%. What is the central angle for Accounts?",
+   "options": [
+    "126°",
+    "36°",
+    "144°",
+    "108°"
+   ],
+   "correct_index": 0,
+   "explanation": "35% × 360° = 126°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pie chart – staff of a bank by department (total 3,600): Sales 25%, Accounts 35%, IT 20%, HR 10%, Legal 10%. The value for Accounts is what per cent more than that for Legal?",
+   "options": [
+    "250%",
+    "25%",
+    "71.43%",
+    "245%"
+   ],
+   "correct_index": 0,
+   "explanation": "(35 − 10) ÷ 10 × 100 = 250%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pie chart – staff of a bank by department (total 3,600): Sales 25%, Accounts 35%, IT 20%, HR 10%, Legal 10%. What is the difference between the values for HR and IT?",
+   "options": [
+    "360",
+    "972",
+    "540",
+    "720"
+   ],
+   "correct_index": 0,
+   "explanation": "10% × 3,600 = 360.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pie chart – staff of a bank by department (total 3,600): Sales 25%, Accounts 35%, IT 20%, HR 10%, Legal 10%. What is the ratio of Accounts and HR together to Legal and IT together?",
+   "options": [
+    "3 : 2",
+    "2 : 3",
+    "7 : 2",
+    "11 : 4"
+   ],
+   "correct_index": 0,
+   "explanation": "45 : 30 = 3 : 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Pie chart – land under crops (total 8,400 hectares): rice 20%, wheat 10%, maize 35%, cotton 25%, jute 10%. What is the value for wheat?",
+   "options": [
+    "840 hectares",
+    "2,940 hectares",
+    "1,260 hectares",
+    "420 hectares"
+   ],
+   "correct_index": 0,
+   "explanation": "8,400 × 10% = 840.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Pie chart – land under crops (total 8,400 hectares): rice 20%, wheat 10%, maize 35%, cotton 25%, jute 10%. What is the central angle for rice?",
+   "options": [
+    "72°",
+    "36°",
+    "90°",
+    "54°"
+   ],
+   "correct_index": 0,
+   "explanation": "20% × 360° = 72°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pie chart – land under crops (total 8,400 hectares): rice 20%, wheat 10%, maize 35%, cotton 25%, jute 10%. The value for rice is what per cent more than that for jute?",
+   "options": [
+    "100%",
+    "10%",
+    "50%",
+    "110%"
+   ],
+   "correct_index": 0,
+   "explanation": "(20 − 10) ÷ 10 × 100 = 100%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pie chart – land under crops (total 8,400 hectares): rice 20%, wheat 10%, maize 35%, cotton 25%, jute 10%. What is the difference between the values for wheat and maize?",
+   "options": [
+    "2,100 hectares",
+    "1,008 hectares",
+    "2,520 hectares",
+    "2,940 hectares"
+   ],
+   "correct_index": 0,
+   "explanation": "25% × 8,400 = 2,100.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pie chart – land under crops (total 8,400 hectares): rice 20%, wheat 10%, maize 35%, cotton 25%, jute 10%. What is the ratio of rice and wheat together to jute and maize together?",
+   "options": [
+    "2 : 3",
+    "3 : 2",
+    "2 : 1",
+    "11 : 4"
+   ],
+   "correct_index": 0,
+   "explanation": "30 : 45 = 2 : 3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Pie chart – yearly cost of an office in ₹ thousand (total 2,500): salaries 20%, rent 10%, travel 35%, training 10%, power 25%. What is the value for rent?",
+   "options": [
+    "250",
+    "875",
+    "375",
+    "125"
+   ],
+   "correct_index": 0,
+   "explanation": "2,500 × 10% = 250.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Pie chart – yearly cost of an office in ₹ thousand (total 2,500): salaries 20%, rent 10%, travel 35%, training 10%, power 25%. What is the central angle for power?",
+   "options": [
+    "90°",
+    "72°",
+    "108°",
+    "25°"
+   ],
+   "correct_index": 0,
+   "explanation": "25% × 360° = 90°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pie chart – yearly cost of an office in ₹ thousand (total 2,500): salaries 20%, rent 10%, travel 35%, training 10%, power 25%. The value for power is what per cent more than that for salaries?",
+   "options": [
+    "25%",
+    "5%",
+    "20%",
+    "35%"
+   ],
+   "correct_index": 0,
+   "explanation": "(25 − 20) ÷ 20 × 100 = 25%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pie chart – yearly cost of an office in ₹ thousand (total 2,500): salaries 20%, rent 10%, travel 35%, training 10%, power 25%. What is the difference between the values for rent and travel?",
+   "options": [
+    "625",
+    "175",
+    "750",
+    "875"
+   ],
+   "correct_index": 0,
+   "explanation": "25% × 2,500 = 625.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pie chart – yearly cost of an office in ₹ thousand (total 2,500): salaries 20%, rent 10%, travel 35%, training 10%, power 25%. What is the ratio of power and rent together to salaries and travel together?",
+   "options": [
+    "7 : 11",
+    "11 : 7",
+    "1 : 1",
+    "5 : 4"
+   ],
+   "correct_index": 0,
+   "explanation": "35 : 55 = 7 : 11.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.12.24 — 2026-12-26 — SSC, railway and bank exams: 206 more sets
+- Second sets, English and Odia: CHSL 37 topics, SSC CGL 39, RRB NTPC 19, IBPS PO 4. Third sets: IBPS PO 4. Matching topics share the same questions across CHSL, CGL and NTPC.
+- IBPS PO inequality, quadratic equations, number series and simplification sets were made and solved by script.
+- Still missing to 3 sets per topic and language: 434 (IBPS PO 150, SSC CGL 118, CHSL 86, RRB NTPC 80), 20 of them current affairs.
+- Checked: most numerical answers by script; English, reasoning and general awareness answers only while writing. No facts were looked up online and there was no second reading.
+
 ## 0.12.23 — 2026-12-26 — School and entrance exams: 258 more sets
 - First sets: CUET literary passages (own passages), match the following, static general knowledge; CHSE Odia creative writing, essay and grammar.
 - Shared physics (12th standard, all chapters), chemistry (10 chapters) and maths (4 chapters) second sets in CHSE, CBSE 12, JEE, NEET, OJEE and CUET where the topic exists; optics also got a third set. Questions an exam already had were left out by script.

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "reasoning-ability",
+ "topicId": "input-output",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Input: 47 12 85 33 60. Rule: In each step the smallest number not yet arranged is shifted to the next place from the left; the others keep their order. A step is not counted if nothing moves. Which is the last step?",
+   "options": [
+    "12 33 60 47 85",
+    "33 12 47 60 85",
+    "12 33 47 60 85",
+    "12 47 33 60 85"
+   ],
+   "correct_index": 2,
+   "explanation": "Steps are I: 12 47 85 33 60; II: 12 33 47 85 60; III: 12 33 47 60 85.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: 91 28 54 16 73. Rule: In each step the smallest number not yet arranged is shifted to the next place from the left; the others keep their order. A step is not counted if nothing moves. How many steps are needed to complete the arrangement?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps are I: 16 91 28 54 73; II: 16 28 91 54 73; III: 16 28 54 91 73; IV: 16 28 54 73 91.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: 39 82 25 68 11. Rule: In each step the smallest number not yet arranged is shifted to the next place from the left; the others keep their order. A step is not counted if nothing moves. Which is step II?",
+   "options": [
+    "11 25 82 39 68",
+    "25 11 39 82 68",
+    "11 39 25 82 68",
+    "11 25 39 82 68"
+   ],
+   "correct_index": 3,
+   "explanation": "Steps are I: 11 39 82 25 68; II: 11 25 39 82 68; III: 11 25 39 68 82.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: 56 17 94 42 23. Rule: In each step the smallest number not yet arranged is shifted to the next place from the left; the others keep their order. A step is not counted if nothing moves. Which is the last step?",
+   "options": [
+    "23 17 42 56 94",
+    "17 23 42 56 94",
+    "17 42 23 56 94",
+    "17 23 42 94 56"
+   ],
+   "correct_index": 1,
+   "explanation": "Steps are I: 17 56 94 42 23; II: 17 23 56 94 42; III: 17 23 42 56 94.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: 75 31 18 64 89. Rule: In each step the smallest number not yet arranged is shifted to the next place from the left; the others keep their order. A step is not counted if nothing moves. How many steps are needed to complete the arrangement?",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "2"
+   ],
+   "correct_index": 1,
+   "explanation": "Steps are I: 18 75 31 64 89; II: 18 31 75 64 89; III: 18 31 64 75 89.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: river apple stone cloud money. Rule: In each step the word that comes first in the dictionary among those not yet arranged is shifted to the next place from the left; the others keep their order. A step is not counted if nothing moves. How many steps are needed to complete the arrangement?",
+   "options": [
+    "4",
+    "5",
+    "2",
+    "3"
+   ],
+   "correct_index": 3,
+   "explanation": "Steps are I: apple river stone cloud money; II: apple cloud river stone money; III: apple cloud money river stone.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: table eagle north beach quick. Rule: In each step the word that comes first in the dictionary among those not yet arranged is shifted to the next place from the left; the others keep their order. A step is not counted if nothing moves. Which is step II?",
+   "options": [
+    "beach eagle table north quick",
+    "beach eagle north quick table",
+    "eagle beach table north quick",
+    "beach eagle table quick north"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps are I: beach table eagle north quick; II: beach eagle table north quick; III: beach eagle north table quick; IV: beach eagle north quick table.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: grape voice dance light piano. Rule: In each step the word that comes first in the dictionary among those not yet arranged is shifted to the next place from the left; the others keep their order. A step is not counted if nothing moves. Which is the last step?",
+   "options": [
+    "dance grape piano light voice",
+    "grape dance light piano voice",
+    "dance grape light piano voice",
+    "dance light grape piano voice"
+   ],
+   "correct_index": 2,
+   "explanation": "Steps are I: dance grape voice light piano; II: dance grape light voice piano; III: dance grape light piano voice.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: zebra human olive cream train. Rule: In each step the word that comes first in the dictionary among those not yet arranged is shifted to the next place from the left; the others keep their order. A step is not counted if nothing moves. How many steps are needed to complete the arrangement?",
+   "options": [
+    "5",
+    "6",
+    "3",
+    "4"
+   ],
+   "correct_index": 3,
+   "explanation": "Steps are I: cream zebra human olive train; II: cream human zebra olive train; III: cream human olive zebra train; IV: cream human olive train zebra.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: wheat index brown lemon sugar. Rule: In each step the word that comes first in the dictionary among those not yet arranged is shifted to the next place from the left; the others keep their order. A step is not counted if nothing moves. Which is step II?",
+   "options": [
+    "brown index lemon sugar wheat",
+    "brown index wheat lemon sugar",
+    "index brown wheat lemon sugar",
+    "brown index wheat sugar lemon"
+   ],
+   "correct_index": 1,
+   "explanation": "Steps are I: brown wheat index lemon sugar; II: brown index wheat lemon sugar; III: brown index lemon wheat sugar; IV: brown index lemon sugar wheat.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: 33 47 60 85 12. Rule: In each step the largest number not yet arranged goes to the next place from the left end and the smallest goes to the next place from the right end; the others keep their order. Which is step II?",
+   "options": [
+    "60 85 47 33 12",
+    "85 47 60 33 12",
+    "85 60 47 33 12",
+    "85 60 47 12 33"
+   ],
+   "correct_index": 2,
+   "explanation": "Steps are I: 85 33 47 60 12; II: 85 60 47 33 12.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Input: 16 91 73 54 28. Rule: In each step the largest number not yet arranged goes to the next place from the left end and the smallest goes to the next place from the right end; the others keep their order. How many steps are needed to complete the arrangement?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps are I: 91 73 54 28 16.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Input: 68 39 11 25 82. Rule: In each step the largest number not yet arranged goes to the next place from the left end and the smallest goes to the next place from the right end; the others keep their order. How many steps are needed to complete the arrangement?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "correct_index": 1,
+   "explanation": "Steps are I: 82 68 39 25 11.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Input: 42 56 23 94 17. Rule: In each step the largest number not yet arranged goes to the next place from the left end and the smallest goes to the next place from the right end; the others keep their order. Which is step II?",
+   "options": [
+    "94 56 23 42 17",
+    "56 94 42 23 17",
+    "94 56 42 23 17",
+    "94 56 42 17 23"
+   ],
+   "correct_index": 2,
+   "explanation": "Steps are I: 94 42 56 23 17; II: 94 56 42 23 17.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Input: 64 75 89 18 31. Rule: In each step the largest number not yet arranged goes to the next place from the left end and the smallest goes to the next place from the right end; the others keep their order. Which is the last step?",
+   "options": [
+    "89 75 64 31 18",
+    "89 75 31 64 18",
+    "75 89 64 31 18",
+    "89 75 64 18 31"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps are I: 89 64 75 31 18; II: 89 75 64 31 18.",
+   "difficulty": "hard"
+  }
+ ]
+}

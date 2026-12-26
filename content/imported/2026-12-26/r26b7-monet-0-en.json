@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "general-economy-and-banking-awareness",
+ "topicId": "monetary-policy-and-inflation",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The rate at which the RBI lends to banks for the short term against government securities is the",
+   "options": [
+    "reverse repo rate",
+    "bank rate",
+    "repo rate",
+    "base rate"
+   ],
+   "correct_index": 2,
+   "explanation": "Under the repo, banks sell securities to the RBI with an agreement to buy them back.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "India's flexible inflation targeting framework sets the CPI inflation target at",
+   "options": [
+    "4% with a band of ±2%",
+    "2% with a band of ±1%",
+    "6% with a band of ±2%",
+    "5% with no band"
+   ],
+   "correct_index": 0,
+   "explanation": "The target is notified by the Government in consultation with the RBI, with limits of 2% and 6%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many members does the Monetary Policy Committee of the RBI have?",
+   "options": [
+    "5",
+    "4",
+    "8",
+    "6"
+   ],
+   "correct_index": 3,
+   "explanation": "Three members are from the RBI and three are appointed by the Central Government; the Governor has a casting vote in a tie.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The share of deposits that banks must keep as cash with the RBI is called",
+   "options": [
+    "SLR",
+    "CRR",
+    "LCR",
+    "CAR"
+   ],
+   "correct_index": 1,
+   "explanation": "The Cash Reserve Ratio is kept as cash with the RBI and earns no interest.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "To reduce inflation, the RBI is most likely to",
+   "options": [
+    "cut the repo rate and buy government securities",
+    "raise the repo rate and sell government securities",
+    "lower CRR and SLR",
+    "cut the bank rate"
+   ],
+   "correct_index": 1,
+   "explanation": "Tight policy makes credit costlier and takes money out of the system.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Purchase of government securities by the RBI in open market operations will",
+   "options": [
+    "decrease liquidity in the banking system",
+    "raise the CRR",
+    "leave liquidity unchanged",
+    "increase liquidity in the banking system"
+   ],
+   "correct_index": 3,
+   "explanation": "The RBI pays money for the securities, so bank reserves rise.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Wholesale Price Index in India is released by the",
+   "options": [
+    "Office of the Economic Adviser, DPIIT",
+    "Reserve Bank of India",
+    "National Statistical Office",
+    "SEBI"
+   ],
+   "correct_index": 0,
+   "explanation": "WPI comes from the Ministry of Commerce and Industry, while CPI is released by the NSO.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A situation of high inflation with stagnant growth and high unemployment is called",
+   "options": [
+    "deflation",
+    "disinflation",
+    "stagflation",
+    "reflation"
+   ],
+   "correct_index": 2,
+   "explanation": "The term joins stagnation and inflation, as in the oil shock years of the 1970s.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If inflation falls from 7% to 5%, this is an example of",
+   "options": [
+    "deflation",
+    "hyperinflation",
+    "stagflation",
+    "disinflation"
+   ],
+   "correct_index": 3,
+   "explanation": "Prices are still rising but more slowly; deflation would need a negative inflation rate.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The Standing Deposit Facility differs from the fixed-rate reverse repo because under the SDF the RBI",
+   "options": [
+    "lends money against gold",
+    "absorbs money without giving securities as collateral",
+    "absorbs money only for 14 days",
+    "pays no interest"
+   ],
+   "correct_index": 1,
+   "explanation": "The SDF, introduced in April 2022, became the floor of the LAF corridor.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If banks can borrow overnight beyond the repo limit by dipping into their SLR holdings at a penal rate, they are using the",
+   "options": [
+    "call money market",
+    "open market operation",
+    "Marginal Standing Facility",
+    "Standing Deposit Facility"
+   ],
+   "correct_index": 2,
+   "explanation": "The MSF rate is above the repo rate and forms the ceiling of the LAF corridor.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Inflation caused by a rise in wages or the price of raw materials is",
+   "options": [
+    "cost-push inflation",
+    "demand-pull inflation",
+    "open inflation",
+    "creeping inflation"
+   ],
+   "correct_index": 0,
+   "explanation": "Higher production cost shifts supply and pushes prices up.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Who gains during unexpected inflation?",
+   "options": [
+    "Lenders at fixed rates",
+    "Borrowers with fixed-rate loans",
+    "People on fixed pensions",
+    "Holders of cash"
+   ],
+   "correct_index": 1,
+   "explanation": "Borrowers repay in money that buys less than before.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If the CRR is 5% and there are no leakages, a fresh deposit of ₹1,000 can lead to total deposits of at most",
+   "options": [
+    "₹5,000",
+    "₹10,000",
+    "₹20,000",
+    "₹50,000"
+   ],
+   "correct_index": 2,
+   "explanation": "The money multiplier is 1/0.05 = 20, so 1,000 × 20 = 20,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The Statutory Liquidity Ratio may be kept in the form of",
+   "options": [
+    "cash, gold and approved securities",
+    "cash with the RBI only",
+    "shares of private companies",
+    "foreign currency loans"
+   ],
+   "correct_index": 0,
+   "explanation": "Banks hold SLR assets themselves, unlike CRR, which is kept with the RBI.",
+   "difficulty": "easy"
+  }
+ ]
+}

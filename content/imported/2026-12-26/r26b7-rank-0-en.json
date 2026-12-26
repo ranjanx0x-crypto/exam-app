@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "reasoning-ability",
+ "topicId": "order-and-ranking",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "In a row of 40 students, Rina is 13th from the left. What is her rank from the right?",
+   "options": [
+    "27th",
+    "29th",
+    "28th",
+    "26th"
+   ],
+   "correct_index": 2,
+   "explanation": "Rank from the right = 40 - 13 + 1 = 28.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Mohan is 17th from the top and 24th from the bottom in a class. How many students are there?",
+   "options": [
+    "40",
+    "41",
+    "42",
+    "39"
+   ],
+   "correct_index": 0,
+   "explanation": "Total = 17 + 24 - 1 = 40.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In a row, A is 12th from the left and B is 18th from the right. When they exchange places, A becomes 21st from the left. How many people are in the row?",
+   "options": [
+    "39",
+    "37",
+    "29",
+    "38"
+   ],
+   "correct_index": 3,
+   "explanation": "After the exchange A sits at B's old place, which is 21st from the left and 18th from the right, so total = 21 + 18 - 1 = 38.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Among P, Q, R, S and T, Q is taller than P but shorter than T. R is taller than T. S is the shortest. Who is the second tallest?",
+   "options": [
+    "R",
+    "T",
+    "Q",
+    "P"
+   ],
+   "correct_index": 1,
+   "explanation": "The order is R > T > Q > P > S.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a row of 50 children, Asha is 18th from the left and Bibhu is 15th from the right. How many children are between them?",
+   "options": [
+    "18",
+    "17",
+    "16",
+    "19"
+   ],
+   "correct_index": 1,
+   "explanation": "Bibhu is 50 - 15 + 1 = 36th from the left, so 36 - 18 - 1 = 17 are between.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a row of 30 people, X is 20th from the left and Y is 19th from the right. How many people are between them?",
+   "options": [
+    "8",
+    "9",
+    "11",
+    "7"
+   ],
+   "correct_index": 3,
+   "explanation": "Y is 30 - 19 + 1 = 12th from the left, so 20 - 12 - 1 = 7 people are between.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Six friends have different weights. D is heavier than only two others. A is heavier than D but lighter than F. B is lighter than C, and C is lighter than D. E is the heaviest. Who is the lightest?",
+   "options": [
+    "B",
+    "C",
+    "A",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "Only C and B are lighter than D, with B < C, so the order is E > F > A > D > C > B.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Five friends scored different marks. M scored more than only one person. K scored less than L but more than N. O scored the least. If L scored 82 and N scored 70, which can be the score of K?",
+   "options": [
+    "69",
+    "84",
+    "76",
+    "68"
+   ],
+   "correct_index": 2,
+   "explanation": "The order is L > K > N > M > O, so K lies between 70 and 82.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a class of 45, girls are twice the number of boys. Ravi, a boy, ranks 17th from the top, with 9 girls ahead of him. How many boys rank after him?",
+   "options": [
+    "8",
+    "6",
+    "12",
+    "7"
+   ],
+   "correct_index": 3,
+   "explanation": "There are 15 boys; of 16 students ahead 7 are boys, so 15 - 7 - 1 = 7 boys are after him.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a queue, Sita is 9th from both ends. How many people are in the queue?",
+   "options": [
+    "18",
+    "17",
+    "19",
+    "16"
+   ],
+   "correct_index": 1,
+   "explanation": "Total = 9 + 9 - 1 = 17.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In an exam, 35 students passed and 9 failed. Tapan is 12th from the top among those who passed. What is his rank from the bottom in the whole class?",
+   "options": [
+    "32nd",
+    "24th",
+    "33rd",
+    "34th"
+   ],
+   "correct_index": 2,
+   "explanation": "There are 44 students, and those who passed rank above the rest, so the rank is 44 - 12 + 1 = 33.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Boxes A, B, C, D, E are stacked. C is just above A. D is at the top. B is at the bottom, and E is just below D. Which box is in the middle?",
+   "options": [
+    "C",
+    "A",
+    "E",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "From top to bottom the stack is D, E, C, A, B.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a row facing north, Lata is 11th from the left. Manu is 5th to the right of Lata and 14th from the right end. How many people are in the row?",
+   "options": [
+    "30",
+    "29",
+    "28",
+    "31"
+   ],
+   "correct_index": 1,
+   "explanation": "Manu is 16th from the left and 14th from the right, so the total is 16 + 14 - 1 = 29.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Ajay is older than Bijay. Chandan is older than Ajay. Dilip is younger than Bijay. Who is the oldest?",
+   "options": [
+    "Ajay",
+    "Bijay",
+    "Chandan",
+    "Dilip"
+   ],
+   "correct_index": 2,
+   "explanation": "The order from oldest is Chandan, Ajay, Bijay, Dilip.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "P is 14th from the left end and Q is 17th from the right end of a row. There are 8 people between them, and P is to the left of Q. How many people are in the row?",
+   "options": [
+    "39",
+    "31",
+    "38",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "Q is 14 + 9 = 23rd from the left, so the total is 23 + 17 - 1 = 39.",
+   "difficulty": "hard"
+  }
+ ]
+}

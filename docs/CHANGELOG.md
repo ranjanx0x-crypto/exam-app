@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.12.30 — 2026-12-27 — SSC, railway, bank and CBSE 10: 164 third sets written, not published
+- **Published: 0.** The database's free daily limit was used up, so nothing was imported and no live set changed.
+- **Waiting** in `content/inbox/` on the owner's PC (English + Odia): CHSL 38, SSC CGL 38, CBSE Class 10 34, RRB NTPC 28, IBPS PO 26.
+- **Still to write** to reach 3 sets per topic and language: CBSE Class 10 56, SSC CGL 28, IBPS PO 20, CHSL 12, RRB NTPC 6. Current affairs is not counted.
+- Many of the waiting sets reuse matching questions from other exams (for example BSE Class 10 for CBSE 10). Anything close to a question already in the same exam was left out.
+- Clean-up of near-repeats in three RRB NTPC topics, and the missing 15th art and culture question, is prepared as a script but not yet run.
+- Checked: file format, answer key and repeats by script. No facts were looked up online and there was no second reading.
+
 ## 0.12.29 — 2026-12-26 — Scheduled fill, part 3: 139 more sets
 - English + Odia: IBPS PO 14 + 14, CHSE 14 + 13, CBSE 12 11 + 11, CUET 11 + 11, JEE 9 + 9, NEET 9 + 9, OJEE 2 + 2. Every topic in the 11 exams, except current affairs and textbook lessons, now has at least two sets per language.
 - Third sets: organic, physical and coordination chemistry and biomolecules, shared by CHSE, CBSE 12, CUET, NEET and JEE where the topic exists; electrochemistry and biochemistry also in OJEE.

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "economics",
+ "topicId": "production-and-costs",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "In the short run, a firm",
+   "options": [
+    "can change all factors",
+    "has no variable factor",
+    "has at least one fixed factor",
+    "has no costs"
+   ],
+   "correct_index": 2,
+   "explanation": "In the long run all factors become variable.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Total product with 4 workers is 80 units and with 5 workers is 95 units. The marginal product of the fifth worker is",
+   "options": [
+    "15",
+    "19",
+    "20",
+    "95"
+   ],
+   "correct_index": 0,
+   "explanation": "MP = 95 - 80 = 15 units.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "When average product is at its maximum",
+   "options": [
+    "marginal product is zero",
+    "marginal product exceeds average product",
+    "total product is falling",
+    "marginal product equals average product"
+   ],
+   "correct_index": 3,
+   "explanation": "The MP curve cuts the AP curve from above at the highest point of AP.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Rent of a factory building is an example of",
+   "options": [
+    "variable cost",
+    "fixed cost",
+    "marginal cost",
+    "zero cost"
+   ],
+   "correct_index": 1,
+   "explanation": "It must be paid even when output is zero.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Total cost at output 10 is ₹250 and total fixed cost is ₹50. Average variable cost is",
+   "options": [
+    "₹25",
+    "₹20",
+    "₹5",
+    "₹200"
+   ],
+   "correct_index": 1,
+   "explanation": "TVC = 250 - 50 = 200, so AVC = 200/10 = 20.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "As output rises, average fixed cost",
+   "options": [
+    "rises continuously",
+    "stays constant",
+    "first rises, then falls",
+    "falls continuously"
+   ],
+   "correct_index": 3,
+   "explanation": "The same total fixed cost is spread over more units, giving a rectangular hyperbola.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The marginal cost curve cuts the average cost curve",
+   "options": [
+    "at the lowest point of AC",
+    "at the highest point of AC",
+    "where AC is falling fast",
+    "never"
+   ],
+   "correct_index": 0,
+   "explanation": "When MC is below AC it pulls AC down, and when above it pushes AC up.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The cost function is TC = 100 + 6q + q². Marginal cost of the 5th unit (TC₅ - TC₄) is",
+   "options": [
+    "₹16",
+    "₹11",
+    "₹15",
+    "₹31"
+   ],
+   "correct_index": 2,
+   "explanation": "TC₅ = 100 + 30 + 25 = 155 and TC₄ = 100 + 24 + 16 = 140, so MC = 15.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If all inputs are doubled and output becomes three times, there are",
+   "options": [
+    "constant returns to scale",
+    "decreasing returns to scale",
+    "diminishing returns to a factor",
+    "increasing returns to scale"
+   ],
+   "correct_index": 3,
+   "explanation": "Output rises in greater proportion than the inputs.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For the production function q = 4 L^(1/2) K^(1/2), output with L = 9 and K = 16 is",
+   "options": [
+    "144",
+    "48",
+    "24",
+    "576"
+   ],
+   "correct_index": 1,
+   "explanation": "q = 4 × 3 × 4 = 48.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The gap between the ATC and AVC curves gets smaller as output rises because",
+   "options": [
+    "marginal cost falls",
+    "total fixed cost falls",
+    "average fixed cost falls",
+    "average variable cost falls to zero"
+   ],
+   "correct_index": 2,
+   "explanation": "ATC - AVC = AFC, which keeps falling but never becomes zero.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Total product is maximum when marginal product is",
+   "options": [
+    "zero",
+    "maximum",
+    "equal to average product",
+    "negative"
+   ],
+   "correct_index": 0,
+   "explanation": "Beyond this point extra workers reduce total product.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The value of the next best alternative given up is called",
+   "options": [
+    "sunk cost",
+    "opportunity cost",
+    "explicit cost",
+    "average cost"
+   ],
+   "correct_index": 1,
+   "explanation": "If land can grow wheat worth ₹5,000 or rice worth ₹6,000, choosing rice costs the wheat forgone.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Marginal costs of units 1 to 4 are ₹12, ₹8, ₹10 and ₹14, and total fixed cost is ₹36. Average total cost at 4 units is",
+   "options": [
+    "₹11",
+    "₹44",
+    "₹20",
+    "₹9"
+   ],
+   "correct_index": 2,
+   "explanation": "TVC = 12 + 8 + 10 + 14 = 44, TC = 80, so ATC = 80/4 = 20.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The shape of the short-run average cost curve is generally",
+   "options": [
+    "U-shaped",
+    "a straight line upward",
+    "an inverted U",
+    "a vertical line"
+   ],
+   "correct_index": 0,
+   "explanation": "It falls at first and then rises, because of the law of variable proportions.",
+   "difficulty": "easy"
+  }
+ ]
+}

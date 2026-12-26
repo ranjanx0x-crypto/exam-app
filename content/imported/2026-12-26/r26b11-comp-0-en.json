@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "economics",
+ "topicId": "perfect-competition-and-market-equilibrium",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A firm under perfect competition is a",
+   "options": [
+    "price maker",
+    "price leader",
+    "price taker",
+    "sole seller"
+   ],
+   "correct_index": 2,
+   "explanation": "With many sellers of an identical product, no one firm can influence the market price.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "For a perfectly competitive firm",
+   "options": [
+    "price = AR = MR",
+    "price > MR",
+    "AR < MR",
+    "MR = 0 always"
+   ],
+   "correct_index": 0,
+   "explanation": "Each unit sells at the same price, so average and marginal revenue both equal price.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Demand is qD = 200 - 2p and supply is qS = 50 + p. The equilibrium price is",
+   "options": [
+    "₹100",
+    "₹75",
+    "₹150",
+    "₹50"
+   ],
+   "correct_index": 3,
+   "explanation": "200 - 2p = 50 + p gives 3p = 150, so p = 50.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "When market price is above the equilibrium price there is",
+   "options": [
+    "excess demand",
+    "excess supply",
+    "no change in stocks",
+    "a shortage"
+   ],
+   "correct_index": 1,
+   "explanation": "Sellers offer more than buyers want, which pushes the price down.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A price ceiling set below the equilibrium price will usually lead to",
+   "options": [
+    "surplus stocks",
+    "shortage and black marketing",
+    "a rise in supply",
+    "no effect"
+   ],
+   "correct_index": 1,
+   "explanation": "Buyers want more than sellers supply at the controlled price, so rationing may be needed.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Minimum support price for wheat is an example of",
+   "options": [
+    "a price ceiling",
+    "free market price",
+    "price discrimination",
+    "a price floor"
+   ],
+   "correct_index": 3,
+   "explanation": "It is a floor below which the price is not allowed to fall, to protect farmers.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A competitive firm maximises profit where",
+   "options": [
+    "P = MC and MC is rising",
+    "P = AVC",
+    "MC is lowest",
+    "AC is highest"
+   ],
+   "correct_index": 0,
+   "explanation": "If price is above MC, producing one more unit adds to profit; MC must cut MR from below.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the short run a competitive firm will shut down if price is below its minimum",
+   "options": [
+    "AC",
+    "AFC",
+    "AVC",
+    "MC at zero output"
+   ],
+   "correct_index": 2,
+   "explanation": "Below minimum AVC it cannot recover even variable costs, so its loss is smaller if it stops.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If both demand and supply increase, the equilibrium quantity will",
+   "options": [
+    "fall, while price rises",
+    "stay the same",
+    "rise, and price must rise",
+    "rise, while the price change is uncertain"
+   ],
+   "correct_index": 3,
+   "explanation": "The price effect depends on which curve shifts more.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A competitive firm has MC = 4 + 2q and faces a price of ₹24. Its profit-maximising output is",
+   "options": [
+    "12",
+    "10",
+    "14",
+    "20"
+   ],
+   "correct_index": 1,
+   "explanation": "24 = 4 + 2q gives q = 10.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "With free entry and exit, in long-run equilibrium each competitive firm earns",
+   "options": [
+    "super-normal profit",
+    "a loss",
+    "normal profit, with P = minimum AC",
+    "profit equal to total fixed cost"
+   ],
+   "correct_index": 2,
+   "explanation": "Extra profit draws new firms, which lowers price until only normal profit remains.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A technological improvement in producing a good shifts its supply curve to the",
+   "options": [
+    "right",
+    "left",
+    "vertical position only",
+    "same place"
+   ],
+   "correct_index": 0,
+   "explanation": "More can be supplied at each price since cost falls.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Price rises from ₹20 to ₹25 and quantity supplied rises from 400 to 600 units. Elasticity of supply is",
+   "options": [
+    "0.5",
+    "2",
+    "1",
+    "4"
+   ],
+   "correct_index": 1,
+   "explanation": "Quantity rises 50% and price 25%, so elasticity = 50/25 = 2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If a unit tax is imposed on a competitive firm, its supply curve shifts",
+   "options": [
+    "right by the amount of the tax",
+    "not at all",
+    "left (upward) by the amount of the tax",
+    "only at zero output"
+   ],
+   "correct_index": 2,
+   "explanation": "Marginal cost rises by the tax at each output, so less is supplied at every price.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which is a feature of perfect competition?",
+   "options": [
+    "Homogeneous product",
+    "Single seller",
+    "Barriers to entry",
+    "Heavy advertising"
+   ],
+   "correct_index": 0,
+   "explanation": "Units sold by all firms are identical, so buyers have no reason to prefer any one seller.",
+   "difficulty": "easy"
+  }
+ ]
+}

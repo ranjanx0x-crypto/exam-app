@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "quantitative-aptitude-arithmetic",
+ "topicId": "profit-loss-and-discount",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "An article bought for ₹640 is sold for ₹800. What is the profit per cent?",
+   "options": [
+    "25%",
+    "20%",
+    "16%",
+    "30%"
+   ],
+   "correct_index": 0,
+   "explanation": "160/640 = 25%.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "By selling a chair for ₹1,140 a man loses 5%. At what price should he sell it to gain 5%?",
+   "options": [
+    "₹1,260",
+    "₹1,254",
+    "₹1,200",
+    "₹1,280"
+   ],
+   "correct_index": 0,
+   "explanation": "Cost = 1140/0.95 = 1200; 1200 × 1.05 = 1260.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What single discount equals successive discounts of 20%, 10% and 5%?",
+   "options": [
+    "31.6%",
+    "35%",
+    "32.4%",
+    "30.6%"
+   ],
+   "correct_index": 0,
+   "explanation": "1 − 0.8 × 0.9 × 0.95 = 1 − 0.684 = 31.6%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The cost price of 18 pens equals the selling price of 15 pens. What is the profit per cent?",
+   "options": [
+    "20%",
+    "16.67%",
+    "18%",
+    "25%"
+   ],
+   "correct_index": 0,
+   "explanation": "Profit = (18 − 15)/15 = 20%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A shopkeeper marks goods 60% above cost and gives two successive discounts of 15% and 10%. What is his gain per cent?",
+   "options": [
+    "22.4%",
+    "35%",
+    "25%",
+    "20.4%"
+   ],
+   "correct_index": 0,
+   "explanation": "1.6 × 0.85 × 0.9 = 1.224.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A dishonest dealer sells at cost price but uses a weight of 880 g for 1 kg. What is his gain per cent (approximately)?",
+   "options": [
+    "13.64%",
+    "12%",
+    "13%",
+    "14.5%"
+   ],
+   "correct_index": 0,
+   "explanation": "120/880 × 100 = 13.64.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two watches are sold for ₹2,400 each, one at 20% profit and the other at 20% loss. What is the overall result?",
+   "options": [
+    "₹200 loss",
+    "No profit, no loss",
+    "₹200 profit",
+    "₹96 loss"
+   ],
+   "correct_index": 0,
+   "explanation": "Costs are 2000 and 3000, total 5000; selling total 4800, so the loss is 200.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A trader sells an item at 15% profit. Had he sold it for ₹84 more, he would have gained 22%. What is the cost price?",
+   "options": [
+    "₹1,200",
+    "₹1,000",
+    "₹1,400",
+    "₹1,120"
+   ],
+   "correct_index": 0,
+   "explanation": "7% of the cost is 84, so the cost is 1200.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "After a 12% discount a bag sells for ₹1,056. What is its marked price?",
+   "options": [
+    "₹1,200",
+    "₹1,180",
+    "₹1,184",
+    "₹1,250"
+   ],
+   "correct_index": 0,
+   "explanation": "1056/0.88 = 1200.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What percentage above cost must a trader mark his goods to gain 20% after allowing 4% discount?",
+   "options": [
+    "25%",
+    "24%",
+    "24.8%",
+    "26%"
+   ],
+   "correct_index": 0,
+   "explanation": "1.20/0.96 = 1.25.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Eggs are bought at 8 for ₹60 and sold at 6 for ₹54. What is the profit per cent?",
+   "options": [
+    "20%",
+    "15%",
+    "25%",
+    "12.5%"
+   ],
+   "correct_index": 0,
+   "explanation": "Cost of one = 7.50, sale of one = 9; gain = 1.5/7.5 = 20%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A sells an article to B at 10% profit and B sells it to C at 20% profit. If C pays ₹3,300, what did A pay?",
+   "options": [
+    "₹2,500",
+    "₹2,310",
+    "₹2,750",
+    "₹2,400"
+   ],
+   "correct_index": 0,
+   "explanation": "3300/(1.1 × 1.2) = 2500.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A shop offers \"buy 4, get 1 free\" on shirts. If it still makes 20% profit, by what per cent is the marked price above the cost price?",
+   "options": [
+    "50%",
+    "40%",
+    "45%",
+    "60%"
+   ],
+   "correct_index": 0,
+   "explanation": "4 × MP = 5 × CP × 1.2, so MP = 1.5 CP.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The profit after selling an article for ₹425 equals the loss after selling it for ₹355. What is the cost price?",
+   "options": [
+    "₹390",
+    "₹385",
+    "₹400",
+    "₹395"
+   ],
+   "correct_index": 0,
+   "explanation": "The cost is midway: (425 + 355)/2 = 390.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A cycle costing ₹4,500 is sold at a loss of 8%. What is the selling price?",
+   "options": [
+    "₹4,140",
+    "₹4,160",
+    "₹4,100",
+    "₹4,860"
+   ],
+   "correct_index": 0,
+   "explanation": "4500 × 0.92 = 4140.",
+   "difficulty": "easy"
+  }
+ ]
+}

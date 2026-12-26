@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "quantitative-aptitude-arithmetic",
+ "topicId": "percentage",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "40% of a number is 28 more than 26% of it. The number is:",
+   "options": [
+    "200",
+    "140",
+    "175",
+    "280"
+   ],
+   "correct_index": 0,
+   "explanation": "14% = 28",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In an election between two candidates, the winner got 56% of the valid votes and won by 1,440 votes. The valid votes were:",
+   "options": [
+    "12,000",
+    "10,800",
+    "14,400",
+    "16,000"
+   ],
+   "correct_index": 0,
+   "explanation": "12% = 1,440",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a poll, 10% of voters did not vote and 5% of the votes cast were invalid. The winner got 60% of the valid votes and won by 3,420. The number of voters on the list was:",
+   "options": [
+    "20,000",
+    "18,000",
+    "22,500",
+    "24,000"
+   ],
+   "correct_index": 0,
+   "explanation": "0.9 × 0.95 × 0.2 = 0.171",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The price of rice falls by 20%, so a family can buy 5 kg more for ₹800. The new price per kg is:",
+   "options": [
+    "₹32",
+    "₹36",
+    "₹30",
+    "₹40"
+   ],
+   "correct_index": 0,
+   "explanation": "20% of 800 = 160 buys 5 kg",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The price of petrol rises by 60%. By what per cent must a driver cut use so that spending stays the same?",
+   "options": [
+    "37.5%",
+    "60%",
+    "40%",
+    "62.5%"
+   ],
+   "correct_index": 0,
+   "explanation": "60/160 × 100 = 37.5%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The length of a rectangle rises by 30% and its breadth falls by 15%. The area changes by:",
+   "options": [
+    "10.5% increase",
+    "10.5% decrease",
+    "15% increase",
+    "4.5% increase"
+   ],
+   "correct_index": 0,
+   "explanation": "1.3 × 0.85 = 1.105",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A student needs 35% to pass. She gets 118 marks and fails by 22. The maximum marks are:",
+   "options": [
+    "400",
+    "350",
+    "500",
+    "450"
+   ],
+   "correct_index": 0,
+   "explanation": "140 = 35%",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fresh grapes have 80% water and dry grapes 10% water. How many kg of dry grapes come from 90 kg of fresh grapes?",
+   "options": [
+    "20",
+    "16.2",
+    "22.5",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "Solid 18 kg = 90%",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The value of a machine falls 10% every year. If it is now worth ₹72,900, its value three years ago was:",
+   "options": [
+    "₹1,00,000",
+    "₹94,770",
+    "₹97,200",
+    "₹90,000"
+   ],
+   "correct_index": 0,
+   "explanation": "72,900/0.729",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If 30% of A = 45% of B, then A : B is:",
+   "options": [
+    "3 : 2",
+    "9 : 4",
+    "4 : 3",
+    "2 : 3"
+   ],
+   "correct_index": 0,
+   "explanation": "45 : 30",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a test 32% failed in Reasoning, 28% failed in English and 12% failed in both. If 416 passed in both, the number of candidates was:",
+   "options": [
+    "800",
+    "750",
+    "1,000",
+    "650"
+   ],
+   "correct_index": 0,
+   "explanation": "Failed 48%, passed 52%",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A man saves 20% of his income. His income rises by 15% and his spending by 5%. His savings rise by:",
+   "options": [
+    "55%",
+    "11%",
+    "31%",
+    "10%"
+   ],
+   "correct_index": 0,
+   "explanation": "20 → 115 − 84 = 31",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What per cent of 2.5 hours is 45 minutes?",
+   "options": [
+    "30%",
+    "18%",
+    "25%",
+    "33%"
+   ],
+   "correct_index": 0,
+   "explanation": "45/150",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Two successive discounts of 20% and 15% followed by 10% tax on a ₹2,500 item give a final price of:",
+   "options": [
+    "₹1,870",
+    "₹1,925",
+    "₹1,700",
+    "₹1,787.50"
+   ],
+   "correct_index": 0,
+   "explanation": "2,500 × 0.8 × 0.85 × 1.1",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many litres of water must be added to 40 litres of 30% salt solution to make it 20%?",
+   "options": [
+    "20",
+    "10",
+    "15",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "12/0.2 = 60",
+   "difficulty": "hard"
+  }
+ ]
+}

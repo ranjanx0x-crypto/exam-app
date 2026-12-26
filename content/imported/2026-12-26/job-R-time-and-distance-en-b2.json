@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "mathematics",
+ "topicId": "time-and-distance",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Convert 25 m/s into km/h.",
+   "options": [
+    "90 km/h",
+    "75 km/h",
+    "100 km/h",
+    "85 km/h"
+   ],
+   "correct_index": 0,
+   "explanation": "25 × 18/5 = 90.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A train 180 m long passes a pole in 9 seconds. What is its speed?",
+   "options": [
+    "72 km/h",
+    "60 km/h",
+    "64 km/h",
+    "80 km/h"
+   ],
+   "correct_index": 0,
+   "explanation": "180/9 = 20 m/s = 72 km/h.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A man goes to a town at 40 km/h and returns at 60 km/h. What is his average speed?",
+   "options": [
+    "48 km/h",
+    "50 km/h",
+    "52 km/h",
+    "45 km/h"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 40 × 60/(40 + 60) = 48.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two trains 150 m and 130 m long run in opposite directions at 54 km/h and 72 km/h. In how much time do they cross each other?",
+   "options": [
+    "8 seconds",
+    "10 seconds",
+    "7 seconds",
+    "12 seconds"
+   ],
+   "correct_index": 0,
+   "explanation": "Relative speed = 126 km/h = 35 m/s; 280/35 = 8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A boat goes 24 km downstream in 2 hours and returns in 3 hours. What is the speed of the current?",
+   "options": [
+    "2 km/h",
+    "4 km/h",
+    "3 km/h",
+    "10 km/h"
+   ],
+   "correct_index": 0,
+   "explanation": "(12 − 8)/2 = 2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Walking at 5/6 of his usual speed, a man is 12 minutes late. What is his usual time?",
+   "options": [
+    "60 minutes",
+    "72 minutes",
+    "50 minutes",
+    "48 minutes"
+   ],
+   "correct_index": 0,
+   "explanation": "He takes 6/5 of the usual time; 1/5 of it = 12, so 60.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A thief is seen 300 m ahead by a policeman. The thief runs at 10 km/h and the policeman at 12 km/h. How far will the thief run before he is caught?",
+   "options": [
+    "1.5 km",
+    "1.8 km",
+    "1.2 km",
+    "2 km"
+   ],
+   "correct_index": 0,
+   "explanation": "Time = 0.3/2 = 0.15 h; the thief runs 10 × 0.15 = 1.5 km.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A car covers 195 km in 3 hours 15 minutes. What is its speed?",
+   "options": [
+    "60 km/h",
+    "65 km/h",
+    "58 km/h",
+    "62 km/h"
+   ],
+   "correct_index": 0,
+   "explanation": "195/3.25 = 60.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A train crosses a 250 m platform in 24 seconds and a pole in 14 seconds. What is the length of the train?",
+   "options": [
+    "350 m",
+    "300 m",
+    "325 m",
+    "400 m"
+   ],
+   "correct_index": 0,
+   "explanation": "It covers 250 m in the extra 10 s: 25 m/s; length = 25 × 14 = 350.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two cyclists start at the same time from A and B, 91 km apart, towards each other at 12 km/h and 14 km/h. How far from A do they meet?",
+   "options": [
+    "42 km",
+    "49 km",
+    "45 km",
+    "40 km"
+   ],
+   "correct_index": 0,
+   "explanation": "They meet after 91/26 = 3.5 h; 12 × 3.5 = 42.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a 1 km race A beats B by 100 m. If A takes 4 minutes 30 seconds, by how many seconds does A beat B?",
+   "options": [
+    "30 seconds",
+    "27 seconds",
+    "33 seconds",
+    "25 seconds"
+   ],
+   "correct_index": 0,
+   "explanation": "B runs 900 m in 270 s, so the last 100 m takes 30 s.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If a student walks at 4 km/h he reaches school 10 minutes late; at 5 km/h he is 5 minutes early. How far is the school?",
+   "options": [
+    "5 km",
+    "4 km",
+    "6 km",
+    "4.5 km"
+   ],
+   "correct_index": 0,
+   "explanation": "d/4 − d/5 = 15/60, so d = 20 × 1/4 = 5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Without stoppages a bus runs at 60 km/h and with stoppages at 50 km/h. How many minutes per hour does it stop?",
+   "options": [
+    "10 minutes",
+    "12 minutes",
+    "8 minutes",
+    "15 minutes"
+   ],
+   "correct_index": 0,
+   "explanation": "The lost 10 km takes 10/60 h = 10 minutes at 60 km/h.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The speeds of A and B are in the ratio 3 : 4. A takes 20 minutes more than B to cover a distance. How long does A take?",
+   "options": [
+    "80 minutes",
+    "60 minutes",
+    "75 minutes",
+    "90 minutes"
+   ],
+   "correct_index": 0,
+   "explanation": "Times are in the ratio 4 : 3; one part = 20, so A takes 80.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A man rows 18 km upstream in 6 hours. If the current flows at 3 km/h, how long will he take to row back?",
+   "options": [
+    "2 hours",
+    "3 hours",
+    "2.5 hours",
+    "4 hours"
+   ],
+   "correct_index": 0,
+   "explanation": "Upstream 3 km/h, still water 6, downstream 9: 18/9 = 2.",
+   "difficulty": "hard"
+  }
+ ]
+}

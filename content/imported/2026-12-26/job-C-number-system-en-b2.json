@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "quantitative-aptitude-arithmetic",
+ "topicId": "number-system",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the unit digit of 7^45?",
+   "options": [
+    "7",
+    "9",
+    "3",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "Powers of 7 end in 7, 9, 3, 1 in turn; 45 = 4 × 11 + 1, so the unit digit is 7.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the remainder when 2^50 is divided by 7?",
+   "options": [
+    "4",
+    "2",
+    "1",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "2^3 = 8 leaves 1, and 50 = 3 × 16 + 2, so the remainder is 2^2 = 4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the number 53x742 is divisible by 9, what is the digit x?",
+   "options": [
+    "6",
+    "3",
+    "5",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "The digit sum 21 + x must be a multiple of 9, so x = 6.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many prime numbers are there between 30 and 60?",
+   "options": [
+    "7",
+    "6",
+    "8",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "They are 31, 37, 41, 43, 47, 53 and 59.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is the smallest five-digit number exactly divisible by 72?",
+   "options": [
+    "10008",
+    "10080",
+    "10000",
+    "10016"
+   ],
+   "correct_index": 0,
+   "explanation": "10000 = 72 × 138 + 64, so add 8: 10008.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A number divided by 68 leaves quotient 269 and remainder 0. What is the remainder when it is divided by 67?",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "68"
+   ],
+   "correct_index": 0,
+   "explanation": "68 leaves 1 on division by 67, so the remainder is that of 269: 269 = 67 × 4 + 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many zeros are there at the end of 130!?",
+   "options": [
+    "32",
+    "26",
+    "31",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "130/5 + 130/25 + 130/125 = 26 + 5 + 1 = 32.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many factors of 720 are odd numbers?",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "720 = 2^4 × 3^2 × 5; odd factors = 3 × 2 = 6.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The product of two consecutive even numbers is 1224. What is the larger one?",
+   "options": [
+    "36",
+    "34",
+    "38",
+    "32"
+   ],
+   "correct_index": 0,
+   "explanation": "34 × 36 = 1224 (just below 35² = 1225).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which fraction is the largest: 5/7, 7/9, 11/15, 13/18?",
+   "options": [
+    "7/9",
+    "5/7",
+    "11/15",
+    "13/18"
+   ],
+   "correct_index": 0,
+   "explanation": "Their values are about 0.714, 0.778, 0.733 and 0.722.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The recurring decimal 0.272727... is equal to which fraction?",
+   "options": [
+    "3/11",
+    "27/100",
+    "2/7",
+    "5/18"
+   ],
+   "correct_index": 0,
+   "explanation": "0.2727... = 27/99 = 3/11.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What least number must be added to 5000 to make it a perfect square?",
+   "options": [
+    "41",
+    "29",
+    "71",
+    "100"
+   ],
+   "correct_index": 0,
+   "explanation": "71² = 5041, so 41 must be added.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The digits of a two-digit number add up to 13. When the digits are reversed, the number becomes 27 less. What is the number?",
+   "options": [
+    "85",
+    "58",
+    "94",
+    "76"
+   ],
+   "correct_index": 0,
+   "explanation": "The digits differ by 27/9 = 3 and add to 13: 8 and 5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the remainder when 17^200 is divided by 18?",
+   "options": [
+    "1",
+    "17",
+    "2",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "17 leaves −1 on division by 18, and (−1)^200 = 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the sum of all natural numbers from 21 to 60?",
+   "options": [
+    "1620",
+    "1580",
+    "1600",
+    "1640"
+   ],
+   "correct_index": 0,
+   "explanation": "There are 40 numbers with average 40.5: 40 × 40.5 = 1620.",
+   "difficulty": "medium"
+  }
+ ]
+}

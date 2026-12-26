@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "quantitative-aptitude-arithmetic",
+ "topicId": "averages",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The average of 5 numbers is 42. If one number is removed, the average becomes 40. What number was removed?",
+   "options": [
+    "50",
+    "52",
+    "48",
+    "44"
+   ],
+   "correct_index": 0,
+   "explanation": "5 × 42 − 4 × 40 = 210 − 160 = 50.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the average of the first 25 odd natural numbers?",
+   "options": [
+    "25",
+    "24",
+    "26",
+    "12.5"
+   ],
+   "correct_index": 0,
+   "explanation": "The sum of the first n odd numbers is n², so the average is n = 25.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A cricketer has an average of 32 runs in 15 innings. How many runs must he score in the next innings to raise the average to 34?",
+   "options": [
+    "64",
+    "66",
+    "62",
+    "34"
+   ],
+   "correct_index": 0,
+   "explanation": "16 × 34 − 15 × 32 = 544 − 480 = 64.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The average weight of 24 students is 35 kg. When the teacher's weight is included, the average rises by 1 kg. What is the teacher's weight?",
+   "options": [
+    "60 kg",
+    "59 kg",
+    "61 kg",
+    "56 kg"
+   ],
+   "correct_index": 0,
+   "explanation": "25 × 36 − 24 × 35 = 900 − 840 = 60.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The average of 10 numbers was found to be 27. Later it was seen that 36 had been read as 63. What is the correct average?",
+   "options": [
+    "24.3",
+    "29.7",
+    "26.7",
+    "24.7"
+   ],
+   "correct_index": 0,
+   "explanation": "The sum is too large by 27, so the average falls by 2.7 to 24.3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The average of 13 results is 40. The average of the first seven is 38 and that of the last seven is 43. What is the seventh result?",
+   "options": [
+    "47",
+    "45",
+    "43",
+    "49"
+   ],
+   "correct_index": 0,
+   "explanation": "7 × 38 + 7 × 43 − 13 × 40 = 266 + 301 − 520 = 47.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A class of 30 boys has an average mark of 60 and a class of 20 girls has an average of 70. What is the average mark of all 50?",
+   "options": [
+    "64",
+    "65",
+    "66",
+    "63"
+   ],
+   "correct_index": 0,
+   "explanation": "(1800 + 1400)/50 = 64.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The average of four numbers is 65. The first three are 58, 72 and 61. What is the fourth?",
+   "options": [
+    "69",
+    "65",
+    "71",
+    "67"
+   ],
+   "correct_index": 0,
+   "explanation": "4 × 65 − 191 = 260 − 191 = 69.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The average age of 8 committee members is the same as it was 4 years ago, because an old member has been replaced by a younger one. How much younger is the new member?",
+   "options": [
+    "32 years",
+    "24 years",
+    "28 years",
+    "4 years"
+   ],
+   "correct_index": 0,
+   "explanation": "In 4 years the total should have grown by 8 × 4 = 32, so the new member is 32 years younger.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The average temperature from Monday to Wednesday was 37°C and from Tuesday to Thursday 34°C. If Thursday's temperature was four-fifths of Monday's, what was Thursday's temperature?",
+   "options": [
+    "36°C",
+    "45°C",
+    "34°C",
+    "40°C"
+   ],
+   "correct_index": 0,
+   "explanation": "Monday − Thursday = 3 × 3 = 9 = one-fifth of Monday, so Monday = 45 and Thursday = 36.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the average of all multiples of 7 between 1 and 100?",
+   "options": [
+    "52.5",
+    "49",
+    "50.5",
+    "56"
+   ],
+   "correct_index": 0,
+   "explanation": "The first is 7 and the last 98: (7 + 98)/2 = 52.5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The average of n consecutive even numbers starting from 2 is 51. What is n?",
+   "options": [
+    "50",
+    "51",
+    "49",
+    "102"
+   ],
+   "correct_index": 0,
+   "explanation": "The average of the first n even numbers is n + 1, so n = 50.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The average monthly income of A and B is ₹15,000, of B and C ₹16,500 and of A and C ₹14,500. What is A's income?",
+   "options": [
+    "₹13,000",
+    "₹17,000",
+    "₹16,000",
+    "₹14,000"
+   ],
+   "correct_index": 0,
+   "explanation": "A + B + C = 46000 and B + C = 33000, so A = 13000.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A batsman's average was 38 before his 20th innings. After scoring in the 20th innings, his average became 40. After the 21st innings it fell to 39. How many runs did he score in the 21st innings?",
+   "options": [
+    "19",
+    "20",
+    "39",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "21 × 39 − 20 × 40 = 819 − 800 = 19.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The average of 7, 11, x, 15 and 19 is 14. What is x?",
+   "options": [
+    "18",
+    "16",
+    "14",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "70 − 52 = 18.",
+   "difficulty": "easy"
+  }
+ ]
+}

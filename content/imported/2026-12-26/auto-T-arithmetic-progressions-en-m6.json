@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "mathematics",
+ "topicId": "arithmetic-progressions",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The first term of an AP is −5 and the common difference is 4. Its 15th term is:",
+   "options": [
+    "51",
+    "55",
+    "47",
+    "61"
+   ],
+   "correct_index": 0,
+   "explanation": "−5 + 14 × 4 = 51.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many two-digit numbers are divisible by 7?",
+   "options": [
+    "13",
+    "14",
+    "12",
+    "15"
+   ],
+   "correct_index": 0,
+   "explanation": "From 14 to 98: (98 − 14)/7 + 1 = 13.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If 7 times the 7th term of an AP equals 11 times its 11th term, the 18th term is:",
+   "options": [
+    "0",
+    "18",
+    "7",
+    "−1"
+   ],
+   "correct_index": 0,
+   "explanation": "7(a + 6d) = 11(a + 10d) gives a + 17d = 0.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The sum of n terms of the AP 24, 21, 18, ... is 78 for n =",
+   "options": [
+    "4 or 13",
+    "only 4",
+    "only 13",
+    "6 or 11"
+   ],
+   "correct_index": 0,
+   "explanation": "n² − 17n + 52 = 0.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The common difference of the AP 1/3, 5/3, 9/3, ... is:",
+   "options": [
+    "4/3",
+    "1/3",
+    "5/3",
+    "2/3"
+   ],
+   "correct_index": 0,
+   "explanation": "5/3 − 1/3 = 4/3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The 3rd term of an AP is 12 and its 50th term is 106. The 29th term is:",
+   "options": [
+    "64",
+    "62",
+    "66",
+    "58"
+   ],
+   "correct_index": 0,
+   "explanation": "d = 94/47 = 2 and a = 8.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Logs are stacked 20 in the bottom row, 19 in the next, and so on. 200 logs fill how many rows?",
+   "options": [
+    "16",
+    "25",
+    "20",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "n² − 41n + 400 = 0 gives 16; 25 would need a negative row.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The sum of the first 40 positive integers divisible by 6 is:",
+   "options": [
+    "4,920",
+    "4,680",
+    "2,460",
+    "9,840"
+   ],
+   "correct_index": 0,
+   "explanation": "6 × 40 × 41/2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If 18, a, b, −3 are in AP, then a + b is:",
+   "options": [
+    "15",
+    "21",
+    "11",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "The sum of the end terms equals that of the middle terms.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The sum of the first 7 terms of an AP is 49 and of the first 17 terms is 289. The sum of the first n terms is:",
+   "options": [
+    "n²",
+    "n² + n",
+    "2n²",
+    "7n"
+   ],
+   "correct_index": 0,
+   "explanation": "a = 1 and d = 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Is −150 a term of the AP 11, 8, 5, 2, ...?",
+   "options": [
+    "No, because n is not a whole number",
+    "Yes, the 54th term",
+    "Yes, the 55th term",
+    "No, because the terms are all positive"
+   ],
+   "correct_index": 0,
+   "explanation": "11 − 3(n − 1) = −150 gives n = 164/3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A sum of ₹700 gives 7 prizes, each ₹20 less than the one before. The first prize is:",
+   "options": [
+    "₹160",
+    "₹140",
+    "₹180",
+    "₹100"
+   ],
+   "correct_index": 0,
+   "explanation": "7a − 20 × 21 = 700.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The nth term of an AP is 3 + 4n. The sum of its first 15 terms is:",
+   "options": [
+    "525",
+    "480",
+    "565",
+    "450"
+   ],
+   "correct_index": 0,
+   "explanation": "(15/2)(7 + 63).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The ratio of sums of n terms of two APs is (7n + 1) : (4n + 27). The ratio of their 9th terms is:",
+   "options": [
+    "24 : 19",
+    "64 : 63",
+    "7 : 4",
+    "15 : 16"
+   ],
+   "correct_index": 0,
+   "explanation": "Put n = 2 × 9 − 1 = 17: 120 : 95.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If a, b, c are in AP, then:",
+   "options": [
+    "2b = a + c",
+    "b² = ac",
+    "2a = b + c",
+    "b = a + c"
+   ],
+   "correct_index": 0,
+   "explanation": "b − a = c − b.",
+   "difficulty": "medium"
+  }
+ ]
+}

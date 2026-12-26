@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "mathematics",
+ "topicId": "polynomials",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "ଏକ ଦ୍ୱିଘାତ ପଲିନୋମିଆଲର ସର୍ବାଧିକ କେତୋଟି ଶୂନ ମୂଲ୍ୟ ଥାଏ?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହାର ଲେଖଚିତ୍ର x-ଅକ୍ଷକୁ ସର୍ବାଧିକ ଦୁଇଥର ଛୁଏଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "6x² − 7x − 3 ର ଶୂନ ମୂଲ୍ୟ:",
+   "options": [
+    "3/2, −1/3",
+    "−3/2, 1/3",
+    "3/2, 1/3",
+    "2/3, −3"
+   ],
+   "correct_index": 0,
+   "explanation": "(3x + 1)(2x − 3)।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "α ଓ β, x² − 5x + 3 ର ଶୂନ ମୂଲ୍ୟ ହେଲେ α² + β²:",
+   "options": [
+    "19",
+    "25",
+    "31",
+    "13"
+   ],
+   "correct_index": 0,
+   "explanation": "25 − 6।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "3x² − 8x + 2k + 1 ର ଗୋଟିଏ ଶୂନ ମୂଲ୍ୟ ଅନ୍ୟର 7 ଗୁଣ ହେଲେ k:",
+   "options": [
+    "2/3",
+    "1/3",
+    "3/2",
+    "7/3"
+   ],
+   "correct_index": 0,
+   "explanation": "8α = 8/3 ରୁ α = 1/3; ଗୁଣଫଳ 7/9 = (2k + 1)/3।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "2x² + 7x − 10 ର ଶୂନ ମୂଲ୍ୟର ଗୁଣଫଳ:",
+   "options": [
+    "−5",
+    "5",
+    "−7/2",
+    "−10"
+   ],
+   "correct_index": 0,
+   "explanation": "c/a = −10/2।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ରୈଖିକ ପଲିନୋମିଆଲ 5x + 8 ର ଶୂନ ମୂଲ୍ୟ:",
+   "options": [
+    "−8/5",
+    "8/5",
+    "−5/8",
+    "5/8"
+   ],
+   "correct_index": 0,
+   "explanation": "5x = −8।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3 + √2 ଓ 3 − √2 ଶୂନ ମୂଲ୍ୟ ଥିବା ଦ୍ୱିଘାତ ପଲିନୋମିଆଲ:",
+   "options": [
+    "x² − 6x + 7",
+    "x² + 6x + 7",
+    "x² − 6x + 11",
+    "x² − 6x − 7"
+   ],
+   "correct_index": 0,
+   "explanation": "ଯୋଗ 6 ଓ ଗୁଣଫଳ 9 − 2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "α, β, x² + 6x + 2 ର ଶୂନ ମୂଲ୍ୟ ହେଲେ 1/α + 1/β:",
+   "options": [
+    "−3",
+    "3",
+    "−1/3",
+    "−12"
+   ],
+   "correct_index": 0,
+   "explanation": "(α + β)/αβ = −6/2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x-ଅକ୍ଷକୁ କେବେ ନ ଛୁଇଁବା ଦ୍ୱିଘାତ ଲେଖଚିତ୍ରର ବାସ୍ତବ ଶୂନ ମୂଲ୍ୟ:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "ଶୂନ ମୂଲ୍ୟ ହେଉଛି ଛେଦ ବିନ୍ଦୁର x-ସ୍ଥାନାଙ୍କ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "kx² + 2x + 3k ର ଶୂନ ମୂଲ୍ୟର ଯୋଗ ଓ ଗୁଣଫଳ ସମାନ ହେଲେ k:",
+   "options": [
+    "−2/3",
+    "2/3",
+    "1/3",
+    "−1/3"
+   ],
+   "correct_index": 0,
+   "explanation": "−2/k = 3।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "α, β, 4x² − 8x + k ର ଶୂନ ମୂଲ୍ୟ ଓ α² + β² = 1 ହେଲେ k:",
+   "options": [
+    "6",
+    "3",
+    "8",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "4 − k/2 = 1।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କେଉଁଟି ପଲିନୋମିଆଲ ନୁହେଁ?",
+   "options": [
+    "x + 1/x",
+    "x² − √3 x",
+    "5",
+    "x³/2 − 1"
+   ],
+   "correct_index": 0,
+   "explanation": "x ର ଘାତ ପୂର୍ଣ୍ଣସଂଖ୍ୟା ହେବା ଦରକାର।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x² + (a + 1)x + b ର ଶୂନ ମୂଲ୍ୟ 2 ଓ −3 ହେଲେ:",
+   "options": [
+    "a = 0, b = −6",
+    "a = −7, b = −1",
+    "a = 5, b = −1",
+    "a = 2, b = −6"
+   ],
+   "correct_index": 0,
+   "explanation": "−(a + 1) = −1 ଓ b = −6।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x² − 2 ର ଶୂନ ମୂଲ୍ୟ:",
+   "options": [
+    "√2, −√2",
+    "2, −2",
+    "କେବଳ √2",
+    "1, −2"
+   ],
+   "correct_index": 0,
+   "explanation": "x² = 2।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "α, β, x² − 4x + 1 ର ଶୂନ ମୂଲ୍ୟ ହେଲେ 2α ଓ 2β ଶୂନ ମୂଲ୍ୟ ଥିବା ପଲିନୋମିଆଲ:",
+   "options": [
+    "x² − 8x + 4",
+    "x² − 8x + 2",
+    "x² − 4x + 4",
+    "2x² − 8x + 1"
+   ],
+   "correct_index": 0,
+   "explanation": "ଯୋଗ 8 ଓ ଗୁଣଫଳ 4।",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "mathematics",
+ "topicId": "arithmetic-progressions",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଏକ AP ର ପ୍ରଥମ ପଦ −5 ଓ ସାଧାରଣ ଅନ୍ତର 4। 15ତମ ପଦ:",
+   "options": [
+    "51",
+    "55",
+    "47",
+    "61"
+   ],
+   "correct_index": 0,
+   "explanation": "−5 + 14 × 4 = 51।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେତୋଟି ଦୁଇ-ଅଙ୍କ ବିଶିଷ୍ଟ ସଂଖ୍ୟା 7 ଦ୍ୱାରା ବିଭାଜ୍ୟ?",
+   "options": [
+    "13",
+    "14",
+    "12",
+    "15"
+   ],
+   "correct_index": 0,
+   "explanation": "14 ରୁ 98: (98 − 14)/7 + 1 = 13।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "AP ର 7ମ ପଦର 7 ଗୁଣ 11ତମ ପଦର 11 ଗୁଣ ସହ ସମାନ ହେଲେ 18ତମ ପଦ:",
+   "options": [
+    "0",
+    "18",
+    "7",
+    "−1"
+   ],
+   "correct_index": 0,
+   "explanation": "7(a + 6d) = 11(a + 10d) ରୁ a + 17d = 0।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "AP 24, 21, 18, ... ର n ପଦର ଯୋଗ 78 ହେଲେ n =",
+   "options": [
+    "4 ବା 13",
+    "କେବଳ 4",
+    "କେବଳ 13",
+    "6 ବା 11"
+   ],
+   "correct_index": 0,
+   "explanation": "n² − 17n + 52 = 0।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "AP 1/3, 5/3, 9/3, ... ର ସାଧାରଣ ଅନ୍ତର:",
+   "options": [
+    "4/3",
+    "1/3",
+    "5/3",
+    "2/3"
+   ],
+   "correct_index": 0,
+   "explanation": "5/3 − 1/3 = 4/3।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "AP ର 3ୟ ପଦ 12 ଓ 50ତମ ପଦ 106। 29ତମ ପଦ:",
+   "options": [
+    "64",
+    "62",
+    "66",
+    "58"
+   ],
+   "correct_index": 0,
+   "explanation": "d = 94/47 = 2 ଓ a = 8।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ତଳ ଧାଡ଼ିରେ 20ଟି, ତା' ଉପରେ 19ଟି ଏପରି କାଠଗଣ୍ଡି ଥାକ ହୋଇଛି। 200ଟି କାଠ କେତେ ଧାଡ଼ିରେ?",
+   "options": [
+    "16",
+    "25",
+    "20",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "n² − 41n + 400 = 0 ରୁ 16; 25 ହେଲେ ଧାଡ଼ି ଋଣାତ୍ମକ ହେବ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "6 ଦ୍ୱାରା ବିଭାଜ୍ୟ ପ୍ରଥମ 40ଟି ଧନାତ୍ମକ ପୂର୍ଣ୍ଣସଂଖ୍ୟାର ଯୋଗ:",
+   "options": [
+    "4,920",
+    "4,680",
+    "2,460",
+    "9,840"
+   ],
+   "correct_index": 0,
+   "explanation": "6 × 40 × 41/2।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "18, a, b, −3 AP ରେ ଥିଲେ a + b:",
+   "options": [
+    "15",
+    "21",
+    "11",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରାନ୍ତ ପଦର ଯୋଗ ମଧ୍ୟ ପଦର ଯୋଗ ସହ ସମାନ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "AP ର ପ୍ରଥମ 7 ପଦର ଯୋଗ 49 ଓ 17 ପଦର ଯୋଗ 289। ପ୍ରଥମ n ପଦର ଯୋଗ:",
+   "options": [
+    "n²",
+    "n² + n",
+    "2n²",
+    "7n"
+   ],
+   "correct_index": 0,
+   "explanation": "a = 1 ଓ d = 2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "−150, AP 11, 8, 5, 2, ... ର ଏକ ପଦ କି?",
+   "options": [
+    "ନା, କାରଣ n ପୂର୍ଣ୍ଣସଂଖ୍ୟା ନୁହେଁ",
+    "ହଁ, 54ତମ ପଦ",
+    "ହଁ, 55ତମ ପଦ",
+    "ନା, କାରଣ ସବୁ ପଦ ଧନାତ୍ମକ"
+   ],
+   "correct_index": 0,
+   "explanation": "11 − 3(n − 1) = −150 ରୁ n = 164/3।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "₹700 ରେ 7ଟି ପୁରସ୍କାର ଦିଆଯାଏ, ପ୍ରତ୍ୟେକ ପୂର୍ବଠାରୁ ₹20 କମ୍। ପ୍ରଥମ ପୁରସ୍କାର:",
+   "options": [
+    "₹160",
+    "₹140",
+    "₹180",
+    "₹100"
+   ],
+   "correct_index": 0,
+   "explanation": "7a − 20 × 21 = 700।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "AP ର n ତମ ପଦ 3 + 4n। ପ୍ରଥମ 15 ପଦର ଯୋଗ:",
+   "options": [
+    "525",
+    "480",
+    "565",
+    "450"
+   ],
+   "correct_index": 0,
+   "explanation": "(15/2)(7 + 63)।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦୁଇ AP ର n ପଦର ଯୋଗର ଅନୁପାତ (7n + 1) : (4n + 27)। 9ମ ପଦର ଅନୁପାତ:",
+   "options": [
+    "24 : 19",
+    "64 : 63",
+    "7 : 4",
+    "15 : 16"
+   ],
+   "correct_index": 0,
+   "explanation": "n = 2 × 9 − 1 = 17 ନିଅ: 120 : 95।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "a, b, c AP ରେ ଥିଲେ:",
+   "options": [
+    "2b = a + c",
+    "b² = ac",
+    "2a = b + c",
+    "b = a + c"
+   ],
+   "correct_index": 0,
+   "explanation": "b − a = c − b।",
+   "difficulty": "medium"
+  }
+ ]
+}

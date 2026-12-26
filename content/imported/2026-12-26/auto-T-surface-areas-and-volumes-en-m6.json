@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "mathematics",
+ "topicId": "surface-areas-and-volumes",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A cone of height 24 cm and base radius 6 cm of clay is reshaped into a sphere. The sphere's radius is:",
+   "options": [
+    "6 cm",
+    "12 cm",
+    "8 cm",
+    "4 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "r²h/4 = 216 = r³.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A copper rod of diameter 1 cm and length 8 cm is drawn into a wire 18 m long. The wire's thickness is:",
+   "options": [
+    "1/15 cm",
+    "1/30 cm",
+    "1/10 cm",
+    "1/225 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "d² = 8/1800 = 1/225.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A tent is a cylinder of radius 2 m and height 2.1 m topped by a cone of slant height 2.8 m (π = 22/7). The canvas needed is:",
+   "options": [
+    "44 m²",
+    "26.4 m²",
+    "17.6 m²",
+    "56 m²"
+   ],
+   "correct_index": 0,
+   "explanation": "2π × 2 × 2.1 + π × 2 × 2.8 = 26.4 + 17.6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many silver coins 1.75 cm across and 2 mm thick are melted to make a 5.5 cm × 10 cm × 3.5 cm cuboid (π = 22/7)?",
+   "options": [
+    "400",
+    "200",
+    "800",
+    "100"
+   ],
+   "correct_index": 0,
+   "explanation": "192.5/0.48125.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If the surface areas of two spheres are in the ratio 16 : 9, their volumes are in the ratio:",
+   "options": [
+    "64 : 27",
+    "4 : 3",
+    "16 : 9",
+    "256 : 81"
+   ],
+   "correct_index": 0,
+   "explanation": "Radii are 4 : 3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "From a solid cylinder of height 2.4 cm and diameter 1.4 cm a cone of the same height and diameter is hollowed out. The total surface of the rest (π = 22/7) is about:",
+   "options": [
+    "18 cm²",
+    "12 cm²",
+    "16 cm²",
+    "24 cm²"
+   ],
+   "correct_index": 0,
+   "explanation": "10.56 + 1.54 + 5.5 = 17.6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The volume of a sphere of radius 3 cm is:",
+   "options": [
+    "36π cm³",
+    "27π cm³",
+    "12π cm³",
+    "9π cm³"
+   ],
+   "correct_index": 0,
+   "explanation": "(4/3)π × 27.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A vessel is a cone of height 8 cm and radius 5 cm full of water. Lead shots of radius 0.5 cm push out one-fourth of the water. The number of shots is:",
+   "options": [
+    "100",
+    "50",
+    "200",
+    "400"
+   ],
+   "correct_index": 0,
+   "explanation": "(200/3 ÷ 4)/(1/6) = 100.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A cube of side 7 cm has on it the largest possible hemisphere. The hemisphere's diameter is:",
+   "options": [
+    "7 cm",
+    "3.5 cm",
+    "14 cm",
+    "7.7 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "It equals the side of the cube.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The total surface area of a 7 cm cube with that hemisphere on top (π = 22/7) is:",
+   "options": [
+    "332.5 cm²",
+    "294 cm²",
+    "371 cm²",
+    "255.5 cm²"
+   ],
+   "correct_index": 0,
+   "explanation": "294 + πr² = 294 + 38.5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Water rising in a cylinder when a ball is dropped in equals in volume:",
+   "options": [
+    "the volume of the ball",
+    "the surface area of the ball",
+    "the volume of the cylinder",
+    "half the volume of the ball"
+   ],
+   "correct_index": 0,
+   "explanation": "This holds when the ball is fully under water.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A solid is a cylinder with hemispherical ends. Its whole length is 19 cm and its diameter 7 cm. Its volume (π = 22/7) is about:",
+   "options": [
+    "642 cm³",
+    "462 cm³",
+    "731 cm³",
+    "552 cm³"
+   ],
+   "correct_index": 0,
+   "explanation": "Cylinder 462 + sphere 179.7.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The ratio of the volumes of a cylinder and a cone with equal radii and equal heights is:",
+   "options": [
+    "3 : 1",
+    "1 : 3",
+    "2 : 1",
+    "3 : 2"
+   ],
+   "correct_index": 0,
+   "explanation": "πr²h against πr²h/3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A cylinder and a sphere have the same radius r and the same curved surface area. The cylinder's height is:",
+   "options": [
+    "2r",
+    "r",
+    "4r",
+    "r/2"
+   ],
+   "correct_index": 0,
+   "explanation": "2πrh = 4πr².",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Rain water from a 22 m × 20 m flat roof runs into a cylindrical tank 2 m across and 3.5 m high, filling it (π = 22/7). The rainfall was:",
+   "options": [
+    "2.5 cm",
+    "25 cm",
+    "5 cm",
+    "1.25 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "11 m³ over 440 m² = 0.025 m.",
+   "difficulty": "hard"
+  }
+ ]
+}

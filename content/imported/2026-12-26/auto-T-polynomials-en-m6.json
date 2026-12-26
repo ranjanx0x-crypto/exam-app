@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "mathematics",
+ "topicId": "polynomials",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A quadratic polynomial can have at most how many zeroes?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "Its graph meets the x-axis at most twice.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The zeroes of 6x² − 7x − 3 are:",
+   "options": [
+    "3/2, −1/3",
+    "−3/2, 1/3",
+    "3/2, 1/3",
+    "2/3, −3"
+   ],
+   "correct_index": 0,
+   "explanation": "(3x + 1)(2x − 3).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If α and β are zeroes of x² − 5x + 3, then α² + β² is:",
+   "options": [
+    "19",
+    "25",
+    "31",
+    "13"
+   ],
+   "correct_index": 0,
+   "explanation": "25 − 6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If one zero of 3x² − 8x + 2k + 1 is seven times the other, k is:",
+   "options": [
+    "2/3",
+    "1/3",
+    "3/2",
+    "7/3"
+   ],
+   "correct_index": 0,
+   "explanation": "8α = 8/3 gives α = 1/3; the product is 7/9 = (2k + 1)/3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The product of the zeroes of 2x² + 7x − 10 is:",
+   "options": [
+    "−5",
+    "5",
+    "−7/2",
+    "−10"
+   ],
+   "correct_index": 0,
+   "explanation": "c/a = −10/2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The zero of the linear polynomial 5x + 8 is:",
+   "options": [
+    "−8/5",
+    "8/5",
+    "−5/8",
+    "5/8"
+   ],
+   "correct_index": 0,
+   "explanation": "5x = −8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A quadratic polynomial whose zeroes are 3 + √2 and 3 − √2 is:",
+   "options": [
+    "x² − 6x + 7",
+    "x² + 6x + 7",
+    "x² − 6x + 11",
+    "x² − 6x − 7"
+   ],
+   "correct_index": 0,
+   "explanation": "Sum 6 and product 9 − 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If α, β are zeroes of x² + 6x + 2, then 1/α + 1/β is:",
+   "options": [
+    "−3",
+    "3",
+    "−1/3",
+    "−12"
+   ],
+   "correct_index": 0,
+   "explanation": "(α + β)/αβ = −6/2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The graph of a quadratic polynomial that never touches the x-axis has how many real zeroes?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "Zeroes are the x-coordinates of the meeting points.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the sum of the zeroes of kx² + 2x + 3k equals their product, k is:",
+   "options": [
+    "−2/3",
+    "2/3",
+    "1/3",
+    "−1/3"
+   ],
+   "correct_index": 0,
+   "explanation": "−2/k = 3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If α and β are zeroes of 4x² − 8x + k and α² + β² = 1, then k is:",
+   "options": [
+    "6",
+    "3",
+    "8",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "4 − k/2 = 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which expression is NOT a polynomial?",
+   "options": [
+    "x + 1/x",
+    "x² − √3 x",
+    "5",
+    "x³/2 − 1"
+   ],
+   "correct_index": 0,
+   "explanation": "Powers of x must be whole numbers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the zeroes of x² + (a + 1)x + b are 2 and −3, then:",
+   "options": [
+    "a = 0, b = −6",
+    "a = −7, b = −1",
+    "a = 5, b = −1",
+    "a = 2, b = −6"
+   ],
+   "correct_index": 0,
+   "explanation": "−(a + 1) = −1 and b = −6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For x² − 2, the zeroes are:",
+   "options": [
+    "√2, −√2",
+    "2, −2",
+    "√2 only",
+    "1, −2"
+   ],
+   "correct_index": 0,
+   "explanation": "x² = 2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If α and β are zeroes of x² − 4x + 1, the polynomial with zeroes 2α and 2β is:",
+   "options": [
+    "x² − 8x + 4",
+    "x² − 8x + 2",
+    "x² − 4x + 4",
+    "2x² − 8x + 1"
+   ],
+   "correct_index": 0,
+   "explanation": "Sum 8 and product 4.",
+   "difficulty": "hard"
+  }
+ ]
+}

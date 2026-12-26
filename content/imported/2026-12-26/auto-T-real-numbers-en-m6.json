@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "mathematics",
+ "topicId": "real-numbers",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The HCF of 96 and 404 is:",
+   "options": [
+    "4",
+    "8",
+    "2",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "96 = 2⁵ × 3 and 404 = 2² × 101.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The LCM of 12, 15 and 21 is:",
+   "options": [
+    "420",
+    "210",
+    "840",
+    "315"
+   ],
+   "correct_index": 0,
+   "explanation": "2² × 3 × 5 × 7.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The largest number that divides 70 and 125 leaving remainders 5 and 8 is:",
+   "options": [
+    "13",
+    "65",
+    "9",
+    "39"
+   ],
+   "correct_index": 0,
+   "explanation": "HCF(65, 117) = 13.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Three bells ring at intervals of 6, 12 and 18 minutes. They ring together at 8 a.m. They next ring together at:",
+   "options": [
+    "8:36 a.m.",
+    "8:18 a.m.",
+    "9:12 a.m.",
+    "8:24 a.m."
+   ],
+   "correct_index": 0,
+   "explanation": "LCM = 36 minutes.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these numbers is irrational?",
+   "options": [
+    "√8",
+    "√16",
+    "0.25",
+    "22/7"
+   ],
+   "correct_index": 0,
+   "explanation": "√8 = 2√2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If HCF(306, 657) = 9, then LCM(306, 657) is:",
+   "options": [
+    "22,338",
+    "21,338",
+    "24,822",
+    "2,01,042"
+   ],
+   "correct_index": 0,
+   "explanation": "306 × 657/9.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The product of a non-zero rational number and an irrational number is:",
+   "options": [
+    "always irrational",
+    "always rational",
+    "always an integer",
+    "sometimes zero"
+   ],
+   "correct_index": 0,
+   "explanation": "If it were rational, dividing would make the irrational number rational.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The Fundamental Theorem of Arithmetic says every composite number can be written as a product of primes in:",
+   "options": [
+    "a unique way, apart from order",
+    "two ways",
+    "many ways",
+    "no way"
+   ],
+   "correct_index": 0,
+   "explanation": "For example 60 = 2² × 3 × 5 only.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The least number which when divided by 35, 56 and 91 leaves remainder 7 each time is:",
+   "options": [
+    "3,647",
+    "3,640",
+    "3,654",
+    "1,827"
+   ],
+   "correct_index": 0,
+   "explanation": "LCM = 3640; add 7.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If a = 2³ × 3, b = 2 × 3 × 5 and c = 3ⁿ × 5 have LCM 2³ × 3² × 5, then n is:",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "The factor 3² must come from c.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The HCF of two co-prime numbers is:",
+   "options": [
+    "1",
+    "0",
+    "their product",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "They share no prime factor.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Three rods of 120 cm, 180 cm and 240 cm are cut into equal pieces of the greatest length with nothing left. The number of pieces is:",
+   "options": [
+    "9",
+    "60",
+    "12",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "HCF = 60 cm: 2 + 3 + 4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of prime factors of 210 that are different from one another is:",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "2, 3, 5 and 7.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "n² − 1 is divisible by 8 whenever n is:",
+   "options": [
+    "an odd integer",
+    "an even integer",
+    "a multiple of 4",
+    "any integer"
+   ],
+   "correct_index": 0,
+   "explanation": "(n − 1)(n + 1) is a product of consecutive even numbers.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "√5 + √5 is:",
+   "options": [
+    "2√5, irrational",
+    "√10, irrational",
+    "5, rational",
+    "10, rational"
+   ],
+   "correct_index": 0,
+   "explanation": "Like surds are added.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "mathematics",
+ "topicId": "trigonometry-and-its-applications",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "sin A = 8/17 (A ସୂକ୍ଷ୍ମ କୋଣ) ହେଲେ tan A:",
+   "options": [
+    "8/15",
+    "15/8",
+    "15/17",
+    "17/8"
+   ],
+   "correct_index": 0,
+   "explanation": "ତୃତୀୟ ବାହୁ 15।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2 tan² 45° + cos² 30° − sin² 60° ର ମୂଲ୍ୟ:",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "ଶେଷ ଦୁଇ ପଦ କଟିଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3 cot A = 4 ହେଲେ (1 − tan² A)/(1 + tan² A):",
+   "options": [
+    "7/25",
+    "25/7",
+    "24/25",
+    "16/25"
+   ],
+   "correct_index": 0,
+   "explanation": "tan A = 3/4: (1 − 9/16)/(1 + 9/16)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "tan(A + B) = √3 ଓ tan(A − B) = 1/√3, A > B ହେଲେ A ଓ B:",
+   "options": [
+    "45°, 15°",
+    "60°, 30°",
+    "45°, 30°",
+    "30°, 15°"
+   ],
+   "correct_index": 0,
+   "explanation": "A + B = 60° ଓ A − B = 30°।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "sin 2A = 2 sin A ସତ୍ୟ ଯେତେବେଳେ A:",
+   "options": [
+    "0°",
+    "30°",
+    "45°",
+    "60°"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉଭୟ ପାର୍ଶ୍ୱ 0।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଘୁଡ଼ି ଭୂମିରୁ 60 ମି ଉଚ୍ଚରେ, ସୂତା ଭୂମି ସହ 60° କୋଣ କରେ। ସୂତାର ଲମ୍ବ:",
+   "options": [
+    "40√3 ମି",
+    "60√3 ମି",
+    "30√3 ମି",
+    "120 ମି"
+   ],
+   "correct_index": 0,
+   "explanation": "60/sin 60°।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(cosec θ − cot θ)² ସମାନ:",
+   "options": [
+    "(1 − cos θ)/(1 + cos θ)",
+    "(1 + cos θ)/(1 − cos θ)",
+    "(1 − sin θ)/(1 + sin θ)",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "(1 − cos θ)²/sin² θ, sin² θ = 1 − cos² θ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "9 sec² A − 9 tan² A ର ମୂଲ୍ୟ:",
+   "options": [
+    "9",
+    "1",
+    "0",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "sec² A − tan² A = 1।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1.5 ମି ଉଚ୍ଚ ଦର୍ଶକ ଚିମନିରୁ 28.5 ମି ଦୂରରେ; ଶୀର୍ଷର ଉନ୍ନତି କୋଣ 45°। ଚିମନିର ଉଚ୍ଚତା:",
+   "options": [
+    "30 ମିଟର",
+    "28.5 ମିଟର",
+    "27 ମିଟର",
+    "31.5 ମିଟର"
+   ],
+   "correct_index": 0,
+   "explanation": "28.5 + 1.5।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "7 ମି ଘର ଉପରୁ ଟାୱାର ଶୀର୍ଷର ଉନ୍ନତି 60° ଓ ପାଦର ଅବନତି 45°। ଟାୱାରର ଉଚ୍ଚତା:",
+   "options": [
+    "7(√3 + 1) ମି",
+    "7√3 ମି",
+    "14 ମି",
+    "7(√3 − 1) ମି"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୂରତା 7 ମି; 7 + 7 tan 60°।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "θ, 0° ରୁ 90° ବଢ଼ିଲେ cos θ ର ମୂଲ୍ୟ:",
+   "options": [
+    "କମେ",
+    "ବଢ଼େ",
+    "ସମାନ ରହେ",
+    "ପ୍ରଥମେ ବଢ଼ି ପରେ କମେ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା 1 ରୁ 0 ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "sin θ + sin² θ = 1 ହେଲେ cos² θ + cos⁴ θ:",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "sin θ = cos² θ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସୂର୍ଯ୍ୟର ଉନ୍ନତି 60° ତୁଳନାରେ 30° ବେଳେ ଟାୱାରର ଛାଇ 40 ମି ଅଧିକ। ଉଚ୍ଚତା:",
+   "options": [
+    "20√3 ମି",
+    "40√3 ମି",
+    "20 ମି",
+    "10√3 ମି"
+   ],
+   "correct_index": 0,
+   "explanation": "h√3 − h/√3 = 40।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "sin 60° cos 30° + sin 30° cos 60° ର ମୂଲ୍ୟ:",
+   "options": [
+    "1",
+    "0",
+    "1/2",
+    "√3/2"
+   ],
+   "correct_index": 0,
+   "explanation": "3/4 + 1/4।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(sin A + cosec A)² + (cos A + sec A)² ସମାନ:",
+   "options": [
+    "7 + tan² A + cot² A",
+    "5 + tan² A + cot² A",
+    "9",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "1 + 4 + (1 + cot² A) + (1 + tan² A)।",
+   "difficulty": "hard"
+  }
+ ]
+}

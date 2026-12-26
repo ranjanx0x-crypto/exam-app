@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "mathematics",
+ "topicId": "pair-of-linear-equations-in-two-variables",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "x + 2y = 4 ଓ 2x + 4y = 12 ସମୀକରଣ ଯୋଡ଼ି:",
+   "options": [
+    "ଅସଙ୍ଗତ",
+    "ଗୋଟିଏ ସମାଧାନ ସହ ସଙ୍ଗତ",
+    "ନିର୍ଭରଶୀଳ",
+    "(0, 0) ଦ୍ୱାରା ସିଦ୍ଧ"
+   ],
+   "correct_index": 0,
+   "explanation": "1/2 = 2/4 କିନ୍ତୁ 4/12 ନୁହେଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3x + 4y = 10 ଓ 2x − 2y = 2 ସମାଧାନ କର।",
+   "options": [
+    "x = 2, y = 1",
+    "x = 1, y = 2",
+    "x = 3, y = 2",
+    "x = 2, y = −1"
+   ],
+   "correct_index": 0,
+   "explanation": "x = y + 1 ରୁ 7y + 3 = 10।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁ k ପାଇଁ kx + 3y = k − 3 ଓ 12x + ky = k ର ସମାଧାନ ନାହିଁ?",
+   "options": [
+    "−6",
+    "6",
+    "3",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "k² = 36; k = 6 ହେଲେ ଏକା ରେଖା।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଦୁଇ-ଅଙ୍କ ବିଶିଷ୍ଟ ସଂଖ୍ୟା ଅଙ୍କ ଯୋଗର 4 ଗୁଣ ଓ ଅଙ୍କ ଗୁଣଫଳର 2 ଗୁଣ। ସଂଖ୍ୟାଟି:",
+   "options": [
+    "36",
+    "24",
+    "48",
+    "63"
+   ],
+   "correct_index": 0,
+   "explanation": "4 × 9 = 36 ଓ 2 × 18 = 36।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "5 ବର୍ଷ ପୂର୍ବେ A ର ବୟସ B ର 3 ଗୁଣ ଥିଲା; 10 ବର୍ଷ ପରେ 2 ଗୁଣ ହେବ। A ର ବର୍ତ୍ତମାନ ବୟସ:",
+   "options": [
+    "50 ବର୍ଷ",
+    "20 ବର୍ଷ",
+    "45 ବର୍ଷ",
+    "40 ବର୍ଷ"
+   ],
+   "correct_index": 0,
+   "explanation": "A − 3B = −10 ଓ A − 2B = 10।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦୁଇ ସମ୍ପୂରକ କୋଣରୁ ବଡ଼ଟି ଛୋଟଠାରୁ 18° ଅଧିକ। ବଡ଼ କୋଣ:",
+   "options": [
+    "99°",
+    "81°",
+    "108°",
+    "90°"
+   ],
+   "correct_index": 0,
+   "explanation": "x + y = 180 ଓ x − y = 18।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଟ୍ୟାକ୍ସିର ଏକ ସ୍ଥିର ଭଡ଼ା ଓ କିମି ପିଛା ଭଡ଼ା ଅଛି। 10 କିମି ₹105 ଓ 15 କିମି ₹155। 25 କିମି:",
+   "options": [
+    "₹255",
+    "₹250",
+    "₹262",
+    "₹205"
+   ],
+   "correct_index": 0,
+   "explanation": "କିମି ପିଛା ₹10 ଓ ସ୍ଥିର ₹5।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "2/x + 3/y = 13 ଓ 5/x − 4/y = −2 ହେଲେ (x, y):",
+   "options": [
+    "(1/2, 1/3)",
+    "(2, 3)",
+    "(1/3, 1/2)",
+    "(3, 2)"
+   ],
+   "correct_index": 0,
+   "explanation": "p = 1/x, q = 1/y ନେଲେ p = 2, q = 3।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "a₁x + b₁y + c₁ = 0 ଓ a₂x + b₂y + c₂ = 0 ଗୋଟିଏ ବିନ୍ଦୁରେ ମିଶିଲେ:",
+   "options": [
+    "a₁/a₂ ≠ b₁/b₂",
+    "a₁/a₂ = b₁/b₂ ≠ c₁/c₂",
+    "a₁/a₂ = b₁/b₂ = c₁/c₂",
+    "a₁a₂ = b₁b₂"
+   ],
+   "correct_index": 0,
+   "explanation": "ଢାଲ ଭିନ୍ନ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x + y = 4, x-ଅକ୍ଷ ଓ y-ଅକ୍ଷ ଦ୍ୱାରା ଗଠିତ ତ୍ରିଭୁଜର କ୍ଷେତ୍ରଫଳ (ବର୍ଗ ଏକକ):",
+   "options": [
+    "8",
+    "16",
+    "4",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "½ × 4 × 4।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A ଓ B 100 କିମି ଦୂର। ଦୁଇ କାର ସମାନ ଦିଗରେ 5 ଘଣ୍ଟାରେ ଓ ପରସ୍ପର ଆଡ଼କୁ 1 ଘଣ୍ଟାରେ ମିଶନ୍ତି। ବେଗ (କିମି/ଘଣ୍ଟା):",
+   "options": [
+    "60 ଓ 40",
+    "70 ଓ 30",
+    "50 ଓ 50",
+    "80 ଓ 20"
+   ],
+   "correct_index": 0,
+   "explanation": "u + v = 100 ଓ u − v = 20।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x = 3, y = 2, 2x + ky = 12 ର ସମାଧାନ ହେଲେ k:",
+   "options": [
+    "3",
+    "2",
+    "6",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "6 + 2k = 12।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଛାତ୍ରମାନେ ଧାଡ଼ିରେ ବସିଛନ୍ତି। ପ୍ରତି ଧାଡ଼ିରେ 3 ଅଧିକ ହେଲେ 1 ଧାଡ଼ି କମ୍ ଓ 3 କମ୍ ହେଲେ 2 ଧାଡ଼ି ଅଧିକ। ଛାତ୍ର ସଂଖ୍ୟା:",
+   "options": [
+    "36",
+    "24",
+    "48",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "4 ଧାଡ଼ିରେ 9 ଛାତ୍ର: 12 × 3 = 6 × 6 = 36।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(0, 5) ଦେଇ x-ଅକ୍ଷ ସହ ସମାନ୍ତର ରେଖାର ସମୀକରଣ:",
+   "options": [
+    "y = 5",
+    "x = 5",
+    "x + y = 5",
+    "y = 5x"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହାର ସବୁ ବିନ୍ଦୁର y-ସ୍ଥାନାଙ୍କ 5।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3 ଚେୟାର ଓ 2 ଟେବୁଲ୍ ₹1,850; 5 ଚେୟାର ଓ 3 ଟେବୁଲ୍ ₹2,850। ଗୋଟିଏ ଟେବୁଲ୍:",
+   "options": [
+    "₹700",
+    "₹150",
+    "₹650",
+    "₹550"
+   ],
+   "correct_index": 0,
+   "explanation": "ସମାଧାନରୁ ଚେୟାର ₹150 ଓ ଟେବୁଲ୍ ₹700।",
+   "difficulty": "hard"
+  }
+ ]
+}

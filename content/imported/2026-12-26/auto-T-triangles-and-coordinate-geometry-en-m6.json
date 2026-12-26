@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "mathematics",
+ "topicId": "triangles-and-coordinate-geometry",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "All ______ triangles are similar.",
+   "options": [
+    "equilateral",
+    "isosceles",
+    "right-angled",
+    "scalene"
+   ],
+   "correct_index": 0,
+   "explanation": "All their angles are 60°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In △ABC, DE ∥ BC with AD = x, DB = x − 2, AE = x + 2 and EC = x − 1. x is:",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "x(x − 1) = (x + 2)(x − 2).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If △ABC ~ △PQR with ∠A = 47° and ∠Q = 83°, then ∠C is:",
+   "options": [
+    "50°",
+    "83°",
+    "47°",
+    "60°"
+   ],
+   "correct_index": 0,
+   "explanation": "∠B = ∠Q; 180° − 47° − 83°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The perimeters of two similar triangles are 25 cm and 15 cm. A side of the first is 9 cm. The matching side of the second is:",
+   "options": [
+    "5.4 cm",
+    "15 cm",
+    "6 cm",
+    "4.5 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "9 × 15/25.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The point on the y-axis equidistant from (6, 5) and (−4, 3) is:",
+   "options": [
+    "(0, 9)",
+    "(0, 4)",
+    "(0, −9)",
+    "(9, 0)"
+   ],
+   "correct_index": 0,
+   "explanation": "36 + (5 − y)² = 16 + (3 − y)².",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The distance between A(a cos θ, 0) and B(0, a sin θ) is (a > 0):",
+   "options": [
+    "a",
+    "a²",
+    "2a",
+    "a√2"
+   ],
+   "correct_index": 0,
+   "explanation": "a²(cos² θ + sin² θ) = a².",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If (1, 2), (4, y), (x, 6) and (3, 5) are vertices of a parallelogram in order, then (x, y) is:",
+   "options": [
+    "(6, 3)",
+    "(3, 6)",
+    "(6, 2)",
+    "(5, 3)"
+   ],
+   "correct_index": 0,
+   "explanation": "The diagonals share a midpoint: 1 + x = 7 and 8 = y + 5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A 1.5 m tall boy stands 4 m from a lamp post and his shadow is 2 m long. The post is:",
+   "options": [
+    "4.5 m",
+    "3 m",
+    "6 m",
+    "5 m"
+   ],
+   "correct_index": 0,
+   "explanation": "1.5/2 = h/6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The centre of a circle is (2, −3) and one end of a diameter is (1, 4). The other end is:",
+   "options": [
+    "(3, −10)",
+    "(3, −7)",
+    "(1, −10)",
+    "(3/2, 1/2)"
+   ],
+   "correct_index": 0,
+   "explanation": "(4 − 1, −6 − 4).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In trapezium ABCD with AB ∥ DC, diagonals meet at O. If AO = 3 cm, OC = 5 cm and BO = 4.5 cm, then OD is:",
+   "options": [
+    "7.5 cm",
+    "2.7 cm",
+    "6.5 cm",
+    "5 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "AO/OC = BO/OD.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The ratio in which (−4, 6) divides the join of A(−6, 10) and B(3, −8) is:",
+   "options": [
+    "2 : 7",
+    "7 : 2",
+    "1 : 3",
+    "2 : 5"
+   ],
+   "correct_index": 0,
+   "explanation": "(3k − 6)/(k + 1) = −4 gives k = 2/7.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is NOT a test for similarity of triangles?",
+   "options": [
+    "ASS",
+    "AAA",
+    "SSS",
+    "SAS"
+   ],
+   "correct_index": 0,
+   "explanation": "Two sides and a non-included angle are not enough.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The coordinates of one point of trisection of the join of (4, −1) and (−2, −3) are:",
+   "options": [
+    "(2, −5/3)",
+    "(1, −2)",
+    "(2, −2)",
+    "(0, −5/3)"
+   ],
+   "correct_index": 0,
+   "explanation": "(−2 + 8)/3 = 2 and (−3 − 2)/3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A line drawn parallel to one side of a triangle divides the other two sides in the same ratio. This is the theorem of:",
+   "options": [
+    "Thales",
+    "Pythagoras",
+    "Euclid",
+    "Heron"
+   ],
+   "correct_index": 0,
+   "explanation": "It is also called the basic proportionality theorem.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The points (3, 2), (−2, −3) and (2, 3) form a triangle that is:",
+   "options": [
+    "right-angled",
+    "equilateral",
+    "isosceles",
+    "no triangle at all"
+   ],
+   "correct_index": 0,
+   "explanation": "The squares of the sides are 50, 52 and 2.",
+   "difficulty": "hard"
+  }
+ ]
+}

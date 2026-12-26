@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "mathematics",
+ "topicId": "pair-of-linear-equations-in-two-variables",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The pair x + 2y = 4 and 2x + 4y = 12 is:",
+   "options": [
+    "inconsistent",
+    "consistent with one solution",
+    "dependent",
+    "satisfied by (0, 0)"
+   ],
+   "correct_index": 0,
+   "explanation": "1/2 = 2/4 but not 4/12.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Solve 3x + 4y = 10 and 2x − 2y = 2.",
+   "options": [
+    "x = 2, y = 1",
+    "x = 1, y = 2",
+    "x = 3, y = 2",
+    "x = 2, y = −1"
+   ],
+   "correct_index": 0,
+   "explanation": "x = y + 1 gives 7y + 3 = 10.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For which k does kx + 3y = k − 3 and 12x + ky = k have no solution?",
+   "options": [
+    "−6",
+    "6",
+    "3",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "k² = 36, and k = 6 gives the same line.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A two-digit number is 4 times the sum of its digits and twice the product of its digits. The number is:",
+   "options": [
+    "36",
+    "24",
+    "48",
+    "63"
+   ],
+   "correct_index": 0,
+   "explanation": "4 × 9 = 36 and 2 × 18 = 36.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Five years ago A was 3 times as old as B; ten years later A will be twice as old as B. A's present age is:",
+   "options": [
+    "50 years",
+    "20 years",
+    "45 years",
+    "40 years"
+   ],
+   "correct_index": 0,
+   "explanation": "A − 3B = −10 and A − 2B = 10.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The larger of two supplementary angles is 18° more than the smaller. The larger angle is:",
+   "options": [
+    "99°",
+    "81°",
+    "108°",
+    "90°"
+   ],
+   "correct_index": 0,
+   "explanation": "x + y = 180 and x − y = 18.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A taxi charges a fixed fare plus a rate per km. 10 km costs ₹105 and 15 km costs ₹155. A 25 km ride costs:",
+   "options": [
+    "₹255",
+    "₹250",
+    "₹262",
+    "₹205"
+   ],
+   "correct_index": 0,
+   "explanation": "₹10 per km and ₹5 fixed.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If 2/x + 3/y = 13 and 5/x − 4/y = −2, then (x, y) is:",
+   "options": [
+    "(1/2, 1/3)",
+    "(2, 3)",
+    "(1/3, 1/2)",
+    "(3, 2)"
+   ],
+   "correct_index": 0,
+   "explanation": "With p = 1/x and q = 1/y: p = 2, q = 3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If the lines a₁x + b₁y + c₁ = 0 and a₂x + b₂y + c₂ = 0 meet at one point, then:",
+   "options": [
+    "a₁/a₂ ≠ b₁/b₂",
+    "a₁/a₂ = b₁/b₂ ≠ c₁/c₂",
+    "a₁/a₂ = b₁/b₂ = c₁/c₂",
+    "a₁a₂ = b₁b₂"
+   ],
+   "correct_index": 0,
+   "explanation": "Their slopes differ.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The area of the triangle formed by x + y = 4, the x-axis and the y-axis is:",
+   "options": [
+    "8",
+    "16",
+    "4",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "½ × 4 × 4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Places A and B are 100 km apart. Two cars meet in 5 h if they go the same way and in 1 h if they go towards each other. Their speeds are:",
+   "options": [
+    "60 and 40 km/h",
+    "70 and 30 km/h",
+    "50 and 50 km/h",
+    "80 and 20 km/h"
+   ],
+   "correct_index": 0,
+   "explanation": "u + v = 100 and u − v = 20.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If x = 3 and y = 2 is a solution of 2x + ky = 12, then k is:",
+   "options": [
+    "3",
+    "2",
+    "6",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "6 + 2k = 12.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Students are seated in rows. With 3 more students in each row there would be 1 row less; with 3 fewer there would be 2 rows more. The number of students is:",
+   "options": [
+    "36",
+    "24",
+    "48",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "9 students in 4 rows: 12 × 3 = 6 × 6 = 36.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The equation of the line parallel to the x-axis through (0, 5) is:",
+   "options": [
+    "y = 5",
+    "x = 5",
+    "x + y = 5",
+    "y = 5x"
+   ],
+   "correct_index": 0,
+   "explanation": "All its points have y-coordinate 5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Three chairs and two tables cost ₹1,850; five chairs and three tables cost ₹2,850. One table costs:",
+   "options": [
+    "₹700",
+    "₹150",
+    "₹650",
+    "₹550"
+   ],
+   "correct_index": 0,
+   "explanation": "Solving gives chair ₹150 and table ₹700.",
+   "difficulty": "hard"
+  }
+ ]
+}

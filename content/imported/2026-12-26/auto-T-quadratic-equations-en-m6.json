@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "mathematics",
+ "topicId": "quadratic-equations",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The equation kx(x − 2) + 6 = 0 has equal roots for k =",
+   "options": [
+    "6",
+    "0",
+    "12",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "4k² − 24k = 0, and k ≠ 0.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A train covers 360 km. If its speed were 5 km/h more, it would take 1 hour less. Its speed is:",
+   "options": [
+    "40 km/h",
+    "45 km/h",
+    "36 km/h",
+    "60 km/h"
+   ],
+   "correct_index": 0,
+   "explanation": "x² + 5x − 1800 = 0.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The nature of the roots of 3x² − 4√3 x + 4 = 0 is:",
+   "options": [
+    "real and equal",
+    "real and distinct",
+    "not real",
+    "one is zero"
+   ],
+   "correct_index": 0,
+   "explanation": "48 − 48 = 0.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The sum of a number and its reciprocal is 10/3. The number is:",
+   "options": [
+    "3 or 1/3",
+    "2 or 1/2",
+    "10 or 1/10",
+    "3 or −1/3"
+   ],
+   "correct_index": 0,
+   "explanation": "3x² − 10x + 3 = 0.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The squares of two consecutive odd positive integers add to 290. The integers are:",
+   "options": [
+    "11 and 13",
+    "9 and 11",
+    "13 and 15",
+    "7 and 9"
+   ],
+   "correct_index": 0,
+   "explanation": "121 + 169 = 290.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The hypotenuse of a right triangle is 13 cm and one leg is 7 cm longer than the other. The shorter leg is:",
+   "options": [
+    "5 cm",
+    "12 cm",
+    "6 cm",
+    "7 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "x² + 7x − 60 = 0.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If the product of the roots of 5x² − 3x + k = 0 is 2, then k is:",
+   "options": [
+    "10",
+    "2",
+    "5/2",
+    "−10"
+   ],
+   "correct_index": 0,
+   "explanation": "k/5 = 2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The equation x² − 2x + k = 0 has real roots when:",
+   "options": [
+    "k ≤ 1",
+    "k ≥ 1",
+    "k > 1",
+    "k ≤ 4"
+   ],
+   "correct_index": 0,
+   "explanation": "4 − 4k ≥ 0.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two taps together fill a tank in 6 hours. One takes 5 hours less than the other alone. The slower one takes:",
+   "options": [
+    "15 hours",
+    "10 hours",
+    "12 hours",
+    "20 hours"
+   ],
+   "correct_index": 0,
+   "explanation": "1/15 + 1/10 = 1/6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The quadratic formula gives the roots of ax² + bx + c = 0 as:",
+   "options": [
+    "(−b ± √(b² − 4ac))/2a",
+    "(b ± √(b² − 4ac))/2a",
+    "(−b ± √(b² + 4ac))/2a",
+    "(−b ± √(b² − 4ac))/a"
+   ],
+   "correct_index": 0,
+   "explanation": "It comes from completing the square.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If x = 1 is a common root of ax² + ax + 3 = 0 and x² + x + b = 0, then ab is:",
+   "options": [
+    "3",
+    "−3",
+    "7/2",
+    "−2"
+   ],
+   "correct_index": 0,
+   "explanation": "a = −3/2 and b = −2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "₹9,000 was shared equally among some students. With 20 more students each would get ₹160 less. The original number was:",
+   "options": [
+    "25",
+    "45",
+    "20",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "9000/25 − 9000/45 = 360 − 200.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "One root of x² − 9x + 20 = 0 is 4. The other is:",
+   "options": [
+    "5",
+    "−5",
+    "9",
+    "−4"
+   ],
+   "correct_index": 0,
+   "explanation": "The sum is 9.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The number of real roots of (x² + 1)² − x² = 0 is:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "x⁴ + x² + 1 is always positive.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The product of Rohan's age 3 years ago and 5 years from now is 105. His present age is:",
+   "options": [
+    "10 years",
+    "12 years",
+    "15 years",
+    "7 years"
+   ],
+   "correct_index": 0,
+   "explanation": "(x − 3)(x + 5) = 7 × 15.",
+   "difficulty": "hard"
+  }
+ ]
+}

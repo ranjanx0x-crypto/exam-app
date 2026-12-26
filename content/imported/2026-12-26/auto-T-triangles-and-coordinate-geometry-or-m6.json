@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "mathematics",
+ "topicId": "triangles-and-coordinate-geometry",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ସବୁ ______ ତ୍ରିଭୁଜ ସଦୃଶ।",
+   "options": [
+    "ସମବାହୁ",
+    "ସମଦ୍ୱିବାହୁ",
+    "ସମକୋଣୀ",
+    "ବିଷମବାହୁ"
+   ],
+   "correct_index": 0,
+   "explanation": "ସେମାନଙ୍କ ସବୁ କୋଣ 60°।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "△ABC ରେ DE ∥ BC, AD = x, DB = x − 2, AE = x + 2, EC = x − 1। x:",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "x(x − 1) = (x + 2)(x − 2)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "△ABC ~ △PQR, ∠A = 47° ଓ ∠Q = 83° ହେଲେ ∠C:",
+   "options": [
+    "50°",
+    "83°",
+    "47°",
+    "60°"
+   ],
+   "correct_index": 0,
+   "explanation": "∠B = ∠Q; 180° − 47° − 83°।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦୁଇ ସଦୃଶ ତ୍ରିଭୁଜର ପରିସୀମା 25 ଓ 15 ସେମି। ପ୍ରଥମର ବାହୁ 9 ସେମି ହେଲେ ଦ୍ୱିତୀୟର ଅନୁରୂପ ବାହୁ:",
+   "options": [
+    "5.4 ସେମି",
+    "15 ସେମି",
+    "6 ସେମି",
+    "4.5 ସେମି"
+   ],
+   "correct_index": 0,
+   "explanation": "9 × 15/25।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(6, 5) ଓ (−4, 3) ରୁ ସମଦୂରବର୍ତ୍ତୀ y-ଅକ୍ଷର ବିନ୍ଦୁ:",
+   "options": [
+    "(0, 9)",
+    "(0, 4)",
+    "(0, −9)",
+    "(9, 0)"
+   ],
+   "correct_index": 0,
+   "explanation": "36 + (5 − y)² = 16 + (3 − y)²।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A(a cos θ, 0) ଓ B(0, a sin θ) ର ଦୂରତା (a > 0):",
+   "options": [
+    "a",
+    "a²",
+    "2a",
+    "a√2"
+   ],
+   "correct_index": 0,
+   "explanation": "a²(cos² θ + sin² θ) = a²।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(1, 2), (4, y), (x, 6), (3, 5) କ୍ରମରେ ସାମାନ୍ତରିକ ଚତୁର୍ଭୁଜର ଶୀର୍ଷ ହେଲେ (x, y):",
+   "options": [
+    "(6, 3)",
+    "(3, 6)",
+    "(6, 2)",
+    "(5, 3)"
+   ],
+   "correct_index": 0,
+   "explanation": "କର୍ଣ୍ଣର ମଧ୍ୟବିନ୍ଦୁ ସମାନ: 1 + x = 7 ଓ 8 = y + 5।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1.5 ମି ଉଚ୍ଚ ବାଳକ ବତୀଖୁଣ୍ଟରୁ 4 ମି ଦୂରରେ ଠିଆ, ଛାଇ 2 ମି। ଖୁଣ୍ଟର ଉଚ୍ଚତା:",
+   "options": [
+    "4.5 ମିଟର",
+    "3 ମିଟର",
+    "6 ମିଟର",
+    "5 ମିଟର"
+   ],
+   "correct_index": 0,
+   "explanation": "1.5/2 = h/6।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ବୃତ୍ତର କେନ୍ଦ୍ର (2, −3) ଓ ବ୍ୟାସର ଗୋଟିଏ ପ୍ରାନ୍ତ (1, 4)। ଅନ୍ୟ ପ୍ରାନ୍ତ:",
+   "options": [
+    "(3, −10)",
+    "(3, −7)",
+    "(1, −10)",
+    "(3/2, 1/2)"
+   ],
+   "correct_index": 0,
+   "explanation": "(4 − 1, −6 − 4)।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "AB ∥ DC ଟ୍ରାପିଜିୟମରେ କର୍ଣ୍ଣ O ରେ ମିଶନ୍ତି। AO = 3, OC = 5, BO = 4.5 ସେମି ହେଲେ OD:",
+   "options": [
+    "7.5 ସେମି",
+    "2.7 ସେମି",
+    "6.5 ସେମି",
+    "5 ସେମି"
+   ],
+   "correct_index": 0,
+   "explanation": "AO/OC = BO/OD।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(−4, 6), A(−6, 10) ଓ B(3, −8) ର ସଂଯୋଗକୁ କେଉଁ ଅନୁପାତରେ ବିଭାଜନ କରେ?",
+   "options": [
+    "2 : 7",
+    "7 : 2",
+    "1 : 3",
+    "2 : 5"
+   ],
+   "correct_index": 0,
+   "explanation": "(3k − 6)/(k + 1) = −4 ରୁ k = 2/7।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁଟି ତ୍ରିଭୁଜ ସଦୃଶତାର ପରୀକ୍ଷା ନୁହେଁ?",
+   "options": [
+    "ASS",
+    "AAA",
+    "SSS",
+    "SAS"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୁଇ ବାହୁ ଓ ଅନନ୍ତର୍ଗତ କୋଣ ଯଥେଷ୍ଟ ନୁହେଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(4, −1) ଓ (−2, −3) ସଂଯୋଗର ଗୋଟିଏ ତ୍ରିବିଭାଜନ ବିନ୍ଦୁ:",
+   "options": [
+    "(2, −5/3)",
+    "(1, −2)",
+    "(2, −2)",
+    "(0, −5/3)"
+   ],
+   "correct_index": 0,
+   "explanation": "(−2 + 8)/3 = 2 ଓ (−3 − 2)/3।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ତ୍ରିଭୁଜର ଗୋଟିଏ ବାହୁ ସହ ସମାନ୍ତର ରେଖା ଅନ୍ୟ ଦୁଇ ବାହୁକୁ ସମାନ ଅନୁପାତରେ ଭାଗ କରେ। ଏହା କାହାର ଉପପାଦ୍ୟ?",
+   "options": [
+    "ଥେଲ୍ସ",
+    "ପାଇଥାଗୋରାସ୍",
+    "ୟୁକ୍ଲିଡ୍",
+    "ହେରନ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହାକୁ ମୌଳିକ ସମାନୁପାତିକତା ଉପପାଦ୍ୟ ମଧ୍ୟ କୁହାଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(3, 2), (−2, −3) ଓ (2, 3) ବିନ୍ଦୁ ଗଠନ କରନ୍ତି:",
+   "options": [
+    "ସମକୋଣୀ ତ୍ରିଭୁଜ",
+    "ସମବାହୁ ତ୍ରିଭୁଜ",
+    "ସମଦ୍ୱିବାହୁ ତ୍ରିଭୁଜ",
+    "କୌଣସି ତ୍ରିଭୁଜ ନୁହେଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "ବାହୁର ବର୍ଗ 50, 52 ଓ 2।",
+   "difficulty": "hard"
+  }
+ ]
+}

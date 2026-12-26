@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "mathematics",
+ "topicId": "statistics-and-probability",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The mode of a grouped distribution is found using the class with the:",
+   "options": [
+    "highest frequency",
+    "lowest frequency",
+    "largest class mark",
+    "middle position"
+   ],
+   "correct_index": 0,
+   "explanation": "It is called the modal class.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For a distribution the median class is 20–30, cf before it is 15, its frequency is 10 and N = 40. The median is:",
+   "options": [
+    "25",
+    "22.5",
+    "24",
+    "26"
+   ],
+   "correct_index": 0,
+   "explanation": "20 + (20 − 15)/10 × 10.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For a modal class 30–40 with f₁ = 12, f₀ = 8 and f₂ = 6, the mode is:",
+   "options": [
+    "34",
+    "36",
+    "32",
+    "35"
+   ],
+   "correct_index": 0,
+   "explanation": "30 + (4/(24 − 14)) × 10.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A bag has 3 red and 5 black balls. The probability of drawing a ball that is not red is:",
+   "options": [
+    "5/8",
+    "3/8",
+    "3/5",
+    "1/5"
+   ],
+   "correct_index": 0,
+   "explanation": "5 of the 8 balls are black.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two dice are thrown. The probability that the product of the numbers is 12 is:",
+   "options": [
+    "1/9",
+    "1/12",
+    "1/6",
+    "1/18"
+   ],
+   "correct_index": 0,
+   "explanation": "(2, 6), (3, 4), (4, 3), (6, 2).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The mean of 10 numbers is 15. If one number, 24, is removed, the mean of the rest is:",
+   "options": [
+    "14",
+    "13.5",
+    "15",
+    "12.6"
+   ],
+   "correct_index": 0,
+   "explanation": "(150 − 24)/9.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "From a pack of 52 cards, the probability of drawing a red face card is:",
+   "options": [
+    "3/26",
+    "3/13",
+    "1/26",
+    "6/13"
+   ],
+   "correct_index": 0,
+   "explanation": "6 red face cards of 52.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "One card is drawn from cards numbered 1 to 30. The probability that it is a multiple of 3 or 5 is:",
+   "options": [
+    "7/15",
+    "8/15",
+    "2/5",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "10 + 6 − 2 = 14 cards.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The class mark of 35–45 is:",
+   "options": [
+    "40",
+    "35",
+    "45",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "(35 + 45)/2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The sum of probabilities of all the elementary events of an experiment is:",
+   "options": [
+    "1",
+    "0",
+    "1/2",
+    "equal to the number of events"
+   ],
+   "correct_index": 0,
+   "explanation": "One of them must happen.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The probability of a defective bulb in a lot of 400 is 0.035. The number of defective bulbs is:",
+   "options": [
+    "14",
+    "35",
+    "140",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "0.035 × 400.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which value cannot be a probability?",
+   "options": [
+    "−0.2",
+    "0.7",
+    "15%",
+    "2/3"
+   ],
+   "correct_index": 0,
+   "explanation": "A probability lies from 0 to 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "By the assumed mean method, a = 50, Σf = 20 and Σfd = −40. The mean is:",
+   "options": [
+    "48",
+    "52",
+    "46",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "50 − 40/20.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A leap year is chosen at random. The probability that it has 53 Sundays is:",
+   "options": [
+    "2/7",
+    "1/7",
+    "53/366",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "The 2 extra days form 7 possible pairs, 2 with Sunday.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If the mode is 50 and the mean is 47, by the empirical relation the median is:",
+   "options": [
+    "48",
+    "49",
+    "48.5",
+    "46"
+   ],
+   "correct_index": 0,
+   "explanation": "3 median = mode + 2 mean = 144.",
+   "difficulty": "medium"
+  }
+ ]
+}

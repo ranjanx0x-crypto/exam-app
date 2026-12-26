@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "mathematics",
+ "topicId": "quadratic-equations",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "kx(x − 2) + 6 = 0 ର ମୂଳ ସମାନ ହେବା ପାଇଁ k =",
+   "options": [
+    "6",
+    "0",
+    "12",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "4k² − 24k = 0, ଓ k ≠ 0।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଟ୍ରେନ୍ 360 କିମି ଯାଏ। ବେଗ 5 କିମି/ଘଣ୍ଟା ଅଧିକ ହେଲେ 1 ଘଣ୍ଟା କମ୍ ଲାଗନ୍ତା। ବେଗ:",
+   "options": [
+    "40 କିମି/ଘଣ୍ଟା",
+    "45 କିମି/ଘଣ୍ଟା",
+    "36 କିମି/ଘଣ୍ଟା",
+    "60 କିମି/ଘଣ୍ଟା"
+   ],
+   "correct_index": 0,
+   "explanation": "x² + 5x − 1800 = 0।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "3x² − 4√3 x + 4 = 0 ର ମୂଳର ପ୍ରକୃତି:",
+   "options": [
+    "ବାସ୍ତବ ଓ ସମାନ",
+    "ବାସ୍ତବ ଓ ଭିନ୍ନ",
+    "ବାସ୍ତବ ନୁହେଁ",
+    "ଗୋଟିଏ ଶୂନ"
+   ],
+   "correct_index": 0,
+   "explanation": "48 − 48 = 0।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସଂଖ୍ୟା ଓ ତାହାର ବ୍ୟୁତ୍କ୍ରମର ଯୋଗ 10/3। ସଂଖ୍ୟାଟି:",
+   "options": [
+    "3 ବା 1/3",
+    "2 ବା 1/2",
+    "10 ବା 1/10",
+    "3 ବା −1/3"
+   ],
+   "correct_index": 0,
+   "explanation": "3x² − 10x + 3 = 0।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଦୁଇ କ୍ରମିକ ଅଯୁଗ୍ମ ଧନାତ୍ମକ ସଂଖ୍ୟାର ବର୍ଗର ଯୋଗ 290। ସଂଖ୍ୟା ଦୁଇଟି:",
+   "options": [
+    "11 ଓ 13",
+    "9 ଓ 11",
+    "13 ଓ 15",
+    "7 ଓ 9"
+   ],
+   "correct_index": 0,
+   "explanation": "121 + 169 = 290।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସମକୋଣୀ ତ୍ରିଭୁଜର କର୍ଣ୍ଣ 13 ସେମି ଓ ଗୋଟିଏ ବାହୁ ଅନ୍ୟଠାରୁ 7 ସେମି ଅଧିକ। ଛୋଟ ବାହୁ:",
+   "options": [
+    "5 ସେମି",
+    "12 ସେମି",
+    "6 ସେମି",
+    "7 ସେମି"
+   ],
+   "correct_index": 0,
+   "explanation": "x² + 7x − 60 = 0।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "5x² − 3x + k = 0 ର ମୂଳର ଗୁଣଫଳ 2 ହେଲେ k:",
+   "options": [
+    "10",
+    "2",
+    "5/2",
+    "−10"
+   ],
+   "correct_index": 0,
+   "explanation": "k/5 = 2।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x² − 2x + k = 0 ର ବାସ୍ତବ ମୂଳ ଥାଏ ଯେତେବେଳେ:",
+   "options": [
+    "k ≤ 1",
+    "k ≥ 1",
+    "k > 1",
+    "k ≤ 4"
+   ],
+   "correct_index": 0,
+   "explanation": "4 − 4k ≥ 0।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଦୁଇ ନଳ ମିଶି 6 ଘଣ୍ଟାରେ ଟାଙ୍କି ଭରନ୍ତି। ଏକାକୀ ଗୋଟିଏ ଅନ୍ୟଠାରୁ 5 ଘଣ୍ଟା କମ୍ ନିଏ। ଧୀର ନଳ ନିଏ:",
+   "options": [
+    "15 ଘଣ୍ଟା",
+    "10 ଘଣ୍ଟା",
+    "12 ଘଣ୍ଟା",
+    "20 ଘଣ୍ଟା"
+   ],
+   "correct_index": 0,
+   "explanation": "1/15 + 1/10 = 1/6।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ax² + bx + c = 0 ର ମୂଳର ସୂତ୍ର:",
+   "options": [
+    "(−b ± √(b² − 4ac))/2a",
+    "(b ± √(b² − 4ac))/2a",
+    "(−b ± √(b² + 4ac))/2a",
+    "(−b ± √(b² − 4ac))/a"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ବର୍ଗ ପୂରଣ ପଦ୍ଧତିରୁ ଆସେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x = 1, ax² + ax + 3 = 0 ଓ x² + x + b = 0 ର ସାଧାରଣ ମୂଳ ହେଲେ ab:",
+   "options": [
+    "3",
+    "−3",
+    "7/2",
+    "−2"
+   ],
+   "correct_index": 0,
+   "explanation": "a = −3/2 ଓ b = −2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "₹9,000 କିଛି ଛାତ୍ରଙ୍କ ମଧ୍ୟରେ ସମାନ ବଣ୍ଟାଗଲା। 20 ଛାତ୍ର ଅଧିକ ହେଲେ ପ୍ରତ୍ୟେକ ₹160 କମ୍ ପାଆନ୍ତେ। ଛାତ୍ର ସଂଖ୍ୟା ଥିଲା:",
+   "options": [
+    "25",
+    "45",
+    "20",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "9000/25 − 9000/45 = 360 − 200।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x² − 9x + 20 = 0 ର ଗୋଟିଏ ମୂଳ 4। ଅନ୍ୟଟି:",
+   "options": [
+    "5",
+    "−5",
+    "9",
+    "−4"
+   ],
+   "correct_index": 0,
+   "explanation": "ଯୋଗ 9।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(x² + 1)² − x² = 0 ର ବାସ୍ତବ ମୂଳ ସଂଖ୍ୟା:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "x⁴ + x² + 1 ସର୍ବଦା ଧନାତ୍ମକ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ରୋହନଙ୍କ 3 ବର୍ଷ ପୂର୍ବର ଓ 5 ବର୍ଷ ପରର ବୟସର ଗୁଣଫଳ 105। ବର୍ତ୍ତମାନ ବୟସ:",
+   "options": [
+    "10 ବର୍ଷ",
+    "12 ବର୍ଷ",
+    "15 ବର୍ଷ",
+    "7 ବର୍ଷ"
+   ],
+   "correct_index": 0,
+   "explanation": "(x − 3)(x + 5) = 7 × 15।",
+   "difficulty": "hard"
+  }
+ ]
+}

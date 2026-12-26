@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "chemistry",
+ "topicId": "coordination-compounds",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "[Cr(C₂O₄)₃]³⁻ ରେ Cr ର ଜାରଣ ଅବସ୍ଥା ଓ ସମନ୍ୱୟ ସଂଖ୍ୟା:",
+   "options": [
+    "+3 ଓ 6",
+    "+3 ଓ 3",
+    "+6 ଓ 6",
+    "+2 ଓ 6"
+   ],
+   "correct_index": 0,
+   "explanation": "x − 6 = −3 ରୁ +3; ପ୍ରତ୍ୟେକ ଅକ୍ଜାଲେଟ୍ ଦୁଇଟି ଦାତା ପରମାଣୁ ଦିଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1 mol CoCl₃·5NH₃ ଅଧିକ AgNO₃ ସହ 2 mol AgCl ଦିଏ। ଏହାର ସୂତ୍ର:",
+   "options": [
+    "[Co(NH₃)₅Cl]Cl₂",
+    "[Co(NH₃)₅]Cl₃",
+    "[Co(NH₃)₄Cl₂]Cl·NH₃",
+    "[Co(NH₃)₃Cl₃]·2NH₃"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୁଇଟି କ୍ଲୋରାଇଡ୍ ସମନ୍ୱୟ ମଣ୍ଡଳର ବାହାରେ ଅଛି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "[Fe(CN)₆]³⁻ ର କେବଳ-ସ୍ପିନ୍ ଚୁମ୍ବକୀୟ ଆଘୂର୍ଣ୍ଣ ପ୍ରାୟ:",
+   "options": [
+    "1.73 BM",
+    "5.92 BM",
+    "0 BM",
+    "2.83 BM"
+   ],
+   "correct_index": 0,
+   "explanation": "Fe³⁺ d⁵; ପ୍ରବଳ CN⁻ ଇଲେକ୍ଟ୍ରନ ଯୋଡ଼େ, ଗୋଟିଏ ଅଯୁଗ୍ମ ରହେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "[NiCl₄]²⁻ ପାରାଚୁମ୍ବକୀୟ ଓ [Ni(CO)₄] ଡାୟାଚୁମ୍ବକୀୟ। ସେମାନଙ୍କ ଆକୃତି:",
+   "options": [
+    "ଉଭୟ ଚତୁଷ୍ଫଳକୀୟ",
+    "ଉଭୟ ବର୍ଗ ସମତଳୀୟ",
+    "ବର୍ଗ ସମତଳୀୟ ଓ ଚତୁଷ୍ଫଳକୀୟ",
+    "ଚତୁଷ୍ଫଳକୀୟ ଓ ବର୍ଗ ସମତଳୀୟ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉଭୟ sp³: Ni²⁺ ରେ ଦୁଇ ଅଯୁଗ୍ମ, Ni(0) 3d¹⁰।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ନିମ୍ନ-ସ୍ପିନ୍ d⁶ ଅଷ୍ଟଫଳକୀୟ ଯୌଗିକର ସ୍ଫଟିକ କ୍ଷେତ୍ର ସ୍ଥିରୀକରଣ ଶକ୍ତି (ଯୋଡ଼ା ଶକ୍ତି ବିନା):",
+   "options": [
+    "−2.4 Δ₀",
+    "−0.4 Δ₀",
+    "−1.2 Δ₀",
+    "−2.0 Δ₀"
+   ],
+   "correct_index": 0,
+   "explanation": "t₂g ରେ ଛଅ ଇଲେକ୍ଟ୍ରନ: 6 × (−0.4) = −2.4 Δ₀।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "K₃[Fe(CN)₆] ର IUPAC ନାମ:",
+   "options": [
+    "Potassium hexacyanidoferrate(III)",
+    "Potassium hexacyanidoferrate(II)",
+    "Tripotassium hexacyanoiron(III)",
+    "Potassium hexacyanidoiron(II)"
+   ],
+   "correct_index": 0,
+   "explanation": "ଋଣାୟନର ନାମ -ate ରେ ଶେଷ ହୁଏ ଓ Fe +3।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "[Co(NH₃)₃Cl₃] ର ଜ୍ୟାମିତିକ ସମାବୟବୀ ସଂଖ୍ୟା:",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "ଫେସିଆଲ୍ (fac) ଓ ମେରିଡିଓନାଲ୍ (mer) ରୂପ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "[Co(NH₃)₅SO₄]Br ଓ [Co(NH₃)₅Br]SO₄ କାହାର ଉଦାହରଣ?",
+   "options": [
+    "ଆୟନୀକରଣ ସମାବୟବତା",
+    "ବନ୍ଧନ ସମାବୟବତା",
+    "ଜଳଯୋଜନ ସମାବୟବତା",
+    "ଆଲୋକୀୟ ସମାବୟବତା"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୁହେଁ ଜଳରେ ଭିନ୍ନ ଆୟନ (Br⁻ ବା SO₄²⁻) ଦିଅନ୍ତି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସ୍ପେକ୍ଟ୍ରୋକେମିକାଲ୍ ଶ୍ରେଣୀରେ କ୍ଷେତ୍ର ଶକ୍ତିର ଠିକ୍ କ୍ରମ:",
+   "options": [
+    "I⁻ < F⁻ < H₂O < NH₃ < CN⁻",
+    "CN⁻ < NH₃ < H₂O < F⁻ < I⁻",
+    "F⁻ < I⁻ < NH₃ < H₂O < CN⁻",
+    "H₂O < I⁻ < F⁻ < CN⁻ < NH₃"
+   ],
+   "correct_index": 0,
+   "explanation": "ହାଲାଇଡ୍ ଦୁର୍ବଳ, ଜଳ ଓ ଆମୋନିଆ ମଧ୍ୟମ, ସାୟାନାଇଡ୍ ପ୍ରବଳ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ନିର୍ଜଳ CuSO₄ ଧଳା କିନ୍ତୁ CuSO₄·5H₂O ନୀଳ, କାରଣ ନିର୍ଜଳ ଲବଣରେ:",
+   "options": [
+    "d ଅର୍ବିଟାଲ୍ ବିଭାଜନ ପାଇଁ ଜଳ ଲିଗାଣ୍ଡ୍ ନାହିଁ",
+    "ତମ୍ବା +1 ଅବସ୍ଥାରେ",
+    "ତମ୍ବାର d କକ୍ଷ ପୂର୍ଣ୍ଣ",
+    "ସଲଫେଟ୍ ସବୁ ଆଲୋକ ଶୋଷେ"
+   ],
+   "correct_index": 0,
+   "explanation": "d–d ସଂକ୍ରମଣ ପାଇଁ ଲିଗାଣ୍ଡର କ୍ଷେତ୍ର ବିଭାଜନ ଦରକାର।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "[Ni(en)₃]²⁺, [Ni(NH₃)₆]²⁺ ଠାରୁ ଅଧିକ ସ୍ଥିର, କାରଣ:",
+   "options": [
+    "କିଲେଟ୍ ପ୍ରଭାବ",
+    "ଲାନ୍ଥାନାଇଡ୍ ସଙ୍କୋଚନ",
+    "ନିଷ୍କ୍ରିୟ ଯୁଗ୍ମ ପ୍ରଭାବ",
+    "ବନ୍ଧନ ସମାବୟବତା"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦ୍ୱିଦନ୍ତୁର ଲିଗାଣ୍ଡର ବଳୟ ଯୌଗିକକୁ ଅଧିକ ସ୍ଥିର କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଭିଟାମିନ୍ B₁₂ କେଉଁ ଧାତୁର ସମନ୍ୱୟ ଯୌଗିକ?",
+   "options": [
+    "କୋବାଲ୍ଟ",
+    "ଲୁହା",
+    "ମ୍ୟାଗ୍ନେସିୟମ",
+    "ଦସ୍ତା"
+   ],
+   "correct_index": 0,
+   "explanation": "ସାୟାନୋକୋବାଲାମିନ୍ ନାମ କୋବାଲ୍ଟ ସୂଚାଏ; ହିମୋଗ୍ଲୋବିନରେ ଲୁହା।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "[Co(NH₃)₆]³⁺ ଡାୟାଚୁମ୍ବକୀୟ ଓ [CoF₆]³⁻ ପାରାଚୁମ୍ବକୀୟ। ସଂକରଣ ଯଥାକ୍ରମେ:",
+   "options": [
+    "d²sp³ ଓ sp³d²",
+    "sp³d² ଓ d²sp³",
+    "ଉଭୟ d²sp³",
+    "ଉଭୟ sp³d²"
+   ],
+   "correct_index": 0,
+   "explanation": "ଆମୋନିଆ 3d ଇଲେକ୍ଟ୍ରନ ଯୋଡ଼େ (ଭିତର ଅର୍ବିଟାଲ୍); ଫ୍ଲୋରାଇଡ୍ ଯୋଡ଼େ ନାହିଁ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "EDTA⁴⁻ କି ପ୍ରକାର ଲିଗାଣ୍ଡ?",
+   "options": [
+    "ଷଡ଼ଦନ୍ତୁର",
+    "ଦ୍ୱିଦନ୍ତୁର",
+    "ଚତୁର୍ଦନ୍ତୁର",
+    "ଏକଦନ୍ତୁର"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ଦୁଇ ନାଇଟ୍ରୋଜେନ ଓ ଚାରି ଅମ୍ଳଜାନ ଦେଇ ଯୋଡ଼େ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "[Ti(H₂O)₆]³⁺ (d¹) ବାଇଗଣୀ, କାରଣ ଏହା ମୁଖ୍ୟତଃ ଶୋଷେ:",
+   "options": [
+    "ହଳଦିଆ-ସବୁଜ ଆଲୋକ",
+    "ବାଇଗଣୀ ଆଲୋକ",
+    "କେବଳ ଲାଲ ଆଲୋକ",
+    "କୌଣସି ଦୃଶ୍ୟ ଆଲୋକ ନୁହେଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଇଲେକ୍ଟ୍ରନ ପ୍ରାୟ 500 nm ଶୋଷି t₂g ରୁ e_g କୁ ଯାଏ; ବାକି ବାଇଗଣୀ ଦେଖାଯାଏ।",
+   "difficulty": "hard"
+  }
+ ]
+}

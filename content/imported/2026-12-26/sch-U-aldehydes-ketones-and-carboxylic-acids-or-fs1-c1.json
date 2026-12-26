@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "chemistry",
+ "topicId": "aldehydes-ketones-and-carboxylic-acids",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "କେଉଁ ଆଲଡିହାଇଡ୍ ଆଲଡୋଲ୍ ପ୍ରତିକ୍ରିୟା କରେ ନାହିଁ? ଯାହାର ନାହିଁ:",
+   "options": [
+    "α-ହାଇଡ୍ରୋଜେନ",
+    "କାର୍ବୋନିଲ୍ ଗୋଷ୍ଠୀ",
+    "କେବଳ β-କାର୍ବନ",
+    "ଦ୍ୱିବନ୍ଧ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଇନୋଲେଟ୍ ଆୟନ ପାଇଁ ଅମ୍ଳୀୟ α-ହାଇଡ୍ରୋଜେନ ଦରକାର।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବେଞ୍ଜାଲଡିହାଇଡ୍ ଓ ଇଥାନାଲକୁ ତନୁ NaOH ସହ ଉଷୁମ କଲେ ମୁଖ୍ୟତଃ ମିଳେ:",
+   "options": [
+    "3-phenylprop-2-enal",
+    "benzyl alcohol",
+    "3-phenylpropanoic acid",
+    "acetophenone"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହି କ୍ରସ୍ ଆଲଡୋଲ୍ ସଂଘନନରେ ଜଳ ହରାଇ ସିନାମାଲଡିହାଇଡ୍ ହୁଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପ୍ରୋପାନୋନ ଓ ପ୍ରୋପାନାଲକୁ ଅଲଗା କରାଯାଏ:",
+   "options": [
+    "ଫେହଲିଂ ଦ୍ରବଣରେ",
+    "2,4-DNP ଅଭିକାରକରେ",
+    "ସୋଡିୟମ ବାଇସଲଫାଇଟରେ",
+    "ହାଇଡ୍ରକ୍ସିଲାମିନରେ"
+   ],
+   "correct_index": 0,
+   "explanation": "କେବଳ ଆଲଡିହାଇଡ୍ Cu₂O ର ଲାଲ ଅବକ୍ଷେପ ଦିଏ; ଅନ୍ୟ ଅଭିକାରକ ଉଭୟ ସହ କାମ କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କାର୍ବୋନିଲ୍ ଯୌଗିକ 2,4-DNP ସହ କି ରଙ୍ଗର ଅବକ୍ଷେପ ଦିଏ?",
+   "options": [
+    "ହଳଦିଆ, କମଳା ବା ଲାଲ",
+    "ଧଳା",
+    "ନୀଳ",
+    "କଳା"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ଆଲଡିହାଇଡ୍ ଓ କିଟୋନର >C=O ର ସାଧାରଣ ପରୀକ୍ଷା।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବେଞ୍ଜୋଇକ ଅମ୍ଳ 4-ନାଇଟ୍ରୋବେଞ୍ଜୋଇକ ଅମ୍ଳଠାରୁ କମ୍ କିନ୍ତୁ କାହାଠାରୁ ଅଧିକ ଅମ୍ଳୀୟ?",
+   "options": [
+    "4-methoxybenzoic acid",
+    "4-chlorobenzoic acid",
+    "4-cyanobenzoic acid",
+    "3,5-dinitrobenzoic acid"
+   ],
+   "correct_index": 0,
+   "explanation": "ପାରାରେ ଇଲେକ୍ଟ୍ରନ ଦାତା –OCH₃ କାର୍ବକ୍ସିଲେଟ୍ ଆୟନକୁ ଅସ୍ଥିର କରେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପ୍ରୋପାନୋଇକ ଅମ୍ଳ, Cl₂ ଓ ଲାଲ ଫସଫରସର ହେଲ୍–ଭୋଲହାର୍ଡ–ଜେଲିନସ୍କି ପ୍ରତିକ୍ରିୟାରୁ ମିଳେ:",
+   "options": [
+    "2-chloropropanoic acid",
+    "3-chloropropanoic acid",
+    "chloroethane",
+    "କେବଳ propanoyl chloride"
+   ],
+   "correct_index": 0,
+   "explanation": "ହାଲୋଜେନ α-କାର୍ବନରେ ପ୍ରବେଶ କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସୋଡିୟମ ଇଥାନୋଏଟର ସୋଡା ଲାଇମ୍ ବିକାର୍ବକ୍ସିଲେସନରୁ ମିଳେ:",
+   "options": [
+    "ମିଥେନ",
+    "ଇଥେନ",
+    "ଇଥିନ",
+    "ମିଥାନଲ"
+   ],
+   "correct_index": 0,
+   "explanation": "CH₃COONa + NaOH (CaO) → CH₄ + Na₂CO₃.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଇଥେନନାଇଟ୍ରାଇଲ୍ (CH₃CN) କୁ CH₃MgBr ସହ ପରେ ଜଳବିଶ୍ଳେଷଣ କଲେ ମିଳେ:",
+   "options": [
+    "propanone",
+    "ethanoic acid",
+    "propan-2-ol",
+    "ethanamine"
+   ],
+   "correct_index": 0,
+   "explanation": "ଯୋଗରୁ ଇମିନ୍ ଲବଣ ହୁଏ, ଯାହା ଜଳବିଶ୍ଳେଷଣରେ କିଟୋନ ଦିଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କେଉଁ ଅଭିକାରକ କାର୍ବକ୍ସିଲିକ ଅମ୍ଳକୁ ସିଧା ପ୍ରାଥମିକ ଆଲକୋହଲରେ ବିଜାରିତ କରେ?",
+   "options": [
+    "LiAlH₄",
+    "NaBH₄",
+    "H₂/Pd–BaSO₄",
+    "Zn–Hg/HCl"
+   ],
+   "correct_index": 0,
+   "explanation": "–COOH ପାଇଁ NaBH₄ ଅତି ମୃଦୁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଗାଢ଼ NaOH ସହ ମିଥାନାଲର କାନିଜାରୋ ପ୍ରତିକ୍ରିୟାର ଉତ୍ପାଦ:",
+   "options": [
+    "ମିଥାନଲ ଓ ସୋଡିୟମ ମିଥାନୋଏଟ୍",
+    "ଇଥାନଲ ଓ ସୋଡିୟମ ଇଥାନୋଏଟ୍",
+    "ମିଥେନ ଓ ଅଙ୍ଗାରକାମ୍ଳ",
+    "କେବଳ ମିଥାନଲ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଗୋଟିଏ ଅଣୁ ଜାରିତ ଓ ଅନ୍ୟଟି ବିଜାରିତ ହୁଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସମାନ ମୋଲାର ବସ୍ତୁତ୍ୱର ଆଲକୋହଲଠାରୁ କାର୍ବକ୍ସିଲିକ ଅମ୍ଳର ସ୍ଫୁଟନାଙ୍କ ଅଧିକ, କାରଣ ସେଗୁଡ଼ିକ:",
+   "options": [
+    "ହାଇଡ୍ରୋଜେନ ବନ୍ଧରେ ଦ୍ୱିଅଣୁକ ଗଢ଼େ",
+    "ସମ୍ପୂର୍ଣ୍ଣ ଆୟନିତ",
+    "ଧ୍ରୁବୀୟ ବନ୍ଧ ନାହିଁ",
+    "ତ୍ରିବନ୍ଧ ଥାଏ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୁଇ ହାଇଡ୍ରୋଜେନ ବନ୍ଧ ପ୍ରତ୍ୟେକ ଯୋଡ଼ିକୁ ଧରେ, ବାଷ୍ପରେ ମଧ୍ୟ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଟଲୁଇନକୁ ବେଞ୍ଜୋଇକ ଅମ୍ଳ କରିବାକୁ କାହା ସହ ଗରମ କରାଯାଏ?",
+   "options": [
+    "କ୍ଷାରୀୟ KMnO₄, ପରେ ଅମ୍ଳ",
+    "CrO₂Cl₂, ପରେ ଜଳ",
+    "LiAlH₄",
+    "PCC"
+   ],
+   "correct_index": 0,
+   "explanation": "ସମଗ୍ର ପାର୍ଶ୍ୱଶୃଙ୍ଖଳ –COOH ହୁଏ; କ୍ରୋମିଲ୍ କ୍ଲୋରାଇଡ୍ ଆଲଡିହାଇଡରେ ଅଟକେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ନ୍ୟୁକ୍ଲିଓଫିଲିକ୍ ଯୋଗ ପ୍ରତି ସକ୍ରିୟତାର ଠିକ୍ କ୍ରମ:",
+   "options": [
+    "ethanal > propanone > acetophenone",
+    "acetophenone > propanone > ethanal",
+    "propanone > ethanal > acetophenone",
+    "ethanal > acetophenone > propanone"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅଧିକ ଆଲକିଲ୍ ଗୋଷ୍ଠୀ ଓ ବଳୟର ଅନୁନାଦ କାର୍ବୋନିଲ୍ କାର୍ବନର ସକ୍ରିୟତା କମାଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଇଥାନୋଇକ ଅମ୍ଳର ଦୁଇ ଅଣୁକୁ P₂O₅ ସହ ଗରମ କଲେ ମିଳେ:",
+   "options": [
+    "ଇଥାନୋଇକ ଆନହାଇଡ୍ରାଇଡ୍",
+    "ଇଥାଇଲ୍ ଇଥାନୋଏଟ୍",
+    "ଇଥାନଏଲ୍ କ୍ଲୋରାଇଡ୍",
+    "ଇଥାନାମାଇଡ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୁଇ ଅମ୍ଳ ମଧ୍ୟରୁ ଗୋଟିଏ ଜଳ ଅଣୁ ବାହାରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "C₃H₆O ଯୌଗିକ ଆୟୋଡୋଫର୍ମ ପରୀକ୍ଷା ଦିଏ କିନ୍ତୁ ଟଲେନ୍ସ ଅଭିକାରକକୁ ବିଜାରିତ କରେ ନାହିଁ। ଏହା:",
+   "options": [
+    "propanone",
+    "propanal",
+    "prop-2-en-1-ol",
+    "methoxyethene"
+   ],
+   "correct_index": 0,
+   "explanation": "CH₃CO– ଗୋଷ୍ଠୀ ଆୟୋଡୋଫର୍ମ ଦିଏ; କିଟୋନ ଟଲେନ୍ସକୁ ବିଜାରିତ କରେ ନାହିଁ।",
+   "difficulty": "hard"
+  }
+ ]
+}

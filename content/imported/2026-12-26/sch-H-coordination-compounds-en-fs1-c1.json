@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "chemistry",
+ "topicId": "coordination-compounds",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The oxidation state and coordination number of Cr in [Cr(C₂O₄)₃]³⁻ are:",
+   "options": [
+    "+3 and 6",
+    "+3 and 3",
+    "+6 and 6",
+    "+2 and 6"
+   ],
+   "correct_index": 0,
+   "explanation": "x − 6 = −3 gives +3, and each oxalate gives two donor atoms.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1 mol of CoCl₃·5NH₃ gives 2 mol of AgCl with excess AgNO₃. Its formula is:",
+   "options": [
+    "[Co(NH₃)₅Cl]Cl₂",
+    "[Co(NH₃)₅]Cl₃",
+    "[Co(NH₃)₄Cl₂]Cl·NH₃",
+    "[Co(NH₃)₃Cl₃]·2NH₃"
+   ],
+   "correct_index": 0,
+   "explanation": "Two chloride ions are outside the coordination sphere.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The magnetic moment (spin-only) of [Fe(CN)₆]³⁻ is about:",
+   "options": [
+    "1.73 BM",
+    "5.92 BM",
+    "0 BM",
+    "2.83 BM"
+   ],
+   "correct_index": 0,
+   "explanation": "Fe³⁺ is d⁵; strong CN⁻ pairs electrons and leaves one unpaired.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "[NiCl₄]²⁻ is paramagnetic while [Ni(CO)₄] is diamagnetic. Their shapes are:",
+   "options": [
+    "both tetrahedral",
+    "both square planar",
+    "square planar and tetrahedral",
+    "tetrahedral and square planar"
+   ],
+   "correct_index": 0,
+   "explanation": "Both use sp³: Ni²⁺ keeps two unpaired electrons, Ni(0) is 3d¹⁰.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The crystal field stabilisation energy of a low-spin d⁶ octahedral complex (without pairing energy) is:",
+   "options": [
+    "−2.4 Δ₀",
+    "−0.4 Δ₀",
+    "−1.2 Δ₀",
+    "−2.0 Δ₀"
+   ],
+   "correct_index": 0,
+   "explanation": "Six electrons in t₂g: 6 × (−0.4) = −2.4 Δ₀.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The IUPAC name of K₃[Fe(CN)₆] is:",
+   "options": [
+    "Potassium hexacyanidoferrate(III)",
+    "Potassium hexacyanidoferrate(II)",
+    "Tripotassium hexacyanoiron(III)",
+    "Potassium hexacyanidoiron(II)"
+   ],
+   "correct_index": 0,
+   "explanation": "The anion takes the ending -ate, and Fe is +3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The number of geometrical isomers of [Co(NH₃)₃Cl₃] is:",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "The facial (fac) and meridional (mer) forms.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "[Co(NH₃)₅SO₄]Br and [Co(NH₃)₅Br]SO₄ are examples of:",
+   "options": [
+    "ionisation isomerism",
+    "linkage isomerism",
+    "hydrate isomerism",
+    "optical isomerism"
+   ],
+   "correct_index": 0,
+   "explanation": "The two give different ions (Br⁻ or SO₄²⁻) in water.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the spectrochemical series, which order of field strength is correct?",
+   "options": [
+    "I⁻ < F⁻ < H₂O < NH₃ < CN⁻",
+    "CN⁻ < NH₃ < H₂O < F⁻ < I⁻",
+    "F⁻ < I⁻ < NH₃ < H₂O < CN⁻",
+    "H₂O < I⁻ < F⁻ < CN⁻ < NH₃"
+   ],
+   "correct_index": 0,
+   "explanation": "Halides are weak field, water and ammonia middle, cyanide strong.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Anhydrous CuSO₄ is white while CuSO₄·5H₂O is blue because in the anhydrous salt:",
+   "options": [
+    "there is no water ligand to split the d orbitals",
+    "copper is in the +1 state",
+    "copper has a full d shell",
+    "sulphate absorbs all light"
+   ],
+   "correct_index": 0,
+   "explanation": "Crystal field splitting by the ligand is needed for the d–d transition.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The stability of [Ni(en)₃]²⁺ is greater than that of [Ni(NH₃)₆]²⁺ because of:",
+   "options": [
+    "the chelate effect",
+    "lanthanoid contraction",
+    "the inert pair effect",
+    "linkage isomerism"
+   ],
+   "correct_index": 0,
+   "explanation": "Rings formed by a bidentate ligand make the complex more stable.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Vitamin B₁₂ is a coordination compound of:",
+   "options": [
+    "cobalt",
+    "iron",
+    "magnesium",
+    "zinc"
+   ],
+   "correct_index": 0,
+   "explanation": "Its name cyanocobalamin points to cobalt; haemoglobin has iron.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "[Co(NH₃)₆]³⁺ is diamagnetic and [CoF₆]³⁻ paramagnetic. The hybridisations are respectively:",
+   "options": [
+    "d²sp³ and sp³d²",
+    "sp³d² and d²sp³",
+    "both d²sp³",
+    "both sp³d²"
+   ],
+   "correct_index": 0,
+   "explanation": "Ammonia pairs the 3d electrons (inner orbital); fluoride does not (outer orbital).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "EDTA⁴⁻ acts as a ligand that is:",
+   "options": [
+    "hexadentate",
+    "bidentate",
+    "tetradentate",
+    "unidentate"
+   ],
+   "correct_index": 0,
+   "explanation": "It binds through two nitrogen and four oxygen atoms.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The complex [Ti(H₂O)₆]³⁺ (d¹) is violet because it absorbs mainly:",
+   "options": [
+    "yellow-green light",
+    "violet light",
+    "red light only",
+    "no visible light"
+   ],
+   "correct_index": 0,
+   "explanation": "The electron jumps from t₂g to e_g by absorbing near 500 nm; the rest looks violet.",
+   "difficulty": "hard"
+  }
+ ]
+}

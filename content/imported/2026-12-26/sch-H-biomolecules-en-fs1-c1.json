@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "chemistry",
+ "topicId": "biomolecules",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Glucose reacts with HI on long heating to give n-hexane. This shows that glucose has:",
+   "options": [
+    "six carbon atoms in a straight chain",
+    "five –OH groups",
+    "a ketone group",
+    "a ring of five atoms"
+   ],
+   "correct_index": 0,
+   "explanation": "Five –OH groups are shown by the pentaacetate.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "α-D-glucose and β-D-glucose are:",
+   "options": [
+    "anomers",
+    "enantiomers",
+    "structural isomers",
+    "polymers"
+   ],
+   "correct_index": 0,
+   "explanation": "They differ only at C-1, the anomeric carbon.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The linkage between the two glucose units in maltose is:",
+   "options": [
+    "α-1,4-glycosidic",
+    "β-1,4-glycosidic",
+    "α-1,6-glycosidic",
+    "α-1,2-glycosidic"
+   ],
+   "correct_index": 0,
+   "explanation": "Cellobiose has the β-1,4 link; branching in amylopectin uses α-1,6.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Lactose on hydrolysis gives:",
+   "options": [
+    "glucose and galactose",
+    "glucose and fructose",
+    "two glucose units",
+    "two galactose units"
+   ],
+   "correct_index": 0,
+   "explanation": "Milk sugar has a β-1,4 link between them.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Sucrose solution is dextrorotatory, but after hydrolysis the mixture is laevorotatory because:",
+   "options": [
+    "fructose rotates light to the left more than glucose does to the right",
+    "glucose rotates light to the left",
+    "the acid rotates light",
+    "sucrose is still present"
+   ],
+   "correct_index": 0,
+   "explanation": "Fructose is −92.4° and glucose +52.5°; the product is called invert sugar.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Starch that is water soluble and unbranched is:",
+   "options": [
+    "amylose",
+    "amylopectin",
+    "glycogen",
+    "cellulose"
+   ],
+   "correct_index": 0,
+   "explanation": "Amylose is 15–20% of starch; amylopectin is branched and insoluble.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A tripeptide contains how many peptide bonds?",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "Three amino acids are joined by two –CO–NH– links.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is a globular protein?",
+   "options": [
+    "insulin",
+    "keratin",
+    "myosin",
+    "collagen"
+   ],
+   "correct_index": 0,
+   "explanation": "Globular proteins are water soluble; the others are fibrous.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Night blindness is caused by lack of vitamin:",
+   "options": [
+    "A",
+    "B₁",
+    "D",
+    "K"
+   ],
+   "correct_index": 0,
+   "explanation": "Vitamin A is needed to make the visual pigment rhodopsin.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a DNA double helix, the numbers of hydrogen bonds in the A–T and G–C pairs are:",
+   "options": [
+    "2 and 3",
+    "3 and 2",
+    "2 and 2",
+    "3 and 3"
+   ],
+   "correct_index": 0,
+   "explanation": "So DNA rich in G–C melts at a higher temperature.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Glucose does not give the 2,4-DNP test and does not react with NaHSO₃ because:",
+   "options": [
+    "its aldehyde group is tied up in a cyclic hemiacetal",
+    "it is a ketose",
+    "it has no –OH group",
+    "it is a polymer"
+   ],
+   "correct_index": 0,
+   "explanation": "The –OH on C-5 adds to the –CHO to form a six-membered ring.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which amino acid contains sulphur?",
+   "options": [
+    "cysteine",
+    "alanine",
+    "lysine",
+    "valine"
+   ],
+   "correct_index": 0,
+   "explanation": "Cysteine has an –SH group and forms disulphide bridges.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Vitamin B₁₂ deficiency causes:",
+   "options": [
+    "pernicious anaemia",
+    "rickets",
+    "beriberi",
+    "scurvy"
+   ],
+   "correct_index": 0,
+   "explanation": "Rickets is due to vitamin D and beriberi to vitamin B₁.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The sugar present in RNA is:",
+   "options": [
+    "D-ribose",
+    "2-deoxy-D-ribose",
+    "D-glucose",
+    "D-fructose"
+   ],
+   "correct_index": 0,
+   "explanation": "DNA has the 2-deoxy sugar.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In an electric field at a pH above its isoelectric point, an amino acid moves towards the:",
+   "options": [
+    "anode",
+    "cathode",
+    "neither electrode",
+    "both equally"
+   ],
+   "correct_index": 0,
+   "explanation": "At higher pH it is mostly the anion H₂N–CHR–COO⁻.",
+   "difficulty": "hard"
+  }
+ ]
+}

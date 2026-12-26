@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "chemistry",
+ "topicId": "alcohols-phenols-and-ethers",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Phenol treated with conc. HNO₃ in the presence of conc. H₂SO₄ gives:",
+   "options": [
+    "2,4,6-trinitrophenol",
+    "2-nitrophenol only",
+    "3-nitrophenol",
+    "nitrobenzene"
+   ],
+   "correct_index": 0,
+   "explanation": "The product is picric acid.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the Kolbe reaction, sodium phenoxide with CO₂ followed by acid gives:",
+   "options": [
+    "2-hydroxybenzoic acid",
+    "benzoic acid",
+    "2-hydroxybenzaldehyde",
+    "phenyl ethanoate"
+   ],
+   "correct_index": 0,
+   "explanation": "Salicylic acid forms by attack of the activated ring on CO₂.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Propene is treated with B₂H₆ and then with alkaline H₂O₂. The product is:",
+   "options": [
+    "propan-1-ol",
+    "propan-2-ol",
+    "propanone",
+    "propane-1,2-diol"
+   ],
+   "correct_index": 0,
+   "explanation": "Hydroboration–oxidation adds water against Markovnikov's rule.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Methanal reacts with a Grignard reagent followed by hydrolysis to give:",
+   "options": [
+    "a primary alcohol",
+    "a secondary alcohol",
+    "a tertiary alcohol",
+    "a ketone"
+   ],
+   "correct_index": 0,
+   "explanation": "HCHO + RMgX → RCH₂OH; other aldehydes give secondary alcohols.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A primary alcohol is oxidised to an aldehyde, without going further, by:",
+   "options": [
+    "PCC in CH₂Cl₂",
+    "acidified KMnO₄",
+    "hot conc. HNO₃",
+    "acidified K₂Cr₂O₇ in excess"
+   ],
+   "correct_index": 0,
+   "explanation": "Pyridinium chlorochromate is a mild oxidising agent.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "tert-Butyl methyl ether heated with one mole of HI mainly gives:",
+   "options": [
+    "tert-butyl iodide and methanol",
+    "methyl iodide and tert-butyl alcohol",
+    "isobutene and methane",
+    "two moles of methanol"
+   ],
+   "correct_index": 0,
+   "explanation": "The stable tertiary carbocation forms, so the S_N1 path is followed.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The attempt to make tert-butyl methyl ether from tert-butyl bromide and sodium methoxide mainly gives:",
+   "options": [
+    "2-methylpropene",
+    "tert-butyl methyl ether",
+    "2-methylpropan-2-ol",
+    "dimethyl ether"
+   ],
+   "correct_index": 0,
+   "explanation": "With a tertiary halide the strong base causes elimination.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which order of ease of acid-catalysed dehydration of alcohols is correct?",
+   "options": [
+    "tertiary > secondary > primary",
+    "primary > secondary > tertiary",
+    "secondary > tertiary > primary",
+    "all are equal"
+   ],
+   "correct_index": 0,
+   "explanation": "It follows the stability of the carbocation formed.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Phenol heated with zinc dust gives:",
+   "options": [
+    "benzene",
+    "cyclohexanol",
+    "benzaldehyde",
+    "quinone"
+   ],
+   "correct_index": 0,
+   "explanation": "C₆H₅OH + Zn → C₆H₆ + ZnO.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "o-Nitrophenol is more volatile in steam than p-nitrophenol because it has:",
+   "options": [
+    "intramolecular hydrogen bonding",
+    "intermolecular hydrogen bonding",
+    "a higher molar mass",
+    "ionic bonding"
+   ],
+   "correct_index": 0,
+   "explanation": "The para isomer is held to its neighbours by intermolecular hydrogen bonds.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Industrially, phenol and acetone are made together from:",
+   "options": [
+    "cumene",
+    "toluene",
+    "aniline",
+    "styrene"
+   ],
+   "correct_index": 0,
+   "explanation": "Cumene is oxidised by air to its hydroperoxide, then treated with dilute acid.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The compound isomeric with ethanol but with a much lower boiling point is:",
+   "options": [
+    "methoxymethane",
+    "ethanal",
+    "methanol",
+    "ethoxyethane"
+   ],
+   "correct_index": 0,
+   "explanation": "CH₃OCH₃ (C₂H₆O) has no O–H hydrogen bonds.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Vapours of propan-2-ol passed over copper at 573 K give:",
+   "options": [
+    "propanone",
+    "propene",
+    "propanal",
+    "propanoic acid"
+   ],
+   "correct_index": 0,
+   "explanation": "Secondary alcohols lose H₂ to give ketones; tertiary alcohols give alkenes.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Methanol is dangerous to drink mainly because in the body it is oxidised to:",
+   "options": [
+    "methanal and methanoic acid",
+    "ethanol",
+    "carbon monoxide only",
+    "acetone"
+   ],
+   "correct_index": 0,
+   "explanation": "These products can cause blindness and death.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Friedel–Crafts methylation of anisole gives mainly:",
+   "options": [
+    "4-methylanisole",
+    "3-methylanisole",
+    "toluene",
+    "phenol"
+   ],
+   "correct_index": 0,
+   "explanation": "The –OCH₃ group directs to ortho and para positions; para is the major product.",
+   "difficulty": "medium"
+  }
+ ]
+}

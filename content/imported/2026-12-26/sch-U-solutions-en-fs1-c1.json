@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "chemistry",
+ "topicId": "solutions",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A solution has 36 g of water and 46 g of ethanol (M = 46). The mole fraction of ethanol is:",
+   "options": [
+    "0.33",
+    "0.50",
+    "0.67",
+    "0.56"
+   ],
+   "correct_index": 0,
+   "explanation": "n(water) = 2, n(ethanol) = 1; 1/3 = 0.33.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Benzene (P° = 75 torr) and toluene (P° = 22 torr) form an ideal solution with 2 mol benzene and 3 mol toluene. The total vapour pressure is:",
+   "options": [
+    "43.2 torr",
+    "48.5 torr",
+    "97 torr",
+    "53.8 torr"
+   ],
+   "correct_index": 0,
+   "explanation": "0.4 × 75 + 0.6 × 22 = 30 + 13.2 = 43.2 torr.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For the vapour above an ideal mixture with partial pressures 30 torr (A) and 10 torr (B), the mole fraction of A in the vapour is:",
+   "options": [
+    "0.75",
+    "0.25",
+    "0.33",
+    "0.50"
+   ],
+   "correct_index": 0,
+   "explanation": "y_A = p_A/P = 30/40.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "1.0 g of a non-electrolyte in 50 g benzene lowers the freezing point by 0.40 K (K_f = 5.12 K kg/mol). Its molar mass is:",
+   "options": [
+    "256 g/mol",
+    "128 g/mol",
+    "512 g/mol",
+    "100 g/mol"
+   ],
+   "correct_index": 0,
+   "explanation": "M = K_f w × 1000/(ΔT_f W) = 5.12 × 1 × 1000/(0.40 × 50).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A 0.1 m solution of a weak acid HA freezes at −0.2046 °C (K_f = 1.86 K kg/mol). Its degree of dissociation is:",
+   "options": [
+    "10%",
+    "1%",
+    "20%",
+    "11%"
+   ],
+   "correct_index": 0,
+   "explanation": "i = 0.2046/0.186 = 1.1 = 1 + α, so α = 0.10.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Henry's law constant is larger for gas X than for gas Y at the same temperature. At equal pressure:",
+   "options": [
+    "X is less soluble than Y",
+    "X is more soluble than Y",
+    "both are equally soluble",
+    "neither dissolves"
+   ],
+   "correct_index": 0,
+   "explanation": "p = K_H x, so a larger K_H gives a smaller x.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For an ideal solution of two liquids:",
+   "options": [
+    "ΔH(mix) = 0 and ΔV(mix) = 0",
+    "ΔH(mix) > 0 and ΔV(mix) = 0",
+    "ΔH(mix) = 0 and ΔS(mix) = 0",
+    "ΔH(mix) < 0 and ΔV(mix) < 0"
+   ],
+   "correct_index": 0,
+   "explanation": "A–B attractions equal A–A and B–B attractions; mixing entropy is still positive.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The volume of water to be added to 100 mL of 2 M HCl to make it 0.5 M is:",
+   "options": [
+    "300 mL",
+    "400 mL",
+    "200 mL",
+    "100 mL"
+   ],
+   "correct_index": 0,
+   "explanation": "Final volume = 2 × 100/0.5 = 400 mL, so add 300 mL.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "98% H₂SO₄ by mass (M = 98) has density 1.84 g/mL. Its molarity is:",
+   "options": [
+    "18.4 M",
+    "9.8 M",
+    "1.84 M",
+    "36.8 M"
+   ],
+   "correct_index": 0,
+   "explanation": "M = 10 × 98 × 1.84/98 = 18.4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A mixture of ethanol and acetone shows a positive deviation from Raoult's law because:",
+   "options": [
+    "acetone breaks some hydrogen bonds of ethanol",
+    "the two react chemically",
+    "new, stronger bonds form between them",
+    "both have the same boiling point"
+   ],
+   "correct_index": 0,
+   "explanation": "Weaker A–B attraction lets molecules escape more easily.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Reverse osmosis, used to make sea water drinkable, needs a pressure that is:",
+   "options": [
+    "greater than the osmotic pressure, on the salt side",
+    "less than the osmotic pressure, on the salt side",
+    "equal to the osmotic pressure",
+    "greater than the osmotic pressure, on the pure water side"
+   ],
+   "correct_index": 0,
+   "explanation": "The solvent is then pushed from the solution to the pure side.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The osmotic pressure of a solution with 6 g of urea (M = 60) in 1 L at 300 K (R = 0.0821 L atm/K mol) is about:",
+   "options": [
+    "2.46 atm",
+    "24.6 atm",
+    "4.92 atm",
+    "1.23 atm"
+   ],
+   "correct_index": 0,
+   "explanation": "π = CRT = 0.1 × 0.0821 × 300.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which concentration unit changes with temperature?",
+   "options": [
+    "Molarity",
+    "Molality",
+    "Mole fraction",
+    "Mass percentage"
+   ],
+   "correct_index": 0,
+   "explanation": "Molarity uses the volume of solution, which expands on heating.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A solute that forms dimers completely in a solvent has a van't Hoff factor of:",
+   "options": [
+    "0.5",
+    "2",
+    "1",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "Two particles become one, so i = 1/2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "At high altitude, people may feel weak (anoxia) because:",
+   "options": [
+    "the low partial pressure of oxygen reduces its amount in blood",
+    "nitrogen forms bubbles in the blood",
+    "the osmotic pressure of blood falls to zero",
+    "oxygen becomes more soluble in blood"
+   ],
+   "correct_index": 0,
+   "explanation": "By Henry's law less gas dissolves at lower partial pressure.",
+   "difficulty": "medium"
+  }
+ ]
+}

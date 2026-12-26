@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-12-examination",
+ "subjectId": "chemistry",
+ "topicId": "d-and-f-block-elements",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The number of unpaired electrons in Fe²⁺ (Z = 26) in the gaseous state is:",
+   "options": [
+    "4",
+    "5",
+    "2",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "Fe²⁺ is 3d⁶ with one pair and four single electrons.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A 3d ion has a spin-only magnetic moment of 2.83 BM. The ion could be:",
+   "options": [
+    "Ni²⁺",
+    "Cu²⁺",
+    "Mn²⁺",
+    "Ti³⁺"
+   ],
+   "correct_index": 0,
+   "explanation": "√(n(n + 2)) = 2.83 gives n = 2, and Ni²⁺ is 3d⁸.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which oxide of manganese is the most acidic?",
+   "options": [
+    "Mn₂O₇",
+    "MnO₂",
+    "Mn₂O₃",
+    "MnO"
+   ],
+   "correct_index": 0,
+   "explanation": "Acidity rises with the oxidation state; Mn is +7 in Mn₂O₇.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fusing MnO₂ with KOH in the presence of air gives a green compound. It is:",
+   "options": [
+    "K₂MnO₄",
+    "KMnO₄",
+    "Mn₂O₃",
+    "MnSO₄"
+   ],
+   "correct_index": 0,
+   "explanation": "Potassium manganate (Mn +6) is green; it is then changed to purple KMnO₄.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a neutral or faintly alkaline medium, KMnO₄ is usually reduced to:",
+   "options": [
+    "MnO₂",
+    "Mn²⁺",
+    "MnO₄²⁻",
+    "Mn"
+   ],
+   "correct_index": 0,
+   "explanation": "Mn goes from +7 to +4, a gain of 3 electrons.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The colour of KMnO₄ is due to:",
+   "options": [
+    "charge transfer from oxygen to manganese",
+    "d–d transitions",
+    "unpaired d electrons",
+    "water of crystallisation"
+   ],
+   "correct_index": 0,
+   "explanation": "Mn(VII) is d⁰, so no d–d transition is possible.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Why is the third ionisation enthalpy of manganese unusually high?",
+   "options": [
+    "Mn²⁺ has a stable half-filled 3d⁵ set",
+    "Mn²⁺ has no 3d electrons",
+    "Mn²⁺ has a full 3d¹⁰ set",
+    "Mn is a liquid metal"
+   ],
+   "correct_index": 0,
+   "explanation": "The third electron must be taken from the stable d⁵ arrangement.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Transition metals have high enthalpies of atomisation mainly because of:",
+   "options": [
+    "strong metallic bonding by many unpaired d electrons",
+    "their large atomic size",
+    "their low density",
+    "hydrogen bonding"
+   ],
+   "correct_index": 0,
+   "explanation": "More unpaired electrons give stronger interatomic bonds.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which ion of a 3d metal is the strongest reducing agent in water?",
+   "options": [
+    "Cr²⁺",
+    "Fe²⁺",
+    "Mn²⁺",
+    "Ni²⁺"
+   ],
+   "correct_index": 0,
+   "explanation": "Cr²⁺ (d⁴) changes readily to Cr³⁺ with a stable t₂g³ arrangement; E° = −0.41 V.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Eu²⁺ is fairly stable because it has the configuration:",
+   "options": [
+    "[Xe] 4f⁷",
+    "[Xe] 4f¹⁴",
+    "[Xe] 4f⁶",
+    "[Xe] 4f⁰"
+   ],
+   "correct_index": 0,
+   "explanation": "A half-filled 4f shell gives extra stability.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Oxygen and fluorine bring out the highest oxidation states of transition metals because they are:",
+   "options": [
+    "small and highly electronegative",
+    "large and easily polarised",
+    "good reducing agents",
+    "metals themselves"
+   ],
+   "correct_index": 0,
+   "explanation": "Oxygen can also form multiple bonds with the metal.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The basic character of the hydroxides from La(OH)₃ to Lu(OH)₃:",
+   "options": [
+    "decreases",
+    "increases",
+    "stays the same",
+    "first falls, then rises sharply"
+   ],
+   "correct_index": 0,
+   "explanation": "As the ion gets smaller the M–OH bond becomes more covalent.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many moles of Fe²⁺ are oxidised by 1 mol of K₂Cr₂O₇ in acidic solution?",
+   "options": [
+    "6",
+    "5",
+    "3",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "Cr₂O₇²⁻ gains 6 electrons and each Fe²⁺ loses one.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which pair of ions in water is coloured?",
+   "options": [
+    "Cu²⁺ and Ni²⁺",
+    "Sc³⁺ and Zn²⁺",
+    "Ti⁴⁺ and Zn²⁺",
+    "Sc³⁺ and Ti⁴⁺"
+   ],
+   "correct_index": 0,
+   "explanation": "Colour needs a partly filled d subshell: d⁹ and d⁸.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The structure of the dichromate ion has two CrO₄ tetrahedra that share:",
+   "options": [
+    "one corner oxygen atom",
+    "one edge",
+    "one face",
+    "a Cr–Cr bond"
+   ],
+   "correct_index": 0,
+   "explanation": "There is a bent Cr–O–Cr bridge of about 126°.",
+   "difficulty": "medium"
+  }
+ ]
+}

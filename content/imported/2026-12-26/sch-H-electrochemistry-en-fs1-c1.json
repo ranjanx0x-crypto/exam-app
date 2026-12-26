@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "chemistry",
+ "topicId": "electrochemistry",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "E° for Ni²⁺/Ni = −0.25 V and Ag⁺/Ag = +0.80 V. The standard emf of Ni | Ni²⁺ || Ag⁺ | Ag is:",
+   "options": [
+    "1.05 V",
+    "0.55 V",
+    "1.35 V",
+    "1.85 V"
+   ],
+   "correct_index": 0,
+   "explanation": "E° = 0.80 − (−0.25) = 1.05 V; it is not doubled for 2Ag⁺.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For a two-electron cell with E° = 0.46 V, ΔG° is about (F = 96500 C/mol):",
+   "options": [
+    "−88.8 kJ/mol",
+    "−44.4 kJ/mol",
+    "+88.8 kJ/mol",
+    "−177.6 kJ/mol"
+   ],
+   "correct_index": 0,
+   "explanation": "ΔG° = −nFE° = −2 × 96500 × 0.46 J.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "At 298 K a cell reaction with n = 2 has E° = 0.295 V (0.059 V used in the Nernst equation). Its equilibrium constant is:",
+   "options": [
+    "1 × 10¹⁰",
+    "1 × 10⁵",
+    "1 × 10²⁰",
+    "2 × 10⁵"
+   ],
+   "correct_index": 0,
+   "explanation": "log K = nE°/0.059 = 0.59/0.059 = 10.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For Zn | Zn²⁺ (0.1 M) || Cu²⁺ (0.01 M) | Cu with E° = 1.10 V, the emf at 298 K is about:",
+   "options": [
+    "1.07 V",
+    "1.13 V",
+    "1.10 V",
+    "1.04 V"
+   ],
+   "correct_index": 0,
+   "explanation": "E = 1.10 − (0.059/2) log(0.1/0.01) = 1.10 − 0.03.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The resistance of a cell containing 0.1 M KCl is 100 Ω and its conductivity is 0.0129 S/cm. The cell constant is:",
+   "options": [
+    "1.29 cm⁻¹",
+    "0.129 cm⁻¹",
+    "12.9 cm⁻¹",
+    "7752 cm⁻¹"
+   ],
+   "correct_index": 0,
+   "explanation": "G* = κR = 0.0129 × 100.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The conductivity of 0.20 M KCl is 0.0248 S/cm. Its molar conductivity is:",
+   "options": [
+    "124 S cm²/mol",
+    "12.4 S cm²/mol",
+    "248 S cm²/mol",
+    "49.6 S cm²/mol"
+   ],
+   "correct_index": 0,
+   "explanation": "Λ = 1000κ/M = 24.8/0.20.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The molar conductivity of 0.01 M acetic acid is 15.6 and at infinite dilution 390 S cm²/mol. The degree of dissociation is:",
+   "options": [
+    "0.04",
+    "0.4",
+    "0.004",
+    "0.25"
+   ],
+   "correct_index": 0,
+   "explanation": "α = Λ/Λ° = 15.6/390 = 0.04.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A current of 2 A is passed for 965 s through CuSO₄ solution (Cu = 63.5). The copper deposited is about:",
+   "options": [
+    "0.635 g",
+    "1.27 g",
+    "0.318 g",
+    "6.35 g"
+   ],
+   "correct_index": 0,
+   "explanation": "Charge = 1930 C = 0.02 F; 0.01 mol Cu = 0.635 g.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "On dilution, the conductivity (κ) of a strong electrolyte solution:",
+   "options": [
+    "decreases, while its molar conductivity increases",
+    "increases, and its molar conductivity increases",
+    "decreases, and its molar conductivity decreases",
+    "stays constant"
+   ],
+   "correct_index": 0,
+   "explanation": "There are fewer ions in each cm³, but one mole of electrolyte moves more freely.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The salt bridge in a galvanic cell mainly:",
+   "options": [
+    "keeps the two solutions electrically neutral",
+    "supplies electrons to the cathode",
+    "raises the temperature of the cell",
+    "dissolves the anode"
+   ],
+   "correct_index": 0,
+   "explanation": "Its ions move into the half cells and complete the circuit.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Rusting of iron is an electrochemical process in which iron at the anodic spot changes to:",
+   "options": [
+    "Fe²⁺ ions",
+    "FeO₄²⁻ ions",
+    "Fe atoms of higher energy",
+    "FeS"
+   ],
+   "correct_index": 0,
+   "explanation": "Fe → Fe²⁺ + 2e⁻; later Fe²⁺ is oxidised to hydrated Fe₂O₃.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The cell reaction in the lead storage battery during discharge uses up:",
+   "options": [
+    "sulphuric acid, so its density falls",
+    "water, so the acid gets stronger",
+    "lead sulphate, so the plates get thinner",
+    "hydrogen gas"
+   ],
+   "correct_index": 0,
+   "explanation": "Pb + PbO₂ + 2H₂SO₄ → 2PbSO₄ + 2H₂O.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The quantity of electricity needed to reduce 1 mol of Cr₂O₇²⁻ to Cr³⁺ is:",
+   "options": [
+    "6 F",
+    "3 F",
+    "2 F",
+    "1 F"
+   ],
+   "correct_index": 0,
+   "explanation": "Two chromium atoms each go from +6 to +3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Electrolysis of a dilute aqueous solution of Na₂SO₄ with platinum electrodes gives:",
+   "options": [
+    "H₂ at the cathode and O₂ at the anode",
+    "Na at the cathode and SO₂ at the anode",
+    "O₂ at the cathode and H₂ at the anode",
+    "Na at the cathode and O₂ at the anode"
+   ],
+   "correct_index": 0,
+   "explanation": "Water is reduced and oxidised more easily than Na⁺ and SO₄²⁻.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Given E°(Zn²⁺/Zn) = −0.76 V, E°(Fe²⁺/Fe) = −0.44 V and E°(Cu²⁺/Cu) = +0.34 V, the strongest reducing agent is:",
+   "options": [
+    "Zn",
+    "Fe",
+    "Cu",
+    "Cu²⁺"
+   ],
+   "correct_index": 0,
+   "explanation": "The metal with the most negative reduction potential loses electrons most easily.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physical-chemistry",
+ "topicId": "chemical-kinetics",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "For N₂ + 3H₂ → 2NH₃, H₂ is used up at 0.06 mol L⁻¹ s⁻¹. NH₃ is formed at:",
+   "options": [
+    "0.04 mol L⁻¹ s⁻¹",
+    "0.09 mol L⁻¹ s⁻¹",
+    "0.06 mol L⁻¹ s⁻¹",
+    "0.02 mol L⁻¹ s⁻¹"
+   ],
+   "correct_index": 0,
+   "explanation": "Rate of NH₃ = (2/3) × 0.06 = 0.04.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A first-order reaction is 90% complete in 100 min. Its rate constant is about:",
+   "options": [
+    "0.023 min⁻¹",
+    "0.0069 min⁻¹",
+    "0.23 min⁻¹",
+    "0.010 min⁻¹"
+   ],
+   "correct_index": 0,
+   "explanation": "k = 2.303 log 10/100 = 0.023 min⁻¹.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The concentration of a reactant in a zero-order reaction falls from 1.0 M to 0.6 M in 20 s. The rate constant is:",
+   "options": [
+    "0.02 M s⁻¹",
+    "0.05 M s⁻¹",
+    "0.03 M s⁻¹",
+    "0.026 M s⁻¹"
+   ],
+   "correct_index": 0,
+   "explanation": "k = ([A]₀ − [A])/t = 0.4/20.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a reaction, doubling [A] raises the rate 8 times. The order with respect to A is:",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "2ⁿ = 8 gives n = 3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For a first-order reaction the half-life is 10 min. The time needed for 87.5% completion is:",
+   "options": [
+    "30 min",
+    "20 min",
+    "40 min",
+    "17.5 min"
+   ],
+   "correct_index": 0,
+   "explanation": "12.5% = (1/2)³ is left, so three half-lives.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In the Arrhenius equation k = A e^(−Eₐ/RT), the factor e^(−Eₐ/RT) stands for the:",
+   "options": [
+    "fraction of molecules with energy at least Eₐ",
+    "total number of collisions",
+    "heat of the reaction",
+    "order of the reaction"
+   ],
+   "correct_index": 0,
+   "explanation": "A counts collisions of the right orientation; the exponential gives the energetic fraction.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For an exothermic reaction with Eₐ(forward) = 50 kJ/mol and ΔH = −20 kJ/mol, a catalyst lowers Eₐ(forward) to 30. The new Eₐ(backward) is:",
+   "options": [
+    "50 kJ/mol",
+    "70 kJ/mol",
+    "30 kJ/mol",
+    "10 kJ/mol"
+   ],
+   "correct_index": 0,
+   "explanation": "Eₐ(b) = Eₐ(f) − ΔH = 30 + 20 = 50; ΔH does not change.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The initial rate doubles when [A] is doubled and becomes 9 times when [B] is tripled. The overall order is:",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "Order is 1 in A and 2 in B.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A straight line with slope −k is obtained for a zero-order reaction by plotting time against:",
+   "options": [
+    "[A]",
+    "ln [A]",
+    "1/[A]",
+    "[A]²"
+   ],
+   "correct_index": 0,
+   "explanation": "[A] = [A]₀ − kt.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "At 300 K, two reactions have equal A values but activation energies that differ by 5.75 kJ/mol (2.303RT = 5.75 kJ/mol). The ratio of their rate constants is:",
+   "options": [
+    "10",
+    "100",
+    "2.303",
+    "5.75"
+   ],
+   "correct_index": 0,
+   "explanation": "log(k₁/k₂) = ΔEₐ/2.303RT = 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For the mechanism: step 1 (slow) NO₂ + NO₂ → NO₃ + NO; step 2 (fast) NO₃ + CO → NO₂ + CO₂, the rate law is:",
+   "options": [
+    "k[NO₂]²",
+    "k[NO₂][CO]",
+    "k[NO₃][CO]",
+    "k[NO₂]²[CO]"
+   ],
+   "correct_index": 0,
+   "explanation": "The slow step decides the rate.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which statement about the rate constant of a reaction is correct?",
+   "options": [
+    "It does not depend on the concentrations of reactants",
+    "It falls as the temperature rises",
+    "It has the same unit for every order",
+    "It becomes zero when the reaction ends"
+   ],
+   "correct_index": 0,
+   "explanation": "It depends on temperature and the presence of a catalyst.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The pressure of a gas A that decomposes as A(g) → B(g) + C(g) by first order rises from 100 to 150 mm in 10 min. The half-life is:",
+   "options": [
+    "10 min",
+    "5 min",
+    "20 min",
+    "15 min"
+   ],
+   "correct_index": 0,
+   "explanation": "Rise of 50 mm means A has fallen from 100 to 50 mm.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The order of a reaction whose rate = k[A]^(1/2)[B]^(3/2) is:",
+   "options": [
+    "2",
+    "1",
+    "3/4",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "1/2 + 3/2 = 2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For an effective collision, molecules must have enough energy and also:",
+   "options": [
+    "proper orientation",
+    "equal masses",
+    "a catalyst",
+    "opposite charges"
+   ],
+   "correct_index": 0,
+   "explanation": "The steric factor P accounts for orientation.",
+   "difficulty": "medium"
+  }
+ ]
+}

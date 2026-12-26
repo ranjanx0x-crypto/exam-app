@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "organic-chemistry",
+ "topicId": "organic-compounds-containing-oxygen",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "In the Kolbe reaction, sodium phenoxide with CO₂ followed by acid gives:",
+   "options": [
+    "2-hydroxybenzoic acid",
+    "benzoic acid",
+    "2-hydroxybenzaldehyde",
+    "phenyl ethanoate"
+   ],
+   "correct_index": 0,
+   "explanation": "Salicylic acid forms by attack of the activated ring on CO₂.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Propene is treated with B₂H₆ and then with alkaline H₂O₂. The product is:",
+   "options": [
+    "propan-1-ol",
+    "propan-2-ol",
+    "propanone",
+    "propane-1,2-diol"
+   ],
+   "correct_index": 0,
+   "explanation": "Hydroboration–oxidation adds water against Markovnikov's rule.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Methanal reacts with a Grignard reagent followed by hydrolysis to give:",
+   "options": [
+    "a primary alcohol",
+    "a secondary alcohol",
+    "a tertiary alcohol",
+    "a ketone"
+   ],
+   "correct_index": 0,
+   "explanation": "HCHO + RMgX → RCH₂OH; other aldehydes give secondary alcohols.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A primary alcohol is oxidised to an aldehyde, without going further, by:",
+   "options": [
+    "PCC in CH₂Cl₂",
+    "acidified KMnO₄",
+    "hot conc. HNO₃",
+    "acidified K₂Cr₂O₇ in excess"
+   ],
+   "correct_index": 0,
+   "explanation": "Pyridinium chlorochromate is a mild oxidising agent.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "tert-Butyl methyl ether heated with one mole of HI mainly gives:",
+   "options": [
+    "tert-butyl iodide and methanol",
+    "methyl iodide and tert-butyl alcohol",
+    "isobutene and methane",
+    "two moles of methanol"
+   ],
+   "correct_index": 0,
+   "explanation": "The stable tertiary carbocation forms, so the S_N1 path is followed.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The attempt to make tert-butyl methyl ether from tert-butyl bromide and sodium methoxide mainly gives:",
+   "options": [
+    "2-methylpropene",
+    "tert-butyl methyl ether",
+    "2-methylpropan-2-ol",
+    "dimethyl ether"
+   ],
+   "correct_index": 0,
+   "explanation": "With a tertiary halide the strong base causes elimination.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "o-Nitrophenol is more volatile in steam than p-nitrophenol because it has:",
+   "options": [
+    "intramolecular hydrogen bonding",
+    "intermolecular hydrogen bonding",
+    "a higher molar mass",
+    "ionic bonding"
+   ],
+   "correct_index": 0,
+   "explanation": "The para isomer is held to its neighbours by intermolecular hydrogen bonds.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Vapours of propan-2-ol passed over copper at 573 K give:",
+   "options": [
+    "propanone",
+    "propene",
+    "propanal",
+    "propanoic acid"
+   ],
+   "correct_index": 0,
+   "explanation": "Secondary alcohols lose H₂ to give ketones; tertiary alcohols give alkenes.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Benzaldehyde and ethanal warmed with dilute NaOH mainly give:",
+   "options": [
+    "3-phenylprop-2-enal",
+    "benzyl alcohol",
+    "3-phenylpropanoic acid",
+    "acetophenone"
+   ],
+   "correct_index": 0,
+   "explanation": "This cross aldol condensation gives cinnamaldehyde after loss of water.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Propanone and propanal can be told apart by:",
+   "options": [
+    "Fehling's solution",
+    "2,4-DNP reagent",
+    "sodium bisulphite",
+    "hydroxylamine"
+   ],
+   "correct_index": 0,
+   "explanation": "Only the aldehyde gives a red precipitate of Cu₂O; the others react with both.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Benzoic acid is less acidic than 4-nitrobenzoic acid but more acidic than:",
+   "options": [
+    "4-methoxybenzoic acid",
+    "4-chlorobenzoic acid",
+    "4-cyanobenzoic acid",
+    "3,5-dinitrobenzoic acid"
+   ],
+   "correct_index": 0,
+   "explanation": "An electron-donating –OCH₃ at para destabilises the carboxylate ion.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The Hell–Volhard–Zelinsky reaction of propanoic acid with Cl₂ and red phosphorus gives:",
+   "options": [
+    "2-chloropropanoic acid",
+    "3-chloropropanoic acid",
+    "chloroethane",
+    "propanoyl chloride only"
+   ],
+   "correct_index": 0,
+   "explanation": "The halogen enters at the α-carbon.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ethanenitrile is treated with CH₃MgBr and then hydrolysed. The product is:",
+   "options": [
+    "propanone",
+    "ethanoic acid",
+    "propan-2-ol",
+    "ethanamine"
+   ],
+   "correct_index": 0,
+   "explanation": "Addition gives an imine salt, which hydrolyses to a ketone.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which reagent reduces a carboxylic acid directly to a primary alcohol?",
+   "options": [
+    "LiAlH₄",
+    "NaBH₄",
+    "H₂/Pd–BaSO₄",
+    "Zn–Hg/HCl"
+   ],
+   "correct_index": 0,
+   "explanation": "NaBH₄ is too mild for the –COOH group.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the Cannizzaro reaction of methanal with conc. NaOH, the products are:",
+   "options": [
+    "methanol and sodium methanoate",
+    "ethanol and sodium ethanoate",
+    "methane and carbon dioxide",
+    "only methanol"
+   ],
+   "correct_index": 0,
+   "explanation": "One molecule is oxidised and another reduced (disproportionation).",
+   "difficulty": "hard"
+  }
+ ]
+}

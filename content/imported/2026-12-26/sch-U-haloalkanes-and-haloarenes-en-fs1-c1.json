@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "chemistry",
+ "topicId": "haloalkanes-and-haloarenes",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The major product when 2-bromo-2-methylbutane is heated with alcoholic KOH is:",
+   "options": [
+    "2-methylbut-2-ene",
+    "2-methylbut-1-ene",
+    "3-methylbut-1-ene",
+    "2-methylbutan-2-ol"
+   ],
+   "correct_index": 0,
+   "explanation": "By Saytzeff's rule the more substituted alkene forms.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In an S_N2 reaction at a chiral carbon, the configuration of the product is:",
+   "options": [
+    "inverted",
+    "retained",
+    "racemised",
+    "lost completely"
+   ],
+   "correct_index": 0,
+   "explanation": "The nucleophile attacks from the side opposite to the leaving group.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which compound reacts fastest with aqueous NaOH by nucleophilic substitution?",
+   "options": [
+    "2,4,6-Trinitrochlorobenzene",
+    "4-Nitrochlorobenzene",
+    "Chlorobenzene",
+    "3-Nitrochlorobenzene"
+   ],
+   "correct_index": 0,
+   "explanation": "Nitro groups at ortho and para positions stabilise the negative intermediate.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Alkyl halides with AgCN give mainly isocyanides because:",
+   "options": [
+    "AgCN is covalent and only nitrogen is free to attack",
+    "AgCN is fully ionic",
+    "carbon is more electronegative",
+    "silver reduces the halide"
+   ],
+   "correct_index": 0,
+   "explanation": "KCN is ionic and attacks through carbon to give cyanides.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Chlorobenzene with chlorine in the presence of anhydrous FeCl₃ gives mainly:",
+   "options": [
+    "1,4-dichlorobenzene",
+    "1,3-dichlorobenzene",
+    "hexachloroethane",
+    "benzyl chloride"
+   ],
+   "correct_index": 0,
+   "explanation": "Chlorine is ortho/para directing and the para product dominates.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Swarts reaction is used to prepare:",
+   "options": [
+    "alkyl fluorides",
+    "alkyl iodides",
+    "aryl chlorides",
+    "alkyl cyanides"
+   ],
+   "correct_index": 0,
+   "explanation": "An alkyl chloride or bromide is heated with AgF, SbF₃ or similar fluorides.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Among the isomeric bromides C₄H₉Br, the highest boiling point is that of:",
+   "options": [
+    "1-bromobutane",
+    "2-bromobutane",
+    "2-bromo-2-methylpropane",
+    "1-bromo-2-methylpropane"
+   ],
+   "correct_index": 0,
+   "explanation": "The straight chain has the largest surface area and strongest van der Waals forces.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Grignard reagents must be prepared in dry conditions because with water they give:",
+   "options": [
+    "alkanes",
+    "alcohols",
+    "alkenes",
+    "ethers"
+   ],
+   "correct_index": 0,
+   "explanation": "RMgX + H₂O → RH + Mg(OH)X.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Chlorobenzene is heated with aqueous NaOH at 623 K and 300 atm, then acidified. The product is:",
+   "options": [
+    "phenol",
+    "benzene",
+    "benzoic acid",
+    "benzaldehyde"
+   ],
+   "correct_index": 0,
+   "explanation": "These severe conditions (Dow process) replace Cl by OH.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which reagent is best for changing an alcohol into pure alkyl chloride, since the other products are gases?",
+   "options": [
+    "SOCl₂",
+    "PCl₅",
+    "PCl₃",
+    "HCl/ZnCl₂"
+   ],
+   "correct_index": 0,
+   "explanation": "ROH + SOCl₂ → RCl + SO₂↑ + HCl↑.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The reaction 2C₆H₅Cl + 2Na (dry ether) → C₆H₅–C₆H₅ + 2NaCl is called the:",
+   "options": [
+    "Fittig reaction",
+    "Wurtz–Fittig reaction",
+    "Sandmeyer reaction",
+    "Friedel–Crafts reaction"
+   ],
+   "correct_index": 0,
+   "explanation": "Two aryl halides join; with one alkyl halide it is Wurtz–Fittig.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of chiral carbon atoms in 2,3-dichlorobutane is:",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "C-2 and C-3 each carry H, Cl, CH₃ and another carbon group.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An S_N1 reaction is favoured by:",
+   "options": [
+    "a polar protic solvent",
+    "a non-polar solvent",
+    "a primary alkyl halide",
+    "a very strong nucleophile only"
+   ],
+   "correct_index": 0,
+   "explanation": "Such solvents stabilise the carbocation and the halide ion.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "But-1-ene reacts with HBr in the absence of peroxide. The product is:",
+   "options": [
+    "racemic 2-bromobutane",
+    "1-bromobutane",
+    "only (+)-2-bromobutane",
+    "1,2-dibromobutane"
+   ],
+   "correct_index": 0,
+   "explanation": "Markovnikov addition goes through a flat carbocation attacked from both sides.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Iodoform is used as an antiseptic because it slowly releases:",
+   "options": [
+    "iodine",
+    "chlorine",
+    "formic acid",
+    "methane"
+   ],
+   "correct_index": 0,
+   "explanation": "The free iodine kills germs.",
+   "difficulty": "medium"
+  }
+ ]
+}

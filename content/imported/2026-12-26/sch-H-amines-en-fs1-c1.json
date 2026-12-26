@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "chemistry",
+ "topicId": "amines",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "CH₃CN is changed into CH₃CH₂NH₂ by:",
+   "options": [
+    "reduction",
+    "hydrolysis",
+    "oxidation",
+    "decarboxylation"
+   ],
+   "correct_index": 0,
+   "explanation": "LiAlH₄ or H₂/Ni adds four hydrogen atoms to the nitrile.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The amide that gives methanamine in the Hofmann bromamide reaction is:",
+   "options": [
+    "ethanamide",
+    "methanamide",
+    "propanamide",
+    "benzamide"
+   ],
+   "correct_index": 0,
+   "explanation": "The amine has one carbon less than the amide.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which amine dissolves in alkali after reacting with benzenesulphonyl chloride?",
+   "options": [
+    "C₂H₅NH₂",
+    "(C₂H₅)₂NH",
+    "(C₂H₅)₃N",
+    "(CH₃)₃N"
+   ],
+   "correct_index": 0,
+   "explanation": "The sulphonamide of a primary amine still has an acidic N–H.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Aniline reacts with bromine water at room temperature to give:",
+   "options": [
+    "2,4,6-tribromoaniline",
+    "4-bromoaniline only",
+    "3-bromoaniline",
+    "bromobenzene"
+   ],
+   "correct_index": 0,
+   "explanation": "The –NH₂ group strongly activates the ring.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "To get mainly 4-bromoaniline from aniline, the amino group is first:",
+   "options": [
+    "acetylated",
+    "diazotised",
+    "reduced",
+    "removed"
+   ],
+   "correct_index": 0,
+   "explanation": "Acetylation lowers the activating effect; the acetyl group is removed later.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Aniline does not undergo the Friedel–Crafts reaction because:",
+   "options": [
+    "it forms a salt with AlCl₃",
+    "its ring has no hydrogen",
+    "it is a gas",
+    "it is oxidised by AlCl₃"
+   ],
+   "correct_index": 0,
+   "explanation": "Nitrogen gets a positive charge and strongly deactivates the ring.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Warming benzenediazonium chloride with water gives:",
+   "options": [
+    "phenol",
+    "aniline",
+    "chlorobenzene",
+    "nitrobenzene"
+   ],
+   "correct_index": 0,
+   "explanation": "Nitrogen is lost and –OH takes its place.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which has the highest boiling point?",
+   "options": [
+    "n-C₄H₉NH₂",
+    "(C₂H₅)₂NH",
+    "C₂H₅N(CH₃)₂",
+    "(CH₃)₂CHCH₂CH₃"
+   ],
+   "correct_index": 0,
+   "explanation": "A primary amine has two N–H bonds for hydrogen bonding.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the gas phase the basic strength of the ethyl amines and ammonia follows the order:",
+   "options": [
+    "(C₂H₅)₃N > (C₂H₅)₂NH > C₂H₅NH₂ > NH₃",
+    "NH₃ > C₂H₅NH₂ > (C₂H₅)₂NH > (C₂H₅)₃N",
+    "(C₂H₅)₂NH > (C₂H₅)₃N > C₂H₅NH₂ > NH₃",
+    "C₂H₅NH₂ > (C₂H₅)₂NH > (C₂H₅)₃N > NH₃"
+   ],
+   "correct_index": 0,
+   "explanation": "Without solvation only the +I effect of alkyl groups matters.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Aliphatic diazonium salts are not used in synthesis because they:",
+   "options": [
+    "decompose at once, giving off nitrogen",
+    "are too stable",
+    "are insoluble in every solvent",
+    "contain no nitrogen"
+   ],
+   "correct_index": 0,
+   "explanation": "Aromatic ones are stabilised by resonance with the ring at 273–278 K.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Benzenediazonium chloride with aniline in weakly acidic medium gives a:",
+   "options": [
+    "yellow azo dye",
+    "colourless gas only",
+    "blue copper complex",
+    "white polymer"
+   ],
+   "correct_index": 0,
+   "explanation": "Coupling at the para position gives p-aminoazobenzene.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Nitrobenzene → (Sn/HCl) A → (NaNO₂/HCl, 273 K) B → (CuCN/KCN) C. Compound C is:",
+   "options": [
+    "benzonitrile",
+    "benzamide",
+    "phenyl isocyanide",
+    "benzylamine"
+   ],
+   "correct_index": 0,
+   "explanation": "A is aniline, B the diazonium salt, and Sandmeyer gives C₆H₅CN.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Aromatic primary amines cannot be made by the Gabriel synthesis because aryl halides:",
+   "options": [
+    "do not undergo nucleophilic substitution easily",
+    "are explosive",
+    "contain no halogen",
+    "reduce phthalimide"
+   ],
+   "correct_index": 0,
+   "explanation": "The C–X bond of aryl halides has partial double bond character.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The number of isomeric primary amines of formula C₃H₉N is:",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "Propan-1-amine and propan-2-amine.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The strongest base among these in aqueous solution is:",
+   "options": [
+    "benzylamine, C₆H₅CH₂NH₂",
+    "aniline, C₆H₅NH₂",
+    "4-nitroaniline",
+    "N-phenylaniline, (C₆H₅)₂NH"
+   ],
+   "correct_index": 0,
+   "explanation": "In benzylamine the lone pair is not spread into the ring.",
+   "difficulty": "hard"
+  }
+ ]
+}

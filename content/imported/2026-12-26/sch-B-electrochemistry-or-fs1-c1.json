@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-12-examination",
+ "subjectId": "chemistry",
+ "topicId": "electrochemistry",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "E°(Ni²⁺/Ni) = −0.25 V ଓ E°(Ag⁺/Ag) = +0.80 V। Ni | Ni²⁺ || Ag⁺ | Ag ର ମାନକ emf:",
+   "options": [
+    "1.05 V",
+    "0.55 V",
+    "1.35 V",
+    "1.85 V"
+   ],
+   "correct_index": 0,
+   "explanation": "E° = 0.80 − (−0.25) = 1.05 V; 2Ag⁺ ପାଇଁ ଦୁଇଗୁଣ କରାଯାଏ ନାହିଁ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଦୁଇ-ଇଲେକ୍ଟ୍ରନ ସେଲର E° = 0.46 V ହେଲେ ΔG° ପ୍ରାୟ (F = 96500 C/mol):",
+   "options": [
+    "−88.8 kJ/mol",
+    "−44.4 kJ/mol",
+    "+88.8 kJ/mol",
+    "−177.6 kJ/mol"
+   ],
+   "correct_index": 0,
+   "explanation": "ΔG° = −nFE° = −2 × 96500 × 0.46 J।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "298 K ରେ n = 2 ର ସେଲ୍ ପ୍ରତିକ୍ରିୟାର E° = 0.295 V (ନର୍ଣ୍ଣଷ୍ଟ ସମୀକରଣରେ 0.059 V)। ସାମ୍ୟ ସ୍ଥିରାଙ୍କ:",
+   "options": [
+    "1 × 10¹⁰",
+    "1 × 10⁵",
+    "1 × 10²⁰",
+    "2 × 10⁵"
+   ],
+   "correct_index": 0,
+   "explanation": "log K = nE°/0.059 = 10।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Zn | Zn²⁺ (0.1 M) || Cu²⁺ (0.01 M) | Cu, E° = 1.10 V। 298 K ରେ emf ପ୍ରାୟ:",
+   "options": [
+    "1.07 V",
+    "1.13 V",
+    "1.10 V",
+    "1.04 V"
+   ],
+   "correct_index": 0,
+   "explanation": "E = 1.10 − (0.059/2) log 10 = 1.07 V।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "0.1 M KCl ଥିବା ସେଲର ପ୍ରତିରୋଧ 100 Ω ଓ ପରିବାହିତା 0.0129 S/cm। ସେଲ୍ ସ୍ଥିରାଙ୍କ:",
+   "options": [
+    "1.29 cm⁻¹",
+    "0.129 cm⁻¹",
+    "12.9 cm⁻¹",
+    "7752 cm⁻¹"
+   ],
+   "correct_index": 0,
+   "explanation": "G* = κR = 0.0129 × 100 = 1.29 cm⁻¹।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0.20 M KCl ର ପରିବାହିତା 0.0248 S/cm। ମୋଲାର ପରିବାହିତା:",
+   "options": [
+    "124 S cm²/mol",
+    "12.4 S cm²/mol",
+    "248 S cm²/mol",
+    "49.6 S cm²/mol"
+   ],
+   "correct_index": 0,
+   "explanation": "Λ = 1000κ/M = 24.8/0.20 = 124।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0.01 M ଏସିଟିକ ଅମ୍ଳର ମୋଲାର ପରିବାହିତା 15.6 ଓ ଅନନ୍ତ ତନୁତାରେ 390 S cm²/mol। ବିଯୋଜନ ମାତ୍ରା:",
+   "options": [
+    "0.04",
+    "0.4",
+    "0.004",
+    "0.25"
+   ],
+   "correct_index": 0,
+   "explanation": "α = Λ/Λ° = 15.6/390 = 0.04।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "CuSO₄ ଦ୍ରବଣରେ 2 A ସ୍ରୋତ 965 s ଯାଏ (Cu = 63.5)। ଜମା ତମ୍ବା ପ୍ରାୟ:",
+   "options": [
+    "0.635 g",
+    "1.27 g",
+    "0.318 g",
+    "6.35 g"
+   ],
+   "correct_index": 0,
+   "explanation": "ଚାର୍ଜ = 1930 C = 0.02 F; 0.01 mol Cu = 0.635 g।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ତନୁ କଲେ ପ୍ରବଳ ବିଦ୍ୟୁତ୍ ବିଶ୍ଳେଷ୍ୟ ଦ୍ରବଣର ପରିବାହିତା (κ):",
+   "options": [
+    "କମେ, କିନ୍ତୁ ମୋଲାର ପରିବାହିତା ବଢ଼େ",
+    "ବଢ଼େ, ଓ ମୋଲାର ପରିବାହିତା ମଧ୍ୟ ବଢ଼େ",
+    "କମେ, ଓ ମୋଲାର ପରିବାହିତା ମଧ୍ୟ କମେ",
+    "ସ୍ଥିର ରହେ"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତି cm³ ରେ ଆୟନ କମେ, କିନ୍ତୁ ପ୍ରତି ମୋଲର ଆୟନ ଅଧିକ ମୁକ୍ତ ଭାବେ ଚଳେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଗାଲଭାନିକ ସେଲରେ ଲବଣ ସେତୁର ମୁଖ୍ୟ କାମ:",
+   "options": [
+    "ଦୁଇ ଦ୍ରବଣକୁ ବୈଦ୍ୟୁତିକ ନିରପେକ୍ଷ ରଖିବା",
+    "କ୍ୟାଥୋଡକୁ ଇଲେକ୍ଟ୍ରନ ଦେବା",
+    "ସେଲର ତାପମାତ୍ରା ବଢ଼ାଇବା",
+    "ଆନୋଡ୍ ଦ୍ରବୀଭୂତ କରିବା"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହାର ଆୟନ ଅର୍ଦ୍ଧସେଲକୁ ଯାଇ ପରିପଥ ପୂର୍ଣ୍ଣ କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଲୁହାରେ କଳଙ୍କି ଲାଗିବା ବିଦ୍ୟୁତ୍ ରାସାୟନିକ ପ୍ରକ୍ରିୟା; ଆନୋଡ୍ ସ୍ଥାନରେ ଲୁହା ପରିଣତ ହୁଏ:",
+   "options": [
+    "Fe²⁺ ଆୟନ",
+    "FeO₄²⁻ ଆୟନ",
+    "ଅଧିକ ଶକ୍ତିର Fe ପରମାଣୁ",
+    "FeS"
+   ],
+   "correct_index": 0,
+   "explanation": "Fe → Fe²⁺ + 2e⁻; ପରେ ଏହା ଜଳୀୟ Fe₂O₃ ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଡିସଚାର୍ଜ ସମୟରେ ଲେଡ୍ ଷ୍ଟୋରେଜ୍ ବ୍ୟାଟେରୀରେ ବ୍ୟୟ ହୁଏ:",
+   "options": [
+    "ସଲ୍‌ଫ୍ୟୁରିକ ଅମ୍ଳ, ତେଣୁ ଘନତ୍ୱ କମେ",
+    "ଜଳ, ତେଣୁ ଅମ୍ଳ ଅଧିକ ଗାଢ଼ ହୁଏ",
+    "ଲେଡ୍ ସଲଫେଟ୍, ତେଣୁ ପ୍ଲେଟ୍ ପତଳା ହୁଏ",
+    "ହାଇଡ୍ରୋଜେନ ଗ୍ୟାସ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "Pb + PbO₂ + 2H₂SO₄ → 2PbSO₄ + 2H₂O.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1 mol Cr₂O₇²⁻ କୁ Cr³⁺ କରିବା ପାଇଁ ଆବଶ୍ୟକ ବିଦ୍ୟୁତ୍:",
+   "options": [
+    "6 F",
+    "3 F",
+    "2 F",
+    "1 F"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୁଇଟି କ୍ରୋମିୟମ +6 ରୁ +3 କୁ ଯାଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପ୍ଲାଟିନମ୍ ଇଲେକ୍ଟ୍ରୋଡରେ ତନୁ ଜଳୀୟ Na₂SO₄ ର ବିଦ୍ୟୁତ୍ ବିଶ୍ଳେଷଣରୁ ମିଳେ:",
+   "options": [
+    "କ୍ୟାଥୋଡରେ H₂ ଓ ଆନୋଡରେ O₂",
+    "କ୍ୟାଥୋଡରେ Na ଓ ଆନୋଡରେ SO₂",
+    "କ୍ୟାଥୋଡରେ O₂ ଓ ଆନୋଡରେ H₂",
+    "କ୍ୟାଥୋଡରେ Na ଓ ଆନୋଡରେ O₂"
+   ],
+   "correct_index": 0,
+   "explanation": "Na⁺ ଓ SO₄²⁻ ଠାରୁ ଜଳ ସହଜରେ ବିଜାରିତ ଓ ଜାରିତ ହୁଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "E°(Zn²⁺/Zn) = −0.76 V, E°(Fe²⁺/Fe) = −0.44 V, E°(Cu²⁺/Cu) = +0.34 V। ସବୁଠାରୁ ପ୍ରବଳ ବିଜାରକ:",
+   "options": [
+    "Zn",
+    "Fe",
+    "Cu",
+    "Cu²⁺"
+   ],
+   "correct_index": 0,
+   "explanation": "ସର୍ବାଧିକ ଋଣାତ୍ମକ ବିଜାରଣ ବିଭବର ଧାତୁ ସହଜରେ ଇଲେକ୍ଟ୍ରନ ଛାଡ଼େ।",
+   "difficulty": "medium"
+  }
+ ]
+}

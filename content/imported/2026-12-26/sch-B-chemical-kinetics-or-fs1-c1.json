@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-12-examination",
+ "subjectId": "chemistry",
+ "topicId": "chemical-kinetics",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "N₂ + 3H₂ → 2NH₃ ରେ H₂ ର ବ୍ୟୟ ହାର 0.06 mol L⁻¹ s⁻¹। NH₃ ଗଠନ ହାର:",
+   "options": [
+    "0.04 mol L⁻¹ s⁻¹",
+    "0.09 mol L⁻¹ s⁻¹",
+    "0.06 mol L⁻¹ s⁻¹",
+    "0.02 mol L⁻¹ s⁻¹"
+   ],
+   "correct_index": 0,
+   "explanation": "NH₃ ର ହାର = (2/3) × 0.06 = 0.04।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ପ୍ରଥମ କ୍ରମ ପ୍ରତିକ୍ରିୟା 100 min ରେ 90% ସମ୍ପୂର୍ଣ୍ଣ ହୁଏ। ହାର ସ୍ଥିରାଙ୍କ ପ୍ରାୟ:",
+   "options": [
+    "0.023 min⁻¹",
+    "0.0069 min⁻¹",
+    "0.23 min⁻¹",
+    "0.010 min⁻¹"
+   ],
+   "correct_index": 0,
+   "explanation": "k = 2.303 log 10/100 = 0.023 min⁻¹।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଶୂନ୍ୟ କ୍ରମ ପ୍ରତିକ୍ରିୟାରେ ଅଭିକାରକର ଘନତା 20 s ରେ 1.0 M ରୁ 0.6 M ହୁଏ। ହାର ସ୍ଥିରାଙ୍କ:",
+   "options": [
+    "0.02 M s⁻¹",
+    "0.05 M s⁻¹",
+    "0.03 M s⁻¹",
+    "0.026 M s⁻¹"
+   ],
+   "correct_index": 0,
+   "explanation": "k = ([A]₀ − [A])/t = 0.4/20 = 0.02।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ପ୍ରତିକ୍ରିୟାରେ [A] ଦୁଇଗୁଣ କଲେ ହାର 8 ଗୁଣ ହୁଏ। A ପ୍ରତି କ୍ରମ:",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "2ⁿ = 8 ରୁ n = 3।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପ୍ରଥମ କ୍ରମ ପ୍ରତିକ୍ରିୟାର ଅର୍ଦ୍ଧକାଳ 10 min। 87.5% ସମ୍ପୂର୍ଣ୍ଣ ହେବାକୁ ସମୟ:",
+   "options": [
+    "30 min",
+    "20 min",
+    "40 min",
+    "17.5 min"
+   ],
+   "correct_index": 0,
+   "explanation": "(1/2)³ = 12.5% ବାକି, ତେଣୁ ତିନି ଅର୍ଦ୍ଧକାଳ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "k = A e^(−Eₐ/RT) ରେ e^(−Eₐ/RT) କ'ଣ ବୁଝାଏ?",
+   "options": [
+    "ଅତି କମରେ Eₐ ଶକ୍ତି ଥିବା ଅଣୁର ଭଗ୍ନାଂଶ",
+    "ମୋଟ ସଂଘାତ ସଂଖ୍ୟା",
+    "ପ୍ରତିକ୍ରିୟାର ତାପ",
+    "ପ୍ରତିକ୍ରିୟାର କ୍ରମ"
+   ],
+   "correct_index": 0,
+   "explanation": "A ସଂଘାତର ଆବୃତ୍ତି; ଏହି ପଦ ଯଥେଷ୍ଟ ଶକ୍ତିର ଅଣୁର ଅଂଶ ଦିଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ତାପଉତ୍ପାଦୀ ପ୍ରତିକ୍ରିୟାର Eₐ(ଅଗ୍ର) = 50 kJ/mol, ΔH = −20 kJ/mol। ଉତ୍ପ୍ରେରକ Eₐ(ଅଗ୍ର) କୁ 30 କରେ। ନୂଆ Eₐ(ପଶ୍ଚାଦ୍):",
+   "options": [
+    "50 kJ/mol",
+    "70 kJ/mol",
+    "30 kJ/mol",
+    "10 kJ/mol"
+   ],
+   "correct_index": 0,
+   "explanation": "Eₐ(b) = Eₐ(f) − ΔH = 30 + 20 = 50; ΔH ବଦଳେ ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "[A] ଦୁଇଗୁଣ କଲେ ପ୍ରାରମ୍ଭିକ ହାର ଦୁଇଗୁଣ ଓ [B] ତିନିଗୁଣ କଲେ 9 ଗୁଣ ହୁଏ। ମୋଟ କ୍ରମ:",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "A ପ୍ରତି 1 ଓ B ପ୍ରତି 2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଶୂନ୍ୟ କ୍ରମ ପ୍ରତିକ୍ରିୟା ପାଇଁ ସମୟ ସହ କାହାକୁ ଅଙ୍କନ କଲେ −k ଢାଲର ସରଳରେଖା ମିଳେ?",
+   "options": [
+    "[A]",
+    "ln [A]",
+    "1/[A]",
+    "[A]²"
+   ],
+   "correct_index": 0,
+   "explanation": "[A] = [A]₀ − kt ହେତୁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "300 K ରେ ଦୁଇ ପ୍ରତିକ୍ରିୟାର A ସମାନ କିନ୍ତୁ ସକ୍ରିୟଣ ଶକ୍ତିର ପାର୍ଥକ୍ୟ 5.75 kJ/mol (2.303RT = 5.75 kJ/mol)। ହାର ସ୍ଥିରାଙ୍କର ଅନୁପାତ:",
+   "options": [
+    "10",
+    "100",
+    "2.303",
+    "5.75"
+   ],
+   "correct_index": 0,
+   "explanation": "log(k₁/k₂) = ΔEₐ/2.303RT = 1।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କ୍ରିୟାବିଧି: ପଦ 1 (ମନ୍ଥର) NO₂ + NO₂ → NO₃ + NO; ପଦ 2 (ଦ୍ରୁତ) NO₃ + CO → NO₂ + CO₂। ହାର ନିୟମ:",
+   "options": [
+    "k[NO₂]²",
+    "k[NO₂][CO]",
+    "k[NO₃][CO]",
+    "k[NO₂]²[CO]"
+   ],
+   "correct_index": 0,
+   "explanation": "ମନ୍ଥର ପଦ ହାର ନିର୍ଦ୍ଧାରଣ କରେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ହାର ସ୍ଥିରାଙ୍କ ବିଷୟରେ କେଉଁଟି ଠିକ୍?",
+   "options": [
+    "ଏହା ଅଭିକାରକର ଘନତା ଉପରେ ନିର୍ଭର କରେ ନାହିଁ",
+    "ତାପମାତ୍ରା ବଢ଼ିଲେ ଏହା କମେ",
+    "ପ୍ରତ୍ୟେକ କ୍ରମ ପାଇଁ ଏହାର ଏକକ ସମାନ",
+    "ପ୍ରତିକ୍ରିୟା ଶେଷରେ ଏହା ଶୂନ୍ୟ ହୁଏ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ତାପମାତ୍ରା ଓ ଉତ୍ପ୍ରେରକ ଉପରେ ନିର୍ଭର କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A(g) → B(g) + C(g) ପ୍ରଥମ କ୍ରମରେ ବିଘଟିତ ହୁଏ। ମୋଟ ଚାପ 10 min ରେ 100 ରୁ 150 mm ହୁଏ। ଅର୍ଦ୍ଧକାଳ:",
+   "options": [
+    "10 min",
+    "5 min",
+    "20 min",
+    "15 min"
+   ],
+   "correct_index": 0,
+   "explanation": "50 mm ବୃଦ୍ଧି ଅର୍ଥ A 100 ରୁ 50 mm ହୋଇଛି।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ହାର = k[A]^(1/2)[B]^(3/2) ହେଲେ ପ୍ରତିକ୍ରିୟାର କ୍ରମ:",
+   "options": [
+    "2",
+    "1",
+    "3/4",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "1/2 + 3/2 = 2।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଫଳପ୍ରଦ ସଂଘାତ ପାଇଁ ଅଣୁର ଯଥେଷ୍ଟ ଶକ୍ତି ସହ ଆଉ କ'ଣ ଦରକାର?",
+   "options": [
+    "ଠିକ୍ ଦିଗବିନ୍ୟାସ",
+    "ସମାନ ବସ୍ତୁତ୍ୱ",
+    "ଉତ୍ପ୍ରେରକ",
+    "ବିପରୀତ ଚାର୍ଜ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଷ୍ଟେରିକ୍ ଗୁଣାଙ୍କ P ଦିଗବିନ୍ୟାସ ଦର୍ଶାଏ।",
+   "difficulty": "medium"
+  }
+ ]
+}

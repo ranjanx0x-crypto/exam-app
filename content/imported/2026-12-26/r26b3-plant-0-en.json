@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "biology-botany",
+ "topicId": "diversity-of-plant-life",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The five-kingdom classification was proposed by",
+   "options": [
+    "Carolus Linnaeus",
+    "Ernst Haeckel",
+    "R. H. Whittaker",
+    "Aristotle"
+   ],
+   "correct_index": 2,
+   "explanation": "In 1969 Whittaker proposed Monera, Protista, Fungi, Plantae and Animalia.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which group is called the amphibians of the plant kingdom?",
+   "options": [
+    "Bryophytes",
+    "Pteridophytes",
+    "Gymnosperms",
+    "Algae"
+   ],
+   "correct_index": 0,
+   "explanation": "Bryophytes live on moist soil but need water for fertilisation.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The main pigments of brown algae (Phaeophyceae) are",
+   "options": [
+    "chlorophyll a, b only",
+    "chlorophyll a, d and phycoerythrin",
+    "phycocyanin only",
+    "chlorophyll a, c and fucoxanthin"
+   ],
+   "correct_index": 3,
+   "explanation": "Fucoxanthin, a xanthophyll, masks the chlorophylls and gives the brown colour.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Agar is obtained from",
+   "options": [
+    "Chlorella and Spirulina",
+    "Gelidium and Gracilaria",
+    "Laminaria and Fucus",
+    "Volvox and Ulothrix"
+   ],
+   "correct_index": 1,
+   "explanation": "Agar, used in culture media, comes from these red algae.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a moss, the dominant, free-living phase of the life cycle is",
+   "options": [
+    "a diploid sporophyte",
+    "a haploid gametophyte",
+    "a diploid gametophyte",
+    "a haploid sporophyte"
+   ],
+   "correct_index": 1,
+   "explanation": "The leafy moss plant is the gametophyte; the sporophyte stays attached to it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Heterospory, a step towards the seed habit, is seen in",
+   "options": [
+    "Funaria and Marchantia",
+    "Dryopteris and Pteris",
+    "Equisetum and Riccia",
+    "Selaginella and Salvinia"
+   ],
+   "correct_index": 3,
+   "explanation": "These pteridophytes produce two kinds of spores, large megaspores and small microspores.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In gymnosperms the seeds are naked because",
+   "options": [
+    "the ovules are not enclosed in an ovary",
+    "the seed coat is absent",
+    "the embryo is absent",
+    "they have no pollen grains"
+   ],
+   "correct_index": 0,
+   "explanation": "The ovules stay exposed before and after fertilisation, so no fruit is formed.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Coralloid roots of Cycas contain which nitrogen-fixing organism?",
+   "options": [
+    "Rhizobium",
+    "Mycorrhizal fungi",
+    "Cyanobacteria",
+    "Azolla"
+   ],
+   "correct_index": 2,
+   "explanation": "The coralloid roots house cyanobacteria such as Anabaena and Nostoc.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The endosperm of a gymnosperm differs from that of an angiosperm because it is",
+   "options": [
+    "triploid and formed before fertilisation",
+    "haploid and formed after fertilisation",
+    "diploid and formed after fertilisation",
+    "haploid and formed before fertilisation"
+   ],
+   "correct_index": 3,
+   "explanation": "In gymnosperms the female gametophyte itself is the endosperm; in angiosperms it is triploid and follows double fertilisation.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fungi that lack septa and have a coenocytic mycelium belong to",
+   "options": [
+    "Ascomycetes",
+    "Phycomycetes",
+    "Basidiomycetes",
+    "Deuteromycetes"
+   ],
+   "correct_index": 1,
+   "explanation": "In Phycomycetes such as Rhizopus the hyphae are aseptate and multinucleate.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A viroid differs from a virus in that it",
+   "options": [
+    "has a protein coat but no nucleic acid",
+    "has DNA and a thick envelope",
+    "has RNA but no protein coat",
+    "is a type of bacterium"
+   ],
+   "correct_index": 2,
+   "explanation": "Viroids, discovered by T. O. Diener, are free, low-molecular-weight infectious RNA.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A lichen is an association between",
+   "options": [
+    "an alga and a fungus",
+    "a fungus and a root",
+    "a bacterium and a virus",
+    "a moss and a fern"
+   ],
+   "correct_index": 0,
+   "explanation": "The algal partner makes food and the fungal partner gives shelter and absorbs water and minerals.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which of these lacks a cell wall and can survive without oxygen?",
+   "options": [
+    "Nostoc",
+    "Mycoplasma",
+    "Diatom",
+    "Yeast"
+   ],
+   "correct_index": 1,
+   "explanation": "Mycoplasmas are the smallest known living cells, completely without a cell wall, and many can live without oxygen.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Peat, used as fuel and packing material, is formed mainly from",
+   "options": [
+    "Marchantia",
+    "Selaginella",
+    "Sphagnum",
+    "Pinus"
+   ],
+   "correct_index": 2,
+   "explanation": "Sphagnum moss forms peat and holds water well.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which pair is matched correctly?",
+   "options": [
+    "Rhodophyceae - floridean starch",
+    "Chlorophyceae - mannitol",
+    "Phaeophyceae - floridean starch",
+    "Rhodophyceae - laminarin"
+   ],
+   "correct_index": 0,
+   "explanation": "Red algae store floridean starch; brown algae store laminarin and mannitol, and green algae store starch.",
+   "difficulty": "hard"
+  }
+ ]
+}

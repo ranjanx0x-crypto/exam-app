@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "information-technology",
+ "topicId": "e-business",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Online buying by consumers from a company's website is an example of",
+   "options": [
+    "B2B",
+    "C2C",
+    "B2C",
+    "G2C"
+   ],
+   "correct_index": 2,
+   "explanation": "In business-to-consumer trade, a firm sells directly to individual buyers.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A person sells a used bicycle to another person through an online portal. This is",
+   "options": [
+    "C2C",
+    "B2B",
+    "B2C",
+    "B2G"
+   ],
+   "correct_index": 0,
+   "explanation": "Both the seller and the buyer are consumers; the portal only connects them.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A tyre maker supplies tyres to a car manufacturer through an electronic ordering system. This is",
+   "options": [
+    "B2C",
+    "C2B",
+    "C2C",
+    "B2B"
+   ],
+   "correct_index": 3,
+   "explanation": "Both parties are business firms, so it is business-to-business e-commerce.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How is e-business related to e-commerce?",
+   "options": [
+    "E-commerce is wider and includes e-business",
+    "E-business is wider and includes e-commerce",
+    "Both mean exactly the same thing",
+    "They are unrelated ideas"
+   ],
+   "correct_index": 1,
+   "explanation": "E-commerce covers buying and selling online, while e-business also covers internal processes such as production, inventory and HR.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a web address, which prefix shows that data is sent over an encrypted connection?",
+   "options": [
+    "http://",
+    "https://",
+    "ftp://",
+    "www."
+   ],
+   "correct_index": 1,
+   "explanation": "HTTPS uses TLS to encrypt data between the browser and the server.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A fake e-mail that looks like a bank's message and asks for passwords is an example of",
+   "options": [
+    "hosting",
+    "caching",
+    "streaming",
+    "phishing"
+   ],
+   "correct_index": 3,
+   "explanation": "Phishing tricks users into giving confidential data to fraudsters.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In online payments, OTP stands for",
+   "options": [
+    "One Time Password",
+    "Online Transfer Process",
+    "Open Transaction Protocol",
+    "Order Tracking Page"
+   ],
+   "correct_index": 0,
+   "explanation": "An OTP is valid for one transaction and a short time, adding a second level of security.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A service that authorises and processes card payments between a shopping site and the banks is",
+   "options": [
+    "a search engine",
+    "a web browser",
+    "a payment gateway",
+    "a firewall"
+   ],
+   "correct_index": 2,
+   "explanation": "The gateway securely passes payment details to the bank and returns the approval.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is a limitation of e-business for a customer?",
+   "options": [
+    "Shops can be visited at any hour",
+    "Prices can be compared quickly",
+    "Goods can be ordered from home",
+    "The goods cannot be touched before buying"
+   ],
+   "correct_index": 3,
+   "explanation": "Lack of physical inspection is a drawback; the other three are benefits.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Computer-to-computer exchange of standard business documents such as invoices is called",
+   "options": [
+    "GPS",
+    "EDI",
+    "DBMS",
+    "HTML"
+   ],
+   "correct_index": 1,
+   "explanation": "Electronic Data Interchange transfers documents in an agreed standard format without paper.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What does a digital signature assure the receiver of a document?",
+   "options": [
+    "That it cannot be read by anyone else",
+    "That it was sent by post",
+    "Who sent it and that it was not altered",
+    "That it has no spelling mistakes"
+   ],
+   "correct_index": 2,
+   "explanation": "A digital signature gives authentication and integrity; secrecy needs encryption separately.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In public key encryption, a message locked with the receiver's public key can be opened with",
+   "options": [
+    "the receiver's private key",
+    "the sender's public key",
+    "the receiver's public key",
+    "any private key"
+   ],
+   "correct_index": 0,
+   "explanation": "The two keys form a pair; only the matching private key can decrypt the message.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "UPI in India is used for",
+   "options": [
+    "filing income tax returns only",
+    "instant transfer of money between bank accounts",
+    "booking domain names",
+    "designing web pages"
+   ],
+   "correct_index": 1,
+   "explanation": "The Unified Payments Interface, run by NPCI, moves money between bank accounts at once through a mobile app.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A project that lets citizens pay electricity bills and apply for certificates on a government site is",
+   "options": [
+    "B2B e-commerce",
+    "C2C e-commerce",
+    "G2C e-governance",
+    "G2G e-governance"
+   ],
+   "correct_index": 2,
+   "explanation": "The government provides services directly to citizens, which is government-to-citizen.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Small text files that a shopping site stores in the user's browser to remember the cart and login are",
+   "options": [
+    "cookies",
+    "viruses",
+    "plug-ins",
+    "domains"
+   ],
+   "correct_index": 0,
+   "explanation": "Cookies hold small pieces of data that the site reads on later visits; they are not programs.",
+   "difficulty": "hard"
+  }
+ ]
+}

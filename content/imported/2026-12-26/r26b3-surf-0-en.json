@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "chemistry",
+ "topicId": "surface-chemistry",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The accumulation of molecules on the surface of a solid rather than in its bulk is called",
+   "options": [
+    "absorption",
+    "desorption",
+    "adsorption",
+    "diffusion"
+   ],
+   "correct_index": 2,
+   "explanation": "Adsorption is a surface phenomenon, while absorption is spread through the whole bulk.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which statement is true for physisorption?",
+   "options": [
+    "It is reversible and decreases with a rise in temperature",
+    "It is highly specific",
+    "It forms only a single layer",
+    "It has a high enthalpy of 80 to 240 kJ/mol"
+   ],
+   "correct_index": 0,
+   "explanation": "Physisorption depends on weak van der Waals forces, is not specific and can be multilayered.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "According to Freundlich's isotherm, a plot of log(x/m) against log P is a straight line with slope",
+   "options": [
+    "n",
+    "k",
+    "log k",
+    "1/n"
+   ],
+   "correct_index": 3,
+   "explanation": "From x/m = kP^(1/n), log(x/m) = log k + (1/n) log P.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Milk is an example of",
+   "options": [
+    "an emulsion of water in oil",
+    "an emulsion of oil in water",
+    "an aerosol",
+    "a foam"
+   ],
+   "correct_index": 1,
+   "explanation": "Fat droplets are dispersed in water in milk; butter is water in oil.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The scattering of light by colloidal particles is known as",
+   "options": [
+    "Brownian movement",
+    "the Tyndall effect",
+    "electrophoresis",
+    "coagulation"
+   ],
+   "correct_index": 1,
+   "explanation": "Colloidal particles are large enough to scatter light, making the beam's path visible.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which ion is most effective in coagulating a negatively charged As₂S₃ sol?",
+   "options": [
+    "Ba²⁺",
+    "Na⁺",
+    "PO₄³⁻",
+    "Al³⁺"
+   ],
+   "correct_index": 3,
+   "explanation": "By the Hardy-Schulze rule, the oppositely charged ion of highest valency coagulates best, here the trivalent cation.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which is a lyophilic colloid?",
+   "options": [
+    "Starch sol",
+    "Gold sol",
+    "Arsenic sulphide sol",
+    "Ferric hydroxide sol"
+   ],
+   "correct_index": 0,
+   "explanation": "Starch has affinity for water and forms a stable, reversible sol; the other three are lyophobic.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Converting a freshly prepared precipitate into a colloidal sol by adding a small amount of electrolyte is",
+   "options": [
+    "dialysis",
+    "coagulation",
+    "peptisation",
+    "ultrafiltration"
+   ],
+   "correct_index": 2,
+   "explanation": "The precipitate adsorbs a common ion, becomes charged and breaks into colloidal particles.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Gases adsorbed on charcoal in the greatest amount are usually those with",
+   "options": [
+    "a low critical temperature",
+    "a low molecular mass",
+    "a low boiling point",
+    "a high critical temperature"
+   ],
+   "correct_index": 3,
+   "explanation": "Easily liquefied gases such as SO₂ and NH₃ have high critical temperatures and stronger van der Waals forces.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A catalyst increases the rate of a reaction by",
+   "options": [
+    "raising the enthalpy of reaction",
+    "lowering the activation energy",
+    "shifting the equilibrium to the right",
+    "raising the activation energy"
+   ],
+   "correct_index": 1,
+   "explanation": "It provides another path of lower activation energy and speeds up forward and backward reactions equally.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The purification of a colloidal sol by letting ions pass out through a membrane is called",
+   "options": [
+    "peptisation",
+    "electro-osmosis",
+    "dialysis",
+    "emulsification"
+   ],
+   "correct_index": 2,
+   "explanation": "Small ions and molecules cross the parchment or cellophane membrane but colloidal particles do not.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Gold numbers of four protective colloids A, B, C and D are 0.005, 0.25, 0.10 and 25. The best protective colloid is",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "A smaller gold number means less colloid is needed for protection, so 0.005 has the greatest protective power.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Soap forms micelles only above a particular concentration called",
+   "options": [
+    "gold number",
+    "CMC",
+    "coagulation value",
+    "Krafft temperature"
+   ],
+   "correct_index": 1,
+   "explanation": "Critical micelle concentration is the minimum at which micelles form, at temperatures above the Krafft temperature.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "When KI solution is added dropwise to excess AgNO₃ solution, the AgI sol formed is",
+   "options": [
+    "negatively charged, by adsorbing I⁻",
+    "negatively charged, by adsorbing NO₃⁻",
+    "positively charged, by adsorbing Ag⁺",
+    "neutral"
+   ],
+   "correct_index": 2,
+   "explanation": "The precipitate preferentially adsorbs the common ion in excess, here Ag⁺.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "1 g of charcoal adsorbs 60 mL of a gas at 4 atm and 30 mL at 1 atm. If Freundlich's isotherm holds, 1/n is",
+   "options": [
+    "1/2",
+    "1/4",
+    "2",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "Doubling of x/m for a four-fold rise in P means 4^(1/n) = 2, so 1/n = 1/2.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "biology-botany",
+ "topicId": "cell-and-important-compounds-of-cell",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which cell organelle is bounded by a single membrane?",
+   "options": [
+    "Mitochondrion",
+    "Chloroplast",
+    "Lysosome",
+    "Nucleus"
+   ],
+   "correct_index": 2,
+   "explanation": "Lysosomes have one membrane; the other three have a double envelope.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The site of protein synthesis in a cell is the",
+   "options": [
+    "ribosome",
+    "lysosome",
+    "centrosome",
+    "Golgi body"
+   ],
+   "correct_index": 0,
+   "explanation": "Ribosomes translate mRNA into polypeptide chains.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In which phase of the cell cycle does DNA replication occur?",
+   "options": [
+    "G1 phase",
+    "G2 phase",
+    "M phase",
+    "S phase"
+   ],
+   "correct_index": 3,
+   "explanation": "DNA content doubles from 2C to 4C in the S or synthesis phase.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Crossing over takes place during which stage of prophase I?",
+   "options": [
+    "Leptotene",
+    "Pachytene",
+    "Diplotene",
+    "Diakinesis"
+   ],
+   "correct_index": 1,
+   "explanation": "Exchange between non-sister chromatids occurs at recombination nodules in pachytene.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A diploid cell has 2n = 16 chromosomes. How many chromatids are present in the cell at metaphase of mitosis?",
+   "options": [
+    "16",
+    "32",
+    "8",
+    "64"
+   ],
+   "correct_index": 1,
+   "explanation": "At metaphase each of the 16 chromosomes has two chromatids, giving 32.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Starch and cellulose are both polymers of",
+   "options": [
+    "fructose",
+    "amino acids",
+    "nucleotides",
+    "glucose"
+   ],
+   "correct_index": 3,
+   "explanation": "Starch has alpha-glucose units and cellulose has beta-glucose units.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A competitive inhibitor changes the kinetics of an enzyme by",
+   "options": [
+    "raising Km without changing Vmax",
+    "lowering Vmax without changing Km",
+    "lowering both Km and Vmax",
+    "raising both Km and Vmax"
+   ],
+   "correct_index": 0,
+   "explanation": "It competes for the active site, so more substrate is needed for half the maximum rate, but excess substrate restores Vmax.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The bond that joins two amino acids in a protein is",
+   "options": [
+    "a glycosidic bond",
+    "a phosphodiester bond",
+    "a peptide bond",
+    "an ester bond"
+   ],
+   "correct_index": 2,
+   "explanation": "It forms between the carboxyl group of one amino acid and the amino group of the next with loss of water.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In a eukaryotic cilium, the axoneme shows which arrangement of microtubules?",
+   "options": [
+    "9 + 0",
+    "9 + 9",
+    "7 + 2",
+    "9 + 2"
+   ],
+   "correct_index": 3,
+   "explanation": "Nine peripheral doublets surround two central microtubules; the basal body has no central pair.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ribosomes of the 70S type are found in",
+   "options": [
+    "the cytoplasm of plant cells only",
+    "bacteria, mitochondria and chloroplasts",
+    "the cytoplasm of animal cells only",
+    "the nucleus of all eukaryotes"
+   ],
+   "correct_index": 1,
+   "explanation": "Prokaryotes and the two semi-autonomous organelles have 70S ribosomes; eukaryotic cytoplasm has 80S.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The fluid mosaic model of the plasma membrane was proposed by",
+   "options": [
+    "Watson and Crick",
+    "Schleiden and Schwann",
+    "Singer and Nicolson",
+    "Robertson"
+   ],
+   "correct_index": 2,
+   "explanation": "In 1972 they described proteins floating in a fluid lipid bilayer.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A chromosome whose centromere lies close to one end, giving one very short arm, is",
+   "options": [
+    "acrocentric",
+    "metacentric",
+    "telocentric",
+    "sub-metacentric"
+   ],
+   "correct_index": 0,
+   "explanation": "Acrocentric chromosomes have one extremely short and one very long arm; telocentric ones have a terminal centromere.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If a meiocyte with 2n = 16 finishes meiosis I, each daughter cell has",
+   "options": [
+    "16 chromosomes, each with one chromatid",
+    "8 chromosomes, each with two chromatids",
+    "8 chromosomes, each with one chromatid",
+    "16 chromosomes, each with two chromatids"
+   ],
+   "correct_index": 1,
+   "explanation": "Homologues separate in meiosis I, halving the number, but sister chromatids stay together until anaphase II.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these is a purine base?",
+   "options": [
+    "Cytosine",
+    "Thymine",
+    "Guanine",
+    "Uracil"
+   ],
+   "correct_index": 2,
+   "explanation": "Adenine and guanine are purines with two rings; the rest are single-ring pyrimidines.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which organelle modifies, packs and sends out proteins received from the rough endoplasmic reticulum?",
+   "options": [
+    "Golgi apparatus",
+    "Peroxisome",
+    "Vacuole",
+    "Centriole"
+   ],
+   "correct_index": 0,
+   "explanation": "Vesicles from the RER fuse with the cis face of the Golgi and leave modified from the trans face.",
+   "difficulty": "hard"
+  }
+ ]
+}

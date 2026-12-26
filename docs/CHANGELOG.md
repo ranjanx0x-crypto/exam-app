@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.12.31 — 2026-12-27 — CHSE, CBSE 12, CUET, JEE, NEET and OJEE: 232 third sets written, not published
+- **Published: 0.** The database's free daily limit was used up, so nothing was imported and no live set changed.
+- **Waiting in `content/inbox/` on the owner's PC:** 232 sets, half English and half Odia: CHSE 50, CBSE 12 50, CUET 50, JEE 34, NEET 26, OJEE 22. Topics: eight physics chapters, all ten maths chapters and seven biology chapters of class 12, plus rotation, gravitation and kinetic theory for JEE and NEET. Matching topics share the same questions.
+- **Clean-up prepared, not applied:** Odia explanations for four CUET English sets, four near-repeat economics questions replaced in CBSE 12 and CUET (both languages), and a 15th question for two English sets on balance of payments and open economy.
+- Still to write for 3 sets per topic and language: 266 (OJEE 70, CHSE 50, CUET 48, JEE 46, NEET 44, CBSE 12 8).
+- Checked: every file by script (15 questions, valid answer, no repeated options, right topic). Calculated answers by script where a formula was given, the rest by reasoning while writing. One online look-up only, and no second reading.
+
 ## 0.12.30 — 2026-12-27 — SSC, railway, bank and CBSE 10: 164 third sets written, not published
 - **Published: 0.** The database's free daily limit was used up, so nothing was imported and no live set changed.
 - **Waiting** in `content/inbox/` on the owner's PC (English + Odia): CHSL 38, SSC CGL 38, CBSE Class 10 34, RRB NTPC 28, IBPS PO 26.

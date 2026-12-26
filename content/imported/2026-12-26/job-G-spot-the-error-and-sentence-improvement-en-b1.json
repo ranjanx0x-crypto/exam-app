@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "english-language-and-comprehension",
+ "topicId": "spot-the-error-and-sentence-improvement",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Find the part that has an error: (A) Each of the boys / (B) have submitted / (C) the assignment / (D) on time.",
+   "options": [
+    "(B) have submitted",
+    "(A) Each of the boys",
+    "(C) the assignment",
+    "(D) on time"
+   ],
+   "correct_index": 0,
+   "explanation": "'Each' takes a singular verb: has submitted.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Find the part that has an error: (A) He is senior / (B) than me / (C) by three years / (D) in this office.",
+   "options": [
+    "(B) than me",
+    "(A) He is senior",
+    "(C) by three years",
+    "(D) in this office"
+   ],
+   "correct_index": 0,
+   "explanation": "'Senior' is followed by 'to', not 'than': senior to me.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Find the part that has an error: (A) No sooner did the bell ring / (B) when the students / (C) rushed out / (D) of the class.",
+   "options": [
+    "(B) when the students",
+    "(A) No sooner did the bell ring",
+    "(C) rushed out",
+    "(D) of the class"
+   ],
+   "correct_index": 0,
+   "explanation": "'No sooner' is paired with 'than', not 'when'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the part that has an error: (A) The scenery / (B) of Kashmir / (C) are enchanting / (D) in every season.",
+   "options": [
+    "(C) are enchanting",
+    "(A) The scenery",
+    "(B) of Kashmir",
+    "(D) in every season"
+   ],
+   "correct_index": 0,
+   "explanation": "'Scenery' is an uncountable singular noun: is enchanting.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the part that has an error: (A) If I would have known / (B) about your illness, / (C) I would have / (D) visited you.",
+   "options": [
+    "(A) If I would have known",
+    "(B) about your illness",
+    "(C) I would have",
+    "(D) visited you"
+   ],
+   "correct_index": 0,
+   "explanation": "The if-clause needs the past perfect: If I had known.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the part that has an error: (A) The teacher asked / (B) the new student / (C) where did he live / (D) before the holidays.",
+   "options": [
+    "(C) where did he live",
+    "(A) The teacher asked",
+    "(B) the new student",
+    "(D) before the holidays"
+   ],
+   "correct_index": 0,
+   "explanation": "An indirect question uses statement order: where he lived.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the part that has an error: (A) Neither the manager / (B) nor the clerks / (C) was present / (D) when the auditors came.",
+   "options": [
+    "(C) was present",
+    "(A) Neither the manager",
+    "(B) nor the clerks",
+    "(D) when the auditors came"
+   ],
+   "correct_index": 0,
+   "explanation": "With neither...nor the verb agrees with the nearer subject 'clerks': were present.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the part that has an error: (A) Hardly had he / (B) stepped out / (C) than it started / (D) raining heavily.",
+   "options": [
+    "(C) than it started",
+    "(A) Hardly had he",
+    "(B) stepped out",
+    "(D) raining heavily"
+   ],
+   "correct_index": 0,
+   "explanation": "'Hardly' is paired with 'when', not 'than'.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Choose the best replacement for the words in quotes: He 'is working' here since 2015.",
+   "options": [
+    "has been working",
+    "was working",
+    "works",
+    "had worked"
+   ],
+   "correct_index": 0,
+   "explanation": "An action that began in the past and continues takes the present perfect continuous with 'since'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the best replacement for the words in quotes: She is 'one of the best singer' in the state.",
+   "options": [
+    "one of the best singers",
+    "one of best singer",
+    "one of the better singer",
+    "the one of best singers"
+   ],
+   "correct_index": 0,
+   "explanation": "'One of the' is followed by a plural noun.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the best replacement for the words in quotes: You 'had better to consult' a doctor.",
+   "options": [
+    "had better consult",
+    "have better to consult",
+    "had better consulting",
+    "had better consulted"
+   ],
+   "correct_index": 0,
+   "explanation": "'Had better' is followed by the bare infinitive.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the best replacement for the words in quotes: The train 'arrived to' the station at noon.",
+   "options": [
+    "arrived at",
+    "arrived in",
+    "arrived on",
+    "arrived into"
+   ],
+   "correct_index": 0,
+   "explanation": "We arrive 'at' a station.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Choose the best replacement for the words in quotes: He is 'too weak that he cannot' walk.",
+   "options": [
+    "so weak that he cannot",
+    "very weak that he cannot",
+    "too weak so he cannot",
+    "so weak as he cannot"
+   ],
+   "correct_index": 0,
+   "explanation": "The pattern is so + adjective + that.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the best replacement for the words in quotes: Scarcely 'he had finished' the letter when the phone rang.",
+   "options": [
+    "had he finished",
+    "he finished",
+    "has he finished",
+    "he has finished"
+   ],
+   "correct_index": 0,
+   "explanation": "A sentence beginning with 'scarcely' needs inversion: had he finished.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Choose the best replacement for the words in quotes: My father is used 'to get up' early.",
+   "options": [
+    "to getting up",
+    "to got up",
+    "for getting up",
+    "get up"
+   ],
+   "correct_index": 0,
+   "explanation": "In 'be used to', 'to' is a preposition, so a gerund follows.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "english-language-and-comprehension",
+ "topicId": "spot-the-error-and-sentence-improvement",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଯେଉଁ ଅଂଶରେ ଭୁଲ ଅଛି ତାହା ବାଛନ୍ତୁ: (A) Each of the boys / (B) have submitted / (C) the assignment / (D) on time.",
+   "options": [
+    "(B) have submitted",
+    "(A) Each of the boys",
+    "(C) the assignment",
+    "(D) on time"
+   ],
+   "correct_index": 0,
+   "explanation": "'Each' ସହ ଏକବଚନ କ୍ରିୟା ଆସେ: has submitted।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଯେଉଁ ଅଂଶରେ ଭୁଲ ଅଛି ତାହା ବାଛନ୍ତୁ: (A) He is senior / (B) than me / (C) by three years / (D) in this office.",
+   "options": [
+    "(B) than me",
+    "(A) He is senior",
+    "(C) by three years",
+    "(D) in this office"
+   ],
+   "correct_index": 0,
+   "explanation": "'Senior' ପରେ 'than' ନୁହେଁ 'to' ଆସେ: senior to me।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଯେଉଁ ଅଂଶରେ ଭୁଲ ଅଛି ତାହା ବାଛନ୍ତୁ: (A) No sooner did the bell ring / (B) when the students / (C) rushed out / (D) of the class.",
+   "options": [
+    "(B) when the students",
+    "(A) No sooner did the bell ring",
+    "(C) rushed out",
+    "(D) of the class"
+   ],
+   "correct_index": 0,
+   "explanation": "'No sooner' ସହ 'when' ନୁହେଁ 'than' ବ୍ୟବହୃତ ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯେଉଁ ଅଂଶରେ ଭୁଲ ଅଛି ତାହା ବାଛନ୍ତୁ: (A) The scenery / (B) of Kashmir / (C) are enchanting / (D) in every season.",
+   "options": [
+    "(C) are enchanting",
+    "(A) The scenery",
+    "(B) of Kashmir",
+    "(D) in every season"
+   ],
+   "correct_index": 0,
+   "explanation": "'Scenery' ଅଗଣନୀୟ ଏକବଚନ ବିଶେଷ୍ୟ: is enchanting।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯେଉଁ ଅଂଶରେ ଭୁଲ ଅଛି ତାହା ବାଛନ୍ତୁ: (A) If I would have known / (B) about your illness, / (C) I would have / (D) visited you.",
+   "options": [
+    "(A) If I would have known",
+    "(B) about your illness",
+    "(C) I would have",
+    "(D) visited you"
+   ],
+   "correct_index": 0,
+   "explanation": "If-ବାକ୍ୟାଂଶରେ past perfect ଦରକାର: If I had known।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯେଉଁ ଅଂଶରେ ଭୁଲ ଅଛି ତାହା ବାଛନ୍ତୁ: (A) The teacher asked / (B) the new student / (C) where did he live / (D) before the holidays.",
+   "options": [
+    "(C) where did he live",
+    "(A) The teacher asked",
+    "(B) the new student",
+    "(D) before the holidays"
+   ],
+   "correct_index": 0,
+   "explanation": "Indirect question ରେ ସାଧାରଣ ବାକ୍ୟ କ୍ରମ ଆସେ: where he lived।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯେଉଁ ଅଂଶରେ ଭୁଲ ଅଛି ତାହା ବାଛନ୍ତୁ: (A) Neither the manager / (B) nor the clerks / (C) was present / (D) when the auditors came.",
+   "options": [
+    "(C) was present",
+    "(A) Neither the manager",
+    "(B) nor the clerks",
+    "(D) when the auditors came"
+   ],
+   "correct_index": 0,
+   "explanation": "Neither...nor ରେ କ୍ରିୟା ନିକଟତମ କର୍ତ୍ତା 'clerks' ଅନୁସାରେ ହୁଏ: were present।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯେଉଁ ଅଂଶରେ ଭୁଲ ଅଛି ତାହା ବାଛନ୍ତୁ: (A) Hardly had he / (B) stepped out / (C) than it started / (D) raining heavily.",
+   "options": [
+    "(C) than it started",
+    "(A) Hardly had he",
+    "(B) stepped out",
+    "(D) raining heavily"
+   ],
+   "correct_index": 0,
+   "explanation": "'Hardly' ସହ 'than' ନୁହେଁ 'when' ଆସେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଉଦ୍ଧୃତି ଚିହ୍ନ ମଧ୍ୟରେ ଥିବା ଅଂଶର ସର୍ବୋତ୍ତମ ବଦଳ ବାଛନ୍ତୁ: He 'is working' here since 2015.",
+   "options": [
+    "has been working",
+    "was working",
+    "works",
+    "had worked"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅତୀତରୁ ଆରମ୍ଭ ହୋଇ ଚାଲୁଥିବା କାମ ପାଇଁ since ସହ present perfect continuous ଆସେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଉଦ୍ଧୃତି ଚିହ୍ନ ମଧ୍ୟରେ ଥିବା ଅଂଶର ସର୍ବୋତ୍ତମ ବଦଳ ବାଛନ୍ତୁ: She is 'one of the best singer' in the state.",
+   "options": [
+    "one of the best singers",
+    "one of best singer",
+    "one of the better singer",
+    "the one of best singers"
+   ],
+   "correct_index": 0,
+   "explanation": "'One of the' ପରେ ବହୁବଚନ ବିଶେଷ୍ୟ ଆସେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଉଦ୍ଧୃତି ଚିହ୍ନ ମଧ୍ୟରେ ଥିବା ଅଂଶର ସର୍ବୋତ୍ତମ ବଦଳ ବାଛନ୍ତୁ: You 'had better to consult' a doctor.",
+   "options": [
+    "had better consult",
+    "have better to consult",
+    "had better consulting",
+    "had better consulted"
+   ],
+   "correct_index": 0,
+   "explanation": "'Had better' ପରେ to ବିନା ମୂଳ କ୍ରିୟା ଆସେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଉଦ୍ଧୃତି ଚିହ୍ନ ମଧ୍ୟରେ ଥିବା ଅଂଶର ସର୍ବୋତ୍ତମ ବଦଳ ବାଛନ୍ତୁ: The train 'arrived to' the station at noon.",
+   "options": [
+    "arrived at",
+    "arrived in",
+    "arrived on",
+    "arrived into"
+   ],
+   "correct_index": 0,
+   "explanation": "Station ପାଇଁ 'arrive at' ବ୍ୟବହାର ହୁଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଉଦ୍ଧୃତି ଚିହ୍ନ ମଧ୍ୟରେ ଥିବା ଅଂଶର ସର୍ବୋତ୍ତମ ବଦଳ ବାଛନ୍ତୁ: He is 'too weak that he cannot' walk.",
+   "options": [
+    "so weak that he cannot",
+    "very weak that he cannot",
+    "too weak so he cannot",
+    "so weak as he cannot"
+   ],
+   "correct_index": 0,
+   "explanation": "ଗଠନ ହେଉଛି so + adjective + that।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଉଦ୍ଧୃତି ଚିହ୍ନ ମଧ୍ୟରେ ଥିବା ଅଂଶର ସର୍ବୋତ୍ତମ ବଦଳ ବାଛନ୍ତୁ: Scarcely 'he had finished' the letter when the phone rang.",
+   "options": [
+    "had he finished",
+    "he finished",
+    "has he finished",
+    "he has finished"
+   ],
+   "correct_index": 0,
+   "explanation": "'Scarcely' ରେ ଆରମ୍ଭ ହେଲେ ସହାୟକ କ୍ରିୟା କର୍ତ୍ତା ଆଗରେ ଆସେ: had he finished।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଉଦ୍ଧୃତି ଚିହ୍ନ ମଧ୍ୟରେ ଥିବା ଅଂଶର ସର୍ବୋତ୍ତମ ବଦଳ ବାଛନ୍ତୁ: My father is used 'to get up' early.",
+   "options": [
+    "to getting up",
+    "to got up",
+    "for getting up",
+    "get up"
+   ],
+   "correct_index": 0,
+   "explanation": "'Be used to' ରେ to ଏକ preposition, ତେଣୁ ତା'ପରେ -ing ଆସେ।",
+   "difficulty": "hard"
+  }
+ ]
+}

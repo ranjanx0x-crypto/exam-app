@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "english-language-and-comprehension",
+ "topicId": "spot-the-error-and-sentence-improvement",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଭୁଲ ଥିବା ଅଂଶଟି ବାଛନ୍ତୁ: The behaviour of the players (A) / were praised (B) / by the referee. (C) / No error (D)",
+   "options": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "କର୍ତ୍ତା 'behaviour' ଏକବଚନ, ତେଣୁ 'was praised' ହେବ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଭୁଲ ଥିବା ଅଂଶଟି ବାଛନ୍ତୁ: Hardly had we reached the station (A) / than the train (B) / left. (C) / No error (D)",
+   "options": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "'Hardly' ସହ 'when' ଆସେ, 'than' ନୁହେଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଭୁଲ ଥିବା ଅଂଶଟି ବାଛନ୍ତୁ: She is (A) / the most tallest girl (B) / in the class. (C) / No error (D)",
+   "options": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୁଇଥର superlative ଭୁଲ: 'the tallest girl'।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଭୁଲ ଥିବା ଅଂଶଟି ବାଛନ୍ତୁ: The new furnitures (A) / will reach our office (B) / next week. (C) / No error (D)",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "'Furniture' ଅଗଣନୀୟ, ଏହାର ବହୁବଚନ ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଭୁଲ ଥିବା ଅଂଶଟି ବାଛନ୍ତୁ: Ten kilometres (A) / is a long distance (B) / to walk in this heat. (C) / No error (D)",
+   "options": [
+    "D",
+    "A",
+    "B",
+    "C"
+   ],
+   "correct_index": 0,
+   "explanation": "ଗୋଟିଏ ଏକକ ଭାବେ ନିଆଯାଇଥିବା ଦୂରତା ସହ ଏକବଚନ କ୍ରିୟା ହୁଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଭୁଲ ଥିବା ଅଂଶଟି ବାଛନ୍ତୁ: He prevented me (A) / to enter (B) / the hall. (C) / No error (D)",
+   "options": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "'prevented me from entering' ହେବ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଭୁଲ ଥିବା ଅଂଶଟି ବାଛନ୍ତୁ: The manager as well as his assistants (A) / have been asked (B) / to attend the meeting. (C) / No error (D)",
+   "options": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "'as well as' ଥିଲେ କ୍ରିୟା ପ୍ରଥମ କର୍ତ୍ତା ଅନୁସାରେ: 'has been asked'।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଭୁଲ ଥିବା ଅଂଶଟି ବାଛନ୍ତୁ: I look forward (A) / to hear (B) / from you soon. (C) / No error (D)",
+   "options": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏଠାରେ 'to' ଏକ preposition, ତେଣୁ 'to hearing' ହେବ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଉଦ୍ଧୃତ ଅଂଶ ପାଇଁ ସର୍ବୋତ୍ତମ ବିକଳ୍ପ ବାଛନ୍ତୁ: If I 'was' the Prime Minister, I would build more schools.",
+   "options": [
+    "were",
+    "am",
+    "had been",
+    "will be"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅବାସ୍ତବ ସର୍ତ୍ତରେ 'were' ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଉଦ୍ଧୃତ ଅଂଶ ପାଇଁ ସର୍ବୋତ୍ତମ ବିକଳ୍ପ ବାଛନ୍ତୁ: She 'is knowing' the answer.",
+   "options": [
+    "knows",
+    "has been knowing",
+    "was knowing",
+    "know"
+   ],
+   "correct_index": 0,
+   "explanation": "'know' ଭଳି ଅବସ୍ଥାସୂଚକ କ୍ରିୟା continuous ରେ ବ୍ୟବହୃତ ହୁଏ ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଉଦ୍ଧୃତ ଅଂଶ ପାଇଁ ସର୍ବୋତ୍ତମ ବିକଳ୍ପ ବାଛନ୍ତୁ: He 'has gone' to Delhi last Monday.",
+   "options": [
+    "went",
+    "had gone",
+    "goes",
+    "has been"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅତୀତର ନିର୍ଦ୍ଦିଷ୍ଟ ସମୟ ସହ simple past ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଉଦ୍ଧୃତ ଅଂଶ ପାଇଁ ସର୍ବୋତ୍ତମ ବିକଳ୍ପ ବାଛନ୍ତୁ: Not only 'he is' honest but also hard-working.",
+   "options": [
+    "is he",
+    "he was",
+    "he has been",
+    "he be"
+   ],
+   "correct_index": 0,
+   "explanation": "ବାକ୍ୟ 'Not only' ରେ ଆରମ୍ଭ ହେଲେ କ୍ରିୟା କର୍ତ୍ତା ପୂର୍ବରୁ ଆସେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଉଦ୍ଧୃତ ଅଂଶ ପାଇଁ ସର୍ବୋତ୍ତମ ବିକଳ୍ପ ବାଛନ୍ତୁ: The doctor advised him to 'give up to smoke'.",
+   "options": [
+    "give up smoking",
+    "give up smoke",
+    "giving up to smoke",
+    "give up from smoking"
+   ],
+   "correct_index": 0,
+   "explanation": "'Give up' ପରେ -ing ରୂପ ଆସେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଉଦ୍ଧୃତ ଅଂଶ ପାଇଁ ସର୍ବୋତ୍ତମ ବିକଳ୍ପ ବାଛନ୍ତୁ: There 'is' many reasons for the delay.",
+   "options": [
+    "are",
+    "was",
+    "has",
+    "be"
+   ],
+   "correct_index": 0,
+   "explanation": "'Reasons' ବହୁବଚନ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଉଦ୍ଧୃତ ଅଂଶ ପାଇଁ ସର୍ବୋତ୍ତମ ବିକଳ୍ପ ବାଛନ୍ତୁ: It is high time we 'leave' for the airport.",
+   "options": [
+    "left",
+    "have left",
+    "will leave",
+    "had left"
+   ],
+   "correct_index": 0,
+   "explanation": "'It is high time' ପରେ past tense ହୁଏ।",
+   "difficulty": "hard"
+  }
+ ]
+}

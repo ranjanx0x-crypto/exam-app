@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "english-language",
+ "topicId": "error-detection",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Find the part with an error: The behaviour of the players (A) / were praised (B) / by the referee. (C) / No error (D)",
+   "options": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "The subject is 'behaviour' (singular), so use 'was praised'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the part with an error: Hardly had we reached the station (A) / than the train (B) / left. (C) / No error (D)",
+   "options": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "'Hardly' is followed by 'when', not 'than'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the part with an error: She is (A) / the most tallest girl (B) / in the class. (C) / No error (D)",
+   "options": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "A double superlative is wrong: 'the tallest girl'.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Find the part with an error: The new furnitures (A) / will reach our office (B) / next week. (C) / No error (D)",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "'Furniture' is uncountable and has no plural form.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the part with an error: Ten kilometres (A) / is a long distance (B) / to walk in this heat. (C) / No error (D)",
+   "options": [
+    "D",
+    "A",
+    "B",
+    "C"
+   ],
+   "correct_index": 0,
+   "explanation": "A distance taken as one unit takes a singular verb.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the part with an error: He prevented me (A) / to enter (B) / the hall. (C) / No error (D)",
+   "options": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "Use 'prevented me from entering'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the part with an error: The manager as well as his assistants (A) / have been asked (B) / to attend the meeting. (C) / No error (D)",
+   "options": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "With 'as well as' the verb agrees with the first subject: 'has been asked'.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the part with an error: I look forward (A) / to hear (B) / from you soon. (C) / No error (D)",
+   "options": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "Here 'to' is a preposition, so use 'to hearing'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the best replacement for the words in quotes: If I 'was' the Prime Minister, I would build more schools.",
+   "options": [
+    "were",
+    "am",
+    "had been",
+    "will be"
+   ],
+   "correct_index": 0,
+   "explanation": "An unreal condition takes 'were'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the best replacement for the words in quotes: She 'is knowing' the answer.",
+   "options": [
+    "knows",
+    "has been knowing",
+    "was knowing",
+    "know"
+   ],
+   "correct_index": 0,
+   "explanation": "State verbs like 'know' are not used in continuous tenses.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the best replacement for the words in quotes: He 'has gone' to Delhi last Monday.",
+   "options": [
+    "went",
+    "had gone",
+    "goes",
+    "has been"
+   ],
+   "correct_index": 0,
+   "explanation": "A finished past time takes the simple past.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the best replacement for the words in quotes: Not only 'he is' honest but also hard-working.",
+   "options": [
+    "is he",
+    "he was",
+    "he has been",
+    "he be"
+   ],
+   "correct_index": 0,
+   "explanation": "After opening 'Not only' the verb comes before the subject.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Choose the best replacement for the words in quotes: The doctor advised him to 'give up to smoke'.",
+   "options": [
+    "give up smoking",
+    "give up smoke",
+    "giving up to smoke",
+    "give up from smoking"
+   ],
+   "correct_index": 0,
+   "explanation": "'Give up' is followed by the -ing form.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the best replacement for the words in quotes: There 'is' many reasons for the delay.",
+   "options": [
+    "are",
+    "was",
+    "has",
+    "be"
+   ],
+   "correct_index": 0,
+   "explanation": "'Reasons' is plural.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Choose the best replacement for the words in quotes: It is high time we 'leave' for the airport.",
+   "options": [
+    "left",
+    "have left",
+    "will leave",
+    "had left"
+   ],
+   "correct_index": 0,
+   "explanation": "'It is high time' takes the past tense.",
+   "difficulty": "hard"
+  }
+ ]
+}

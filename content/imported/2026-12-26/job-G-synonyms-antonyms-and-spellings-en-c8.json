@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "english-language-and-comprehension",
+ "topicId": "synonyms-antonyms-and-spellings",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Choose the synonym of BRIEF.",
+   "options": [
+    "Short",
+    "Lengthy",
+    "Bright",
+    "Heavy"
+   ],
+   "correct_index": 0,
+   "explanation": "Brief means short.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Choose the synonym of LUCRATIVE.",
+   "options": [
+    "Profitable",
+    "Risky",
+    "Shiny",
+    "Costly"
+   ],
+   "correct_index": 0,
+   "explanation": "Lucrative means producing much profit.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the synonym of MITIGATE.",
+   "options": [
+    "Lessen",
+    "Worsen",
+    "Copy",
+    "Delay"
+   ],
+   "correct_index": 0,
+   "explanation": "Mitigate means make less severe.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the synonym of TENACIOUS.",
+   "options": [
+    "Persistent",
+    "Yielding",
+    "Nervous",
+    "Tense"
+   ],
+   "correct_index": 0,
+   "explanation": "Tenacious means not giving up easily.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Choose the synonym of DILIGENT.",
+   "options": [
+    "Hard-working",
+    "Careless",
+    "Clever",
+    "Polite"
+   ],
+   "correct_index": 0,
+   "explanation": "Diligent means hard-working.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the synonym of CLANDESTINE.",
+   "options": [
+    "Secret",
+    "Public",
+    "Destined",
+    "Legal"
+   ],
+   "correct_index": 0,
+   "explanation": "Clandestine means done in secret.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Choose the antonym of TRANSPARENT.",
+   "options": [
+    "Opaque",
+    "Clear",
+    "Thin",
+    "Bright"
+   ],
+   "correct_index": 0,
+   "explanation": "Opaque means not letting light through.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the antonym of ASCEND.",
+   "options": [
+    "Descend",
+    "Climb",
+    "Attend",
+    "Extend"
+   ],
+   "correct_index": 0,
+   "explanation": "Descend means go down.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the antonym of PROLIFERATE.",
+   "options": [
+    "Dwindle",
+    "Multiply",
+    "Spread",
+    "Flourish"
+   ],
+   "correct_index": 0,
+   "explanation": "Dwindle means become smaller or fewer.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Choose the antonym of HOSTILE.",
+   "options": [
+    "Friendly",
+    "Unkind",
+    "Foreign",
+    "Violent"
+   ],
+   "correct_index": 0,
+   "explanation": "Hostile means unfriendly.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the antonym of AUDACIOUS.",
+   "options": [
+    "Timid",
+    "Bold",
+    "Loud",
+    "Rude"
+   ],
+   "correct_index": 0,
+   "explanation": "Audacious means very bold.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which spelling is correct for a group of people chosen to do a special job?",
+   "options": [
+    "Committee",
+    "Comittee",
+    "Commitee",
+    "Comitte"
+   ],
+   "correct_index": 0,
+   "explanation": "It has double m, double t and double e.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Choose the correctly spelt word that means 'to keep in good condition'.",
+   "options": [
+    "Maintain",
+    "Maintian",
+    "Mantain",
+    "Maintane"
+   ],
+   "correct_index": 0,
+   "explanation": "The correct spelling is 'maintain'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which word is WRONGLY spelt?",
+   "options": [
+    "Seperate",
+    "Definite",
+    "Believe",
+    "Necessary"
+   ],
+   "correct_index": 0,
+   "explanation": "The correct spelling is 'separate'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which sentence uses 'principal' correctly?",
+   "options": [
+    "He repaid the principal and the interest.",
+    "He is a man of principal.",
+    "It is against my principal to lie.",
+    "The principal of gravity is simple."
+   ],
+   "correct_index": 0,
+   "explanation": "'Principal' is the sum lent; a rule or belief is a 'principle'.",
+   "difficulty": "hard"
+  }
+ ]
+}

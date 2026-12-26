@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "chemistry",
+ "topicId": "surface-chemistry",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Chemisorption differs from physisorption in being:",
+   "options": [
+    "specific and irreversible",
+    "weak and reversible",
+    "multilayered",
+    "better at low temperature"
+   ],
+   "correct_index": 0,
+   "explanation": "Chemical bonds form in a single layer.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fog is a colloid of:",
+   "options": [
+    "liquid in gas",
+    "gas in liquid",
+    "solid in liquid",
+    "solid in gas"
+   ],
+   "correct_index": 0,
+   "explanation": "Smoke is solid in gas.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The movement of colloidal particles under an electric field is:",
+   "options": [
+    "electrophoresis",
+    "dialysis",
+    "peptisation",
+    "osmosis"
+   ],
+   "correct_index": 0,
+   "explanation": "It shows the sign of the charge.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The zigzag motion of colloidal particles is called:",
+   "options": [
+    "Brownian movement",
+    "Tyndall effect",
+    "coagulation",
+    "adsorption"
+   ],
+   "correct_index": 0,
+   "explanation": "It is due to hits by the medium's molecules.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "According to the Hardy–Schulze rule, the coagulating power for a positive sol is greatest for:",
+   "options": [
+    "[Fe(CN)₆]⁴⁻",
+    "PO₄³⁻",
+    "SO₄²⁻",
+    "Cl⁻"
+   ],
+   "correct_index": 0,
+   "explanation": "A higher opposite charge coagulates more.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A catalyst in the same phase as the reactants is:",
+   "options": [
+    "homogeneous",
+    "heterogeneous",
+    "a promoter",
+    "a poison"
+   ],
+   "correct_index": 0,
+   "explanation": "NO gas in the lead chamber process is one.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Shape-selective catalysts used in the petroleum industry are:",
+   "options": [
+    "zeolites",
+    "enzymes",
+    "platinum wires",
+    "soaps"
+   ],
+   "correct_index": 0,
+   "explanation": "ZSM-5 turns alcohols into petrol.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Deltas form at river mouths because sea water salts:",
+   "options": [
+    "coagulate the colloidal clay",
+    "dissolve the clay",
+    "heat the river",
+    "cool the river"
+   ],
+   "correct_index": 0,
+   "explanation": "The clay particles lose their charge and settle.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The size of colloidal particles lies in the range:",
+   "options": [
+    "1–1,000 nm",
+    "0.01–0.1 nm",
+    "1–10 mm",
+    "above 10 μm"
+   ],
+   "correct_index": 0,
+   "explanation": "They pass through filter paper.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Butter is an example of:",
+   "options": [
+    "water dispersed in oil",
+    "oil dispersed in water",
+    "a gas in solid",
+    "a true solution"
+   ],
+   "correct_index": 0,
+   "explanation": "Milk is the reverse type.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Adsorption is accompanied by:",
+   "options": [
+    "a fall in enthalpy and entropy",
+    "a rise in both",
+    "a rise in enthalpy only",
+    "no heat change"
+   ],
+   "correct_index": 0,
+   "explanation": "It is exothermic and limits the freedom of gas molecules.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Alum purifies muddy water by:",
+   "options": [
+    "coagulating the suspended particles",
+    "killing all germs",
+    "boiling the water",
+    "adding oxygen"
+   ],
+   "correct_index": 0,
+   "explanation": "Al³⁺ neutralises the negative charge.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Enzyme-catalysed reactions are fastest at an optimum temperature because at higher temperatures the enzyme:",
+   "options": [
+    "is denatured",
+    "becomes a gas",
+    "turns into sugar",
+    "gains mass"
+   ],
+   "correct_index": 0,
+   "explanation": "Its active site loses its shape.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The catalyst used in the hydrogenation of oils is:",
+   "options": [
+    "nickel",
+    "zinc",
+    "lead",
+    "sodium"
+   ],
+   "correct_index": 0,
+   "explanation": "It is used as a fine powder.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Metal sols such as gold and silver sols are made by:",
+   "options": [
+    "Bredig's arc method",
+    "simple mixing in water",
+    "distillation",
+    "filtration"
+   ],
+   "correct_index": 0,
+   "explanation": "An electric arc is struck under water.",
+   "difficulty": "hard"
+  }
+ ]
+}

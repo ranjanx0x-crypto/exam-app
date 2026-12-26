@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "mathematics",
+ "topicId": "logic",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "Which of these is NOT a statement in logic?",
+   "options": [
+    "Please close the door.",
+    "2 + 2 = 5.",
+    "Puri is in Odisha.",
+    "Every square is a rectangle."
+   ],
+   "correct_index": 0,
+   "explanation": "A request is neither true nor false.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The conjunction p ∧ q is true when:",
+   "options": [
+    "both p and q are true",
+    "at least one is true",
+    "both are false",
+    "only p is true"
+   ],
+   "correct_index": 0,
+   "explanation": "One false part makes it false.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The inverse of p → q is:",
+   "options": [
+    "¬p → ¬q",
+    "q → p",
+    "¬q → ¬p",
+    "p ∧ ¬q"
+   ],
+   "correct_index": 0,
+   "explanation": "It is equivalent to the converse.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "By the absorption law, the statement p ∧ (p ∨ q) reduces to:",
+   "options": [
+    "p",
+    "q",
+    "p ∨ q",
+    "p ∧ q"
+   ],
+   "correct_index": 0,
+   "explanation": "This is the absorption law.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The negation of 'All birds can fly' is:",
+   "options": [
+    "Some birds cannot fly",
+    "No bird can fly",
+    "All birds cannot fly at night",
+    "Some birds can fly"
+   ],
+   "correct_index": 0,
+   "explanation": "One exception makes 'all' false.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is a contradiction?",
+   "options": [
+    "p ∧ ¬p",
+    "p ∨ ¬p",
+    "p → p",
+    "p ↔ p"
+   ],
+   "correct_index": 0,
+   "explanation": "It is false for every truth value of p.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The truth value of 'If 2 > 3, then 5 is even' is:",
+   "options": [
+    "true",
+    "false",
+    "both",
+    "cannot be decided"
+   ],
+   "correct_index": 0,
+   "explanation": "A false first part makes the implication true.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The negation of p ∨ (¬q) is:",
+   "options": [
+    "¬p ∧ q",
+    "¬p ∨ q",
+    "p ∧ ¬q",
+    "¬p ∧ ¬q"
+   ],
+   "correct_index": 0,
+   "explanation": "De Morgan's law.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(p → q) ∧ (q → p) is equivalent to:",
+   "options": [
+    "p ↔ q",
+    "p ∧ q",
+    "p ∨ q",
+    "¬p → q"
+   ],
+   "correct_index": 0,
+   "explanation": "It is the biconditional.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If p is false and q is true, then p ∨ q is:",
+   "options": [
+    "true",
+    "false",
+    "same as p",
+    "cannot be decided"
+   ],
+   "correct_index": 0,
+   "explanation": "One true part is enough.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The contrapositive of 'If a number is divisible by 6, it is divisible by 3' is:",
+   "options": [
+    "If it is not divisible by 3, it is not divisible by 6",
+    "If it is divisible by 3, it is divisible by 6",
+    "If it is not divisible by 6, it is not divisible by 3",
+    "It is divisible by 6 but not by 3"
+   ],
+   "correct_index": 0,
+   "explanation": "Negate both parts and swap them.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of rows of the truth table in which p → (q → r) is false is:",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "Only p = T, q = T, r = F.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The double negation ¬(¬p) of a statement means the same as:",
+   "options": [
+    "p",
+    "¬p",
+    "p ∧ ¬p",
+    "p ∨ ¬p"
+   ],
+   "correct_index": 0,
+   "explanation": "Two negations cancel.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If p ∧ q is false and p ∨ q is true, then:",
+   "options": [
+    "exactly one of p and q is true",
+    "both are true",
+    "both are false",
+    "p must be true"
+   ],
+   "correct_index": 0,
+   "explanation": "This is the exclusive 'or'.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Applying the distributive law to p ∧ (q ∨ r) we get:",
+   "options": [
+    "(p ∧ q) ∨ (p ∧ r)",
+    "(p ∨ q) ∧ (p ∨ r)",
+    "(p ∧ q) ∧ r",
+    "p ∨ (q ∧ r)"
+   ],
+   "correct_index": 0,
+   "explanation": "Distributive law.",
+   "difficulty": "hard"
+  }
+ ]
+}

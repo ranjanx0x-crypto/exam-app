@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "chemistry",
+ "topicId": "biochemistry",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Milk sugar is:",
+   "options": [
+    "lactose",
+    "maltose",
+    "sucrose",
+    "fructose"
+   ],
+   "correct_index": 0,
+   "explanation": "It gives glucose and galactose on hydrolysis.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Glucose does not give which test although it has an aldehyde group?",
+   "options": [
+    "Schiff's test",
+    "Tollens' test",
+    "Fehling's test",
+    "Benedict's test"
+   ],
+   "correct_index": 0,
+   "explanation": "Its open-chain form is very small in amount.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Night blindness is caused by lack of vitamin:",
+   "options": [
+    "A",
+    "B₁",
+    "D",
+    "K"
+   ],
+   "correct_index": 0,
+   "explanation": "Carrots and green leaves are good sources.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Vitamin D is needed mainly for:",
+   "options": [
+    "absorbing calcium for bones",
+    "clotting of blood",
+    "seeing at night",
+    "healing gums"
+   ],
+   "correct_index": 0,
+   "explanation": "Its lack causes rickets.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Amylose and amylopectin differ because amylopectin:",
+   "options": [
+    "is branched with α-1,6 links",
+    "is a straight chain only",
+    "has β-glucose",
+    "is a protein"
+   ],
+   "correct_index": 0,
+   "explanation": "Both have α-1,4 links in their chains.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The vitamin that contains cobalt is:",
+   "options": [
+    "B₁₂",
+    "B₂",
+    "C",
+    "E"
+   ],
+   "correct_index": 0,
+   "explanation": "Its lack causes pernicious anaemia.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The number of peptide bonds in a tetrapeptide is:",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "n amino acids need n − 1 bonds.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The sugar present in DNA is:",
+   "options": [
+    "2-deoxyribose",
+    "ribose",
+    "glucose",
+    "fructose"
+   ],
+   "correct_index": 0,
+   "explanation": "RNA has ribose.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Glucose with excess phenylhydrazine gives:",
+   "options": [
+    "an osazone",
+    "an ester",
+    "an amide",
+    "a soap"
+   ],
+   "correct_index": 0,
+   "explanation": "Fructose gives the same osazone.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The hormone insulin is chemically a:",
+   "options": [
+    "protein",
+    "steroid",
+    "carbohydrate",
+    "vitamin"
+   ],
+   "correct_index": 0,
+   "explanation": "It has 51 amino acids.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Invert sugar is an equimolar mixture of:",
+   "options": [
+    "glucose and fructose",
+    "glucose and galactose",
+    "sucrose and lactose",
+    "ribose and glucose"
+   ],
+   "correct_index": 0,
+   "explanation": "The optical rotation changes from + to −.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Boiling an egg makes its protein:",
+   "options": [
+    "denatured",
+    "hydrolysed fully",
+    "turn into fat",
+    "turn into sugar"
+   ],
+   "correct_index": 0,
+   "explanation": "The white coagulates.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The fat-soluble vitamins are:",
+   "options": [
+    "A, D, E and K",
+    "B and C",
+    "A, B and C",
+    "C, D and E"
+   ],
+   "correct_index": 0,
+   "explanation": "They can be stored in the liver.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which test is given by proteins with a violet colour?",
+   "options": [
+    "biuret test",
+    "iodine test",
+    "lime water test",
+    "Molisch test only"
+   ],
+   "correct_index": 0,
+   "explanation": "CuSO₄ in alkali is used.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The two strands of the DNA double helix are:",
+   "options": [
+    "antiparallel and complementary",
+    "parallel and identical",
+    "joined by peptide bonds",
+    "made of RNA"
+   ],
+   "correct_index": 0,
+   "explanation": "One runs 5′ → 3′ and the other 3′ → 5′.",
+   "difficulty": "hard"
+  }
+ ]
+}

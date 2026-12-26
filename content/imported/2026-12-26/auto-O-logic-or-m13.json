@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "mathematics",
+ "topicId": "logic",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "କେଉଁଟି ତର୍କଶାସ୍ତ୍ରରେ ଉକ୍ତି ନୁହେଁ?",
+   "options": [
+    "ଦୟାକରି କବାଟ ବନ୍ଦ କର।",
+    "2 + 2 = 5।",
+    "ପୁରୀ ଓଡ଼ିଶାରେ।",
+    "ପ୍ରତି ବର୍ଗ ଏକ ଆୟତକ୍ଷେତ୍ର।"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅନୁରୋଧ ସତ୍ୟ ବା ମିଥ୍ୟା ନୁହେଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "p ∧ q ସତ୍ୟ ଯେତେବେଳେ:",
+   "options": [
+    "p ଓ q ଉଭୟ ସତ୍ୟ",
+    "ଅତି କମରେ ଗୋଟିଏ ସତ୍ୟ",
+    "ଉଭୟ ମିଥ୍ୟା",
+    "କେବଳ p ସତ୍ୟ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଗୋଟିଏ ମିଥ୍ୟା ହେଲେ ଏହା ମିଥ୍ୟା।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "p → q ର ପ୍ରତିଲୋମ (inverse):",
+   "options": [
+    "¬p → ¬q",
+    "q → p",
+    "¬q → ¬p",
+    "p ∧ ¬q"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା converse ସହ ସମତୁଲ୍ୟ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "p ∧ (p ∨ q) କାହା ସହ ସମତୁଲ୍ୟ?",
+   "options": [
+    "p",
+    "q",
+    "p ∨ q",
+    "p ∧ q"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ଶୋଷଣ ନିୟମ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'ସବୁ ପକ୍ଷୀ ଉଡ଼ିପାରନ୍ତି' ର ନିଷେଧ:",
+   "options": [
+    "କେତେକ ପକ୍ଷୀ ଉଡ଼ିପାରନ୍ତି ନାହିଁ",
+    "କୌଣସି ପକ୍ଷୀ ଉଡ଼ିପାରେ ନାହିଁ",
+    "ସବୁ ପକ୍ଷୀ ରାତିରେ ଉଡ଼ିପାରନ୍ତି ନାହିଁ",
+    "କେତେକ ପକ୍ଷୀ ଉଡ଼ିପାରନ୍ତି"
+   ],
+   "correct_index": 0,
+   "explanation": "ଗୋଟିଏ ବ୍ୟତିକ୍ରମ 'ସବୁ' କୁ ମିଥ୍ୟା କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁଟି ଏକ ବିରୋଧୋକ୍ତି (contradiction)?",
+   "options": [
+    "p ∧ ¬p",
+    "p ∨ ¬p",
+    "p → p",
+    "p ↔ p"
+   ],
+   "correct_index": 0,
+   "explanation": "p ର ସବୁ ମୂଲ୍ୟରେ ଏହା ମିଥ୍ୟା।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'2 > 3 ହେଲେ 5 ଯୁଗ୍ମ' ର ସତ୍ୟ ମୂଲ୍ୟ:",
+   "options": [
+    "ସତ୍ୟ",
+    "ମିଥ୍ୟା",
+    "ଉଭୟ",
+    "ନିର୍ଣ୍ଣୟ କରାଯାଇପାରେ ନାହିଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରଥମ ଅଂଶ ମିଥ୍ୟା ହେଲେ ଉକ୍ତିଟି ସତ୍ୟ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "p ∨ (¬q) ର ନିଷେଧ:",
+   "options": [
+    "¬p ∧ q",
+    "¬p ∨ q",
+    "p ∧ ¬q",
+    "¬p ∧ ¬q"
+   ],
+   "correct_index": 0,
+   "explanation": "ଡି ମର୍ଗାନ୍ ନିୟମ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(p → q) ∧ (q → p) କାହା ସହ ସମତୁଲ୍ୟ?",
+   "options": [
+    "p ↔ q",
+    "p ∧ q",
+    "p ∨ q",
+    "¬p → q"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ଦ୍ୱି-ସର୍ତ୍ତମୂଳକ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "p ମିଥ୍ୟା ଓ q ସତ୍ୟ ହେଲେ p ∨ q:",
+   "options": [
+    "ସତ୍ୟ",
+    "ମିଥ୍ୟା",
+    "p ସହ ସମାନ",
+    "ନିର୍ଣ୍ଣୟ କରାଯାଇପାରେ ନାହିଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଗୋଟିଏ ସତ୍ୟ ଅଂଶ ଯଥେଷ୍ଟ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'ସଂଖ୍ୟା 6 ଦ୍ୱାରା ବିଭାଜ୍ୟ ହେଲେ 3 ଦ୍ୱାରା ବିଭାଜ୍ୟ' ର contrapositive:",
+   "options": [
+    "3 ଦ୍ୱାରା ବିଭାଜ୍ୟ ନ ହେଲେ 6 ଦ୍ୱାରା ବିଭାଜ୍ୟ ନୁହେଁ",
+    "3 ଦ୍ୱାରା ବିଭାଜ୍ୟ ହେଲେ 6 ଦ୍ୱାରା ବିଭାଜ୍ୟ",
+    "6 ଦ୍ୱାରା ବିଭାଜ୍ୟ ନ ହେଲେ 3 ଦ୍ୱାରା ବିଭାଜ୍ୟ ନୁହେଁ",
+    "6 ଦ୍ୱାରା ବିଭାଜ୍ୟ କିନ୍ତୁ 3 ଦ୍ୱାରା ନୁହେଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉଭୟ ଅଂଶର ନିଷେଧ କରି ସ୍ଥାନ ବଦଳାଅ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "p → (q → r) ର ସତ୍ୟ ସାରଣୀରେ କେତୋଟି ଧାଡ଼ିରେ ଏହା ମିଥ୍ୟା?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "କେବଳ p = T, q = T, r = F।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "¬(¬p) କାହା ସହ ସମତୁଲ୍ୟ?",
+   "options": [
+    "p",
+    "¬p",
+    "p ∧ ¬p",
+    "p ∨ ¬p"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୁଇ ନିଷେଧ କଟିଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "p ∧ q ମିଥ୍ୟା ଓ p ∨ q ସତ୍ୟ ହେଲେ:",
+   "options": [
+    "p ଓ q ମଧ୍ୟରୁ ଠିକ୍ ଗୋଟିଏ ସତ୍ୟ",
+    "ଉଭୟ ସତ୍ୟ",
+    "ଉଭୟ ମିଥ୍ୟା",
+    "p ନିଶ୍ଚୟ ସତ୍ୟ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା 'ଏକମାତ୍ର ବା'।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "p ∧ (q ∨ r) କାହା ସହ ସମତୁଲ୍ୟ?",
+   "options": [
+    "(p ∧ q) ∨ (p ∧ r)",
+    "(p ∨ q) ∧ (p ∨ r)",
+    "(p ∧ q) ∧ r",
+    "p ∨ (q ∧ r)"
+   ],
+   "correct_index": 0,
+   "explanation": "ବଣ୍ଟନ ନିୟମ।",
+   "difficulty": "hard"
+  }
+ ]
+}

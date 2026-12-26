@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "economics",
+ "topicId": "national-income-accounting",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "GDP at market price minus net indirect taxes gives GDP at:",
+   "options": [
+    "factor cost",
+    "constant price",
+    "retail price",
+    "export price"
+   ],
+   "correct_index": 0,
+   "explanation": "Net indirect tax = indirect taxes − subsidies.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "GDP at MP is ₹1,000 crore, depreciation ₹80 crore, NFIA −₹20 crore and net indirect taxes ₹100 crore. National income (NNP at FC) is:",
+   "options": [
+    "₹800 crore",
+    "₹840 crore",
+    "₹900 crore",
+    "₹820 crore"
+   ],
+   "correct_index": 0,
+   "explanation": "1,000 − 80 − 20 − 100.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which is a stock variable?",
+   "options": [
+    "wealth on 31 March",
+    "monthly income",
+    "yearly saving",
+    "daily spending"
+   ],
+   "correct_index": 0,
+   "explanation": "Flows are measured over a period.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which item is included in national income?",
+   "options": [
+    "wages of a factory worker",
+    "old-age pension",
+    "sale of an old car",
+    "a scholarship"
+   ],
+   "correct_index": 0,
+   "explanation": "Transfer payments involve no production.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A firm buys inputs of ₹400, sells output of ₹1,000 and adds ₹50 to stock. Its gross value added is:",
+   "options": [
+    "₹650",
+    "₹600",
+    "₹550",
+    "₹1,050"
+   ],
+   "correct_index": 0,
+   "explanation": "Output 1,050 − 400.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Nominal GDP is ₹2,400 crore and the GDP deflator is 120. Real GDP is:",
+   "options": [
+    "₹2,000 crore",
+    "₹2,880 crore",
+    "₹2,280 crore",
+    "₹1,200 crore"
+   ],
+   "correct_index": 0,
+   "explanation": "2,400 × 100/120.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Goods used up in making other goods within the year are:",
+   "options": [
+    "intermediate goods",
+    "capital goods",
+    "final goods",
+    "public goods"
+   ],
+   "correct_index": 0,
+   "explanation": "Flour bought by a baker is an example.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The difference between gross and net investment is:",
+   "options": [
+    "depreciation",
+    "indirect tax",
+    "NFIA",
+    "subsidy"
+   ],
+   "correct_index": 0,
+   "explanation": "It is also called consumption of fixed capital.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Compensation of employees ₹500 crore, rent ₹80 crore, interest ₹70 crore, profit ₹150 crore and mixed income ₹200 crore. NDP at FC is:",
+   "options": [
+    "₹1,000 crore",
+    "₹800 crore",
+    "₹850 crore",
+    "₹930 crore"
+   ],
+   "correct_index": 0,
+   "explanation": "Add all the factor incomes.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The income method adds rent, wages, interest and:",
+   "options": [
+    "profit",
+    "exports",
+    "taxes",
+    "savings"
+   ],
+   "correct_index": 0,
+   "explanation": "These are the rewards of the four factors.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "GDP may not measure welfare correctly because it leaves out:",
+   "options": [
+    "unpaid household work",
+    "factory output",
+    "bank services",
+    "farm output"
+   ],
+   "correct_index": 0,
+   "explanation": "It also ignores income distribution and pollution.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "By the expenditure method, C = ₹700, I = ₹200, G = ₹150, exports ₹60 and imports ₹90 (crore). GDP is:",
+   "options": [
+    "₹1,020 crore",
+    "₹1,200 crore",
+    "₹1,050 crore",
+    "₹1,080 crore"
+   ],
+   "correct_index": 0,
+   "explanation": "1,050 − 30.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In the circular flow, households give firms:",
+   "options": [
+    "factor services",
+    "subsidies",
+    "taxes only",
+    "finished machines"
+   ],
+   "correct_index": 0,
+   "explanation": "Firms pay them factor incomes in return.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is counted as investment in national income accounting?",
+   "options": [
+    "a new machine bought by a factory",
+    "shares bought by a teacher",
+    "an old house bought by a family",
+    "gold jewellery bought second-hand"
+   ],
+   "correct_index": 0,
+   "explanation": "Investment means adding to the stock of capital.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which must be left out while measuring GDP by value added, to avoid double counting?",
+   "options": [
+    "value of intermediate consumption",
+    "value of services",
+    "value of final output",
+    "wages paid"
+   ],
+   "correct_index": 0,
+   "explanation": "Only the value added at each stage is summed.",
+   "difficulty": "hard"
+  }
+ ]
+}

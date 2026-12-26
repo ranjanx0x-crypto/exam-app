@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "economics",
+ "topicId": "money-and-banking",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "If the legal reserve ratio is 20% and initial deposits are ₹1,000, total deposits created are:",
+   "options": [
+    "₹5,000",
+    "₹2,000",
+    "₹1,200",
+    "₹20,000"
+   ],
+   "correct_index": 0,
+   "explanation": "1,000 × 1/0.2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The money multiplier is:",
+   "options": [
+    "1/LRR",
+    "LRR",
+    "1 − LRR",
+    "1/MPC"
+   ],
+   "correct_index": 0,
+   "explanation": "LRR is the legal reserve ratio.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The rate at which the central bank lends to banks for short periods against securities is the:",
+   "options": [
+    "repo rate",
+    "reverse repo rate",
+    "CRR",
+    "call rate"
+   ],
+   "correct_index": 0,
+   "explanation": "A lower repo rate makes loans cheaper.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "When the RBI sells government securities in the open market, bank reserves:",
+   "options": [
+    "fall and credit shrinks",
+    "rise and credit grows",
+    "stay unchanged",
+    "become zero"
+   ],
+   "correct_index": 0,
+   "explanation": "Money flows from banks to the RBI.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The central bank is called the lender of last resort because it:",
+   "options": [
+    "helps banks when no one else will lend",
+    "lends to the public last",
+    "gives only old loans",
+    "closes weak banks"
+   ],
+   "correct_index": 0,
+   "explanation": "This protects the banking system from collapse.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is NOT a function of money?",
+   "options": [
+    "guaranteeing equal incomes",
+    "store of value",
+    "unit of account",
+    "standard of deferred payment"
+   ],
+   "correct_index": 0,
+   "explanation": "Medium of exchange is the main function.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Cash reserve ratio is the share of deposits a bank must keep with:",
+   "options": [
+    "the RBI",
+    "itself in gold",
+    "other banks",
+    "the government"
+   ],
+   "correct_index": 0,
+   "explanation": "SLR assets are kept by the bank itself.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A rise in the margin requirement on loans will:",
+   "options": [
+    "reduce borrowing",
+    "raise borrowing",
+    "lower deposits only",
+    "end inflation at once"
+   ],
+   "correct_index": 0,
+   "explanation": "The borrower gets a smaller loan for the same security.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "High-powered money is made up of currency and:",
+   "options": [
+    "bank reserves",
+    "time deposits",
+    "company shares",
+    "foreign loans"
+   ],
+   "correct_index": 0,
+   "explanation": "It is the monetary base of the economy.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Money that has no value of its own but is accepted by law is:",
+   "options": [
+    "fiat money",
+    "commodity money",
+    "gold coin",
+    "barter money"
+   ],
+   "correct_index": 0,
+   "explanation": "Rupee notes are an example.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The RBI acts as banker to the government when it:",
+   "options": [
+    "keeps its accounts and manages public debt",
+    "sells rail tickets",
+    "sets tax rates",
+    "passes the budget"
+   ],
+   "correct_index": 0,
+   "explanation": "It also advises the government.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Commercial banks create credit mainly by:",
+   "options": [
+    "lending out a part of deposits",
+    "printing notes",
+    "minting coins",
+    "collecting taxes"
+   ],
+   "correct_index": 0,
+   "explanation": "Each loan comes back as a new deposit.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the CRR falls from 10% to 5%, the money multiplier (no other reserves):",
+   "options": [
+    "rises from 10 to 20",
+    "falls from 20 to 10",
+    "stays at 10",
+    "falls to 5"
+   ],
+   "correct_index": 0,
+   "explanation": "1/0.1 = 10 and 1/0.05 = 20.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Notes of ₹2 and above in India carry the signature of the:",
+   "options": [
+    "RBI Governor",
+    "Finance Minister",
+    "President",
+    "Prime Minister"
+   ],
+   "correct_index": 0,
+   "explanation": "One-rupee notes are signed by the Finance Secretary.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "SLR assets of a bank can be held as cash, gold and:",
+   "options": [
+    "approved government securities",
+    "land",
+    "customer loans",
+    "company cars"
+   ],
+   "correct_index": 0,
+   "explanation": "They are liquid assets kept by the bank itself.",
+   "difficulty": "medium"
+  }
+ ]
+}

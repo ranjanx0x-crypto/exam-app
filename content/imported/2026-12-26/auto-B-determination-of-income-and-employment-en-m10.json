@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-12-examination",
+ "subjectId": "economics",
+ "topicId": "determination-of-income-and-employment",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "If the marginal propensity to consume is 0.8, the investment multiplier is:",
+   "options": [
+    "5",
+    "0.2",
+    "8",
+    "1.25"
+   ],
+   "correct_index": 0,
+   "explanation": "1/(1 − 0.8) = 5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Income rises from ₹1,000 crore to ₹1,200 crore and consumption from ₹800 crore to ₹950 crore. MPC is:",
+   "options": [
+    "0.75",
+    "0.80",
+    "0.79",
+    "0.25"
+   ],
+   "correct_index": 0,
+   "explanation": "150/200.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Consumption at zero income is called:",
+   "options": [
+    "autonomous consumption",
+    "induced consumption",
+    "net saving",
+    "disposable income"
+   ],
+   "correct_index": 0,
+   "explanation": "It is met from past savings or borrowing.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "At the break-even level of income:",
+   "options": [
+    "saving is zero",
+    "consumption is zero",
+    "investment is zero",
+    "MPC is zero"
+   ],
+   "correct_index": 0,
+   "explanation": "Consumption equals income there.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "When aggregate demand is more than aggregate supply at full employment, there is:",
+   "options": [
+    "an inflationary gap",
+    "a deflationary gap",
+    "underemployment",
+    "a trade gap"
+   ],
+   "correct_index": 0,
+   "explanation": "This is excess demand.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "To correct deficient demand, the central bank should:",
+   "options": [
+    "lower the bank rate and buy securities",
+    "raise the bank rate",
+    "raise the CRR",
+    "sell securities"
+   ],
+   "correct_index": 0,
+   "explanation": "These steps raise credit and spending.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If investment rises by ₹200 crore and MPS is 0.25, total income rises by:",
+   "options": [
+    "₹800 crore",
+    "₹50 crore",
+    "₹250 crore",
+    "₹1,000 crore"
+   ],
+   "correct_index": 0,
+   "explanation": "Multiplier = 1/0.25 = 4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The average propensity to save can be negative when:",
+   "options": [
+    "consumption exceeds income",
+    "income exceeds consumption",
+    "MPC is 1",
+    "prices fall"
+   ],
+   "correct_index": 0,
+   "explanation": "There is dis-saving.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a two-sector economy, equilibrium needs planned saving to equal:",
+   "options": [
+    "planned investment",
+    "consumption",
+    "government spending",
+    "exports"
+   ],
+   "correct_index": 0,
+   "explanation": "This is the same as AD = AS.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If planned saving is more than planned investment, then:",
+   "options": [
+    "stocks pile up and output falls",
+    "stocks run out and output rises",
+    "income stays the same",
+    "MPC becomes 1"
+   ],
+   "correct_index": 0,
+   "explanation": "Demand is less than supply.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The largest part of aggregate demand is usually:",
+   "options": [
+    "household consumption",
+    "net exports",
+    "inventory",
+    "taxes"
+   ],
+   "correct_index": 0,
+   "explanation": "The others are investment, government spending and net exports.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The value of the multiplier when MPC is 0 is:",
+   "options": [
+    "1",
+    "0",
+    "infinite",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "1/(1 − 0) = 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The saving function for C = 60 + 0.6Y is:",
+   "options": [
+    "S = −60 + 0.4Y",
+    "S = 60 + 0.4Y",
+    "S = −60 + 0.6Y",
+    "S = 60 − 0.4Y"
+   ],
+   "correct_index": 0,
+   "explanation": "S = Y − C.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "At income ₹500 crore the APC is 0.9. Saving is:",
+   "options": [
+    "₹50 crore",
+    "₹450 crore",
+    "₹90 crore",
+    "₹5 crore"
+   ],
+   "correct_index": 0,
+   "explanation": "Consumption is 450.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Voluntary unemployment refers to people who are:",
+   "options": [
+    "not willing to work at the going wage",
+    "unable to find work",
+    "working on farms",
+    "paid too little"
+   ],
+   "correct_index": 0,
+   "explanation": "It is consistent with full employment.",
+   "difficulty": "medium"
+  }
+ ]
+}

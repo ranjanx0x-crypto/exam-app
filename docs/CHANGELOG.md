@@ -5,6 +5,13 @@
 - Fixed: release builds were always signed with the DEV key, even with an upload key configured. They now use the upload key when present, and the release workflow fails if the bundle is not signed with it. Not yet run with a real upload key.
 - The new test APK installs next to older ones (different ID); uninstall the old app.
 
+## 0.12.20 — 2026-12-26 — Copied sets re-checked, wrong answers fixed; first second sets
+- **Re-check:** all questions in the whole sets that part 2 copied between exams were read in English and Odia, except the CBSE Class 10 ones copied from BSE Class 10 (read in English in part 2; their Odia was not re-read).
+- **Fixed in live sets (48 questions in 18 sets, ids and option order kept):** 34 wrong keys in sentence rearrangement (17 in IBPS PO, and the same 17 in the SSC CGL sets they came from); 1 wrong key in direction sense (IBPS PO, OSSC CGL); small finance bank priority-sector target 75% to 60% (IBPS PO, OCS); MGNREGA question put in the past tense with the 125-day law noted (IBPS PO); an ambiguous Chilika rearrangement option (CUET, CHSL); an Odia spelling (4 vector sets).
+- 12 new sets (6 EN + 6 OR, 180 Q live, 0 dropped): first sets for CUET company financial statements and computerised accounting; second sets for percentage and time and work in SSC CHSL and RRB NTPC (the two exams share them). 60 different questions, all new, each in both languages.
+- Checks: numeric answers in the new sets were compared with a formula by script or worked by hand; accounting facts were written from knowledge.
+- Known, not fixed: older sets in other exams still say MGNREGA "guarantees" 100 days. It was replaced on 1 July 2026 by the VB-G RAM G Act (125 days).
+
 ## 0.12.19 — 2026-12-26 — First sets for seven exams, part 3
 - 138 new sets (69 EN + 69 OR, 2,070 Q live, 0 duplicate drops), same number in each language: CUET 17, OJEE 15, IBPS PO 11, CBSE Class 12 10, CHSE +2 Science 10, NEET 5, JEE Main 1.
 - OJEE, NEET and JEE Main now have a set in every topic. Still without one: CUET 6, CHSE 7, CBSE 12 2, IBPS PO 1 and RRB NTPC 1. Most of these are textbook-based literature topics or current affairs.

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.12.32 — 2026-12-27 — JEE, NEET, OJEE, CHSE and CUET: 206 third sets written, not published
+- **Published: 0.** The database's free daily limit was still used up (one test read answered 429), so nothing was imported and no live set changed.
+- **Waiting in `content/inbox/` on the owner's PC:** 206 more sets, half English and half Odia: OJEE 70, JEE 46, NEET 44, CHSE 34, CUET 12. Matching topics share the same questions. With the sets already waiting, JEE, NEET and OJEE reach 3 sets per topic and language.
+- Still to write for 3 sets per topic and language: 182 (CBSE Class 10 56, CUET 36, SSC CGL 28, IBPS PO 20, CHSE 16, CHSL 12, CBSE 12 8, RRB NTPC 6).
+- Checked: every file by script (15 questions, four different options, right topic, repeats, same numbers in English and Odia). Calculated answers by script where a formula was given, the rest by reasoning while writing. No online look-ups and no second reading.
+
 ## 0.12.31 — 2026-12-27 — CHSE, CBSE 12, CUET, JEE, NEET and OJEE: 232 third sets written, not published
 - **Published: 0.** The database's free daily limit was used up, so nothing was imported and no live set changed.
 - **Waiting in `content/inbox/` on the owner's PC:** 232 sets, half English and half Odia: CHSE 50, CBSE 12 50, CUET 50, JEE 34, NEET 26, OJEE 22. Topics: eight physics chapters, all ten maths chapters and seven biology chapters of class 12, plus rotation, gravitation and kinetic theory for JEE and NEET. Matching topics share the same questions.

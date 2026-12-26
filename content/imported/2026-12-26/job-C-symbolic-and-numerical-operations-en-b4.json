@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "symbolic-and-numerical-operations",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "If + means ×, − means ÷, × means − and ÷ means +, what is 8 + 6 − 4 ÷ 5 × 3?",
+   "options": [
+    "14",
+    "12",
+    "16",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "8 × 6 ÷ 4 + 5 − 3 = 12 + 2 = 14.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which two signs should be interchanged to make this correct: 24 + 6 ÷ 2 × 3 − 5 = 5?",
+   "options": [
+    "+ and ÷",
+    "+ and −",
+    "× and ÷",
+    "× and −"
+   ],
+   "correct_index": 0,
+   "explanation": "24 ÷ 6 + 2 × 3 − 5 = 4 + 6 − 5 = 5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If a # b = a² − b, what is 7 # (5 # 9)?",
+   "options": [
+    "33",
+    "40",
+    "65",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "5 # 9 = 16; 49 − 16 = 33.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If 5 * 3 = 34 and 7 * 2 = 53, what is 6 * 4?",
+   "options": [
+    "52",
+    "48",
+    "24",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "a² + b²: 36 + 16 = 52.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If 4 @ 6 = 34 and 7 @ 3 = 31, what is 5 @ 8?",
+   "options": [
+    "53",
+    "40",
+    "50",
+    "63"
+   ],
+   "correct_index": 0,
+   "explanation": "a × b + a + b: 24 + 10 = 34, 21 + 10 = 31, 40 + 13 = 53.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is 36 ÷ 4 + 5 × 2 − 7?",
+   "options": [
+    "12",
+    "21",
+    "10",
+    "19"
+   ],
+   "correct_index": 0,
+   "explanation": "9 + 10 − 7 = 12.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If the numbers 6 and 4 are interchanged, what is the value of 6 × 5 + 4 − 8?",
+   "options": [
+    "18",
+    "26",
+    "22",
+    "14"
+   ],
+   "correct_index": 0,
+   "explanation": "4 × 5 + 6 − 8 = 18.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which signs, in order, make this correct: 15 ? 3 ? 4 = 9",
+   "options": [
+    "÷ and +",
+    "× and −",
+    "+ and ÷",
+    "− and ÷"
+   ],
+   "correct_index": 0,
+   "explanation": "15 ÷ 3 + 4 = 5 + 4 = 9.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If P means +, Q means −, R means × and S means ÷, what is 18 S 3 R 4 P 7 Q 5?",
+   "options": [
+    "26",
+    "22",
+    "24",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "18 ÷ 3 × 4 + 7 − 5 = 24 + 2 = 26.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Numbers in each row follow one rule: 3, 5, 16; 4, 6, 25; 7, 2, ?. What replaces the question mark?",
+   "options": [
+    "15",
+    "14",
+    "16",
+    "28"
+   ],
+   "correct_index": 0,
+   "explanation": "a × b + 1: 15 + 1, 24 + 1, 14 + 1 = 15.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Rows: (8, 3, 55), (9, 4, 65), (10, 6, ?). The third number is a² − b². What is the missing number?",
+   "options": [
+    "64",
+    "60",
+    "66",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "100 − 36 = 64.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If \"greater than\" is written as △ and \"less than\" as ▽, which is true?",
+   "options": [
+    "7 × 8 △ 6 × 9",
+    "5 × 9 △ 7 × 7",
+    "12 × 3 ▽ 5 × 7",
+    "4 × 11 ▽ 6 × 7"
+   ],
+   "correct_index": 0,
+   "explanation": "56 is greater than 54, so the first is true.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If 48 ÷ 6 = 8 is written as 48 * 6 = 8 and * keeps the same meaning, what is 91 * 7?",
+   "options": [
+    "13",
+    "12",
+    "14",
+    "84"
+   ],
+   "correct_index": 0,
+   "explanation": "* means division: 91 ÷ 7 = 13.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In each group the third number comes from the first two by one rule: (6, 8, 24), (10, 7, 35), (12, 9, ?). What is missing?",
+   "options": [
+    "54",
+    "108",
+    "42",
+    "63"
+   ],
+   "correct_index": 0,
+   "explanation": "a × b ÷ 2: 48 ÷ 2, 70 ÷ 2, 108 ÷ 2 = 54.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the missing number if 2 → 10, 3 → 30, 4 → 68 and 5 → ?",
+   "options": [
+    "130",
+    "125",
+    "120",
+    "140"
+   ],
+   "correct_index": 0,
+   "explanation": "n³ + n: 8 + 2, 27 + 3, 64 + 4, 125 + 5.",
+   "difficulty": "medium"
+  }
+ ]
+}

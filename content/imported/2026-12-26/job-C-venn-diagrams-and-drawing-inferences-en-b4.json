@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "venn-diagrams-and-drawing-inferences",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Statements: All roses are flowers. All flowers are plants. Conclusions: I. All roses are plants. II. All plants are roses. Which conclusion follows?",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "Roses lie inside flowers, which lie inside plants; the reverse need not be true.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Statements: Some pens are pencils. All pencils are erasers. Conclusions: I. Some pens are erasers. II. All erasers are pencils. Which conclusion follows?",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The pens that are pencils are also erasers; II is not certain.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: No cup is a plate. All plates are bowls. Conclusions: I. No cup is a bowl. II. Some bowls are not cups. Which conclusion follows?",
+   "options": [
+    "Only II follows",
+    "Only I follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The bowls that are plates are not cups, so II follows; other bowls may be cups.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: Some doctors are singers. Some singers are painters. Conclusions: I. Some doctors are painters. II. All painters are singers. Which conclusion follows?",
+   "options": [
+    "Neither I nor II follows",
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow"
+   ],
+   "correct_index": 0,
+   "explanation": "Two 'some' statements give no definite link between doctors and painters.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: All kites are birds. Some birds are not eagles. Conclusions: I. Some kites are not eagles. II. Some birds are kites. Which conclusion follows?",
+   "options": [
+    "Only II follows",
+    "Only I follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "II is the converse of 'All kites are birds'; the birds that are not eagles need not be kites.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: All lamps are bulbs. No bulb is a switch. Conclusions: I. No lamp is a switch. II. No switch is a lamp. Which conclusion follows?",
+   "options": [
+    "Both I and II follow",
+    "Only I follows",
+    "Only II follows",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "Lamps lie inside bulbs, which are fully separate from switches; both forms say the same.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: All papers are books. Some books are maps. Conclusions: I. Some papers are maps. II. No paper is a map. Which conclusion follows?",
+   "options": [
+    "Either I or II follows",
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow"
+   ],
+   "correct_index": 0,
+   "explanation": "Neither is certain alone, but I and II are contradictory, so one of them must be true.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a Venn diagram, how are Mothers, Women and Engineers best shown?",
+   "options": [
+    "Mothers inside Women, and Engineers cutting both",
+    "Three separate circles",
+    "One inside another, all three",
+    "Women inside Mothers, Engineers separate"
+   ],
+   "correct_index": 0,
+   "explanation": "All mothers are women; some mothers and some other women are engineers.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which three things are best shown as one circle inside another inside a third?",
+   "options": [
+    "Cuttack, Odisha, India",
+    "Cow, Dog, Animal",
+    "Rice, Wheat, Maize",
+    "Teacher, Woman, Singer"
+   ],
+   "correct_index": 0,
+   "explanation": "Cuttack is in Odisha, which is in India.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In a class of 60, 35 play cricket, 28 play football and 10 play neither. How many play both?",
+   "options": [
+    "13",
+    "3",
+    "15",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "35 + 28 − (60 − 10) = 13.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Of 90 people, 48 read Odia papers, 40 read English papers and 16 read both. How many read only one kind?",
+   "options": [
+    "56",
+    "72",
+    "88",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "(48 − 16) + (40 − 16) = 32 + 24 = 56.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a survey of 200 people, 110 like tea, 90 like coffee, 70 like milk, 40 like tea and coffee, 30 coffee and milk, 25 tea and milk, and 15 like all three. How many like none?",
+   "options": [
+    "10",
+    "15",
+    "25",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "Union = 270 − 95 + 15 = 190; 200 − 190 = 10.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: Some trees are green things. No green thing is a stone. Conclusions: I. Some trees are not stones. II. No tree is a stone. Which conclusion follows?",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The trees that are green cannot be stones; nothing is said about the other trees.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How is the relation among Pens, Stationery and Vegetables best shown?",
+   "options": [
+    "Pens inside Stationery, Vegetables separate",
+    "All three separate",
+    "All three cutting one another",
+    "Vegetables inside Stationery, Pens separate"
+   ],
+   "correct_index": 0,
+   "explanation": "All pens are stationery; no vegetable is stationery.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: Only birds are parrots. Some birds are pets. Conclusions: I. All parrots are birds. II. Some parrots are pets. Which conclusion follows?",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "'Only birds are parrots' means all parrots are birds; the pet birds need not be parrots.",
+   "difficulty": "hard"
+  }
+ ]
+}

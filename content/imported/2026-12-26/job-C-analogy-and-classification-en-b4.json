@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "analogy-and-classification",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Seismograph : Earthquake :: Odometer : ?",
+   "options": [
+    "Distance travelled",
+    "Fuel level",
+    "Engine heat",
+    "Tyre pressure"
+   ],
+   "correct_index": 0,
+   "explanation": "Each instrument is paired with what it records; an odometer records distance.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Potter : Clay :: Blacksmith : ?",
+   "options": [
+    "Iron",
+    "Gold",
+    "Wood",
+    "Leather"
+   ],
+   "correct_index": 0,
+   "explanation": "Each works with the given material.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Complete the analogy: 7 : 56 :: 9 : ?",
+   "options": [
+    "90",
+    "72",
+    "81",
+    "99"
+   ],
+   "correct_index": 0,
+   "explanation": "n × (n + 1): 7 × 8 = 56, 9 × 10 = 90.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Complete the analogy: 6 : 222 :: 5 : ?",
+   "options": [
+    "130",
+    "125",
+    "120",
+    "150"
+   ],
+   "correct_index": 0,
+   "explanation": "n³ + n: 216 + 6 = 222, 125 + 5 = 130.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Complete the analogy: BDF : CEG :: MOQ : ?",
+   "options": [
+    "NPR",
+    "NPS",
+    "LNP",
+    "OQS"
+   ],
+   "correct_index": 0,
+   "explanation": "Each letter moves one step forward.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Complete the analogy: ACE : ZXV :: BDF : ?",
+   "options": [
+    "YWU",
+    "YXW",
+    "XVT",
+    "YWV"
+   ],
+   "correct_index": 0,
+   "explanation": "Each letter is replaced by its opposite in the alphabet (A↔Z).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Choose the odd one out: Copper, Iron, Bronze, Zinc.",
+   "options": [
+    "Bronze",
+    "Copper",
+    "Iron",
+    "Zinc"
+   ],
+   "correct_index": 0,
+   "explanation": "Bronze is an alloy; the others are elements.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Choose the odd number out: 121, 169, 225, 289.",
+   "options": [
+    "225",
+    "121",
+    "169",
+    "289"
+   ],
+   "correct_index": 0,
+   "explanation": "225 = 15², where 15 is not prime; 11, 13 and 17 are prime.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the odd pair out: 4–64, 5–125, 6–216, 7–333.",
+   "options": [
+    "7–333",
+    "4–64",
+    "5–125",
+    "6–216"
+   ],
+   "correct_index": 0,
+   "explanation": "The second is the cube of the first; 7³ = 343.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the odd group out: PRT, GIK, UWY, CEH.",
+   "options": [
+    "CEH",
+    "PRT",
+    "GIK",
+    "UWY"
+   ],
+   "correct_index": 0,
+   "explanation": "Letters go up by 2, 2 in the others; in CEH the steps are 2, 3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the odd one out: Kidney, Lung, Eye, Heart (think of pairs).",
+   "options": [
+    "Heart",
+    "Kidney",
+    "Lung",
+    "Eye"
+   ],
+   "correct_index": 0,
+   "explanation": "The others occur in pairs in the body.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In each set the numbers follow one rule. Which set is like (4, 9, 25)?",
+   "options": [
+    "(49, 121, 169)",
+    "(9, 16, 25)",
+    "(36, 49, 64)",
+    "(4, 16, 36)"
+   ],
+   "correct_index": 0,
+   "explanation": "All are squares of prime numbers in order: 2, 3, 5 and 7, 11, 13.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In (3, 13, 2), the middle number is 3² + 2². Which set follows the same rule?",
+   "options": [
+    "(6, 52, 4)",
+    "(5, 30, 2)",
+    "(7, 63, 3)",
+    "(8, 72, 4)"
+   ],
+   "correct_index": 0,
+   "explanation": "6² + 4² = 36 + 16 = 52.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Mercury : Sun :: Moon : ?",
+   "options": [
+    "Earth",
+    "Star",
+    "Mars",
+    "Sky"
+   ],
+   "correct_index": 0,
+   "explanation": "Mercury revolves round the Sun; the Moon round the Earth.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the odd number out: 4725, 5463, 8172, 6434.",
+   "options": [
+    "6434",
+    "4725",
+    "5463",
+    "8172"
+   ],
+   "correct_index": 0,
+   "explanation": "The digits of the others add to 18, so they are divisible by 9; 6434 gives 17.",
+   "difficulty": "hard"
+  }
+ ]
+}

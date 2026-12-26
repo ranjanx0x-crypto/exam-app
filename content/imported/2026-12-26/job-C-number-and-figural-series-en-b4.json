@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "number-and-figural-series",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Find the next term: 5, 13, 29, 61, ?",
+   "options": [
+    "125",
+    "122",
+    "123",
+    "127"
+   ],
+   "correct_index": 0,
+   "explanation": "Each term is doubled and 3 is added.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Find the next term: 3, 8, 15, 24, 35, ?",
+   "options": [
+    "48",
+    "46",
+    "45",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "n² − 1: 7² − 1 = 48.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Find the next term: 7, 11, 20, 36, 61, ?",
+   "options": [
+    "97",
+    "96",
+    "100",
+    "94"
+   ],
+   "correct_index": 0,
+   "explanation": "Differences are 4, 9, 16, 25, 36.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the next term: 480, 240, 80, 20, ?",
+   "options": [
+    "4",
+    "5",
+    "10",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "Divide by 2, 3, 4, then 5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the missing term: 2, 3, 6, 15, ?, 157.5",
+   "options": [
+    "45",
+    "42",
+    "48",
+    "52.5"
+   ],
+   "correct_index": 0,
+   "explanation": "Multiply by 1.5, 2, 2.5, 3, 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the next term: 5, 6, 14, 45, 184, ?",
+   "options": [
+    "925",
+    "920",
+    "736",
+    "915"
+   ],
+   "correct_index": 0,
+   "explanation": "×1 + 1, ×2 + 2, ×3 + 3, ×4 + 4, ×5 + 5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the wrong number: 2, 5, 11, 20, 30, 47.",
+   "options": [
+    "30",
+    "20",
+    "11",
+    "47"
+   ],
+   "correct_index": 0,
+   "explanation": "Differences should be 3, 6, 9, 12, 15, so 30 should be 32.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the next term: C, G, K, O, S, ?",
+   "options": [
+    "W",
+    "V",
+    "X",
+    "U"
+   ],
+   "correct_index": 0,
+   "explanation": "Each letter is 4 places ahead.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Find the next term: AZ, CX, EV, GT, ?",
+   "options": [
+    "IR",
+    "IS",
+    "HR",
+    "JQ"
+   ],
+   "correct_index": 0,
+   "explanation": "First letters move +2 and second letters −2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the next term: B2, E5, H8, K11, ?",
+   "options": [
+    "N14",
+    "M13",
+    "N13",
+    "O14"
+   ],
+   "correct_index": 0,
+   "explanation": "Letters and numbers both go up by 3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the next term: JKL, NOP, RST, ?",
+   "options": [
+    "VWX",
+    "UVW",
+    "WXY",
+    "VXZ"
+   ],
+   "correct_index": 0,
+   "explanation": "Each group starts 4 letters after the previous one.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the next term: D4X, F9V, H16T, ?",
+   "options": [
+    "J25R",
+    "J25S",
+    "I25R",
+    "J36R"
+   ],
+   "correct_index": 0,
+   "explanation": "Letters +2 and −2; numbers are 2², 3², 4², 5².",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which letters, in order, fill the blanks: a _ c b _ b c _ a b _ b ?",
+   "options": [
+    "b a b c",
+    "b a c b",
+    "a b b c",
+    "b c a b"
+   ],
+   "correct_index": 0,
+   "explanation": "The block 'abcb' repeats: abcb abcb abcb.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the next term: 1, 1, 2, 6, 24, ?",
+   "options": [
+    "120",
+    "96",
+    "48",
+    "144"
+   ],
+   "correct_index": 0,
+   "explanation": "Multiply by 1, 2, 3, 4, 5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A pattern of matchstick squares in a row uses 4, 7, 10, 13, ... sticks. How many sticks are needed for the 15th figure?",
+   "options": [
+    "46",
+    "45",
+    "48",
+    "60"
+   ],
+   "correct_index": 0,
+   "explanation": "3n + 1 with n = 15 is 46.",
+   "difficulty": "medium"
+  }
+ ]
+}

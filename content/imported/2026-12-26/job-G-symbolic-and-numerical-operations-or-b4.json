@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "symbolic-and-numerical-operations",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "+ ଅର୍ଥ ×, − ଅର୍ଥ ÷, × ଅର୍ଥ − ଓ ÷ ଅର୍ଥ + ହେଲେ 8 + 6 − 4 ÷ 5 × 3 କେତେ?",
+   "options": [
+    "14",
+    "12",
+    "16",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "8 × 6 ÷ 4 + 5 − 3 = 12 + 2 = 14।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "କେଉଁ ଦୁଇଟି ଚିହ୍ନ ଅଦଳବଦଳ କଲେ ସମୀକରଣଟି ଠିକ୍ ହେବ: 24 + 6 ÷ 2 × 3 − 5 = 5?",
+   "options": [
+    "+ ଓ ÷",
+    "+ ଓ −",
+    "× ଓ ÷",
+    "× ଓ −"
+   ],
+   "correct_index": 0,
+   "explanation": "24 ÷ 6 + 2 × 3 − 5 = 4 + 6 − 5 = 5।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "a # b = a² − b ହେଲେ 7 # (5 # 9) କେତେ?",
+   "options": [
+    "33",
+    "40",
+    "65",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "5 # 9 = 16; 49 − 16 = 33।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "5 * 3 = 34 ଓ 7 * 2 = 53 ହେଲେ 6 * 4 କେତେ?",
+   "options": [
+    "52",
+    "48",
+    "24",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "a² + b²: 36 + 16 = 52।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "4 @ 6 = 34 ଓ 7 @ 3 = 31 ହେଲେ 5 @ 8 କେତେ?",
+   "options": [
+    "53",
+    "40",
+    "50",
+    "63"
+   ],
+   "correct_index": 0,
+   "explanation": "a × b + a + b: 24 + 10 = 34, 21 + 10 = 31, 40 + 13 = 53।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "36 ÷ 4 + 5 × 2 − 7 କେତେ?",
+   "options": [
+    "12",
+    "21",
+    "10",
+    "19"
+   ],
+   "correct_index": 0,
+   "explanation": "9 + 10 − 7 = 12।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "6 ଓ 4 ସଂଖ୍ୟା ଦୁଇଟି ଅଦଳବଦଳ କଲେ 6 × 5 + 4 − 8 ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "18",
+    "26",
+    "22",
+    "14"
+   ],
+   "correct_index": 0,
+   "explanation": "4 × 5 + 6 − 8 = 18।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "15 ? 3 ? 4 = 9 କୁ ଠିକ୍ କରିବାକୁ କ୍ରମେ କେଉଁ ଚିହ୍ନ ଲାଗିବ?",
+   "options": [
+    "÷ ଓ +",
+    "× ଓ −",
+    "+ ଓ ÷",
+    "− ଓ ÷"
+   ],
+   "correct_index": 0,
+   "explanation": "15 ÷ 3 + 4 = 5 + 4 = 9।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "P ଅର୍ଥ +, Q ଅର୍ଥ −, R ଅର୍ଥ × ଓ S ଅର୍ଥ ÷ ହେଲେ 18 S 3 R 4 P 7 Q 5 କେତେ?",
+   "options": [
+    "26",
+    "22",
+    "24",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "18 ÷ 3 × 4 + 7 − 5 = 24 + 2 = 26।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପ୍ରତି ଧାଡ଼ିର ସଂଖ୍ୟା ଏକ ନିୟମ ମାନେ: 3, 5, 16; 4, 6, 25; 7, 2, ?। ପ୍ରଶ୍ନଚିହ୍ନ ସ୍ଥାନରେ କ'ଣ ହେବ?",
+   "options": [
+    "15",
+    "14",
+    "16",
+    "28"
+   ],
+   "correct_index": 0,
+   "explanation": "a × b + 1: 15 + 1, 24 + 1, 14 + 1 = 15।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଧାଡ଼ି: (8, 3, 55), (9, 4, 65), (10, 6, ?)। ତୃତୀୟ ସଂଖ୍ୟା a² − b²। ଅନୁପସ୍ଥିତ ସଂଖ୍ୟା କେତେ?",
+   "options": [
+    "64",
+    "60",
+    "66",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "100 − 36 = 64।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "\"ଠାରୁ ବଡ଼\" କୁ △ ଓ \"ଠାରୁ ଛୋଟ\" କୁ ▽ ଲେଖାଗଲେ କେଉଁଟି ସତ?",
+   "options": [
+    "7 × 8 △ 6 × 9",
+    "5 × 9 △ 7 × 7",
+    "12 × 3 ▽ 5 × 7",
+    "4 × 11 ▽ 6 × 7"
+   ],
+   "correct_index": 0,
+   "explanation": "56, 54 ଠାରୁ ବଡ଼, ତେଣୁ ଏହା ସତ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "48 * 6 = 8 ରେ * ର ଯେଉଁ ଅର୍ଥ, ସେହି ଅର୍ଥରେ 91 * 7 କେତେ?",
+   "options": [
+    "13",
+    "12",
+    "14",
+    "84"
+   ],
+   "correct_index": 0,
+   "explanation": "* ଅର୍ଥ ଭାଗ: 91 ÷ 7 = 13।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ପ୍ରତି ଗୁଚ୍ଛରେ ତୃତୀୟ ସଂଖ୍ୟା ପ୍ରଥମ ଦୁଇଟିରୁ ଏକ ନିୟମରେ ମିଳେ: (6, 8, 24), (10, 7, 35), (12, 9, ?)। ଅନୁପସ୍ଥିତ ସଂଖ୍ୟା କେତେ?",
+   "options": [
+    "54",
+    "108",
+    "42",
+    "63"
+   ],
+   "correct_index": 0,
+   "explanation": "a × b ÷ 2: 48 ÷ 2, 70 ÷ 2, 108 ÷ 2 = 54।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2 → 10, 3 → 30, 4 → 68 ହେଲେ 5 → ?",
+   "options": [
+    "130",
+    "125",
+    "120",
+    "140"
+   ],
+   "correct_index": 0,
+   "explanation": "n³ + n: 8 + 2, 27 + 3, 64 + 4, 125 + 5।",
+   "difficulty": "medium"
+  }
+ ]
+}

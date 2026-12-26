@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "coding-decoding-and-jumbling",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "If CHAIR is coded as DIBJS, how is TABLE coded?",
+   "options": [
+    "UBCMF",
+    "UBCME",
+    "SZAKD",
+    "UCBMF"
+   ],
+   "correct_index": 0,
+   "explanation": "Each letter moves one step forward.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If FROG is coded as UILT, how is BIRD coded?",
+   "options": [
+    "YRIW",
+    "YRJW",
+    "XQHV",
+    "YIRW"
+   ],
+   "correct_index": 0,
+   "explanation": "Each letter is replaced by its opposite (A↔Z).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If A = 1, B = 2, ... and the code of a word is the sum of its letters, what is the code of LAMP?",
+   "options": [
+    "42",
+    "41",
+    "43",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "12 + 1 + 13 + 16 = 42.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If ROAD is written as DAOR and MILK as KLIM, how is NEST written?",
+   "options": [
+    "TSEN",
+    "TSNE",
+    "STEN",
+    "NSET"
+   ],
+   "correct_index": 0,
+   "explanation": "The word is written backwards.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code, \"sun is hot\" = \"ka pi lo\", \"tea is good\" = \"mu pi da\" and \"good hot milk\" = \"da lo re\". What is the code for \"sun\"?",
+   "options": [
+    "ka",
+    "pi",
+    "lo",
+    "re"
+   ],
+   "correct_index": 0,
+   "explanation": "\"is\" = pi and \"hot\" = lo, so \"sun\" = ka.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If water is called milk, milk is called tea, tea is called juice and juice is called soup, what does a cow give?",
+   "options": [
+    "Tea",
+    "Milk",
+    "Juice",
+    "Soup"
+   ],
+   "correct_index": 0,
+   "explanation": "A cow gives milk, and milk is called tea.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If GOLD is coded as 7-15-12-4, what word is 19-9-12-11?",
+   "options": [
+    "SILK",
+    "SILT",
+    "MILK",
+    "SINK"
+   ],
+   "correct_index": 0,
+   "explanation": "19 = S, 9 = I, 12 = L, 11 = K.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If PLANT is coded as RNCPV, which word is coded as HNQYGT?",
+   "options": [
+    "FLOWER",
+    "FLOWED",
+    "FLOUTS",
+    "GLOWER"
+   ],
+   "correct_index": 0,
+   "explanation": "Each letter moves two steps forward, so go back two: FLOWER.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If TRAIN is coded as USBJO and then written backwards as OJBSU, how is PLANE coded by the same steps?",
+   "options": [
+    "FOBMQ",
+    "QMBOF",
+    "FOBLQ",
+    "DMZKO"
+   ],
+   "correct_index": 0,
+   "explanation": "PLANE → QMBOF → FOBMQ.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If 5 = A, 6 = B, 7 = C and so on, what does 12 stand for?",
+   "options": [
+    "H",
+    "G",
+    "I",
+    "L"
+   ],
+   "correct_index": 0,
+   "explanation": "12 − 4 = 8, the 8th letter, H.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If PEN = 35 and INK = 34 by adding letter positions, what is BOOK?",
+   "options": [
+    "43",
+    "42",
+    "45",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "2 + 15 + 15 + 11 = 43.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Arrange the letters T, A, W, R, E to form the name of a liquid. What is its middle letter?",
+   "options": [
+    "T",
+    "A",
+    "E",
+    "R"
+   ],
+   "correct_index": 0,
+   "explanation": "The word is WATER and its middle letter is T.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If 'MONDAY' is coded by moving vowels one step back and consonants one step forward, what is the code for 'CLOUD'?",
+   "options": [
+    "DMNTE",
+    "DMPVE",
+    "BKNTC",
+    "DMNVE"
+   ],
+   "correct_index": 0,
+   "explanation": "C→D, L→M, O→N, U→T, D→E.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If 'RIVER' is coded as '@7#5@', which code can stand for 'ERR'?",
+   "options": [
+    "5@@",
+    "@55",
+    "7@@",
+    "5@7"
+   ],
+   "correct_index": 0,
+   "explanation": "R = @ and E = 5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If CAT = 24 and DOG = 26 by adding letter positions, what is the code for COW?",
+   "options": [
+    "41",
+    "40",
+    "38",
+    "43"
+   ],
+   "correct_index": 0,
+   "explanation": "3 + 15 + 23 = 41.",
+   "difficulty": "medium"
+  }
+ ]
+}

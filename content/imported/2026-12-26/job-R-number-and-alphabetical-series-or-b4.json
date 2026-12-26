@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "number-and-alphabetical-series",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ପରବର୍ତ୍ତୀ ପଦ ବାହାର କରନ୍ତୁ: 5, 13, 29, 61, ?",
+   "options": [
+    "125",
+    "122",
+    "123",
+    "127"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତି ପଦକୁ 2 ରେ ଗୁଣି 3 ଯୋଗ କରାଯାଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ପଦ ବାହାର କରନ୍ତୁ: 3, 8, 15, 24, 35, ?",
+   "options": [
+    "48",
+    "46",
+    "45",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "n² − 1: 7² − 1 = 48।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ପଦ ବାହାର କରନ୍ତୁ: 7, 11, 20, 36, 61, ?",
+   "options": [
+    "97",
+    "96",
+    "100",
+    "94"
+   ],
+   "correct_index": 0,
+   "explanation": "ପାର୍ଥକ୍ୟ 4, 9, 16, 25, 36।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ପଦ ବାହାର କରନ୍ତୁ: 480, 240, 80, 20, ?",
+   "options": [
+    "4",
+    "5",
+    "10",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "କ୍ରମେ 2, 3, 4, 5 ଦ୍ୱାରା ଭାଗ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅନୁପସ୍ଥିତ ପଦ ବାହାର କରନ୍ତୁ: 2, 3, 6, 15, ?, 157.5",
+   "options": [
+    "45",
+    "42",
+    "48",
+    "52.5"
+   ],
+   "correct_index": 0,
+   "explanation": "କ୍ରମେ 1.5, 2, 2.5, 3, 3.5 ରେ ଗୁଣନ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ପଦ ବାହାର କରନ୍ତୁ: 5, 6, 14, 45, 184, ?",
+   "options": [
+    "925",
+    "920",
+    "736",
+    "915"
+   ],
+   "correct_index": 0,
+   "explanation": "×1 + 1, ×2 + 2, ×3 + 3, ×4 + 4, ×5 + 5।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଭୁଲ ସଂଖ୍ୟାଟି ବାହାର କରନ୍ତୁ: 2, 5, 11, 20, 30, 47।",
+   "options": [
+    "30",
+    "20",
+    "11",
+    "47"
+   ],
+   "correct_index": 0,
+   "explanation": "ପାର୍ଥକ୍ୟ 3, 6, 9, 12, 15 ହେବା କଥା, ତେଣୁ 30 ସ୍ଥାନରେ 32 ହେବ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ପଦ ବାହାର କରନ୍ତୁ: C, G, K, O, S, ?",
+   "options": [
+    "W",
+    "V",
+    "X",
+    "U"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତି ଅକ୍ଷର 4 ଘର ଆଗକୁ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ପଦ ବାହାର କରନ୍ତୁ: AZ, CX, EV, GT, ?",
+   "options": [
+    "IR",
+    "IS",
+    "HR",
+    "JQ"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରଥମ ଅକ୍ଷର +2 ଓ ଦ୍ୱିତୀୟ ଅକ୍ଷର −2 ଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ପଦ ବାହାର କରନ୍ତୁ: B2, E5, H8, K11, ?",
+   "options": [
+    "N14",
+    "M13",
+    "N13",
+    "O14"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅକ୍ଷର ଓ ସଂଖ୍ୟା ଉଭୟ 3 ବଢ଼ନ୍ତି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ପଦ ବାହାର କରନ୍ତୁ: JKL, NOP, RST, ?",
+   "options": [
+    "VWX",
+    "UVW",
+    "WXY",
+    "VXZ"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତି ଗୁଚ୍ଛ ପୂର୍ବଠାରୁ 4 ଅକ୍ଷର ପରେ ଆରମ୍ଭ ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ପଦ ବାହାର କରନ୍ତୁ: D4X, F9V, H16T, ?",
+   "options": [
+    "J25R",
+    "J25S",
+    "I25R",
+    "J36R"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅକ୍ଷର +2 ଓ −2; ସଂଖ୍ୟା 2², 3², 4², 5²।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କ୍ରମେ କେଉଁ ଅକ୍ଷରଗୁଡ଼ିକ ଶୂନ୍ୟସ୍ଥାନ ପୂରଣ କରିବ: a _ c b _ b c _ a b _ b ?",
+   "options": [
+    "b a b c",
+    "b a c b",
+    "a b b c",
+    "b c a b"
+   ],
+   "correct_index": 0,
+   "explanation": "'abcb' ଗୁଚ୍ଛ ବାରମ୍ବାର ଆସେ: abcb abcb abcb।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ପଦ ବାହାର କରନ୍ତୁ: 1, 1, 2, 6, 24, ?",
+   "options": [
+    "120",
+    "96",
+    "48",
+    "144"
+   ],
+   "correct_index": 0,
+   "explanation": "କ୍ରମେ 1, 2, 3, 4, 5 ରେ ଗୁଣନ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଧାଡ଼ିରେ ଦିଆସିଲି କାଠିର ବର୍ଗ ତିଆରିରେ 4, 7, 10, 13, ... କାଠି ଲାଗେ। 15ତମ ଚିତ୍ର ପାଇଁ କେତେ କାଠି ଦରକାର?",
+   "options": [
+    "46",
+    "45",
+    "48",
+    "60"
+   ],
+   "correct_index": 0,
+   "explanation": "3n + 1, n = 15 ହେଲେ 46।",
+   "difficulty": "medium"
+  }
+ ]
+}

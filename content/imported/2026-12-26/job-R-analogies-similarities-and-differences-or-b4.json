@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "analogies-similarities-and-differences",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ସିସ୍ମୋଗ୍ରାଫ୍ : ଭୂମିକମ୍ପ :: ଓଡୋମିଟର : ?",
+   "options": [
+    "ଅତିକ୍ରାନ୍ତ ଦୂରତା",
+    "ଇନ୍ଧନ ପରିମାଣ",
+    "ଇଞ୍ଜିନ୍‌ର ତାପ",
+    "ଟାୟାର ଚାପ"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତି ଯନ୍ତ୍ର ଯାହା ମାପେ ତାହା ସହ ଯୋଡ଼ି; ଓଡୋମିଟର ଦୂରତା ମାପେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "କୁମ୍ଭାର : ମାଟି :: କମାର : ?",
+   "options": [
+    "ଲୁହା",
+    "ସୁନା",
+    "କାଠ",
+    "ଚମଡ଼ା"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତ୍ୟେକ ସେହି ସାମଗ୍ରୀରେ କାମ କରନ୍ତି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସମ୍ପର୍କ ପୂରଣ କରନ୍ତୁ: 7 : 56 :: 9 : ?",
+   "options": [
+    "90",
+    "72",
+    "81",
+    "99"
+   ],
+   "correct_index": 0,
+   "explanation": "n × (n + 1): 7 × 8 = 56, 9 × 10 = 90।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସମ୍ପର୍କ ପୂରଣ କରନ୍ତୁ: 6 : 222 :: 5 : ?",
+   "options": [
+    "130",
+    "125",
+    "120",
+    "150"
+   ],
+   "correct_index": 0,
+   "explanation": "n³ + n: 216 + 6 = 222, 125 + 5 = 130।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସମ୍ପର୍କ ପୂରଣ କରନ୍ତୁ: BDF : CEG :: MOQ : ?",
+   "options": [
+    "NPR",
+    "NPS",
+    "LNP",
+    "OQS"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତ୍ୟେକ ଅକ୍ଷର ଗୋଟିଏ ଘର ଆଗକୁ ଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସମ୍ପର୍କ ପୂରଣ କରନ୍ତୁ: ACE : ZXV :: BDF : ?",
+   "options": [
+    "YWU",
+    "YXW",
+    "XVT",
+    "YWV"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତ୍ୟେକ ଅକ୍ଷର ବର୍ଣ୍ଣମାଳାର ବିପରୀତ ଅକ୍ଷର ହୁଏ (A↔Z)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଅଲଗାଟି ବାଛନ୍ତୁ: ତମ୍ବା, ଲୁହା, ବ୍ରୋଞ୍ଜ, ଦସ୍ତା।",
+   "options": [
+    "ବ୍ରୋଞ୍ଜ",
+    "ତମ୍ବା",
+    "ଲୁହା",
+    "ଦସ୍ତା"
+   ],
+   "correct_index": 0,
+   "explanation": "ବ୍ରୋଞ୍ଜ ଏକ ମିଶ୍ରଧାତୁ; ଅନ୍ୟଗୁଡ଼ିକ ମୌଳିକ ଧାତୁ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଅଲଗା ସଂଖ୍ୟାଟି ବାଛନ୍ତୁ: 121, 169, 225, 289।",
+   "options": [
+    "225",
+    "121",
+    "169",
+    "289"
+   ],
+   "correct_index": 0,
+   "explanation": "225 = 15², 15 ମୌଳିକ ନୁହେଁ; 11, 13 ଓ 17 ମୌଳିକ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅଲଗା ଯୋଡ଼ିଟି ବାଛନ୍ତୁ: 4–64, 5–125, 6–216, 7–333।",
+   "options": [
+    "7–333",
+    "4–64",
+    "5–125",
+    "6–216"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦ୍ୱିତୀୟଟି ପ୍ରଥମର ଘନ; 7³ = 343।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅଲଗା ଗୁଚ୍ଛଟି ବାଛନ୍ତୁ: PRT, GIK, UWY, CEH।",
+   "options": [
+    "CEH",
+    "PRT",
+    "GIK",
+    "UWY"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅନ୍ୟଗୁଡ଼ିକରେ ବ୍ୟବଧାନ 2, 2; CEH ରେ 2, 3।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅଲଗାଟି ବାଛନ୍ତୁ (ଯୋଡ଼ି ଦୃଷ୍ଟିରୁ): ବୃକ୍‌କ, ଫୁସ୍‌ଫୁସ୍, ଆଖି, ହୃତ୍‌ପିଣ୍ଡ।",
+   "options": [
+    "ହୃତ୍‌ପିଣ୍ଡ",
+    "ବୃକ୍‌କ",
+    "ଫୁସ୍‌ଫୁସ୍",
+    "ଆଖି"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅନ୍ୟଗୁଡ଼ିକ ଶରୀରରେ ଯୋଡ଼ି ଭାବେ ଥାଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ପ୍ରତି ସେଟ୍‌ର ସଂଖ୍ୟା ଏକ ନିୟମ ମାନେ। କେଉଁ ସେଟ୍ (4, 9, 25) ପରି?",
+   "options": [
+    "(49, 121, 169)",
+    "(9, 16, 25)",
+    "(36, 49, 64)",
+    "(4, 16, 36)"
+   ],
+   "correct_index": 0,
+   "explanation": "ସବୁ କ୍ରମିକ ମୌଳିକ ସଂଖ୍ୟାର ବର୍ଗ: 2, 3, 5 ଓ 7, 11, 13।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(3, 13, 2) ରେ ମଝି ସଂଖ୍ୟା 3² + 2²। କେଉଁ ସେଟ୍ ସମାନ ନିୟମ ମାନେ?",
+   "options": [
+    "(6, 52, 4)",
+    "(5, 30, 2)",
+    "(7, 63, 3)",
+    "(8, 72, 4)"
+   ],
+   "correct_index": 0,
+   "explanation": "6² + 4² = 36 + 16 = 52।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ବୁଧ : ସୂର୍ଯ୍ୟ :: ଚନ୍ଦ୍ର : ?",
+   "options": [
+    "ପୃଥିବୀ",
+    "ତାରା",
+    "ମଙ୍ଗଳ",
+    "ଆକାଶ"
+   ],
+   "correct_index": 0,
+   "explanation": "ବୁଧ ସୂର୍ଯ୍ୟ ଚାରିପଟେ, ଚନ୍ଦ୍ର ପୃଥିବୀ ଚାରିପଟେ ଘୂରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅଲଗା ସଂଖ୍ୟାଟି ବାଛନ୍ତୁ: 4725, 5463, 8172, 6434।",
+   "options": [
+    "6434",
+    "4725",
+    "5463",
+    "8172"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅନ୍ୟଗୁଡ଼ିକର ଅଙ୍କର ଯୋଗ 18, ତେଣୁ 9 ଦ୍ୱାରା ବିଭାଜ୍ୟ; 6434 ର ଯୋଗ 17।",
+   "difficulty": "hard"
+  }
+ ]
+}

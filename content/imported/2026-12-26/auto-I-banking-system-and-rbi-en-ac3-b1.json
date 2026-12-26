@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "general-economy-and-banking-awareness",
+ "topicId": "banking-system-and-rbi",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which Act gives the RBI the power to license and supervise banks in India?",
+   "options": [
+    "Banking Regulation Act, 1949",
+    "Companies Act, 2013",
+    "Indian Contract Act, 1872",
+    "SEBI Act, 1992"
+   ],
+   "correct_index": 0,
+   "explanation": "Section 22 of the Banking Regulation Act requires a bank to hold an RBI licence.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which currency notes or coins are issued by the Government of India and not by the RBI?",
+   "options": [
+    "One-rupee notes and all coins",
+    "Two-rupee and five-rupee notes",
+    "All notes below ₹100",
+    "Only commemorative coins"
+   ],
+   "correct_index": 0,
+   "explanation": "The government issues the one-rupee note and coins; the RBI issues all other notes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The committee whose report led to the setting up of Regional Rural Banks in 1975 was headed by:",
+   "options": [
+    "M. Narasimham",
+    "Y. V. Reddy",
+    "Raghuram Rajan",
+    "Nachiket Mor"
+   ],
+   "correct_index": 0,
+   "explanation": "The Narasimham working group of 1975 recommended RRBs for rural credit.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The original shareholding of the Centre, the sponsor bank and the state government in a Regional Rural Bank is in the ratio:",
+   "options": [
+    "50 : 35 : 15",
+    "50 : 15 : 35",
+    "35 : 50 : 15",
+    "51 : 34 : 15"
+   ],
+   "correct_index": 0,
+   "explanation": "The Centre holds 50%, the sponsor bank 35% and the state 15%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these is a function of the RBI?",
+   "options": [
+    "Acting as banker to the government",
+    "Accepting savings deposits from the public",
+    "Collecting income tax",
+    "Regulating insurance companies"
+   ],
+   "correct_index": 0,
+   "explanation": "The RBI manages government accounts and public debt; it does not take deposits from the public.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The minimum reserve system followed by the RBI since 1957 requires it to hold gold and foreign securities worth at least:",
+   "options": [
+    "₹200 crore, of which gold ₹115 crore",
+    "₹115 crore, of which gold ₹85 crore",
+    "₹400 crore, of which gold ₹200 crore",
+    "₹500 crore, all in gold"
+   ],
+   "correct_index": 0,
+   "explanation": "Notes are issued against a minimum reserve of ₹200 crore, with ₹115 crore in gold.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "State Bank of India was formed in 1955 by taking over the:",
+   "options": [
+    "Imperial Bank of India",
+    "Bank of Bengal",
+    "Central Bank of India",
+    "Oudh Commercial Bank"
+   ],
+   "correct_index": 0,
+   "explanation": "The Imperial Bank itself was formed in 1921 by merging the three Presidency Banks.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A bank listed in the Second Schedule of the RBI Act, 1934 is called a:",
+   "options": [
+    "scheduled bank",
+    "payments bank",
+    "merchant bank",
+    "lead bank"
+   ],
+   "correct_index": 0,
+   "explanation": "Scheduled banks can borrow from the RBI and must keep CRR with it.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Under the Lead Bank Scheme, a lead bank is assigned to each:",
+   "options": [
+    "district",
+    "gram panchayat",
+    "railway zone",
+    "assembly constituency"
+   ],
+   "correct_index": 0,
+   "explanation": "The scheme, begun in 1969, makes one bank coordinate credit in a district.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which institution was set up in 1982 for the development of agriculture and rural credit?",
+   "options": [
+    "NABARD",
+    "SIDBI",
+    "EXIM Bank",
+    "NHB"
+   ],
+   "correct_index": 0,
+   "explanation": "NABARD was set up on 12 July 1982 on the advice of the Sivaraman Committee.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A bank has net demand and time liabilities of ₹5,000 crore. If CRR is 4% and SLR is 18%, how much is left for lending and other uses?",
+   "options": [
+    "₹3,900 crore",
+    "₹4,100 crore",
+    "₹4,800 crore",
+    "₹1,100 crore"
+   ],
+   "correct_index": 0,
+   "explanation": "Reserves are 22% of 5,000 = ₹1,100 crore, so ₹3,900 crore is left.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The scheme under which a customer can complain free of cost to the RBI against a deficiency in bank service is the:",
+   "options": [
+    "Ombudsman Scheme",
+    "Lead Bank Scheme",
+    "Liberalised Remittance Scheme",
+    "Service Area Approach"
+   ],
+   "correct_index": 0,
+   "explanation": "An ombudsman settles customer complaints that the bank has not resolved.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which statement about cooperative banks in India is correct?",
+   "options": [
+    "They are registered under cooperative laws, and the RBI regulates their banking business",
+    "They are outside the control of the RBI in every matter",
+    "Their deposits are not insured by DICGC",
+    "They can only lend to state governments"
+   ],
+   "correct_index": 0,
+   "explanation": "Control is shared: cooperative law covers registration, the RBI covers banking; eligible deposits are insured.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "SLR differs from CRR because SLR is kept:",
+   "options": [
+    "by the bank itself in liquid assets",
+    "with the RBI in cash only",
+    "with NABARD as deposits",
+    "with the stock exchange as margin"
+   ],
+   "correct_index": 0,
+   "explanation": "CRR is cash kept with the RBI; SLR assets such as government securities stay with the bank.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "When the RBI restricts a weak bank's lending, branch expansion and dividends until its capital and bad loans improve, this is called:",
+   "options": [
+    "Prompt Corrective Action",
+    "Open Market Operation",
+    "Moral suasion",
+    "Priority sector lending"
+   ],
+   "correct_index": 0,
+   "explanation": "The PCA framework is triggered by weak capital, asset quality or leverage.",
+   "difficulty": "hard"
+  }
+ ]
+}

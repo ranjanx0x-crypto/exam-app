@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "general-economy-and-banking-awareness",
+ "topicId": "financial-awareness-and-banking-terms",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A cheque presented after its period of validity is called a:",
+   "options": [
+    "stale cheque",
+    "bearer cheque",
+    "crossed cheque",
+    "ante-dated cheque"
+   ],
+   "correct_index": 0,
+   "explanation": "Cheques are valid for three months; after that banks refuse them as stale.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A charge on movable goods while the borrower keeps possession, as with a vehicle loan, is:",
+   "options": [
+    "hypothecation",
+    "mortgage",
+    "lien",
+    "assignment"
+   ],
+   "correct_index": 0,
+   "explanation": "In hypothecation the borrower keeps the goods; a mortgage is on immovable property.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A bank's right to keep a customer's goods or securities until dues are paid is known as:",
+   "options": [
+    "lien",
+    "garnishee order",
+    "bailment for hire",
+    "subrogation"
+   ],
+   "correct_index": 0,
+   "explanation": "Banks normally have a general lien on securities that come to them in the course of business.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In banking, NBFC stands for:",
+   "options": [
+    "Non-Banking Financial Company",
+    "National Bank for Financial Credit",
+    "New Banking Finance Corporation",
+    "Non-Business Finance Centre"
+   ],
+   "correct_index": 0,
+   "explanation": "NBFCs lend and invest but cannot accept demand deposits.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "After a loan becomes an NPA, for how long is it classed as a sub-standard asset?",
+   "options": [
+    "Up to 12 months",
+    "Up to 90 days",
+    "Up to 24 months",
+    "Up to 36 months"
+   ],
+   "correct_index": 0,
+   "explanation": "An NPA is sub-standard for up to 12 months and then becomes doubtful.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Special Mention Account category SMA-1 covers loans overdue for:",
+   "options": [
+    "31 to 60 days",
+    "1 to 30 days",
+    "61 to 90 days",
+    "more than 90 days"
+   ],
+   "correct_index": 0,
+   "explanation": "SMA-0 is up to 30 days, SMA-1 is 31–60 and SMA-2 is 61–90 days.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An account that has had no customer transaction for over two years is classed as:",
+   "options": [
+    "inoperative",
+    "frozen",
+    "overdrawn",
+    "nominal"
+   ],
+   "correct_index": 0,
+   "explanation": "Savings and current accounts with no customer transaction for over two years become inoperative.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A bank's interest income is ₹900 crore, interest expense ₹600 crore and average earning assets ₹10,000 crore. Its net interest margin is:",
+   "options": [
+    "3%",
+    "9%",
+    "6%",
+    "1.5%"
+   ],
+   "correct_index": 0,
+   "explanation": "NIM = (900 − 600)/10,000 = 3%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A letter of credit in trade is a:",
+   "options": [
+    "bank's promise to pay the seller if documents are in order",
+    "letter asking a customer to repay a loan",
+    "certificate of a customer's credit score",
+    "receipt for goods stored in a warehouse"
+   ],
+   "correct_index": 0,
+   "explanation": "The buyer's bank undertakes to pay, which lowers the seller's risk.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "NOSTRO account means:",
+   "options": [
+    "an account an Indian bank keeps with a foreign bank in foreign currency",
+    "an account a foreign bank keeps in India in rupees",
+    "a joint account of husband and wife",
+    "a zero-balance savings account"
+   ],
+   "correct_index": 0,
+   "explanation": "Nostro is 'our account with you'; vostro is 'your account with us'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Credit score reports of individuals in India are prepared by companies such as:",
+   "options": [
+    "CIBIL",
+    "NSDL",
+    "NPCI",
+    "DICGC"
+   ],
+   "correct_index": 0,
+   "explanation": "TransUnion CIBIL is a credit information company; its scores run from 300 to 900.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A bank has risk-weighted assets of ₹2,000 crore, Tier 1 capital of ₹180 crore and Tier 2 capital of ₹60 crore. Its capital adequacy ratio is:",
+   "options": [
+    "12%",
+    "9%",
+    "3%",
+    "15%"
+   ],
+   "correct_index": 0,
+   "explanation": "(180 + 60)/2,000 × 100 = 12%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A cheque is dishonoured. Under the Negotiable Instruments Act, the payee must send a demand notice to the drawer within how many days of learning this from the bank?",
+   "options": [
+    "30 days",
+    "7 days",
+    "60 days",
+    "90 days"
+   ],
+   "correct_index": 0,
+   "explanation": "Section 138 gives 30 days for the notice, and the drawer then has 15 days to pay.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Interest on a savings account in Indian banks is calculated on the:",
+   "options": [
+    "daily balance",
+    "lowest balance of the year",
+    "opening balance of the month",
+    "average of two months"
+   ],
+   "correct_index": 0,
+   "explanation": "Since April 2010 interest has been worked out on the daily balance.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which charge is created on immovable property such as land?",
+   "options": [
+    "Mortgage",
+    "Pledge",
+    "Hypothecation",
+    "Set-off"
+   ],
+   "correct_index": 0,
+   "explanation": "Pledge and hypothecation apply to movable goods; a mortgage applies to land and buildings.",
+   "difficulty": "hard"
+  }
+ ]
+}

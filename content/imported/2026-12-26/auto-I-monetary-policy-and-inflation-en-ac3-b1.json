@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "general-economy-and-banking-awareness",
+ "topicId": "monetary-policy-and-inflation",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "When the RBI absorbs money from banks for a short time against government securities, the rate used is the:",
+   "options": [
+    "reverse repo rate",
+    "repo rate",
+    "bank rate",
+    "base rate"
+   ],
+   "correct_index": 0,
+   "explanation": "Reverse repo is the opposite of repo: banks park funds with the RBI.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which of these is a qualitative (selective) credit control tool?",
+   "options": [
+    "Margin requirement",
+    "Cash Reserve Ratio",
+    "Open market operations",
+    "Repo rate"
+   ],
+   "correct_index": 0,
+   "explanation": "Margins affect credit for particular uses; the other tools affect the total volume of credit.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Consumer Price Index (Combined) is released every month by the:",
+   "options": [
+    "National Statistical Office",
+    "Reserve Bank of India",
+    "Finance Commission",
+    "Office of the Economic Adviser"
+   ],
+   "correct_index": 0,
+   "explanation": "NSO releases CPI; the Office of the Economic Adviser releases WPI.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the CPI rises from 160 to 168 in a year, the inflation rate is:",
+   "options": [
+    "5%",
+    "8%",
+    "4.76%",
+    "6%"
+   ],
+   "correct_index": 0,
+   "explanation": "(168 − 160)/160 × 100 = 5%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The nominal interest rate on a deposit is 7% and inflation is 5.5%. The approximate real interest rate is:",
+   "options": [
+    "1.5%",
+    "12.5%",
+    "2.5%",
+    "−1.5%"
+   ],
+   "correct_index": 0,
+   "explanation": "Real rate ≈ nominal rate − inflation = 7 − 5.5 = 1.5%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Core inflation is measured by leaving out:",
+   "options": [
+    "food and fuel prices",
+    "housing and clothing prices",
+    "the prices of all services",
+    "the prices of imported goods only"
+   ],
+   "correct_index": 0,
+   "explanation": "Food and fuel prices swing a lot, so removing them shows the lasting trend.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Monetary Policy Committee is said to have failed to meet its target if average inflation stays outside the tolerance band for:",
+   "options": [
+    "three quarters in a row",
+    "one month",
+    "two months in a row",
+    "two years in a row"
+   ],
+   "correct_index": 0,
+   "explanation": "The RBI must then report the reasons and remedies to the central government.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A policy stance in which the central bank wants to increase the money supply to support growth is called:",
+   "options": [
+    "accommodative",
+    "hawkish",
+    "contractionary",
+    "sterilised"
+   ],
+   "correct_index": 0,
+   "explanation": "An accommodative stance means rates may be cut; a hawkish one gives priority to fighting inflation.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In the RBI's liquidity corridor used since April 2022, the floor and the ceiling are respectively the:",
+   "options": [
+    "SDF rate and MSF rate",
+    "repo rate and bank rate",
+    "MSF rate and SDF rate",
+    "CRR and SLR"
+   ],
+   "correct_index": 0,
+   "explanation": "The Standing Deposit Facility is the floor, the Marginal Standing Facility the ceiling, and repo lies between.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A very fast rise in prices, in which money loses its value within days, is called:",
+   "options": [
+    "hyperinflation",
+    "creeping inflation",
+    "reflation",
+    "disinflation"
+   ],
+   "correct_index": 0,
+   "explanation": "Germany in 1923 is a well-known example of hyperinflation.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which measure of money includes currency with the public and demand deposits, but not time deposits?",
+   "options": [
+    "M1",
+    "M3",
+    "M4",
+    "Reserve money (M0)"
+   ],
+   "correct_index": 0,
+   "explanation": "M1 is narrow money; adding the time deposits of banks gives M3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Selling government bonds to take out the extra rupees created when the RBI buys dollars is known as:",
+   "options": [
+    "sterilisation",
+    "devaluation",
+    "monetisation",
+    "disinvestment"
+   ],
+   "correct_index": 0,
+   "explanation": "It cancels the effect of foreign exchange purchases on domestic money supply.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Reserve money is ₹40 lakh crore and the money multiplier is 5.5. Broad money (M3) is:",
+   "options": [
+    "₹220 lakh crore",
+    "₹45.5 lakh crore",
+    "₹7.27 lakh crore",
+    "₹200 lakh crore"
+   ],
+   "correct_index": 0,
+   "explanation": "M3 = money multiplier × reserve money = 5.5 × 40 = 220.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which group is hurt most by unexpected inflation?",
+   "options": [
+    "Pensioners with a fixed income",
+    "Traders holding large stocks",
+    "People who owe fixed-rate loans",
+    "Owners of land and houses"
+   ],
+   "correct_index": 0,
+   "explanation": "A fixed money income buys less as prices rise.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In India the meetings of the Monetary Policy Committee must be held at least:",
+   "options": [
+    "four times a year",
+    "once a year",
+    "once a month",
+    "twice a month"
+   ],
+   "correct_index": 0,
+   "explanation": "The RBI Act requires at least four meetings a year; in practice six are usually held.",
+   "difficulty": "easy"
+  }
+ ]
+}

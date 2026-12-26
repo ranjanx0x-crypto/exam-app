@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "general-economy-and-banking-awareness",
+ "topicId": "financial-markets-and-institutions",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The organisation that holds shares and bonds of investors in electronic form is a:",
+   "options": [
+    "depository",
+    "stock broker",
+    "credit rating agency",
+    "clearing bank"
+   ],
+   "correct_index": 0,
+   "explanation": "India's two depositories are NSDL and CDSL.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The Nifty 50 is the main index of the:",
+   "options": [
+    "National Stock Exchange",
+    "Bombay Stock Exchange",
+    "Multi Commodity Exchange",
+    "Calcutta Stock Exchange"
+   ],
+   "correct_index": 0,
+   "explanation": "Nifty 50 tracks 50 large companies listed on the NSE.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Buying or selling shares on the basis of secret company information is called:",
+   "options": [
+    "insider trading",
+    "short selling",
+    "arbitrage",
+    "hedging"
+   ],
+   "correct_index": 0,
+   "explanation": "It is an offence under SEBI rules because other investors do not have the information.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Buying an asset in one market and selling it at once in another at a higher price is:",
+   "options": [
+    "arbitrage",
+    "underwriting",
+    "hedging",
+    "securitisation"
+   ],
+   "correct_index": 0,
+   "explanation": "Arbitrage earns from the price gap between markets.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A bond with face value ₹1,000 and a 9% coupon is selling at ₹900. Its current yield is:",
+   "options": [
+    "10%",
+    "9%",
+    "8.1%",
+    "11.1%"
+   ],
+   "correct_index": 0,
+   "explanation": "Current yield = yearly coupon ÷ price = 90/900 = 10%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The regulator of insurance companies in India is:",
+   "options": [
+    "IRDAI",
+    "SEBI",
+    "PFRDA",
+    "NHB"
+   ],
+   "correct_index": 0,
+   "explanation": "IRDAI was set up under the IRDA Act, 1999.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The Net Asset Value (NAV) of a mutual fund is its:",
+   "options": [
+    "value of assets less liabilities, per unit",
+    "yearly dividend per unit",
+    "face value per unit",
+    "fee charged by the manager"
+   ],
+   "correct_index": 0,
+   "explanation": "NAV = (assets − liabilities) ÷ number of units.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A fund has assets of ₹520 crore, liabilities of ₹20 crore and 25 crore units. Its NAV per unit is:",
+   "options": [
+    "₹20",
+    "₹20.80",
+    "₹21.60",
+    "₹25"
+   ],
+   "correct_index": 0,
+   "explanation": "(520 − 20)/25 = ₹20.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The market in which banks lend to one another for one day is the:",
+   "options": [
+    "call money market",
+    "capital market",
+    "commodity market",
+    "bullion market"
+   ],
+   "correct_index": 0,
+   "explanation": "Call money is overnight; notice money runs from 2 to 14 days.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A certificate of deposit is issued by:",
+   "options": [
+    "banks, to raise short-term funds",
+    "the central government only",
+    "stock exchanges",
+    "insurance companies"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a negotiable money market instrument that a bank issues against a deposit.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A contract that gives the buyer the right, but not the duty, to sell an asset at a fixed price is a:",
+   "options": [
+    "put option",
+    "call option",
+    "futures contract",
+    "currency swap"
+   ],
+   "correct_index": 0,
+   "explanation": "A put gives the right to sell, a call the right to buy; in futures both sides are bound.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which institution mainly provides refinance and support to micro, small and medium enterprises?",
+   "options": [
+    "SIDBI",
+    "NHB",
+    "EXIM Bank",
+    "IRDAI"
+   ],
+   "correct_index": 0,
+   "explanation": "SIDBI was set up in 1990 with its head office in Lucknow.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A rights issue is an offer of new shares to:",
+   "options": [
+    "existing shareholders",
+    "the general public for the first time",
+    "foreign banks only",
+    "the company's lenders only"
+   ],
+   "correct_index": 0,
+   "explanation": "Shareholders are offered shares in proportion to what they already hold.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A 91-day Treasury bill of face value ₹100 is issued at ₹98.50. The gain to an investor who holds it to maturity is:",
+   "options": [
+    "₹1.50 and no separate interest",
+    "₹1.50 plus coupon interest",
+    "₹98.50 plus a bonus",
+    "nothing, as T-bills carry no return"
+   ],
+   "correct_index": 0,
+   "explanation": "T-bills pay no coupon; the return is the discount, 100 − 98.50 = ₹1.50.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A person who expects share prices to rise is called a:",
+   "options": [
+    "bull",
+    "bear",
+    "stag",
+    "lame duck"
+   ],
+   "correct_index": 0,
+   "explanation": "Bulls buy in the hope of selling at a higher price.",
+   "difficulty": "easy"
+  }
+ ]
+}

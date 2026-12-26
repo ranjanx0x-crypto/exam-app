@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "reasoning-ability",
+ "topicId": "inequality",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Statement: S ≤ Q < M ≤ G = J ≤ H. Conclusions: I. H > S II. G < S. Which is correct?",
+   "options": [
+    "Only conclusion I is true",
+    "Neither conclusion I nor II is true",
+    "Only conclusion II is true",
+    "Both conclusions I and II are true"
+   ],
+   "correct_index": 0,
+   "explanation": "The statement gives: H > S; G > S.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: L = C > R ≥ P ≥ D < A. Conclusions: I. P ≥ A II. D < L. Which is correct?",
+   "options": [
+    "Only conclusion II is true",
+    "Both conclusions I and II are true",
+    "Neither conclusion I nor II is true",
+    "Only conclusion I is true"
+   ],
+   "correct_index": 0,
+   "explanation": "The statement gives: P and A have no fixed relation; D < L.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: H = S > M ≥ T ≤ N ≤ G. Conclusions: I. S < G II. S < T. Which is correct?",
+   "options": [
+    "Neither conclusion I nor II is true",
+    "Either conclusion I or II is true",
+    "Both conclusions I and II are true",
+    "Only conclusion I is true"
+   ],
+   "correct_index": 0,
+   "explanation": "The statement gives: S and G have no fixed relation; S > T.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: F < C ≤ M < U ≤ V = N. Conclusions: I. N > F II. V > C. Which is correct?",
+   "options": [
+    "Both conclusions I and II are true",
+    "Only conclusion II is true",
+    "Either conclusion I or II is true",
+    "Only conclusion I is true"
+   ],
+   "correct_index": 0,
+   "explanation": "The statement gives: N > F; V > C.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: A = V < K ≤ W ≤ E ≥ J. Conclusions: I. W > J II. W ≤ J. Which is correct?",
+   "options": [
+    "Either conclusion I or II is true",
+    "Only conclusion I is true",
+    "Both conclusions I and II are true",
+    "Only conclusion II is true"
+   ],
+   "correct_index": 0,
+   "explanation": "W and J have no fixed relation; the two conclusions together cover every possible case, so one must be true.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: E ≥ B > H > L ≤ V < W. Conclusions: I. H ≥ W II. V < E. Which is correct?",
+   "options": [
+    "Neither conclusion I nor II is true",
+    "Only conclusion I is true",
+    "Both conclusions I and II are true",
+    "Only conclusion II is true"
+   ],
+   "correct_index": 0,
+   "explanation": "The statement gives: H and W have no fixed relation; V and E have no fixed relation.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: R ≤ A ≤ H ≤ M = Q > G. Conclusions: I. H ≥ R II. G ≤ A. Which is correct?",
+   "options": [
+    "Only conclusion I is true",
+    "Only conclusion II is true",
+    "Either conclusion I or II is true",
+    "Both conclusions I and II are true"
+   ],
+   "correct_index": 0,
+   "explanation": "The statement gives: H ≥ R; G and A have no fixed relation.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: F = B ≥ V ≥ Q ≥ L < S. Conclusions: I. S ≥ B II. L ≤ V. Which is correct?",
+   "options": [
+    "Only conclusion II is true",
+    "Either conclusion I or II is true",
+    "Only conclusion I is true",
+    "Both conclusions I and II are true"
+   ],
+   "correct_index": 0,
+   "explanation": "The statement gives: S and B have no fixed relation; L ≤ V.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: R > K ≥ D > L = T ≥ Q. Conclusions: I. Q ≤ L II. D < R. Which is correct?",
+   "options": [
+    "Both conclusions I and II are true",
+    "Neither conclusion I nor II is true",
+    "Only conclusion II is true",
+    "Only conclusion I is true"
+   ],
+   "correct_index": 0,
+   "explanation": "The statement gives: Q ≤ L; D < R.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: N ≥ P ≥ S = V ≤ L < G. Conclusions: I. P > V II. P ≤ V. Which is correct?",
+   "options": [
+    "Either conclusion I or II is true",
+    "Both conclusions I and II are true",
+    "Neither conclusion I nor II is true",
+    "Only conclusion I is true"
+   ],
+   "correct_index": 0,
+   "explanation": "P ≥ V; the two conclusions together cover every possible case, so one must be true.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: A = S > J ≥ G > F ≤ L. Conclusions: I. L ≤ A II. S < G. Which is correct?",
+   "options": [
+    "Neither conclusion I nor II is true",
+    "Both conclusions I and II are true",
+    "Only conclusion II is true",
+    "Either conclusion I or II is true"
+   ],
+   "correct_index": 0,
+   "explanation": "The statement gives: L and A have no fixed relation; S > G.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: W < V < K ≤ C ≤ E > T. Conclusions: I. T ≤ W II. W < K. Which is correct?",
+   "options": [
+    "Only conclusion II is true",
+    "Only conclusion I is true",
+    "Either conclusion I or II is true",
+    "Neither conclusion I nor II is true"
+   ],
+   "correct_index": 0,
+   "explanation": "The statement gives: T and W have no fixed relation; W < K.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: S ≤ N < P = W ≤ T > V. Conclusions: I. S < P II. P > V. Which is correct?",
+   "options": [
+    "Only conclusion I is true",
+    "Only conclusion II is true",
+    "Either conclusion I or II is true",
+    "Neither conclusion I nor II is true"
+   ],
+   "correct_index": 0,
+   "explanation": "The statement gives: S < P; P and V have no fixed relation.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: B ≥ N = J > T ≥ P > M. Conclusions: I. B ≥ J II. T > M. Which is correct?",
+   "options": [
+    "Both conclusions I and II are true",
+    "Either conclusion I or II is true",
+    "Only conclusion II is true",
+    "Neither conclusion I nor II is true"
+   ],
+   "correct_index": 0,
+   "explanation": "The statement gives: B ≥ J; T > M.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: Q ≥ S > A > F < V ≤ B. Conclusions: I. S > B II. S ≤ B. Which is correct?",
+   "options": [
+    "Either conclusion I or II is true",
+    "Only conclusion I is true",
+    "Only conclusion II is true",
+    "Neither conclusion I nor II is true"
+   ],
+   "correct_index": 0,
+   "explanation": "S and B have no fixed relation; the two conclusions together cover every possible case, so one must be true.",
+   "difficulty": "hard"
+  }
+ ]
+}

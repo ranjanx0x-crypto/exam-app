@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-calculus-geometry-and-others",
+ "topicId": "coordinate-geometry",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The slope of the line 5x − 2y + 7 = 0 is:",
+   "options": [
+    "5/2",
+    "−5/2",
+    "2/5",
+    "7/2"
+   ],
+   "correct_index": 0,
+   "explanation": "y = (5x + 7)/2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The equation of the circle with (1, 2) and (5, 6) as ends of a diameter is:",
+   "options": [
+    "x² + y² − 6x − 8y + 17 = 0",
+    "x² + y² − 6x − 8y + 25 = 0",
+    "x² + y² + 6x + 8y + 17 = 0",
+    "x² + y² − 3x − 4y + 17 = 0"
+   ],
+   "correct_index": 0,
+   "explanation": "(x − 1)(x − 5) + (y − 2)(y − 6) = 0.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The foci of 9x² + 25y² = 225 are:",
+   "options": [
+    "(±4, 0)",
+    "(0, ±4)",
+    "(±3, 0)",
+    "(±5, 0)"
+   ],
+   "correct_index": 0,
+   "explanation": "a² = 25, b² = 9 and c² = 16.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The distance of the point (3, −2) from 4x − 3y + 2 = 0 is:",
+   "options": [
+    "4",
+    "2",
+    "5",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "|12 + 6 + 2|/5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The lines x + 2y = 3, 2x − y = 1 and kx + y = 5 are concurrent for k =",
+   "options": [
+    "4",
+    "5",
+    "3",
+    "−4"
+   ],
+   "correct_index": 0,
+   "explanation": "The first two meet at (1, 1).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The end points of the latus rectum of y² = 8x are:",
+   "options": [
+    "(2, ±4)",
+    "(4, ±2)",
+    "(2, ±8)",
+    "(0, ±4)"
+   ],
+   "correct_index": 0,
+   "explanation": "a = 2: (a, ±2a).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The centroid of the triangle (1, 4), (3, −2), (5, 7) is:",
+   "options": [
+    "(3, 3)",
+    "(9, 9)",
+    "(3, 13/3)",
+    "(4, 3)"
+   ],
+   "correct_index": 0,
+   "explanation": "Average the coordinates.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The line 3x + 4y = k touches the circle x² + y² = 4 when k is:",
+   "options": [
+    "±10",
+    "±20",
+    "±5",
+    "±4"
+   ],
+   "correct_index": 0,
+   "explanation": "|k|/5 = 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The equation of the tangent to x² + y² = 25 at (3, 4) is:",
+   "options": [
+    "3x + 4y = 25",
+    "4x + 3y = 25",
+    "3x − 4y = 25",
+    "3x + 4y = 5"
+   ],
+   "correct_index": 0,
+   "explanation": "xx₁ + yy₁ = r².",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The intercepts of 2x + 5y = 20 on the axes are:",
+   "options": [
+    "10 and 4",
+    "2 and 5",
+    "4 and 10",
+    "20 and 20"
+   ],
+   "correct_index": 0,
+   "explanation": "Put y = 0, then x = 0.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The asymptotes of x²/16 − y²/9 = 1 are:",
+   "options": [
+    "y = ±(3/4)x",
+    "y = ±(4/3)x",
+    "y = ±(9/16)x",
+    "y = ±x"
+   ],
+   "correct_index": 0,
+   "explanation": "y = ±(b/a)x.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The circles x² + y² = 9 and (x − 5)² + y² = 4:",
+   "options": [
+    "touch externally",
+    "touch internally",
+    "cut at two points",
+    "do not meet"
+   ],
+   "correct_index": 0,
+   "explanation": "The distance 5 equals 3 + 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The locus of a point equidistant from (2, 0) and the line x = −2 is:",
+   "options": [
+    "y² = 8x",
+    "y² = 4x",
+    "x² = 8y",
+    "y² = −8x"
+   ],
+   "correct_index": 0,
+   "explanation": "A parabola with a = 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The directrix of the parabola x² = 16y is:",
+   "options": [
+    "y = −4",
+    "y = 4",
+    "x = −4",
+    "x = 4"
+   ],
+   "correct_index": 0,
+   "explanation": "4a = 16.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The area of the triangle formed by 3x + 4y = 24 and the axes is:",
+   "options": [
+    "24",
+    "48",
+    "12",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "½ × 8 × 6.",
+   "difficulty": "hard"
+  }
+ ]
+}

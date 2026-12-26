@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-algebra",
+ "topicId": "sequence-and-series",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The sum of all natural numbers between 100 and 200 divisible by 9 is:",
+   "options": [
+    "1,683",
+    "1,530",
+    "1,782",
+    "1,881"
+   ],
+   "correct_index": 0,
+   "explanation": "11 terms from 108 to 198.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The common ratio of the GP 5, −10, 20, … is:",
+   "options": [
+    "−2",
+    "2",
+    "−1/2",
+    "−15"
+   ],
+   "correct_index": 0,
+   "explanation": "−10/5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The sum of the first n terms of a GP 3, 6, 12, … is 381. n is:",
+   "options": [
+    "7",
+    "6",
+    "8",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "3(2ⁿ − 1) = 381.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If the AM of two positive numbers is 13 and the GM is 12, the numbers are:",
+   "options": [
+    "18 and 8",
+    "16 and 9",
+    "20 and 6",
+    "14 and 12"
+   ],
+   "correct_index": 0,
+   "explanation": "Sum 26 and product 144.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The sum 1·2 + 2·3 + 3·4 + … + 10·11 is:",
+   "options": [
+    "440",
+    "385",
+    "495",
+    "330"
+   ],
+   "correct_index": 0,
+   "explanation": "n(n + 1)(n + 2)/3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The 10th term of the HP 1/2, 1/5, 1/8, … is:",
+   "options": [
+    "1/29",
+    "1/32",
+    "1/26",
+    "1/30"
+   ],
+   "correct_index": 0,
+   "explanation": "The 10th term of 2, 5, 8, … is 29.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A ball dropped from 16 m rebounds to half its height each time. The total distance travelled is:",
+   "options": [
+    "48 m",
+    "32 m",
+    "64 m",
+    "40 m"
+   ],
+   "correct_index": 0,
+   "explanation": "16 + 2 × 16.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The sum of n terms of 5 + 55 + 555 + … for n = 3 is 615. The general sum is:",
+   "options": [
+    "(5/9)[10(10ⁿ − 1)/9 − n]",
+    "(5/9)[(10ⁿ − 1)/9 − n]",
+    "(5/81)(10ⁿ − 1)",
+    "5(10ⁿ − 1)/9"
+   ],
+   "correct_index": 0,
+   "explanation": "For n = 3 it gives (5/9)(1,110 − 3) = 615.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If x, y, z are in GP, then log x, log y, log z are in:",
+   "options": [
+    "AP",
+    "GP",
+    "HP",
+    "neither"
+   ],
+   "correct_index": 0,
+   "explanation": "2 log y = log x + log z.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of terms in the GP 3, 9, 27, …, 2,187 is:",
+   "options": [
+    "7",
+    "6",
+    "8",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "3⁷ = 2,187.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The sum to infinity of 1 + 3/4 + 9/16 + … is:",
+   "options": [
+    "4",
+    "3",
+    "7/4",
+    "∞"
+   ],
+   "correct_index": 0,
+   "explanation": "1/(1 − 3/4).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The sum of three numbers in GP is 14 and their product is 64. The greatest is:",
+   "options": [
+    "8",
+    "4",
+    "16",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "The middle one is 4: 2, 4, 8.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two geometric means between 2 and 54 are:",
+   "options": [
+    "6, 18",
+    "18, 36",
+    "8, 32",
+    "12, 24"
+   ],
+   "correct_index": 0,
+   "explanation": "r³ = 27.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For positive a and b, the order of AM, GM and HM is:",
+   "options": [
+    "AM ≥ GM ≥ HM",
+    "HM ≥ GM ≥ AM",
+    "GM ≥ AM ≥ HM",
+    "AM ≥ HM ≥ GM"
+   ],
+   "correct_index": 0,
+   "explanation": "Equality holds when a = b.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In an AP the pth term is q and the qth term is p. The (p + q)th term is:",
+   "options": [
+    "0",
+    "p + q",
+    "pq",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "The common difference is −1.",
+   "difficulty": "hard"
+  }
+ ]
+}

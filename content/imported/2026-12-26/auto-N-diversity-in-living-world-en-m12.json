@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "biology",
+ "topicId": "diversity-in-living-world",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which kingdom includes all prokaryotes?",
+   "options": [
+    "Monera",
+    "Protista",
+    "Fungi",
+    "Plantae"
+   ],
+   "correct_index": 0,
+   "explanation": "Bacteria belong here.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Methanogens belong to the group:",
+   "options": [
+    "archaebacteria",
+    "cyanobacteria",
+    "slime moulds",
+    "diatoms"
+   ],
+   "correct_index": 0,
+   "explanation": "They live in the gut of cattle.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The walls of diatoms are made of:",
+   "options": [
+    "silica",
+    "chitin",
+    "cellulose only",
+    "lime"
+   ],
+   "correct_index": 0,
+   "explanation": "Their deposits form diatomaceous earth.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Euglena is special because it:",
+   "options": [
+    "makes food in light but feeds as an animal in the dark",
+    "has a cellulose wall",
+    "is a fungus",
+    "has no flagella"
+   ],
+   "correct_index": 0,
+   "explanation": "It has a protein-rich pellicle.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Penicillium belongs to which class of fungi?",
+   "options": [
+    "Ascomycetes",
+    "Basidiomycetes",
+    "Phycomycetes",
+    "Deuteromycetes only"
+   ],
+   "correct_index": 0,
+   "explanation": "Yeast and Neurospora are in the same class.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Mushrooms, rusts and smuts belong to:",
+   "options": [
+    "Basidiomycetes",
+    "Ascomycetes",
+    "Phycomycetes",
+    "Protista"
+   ],
+   "correct_index": 0,
+   "explanation": "Spores form outside on basidia.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Red tides are caused by the rapid growth of:",
+   "options": [
+    "dinoflagellates",
+    "mosses",
+    "ferns",
+    "sponges"
+   ],
+   "correct_index": 0,
+   "explanation": "Gonyaulax is one of them.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Radial symmetry with a diploblastic body is found in:",
+   "options": [
+    "Coelenterata",
+    "Annelida",
+    "Arthropoda",
+    "Mollusca"
+   ],
+   "correct_index": 0,
+   "explanation": "Hydra is an example.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The water canal system is a feature of:",
+   "options": [
+    "Porifera",
+    "Echinodermata",
+    "Annelida",
+    "Chordata"
+   ],
+   "correct_index": 0,
+   "explanation": "Sponges have choanocytes lining the canals.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is NOT a true fish?",
+   "options": [
+    "silverfish",
+    "sea horse",
+    "flying fish",
+    "dogfish"
+   ],
+   "correct_index": 0,
+   "explanation": "Silverfish is an insect.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Metameric segmentation is seen in the:",
+   "options": [
+    "earthworm",
+    "tapeworm only",
+    "roundworm",
+    "starfish"
+   ],
+   "correct_index": 0,
+   "explanation": "Annelids have repeated body segments.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Jawless vertebrates such as the lamprey are placed in:",
+   "options": [
+    "Cyclostomata",
+    "Osteichthyes",
+    "Amphibia",
+    "Reptilia"
+   ],
+   "correct_index": 0,
+   "explanation": "They have a sucking circular mouth.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The largest gymnosperm is:",
+   "options": [
+    "Sequoia",
+    "Cycas",
+    "Pinus",
+    "Ginkgo"
+   ],
+   "correct_index": 0,
+   "explanation": "It is the giant redwood.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Double fertilisation is a unique feature of:",
+   "options": [
+    "angiosperms",
+    "gymnosperms",
+    "ferns",
+    "mosses"
+   ],
+   "correct_index": 0,
+   "explanation": "It gives a diploid zygote and a triploid endosperm nucleus.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Prions are infectious agents made of:",
+   "options": [
+    "protein only",
+    "RNA only",
+    "DNA and protein",
+    "lipid"
+   ],
+   "correct_index": 0,
+   "explanation": "They cause mad cow disease (BSE).",
+   "difficulty": "medium"
+  }
+ ]
+}

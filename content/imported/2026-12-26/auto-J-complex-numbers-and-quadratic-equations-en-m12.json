@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-algebra",
+ "topicId": "complex-numbers-and-quadratic-equations",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The value of i² + i⁴ + i⁶ + i⁸ is:",
+   "options": [
+    "0",
+    "4",
+    "−1",
+    "2i"
+   ],
+   "correct_index": 0,
+   "explanation": "−1 + 1 − 1 + 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The multiplicative inverse of 2 − 3i is:",
+   "options": [
+    "(2 + 3i)/13",
+    "(2 − 3i)/13",
+    "(2 + 3i)/5",
+    "2 + 3i"
+   ],
+   "correct_index": 0,
+   "explanation": "The conjugate divided by 4 + 9 = 13.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If (x + iy)(2 − 3i) = 4 + i, then (x, y) is:",
+   "options": [
+    "(5/13, 14/13)",
+    "(14/13, 5/13)",
+    "(5/13, −14/13)",
+    "(8/13, −3/13)"
+   ],
+   "correct_index": 0,
+   "explanation": "(4 + i)(2 + 3i)/13 = (5 + 14i)/13.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The polar form of 1 + i is:",
+   "options": [
+    "√2(cos 45° + i sin 45°)",
+    "2(cos 45° + i sin 45°)",
+    "√2(cos 60° + i sin 60°)",
+    "cos 45° + i sin 45°"
+   ],
+   "correct_index": 0,
+   "explanation": "Modulus √2 and argument 45°.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If ω is a complex cube root of unity, then 1 + ω + ω² is:",
+   "options": [
+    "0",
+    "1",
+    "3",
+    "ω"
+   ],
+   "correct_index": 0,
+   "explanation": "The sum of the cube roots of 1 is 0.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The square roots of 3 + 4i are:",
+   "options": [
+    "±(2 + i)",
+    "±(1 + 2i)",
+    "±(2 − i)",
+    "±(3 + i)"
+   ],
+   "correct_index": 0,
+   "explanation": "(2 + i)² = 4 − 1 + 4i.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If the roots of 2x² − 5x + k = 0 are reciprocals, then k is:",
+   "options": [
+    "2",
+    "1",
+    "5",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "The product k/2 = 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The locus of z with |z − 2| = 3 is:",
+   "options": [
+    "a circle of centre (2, 0) and radius 3",
+    "a line",
+    "a circle of centre (0, 2) and radius 3",
+    "a parabola"
+   ],
+   "correct_index": 0,
+   "explanation": "The distance from 2 is always 3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If |z − 1| = |z + 1|, then z lies on the:",
+   "options": [
+    "imaginary axis",
+    "real axis",
+    "unit circle",
+    "line x = 1"
+   ],
+   "correct_index": 0,
+   "explanation": "It is equidistant from 1 and −1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If α and β are roots of x² − 6x + 2 = 0, then α/β + β/α is:",
+   "options": [
+    "16",
+    "18",
+    "32",
+    "17"
+   ],
+   "correct_index": 0,
+   "explanation": "(36 − 4)/2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The quadratic equation with real coefficients having 2 + 3i as a root is:",
+   "options": [
+    "x² − 4x + 13 = 0",
+    "x² + 4x + 13 = 0",
+    "x² − 4x − 5 = 0",
+    "x² − 4x + 5 = 0"
+   ],
+   "correct_index": 0,
+   "explanation": "Sum 4, product 13.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The value of ((−1 + i√3)/2)⁶ is:",
+   "options": [
+    "1",
+    "−1",
+    "64",
+    "i"
+   ],
+   "correct_index": 0,
+   "explanation": "It is ω⁶ = (ω³)².",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The solution set of x² − 5x + 6 < 0 is:",
+   "options": [
+    "2 < x < 3",
+    "x < 2 or x > 3",
+    "−3 < x < −2",
+    "x > 3"
+   ],
+   "correct_index": 0,
+   "explanation": "(x − 2)(x − 3) is negative between the roots.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The real part of (3 + 2i)² is:",
+   "options": [
+    "5",
+    "9",
+    "13",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "9 − 4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The greatest value of 5 + 4x − x² for real x is:",
+   "options": [
+    "9",
+    "5",
+    "4",
+    "13"
+   ],
+   "correct_index": 0,
+   "explanation": "9 − (x − 2)².",
+   "difficulty": "hard"
+  }
+ ]
+}

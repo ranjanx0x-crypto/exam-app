@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "biology",
+ "topicId": "cell-structure-and-function",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The term 'cell' was first used by:",
+   "options": [
+    "Robert Hooke",
+    "Leeuwenhoek",
+    "Robert Brown",
+    "Virchow"
+   ],
+   "correct_index": 0,
+   "explanation": "He saw dead cork cells in 1665.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'Omnis cellula e cellula' (new cells arise from old cells) was stated by:",
+   "options": [
+    "Rudolf Virchow",
+    "Schleiden",
+    "Schwann",
+    "Palade"
+   ],
+   "correct_index": 0,
+   "explanation": "It completed the cell theory.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Lipid synthesis takes place mainly in the:",
+   "options": [
+    "smooth endoplasmic reticulum",
+    "rough endoplasmic reticulum",
+    "nucleolus",
+    "lysosome"
+   ],
+   "correct_index": 0,
+   "explanation": "Rough ER, with ribosomes, makes proteins.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The infoldings of the inner mitochondrial membrane are called:",
+   "options": [
+    "cristae",
+    "thylakoids",
+    "cisternae",
+    "grana"
+   ],
+   "correct_index": 0,
+   "explanation": "They raise the surface area for ATP synthesis.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The rRNA is made in the:",
+   "options": [
+    "nucleolus",
+    "Golgi body",
+    "vacuole",
+    "centriole"
+   ],
+   "correct_index": 0,
+   "explanation": "Cells making much protein have larger nucleoli.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In mitosis, chromosomes line up at the equator in:",
+   "options": [
+    "metaphase",
+    "prophase",
+    "anaphase",
+    "telophase"
+   ],
+   "correct_index": 0,
+   "explanation": "This is the best stage to study chromosome shape.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Colchicine stops cell division at metaphase by preventing the formation of:",
+   "options": [
+    "spindle fibres",
+    "the cell plate only",
+    "DNA",
+    "ribosomes"
+   ],
+   "correct_index": 0,
+   "explanation": "It blocks the assembly of microtubules.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The energy currency of the cell is:",
+   "options": [
+    "ATP",
+    "DNA",
+    "NADH only",
+    "glucose"
+   ],
+   "correct_index": 0,
+   "explanation": "It stores energy in phosphate bonds.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The non-protein organic part loosely bound to an enzyme is a:",
+   "options": [
+    "coenzyme",
+    "apoenzyme",
+    "holoenzyme",
+    "substrate"
+   ],
+   "correct_index": 0,
+   "explanation": "NAD is an example; many come from vitamins.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many mitotic divisions turn one cell into 128 cells?",
+   "options": [
+    "7",
+    "128",
+    "64",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "2⁷ = 128.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The most abundant protein in the animal world is:",
+   "options": [
+    "collagen",
+    "haemoglobin",
+    "insulin",
+    "keratin"
+   ],
+   "correct_index": 0,
+   "explanation": "RuBisCO is the most abundant in the biosphere.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Synapsis of homologous chromosomes occurs in:",
+   "options": [
+    "zygotene",
+    "leptotene",
+    "diplotene",
+    "diakinesis"
+   ],
+   "correct_index": 0,
+   "explanation": "Bivalents become clear in pachytene.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Extra DNA rings in many bacteria are called:",
+   "options": [
+    "plasmids",
+    "mesosomes",
+    "pili",
+    "capsules"
+   ],
+   "correct_index": 0,
+   "explanation": "They may carry antibiotic resistance.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Na⁺/K⁺ pump moves, for each ATP used:",
+   "options": [
+    "3 Na⁺ out and 2 K⁺ in",
+    "2 Na⁺ out and 3 K⁺ in",
+    "3 Na⁺ in and 2 K⁺ out",
+    "1 Na⁺ out and 1 K⁺ in"
+   ],
+   "correct_index": 0,
+   "explanation": "It is active transport.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Inulin, stored in dahlia roots, is a polymer of:",
+   "options": [
+    "fructose",
+    "glucose",
+    "galactose",
+    "ribose"
+   ],
+   "correct_index": 0,
+   "explanation": "Do not confuse it with insulin, a protein.",
+   "difficulty": "medium"
+  }
+ ]
+}

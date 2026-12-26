@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-algebra",
+ "topicId": "permutations-and-combinations",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The number of 3-digit numbers with all digits different is:",
+   "options": [
+    "648",
+    "720",
+    "900",
+    "504"
+   ],
+   "correct_index": 0,
+   "explanation": "9 × 9 × 8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The letters of 'EDUCATION' are arranged with all vowels together in how many ways?",
+   "options": [
+    "14,400",
+    "2,880",
+    "7,200",
+    "3,62,880"
+   ],
+   "correct_index": 0,
+   "explanation": "5! × 5!, as four consonants and one block.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If P(n, 2) = 56, then n is:",
+   "options": [
+    "8",
+    "7",
+    "9",
+    "28"
+   ],
+   "correct_index": 0,
+   "explanation": "8 × 7 = 56.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The number of non-negative integer solutions of x + y + z = 8 is:",
+   "options": [
+    "45",
+    "21",
+    "36",
+    "56"
+   ],
+   "correct_index": 0,
+   "explanation": "C(10, 2).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Ten people shake hands once with each other. The number of handshakes is:",
+   "options": [
+    "45",
+    "90",
+    "100",
+    "55"
+   ],
+   "correct_index": 0,
+   "explanation": "C(10, 2).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The sum of all 4-digit numbers formed with 1, 2, 3, 4 without repetition is:",
+   "options": [
+    "66,660",
+    "6,666",
+    "11,110",
+    "24,000"
+   ],
+   "correct_index": 0,
+   "explanation": "6 × 10 × 1,111.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of zeros at the end of 50! is:",
+   "options": [
+    "12",
+    "10",
+    "11",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "10 + 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A coin is tossed 6 times. The number of outcomes with exactly 2 heads is:",
+   "options": [
+    "15",
+    "30",
+    "64",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "C(6, 2).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In how many ways can 8 different books be split equally among 2 students?",
+   "options": [
+    "70",
+    "35",
+    "1,680",
+    "56"
+   ],
+   "correct_index": 0,
+   "explanation": "C(8, 4).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Words with 4 letters are formed from the 5 letters A–E with repetition allowed. Those with at least one repeated letter number:",
+   "options": [
+    "505",
+    "625",
+    "120",
+    "500"
+   ],
+   "correct_index": 0,
+   "explanation": "5⁴ − 5 × 4 × 3 × 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of rectangles formed by 4 parallel lines cut by 5 other parallel lines at right angles is:",
+   "options": [
+    "60",
+    "20",
+    "30",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "C(4, 2) × C(5, 2).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many numbers greater than 4,000 can be formed from 2, 3, 4, 5 without repetition of digits?",
+   "options": [
+    "12",
+    "24",
+    "6",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "The first digit is 4 or 5: 2 × 3!.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "7 different beads can be strung into a necklace in how many ways?",
+   "options": [
+    "360",
+    "720",
+    "5,040",
+    "2,520"
+   ],
+   "correct_index": 0,
+   "explanation": "6!/2, as a necklace can be turned over.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The value of 0! + 1! + 3! is:",
+   "options": [
+    "8",
+    "7",
+    "10",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "1 + 1 + 6.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many 5-letter arrangements of 'LEVEL' read the same forwards and backwards?",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "V must be in the middle; L and E fill the first two places.",
+   "difficulty": "hard"
+  }
+ ]
+}

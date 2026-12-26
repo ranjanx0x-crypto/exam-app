@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-algebra",
+ "topicId": "binomial-theorem-and-its-simple-applications",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The 4th term in the expansion of (x + 2)⁶ is:",
+   "options": [
+    "160x³",
+    "240x²",
+    "60x⁴",
+    "20x³"
+   ],
+   "correct_index": 0,
+   "explanation": "C(6, 3)x³ × 8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The coefficient of x⁵ in (1 + x)⁶(1 + x²) is:",
+   "options": [
+    "26",
+    "6",
+    "20",
+    "21"
+   ],
+   "correct_index": 0,
+   "explanation": "C(6, 5) + C(6, 3) = 6 + 20.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The remainder when 2¹⁰⁰ is divided by 7 is:",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "2¹⁰⁰ = 2 × 8³³ and 8 leaves 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The middle term in the expansion of (x + 1/x)¹⁰ is:",
+   "options": [
+    "252",
+    "210",
+    "120",
+    "462"
+   ],
+   "correct_index": 0,
+   "explanation": "C(10, 5).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the coefficients of x² and x³ in (3 + ax)⁹ are equal, then a is:",
+   "options": [
+    "9/7",
+    "7/9",
+    "7/3",
+    "3/7"
+   ],
+   "correct_index": 0,
+   "explanation": "36 × 3⁷a² = 84 × 3⁶a³.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "C(15, 8) + C(15, 9) − C(15, 6) − C(15, 7) equals:",
+   "options": [
+    "0",
+    "1",
+    "C(16, 9)",
+    "C(15, 1)"
+   ],
+   "correct_index": 0,
+   "explanation": "C(15, 8) = C(15, 7) and C(15, 9) = C(15, 6).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of terms in (x + y + z)⁵ is:",
+   "options": [
+    "21",
+    "15",
+    "6",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "C(7, 2).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The coefficient of x⁷ in (x² + 1/x)¹¹ is:",
+   "options": [
+    "462",
+    "330",
+    "165",
+    "55"
+   ],
+   "correct_index": 0,
+   "explanation": "22 − 3r = 7 gives r = 5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The sum C(10, 1) − C(10, 2) + C(10, 3) − … − C(10, 10) is:",
+   "options": [
+    "1",
+    "0",
+    "−1",
+    "1,024"
+   ],
+   "correct_index": 0,
+   "explanation": "The full alternating sum with C(10, 0) is 0.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The approximate value of (1.01)⁵ from three terms of the binomial expansion is:",
+   "options": [
+    "1.051",
+    "1.05",
+    "1.15",
+    "1.0051"
+   ],
+   "correct_index": 0,
+   "explanation": "1 + 0.05 + 0.001.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The unit digit of 3¹⁰¹ is:",
+   "options": [
+    "3",
+    "9",
+    "7",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "Powers of 3 repeat every 4 and 101 = 4 × 25 + 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If (1 + x)ⁿ has the 2nd, 3rd and 4th coefficients in AP, then n is:",
+   "options": [
+    "7",
+    "5",
+    "9",
+    "14"
+   ],
+   "correct_index": 0,
+   "explanation": "n² − 9n + 14 = 0 with n > 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The sum of the coefficients of the even powers of x in (1 + x)⁸ is:",
+   "options": [
+    "128",
+    "256",
+    "64",
+    "127"
+   ],
+   "correct_index": 0,
+   "explanation": "Half of 2⁸.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "9⁵⁰ − 8 × 50 − 1 is always divisible by:",
+   "options": [
+    "64",
+    "128",
+    "81",
+    "256"
+   ],
+   "correct_index": 0,
+   "explanation": "(1 + 8)ⁿ − 8n − 1 has the factor 8².",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The value of C(7, 3) + C(7, 4) is:",
+   "options": [
+    "70",
+    "35",
+    "56",
+    "84"
+   ],
+   "correct_index": 0,
+   "explanation": "C(8, 4).",
+   "difficulty": "medium"
+  }
+ ]
+}

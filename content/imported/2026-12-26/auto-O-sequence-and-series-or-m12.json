@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "mathematics",
+ "topicId": "sequence-and-series",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "100 ଓ 200 ମଧ୍ୟରେ 9 ଦ୍ୱାରା ବିଭାଜ୍ୟ ସଂଖ୍ୟାର ଯୋଗ:",
+   "options": [
+    "1,683",
+    "1,530",
+    "1,782",
+    "1,881"
+   ],
+   "correct_index": 0,
+   "explanation": "108 ରୁ 198 ପର୍ଯ୍ୟନ୍ତ 11 ପଦ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "GP 5, −10, 20, … ର ସାଧାରଣ ଅନୁପାତ:",
+   "options": [
+    "−2",
+    "2",
+    "−1/2",
+    "−15"
+   ],
+   "correct_index": 0,
+   "explanation": "−10/5।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "GP 3, 6, 12, … ର ପ୍ରଥମ n ପଦର ଯୋଗ 381। n:",
+   "options": [
+    "7",
+    "6",
+    "8",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "3(2ⁿ − 1) = 381।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଦୁଇ ଧନାତ୍ମକ ସଂଖ୍ୟାର AM 13 ଓ GM 12। ସଂଖ୍ୟା ଦୁଇଟି:",
+   "options": [
+    "18 ଓ 8",
+    "16 ଓ 9",
+    "20 ଓ 6",
+    "14 ଓ 12"
+   ],
+   "correct_index": 0,
+   "explanation": "ଯୋଗ 26 ଓ ଗୁଣଫଳ 144।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "1·2 + 2·3 + 3·4 + … + 10·11 ର ଯୋଗ:",
+   "options": [
+    "440",
+    "385",
+    "495",
+    "330"
+   ],
+   "correct_index": 0,
+   "explanation": "n(n + 1)(n + 2)/3।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "HP 1/2, 1/5, 1/8, … ର 10ମ ପଦ:",
+   "options": [
+    "1/29",
+    "1/32",
+    "1/26",
+    "1/30"
+   ],
+   "correct_index": 0,
+   "explanation": "2, 5, 8, … ର 10ମ ପଦ 29।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "16 ମି ରୁ ପଡ଼ିଥିବା ବଲ୍ ପ୍ରତିଥର ଅଧା ଉଚ୍ଚତାକୁ ଉଠେ। ମୋଟ ଦୂରତା:",
+   "options": [
+    "48 ମିଟର",
+    "32 ମିଟର",
+    "64 ମିଟର",
+    "40 ମିଟର"
+   ],
+   "correct_index": 0,
+   "explanation": "16 + 2 × 16।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "5 + 55 + 555 + … ର n ପଦର ଯୋଗ:",
+   "options": [
+    "(5/9)[10(10ⁿ − 1)/9 − n]",
+    "(5/9)[(10ⁿ − 1)/9 − n]",
+    "(5/81)(10ⁿ − 1)",
+    "5(10ⁿ − 1)/9"
+   ],
+   "correct_index": 0,
+   "explanation": "n = 3 ପାଇଁ (5/9)(1,110 − 3) = 615।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x, y, z GP ରେ ଥିଲେ log x, log y, log z:",
+   "options": [
+    "AP",
+    "GP",
+    "HP",
+    "କୌଣସିଟି ନୁହେଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "2 log y = log x + log z।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "GP 3, 9, 27, …, 2,187 ର ପଦ ସଂଖ୍ୟା:",
+   "options": [
+    "7",
+    "6",
+    "8",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "3⁷ = 2,187।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1 + 3/4 + 9/16 + … ର ଅସୀମ ଯୋଗ:",
+   "options": [
+    "4",
+    "3",
+    "7/4",
+    "∞"
+   ],
+   "correct_index": 0,
+   "explanation": "1/(1 − 3/4)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "GP ର ତିନି ସଂଖ୍ୟାର ଯୋଗ 14 ଓ ଗୁଣଫଳ 64। ସର୍ବବୃହତ୍:",
+   "options": [
+    "8",
+    "4",
+    "16",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "ମଧ୍ୟ ସଂଖ୍ୟା 4: 2, 4, 8।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "2 ଓ 54 ମଧ୍ୟରେ ଦୁଇ ଗୁଣୋତ୍ତର ମଧ୍ୟମା:",
+   "options": [
+    "6, 18",
+    "18, 36",
+    "8, 32",
+    "12, 24"
+   ],
+   "correct_index": 0,
+   "explanation": "r³ = 27।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଧନାତ୍ମକ a ଓ b ପାଇଁ AM, GM, HM ର କ୍ରମ:",
+   "options": [
+    "AM ≥ GM ≥ HM",
+    "HM ≥ GM ≥ AM",
+    "GM ≥ AM ≥ HM",
+    "AM ≥ HM ≥ GM"
+   ],
+   "correct_index": 0,
+   "explanation": "a = b ହେଲେ ସମାନ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "AP ରେ p ତମ ପଦ q ଓ q ତମ ପଦ p। (p + q) ତମ ପଦ:",
+   "options": [
+    "0",
+    "p + q",
+    "pq",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "ସାଧାରଣ ଅନ୍ତର −1।",
+   "difficulty": "hard"
+  }
+ ]
+}

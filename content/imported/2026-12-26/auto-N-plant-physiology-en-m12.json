@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "biology",
+ "topicId": "plant-physiology",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The pigment that directly takes part in the light reaction as the reaction centre is:",
+   "options": [
+    "chlorophyll a",
+    "chlorophyll b",
+    "carotene",
+    "xanthophyll"
+   ],
+   "correct_index": 0,
+   "explanation": "The others are accessory pigments.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "PEP carboxylase is found in C₄ plants in the:",
+   "options": [
+    "mesophyll cells",
+    "bundle sheath cells",
+    "guard cells only",
+    "root cells"
+   ],
+   "correct_index": 0,
+   "explanation": "RuBisCO is in the bundle sheath.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The hormone that causes 'foolish seedling' disease of rice is:",
+   "options": [
+    "gibberellin",
+    "auxin",
+    "cytokinin",
+    "ethylene"
+   ],
+   "correct_index": 0,
+   "explanation": "It came from the fungus Gibberella fujikuroi.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The net gain of ATP from glycolysis of one glucose (substrate level) is:",
+   "options": [
+    "2",
+    "4",
+    "8",
+    "36"
+   ],
+   "correct_index": 0,
+   "explanation": "4 made − 2 used.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fermentation by yeast gives CO₂ and:",
+   "options": [
+    "ethanol",
+    "lactic acid",
+    "acetic acid",
+    "citric acid"
+   ],
+   "correct_index": 0,
+   "explanation": "Pyruvate is decarboxylated and reduced.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Krebs cycle begins when acetyl CoA joins with:",
+   "options": [
+    "oxaloacetic acid",
+    "citric acid",
+    "malic acid",
+    "pyruvic acid"
+   ],
+   "correct_index": 0,
+   "explanation": "Citric acid forms.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The regions of a root tip in order from the tip upward are:",
+   "options": [
+    "meristematic, elongation, maturation",
+    "maturation, elongation, meristematic",
+    "elongation, meristematic, maturation",
+    "meristematic, maturation, elongation"
+   ],
+   "correct_index": 0,
+   "explanation": "Cells divide, stretch and then mature.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Vernalisation is the promotion of flowering by:",
+   "options": [
+    "low temperature",
+    "high salt",
+    "long nights only",
+    "wind"
+   ],
+   "correct_index": 0,
+   "explanation": "Winter wheat needs it.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Loss of liquid water from leaf margins through hydathodes is:",
+   "options": [
+    "guttation",
+    "transpiration",
+    "imbibition",
+    "plasmolysis"
+   ],
+   "correct_index": 0,
+   "explanation": "It is due to root pressure.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Maximum photosynthesis takes place in which light?",
+   "options": [
+    "red and blue",
+    "green",
+    "yellow only",
+    "ultraviolet"
+   ],
+   "correct_index": 0,
+   "explanation": "Green light is mostly reflected.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which hormone delays the ageing of leaves?",
+   "options": [
+    "cytokinin",
+    "abscisic acid",
+    "ethylene",
+    "none of these"
+   ],
+   "correct_index": 0,
+   "explanation": "Ethylene and ABA hasten it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Splitting of water in photosynthesis is linked with:",
+   "options": [
+    "photosystem II",
+    "photosystem I",
+    "the Calvin cycle",
+    "the cytoplasm"
+   ],
+   "correct_index": 0,
+   "explanation": "It needs Mn²⁺ and Cl⁻ ions.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The respiratory quotient of carbohydrates is:",
+   "options": [
+    "1",
+    "0.7",
+    "0.9",
+    "1.3"
+   ],
+   "correct_index": 0,
+   "explanation": "CO₂ given out equals O₂ used.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the chemiosmotic theory, ATP forms as protons move through:",
+   "options": [
+    "ATP synthase",
+    "RuBisCO",
+    "stomata",
+    "plastoquinone only"
+   ],
+   "correct_index": 0,
+   "explanation": "The gradient lies across the thylakoid membrane.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bolting in rosette plants such as cabbage is promoted by:",
+   "options": [
+    "gibberellins",
+    "abscisic acid",
+    "ethylene",
+    "cytokinin"
+   ],
+   "correct_index": 0,
+   "explanation": "The internodes lengthen just before flowering.",
+   "difficulty": "medium"
+  }
+ ]
+}

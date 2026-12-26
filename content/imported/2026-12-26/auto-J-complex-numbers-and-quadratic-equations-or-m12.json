@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-algebra",
+ "topicId": "complex-numbers-and-quadratic-equations",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "i² + i⁴ + i⁶ + i⁸ ର ମୂଲ୍ୟ:",
+   "options": [
+    "0",
+    "4",
+    "−1",
+    "2i"
+   ],
+   "correct_index": 0,
+   "explanation": "−1 + 1 − 1 + 1।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2 − 3i ର ଗୁଣନାତ୍ମକ ବ୍ୟୁତ୍କ୍ରମ:",
+   "options": [
+    "(2 + 3i)/13",
+    "(2 − 3i)/13",
+    "(2 + 3i)/5",
+    "2 + 3i"
+   ],
+   "correct_index": 0,
+   "explanation": "ଯୁଗ୍ମକକୁ 4 + 9 = 13 ଦ୍ୱାରା ଭାଗ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(x + iy)(2 − 3i) = 4 + i ହେଲେ (x, y):",
+   "options": [
+    "(5/13, 14/13)",
+    "(14/13, 5/13)",
+    "(5/13, −14/13)",
+    "(8/13, −3/13)"
+   ],
+   "correct_index": 0,
+   "explanation": "(4 + i)(2 + 3i)/13 = (5 + 14i)/13।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "1 + i ର ପୋଲାର୍ ରୂପ:",
+   "options": [
+    "√2(cos 45° + i sin 45°)",
+    "2(cos 45° + i sin 45°)",
+    "√2(cos 60° + i sin 60°)",
+    "cos 45° + i sin 45°"
+   ],
+   "correct_index": 0,
+   "explanation": "ମଡ୍ୟୁଲସ୍ √2 ଓ ଆର୍ଗୁମେଣ୍ଟ 45°।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ω ଏକକର ଜଟିଳ ଘନମୂଳ ହେଲେ 1 + ω + ω²:",
+   "options": [
+    "0",
+    "1",
+    "3",
+    "ω"
+   ],
+   "correct_index": 0,
+   "explanation": "1 ର ଘନମୂଳର ଯୋଗ 0।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3 + 4i ର ବର୍ଗମୂଳ:",
+   "options": [
+    "±(2 + i)",
+    "±(1 + 2i)",
+    "±(2 − i)",
+    "±(3 + i)"
+   ],
+   "correct_index": 0,
+   "explanation": "(2 + i)² = 4 − 1 + 4i।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "2x² − 5x + k = 0 ର ମୂଳ ପରସ୍ପର ବ୍ୟୁତ୍କ୍ରମ ହେଲେ k:",
+   "options": [
+    "2",
+    "1",
+    "5",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "ଗୁଣଫଳ k/2 = 1।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "|z − 2| = 3 ହେଲେ z ର ପଥ:",
+   "options": [
+    "(2, 0) କେନ୍ଦ୍ର ଓ 3 ବ୍ୟାସାର୍ଦ୍ଧର ବୃତ୍ତ",
+    "ସରଳରେଖା",
+    "(0, 2) କେନ୍ଦ୍ର ଓ 3 ବ୍ୟାସାର୍ଦ୍ଧର ବୃତ୍ତ",
+    "ପାରାବୋଲା"
+   ],
+   "correct_index": 0,
+   "explanation": "2 ରୁ ଦୂରତା ସର୍ବଦା 3।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "|z − 1| = |z + 1| ହେଲେ z ଥାଏ:",
+   "options": [
+    "କାଳ୍ପନିକ ଅକ୍ଷରେ",
+    "ବାସ୍ତବ ଅକ୍ଷରେ",
+    "ଏକକ ବୃତ୍ତରେ",
+    "x = 1 ରେଖାରେ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା 1 ଓ −1 ରୁ ସମଦୂର।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "α, β, x² − 6x + 2 = 0 ର ମୂଳ ହେଲେ α/β + β/α:",
+   "options": [
+    "16",
+    "18",
+    "32",
+    "17"
+   ],
+   "correct_index": 0,
+   "explanation": "(36 − 4)/2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "2 + 3i ମୂଳ ଥିବା ବାସ୍ତବ ଗୁଣାଙ୍କ ଦ୍ୱିଘାତ ସମୀକରଣ:",
+   "options": [
+    "x² − 4x + 13 = 0",
+    "x² + 4x + 13 = 0",
+    "x² − 4x − 5 = 0",
+    "x² − 4x + 5 = 0"
+   ],
+   "correct_index": 0,
+   "explanation": "ଯୋଗ 4, ଗୁଣଫଳ 13।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "((−1 + i√3)/2)⁶ ର ମୂଲ୍ୟ:",
+   "options": [
+    "1",
+    "−1",
+    "64",
+    "i"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ω⁶ = (ω³)²।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x² − 5x + 6 < 0 ର ସମାଧାନ ସେଟ୍:",
+   "options": [
+    "2 < x < 3",
+    "x < 2 ବା x > 3",
+    "−3 < x < −2",
+    "x > 3"
+   ],
+   "correct_index": 0,
+   "explanation": "ମୂଳ ଦୁଇଟି ମଧ୍ୟରେ (x − 2)(x − 3) ଋଣାତ୍ମକ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(3 + 2i)² ର ବାସ୍ତବ ଅଂଶ:",
+   "options": [
+    "5",
+    "9",
+    "13",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "9 − 4।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବାସ୍ତବ x ପାଇଁ 5 + 4x − x² ର ସର୍ବାଧିକ ମୂଲ୍ୟ:",
+   "options": [
+    "9",
+    "5",
+    "4",
+    "13"
+   ],
+   "correct_index": 0,
+   "explanation": "9 − (x − 2)²।",
+   "difficulty": "hard"
+  }
+ ]
+}

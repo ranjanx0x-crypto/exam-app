@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-algebra",
+ "topicId": "binomial-theorem-and-its-simple-applications",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "(x + 2)⁶ ର ବିସ୍ତାରରେ 4ର୍ଥ ପଦ:",
+   "options": [
+    "160x³",
+    "240x²",
+    "60x⁴",
+    "20x³"
+   ],
+   "correct_index": 0,
+   "explanation": "C(6, 3)x³ × 8।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(1 + x)⁶(1 + x²) ରେ x⁵ ର ଗୁଣାଙ୍କ:",
+   "options": [
+    "26",
+    "6",
+    "20",
+    "21"
+   ],
+   "correct_index": 0,
+   "explanation": "C(6, 5) + C(6, 3) = 6 + 20।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "2¹⁰⁰ କୁ 7 ଦ୍ୱାରା ଭାଗ କଲେ ଭାଗଶେଷ:",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "2¹⁰⁰ = 2 × 8³³ ଓ 8 ର ଭାଗଶେଷ 1।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(x + 1/x)¹⁰ ର ମଧ୍ୟ ପଦ:",
+   "options": [
+    "252",
+    "210",
+    "120",
+    "462"
+   ],
+   "correct_index": 0,
+   "explanation": "C(10, 5)।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(3 + ax)⁹ ରେ x² ଓ x³ ର ଗୁଣାଙ୍କ ସମାନ ହେଲେ a:",
+   "options": [
+    "9/7",
+    "7/9",
+    "7/3",
+    "3/7"
+   ],
+   "correct_index": 0,
+   "explanation": "36 × 3⁷a² = 84 × 3⁶a³।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "C(15, 8) + C(15, 9) − C(15, 6) − C(15, 7) ର ମୂଲ୍ୟ:",
+   "options": [
+    "0",
+    "1",
+    "C(16, 9)",
+    "C(15, 1)"
+   ],
+   "correct_index": 0,
+   "explanation": "C(15, 8) = C(15, 7) ଓ C(15, 9) = C(15, 6)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(x + y + z)⁵ ର ପଦ ସଂଖ୍ୟା:",
+   "options": [
+    "21",
+    "15",
+    "6",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "C(7, 2)।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(x² + 1/x)¹¹ ରେ x⁷ ର ଗୁଣାଙ୍କ:",
+   "options": [
+    "462",
+    "330",
+    "165",
+    "55"
+   ],
+   "correct_index": 0,
+   "explanation": "22 − 3r = 7 ରୁ r = 5।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "C(10, 1) − C(10, 2) + C(10, 3) − … − C(10, 10) ର ଯୋଗ:",
+   "options": [
+    "1",
+    "0",
+    "−1",
+    "1,024"
+   ],
+   "correct_index": 0,
+   "explanation": "C(10, 0) ସହ ସମ୍ପୂର୍ଣ୍ଣ ଏକାନ୍ତର ଯୋଗ 0।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଦ୍ୱିପଦ ବିସ୍ତାରର ତିନି ପଦରୁ (1.01)⁵ ର ଆସନ୍ନ ମୂଲ୍ୟ:",
+   "options": [
+    "1.051",
+    "1.05",
+    "1.15",
+    "1.0051"
+   ],
+   "correct_index": 0,
+   "explanation": "1 + 0.05 + 0.001।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3¹⁰¹ ର ଏକକ ଅଙ୍କ:",
+   "options": [
+    "3",
+    "9",
+    "7",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "3 ର ଘାତ ପ୍ରତି 4 ରେ ଦୋହରେ; 101 = 4 × 25 + 1।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(1 + x)ⁿ ର 2ୟ, 3ୟ ଓ 4ର୍ଥ ଗୁଣାଙ୍କ AP ରେ ଥିଲେ n:",
+   "options": [
+    "7",
+    "5",
+    "9",
+    "14"
+   ],
+   "correct_index": 0,
+   "explanation": "n² − 9n + 14 = 0, n > 2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(1 + x)⁸ ରେ x ର ଯୁଗ୍ମ ଘାତର ଗୁଣାଙ୍କ ଯୋଗ:",
+   "options": [
+    "128",
+    "256",
+    "64",
+    "127"
+   ],
+   "correct_index": 0,
+   "explanation": "2⁸ ର ଅଧା।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "9⁵⁰ − 8 × 50 − 1 ସର୍ବଦା କାହା ଦ୍ୱାରା ବିଭାଜ୍ୟ?",
+   "options": [
+    "64",
+    "128",
+    "81",
+    "256"
+   ],
+   "correct_index": 0,
+   "explanation": "(1 + 8)ⁿ − 8n − 1 ରେ 8² ଗୁଣନୀୟକ ଅଛି।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "C(7, 3) + C(7, 4) ର ମୂଲ୍ୟ:",
+   "options": [
+    "70",
+    "35",
+    "56",
+    "84"
+   ],
+   "correct_index": 0,
+   "explanation": "C(8, 4)।",
+   "difficulty": "medium"
+  }
+ ]
+}

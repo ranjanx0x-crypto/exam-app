@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-calculus-geometry-and-others",
+ "topicId": "coordinate-geometry",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "5x − 2y + 7 = 0 ରେଖାର ଢାଲ:",
+   "options": [
+    "5/2",
+    "−5/2",
+    "2/5",
+    "7/2"
+   ],
+   "correct_index": 0,
+   "explanation": "y = (5x + 7)/2।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(1, 2) ଓ (5, 6) ବ୍ୟାସର ପ୍ରାନ୍ତ ଥିବା ବୃତ୍ତର ସମୀକରଣ:",
+   "options": [
+    "x² + y² − 6x − 8y + 17 = 0",
+    "x² + y² − 6x − 8y + 25 = 0",
+    "x² + y² + 6x + 8y + 17 = 0",
+    "x² + y² − 3x − 4y + 17 = 0"
+   ],
+   "correct_index": 0,
+   "explanation": "(x − 1)(x − 5) + (y − 2)(y − 6) = 0।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "9x² + 25y² = 225 ର ଫୋକସ:",
+   "options": [
+    "(±4, 0)",
+    "(0, ±4)",
+    "(±3, 0)",
+    "(±5, 0)"
+   ],
+   "correct_index": 0,
+   "explanation": "a² = 25, b² = 9 ଓ c² = 16।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "4x − 3y + 2 = 0 ରୁ (3, −2) ବିନ୍ଦୁର ଦୂରତା:",
+   "options": [
+    "4",
+    "2",
+    "5",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "|12 + 6 + 2|/5।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x + 2y = 3, 2x − y = 1 ଓ kx + y = 5 ଏକବିନ୍ଦୁଗାମୀ ହେଲେ k =",
+   "options": [
+    "4",
+    "5",
+    "3",
+    "−4"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରଥମ ଦୁଇଟି (1, 1) ରେ ମିଶନ୍ତି।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "y² = 8x ର ନାଭିଲମ୍ବର ପ୍ରାନ୍ତ ବିନ୍ଦୁ:",
+   "options": [
+    "(2, ±4)",
+    "(4, ±2)",
+    "(2, ±8)",
+    "(0, ±4)"
+   ],
+   "correct_index": 0,
+   "explanation": "a = 2: (a, ±2a)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(1, 4), (3, −2), (5, 7) ତ୍ରିଭୁଜର ଗୁରୁକେନ୍ଦ୍ର:",
+   "options": [
+    "(3, 3)",
+    "(9, 9)",
+    "(3, 13/3)",
+    "(4, 3)"
+   ],
+   "correct_index": 0,
+   "explanation": "ସ୍ଥାନାଙ୍କର ହାରାହାରି ନିଅ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3x + 4y = k ରେଖା x² + y² = 4 ବୃତ୍ତକୁ ସ୍ପର୍ଶ କରେ ଯେତେବେଳେ k:",
+   "options": [
+    "±10",
+    "±20",
+    "±5",
+    "±4"
+   ],
+   "correct_index": 0,
+   "explanation": "|k|/5 = 2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(3, 4) ରେ x² + y² = 25 ର ସ୍ପର୍ଶକ:",
+   "options": [
+    "3x + 4y = 25",
+    "4x + 3y = 25",
+    "3x − 4y = 25",
+    "3x + 4y = 5"
+   ],
+   "correct_index": 0,
+   "explanation": "xx₁ + yy₁ = r²।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "2x + 5y = 20 ର ଅକ୍ଷ ଛେଦାଂଶ:",
+   "options": [
+    "10 ଓ 4",
+    "2 ଓ 5",
+    "4 ଓ 10",
+    "20 ଓ 20"
+   ],
+   "correct_index": 0,
+   "explanation": "y = 0 ଓ ପରେ x = 0 ନିଅ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x²/16 − y²/9 = 1 ର ଅସୀମସ୍ପର୍ଶୀ:",
+   "options": [
+    "y = ±(3/4)x",
+    "y = ±(4/3)x",
+    "y = ±(9/16)x",
+    "y = ±x"
+   ],
+   "correct_index": 0,
+   "explanation": "y = ±(b/a)x।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x² + y² = 9 ଓ (x − 5)² + y² = 4 ବୃତ୍ତ:",
+   "options": [
+    "ବାହ୍ୟ ଭାବେ ସ୍ପର୍ଶ କରନ୍ତି",
+    "ଅନ୍ତଃ ଭାବେ ସ୍ପର୍ଶ କରନ୍ତି",
+    "ଦୁଇ ବିନ୍ଦୁରେ ଛେଦ କରନ୍ତି",
+    "ମିଶନ୍ତି ନାହିଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୂରତା 5 = 3 + 2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(2, 0) ଓ x = −2 ରେଖାରୁ ସମଦୂର ବିନ୍ଦୁର ପଥ:",
+   "options": [
+    "y² = 8x",
+    "y² = 4x",
+    "x² = 8y",
+    "y² = −8x"
+   ],
+   "correct_index": 0,
+   "explanation": "a = 2 ର ପାରାବୋଲା।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x² = 16y ପାରାବୋଲାର ନିୟାମକ:",
+   "options": [
+    "y = −4",
+    "y = 4",
+    "x = −4",
+    "x = 4"
+   ],
+   "correct_index": 0,
+   "explanation": "4a = 16।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3x + 4y = 24 ଓ ଅକ୍ଷ ଦ୍ୱାରା ଗଠିତ ତ୍ରିଭୁଜର କ୍ଷେତ୍ରଫଳ (ବର୍ଗ ଏକକ):",
+   "options": [
+    "24",
+    "48",
+    "12",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "½ × 8 × 6।",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-algebra",
+ "topicId": "permutations-and-combinations",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "ସବୁ ଅଙ୍କ ଭିନ୍ନ ଥିବା 3-ଅଙ୍କ ସଂଖ୍ୟା:",
+   "options": [
+    "648",
+    "720",
+    "900",
+    "504"
+   ],
+   "correct_index": 0,
+   "explanation": "9 × 9 × 8।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'EDUCATION' ର ଅକ୍ଷର ସବୁ ସ୍ୱର ଏକାଠି ରଖି କେତେ ପ୍ରକାରେ ସଜାଯାଏ?",
+   "options": [
+    "14,400",
+    "2,880",
+    "7,200",
+    "3,62,880"
+   ],
+   "correct_index": 0,
+   "explanation": "5! × 5!; ଚାରି ବ୍ୟଞ୍ଜନ ଓ ଗୋଟିଏ ଖଣ୍ଡ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "P(n, 2) = 56 ହେଲେ n:",
+   "options": [
+    "8",
+    "7",
+    "9",
+    "28"
+   ],
+   "correct_index": 0,
+   "explanation": "8 × 7 = 56।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x + y + z = 8 ର ଅଋଣାତ୍ମକ ପୂର୍ଣ୍ଣସଂଖ୍ୟା ସମାଧାନ:",
+   "options": [
+    "45",
+    "21",
+    "36",
+    "56"
+   ],
+   "correct_index": 0,
+   "explanation": "C(10, 2)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଦଶ ଜଣ ପରସ୍ପର ସହ ଥରେ ହାତ ମିଳାନ୍ତି। ମୋଟ କରମର୍ଦ୍ଦନ:",
+   "options": [
+    "45",
+    "90",
+    "100",
+    "55"
+   ],
+   "correct_index": 0,
+   "explanation": "C(10, 2)।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1, 2, 3, 4 ରୁ ପୁନରାବୃତ୍ତି ବିନା ଗଠିତ ସବୁ 4-ଅଙ୍କ ସଂଖ୍ୟାର ଯୋଗ:",
+   "options": [
+    "66,660",
+    "6,666",
+    "11,110",
+    "24,000"
+   ],
+   "correct_index": 0,
+   "explanation": "6 × 10 × 1,111।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "50! ଶେଷରେ ଶୂନ ସଂଖ୍ୟା:",
+   "options": [
+    "12",
+    "10",
+    "11",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "10 + 2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ମୁଦ୍ରା 6 ଥର ଟସ୍। ଠିକ୍ 2 ହେଡ୍ ଥିବା ଫଳ ସଂଖ୍ୟା:",
+   "options": [
+    "15",
+    "30",
+    "64",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "C(6, 2)।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "8ଟି ଭିନ୍ନ ବହି 2 ଛାତ୍ରଙ୍କୁ ସମାନ କେତେ ପ୍ରକାରେ ଦିଆଯାଏ?",
+   "options": [
+    "70",
+    "35",
+    "1,680",
+    "56"
+   ],
+   "correct_index": 0,
+   "explanation": "C(8, 4)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A–E ରୁ ପୁନରାବୃତ୍ତି ସହ 4-ଅକ୍ଷର ଶବ୍ଦ। ଅତି କମରେ ଗୋଟିଏ ଅକ୍ଷର ଦୋହରିଥିବା ଶବ୍ଦ:",
+   "options": [
+    "505",
+    "625",
+    "120",
+    "500"
+   ],
+   "correct_index": 0,
+   "explanation": "5⁴ − 5 × 4 × 3 × 2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "4 ସମାନ୍ତର ରେଖାକୁ ସମକୋଣରେ 5 ସମାନ୍ତର ରେଖା ଛେଦ କଲେ ଆୟତକ୍ଷେତ୍ର ସଂଖ୍ୟା:",
+   "options": [
+    "60",
+    "20",
+    "30",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "C(4, 2) × C(5, 2)।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2, 3, 4, 5 ରୁ ପୁନରାବୃତ୍ତି ବିନା 4,000 ରୁ ବଡ଼ କେତୋଟି ସଂଖ୍ୟା ହୁଏ?",
+   "options": [
+    "12",
+    "24",
+    "6",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରଥମ ଅଙ୍କ 4 ବା 5: 2 × 3!।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "7ଟି ଭିନ୍ନ ମାଳିରୁ କେତେ ପ୍ରକାର ହାର ହୁଏ?",
+   "options": [
+    "360",
+    "720",
+    "5,040",
+    "2,520"
+   ],
+   "correct_index": 0,
+   "explanation": "6!/2, କାରଣ ହାର ଓଲଟାଯାଇପାରେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "0! + 1! + 3! ର ମୂଲ୍ୟ:",
+   "options": [
+    "8",
+    "7",
+    "10",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "1 + 1 + 6।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'LEVEL' ର କେତୋଟି 5-ଅକ୍ଷର ସଜ୍ଜା ଆଗ ଓ ପଛରୁ ସମାନ ପଢ଼ାଯାଏ?",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "V ମଝିରେ ରହିବ; L ଓ E ପ୍ରଥମ ଦୁଇ ସ୍ଥାନରେ।",
+   "difficulty": "hard"
+  }
+ ]
+}

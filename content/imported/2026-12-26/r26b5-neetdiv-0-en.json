@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "biology",
+ "topicId": "diversity-in-living-world",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The five-kingdom classification was proposed by",
+   "options": [
+    "Carolus Linnaeus",
+    "Ernst Haeckel",
+    "R. H. Whittaker",
+    "Aristotle"
+   ],
+   "correct_index": 2,
+   "explanation": "In 1969 Whittaker proposed Monera, Protista, Fungi, Plantae and Animalia.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The main pigments of brown algae (Phaeophyceae) are",
+   "options": [
+    "chlorophyll a, c and fucoxanthin",
+    "chlorophyll a, b only",
+    "chlorophyll a, d and phycoerythrin",
+    "phycocyanin only"
+   ],
+   "correct_index": 0,
+   "explanation": "Fucoxanthin, a xanthophyll, masks the chlorophylls and gives the brown colour.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Heterospory, a step towards the seed habit, is seen in",
+   "options": [
+    "Funaria and Marchantia",
+    "Dryopteris and Pteris",
+    "Equisetum and Riccia",
+    "Selaginella and Salvinia"
+   ],
+   "correct_index": 3,
+   "explanation": "These pteridophytes produce two kinds of spores, large megaspores and small microspores.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Coralloid roots of Cycas contain which nitrogen-fixing organism?",
+   "options": [
+    "Rhizobium",
+    "Cyanobacteria",
+    "Mycorrhizal fungi",
+    "Azolla"
+   ],
+   "correct_index": 1,
+   "explanation": "The coralloid roots house cyanobacteria such as Anabaena and Nostoc.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The endosperm of a gymnosperm differs from that of an angiosperm because it is",
+   "options": [
+    "triploid and formed before fertilisation",
+    "haploid and formed before fertilisation",
+    "haploid and formed after fertilisation",
+    "diploid and formed after fertilisation"
+   ],
+   "correct_index": 1,
+   "explanation": "In gymnosperms the female gametophyte itself is the endosperm; in angiosperms it is triploid and follows double fertilisation.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A viroid differs from a virus in that it",
+   "options": [
+    "has a protein coat but no nucleic acid",
+    "has DNA and a thick envelope",
+    "is a type of bacterium",
+    "has RNA but no protein coat"
+   ],
+   "correct_index": 3,
+   "explanation": "Viroids, discovered by T. O. Diener, are free, low-molecular-weight infectious RNA.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these lacks a cell wall and can survive without oxygen?",
+   "options": [
+    "Mycoplasma",
+    "Nostoc",
+    "Diatom",
+    "Yeast"
+   ],
+   "correct_index": 0,
+   "explanation": "Mycoplasmas are the smallest known living cells, completely without a cell wall, and many can live without oxygen.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which pair is matched correctly?",
+   "options": [
+    "Chlorophyceae - mannitol",
+    "Phaeophyceae - floridean starch",
+    "Rhodophyceae - floridean starch",
+    "Rhodophyceae - laminarin"
+   ],
+   "correct_index": 2,
+   "explanation": "Red algae store floridean starch; brown algae store laminarin and mannitol, and green algae store starch.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Flame cells for excretion and osmoregulation occur in",
+   "options": [
+    "Arthropoda",
+    "Echinodermata",
+    "Porifera",
+    "Platyhelminthes"
+   ],
+   "correct_index": 3,
+   "explanation": "Flatworms such as Planaria use flame cells; insects use Malpighian tubules.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A water vascular system is a unique feature of",
+   "options": [
+    "Mollusca",
+    "Echinodermata",
+    "Annelida",
+    "Hemichordata"
+   ],
+   "correct_index": 1,
+   "explanation": "It helps starfish and their relatives in locomotion, food capture and respiration.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Animals in which the body cavity is not lined fully by mesoderm, as in Ascaris, are",
+   "options": [
+    "acoelomates",
+    "coelomates",
+    "pseudocoelomates",
+    "diploblastic"
+   ],
+   "correct_index": 2,
+   "explanation": "In roundworms mesoderm is present as scattered pouches between ectoderm and endoderm.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A vertebrate with a four-chambered heart, constant body temperature and no hair is a",
+   "options": [
+    "bird",
+    "frog",
+    "shark",
+    "lizard"
+   ],
+   "correct_index": 0,
+   "explanation": "Birds and mammals are warm-blooded with four-chambered hearts; lack of hair points to a bird.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which is a cartilaginous fish?",
+   "options": [
+    "Labeo",
+    "Scoliodon",
+    "Hippocampus",
+    "Exocoetus"
+   ],
+   "correct_index": 1,
+   "explanation": "Scoliodon, the dog fish, belongs to Chondrichthyes; the others are bony fishes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which character separates Hemichordata from Chordata?",
+   "options": [
+    "Gill slits are absent",
+    "The body is unsegmented",
+    "A true notochord is absent",
+    "The coelom is absent"
+   ],
+   "correct_index": 2,
+   "explanation": "Hemichordates have a stomochord in the collar region, not a notochord, though they do have gill slits.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Open circulation, a mantle and a file-like radula are together characters of",
+   "options": [
+    "Mollusca",
+    "Annelida",
+    "Echinodermata",
+    "Nematoda"
+   ],
+   "correct_index": 0,
+   "explanation": "Molluscs such as Pila have a mantle over the visceral hump and a rasping radula for feeding.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "biology-zoology",
+ "topicId": "animal-world-and-animal-histology",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which phylum has animals with stinging cells called cnidoblasts?",
+   "options": [
+    "Porifera",
+    "Annelida",
+    "Coelenterata",
+    "Mollusca"
+   ],
+   "correct_index": 2,
+   "explanation": "Cnidoblasts on the tentacles serve for anchorage, defence and capture of prey.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Flame cells for excretion and osmoregulation occur in",
+   "options": [
+    "Platyhelminthes",
+    "Arthropoda",
+    "Echinodermata",
+    "Porifera"
+   ],
+   "correct_index": 0,
+   "explanation": "Flatworms such as Planaria use flame cells; insects use Malpighian tubules.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A water vascular system is a unique feature of",
+   "options": [
+    "Mollusca",
+    "Annelida",
+    "Hemichordata",
+    "Echinodermata"
+   ],
+   "correct_index": 3,
+   "explanation": "It helps starfish and their relatives in locomotion, food capture and respiration.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The largest phylum of the animal kingdom is",
+   "options": [
+    "Mollusca",
+    "Arthropoda",
+    "Chordata",
+    "Annelida"
+   ],
+   "correct_index": 1,
+   "explanation": "Over two-thirds of all named animal species are arthropods.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Animals in which the body cavity is not lined fully by mesoderm, as in Ascaris, are",
+   "options": [
+    "acoelomates",
+    "pseudocoelomates",
+    "coelomates",
+    "diploblastic"
+   ],
+   "correct_index": 1,
+   "explanation": "In roundworms mesoderm is present as scattered pouches between ectoderm and endoderm.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A vertebrate with a four-chambered heart, constant body temperature and no hair is a",
+   "options": [
+    "frog",
+    "shark",
+    "lizard",
+    "bird"
+   ],
+   "correct_index": 3,
+   "explanation": "Birds and mammals are warm-blooded with four-chambered hearts; lack of hair points to a bird.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which is a cartilaginous fish?",
+   "options": [
+    "Scoliodon",
+    "Labeo",
+    "Hippocampus",
+    "Exocoetus"
+   ],
+   "correct_index": 0,
+   "explanation": "Scoliodon, the dog fish, belongs to Chondrichthyes; the others are bony fishes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The alveoli of the lungs are lined by",
+   "options": [
+    "ciliated columnar epithelium",
+    "stratified epithelium",
+    "simple squamous epithelium",
+    "transitional epithelium"
+   ],
+   "correct_index": 2,
+   "explanation": "A single layer of flat cells allows quick diffusion of gases.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A tendon connects",
+   "options": [
+    "bone to bone",
+    "muscle to skin",
+    "nerve to muscle",
+    "muscle to bone"
+   ],
+   "correct_index": 3,
+   "explanation": "Tendons join skeletal muscles to bones; ligaments join bone to bone.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Intercalated discs are found in",
+   "options": [
+    "smooth muscle",
+    "cardiac muscle",
+    "skeletal muscle",
+    "cartilage"
+   ],
+   "correct_index": 1,
+   "explanation": "These junctions let heart muscle cells contract as a unit.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which cells of loose connective tissue release histamine, serotonin and heparin?",
+   "options": [
+    "Fibroblasts",
+    "Adipocytes",
+    "Mast cells",
+    "Osteocytes"
+   ],
+   "correct_index": 2,
+   "explanation": "Mast cells in areolar tissue release these substances, with histamine and serotonin taking part in inflammation.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Brush-bordered columnar epithelium is found in the",
+   "options": [
+    "small intestine",
+    "urinary bladder",
+    "skin",
+    "blood vessels"
+   ],
+   "correct_index": 0,
+   "explanation": "Its microvilli increase the area for absorption of digested food.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which character separates Hemichordata from Chordata?",
+   "options": [
+    "Gill slits are absent",
+    "A true notochord is absent",
+    "The body is unsegmented",
+    "The coelom is absent"
+   ],
+   "correct_index": 1,
+   "explanation": "Hemichordates have a stomochord in the collar region, not a notochord, though they do have gill slits.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Mammals that lay eggs include the",
+   "options": [
+    "kangaroo",
+    "bat",
+    "platypus",
+    "whale"
+   ],
+   "correct_index": 2,
+   "explanation": "The platypus (Ornithorhynchus) is an oviparous mammal; the others bear live young.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Open circulation, a mantle and a file-like radula are together characters of",
+   "options": [
+    "Mollusca",
+    "Annelida",
+    "Echinodermata",
+    "Nematoda"
+   ],
+   "correct_index": 0,
+   "explanation": "Molluscs such as Pila have a mantle over the visceral hump and a rasping radula for feeding.",
+   "difficulty": "hard"
+  }
+ ]
+}

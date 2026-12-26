@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "biology-botany",
+ "topicId": "morphology-and-taxonomy-of-angiosperms",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The arrangement of flowers on the floral axis is called",
+   "options": [
+    "phyllotaxy",
+    "placentation",
+    "inflorescence",
+    "aestivation"
+   ],
+   "correct_index": 2,
+   "explanation": "Racemose and cymose are the two main types of inflorescence.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A flower with a superior ovary and other parts attached below it is",
+   "options": [
+    "hypogynous",
+    "perigynous",
+    "epigynous",
+    "asexual"
+   ],
+   "correct_index": 0,
+   "explanation": "Mustard, china rose and brinjal have hypogynous flowers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Vexillary aestivation is seen in the petals of",
+   "options": [
+    "china rose",
+    "cotton",
+    "calotropis",
+    "pea"
+   ],
+   "correct_index": 3,
+   "explanation": "In pea the largest petal, the standard, overlaps the two wings, which overlap the keel.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A pistil with free carpels, as in lotus and rose, is called",
+   "options": [
+    "syncarpous",
+    "apocarpous",
+    "monocarpellary",
+    "gamosepalous"
+   ],
+   "correct_index": 1,
+   "explanation": "Free carpels are apocarpous; fused carpels, as in mustard and tomato, are syncarpous.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In axile placentation, the ovules are attached to",
+   "options": [
+    "the inner wall of a one-chambered ovary",
+    "a central axis in a multilocular ovary",
+    "the base of the ovary",
+    "a central axis without septa"
+   ],
+   "correct_index": 1,
+   "explanation": "China rose, tomato and lemon show axile placentation; without septa it would be free central.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The potato tuber is a modified",
+   "options": [
+    "root",
+    "leaf",
+    "bud scale",
+    "stem"
+   ],
+   "correct_index": 3,
+   "explanation": "Its 'eyes' are nodes bearing buds, which shows that it is an underground stem.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pneumatophores, the roots that grow upward for respiration, are found in",
+   "options": [
+    "Rhizophora",
+    "banyan",
+    "sugarcane",
+    "turnip"
+   ],
+   "correct_index": 0,
+   "explanation": "Mangroves growing in swampy soils have such roots to get oxygen.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The floral formula with ten stamens in the condition (9)+1 belongs to",
+   "options": [
+    "Solanaceae",
+    "Liliaceae",
+    "Fabaceae",
+    "Brassicaceae"
+   ],
+   "correct_index": 2,
+   "explanation": "Diadelphous stamens, nine fused and one free, are typical of the pea family.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Tetradynamous stamens (four long, two short) are characteristic of",
+   "options": [
+    "pea",
+    "onion",
+    "brinjal",
+    "mustard"
+   ],
+   "correct_index": 3,
+   "explanation": "Members of Brassicaceae such as mustard have six stamens in this arrangement.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In binomial nomenclature, the first word of the scientific name stands for the",
+   "options": [
+    "species",
+    "genus",
+    "family",
+    "order"
+   ],
+   "correct_index": 1,
+   "explanation": "The genus begins with a capital letter and the specific epithet with a small letter.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The edible part of a mango fruit is the",
+   "options": [
+    "endocarp",
+    "epicarp",
+    "mesocarp",
+    "thalamus"
+   ],
+   "correct_index": 2,
+   "explanation": "Mango is a drupe: thin epicarp, fleshy edible mesocarp and stony endocarp.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these is a false fruit?",
+   "options": [
+    "Apple",
+    "Mango",
+    "Tomato",
+    "Pea pod"
+   ],
+   "correct_index": 0,
+   "explanation": "In apple the fleshy thalamus also forms part of the fruit, so it is a false fruit.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which order of taxonomic ranks goes from broad to narrow?",
+   "options": [
+    "Order, class, genus, family",
+    "Class, order, family, genus",
+    "Family, order, class, genus",
+    "Class, family, order, genus"
+   ],
+   "correct_index": 1,
+   "explanation": "The sequence is kingdom, phylum or division, class, order, family, genus, species.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Epipetalous stamens and a persistent calyx together point to the family",
+   "options": [
+    "Fabaceae",
+    "Liliaceae",
+    "Solanaceae",
+    "Poaceae"
+   ],
+   "correct_index": 2,
+   "explanation": "In Solanaceae the five stamens are attached to the petals and the calyx persists in fruit, as in brinjal.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Parallel venation is generally a character of",
+   "options": [
+    "monocots",
+    "dicots",
+    "ferns",
+    "mosses"
+   ],
+   "correct_index": 0,
+   "explanation": "Monocot leaves such as those of grasses have parallel veins, while dicots have reticulate veins.",
+   "difficulty": "easy"
+  }
+ ]
+}

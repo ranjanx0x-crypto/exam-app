@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "biology-botany",
+ "topicId": "continuity-of-life-and-genetic-material",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "DNA is replicated in a manner that is",
+   "options": [
+    "conservative",
+    "dispersive",
+    "semi-conservative",
+    "random"
+   ],
+   "correct_index": 2,
+   "explanation": "Meselson and Stahl showed that each daughter molecule keeps one parental strand.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In a double-stranded DNA, 30% of the bases are adenine. The percentage of cytosine is",
+   "options": [
+    "20",
+    "30",
+    "40",
+    "70"
+   ],
+   "correct_index": 0,
+   "explanation": "A = T = 30%, so G + C = 40% and C = 20% by Chargaff's rule.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A cross between Tt and tt pea plants gives tall and dwarf plants in the ratio",
+   "options": [
+    "3 : 1",
+    "1 : 2 : 1",
+    "9 : 7",
+    "1 : 1"
+   ],
+   "correct_index": 3,
+   "explanation": "This is a test cross of a heterozygote; half the offspring are Tt and half tt.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The three stop codons are",
+   "options": [
+    "AUG, UAA and UAG",
+    "UAA, UAG and UGA",
+    "UGG, UGA and UAA",
+    "UUU, UAG and UGA"
+   ],
+   "correct_index": 1,
+   "explanation": "These codons do not code for any amino acid and end translation.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In the lac operon, the inducer lactose works by",
+   "options": [
+    "binding RNA polymerase to stop it",
+    "binding the repressor so it leaves the operator",
+    "joining the promoter directly",
+    "destroying the structural genes"
+   ],
+   "correct_index": 1,
+   "explanation": "The inducer (allolactose) inactivates the repressor, so RNA polymerase can transcribe the z, y and a genes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a dihybrid cross RrYy × RrYy, what fraction of the F₂ is homozygous for both characters?",
+   "options": [
+    "1/16",
+    "9/16",
+    "1/2",
+    "1/4"
+   ],
+   "correct_index": 3,
+   "explanation": "Homozygosity for each gene has probability 1/2, so for both it is 1/2 × 1/2 = 1/4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Pink flowers in the F₁ of red and white snapdragon show",
+   "options": [
+    "incomplete dominance",
+    "co-dominance",
+    "epistasis",
+    "linkage"
+   ],
+   "correct_index": 0,
+   "explanation": "The heterozygote is intermediate, and the F₂ ratio is 1 red : 2 pink : 1 white.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Parents with blood groups A and B have a child of group O. What are the parents' genotypes?",
+   "options": [
+    "IᴬIᴬ and IᴮIᴮ",
+    "Iᴬi and IᴮIᴮ",
+    "Iᴬi and Iᴮi",
+    "IᴬIᴬ and Iᴮi"
+   ],
+   "correct_index": 2,
+   "explanation": "A group O child is ii, so each parent must supply an i allele.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Hershey and Chase labelled bacteriophage DNA with",
+   "options": [
+    "³⁵S",
+    "¹⁵N",
+    "¹⁴C",
+    "³²P"
+   ],
+   "correct_index": 3,
+   "explanation": "Phosphorus is in DNA and not in the protein coat, while sulphur is in protein; ³²P entered the bacteria.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The enzyme that joins Okazaki fragments is",
+   "options": [
+    "helicase",
+    "DNA ligase",
+    "primase",
+    "RNA polymerase"
+   ],
+   "correct_index": 1,
+   "explanation": "Fragments made on the lagging strand are sealed by DNA ligase.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The template strand reads 3'-TACGGA-5'. The mRNA made from it is",
+   "options": [
+    "5'-UACGGA-3'",
+    "3'-AUGCCU-5'",
+    "5'-AUGCCU-3'",
+    "5'-ATGCCT-3'"
+   ],
+   "correct_index": 2,
+   "explanation": "mRNA is complementary and antiparallel to the template, with U in place of T.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A nucleosome consists of DNA wound around",
+   "options": [
+    "an octamer of histones",
+    "a tetramer of tRNA",
+    "a single H1 molecule",
+    "a ribosome"
+   ],
+   "correct_index": 0,
+   "explanation": "About 200 base pairs of DNA are associated with two each of H2A, H2B, H3 and H4 plus the linker.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two genes show 12% recombination. The distance between them on the chromosome map is",
+   "options": [
+    "88 map units",
+    "12 map units",
+    "24 map units",
+    "6 map units"
+   ],
+   "correct_index": 1,
+   "explanation": "One per cent recombination equals one map unit, or centimorgan.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Human ABO blood groups are an example of",
+   "options": [
+    "polygenic inheritance",
+    "sex linkage",
+    "multiple allelism and co-dominance",
+    "incomplete dominance only"
+   ],
+   "correct_index": 2,
+   "explanation": "Three alleles of gene I exist, and Iᴬ and Iᴮ are both expressed in group AB.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The process of making mRNA from a DNA template is",
+   "options": [
+    "transcription",
+    "translation",
+    "replication",
+    "transformation"
+   ],
+   "correct_index": 0,
+   "explanation": "RNA polymerase carries out transcription; translation makes protein from mRNA.",
+   "difficulty": "easy"
+  }
+ ]
+}

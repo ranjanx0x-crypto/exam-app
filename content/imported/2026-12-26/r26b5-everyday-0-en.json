@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "chemistry",
+ "topicId": "chemistry-in-everyday-life-and-environment",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Drugs that reduce fever are called",
+   "options": [
+    "antiseptics",
+    "antacids",
+    "antipyretics",
+    "tranquillizers"
+   ],
+   "correct_index": 2,
+   "explanation": "Paracetamol and aspirin lower body temperature in fever.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Dettol, a common antiseptic, is a mixture of",
+   "options": [
+    "chloroxylenol and terpineol",
+    "iodine and alcohol",
+    "phenol and ethanol",
+    "bithionol and soap"
+   ],
+   "correct_index": 0,
+   "explanation": "Tincture of iodine is iodine in alcohol-water, while Dettol has chloroxylenol with terpineol.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is an artificial sweetener?",
+   "options": [
+    "Sucrose",
+    "Fructose",
+    "Sodium benzoate",
+    "Aspartame"
+   ],
+   "correct_index": 3,
+   "explanation": "Aspartame is about 100 times as sweet as cane sugar but unstable at cooking temperature; sodium benzoate is a preservative.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Soaps do not work well in hard water because",
+   "options": [
+    "the water contains no oxygen",
+    "Ca²⁺ and Mg²⁺ ions form insoluble scum",
+    "soap becomes acidic",
+    "the micelles become too large"
+   ],
+   "correct_index": 1,
+   "explanation": "Calcium and magnesium salts of fatty acids are insoluble, so soap is wasted as curd.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The gases mainly responsible for acid rain are",
+   "options": [
+    "carbon monoxide and methane",
+    "oxides of sulphur and nitrogen",
+    "ozone and argon",
+    "hydrogen and helium"
+   ],
+   "correct_index": 1,
+   "explanation": "SO₂ and NO₂ are oxidised and dissolve to form sulphuric and nitric acids.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Rain water is normally slightly acidic because of dissolved",
+   "options": [
+    "N₂",
+    "O₂",
+    "NaCl",
+    "CO₂"
+   ],
+   "correct_index": 3,
+   "explanation": "Carbon dioxide gives H⁺ in water, so clean rain has pH about 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Carbon monoxide is poisonous because it",
+   "options": [
+    "binds haemoglobin more strongly than oxygen does",
+    "destroys white blood cells",
+    "dissolves the lung lining",
+    "reacts with stomach acid"
+   ],
+   "correct_index": 0,
+   "explanation": "Carboxyhaemoglobin is about 300 times more stable than oxyhaemoglobin, so oxygen supply falls.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Depletion of stratospheric ozone by CFCs is a chain process started by",
+   "options": [
+    "fluoride ions",
+    "hydrogen ions",
+    "chlorine free radicals",
+    "carbon atoms"
+   ],
+   "correct_index": 2,
+   "explanation": "UV light releases Cl•, which destroys ozone and is regenerated, so one atom breaks many O₃ molecules.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The BOD of a water sample is 18 ppm. This shows that the water is",
+   "options": [
+    "very clean",
+    "free from bacteria",
+    "rich in dissolved oxygen",
+    "highly polluted with organic matter"
+   ],
+   "correct_index": 3,
+   "explanation": "Clean water has a BOD below 5 ppm; 17 ppm or more means heavy organic pollution.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Photochemical smog contains mainly",
+   "options": [
+    "smoke, fog and SO₂",
+    "ozone, PAN and nitrogen oxides",
+    "CO₂ and water vapour",
+    "ammonia and methane"
+   ],
+   "correct_index": 1,
+   "explanation": "It forms in warm, sunny weather and is oxidising; classical smog has smoke, fog and SO₂.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which gas contributes most to the enhanced greenhouse effect by human activity?",
+   "options": [
+    "Oxygen",
+    "Nitrogen",
+    "Carbon dioxide",
+    "Argon"
+   ],
+   "correct_index": 2,
+   "explanation": "Burning fossil fuels raises CO₂, which absorbs infrared radiation from the Earth.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Aspirin helps prevent heart attacks because it",
+   "options": [
+    "stops clumping of blood platelets",
+    "lowers blood sugar",
+    "kills bacteria in the blood",
+    "neutralises stomach acid"
+   ],
+   "correct_index": 0,
+   "explanation": "Aspirin has anti-blood-clotting action besides being an analgesic.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Cetyltrimethylammonium bromide, used in hair conditioners, is a",
+   "options": [
+    "anionic detergent",
+    "cationic detergent",
+    "non-ionic detergent",
+    "soap"
+   ],
+   "correct_index": 1,
+   "explanation": "It is a quaternary ammonium salt whose cation carries the long hydrocarbon chain.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Ranitidine relieves acidity by",
+   "options": [
+    "neutralising the acid directly",
+    "killing stomach cells",
+    "blocking histamine from reaching stomach receptors",
+    "coating the stomach with oil"
+   ],
+   "correct_index": 2,
+   "explanation": "It prevents histamine from stimulating secretion of HCl, unlike NaHCO₃, which only neutralises the acid.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Excessive growth of algae in a lake fed by fertiliser run-off, leading to loss of oxygen, is called",
+   "options": [
+    "eutrophication",
+    "biomagnification",
+    "desalination",
+    "sedimentation"
+   ],
+   "correct_index": 0,
+   "explanation": "Phosphate and nitrate nutrients cause algal bloom, whose decay uses up dissolved oxygen.",
+   "difficulty": "medium"
+  }
+ ]
+}

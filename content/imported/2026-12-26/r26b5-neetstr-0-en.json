@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "biology",
+ "topicId": "structural-organisation-in-animals-and-plants",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A flower with a superior ovary and other parts attached below it is",
+   "options": [
+    "perigynous",
+    "epigynous",
+    "hypogynous",
+    "asexual"
+   ],
+   "correct_index": 2,
+   "explanation": "Mustard, china rose and brinjal have hypogynous flowers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Vexillary aestivation is seen in the petals of",
+   "options": [
+    "pea",
+    "china rose",
+    "cotton",
+    "calotropis"
+   ],
+   "correct_index": 0,
+   "explanation": "In pea the largest petal, the standard, overlaps the two wings, which overlap the keel.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In axile placentation, the ovules are attached to",
+   "options": [
+    "the inner wall of a one-chambered ovary",
+    "the base of the ovary",
+    "a central axis without septa",
+    "a central axis in a multilocular ovary"
+   ],
+   "correct_index": 3,
+   "explanation": "China rose, tomato and lemon show axile placentation; without septa it would be free central.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pneumatophores, the roots that grow upward for respiration, are found in",
+   "options": [
+    "banyan",
+    "Rhizophora",
+    "sugarcane",
+    "turnip"
+   ],
+   "correct_index": 1,
+   "explanation": "Mangroves growing in swampy soils have such roots to get oxygen.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The floral formula with ten stamens in the condition (9)+1 belongs to",
+   "options": [
+    "Solanaceae",
+    "Fabaceae",
+    "Liliaceae",
+    "Brassicaceae"
+   ],
+   "correct_index": 1,
+   "explanation": "Diadelphous stamens, nine fused and one free, are typical of the pea family.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The edible part of a mango fruit is the",
+   "options": [
+    "endocarp",
+    "epicarp",
+    "thalamus",
+    "mesocarp"
+   ],
+   "correct_index": 3,
+   "explanation": "Mango is a drupe: thin epicarp, fleshy edible mesocarp and stony endocarp.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these is a false fruit?",
+   "options": [
+    "Apple",
+    "Mango",
+    "Tomato",
+    "Pea pod"
+   ],
+   "correct_index": 0,
+   "explanation": "In apple the fleshy thalamus also forms part of the fruit, so it is a false fruit.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Epipetalous stamens and a persistent calyx together point to the family",
+   "options": [
+    "Fabaceae",
+    "Liliaceae",
+    "Solanaceae",
+    "Poaceae"
+   ],
+   "correct_index": 2,
+   "explanation": "In Solanaceae the five stamens are attached to the petals and the calyx persists in fruit, as in brinjal.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The alveoli of the lungs are lined by",
+   "options": [
+    "ciliated columnar epithelium",
+    "stratified epithelium",
+    "transitional epithelium",
+    "simple squamous epithelium"
+   ],
+   "correct_index": 3,
+   "explanation": "A single layer of flat cells allows quick diffusion of gases.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A tendon connects",
+   "options": [
+    "bone to bone",
+    "muscle to bone",
+    "muscle to skin",
+    "nerve to muscle"
+   ],
+   "correct_index": 1,
+   "explanation": "Tendons join skeletal muscles to bones; ligaments join bone to bone.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Intercalated discs are found in",
+   "options": [
+    "smooth muscle",
+    "skeletal muscle",
+    "cardiac muscle",
+    "cartilage"
+   ],
+   "correct_index": 2,
+   "explanation": "These junctions let heart muscle cells contract as a unit.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which cells of loose connective tissue release histamine, serotonin and heparin?",
+   "options": [
+    "Mast cells",
+    "Fibroblasts",
+    "Adipocytes",
+    "Osteocytes"
+   ],
+   "correct_index": 0,
+   "explanation": "Mast cells in areolar tissue release these substances, with histamine and serotonin taking part in inflammation.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Brush-bordered columnar epithelium is found in the",
+   "options": [
+    "urinary bladder",
+    "small intestine",
+    "skin",
+    "blood vessels"
+   ],
+   "correct_index": 1,
+   "explanation": "Its microvilli increase the area for absorption of digested food.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The frog's heart has",
+   "options": [
+    "one atrium and one ventricle",
+    "two atria and two ventricles",
+    "two atria and one ventricle",
+    "one atrium and two ventricles"
+   ],
+   "correct_index": 2,
+   "explanation": "Oxygenated and deoxygenated blood mix partly in the single ventricle of the three-chambered heart.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a dicot stem, the vascular bundles are",
+   "options": [
+    "conjoint, open and arranged in a ring",
+    "conjoint, closed and scattered",
+    "radial and closed",
+    "concentric and scattered"
+   ],
+   "correct_index": 0,
+   "explanation": "Cambium between xylem and phloem makes the bundle open; monocot stem bundles are closed and scattered.",
+   "difficulty": "hard"
+  }
+ ]
+}

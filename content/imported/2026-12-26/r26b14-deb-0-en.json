@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "accountancy",
+ "topicId": "issue-of-debentures",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A debenture holder is, in relation to the company, a",
+   "options": [
+    "owner",
+    "director",
+    "creditor",
+    "customer"
+   ],
+   "correct_index": 2,
+   "explanation": "Debentures are borrowed capital, so their holders have lent money to the company.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Interest on debentures is",
+   "options": [
+    "a charge against profit",
+    "an appropriation of profit",
+    "paid only if there is profit",
+    "the same as dividend"
+   ],
+   "correct_index": 0,
+   "explanation": "It must be paid whether or not the company earns a profit.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A company issues 2,000 10% debentures of ₹100 at a discount of 5%. The amount received is",
+   "options": [
+    "₹2,00,000",
+    "₹2,10,000",
+    "₹1,80,000",
+    "₹1,90,000"
+   ],
+   "correct_index": 3,
+   "explanation": "2,000 × 95 = 1,90,000.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Half-yearly interest on 5,000 12% debentures of ₹100 is",
+   "options": [
+    "₹60,000",
+    "₹30,000",
+    "₹12,000",
+    "₹6,000"
+   ],
+   "correct_index": 1,
+   "explanation": "5,00,000 × 12% × 6/12 = 30,000.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1,000 debentures of ₹100 are issued at 5% discount and redeemable at 10% premium. Loss on issue of debentures (including discount) is",
+   "options": [
+    "₹10,000",
+    "₹15,000",
+    "₹5,000",
+    "₹1,05,000"
+   ],
+   "correct_index": 1,
+   "explanation": "Discount 5,000 + premium on redemption 10,000 = 15,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Debentures issued as extra security for a bank loan are said to be issued as",
+   "options": [
+    "bonus",
+    "sweat equity",
+    "consideration for assets",
+    "collateral security"
+   ],
+   "correct_index": 3,
+   "explanation": "No interest is paid on them while they are held only as security for the loan.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Assets worth ₹6,60,000 are purchased and paid for by 9% debentures of ₹100 at a premium of 10%. The nominal value of debentures issued is",
+   "options": [
+    "₹6,00,000",
+    "₹6,60,000",
+    "₹7,26,000",
+    "₹5,94,000"
+   ],
+   "correct_index": 0,
+   "explanation": "Number = 6,60,000/110 = 6,000, so nominal value = 6,00,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Premium received on the issue of debentures is credited to",
+   "options": [
+    "Capital Redemption Reserve",
+    "Statement of Profit and Loss",
+    "Securities Premium",
+    "Debentures Account"
+   ],
+   "correct_index": 2,
+   "explanation": "It is a capital receipt kept separate from the face value of the debentures.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Debentures that can be changed into shares after a period are",
+   "options": [
+    "perpetual debentures",
+    "bearer debentures",
+    "naked debentures",
+    "convertible debentures"
+   ],
+   "correct_index": 3,
+   "explanation": "Holders may exchange them for shares on the terms fixed at issue.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In '9% Debentures', 9% stands for the",
+   "options": [
+    "rate of discount",
+    "rate of interest on face value",
+    "rate of premium",
+    "rate of dividend"
+   ],
+   "correct_index": 1,
+   "explanation": "Interest is always worked out on the nominal value, not on the issue price.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Net assets taken over are ₹4,20,000 and the price is met by issuing 4,000 debentures of ₹100 at par. The difference is",
+   "options": [
+    "Goodwill ₹20,000",
+    "Securities Premium ₹20,000",
+    "Capital Reserve ₹20,000",
+    "Discount ₹20,000"
+   ],
+   "correct_index": 2,
+   "explanation": "Price paid 4,00,000 is less than net assets 4,20,000, giving a capital profit of 20,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Debentures due for redemption after more than twelve months are shown in the balance sheet under",
+   "options": [
+    "non-current liabilities, long-term borrowings",
+    "share capital",
+    "current assets",
+    "reserves and surplus"
+   ],
+   "correct_index": 0,
+   "explanation": "They are long-term borrowed funds of the company.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is a difference between a share and a debenture?",
+   "options": [
+    "A debenture holder gets dividend",
+    "A shareholder normally has voting rights; a debenture holder does not",
+    "Shares are a loan to the company",
+    "Debentures can never be secured"
+   ],
+   "correct_index": 1,
+   "explanation": "Shareholders are owners and debenture holders are lenders.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "₹8,00,000 8% debentures were issued on 1 October. Interest expense for the year ended 31 March is",
+   "options": [
+    "₹64,000",
+    "₹16,000",
+    "₹32,000",
+    "₹48,000"
+   ],
+   "correct_index": 2,
+   "explanation": "The period is six months: 8,00,000 × 8% × 6/12 = 32,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Debentures of ₹100 are issued at ₹98 and repayable at ₹105. The credit to Premium on Redemption Account per debenture at issue is",
+   "options": [
+    "₹5",
+    "₹7",
+    "₹2",
+    "₹3"
+   ],
+   "correct_index": 0,
+   "explanation": "The liability is for the extra 5 payable on redemption; the loss debited is 7 including the discount of 2.",
+   "difficulty": "hard"
+  }
+ ]
+}

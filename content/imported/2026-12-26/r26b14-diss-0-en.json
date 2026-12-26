@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "accountancy",
+ "topicId": "dissolution-of-a-partnership-firm",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "On dissolution of a firm, assets are transferred to the",
+   "options": [
+    "Revaluation Account at market value",
+    "Profit and Loss Account",
+    "Realisation Account at book value",
+    "Trading Account"
+   ],
+   "correct_index": 2,
+   "explanation": "All assets except cash, bank and fictitious assets go to the debit of Realisation Account at book value.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Profit or loss on realisation is shared by partners in",
+   "options": [
+    "their profit-sharing ratio",
+    "the ratio of capitals",
+    "equal shares always",
+    "the ratio of loans"
+   ],
+   "correct_index": 0,
+   "explanation": "It is transferred to the partners' capital accounts like any other profit or loss.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "On dissolution, which is paid first out of the firm's assets?",
+   "options": [
+    "Partners' loans",
+    "Partners' capitals",
+    "Surplus to partners",
+    "Debts due to outside parties"
+   ],
+   "correct_index": 3,
+   "explanation": "Under Section 48, outside debts come first, then partners' loans, then capitals, and finally any surplus.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Book value of assets transferred is ₹3,00,000 and creditors ₹50,000. Assets realise ₹2,80,000, creditors are paid in full and expenses are ₹5,000. The loss on realisation is",
+   "options": [
+    "₹20,000",
+    "₹25,000",
+    "₹75,000",
+    "₹15,000"
+   ],
+   "correct_index": 1,
+   "explanation": "Debit 3,00,000 + 50,000 + 5,000 = 3,55,000; credit 50,000 + 2,80,000 = 3,30,000; loss 25,000.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A partner takes over an asset at an agreed value on dissolution. The entry is",
+   "options": [
+    "Debit Realisation; credit Partner's Capital",
+    "Debit Partner's Capital; credit Realisation",
+    "Debit Cash; credit Realisation",
+    "Debit Asset; credit Cash"
+   ],
+   "correct_index": 1,
+   "explanation": "The partner's claim on the firm falls by the agreed value.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An unrecorded asset sold on dissolution is",
+   "options": [
+    "debited to Realisation Account",
+    "not recorded at all",
+    "credited to the creditors",
+    "credited to Realisation Account"
+   ],
+   "correct_index": 3,
+   "explanation": "Cash is debited and Realisation credited, as the whole amount is a gain.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Creditors of ₹40,000 accept stock of ₹35,000 in full settlement, both already transferred to Realisation. The entry needed is",
+   "options": [
+    "no entry",
+    "Debit Realisation ₹5,000; credit Cash ₹5,000",
+    "Debit Creditors ₹40,000; credit Stock ₹40,000",
+    "Debit Cash ₹35,000; credit Realisation ₹35,000"
+   ],
+   "correct_index": 0,
+   "explanation": "Both items are already in the Realisation Account, so no further entry is passed.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A loan given by a partner to the firm is on dissolution",
+   "options": [
+    "added to that partner's profit share",
+    "cancelled",
+    "paid off through its own account, not through Realisation",
+    "paid after partners' capitals"
+   ],
+   "correct_index": 2,
+   "explanation": "It is settled after outside debts and before capitals.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Dissolution of partnership differs from dissolution of the firm because in the former",
+   "options": [
+    "all assets must be sold",
+    "all books are closed for ever",
+    "a court order is always needed",
+    "the business may continue with a new agreement"
+   ],
+   "correct_index": 3,
+   "explanation": "Only the old relation among partners changes; in dissolution of the firm the business itself ends.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Expenses of realisation ₹6,000 were to be borne by partner A, who gets ₹8,000 as remuneration, but the firm paid the expenses. A's capital account is",
+   "options": [
+    "credited ₹14,000",
+    "credited ₹8,000 and debited ₹6,000",
+    "debited ₹8,000 only",
+    "credited ₹6,000 only"
+   ],
+   "correct_index": 1,
+   "explanation": "Remuneration is due to A, and the expense paid by the firm on A's behalf is recovered from A.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A partnership at will may be dissolved by",
+   "options": [
+    "a decision of the bank only",
+    "the firm's customers",
+    "a written notice from any partner to the others",
+    "an increase in profit"
+   ],
+   "correct_index": 2,
+   "explanation": "Section 43 of the Indian Partnership Act allows this for a partnership at will.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "After all transfers, capital balances are A ₹60,000 (credit) and B ₹10,000 (debit). How much cash does the firm have to settle, before B pays in?",
+   "options": [
+    "₹50,000",
+    "₹70,000",
+    "₹60,000",
+    "₹10,000"
+   ],
+   "correct_index": 0,
+   "explanation": "Cash must equal net capital: 60,000 - 10,000 = 50,000; B brings 10,000 and A is paid 60,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which item is NOT transferred to the Realisation Account?",
+   "options": [
+    "Furniture",
+    "Cash in hand",
+    "Stock",
+    "Sundry creditors"
+   ],
+   "correct_index": 1,
+   "explanation": "Cash and bank balances are used for settlement and shown in their own account.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "On dissolution, the balance of general reserve is",
+   "options": [
+    "credited to Realisation Account",
+    "paid to creditors as extra",
+    "credited to partners' capital accounts in their profit ratio",
+    "debited to partners' capitals"
+   ],
+   "correct_index": 2,
+   "explanation": "It is undistributed profit belonging to the partners.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Sundry assets of ₹2,00,000 (excluding cash) are realised as: 40% taken by X at 10% less than book value and the rest sold at 15% above book value. The total credit to Realisation is",
+   "options": [
+    "₹2,10,000",
+    "₹2,05,000",
+    "₹2,00,000",
+    "₹1,38,000"
+   ],
+   "correct_index": 0,
+   "explanation": "X: 80,000 × 0.9 = 72,000; rest: 1,20,000 × 1.15 = 1,38,000; total 2,10,000.",
+   "difficulty": "hard"
+  }
+ ]
+}

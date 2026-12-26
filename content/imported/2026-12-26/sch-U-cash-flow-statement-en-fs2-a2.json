@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "accountancy",
+ "topicId": "cash-flow-statement",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Cash received from customers is a cash flow from:",
+   "options": [
+    "operating activities",
+    "investing activities",
+    "financing activities",
+    "no activity"
+   ],
+   "correct_index": 0,
+   "explanation": "It comes from the main revenue-producing work of the firm.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Dividend paid by a manufacturing company is shown under:",
+   "options": [
+    "financing activities",
+    "operating activities",
+    "investing activities",
+    "cash equivalents"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a payment to those who provide the capital.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For a bank or finance company, interest received is treated as:",
+   "options": [
+    "an operating cash flow",
+    "an investing cash flow",
+    "a financing cash flow",
+    "a non-cash item"
+   ],
+   "correct_index": 0,
+   "explanation": "Lending is the main business of such a company.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Net profit before tax is ₹1,50,000 after charging depreciation ₹25,000 and loss on sale of furniture ₹5,000, and crediting interest on investments ₹10,000. Operating profit before working capital changes is:",
+   "options": [
+    "₹1,70,000",
+    "₹1,90,000",
+    "₹1,80,000",
+    "₹1,60,000"
+   ],
+   "correct_index": 0,
+   "explanation": "1,50,000 + 25,000 + 5,000 − 10,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An increase in trade payables during the year:",
+   "options": [
+    "is added in finding operating cash flow",
+    "is deducted in finding operating cash flow",
+    "is a financing inflow",
+    "is an investing outflow"
+   ],
+   "correct_index": 0,
+   "explanation": "Less cash was paid to suppliers than the purchases made.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Provision for tax was ₹40,000 at the start and ₹55,000 at the end; tax provided during the year was ₹60,000. Tax paid is:",
+   "options": [
+    "₹45,000",
+    "₹60,000",
+    "₹75,000",
+    "₹40,000"
+   ],
+   "correct_index": 0,
+   "explanation": "40,000 + 60,000 − 55,000 = 45,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Redemption of debentures in cash is a:",
+   "options": [
+    "financing outflow",
+    "investing outflow",
+    "operating outflow",
+    "financing inflow"
+   ],
+   "correct_index": 0,
+   "explanation": "It reduces the borrowed funds of the company.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Equity share capital rose from ₹5,00,000 to ₹7,00,000, of which ₹50,000 was a bonus issue. Cash inflow from the issue of shares is:",
+   "options": [
+    "₹1,50,000",
+    "₹2,00,000",
+    "₹2,50,000",
+    "₹50,000"
+   ],
+   "correct_index": 0,
+   "explanation": "A bonus issue brings no cash: 2,00,000 − 50,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which transaction causes NO flow of cash?",
+   "options": [
+    "Conversion of debentures into shares",
+    "Payment of wages",
+    "Sale of old machinery",
+    "Repayment of a bank loan"
+   ],
+   "correct_index": 0,
+   "explanation": "One claim simply replaces another.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Highly liquid investments with a maturity of about three months or less are treated as:",
+   "options": [
+    "cash equivalents",
+    "fixed assets",
+    "inventories",
+    "trade receivables"
+   ],
+   "correct_index": 0,
+   "explanation": "Their value hardly changes and they turn into cash quickly.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Land was ₹4,00,000 at the start and ₹5,20,000 at the end. Land costing ₹60,000 was sold for ₹90,000 during the year. Net cash used in investing in land is:",
+   "options": [
+    "₹90,000",
+    "₹1,20,000",
+    "₹1,80,000",
+    "₹30,000"
+   ],
+   "correct_index": 0,
+   "explanation": "Purchase = 5,20,000 − 3,40,000 = 1,80,000; less sale 90,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Goodwill written off during the year is, in the indirect method:",
+   "options": [
+    "added back to net profit",
+    "deducted from net profit",
+    "shown as an investing outflow",
+    "shown as a financing outflow"
+   ],
+   "correct_index": 0,
+   "explanation": "It reduced profit without any payment of cash.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Cash from operations is ₹2,30,000 before tax paid ₹50,000. Investing activities used ₹1,40,000 and financing gave ₹20,000. If opening cash was ₹35,000, closing cash is:",
+   "options": [
+    "₹95,000",
+    "₹60,000",
+    "₹1,45,000",
+    "₹25,000"
+   ],
+   "correct_index": 0,
+   "explanation": "1,80,000 − 1,40,000 + 20,000 + 35,000 = 95,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A company with good profits may still be short of cash because:",
+   "options": [
+    "much of its sales may be on credit",
+    "profit is always paid as tax",
+    "depreciation uses up cash",
+    "profit is a stock variable"
+   ],
+   "correct_index": 0,
+   "explanation": "Profit is on accrual basis; cash comes only on collection.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Payment of rent for office premises is classified as:",
+   "options": [
+    "an operating outflow",
+    "an investing outflow",
+    "a financing outflow",
+    "a cash equivalent"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a day-to-day expense of running the business.",
+   "difficulty": "medium"
+  }
+ ]
+}

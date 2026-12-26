@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "accountancy",
+ "topicId": "accounting-for-share-capital",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The part of authorised capital actually offered to the public for subscription is:",
+   "options": [
+    "issued capital",
+    "reserve capital",
+    "paid-up capital",
+    "working capital"
+   ],
+   "correct_index": 0,
+   "explanation": "Subscribed and paid-up capital come after the issue.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Under the Companies Act, 2013, shares may NOT generally be issued at:",
+   "options": [
+    "a discount",
+    "par",
+    "a premium",
+    "face value"
+   ],
+   "correct_index": 0,
+   "explanation": "Section 53 bars discount, except for sweat equity shares and debt conversion.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Shares that must be bought back by the company after a fixed period are:",
+   "options": [
+    "redeemable preference shares",
+    "equity shares",
+    "bonus shares",
+    "sweat equity shares"
+   ],
+   "correct_index": 0,
+   "explanation": "Under the Act they must be redeemed, normally within 20 years.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "5,000 shares of ₹10 are issued at ₹14, payable ₹4 on application, ₹7 on allotment (with premium) and the rest on call. The amount of the call is:",
+   "options": [
+    "₹15,000",
+    "₹35,000",
+    "₹20,000",
+    "₹5,000"
+   ],
+   "correct_index": 0,
+   "explanation": "14 − 4 − 7 = ₹3 a share × 5,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Applications were received for 90,000 shares when 60,000 were offered. This is a case of:",
+   "options": [
+    "over-subscription",
+    "under-subscription",
+    "private placement",
+    "minimum subscription"
+   ],
+   "correct_index": 0,
+   "explanation": "Applications exceed the shares offered, so allotment may be pro rata.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The minimum subscription that a company must receive before allotting shares to the public is:",
+   "options": [
+    "90% of the issue",
+    "50% of the issue",
+    "25% of the issue",
+    "100% of the issue"
+   ],
+   "correct_index": 0,
+   "explanation": "SEBI rules fix it at 90% of the issued amount.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A shareholder with 400 shares of ₹10 fails to pay allotment of ₹3 and call of ₹2. If the shares are forfeited, the Share Forfeiture Account is credited with:",
+   "options": [
+    "₹2,000",
+    "₹4,000",
+    "₹1,200",
+    "₹800"
+   ],
+   "correct_index": 0,
+   "explanation": "₹5 a share was received: 400 × 5 = 2,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "300 shares of ₹10 fully called, on which ₹6 was received, are forfeited; 200 of them are reissued at ₹9 fully paid. The amount transferred to Capital Reserve is:",
+   "options": [
+    "₹1,000",
+    "₹1,200",
+    "₹1,800",
+    "₹1,600"
+   ],
+   "correct_index": 0,
+   "explanation": "200 × (6 − 1) = 1,000; the balance on 100 shares stays in forfeiture.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Interest on calls-in-arrears under Table F may be charged at a rate not above:",
+   "options": [
+    "10% p.a.",
+    "12% p.a.",
+    "6% p.a.",
+    "15% p.a."
+   ],
+   "correct_index": 0,
+   "explanation": "On calls-in-advance the maximum is 12% p.a.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Capital Reserve is created out of:",
+   "options": [
+    "capital profits",
+    "day-to-day trading profits",
+    "bank loans",
+    "dividends paid"
+   ],
+   "correct_index": 0,
+   "explanation": "Gain on reissue of forfeited shares is one example.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The liability of a shareholder in a company limited by shares is limited to the:",
+   "options": [
+    "unpaid amount on his shares",
+    "total debts of the company",
+    "value of his house",
+    "market price of all shares"
+   ],
+   "correct_index": 0,
+   "explanation": "Once shares are fully paid he owes nothing more.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A company buys assets of ₹9,00,000 and takes over liabilities of ₹1,00,000 for ₹8,80,000, paid in ₹10 shares at par. Goodwill on the purchase is:",
+   "options": [
+    "₹80,000",
+    "₹20,000",
+    "₹1,00,000",
+    "nil"
+   ],
+   "correct_index": 0,
+   "explanation": "Net assets 8,00,000; price 8,80,000; goodwill 80,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Equity shareholders are often called the real owners of a company because they:",
+   "options": [
+    "vote and bear the residual risk",
+    "get a fixed dividend first",
+    "are paid before creditors",
+    "lend money to the company"
+   ],
+   "correct_index": 0,
+   "explanation": "They are paid last in winding up and take what remains.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Shares allotted are 8,000 of ₹10 each, ₹8 called. A holder of 500 shares did not pay the last call of ₹2. Paid-up capital is:",
+   "options": [
+    "₹63,000",
+    "₹64,000",
+    "₹80,000",
+    "₹60,000"
+   ],
+   "correct_index": 0,
+   "explanation": "8,000 × 8 − 500 × 2 = 63,000.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An offer of shares to a selected group of persons, and not to the public, is a:",
+   "options": [
+    "private placement",
+    "rights issue",
+    "bonus issue",
+    "public issue"
+   ],
+   "correct_index": 0,
+   "explanation": "A rights issue, in contrast, goes to existing shareholders.",
+   "difficulty": "medium"
+  }
+ ]
+}

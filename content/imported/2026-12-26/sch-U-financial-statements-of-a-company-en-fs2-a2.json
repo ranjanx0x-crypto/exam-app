@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "accountancy",
+ "topicId": "financial-statements-of-a-company",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The two sides of a company's balance sheet under Schedule III are headed:",
+   "options": [
+    "Equity and Liabilities; Assets",
+    "Debit; Credit",
+    "Income; Expenditure",
+    "Receipts; Payments"
+   ],
+   "correct_index": 0,
+   "explanation": "It is given in a vertical form with these two parts.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Capital work-in-progress is shown under:",
+   "options": [
+    "non-current assets",
+    "current assets",
+    "inventories",
+    "reserves and surplus"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a fixed asset still being built.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Loose tools and stores are shown under which head?",
+   "options": [
+    "Inventories",
+    "Tangible assets",
+    "Trade receivables",
+    "Current investments"
+   ],
+   "correct_index": 0,
+   "explanation": "Raw material, WIP, finished goods, stores and loose tools are all inventories.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A dividend that shareholders have not claimed is shown under:",
+   "options": [
+    "other current liabilities",
+    "reserves and surplus",
+    "long-term borrowings",
+    "other current assets"
+   ],
+   "correct_index": 0,
+   "explanation": "Unpaid dividend is owed to shareholders.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Revenue ₹12,00,000, other income ₹50,000, cost of materials ₹6,00,000, employee benefits ₹2,00,000, finance costs ₹40,000, depreciation ₹60,000 and other expenses ₹1,00,000. Profit before tax is:",
+   "options": [
+    "₹2,50,000",
+    "₹2,00,000",
+    "₹3,10,000",
+    "₹2,90,000"
+   ],
+   "correct_index": 0,
+   "explanation": "12,50,000 − 10,00,000 = 2,50,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which is an example of employee benefit expense?",
+   "options": [
+    "Contribution to provident fund",
+    "Audit fees",
+    "Interest on loan",
+    "Carriage outwards"
+   ],
+   "correct_index": 0,
+   "explanation": "Wages, bonus, gratuity and staff welfare also come here.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An operating cycle is the time between:",
+   "options": [
+    "buying materials and receiving cash from sales",
+    "two annual meetings",
+    "issue and redemption of shares",
+    "two audits"
+   ],
+   "correct_index": 0,
+   "explanation": "It is used to decide what is current and non-current.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A company's operating cycle is 15 months. A trade receivable due in 14 months from the balance sheet date is:",
+   "options": [
+    "a current asset",
+    "a non-current asset",
+    "a contingent asset",
+    "not shown"
+   ],
+   "correct_index": 0,
+   "explanation": "It will be realised within the operating cycle.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Cheques and drafts in hand are shown under:",
+   "options": [
+    "cash and cash equivalents",
+    "short-term loans and advances",
+    "current investments",
+    "trade payables"
+   ],
+   "correct_index": 0,
+   "explanation": "They are as good as cash.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Financial statement analysis that compares figures of the same firm over several years is:",
+   "options": [
+    "horizontal (trend) analysis",
+    "vertical analysis",
+    "cost audit",
+    "bank reconciliation"
+   ],
+   "correct_index": 0,
+   "explanation": "Vertical analysis studies items of one year as parts of a total.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a common-size statement of profit and loss, revenue is ₹8,00,000 and employee cost ₹1,20,000. The employee cost is shown as:",
+   "options": [
+    "15%",
+    "12%",
+    "66.7%",
+    "6.7%"
+   ],
+   "correct_index": 0,
+   "explanation": "Revenue from operations is taken as 100.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Revenue rose from ₹5,00,000 to ₹6,50,000. In a comparative statement the percentage change shown is:",
+   "options": [
+    "30%",
+    "23.1%",
+    "130%",
+    "15%"
+   ],
+   "correct_index": 0,
+   "explanation": "1,50,000/5,00,000 × 100 = 30%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a common-size balance sheet, each item is shown as a percentage of:",
+   "options": [
+    "total assets",
+    "net profit",
+    "share capital only",
+    "revenue"
+   ],
+   "correct_index": 0,
+   "explanation": "The balance sheet total is taken as 100.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is a limitation of financial statements?",
+   "options": [
+    "They ignore qualitative factors such as staff morale",
+    "They show assets and liabilities",
+    "They are prepared every year",
+    "They help investors"
+   ],
+   "correct_index": 0,
+   "explanation": "Only facts measured in money are recorded.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Provision for tax is shown in the balance sheet under:",
+   "options": [
+    "short-term provisions",
+    "share capital",
+    "long-term borrowings",
+    "trade payables"
+   ],
+   "correct_index": 0,
+   "explanation": "It is normally payable within 12 months.",
+   "difficulty": "medium"
+  }
+ ]
+}

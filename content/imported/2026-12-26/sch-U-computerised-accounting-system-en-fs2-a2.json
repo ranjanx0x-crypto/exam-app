@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "accountancy",
+ "topicId": "computerised-accounting-system",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The five components of a computerised accounting system are procedure, data, people, hardware and:",
+   "options": [
+    "software",
+    "building",
+    "vouchers",
+    "electricity"
+   ],
+   "correct_index": 0,
+   "explanation": "Software is the set of programs that processes the data.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In a spreadsheet, a cell reference that does not change when the formula is copied is:",
+   "options": [
+    "$A$1",
+    "A1",
+    "A:1",
+    "#A1"
+   ],
+   "correct_index": 0,
+   "explanation": "Dollar signs fix both the column and the row.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Cell C1 has =A1*B1. When it is copied to C2 the formula becomes:",
+   "options": [
+    "=A2*B2",
+    "=A1*B1",
+    "=B1*C1",
+    "=A1*B2"
+   ],
+   "correct_index": 0,
+   "explanation": "Relative references shift by one row.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Cell A1 contains 12,000. The formula =IF(A1>10000,A1*10%,0) gives:",
+   "options": [
+    "1,200",
+    "0",
+    "10,000",
+    "120"
+   ],
+   "correct_index": 0,
+   "explanation": "The condition is true, so 10% of 12,000 is returned.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Goods sold on credit are entered through a:",
+   "options": [
+    "sales voucher",
+    "contra voucher",
+    "payment voucher",
+    "purchase voucher"
+   ],
+   "correct_index": 0,
+   "explanation": "Each type of transaction has its own voucher type.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Accounting software whose features can be changed to suit a user's special needs is:",
+   "options": [
+    "customised software",
+    "ready-to-use software",
+    "system software",
+    "a web browser"
+   ],
+   "correct_index": 0,
+   "explanation": "It starts from a standard package and is modified.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A password in accounting software mainly provides:",
+   "options": [
+    "data security",
+    "faster printing",
+    "higher profit",
+    "automatic backup"
+   ],
+   "correct_index": 0,
+   "explanation": "Only authorised persons can open or change the records.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Basic pay in B2 is 20,000. DA is 50% of basic and HRA is 10% of basic plus DA. The formula for gross pay that gives the right result is:",
+   "options": [
+    "=B2*1.5*1.1",
+    "=B2*1.6",
+    "=B2+50%+10%",
+    "=B2*1.5+10%"
+   ],
+   "correct_index": 0,
+   "explanation": "Basic + DA = 1.5 × B2, and HRA adds 10% of that: ₹33,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A chart used to show the share of each expense in total expenses is best drawn as a:",
+   "options": [
+    "pie chart",
+    "line chart",
+    "scatter chart",
+    "stock chart"
+   ],
+   "correct_index": 0,
+   "explanation": "A pie chart shows parts of a whole.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A trial balance prepared by accounting software will:",
+   "options": [
+    "be produced from the posted entries at any time",
+    "need manual totalling",
+    "be ready only at the year end",
+    "need a separate ledger book"
+   ],
+   "correct_index": 0,
+   "explanation": "Balances are always up to date in the database.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which error can still occur in a computerised accounting system?",
+   "options": [
+    "Entering a wrong amount in a voucher",
+    "Wrong totalling of the ledger",
+    "Wrong posting from voucher to ledger",
+    "Wrong carrying forward of balances"
+   ],
+   "correct_index": 0,
+   "explanation": "The computer calculates correctly but cannot judge wrong input.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Cells A1 to A4 hold 10, 20, 30 and 40. The formula =AVERAGE(A1:A4)-MIN(A1:A4) gives:",
+   "options": [
+    "15",
+    "25",
+    "10",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "25 − 10 = 15.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Numeric codes given in order, such as 001, 002 and 003 for successive customers, are called:",
+   "options": [
+    "sequential codes",
+    "mnemonic codes",
+    "block codes",
+    "bar codes"
+   ],
+   "correct_index": 0,
+   "explanation": "They run one after another without gaps.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The spreadsheet function PMT is used to find the:",
+   "options": [
+    "equal instalment of a loan",
+    "straight line depreciation",
+    "total of a column",
+    "number of cells filled"
+   ],
+   "correct_index": 0,
+   "explanation": "It needs the rate, the number of periods and the loan amount.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A regular copy of accounting data kept separately to guard against loss is a:",
+   "options": [
+    "backup",
+    "voucher",
+    "ledger",
+    "template"
+   ],
+   "correct_index": 0,
+   "explanation": "Data can be restored from it after a crash or virus attack.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "accountancy",
+ "topicId": "dissolution-of-a-partnership-firm",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "After all entries are passed, a credit balance in the Realisation Account shows:",
+   "options": [
+    "profit on realisation",
+    "loss on realisation",
+    "cash in hand",
+    "partners' loans"
+   ],
+   "correct_index": 0,
+   "explanation": "Credits (amounts realised) are more than debits (book values and payments).",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Section 48 of the Partnership Act deals with:",
+   "options": [
+    "settlement of accounts on dissolution",
+    "admission of a minor",
+    "registration of the firm",
+    "interest on loans"
+   ],
+   "correct_index": 0,
+   "explanation": "It lays down the order in which losses are met and assets applied.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which event leads to compulsory dissolution of a firm?",
+   "options": [
+    "Its business becomes unlawful",
+    "A partner takes leave",
+    "A new partner joins",
+    "Profit falls in one year"
+   ],
+   "correct_index": 0,
+   "explanation": "A firm cannot carry on a business the law forbids.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The provision for doubtful debts, on dissolution, is:",
+   "options": [
+    "credited to the Realisation Account",
+    "debited to the Cash Account",
+    "paid to outsiders",
+    "left in the balance sheet"
+   ],
+   "correct_index": 0,
+   "explanation": "Debtors go to the debit side at gross value and the provision to the credit side.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Debtors of ₹60,000 were transferred to Realisation. ₹5,000 proved bad and the rest paid at 4% discount. Cash received from debtors is:",
+   "options": [
+    "₹52,800",
+    "₹55,000",
+    "₹57,600",
+    "₹52,600"
+   ],
+   "correct_index": 0,
+   "explanation": "96% of 55,000 = 52,800.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Creditors of ₹80,000 took over furniture of book value ₹30,000 at ₹25,000 and were paid the balance in cash at 2% discount. Cash paid is:",
+   "options": [
+    "₹53,900",
+    "₹49,000",
+    "₹55,000",
+    "₹78,400"
+   ],
+   "correct_index": 0,
+   "explanation": "(80,000 − 25,000) × 98% = 53,900.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A liability which a partner agrees to pay on dissolution is recorded as:",
+   "options": [
+    "Debit Realisation; credit Partner's Capital",
+    "Debit Partner's Capital; credit Realisation",
+    "Debit Cash; credit Realisation",
+    "Debit Realisation; credit Cash"
+   ],
+   "correct_index": 0,
+   "explanation": "The firm now owes that amount to the partner.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A court may order dissolution of a firm when a partner:",
+   "options": [
+    "becomes of unsound mind",
+    "is late to office once",
+    "brings extra capital",
+    "lends money to the firm"
+   ],
+   "correct_index": 0,
+   "explanation": "It is one of the grounds listed in Section 44 of the Act.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Realisation shows a loss of ₹18,000. A and B share 2 : 1 and have capitals of ₹50,000 and ₹30,000. Total cash paid to the partners finally is:",
+   "options": [
+    "₹62,000",
+    "₹80,000",
+    "₹98,000",
+    "₹38,000"
+   ],
+   "correct_index": 0,
+   "explanation": "A gets 38,000 and B 24,000, total 62,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Realisation expenses paid by the firm on its own behalf are:",
+   "options": [
+    "debited to the Realisation Account",
+    "credited to the Realisation Account",
+    "debited to partners' capital directly",
+    "not recorded"
+   ],
+   "correct_index": 0,
+   "explanation": "The entry is: Realisation Dr. to Cash/Bank.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "On dissolution of a firm, its books of account are:",
+   "options": [
+    "closed",
+    "carried forward",
+    "only revalued",
+    "sent to the bank"
+   ],
+   "correct_index": 0,
+   "explanation": "The business itself comes to an end.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If a firm's assets are not enough to pay outside debts, the shortage must be paid by:",
+   "options": [
+    "the partners from private property",
+    "the government",
+    "the firm's debtors",
+    "nobody"
+   ],
+   "correct_index": 0,
+   "explanation": "Partners' liability is unlimited.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Goodwill not shown in the books realises ₹12,000 on dissolution. Where is this recorded?",
+   "options": [
+    "Debit Cash, credit Realisation",
+    "Debit Goodwill, credit Capital",
+    "Debit Realisation, credit Cash",
+    "Debit Cash, credit Goodwill"
+   ],
+   "correct_index": 0,
+   "explanation": "Being unrecorded, it only adds to the amount realised.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The balance of a partner's current account on dissolution is transferred to the partner's:",
+   "options": [
+    "capital account",
+    "loan account",
+    "drawings account",
+    "salary account"
+   ],
+   "correct_index": 0,
+   "explanation": "Final settlement is made through the capital account.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Assets of ₹2,50,000 (excluding cash) and outside liabilities of ₹90,000 are transferred. Assets realise ₹2,20,000, liabilities are paid in full and expenses are ₹4,000. The result is:",
+   "options": [
+    "a loss of ₹34,000",
+    "a loss of ₹30,000",
+    "a loss of ₹26,000",
+    "a profit of ₹34,000"
+   ],
+   "correct_index": 0,
+   "explanation": "Loss on assets 30,000 + expenses 4,000 = 34,000.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "accountancy",
+ "topicId": "issue-of-debentures",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Debentures of a company form part of its:",
+   "options": [
+    "borrowed capital",
+    "owned capital",
+    "reserve capital",
+    "share capital"
+   ],
+   "correct_index": 0,
+   "explanation": "They are loans that must be repaid.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Debentures payable to whoever holds them, transferable by mere delivery, are:",
+   "options": [
+    "bearer debentures",
+    "registered debentures",
+    "zero coupon debentures",
+    "irredeemable debentures"
+   ],
+   "correct_index": 0,
+   "explanation": "The company keeps no record of their holders.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A company issues 4,000 9% debentures of ₹100 at 5% premium. Securities Premium is credited with:",
+   "options": [
+    "₹20,000",
+    "₹36,000",
+    "₹4,20,000",
+    "₹5,000"
+   ],
+   "correct_index": 0,
+   "explanation": "4,000 × 5 = 20,000.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2,000 debentures of ₹100 are issued at 4% premium and redeemable at 10% premium. Loss on Issue of Debentures is:",
+   "options": [
+    "₹20,000",
+    "₹12,000",
+    "₹28,000",
+    "₹8,000"
+   ],
+   "correct_index": 0,
+   "explanation": "The loss equals the premium payable on redemption: 2,000 × 10; the issue premium is credited separately.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A machine worth ₹5,70,000 is bought by issuing 12% debentures of ₹100 at a 5% discount. The number of debentures issued is:",
+   "options": [
+    "6,000",
+    "5,700",
+    "5,415",
+    "6,300"
+   ],
+   "correct_index": 0,
+   "explanation": "5,70,000 ÷ 95 = 6,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Interest on debentures is payable:",
+   "options": [
+    "whether or not there is profit",
+    "only when there is profit",
+    "only on redemption",
+    "only if directors approve"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a legal obligation on borrowed money.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Interest is calculated on the debentures':",
+   "options": [
+    "face value",
+    "issue price",
+    "market price",
+    "redemption price"
+   ],
+   "correct_index": 0,
+   "explanation": "Discount or premium on issue does not change the interest.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "₹6,00,000 10% debentures were issued on 1 July. Books close on 31 March and tax is deducted at 10%. The net interest paid for the period is:",
+   "options": [
+    "₹40,500",
+    "₹45,000",
+    "₹60,000",
+    "₹54,000"
+   ],
+   "correct_index": 0,
+   "explanation": "9 months' interest 45,000 less 10% tax.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Debentures secured by a charge on the company's assets are called:",
+   "options": [
+    "mortgage debentures",
+    "naked debentures",
+    "bearer debentures",
+    "bonus debentures"
+   ],
+   "correct_index": 0,
+   "explanation": "If the company defaults the holders can recover from the assets.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Discount on issue of debentures can be written off against:",
+   "options": [
+    "Securities Premium",
+    "Trade Payables",
+    "Share Capital",
+    "Provision for Tax"
+   ],
+   "correct_index": 0,
+   "explanation": "Section 52 allows this use; otherwise it is charged to the Statement of Profit and Loss.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A business with net assets of ₹3,60,000 is bought for ₹4,00,000, paid in debentures of ₹100 at 25% premium. The number of debentures and goodwill are:",
+   "options": [
+    "3,200 and ₹40,000",
+    "4,000 and ₹40,000",
+    "3,200 and nil",
+    "2,880 and ₹80,000"
+   ],
+   "correct_index": 0,
+   "explanation": "4,00,000 ÷ 125 = 3,200; 4,00,000 − 3,60,000 = 40,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Debentures issued without a fixed rate of interest, usually at a large discount, are:",
+   "options": [
+    "zero coupon debentures",
+    "convertible debentures",
+    "registered debentures",
+    "secured debentures"
+   ],
+   "correct_index": 0,
+   "explanation": "The gap between issue and face value is the investor's return.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A bank holding debentures as collateral security for a loan gets interest on:",
+   "options": [
+    "the loan only",
+    "the debentures only",
+    "both loan and debentures",
+    "neither"
+   ],
+   "correct_index": 0,
+   "explanation": "The debentures become live only if the loan is not repaid.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Holders of debentures normally do NOT have:",
+   "options": [
+    "voting rights",
+    "a claim to interest",
+    "a claim to repayment",
+    "a certificate of holding"
+   ],
+   "correct_index": 0,
+   "explanation": "Voting belongs to shareholders, who are owners.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Tax deducted at source from debenture interest is, until paid to the government, shown as:",
+   "options": [
+    "a current liability",
+    "a fixed asset",
+    "an income",
+    "a long-term loan"
+   ],
+   "correct_index": 0,
+   "explanation": "The company holds it on behalf of the government.",
+   "difficulty": "medium"
+  }
+ ]
+}

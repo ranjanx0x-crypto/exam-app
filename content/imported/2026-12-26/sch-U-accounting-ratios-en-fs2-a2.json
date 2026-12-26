@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "accountancy",
+ "topicId": "accounting-ratios",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Liquidity ratios measure a firm's ability to:",
+   "options": [
+    "meet its short-term dues",
+    "earn profit on sales",
+    "repay long-term debt",
+    "use its fixed assets well"
+   ],
+   "correct_index": 0,
+   "explanation": "Current and quick ratios belong to this group.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Quick ratio is 1.2 : 1. Selling inventory at cost for cash will:",
+   "options": [
+    "raise the quick ratio",
+    "lower the quick ratio",
+    "not change the quick ratio",
+    "raise the current ratio"
+   ],
+   "correct_index": 0,
+   "explanation": "Cash, a quick asset, replaces inventory, which is not one; current assets are unchanged.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Working capital is ₹1,80,000 and the current ratio is 2.5 : 1. Current assets are:",
+   "options": [
+    "₹3,00,000",
+    "₹1,20,000",
+    "₹4,50,000",
+    "₹2,70,000"
+   ],
+   "correct_index": 0,
+   "explanation": "1.5 × CL = 1,80,000, so CL = 1,20,000 and CA = 3,00,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Total assets are ₹15,00,000 and long-term debt ₹5,00,000. The total assets to debt ratio is:",
+   "options": [
+    "3 : 1",
+    "1 : 3",
+    "2 : 1",
+    "4 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "15 ÷ 5 = 3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Shareholders' funds are ₹6,00,000 and total assets ₹10,00,000. The proprietary ratio is:",
+   "options": [
+    "0.6 : 1",
+    "1.67 : 1",
+    "0.4 : 1",
+    "1 : 0.6"
+   ],
+   "correct_index": 0,
+   "explanation": "6,00,000 ÷ 10,00,000.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Net profit ratio relates net profit to:",
+   "options": [
+    "revenue from operations",
+    "total debt",
+    "current liabilities",
+    "fixed assets"
+   ],
+   "correct_index": 0,
+   "explanation": "It is expressed as a percentage of revenue.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Trade receivables turnover ratio is 6 times. The average collection period, taking 12 months in a year, is:",
+   "options": [
+    "2 months",
+    "6 months",
+    "half a month",
+    "3 months"
+   ],
+   "correct_index": 0,
+   "explanation": "12 ÷ 6 = 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The operating ratio is 78%. The operating profit ratio is:",
+   "options": [
+    "22%",
+    "78%",
+    "28%",
+    "122%"
+   ],
+   "correct_index": 0,
+   "explanation": "The two always add up to 100%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Net profit after tax is ₹3,00,000, preference dividend ₹50,000 and there are 1,00,000 equity shares. Earnings per share is:",
+   "options": [
+    "₹2.50",
+    "₹3.00",
+    "₹3.50",
+    "₹0.50"
+   ],
+   "correct_index": 0,
+   "explanation": "(3,00,000 − 50,000) ÷ 1,00,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The debt-equity ratio is 1 : 1. Issue of equity shares for cash will:",
+   "options": [
+    "reduce the ratio",
+    "increase the ratio",
+    "leave it unchanged",
+    "make it negative"
+   ],
+   "correct_index": 0,
+   "explanation": "Equity rises while debt is unchanged.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Capital employed is ₹8,00,000 and revenue ₹24,00,000. Fixed assets are ₹6,00,000 and current liabilities are nil. The fixed assets turnover ratio is:",
+   "options": [
+    "4 times",
+    "3 times",
+    "12 times",
+    "0.25 times"
+   ],
+   "correct_index": 0,
+   "explanation": "24,00,000 ÷ 6,00,000 = 4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Ratio analysis becomes less useful for comparison when two firms:",
+   "options": [
+    "follow different accounting policies",
+    "are in the same industry",
+    "use the same method of depreciation",
+    "are of the same size"
+   ],
+   "correct_index": 0,
+   "explanation": "Different methods for stock or depreciation make figures not comparable.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Profit before interest and tax is ₹2,40,000. Shareholders' funds are ₹9,00,000 and 10% long-term debt is ₹3,00,000. Return on investment is:",
+   "options": [
+    "20%",
+    "26.7%",
+    "17.5%",
+    "80%"
+   ],
+   "correct_index": 0,
+   "explanation": "2,40,000 ÷ 12,00,000 × 100.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A low inventory turnover ratio may point to:",
+   "options": [
+    "slow-moving or excess stock",
+    "very fast sales",
+    "shortage of stock",
+    "no credit sales"
+   ],
+   "correct_index": 0,
+   "explanation": "Goods stay unsold for longer, tying up funds.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Profit before interest and tax is ₹90,000 and interest on long-term debt is ₹15,000. Interest coverage ratio is:",
+   "options": [
+    "6 times",
+    "5 times",
+    "7 times",
+    "0.17 times"
+   ],
+   "correct_index": 0,
+   "explanation": "90,000 ÷ 15,000 = 6.",
+   "difficulty": "medium"
+  }
+ ]
+}

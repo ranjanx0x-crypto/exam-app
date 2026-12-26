@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-12-examination",
+ "subjectId": "economics",
+ "topicId": "balance-of-payments",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Balance of trade takes into account",
+   "options": [
+    "goods, services and transfers",
+    "capital flows only",
+    "export and import of goods only",
+    "all economic transactions"
+   ],
+   "correct_index": 2,
+   "explanation": "It is the difference between the values of merchandise exports and imports.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Remittances sent by Indians working in the Gulf are recorded in India's",
+   "options": [
+    "current account, credit side",
+    "current account, debit side",
+    "capital account, credit side",
+    "capital account, debit side"
+   ],
+   "correct_index": 0,
+   "explanation": "They are transfers received from abroad and bring in foreign exchange.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Foreign direct investment into India is entered in the",
+   "options": [
+    "current account as a credit",
+    "capital account as a debit",
+    "trade account as a debit",
+    "capital account as a credit"
+   ],
+   "correct_index": 3,
+   "explanation": "It creates a liability to foreigners and brings foreign exchange into the country.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the rupee changes from ₹80 to ₹84 per US dollar in a free market, the rupee has",
+   "options": [
+    "appreciated",
+    "depreciated",
+    "been revalued",
+    "been demonetised"
+   ],
+   "correct_index": 1,
+   "explanation": "More rupees are needed for one dollar, so the value of the rupee has fallen.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Depreciation of the domestic currency is likely to",
+   "options": [
+    "make imports cheaper at home",
+    "make exports cheaper for foreigners",
+    "reduce exports",
+    "have no effect on trade"
+   ],
+   "correct_index": 1,
+   "explanation": "Foreigners get more domestic goods for the same amount of their currency, while imports become costlier.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Lowering the value of a currency by government order under a fixed exchange rate is called",
+   "options": [
+    "depreciation",
+    "appreciation",
+    "arbitrage",
+    "devaluation"
+   ],
+   "correct_index": 3,
+   "explanation": "Depreciation happens through market forces, while devaluation is an official act.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Merchandise exports are ₹400 cr, merchandise imports ₹520 cr, net services ₹70 cr and net transfers ₹30 cr. The current account balance is",
+   "options": [
+    "₹(-)20 cr",
+    "₹(-)120 cr",
+    "₹20 cr",
+    "₹(-)50 cr"
+   ],
+   "correct_index": 0,
+   "explanation": "400 - 520 + 70 + 30 = -20, a deficit.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The exchange rate system in which the central bank intervenes to smooth fluctuations is",
+   "options": [
+    "fixed exchange rate",
+    "gold standard",
+    "managed floating",
+    "perfectly free floating"
+   ],
+   "correct_index": 2,
+   "explanation": "The rate is basically set by the market, but the central bank buys or sells currency when needed.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Accommodating transactions in the balance of payments are those that",
+   "options": [
+    "are made for profit",
+    "are the same as exports",
+    "affect only the trade balance",
+    "are made to cover a deficit or surplus in other items"
+   ],
+   "correct_index": 3,
+   "explanation": "They are 'below the line' items such as changes in official reserves; autonomous items are made for economic motives.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A current account deficit must be matched by",
+   "options": [
+    "a capital account deficit",
+    "a capital account surplus or a fall in reserves",
+    "a rise in foreign exchange reserves",
+    "a budget surplus"
+   ],
+   "correct_index": 1,
+   "explanation": "The balance of payments always balances, so the gap is financed by capital inflow or by using reserves.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which creates a demand for foreign exchange in India?",
+   "options": [
+    "A foreign tourist visiting Puri",
+    "Export of software from Bengaluru",
+    "An Indian student paying fees to a university abroad",
+    "A gift received from abroad"
+   ],
+   "correct_index": 2,
+   "explanation": "Paying abroad requires foreign currency; the other three bring in a supply of it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "When the foreign exchange rate rises, the supply of foreign exchange normally",
+   "options": [
+    "rises, as exports become cheaper to foreigners",
+    "falls, as imports rise",
+    "falls, as exports become costlier to foreigners",
+    "stays fixed"
+   ],
+   "correct_index": 0,
+   "explanation": "A higher rate means a unit of foreign currency buys more domestic goods, so exports and hence supply rise.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which is an invisible item in the balance of payments?",
+   "options": [
+    "Export of tea",
+    "Tourism services",
+    "Import of crude oil",
+    "Import of machinery"
+   ],
+   "correct_index": 1,
+   "explanation": "Services such as tourism, shipping and banking are invisibles, while goods are visibles.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The Bretton Woods system, set up after 1944, was based on",
+   "options": [
+    "free floating rates",
+    "barter trade",
+    "adjustable pegged exchange rates",
+    "a single world currency"
+   ],
+   "correct_index": 2,
+   "explanation": "Currencies were pegged to the US dollar, which was convertible into gold, until the early 1970s.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If nominal exchange rate is ₹80 per dollar, the foreign price index is 120 and the domestic price index is 160, the real exchange rate is",
+   "options": [
+    "60",
+    "106.7",
+    "80",
+    "45"
+   ],
+   "correct_index": 0,
+   "explanation": "Real exchange rate = eP*/P = 80 × 120/160 = 60.",
+   "difficulty": "hard"
+  }
+ ]
+}

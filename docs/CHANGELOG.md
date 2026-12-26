@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.12.23 — 2026-12-26 — School and entrance exams: 258 more sets
+- First sets: CUET literary passages (own passages), match the following, static general knowledge; CHSE Odia creative writing, essay and grammar.
+- Shared physics (12th standard, all chapters), chemistry (10 chapters) and maths (4 chapters) second sets in CHSE, CBSE 12, JEE, NEET, OJEE and CUET where the topic exists; optics also got a third set. Questions an exam already had were left out by script.
+- Still missing to 3 sets per topic and language: 1,314 (CHSE 222, CUET 238, CBSE 10 180, JEE 170, NEET 162, OJEE 174, CBSE 12 168).
+- Checked: most numerical answers by script, the rest by reasoning while writing. The new sets have not had a second reading, and no facts were looked up online.
+
 ## 0.12.22 — 2026-12-26 — Answer check of the five launch exams, part 2
 - Read in full so far: 210 of 1,267 sets. Another 60 Odia sets were read except for 256 questions matched to English by numbers and key only. 997 have had the scripts only.
 - This part: Odia reasoning (except OCS decision making), English economy, polity, law, environment, climate and public policy sets, Odia economy, law and environment sets of the three job exams, and English Class 10 progressions, probability, statistics and trigonometry.

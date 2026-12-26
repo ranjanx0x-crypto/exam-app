@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "mathematics",
+ "topicId": "elementary-algebra-geometry-and-trigonometry",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "x − 1/x = 7 ହେଲେ x² + 1/x² କେତେ?",
+   "options": [
+    "51",
+    "47",
+    "49",
+    "53"
+   ],
+   "correct_index": 0,
+   "explanation": "(x − 1/x)² + 2 = 49 + 2 = 51।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "a + b = 11 ଓ ab = 28 ହେଲେ a² + b² କେତେ?",
+   "options": [
+    "65",
+    "93",
+    "121",
+    "37"
+   ],
+   "correct_index": 0,
+   "explanation": "121 − 56 = 65।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2x + 3y = 31 ଓ 3x + 2y = 29 ହେଲେ x + y କେତେ?",
+   "options": [
+    "12",
+    "10",
+    "11",
+    "13"
+   ],
+   "correct_index": 0,
+   "explanation": "ଯୋଗ କଲେ 5x + 5y = 60, ତେଣୁ x + y = 12।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x² − 13x + k = 0 ର ଗୋଟିଏ ମୂଳ 4 ହେଲେ k କେତେ?",
+   "options": [
+    "36",
+    "52",
+    "9",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "16 − 52 + k = 0, ତେଣୁ k = 36।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3^(x+2) = 243 ହେଲେ x କେତେ?",
+   "options": [
+    "3",
+    "5",
+    "2",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "243 = 3^5, ତେଣୁ x + 2 = 5।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଏକ ତ୍ରିଭୁଜର କୋଣଗୁଡ଼ିକ 2 : 3 : 7 ଅନୁପାତରେ ଅଛି। ବୃହତ୍ତମ କୋଣ କେତେ?",
+   "options": [
+    "105°",
+    "90°",
+    "75°",
+    "120°"
+   ],
+   "correct_index": 0,
+   "explanation": "180/12 × 7 = 105।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "30 ସେମି ଲମ୍ବା ଏକ ଜ୍ୟା ବୃତ୍ତର କେନ୍ଦ୍ରରୁ 8 ସେମି ଦୂରରେ ଅଛି। ବ୍ୟାସାର୍ଦ୍ଧ କେତେ?",
+   "options": [
+    "17 ସେମି",
+    "15 ସେମି",
+    "16 ସେମି",
+    "19 ସେମି"
+   ],
+   "correct_index": 0,
+   "explanation": "√(15² + 8²) = 17।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "7 ସେମି ବ୍ୟାସାର୍ଦ୍ଧର ବୃତ୍ତର କେନ୍ଦ୍ରରୁ 25 ସେମି ଦୂରର ବିନ୍ଦୁରୁ ସ୍ପର୍ଶକ ଟଣାଗଲା। ତା'ର ଲମ୍ବ କେତେ?",
+   "options": [
+    "24 ସେମି",
+    "18 ସେମି",
+    "26 ସେମି",
+    "20 ସେମି"
+   ],
+   "correct_index": 0,
+   "explanation": "√(625 − 49) = 24।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ତ୍ରିଭୁଜର ବହିଃକୋଣ 118° ଓ ଏକ ଦୂରସ୍ଥ ଅନ୍ତଃକୋଣ 47°। ଅନ୍ୟଟି କେତେ?",
+   "options": [
+    "71°",
+    "62°",
+    "61°",
+    "73°"
+   ],
+   "correct_index": 0,
+   "explanation": "118 − 47 = 71।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଦୁଇଟି ସଦୃଶ ତ୍ରିଭୁଜର କ୍ଷେତ୍ରଫଳ 81 ଓ 144 ବର୍ଗ ସେମି। ଛୋଟଟିର ଏକ ବାହୁ 6 ସେମି ହେଲେ ବଡ଼ଟିର ଅନୁରୂପ ବାହୁ କେତେ?",
+   "options": [
+    "8 ସେମି",
+    "10.67 ସେମି",
+    "9 ସେମି",
+    "12 ସେମି"
+   ],
+   "correct_index": 0,
+   "explanation": "ବାହୁର ଅନୁପାତ 9 : 12, ତେଣୁ 6 × 12/9 = 8।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "sin²37° + sin²53° ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "sin 53° = cos 37°, ତେଣୁ ଯୋଗ 1।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "tan θ = 8/15 (θ ସୂକ୍ଷ୍ମକୋଣ) ହେଲେ sin θ + cos θ କେତେ?",
+   "options": [
+    "23/17",
+    "7/17",
+    "17/23",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "କର୍ଣ୍ଣ 17: 8/17 + 15/17 = 23/17।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "12 ମିଟର ଖୁଣ୍ଟର ଛାଇ 12√3 ମିଟର। ସୂର୍ଯ୍ୟର ଉନ୍ନତି କୋଣ କେତେ?",
+   "options": [
+    "30°",
+    "60°",
+    "45°",
+    "15°"
+   ],
+   "correct_index": 0,
+   "explanation": "tan θ = 1/√3, ତେଣୁ θ = 30°।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "cos 3A = sin 30° (3A ସୂକ୍ଷ୍ମକୋଣ) ହେଲେ A କେତେ?",
+   "options": [
+    "20°",
+    "30°",
+    "10°",
+    "60°"
+   ],
+   "correct_index": 0,
+   "explanation": "sin 30° = cos 60°, ତେଣୁ 3A = 60°।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "14 ମିଟର ସିଡ଼ି ଭୂମି ସହ 60° କୋଣ କରି କାନ୍ଥର ଅଗକୁ ଛୁଏଁ। କାନ୍ଥର ଉଚ୍ଚତା କେତେ?",
+   "options": [
+    "7√3 ମିଟର",
+    "7 ମିଟର",
+    "14√3 ମିଟର",
+    "7√2 ମିଟର"
+   ],
+   "correct_index": 0,
+   "explanation": "14 sin 60° = 7√3।",
+   "difficulty": "medium"
+  }
+ ]
+}

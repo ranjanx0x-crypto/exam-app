@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "quantitative-aptitude-advanced-maths",
+ "topicId": "algebra-and-surds",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "x − 1/x = 7 ହେଲେ x² + 1/x² କେତେ?",
+   "options": [
+    "51",
+    "47",
+    "49",
+    "53"
+   ],
+   "correct_index": 0,
+   "explanation": "(x − 1/x)² + 2 = 49 + 2 = 51।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "x − 1/x = 4 ହେଲେ x³ − 1/x³ କେତେ?",
+   "options": [
+    "76",
+    "64",
+    "52",
+    "68"
+   ],
+   "correct_index": 0,
+   "explanation": "a = 4 ପାଇଁ a³ + 3a = 64 + 12 = 76।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "a + b = 11 ଓ ab = 28 ହେଲେ a² + b² କେତେ?",
+   "options": [
+    "65",
+    "93",
+    "121",
+    "37"
+   ],
+   "correct_index": 0,
+   "explanation": "121 − 56 = 65।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "√(12 + √(12 + √(12 + ...))) ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "4",
+    "3",
+    "6",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "x² = 12 + x ରୁ x = 4।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସରଳ କରନ୍ତୁ: 1/(√7 − √6)",
+   "options": [
+    "√7 + √6",
+    "√7 − √6",
+    "√13",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "ଲବ ଓ ହରକୁ √7 + √6 ରେ ଗୁଣିଲେ ହର 7 − 6 = 1 ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "a + b + c = 0 ହେଲେ (a³ + b³ + c³)/abc କେତେ?",
+   "options": [
+    "3",
+    "0",
+    "1",
+    "−3"
+   ],
+   "correct_index": 0,
+   "explanation": "a + b + c = 0 ହେଲେ a³ + b³ + c³ = 3abc।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "2x + 3y = 31 ଓ 3x + 2y = 29 ହେଲେ x + y କେତେ?",
+   "options": [
+    "12",
+    "10",
+    "11",
+    "13"
+   ],
+   "correct_index": 0,
+   "explanation": "ଯୋଗ କଲେ 5x + 5y = 60, ତେଣୁ x + y = 12।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x² − 13x + k = 0 ର ଗୋଟିଏ ମୂଳ 4 ହେଲେ k କେତେ?",
+   "options": [
+    "36",
+    "52",
+    "9",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "16 − 52 + k = 0, ତେଣୁ k = 36।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x = 7 + 4√3 ହେଲେ √x + 1/√x କେତେ?",
+   "options": [
+    "4",
+    "2√3",
+    "14",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "√x = 2 + √3 ଓ 1/√x = 2 − √3; ଯୋଗ 4।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "4^2.5 ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "32",
+    "16",
+    "10",
+    "64"
+   ],
+   "correct_index": 0,
+   "explanation": "4^2.5 = 2^5 = 32।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3^(x+2) = 243 ହେଲେ x କେତେ?",
+   "options": [
+    "3",
+    "5",
+    "2",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "243 = 3^5, ତେଣୁ x + 2 = 5।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "x³ − 6x² + kx − 6, x − 3 ଦ୍ୱାରା ସମ୍ପୂର୍ଣ୍ଣ ବିଭାଜ୍ୟ ହେବାକୁ k କେତେ?",
+   "options": [
+    "11",
+    "9",
+    "13",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "27 − 54 + 3k − 6 = 0 ରୁ k = 11।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "√2, ∛3, ⁴√5, ⁶√7 ମଧ୍ୟରୁ ବୃହତ୍ତମ କେଉଁଟି?",
+   "options": [
+    "⁴√5",
+    "∛3",
+    "√2",
+    "⁶√7"
+   ],
+   "correct_index": 0,
+   "explanation": "12ତମ ଘାତ କଲେ 64, 81, 125 ଓ 49 ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x² + y² + 10 = 2x + 6y ହେଲେ x + y କେତେ?",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "(x − 1)² + (y − 3)² = 0, ତେଣୁ x = 1, y = 3।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "4x − 2y = 7 ରେଖାର ଢାଲ (slope) କେତେ?",
+   "options": [
+    "2",
+    "−2",
+    "4",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "y = 2x − 3.5, ତେଣୁ ଢାଲ 2।",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "quantitative-aptitude-advanced-maths",
+ "topicId": "mensuration-2d-and-3d",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The area of a square is 484 m². What is its perimeter?",
+   "options": [
+    "88 m",
+    "92 m",
+    "84 m",
+    "96 m"
+   ],
+   "correct_index": 0,
+   "explanation": "Side = 22, perimeter = 88.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A path 2 m wide runs outside around a rectangular garden 26 m by 18 m. What is the area of the path?",
+   "options": [
+    "192 m²",
+    "176 m²",
+    "184 m²",
+    "160 m²"
+   ],
+   "correct_index": 0,
+   "explanation": "30 × 22 − 26 × 18 = 660 − 468 = 192.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the area of a triangle with sides 17, 25 and 26 cm?",
+   "options": [
+    "204 cm²",
+    "212.5 cm²",
+    "221 cm²",
+    "187 cm²"
+   ],
+   "correct_index": 0,
+   "explanation": "s = 34; √(34 × 17 × 9 × 8) = 204.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The diagonals of a rhombus are 30 cm and 16 cm. What is its perimeter?",
+   "options": [
+    "68 cm",
+    "64 cm",
+    "92 cm",
+    "72 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "Side = √(15² + 8²) = 17; 4 × 17 = 68.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A wheel makes 400 revolutions in covering 704 m. What is its radius? (π = 22/7)",
+   "options": [
+    "28 cm",
+    "56 cm",
+    "35 cm",
+    "14 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "Circumference = 1.76 m = 176 cm; r = 176 × 7/44 = 28.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A solid metal cube of edge 12 cm is melted into small cubes of edge 3 cm. How many are made?",
+   "options": [
+    "64",
+    "16",
+    "48",
+    "81"
+   ],
+   "correct_index": 0,
+   "explanation": "(12/3)³ = 64.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A cone has radius 9 cm and slant height 15 cm. What is its volume?",
+   "options": [
+    "324π cm³",
+    "405π cm³",
+    "972π cm³",
+    "135π cm³"
+   ],
+   "correct_index": 0,
+   "explanation": "Height = 12; volume = (1/3)π × 81 × 12 = 324π.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the total surface area of a cube of edge 7 cm?",
+   "options": [
+    "294 cm²",
+    "343 cm²",
+    "196 cm²",
+    "252 cm²"
+   ],
+   "correct_index": 0,
+   "explanation": "6 × 49 = 294.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A solid sphere of radius 6 cm is melted and drawn into a wire of radius 0.2 cm. How long is the wire?",
+   "options": [
+    "72 m",
+    "36 m",
+    "720 m",
+    "7.2 m"
+   ],
+   "correct_index": 0,
+   "explanation": "(4/3) × 216 = 0.04 × h gives h = 7200 cm = 72 m.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If the radius of a circle is increased by 30%, by what per cent does its area increase?",
+   "options": [
+    "69%",
+    "60%",
+    "90%",
+    "30%"
+   ],
+   "correct_index": 0,
+   "explanation": "1.3² = 1.69.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The parallel sides of a trapezium are 24 cm and 16 cm and its area is 180 cm². What is its height?",
+   "options": [
+    "9 cm",
+    "8 cm",
+    "4.5 cm",
+    "10 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "180 = ½ × 40 × h, so h = 9.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the diagonal of a box 4 m × 13 m × 16 m?",
+   "options": [
+    "21 m",
+    "20 m",
+    "19 m",
+    "22 m"
+   ],
+   "correct_index": 0,
+   "explanation": "√(16 + 169 + 256) = √441 = 21.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Water flows through a pipe of radius 7 cm at 5 m per second. How many litres flow out in one minute? (π = 22/7)",
+   "options": [
+    "4,620 litres",
+    "4,260 litres",
+    "7,700 litres",
+    "462 litres"
+   ],
+   "correct_index": 0,
+   "explanation": "154 cm² × 500 cm × 60 = 4,620,000 cm³ = 4620 litres.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the area of a sector of radius 21 cm and angle 80°? (π = 22/7)",
+   "options": [
+    "308 cm²",
+    "294 cm²",
+    "330 cm²",
+    "616 cm²"
+   ],
+   "correct_index": 0,
+   "explanation": "(80/360) × (22/7) × 441 = 308.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The curved surface area of a cylinder is 1056 cm² and its height is 24 cm. What is its volume? (π = 22/7)",
+   "options": [
+    "3,696 cm³",
+    "3,969 cm³",
+    "4,224 cm³",
+    "3,168 cm³"
+   ],
+   "correct_index": 0,
+   "explanation": "r = 1056 × 7/(2 × 22 × 24) = 7; volume = 154 × 24 = 3696.",
+   "difficulty": "hard"
+  }
+ ]
+}

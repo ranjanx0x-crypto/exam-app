@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "quantitative-aptitude-advanced-maths",
+ "topicId": "algebra-and-surds",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "If x − 1/x = 7, what is x² + 1/x²?",
+   "options": [
+    "51",
+    "47",
+    "49",
+    "53"
+   ],
+   "correct_index": 0,
+   "explanation": "(x − 1/x)² + 2 = 49 + 2 = 51.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If x − 1/x = 4, what is x³ − 1/x³?",
+   "options": [
+    "76",
+    "64",
+    "52",
+    "68"
+   ],
+   "correct_index": 0,
+   "explanation": "a³ + 3a with a = 4: 64 + 12 = 76.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If a + b = 11 and ab = 28, what is a² + b²?",
+   "options": [
+    "65",
+    "93",
+    "121",
+    "37"
+   ],
+   "correct_index": 0,
+   "explanation": "121 − 56 = 65.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the value of √(12 + √(12 + √(12 + ...)))?",
+   "options": [
+    "4",
+    "3",
+    "6",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "x² = 12 + x gives x = 4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Simplify: 1/(√7 − √6).",
+   "options": [
+    "√7 + √6",
+    "√7 − √6",
+    "√13",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "Multiply top and bottom by √7 + √6; the denominator becomes 7 − 6 = 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If a + b + c = 0, what is (a³ + b³ + c³)/abc?",
+   "options": [
+    "3",
+    "0",
+    "1",
+    "−3"
+   ],
+   "correct_index": 0,
+   "explanation": "When a + b + c = 0, a³ + b³ + c³ = 3abc.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If 2x + 3y = 31 and 3x + 2y = 29, what is x + y?",
+   "options": [
+    "12",
+    "10",
+    "11",
+    "13"
+   ],
+   "correct_index": 0,
+   "explanation": "Add: 5x + 5y = 60, so x + y = 12.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If one root of x² − 13x + k = 0 is 4, what is k?",
+   "options": [
+    "36",
+    "52",
+    "9",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "16 − 52 + k = 0, so k = 36.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If x = 7 + 4√3, what is √x + 1/√x?",
+   "options": [
+    "4",
+    "2√3",
+    "14",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "√x = 2 + √3 and 1/√x = 2 − √3; the sum is 4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the value of 4^2.5?",
+   "options": [
+    "32",
+    "16",
+    "10",
+    "64"
+   ],
+   "correct_index": 0,
+   "explanation": "4^2.5 = 2^5 = 32.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If 3^(x+2) = 243, what is x?",
+   "options": [
+    "3",
+    "5",
+    "2",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "243 = 3^5, so x + 2 = 5.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What should be the value of k so that x³ − 6x² + kx − 6 is exactly divisible by x − 3?",
+   "options": [
+    "11",
+    "9",
+    "13",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "27 − 54 + 3k − 6 = 0 gives k = 11.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which is the greatest: √2, ∛3, ⁴√5, ⁶√7?",
+   "options": [
+    "⁴√5",
+    "∛3",
+    "√2",
+    "⁶√7"
+   ],
+   "correct_index": 0,
+   "explanation": "Raising to the 12th power gives 64, 81, 125 and 49.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If x² + y² + 10 = 2x + 6y, what is x + y?",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "(x − 1)² + (y − 3)² = 0, so x = 1 and y = 3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the slope of the line 4x − 2y = 7?",
+   "options": [
+    "2",
+    "−2",
+    "4",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "y = 2x − 3.5, so the slope is 2.",
+   "difficulty": "easy"
+  }
+ ]
+}

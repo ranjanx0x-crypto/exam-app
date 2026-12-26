@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "quantitative-aptitude-advanced-maths",
+ "topicId": "trigonometry-and-heights-and-distances",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the value of sin²37° + sin²53°?",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "sin 53° = cos 37°, so the sum is 1.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If tan θ = 8/15 and θ is acute, what is sin θ + cos θ?",
+   "options": [
+    "23/17",
+    "7/17",
+    "17/23",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "The hypotenuse is 17: 8/17 + 15/17 = 23/17.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If sin θ + cosec θ = 2, what is sin⁵θ + cosec⁵θ?",
+   "options": [
+    "2",
+    "32",
+    "10",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "This holds only when sin θ = 1, so the sum is 1 + 1 = 2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the value of tan 15° × tan 35° × tan 55° × tan 75°?",
+   "options": [
+    "1",
+    "0",
+    "√3",
+    "1/√3"
+   ],
+   "correct_index": 0,
+   "explanation": "tan 75° = cot 15° and tan 55° = cot 35°, so each pair gives 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The shadow of a 12 m pole is 12√3 m long. What is the sun's angle of elevation?",
+   "options": [
+    "30°",
+    "60°",
+    "45°",
+    "15°"
+   ],
+   "correct_index": 0,
+   "explanation": "tan θ = 12/(12√3) = 1/√3, so θ = 30°.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "From the top of a 90 m cliff, the angles of depression of two boats in line on the same side are 45° and 30°. How far apart are the boats?",
+   "options": [
+    "90(√3 − 1) m",
+    "90√3 m",
+    "90(√3 + 1) m",
+    "45√3 m"
+   ],
+   "correct_index": 0,
+   "explanation": "The boats are 90√3 m and 90 m from the cliff.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If cosec θ − cot θ = 1/4, what is cosec θ?",
+   "options": [
+    "17/8",
+    "15/8",
+    "4",
+    "17/4"
+   ],
+   "correct_index": 0,
+   "explanation": "cosec θ + cot θ = 4; adding, 2 cosec θ = 17/4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If sin θ + cos θ = √2 cos θ, what is cot θ?",
+   "options": [
+    "√2 + 1",
+    "√2 − 1",
+    "√2",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "tan θ = √2 − 1, so cot θ = 1/(√2 − 1) = √2 + 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the value of (1 + tan²30°)/(1 − tan²30°)?",
+   "options": [
+    "2",
+    "1/2",
+    "√3",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "(4/3)/(2/3) = 2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If cos 3A = sin 30° and 3A is acute, what is A?",
+   "options": [
+    "20°",
+    "30°",
+    "10°",
+    "60°"
+   ],
+   "correct_index": 0,
+   "explanation": "sin 30° = cos 60°, so 3A = 60°.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A ladder 14 m long makes an angle of 60° with the ground and touches the top of a wall. How high is the wall?",
+   "options": [
+    "7√3 m",
+    "7 m",
+    "14√3 m",
+    "7√2 m"
+   ],
+   "correct_index": 0,
+   "explanation": "14 sin 60° = 7√3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If 3 sin θ + 5 cos θ = 5, what is the value of (5 sin θ − 3 cos θ)²?",
+   "options": [
+    "9",
+    "25",
+    "16",
+    "34"
+   ],
+   "correct_index": 0,
+   "explanation": "The two squares add to 3² + 5² = 34, so the other is 34 − 25 = 9.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the radian measure of 72°?",
+   "options": [
+    "2π/5",
+    "3π/5",
+    "π/5",
+    "5π/12"
+   ],
+   "correct_index": 0,
+   "explanation": "72 × π/180 = 2π/5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The angle of elevation of the top of a tower from a point is 30°. After walking 40 m towards the tower it becomes 60°. What is the tower's height?",
+   "options": [
+    "20√3 m",
+    "40√3 m",
+    "20 m",
+    "60 m"
+   ],
+   "correct_index": 0,
+   "explanation": "h√3 − h/√3 = 40 gives h = 20√3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Simplify: (sin θ/(1 + cos θ)) + ((1 + cos θ)/sin θ).",
+   "options": [
+    "2 cosec θ",
+    "2 sec θ",
+    "2 sin θ",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "The numerator becomes sin² + (1 + cos)² = 2(1 + cos θ), giving 2/sin θ.",
+   "difficulty": "medium"
+  }
+ ]
+}

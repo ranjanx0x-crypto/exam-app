@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "mathematics",
+ "topicId": "elementary-algebra-geometry-and-trigonometry",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "If x − 1/x = 7, what is x² + 1/x²?",
+   "options": [
+    "51",
+    "47",
+    "49",
+    "53"
+   ],
+   "correct_index": 0,
+   "explanation": "(x − 1/x)² + 2 = 49 + 2 = 51.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If a + b = 11 and ab = 28, what is a² + b²?",
+   "options": [
+    "65",
+    "93",
+    "121",
+    "37"
+   ],
+   "correct_index": 0,
+   "explanation": "121 − 56 = 65.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If 2x + 3y = 31 and 3x + 2y = 29, what is x + y?",
+   "options": [
+    "12",
+    "10",
+    "11",
+    "13"
+   ],
+   "correct_index": 0,
+   "explanation": "Add: 5x + 5y = 60, so x + y = 12.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If one root of x² − 13x + k = 0 is 4, what is k?",
+   "options": [
+    "36",
+    "52",
+    "9",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "16 − 52 + k = 0, so k = 36.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If 3^(x+2) = 243, what is x?",
+   "options": [
+    "3",
+    "5",
+    "2",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "243 = 3^5, so x + 2 = 5.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The angles of a triangle are in the ratio 2 : 3 : 7. What is the largest angle?",
+   "options": [
+    "105°",
+    "90°",
+    "75°",
+    "120°"
+   ],
+   "correct_index": 0,
+   "explanation": "180/12 × 7 = 105.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A chord 30 cm long is 8 cm from the centre of a circle. What is the radius?",
+   "options": [
+    "17 cm",
+    "15 cm",
+    "16 cm",
+    "19 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "√(15² + 8²) = 17.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "From a point 25 cm from the centre of a circle of radius 7 cm a tangent is drawn. What is its length?",
+   "options": [
+    "24 cm",
+    "18 cm",
+    "26 cm",
+    "20 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "√(625 − 49) = 24.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The exterior angle of a triangle is 118° and one of the opposite interior angles is 47°. What is the other?",
+   "options": [
+    "71°",
+    "62°",
+    "61°",
+    "73°"
+   ],
+   "correct_index": 0,
+   "explanation": "118 − 47 = 71.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Two similar triangles have areas 81 cm² and 144 cm². If a side of the smaller is 6 cm, what is the matching side of the larger?",
+   "options": [
+    "8 cm",
+    "10.67 cm",
+    "9 cm",
+    "12 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "Sides are in the ratio 9 : 12, so 6 × 12/9 = 8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the value of sin²37° + sin²53°?",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "sin 53° = cos 37°, so the sum is 1.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If tan θ = 8/15 and θ is acute, what is sin θ + cos θ?",
+   "options": [
+    "23/17",
+    "7/17",
+    "17/23",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "The hypotenuse is 17: 8/17 + 15/17 = 23/17.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The shadow of a 12 m pole is 12√3 m long. What is the sun's angle of elevation?",
+   "options": [
+    "30°",
+    "60°",
+    "45°",
+    "15°"
+   ],
+   "correct_index": 0,
+   "explanation": "tan θ = 12/(12√3) = 1/√3, so θ = 30°.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If cos 3A = sin 30° and 3A is acute, what is A?",
+   "options": [
+    "20°",
+    "30°",
+    "10°",
+    "60°"
+   ],
+   "correct_index": 0,
+   "explanation": "sin 30° = cos 60°, so 3A = 60°.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A ladder 14 m long makes an angle of 60° with the ground and touches the top of a wall. How high is the wall?",
+   "options": [
+    "7√3 m",
+    "7 m",
+    "14√3 m",
+    "7√2 m"
+   ],
+   "correct_index": 0,
+   "explanation": "14 sin 60° = 7√3.",
+   "difficulty": "medium"
+  }
+ ]
+}

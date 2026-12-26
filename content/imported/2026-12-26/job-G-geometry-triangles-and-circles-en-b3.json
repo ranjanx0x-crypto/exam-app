@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "quantitative-aptitude-advanced-maths",
+ "topicId": "geometry-triangles-and-circles",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The angles of a triangle are in the ratio 2 : 3 : 7. What is the largest angle?",
+   "options": [
+    "105°",
+    "90°",
+    "75°",
+    "120°"
+   ],
+   "correct_index": 0,
+   "explanation": "180/12 × 7 = 105.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is each interior angle of a regular polygon with 12 sides?",
+   "options": [
+    "150°",
+    "144°",
+    "160°",
+    "135°"
+   ],
+   "correct_index": 0,
+   "explanation": "180 − 360/12 = 150.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A chord 30 cm long is 8 cm from the centre of a circle. What is the radius?",
+   "options": [
+    "17 cm",
+    "15 cm",
+    "16 cm",
+    "19 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "√(15² + 8²) = 17.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "From a point 25 cm from the centre of a circle of radius 7 cm a tangent is drawn. What is its length?",
+   "options": [
+    "24 cm",
+    "18 cm",
+    "26 cm",
+    "20 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "√(625 − 49) = 24.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In triangle ABC, DE is parallel to BC with D on AB and E on AC. If AD = 4 cm, DB = 6 cm and BC = 15 cm, what is DE?",
+   "options": [
+    "6 cm",
+    "10 cm",
+    "9 cm",
+    "7.5 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "DE/BC = AD/AB = 4/10, so DE = 6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two similar triangles have areas 81 cm² and 144 cm². If a side of the smaller is 6 cm, what is the matching side of the larger?",
+   "options": [
+    "8 cm",
+    "10.67 cm",
+    "9 cm",
+    "12 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "Sides are in the ratio 9 : 12, so 6 × 12/9 = 8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "O is the centre of a circle and A, B, C lie on it. If angle AOB = 124°, what is angle ACB, with C on the major arc?",
+   "options": [
+    "62°",
+    "56°",
+    "124°",
+    "118°"
+   ],
+   "correct_index": 0,
+   "explanation": "The angle at the centre is twice the angle on the circle.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a cyclic quadrilateral, one angle is 3/7 of its opposite angle. What is the larger of the two?",
+   "options": [
+    "126°",
+    "54°",
+    "108°",
+    "130°"
+   ],
+   "correct_index": 0,
+   "explanation": "The two add to 180° in the ratio 3 : 7, so the larger is 126°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The area of a triangle is 60 cm² and its perimeter is 40 cm. What is the radius of its incircle?",
+   "options": [
+    "3 cm",
+    "1.5 cm",
+    "4 cm",
+    "6 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "r = area ÷ semi-perimeter = 60/20 = 3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "G is the centroid of triangle ABC and median AD = 13.5 cm. What is AG?",
+   "options": [
+    "9 cm",
+    "4.5 cm",
+    "6.75 cm",
+    "10 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "The centroid divides a median 2 : 1, so AG = 13.5 × 2/3 = 9.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two sides of a triangle are 7 cm and 12 cm. Which of these cannot be the third side?",
+   "options": [
+    "5 cm",
+    "6 cm",
+    "11 cm",
+    "18 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "The third side must be more than 5 and less than 19.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "O is the circumcentre of an acute triangle ABC. If angle OBC = 28°, what is angle A?",
+   "options": [
+    "62°",
+    "56°",
+    "76°",
+    "124°"
+   ],
+   "correct_index": 0,
+   "explanation": "OB = OC, so angle BOC = 180 − 56 = 124 and angle A is half of it, 62.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two circles of radii 9 cm and 4 cm touch each other externally. What is the length of their direct common tangent?",
+   "options": [
+    "12 cm",
+    "13 cm",
+    "10 cm",
+    "6 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "Length = 2√(9 × 4) = 12.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The exterior angle of a triangle is 118° and one of the opposite interior angles is 47°. What is the other?",
+   "options": [
+    "71°",
+    "62°",
+    "61°",
+    "73°"
+   ],
+   "correct_index": 0,
+   "explanation": "118 − 47 = 71.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In triangle PQR, PQ = 9, PR = 13 and QR = 16 cm. What is the length of the median from P?",
+   "options": [
+    "√61 cm",
+    "8 cm",
+    "11 cm",
+    "√72 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "By Apollonius: 81 + 169 = 2(m² + 64), so m² = 61.",
+   "difficulty": "medium"
+  }
+ ]
+}

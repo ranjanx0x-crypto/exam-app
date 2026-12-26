@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "data-analysis-and-interpretation",
+ "topicId": "quantitative-data-sufficiency",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the area of a rectangle?\nI. Its length is 12 cm.\nII. Its perimeter is 40 cm.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough",
+    "II alone is enough",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "Together: breadth = 20 − 12 = 8, area = 96 cm².",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the two-digit number?\nI. The sum of its digits is 9.\nII. It is an even perfect square.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough",
+    "II alone is enough",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "The even two-digit squares are 16, 36 and 64; only 36 has digit sum 9.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Is x greater than y?\nI. x − y = 3.\nII. x² > y².",
+   "options": [
+    "I alone is enough",
+    "II alone is enough",
+    "Both together are needed",
+    "Either I or II alone is enough"
+   ],
+   "correct_index": 0,
+   "explanation": "I gives x > y. II fails, for example x = −5, y = 2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the present age of Ravi?\nI. Five years ago he was three times as old as his son.\nII. His son is now 15 years old.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough",
+    "II alone is enough",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "The son was 10, so Ravi was 30 and is now 35.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the rate of simple interest per year?\nI. A sum doubles itself in 8 years.\nII. The interest on ₹4,000 for 2 years is ₹1,000.",
+   "options": [
+    "Either I or II alone is enough",
+    "I alone is enough",
+    "II alone is enough",
+    "Both together are needed"
+   ],
+   "correct_index": 0,
+   "explanation": "I: 100/8 = 12.5%. II: 1,000 × 100 ÷ (4,000 × 2) = 12.5%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the cost price of an article?\nI. It was sold at a profit of 20%.\nII. The profit was ₹60.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough",
+    "II alone is enough",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "20% of the cost is ₹60, so the cost is ₹300.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How long will a tank take to fill?\nI. Pipe A alone fills it in 6 hours.\nII. Pipe B alone empties it in 9 hours, and both pipes are opened together.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough",
+    "II alone is enough",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "1/6 − 1/9 = 1/18, so 18 hours.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Is the number N divisible by 12?\nI. N is divisible by 4.\nII. N is divisible by 6.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough",
+    "II alone is enough",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "The LCM of 4 and 6 is 12; alone, 4 and 6 are counterexamples.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the ratio of boys to girls in a school?\nI. There are 480 students in all.\nII. Girls are 40% of the students.",
+   "options": [
+    "II alone is enough",
+    "I alone is enough",
+    "Both together are needed",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "60 : 40 = 3 : 2 without knowing the total.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the speed of the boat in still water?\nI. It goes 24 km downstream in 2 hours.\nII. It takes 3 hours to come back over the same distance.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough",
+    "II alone is enough",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "Downstream 12, upstream 8 km/h; still water (12 + 8)/2 = 10 km/h.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the value of (x + y)?\nI. x² + y² = 25.\nII. xy = 12.",
+   "options": [
+    "Even both are not enough",
+    "Both together are needed",
+    "I alone is enough",
+    "II alone is enough"
+   ],
+   "correct_index": 0,
+   "explanation": "(x + y)² = 49 gives +7 or −7, so there is no single value.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many people work in the office?\nI. If 5 more join, there will be 40.\nII. Women are 3/7 of the staff.",
+   "options": [
+    "I alone is enough",
+    "II alone is enough",
+    "Both together are needed",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "I gives 40 − 5 = 35; II gives only a fraction.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the average mark of a class of 30?\nI. The total of all marks is 1,860.\nII. The highest mark is 96.",
+   "options": [
+    "I alone is enough",
+    "II alone is enough",
+    "Both together are needed",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "1,860 ÷ 30 = 62; the highest mark does not matter.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the share of B in a profit?\nI. A, B and C invested in the ratio 3 : 4 : 5 for the same time.\nII. A's share of the profit is ₹900.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough",
+    "II alone is enough",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "B's share = 900 × 4/3 = ₹1,200.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the volume of a cube?\nI. Its total surface area is 150 cm².\nII. The length of its space diagonal is 5√3 cm.",
+   "options": [
+    "Either I or II alone is enough",
+    "I alone is enough",
+    "II alone is enough",
+    "Both together are needed"
+   ],
+   "correct_index": 0,
+   "explanation": "Each gives edge 5 cm, so the volume is 125 cm³.",
+   "difficulty": "hard"
+  }
+ ]
+}

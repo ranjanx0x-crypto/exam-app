@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "quantitative-aptitude",
+ "topicId": "probability-permutation-and-combination",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A die is thrown once. The probability of getting a prime number is:",
+   "options": [
+    "1/2",
+    "1/3",
+    "2/3",
+    "1/6"
+   ],
+   "correct_index": 0,
+   "explanation": "The primes are 2, 3 and 5: 3/6 = 1/2.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "How many different words, with or without meaning, use all six letters of LETTER?",
+   "options": [
+    "180",
+    "720",
+    "360",
+    "90"
+   ],
+   "correct_index": 0,
+   "explanation": "6! ÷ (2! × 2!) = 180 because E and T repeat.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In how many ways can the letters of ORANGE be arranged so that the vowels stay together?",
+   "options": [
+    "144",
+    "720",
+    "36",
+    "72"
+   ],
+   "correct_index": 0,
+   "explanation": "Treat O, A, E as one block: 4! × 3! = 144.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "From a pack of 52 cards, two cards are drawn together. The probability that both are aces is:",
+   "options": [
+    "1/221",
+    "1/169",
+    "1/13",
+    "2/221"
+   ],
+   "correct_index": 0,
+   "explanation": "⁴C₂ ÷ ⁵²C₂ = 6/1326 = 1/221.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A question paper has 10 questions; a student must answer 7, including at least 3 of the first 5. The number of ways is:",
+   "options": [
+    "110",
+    "120",
+    "100",
+    "60"
+   ],
+   "correct_index": 0,
+   "explanation": "3+4: 10 × 5 = 50; 4+3: 5 × 10 = 50; 5+2: 1 × 10 = 10; total 110.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many handshakes take place if 12 people each shake hands once with every other person?",
+   "options": [
+    "66",
+    "132",
+    "72",
+    "144"
+   ],
+   "correct_index": 0,
+   "explanation": "¹²C₂ = 66.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Two dice are thrown. The probability that the product of the numbers is odd is:",
+   "options": [
+    "1/4",
+    "1/2",
+    "3/4",
+    "1/3"
+   ],
+   "correct_index": 0,
+   "explanation": "Both must be odd: 1/2 × 1/2 = 1/4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The odds against an event are 5 : 3 and the odds in favour of an independent event are 3 : 1. The probability that both happen is:",
+   "options": [
+    "9/32",
+    "15/32",
+    "3/32",
+    "9/16"
+   ],
+   "correct_index": 0,
+   "explanation": "P = 3/8 × 3/4 = 9/32.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A bag has 5 white, 7 red and 8 black balls. One ball is drawn. The probability that it is not red is:",
+   "options": [
+    "13/20",
+    "7/20",
+    "1/4",
+    "2/5"
+   ],
+   "correct_index": 0,
+   "explanation": "13 of the 20 balls are not red.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many 3-digit numbers greater than 500 can be formed from 2, 3, 5, 6, 8 without repeating a digit?",
+   "options": [
+    "36",
+    "60",
+    "24",
+    "48"
+   ],
+   "correct_index": 0,
+   "explanation": "The first digit is 5, 6 or 8: 3 × 4 × 3 = 36.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A box has 4 red and 6 green balls. Two are drawn one after the other without replacement. The probability that they are of different colours is:",
+   "options": [
+    "8/15",
+    "4/15",
+    "7/15",
+    "12/25"
+   ],
+   "correct_index": 0,
+   "explanation": "(4 × 6) ÷ ¹⁰C₂ = 24/45 = 8/15.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A committee of 4 is to be formed from 7 men and 3 women with exactly 2 women. The number of ways is:",
+   "options": [
+    "63",
+    "21",
+    "126",
+    "210"
+   ],
+   "correct_index": 0,
+   "explanation": "³C₂ × ⁷C₂ = 3 × 21 = 63.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A shooter hits a target 3 times out of 5 on average. In 3 shots, the probability of at least one hit is:",
+   "options": [
+    "117/125",
+    "98/125",
+    "27/125",
+    "8/125"
+   ],
+   "correct_index": 0,
+   "explanation": "1 − (2/5)³ = 1 − 8/125 = 117/125.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In how many ways can a captain and a vice-captain be chosen from 11 players?",
+   "options": [
+    "110",
+    "55",
+    "121",
+    "22"
+   ],
+   "correct_index": 0,
+   "explanation": "11 × 10 = 110, as the two posts are different.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In how many ways can 6 different books be given to 3 students so that each gets 2 books?",
+   "options": [
+    "90",
+    "15",
+    "720",
+    "45"
+   ],
+   "correct_index": 0,
+   "explanation": "⁶C₂ × ⁴C₂ × ²C₂ = 15 × 6 × 1 = 90.",
+   "difficulty": "hard"
+  }
+ ]
+}

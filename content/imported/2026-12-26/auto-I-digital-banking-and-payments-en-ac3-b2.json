@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "general-economy-and-banking-awareness",
+ "topicId": "digital-banking-and-payments",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "In a UPI payment, a code set by the user and entered to approve each payment is the:",
+   "options": [
+    "UPI PIN",
+    "CVV",
+    "IFSC",
+    "MMID"
+   ],
+   "correct_index": 0,
+   "explanation": "The UPI PIN is needed to send money, never to receive it.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A virtual payment address such as name@bank is used in:",
+   "options": [
+    "UPI",
+    "RTGS",
+    "SWIFT",
+    "CTS"
+   ],
+   "correct_index": 0,
+   "explanation": "A VPA lets people pay without sharing an account number or IFSC.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "RTGS stands for:",
+   "options": [
+    "Real Time Gross Settlement",
+    "Rapid Transfer of Government Securities",
+    "Real Time Group Service",
+    "Regular Transaction and General Settlement"
+   ],
+   "correct_index": 0,
+   "explanation": "Each transfer is settled singly and at once, without netting.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fake e-mails or websites that trick people into giving bank details are called:",
+   "options": [
+    "phishing",
+    "skimming",
+    "tokenisation",
+    "encryption"
+   ],
+   "correct_index": 0,
+   "explanation": "Banks never ask for a PIN, OTP or password by e-mail or phone.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Phishing done through phone calls is known as:",
+   "options": [
+    "vishing",
+    "smishing",
+    "pharming",
+    "spamming"
+   ],
+   "correct_index": 0,
+   "explanation": "Vishing is voice phishing; smishing uses text messages.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The three-digit number printed on the back of most debit cards is the:",
+   "options": [
+    "CVV",
+    "PIN",
+    "OTP",
+    "MICR"
+   ],
+   "correct_index": 0,
+   "explanation": "The Card Verification Value checks that the buyer has the card in online payments.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which pair is correctly matched?",
+   "options": [
+    "NACH – bulk and repeated payments",
+    "BBPS – overnight lending between banks",
+    "NETC – share trading",
+    "CTS – cash withdrawal by fingerprint"
+   ],
+   "correct_index": 0,
+   "explanation": "NACH handles salaries, subsidies and EMIs; BBPS is for bills, NETC for tolls and CTS for cheques.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "FASTag, used at toll plazas, works on which technology?",
+   "options": [
+    "RFID",
+    "Bluetooth",
+    "Infrared",
+    "Magnetic stripe"
+   ],
+   "correct_index": 0,
+   "explanation": "A radio-frequency tag on the windscreen is read as the vehicle passes.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A digital payment made by touching a card or phone to a terminal uses:",
+   "options": [
+    "NFC",
+    "GPS",
+    "MICR",
+    "OCR"
+   ],
+   "correct_index": 0,
+   "explanation": "Near Field Communication works over a few centimetres.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The code that identifies a bank in international money transfers is the:",
+   "options": [
+    "SWIFT code",
+    "IFSC code",
+    "MICR code",
+    "PIN code"
+   ],
+   "correct_index": 0,
+   "explanation": "SWIFT codes have 8 or 11 characters; IFSC is used only inside India.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the IFSC code SBIN0000041, which character is always zero in every IFSC?",
+   "options": [
+    "The fifth",
+    "The first",
+    "The eighth",
+    "The eleventh"
+   ],
+   "correct_index": 0,
+   "explanation": "The first four letters show the bank, the fifth is 0 and the last six show the branch.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two-factor authentication means that a payment is approved using:",
+   "options": [
+    "two different kinds of proof, such as a card and a PIN",
+    "the same password typed twice",
+    "two bank officers",
+    "two separate accounts"
+   ],
+   "correct_index": 0,
+   "explanation": "It combines something you have, know or are, so one stolen item is not enough.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Micro ATMs used by business correspondents are mainly meant to:",
+   "options": [
+    "provide basic banking in areas without branches",
+    "print new currency notes",
+    "exchange foreign currency",
+    "sell shares"
+   ],
+   "correct_index": 0,
+   "explanation": "These handheld devices let agents give deposits, withdrawals and balance checks.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A customer sends ₹3 lakh at 11 p.m. and wants it settled immediately and individually through a system run by the RBI. The right choice is:",
+   "options": [
+    "RTGS",
+    "NEFT",
+    "IMPS",
+    "CTS"
+   ],
+   "correct_index": 0,
+   "explanation": "RTGS runs round the clock from ₹2 lakh upwards; NEFT works in batches and IMPS is run by NPCI.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which bank card lets the user spend only money already loaded on it?",
+   "options": [
+    "Prepaid card",
+    "Credit card",
+    "Charge card",
+    "Kisan loan card"
+   ],
+   "correct_index": 0,
+   "explanation": "A credit card gives borrowed money; a prepaid card holds money paid in advance.",
+   "difficulty": "medium"
+  }
+ ]
+}

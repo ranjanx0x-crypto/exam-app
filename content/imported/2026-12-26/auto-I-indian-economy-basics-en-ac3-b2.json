@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "general-economy-and-banking-awareness",
+ "topicId": "indian-economy-basics",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Banking, transport and tourism belong to which sector of the economy?",
+   "options": [
+    "Tertiary",
+    "Primary",
+    "Secondary",
+    "Quaternary only"
+   ],
+   "correct_index": 0,
+   "explanation": "The tertiary sector provides services.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "GDP becomes GNP when we add:",
+   "options": [
+    "net factor income from abroad",
+    "depreciation",
+    "net indirect taxes",
+    "subsidies"
+   ],
+   "correct_index": 0,
+   "explanation": "GNP = GDP + factor income earned abroad − factor income paid abroad.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Primary deficit equals fiscal deficit minus:",
+   "options": [
+    "interest payments",
+    "capital expenditure",
+    "subsidies",
+    "revenue receipts"
+   ],
+   "correct_index": 0,
+   "explanation": "It shows how much the government borrows apart from paying interest on old loans.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A government's total expenditure is ₹45 lakh crore, revenue receipts ₹27 lakh crore, and recovery of loans and disinvestment ₹1 lakh crore. The fiscal deficit is:",
+   "options": [
+    "₹17 lakh crore",
+    "₹18 lakh crore",
+    "₹19 lakh crore",
+    "₹28 lakh crore"
+   ],
+   "correct_index": 0,
+   "explanation": "45 − 27 − 1 = 17; only borrowing is left out of receipts.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The Second Five Year Plan of India gave most importance to:",
+   "options": [
+    "heavy industry",
+    "agriculture",
+    "tourism",
+    "computer services"
+   ],
+   "correct_index": 0,
+   "explanation": "The plan (1956–61) followed the Mahalanobis model; the First Plan stressed agriculture.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A tax in which the rate rises as income rises is called:",
+   "options": [
+    "progressive",
+    "regressive",
+    "proportional",
+    "indirect"
+   ],
+   "correct_index": 0,
+   "explanation": "Income tax slabs are progressive: higher slabs carry higher rates.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is a capital receipt of the government?",
+   "options": [
+    "Market borrowing",
+    "Corporation tax",
+    "Customs duty",
+    "Dividend from public companies"
+   ],
+   "correct_index": 0,
+   "explanation": "Borrowing creates a liability, so it is a capital receipt; the others are revenue receipts.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Nominal GDP is ₹330 lakh crore and the GDP deflator is 150. Real GDP is:",
+   "options": [
+    "₹220 lakh crore",
+    "₹495 lakh crore",
+    "₹180 lakh crore",
+    "₹280 lakh crore"
+   ],
+   "correct_index": 0,
+   "explanation": "Real GDP = nominal ÷ deflator × 100 = 330/150 × 100 = 220.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Workers who lose jobs because the skills they have are no longer needed face:",
+   "options": [
+    "structural unemployment",
+    "seasonal unemployment",
+    "frictional unemployment",
+    "cyclical unemployment"
+   ],
+   "correct_index": 0,
+   "explanation": "It comes from a change in the structure of the economy, such as new technology.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a country's balance of payments, exports of software services are recorded in the:",
+   "options": [
+    "current account",
+    "capital account",
+    "official reserves account",
+    "errors and omissions"
+   ],
+   "correct_index": 0,
+   "explanation": "The current account covers goods, services, income and transfers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The minimum support price for crops is recommended by the:",
+   "options": [
+    "Commission for Agricultural Costs and Prices",
+    "Food Corporation of India",
+    "NABARD",
+    "Reserve Bank of India"
+   ],
+   "correct_index": 0,
+   "explanation": "CACP recommends the prices; the Union Cabinet committee approves them.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Under GST, on a sale of goods from Odisha to Kerala the tax charged is:",
+   "options": [
+    "IGST",
+    "CGST and SGST",
+    "SGST of Kerala only",
+    "UTGST"
+   ],
+   "correct_index": 0,
+   "explanation": "Integrated GST is charged on supplies between states and later shared.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A statistic that measures income inequality on a scale from 0 to 1 is the:",
+   "options": [
+    "Gini coefficient",
+    "Human Development Index",
+    "GDP deflator",
+    "literacy rate"
+   ],
+   "correct_index": 0,
+   "explanation": "0 means complete equality and 1 means one person has all the income.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The Human Development Index is based on health, income and:",
+   "options": [
+    "education",
+    "exports",
+    "population growth",
+    "military strength"
+   ],
+   "correct_index": 0,
+   "explanation": "UNDP uses life expectancy, years of schooling and income per head.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the marginal propensity to consume is 0.8, the investment multiplier is:",
+   "options": [
+    "5",
+    "1.25",
+    "4",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "Multiplier = 1 ÷ (1 − 0.8) = 5.",
+   "difficulty": "hard"
+  }
+ ]
+}

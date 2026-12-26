@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "organic-chemistry",
+ "topicId": "principles-related-to-practical-chemistry",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "ତମ୍ବା ଲବଣର ଶିଖା ରଙ୍ଗ:",
+   "options": [
+    "ନୀଳାଭ ସବୁଜ",
+    "ସୁନେଲି ହଳଦିଆ",
+    "ଇଟା ଲାଲ୍",
+    "ବାଇଗଣୀ"
+   ],
+   "correct_index": 0,
+   "explanation": "କ୍ୟାଲସିୟମ୍ ଇଟା ଲାଲ୍ ଓ ପଟାସିୟମ୍ ବାଇଗଣୀ ଦିଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "25 mL 0.1 M ମୋହର ଲବଣ ପାଇଁ ଅମ୍ଳୀୟ ମାଧ୍ୟମରେ 20 mL KMnO₄ ଲାଗେ। KMnO₄ ର ମୋଲାରିଟି:",
+   "options": [
+    "0.025 M",
+    "0.125 M",
+    "0.1 M",
+    "0.02 M"
+   ],
+   "correct_index": 0,
+   "explanation": "Fe²⁺ ମୋଲ୍ = 2.5 × 10⁻³; 5 ଓ 0.020 L ଦ୍ୱାରା ଭାଗ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଜଳୁଥିବା ଗନ୍ଧକ ଗନ୍ଧ ଥିବା ଓ ଅମ୍ଳୀୟ ଡାଇକ୍ରୋମେଟକୁ ସବୁଜ କରୁଥିବା ଗ୍ୟାସ:",
+   "options": [
+    "SO₂",
+    "CO₂",
+    "H₂S",
+    "NO₂"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ସଲଫାଇଟ୍ ଓ ଲଘୁ ଅମ୍ଳରୁ ଆସେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଗୁଣାତ୍ମକ ବିଶ୍ଳେଷଣରେ ଲଘୁ HCl ରେ H₂S କାହାକୁ ଅଧଃକ୍ଷେପ କରେ?",
+   "options": [
+    "Cu²⁺",
+    "Zn²⁺",
+    "Ba²⁺",
+    "Al³⁺"
+   ],
+   "correct_index": 0,
+   "explanation": "CuS ର Ksp ବହୁତ କମ୍; Zn²⁺ ପାଇଁ କ୍ଷାରୀୟ ମାଧ୍ୟମ ଦରକାର।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କ୍ଷାରୀୟ ଦ୍ରବଣରେ ଫିନଲଫଥାଲିନର ରଙ୍ଗ:",
+   "options": [
+    "ଗୋଲାପୀ",
+    "ରଙ୍ଗହୀନ",
+    "ହଳଦିଆ",
+    "ନୀଳ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅମ୍ଳରେ ଏହା ରଙ୍ଗହୀନ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "NaOH ସହ ଆସେଟିକ୍ ଅମ୍ଳର ଅନୁମାପନ ପାଇଁ ଭଲ ସୂଚକ:",
+   "options": [
+    "ଫିନଲଫଥାଲିନ୍",
+    "ମିଥାଇଲ୍ ଅରେଞ୍ଜ",
+    "କେବଳ ମିଥାଇଲ୍ ରେଡ୍",
+    "ମଣ୍ଡ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଶେଷ ବିନ୍ଦୁ pH 7 ଉପରେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "KMnO₄ ଅନୁମାପନରେ HCl ବ୍ୟବହୃତ ହୁଏ ନାହିଁ, କାରଣ ଏହା:",
+   "options": [
+    "KMnO₄ ଦ୍ୱାରା Cl₂ ରେ ଜାରିତ ହୁଏ",
+    "ବହୁତ ଦୁର୍ବଳ ଅମ୍ଳ",
+    "ଏକ ପ୍ରବଳ ଜାରକ",
+    "ଜଳରେ ଅଦ୍ରବଣୀୟ"
+   ],
+   "correct_index": 0,
+   "explanation": "କିଛି KMnO₄ ସେଥିରେ ଖର୍ଚ୍ଚ ହୁଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "HCl ରେ ବୁଡ଼ାଯାଇଥିବା କାଚ ଦଣ୍ଡ ପାଖରେ ଧଳା ଧୂଆଁ କେଉଁ ଗ୍ୟାସ ଦର୍ଶାଏ?",
+   "options": [
+    "NH₃",
+    "CO₂",
+    "SO₂",
+    "H₂S"
+   ],
+   "correct_index": 0,
+   "explanation": "NH₄Cl ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "AgNO₃ ସହ ଧଳା ଅଧଃକ୍ଷେପ ଯାହା ଲଘୁ NH₄OH ରେ ଦ୍ରବୀଭୂତ ହୁଏ, ଦର୍ଶାଏ:",
+   "options": [
+    "Cl⁻",
+    "Br⁻",
+    "I⁻",
+    "SO₄²⁻"
+   ],
+   "correct_index": 0,
+   "explanation": "AgCl [Ag(NH₃)₂]⁺ ଦିଏ; AgI ଦ୍ରବୀଭୂତ ହୁଏ ନାହିଁ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଆମୋନିଆରେ ଡାଇମିଥାଇଲଗ୍ଲାଇଅକ୍ସିମ୍ ସହ ଗୋଲାପୀ-ଲାଲ୍ ଅଧଃକ୍ଷେପ ନିଶ୍ଚିତ କରେ:",
+   "options": [
+    "Ni²⁺",
+    "Co²⁺",
+    "Mn²⁺",
+    "Zn²⁺"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏକ ବର୍ଗ ସମତଳୀୟ ନିକେଲ୍ ଜଟିଳ ହୁଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "CuSO₄ ର ଦ୍ରବଣ ଏନଥାଲପି ମାପିବାକୁ ବ୍ୟବହୃତ ପାତ୍ର:",
+   "options": [
+    "କ୍ୟାଲୋରିମିଟର",
+    "ବ୍ୟୁରେଟ୍",
+    "ଡେସିକେଟର",
+    "କଣ୍ଡେନ୍ସର"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ପରିବେଶକୁ ତାପ କ୍ଷୟ କମାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଗୋଷ୍ଠୀ V ରେ Ba²⁺ କେଉଁ ରୂପରେ ଅଧଃକ୍ଷେପ ହୁଏ?",
+   "options": [
+    "BaCO₃",
+    "BaS",
+    "Ba(OH)₂",
+    "BaCl₂"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅଭିକାରକ (NH₄)₂CO₃, NH₄Cl ଓ NH₄OH।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "250 mL 0.05 M ଦ୍ରବଣ ପାଇଁ କେତେ ଗ୍ରାମ ଅକ୍ସାଲିକ୍ ଅମ୍ଳ ଡାଇହାଇଡ୍ରେଟ୍ (M = 126)?",
+   "options": [
+    "1.575 ଗ୍ରାମ",
+    "3.150 ଗ୍ରାମ",
+    "0.788 ଗ୍ରାମ",
+    "6.300 ଗ୍ରାମ"
+   ],
+   "correct_index": 0,
+   "explanation": "0.05 × 0.25 × 126।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "2,4-DNP ସହ କମଳା ଅଧଃକ୍ଷେପ କାହାର ଉପସ୍ଥିତି ଦର୍ଶାଏ?",
+   "options": [
+    "କାର୍ବୋନିଲ୍ ଗ୍ରୁପ୍",
+    "–OH ଗ୍ରୁପ୍",
+    "ନାଇଟ୍ରୋ ଗ୍ରୁପ୍",
+    "ହାଲୋଜେନ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଆଲଡିହାଇଡ୍ ଓ କିଟୋନ୍ ଉଭୟ ପ୍ରତିକ୍ରିୟା କରନ୍ତି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "NaHCO₃ ଦ୍ରବଣ ସହ ତୀବ୍ର ବୁଦ୍‌ବୁଦ କାହାର ପରୀକ୍ଷା?",
+   "options": [
+    "କାର୍ବକ୍ସିଲିକ୍ ଅମ୍ଳ",
+    "ଆଲକୋହଲ୍",
+    "କିଟୋନ୍",
+    "ଆମିନ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "CO₂ ବାହାରେ।",
+   "difficulty": "hard"
+  }
+ ]
+}

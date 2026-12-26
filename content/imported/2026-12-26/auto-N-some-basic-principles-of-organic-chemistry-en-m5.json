@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "organic-chemistry",
+ "topicId": "some-basic-principles-of-organic-chemistry",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The order of stability of free radicals is:",
+   "options": [
+    "3° > 2° > 1° > CH₃•",
+    "CH₃• > 1° > 2° > 3°",
+    "1° > 2° > 3° > CH₃•",
+    "2° > 3° > CH₃• > 1°"
+   ],
+   "correct_index": 0,
+   "explanation": "Hyperconjugation grows with the number of α hydrogens.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A nucleophile is a species that:",
+   "options": [
+    "donates an electron pair",
+    "accepts an electron pair",
+    "is always positive",
+    "has no lone pair"
+   ],
+   "correct_index": 0,
+   "explanation": "OH⁻ and NH₃ are examples.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Propan-1-ol and propan-2-ol are:",
+   "options": [
+    "position isomers",
+    "chain isomers",
+    "functional isomers",
+    "metamers"
+   ],
+   "correct_index": 0,
+   "explanation": "The –OH group is on different carbons.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Diethyl ether and methyl propyl ether are:",
+   "options": [
+    "metamers",
+    "position isomers",
+    "enantiomers",
+    "tautomers"
+   ],
+   "correct_index": 0,
+   "explanation": "The alkyl groups around O differ.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Breaking a bond so that one atom keeps both electrons is:",
+   "options": [
+    "heterolytic fission",
+    "homolytic fission",
+    "resonance",
+    "hyperconjugation"
+   ],
+   "correct_index": 0,
+   "explanation": "It gives ions.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The number of optically active forms of a compound with one chiral carbon is:",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "A d and an l form.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The functional group –CHO is present in:",
+   "options": [
+    "aldehydes",
+    "alcohols",
+    "ketones",
+    "esters"
+   ],
+   "correct_index": 0,
+   "explanation": "Methanal is the simplest.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The IUPAC name of (CH₃)₂CH–CH=CH₂ is:",
+   "options": [
+    "3-methylbut-1-ene",
+    "2-methylbut-3-ene",
+    "2-methylbut-1-ene",
+    "pent-1-ene"
+   ],
+   "correct_index": 0,
+   "explanation": "The double bond gets the lowest number.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In the benzyl cation, the positive charge is spread over the ring by:",
+   "options": [
+    "resonance",
+    "hydrogen bonding",
+    "the inductive effect only",
+    "ring opening"
+   ],
+   "correct_index": 0,
+   "explanation": "This makes it very stable.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The basicity of aniline is lower than that of cyclohexylamine because in aniline:",
+   "options": [
+    "the lone pair is delocalised into the ring",
+    "nitrogen has no lone pair",
+    "nitrogen is sp hybridised",
+    "the ring is saturated"
+   ],
+   "correct_index": 0,
+   "explanation": "It is less available for a proton.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of carbon atoms in 2,2,4-trimethylpentane is:",
+   "options": [
+    "8",
+    "5",
+    "7",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "5 + 3 = 8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The enol form of propanone is related to its keto form as a:",
+   "options": [
+    "tautomer",
+    "resonance structure",
+    "enantiomer",
+    "conformer"
+   ],
+   "correct_index": 0,
+   "explanation": "A hydrogen atom changes its position.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of σ bonds in propanoic acid, CH₃CH₂COOH, is:",
+   "options": [
+    "10",
+    "9",
+    "11",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "2 C–C, 5 C–H, 2 C–O and 1 O–H.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The IUPAC name of HCOOH is:",
+   "options": [
+    "methanoic acid",
+    "ethanoic acid",
+    "methanal",
+    "methanol"
+   ],
+   "correct_index": 0,
+   "explanation": "Its common name is formic acid.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which has the greatest +I effect?",
+   "options": [
+    "(CH₃)₃C–",
+    "(CH₃)₂CH–",
+    "CH₃CH₂–",
+    "CH₃–"
+   ],
+   "correct_index": 0,
+   "explanation": "More alkyl branches push electrons more strongly.",
+   "difficulty": "hard"
+  }
+ ]
+}

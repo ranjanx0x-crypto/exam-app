@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "chemistry",
+ "topicId": "chemical-energetics-equilibrium-and-kinetics",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A system absorbs 40 J of heat and 10 J of work is done on it. The change in internal energy is:",
+   "options": [
+    "+50 J",
+    "+30 J",
+    "−50 J",
+    "−30 J"
+   ],
+   "correct_index": 0,
+   "explanation": "ΔU = q + w = 40 + 10.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "1 mol of gas expands against a constant pressure of 1 bar by 10 L. The work (1 L bar = 100 J) is:",
+   "options": [
+    "−1,000 J",
+    "+1,000 J",
+    "−100 J",
+    "−10 J"
+   ],
+   "correct_index": 0,
+   "explanation": "w = −PΔV.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ΔH°f of CO₂, H₂O(l) and C₂H₄ are −394, −286 and +52 kJ/mol. The enthalpy of combustion of C₂H₄ is:",
+   "options": [
+    "−1,412 kJ/mol",
+    "−1,308 kJ/mol",
+    "−732 kJ/mol",
+    "+1,412 kJ/mol"
+   ],
+   "correct_index": 0,
+   "explanation": "2(−394) + 2(−286) − 52.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For a reaction ΔH = 30 kJ/mol and ΔS = 100 J/K·mol. It is at equilibrium at:",
+   "options": [
+    "300 K",
+    "3,000 K",
+    "30 K",
+    "330 K"
+   ],
+   "correct_index": 0,
+   "explanation": "T = ΔH/ΔS.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Hess's law follows from the fact that enthalpy is a:",
+   "options": [
+    "state function",
+    "path function",
+    "intensive property",
+    "form of work"
+   ],
+   "correct_index": 0,
+   "explanation": "Its change depends only on the start and end states.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A reaction that is spontaneous at all temperatures has:",
+   "options": [
+    "ΔH < 0 and ΔS > 0",
+    "ΔH > 0 and ΔS < 0",
+    "ΔH < 0 and ΔS < 0",
+    "ΔH > 0 and ΔS > 0"
+   ],
+   "correct_index": 0,
+   "explanation": "Then ΔG = ΔH − TΔS is always negative.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Given N₂ + 3H₂ → 2NH₃, ΔH = −92 kJ. The enthalpy of formation of NH₃ is:",
+   "options": [
+    "−46 kJ/mol",
+    "−92 kJ/mol",
+    "+46 kJ/mol",
+    "−184 kJ/mol"
+   ],
+   "correct_index": 0,
+   "explanation": "Formation refers to one mole.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For A + B ⇌ C + D, 1 mol each of A and B give 0.6 mol of C at equilibrium in 1 L. Kc is:",
+   "options": [
+    "2.25",
+    "1.5",
+    "0.44",
+    "3.75"
+   ],
+   "correct_index": 0,
+   "explanation": "0.36/0.16 = 2.25.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Adding a catalyst to a system at equilibrium:",
+   "options": [
+    "does not change K",
+    "increases K",
+    "decreases K",
+    "stops the reverse reaction"
+   ],
+   "correct_index": 0,
+   "explanation": "Both rates rise equally.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The solubility product of Ag₂CrO₄, whose solubility is 10⁻⁴ M, is:",
+   "options": [
+    "4 × 10⁻¹²",
+    "10⁻⁸",
+    "10⁻¹²",
+    "4 × 10⁻⁸"
+   ],
+   "correct_index": 0,
+   "explanation": "(2s)²s = 4s³.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A buffer has 0.1 M CH₃COOH (pKa 4.76) and 0.01 M CH₃COONa. Its pH is:",
+   "options": [
+    "3.76",
+    "5.76",
+    "4.76",
+    "2.76"
+   ],
+   "correct_index": 0,
+   "explanation": "4.76 + log(0.01/0.1).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The aqueous solution of CH₃COONa is:",
+   "options": [
+    "basic",
+    "acidic",
+    "neutral",
+    "amphoteric"
+   ],
+   "correct_index": 0,
+   "explanation": "The acetate ion takes H⁺ from water.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For which reaction is Kp = Kc?",
+   "options": [
+    "H₂ + I₂ ⇌ 2HI",
+    "N₂ + 3H₂ ⇌ 2NH₃",
+    "PCl₅ ⇌ PCl₃ + Cl₂",
+    "2SO₂ + O₂ ⇌ 2SO₃"
+   ],
+   "correct_index": 0,
+   "explanation": "Δn = 0 there.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "At 25 °C the hydroxide ion concentration of a solution of pH 9 is:",
+   "options": [
+    "10⁻⁵ M",
+    "10⁻⁹ M",
+    "10⁻⁷ M",
+    "10⁻¹⁴ M"
+   ],
+   "correct_index": 0,
+   "explanation": "pOH = 14 − 9 = 5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Equal volumes of 0.2 M NaOH and 0.1 M HCl are mixed. The pH is about (log 5 = 0.7):",
+   "options": [
+    "12.7",
+    "13",
+    "1.3",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "[OH⁻] = 0.1/2 = 0.05 M, so pOH = 1.3.",
+   "difficulty": "hard"
+  }
+ ]
+}

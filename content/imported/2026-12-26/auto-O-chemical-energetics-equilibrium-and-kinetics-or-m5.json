@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "chemistry",
+ "topicId": "chemical-energetics-equilibrium-and-kinetics",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "ତନ୍ତ୍ର 40 J ତାପ ଶୋଷେ ଓ ଏହା ଉପରେ 10 J କାର୍ଯ୍ୟ ହୁଏ। ଆନ୍ତରିକ ଶକ୍ତି ପରିବର୍ତ୍ତନ:",
+   "options": [
+    "+50 J",
+    "+30 J",
+    "−50 J",
+    "−30 J"
+   ],
+   "correct_index": 0,
+   "explanation": "ΔU = q + w = 40 + 10।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "1 bar ସ୍ଥିର ଚାପ ବିରୁଦ୍ଧରେ ଗ୍ୟାସ 10 L ପ୍ରସାରିତ ହୁଏ। କାର୍ଯ୍ୟ (1 L bar = 100 J):",
+   "options": [
+    "−1,000 J",
+    "+1,000 J",
+    "−100 J",
+    "−10 J"
+   ],
+   "correct_index": 0,
+   "explanation": "w = −PΔV।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "CO₂, H₂O(l), C₂H₄ ର ΔH°f −394, −286, +52 kJ/mol। C₂H₄ ର ଦହନ ଏନଥାଲପି:",
+   "options": [
+    "−1,412 kJ/mol",
+    "−1,308 kJ/mol",
+    "−732 kJ/mol",
+    "+1,412 kJ/mol"
+   ],
+   "correct_index": 0,
+   "explanation": "2(−394) + 2(−286) − 52।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପ୍ରତିକ୍ରିୟାର ΔH = 30 kJ/mol ଓ ΔS = 100 J/K·mol। ସନ୍ତୁଳନ ତାପମାତ୍ରା:",
+   "options": [
+    "300 K",
+    "3,000 K",
+    "30 K",
+    "330 K"
+   ],
+   "correct_index": 0,
+   "explanation": "T = ΔH/ΔS।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ହେସ୍‌ଙ୍କ ନିୟମ ଏହି କଥାରୁ ଆସେ ଯେ ଏନଥାଲପି ଏକ:",
+   "options": [
+    "ଅବସ୍ଥା ଫଳନ",
+    "ପଥ ଫଳନ",
+    "ଗଭୀରତା ଗୁଣ",
+    "କାର୍ଯ୍ୟର ରୂପ"
+   ],
+   "correct_index": 0,
+   "explanation": "ପରିବର୍ତ୍ତନ କେବଳ ଆରମ୍ଭ ଓ ଶେଷ ଅବସ୍ଥା ଉପରେ ନିର୍ଭର କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସବୁ ତାପମାତ୍ରାରେ ସ୍ୱତଃପ୍ରବୃତ୍ତ ପ୍ରତିକ୍ରିୟାରେ:",
+   "options": [
+    "ΔH < 0 ଓ ΔS > 0",
+    "ΔH > 0 ଓ ΔS < 0",
+    "ΔH < 0 ଓ ΔS < 0",
+    "ΔH > 0 ଓ ΔS > 0"
+   ],
+   "correct_index": 0,
+   "explanation": "ସେତେବେଳେ ΔG = ΔH − TΔS ସର୍ବଦା ଋଣାତ୍ମକ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "N₂ + 3H₂ → 2NH₃, ΔH = −92 kJ। NH₃ ର ଗଠନ ଏନଥାଲପି:",
+   "options": [
+    "−46 kJ/mol",
+    "−92 kJ/mol",
+    "+46 kJ/mol",
+    "−184 kJ/mol"
+   ],
+   "correct_index": 0,
+   "explanation": "ଗଠନ ଏନଥାଲପି ଗୋଟିଏ ମୋଲ୍ ପାଇଁ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A + B ⇌ C + D ରେ 1 ମୋଲ୍ ଲେଖାଏଁ A ଓ B ରୁ 1 L ରେ ସନ୍ତୁଳନରେ 0.6 ମୋଲ୍ C ହୁଏ। Kc:",
+   "options": [
+    "2.25",
+    "1.5",
+    "0.44",
+    "3.75"
+   ],
+   "correct_index": 0,
+   "explanation": "0.36/0.16 = 2.25।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସନ୍ତୁଳନରେ ଥିବା ତନ୍ତ୍ରରେ ଉତ୍ପ୍ରେରକ ଯୋଗ କଲେ:",
+   "options": [
+    "K ବଦଳେ ନାହିଁ",
+    "K ବଢ଼େ",
+    "K କମେ",
+    "ବିପରୀତ ପ୍ରତିକ୍ରିୟା ବନ୍ଦ ହୁଏ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉଭୟ ହାର ସମାନ ଭାବେ ବଢ଼େ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "10⁻⁴ M ଦ୍ରବଣୀୟତା ଥିବା Ag₂CrO₄ ର ଦ୍ରବଣୀୟତା ଗୁଣଫଳ:",
+   "options": [
+    "4 × 10⁻¹²",
+    "10⁻⁸",
+    "10⁻¹²",
+    "4 × 10⁻⁸"
+   ],
+   "correct_index": 0,
+   "explanation": "(2s)²s = 4s³।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ବଫରରେ 0.1 M CH₃COOH (pKa 4.76) ଓ 0.01 M CH₃COONa। pH:",
+   "options": [
+    "3.76",
+    "5.76",
+    "4.76",
+    "2.76"
+   ],
+   "correct_index": 0,
+   "explanation": "4.76 + log(0.01/0.1)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "CH₃COONa ର ଜଳୀୟ ଦ୍ରବଣ:",
+   "options": [
+    "କ୍ଷାରୀୟ",
+    "ଅମ୍ଳୀୟ",
+    "ନିରପେକ୍ଷ",
+    "ଉଭୟଧର୍ମୀ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଆସିଟେଟ୍ ଆୟନ ଜଳରୁ H⁺ ନିଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କେଉଁ ପ୍ରତିକ୍ରିୟା ପାଇଁ Kp = Kc?",
+   "options": [
+    "H₂ + I₂ ⇌ 2HI",
+    "N₂ + 3H₂ ⇌ 2NH₃",
+    "PCl₅ ⇌ PCl₃ + Cl₂",
+    "2SO₂ + O₂ ⇌ 2SO₃"
+   ],
+   "correct_index": 0,
+   "explanation": "ସେଠାରେ Δn = 0।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "25 °C ରେ pH 9 ଦ୍ରବଣର OH⁻ ସାନ୍ଦ୍ରତା:",
+   "options": [
+    "10⁻⁵ M",
+    "10⁻⁹ M",
+    "10⁻⁷ M",
+    "10⁻¹⁴ M"
+   ],
+   "correct_index": 0,
+   "explanation": "pOH = 14 − 9 = 5।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସମାନ ଆୟତନର 0.2 M NaOH ଓ 0.1 M HCl ମିଶାଗଲା। pH ପ୍ରାୟ (log 5 = 0.7):",
+   "options": [
+    "12.7",
+    "13",
+    "1.3",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "[OH⁻] = 0.1/2 = 0.05 M, ତେଣୁ pOH = 1.3।",
+   "difficulty": "hard"
+  }
+ ]
+}

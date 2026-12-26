@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "organic-chemistry",
+ "topicId": "principles-related-to-practical-chemistry",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The flame colour given by copper salts is:",
+   "options": [
+    "bluish green",
+    "golden yellow",
+    "brick red",
+    "violet"
+   ],
+   "correct_index": 0,
+   "explanation": "Calcium gives brick red and potassium violet.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "25 mL of 0.1 M Mohr's salt needs 20 mL of KMnO₄ in acid. The molarity of KMnO₄ is:",
+   "options": [
+    "0.025 M",
+    "0.125 M",
+    "0.1 M",
+    "0.02 M"
+   ],
+   "correct_index": 0,
+   "explanation": "Moles of Fe²⁺ = 2.5 × 10⁻³; divide by 5 and by 0.020 L.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A gas with the smell of burning sulphur that turns acidified dichromate green is:",
+   "options": [
+    "SO₂",
+    "CO₂",
+    "H₂S",
+    "NO₂"
+   ],
+   "correct_index": 0,
+   "explanation": "It comes from sulphites with dilute acid.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In qualitative analysis, H₂S in dilute HCl precipitates:",
+   "options": [
+    "Cu²⁺",
+    "Zn²⁺",
+    "Ba²⁺",
+    "Al³⁺"
+   ],
+   "correct_index": 0,
+   "explanation": "CuS has a very small Ksp; Zn²⁺ needs a basic medium.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The indicator phenolphthalein in a basic solution is:",
+   "options": [
+    "pink",
+    "colourless",
+    "yellow",
+    "blue"
+   ],
+   "correct_index": 0,
+   "explanation": "It is colourless in acid.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The best indicator for titrating acetic acid with NaOH is:",
+   "options": [
+    "phenolphthalein",
+    "methyl orange",
+    "methyl red only",
+    "starch"
+   ],
+   "correct_index": 0,
+   "explanation": "The end point is above pH 7.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "HCl is not used to acidify KMnO₄ titrations because it is:",
+   "options": [
+    "oxidised to Cl₂ by KMnO₄",
+    "too weak an acid",
+    "a strong oxidising agent",
+    "insoluble in water"
+   ],
+   "correct_index": 0,
+   "explanation": "Some KMnO₄ would then be wasted.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The white fumes near a glass rod dipped in HCl show the gas:",
+   "options": [
+    "NH₃",
+    "CO₂",
+    "SO₂",
+    "H₂S"
+   ],
+   "correct_index": 0,
+   "explanation": "NH₄Cl forms.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A white precipitate with AgNO₃ that dissolves in dilute NH₄OH shows:",
+   "options": [
+    "Cl⁻",
+    "Br⁻",
+    "I⁻",
+    "SO₄²⁻"
+   ],
+   "correct_index": 0,
+   "explanation": "AgCl forms [Ag(NH₃)₂]⁺; AgI does not dissolve.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The rosy-red precipitate with dimethylglyoxime in ammonia confirms:",
+   "options": [
+    "Ni²⁺",
+    "Co²⁺",
+    "Mn²⁺",
+    "Zn²⁺"
+   ],
+   "correct_index": 0,
+   "explanation": "A square planar nickel complex forms.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In measuring the enthalpy of solution of CuSO₄, the vessel used is a:",
+   "options": [
+    "calorimeter",
+    "burette",
+    "desiccator",
+    "condenser"
+   ],
+   "correct_index": 0,
+   "explanation": "It limits loss of heat to the surroundings.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ba²⁺ is precipitated in group V as:",
+   "options": [
+    "BaCO₃",
+    "BaS",
+    "Ba(OH)₂",
+    "BaCl₂"
+   ],
+   "correct_index": 0,
+   "explanation": "The reagent is (NH₄)₂CO₃ with NH₄Cl and NH₄OH.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many grams of oxalic acid dihydrate (M = 126) make 250 mL of 0.05 M solution?",
+   "options": [
+    "1.575 g",
+    "3.150 g",
+    "0.788 g",
+    "6.300 g"
+   ],
+   "correct_index": 0,
+   "explanation": "0.05 × 0.25 × 126.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Tests with 2,4-DNP giving an orange precipitate show the presence of:",
+   "options": [
+    "a carbonyl group",
+    "an –OH group",
+    "a nitro group",
+    "a halogen"
+   ],
+   "correct_index": 0,
+   "explanation": "Both aldehydes and ketones respond.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Brisk effervescence with NaHCO₃ solution is a test for:",
+   "options": [
+    "carboxylic acids",
+    "alcohols",
+    "ketones",
+    "amines"
+   ],
+   "correct_index": 0,
+   "explanation": "CO₂ is given off.",
+   "difficulty": "hard"
+  }
+ ]
+}

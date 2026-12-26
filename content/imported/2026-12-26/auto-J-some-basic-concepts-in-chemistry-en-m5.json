@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physical-chemistry",
+ "topicId": "some-basic-concepts-in-chemistry",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The number of moles in 22 g of CO₂ is:",
+   "options": [
+    "0.5",
+    "1",
+    "2",
+    "0.25"
+   ],
+   "correct_index": 0,
+   "explanation": "22/44 = 0.5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An oxide of iron has 70% iron by mass (Fe = 56). Its empirical formula is:",
+   "options": [
+    "Fe₂O₃",
+    "FeO",
+    "Fe₃O₄",
+    "FeO₂"
+   ],
+   "correct_index": 0,
+   "explanation": "70/56 : 30/16 = 1.25 : 1.875 = 2 : 3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In the reaction N₂ + 3H₂ → 2NH₃, 28 g N₂ reacts with 5 g H₂. The limiting reagent is:",
+   "options": [
+    "H₂",
+    "N₂",
+    "NH₃",
+    "neither"
+   ],
+   "correct_index": 0,
+   "explanation": "1 mol N₂ needs 6 g of H₂.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Mixing 200 mL of 1 M NaCl with 300 mL of 2 M NaCl gives a solution of molarity:",
+   "options": [
+    "1.6 M",
+    "1.5 M",
+    "3 M",
+    "1.2 M"
+   ],
+   "correct_index": 0,
+   "explanation": "(0.2 + 0.6)/0.5 = 1.6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The law that mass is neither created nor destroyed in a chemical reaction was given by:",
+   "options": [
+    "Lavoisier",
+    "Proust",
+    "Dalton",
+    "Avogadro"
+   ],
+   "correct_index": 0,
+   "explanation": "Proust gave the law of definite proportions.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The mass of one atom of silver (Ag = 108, N_A = 6 × 10²³) is:",
+   "options": [
+    "1.8 × 10⁻²² g",
+    "1.8 × 10⁻²³ g",
+    "108 g",
+    "6.5 × 10²⁵ g"
+   ],
+   "correct_index": 0,
+   "explanation": "108/(6 × 10²³).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "8 g of sulphur (S = 32) is burnt to SO₃. The mass of SO₃ formed is:",
+   "options": [
+    "20 g",
+    "16 g",
+    "40 g",
+    "24 g"
+   ],
+   "correct_index": 0,
+   "explanation": "0.25 mol × 80 = 20.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "1 atomic mass unit is defined as:",
+   "options": [
+    "1/12 of the mass of a ¹²C atom",
+    "the mass of a ¹H atom",
+    "1/16 of the mass of a ¹⁶O atom",
+    "the mass of an electron"
+   ],
+   "correct_index": 0,
+   "explanation": "It is about 1.66 × 10⁻²⁴ g.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0.5 mol of BaCl₂ is mixed with 0.2 mol of Na₃PO₄. The greatest number of moles of Ba₃(PO₄)₂ formed is:",
+   "options": [
+    "0.10 mol",
+    "0.17 mol",
+    "0.20 mol",
+    "0.50 mol"
+   ],
+   "correct_index": 0,
+   "explanation": "3 BaCl₂ : 2 Na₃PO₄; the phosphate is limiting.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The mass percentage of nitrogen in urea, NH₂CONH₂ (M = 60), is about:",
+   "options": [
+    "46.7%",
+    "23.3%",
+    "28%",
+    "60%"
+   ],
+   "correct_index": 0,
+   "explanation": "28/60 × 100.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The number of oxygen atoms in 0.1 mol of Na₂CO₃·10H₂O (N_A = 6 × 10²³) is:",
+   "options": [
+    "7.8 × 10²³",
+    "6 × 10²³",
+    "1.8 × 10²³",
+    "7.8 × 10²²"
+   ],
+   "correct_index": 0,
+   "explanation": "13 oxygen atoms per formula unit.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "20% (w/w) NaOH solution (M = 40) has molality:",
+   "options": [
+    "6.25 m",
+    "5 m",
+    "0.25 m",
+    "4 m"
+   ],
+   "correct_index": 0,
+   "explanation": "0.5 mol in 80 g of water.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "15 ppm of a solute by mass means:",
+   "options": [
+    "15 g in 10⁶ g of solution",
+    "15 g in 10³ g of solution",
+    "15 g in 100 g of solution",
+    "15 mol in 1 L"
+   ],
+   "correct_index": 0,
+   "explanation": "ppm means parts per million.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which sample occupies the largest volume at STP?",
+   "options": [
+    "4 g of He",
+    "16 g of O₂",
+    "22 g of CO₂",
+    "14 g of N₂"
+   ],
+   "correct_index": 0,
+   "explanation": "Helium is 1 mol; the others are 0.5 mol each.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two oxides of a metal have 20% and 11.1% oxygen. The masses of metal for 1 g of oxygen are in the ratio:",
+   "options": [
+    "1 : 2",
+    "1 : 1",
+    "2 : 3",
+    "1 : 3"
+   ],
+   "correct_index": 0,
+   "explanation": "80/20 = 4 and 88.9/11.1 = 8.",
+   "difficulty": "hard"
+  }
+ ]
+}

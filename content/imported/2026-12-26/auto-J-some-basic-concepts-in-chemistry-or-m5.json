@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physical-chemistry",
+ "topicId": "some-basic-concepts-in-chemistry",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "22 ଗ୍ରାମ CO₂ ରେ ମୋଲ୍ ସଂଖ୍ୟା:",
+   "options": [
+    "0.5",
+    "1",
+    "2",
+    "0.25"
+   ],
+   "correct_index": 0,
+   "explanation": "22/44 = 0.5।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଲୁହାର ଏକ ଅକ୍ସାଇଡରେ ବସ୍ତୁତ୍ୱ ଅନୁସାରେ 70% ଲୁହା (Fe = 56)। ସରଳତମ ସୂତ୍ର:",
+   "options": [
+    "Fe₂O₃",
+    "FeO",
+    "Fe₃O₄",
+    "FeO₂"
+   ],
+   "correct_index": 0,
+   "explanation": "70/56 : 30/16 = 1.25 : 1.875 = 2 : 3।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "N₂ + 3H₂ → 2NH₃ ରେ 28 ଗ୍ରାମ N₂ ଓ 5 ଗ୍ରାମ H₂ ନିଆଗଲା। ସୀମିତ ଅଭିକାରକ:",
+   "options": [
+    "H₂",
+    "N₂",
+    "NH₃",
+    "କେହି ନୁହେଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "1 ମୋଲ୍ N₂ ପାଇଁ 6 ଗ୍ରାମ H₂ ଦରକାର।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "200 mL 1 M NaCl ଓ 300 mL 2 M NaCl ମିଶାଇଲେ ମୋଲାରିଟି:",
+   "options": [
+    "1.6 M",
+    "1.5 M",
+    "3 M",
+    "1.2 M"
+   ],
+   "correct_index": 0,
+   "explanation": "(0.2 + 0.6)/0.5 = 1.6।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ରାସାୟନିକ ପ୍ରତିକ୍ରିୟାରେ ବସ୍ତୁତ୍ୱ ସୃଷ୍ଟି ବା ନଷ୍ଟ ହୁଏ ନାହିଁ – ଏହି ନିୟମ କିଏ ଦେଇଥିଲେ?",
+   "options": [
+    "ଲାଭୋଇସିଅର",
+    "ପ୍ରାଉଷ୍ଟ",
+    "ଡାଲଟନ",
+    "ଆଭୋଗାଡ୍ରୋ"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରାଉଷ୍ଟ ସ୍ଥିର ଅନୁପାତ ନିୟମ ଦେଇଥିଲେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଗୋଟିଏ ରୂପା ପରମାଣୁର ବସ୍ତୁତ୍ୱ (Ag = 108, N_A = 6 × 10²³):",
+   "options": [
+    "1.8 × 10⁻²² g",
+    "1.8 × 10⁻²³ g",
+    "108 g",
+    "6.5 × 10²⁵ g"
+   ],
+   "correct_index": 0,
+   "explanation": "108/(6 × 10²³)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "8 ଗ୍ରାମ ଗନ୍ଧକ (S = 32) ସମ୍ପୂର୍ଣ୍ଣ SO₃ ହେଲେ SO₃ ର ବସ୍ତୁତ୍ୱ:",
+   "options": [
+    "20 ଗ୍ରାମ",
+    "16 ଗ୍ରାମ",
+    "40 ଗ୍ରାମ",
+    "24 ଗ୍ରାମ"
+   ],
+   "correct_index": 0,
+   "explanation": "0.25 ମୋଲ୍ × 80 = 20।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "1 ପରମାଣୁ ବସ୍ତୁତ୍ୱ ଏକକ ହେଉଛି:",
+   "options": [
+    "ଗୋଟିଏ ¹²C ପରମାଣୁ ବସ୍ତୁତ୍ୱର 1/12",
+    "ଗୋଟିଏ ¹H ପରମାଣୁର ବସ୍ତୁତ୍ୱ",
+    "ଗୋଟିଏ ¹⁶O ପରମାଣୁ ବସ୍ତୁତ୍ୱର 1/16",
+    "ଇଲେକ୍ଟ୍ରନର ବସ୍ତୁତ୍ୱ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ପ୍ରାୟ 1.66 × 10⁻²⁴ ଗ୍ରାମ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0.5 ମୋଲ୍ BaCl₂ ଓ 0.2 ମୋଲ୍ Na₃PO₄ ମିଶାଇଲେ ସର୍ବାଧିକ Ba₃(PO₄)₂:",
+   "options": [
+    "0.10 ମୋଲ୍",
+    "0.17 ମୋଲ୍",
+    "0.20 ମୋଲ୍",
+    "0.50 ମୋଲ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "3 BaCl₂ : 2 Na₃PO₄; ଫସଫେଟ୍ ସୀମିତ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ୟୁରିଆ NH₂CONH₂ (M = 60) ରେ ନାଇଟ୍ରୋଜେନର ବସ୍ତୁତ୍ୱ ଶତକଡ଼ା ପ୍ରାୟ:",
+   "options": [
+    "46.7%",
+    "23.3%",
+    "28%",
+    "60%"
+   ],
+   "correct_index": 0,
+   "explanation": "28/60 × 100।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0.1 ମୋଲ୍ Na₂CO₃·10H₂O ରେ ଅମ୍ଳଜାନ ପରମାଣୁ ସଂଖ୍ୟା (N_A = 6 × 10²³):",
+   "options": [
+    "7.8 × 10²³",
+    "6 × 10²³",
+    "1.8 × 10²³",
+    "7.8 × 10²²"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତି ସୂତ୍ର ଏକକରେ 13 ଅମ୍ଳଜାନ ପରମାଣୁ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "20% (w/w) NaOH ଦ୍ରବଣର (M = 40) ମୋଲାଲିଟି:",
+   "options": [
+    "6.25 m",
+    "5 m",
+    "0.25 m",
+    "4 m"
+   ],
+   "correct_index": 0,
+   "explanation": "80 ଗ୍ରାମ ଜଳରେ 0.5 ମୋଲ୍।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ବସ୍ତୁତ୍ୱ ଅନୁସାରେ 15 ppm ଦ୍ରାବର ଅର୍ଥ:",
+   "options": [
+    "10⁶ ଗ୍ରାମ ଦ୍ରବଣରେ 15 ଗ୍ରାମ",
+    "10³ ଗ୍ରାମ ଦ୍ରବଣରେ 15 ଗ୍ରାମ",
+    "100 ଗ୍ରାମ ଦ୍ରବଣରେ 15 ଗ୍ରାମ",
+    "1 L ରେ 15 ମୋଲ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ppm ଅର୍ଥ ପ୍ରତି ଦଶ ଲକ୍ଷରେ ଅଂଶ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "STP ରେ କେଉଁ ନମୁନାର ଆୟତନ ସର୍ବାଧିକ?",
+   "options": [
+    "4 ଗ୍ରାମ He",
+    "16 ଗ୍ରାମ O₂",
+    "22 ଗ୍ରାମ CO₂",
+    "14 ଗ୍ରାମ N₂"
+   ],
+   "correct_index": 0,
+   "explanation": "ହିଲିୟମ୍ 1 ମୋଲ୍; ଅନ୍ୟ ସବୁ 0.5 ମୋଲ୍।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ଧାତୁର ଦୁଇ ଅକ୍ସାଇଡରେ 20% ଓ 11.1% ଅମ୍ଳଜାନ। 1 ଗ୍ରାମ ଅମ୍ଳଜାନ ପାଇଁ ଧାତୁ ବସ୍ତୁତ୍ୱର ଅନୁପାତ:",
+   "options": [
+    "1 : 2",
+    "1 : 1",
+    "2 : 3",
+    "1 : 3"
+   ],
+   "correct_index": 0,
+   "explanation": "80/20 = 4 ଓ 88.9/11.1 = 8।",
+   "difficulty": "hard"
+  }
+ ]
+}

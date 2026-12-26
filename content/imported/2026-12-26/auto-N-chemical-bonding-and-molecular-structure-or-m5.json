@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physical-chemistry",
+ "topicId": "chemical-bonding-and-molecular-structure",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "SF₄ ର ଆକୃତି:",
+   "options": [
+    "ସି-ସ",
+    "ଚତୁଃଫଳକୀୟ",
+    "ବର୍ଗ ସମତଳୀୟ",
+    "ତ୍ରିକୋଣୀୟ ପିରାମିଡୀୟ"
+   ],
+   "correct_index": 0,
+   "explanation": "S ରେ ଚାରି ବନ୍ଧ ଯୋଡ଼ି ଓ ଗୋଟିଏ ଏକାକୀ ଯୋଡ଼ି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "N₂⁺ ର ବନ୍ଧ କ୍ରମ:",
+   "options": [
+    "2.5",
+    "3",
+    "2",
+    "3.5"
+   ],
+   "correct_index": 0,
+   "explanation": "N₂ ର ବନ୍ଧ କ୍ରମ 3; ଗୋଟିଏ ବନ୍ଧନ ଇଲେକ୍ଟ୍ରନ ଚାଲିଯାଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କେଉଁଟି ପ୍ରତିଚୁମ୍ବକୀୟ?",
+   "options": [
+    "O₂²⁻",
+    "O₂⁻",
+    "O₂",
+    "NO"
+   ],
+   "correct_index": 0,
+   "explanation": "ପେରକ୍ସାଇଡ୍ ଆୟନରେ ସବୁ ଇଲେକ୍ଟ୍ରନ ଯୁଗ୍ମ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "BF₃ ରେ B ର ସଂକରଣ:",
+   "options": [
+    "sp²",
+    "sp³",
+    "sp",
+    "sp³d"
+   ],
+   "correct_index": 0,
+   "explanation": "ତିନି σ ବନ୍ଧ ଓ ଏକାକୀ ଯୋଡ଼ି ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁ ଅଣୁର ମୋଟ ଦ୍ୱିଧ୍ରୁବ ଆଘୂର୍ଣ୍ଣ ଅଛି?",
+   "options": [
+    "NF₃",
+    "CO₂",
+    "CCl₄",
+    "BeF₂"
+   ],
+   "correct_index": 0,
+   "explanation": "NF₃ ପିରାମିଡୀୟ; ଅନ୍ୟମାନେ ସମମିତ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "NH₃ ର ଦ୍ୱିଧ୍ରୁବ ଆଘୂର୍ଣ୍ଣ NF₃ ଠାରୁ ଅଧିକ, କାରଣ NH₃ ରେ ଏକାକୀ ଯୋଡ଼ିର ଆଘୂର୍ଣ୍ଣ:",
+   "options": [
+    "ବନ୍ଧ ଆଘୂର୍ଣ୍ଣ ସହ ଯୋଗ ହୁଏ",
+    "ବନ୍ଧ ଆଘୂର୍ଣ୍ଣର ବିପରୀତ",
+    "ନାହିଁ",
+    "ବହୁତ କମ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "NF₃ ରେ ବନ୍ଧ ଆଘୂର୍ଣ୍ଣ ବିପରୀତ ଦିଗରେ ଥାଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "O₃ ର କେନ୍ଦ୍ରୀୟ O ପରମାଣୁର ଫର୍ମାଲ୍ ଚାର୍ଜ:",
+   "options": [
+    "+1",
+    "0",
+    "−1",
+    "+2"
+   ],
+   "correct_index": 0,
+   "explanation": "6 − 2 − 6/2 = +1।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "CH₂=CH–C≡CH ରେ σ ଓ π ବନ୍ଧ ସଂଖ୍ୟା:",
+   "options": [
+    "7σ, 3π",
+    "6σ, 3π",
+    "7σ, 2π",
+    "8σ, 3π"
+   ],
+   "correct_index": 0,
+   "explanation": "3 C–C ଓ 4 C–H σ ବନ୍ଧ; 1 + 2 π ବନ୍ଧ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ହାଇଡ୍ରୋଜେନ ବନ୍ଧ ଯୋଗୁଁ ବରଫ ଜଳରେ ଭାସେ, କାରଣ ବରଫର:",
+   "options": [
+    "ଖୋଲା ପିଞ୍ଜରା ପରି ଗଠନ",
+    "ଘନ ସଂରଚନା",
+    "ଧାତବ ଜାଲି",
+    "ମୁକ୍ତ ଆୟନ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହାର ସାନ୍ଦ୍ରତା ତରଳ ଜଳଠାରୁ କମ୍।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଆୟନିକ ଯୌଗିକ କେତେବେଳେ ବିଦ୍ୟୁତ୍ ପରିବହନ କରେ?",
+   "options": [
+    "ତରଳ ବା ଜଳରେ ଦ୍ରବୀଭୂତ",
+    "କଠିନ ଓ ଶୁଷ୍କ",
+    "ଗୁଣ୍ଡ",
+    "ତରଳ ନାଇଟ୍ରୋଜେନରେ ଜମାଟ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଆୟନଗୁଡ଼ିକ ଗତି କରିବାକୁ ମୁକ୍ତ ହୁଅନ୍ତି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "XeO₃ ରେ Xe ର ଏକାକୀ ଯୋଡ଼ି ସଂଖ୍ୟା:",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "XeO₃ ପିରାମିଡୀୟ ଓ sp³ ସଂକରିତ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଫାଜାନ୍ସ୍ ନିୟମରେ ସହସଂଯୋଜକ ଗୁଣ ବଢ଼େ ଯେତେବେଳେ ଥାଏ:",
+   "options": [
+    "ଛୋଟ କ୍ୟାଟାୟନ ଓ ବଡ଼ ଆନାୟନ",
+    "ବଡ଼ କ୍ୟାଟାୟନ ଓ ଛୋଟ ଆନାୟନ",
+    "ବଡ଼ କ୍ୟାଟାୟନ ଓ ବଡ଼ ଆନାୟନ",
+    "ଉଭୟ ଆୟନରେ କମ୍ ଚାର୍ଜ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଛୋଟ କ୍ୟାଟାୟନ ବଡ଼ ଆନାୟନକୁ ଅଧିକ ଧ୍ରୁବିତ କରେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କେଉଁ ଯୋଡ଼ି ସମଗଠନୀୟ?",
+   "options": [
+    "BF₄⁻ ଓ NH₄⁺",
+    "NH₃ ଓ BF₃",
+    "CO₂ ଓ SO₂",
+    "H₂O ଓ BeCl₂"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉଭୟ ଚତୁଃଫଳକୀୟ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "PCl₅ ର କେନ୍ଦ୍ରୀୟ ପରମାଣୁର ସଂକରଣ:",
+   "options": [
+    "sp³d",
+    "sp³",
+    "sp³d²",
+    "dsp²"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ତ୍ରିକୋଣୀୟ ଦ୍ୱିପିରାମିଡୀୟ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "PCl₅ ରେ ଅକ୍ଷୀୟ ବନ୍ଧ ନିରକ୍ଷୀୟଠାରୁ ଲମ୍ବା, କାରଣ ଅକ୍ଷୀୟ ଯୋଡ଼ି:",
+   "options": [
+    "ଅଧିକ ବିକର୍ଷଣ ପାଆନ୍ତି",
+    "ଦ୍ୱିବନ୍ଧ",
+    "ଇଲେକ୍ଟ୍ରନ ନାହିଁ",
+    "ଆୟନିକ"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତି ଅକ୍ଷୀୟ ବନ୍ଧର 90° ରେ ତିନୋଟି ପଡ଼ୋଶୀ।",
+   "difficulty": "hard"
+  }
+ ]
+}

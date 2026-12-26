@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physical-chemistry",
+ "topicId": "equilibrium",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "For A + B ⇌ C + D, 1 mol each of A and B give 0.6 mol of C at equilibrium in 1 L. Kc is:",
+   "options": [
+    "2.25",
+    "1.5",
+    "0.44",
+    "3.75"
+   ],
+   "correct_index": 0,
+   "explanation": "0.36/0.16 = 2.25.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Adding a catalyst to a system at equilibrium:",
+   "options": [
+    "does not change K",
+    "increases K",
+    "decreases K",
+    "stops the reverse reaction"
+   ],
+   "correct_index": 0,
+   "explanation": "Both rates rise equally.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The pH of 10⁻⁸ M HCl at 25 °C is:",
+   "options": [
+    "slightly below 7",
+    "8",
+    "7 exactly",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "H⁺ from water must be added; the pH is about 6.98.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The solubility product of Ag₂CrO₄, whose solubility is 10⁻⁴ M, is:",
+   "options": [
+    "4 × 10⁻¹²",
+    "10⁻⁸",
+    "10⁻¹²",
+    "4 × 10⁻⁸"
+   ],
+   "correct_index": 0,
+   "explanation": "(2s)²s = 4s³.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The conjugate acid of NH₃ is:",
+   "options": [
+    "NH₄⁺",
+    "NH₂⁻",
+    "N₂H₄",
+    "HNO₃"
+   ],
+   "correct_index": 0,
+   "explanation": "Add one proton.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A buffer has 0.1 M CH₃COOH (pKa 4.76) and 0.01 M CH₃COONa. Its pH is:",
+   "options": [
+    "3.76",
+    "5.76",
+    "4.76",
+    "2.76"
+   ],
+   "correct_index": 0,
+   "explanation": "4.76 + log(0.01/0.1).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For the endothermic reaction N₂O₄ ⇌ 2NO₂, heating the mixture:",
+   "options": [
+    "makes it darker brown",
+    "makes it colourless",
+    "has no effect",
+    "lowers K"
+   ],
+   "correct_index": 0,
+   "explanation": "More brown NO₂ forms.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If the reaction quotient Q is greater than K, the reaction moves:",
+   "options": [
+    "towards the reactants",
+    "towards the products",
+    "nowhere",
+    "to completion"
+   ],
+   "correct_index": 0,
+   "explanation": "Q must fall to K.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The aqueous solution of CH₃COONa is:",
+   "options": [
+    "basic",
+    "acidic",
+    "neutral",
+    "amphoteric"
+   ],
+   "correct_index": 0,
+   "explanation": "The acetate ion takes H⁺ from water.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For which reaction is Kp = Kc?",
+   "options": [
+    "H₂ + I₂ ⇌ 2HI",
+    "N₂ + 3H₂ ⇌ 2NH₃",
+    "PCl₅ ⇌ PCl₃ + Cl₂",
+    "2SO₂ + O₂ ⇌ 2SO₃"
+   ],
+   "correct_index": 0,
+   "explanation": "Δn = 0 there.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "At 25 °C the hydroxide ion concentration of a solution of pH 9 is:",
+   "options": [
+    "10⁻⁵ M",
+    "10⁻⁹ M",
+    "10⁻⁷ M",
+    "10⁻¹⁴ M"
+   ],
+   "correct_index": 0,
+   "explanation": "pOH = 14 − 9 = 5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Adding inert gas at constant volume to an equilibrium mixture of gases:",
+   "options": [
+    "does not shift it",
+    "shifts it to more moles",
+    "shifts it to fewer moles",
+    "changes K"
+   ],
+   "correct_index": 0,
+   "explanation": "Partial pressures of the reacting gases stay the same.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The solubility of AgCl falls when NaCl is added. This is the:",
+   "options": [
+    "common ion effect",
+    "inductive effect",
+    "Tyndall effect",
+    "salting-in effect"
+   ],
+   "correct_index": 0,
+   "explanation": "Extra Cl⁻ pushes the equilibrium back.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Equal volumes of 0.2 M NaOH and 0.1 M HCl are mixed. The pH is about (log 5 = 0.7):",
+   "options": [
+    "12.7",
+    "13",
+    "1.3",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "[OH⁻] = 0.1/2 = 0.05 M, so pOH = 1.3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The ionic product of water rises on heating because the ionisation of water is:",
+   "options": [
+    "endothermic",
+    "exothermic",
+    "complete",
+    "irreversible"
+   ],
+   "correct_index": 0,
+   "explanation": "So the pH of pure water at 60 °C is below 7, though it stays neutral.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "inorganic-chemistry",
+ "topicId": "classification-of-elements-and-periodicity-in-properties",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "Elements of the same group have the same:",
+   "options": [
+    "number of valence electrons",
+    "atomic radius",
+    "number of shells",
+    "atomic mass"
+   ],
+   "correct_index": 0,
+   "explanation": "The number of shells grows down a group.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The element with atomic number 35 belongs to:",
+   "options": [
+    "period 4, group 17",
+    "period 4, group 15",
+    "period 3, group 17",
+    "period 5, group 17"
+   ],
+   "correct_index": 0,
+   "explanation": "It is bromine, [Ar] 3d¹⁰ 4s² 4p⁵.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The sixth period of the periodic table has how many elements?",
+   "options": [
+    "32",
+    "18",
+    "8",
+    "28"
+   ],
+   "correct_index": 0,
+   "explanation": "6s, 4f, 5d and 6p hold 2 + 14 + 10 + 6.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The successive ionisation enthalpies of an element are 738, 1,450, 7,730 and 10,540 kJ/mol. Its valency is likely:",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "The big jump comes after two electrons.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The first ionisation enthalpy of nitrogen is greater than that of oxygen because nitrogen has:",
+   "options": [
+    "a half-filled 2p subshell",
+    "a full 2p subshell",
+    "more protons",
+    "a larger size only"
+   ],
+   "correct_index": 0,
+   "explanation": "2p³ is extra stable.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A cation is always:",
+   "options": [
+    "smaller than its parent atom",
+    "larger than its parent atom",
+    "equal to its parent atom",
+    "negatively charged"
+   ],
+   "correct_index": 0,
+   "explanation": "Fewer electrons feel the same nuclear charge.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The electronegativity order that is correct is:",
+   "options": [
+    "F > O > N > C",
+    "F > N > O > C",
+    "O > F > N > C",
+    "C > N > O > F"
+   ],
+   "correct_index": 0,
+   "explanation": "It rises across a period.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The electron gain enthalpy of fluorine is less negative than that of chlorine because of:",
+   "options": [
+    "electron repulsion in its small 2p subshell",
+    "its larger size",
+    "its metallic nature",
+    "its lower electronegativity"
+   ],
+   "correct_index": 0,
+   "explanation": "The added electron enters a crowded shell.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Mendeleev left gaps for elements he called eka-aluminium and eka-silicon. These are now:",
+   "options": [
+    "gallium and germanium",
+    "indium and tin",
+    "scandium and arsenic",
+    "boron and carbon"
+   ],
+   "correct_index": 0,
+   "explanation": "Their properties matched his predictions.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The element with the largest atomic radius in the third period (metallic/covalent) is:",
+   "options": [
+    "Na",
+    "Mg",
+    "Si",
+    "Cl"
+   ],
+   "correct_index": 0,
+   "explanation": "Size falls as nuclear charge grows across the period.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which oxide is the most basic?",
+   "options": [
+    "Na₂O",
+    "MgO",
+    "Al₂O₃",
+    "SiO₂"
+   ],
+   "correct_index": 0,
+   "explanation": "Basic nature falls across a period.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which block does the element with outer configuration 4f⁷ 5d¹ 6s² belong to?",
+   "options": [
+    "f-block",
+    "d-block",
+    "s-block",
+    "p-block"
+   ],
+   "correct_index": 0,
+   "explanation": "It is gadolinium, a lanthanoid.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The correct order of ionic radii is:",
+   "options": [
+    "S²⁻ > Cl⁻ > K⁺ > Ca²⁺",
+    "Ca²⁺ > K⁺ > Cl⁻ > S²⁻",
+    "K⁺ > Ca²⁺ > S²⁻ > Cl⁻",
+    "Cl⁻ > S²⁻ > Ca²⁺ > K⁺"
+   ],
+   "correct_index": 0,
+   "explanation": "All have 18 electrons; more protons mean a smaller size.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Moseley's work showed that the basic property of an element is its:",
+   "options": [
+    "atomic number",
+    "atomic mass",
+    "density",
+    "valency"
+   ],
+   "correct_index": 0,
+   "explanation": "He studied the X-ray spectra of elements.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Noble gases have positive electron gain enthalpies because the added electron must enter:",
+   "options": [
+    "the next higher shell",
+    "the nucleus",
+    "a half-filled orbital",
+    "the 1s orbital"
+   ],
+   "correct_index": 0,
+   "explanation": "Their outer shell is already full.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physical-chemistry",
+ "topicId": "chemical-thermodynamics",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "An example of an intensive property is:",
+   "options": [
+    "temperature",
+    "mass",
+    "volume",
+    "internal energy"
+   ],
+   "correct_index": 0,
+   "explanation": "It does not depend on the amount of matter.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A system absorbs 40 J of heat and 10 J of work is done on it. The change in internal energy is:",
+   "options": [
+    "+50 J",
+    "+30 J",
+    "−50 J",
+    "−30 J"
+   ],
+   "correct_index": 0,
+   "explanation": "ΔU = q + w = 40 + 10.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "1 mol of gas expands against a constant pressure of 1 bar by 10 L. The work (1 L bar = 100 J) is:",
+   "options": [
+    "−1,000 J",
+    "+1,000 J",
+    "−100 J",
+    "−10 J"
+   ],
+   "correct_index": 0,
+   "explanation": "w = −PΔV.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For the reaction CaCO₃(s) → CaO(s) + CO₂(g), ΔS is:",
+   "options": [
+    "positive",
+    "negative",
+    "zero",
+    "impossible to predict"
+   ],
+   "correct_index": 0,
+   "explanation": "A gas forms from a solid.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ΔH°f of CO₂, H₂O(l) and C₂H₄ are −394, −286 and +52 kJ/mol. The enthalpy of combustion of C₂H₄ is:",
+   "options": [
+    "−1,412 kJ/mol",
+    "−1,308 kJ/mol",
+    "−732 kJ/mol",
+    "+1,412 kJ/mol"
+   ],
+   "correct_index": 0,
+   "explanation": "2(−394) + 2(−286) − 52.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For a reaction ΔH = 30 kJ/mol and ΔS = 100 J/K·mol. It is at equilibrium at:",
+   "options": [
+    "300 K",
+    "3,000 K",
+    "30 K",
+    "330 K"
+   ],
+   "correct_index": 0,
+   "explanation": "T = ΔH/ΔS.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Hess's law follows from the fact that enthalpy is a:",
+   "options": [
+    "state function",
+    "path function",
+    "intensive property",
+    "form of work"
+   ],
+   "correct_index": 0,
+   "explanation": "Its change depends only on the start and end states.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For C(s) + ½O₂(g) → CO(g), ΔH − ΔU equals:",
+   "options": [
+    "+RT/2",
+    "−RT/2",
+    "+RT",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "Δn of gases = 1 − ½.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a bomb calorimeter the heat measured is:",
+   "options": [
+    "ΔU",
+    "ΔH",
+    "ΔG",
+    "TΔS"
+   ],
+   "correct_index": 0,
+   "explanation": "The volume is constant, so no PV work is done.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The enthalpies of atomisation, ionisation etc. are combined to find lattice enthalpy in the:",
+   "options": [
+    "Born–Haber cycle",
+    "Carnot cycle",
+    "Haber process",
+    "Bohr model"
+   ],
+   "correct_index": 0,
+   "explanation": "It applies Hess's law to an ionic solid.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The heat of neutralisation of HF with NaOH is numerically greater than 57.1 kJ/mol mainly because of:",
+   "options": [
+    "the high hydration enthalpy of F⁻",
+    "HF being a strong acid",
+    "NaOH being a weak base",
+    "evaporation of water"
+   ],
+   "correct_index": 0,
+   "explanation": "Hydration of the small F⁻ ion releases extra heat.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The entropy change when 1 mol of ideal gas expands reversibly and isothermally to 10 times its volume (R = 8.3) is about:",
+   "options": [
+    "19.1 J/K",
+    "8.3 J/K",
+    "83 J/K",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "R ln 10 = 8.3 × 2.303.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A perfectly crystalline solid at 0 K has entropy:",
+   "options": [
+    "zero",
+    "maximum",
+    "equal to R",
+    "negative"
+   ],
+   "correct_index": 0,
+   "explanation": "This is the third law of thermodynamics.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Given N₂ + 3H₂ → 2NH₃, ΔH = −92 kJ. The enthalpy of formation of NH₃ is:",
+   "options": [
+    "−46 kJ/mol",
+    "−92 kJ/mol",
+    "+46 kJ/mol",
+    "−184 kJ/mol"
+   ],
+   "correct_index": 0,
+   "explanation": "Formation refers to one mole.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The molar heat capacity Cp of a monatomic ideal gas is:",
+   "options": [
+    "5R/2",
+    "3R/2",
+    "7R/2",
+    "R"
+   ],
+   "correct_index": 0,
+   "explanation": "Cp = Cv + R = 3R/2 + R.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "organic-chemistry",
+ "topicId": "hydrocarbons",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "Baeyer's reagent, used to test unsaturation, is:",
+   "options": [
+    "cold dilute alkaline KMnO₄",
+    "hot concentrated H₂SO₄",
+    "ammoniacal AgNO₃",
+    "neutral FeCl₃"
+   ],
+   "correct_index": 0,
+   "explanation": "Its purple colour disappears with alkenes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ethyne with dilute H₂SO₄ and HgSO₄ gives:",
+   "options": [
+    "ethanal",
+    "ethanol",
+    "ethanoic acid",
+    "propanone"
+   ],
+   "correct_index": 0,
+   "explanation": "The enol first formed changes to ethanal.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of monochloro products (structural isomers) from 2-methylbutane is:",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "It has four kinds of hydrogen.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which is the most acidic?",
+   "options": [
+    "ethyne",
+    "ethene",
+    "ethane",
+    "propane"
+   ],
+   "correct_index": 0,
+   "explanation": "An sp carbon has 50% s-character.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "trans-But-2-ene differs from the cis form in having:",
+   "options": [
+    "zero dipole moment",
+    "a higher boiling point",
+    "a different formula",
+    "no double bond"
+   ],
+   "correct_index": 0,
+   "explanation": "The two methyl groups are on opposite sides.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Toluene is made from benzene and CH₃Cl by:",
+   "options": [
+    "Friedel–Crafts alkylation",
+    "Wurtz reaction",
+    "Kolbe reaction",
+    "ozonolysis"
+   ],
+   "correct_index": 0,
+   "explanation": "Anhydrous AlCl₃ is the catalyst.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Kolbe's electrolysis of sodium propanoate gives mainly:",
+   "options": [
+    "butane",
+    "ethane",
+    "propane",
+    "hexane"
+   ],
+   "correct_index": 0,
+   "explanation": "Two ethyl radicals join.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The nitration of benzene uses conc. HNO₃ and conc. H₂SO₄. The attacking species is:",
+   "options": [
+    "NO₂⁺",
+    "NO₂⁻",
+    "NO₃⁻",
+    "NO⁺"
+   ],
+   "correct_index": 0,
+   "explanation": "Nitric acid is protonated and loses water.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The general formula of an alkyne with one triple bond is:",
+   "options": [
+    "CₙH₂ₙ₋₂",
+    "CₙH₂ₙ",
+    "CₙH₂ₙ₊₂",
+    "CₙHₙ"
+   ],
+   "correct_index": 0,
+   "explanation": "Each π bond removes two hydrogens.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Hydrogen added to an alkyne over Lindlar's catalyst gives:",
+   "options": [
+    "a cis-alkene",
+    "a trans-alkene",
+    "only an alkane",
+    "benzene"
+   ],
+   "correct_index": 0,
+   "explanation": "Both hydrogens add to the same side.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A Hückel aromatic ring must have how many π electrons?",
+   "options": [
+    "4n + 2",
+    "4n",
+    "2n + 1",
+    "4n + 1"
+   ],
+   "correct_index": 0,
+   "explanation": "The ring must also be planar and conjugated.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Methane and chlorine in sunlight react through:",
+   "options": [
+    "a free radical chain mechanism",
+    "electrophilic addition",
+    "nucleophilic substitution",
+    "elimination"
+   ],
+   "correct_index": 0,
+   "explanation": "Light splits Cl₂ into radicals.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Benzene hexachloride (C₆H₆Cl₆) is formed from benzene and chlorine in:",
+   "options": [
+    "ultraviolet light",
+    "the dark with FeCl₃",
+    "water at 0 °C",
+    "alcoholic KOH"
+   ],
+   "correct_index": 0,
+   "explanation": "This is addition, not substitution.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Propyne and propene can be told apart with:",
+   "options": [
+    "ammoniacal silver nitrate",
+    "bromine water",
+    "cold dilute KMnO₄",
+    "concentrated H₂SO₄"
+   ],
+   "correct_index": 0,
+   "explanation": "Only a terminal alkyne gives a white precipitate.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many moles of O₂ are needed to burn 1 mole of propane completely?",
+   "options": [
+    "5",
+    "3",
+    "4",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "3 for CO₂ and 2 for 4 H₂O.",
+   "difficulty": "medium"
+  }
+ ]
+}

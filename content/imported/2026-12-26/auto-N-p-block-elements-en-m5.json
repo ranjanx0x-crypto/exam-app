@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "inorganic-chemistry",
+ "topicId": "p-block-elements",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The gas released when ammonium chloride is heated with slaked lime is:",
+   "options": [
+    "NH₃",
+    "Cl₂",
+    "N₂",
+    "HCl"
+   ],
+   "correct_index": 0,
+   "explanation": "Slaked lime is a base and sets ammonia free.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which statement about diamond and graphite is correct?",
+   "options": [
+    "Carbon is sp³ in diamond and sp² in graphite",
+    "Both conduct electricity well",
+    "Diamond has layers",
+    "Graphite is the harder one"
+   ],
+   "correct_index": 0,
+   "explanation": "Free π electrons let graphite conduct.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Concentrated HNO₃ makes iron passive by forming:",
+   "options": [
+    "a thin oxide film",
+    "a nitride layer",
+    "iron nitrate crystals",
+    "a hydride"
+   ],
+   "correct_index": 0,
+   "explanation": "The film protects the metal below.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The correct order of acid strength is:",
+   "options": [
+    "HClO₄ > HClO₃ > HClO₂ > HClO",
+    "HClO > HClO₂ > HClO₃ > HClO₄",
+    "HClO₃ > HClO₄ > HClO > HClO₂",
+    "HClO₂ > HClO > HClO₄ > HClO₃"
+   ],
+   "correct_index": 0,
+   "explanation": "The conjugate base is more stable with more oxygen atoms.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The hybridisation and shape of the XeF₆ molecule are:",
+   "options": [
+    "sp³d³, distorted octahedral",
+    "sp³d², octahedral",
+    "sp³d, linear",
+    "sp³, tetrahedral"
+   ],
+   "correct_index": 0,
+   "explanation": "Six bond pairs and one lone pair on Xe.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The contact process is used for making:",
+   "options": [
+    "sulphuric acid",
+    "nitric acid",
+    "ammonia",
+    "bleaching powder"
+   ],
+   "correct_index": 0,
+   "explanation": "V₂O₅ is the catalyst for SO₂ to SO₃.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "PCl₅ exists in the solid state as:",
+   "options": [
+    "[PCl₄]⁺[PCl₆]⁻",
+    "[PCl₃]²⁺[Cl₂]²⁻",
+    "PCl₅ molecules only",
+    "[PCl₄]⁻[PCl₆]⁺"
+   ],
+   "correct_index": 0,
+   "explanation": "It has tetrahedral cations and octahedral anions.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In group 15 hydrides, the bond angle falls from NH₃ to SbH₃ because:",
+   "options": [
+    "the electronegativity of the central atom falls",
+    "the number of lone pairs rises",
+    "the hydrogen atoms grow larger",
+    "the bonds become ionic"
+   ],
+   "correct_index": 0,
+   "explanation": "Bond pairs lie farther from the central atom and repel less.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The gas that turns lead acetate paper black is:",
+   "options": [
+    "H₂S",
+    "SO₂",
+    "CO₂",
+    "NH₃"
+   ],
+   "correct_index": 0,
+   "explanation": "Black PbS forms.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The number of S–S bonds in the S₈ molecule is:",
+   "options": [
+    "8",
+    "7",
+    "4",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "S₈ is a puckered ring.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Interhalogen compounds such as ICl are more reactive than halogens because:",
+   "options": [
+    "the X–X′ bond is weaker",
+    "they are ionic solids",
+    "they have no polarity",
+    "they contain metals"
+   ],
+   "correct_index": 0,
+   "explanation": "Fluorine is the exception, with its very weak F–F bond.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "White phosphorus is stored under:",
+   "options": [
+    "water",
+    "kerosene",
+    "alcohol",
+    "air"
+   ],
+   "correct_index": 0,
+   "explanation": "It catches fire easily in air.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which oxide of nitrogen is a mixed anhydride of HNO₂ and HNO₃?",
+   "options": [
+    "NO₂",
+    "N₂O",
+    "NO",
+    "N₂O₅"
+   ],
+   "correct_index": 0,
+   "explanation": "2NO₂ + H₂O → HNO₂ + HNO₃.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Aluminium chloride in the vapour state is mostly:",
+   "options": [
+    "the dimer Al₂Cl₆",
+    "the ions Al³⁺ and Cl⁻",
+    "a polymer (AlCl₃)ₙ",
+    "Al atoms and Cl₂"
+   ],
+   "correct_index": 0,
+   "explanation": "Chlorine bridges complete the octet of Al.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "SO₂ bleaches a damp coloured material by:",
+   "options": [
+    "reduction, so the effect is temporary",
+    "oxidation, so the effect is permanent",
+    "dehydration",
+    "chlorination"
+   ],
+   "correct_index": 0,
+   "explanation": "Chlorine bleaches by oxidation.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physical-chemistry",
+ "topicId": "chemical-bonding-and-molecular-structure",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The shape of SF₄ is:",
+   "options": [
+    "see-saw",
+    "tetrahedral",
+    "square planar",
+    "trigonal pyramidal"
+   ],
+   "correct_index": 0,
+   "explanation": "Four bond pairs and one lone pair on S.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The bond order of N₂⁺ is:",
+   "options": [
+    "2.5",
+    "3",
+    "2",
+    "3.5"
+   ],
+   "correct_index": 0,
+   "explanation": "N₂ has bond order 3; a bonding electron is lost.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which species is diamagnetic?",
+   "options": [
+    "O₂²⁻",
+    "O₂⁻",
+    "O₂",
+    "NO"
+   ],
+   "correct_index": 0,
+   "explanation": "The peroxide ion has all electrons paired.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The hybridisation of B in BF₃ is:",
+   "options": [
+    "sp²",
+    "sp³",
+    "sp",
+    "sp³d"
+   ],
+   "correct_index": 0,
+   "explanation": "Three σ bonds and no lone pair.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which molecule has a net dipole moment?",
+   "options": [
+    "NF₃",
+    "CO₂",
+    "CCl₄",
+    "BeF₂"
+   ],
+   "correct_index": 0,
+   "explanation": "NF₃ is pyramidal; the others are symmetrical.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The dipole moment of NH₃ is greater than that of NF₃ because in NH₃ the lone pair moment:",
+   "options": [
+    "adds to the bond moments",
+    "opposes the bond moments",
+    "is absent",
+    "is much smaller"
+   ],
+   "correct_index": 0,
+   "explanation": "In NF₃ the bond moments point away and cancel part of it.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The formal charge on the central O atom in O₃ is:",
+   "options": [
+    "+1",
+    "0",
+    "−1",
+    "+2"
+   ],
+   "correct_index": 0,
+   "explanation": "6 − 2 − 6/2 = +1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The number of σ and π bonds in CH₂=CH–C≡CH is:",
+   "options": [
+    "7σ, 3π",
+    "6σ, 3π",
+    "7σ, 2π",
+    "8σ, 3π"
+   ],
+   "correct_index": 0,
+   "explanation": "3 C–C and 4 C–H σ bonds; 1 + 2 π bonds.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Ice floats on water because hydrogen bonding gives ice:",
+   "options": [
+    "an open cage-like structure",
+    "a closely packed structure",
+    "a metallic lattice",
+    "free ions"
+   ],
+   "correct_index": 0,
+   "explanation": "Its density is lower than that of liquid water.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An ionic compound conducts electricity when it is:",
+   "options": [
+    "molten or dissolved in water",
+    "solid and dry",
+    "a powder",
+    "frozen in liquid nitrogen"
+   ],
+   "correct_index": 0,
+   "explanation": "The ions become free to move.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The number of lone pairs on Xe in XeO₃ is:",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "XeO₃ is pyramidal with sp³ hybridisation.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "By Fajans' rules, covalent character is favoured by a:",
+   "options": [
+    "small cation and a large anion",
+    "large cation and a small anion",
+    "large cation and a large anion",
+    "low charge on both ions"
+   ],
+   "correct_index": 0,
+   "explanation": "A small cation polarises a large anion strongly.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which pair is isostructural?",
+   "options": [
+    "BF₄⁻ and NH₄⁺",
+    "NH₃ and BF₃",
+    "CO₂ and SO₂",
+    "H₂O and BeCl₂"
+   ],
+   "correct_index": 0,
+   "explanation": "Both are tetrahedral.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The hybridisation of the central atom in PCl₅ is:",
+   "options": [
+    "sp³d",
+    "sp³",
+    "sp³d²",
+    "dsp²"
+   ],
+   "correct_index": 0,
+   "explanation": "It is trigonal bipyramidal.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In PCl₅ the axial bonds are longer than the equatorial ones because axial pairs:",
+   "options": [
+    "face more repulsion",
+    "are double bonds",
+    "have no electrons",
+    "are ionic"
+   ],
+   "correct_index": 0,
+   "explanation": "Each axial bond has three neighbours at 90°.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "organic-chemistry",
+ "topicId": "purification-and-characterisation-of-organic-compounds",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "Two liquids with a large difference in boiling points are separated by:",
+   "options": [
+    "simple distillation",
+    "sublimation",
+    "filtration",
+    "crystallisation"
+   ],
+   "correct_index": 0,
+   "explanation": "Chloroform and aniline are an example.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0.30 g of a compound gave 0.54 g of water. The percentage of hydrogen is:",
+   "options": [
+    "20%",
+    "10%",
+    "18%",
+    "30%"
+   ],
+   "correct_index": 0,
+   "explanation": "(2/18) × 0.54/0.30 × 100.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "0.25 g of a compound gave 0.233 g of BaSO₄ (M = 233, S = 32). The percentage of sulphur is:",
+   "options": [
+    "12.8%",
+    "3.2%",
+    "25.6%",
+    "8.5%"
+   ],
+   "correct_index": 0,
+   "explanation": "0.001 mol × 32 = 0.032 g of S.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In Lassaigne's test the compound is fused with:",
+   "options": [
+    "sodium metal",
+    "calcium oxide",
+    "copper wire",
+    "iron filings"
+   ],
+   "correct_index": 0,
+   "explanation": "Covalent elements become ionic salts.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A blood-red colour with FeCl₃ in Lassaigne's test shows that the compound has:",
+   "options": [
+    "both nitrogen and sulphur",
+    "only nitrogen",
+    "only sulphur",
+    "only chlorine"
+   ],
+   "correct_index": 0,
+   "explanation": "NaSCN forms during fusion.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which technique separates sugars or amino acids on a strip of special paper?",
+   "options": [
+    "paper chromatography",
+    "fractional distillation",
+    "sublimation",
+    "steam distillation"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a form of partition chromatography.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In TLC a spot moves 3 cm while its Rf value is 0.6. The solvent front moved:",
+   "options": [
+    "5 cm",
+    "1.8 cm",
+    "6 cm",
+    "3.6 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "3/0.6 = 5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Petroleum fractions such as petrol and kerosene are separated by:",
+   "options": [
+    "fractional distillation",
+    "crystallisation",
+    "decantation",
+    "sublimation"
+   ],
+   "correct_index": 0,
+   "explanation": "Their boiling points are close to one another.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0.40 g of a chlorine compound gave 0.287 g of AgCl (M = 143.5, Cl = 35.5). The percentage of chlorine is about:",
+   "options": [
+    "17.8%",
+    "35.5%",
+    "8.9%",
+    "71%"
+   ],
+   "correct_index": 0,
+   "explanation": "0.002 × 35.5/0.40 × 100.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A hydrocarbon has 85.7% carbon. Its empirical formula is:",
+   "options": [
+    "CH₂",
+    "CH₃",
+    "CH₄",
+    "CH"
+   ],
+   "correct_index": 0,
+   "explanation": "85.7/12 : 14.3/1 = 7.14 : 14.3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A liquid not mixing with water is taken out of a water layer using a:",
+   "options": [
+    "separating funnel",
+    "Buchner funnel",
+    "china dish",
+    "burette"
+   ],
+   "correct_index": 0,
+   "explanation": "The heavier layer is drained first.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In Kjeldahl's method the nitrogen of the compound is first changed into:",
+   "options": [
+    "(NH₄)₂SO₄",
+    "N₂",
+    "NaCN",
+    "HNO₃"
+   ],
+   "correct_index": 0,
+   "explanation": "NaOH then sets free NH₃.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The molar mass of a volatile compound is 78 and its empirical formula is CH. The molecular formula is:",
+   "options": [
+    "C₆H₆",
+    "C₂H₂",
+    "C₅H₁₈",
+    "C₄H₄"
+   ],
+   "correct_index": 0,
+   "explanation": "78/13 = 6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Impure camphor is purified by:",
+   "options": [
+    "sublimation",
+    "distillation under pressure",
+    "filtration",
+    "chromatography only"
+   ],
+   "correct_index": 0,
+   "explanation": "It turns directly into vapour.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Lassaigne extract with freshly made FeSO₄ and acid gives Prussian blue, whose formula is:",
+   "options": [
+    "Fe₄[Fe(CN)₆]₃",
+    "K₃[Fe(CN)₆]",
+    "Na₂[Fe(CN)₅NO]",
+    "Fe(SCN)₃"
+   ],
+   "correct_index": 0,
+   "explanation": "Fe³⁺ joins with hexacyanidoferrate(II).",
+   "difficulty": "hard"
+  }
+ ]
+}

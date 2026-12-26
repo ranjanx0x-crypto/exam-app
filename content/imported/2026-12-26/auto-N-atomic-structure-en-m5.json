@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physical-chemistry",
+ "topicId": "atomic-structure",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The number of electrons in a subshell with l = 3 can be at most:",
+   "options": [
+    "14",
+    "10",
+    "6",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "2(2l + 1) = 14.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The energy of an electron in the second orbit of hydrogen is −3.4 eV. The energy to ionise the atom from this orbit is:",
+   "options": [
+    "3.4 eV",
+    "13.6 eV",
+    "10.2 eV",
+    "1.5 eV"
+   ],
+   "correct_index": 0,
+   "explanation": "The electron must reach zero energy.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which set of quantum numbers is not allowed?",
+   "options": [
+    "n = 2, l = 2, m = 0",
+    "n = 3, l = 2, m = −2",
+    "n = 2, l = 1, m = 1",
+    "n = 4, l = 0, m = 0"
+   ],
+   "correct_index": 0,
+   "explanation": "l can only go up to n − 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The nucleus was discovered through the scattering of alpha particles by:",
+   "options": [
+    "Rutherford",
+    "J. J. Thomson",
+    "Chadwick",
+    "Bohr"
+   ],
+   "correct_index": 0,
+   "explanation": "Most particles passed straight through gold foil.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "By the (n + l) rule, which subshell fills just after 4s?",
+   "options": [
+    "3d",
+    "4p",
+    "5s",
+    "4d"
+   ],
+   "correct_index": 0,
+   "explanation": "3d (n + l = 5, n = 3) comes before 4p (5, n = 4).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The neutron number of ⁵⁶Fe (Z = 26) is:",
+   "options": [
+    "30",
+    "26",
+    "56",
+    "82"
+   ],
+   "correct_index": 0,
+   "explanation": "56 − 26 = 30.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The frequency of light of wavelength 600 nm (c = 3 × 10⁸ m/s) is:",
+   "options": [
+    "5 × 10¹⁴ Hz",
+    "2 × 10¹⁴ Hz",
+    "1.8 × 10¹⁵ Hz",
+    "5 × 10⁵ Hz"
+   ],
+   "correct_index": 0,
+   "explanation": "c/λ = 3 × 10⁸/(6 × 10⁻⁷).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The total number of nodes in a 4d orbital is:",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "n − 1 = 3: one radial and two angular.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The speed of an electron in the first Bohr orbit of H is v. In the second orbit of He⁺ it is:",
+   "options": [
+    "v",
+    "2v",
+    "v/2",
+    "4v"
+   ],
+   "correct_index": 0,
+   "explanation": "Speed varies as Z/n = 2/2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Atoms with the same mass number but different atomic numbers are:",
+   "options": [
+    "isobars",
+    "isotopes",
+    "isotones",
+    "isomers"
+   ],
+   "correct_index": 0,
+   "explanation": "⁴⁰Ar and ⁴⁰Ca are an example.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Paschen series of hydrogen has its lines ending on the orbit:",
+   "options": [
+    "n = 3",
+    "n = 1",
+    "n = 2",
+    "n = 4"
+   ],
+   "correct_index": 0,
+   "explanation": "It lies in the infrared region.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of unpaired electrons in Cr³⁺ (Z = 24) is:",
+   "options": [
+    "3",
+    "6",
+    "4",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "Cr³⁺ is 3d³.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The shape of an s orbital is:",
+   "options": [
+    "spherical",
+    "dumb-bell",
+    "double dumb-bell",
+    "flat ring"
+   ],
+   "correct_index": 0,
+   "explanation": "Its probability does not depend on direction.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The threshold wavelength of a metal is 400 nm. Light of which wavelength can eject electrons?",
+   "options": [
+    "350 nm",
+    "450 nm",
+    "600 nm",
+    "700 nm"
+   ],
+   "correct_index": 0,
+   "explanation": "The wavelength must be below the threshold value.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The ratio of the radii of the first orbits of H and Li²⁺ is:",
+   "options": [
+    "3 : 1",
+    "1 : 3",
+    "9 : 1",
+    "1 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "The radius varies as n²/Z.",
+   "difficulty": "hard"
+  }
+ ]
+}

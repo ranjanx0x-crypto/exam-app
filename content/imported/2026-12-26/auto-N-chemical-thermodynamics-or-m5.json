@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physical-chemistry",
+ "topicId": "chemical-thermodynamics",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "ଗଭୀରତା ସୂଚକ (intensive) ଗୁଣର ଉଦାହରଣ:",
+   "options": [
+    "ତାପମାତ୍ରା",
+    "ବସ୍ତୁତ୍ୱ",
+    "ଆୟତନ",
+    "ଆନ୍ତରିକ ଶକ୍ତି"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ପଦାର୍ଥର ପରିମାଣ ଉପରେ ନିର୍ଭର କରେ ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ତନ୍ତ୍ର 40 J ତାପ ଶୋଷେ ଓ ଏହା ଉପରେ 10 J କାର୍ଯ୍ୟ ହୁଏ। ଆନ୍ତରିକ ଶକ୍ତି ପରିବର୍ତ୍ତନ:",
+   "options": [
+    "+50 J",
+    "+30 J",
+    "−50 J",
+    "−30 J"
+   ],
+   "correct_index": 0,
+   "explanation": "ΔU = q + w = 40 + 10।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "1 bar ସ୍ଥିର ଚାପ ବିରୁଦ୍ଧରେ ଗ୍ୟାସ 10 L ପ୍ରସାରିତ ହୁଏ। କାର୍ଯ୍ୟ (1 L bar = 100 J):",
+   "options": [
+    "−1,000 J",
+    "+1,000 J",
+    "−100 J",
+    "−10 J"
+   ],
+   "correct_index": 0,
+   "explanation": "w = −PΔV।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "CaCO₃(s) → CaO(s) + CO₂(g) ପ୍ରତିକ୍ରିୟାରେ ΔS:",
+   "options": [
+    "ଧନାତ୍ମକ",
+    "ଋଣାତ୍ମକ",
+    "ଶୂନ",
+    "ଅନୁମାନ ଅସମ୍ଭବ"
+   ],
+   "correct_index": 0,
+   "explanation": "କଠିନରୁ ଗ୍ୟାସ ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "CO₂, H₂O(l), C₂H₄ ର ΔH°f −394, −286, +52 kJ/mol। C₂H₄ ର ଦହନ ଏନଥାଲପି:",
+   "options": [
+    "−1,412 kJ/mol",
+    "−1,308 kJ/mol",
+    "−732 kJ/mol",
+    "+1,412 kJ/mol"
+   ],
+   "correct_index": 0,
+   "explanation": "2(−394) + 2(−286) − 52।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପ୍ରତିକ୍ରିୟାର ΔH = 30 kJ/mol ଓ ΔS = 100 J/K·mol। ସନ୍ତୁଳନ ତାପମାତ୍ରା:",
+   "options": [
+    "300 K",
+    "3,000 K",
+    "30 K",
+    "330 K"
+   ],
+   "correct_index": 0,
+   "explanation": "T = ΔH/ΔS।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ହେସ୍‌ଙ୍କ ନିୟମ ଏହି କଥାରୁ ଆସେ ଯେ ଏନଥାଲପି ଏକ:",
+   "options": [
+    "ଅବସ୍ଥା ଫଳନ",
+    "ପଥ ଫଳନ",
+    "ଗଭୀରତା ଗୁଣ",
+    "କାର୍ଯ୍ୟର ରୂପ"
+   ],
+   "correct_index": 0,
+   "explanation": "ପରିବର୍ତ୍ତନ କେବଳ ଆରମ୍ଭ ଓ ଶେଷ ଅବସ୍ଥା ଉପରେ ନିର୍ଭର କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "C(s) + ½O₂(g) → CO(g) ପାଇଁ ΔH − ΔU:",
+   "options": [
+    "+RT/2",
+    "−RT/2",
+    "+RT",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "ଗ୍ୟାସର Δn = 1 − ½।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ବମ୍ କ୍ୟାଲୋରିମିଟରରେ ମପାଯାଉଥିବା ତାପ:",
+   "options": [
+    "ΔU",
+    "ΔH",
+    "ΔG",
+    "TΔS"
+   ],
+   "correct_index": 0,
+   "explanation": "ଆୟତନ ସ୍ଥିର, ତେଣୁ PV କାର୍ଯ୍ୟ ନାହିଁ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପରମାଣୁକରଣ, ଆୟନୀକରଣ ଆଦି ଏନଥାଲପିରୁ ଜାଲି ଏନଥାଲପି ବାହାର କରାଯାଏ:",
+   "options": [
+    "ବର୍ଣ୍ଣ–ହାବର ଚକ୍ର",
+    "କାର୍ନୋ ଚକ୍ର",
+    "ହାବର ପ୍ରକ୍ରିୟା",
+    "ବୋର ମଡେଲ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ଆୟନିକ କଠିନ ପାଇଁ ହେସ୍‌ ନିୟମ ପ୍ରୟୋଗ କରେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "NaOH ସହ HF ର ପ୍ରଶମନ ତାପ 57.1 kJ/mol ଠାରୁ ଅଧିକ, ମୁଖ୍ୟତଃ କାରଣ:",
+   "options": [
+    "F⁻ ର ଅଧିକ ଜଳଯୋଜନ ଏନଥାଲପି",
+    "HF ଏକ ପ୍ରବଳ ଅମ୍ଳ",
+    "NaOH ଏକ ଦୁର୍ବଳ କ୍ଷାର",
+    "ଜଳର ବାଷ୍ପୀଭବନ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଛୋଟ F⁻ ଆୟନର ଜଳଯୋଜନ ଅତିରିକ୍ତ ତାପ ଦିଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "1 ମୋଲ୍ ଆଦର୍ଶ ଗ୍ୟାସ ସମତାପୀ ଉତ୍କ୍ରମଣୀୟ ଭାବେ 10 ଗୁଣ ଆୟତନ ହେଲେ ΔS (R = 8.3) ପ୍ରାୟ:",
+   "options": [
+    "19.1 J/K",
+    "8.3 J/K",
+    "83 J/K",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "R ln 10 = 8.3 × 2.303।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "0 K ରେ ସମ୍ପୂର୍ଣ୍ଣ ସ୍ଫଟିକୀୟ କଠିନର ଏଣ୍ଟ୍ରୋପି:",
+   "options": [
+    "ଶୂନ",
+    "ସର୍ବାଧିକ",
+    "R ସହ ସମାନ",
+    "ଋଣାତ୍ମକ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ତାପଗତିକୀର ତୃତୀୟ ନିୟମ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "N₂ + 3H₂ → 2NH₃, ΔH = −92 kJ। NH₃ ର ଗଠନ ଏନଥାଲପି:",
+   "options": [
+    "−46 kJ/mol",
+    "−92 kJ/mol",
+    "+46 kJ/mol",
+    "−184 kJ/mol"
+   ],
+   "correct_index": 0,
+   "explanation": "ଗଠନ ଏନଥାଲପି ଗୋଟିଏ ମୋଲ୍ ପାଇଁ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକପରମାଣୁକ ଆଦର୍ଶ ଗ୍ୟାସର ମୋଲାର ତାପ ଧାରିତା Cp:",
+   "options": [
+    "5R/2",
+    "3R/2",
+    "7R/2",
+    "R"
+   ],
+   "correct_index": 0,
+   "explanation": "Cp = Cv + R = 3R/2 + R।",
+   "difficulty": "hard"
+  }
+ ]
+}

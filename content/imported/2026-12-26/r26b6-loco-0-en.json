@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "biology-zoology",
+ "topicId": "animal-locomotion",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The functional unit of a myofibril, lying between two Z-lines, is the",
+   "options": [
+    "sarcolemma",
+    "sarcoplasm",
+    "sarcomere",
+    "fascicle"
+   ],
+   "correct_index": 2,
+   "explanation": "Shortening of sarcomeres produces muscle contraction.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "During muscle contraction, which band keeps its length unchanged?",
+   "options": [
+    "A band",
+    "I band",
+    "H zone",
+    "The whole sarcomere"
+   ],
+   "correct_index": 0,
+   "explanation": "Thin filaments slide over thick ones, so the I band and H zone shorten but the A band stays the same.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which ion released from the sarcoplasmic reticulum triggers contraction?",
+   "options": [
+    "Na⁺",
+    "K⁺",
+    "Mg²⁺",
+    "Ca²⁺"
+   ],
+   "correct_index": 3,
+   "explanation": "Calcium binds to troponin, which removes the masking of myosin-binding sites on actin.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The total number of bones in an adult human is",
+   "options": [
+    "208",
+    "206",
+    "300",
+    "180"
+   ],
+   "correct_index": 1,
+   "explanation": "An adult has 80 axial and 126 appendicular bones.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The joint between the humerus and the pectoral girdle is a",
+   "options": [
+    "hinge joint",
+    "ball and socket joint",
+    "pivot joint",
+    "saddle joint"
+   ],
+   "correct_index": 1,
+   "explanation": "The head of the humerus fits the glenoid cavity, allowing movement in many directions.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The pivot joint that lets us turn the head from side to side is between the",
+   "options": [
+    "atlas and skull",
+    "last cervical and first thoracic vertebrae",
+    "skull and mandible",
+    "atlas and axis"
+   ],
+   "correct_index": 3,
+   "explanation": "The atlas rotates around the odontoid process of the axis.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Paramecium moves with the help of",
+   "options": [
+    "cilia",
+    "pseudopodia",
+    "a flagellum",
+    "tube feet"
+   ],
+   "correct_index": 0,
+   "explanation": "Paramecium is a ciliate; Amoeba uses pseudopodia, Euglena a flagellum and starfish tube feet.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Red muscle fibres are suited to long, steady work because they have",
+   "options": [
+    "little myoglobin and few mitochondria",
+    "much sarcoplasmic reticulum and no myoglobin",
+    "much myoglobin and many mitochondria",
+    "no blood supply"
+   ],
+   "correct_index": 2,
+   "explanation": "They store oxygen in myoglobin and make ATP aerobically, so they tire slowly.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Humans have how many pairs of floating ribs?",
+   "options": [
+    "3",
+    "7",
+    "5",
+    "2"
+   ],
+   "correct_index": 3,
+   "explanation": "The 11th and 12th pairs are not joined to the sternum; 7 pairs are true and 3 are false ribs.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Rapid spasms of muscle caused by low Ca²⁺ in body fluid are called",
+   "options": [
+    "gout",
+    "tetany",
+    "osteoporosis",
+    "myasthenia gravis"
+   ],
+   "correct_index": 1,
+   "explanation": "Gout is due to uric acid crystals, osteoporosis to low bone mass and myasthenia gravis to autoimmunity.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Inflammation of joints due to accumulation of uric acid crystals is",
+   "options": [
+    "tetany",
+    "rickets",
+    "gout",
+    "polio"
+   ],
+   "correct_index": 2,
+   "explanation": "High uric acid level leads to crystals in the joints, causing painful gout.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The knee cap is known as the",
+   "options": [
+    "patella",
+    "tibia",
+    "fibula",
+    "tarsal"
+   ],
+   "correct_index": 0,
+   "explanation": "The patella is a cup-shaped bone covering the knee in front.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A cross bridge detaches from actin when",
+   "options": [
+    "ADP binds the actin",
+    "a new ATP molecule binds the myosin head",
+    "Ca²⁺ binds the myosin tail",
+    "acetylcholine is released"
+   ],
+   "correct_index": 1,
+   "explanation": "Without fresh ATP the bridges stay attached, which explains rigor mortis after death.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The neurotransmitter released at the neuromuscular junction is",
+   "options": [
+    "dopamine",
+    "insulin",
+    "acetylcholine",
+    "histamine"
+   ],
+   "correct_index": 2,
+   "explanation": "It generates an action potential in the sarcolemma, which spreads and releases calcium.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An earthworm moves by",
+   "options": [
+    "alternate contraction of circular and longitudinal muscles with setae for grip",
+    "beating of cilia on its lower surface",
+    "jointed legs",
+    "a jet of water from a siphon"
+   ],
+   "correct_index": 0,
+   "explanation": "The fluid-filled coelom acts as a hydrostatic skeleton, and setae anchor the body to the soil.",
+   "difficulty": "hard"
+  }
+ ]
+}

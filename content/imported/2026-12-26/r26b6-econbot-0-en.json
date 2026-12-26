@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "biology-botany",
+ "topicId": "economic-botany-and-plant-diseases",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Citrus canker is caused by a",
+   "options": [
+    "virus",
+    "fungus",
+    "bacterium",
+    "nematode"
+   ],
+   "correct_index": 2,
+   "explanation": "Xanthomonas citri causes corky lesions on leaves, twigs and fruits of citrus.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Blast of rice is caused by",
+   "options": [
+    "Magnaporthe (Pyricularia) oryzae",
+    "Puccinia graminis",
+    "Xanthomonas oryzae",
+    "Rice tungro virus"
+   ],
+   "correct_index": 0,
+   "explanation": "The fungus makes spindle-shaped spots on leaves; Xanthomonas oryzae causes bacterial leaf blight.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Black rust of wheat needs which alternate host to complete its life cycle?",
+   "options": [
+    "Maize",
+    "Mustard",
+    "Potato",
+    "Barberry"
+   ],
+   "correct_index": 3,
+   "explanation": "Puccinia graminis tritici passes its sexual stages on barberry.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Late blight of potato, linked to the Irish famine of the 1840s, is caused by",
+   "options": [
+    "Alternaria solani",
+    "Phytophthora infestans",
+    "Ustilago tritici",
+    "Fusarium oxysporum"
+   ],
+   "correct_index": 1,
+   "explanation": "This oomycete rots leaves and tubers in cool, wet weather; Alternaria solani causes early blight.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Quinine, used against malaria, comes from the bark of",
+   "options": [
+    "Rauvolfia",
+    "Cinchona",
+    "Papaver",
+    "Atropa"
+   ],
+   "correct_index": 1,
+   "explanation": "Quinine is an alkaloid of Cinchona bark; Rauvolfia root gives reserpine.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Reserpine, a drug that lowers blood pressure, is obtained from",
+   "options": [
+    "Cinchona officinalis",
+    "Ocimum sanctum",
+    "Azadirachta indica",
+    "Rauvolfia serpentina"
+   ],
+   "correct_index": 3,
+   "explanation": "The root of Sarpagandha (Rauvolfia serpentina) contains reserpine.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Jute fibre is obtained from which part of the plant?",
+   "options": [
+    "Secondary phloem of the stem",
+    "Seed coat",
+    "Leaf bases",
+    "Root cortex"
+   ],
+   "correct_index": 0,
+   "explanation": "Jute is a bast fibre of Corchorus stems; cotton is a seed coat fibre and coir comes from the coconut mesocarp.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Teak, a valuable timber, is scientifically named",
+   "options": [
+    "Shorea robusta",
+    "Dalbergia sissoo",
+    "Tectona grandis",
+    "Mangifera indica"
+   ],
+   "correct_index": 2,
+   "explanation": "Shorea robusta is sal and Dalbergia sissoo is shisham.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Loose smut of wheat is carried from one season to the next mainly",
+   "options": [
+    "on crop residue in the soil",
+    "by nematodes",
+    "on alternate hosts",
+    "inside the seed embryo"
+   ],
+   "correct_index": 3,
+   "explanation": "Ustilago tritici is internally seed-borne, so hot water or systemic fungicide seed treatment is used.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bordeaux mixture, an early fungicide, is prepared from",
+   "options": [
+    "sulphur and lime",
+    "copper sulphate and lime in water",
+    "copper sulphate and ammonia",
+    "zinc sulphate and lime"
+   ],
+   "correct_index": 1,
+   "explanation": "Millardet used it in France against downy mildew of grapes.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Tobacco mosaic disease is caused by",
+   "options": [
+    "a bacterium",
+    "a fungus",
+    "a virus",
+    "mineral deficiency"
+   ],
+   "correct_index": 2,
+   "explanation": "TMV is an RNA virus that produces light and dark green patches on leaves.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which plant is a pulse crop rich in protein?",
+   "options": [
+    "Pigeon pea",
+    "Sugarcane",
+    "Rice",
+    "Mustard"
+   ],
+   "correct_index": 0,
+   "explanation": "Pigeon pea (arhar) is a legume; sugarcane gives sugar, rice starch and mustard oil.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The active insect-repelling compound of neem is",
+   "options": [
+    "nicotine",
+    "azadirachtin",
+    "pyrethrin",
+    "rotenone"
+   ],
+   "correct_index": 1,
+   "explanation": "Azadirachtin from Azadirachta indica disturbs feeding and moulting of insects.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The red rot disease that hollows and reddens stems attacks",
+   "options": [
+    "cotton",
+    "groundnut",
+    "sugarcane",
+    "tea"
+   ],
+   "correct_index": 2,
+   "explanation": "Colletotrichum falcatum causes red rot with white patches across the reddened internal tissue.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A plant disease shows wilting though the soil is moist, and bacterial ooze streams from the cut stem in water. The pathogen most likely blocks the",
+   "options": [
+    "xylem",
+    "phloem only",
+    "stomata",
+    "root cap"
+   ],
+   "correct_index": 0,
+   "explanation": "Vascular wilt bacteria such as Ralstonia multiply in xylem vessels and stop water transport.",
+   "difficulty": "hard"
+  }
+ ]
+}

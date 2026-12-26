@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "biology-zoology",
+ "topicId": "biology-in-human-welfare",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Malaria is spread by the bite of a female",
+   "options": [
+    "Culex mosquito",
+    "Aedes mosquito",
+    "Anopheles mosquito",
+    "sand fly"
+   ],
+   "correct_index": 2,
+   "explanation": "Female Anopheles injects Plasmodium sporozoites; Aedes spreads dengue and chikungunya.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The chill and high fever in malaria are due to the release of",
+   "options": [
+    "haemozoin",
+    "histamine",
+    "interferon",
+    "insulin"
+   ],
+   "correct_index": 0,
+   "explanation": "Haemozoin is released when infected red blood cells burst every three to four days.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "HIV mainly attacks which cells of the immune system?",
+   "options": [
+    "B-lymphocytes",
+    "Neutrophils",
+    "Red blood cells",
+    "Helper T-lymphocytes"
+   ],
+   "correct_index": 3,
+   "explanation": "The fall in helper T cells leaves the patient open to infections that a healthy body would overcome.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Injection of ready-made antibodies, as in anti-tetanus serum, gives",
+   "options": [
+    "active immunity",
+    "passive immunity",
+    "innate immunity",
+    "auto-immunity"
+   ],
+   "correct_index": 1,
+   "explanation": "The body does not make the antibodies itself, so protection is quick but short.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The antibody abundant in colostrum that protects the newborn is",
+   "options": [
+    "IgE",
+    "IgA",
+    "IgM",
+    "IgD"
+   ],
+   "correct_index": 1,
+   "explanation": "IgA in the first milk protects the infant's gut; IgE is linked with allergy.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Widal test is used to confirm",
+   "options": [
+    "tuberculosis",
+    "AIDS",
+    "malaria",
+    "typhoid"
+   ],
+   "correct_index": 3,
+   "explanation": "It detects antibodies against Salmonella typhi; ELISA is used for HIV.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Cancer cells differ from normal cells because they",
+   "options": [
+    "have lost contact inhibition",
+    "cannot divide",
+    "need more growth signals than normal cells",
+    "always stay in one place"
+   ],
+   "correct_index": 0,
+   "explanation": "Without contact inhibition they pile up into tumours, and malignant cells spread by metastasis.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Penicillin, the first antibiotic, was discovered by",
+   "options": [
+    "Louis Pasteur",
+    "Robert Koch",
+    "Alexander Fleming",
+    "Edward Jenner"
+   ],
+   "correct_index": 2,
+   "explanation": "Fleming observed in 1928 that Penicillium notatum stopped the growth of Staphylococcus.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In MOET, a technique for improving cattle, a cow is given a hormone with",
+   "options": [
+    "insulin-like activity to raise milk yield",
+    "progesterone-like activity to stop ovulation",
+    "oxytocin-like activity to start labour",
+    "FSH-like activity to cause superovulation"
+   ],
+   "correct_index": 3,
+   "explanation": "Six to eight eggs are produced per cycle, fertilised and the embryos moved to surrogate mothers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Mating between unrelated superior males and females of different breeds is",
+   "options": [
+    "inbreeding",
+    "cross-breeding",
+    "out-crossing",
+    "interspecific hybridisation"
+   ],
+   "correct_index": 1,
+   "explanation": "Out-crossing is within one breed with no common ancestor for 4-6 generations; cross-breeding joins two breeds, as in Hisardale sheep.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Swiss cheese gets its large holes from CO₂ produced by",
+   "options": [
+    "Lactobacillus only",
+    "Saccharomyces cerevisiae",
+    "Propionibacterium sharmanii",
+    "Aspergillus niger"
+   ],
+   "correct_index": 2,
+   "explanation": "This bacterium releases a large amount of carbon dioxide during ripening.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Cyclosporin A, used in organ transplant patients, is produced by",
+   "options": [
+    "Trichoderma polysporum",
+    "Monascus purpureus",
+    "Streptococcus",
+    "Penicillium notatum"
+   ],
+   "correct_index": 0,
+   "explanation": "It is an immunosuppressive agent; Monascus gives statins and Streptococcus gives streptokinase.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Morphine is used medically mainly as a",
+   "options": [
+    "stimulant",
+    "pain killer",
+    "vaccine",
+    "blood thinner"
+   ],
+   "correct_index": 1,
+   "explanation": "Morphine, from the latex of Papaver somniferum, is an effective sedative and painkiller for surgery patients.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Elephantiasis is caused by",
+   "options": [
+    "Ascaris",
+    "Entamoeba",
+    "Wuchereria",
+    "Trichophyton"
+   ],
+   "correct_index": 2,
+   "explanation": "This filarial worm blocks lymph vessels, usually of the legs, and is spread by mosquitoes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The bee species most commonly kept in Indian apiaries is",
+   "options": [
+    "Apis indica",
+    "Bombyx mori",
+    "Apis dorsata",
+    "Tachardia lacca"
+   ],
+   "correct_index": 0,
+   "explanation": "Apis indica is easily domesticated; Bombyx mori is the silk moth and Tachardia lacca is the lac insect.",
+   "difficulty": "easy"
+  }
+ ]
+}

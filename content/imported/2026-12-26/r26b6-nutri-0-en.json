@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "biology-zoology",
+ "topicId": "nutrition-and-respiration",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Digestion of starch begins in the",
+   "options": [
+    "stomach",
+    "small intestine",
+    "mouth",
+    "large intestine"
+   ],
+   "correct_index": 2,
+   "explanation": "Salivary amylase breaks starch into maltose at about pH 6.8.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Hydrochloric acid in the stomach is secreted by the",
+   "options": [
+    "parietal (oxyntic) cells",
+    "chief cells",
+    "goblet cells",
+    "Kupffer cells"
+   ],
+   "correct_index": 0,
+   "explanation": "Oxyntic cells give HCl and intrinsic factor; chief cells give pepsinogen.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bile helps in digestion of fats by",
+   "options": [
+    "hydrolysing them with lipase",
+    "making the food acidic",
+    "absorbing them directly",
+    "emulsifying them"
+   ],
+   "correct_index": 3,
+   "explanation": "Bile has no enzymes; its salts break fat into small droplets and activate lipases.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Trypsinogen is converted to active trypsin by",
+   "options": [
+    "pepsin",
+    "enterokinase",
+    "bile salts",
+    "amylase"
+   ],
+   "correct_index": 1,
+   "explanation": "Enterokinase from the intestinal mucosa activates trypsinogen, and trypsin then activates other enzymes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Scurvy is caused by deficiency of vitamin",
+   "options": [
+    "A",
+    "C",
+    "D",
+    "K"
+   ],
+   "correct_index": 1,
+   "explanation": "Lack of vitamin C weakens collagen, giving bleeding gums and slow healing.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Fats absorbed as chylomicrons enter first into the",
+   "options": [
+    "hepatic portal vein",
+    "renal artery",
+    "pulmonary vein",
+    "lacteals"
+   ],
+   "correct_index": 3,
+   "explanation": "Protein-coated fat globules pass into the lymph vessels of the villi and then to the blood.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Most of the oxygen in human blood is carried as",
+   "options": [
+    "oxyhaemoglobin",
+    "dissolved gas in plasma",
+    "bicarbonate",
+    "carbaminohaemoglobin"
+   ],
+   "correct_index": 0,
+   "explanation": "About 97% is carried by haemoglobin and 3% dissolved in plasma.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "About 70% of carbon dioxide is transported in blood as",
+   "options": [
+    "carbaminohaemoglobin",
+    "dissolved CO₂",
+    "bicarbonate ions",
+    "carboxyhaemoglobin"
+   ],
+   "correct_index": 2,
+   "explanation": "Carbonic anhydrase in red cells forms carbonic acid, which splits to bicarbonate and H⁺.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which change shifts the oxygen dissociation curve to the right?",
+   "options": [
+    "A fall in H⁺ concentration",
+    "A fall in temperature",
+    "A rise in pH",
+    "A rise in pCO₂ and temperature"
+   ],
+   "correct_index": 3,
+   "explanation": "In active tissues high CO₂, acidity and heat lower the affinity of haemoglobin, so more oxygen is released.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If tidal volume is 500 mL and a person breathes 14 times a minute, the air moved in one minute is",
+   "options": [
+    "5000 mL",
+    "7000 mL",
+    "700 mL",
+    "3500 mL"
+   ],
+   "correct_index": 1,
+   "explanation": "Minute volume = 500 × 14 = 7000 mL.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Vital capacity is equal to",
+   "options": [
+    "TV + RV",
+    "IRV + RV",
+    "TV + IRV + ERV",
+    "TV + IRV only"
+   ],
+   "correct_index": 2,
+   "explanation": "It is the most air one can breathe out after a forced inspiration; residual volume cannot be expelled.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Damage to alveolar walls, mainly from smoking, reducing the area for gas exchange is",
+   "options": [
+    "emphysema",
+    "asthma",
+    "pneumonia",
+    "pleurisy"
+   ],
+   "correct_index": 0,
+   "explanation": "Asthma narrows the bronchi, whereas emphysema destroys the alveolar walls.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "During normal inspiration the diaphragm",
+   "options": [
+    "relaxes and becomes dome-shaped",
+    "contracts and becomes flat",
+    "stays still",
+    "moves up into the chest"
+   ],
+   "correct_index": 1,
+   "explanation": "The volume of the chest increases, pressure in the lungs falls and air rushes in.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Kwashiorkor in children results from a lack of",
+   "options": [
+    "vitamin D",
+    "iron only",
+    "protein, with fair calorie intake",
+    "iodine"
+   ],
+   "correct_index": 2,
+   "explanation": "It shows oedema and a swollen belly; marasmus comes from lack of both protein and calories.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A person whose gall bladder has been removed would have most trouble with",
+   "options": [
+    "a meal rich in fat",
+    "a meal rich in starch",
+    "a protein-rich lean meal",
+    "drinking glucose water"
+   ],
+   "correct_index": 0,
+   "explanation": "Bile is still made by the liver but not stored, so a large fat load is poorly emulsified.",
+   "difficulty": "hard"
+  }
+ ]
+}

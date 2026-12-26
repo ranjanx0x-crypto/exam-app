@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-calculus-geometry-and-others",
+ "topicId": "vector-algebra",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "If a = 2i - j + 2k, then |a| is",
+   "options": [
+    "9",
+    "5",
+    "3",
+    "√5"
+   ],
+   "correct_index": 2,
+   "explanation": "|a| = √(4 + 1 + 4) = 3.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If a = i + 2j + 3k and b = 3i - 2j + λk are perpendicular, then λ is",
+   "options": [
+    "1/3",
+    "-1/3",
+    "3",
+    "-3"
+   ],
+   "correct_index": 0,
+   "explanation": "a·b = 3 - 4 + 3λ = 0, so λ = 1/3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The area of the parallelogram with adjacent sides i + j and j + k is",
+   "options": [
+    "√2",
+    "3",
+    "1",
+    "√3"
+   ],
+   "correct_index": 3,
+   "explanation": "(i + j) × (j + k) = i - j + k, whose magnitude is √3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If |a| = 3, |b| = 4 and |a + b| = 5, then |a - b| is",
+   "options": [
+    "1",
+    "5",
+    "7",
+    "√7"
+   ],
+   "correct_index": 1,
+   "explanation": "|a + b|² + |a - b|² = 2(9 + 16) = 50, so |a - b|² = 25.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If a, b, c are unit vectors with a + b + c = 0, then a·b + b·c + c·a is",
+   "options": [
+    "3/2",
+    "-3/2",
+    "0",
+    "-1"
+   ],
+   "correct_index": 1,
+   "explanation": "0 = |a + b + c|² = 3 + 2(sum), so the sum is -3/2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The scalar projection of 2i + 3j + 2k on i + 2j + k is",
+   "options": [
+    "10/√17",
+    "10",
+    "5/√6",
+    "10/√6"
+   ],
+   "correct_index": 3,
+   "explanation": "The dot product is 2 + 6 + 2 = 10 and |i + 2j + k| = √6.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The vectors i + j + k, i - j + k and 2i + 3j + λk are coplanar when λ is",
+   "options": [
+    "2",
+    "3",
+    "-2",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "The determinant 1(-λ - 3) - 1(λ - 2) + 1(3 + 2) = 4 - 2λ is zero at λ = 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If |a| = 2, |b| = 5 and |a × b| = 8 with an acute angle between them, then a·b is",
+   "options": [
+    "8",
+    "10",
+    "6",
+    "4"
+   ],
+   "correct_index": 2,
+   "explanation": "sin θ = 8/10, so cos θ = 3/5 and a·b = 10 × 3/5 = 6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(a + b) × (a - b) equals",
+   "options": [
+    "2(a × b)",
+    "a² - b²",
+    "0",
+    "2(b × a)"
+   ],
+   "correct_index": 3,
+   "explanation": "Expanding gives -a × b + b × a = 2(b × a), since a × a = b × b = 0.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The volume of the parallelepiped with edges i, i + j and i + j + k is",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "6"
+   ],
+   "correct_index": 1,
+   "explanation": "The scalar triple product is the determinant of a triangular matrix with 1s on the diagonal, which is 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The position vector of the midpoint of A(1, 2, 3) and B(3, 4, -1) is",
+   "options": [
+    "4i + 6j + 2k",
+    "i + j - 2k",
+    "2i + 3j + k",
+    "2i + 2j - 4k"
+   ],
+   "correct_index": 2,
+   "explanation": "The midpoint is ((1+3)/2, (2+4)/2, (3-1)/2) = (2, 3, 1).",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If a × b = a × c and a·b = a·c with a ≠ 0, then",
+   "options": [
+    "b = c",
+    "b = -c",
+    "b is parallel to a only",
+    "b ⟂ c"
+   ],
+   "correct_index": 0,
+   "explanation": "a × (b - c) = 0 makes b - c parallel to a, while a·(b - c) = 0 makes it perpendicular, so b - c = 0.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The unit vector along 6i - 2j + 3k is",
+   "options": [
+    "(6i - 2j + 3k)/49",
+    "(6i - 2j + 3k)/7",
+    "(6i - 2j + 3k)/√11",
+    "(6i + 2j + 3k)/7"
+   ],
+   "correct_index": 1,
+   "explanation": "The magnitude is √(36 + 4 + 9) = 7.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The area of the triangle with vertices A(0,0,0), B(1,2,0) and C(0,1,2) is",
+   "options": [
+    "√21",
+    "21/2",
+    "√21/2",
+    "√5/2"
+   ],
+   "correct_index": 2,
+   "explanation": "AB × AC = (4, -2, 1), with magnitude √21, and the area is half of it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If a and b are unit vectors at angle θ, then |a - b| is",
+   "options": [
+    "2 sin(θ/2)",
+    "2 cos(θ/2)",
+    "sin θ",
+    "2 sin θ"
+   ],
+   "correct_index": 0,
+   "explanation": "|a - b|² = 2 - 2cos θ = 4 sin²(θ/2).",
+   "difficulty": "hard"
+  }
+ ]
+}

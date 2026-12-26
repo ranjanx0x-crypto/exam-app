@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "physics",
+ "topicId": "heat-and-thermodynamics",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "An ideal gas expands isothermally from 2 L to 4 L at 300 K (1 mole, R = 8.3 J/mol·K). The work done is about (ln 2 = 0.693):",
+   "options": [
+    "1,726 J",
+    "2,490 J",
+    "863 J",
+    "3,450 J"
+   ],
+   "correct_index": 0,
+   "explanation": "RT ln 2 = 8.3 × 300 × 0.693.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a free expansion of an ideal gas into vacuum in an insulated box:",
+   "options": [
+    "temperature stays the same",
+    "temperature falls",
+    "work is done on the gas",
+    "heat is given out"
+   ],
+   "correct_index": 0,
+   "explanation": "Q = 0 and W = 0, so ΔU = 0.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A Carnot engine takes 1,000 J from a source at 400 K and rejects heat at 300 K. The work per cycle is:",
+   "options": [
+    "250 J",
+    "750 J",
+    "300 J",
+    "500 J"
+   ],
+   "correct_index": 0,
+   "explanation": "Efficiency = 1 − 300/400 = 25%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In which process is the heat supplied equal to the rise in internal energy?",
+   "options": [
+    "isochoric",
+    "isobaric",
+    "isothermal",
+    "adiabatic"
+   ],
+   "correct_index": 0,
+   "explanation": "No work is done at constant volume.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A process so fast that no heat is exchanged is:",
+   "options": [
+    "adiabatic",
+    "isothermal",
+    "isobaric",
+    "isochoric"
+   ],
+   "correct_index": 0,
+   "explanation": "The bursting of a tyre is an example.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For an adiabatic change of a monatomic gas, the volume becomes 8 times. The temperature becomes:",
+   "options": [
+    "T/4",
+    "T/8",
+    "T/2",
+    "4T"
+   ],
+   "correct_index": 0,
+   "explanation": "TV^(2/3) is constant and 8^(2/3) = 4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A gas is taken round a rectangular P–V cycle between pressures P and 3P and volumes V and 2V. The net work is:",
+   "options": [
+    "2PV",
+    "PV",
+    "3PV",
+    "6PV"
+   ],
+   "correct_index": 0,
+   "explanation": "The enclosed area is 2P × V.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The entropy of an isolated system in a natural process:",
+   "options": [
+    "increases",
+    "decreases",
+    "stays zero",
+    "becomes negative"
+   ],
+   "correct_index": 0,
+   "explanation": "This is one form of the second law.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The molar heat capacity of an ideal gas in an adiabatic process is:",
+   "options": [
+    "zero",
+    "infinite",
+    "R",
+    "3R/2"
+   ],
+   "correct_index": 0,
+   "explanation": "Heat is zero while the temperature changes.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "100 J of heat is given to a gas at constant volume. It rises by 10 °C. The work done is:",
+   "options": [
+    "0",
+    "100 J",
+    "10 J",
+    "1,000 J"
+   ],
+   "correct_index": 0,
+   "explanation": "ΔV = 0.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A device that moves heat from a cold body to a hot one with work input is a:",
+   "options": [
+    "refrigerator",
+    "heat engine",
+    "turbine",
+    "thermometer"
+   ],
+   "correct_index": 0,
+   "explanation": "Without work this is impossible (Clausius).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two moles of a diatomic gas (Cv = 5R/2) are heated by 20 K at constant pressure. The heat supplied is:",
+   "options": [
+    "140R",
+    "100R",
+    "40R",
+    "70R"
+   ],
+   "correct_index": 0,
+   "explanation": "nCpΔT = 2 × 7R/2 × 20.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A heat engine absorbs 800 J and rejects 600 J in each cycle. Its efficiency is:",
+   "options": [
+    "25%",
+    "75%",
+    "33%",
+    "20%"
+   ],
+   "correct_index": 0,
+   "explanation": "(800 − 600)/800.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The internal energy of an ideal gas depends only on its:",
+   "options": [
+    "temperature",
+    "pressure",
+    "volume",
+    "shape of the vessel"
+   ],
+   "correct_index": 0,
+   "explanation": "There is no intermolecular force.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In an adiabatic process a gas does 150 J of work. Its internal energy:",
+   "options": [
+    "falls by 150 J",
+    "rises by 150 J",
+    "does not change",
+    "falls by 75 J"
+   ],
+   "correct_index": 0,
+   "explanation": "ΔU = −W when Q = 0.",
+   "difficulty": "hard"
+  }
+ ]
+}

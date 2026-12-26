@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-mechanics-heat-and-waves",
+ "topicId": "rotational-motion",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The moment of inertia of a solid sphere of mass M and radius R about a tangent is:",
+   "options": [
+    "7MR²/5",
+    "2MR²/5",
+    "5MR²/3",
+    "3MR²/2"
+   ],
+   "correct_index": 0,
+   "explanation": "2MR²/5 + MR² by the parallel axes theorem.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A flywheel of moment of inertia 0.4 kg·m² turns at 10 rad/s. Its rotational kinetic energy is:",
+   "options": [
+    "20 J",
+    "40 J",
+    "4 J",
+    "2 J"
+   ],
+   "correct_index": 0,
+   "explanation": "½ × 0.4 × 100 = 20.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Particles of 1, 2 and 3 kg sit at (0, 0), (3, 0) and (0, 4) m. The centre of mass is at:",
+   "options": [
+    "(1, 2)",
+    "(1, 1)",
+    "(2, 1)",
+    "(3/2, 2)"
+   ],
+   "correct_index": 0,
+   "explanation": "x = 6/6 and y = 12/6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A disc of moment of inertia I at angular speed ω is joined with an identical disc at rest on the same axis. The final angular speed is:",
+   "options": [
+    "ω/2",
+    "ω",
+    "2ω",
+    "ω/4"
+   ],
+   "correct_index": 0,
+   "explanation": "Iω = 2I × ω′.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In that joining of two equal discs, the fraction of kinetic energy lost is:",
+   "options": [
+    "1/2",
+    "1/4",
+    "3/4",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "½Iω² becomes ½(2I)(ω/2)², which is half.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A wheel starts from rest and reaches 60 rad/s in 5 s. Its angular acceleration is:",
+   "options": [
+    "12 rad/s²",
+    "300 rad/s²",
+    "6 rad/s²",
+    "24 rad/s²"
+   ],
+   "correct_index": 0,
+   "explanation": "60/5 = 12.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A uniform rod of mass M and length L has moment of inertia about its centre of:",
+   "options": [
+    "ML²/12",
+    "ML²/3",
+    "ML²/2",
+    "ML²/6"
+   ],
+   "correct_index": 0,
+   "explanation": "About an end it is ML²/3, larger by M(L/2)².",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A solid cylinder and a hollow thin cylinder of equal mass roll without slipping with equal speed. The ratio of their total kinetic energies is:",
+   "options": [
+    "3 : 4",
+    "1 : 2",
+    "2 : 3",
+    "1 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "¾mv² against mv².",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A body is in rotational equilibrium when the:",
+   "options": [
+    "net torque on it is zero",
+    "net force on it is maximum",
+    "speed is constant only",
+    "mass is zero"
+   ],
+   "correct_index": 0,
+   "explanation": "Then its angular acceleration is zero.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A 60 kg child stands 1.5 m from the pivot of a seesaw. A 45 kg child balances it at a distance of:",
+   "options": [
+    "2 m",
+    "1.5 m",
+    "2.5 m",
+    "1.1 m"
+   ],
+   "correct_index": 0,
+   "explanation": "60 × 1.5 = 45 × 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The angular momentum of a 2 kg particle at 3 m/s moving in a line 4 m from a point, about that point, is:",
+   "options": [
+    "24 kg·m²/s",
+    "6 kg·m²/s",
+    "12 kg·m²/s",
+    "8 kg·m²/s"
+   ],
+   "correct_index": 0,
+   "explanation": "mvr = 2 × 3 × 4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The radius of gyration of a solid sphere of radius R about a diameter is:",
+   "options": [
+    "R√(2/5)",
+    "R√(2/3)",
+    "R/√2",
+    "R"
+   ],
+   "correct_index": 0,
+   "explanation": "Mk² = 2MR²/5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "From a uniform disc of radius R a disc of radius R/2 is cut with its edge through the centre. The centre of mass of the rest shifts by:",
+   "options": [
+    "R/6",
+    "R/4",
+    "R/3",
+    "R/8"
+   ],
+   "correct_index": 0,
+   "explanation": "(M/4)(R/2)/(3M/4) = R/6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "When a sphere rolls without slipping, the point touching the ground has speed:",
+   "options": [
+    "zero",
+    "v",
+    "2v",
+    "v/2"
+   ],
+   "correct_index": 0,
+   "explanation": "Forward and backward speeds cancel there.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A cylinder of mass 4 kg and radius 0.5 m (solid) is pulled by a cord wound on it with 10 N about a fixed axle. Its angular acceleration is:",
+   "options": [
+    "10 rad/s²",
+    "5 rad/s²",
+    "20 rad/s²",
+    "2.5 rad/s²"
+   ],
+   "correct_index": 0,
+   "explanation": "I = 0.5 kg·m² and torque 5 N·m.",
+   "difficulty": "hard"
+  }
+ ]
+}

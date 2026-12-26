@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-mechanics-heat-and-waves",
+ "topicId": "kinematics",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A bus starts from rest at 1 m/s². A man 48 m behind it runs at a constant 10 m/s. He first catches the bus after:",
+   "options": [
+    "8 seconds",
+    "12 seconds",
+    "10 seconds",
+    "4.8 seconds"
+   ],
+   "correct_index": 0,
+   "explanation": "48 + t²/2 = 10t gives t = 8 or 12 s.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A stone thrown horizontally at 15 m/s from a cliff 45 m high (g = 10 m/s²) lands how far from its foot?",
+   "options": [
+    "45 m",
+    "30 m",
+    "15 m",
+    "60 m"
+   ],
+   "correct_index": 0,
+   "explanation": "t = √(90/10) = 3 s and 15 × 3 = 45 m.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The position of a particle is r = 3t i + 4t² j (SI). Its speed at t = 0.5 s is:",
+   "options": [
+    "5 m/s",
+    "7 m/s",
+    "4 m/s",
+    "3 m/s"
+   ],
+   "correct_index": 0,
+   "explanation": "v = 3i + 8t j = 3i + 4j.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The displacement of a particle in half a revolution on a circle of radius 7 m is:",
+   "options": [
+    "14 m",
+    "22 m",
+    "7 m",
+    "44 m"
+   ],
+   "correct_index": 0,
+   "explanation": "It is the diameter; the distance is 22 m.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The velocity of a particle is v = 6t − 3t² (m/s). The distance covered from t = 0 to t = 2 s is:",
+   "options": [
+    "4 m",
+    "0 m",
+    "8 m",
+    "12 m"
+   ],
+   "correct_index": 0,
+   "explanation": "v stays positive; 3t² − t³ = 12 − 8.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two trains 100 m and 150 m long move in opposite directions at 20 m/s and 30 m/s. They cross each other in:",
+   "options": [
+    "5 seconds",
+    "25 seconds",
+    "10 seconds",
+    "12.5 seconds"
+   ],
+   "correct_index": 0,
+   "explanation": "250/(20 + 30) = 5 s.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A boat has speed 5 m/s in still water and the river flows at 3 m/s. To cross 80 m by the shortest path it takes:",
+   "options": [
+    "20 seconds",
+    "16 seconds",
+    "10 seconds",
+    "27 seconds"
+   ],
+   "correct_index": 0,
+   "explanation": "The speed across is √(25 − 9) = 4 m/s.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A projectile is fired at 20 m/s at 30° to the ground (g = 10 m/s²). Its time of flight is:",
+   "options": [
+    "2 seconds",
+    "1 seconds",
+    "4 seconds",
+    "3.5 seconds"
+   ],
+   "correct_index": 0,
+   "explanation": "2u sin θ/g = 2 × 20 × 0.5/10.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The path of a projectile is y = x − x²/40 (m). The angle of projection is:",
+   "options": [
+    "45°",
+    "30°",
+    "60°",
+    "90°"
+   ],
+   "correct_index": 0,
+   "explanation": "The coefficient of x is tan θ = 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For the path y = x − x²/40 (m), the horizontal range is:",
+   "options": [
+    "40 m",
+    "20 m",
+    "80 m",
+    "10 m"
+   ],
+   "correct_index": 0,
+   "explanation": "y = 0 again at x = 40 m.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The ratio of distances fallen from rest in the 1st, 2nd and 3rd seconds is:",
+   "options": [
+    "1 : 3 : 5",
+    "1 : 2 : 3",
+    "1 : 4 : 9",
+    "1 : 1 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "Galileo's law of odd numbers.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The area under an acceleration-time graph gives the:",
+   "options": [
+    "change in velocity",
+    "displacement",
+    "distance",
+    "force"
+   ],
+   "correct_index": 0,
+   "explanation": "∫ a dt = v − u.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A stopping distance is 20 m at 40 km/h. With the same brakes at 80 km/h it becomes:",
+   "options": [
+    "80 m",
+    "40 m",
+    "60 m",
+    "160 m"
+   ],
+   "correct_index": 0,
+   "explanation": "It varies as the square of the speed.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The angle between A = 2i + 3j and B = 3i − 2j is:",
+   "options": [
+    "90°",
+    "0°",
+    "45°",
+    "60°"
+   ],
+   "correct_index": 0,
+   "explanation": "A · B = 6 − 6 = 0.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The second hand of a clock is 6 cm long. The speed of its tip is:",
+   "options": [
+    "0.2π cm/s",
+    "2π cm/s",
+    "0.1π cm/s",
+    "12π cm/s"
+   ],
+   "correct_index": 0,
+   "explanation": "2π × 6/60 = 0.2π cm/s.",
+   "difficulty": "medium"
+  }
+ ]
+}

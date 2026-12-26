@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-mechanics-heat-and-waves",
+ "topicId": "units-and-measurements",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "ପୃଷ୍ଠ ଟାଣର ମାତ୍ରା ସୂତ୍ର:",
+   "options": [
+    "[MT⁻²]",
+    "[MLT⁻²]",
+    "[ML⁻¹T⁻²]",
+    "[ML²T⁻²]"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏକକ ଲମ୍ବରେ ବଳ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶ୍ୟାନତା ଗୁଣାଙ୍କର ମାତ୍ରା:",
+   "options": [
+    "[ML⁻¹T⁻¹]",
+    "[MLT⁻¹]",
+    "[ML⁻²T⁻²]",
+    "[M⁰LT⁻¹]"
+   ],
+   "correct_index": 0,
+   "explanation": "F = 6πηrv ରୁ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ଘନର ବାହୁ 2.0 ସେମି (±0.1 ସେମି)। ଆୟତନରେ ଶତକଡ଼ା ତ୍ରୁଟି:",
+   "options": [
+    "15%",
+    "5%",
+    "10%",
+    "1.5%"
+   ],
+   "correct_index": 0,
+   "explanation": "3 × (0.1/2.0) × 100।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "3.200 × 10⁴ ରେ ସାର୍ଥକ ଅଙ୍କ ସଂଖ୍ୟା:",
+   "options": [
+    "4",
+    "2",
+    "5",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦଶମିକ ପର ଶୂନ ଗଣାଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "R = V/I, V = (100 ± 5) V ଓ I = (10 ± 0.2) A। R ରେ ଶତକଡ଼ା ତ୍ରୁଟି:",
+   "options": [
+    "7%",
+    "5.2%",
+    "3%",
+    "2.5%"
+   ],
+   "correct_index": 0,
+   "explanation": "5% + 2%।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "v = at + b/(t + c) ହେଲେ a, b, c ର ମାତ୍ରା:",
+   "options": [
+    "[LT⁻²], [L], [T]",
+    "[L], [T], [LT⁻²]",
+    "[LT⁻²], [LT], [L]",
+    "[L²], [T], [LT]"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତ୍ୟେକ ପଦ ବେଗ ହେବ ଓ c, t ସହ ଯୋଡ଼ା।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଦୀପ୍ତ ତୀବ୍ରତାର SI ଏକକ:",
+   "options": [
+    "କ୍ୟାଣ୍ଡେଲା",
+    "ଲୁମେନ୍",
+    "ଲକ୍ସ",
+    "ୱାଟ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ସାତ ମୌଳିକ ଏକକରୁ ଗୋଟିଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସ୍କ୍ରୁ ଗଜର ଲଘିଷ୍ଠ ମାପ 0.01 ମିମି ଓ ଶୂନ ତ୍ରୁଟି −0.02 ମିମି। 3.45 ମିମି ପଠନର ସଂଶୋଧିତ ମୂଲ୍ୟ:",
+   "options": [
+    "3.47 ମିମି",
+    "3.43 ମିମି",
+    "3.45 ମିମି",
+    "3.65 ମିମି"
+   ],
+   "correct_index": 0,
+   "explanation": "ପଠନ − (ଶୂନ ତ୍ରୁଟି) = 3.45 + 0.02।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "1 ପାର୍ସେକ୍ କାହାର ଏକକ?",
+   "options": [
+    "ଦୂରତା",
+    "ସମୟ",
+    "କୋଣ",
+    "ବେଗ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ପ୍ରାୟ 3.26 ଆଲୋକ ବର୍ଷ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବସ୍ତୁତ୍ୱ 10 କିଗ୍ରା, ଲମ୍ବ 10 ମି ଓ ସମୟ 10 ସେ ଏକକ ଥିବା ପଦ୍ଧତିରେ ବଳର ଏକକ:",
+   "options": [
+    "1 N",
+    "10 N",
+    "100 N",
+    "0.1 N"
+   ],
+   "correct_index": 0,
+   "explanation": "10 × 10/10² = 1 N।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଠିକ୍ ସାର୍ଥକ ଅଙ୍କରେ 4.32 + 1.1 ର ଯୋଗ:",
+   "options": [
+    "5.4",
+    "5.42",
+    "5",
+    "5.40"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉତ୍ତରରେ ଗୋଟିଏ ଦଶମିକ ସ୍ଥାନ ରହିବ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କାହାର ମାତ୍ରା ସମୟ? (L ଆବେଶକତା, C ଧାରିତା, R ପ୍ରତିରୋଧ)",
+   "options": [
+    "L/R",
+    "R/L",
+    "LC",
+    "1/RC"
+   ],
+   "correct_index": 0,
+   "explanation": "L/R ଓ RC ସମୟ ସ୍ଥିରାଙ୍କ; √(LC) ମଧ୍ୟ ସମୟ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ଷ୍ଟପ୍‌ୱାଚ୍ 2.50, 2.52, 2.48, 2.50 ସେ ଦିଏ। ହାରାହାରି:",
+   "options": [
+    "2.50 ସେକେଣ୍ଡ",
+    "2.52 ସେକେଣ୍ଡ",
+    "2.48 ସେକେଣ୍ଡ",
+    "2.51 ସେକେଣ୍ଡ"
+   ],
+   "correct_index": 0,
+   "explanation": "ବିଚ୍ୟୁତି କଟିଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2.50, 2.52, 2.48, 2.50 ସେ ପଠନର ହାରାହାରି ପରମ ତ୍ରୁଟି:",
+   "options": [
+    "0.01 ସେକେଣ୍ଡ",
+    "0.02 ସେକେଣ୍ଡ",
+    "0.04 ସେକେଣ୍ଡ",
+    "0 ସେକେଣ୍ଡ"
+   ],
+   "correct_index": 0,
+   "explanation": "(0 + 0.02 + 0.02 + 0)/4।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ବୁନ୍ଦାର ଦୋଳନ କାଳ T ସାନ୍ଦ୍ରତା ρ, ବ୍ୟାସାର୍ଦ୍ଧ r ଓ ପୃଷ୍ଠ ଟାଣ S ଉପରେ ନିର୍ଭର କରେ। T ସମାନୁପାତୀ:",
+   "options": [
+    "√(ρr³/S)",
+    "√(S/ρr³)",
+    "√(ρr/S)",
+    "ρr³/S"
+   ],
+   "correct_index": 0,
+   "explanation": "[ML⁻³][L³]/[MT⁻²] = [T²]।",
+   "difficulty": "hard"
+  }
+ ]
+}

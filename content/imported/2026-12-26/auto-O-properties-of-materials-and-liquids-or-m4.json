@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "physics",
+ "topicId": "properties-of-materials-and-liquids",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "2 ମି ଲମ୍ବ ଓ 1 ମିମି² କ୍ଷେତ୍ରଫଳର ଇସ୍ପାତ ତାର (Y = 2 × 10¹¹ Pa) 100 N ଧରିଛି। ପ୍ରସାରଣ:",
+   "options": [
+    "1 ମିମି",
+    "2 ମିମି",
+    "0.5 ମିମି",
+    "0.1 ମିମି"
+   ],
+   "correct_index": 0,
+   "explanation": "FL/(AY) = 200/(10⁻⁶ × 2 × 10¹¹) = 10⁻³ ମି।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଟଣା ତାରର ଏକକ ଆୟତନରେ ସଞ୍ଚିତ ପ୍ରତ୍ୟାସ୍ଥ ଶକ୍ତି:",
+   "options": [
+    "½ × ପ୍ରତିବଳ × ବିକୃତି",
+    "ପ୍ରତିବଳ × ବିକୃତି",
+    "ପ୍ରତିବଳ/ବିକୃତି",
+    "2 × ପ୍ରତିବଳ × ବିକୃତି"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ପ୍ରତିବଳ-ବିକୃତି ରେଖା ତଳର କ୍ଷେତ୍ରଫଳ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "20 ମି ଗଭୀର ଜଳରେ ଚାପ (ବାୟୁଚାପ 10⁵ Pa, g = 10 ମି/ସେ²):",
+   "options": [
+    "3 × 10⁵ Pa",
+    "2 × 10⁵ Pa",
+    "10⁵ Pa",
+    "2 × 10⁴ Pa"
+   ],
+   "correct_index": 0,
+   "explanation": "10⁵ + 1000 × 10 × 20।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶ୍ୟାନ ତରଳରେ ଛୋଟ ଗୋଲକର ଅନ୍ତିମ ବେଗ ବ୍ୟାସାର୍ଦ୍ଧ r ସହ:",
+   "options": [
+    "r²",
+    "r",
+    "1/r",
+    "√r"
+   ],
+   "correct_index": 0,
+   "explanation": "v = 2r²(ρ − σ)g/9η।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ବସ୍ତୁର ଓଜନ ବାୟୁରେ 50 N ଓ ଜଳରେ 40 N। ଆପେକ୍ଷିକ ସାନ୍ଦ୍ରତା:",
+   "options": [
+    "5",
+    "4",
+    "1.25",
+    "0.8"
+   ],
+   "correct_index": 0,
+   "explanation": "50/(50 − 40) = 5।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ତରଳକୁ ଗରମ କଲେ ତାହାର ଶ୍ୟାନତା:",
+   "options": [
+    "କମେ",
+    "ବଢ଼େ",
+    "ସମାନ ରହେ",
+    "ପ୍ରଥମେ ବଢ଼ି ପରେ କମେ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଗ୍ୟାସ ପାଇଁ ଏହା ବଢ଼େ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପାରଦ କାଚକୁ ଓଦା କରେ ନାହିଁ, କାରଣ ଏହାର ସ୍ପର୍ଶ କୋଣ:",
+   "options": [
+    "90° ରୁ ଅଧିକ",
+    "0° ସହ ସମାନ",
+    "90° ରୁ କମ୍",
+    "45° ସହ ସମାନ"
+   ],
+   "correct_index": 0,
+   "explanation": "କାଚ କୈଶିକ ନଳୀରେ ଏହାର ସ୍ତର ତଳକୁ ଯାଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଉଡ଼ାଜାହାଜ ଡେଣାର ଉତ୍‌ଥାପନ କାହା ଦ୍ୱାରା ବୁଝାଯାଏ?",
+   "options": [
+    "ବର୍ଣ୍ଣୋଲିଙ୍କ ନୀତି",
+    "ହୁକ୍‌ଙ୍କ ନିୟମ",
+    "ଆର୍କିମିଡିସଙ୍କ ନୀତି",
+    "ଷ୍ଟୋକ୍ସଙ୍କ ନିୟମ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉପର ବାୟୁ ଶୀଘ୍ର ଯାଏ ଓ ତାହାର ଚାପ କମ୍।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଜଳର ଆୟତନ ଗୁଣାଙ୍କ 2 × 10⁹ Pa। 0.1% ସଂକୋଚନ ପାଇଁ ଚାପ:",
+   "options": [
+    "2 × 10⁶ Pa",
+    "2 × 10⁷ Pa",
+    "2 × 10⁵ Pa",
+    "2 × 10¹² Pa"
+   ],
+   "correct_index": 0,
+   "explanation": "B × ΔV/V = 2 × 10⁹ × 10⁻³।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପୃଷ୍ଠରେ g = 9.8 ମି/ସେ²। ପୃଷ୍ଠରୁ 2R ଉଚ୍ଚତାରେ ପ୍ରାୟ:",
+   "options": [
+    "1.09 ମି/ସେ²",
+    "2.45 ମି/ସେ²",
+    "4.9 ମି/ସେ²",
+    "3.27 ମି/ସେ²"
+   ],
+   "correct_index": 0,
+   "explanation": "କେନ୍ଦ୍ରରୁ ଦୂରତା 3R ହେତୁ g/9।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଉପଗ୍ରହକୁ ବଡ଼ ବ୍ୟାସାର୍ଦ୍ଧର କକ୍ଷକୁ ନେଲେ କକ୍ଷୀୟ ବେଗ:",
+   "options": [
+    "କମେ",
+    "ବଢ଼େ",
+    "ସମାନ ରହେ",
+    "ଶୂନ ହୁଏ"
+   ],
+   "correct_index": 0,
+   "explanation": "v = √(GM/r)।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ଉପଗ୍ରହର ସ୍ଥିତିଜ ଶକ୍ତି −8 × 10⁹ J। ବୃତ୍ତାକାର କକ୍ଷରେ ଗତିଜ ଶକ୍ତି:",
+   "options": [
+    "4 × 10⁹ J",
+    "8 × 10⁹ J",
+    "−4 × 10⁹ J",
+    "16 × 10⁹ J"
+   ],
+   "correct_index": 0,
+   "explanation": "K = −U/2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପୃଥିବୀ ନିକଟର ଉପଗ୍ରହର ଆବର୍ତ୍ତକାଳ ପ୍ରାୟ 84 ମିନିଟ୍। 4R କକ୍ଷୀୟ ବ୍ୟାସାର୍ଦ୍ଧ ପାଇଁ:",
+   "options": [
+    "672 ମିନିଟ୍",
+    "336 ମିନିଟ୍",
+    "168 ମିନିଟ୍",
+    "1,344 ମିନିଟ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "4^(3/2) = 8 ଗୁଣ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ଗ୍ରହର ସାନ୍ଦ୍ରତା ପୃଥିବୀ ସହ ସମାନ କିନ୍ତୁ ବ୍ୟାସାର୍ଦ୍ଧ ଦୁଇଗୁଣ। ସେଠାରେ g:",
+   "options": [
+    "2g",
+    "4g",
+    "g/2",
+    "g"
+   ],
+   "correct_index": 0,
+   "explanation": "g = (4/3)πGρR।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "m ବସ୍ତୁତ୍ୱର ଉପଗ୍ରହକୁ 2R ରୁ 3R କକ୍ଷକୁ ନେବାକୁ ଶକ୍ତି:",
+   "options": [
+    "GMm/12R",
+    "GMm/6R",
+    "GMm/3R",
+    "GMm/2R"
+   ],
+   "correct_index": 0,
+   "explanation": "−GMm/6R + GMm/4R = GMm/12R।",
+   "difficulty": "hard"
+  }
+ ]
+}

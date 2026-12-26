@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physics-i-mechanics-heat-and-waves",
+ "topicId": "physics-and-measurement",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The dimensional formula of surface tension is:",
+   "options": [
+    "[MT⁻²]",
+    "[MLT⁻²]",
+    "[ML⁻¹T⁻²]",
+    "[ML²T⁻²]"
+   ],
+   "correct_index": 0,
+   "explanation": "Force per unit length.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The dimensions of the coefficient of viscosity are:",
+   "options": [
+    "[ML⁻¹T⁻¹]",
+    "[MLT⁻¹]",
+    "[ML⁻²T⁻²]",
+    "[M⁰LT⁻¹]"
+   ],
+   "correct_index": 0,
+   "explanation": "From F = 6πηrv.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A cube has side 2.0 cm (±0.1 cm). The percentage error in its volume is:",
+   "options": [
+    "15%",
+    "5%",
+    "10%",
+    "1.5%"
+   ],
+   "correct_index": 0,
+   "explanation": "3 × (0.1/2.0) × 100.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of significant figures in 3.200 × 10⁴ is:",
+   "options": [
+    "4",
+    "2",
+    "5",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "Zeros after the decimal point count.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Resistance R = V/I with V = (100 ± 5) V and I = (10 ± 0.2) A. The percentage error in R is:",
+   "options": [
+    "7%",
+    "5.2%",
+    "3%",
+    "2.5%"
+   ],
+   "correct_index": 0,
+   "explanation": "5% + 2%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The velocity v = at + b/(t + c). The dimensions of a, b, c are:",
+   "options": [
+    "[LT⁻²], [L], [T]",
+    "[L], [T], [LT⁻²]",
+    "[LT⁻²], [LT], [L]",
+    "[L²], [T], [LT]"
+   ],
+   "correct_index": 0,
+   "explanation": "Each term must be a velocity and c is added to t.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The SI unit of luminous intensity is:",
+   "options": [
+    "candela",
+    "lumen",
+    "lux",
+    "watt"
+   ],
+   "correct_index": 0,
+   "explanation": "It is one of the seven base units.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A screw gauge has a least count of 0.01 mm and a zero error of −0.02 mm. A reading of 3.45 mm is corrected to:",
+   "options": [
+    "3.47 mm",
+    "3.43 mm",
+    "3.45 mm",
+    "3.65 mm"
+   ],
+   "correct_index": 0,
+   "explanation": "Reading − (zero error) = 3.45 + 0.02.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "1 parsec is a unit of:",
+   "options": [
+    "distance",
+    "time",
+    "angle",
+    "speed"
+   ],
+   "correct_index": 0,
+   "explanation": "It is about 3.26 light years.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a system with units of mass 10 kg, length 10 m and time 10 s, the unit of force equals:",
+   "options": [
+    "1 N",
+    "10 N",
+    "100 N",
+    "0.1 N"
+   ],
+   "correct_index": 0,
+   "explanation": "10 × 10/10² = 1 N.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The sum 4.32 + 1.1 to correct significant figures is:",
+   "options": [
+    "5.4",
+    "5.42",
+    "5",
+    "5.40"
+   ],
+   "correct_index": 0,
+   "explanation": "The answer keeps one decimal place.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which has the dimensions of time? (L inductance, C capacitance, R resistance)",
+   "options": [
+    "L/R",
+    "R/L",
+    "LC",
+    "1/RC"
+   ],
+   "correct_index": 0,
+   "explanation": "L/R and RC are time constants; √(LC) is also a time.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A stopwatch gives 2.50, 2.52, 2.48 and 2.50 s. The mean value is:",
+   "options": [
+    "2.50 seconds",
+    "2.52 seconds",
+    "2.48 seconds",
+    "2.51 seconds"
+   ],
+   "correct_index": 0,
+   "explanation": "The deviations cancel.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The mean absolute error of the readings 2.50, 2.52, 2.48 and 2.50 s is:",
+   "options": [
+    "0.01 seconds",
+    "0.02 seconds",
+    "0.04 seconds",
+    "0 seconds"
+   ],
+   "correct_index": 0,
+   "explanation": "(0 + 0.02 + 0.02 + 0)/4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The time period T of a drop depends on density ρ, radius r and surface tension S. Then T varies as:",
+   "options": [
+    "√(ρr³/S)",
+    "√(S/ρr³)",
+    "√(ρr/S)",
+    "ρr³/S"
+   ],
+   "correct_index": 0,
+   "explanation": "[ML⁻³][L³]/[MT⁻²] = [T²].",
+   "difficulty": "hard"
+  }
+ ]
+}

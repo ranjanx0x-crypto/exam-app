@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-mechanics-heat-and-waves",
+ "topicId": "oscillations-and-waves",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The maximum speed of a particle in SHM of amplitude 5 cm and period π s is:",
+   "options": [
+    "10 cm/s",
+    "5 cm/s",
+    "20 cm/s",
+    "5π cm/s"
+   ],
+   "correct_index": 0,
+   "explanation": "Aω = 5 × 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In SHM the acceleration is proportional to:",
+   "options": [
+    "displacement, and opposite to it",
+    "velocity",
+    "the square of displacement",
+    "time"
+   ],
+   "correct_index": 0,
+   "explanation": "a = −ω²x.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two springs of constants 100 N/m and 300 N/m are joined in series. The effective constant is:",
+   "options": [
+    "75 N/m",
+    "400 N/m",
+    "200 N/m",
+    "150 N/m"
+   ],
+   "correct_index": 0,
+   "explanation": "k₁k₂/(k₁ + k₂) = 30,000/400.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "At a displacement of A/2 in SHM, the ratio of kinetic to potential energy is:",
+   "options": [
+    "3 : 1",
+    "1 : 3",
+    "1 : 1",
+    "2 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "(A² − A²/4)/(A²/4) = 3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A sound of 500 Hz travels at 350 m/s. Its wavelength is:",
+   "options": [
+    "0.7 m",
+    "1.4 m",
+    "0.35 m",
+    "7 m"
+   ],
+   "correct_index": 0,
+   "explanation": "350/500 = 0.7 m.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A string of length 1 m and mass 10 g under 100 N has a fundamental frequency of:",
+   "options": [
+    "50 Hz",
+    "100 Hz",
+    "25 Hz",
+    "200 Hz"
+   ],
+   "correct_index": 0,
+   "explanation": "v = √(100/0.01) = 100 m/s and f = v/2L.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The third harmonic of a closed pipe has the same frequency as the fundamental of an open pipe. The ratio of their lengths (closed : open) is:",
+   "options": [
+    "3 : 2",
+    "2 : 3",
+    "3 : 4",
+    "1 : 2"
+   ],
+   "correct_index": 0,
+   "explanation": "3v/4L₁ = v/2L₂.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The speed of sound in air increases with:",
+   "options": [
+    "temperature",
+    "pressure at constant temperature",
+    "loudness",
+    "frequency"
+   ],
+   "correct_index": 0,
+   "explanation": "v is proportional to √T and does not depend on pressure.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A pendulum clock is taken to the Moon, where g is 1/6 of Earth's. Its period of 2 s becomes about:",
+   "options": [
+    "4.9 seconds",
+    "12 seconds",
+    "0.8 seconds",
+    "3.5 seconds"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × √6 = 4.9.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two waves of the same kind and amplitudes 3 cm and 4 cm meet in the same phase. The resultant amplitude is:",
+   "options": [
+    "7 cm",
+    "5 cm",
+    "1 cm",
+    "12 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "In phase, amplitudes add.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The equation y = 2 sin(πx/3) cos(40πt) (cm, s) shows a stationary wave. The distance between adjacent nodes is:",
+   "options": [
+    "3 cm",
+    "6 cm",
+    "1.5 cm",
+    "2 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "2π/λ = π/3 gives λ = 6 cm; nodes are λ/2 apart.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Forks A and B give 5 beats per second. A is 400 Hz. When B is loaded with wax the beats fall to 3. The frequency of B was:",
+   "options": [
+    "405 Hz",
+    "395 Hz",
+    "403 Hz",
+    "397 Hz"
+   ],
+   "correct_index": 0,
+   "explanation": "Wax lowers B; the beats fall only if B was above A.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Resonance occurs when the driving frequency is:",
+   "options": [
+    "equal to the natural frequency",
+    "double the natural frequency",
+    "zero",
+    "much below the natural frequency"
+   ],
+   "correct_index": 0,
+   "explanation": "The amplitude then becomes large.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A mass m on a spring has period 2 s. If 3m more is added, the period is:",
+   "options": [
+    "4 seconds",
+    "8 seconds",
+    "6 seconds",
+    "1 seconds"
+   ],
+   "correct_index": 0,
+   "explanation": "T varies as √m and the mass is 4 times.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A tuning fork of 512 Hz sends sound of speed 332.8 m/s. The time period of the vibration is about:",
+   "options": [
+    "1.95 ms",
+    "0.65 ms",
+    "5.12 ms",
+    "3.33 ms"
+   ],
+   "correct_index": 0,
+   "explanation": "T = 1/f = 1/512 s.",
+   "difficulty": "medium"
+  }
+ ]
+}

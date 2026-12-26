@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-mechanics-heat-and-waves",
+ "topicId": "properties-of-solids-and-liquids",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A steel wire of length 2 m and area 1 mm² (Y = 2 × 10¹¹ Pa) carries 100 N. Its extension is:",
+   "options": [
+    "1 mm",
+    "2 mm",
+    "0.5 mm",
+    "0.1 mm"
+   ],
+   "correct_index": 0,
+   "explanation": "FL/(AY) = 200/(10⁻⁶ × 2 × 10¹¹) = 10⁻³ m.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The elastic energy stored per unit volume of a stretched wire is:",
+   "options": [
+    "½ × stress × strain",
+    "stress × strain",
+    "stress/strain",
+    "2 × stress × strain"
+   ],
+   "correct_index": 0,
+   "explanation": "It is the area under the stress-strain line.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The pressure at a depth of 20 m in water, with air pressure 10⁵ Pa and g = 10 m/s², is:",
+   "options": [
+    "3 × 10⁵ Pa",
+    "2 × 10⁵ Pa",
+    "10⁵ Pa",
+    "2 × 10⁴ Pa"
+   ],
+   "correct_index": 0,
+   "explanation": "10⁵ + 1000 × 10 × 20.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The terminal speed of a small sphere in a viscous liquid varies with its radius r as:",
+   "options": [
+    "r²",
+    "r",
+    "1/r",
+    "√r"
+   ],
+   "correct_index": 0,
+   "explanation": "v = 2r²(ρ − σ)g/9η.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A body weighs 50 N in air and 40 N in water. Its relative density is:",
+   "options": [
+    "5",
+    "4",
+    "1.25",
+    "0.8"
+   ],
+   "correct_index": 0,
+   "explanation": "50/(50 − 40) = 5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The viscosity of a liquid, when it is heated:",
+   "options": [
+    "decreases",
+    "increases",
+    "stays the same",
+    "first rises, then falls"
+   ],
+   "correct_index": 0,
+   "explanation": "For gases it increases.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A body cools from 80 °C to 60 °C in 5 minutes in a room at 30 °C. By Newton's law, the average cooling rates over 80–60 °C and 60–40 °C are in the ratio:",
+   "options": [
+    "2 : 1",
+    "4 : 3",
+    "1 : 1",
+    "3 : 2"
+   ],
+   "correct_index": 0,
+   "explanation": "Mean excess temperatures are 40 °C and 20 °C.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The wavelength of maximum emission of a star at 6,000 K is 480 nm. For a star at 4,000 K it is:",
+   "options": [
+    "720 nm",
+    "320 nm",
+    "480 nm",
+    "960 nm"
+   ],
+   "correct_index": 0,
+   "explanation": "λT is constant (Wien's law).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Small liquid drops are spherical because of:",
+   "options": [
+    "surface tension",
+    "viscosity",
+    "gravity",
+    "air pressure"
+   ],
+   "correct_index": 0,
+   "explanation": "A sphere has the least surface for a given volume.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Mercury does not wet glass because its angle of contact is:",
+   "options": [
+    "greater than 90°",
+    "equal to 0°",
+    "less than 90°",
+    "equal to 45°"
+   ],
+   "correct_index": 0,
+   "explanation": "Its level falls in a glass capillary.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The coefficient of volume expansion of a solid is 3.6 × 10⁻⁵ /°C. Its coefficient of linear expansion is:",
+   "options": [
+    "1.2 × 10⁻⁵ /°C",
+    "3.6 × 10⁻⁵ /°C",
+    "1.8 × 10⁻⁵ /°C",
+    "10.8 × 10⁻⁵ /°C"
+   ],
+   "correct_index": 0,
+   "explanation": "γ = 3α.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The lift on an aeroplane wing is explained by:",
+   "options": [
+    "Bernoulli's principle",
+    "Hooke's law",
+    "Archimedes' principle",
+    "Stokes' law"
+   ],
+   "correct_index": 0,
+   "explanation": "Air above moves faster and has lower pressure.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A slab 10 cm thick, of area 2 m² and conductivity 0.5 W/m·K has faces at 40 °C and 20 °C. The heat flow is:",
+   "options": [
+    "200 W",
+    "20 W",
+    "100 W",
+    "400 W"
+   ],
+   "correct_index": 0,
+   "explanation": "KAΔT/d = 0.5 × 2 × 20/0.1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Water at 0 °C heated to 10 °C at first shrinks. Its density is greatest at:",
+   "options": [
+    "4 °C",
+    "0 °C",
+    "10 °C",
+    "2 °C"
+   ],
+   "correct_index": 0,
+   "explanation": "This anomalous expansion lets lakes freeze from the top.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The bulk modulus of water is 2 × 10⁹ Pa. The pressure needed to compress it by 0.1% is:",
+   "options": [
+    "2 × 10⁶ Pa",
+    "2 × 10⁷ Pa",
+    "2 × 10⁵ Pa",
+    "2 × 10¹² Pa"
+   ],
+   "correct_index": 0,
+   "explanation": "B × ΔV/V = 2 × 10⁹ × 10⁻³.",
+   "difficulty": "hard"
+  }
+ ]
+}

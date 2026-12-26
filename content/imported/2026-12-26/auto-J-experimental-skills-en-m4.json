@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-electricity-optics-and-modern-physics",
+ "topicId": "experimental-skills",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A vernier has 20 divisions equal to 19 main divisions of 1 mm each. Its least count is:",
+   "options": [
+    "0.05 mm",
+    "0.1 mm",
+    "0.02 mm",
+    "0.5 mm"
+   ],
+   "correct_index": 0,
+   "explanation": "1 mm/20.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In Ohm's law experiment, a graph of V against I for a metal wire is a straight line with slope:",
+   "options": [
+    "R",
+    "1/R",
+    "V²",
+    "IR²"
+   ],
+   "correct_index": 0,
+   "explanation": "V = IR.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a metre bridge with 6 Ω and an unknown X in the gaps, the null point is 60 cm from the 6 Ω end. X is:",
+   "options": [
+    "4 Ω",
+    "9 Ω",
+    "6 Ω",
+    "3.6 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "6/X = 60/40.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A half-deflection experiment uses R = 5,000 Ω in series and shunt S = 100 Ω. The galvanometer resistance RS/(R − S) is about:",
+   "options": [
+    "102 Ω",
+    "100 Ω",
+    "50 Ω",
+    "4,900 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "5,00,000/4,900 = 102.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "To find the focal length of a concave mirror quickly, a distant object's image is caught on a screen. The mirror-screen distance is:",
+   "options": [
+    "equal to f",
+    "equal to 2f",
+    "equal to f/2",
+    "infinite"
+   ],
+   "correct_index": 0,
+   "explanation": "Parallel rays meet at the focus.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A glass slab of real thickness 4.5 cm appears 3.0 cm thick under a travelling microscope. Its refractive index is:",
+   "options": [
+    "1.5",
+    "0.67",
+    "1.33",
+    "1.2"
+   ],
+   "correct_index": 0,
+   "explanation": "Real depth/apparent depth.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A Zener diode used as a voltage regulator is connected in:",
+   "options": [
+    "reverse bias",
+    "forward bias",
+    "series with a capacitor only",
+    "no bias"
+   ],
+   "correct_index": 0,
+   "explanation": "It works at its breakdown voltage.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a resonance tube with a 340 Hz fork (v = 340 m/s), the first resonance length, ignoring end correction, is:",
+   "options": [
+    "25 cm",
+    "50 cm",
+    "100 cm",
+    "75 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "λ = 1 m and L = λ/4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The end correction is found from first and second resonances at 16 cm and 50 cm. It is:",
+   "options": [
+    "1 cm",
+    "2 cm",
+    "0.5 cm",
+    "17 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "(50 − 3 × 16)/2 = 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The moment of a metre scale balanced about 50 cm with 40 g at 20 cm is matched by a weight at 80 cm of:",
+   "options": [
+    "40 g",
+    "20 g",
+    "80 g",
+    "60 g"
+   ],
+   "correct_index": 0,
+   "explanation": "Both arms are 30 cm.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A pendulum of effective length 1.00 m has a period of 2.0 s. The value of g from it is about:",
+   "options": [
+    "9.87 m/s²",
+    "9.80 m/s²",
+    "10.20 m/s²",
+    "9.40 m/s²"
+   ],
+   "correct_index": 0,
+   "explanation": "4π²l/T² = π².",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A multimeter with its probes on a good diode shows low resistance one way and high the other way. This is because the diode:",
+   "options": [
+    "conducts mainly in one direction",
+    "is broken",
+    "has no resistance",
+    "stores charge"
+   ],
+   "correct_index": 0,
+   "explanation": "It is forward biased one way and reverse biased the other.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The specific heat of a liquid by mixtures: 200 g at 60 °C mixed with 100 g water at 15 °C settles at 30 °C (no losses). In cal/g·°C it is:",
+   "options": [
+    "0.25",
+    "0.5",
+    "0.75",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "200 × s × 30 = 100 × 15.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A travelling microscope has 50 vernier divisions equal to 49 main scale divisions of 0.5 mm. Its least count is:",
+   "options": [
+    "0.01 mm",
+    "0.05 mm",
+    "0.1 mm",
+    "0.02 mm"
+   ],
+   "correct_index": 0,
+   "explanation": "0.5/50 = 0.01 mm.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In Young's modulus experiment a graph of load against extension is drawn. If the wire obeys Hooke's law it is:",
+   "options": [
+    "a straight line through the origin",
+    "a parabola",
+    "a circle",
+    "a line parallel to the load axis"
+   ],
+   "correct_index": 0,
+   "explanation": "Extension is proportional to load.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-mechanics-heat-and-waves",
+ "topicId": "work-energy-and-power",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A 0.1 kg ball is dropped from 10 m and rises to 6.4 m after bouncing. The coefficient of restitution is:",
+   "options": [
+    "0.8",
+    "0.64",
+    "0.36",
+    "0.6"
+   ],
+   "correct_index": 0,
+   "explanation": "e = √(6.4/10) = 0.8.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The work done by the centripetal force on a body in uniform circular motion is:",
+   "options": [
+    "zero",
+    "mv²",
+    "2πr × force",
+    "mv²/2"
+   ],
+   "correct_index": 0,
+   "explanation": "The force is always perpendicular to the motion.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A 2 kg block at 4 m/s runs into a spring of k = 800 N/m on a smooth floor. The greatest compression is:",
+   "options": [
+    "20 cm",
+    "10 cm",
+    "40 cm",
+    "5 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "½ × 2 × 16 = ½ × 800 × x² gives x = 0.2 m.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A bullet loses 1/20 of its speed in passing through one plank. The least number of such planks that stop it, for equal retardation, is about:",
+   "options": [
+    "11",
+    "20",
+    "10",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "Energy lost per plank is 1 − (19/20)² = 39/400 of the total; 400/39 = 10.3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A machine lifts 50 kg to 6 m in 10 s at constant speed (g = 10 m/s²). Its useful power is:",
+   "options": [
+    "300 W",
+    "3,000 W",
+    "500 W",
+    "30 W"
+   ],
+   "correct_index": 0,
+   "explanation": "50 × 10 × 6/10 = 300 W.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Force F = (2i + 3j) N moves a body from the origin to (4, −1) m. The work done is:",
+   "options": [
+    "5 J",
+    "11 J",
+    "8 J",
+    "−5 J"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 4 + 3 × (−1) = 5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In an inelastic collision of an isolated system, the quantity that stays constant is:",
+   "options": [
+    "total linear momentum",
+    "total kinetic energy",
+    "speed of each body",
+    "potential energy"
+   ],
+   "correct_index": 0,
+   "explanation": "Some kinetic energy turns into heat and sound.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A 1 kg body has potential energy U = 5x (J). Released from rest at x = 10 m, its speed at x = 0 is:",
+   "options": [
+    "10 m/s",
+    "5 m/s",
+    "50 m/s",
+    "7 m/s"
+   ],
+   "correct_index": 0,
+   "explanation": "50 = ½ × 1 × v².",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A bob is released from the horizontal position of its string of length 0.8 m (g = 10 m/s²). Its speed at the lowest point is:",
+   "options": [
+    "4 m/s",
+    "8 m/s",
+    "2 m/s",
+    "6 m/s"
+   ],
+   "correct_index": 0,
+   "explanation": "√(2 × 10 × 0.8) = 4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For a bob released from the horizontal, the string tension at the lowest point is:",
+   "options": [
+    "3mg",
+    "2mg",
+    "mg",
+    "6mg"
+   ],
+   "correct_index": 0,
+   "explanation": "T − mg = mv²/l = 2mg.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two bodies of masses 1 kg and 4 kg have equal kinetic energy. The ratio of their momenta is:",
+   "options": [
+    "1 : 2",
+    "1 : 4",
+    "2 : 1",
+    "1 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "p varies as √m.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A 3 kg body at 4 m/s hits a 1 kg body at rest and they stick. The kinetic energy after the collision is:",
+   "options": [
+    "18 J",
+    "24 J",
+    "6 J",
+    "12 J"
+   ],
+   "correct_index": 0,
+   "explanation": "The common speed is 3 m/s and ½ × 4 × 9 = 18.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Power can be written as:",
+   "options": [
+    "F · v",
+    "F · s",
+    "F/v",
+    "F × t"
+   ],
+   "correct_index": 0,
+   "explanation": "dW/dt = F · dr/dt.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The potential energy of a spring stretched by 2 cm is U. Stretched by 10 cm it is:",
+   "options": [
+    "25U",
+    "5U",
+    "10U",
+    "U/25"
+   ],
+   "correct_index": 0,
+   "explanation": "U varies as x².",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A block slides down a rough incline of height 5 m from rest and reaches the bottom at 8 m/s (g = 10 m/s²). The share of energy lost to friction is:",
+   "options": [
+    "36%",
+    "64%",
+    "20%",
+    "50%"
+   ],
+   "correct_index": 0,
+   "explanation": "50 J/kg falls to 32 J/kg.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "physics",
+ "topicId": "motion-in-a-plane-work-energy-and-power",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A projectile is fired at 20 m/s at 30° to the ground (g = 10 m/s²). Its time of flight is:",
+   "options": [
+    "2 seconds",
+    "1 seconds",
+    "4 seconds",
+    "3.5 seconds"
+   ],
+   "correct_index": 0,
+   "explanation": "2u sin θ/g = 2 × 20 × 0.5/10.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For the path y = x − x²/40 (m), the horizontal range is:",
+   "options": [
+    "40 m",
+    "20 m",
+    "80 m",
+    "10 m"
+   ],
+   "correct_index": 0,
+   "explanation": "y = 0 again at x = 40 m.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A 2 kg block on a table (μ = 0.2) is joined over a pulley to a hanging 3 kg mass (g = 10 m/s²). The acceleration is:",
+   "options": [
+    "5.2 m/s²",
+    "6 m/s²",
+    "4 m/s²",
+    "2.6 m/s²"
+   ],
+   "correct_index": 0,
+   "explanation": "(30 − 4)/5 = 5.2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A block is pushed against a vertical wall by a horizontal force. If its mass is 1 kg, μ = 0.5 and g = 10 m/s², the least force that holds it is:",
+   "options": [
+    "20 N",
+    "10 N",
+    "5 N",
+    "15 N"
+   ],
+   "correct_index": 0,
+   "explanation": "μN = mg gives N = 10/0.5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Blocks of 1, 2 and 3 kg in a line joined by strings are pulled on a smooth floor by 12 N at the 3 kg end. The tension between the 1 kg and 2 kg blocks is:",
+   "options": [
+    "2 N",
+    "6 N",
+    "4 N",
+    "12 N"
+   ],
+   "correct_index": 0,
+   "explanation": "a = 2 m/s²; the string pulls only 1 kg.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A block slides down a smooth incline of 30° from rest (g = 10 m/s²). It covers 10 m in:",
+   "options": [
+    "2 seconds",
+    "1 seconds",
+    "4 seconds",
+    "1.4 seconds"
+   ],
+   "correct_index": 0,
+   "explanation": "a = 5 m/s² and 10 = ½ × 5 × t².",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The minimum force up a rough incline (μ = 1/(2√3), angle 30°) needed to stop a 2 kg block from sliding down (g = 10 m/s²) is:",
+   "options": [
+    "5 N",
+    "10 N",
+    "15 N",
+    "20 N"
+   ],
+   "correct_index": 0,
+   "explanation": "mg sin θ − μmg cos θ = 10 − 5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A body has kinetic energy 100 J and momentum 20 kg·m/s. Its mass is:",
+   "options": [
+    "2 kg",
+    "5 kg",
+    "10 kg",
+    "4 kg"
+   ],
+   "correct_index": 0,
+   "explanation": "m = p²/2K = 400/200.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A 2 kg block at 4 m/s runs into a spring of k = 800 N/m on a smooth floor. The greatest compression is:",
+   "options": [
+    "20 cm",
+    "10 cm",
+    "40 cm",
+    "5 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "½ × 2 × 16 = ½ × 800 × x² gives x = 0.2 m.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Force F = (2i + 3j) N moves a body from the origin to (4, −1) m. The work done is:",
+   "options": [
+    "5 J",
+    "11 J",
+    "8 J",
+    "−5 J"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 4 + 3 × (−1) = 5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For a bob released from the horizontal, the string tension at the lowest point is:",
+   "options": [
+    "3mg",
+    "2mg",
+    "mg",
+    "6mg"
+   ],
+   "correct_index": 0,
+   "explanation": "T − mg = mv²/l = 2mg.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A 3 kg body at 4 m/s hits a 1 kg body at rest and they stick. The kinetic energy after the collision is:",
+   "options": [
+    "18 J",
+    "24 J",
+    "6 J",
+    "12 J"
+   ],
+   "correct_index": 0,
+   "explanation": "The common speed is 3 m/s and ½ × 4 × 9 = 18.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The moment of inertia of a solid sphere of mass M and radius R about a tangent is:",
+   "options": [
+    "7MR²/5",
+    "2MR²/5",
+    "5MR²/3",
+    "3MR²/2"
+   ],
+   "correct_index": 0,
+   "explanation": "2MR²/5 + MR² by the parallel axes theorem.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Particles of 1, 2 and 3 kg sit at (0, 0), (3, 0) and (0, 4) m. The centre of mass is at:",
+   "options": [
+    "(1, 2)",
+    "(1, 1)",
+    "(2, 1)",
+    "(3/2, 2)"
+   ],
+   "correct_index": 0,
+   "explanation": "x = 6/6 and y = 12/6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A disc of moment of inertia I at angular speed ω is joined with an identical disc at rest on the same axis. The final angular speed is:",
+   "options": [
+    "ω/2",
+    "ω",
+    "2ω",
+    "ω/4"
+   ],
+   "correct_index": 0,
+   "explanation": "Iω = 2I × ω′.",
+   "difficulty": "hard"
+  }
+ ]
+}

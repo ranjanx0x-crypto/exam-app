@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physics-i-mechanics-heat-and-waves",
+ "topicId": "gravitation",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The SI unit of the gravitational constant G is:",
+   "options": [
+    "N·m²/kg²",
+    "N·m/kg",
+    "N·kg²/m²",
+    "m/s²"
+   ],
+   "correct_index": 0,
+   "explanation": "From G = Fr²/(m₁m₂).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "g at the surface is 9.8 m/s². At a height equal to 2R above the surface it is about:",
+   "options": [
+    "1.09 m/s²",
+    "2.45 m/s²",
+    "4.9 m/s²",
+    "3.27 m/s²"
+   ],
+   "correct_index": 0,
+   "explanation": "g/9, as the distance from the centre is 3R.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For small heights h, g falls by 1% at about h = (R = 6,400 km):",
+   "options": [
+    "32 km",
+    "64 km",
+    "16 km",
+    "128 km"
+   ],
+   "correct_index": 0,
+   "explanation": "2h/R = 0.01.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A satellite is moved to an orbit of larger radius. Its orbital speed:",
+   "options": [
+    "decreases",
+    "increases",
+    "stays the same",
+    "becomes zero"
+   ],
+   "correct_index": 0,
+   "explanation": "v = √(GM/r).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two satellites of masses m and 4m orbit in the same circle. The ratio of their speeds is:",
+   "options": [
+    "1 : 1",
+    "1 : 2",
+    "2 : 1",
+    "1 : 4"
+   ],
+   "correct_index": 0,
+   "explanation": "Orbital speed does not depend on the satellite's mass.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The potential energy of a satellite is −8 × 10⁹ J. Its kinetic energy in the circular orbit is:",
+   "options": [
+    "4 × 10⁹ J",
+    "8 × 10⁹ J",
+    "−4 × 10⁹ J",
+    "16 × 10⁹ J"
+   ],
+   "correct_index": 0,
+   "explanation": "K = −U/2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The value of g at the centre of the Earth is:",
+   "options": [
+    "zero",
+    "infinite",
+    "9.8 m/s²",
+    "4.9 m/s²"
+   ],
+   "correct_index": 0,
+   "explanation": "g varies as the distance from the centre inside a uniform Earth.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The escape speed of a body depends on:",
+   "options": [
+    "the mass and radius of the planet",
+    "the mass of the body",
+    "the direction of throw",
+    "the shape of the body"
+   ],
+   "correct_index": 0,
+   "explanation": "v = √(2GM/R).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A satellite close to Earth has a period of about 84 minutes. For orbital radius 4R the period is about:",
+   "options": [
+    "672 minutes",
+    "336 minutes",
+    "168 minutes",
+    "1,344 minutes"
+   ],
+   "correct_index": 0,
+   "explanation": "4^(3/2) = 8 times.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two bodies attract with a force F. If both masses are doubled and the distance is doubled, the force is:",
+   "options": [
+    "F",
+    "4F",
+    "F/4",
+    "2F"
+   ],
+   "correct_index": 0,
+   "explanation": "(2 × 2)/2² = 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The gravitational potential at a point is −5 × 10⁷ J/kg and the field is 5 m/s² at distance r from the centre of a planet. Then r is:",
+   "options": [
+    "10⁷ m",
+    "10⁶ m",
+    "2.5 × 10⁸ m",
+    "5 × 10⁷ m"
+   ],
+   "correct_index": 0,
+   "explanation": "GM/r divided by GM/r² is r.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The density of a planet is the same as Earth's but its radius is twice. The surface gravity there is:",
+   "options": [
+    "2g",
+    "4g",
+    "g/2",
+    "g"
+   ],
+   "correct_index": 0,
+   "explanation": "g = (4/3)πGρR.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An astronaut in an orbiting spacecraft feels weightless because:",
+   "options": [
+    "both fall freely towards Earth together",
+    "there is no gravity there",
+    "the spacecraft has no mass",
+    "air pressure is high"
+   ],
+   "correct_index": 0,
+   "explanation": "No contact force acts between them.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The energy needed to move a satellite of mass m from orbit radius 2R to 3R is:",
+   "options": [
+    "GMm/12R",
+    "GMm/6R",
+    "GMm/3R",
+    "GMm/2R"
+   ],
+   "correct_index": 0,
+   "explanation": "−GMm/6R + GMm/4R = GMm/12R.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A planet moves fastest in its orbit when it is:",
+   "options": [
+    "nearest to the Sun",
+    "farthest from the Sun",
+    "nearest to its moon",
+    "at the end of the minor axis"
+   ],
+   "correct_index": 0,
+   "explanation": "Equal areas are swept in equal times.",
+   "difficulty": "medium"
+  }
+ ]
+}

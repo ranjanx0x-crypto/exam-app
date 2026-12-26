@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physics-i-mechanics-heat-and-waves",
+ "topicId": "laws-of-motion",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A 2 kg block on a table (μ = 0.2) is joined over a pulley to a hanging 3 kg mass (g = 10 m/s²). The acceleration is:",
+   "options": [
+    "5.2 m/s²",
+    "6 m/s²",
+    "4 m/s²",
+    "2.6 m/s²"
+   ],
+   "correct_index": 0,
+   "explanation": "(30 − 4)/5 = 5.2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A gun fires 10 bullets per second, each of 20 g at 500 m/s. The average force on the gun is:",
+   "options": [
+    "100 N",
+    "10 N",
+    "1,000 N",
+    "50 N"
+   ],
+   "correct_index": 0,
+   "explanation": "10 × 0.02 × 500 = 100 N.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The weight of a 50 kg man in a lift falling freely, as shown by a scale, is:",
+   "options": [
+    "0",
+    "500 N",
+    "250 N",
+    "1,000 N"
+   ],
+   "correct_index": 0,
+   "explanation": "N = m(g − g) = 0.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A body moving with constant velocity on a rough floor under a 15 N pull has a friction force of:",
+   "options": [
+    "15 N",
+    "0",
+    "7.5 N",
+    "30 N"
+   ],
+   "correct_index": 0,
+   "explanation": "Zero acceleration means balanced forces.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Blocks of 1, 2 and 3 kg in a line joined by strings are pulled on a smooth floor by 12 N at the 3 kg end. The tension between the 1 kg and 2 kg blocks is:",
+   "options": [
+    "2 N",
+    "6 N",
+    "4 N",
+    "12 N"
+   ],
+   "correct_index": 0,
+   "explanation": "a = 2 m/s²; the string pulls only 1 kg.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A block slides down a smooth incline of 30° from rest (g = 10 m/s²). It covers 10 m in:",
+   "options": [
+    "2 seconds",
+    "1 seconds",
+    "4 seconds",
+    "1.4 seconds"
+   ],
+   "correct_index": 0,
+   "explanation": "a = 5 m/s² and 10 = ½ × 5 × t².",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The force needed to keep a 0.5 kg stone moving at 4 m/s in a circle of radius 2 m is:",
+   "options": [
+    "4 N",
+    "2 N",
+    "8 N",
+    "1 N"
+   ],
+   "correct_index": 0,
+   "explanation": "mv²/r = 0.5 × 16/2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Rocket propulsion is based on the conservation of:",
+   "options": [
+    "linear momentum",
+    "kinetic energy",
+    "charge",
+    "angular momentum"
+   ],
+   "correct_index": 0,
+   "explanation": "Gas goes backward and the rocket gains equal forward momentum.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A 4 kg body at rest explodes into 1 kg and 3 kg pieces. If the 3 kg piece moves at 2 m/s, the 1 kg piece moves at:",
+   "options": [
+    "6 m/s",
+    "2 m/s",
+    "3 m/s",
+    "8 m/s"
+   ],
+   "correct_index": 0,
+   "explanation": "Momenta are equal and opposite.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The minimum force up a rough incline (μ = 1/(2√3), angle 30°) needed to stop a 2 kg block from sliding down (g = 10 m/s²) is:",
+   "options": [
+    "5 N",
+    "10 N",
+    "15 N",
+    "20 N"
+   ],
+   "correct_index": 0,
+   "explanation": "mg sin θ − μmg cos θ = 10 − 5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Static friction is a force that:",
+   "options": [
+    "adjusts itself up to a limiting value",
+    "is always μN",
+    "depends on the area of contact",
+    "is always less than kinetic friction"
+   ],
+   "correct_index": 0,
+   "explanation": "It equals the applied force until sliding starts.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A bob hangs from the roof of a car accelerating at g/√3 on a level road. The string makes what angle with the vertical?",
+   "options": [
+    "30°",
+    "60°",
+    "45°",
+    "0°"
+   ],
+   "correct_index": 0,
+   "explanation": "tan θ = a/g = 1/√3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Three forces of 5 N each act on a body at 120° to one another. The net force is:",
+   "options": [
+    "0",
+    "5 N",
+    "15 N",
+    "10 N"
+   ],
+   "correct_index": 0,
+   "explanation": "They form a closed equilateral triangle.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A force-time graph is a triangle of height 100 N and base 0.04 s. The impulse is:",
+   "options": [
+    "2 N·s",
+    "4 N·s",
+    "2,500 N·s",
+    "1 N·s"
+   ],
+   "correct_index": 0,
+   "explanation": "½ × 0.04 × 100 = 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A conveyor belt moves at 2 m/s and sand falls on it at 5 kg/s. The extra force needed to keep its speed is:",
+   "options": [
+    "10 N",
+    "2.5 N",
+    "20 N",
+    "5 N"
+   ],
+   "correct_index": 0,
+   "explanation": "v dm/dt = 2 × 5.",
+   "difficulty": "hard"
+  }
+ ]
+}

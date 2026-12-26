@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "physics",
+ "topicId": "properties-of-materials-and-liquids",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A steel wire of length 2 m and area 1 mm² (Y = 2 × 10¹¹ Pa) carries 100 N. Its extension is:",
+   "options": [
+    "1 mm",
+    "2 mm",
+    "0.5 mm",
+    "0.1 mm"
+   ],
+   "correct_index": 0,
+   "explanation": "FL/(AY) = 200/(10⁻⁶ × 2 × 10¹¹) = 10⁻³ m.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The elastic energy stored per unit volume of a stretched wire is:",
+   "options": [
+    "½ × stress × strain",
+    "stress × strain",
+    "stress/strain",
+    "2 × stress × strain"
+   ],
+   "correct_index": 0,
+   "explanation": "It is the area under the stress-strain line.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The pressure at a depth of 20 m in water, with air pressure 10⁵ Pa and g = 10 m/s², is:",
+   "options": [
+    "3 × 10⁵ Pa",
+    "2 × 10⁵ Pa",
+    "10⁵ Pa",
+    "2 × 10⁴ Pa"
+   ],
+   "correct_index": 0,
+   "explanation": "10⁵ + 1000 × 10 × 20.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The terminal speed of a small sphere in a viscous liquid varies with its radius r as:",
+   "options": [
+    "r²",
+    "r",
+    "1/r",
+    "√r"
+   ],
+   "correct_index": 0,
+   "explanation": "v = 2r²(ρ − σ)g/9η.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A body weighs 50 N in air and 40 N in water. Its relative density is:",
+   "options": [
+    "5",
+    "4",
+    "1.25",
+    "0.8"
+   ],
+   "correct_index": 0,
+   "explanation": "50/(50 − 40) = 5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The viscosity of a liquid, when it is heated:",
+   "options": [
+    "decreases",
+    "increases",
+    "stays the same",
+    "first rises, then falls"
+   ],
+   "correct_index": 0,
+   "explanation": "For gases it increases.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Mercury does not wet glass because its angle of contact is:",
+   "options": [
+    "greater than 90°",
+    "equal to 0°",
+    "less than 90°",
+    "equal to 45°"
+   ],
+   "correct_index": 0,
+   "explanation": "Its level falls in a glass capillary.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The lift on an aeroplane wing is explained by:",
+   "options": [
+    "Bernoulli's principle",
+    "Hooke's law",
+    "Archimedes' principle",
+    "Stokes' law"
+   ],
+   "correct_index": 0,
+   "explanation": "Air above moves faster and has lower pressure.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The bulk modulus of water is 2 × 10⁹ Pa. The pressure needed to compress it by 0.1% is:",
+   "options": [
+    "2 × 10⁶ Pa",
+    "2 × 10⁷ Pa",
+    "2 × 10⁵ Pa",
+    "2 × 10¹² Pa"
+   ],
+   "correct_index": 0,
+   "explanation": "B × ΔV/V = 2 × 10⁹ × 10⁻³.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "g at the surface is 9.8 m/s². At a height equal to 2R above the surface it is about:",
+   "options": [
+    "1.09 m/s²",
+    "2.45 m/s²",
+    "4.9 m/s²",
+    "3.27 m/s²"
+   ],
+   "correct_index": 0,
+   "explanation": "g/9, as the distance from the centre is 3R.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A satellite is moved to an orbit of larger radius. Its orbital speed:",
+   "options": [
+    "decreases",
+    "increases",
+    "stays the same",
+    "becomes zero"
+   ],
+   "correct_index": 0,
+   "explanation": "v = √(GM/r).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The potential energy of a satellite is −8 × 10⁹ J. Its kinetic energy in the circular orbit is:",
+   "options": [
+    "4 × 10⁹ J",
+    "8 × 10⁹ J",
+    "−4 × 10⁹ J",
+    "16 × 10⁹ J"
+   ],
+   "correct_index": 0,
+   "explanation": "K = −U/2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A satellite close to Earth has a period of about 84 minutes. For orbital radius 4R the period is about:",
+   "options": [
+    "672 minutes",
+    "336 minutes",
+    "168 minutes",
+    "1,344 minutes"
+   ],
+   "correct_index": 0,
+   "explanation": "4^(3/2) = 8 times.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The density of a planet is the same as Earth's but its radius is twice. The surface gravity there is:",
+   "options": [
+    "2g",
+    "4g",
+    "g/2",
+    "g"
+   ],
+   "correct_index": 0,
+   "explanation": "g = (4/3)πGρR.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The energy needed to move a satellite of mass m from orbit radius 2R to 3R is:",
+   "options": [
+    "GMm/12R",
+    "GMm/6R",
+    "GMm/3R",
+    "GMm/2R"
+   ],
+   "correct_index": 0,
+   "explanation": "−GMm/6R + GMm/4R = GMm/12R.",
+   "difficulty": "hard"
+  }
+ ]
+}

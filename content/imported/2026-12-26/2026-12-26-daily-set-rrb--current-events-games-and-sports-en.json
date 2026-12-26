@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-awareness",
+ "topicId": "current-events-games-and-sports",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which country won the men's FIFA World Cup 2026?",
+   "options": [
+    "Argentina",
+    "France",
+    "Spain",
+    "England"
+   ],
+   "correct_index": 2,
+   "explanation": "Spain beat Argentina 1-0 after extra time in the final on 19 July 2026.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Whom did India beat in the final of the Men's T20 World Cup 2026?",
+   "options": [
+    "New Zealand",
+    "Australia",
+    "England",
+    "South Africa"
+   ],
+   "correct_index": 0,
+   "explanation": "India beat New Zealand by 96 runs in Ahmedabad on 8 March 2026.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many medals did India win at the Glasgow 2026 Commonwealth Games?",
+   "options": [
+    "61",
+    "66",
+    "101",
+    "39"
+   ],
+   "correct_index": 3,
+   "explanation": "India won 39 medals, including 13 gold, and finished fourth.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What was India's medal total at the Aichi-Nagoya 2026 Asian Games?",
+   "options": [
+    "70",
+    "85",
+    "106",
+    "107"
+   ],
+   "correct_index": 1,
+   "explanation": "India won 85 medals, including 21 gold, and finished fourth.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which city is the host of the 2030 Commonwealth Games?",
+   "options": [
+    "New Delhi",
+    "Ahmedabad",
+    "Glasgow",
+    "Birmingham"
+   ],
+   "correct_index": 1,
+   "explanation": "Ahmedabad was chosen for the 2030 edition, following Glasgow 2026.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Tejaswin Shankar won India's first Commonwealth Games medal in which event in 2026?",
+   "options": [
+    "Pole vault",
+    "Hammer throw",
+    "Marathon",
+    "Decathlon"
+   ],
+   "correct_index": 3,
+   "explanation": "He won the bronze medal in the decathlon at Glasgow 2026.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many players of one team are on the field in a football match?",
+   "options": [
+    "11",
+    "9",
+    "10",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "A football team fields 11 players, including the goalkeeper.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "How many players does each kabaddi team have on the mat at the start of a match?",
+   "options": [
+    "5",
+    "9",
+    "7",
+    "11"
+   ],
+   "correct_index": 2,
+   "explanation": "A kabaddi side starts with 7 players on the mat.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The Thomas Cup is associated with which sport?",
+   "options": [
+    "Tennis",
+    "Hockey",
+    "Golf",
+    "Badminton"
+   ],
+   "correct_index": 3,
+   "explanation": "The Thomas Cup is the world men's team championship in badminton.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Ranji Trophy is played in which sport?",
+   "options": [
+    "Football",
+    "Hockey",
+    "Cricket",
+    "Basketball"
+   ],
+   "correct_index": 2,
+   "explanation": "It is India's main domestic first-class cricket championship.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the length of a full marathon?",
+   "options": [
+    "40 km",
+    "42.195 km",
+    "21.0975 km",
+    "45 km"
+   ],
+   "correct_index": 1,
+   "explanation": "The standard marathon distance is 42.195 km; 21.0975 km is the half marathon.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "National Sports Day in India marks the birthday of",
+   "options": [
+    "Major Dhyan Chand",
+    "Milkha Singh",
+    "P. T. Usha",
+    "Kapil Dev"
+   ],
+   "correct_index": 0,
+   "explanation": "It is observed on 29 August, the birthday of the hockey great Dhyan Chand.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Who won independent India's first individual Olympic medal?",
+   "options": [
+    "Leander Paes",
+    "Karnam Malleswari",
+    "K. D. Jadhav",
+    "Abhinav Bindra"
+   ],
+   "correct_index": 2,
+   "explanation": "Wrestler K. D. Jadhav won bronze at Helsinki in 1952.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In which event did Neeraj Chopra win Olympic gold at Tokyo?",
+   "options": [
+    "Shot put",
+    "Javelin throw",
+    "Discus throw",
+    "Long jump"
+   ],
+   "correct_index": 1,
+   "explanation": "He won the javelin gold, India's first Olympic gold in athletics.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The term \"checkmate\" belongs to which game?",
+   "options": [
+    "Carrom",
+    "Billiards",
+    "Snooker",
+    "Chess"
+   ],
+   "correct_index": 3,
+   "explanation": "Checkmate ends a chess game when the king cannot escape capture.",
+   "difficulty": "easy"
+  }
+ ]
+}

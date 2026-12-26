@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.12.26 — 2026-12-26 — CHSE, CBSE 12 and CUET: 104 more second sets
+- English and Odia: CUET 58 (economics, accountancy, aptitude, English), CHSE 24 (information technology, English), CBSE 12 22 (economics, English).
+- The scheduled run wrote economics for CBSE 12 and CUET at the same time, so those shared topics now have three sets with some near-repeat questions, not yet cleaned up.
+- Still missing to 3 sets per topic and language: CHSE 128, CUET 122, CBSE 12 80; 48 of these are textbook lessons and current affairs that stay empty.
+- Checked: calculated answers by script where a formula was given, the rest by reasoning while writing. No facts were looked up online and there was no second reading. In four CUET English topics the Odia version has English explanations.
+
 ## 0.12.25 — 2026-12-26 — Scheduled fill: 410 more sets
 - Same number in English and Odia. Per language: CBSE Class 10 45 (second sets for every topic), NEET 28, JEE 27, CBSE 12 27, CUET 26, OJEE 25, CHSE 20, RRB NTPC 5, CHSL 1, CGL 1. Matching topics share the same questions.
 - Checked: most calculated answers by script, the rest by reasoning while writing. No facts were looked up online and there was no second reading.

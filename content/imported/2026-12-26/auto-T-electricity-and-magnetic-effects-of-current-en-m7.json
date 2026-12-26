@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "science",
+ "topicId": "electricity-and-magnetic-effects-of-current",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The SI unit of electric charge is:",
+   "options": [
+    "coulomb",
+    "ampere",
+    "volt",
+    "ohm"
+   ],
+   "correct_index": 0,
+   "explanation": "1 C is the charge carried by 1 A in 1 s.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How much work is done in moving 2 C across a potential difference of 12 V?",
+   "options": [
+    "24 J",
+    "6 J",
+    "14 J",
+    "12 J"
+   ],
+   "correct_index": 0,
+   "explanation": "W = VQ.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Resistors of 2 Ω, 3 Ω and 6 Ω can give a total of 4 Ω when:",
+   "options": [
+    "3 Ω and 6 Ω in parallel are joined in series with 2 Ω",
+    "all are in parallel",
+    "all are in series",
+    "2 Ω and 3 Ω in parallel are joined in series with 6 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "3 × 6/9 = 2; 2 + 2 = 4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An ammeter is always joined in a circuit in:",
+   "options": [
+    "series",
+    "parallel",
+    "either way",
+    "parallel with the battery only"
+   ],
+   "correct_index": 0,
+   "explanation": "The whole current must pass through it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An electric iron of resistance 20 Ω takes 5 A. The heat developed in 30 s is:",
+   "options": [
+    "15,000 J",
+    "3,000 J",
+    "500 J",
+    "1,500 J"
+   ],
+   "correct_index": 0,
+   "explanation": "I²Rt = 25 × 20 × 30.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The rule used to find the direction of the magnetic field around a straight current-carrying wire is the:",
+   "options": [
+    "right-hand thumb rule",
+    "Fleming's left-hand rule",
+    "Ohm's law",
+    "Joule's law"
+   ],
+   "correct_index": 0,
+   "explanation": "The curled fingers show the field lines.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In Fleming's left-hand rule the thumb shows the direction of the:",
+   "options": [
+    "force on the conductor",
+    "current",
+    "magnetic field",
+    "voltage"
+   ],
+   "correct_index": 0,
+   "explanation": "The first finger shows the field and the second the current.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The magnetic field inside a long straight current-carrying solenoid is:",
+   "options": [
+    "uniform",
+    "zero",
+    "weaker at the middle",
+    "circular"
+   ],
+   "correct_index": 0,
+   "explanation": "The lines inside are parallel and straight.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Five resistors of 1/5 Ω each can give a greatest total resistance of:",
+   "options": [
+    "1 Ω",
+    "1/25 Ω",
+    "5 Ω",
+    "1/5 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "Joined in series: 5 × 1/5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In India the frequency of the AC mains supply is:",
+   "options": [
+    "50 Hz",
+    "60 Hz",
+    "100 Hz",
+    "220 Hz"
+   ],
+   "correct_index": 0,
+   "explanation": "The current changes direction 100 times a second.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two bulbs of 100 W and 60 W, both 220 V, are joined in parallel to 220 V. The current drawn is about:",
+   "options": [
+    "0.73 A",
+    "0.45 A",
+    "1.6 A",
+    "0.27 A"
+   ],
+   "correct_index": 0,
+   "explanation": "160/220.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The resistivity of a wire depends on its:",
+   "options": [
+    "material",
+    "length",
+    "thickness",
+    "shape"
+   ],
+   "correct_index": 0,
+   "explanation": "It also changes with temperature.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A short circuit happens when:",
+   "options": [
+    "the live and neutral wires touch each other",
+    "the earth wire is thick",
+    "a bulb is switched off",
+    "the fuse is removed"
+   ],
+   "correct_index": 0,
+   "explanation": "The resistance falls and the current rises sharply.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The magnetic field lines of a bar magnet outside it run from:",
+   "options": [
+    "north pole to south pole",
+    "south pole to north pole",
+    "the middle to both ends",
+    "one end to the sky"
+   ],
+   "correct_index": 0,
+   "explanation": "Inside the magnet they run from south to north.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A 4 Ω and a 12 Ω resistor in series are joined to 8 V. The potential difference across the 12 Ω resistor is:",
+   "options": [
+    "6 V",
+    "2 V",
+    "8 V",
+    "4 V"
+   ],
+   "correct_index": 0,
+   "explanation": "I = 0.5 A and 0.5 × 12.",
+   "difficulty": "hard"
+  }
+ ]
+}

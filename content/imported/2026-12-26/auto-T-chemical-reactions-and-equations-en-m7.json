@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "science",
+ "topicId": "chemical-reactions-and-equations",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Magnesium ribbon burns in air with a dazzling white flame to form:",
+   "options": [
+    "magnesium oxide",
+    "magnesium chloride",
+    "magnesium carbonate",
+    "magnesium hydroxide"
+   ],
+   "correct_index": 0,
+   "explanation": "The product is a white powder.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The magnesium ribbon is cleaned with sandpaper before burning to remove:",
+   "options": [
+    "the oxide layer",
+    "water drops",
+    "grease from the hand only",
+    "carbon"
+   ],
+   "correct_index": 0,
+   "explanation": "The layer stops the metal from burning well.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Heating lead nitrate gives brown fumes of:",
+   "options": [
+    "nitrogen dioxide",
+    "nitrogen",
+    "sulphur dioxide",
+    "bromine"
+   ],
+   "correct_index": 0,
+   "explanation": "2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂; it is a decomposition.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Silver chloride turns grey in sunlight. This reaction is used in:",
+   "options": [
+    "black and white photography",
+    "making soap",
+    "purifying water",
+    "electroplating"
+   ],
+   "correct_index": 0,
+   "explanation": "Light decomposes AgCl into silver and chlorine.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An iron nail kept in copper sulphate solution gets a brown coating, and the solution becomes:",
+   "options": [
+    "light green",
+    "deep blue",
+    "colourless",
+    "yellow"
+   ],
+   "correct_index": 0,
+   "explanation": "Iron sulphate forms by displacement.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In the electrolysis of water the ratio of volumes of hydrogen and oxygen is:",
+   "options": [
+    "2 : 1",
+    "1 : 2",
+    "1 : 1",
+    "8 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "2H₂O → 2H₂ + O₂.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Oily food kept long smells bad because of:",
+   "options": [
+    "rancidity",
+    "corrosion",
+    "displacement",
+    "neutralisation"
+   ],
+   "correct_index": 0,
+   "explanation": "Fats and oils get oxidised.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Chips are packed with nitrogen gas to:",
+   "options": [
+    "prevent oxidation",
+    "add taste",
+    "make them heavier",
+    "cook them"
+   ],
+   "correct_index": 0,
+   "explanation": "Nitrogen is not reactive.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Barium chloride and sodium sulphate solutions react to give a white precipitate of:",
+   "options": [
+    "barium sulphate",
+    "sodium chloride",
+    "barium oxide",
+    "sodium sulphide"
+   ],
+   "correct_index": 0,
+   "explanation": "Ions are exchanged: a double displacement reaction.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The green coating on old copper vessels is mainly:",
+   "options": [
+    "basic copper carbonate",
+    "copper oxide",
+    "copper sulphide",
+    "copper nitrate"
+   ],
+   "correct_index": 0,
+   "explanation": "Moist CO₂ in air acts on copper.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the reaction MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂, the substance reduced is:",
+   "options": [
+    "MnO₂",
+    "HCl",
+    "H₂O",
+    "Cl₂"
+   ],
+   "correct_index": 0,
+   "explanation": "MnO₂ loses oxygen; HCl is oxidised to Cl₂.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Respiration is an exothermic reaction because it:",
+   "options": [
+    "releases energy",
+    "absorbs energy",
+    "needs sunlight",
+    "makes glucose"
+   ],
+   "correct_index": 0,
+   "explanation": "Glucose combines with oxygen in our cells.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fe + H₂O → Fe₃O₄ + H₂ is balanced with coefficients:",
+   "options": [
+    "3, 4, 1, 4",
+    "1, 4, 1, 4",
+    "3, 2, 1, 2",
+    "3, 4, 1, 2"
+   ],
+   "correct_index": 0,
+   "explanation": "3Fe + 4H₂O → Fe₃O₄ + 4H₂.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Quicklime added to water gives slaked lime with a lot of heat. This is a:",
+   "options": [
+    "combination reaction",
+    "decomposition reaction",
+    "displacement reaction",
+    "double displacement reaction"
+   ],
+   "correct_index": 0,
+   "explanation": "CaO + H₂O → Ca(OH)₂.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which change is NOT a sign of a chemical reaction?",
+   "options": [
+    "change of shape only",
+    "change of colour",
+    "evolution of a gas",
+    "formation of a precipitate"
+   ],
+   "correct_index": 0,
+   "explanation": "Bending a wire makes no new substance.",
+   "difficulty": "hard"
+  }
+ ]
+}

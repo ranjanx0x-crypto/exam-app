@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "science",
+ "topicId": "light-human-eye-and-the-colourful-world",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The angle of incidence is 35°. The angle of reflection is:",
+   "options": [
+    "35°",
+    "55°",
+    "70°",
+    "90°"
+   ],
+   "correct_index": 0,
+   "explanation": "The two angles are equal.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An object 5 cm high is 25 cm from a converging lens of focal length 10 cm. The image height is about:",
+   "options": [
+    "3.3 cm",
+    "5 cm",
+    "7.5 cm",
+    "1.7 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "v = 50/3 cm and m = 2/3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Rear-view mirrors of vehicles are convex because they:",
+   "options": [
+    "give an erect image and a wide view",
+    "enlarge the traffic",
+    "make real images",
+    "focus sunlight"
+   ],
+   "correct_index": 0,
+   "explanation": "The image is also smaller.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A concave mirror of radius of curvature 30 cm has an object 10 cm from it. The image is:",
+   "options": [
+    "virtual and 3 times as large",
+    "real and 3 times as large",
+    "virtual and half as large",
+    "real and equal in size"
+   ],
+   "correct_index": 0,
+   "explanation": "f = −15 cm gives v = +30 cm.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The SI unit of the power of a lens is:",
+   "options": [
+    "dioptre",
+    "metre",
+    "watt",
+    "joule"
+   ],
+   "correct_index": 0,
+   "explanation": "P = 1/f with f in metres.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The far point of a short-sighted person is 80 cm. The lens needed has power:",
+   "options": [
+    "−1.25 D",
+    "+1.25 D",
+    "−0.8 D",
+    "−2.5 D"
+   ],
+   "correct_index": 0,
+   "explanation": "f = −0.8 m.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The least distance of distinct vision for a normal young adult is about:",
+   "options": [
+    "25 cm",
+    "2.5 cm",
+    "50 cm",
+    "100 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "It is called the near point of the eye.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The colour that bends the most when white light passes through a prism is:",
+   "options": [
+    "violet",
+    "red",
+    "yellow",
+    "green"
+   ],
+   "correct_index": 0,
+   "explanation": "Red bends the least.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Danger signal lights are red because red light:",
+   "options": [
+    "is scattered the least by fog or smoke",
+    "travels faster in air than others",
+    "has the shortest wavelength",
+    "is brighter than white"
+   ],
+   "correct_index": 0,
+   "explanation": "It has the longest visible wavelength.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The refractive indices of water and glass are 4/3 and 3/2. The index of glass with respect to water is:",
+   "options": [
+    "9/8",
+    "8/9",
+    "2",
+    "1/6"
+   ],
+   "correct_index": 0,
+   "explanation": "(3/2)/(4/3).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The amount of light entering the eye is controlled by the:",
+   "options": [
+    "iris",
+    "retina",
+    "cornea",
+    "optic nerve"
+   ],
+   "correct_index": 0,
+   "explanation": "It changes the size of the pupil.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A ray of light parallel to the principal axis of a concave mirror, after reflection, passes through:",
+   "options": [
+    "the focus",
+    "the centre of curvature",
+    "the pole",
+    "infinity"
+   ],
+   "correct_index": 0,
+   "explanation": "A ray through the centre of curvature goes back along its path.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The clouding of the eye lens in old age is called:",
+   "options": [
+    "cataract",
+    "myopia",
+    "presbyopia",
+    "hypermetropia"
+   ],
+   "correct_index": 0,
+   "explanation": "It is treated by surgery.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Advance sunrise and delayed sunset make the day longer by about:",
+   "options": [
+    "4 minutes",
+    "2 minutes",
+    "8 minutes",
+    "20 minutes"
+   ],
+   "correct_index": 0,
+   "explanation": "About 2 minutes at each end.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Light enters from glass into air obliquely. It bends:",
+   "options": [
+    "away from the normal",
+    "towards the normal",
+    "along the normal",
+    "not at all"
+   ],
+   "correct_index": 0,
+   "explanation": "Light is faster in air.",
+   "difficulty": "medium"
+  }
+ ]
+}

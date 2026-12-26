@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "science",
+ "topicId": "acids-bases-and-salts",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which gas is set free when a dilute acid acts on zinc?",
+   "options": [
+    "hydrogen",
+    "oxygen",
+    "carbon dioxide",
+    "chlorine"
+   ],
+   "correct_index": 0,
+   "explanation": "It burns with a pop sound.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Phenolphthalein in sodium hydroxide solution turns:",
+   "options": [
+    "pink",
+    "colourless",
+    "yellow",
+    "blue"
+   ],
+   "correct_index": 0,
+   "explanation": "It is colourless in acids.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "10 mL of an NaOH solution is neutralised by 8 mL of an HCl solution. 20 mL of the NaOH solution needs how much of the same HCl?",
+   "options": [
+    "16 mL",
+    "8 mL",
+    "4 mL",
+    "20 mL"
+   ],
+   "correct_index": 0,
+   "explanation": "Twice the base needs twice the acid.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bee stings give relief when rubbed with baking soda because the sting contains:",
+   "options": [
+    "an acid",
+    "a base",
+    "a salt",
+    "an alcohol"
+   ],
+   "correct_index": 0,
+   "explanation": "A mild base neutralises it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "While diluting concentrated sulphuric acid, one should:",
+   "options": [
+    "add acid slowly to water with stirring",
+    "add water quickly to acid",
+    "mix equal parts at once",
+    "heat the acid first"
+   ],
+   "correct_index": 0,
+   "explanation": "The heat given out can splash the mixture.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The chemical name of baking soda is:",
+   "options": [
+    "sodium hydrogencarbonate",
+    "sodium carbonate",
+    "sodium chloride",
+    "calcium sulphate"
+   ],
+   "correct_index": 0,
+   "explanation": "Its formula is NaHCO₃.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The pH values of four solutions are 1, 5, 8 and 13. The one most suitable for a stomach upset with acidity is:",
+   "options": [
+    "pH 8",
+    "pH 13",
+    "pH 5",
+    "pH 1"
+   ],
+   "correct_index": 0,
+   "explanation": "A mild base is safe; pH 13 would burn.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Tooth decay starts when the pH of the mouth falls below:",
+   "options": [
+    "5.5",
+    "7",
+    "8.5",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "Acid then attacks the enamel.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bleaching powder is made by the action of chlorine on dry:",
+   "options": [
+    "slaked lime",
+    "quicklime",
+    "limestone",
+    "gypsum"
+   ],
+   "correct_index": 0,
+   "explanation": "Ca(OH)₂ + Cl₂ gives the bleaching compound and water.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The acid present in ant sting is:",
+   "options": [
+    "methanoic acid",
+    "citric acid",
+    "lactic acid",
+    "oxalic acid"
+   ],
+   "correct_index": 0,
+   "explanation": "It is also called formic acid.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Sodium hydrogencarbonate on heating gives sodium carbonate, water and:",
+   "options": [
+    "carbon dioxide",
+    "oxygen",
+    "hydrogen",
+    "carbon monoxide"
+   ],
+   "correct_index": 0,
+   "explanation": "This gas makes cakes rise.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Curd should not be kept in brass vessels because its acid:",
+   "options": [
+    "reacts with the metal to form harmful salts",
+    "makes the vessel shine",
+    "turns the curd into milk",
+    "cools the vessel"
+   ],
+   "correct_index": 0,
+   "explanation": "Sour foods attack brass and copper.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Plaster of Paris is made by heating gypsum at:",
+   "options": [
+    "373 K",
+    "273 K",
+    "573 K",
+    "1,073 K"
+   ],
+   "correct_index": 0,
+   "explanation": "It loses part of its water of crystallisation.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A salt formed from a strong acid and a strong base has pH:",
+   "options": [
+    "7",
+    "below 7",
+    "above 7",
+    "14"
+   ],
+   "correct_index": 0,
+   "explanation": "Sodium chloride is an example.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Acids conduct electricity in water because they:",
+   "options": [
+    "form ions",
+    "have free metal atoms",
+    "give out light",
+    "remove water"
+   ],
+   "correct_index": 0,
+   "explanation": "H₃O⁺ ions carry the current.",
+   "difficulty": "hard"
+  }
+ ]
+}

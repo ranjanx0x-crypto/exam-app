@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.12.29 — 2026-12-26 — Scheduled fill, part 3: 139 more sets
+- English + Odia: IBPS PO 14 + 14, CHSE 14 + 13, CBSE 12 11 + 11, CUET 11 + 11, JEE 9 + 9, NEET 9 + 9, OJEE 2 + 2. Every topic in the 11 exams, except current affairs and textbook lessons, now has at least two sets per language.
+- Third sets: organic, physical and coordination chemistry and biomolecules, shared by CHSE, CBSE 12, CUET, NEET and JEE where the topic exists; electrochemistry and biochemistry also in OJEE.
+- Stopped because Firestore answered "Quota exceeded" (429), most likely the free daily limit. Three finished sets wait in `content/inbox/` on the owner's PC (haloalkanes: CHSE Odia, CUET English and Odia); the next import publishes them.
+- Still missing to 3 sets per topic and language: 777 (CHSE 99, CUET 98, OJEE 92, CBSE 10 90, JEE 78, NEET 68, SSC CGL 66, CBSE 12 56, CHSL 50, IBPS PO 46, RRB NTPC 34), plus 68 for topics that stay empty.
+- Checked: calculated answers by script where a formula was given, the rest by reasoning while writing. No facts were looked up online and there was no second reading.
+
 ## 0.12.28 — 2026-12-26 — Scheduled fill, part 2: 64 more sets
 - Per language, English and Odia: JEE 9, NEET 9, OJEE 14. JEE, NEET and OJEE now have at least two sets in every topic; motion, laws of motion, thermodynamics and atomic structure have three in JEE and NEET.
 - Checked like part 1: calculations by script, the rest by reasoning. No online look-ups, no second reading.

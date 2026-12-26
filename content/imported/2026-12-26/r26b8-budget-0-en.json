@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-12-examination",
+ "subjectId": "economics",
+ "topicId": "government-budget-and-the-economy",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The annual financial statement of the Government of India is laid under Article",
+   "options": [
+    "110",
+    "280",
+    "112",
+    "360"
+   ],
+   "correct_index": 2,
+   "explanation": "Article 112 requires a statement of estimated receipts and expenditure for each financial year.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which is a direct tax?",
+   "options": [
+    "Income tax",
+    "GST",
+    "Customs duty",
+    "Excise duty on petrol"
+   ],
+   "correct_index": 0,
+   "explanation": "Its burden falls on the person who pays it, while the burden of indirect taxes can be shifted.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which is a capital receipt of the government?",
+   "options": [
+    "Dividends from public enterprises",
+    "Fees and fines",
+    "Corporation tax",
+    "Proceeds of disinvestment"
+   ],
+   "correct_index": 3,
+   "explanation": "Disinvestment reduces the government's assets, so it is a capital receipt.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Total expenditure is ₹900 crore, revenue receipts ₹600 crore and non-debt capital receipts ₹50 crore. Fiscal deficit is",
+   "options": [
+    "₹300 crore",
+    "₹250 crore",
+    "₹350 crore",
+    "₹850 crore"
+   ],
+   "correct_index": 1,
+   "explanation": "Fiscal deficit = 900 - 600 - 50 = 250.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If fiscal deficit is ₹250 crore and interest payments are ₹90 crore, the primary deficit is",
+   "options": [
+    "₹340 crore",
+    "₹160 crore",
+    "₹90 crore",
+    "₹250 crore"
+   ],
+   "correct_index": 1,
+   "explanation": "Primary deficit = fiscal deficit - interest payments = 250 - 90 = 160.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fiscal deficit shows the government's need for",
+   "options": [
+    "taxation",
+    "disinvestment",
+    "grants",
+    "borrowing"
+   ],
+   "correct_index": 3,
+   "explanation": "It is the excess of total expenditure over receipts other than borrowings.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which is an example of capital expenditure?",
+   "options": [
+    "Construction of a highway",
+    "Payment of salaries",
+    "Interest on public debt",
+    "Subsidy on fertiliser"
+   ],
+   "correct_index": 0,
+   "explanation": "It creates a physical asset; the other three neither create assets nor reduce liabilities.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Revenue deficit implies that the government is",
+   "options": [
+    "saving out of its revenue",
+    "building more assets than planned",
+    "using borrowed funds for its current consumption",
+    "free from debt"
+   ],
+   "correct_index": 2,
+   "explanation": "Revenue expenditure exceeds revenue receipts, so the gap is met by borrowing or selling assets.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Can the primary deficit be zero while the fiscal deficit is positive?",
+   "options": [
+    "No, both must be equal",
+    "Yes, when there are no interest payments",
+    "No, a zero primary deficit means a surplus",
+    "Yes, when all borrowing goes to pay interest"
+   ],
+   "correct_index": 3,
+   "explanation": "Zero primary deficit means fiscal deficit equals interest payments on past loans.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Goods such as national defence, which are non-rival and non-excludable, are",
+   "options": [
+    "private goods",
+    "public goods",
+    "inferior goods",
+    "Giffen goods"
+   ],
+   "correct_index": 1,
+   "explanation": "One person's use does not reduce another's and nobody can be kept out, so the market will not supply them.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Taxing the rich at higher rates and spending on the poor serves which budget objective?",
+   "options": [
+    "Economic stability",
+    "Management of public enterprises",
+    "Redistribution of income",
+    "Allocation of foreign exchange"
+   ],
+   "correct_index": 2,
+   "explanation": "A progressive tax with welfare spending narrows inequality of income.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Revenue receipts are ₹500 cr, capital receipts ₹220 cr (borrowings ₹170 cr), revenue expenditure ₹580 cr and capital expenditure ₹140 cr. Which pair gives the revenue and fiscal deficits?",
+   "options": [
+    "₹80 cr and ₹170 cr",
+    "₹80 cr and ₹220 cr",
+    "₹0 and ₹170 cr",
+    "₹140 cr and ₹50 cr"
+   ],
+   "correct_index": 0,
+   "explanation": "Revenue deficit = 580 - 500 = 80; fiscal deficit equals borrowings = 720 - 500 - 50 = 170.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Recovery of loans by the central government from a state is",
+   "options": [
+    "a revenue receipt",
+    "a capital receipt",
+    "a tax receipt",
+    "revenue expenditure"
+   ],
+   "correct_index": 1,
+   "explanation": "It reduces a financial asset of the government.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "During a recession, the budget best suited to raise aggregate demand is a",
+   "options": [
+    "surplus budget",
+    "balanced budget with lower spending",
+    "deficit budget",
+    "zero-tax, zero-spending budget"
+   ],
+   "correct_index": 2,
+   "explanation": "Government spending above revenue adds net demand to the economy.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The financial year of the Government of India runs from",
+   "options": [
+    "1 April to 31 March",
+    "1 January to 31 December",
+    "1 July to 30 June",
+    "1 March to 28 February"
+   ],
+   "correct_index": 0,
+   "explanation": "The Union Budget is prepared for this twelve-month period.",
+   "difficulty": "easy"
+  }
+ ]
+}

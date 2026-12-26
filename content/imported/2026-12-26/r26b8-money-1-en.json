@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "economics",
+ "topicId": "money-and-banking",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Money solves the problem of 'double coincidence of wants' through its function as a",
+   "options": [
+    "store of value",
+    "standard of deferred payment",
+    "medium of exchange",
+    "unit of account"
+   ],
+   "correct_index": 2,
+   "explanation": "Goods are sold for money and money buys other goods, so wants need not match directly.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "M1 in India includes",
+   "options": [
+    "currency with the public, demand deposits and other deposits with the RBI",
+    "currency and all time deposits",
+    "only notes issued by the RBI",
+    "deposits of the government with the RBI"
+   ],
+   "correct_index": 0,
+   "explanation": "M1 = CU + DD + OD; adding time deposits gives M3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the reserve ratio (LRR) is 20% and initial deposits are ₹10,000, total deposits created are",
+   "options": [
+    "₹20,000",
+    "₹2,000",
+    "₹12,000",
+    "₹50,000"
+   ],
+   "correct_index": 3,
+   "explanation": "The money multiplier is 1/0.2 = 5, so deposits = 5 × 10,000 = 50,000.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The sole authority to issue currency notes of ₹2 and above in India is the",
+   "options": [
+    "Ministry of Finance",
+    "Reserve Bank of India",
+    "State Bank of India",
+    "NITI Aayog"
+   ],
+   "correct_index": 1,
+   "explanation": "One-rupee notes and all coins are issued by the Government of India, though the RBI puts them into circulation.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The RBI acts as 'lender of last resort' when it",
+   "options": [
+    "lends to farmers directly",
+    "lends to banks facing a shortage of funds",
+    "prints notes for the public",
+    "lends to foreign governments"
+   ],
+   "correct_index": 1,
+   "explanation": "This function saves sound banks from failure when they cannot raise funds elsewhere.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the public decides to hold more cash and deposit less in banks, the credit creating power of banks will",
+   "options": [
+    "rise",
+    "stay the same",
+    "become infinite",
+    "fall"
+   ],
+   "correct_index": 3,
+   "explanation": "Less deposits mean smaller reserves on which loans can be built, so the money multiplier falls.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An increase in the margin requirement on loans will",
+   "options": [
+    "reduce credit",
+    "increase credit",
+    "leave credit unchanged",
+    "increase bank deposits only"
+   ],
+   "correct_index": 0,
+   "explanation": "A bigger margin means a smaller loan against the same security, so it checks borrowing for a chosen purpose.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which account is payable on demand and usually earns no interest?",
+   "options": [
+    "Fixed deposit account",
+    "Recurring deposit account",
+    "Current account",
+    "Public provident fund account"
+   ],
+   "correct_index": 2,
+   "explanation": "Current accounts suit business firms that make many payments, with cheque and overdraft facilities.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "High-powered money consists of",
+   "options": [
+    "time deposits of the public",
+    "credit cards and cheques",
+    "loans given by commercial banks",
+    "currency held by the public and reserves of banks"
+   ],
+   "correct_index": 3,
+   "explanation": "It is the monetary liability of the RBI, on which the banking system builds deposits.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The central bank raises the reserve ratio from 10% to 12.5%. With primary deposits of ₹2,000 crore, total deposits fall by",
+   "options": [
+    "₹2,000 crore",
+    "₹4,000 crore",
+    "₹16,000 crore",
+    "₹500 crore"
+   ],
+   "correct_index": 1,
+   "explanation": "They fall from 2,000 × 10 = 20,000 to 2,000 × 8 = 16,000, a drop of 4,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which is a qualitative (selective) credit control measure?",
+   "options": [
+    "Bank rate",
+    "Cash reserve ratio",
+    "Moral suasion",
+    "Open market operations"
+   ],
+   "correct_index": 2,
+   "explanation": "Moral suasion guides the direction of credit; the other three act on its total quantity.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which feature makes a commercial bank different from a central bank?",
+   "options": [
+    "It accepts deposits from the general public for profit",
+    "It issues currency",
+    "It keeps the nation's foreign exchange reserves",
+    "It acts as banker to the government"
+   ],
+   "correct_index": 0,
+   "explanation": "The central bank does not deal directly with the public or aim at profit.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Paying the rent of a house for the next five years in agreed money instalments uses money as",
+   "options": [
+    "a medium of exchange only",
+    "a standard of deferred payments",
+    "a store of value only",
+    "fiat money"
+   ],
+   "correct_index": 1,
+   "explanation": "Money keeps fairly stable value and general acceptance, so future obligations can be fixed in it.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A bank's demand deposits are not legal tender because",
+   "options": [
+    "they cannot be withdrawn",
+    "they earn interest",
+    "a person may lawfully refuse payment by cheque",
+    "they are issued by the government"
+   ],
+   "correct_index": 2,
+   "explanation": "Only notes and coins must be accepted by law; bank deposits are fiduciary money based on trust.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which is the main source of a commercial bank's income?",
+   "options": [
+    "Interest on loans",
+    "Interest paid on deposits",
+    "Cash reserve with the RBI",
+    "Rent of its branches"
+   ],
+   "correct_index": 0,
+   "explanation": "Banks lend at a higher rate than they pay on deposits; the difference is their spread.",
+   "difficulty": "easy"
+  }
+ ]
+}

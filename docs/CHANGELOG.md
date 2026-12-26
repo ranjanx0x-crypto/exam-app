@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.12.27 — 2026-12-26 — SSC, railway and bank exams: 180 more sets
+- English and Odia: IBPS PO 70 sets, SSC CGL 46, RRB NTPC 34, CHSL 30. CGL statistics and all NTPC topics except current affairs now have at least 2 sets.
+- IBPS PO reasoning and data interpretation sets were made and solved by script (each puzzle has exactly one solution). Maths and English sets are shared between exams where the topic matches.
+- Still missing to 3 sets per topic and language: 254 (IBPS PO 80, SSC CGL 72, CHSL 56, RRB NTPC 46), 20 of them current affairs.
+- Checked: calculated answers by script. English, general awareness and statement questions only while writing: no facts were looked up online and there was no second reading.
+
 ## 0.12.26 — 2026-12-26 — CHSE, CBSE 12 and CUET: 104 more second sets
 - English and Odia: CUET 58 (economics, accountancy, aptitude, English), CHSE 24 (information technology, English), CBSE 12 22 (economics, English).
 - The scheduled run wrote economics for CBSE 12 and CUET at the same time, so those shared topics now have three sets with some near-repeat questions, not yet cleaned up.

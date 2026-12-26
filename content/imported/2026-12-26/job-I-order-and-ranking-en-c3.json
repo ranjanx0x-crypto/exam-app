@@ -127,15 +127,15 @@
    "difficulty": "hard"
   },
   {
-   "text": "Jatin is exactly in the middle of a row and is 9th from both ends. How many people are in the row?",
+   "text": "Eleven people stand on each side of Lalit in a row. How many people are in the row?",
    "options": [
-    "17",
-    "18",
-    "19",
-    "15"
+    "23",
+    "22",
+    "21",
+    "24"
    ],
    "correct_index": 0,
-   "explanation": "9 + 9 − 1 = 17.",
+   "explanation": "11 + 1 + 11 = 23.",
    "difficulty": "easy"
   },
   {

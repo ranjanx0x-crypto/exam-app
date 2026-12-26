@@ -1,18 +1,175 @@
-{ "kind": "set", "examId": "odisha-civil-services-examination-ocs", "subjectId": "economy", "topicId": "agriculture-and-industry", "language": "en", "difficulty": "hard",
+{
+  "kind": "set",
+  "examId": "odisha-civil-services-examination-ocs",
+  "subjectId": "economy",
+  "topicId": "agriculture-and-industry",
+  "language": "en",
+  "difficulty": "hard",
   "questions": [
-    { "text": "Which of these is a rabi crop?", "options": ["Mustard", "Cotton", "Soybean", "Rice (main crop)"], "correct_index": 0, "explanation": "Rabi crops are sown in October-November and harvested in spring: wheat, mustard, gram. The others are kharif crops." },
-    { "text": "Minimum Support Prices are recommended by the:", "options": ["Commission for Agricultural Costs and Prices", "Food Corporation of India", "NABARD", "NITI Aayog"], "correct_index": 0, "explanation": "The CCEA announces MSPs on the CACP's advice; the FCI handles procurement and storage." },
-    { "text": "Under PM-KISAN, eligible farmer families receive:", "options": ["Rs 6,000 a year in three equal instalments", "Rs 12,000 a year in two instalments", "Rs 2,000 a month", "Rs 10,000 a year as crop insurance"], "correct_index": 0, "explanation": "The money is paid by direct benefit transfer, Rs 2,000 every four months." },
-    { "text": "Operation Flood (the White Revolution) was led by:", "options": ["Verghese Kurien through the NDDB", "M.S. Swaminathan through ICAR", "Norman Borlaug through CIMMYT", "C. Subramaniam through FCI"], "correct_index": 0, "explanation": "It spread the Anand pattern of dairy co-operatives across India." },
-    { "text": "Which 'revolution' is wrongly matched?", "options": ["Silver revolution: fisheries", "Yellow revolution: oilseeds", "Blue revolution: fisheries", "Golden revolution: horticulture"], "correct_index": 0, "explanation": "The silver revolution refers to egg and poultry production." },
-    { "text": "In the Index of Eight Core Industries, which industry has the largest weight?", "options": ["Refinery products", "Electricity", "Steel", "Coal"], "correct_index": 0, "explanation": "Refinery products weigh about 28%, ahead of electricity (about 20%) and steel (about 18%)." },
-    { "text": "The Rourkela Steel Plant was set up with the help of:", "options": ["West Germany", "The Soviet Union", "The United Kingdom", "Japan"], "correct_index": 0, "explanation": "Bhilai was built with Soviet help and Durgapur with British help, all during the Second Plan." },
-    { "text": "The National Food Security Act, 2013 covers up to:", "options": ["75% of the rural and 50% of the urban population", "50% of the rural and 75% of the urban population", "All BPL households only", "67% of the rural and 67% of the urban population"], "correct_index": 0, "explanation": "That works out to about two-thirds of the population overall, at 5 kg of grain per person per month." },
-    { "text": "In the Agricultural Census, a 'marginal' holding is one of:", "options": ["Less than 1 hectare", "1-2 hectares", "2-4 hectares", "Less than 0.5 hectare"], "correct_index": 0, "explanation": "Small holdings are 1-2 ha and semi-medium 2-4 ha; marginal holdings are the large majority." },
-    { "text": "The Hirakud Dam is built across the:", "options": ["Mahanadi, near Sambalpur", "Brahmani, near Rengali", "Baitarani, near Keonjhar", "Indravati, near Nabarangpur"], "correct_index": 0, "explanation": "Hirakud is among the longest earthen dams in the world. Rengali is on the Brahmani." },
-    { "text": "e-NAM, the online trading platform for agricultural produce, was launched in:", "options": ["2016", "2010", "2019", "2005"], "correct_index": 0, "explanation": "It links APMC mandis into a single national market." },
-    { "text": "The Soil Health Card scheme, launched in 2015, gives farmers:", "options": ["Crop-wise advice on nutrients and fertiliser based on soil tests", "Free fertiliser every season", "Insurance against soil erosion", "Loans for buying land"], "correct_index": 0, "explanation": "Cards report 12 parameters, such as N, P, K and pH." },
-    { "text": "The Production Linked Incentive (PLI) schemes, launched from 2020, give incentives based on:", "options": ["Additional sales of goods made in India", "The number of workers hired", "Export of raw materials", "Land bought for factories"], "correct_index": 0, "explanation": "They cover sectors such as mobile phones, pharma, auto and solar modules." },
-    { "text": "Which of these central public sector enterprises has Maharatna status?", "options": ["NTPC", "NALCO", "Pawan Hans", "Mishra Dhatu Nigam"], "correct_index": 0, "explanation": "NALCO is a Navratna, and Pawan Hans and Mishra Dhatu Nigam are Miniratnas." },
-    { "text": "The 'Make in India' initiative was launched in:", "options": ["September 2014", "January 2016", "July 2015", "August 2019"], "correct_index": 0, "explanation": "Startup India came in January 2016 and Digital India in July 2015." }
-  ] }
+    {
+      "text": "Which of these is a rabi crop?",
+      "options": [
+        "Mustard",
+        "Cotton",
+        "Soybean",
+        "Rice (main crop)"
+      ],
+      "correct_index": 0,
+      "explanation": "Rabi crops are sown in October-November and harvested in spring: wheat, mustard, gram. The others are kharif crops."
+    },
+    {
+      "text": "Minimum Support Prices are recommended by the:",
+      "options": [
+        "Commission for Agricultural Costs and Prices",
+        "Food Corporation of India",
+        "NABARD",
+        "NITI Aayog"
+      ],
+      "correct_index": 0,
+      "explanation": "The CCEA announces MSPs on the CACP's advice; the FCI handles procurement and storage."
+    },
+    {
+      "text": "Under PM-KISAN, eligible farmer families receive:",
+      "options": [
+        "Rs 6,000 a year in three equal instalments",
+        "Rs 12,000 a year in two instalments",
+        "Rs 2,000 a month",
+        "Rs 10,000 a year as crop insurance"
+      ],
+      "correct_index": 0,
+      "explanation": "The money is paid by direct benefit transfer, Rs 2,000 every four months."
+    },
+    {
+      "text": "Operation Flood (the White Revolution) was led by:",
+      "options": [
+        "Verghese Kurien through the NDDB",
+        "M.S. Swaminathan through ICAR",
+        "Norman Borlaug through CIMMYT",
+        "C. Subramaniam through FCI"
+      ],
+      "correct_index": 0,
+      "explanation": "It spread the Anand pattern of dairy co-operatives across India."
+    },
+    {
+      "text": "Which 'revolution' is wrongly matched?",
+      "options": [
+        "Silver revolution: fisheries",
+        "Yellow revolution: oilseeds",
+        "Blue revolution: fisheries",
+        "Golden revolution: horticulture"
+      ],
+      "correct_index": 0,
+      "explanation": "The silver revolution refers to egg and poultry production."
+    },
+    {
+      "text": "In the Index of Eight Core Industries (base 2011-12), which industry had the largest weight?",
+      "options": [
+        "Refinery products",
+        "Electricity",
+        "Steel",
+        "Coal"
+      ],
+      "correct_index": 0,
+      "explanation": "Refinery products weighed about 28%, ahead of electricity (about 20%). In the 2022-23 base series, released in July 2026, electricity is the largest (about 31%)."
+    },
+    {
+      "text": "The Rourkela Steel Plant was set up with the help of:",
+      "options": [
+        "West Germany",
+        "The Soviet Union",
+        "The United Kingdom",
+        "Japan"
+      ],
+      "correct_index": 0,
+      "explanation": "Bhilai was built with Soviet help and Durgapur with British help, all during the Second Plan."
+    },
+    {
+      "text": "The National Food Security Act, 2013 covers up to:",
+      "options": [
+        "75% of the rural and 50% of the urban population",
+        "50% of the rural and 75% of the urban population",
+        "All BPL households only",
+        "67% of the rural and 67% of the urban population"
+      ],
+      "correct_index": 0,
+      "explanation": "That works out to about two-thirds of the population overall, at 5 kg of grain per person per month."
+    },
+    {
+      "text": "In the Agricultural Census, a 'marginal' holding is one of:",
+      "options": [
+        "Less than 1 hectare",
+        "1-2 hectares",
+        "2-4 hectares",
+        "Less than 0.5 hectare"
+      ],
+      "correct_index": 0,
+      "explanation": "Small holdings are 1-2 ha and semi-medium 2-4 ha; marginal holdings are the large majority."
+    },
+    {
+      "text": "The Hirakud Dam is built across the:",
+      "options": [
+        "Mahanadi, near Sambalpur",
+        "Brahmani, near Rengali",
+        "Baitarani, near Keonjhar",
+        "Indravati, near Nabarangpur"
+      ],
+      "correct_index": 0,
+      "explanation": "Hirakud is among the longest earthen dams in the world. Rengali is on the Brahmani."
+    },
+    {
+      "text": "e-NAM, the online trading platform for agricultural produce, was launched in:",
+      "options": [
+        "2016",
+        "2010",
+        "2019",
+        "2005"
+      ],
+      "correct_index": 0,
+      "explanation": "It links APMC mandis into a single national market."
+    },
+    {
+      "text": "The Soil Health Card scheme, launched in 2015, gives farmers:",
+      "options": [
+        "Crop-wise advice on nutrients and fertiliser based on soil tests",
+        "Free fertiliser every season",
+        "Insurance against soil erosion",
+        "Loans for buying land"
+      ],
+      "correct_index": 0,
+      "explanation": "Cards report 12 parameters, such as N, P, K and pH."
+    },
+    {
+      "text": "The Production Linked Incentive (PLI) schemes, launched from 2020, give incentives based on:",
+      "options": [
+        "Additional sales of goods made in India",
+        "The number of workers hired",
+        "Export of raw materials",
+        "Land bought for factories"
+      ],
+      "correct_index": 0,
+      "explanation": "They cover sectors such as mobile phones, pharma, auto and solar modules."
+    },
+    {
+      "text": "Which of these central public sector enterprises has Maharatna status?",
+      "options": [
+        "NTPC",
+        "NALCO",
+        "Pawan Hans",
+        "Mishra Dhatu Nigam"
+      ],
+      "correct_index": 0,
+      "explanation": "NALCO is a Navratna, and Pawan Hans and Mishra Dhatu Nigam are Miniratnas."
+    },
+    {
+      "text": "The 'Make in India' initiative was launched in:",
+      "options": [
+        "September 2014",
+        "January 2016",
+        "July 2015",
+        "August 2019"
+      ],
+      "correct_index": 0,
+      "explanation": "Startup India came in January 2016 and Digital India in July 2015."
+    }
+  ]
+}

@@ -1,18 +1,175 @@
-{ "kind": "set", "examId": "odisha-civil-services-examination-ocs", "subjectId": "economy", "topicId": "economy-of-odisha", "language": "en", "difficulty": "hard",
+{
+  "kind": "set",
+  "examId": "odisha-civil-services-examination-ocs",
+  "subjectId": "economy",
+  "topicId": "economy-of-odisha",
+  "language": "en",
+  "difficulty": "hard",
   "questions": [
-    { "text": "The Sukinda valley in Jajpur district is famous for deposits of:", "options": ["Chromite", "Bauxite", "Manganese", "Coal"], "correct_index": 0, "explanation": "It holds almost all of India's chromite. Bauxite comes from Koraput and Kalahandi, and manganese from Keonjhar." },
-    { "text": "The Ib Valley coalfield lies mainly in:", "options": ["Jharsuguda and Sundargarh districts", "Angul district", "Koraput district", "Mayurbhanj district"], "correct_index": 0, "explanation": "The Talcher coalfield is in Angul. Both belong to Mahanadi Coalfields Ltd." },
-    { "text": "NALCO's alumina refinery is located at:", "options": ["Damanjodi (Koraput)", "Angul", "Hirakud", "Lanjigarh"], "correct_index": 0, "explanation": "NALCO's smelter is at Angul. Lanjigarh has Vedanta's refinery and Hirakud has Hindalco's smelter." },
-    { "text": "Indian Oil's Paradip refinery was commissioned in:", "options": ["2016", "2008", "2001", "2020"], "correct_index": 0, "explanation": "It is a 15 MMTPA refinery, dedicated to the nation in February 2016." },
-    { "text": "The Kalinganagar industrial complex, home to a major Tata Steel plant, is in:", "options": ["Jajpur district", "Sundargarh district", "Angul district", "Ganjam district"], "correct_index": 0, "explanation": "Rourkela (SAIL) is in Sundargarh and the Angul-Talcher belt holds aluminium and power plants." },
-    { "text": "Chilika Lake, together with Keoladeo, was among India's first Ramsar sites, designated in:", "options": ["1981", "1971", "1991", "2002"], "correct_index": 0, "explanation": "1971 is the year of the Ramsar Convention itself; India joined in 1981." },
-    { "text": "Dhamra Port is located in which district?", "options": ["Bhadrak", "Balasore", "Kendrapara", "Ganjam"], "correct_index": 0, "explanation": "Gopalpur port is in Ganjam and Paradip in Jagatsinghpur." },
-    { "text": "The headquarters of the East Coast Railway zone is at:", "options": ["Bhubaneswar", "Visakhapatnam", "Cuttack", "Khurda Road"], "correct_index": 0, "explanation": "Khurda Road is a division headquarters within the zone." },
-    { "text": "Kendu leaf, a major non-timber forest product of Odisha, is mainly used for:", "options": ["Wrapping bidis", "Making paper", "Making medicines", "Cattle fodder"], "correct_index": 0, "explanation": "The state nationalised the kendu leaf trade in 1973." },
-    { "text": "Kotpad handloom (GI-tagged) is known for its natural dye made from the roots of the:", "options": ["Aal (Indian madder) tree", "Indigo plant", "Turmeric plant", "Sal tree"], "correct_index": 0, "explanation": "Mirgan weavers of Koraput dye cotton with aal root to give its maroon-brown shades." },
-    { "text": "Pipili in Puri district is famous for:", "options": ["Appliqué work", "Silver filigree", "Stone carving", "Terracotta"], "correct_index": 0, "explanation": "Silver filigree (tarakasi) belongs to Cuttack and stone carving to Puri and Bhubaneswar." },
-    { "text": "The Rengali multipurpose dam is built across the:", "options": ["Brahmani", "Mahanadi", "Baitarani", "Subarnarekha"], "correct_index": 0, "explanation": "It is in Angul district. Hirakud is on the Mahanadi." },
-    { "text": "Odisha's coastline is roughly how long?", "options": ["480 km", "575 km", "1,000 km", "350 km"], "correct_index": 0, "explanation": "It is about 480-485 km long and spans six coastal districts from Balasore to Ganjam." },
-    { "text": "Silver filigree (tarakasi) work, which has a GI tag, is traditionally linked with:", "options": ["Cuttack", "Sambalpur", "Berhampur", "Baripada"], "correct_index": 0, "explanation": "Sambalpur is known for Ikat sarees and Berhampur for silk ('Berhampuri patta')." },
-    { "text": "In Odisha, the Ikat technique used in Sambalpuri textiles is locally called:", "options": ["Bandha", "Kantha", "Phulkari", "Bandhani"], "correct_index": 0, "explanation": "In bandha, the yarn is tie-dyed before weaving. Kantha comes from Bengal, Phulkari from Punjab and Bandhani from Gujarat and Rajasthan." }
-  ] }
+    {
+      "text": "The Sukinda valley in Jajpur district is famous for deposits of:",
+      "options": [
+        "Chromite",
+        "Bauxite",
+        "Manganese",
+        "Coal"
+      ],
+      "correct_index": 0,
+      "explanation": "It holds almost all of India's chromite. Bauxite comes from Koraput and Kalahandi, and manganese from Keonjhar."
+    },
+    {
+      "text": "The Ib Valley coalfield lies mainly in:",
+      "options": [
+        "Jharsuguda and Sundargarh districts",
+        "Angul district",
+        "Koraput district",
+        "Mayurbhanj district"
+      ],
+      "correct_index": 0,
+      "explanation": "The Talcher coalfield is in Angul. Both belong to Mahanadi Coalfields Ltd."
+    },
+    {
+      "text": "NALCO's alumina refinery is located at:",
+      "options": [
+        "Damanjodi (Koraput)",
+        "Angul",
+        "Hirakud",
+        "Lanjigarh"
+      ],
+      "correct_index": 0,
+      "explanation": "NALCO's smelter is at Angul. Lanjigarh has Vedanta's refinery and Hirakud has Hindalco's smelter."
+    },
+    {
+      "text": "Indian Oil's Paradip refinery was commissioned in:",
+      "options": [
+        "2016",
+        "2008",
+        "2001",
+        "2020"
+      ],
+      "correct_index": 0,
+      "explanation": "It is a 15 MMTPA refinery, dedicated to the nation in February 2016."
+    },
+    {
+      "text": "The Kalinganagar industrial complex, home to a major Tata Steel plant, is in:",
+      "options": [
+        "Jajpur district",
+        "Sundargarh district",
+        "Angul district",
+        "Ganjam district"
+      ],
+      "correct_index": 0,
+      "explanation": "Rourkela (SAIL) is in Sundargarh and the Angul-Talcher belt holds aluminium and power plants."
+    },
+    {
+      "text": "Chilika Lake, together with Keoladeo, was among India's first Ramsar sites, designated in:",
+      "options": [
+        "1981",
+        "1971",
+        "1991",
+        "2002"
+      ],
+      "correct_index": 0,
+      "explanation": "1971 is the year of the Ramsar Convention itself; India joined in 1981."
+    },
+    {
+      "text": "Dhamra Port is located in which district?",
+      "options": [
+        "Bhadrak",
+        "Balasore",
+        "Kendrapara",
+        "Ganjam"
+      ],
+      "correct_index": 0,
+      "explanation": "Gopalpur port is in Ganjam and Paradip in Jagatsinghpur."
+    },
+    {
+      "text": "The headquarters of the East Coast Railway zone is at:",
+      "options": [
+        "Bhubaneswar",
+        "Visakhapatnam",
+        "Cuttack",
+        "Khurda Road"
+      ],
+      "correct_index": 0,
+      "explanation": "Khurda Road is a division headquarters within the zone."
+    },
+    {
+      "text": "Kendu leaf, a major non-timber forest product of Odisha, is mainly used for:",
+      "options": [
+        "Wrapping bidis",
+        "Making paper",
+        "Making medicines",
+        "Cattle fodder"
+      ],
+      "correct_index": 0,
+      "explanation": "The state nationalised the kendu leaf trade in 1973."
+    },
+    {
+      "text": "Kotpad handloom (GI-tagged) is known for its natural dye made from the roots of the:",
+      "options": [
+        "Aal (Indian madder) tree",
+        "Indigo plant",
+        "Turmeric plant",
+        "Sal tree"
+      ],
+      "correct_index": 0,
+      "explanation": "Mirgan weavers of Koraput dye cotton with aal root to give its maroon-brown shades."
+    },
+    {
+      "text": "Pipili in Puri district is famous for:",
+      "options": [
+        "Appliqué work",
+        "Silver filigree",
+        "Stone carving",
+        "Terracotta"
+      ],
+      "correct_index": 0,
+      "explanation": "Silver filigree (tarakasi) belongs to Cuttack and stone carving to Puri and Bhubaneswar."
+    },
+    {
+      "text": "The Rengali multipurpose dam is built across the:",
+      "options": [
+        "Brahmani",
+        "Mahanadi",
+        "Baitarani",
+        "Subarnarekha"
+      ],
+      "correct_index": 0,
+      "explanation": "It is in Angul district. Hirakud is on the Mahanadi."
+    },
+    {
+      "text": "By the older official figure, used until 2025, about how long was Odisha's coastline?",
+      "options": [
+        "480 km",
+        "575 km",
+        "1,000 km",
+        "350 km"
+      ],
+      "correct_index": 0,
+      "explanation": "The older official figure was about 480 km. A re-measurement adopted in 2025 gives about 575 km, because of a finer method, not new land."
+    },
+    {
+      "text": "Silver filigree (tarakasi) work, which has a GI tag, is traditionally linked with:",
+      "options": [
+        "Cuttack",
+        "Sambalpur",
+        "Berhampur",
+        "Baripada"
+      ],
+      "correct_index": 0,
+      "explanation": "Sambalpur is known for Ikat sarees and Berhampur for silk ('Berhampuri patta')."
+    },
+    {
+      "text": "In Odisha, the Ikat technique used in Sambalpuri textiles is locally called:",
+      "options": [
+        "Bandha",
+        "Kantha",
+        "Phulkari",
+        "Bandhani"
+      ],
+      "correct_index": 0,
+      "explanation": "In bandha, the yarn is tie-dyed before weaving. Kantha comes from Bengal, Phulkari from Punjab and Bandhani from Gujarat and Rajasthan."
+    }
+  ]
+}

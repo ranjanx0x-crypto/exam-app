@@ -1,18 +1,175 @@
-{ "kind": "set", "examId": "odisha-civil-services-examination-ocs", "subjectId": "economy", "topicId": "basics-of-indian-economy", "language": "en", "difficulty": "hard",
+{
+  "kind": "set",
+  "examId": "odisha-civil-services-examination-ocs",
+  "subjectId": "economy",
+  "topicId": "basics-of-indian-economy",
+  "language": "en",
+  "difficulty": "hard",
   "questions": [
-    { "text": "If GDP at market prices is ₹200 lakh crore, indirect taxes are ₹25 lakh crore and subsidies are ₹5 lakh crore, GDP at factor cost is:", "options": ["₹180 lakh crore", "₹220 lakh crore", "₹170 lakh crore", "₹230 lakh crore"], "correct_index": 0, "explanation": "GDP(FC) = GDP(MP) − indirect taxes + subsidies = 200 − 25 + 5 = 180." },
-    { "text": "Net National Product equals Gross National Product minus:", "options": ["Indirect taxes", "Depreciation", "Net factor income from abroad", "Subsidies"], "correct_index": 1, "explanation": "NNP = GNP − depreciation (consumption of fixed capital)." },
-    { "text": "Fiscal deficit minus interest payments is called:", "options": ["Revenue deficit", "Primary deficit", "Effective revenue deficit", "Budget deficit"], "correct_index": 1, "explanation": "Primary deficit = fiscal deficit − interest payments; it shows borrowing for current needs excluding past debt." },
-    { "text": "When the RBI raises the repo rate, the most likely immediate effect is:", "options": ["Cheaper bank loans", "Costlier bank loans and lower money supply growth", "Higher inflation", "Rupee depreciation is certain"], "correct_index": 1, "explanation": "A higher repo rate raises banks' borrowing cost, which passes on to loans and slows credit and money supply." },
-    { "text": "Which tool would the RBI use to absorb excess liquidity without giving collateral?", "options": ["Reverse repo", "Standing Deposit Facility", "Marginal Standing Facility", "Bank rate"], "correct_index": 1, "explanation": "The Standing Deposit Facility (since 2022) lets RBI absorb liquidity without collateral; MSF gives liquidity to banks." },
-    { "text": "CPI-based inflation targeting in India sets a target of:", "options": ["2% ± 1%", "4% ± 2%", "5% ± 1%", "6% ± 2%"], "correct_index": 1, "explanation": "Under the 2016 framework the target is 4% CPI inflation with a band of 2% to 6%." },
-    { "text": "Goods and Services Tax (GST) in India is a:", "options": ["Origin-based direct tax", "Destination-based indirect tax", "Origin-based indirect tax", "Destination-based direct tax"], "correct_index": 1, "explanation": "GST is levied at the place of consumption on the supply of goods and services, an indirect tax." },
-    { "text": "Which Constitutional Amendment introduced GST?", "options": ["99th", "100th", "101st", "102nd"], "correct_index": 2, "explanation": "The 101st Amendment Act, 2016 introduced GST (rolled out 1 July 2017)." },
-    { "text": "A tax whose rate rises as income rises is called:", "options": ["Proportional", "Regressive", "Progressive", "Indirect"], "correct_index": 2, "explanation": "Progressive taxes take a larger share of higher incomes (e.g., income tax slabs)." },
-    { "text": "Disguised unemployment is most common in:", "options": ["Organised manufacturing", "Agriculture", "IT services", "Banking"], "correct_index": 1, "explanation": "In agriculture more people work on a plot than needed; their marginal productivity is near zero." },
-    { "text": "The Finance Commission is constituted under Article:", "options": ["112", "280", "300A", "324"], "correct_index": 1, "explanation": "Article 280 provides for a Finance Commission every five years to recommend sharing of taxes between Centre and States." },
-    { "text": "Which of the following is NOT included in the 'capital receipts' of the Union Budget?", "options": ["Recovery of loans", "Disinvestment proceeds", "Market borrowings", "Dividends from PSUs"], "correct_index": 3, "explanation": "Dividends and profits are revenue receipts (non-tax). Loans recovered, disinvestment and borrowings are capital receipts." },
-    { "text": "Stagflation refers to:", "options": ["High growth with high inflation", "Low growth with high inflation and unemployment", "Falling prices with high growth", "Stable prices and stable output"], "correct_index": 1, "explanation": "Stagflation combines stagnant output, high unemployment and rising prices." },
-    { "text": "The 'base year' for India's current GDP series (introduced in 2015) is:", "options": ["2004-05", "2011-12", "2014-15", "2017-18"], "correct_index": 1, "explanation": "The CSO's revised series uses 2011-12 as base year." },
-    { "text": "Which body releases the Index of Industrial Production (IIP) in India?", "options": ["RBI", "NITI Aayog", "National Statistics Office (MoSPI)", "Ministry of Commerce"], "correct_index": 2, "explanation": "IIP is compiled and released by the NSO under the Ministry of Statistics and Programme Implementation." }
-  ] }
+    {
+      "text": "If GDP at market prices is ₹200 lakh crore, indirect taxes are ₹25 lakh crore and subsidies are ₹5 lakh crore, GDP at factor cost is:",
+      "options": [
+        "₹180 lakh crore",
+        "₹220 lakh crore",
+        "₹170 lakh crore",
+        "₹230 lakh crore"
+      ],
+      "correct_index": 0,
+      "explanation": "GDP(FC) = GDP(MP) − indirect taxes + subsidies = 200 − 25 + 5 = 180."
+    },
+    {
+      "text": "Net National Product equals Gross National Product minus:",
+      "options": [
+        "Indirect taxes",
+        "Depreciation",
+        "Net factor income from abroad",
+        "Subsidies"
+      ],
+      "correct_index": 1,
+      "explanation": "NNP = GNP − depreciation (consumption of fixed capital)."
+    },
+    {
+      "text": "Fiscal deficit minus interest payments is called:",
+      "options": [
+        "Revenue deficit",
+        "Primary deficit",
+        "Effective revenue deficit",
+        "Budget deficit"
+      ],
+      "correct_index": 1,
+      "explanation": "Primary deficit = fiscal deficit − interest payments; it shows borrowing for current needs excluding past debt."
+    },
+    {
+      "text": "When the RBI raises the repo rate, the most likely immediate effect is:",
+      "options": [
+        "Cheaper bank loans",
+        "Costlier bank loans and lower money supply growth",
+        "Higher inflation",
+        "Rupee depreciation is certain"
+      ],
+      "correct_index": 1,
+      "explanation": "A higher repo rate raises banks' borrowing cost, which passes on to loans and slows credit and money supply."
+    },
+    {
+      "text": "Which tool would the RBI use to absorb excess liquidity without giving collateral?",
+      "options": [
+        "Reverse repo",
+        "Standing Deposit Facility",
+        "Marginal Standing Facility",
+        "Bank rate"
+      ],
+      "correct_index": 1,
+      "explanation": "The Standing Deposit Facility (since 2022) lets RBI absorb liquidity without collateral; MSF gives liquidity to banks."
+    },
+    {
+      "text": "CPI-based inflation targeting in India sets a target of:",
+      "options": [
+        "2% ± 1%",
+        "4% ± 2%",
+        "5% ± 1%",
+        "6% ± 2%"
+      ],
+      "correct_index": 1,
+      "explanation": "Under the 2016 framework the target is 4% CPI inflation with a band of 2% to 6%."
+    },
+    {
+      "text": "Goods and Services Tax (GST) in India is a:",
+      "options": [
+        "Origin-based direct tax",
+        "Destination-based indirect tax",
+        "Origin-based indirect tax",
+        "Destination-based direct tax"
+      ],
+      "correct_index": 1,
+      "explanation": "GST is levied at the place of consumption on the supply of goods and services, an indirect tax."
+    },
+    {
+      "text": "Which Constitutional Amendment introduced GST?",
+      "options": [
+        "99th",
+        "100th",
+        "101st",
+        "102nd"
+      ],
+      "correct_index": 2,
+      "explanation": "The 101st Amendment Act, 2016 introduced GST (rolled out 1 July 2017)."
+    },
+    {
+      "text": "A tax whose rate rises as income rises is called:",
+      "options": [
+        "Proportional",
+        "Regressive",
+        "Progressive",
+        "Indirect"
+      ],
+      "correct_index": 2,
+      "explanation": "Progressive taxes take a larger share of higher incomes (e.g., income tax slabs)."
+    },
+    {
+      "text": "Disguised unemployment is most common in:",
+      "options": [
+        "Organised manufacturing",
+        "Agriculture",
+        "IT services",
+        "Banking"
+      ],
+      "correct_index": 1,
+      "explanation": "In agriculture more people work on a plot than needed; their marginal productivity is near zero."
+    },
+    {
+      "text": "The Finance Commission is constituted under Article:",
+      "options": [
+        "112",
+        "280",
+        "300A",
+        "324"
+      ],
+      "correct_index": 1,
+      "explanation": "Article 280 provides for a Finance Commission every five years to recommend sharing of taxes between Centre and States."
+    },
+    {
+      "text": "Which of the following is NOT included in the 'capital receipts' of the Union Budget?",
+      "options": [
+        "Recovery of loans",
+        "Disinvestment proceeds",
+        "Market borrowings",
+        "Dividends from PSUs"
+      ],
+      "correct_index": 3,
+      "explanation": "Dividends and profits are revenue receipts (non-tax). Loans recovered, disinvestment and borrowings are capital receipts."
+    },
+    {
+      "text": "Stagflation refers to:",
+      "options": [
+        "High growth with high inflation",
+        "Low growth with high inflation and unemployment",
+        "Falling prices with high growth",
+        "Stable prices and stable output"
+      ],
+      "correct_index": 1,
+      "explanation": "Stagflation combines stagnant output, high unemployment and rising prices."
+    },
+    {
+      "text": "Which base year was used in the GDP series that India introduced in 2015?",
+      "options": [
+        "2004-05",
+        "2011-12",
+        "2014-15",
+        "2017-18"
+      ],
+      "correct_index": 1,
+      "explanation": "The 2015 series used 2011-12. It was replaced on 27 February 2026 by a new series with base year 2022-23."
+    },
+    {
+      "text": "Which body releases the Index of Industrial Production (IIP) in India?",
+      "options": [
+        "RBI",
+        "NITI Aayog",
+        "National Statistics Office (MoSPI)",
+        "Ministry of Commerce"
+      ],
+      "correct_index": 2,
+      "explanation": "IIP is compiled and released by the NSO under the Ministry of Statistics and Programme Implementation."
+    }
+  ]
+}

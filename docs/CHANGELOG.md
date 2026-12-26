@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.12.21 — 2026-12-26 — Answer check of the five launch exams, part 1
+- All 1,267 sets of BSE 10, OSSC CGL, OSSSC CRE, Police SI and OCS went through scripts (duplicate options, missing explanation, key against explanation, same question with different keys, Odia against English keys). 90 sets were also read in full; 1,177 have had the scripts only.
+- Wrong keys fixed: 2 (OSSSC directions en-2 #9, OSSC CGL economy of Odisha en-2 #3).
+- 27 more questions reworded or updated: MGNREGA 100 days now names the 2005 Act (replaced on 1 July 2026, 125 days), GDP base year, core industries (nine since July 2026), Odisha coastline, PM SVANidhi, BSKY, and unclear coding, series, analogy and syllogism questions. Copies in SSC CHSL and IBPS PO were changed too.
+- Not confirmed: what the current BSE textbook says on MGNREGA; the gazette text on the 330-day insolvency limit (legal summaries say it is unchanged).
+
 ## 0.12.20 — 2026-12-26 — Permanent app ID, release signing fix
 - App ID is now `in.prepodisha.app` (owner decision), registered in the dev Firebase project with the DEV key fingerprints.
 - Fixed: release builds were always signed with the DEV key, even with an upload key configured. They now use the upload key when present, and the release workflow fails if the bundle is not signed with it. Not yet run with a real upload key.

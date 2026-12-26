@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.12.22 — 2026-12-26 — Answer check of the five launch exams, part 2
+- Read in full so far: 210 of 1,267 sets. Another 60 Odia sets were read except for 256 questions matched to English by numbers and key only. 997 have had the scripts only.
+- This part: Odia reasoning (except OCS decision making), English economy, polity, law, environment, climate and public policy sets, Odia economy, law and environment sets of the three job exams, and English Class 10 progressions, probability, statistics and trigonometry.
+- Wrong keys found: 0. Ten questions reworded: MGNREGA social audit and unemployment allowance (Act replaced on 1 July 2026), maternity leave (Act replaced by the Code on Social Security), hit-and-run section 106(2) of the BNS (not yet in force), and one unclear Odia day question.
+
 ## 0.12.21 — 2026-12-26 — Answer check of the five launch exams, part 1
 - All 1,267 sets of BSE 10, OSSC CGL, OSSSC CRE, Police SI and OCS went through scripts (duplicate options, missing explanation, key against explanation, same question with different keys, Odia against English keys). 90 sets were also read in full; 1,177 have had the scripts only.
 - Wrong keys fixed: 2 (OSSSC directions en-2 #9, OSSC CGL economy of Odisha en-2 #3).

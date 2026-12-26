@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "reasoning-ability",
+ "topicId": "input-output",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Input: 60 31 64 43 88 53 15 11. Rule: In each step the smallest remaining number moves to the left block and the largest remaining number moves to the right end, so that finally the numbers are in increasing order. What is the arrangement after step 3?",
+   "options": [
+    "11 15 31 43 53 60 64 88",
+    "11 15 31 43 53 88 64 60",
+    "11 15 31 53 43 60 64 88",
+    "11 43 31 15 53 60 64 88"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) 11 60 31 64 43 53 15 88; (2) 11 15 60 31 43 53 64 88; (3) 11 15 31 43 53 60 64 88.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: 60 31 64 43 88 53 15 11. Rule: In each step the smallest remaining number moves to the left block and the largest remaining number moves to the right end, so that finally the numbers are in increasing order. Which step gives the final arrangement?",
+   "options": [
+    "Step 3",
+    "Step 4",
+    "Step 2",
+    "Step 5"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) 11 60 31 64 43 53 15 88; (2) 11 15 60 31 43 53 64 88; (3) 11 15 31 43 53 60 64 88.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: 60 31 64 43 88 53 15 11. Rule: In each step the smallest remaining number moves to the left block and the largest remaining number moves to the right end, so that finally the numbers are in increasing order. After step 1, which element is sixth from the left?",
+   "options": [
+    "53",
+    "15",
+    "60",
+    "43"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) 11 60 31 64 43 53 15 88; (2) 11 15 60 31 43 53 64 88; (3) 11 15 31 43 53 60 64 88.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: 60 31 64 43 88 53 15 11. Rule: In each step the smallest remaining number moves to the left block and the largest remaining number moves to the right end, so that finally the numbers are in increasing order. In the final arrangement, which element is second from the right?",
+   "options": [
+    "64",
+    "11",
+    "60",
+    "31"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) 11 60 31 64 43 53 15 88; (2) 11 15 60 31 43 53 64 88; (3) 11 15 31 43 53 60 64 88.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: 60 31 64 43 88 53 15 11. Rule: In each step the smallest remaining number moves to the left block and the largest remaining number moves to the right end, so that finally the numbers are in increasing order. After step 2, how many elements are between 60 and 43?",
+   "options": [
+    "1",
+    "5",
+    "3",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) 11 60 31 64 43 53 15 88; (2) 11 15 60 31 43 53 64 88; (3) 11 15 31 43 53 60 64 88.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Input: rocket 96 71 82 forest 55 market hammer. Rule: In odd-numbered steps the smallest remaining number moves to the left block; in even-numbered steps the word that comes first in the dictionary among the remaining words moves next to it. Steps go on until everything is arranged. What is the arrangement after step 3?",
+   "options": [
+    "55 forest 71 rocket 96 82 market hammer",
+    "55 rocket 96 71 82 forest market hammer",
+    "55 forest rocket 96 71 82 market hammer",
+    "55 forest 71 rocket 96 market 82 hammer"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) 55 rocket 96 71 82 forest market hammer; (2) 55 forest rocket 96 71 82 market hammer; (3) 55 forest 71 rocket 96 82 market hammer; (4) 55 forest 71 hammer rocket 96 82 market; (5) 55 forest 71 hammer 82 rocket 96 market; (6) 55 forest 71 hammer 82 market rocket 96; (7) 55 forest 71 hammer 82 market 96 rocket.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: rocket 96 71 82 forest 55 market hammer. Rule: In odd-numbered steps the smallest remaining number moves to the left block; in even-numbered steps the word that comes first in the dictionary among the remaining words moves next to it. Steps go on until everything is arranged. Which step gives the final arrangement?",
+   "options": [
+    "Step 7",
+    "Step 8",
+    "Step 6",
+    "Step 9"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) 55 rocket 96 71 82 forest market hammer; (2) 55 forest rocket 96 71 82 market hammer; (3) 55 forest 71 rocket 96 82 market hammer; (4) 55 forest 71 hammer rocket 96 82 market; (5) 55 forest 71 hammer 82 rocket 96 market; (6) 55 forest 71 hammer 82 market rocket 96; (7) 55 forest 71 hammer 82 market 96 rocket.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: rocket 96 71 82 forest 55 market hammer. Rule: In odd-numbered steps the smallest remaining number moves to the left block; in even-numbered steps the word that comes first in the dictionary among the remaining words moves next to it. Steps go on until everything is arranged. After step 5, which element is fourth from the left?",
+   "options": [
+    "hammer",
+    "96",
+    "82",
+    "71"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) 55 rocket 96 71 82 forest market hammer; (2) 55 forest rocket 96 71 82 market hammer; (3) 55 forest 71 rocket 96 82 market hammer; (4) 55 forest 71 hammer rocket 96 82 market; (5) 55 forest 71 hammer 82 rocket 96 market; (6) 55 forest 71 hammer 82 market rocket 96; (7) 55 forest 71 hammer 82 market 96 rocket.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: rocket 96 71 82 forest 55 market hammer. Rule: In odd-numbered steps the smallest remaining number moves to the left block; in even-numbered steps the word that comes first in the dictionary among the remaining words moves next to it. Steps go on until everything is arranged. In the final arrangement, which element is third from the right?",
+   "options": [
+    "market",
+    "hammer",
+    "96",
+    "55"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) 55 rocket 96 71 82 forest market hammer; (2) 55 forest rocket 96 71 82 market hammer; (3) 55 forest 71 rocket 96 82 market hammer; (4) 55 forest 71 hammer rocket 96 82 market; (5) 55 forest 71 hammer 82 rocket 96 market; (6) 55 forest 71 hammer 82 market rocket 96; (7) 55 forest 71 hammer 82 market 96 rocket.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: rocket 96 71 82 forest 55 market hammer. Rule: In odd-numbered steps the smallest remaining number moves to the left block; in even-numbered steps the word that comes first in the dictionary among the remaining words moves next to it. Steps go on until everything is arranged. After step 3, how many elements are between 71 and 82?",
+   "options": [
+    "2",
+    "0",
+    "4",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) 55 rocket 96 71 82 forest market hammer; (2) 55 forest rocket 96 71 82 market hammer; (3) 55 forest 71 rocket 96 82 market hammer; (4) 55 forest 71 hammer rocket 96 82 market; (5) 55 forest 71 hammer 82 rocket 96 market; (6) 55 forest 71 hammer 82 market rocket 96; (7) 55 forest 71 hammer 82 market 96 rocket.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Input: 45 48 59 27 19 26. Rule: In each step the largest remaining number moves to the right end and pushes the others left, so that finally the numbers are in decreasing order from left to right. What is the arrangement after step 3?",
+   "options": [
+    "27 19 26 59 48 45",
+    "27 19 26 45 48 59",
+    "27 19 26 48 59 45",
+    "45 48 27 19 26 59"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) 45 48 27 19 26 59; (2) 45 27 19 26 59 48; (3) 27 19 26 59 48 45; (4) 19 26 59 48 45 27; (5) 19 59 48 45 27 26; (6) 59 48 45 27 26 19.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: 45 48 59 27 19 26. Rule: In each step the largest remaining number moves to the right end and pushes the others left, so that finally the numbers are in decreasing order from left to right. Which step gives the final arrangement?",
+   "options": [
+    "Step 6",
+    "Step 7",
+    "Step 5",
+    "Step 8"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) 45 48 27 19 26 59; (2) 45 27 19 26 59 48; (3) 27 19 26 59 48 45; (4) 19 26 59 48 45 27; (5) 19 59 48 45 27 26; (6) 59 48 45 27 26 19.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: 45 48 59 27 19 26. Rule: In each step the largest remaining number moves to the right end and pushes the others left, so that finally the numbers are in decreasing order from left to right. After step 1, which element is fifth from the left?",
+   "options": [
+    "26",
+    "48",
+    "45",
+    "59"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) 45 48 27 19 26 59; (2) 45 27 19 26 59 48; (3) 27 19 26 59 48 45; (4) 19 26 59 48 45 27; (5) 19 59 48 45 27 26; (6) 59 48 45 27 26 19.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: 45 48 59 27 19 26. Rule: In each step the largest remaining number moves to the right end and pushes the others left, so that finally the numbers are in decreasing order from left to right. In the final arrangement, which element is fifth from the right?",
+   "options": [
+    "48",
+    "45",
+    "27",
+    "59"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) 45 48 27 19 26 59; (2) 45 27 19 26 59 48; (3) 27 19 26 59 48 45; (4) 19 26 59 48 45 27; (5) 19 59 48 45 27 26; (6) 59 48 45 27 26 19.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: 45 48 59 27 19 26. Rule: In each step the largest remaining number moves to the right end and pushes the others left, so that finally the numbers are in decreasing order from left to right. After step 3, how many elements are between 26 and 48?",
+   "options": [
+    "1",
+    "4",
+    "0",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) 45 48 27 19 26 59; (2) 45 27 19 26 59 48; (3) 27 19 26 59 48 45; (4) 19 26 59 48 45 27; (5) 19 59 48 45 27 26; (6) 59 48 45 27 26 19.",
+   "difficulty": "hard"
+  }
+ ]
+}

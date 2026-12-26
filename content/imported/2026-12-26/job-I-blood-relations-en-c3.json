@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "reasoning-ability",
+ "topicId": "blood-relations",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "S is the sister of M. L is the husband of S. How is L related to M?",
+   "options": [
+    "brother-in-law",
+    "sister-in-law",
+    "daughter",
+    "grandmother"
+   ],
+   "correct_index": 0,
+   "explanation": "L is the husband of S, S is the sister of M. So L is the brother-in-law of M.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "H is the daughter of A. G is the sister of H. A is the wife of F. How is G related to F?",
+   "options": [
+    "daughter",
+    "son",
+    "husband",
+    "grandson"
+   ],
+   "correct_index": 0,
+   "explanation": "G is the sister of H, H is the daughter of A, A is the wife of F. So G is the daughter of F.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "D is the sister of A. G is the daughter of D. How is G related to A?",
+   "options": [
+    "niece",
+    "nephew",
+    "brother",
+    "father-in-law"
+   ],
+   "correct_index": 0,
+   "explanation": "G is the daughter of D, D is the sister of A. So G is the niece of A.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "L is the daughter of Q. E is the sister of L. Q is the sister of P. How is E related to P?",
+   "options": [
+    "niece",
+    "nephew",
+    "grandmother",
+    "son-in-law"
+   ],
+   "correct_index": 0,
+   "explanation": "E is the sister of L, L is the daughter of Q, Q is the sister of P. So E is the niece of P.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "B is the brother of A. K is the wife of B. How is K related to A?",
+   "options": [
+    "sister-in-law",
+    "brother-in-law",
+    "father",
+    "uncle"
+   ],
+   "correct_index": 0,
+   "explanation": "K is the wife of B, B is the brother of A. So K is the sister-in-law of A.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "M is the daughter of B. C is the son of M. B is the wife of R. How is C related to R?",
+   "options": [
+    "grandson",
+    "granddaughter",
+    "wife",
+    "aunt"
+   ],
+   "correct_index": 0,
+   "explanation": "C is the son of M, M is the daughter of B, B is the wife of R. So C is the grandson of R.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "T is the father of M. M is the brother of B. How is T related to B?",
+   "options": [
+    "father",
+    "mother",
+    "granddaughter",
+    "nephew"
+   ],
+   "correct_index": 0,
+   "explanation": "T is the father of M, M is the brother of B. So T is the father of B.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "H is the son of D. T is the sister of H. R is the son of T. How is R related to D?",
+   "options": [
+    "grandson",
+    "granddaughter",
+    "aunt",
+    "brother"
+   ],
+   "correct_index": 0,
+   "explanation": "R is the son of T, T is the sister of H, H is the son of D. So R is the grandson of D.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'X * Y' means X is the brother of Y; 'X & Y' means X is the husband of Y. In 'D * F & P', how is D related to P?",
+   "options": [
+    "brother-in-law",
+    "sister-in-law",
+    "daughter",
+    "husband"
+   ],
+   "correct_index": 0,
+   "explanation": "D is the brother of F, F is the husband of P. So D is the brother-in-law of P.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'X + Y' means X is the sister of Y; 'X # Y' means X is the father of Y. In 'E + D # M + S', how is E related to S?",
+   "options": [
+    "aunt",
+    "uncle",
+    "daughter-in-law",
+    "mother-in-law"
+   ],
+   "correct_index": 0,
+   "explanation": "E is the sister of D, D is the father of M, M is the sister of S. So E is the aunt of S.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'X & Y' means X is the sister of Y; 'X % Y' means X is the wife of Y. In 'D & S % M', how is D related to M?",
+   "options": [
+    "sister-in-law",
+    "brother-in-law",
+    "daughter",
+    "father-in-law"
+   ],
+   "correct_index": 0,
+   "explanation": "D is the sister of S, S is the wife of M. So D is the sister-in-law of M.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'X % Y' means X is the mother of Y; 'X + Y' means X is the sister of Y. In 'R % F % M + B', how is R related to B?",
+   "options": [
+    "grandmother",
+    "grandfather",
+    "father-in-law",
+    "mother"
+   ],
+   "correct_index": 0,
+   "explanation": "R is the mother of F, F is the mother of M, M is the sister of B. So R is the grandmother of B.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'X & Y' means X is the brother of Y; 'X @ Y' means X is the daughter of Y. In 'B & A @ T', how is B related to T?",
+   "options": [
+    "son",
+    "daughter",
+    "grandson",
+    "mother"
+   ],
+   "correct_index": 0,
+   "explanation": "B is the brother of A, A is the daughter of T. So B is the son of T.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'X # Y' means X is the father of Y; 'X + Y' means X is the brother of Y. In 'R # H # F + C', how is R related to C?",
+   "options": [
+    "grandfather",
+    "grandmother",
+    "daughter-in-law",
+    "father"
+   ],
+   "correct_index": 0,
+   "explanation": "R is the father of H, H is the father of F, F is the brother of C. So R is the grandfather of C.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'X & Y' means X is the daughter of Y; 'X = Y' means X is the sister of Y. In 'A & M = L', how is A related to L?",
+   "options": [
+    "niece",
+    "nephew",
+    "brother",
+    "grandmother"
+   ],
+   "correct_index": 0,
+   "explanation": "A is the daughter of M, M is the sister of L. So A is the niece of L.",
+   "difficulty": "hard"
+  }
+ ]
+}

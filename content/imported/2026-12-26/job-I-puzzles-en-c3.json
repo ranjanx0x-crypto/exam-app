@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "reasoning-ability",
+ "topicId": "puzzles",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Seven people A, B, C, D, E, F, G live on different floors of a building numbered 1 (bottom) to 7 (top). D lives above G. Exactly two persons are living between D and E. Exactly three persons are living between C and A. C lives neither on the top nor on the bottom floor. Exactly one person is living between G and F. F lives on floor 2. Who lives on the top floor?",
+   "options": [
+    "B",
+    "G",
+    "E",
+    "C"
+   ],
+   "correct_index": 0,
+   "explanation": "From bottom to top: A, F, E, G, C, D, B.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Seven people A, B, C, D, E, F, G live on different floors of a building numbered 1 (bottom) to 7 (top). D lives above G. Exactly two persons are living between D and E. Exactly three persons are living between C and A. C lives neither on the top nor on the bottom floor. Exactly one person is living between G and F. F lives on floor 2. On which floor does C live?",
+   "options": [
+    "5",
+    "4",
+    "1",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "From bottom to top: A, F, E, G, C, D, B.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Seven people A, B, C, D, E, F, G live on different floors of a building numbered 1 (bottom) to 7 (top). D lives above G. Exactly two persons are living between D and E. Exactly three persons are living between C and A. C lives neither on the top nor on the bottom floor. Exactly one person is living between G and F. F lives on floor 2. How many people live between F and D?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "From bottom to top: A, F, E, G, C, D, B.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Seven people A, B, C, D, E, F, G live on different floors of a building numbered 1 (bottom) to 7 (top). D lives above G. Exactly two persons are living between D and E. Exactly three persons are living between C and A. C lives neither on the top nor on the bottom floor. Exactly one person is living between G and F. F lives on floor 2. Who lives immediately below C?",
+   "options": [
+    "G",
+    "A",
+    "D",
+    "E"
+   ],
+   "correct_index": 0,
+   "explanation": "From bottom to top: A, F, E, G, C, D, B.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Seven people A, B, C, D, E, F, G live on different floors of a building numbered 1 (bottom) to 7 (top). D lives above G. Exactly two persons are living between D and E. Exactly three persons are living between C and A. C lives neither on the top nor on the bottom floor. Exactly one person is living between G and F. F lives on floor 2. Which statement is true?",
+   "options": [
+    "E lives above F",
+    "F lives above B",
+    "C lives above D",
+    "G lives above C"
+   ],
+   "correct_index": 0,
+   "explanation": "From bottom to top: A, F, E, G, C, D, B.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Seven people K, L, M, N, O, P, Q each have an exam on a different day from Monday to Sunday. Q has the exam after M. Exactly 3 people have the exam between M and Q. L has the exam on Friday. Exactly one person has the exam between Q and K. Exactly 3 people have the exam between N and L. K has the exam after O. Whose exam is the last?",
+   "options": [
+    "P",
+    "K",
+    "L",
+    "O"
+   ],
+   "correct_index": 0,
+   "explanation": "Monday onwards: N, M, O, K, L, Q, P.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Seven people K, L, M, N, O, P, Q each have an exam on a different day from Monday to Sunday. Q has the exam after M. Exactly 3 people have the exam between M and Q. L has the exam on Friday. Exactly one person has the exam between Q and K. Exactly 3 people have the exam between N and L. K has the exam after O. On which day is the exam of L?",
+   "options": [
+    "Friday",
+    "Wednesday",
+    "Tuesday",
+    "Thursday"
+   ],
+   "correct_index": 0,
+   "explanation": "Monday onwards: N, M, O, K, L, Q, P.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Seven people K, L, M, N, O, P, Q each have an exam on a different day from Monday to Sunday. Q has the exam after M. Exactly 3 people have the exam between M and Q. L has the exam on Friday. Exactly one person has the exam between Q and K. Exactly 3 people have the exam between N and L. K has the exam after O. How many people have exams between M and K?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "Monday onwards: N, M, O, K, L, Q, P.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Seven people K, L, M, N, O, P, Q each have an exam on a different day from Monday to Sunday. Q has the exam after M. Exactly 3 people have the exam between M and Q. L has the exam on Friday. Exactly one person has the exam between Q and K. Exactly 3 people have the exam between N and L. K has the exam after O. Whose exam is on the day just before that of O?",
+   "options": [
+    "M",
+    "N",
+    "P",
+    "L"
+   ],
+   "correct_index": 0,
+   "explanation": "Monday onwards: N, M, O, K, L, Q, P.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Seven people K, L, M, N, O, P, Q each have an exam on a different day from Monday to Sunday. Q has the exam after M. Exactly 3 people have the exam between M and Q. L has the exam on Friday. Exactly one person has the exam between Q and K. Exactly 3 people have the exam between N and L. K has the exam after O. Which statement is true?",
+   "options": [
+    "O is after M",
+    "N is after K",
+    "M is after L",
+    "N is after Q"
+   ],
+   "correct_index": 0,
+   "explanation": "Monday onwards: N, M, O, K, L, Q, P.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Five friends J, K, L, M, N live on floors 1 (bottom) to 5 (top), one on each floor. Each is from a different town: Puri, Cuttack, Rourkela, Balasore, Koraput. M is not from Rourkela. The person from Cuttack lives on floor 4. L is not from Puri. The person from Koraput lives on floor 3. Exactly one person lives between J and N. Exactly one person lives between K and N. J is not from Balasore. N lives immediately above M. J lives immediately below the person from Puri. Which town is K from?",
+   "options": [
+    "Balasore",
+    "Rourkela",
+    "Cuttack",
+    "Puri"
+   ],
+   "correct_index": 0,
+   "explanation": "From floor 1 up: J (Rourkela), M (Puri), N (Koraput), L (Cuttack), K (Balasore).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Five friends J, K, L, M, N live on floors 1 (bottom) to 5 (top), one on each floor. Each is from a different town: Puri, Cuttack, Rourkela, Balasore, Koraput. M is not from Rourkela. The person from Cuttack lives on floor 4. L is not from Puri. The person from Koraput lives on floor 3. Exactly one person lives between J and N. Exactly one person lives between K and N. J is not from Balasore. N lives immediately above M. J lives immediately below the person from Puri. Who is from Rourkela?",
+   "options": [
+    "J",
+    "L",
+    "K",
+    "N"
+   ],
+   "correct_index": 0,
+   "explanation": "From floor 1 up: J (Rourkela), M (Puri), N (Koraput), L (Cuttack), K (Balasore).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Five friends J, K, L, M, N live on floors 1 (bottom) to 5 (top), one on each floor. Each is from a different town: Puri, Cuttack, Rourkela, Balasore, Koraput. M is not from Rourkela. The person from Cuttack lives on floor 4. L is not from Puri. The person from Koraput lives on floor 3. Exactly one person lives between J and N. Exactly one person lives between K and N. J is not from Balasore. N lives immediately above M. J lives immediately below the person from Puri. On which floor does L live?",
+   "options": [
+    "4",
+    "5",
+    "2",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "From floor 1 up: J (Rourkela), M (Puri), N (Koraput), L (Cuttack), K (Balasore).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Five friends J, K, L, M, N live on floors 1 (bottom) to 5 (top), one on each floor. Each is from a different town: Puri, Cuttack, Rourkela, Balasore, Koraput. M is not from Rourkela. The person from Cuttack lives on floor 4. L is not from Puri. The person from Koraput lives on floor 3. Exactly one person lives between J and N. Exactly one person lives between K and N. J is not from Balasore. N lives immediately above M. J lives immediately below the person from Puri. Who lives immediately below the person from Puri?",
+   "options": [
+    "J",
+    "K",
+    "M",
+    "L"
+   ],
+   "correct_index": 0,
+   "explanation": "From floor 1 up: J (Rourkela), M (Puri), N (Koraput), L (Cuttack), K (Balasore).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Five friends J, K, L, M, N live on floors 1 (bottom) to 5 (top), one on each floor. Each is from a different town: Puri, Cuttack, Rourkela, Balasore, Koraput. M is not from Rourkela. The person from Cuttack lives on floor 4. L is not from Puri. The person from Koraput lives on floor 3. Exactly one person lives between J and N. Exactly one person lives between K and N. J is not from Balasore. N lives immediately above M. J lives immediately below the person from Puri. Which combination is correct?",
+   "options": [
+    "M – Puri – floor 2",
+    "J – Balasore – floor 1",
+    "K – Balasore – floor 4",
+    "L – Puri – floor 4"
+   ],
+   "correct_index": 0,
+   "explanation": "From floor 1 up: J (Rourkela), M (Puri), N (Koraput), L (Cuttack), K (Balasore).",
+   "difficulty": "hard"
+  }
+ ]
+}

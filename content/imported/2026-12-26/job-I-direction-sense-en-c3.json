@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "reasoning-ability",
+ "topicId": "direction-sense",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Asha starts facing west and walks 6 m, turns left and walks 2 m, turns left and walks 6 m. How far is the end point from the start?",
+   "options": [
+    "2 m",
+    "4 m",
+    "1 m",
+    "7 m"
+   ],
+   "correct_index": 0,
+   "explanation": "Net: 0 m east and 2 m south; distance 2 m.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Hema starts facing south and walks 8 m, turns left and walks 18 m, turns left and walks 8 m, turns right and walks 6 m, turns left and walks 10 m. In which direction is the end point from the start?",
+   "options": [
+    "North-east",
+    "South-west",
+    "West",
+    "East"
+   ],
+   "correct_index": 0,
+   "explanation": "Net: 24 m east and 10 m north.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Nita starts facing north and walks 5 m, turns left and walks 5 m, turns right and walks 7 m. How far and in which direction is the START from the end point?",
+   "options": [
+    "13 m, south-east",
+    "13 m, north-west",
+    "16 m, south-east",
+    "13 m, north-east"
+   ],
+   "correct_index": 0,
+   "explanation": "Net: 5 m west and 12 m north; so the start is 13 m to the south-east.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Dilip starts facing east and walks 14 m, turns left and walks 11 m, turns left and walks 3 m, turns left and walks 11 m, turns right and walks 14 m. How far is the end point from the start?",
+   "options": [
+    "3 m",
+    "5 m",
+    "2 m",
+    "8 m"
+   ],
+   "correct_index": 0,
+   "explanation": "Net: 3 m west and 0 m north; distance 3 m.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Lalit starts facing west and walks 2 m, turns right and walks 12 m, turns left and walks 7 m. In which direction is the end point from the start?",
+   "options": [
+    "North-west",
+    "West",
+    "North-east",
+    "South"
+   ],
+   "correct_index": 0,
+   "explanation": "Net: 9 m west and 12 m north.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bikash starts facing east and walks 6 m, turns right and walks 4 m, turns left and walks 18 m, turns right and walks 3 m. How far and in which direction is the START from the end point?",
+   "options": [
+    "25 m, north-west",
+    "25 m, south-east",
+    "28 m, north-west",
+    "25 m, south-west"
+   ],
+   "correct_index": 0,
+   "explanation": "Net: 24 m east and 7 m south; so the start is 25 m to the north-west.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Jatin starts facing south and walks 11 m, turns left and walks 12 m, turns left and walks 4 m, turns left and walks 12 m. How far is the end point from the start?",
+   "options": [
+    "7 m",
+    "9 m",
+    "6 m",
+    "12 m"
+   ],
+   "correct_index": 0,
+   "explanation": "Net: 0 m east and 7 m south; distance 7 m.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Prakash starts facing west and walks 8 m, turns left and walks 13 m, turns left and walks 2 m, turns left and walks 5 m. In which direction is the end point from the start?",
+   "options": [
+    "South-west",
+    "West",
+    "North-west",
+    "East"
+   ],
+   "correct_index": 0,
+   "explanation": "Net: 6 m west and 8 m south.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Gopal starts facing north and walks 9 m, turns right and walks 8 m, turns left and walks 6 m. How far and in which direction is the START from the end point?",
+   "options": [
+    "17 m, south-west",
+    "17 m, north-east",
+    "20 m, south-west",
+    "17 m, south-east"
+   ],
+   "correct_index": 0,
+   "explanation": "Net: 8 m east and 15 m north; so the start is 17 m to the south-west.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Manas starts facing west and walks 12 m, turns left and walks 18 m, turns left and walks 13 m, turns left and walks 18 m. How far is the end point from the start?",
+   "options": [
+    "1 m",
+    "3 m",
+    "6 m",
+    "11 m"
+   ],
+   "correct_index": 0,
+   "explanation": "Net: 1 m east and 0 m north; distance 1 m.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Chitra starts facing east and walks 6 m, turns left and walks 9 m, turns right and walks 6 m. In which direction is the end point from the start?",
+   "options": [
+    "North-east",
+    "West",
+    "South",
+    "South-west"
+   ],
+   "correct_index": 0,
+   "explanation": "Net: 12 m east and 9 m north.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Dilip faces south-east, turns 180° clockwise, then 270° anticlockwise and then 45° clockwise. Which direction does Dilip face now?",
+   "options": [
+    "East",
+    "North",
+    "North-west",
+    "South"
+   ],
+   "correct_index": 0,
+   "explanation": "Net turn = 180 − 270 + 45 = -45° (clockwise positive).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Nita faces west, turns 180° clockwise, then 135° anticlockwise and then 90° clockwise. Which direction does Nita face now?",
+   "options": [
+    "North-east",
+    "West",
+    "North",
+    "South-east"
+   ],
+   "correct_index": 0,
+   "explanation": "Net turn = 180 − 135 + 90 = 135° (clockwise positive).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Hema faces west, turns 225° clockwise, then 270° anticlockwise and then 90° clockwise. Which direction does Hema face now?",
+   "options": [
+    "North-west",
+    "South-east",
+    "South-west",
+    "North-east"
+   ],
+   "correct_index": 0,
+   "explanation": "Net turn = 225 − 270 + 90 = 45° (clockwise positive).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Asha faces south-east, turns 90° clockwise, then 90° anticlockwise and then 135° clockwise. Which direction does Asha face now?",
+   "options": [
+    "West",
+    "East",
+    "South-east",
+    "North-east"
+   ],
+   "correct_index": 0,
+   "explanation": "Net turn = 90 − 90 + 135 = 135° (clockwise positive).",
+   "difficulty": "medium"
+  }
+ ]
+}

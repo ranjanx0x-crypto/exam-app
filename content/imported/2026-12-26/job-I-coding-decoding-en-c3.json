@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "reasoning-ability",
+ "topicId": "coding-decoding",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "In a code language: 'water food bring rivers' is 'du re so ba', 'fresh buy food farmers' is 'no ze tu re', 'buy water food grow' is 'tu ba ka re', 'rice rivers grow farmers' is 'no ka mi du'. (Codes may be in any order.) What is the code for 'rivers'?",
+   "options": [
+    "du",
+    "so",
+    "ka",
+    "mi"
+   ],
+   "correct_index": 0,
+   "explanation": "Comparing the sentences: rivers = du.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code language: 'water food bring rivers' is 'du re so ba', 'fresh buy food farmers' is 'no ze tu re', 'buy water food grow' is 'tu ba ka re', 'rice rivers grow farmers' is 'no ka mi du'. (Codes may be in any order.) What does 'ka' mean?",
+   "options": [
+    "grow",
+    "food",
+    "water",
+    "fresh"
+   ],
+   "correct_index": 0,
+   "explanation": "Comparing the sentences: grow = ka.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code language: 'water food bring rivers' is 'du re so ba', 'fresh buy food farmers' is 'no ze tu re', 'buy water food grow' is 'tu ba ka re', 'rice rivers grow farmers' is 'no ka mi du'. (Codes may be in any order.) Which code stands for 'bring farmers'?",
+   "options": [
+    "so no",
+    "so mi",
+    "tu no",
+    "re ze"
+   ],
+   "correct_index": 0,
+   "explanation": "Comparing the sentences: bring = so, farmers = no.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a code language: 'water food bring rivers' is 'du re so ba', 'fresh buy food farmers' is 'no ze tu re', 'buy water food grow' is 'tu ba ka re', 'rice rivers grow farmers' is 'no ka mi du'. (Codes may be in any order.) What is the code for 'water'?",
+   "options": [
+    "ba",
+    "ka",
+    "no",
+    "du"
+   ],
+   "correct_index": 0,
+   "explanation": "Comparing the sentences: water = ba.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code language: 'water food bring rivers' is 'du re so ba', 'fresh buy food farmers' is 'no ze tu re', 'buy water food grow' is 'tu ba ka re', 'rice rivers grow farmers' is 'no ka mi du'. (Codes may be in any order.) 'mi tu' stands for which words?",
+   "options": [
+    "rice buy",
+    "rice food",
+    "fresh buy",
+    "rivers grow"
+   ],
+   "correct_index": 0,
+   "explanation": "Comparing the sentences: rice = mi, buy = tu.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a code, ROBOT is written as SQESY. How is PIANO written in that code?",
+   "options": [
+    "QKDRT",
+    "QKDRV",
+    "QKDTT",
+    "QKCRT"
+   ],
+   "correct_index": 0,
+   "explanation": "Rule: +1, +2, +3, +4, +5 to the letters in order. So PIANO → QKDRT.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code, TRAIN is written as VPCGP. How is DREAM written in that code?",
+   "options": [
+    "FPGYO",
+    "FPFYO",
+    "FOGYO",
+    "FPGYQ"
+   ],
+   "correct_index": 0,
+   "explanation": "Rule: alternately +2 and −2. So DREAM → FPGYO.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code, HONEY is written as ZFOPI. Which word is written as UBFIX?",
+   "options": [
+    "WHEAT",
+    "WIEAT",
+    "WHDAT",
+    "WHGAT"
+   ],
+   "correct_index": 0,
+   "explanation": "Rule: the word is reversed and each letter moves +1. So WHEAT → UBFIX.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a code, PLANT is written as SODQW. How is QUICK written in that code?",
+   "options": [
+    "TXLFN",
+    "TXLFO",
+    "TXNFN",
+    "TXLFM"
+   ],
+   "correct_index": 0,
+   "explanation": "Rule: +3 to each letter. So QUICK → TXLFN.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code, FRUIT is written as UIFRG. How is OCEAN written in that code?",
+   "options": [
+    "LXVZM",
+    "LXVYM",
+    "LYVZM",
+    "LXVAM"
+   ],
+   "correct_index": 0,
+   "explanation": "Rule: each letter is replaced by the letter at the same place from the end of the alphabet (A ↔ Z). So OCEAN → LXVZM.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code, BRUSH is written as YORPE. Which word is written as KROPB?",
+   "options": [
+    "NURSE",
+    "NUQSE",
+    "NUTSE",
+    "NURSG"
+   ],
+   "correct_index": 0,
+   "explanation": "Rule: -3 to each letter. So NURSE → KROPB.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a code, MUSIC is written as NWVMH. How is STONE written in that code?",
+   "options": [
+    "TVRRJ",
+    "TVQRJ",
+    "TVRRL",
+    "TVRSJ"
+   ],
+   "correct_index": 0,
+   "explanation": "Rule: +1, +2, +3, +4, +5 to the letters in order. So STONE → TVRRJ.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code, CLOUD is written as EJQSF. How is NIGHT written in that code?",
+   "options": [
+    "PGIFV",
+    "PGIFU",
+    "PGIEV",
+    "QGIFV"
+   ],
+   "correct_index": 0,
+   "explanation": "Rule: alternately +2 and −2. So NIGHT → PGIFV.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If GRAPE = 52 and BAD = 10, what is CHAIR? (A = 1, B = 2, … Z = 26)",
+   "options": [
+    "44",
+    "49",
+    "43",
+    "41"
+   ],
+   "correct_index": 0,
+   "explanation": "Sum of letter positions + number of letters: 39 + 5 = 44.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If BREAD = 60 and BAD = 14, what is JUDGE? (A = 1, B = 2, … Z = 26)",
+   "options": [
+    "94",
+    "91",
+    "99",
+    "93"
+   ],
+   "correct_index": 0,
+   "explanation": "Twice the sum of letter positions: 2 × 47 = 94.",
+   "difficulty": "hard"
+  }
+ ]
+}

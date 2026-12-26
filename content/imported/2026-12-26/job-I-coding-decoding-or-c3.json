@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "reasoning-ability",
+ "topicId": "coding-decoding",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଏକ ସଙ୍କେତ ଭାଷାରେ: 'water food bring rivers' = 'du re so ba', 'fresh buy food farmers' = 'no ze tu re', 'buy water food grow' = 'tu ba ka re', 'rice rivers grow farmers' = 'no ka mi du'। (ସଙ୍କେତର କ୍ରମ ଯେକୌଣସି ହୋଇପାରେ।) 'rivers' ର ସଙ୍କେତ କ'ଣ?",
+   "options": [
+    "du",
+    "so",
+    "ka",
+    "mi"
+   ],
+   "correct_index": 0,
+   "explanation": "ବାକ୍ୟଗୁଡ଼ିକ ତୁଳନା କଲେ: rivers = du।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତ ଭାଷାରେ: 'water food bring rivers' = 'du re so ba', 'fresh buy food farmers' = 'no ze tu re', 'buy water food grow' = 'tu ba ka re', 'rice rivers grow farmers' = 'no ka mi du'। (ସଙ୍କେତର କ୍ରମ ଯେକୌଣସି ହୋଇପାରେ।) 'ka' ର ଅର୍ଥ କ'ଣ?",
+   "options": [
+    "grow",
+    "food",
+    "water",
+    "fresh"
+   ],
+   "correct_index": 0,
+   "explanation": "ବାକ୍ୟଗୁଡ଼ିକ ତୁଳନା କଲେ: grow = ka।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତ ଭାଷାରେ: 'water food bring rivers' = 'du re so ba', 'fresh buy food farmers' = 'no ze tu re', 'buy water food grow' = 'tu ba ka re', 'rice rivers grow farmers' = 'no ka mi du'। (ସଙ୍କେତର କ୍ରମ ଯେକୌଣସି ହୋଇପାରେ।) 'bring farmers' ପାଇଁ କେଉଁ ସଙ୍କେତ?",
+   "options": [
+    "so no",
+    "so mi",
+    "tu no",
+    "re ze"
+   ],
+   "correct_index": 0,
+   "explanation": "ବାକ୍ୟଗୁଡ଼ିକ ତୁଳନା କଲେ: bring = so, farmers = no।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତ ଭାଷାରେ: 'water food bring rivers' = 'du re so ba', 'fresh buy food farmers' = 'no ze tu re', 'buy water food grow' = 'tu ba ka re', 'rice rivers grow farmers' = 'no ka mi du'। (ସଙ୍କେତର କ୍ରମ ଯେକୌଣସି ହୋଇପାରେ।) 'water' ର ସଙ୍କେତ କ'ଣ?",
+   "options": [
+    "ba",
+    "ka",
+    "no",
+    "du"
+   ],
+   "correct_index": 0,
+   "explanation": "ବାକ୍ୟଗୁଡ଼ିକ ତୁଳନା କଲେ: water = ba।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତ ଭାଷାରେ: 'water food bring rivers' = 'du re so ba', 'fresh buy food farmers' = 'no ze tu re', 'buy water food grow' = 'tu ba ka re', 'rice rivers grow farmers' = 'no ka mi du'। (ସଙ୍କେତର କ୍ରମ ଯେକୌଣସି ହୋଇପାରେ।) 'mi tu' କେଉଁ ଶବ୍ଦଗୁଡ଼ିକ ପାଇଁ?",
+   "options": [
+    "rice buy",
+    "rice food",
+    "fresh buy",
+    "rivers grow"
+   ],
+   "correct_index": 0,
+   "explanation": "ବାକ୍ୟଗୁଡ଼ିକ ତୁଳନା କଲେ: rice = mi, buy = tu।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତରେ ROBOT କୁ SQESY ଲେଖାଯାଏ। ସେହି ସଙ୍କେତରେ PIANO କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "QKDRT",
+    "QKDRV",
+    "QKDTT",
+    "QKCRT"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମ: କ୍ରମରେ ଅକ୍ଷରଗୁଡ଼ିକରେ +1, +2, +3, +4, +5। ତେଣୁ PIANO → QKDRT।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତରେ TRAIN କୁ VPCGP ଲେଖାଯାଏ। ସେହି ସଙ୍କେତରେ DREAM କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "FPGYO",
+    "FPFYO",
+    "FOGYO",
+    "FPGYQ"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମ: ପାଳି କରି +2 ଓ −2। ତେଣୁ DREAM → FPGYO।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତରେ HONEY କୁ ZFOPI ଲେଖାଯାଏ। କେଉଁ ଶବ୍ଦକୁ UBFIX ଲେଖାଯାଏ?",
+   "options": [
+    "WHEAT",
+    "WIEAT",
+    "WHDAT",
+    "WHGAT"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମ: ଶବ୍ଦକୁ ଓଲଟାଇ ପ୍ରତି ଅକ୍ଷରରେ +1। ତେଣୁ WHEAT → UBFIX।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତରେ PLANT କୁ SODQW ଲେଖାଯାଏ। ସେହି ସଙ୍କେତରେ QUICK କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "TXLFN",
+    "TXLFO",
+    "TXNFN",
+    "TXLFM"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମ: ପ୍ରତି ଅକ୍ଷରରେ +3। ତେଣୁ QUICK → TXLFN।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତରେ FRUIT କୁ UIFRG ଲେଖାଯାଏ। ସେହି ସଙ୍କେତରେ OCEAN କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "LXVZM",
+    "LXVYM",
+    "LYVZM",
+    "LXVAM"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମ: ପ୍ରତି ଅକ୍ଷର ବର୍ଣ୍ଣମାଳାର ଶେଷରୁ ସମାନ ସ୍ଥାନର ଅକ୍ଷର ହୁଏ (A ↔ Z)। ତେଣୁ OCEAN → LXVZM।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତରେ BRUSH କୁ YORPE ଲେଖାଯାଏ। କେଉଁ ଶବ୍ଦକୁ KROPB ଲେଖାଯାଏ?",
+   "options": [
+    "NURSE",
+    "NUQSE",
+    "NUTSE",
+    "NURSG"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମ: ପ୍ରତି ଅକ୍ଷରରୁ −3। ତେଣୁ NURSE → KROPB।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତରେ MUSIC କୁ NWVMH ଲେଖାଯାଏ। ସେହି ସଙ୍କେତରେ STONE କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "TVRRJ",
+    "TVQRJ",
+    "TVRRL",
+    "TVRSJ"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମ: କ୍ରମରେ ଅକ୍ଷରଗୁଡ଼ିକରେ +1, +2, +3, +4, +5। ତେଣୁ STONE → TVRRJ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତରେ CLOUD କୁ EJQSF ଲେଖାଯାଏ। ସେହି ସଙ୍କେତରେ NIGHT କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "PGIFV",
+    "PGIFU",
+    "PGIEV",
+    "QGIFV"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମ: ପାଳି କରି +2 ଓ −2। ତେଣୁ NIGHT → PGIFV।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯଦି GRAPE = 52 ଓ BAD = 10, ତେବେ CHAIR = କେତେ? (A = 1, B = 2, … Z = 26)",
+   "options": [
+    "44",
+    "49",
+    "43",
+    "41"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅକ୍ଷର ସ୍ଥାନର ଯୋଗ + ଅକ୍ଷର ସଂଖ୍ୟା: 39 + 5 = 44।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯଦି BREAD = 60 ଓ BAD = 14, ତେବେ JUDGE = କେତେ? (A = 1, B = 2, … Z = 26)",
+   "options": [
+    "94",
+    "91",
+    "99",
+    "93"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅକ୍ଷର ସ୍ଥାନ ଯୋଗର ଦୁଇଗୁଣ: 2 × 47 = 94।",
+   "difficulty": "hard"
+  }
+ ]
+}

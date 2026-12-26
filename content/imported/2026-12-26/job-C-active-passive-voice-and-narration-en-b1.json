@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "english-language-and-comprehension",
+ "topicId": "active-passive-voice-and-narration",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Change into passive voice: The gardener waters the plants.",
+   "options": [
+    "The plants are watered by the gardener.",
+    "The plants were watered by the gardener.",
+    "The plants are being watered by the gardener.",
+    "The plants have been watered by the gardener."
+   ],
+   "correct_index": 0,
+   "explanation": "Simple present passive: is/are + past participle.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Change into passive voice: The police caught the thief.",
+   "options": [
+    "The thief was caught by the police.",
+    "The thief is caught by the police.",
+    "The thief had been caught by the police.",
+    "The thief has been caught by the police."
+   ],
+   "correct_index": 0,
+   "explanation": "Simple past passive: was/were + past participle.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Change into passive voice: The workers are repairing the road.",
+   "options": [
+    "The road is being repaired by the workers.",
+    "The road is repaired by the workers.",
+    "The road was being repaired by the workers.",
+    "The road has been repaired by the workers."
+   ],
+   "correct_index": 0,
+   "explanation": "Present continuous passive: is being + past participle.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Change into passive voice: Has she completed the work?",
+   "options": [
+    "Has the work been completed by her?",
+    "Is the work completed by her?",
+    "Was the work completed by her?",
+    "Had the work been completed by her?"
+   ],
+   "correct_index": 0,
+   "explanation": "Present perfect passive question: has + subject + been + past participle.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Change into passive voice: Who wrote this poem?",
+   "options": [
+    "By whom was this poem written?",
+    "By whom is this poem written?",
+    "Who was this poem written?",
+    "By whom has this poem been written?"
+   ],
+   "correct_index": 0,
+   "explanation": "'Who' becomes 'By whom' and the past tense gives 'was written'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Change into passive voice: One should keep one's promises.",
+   "options": [
+    "Promises should be kept.",
+    "Promises should keep.",
+    "Promises should have been kept.",
+    "Promises are to be keeping."
+   ],
+   "correct_index": 0,
+   "explanation": "Modal passive: should be + past participle; the vague agent 'one' is dropped.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Change into active voice: The letter had been posted by Ravi.",
+   "options": [
+    "Ravi had posted the letter.",
+    "Ravi has posted the letter.",
+    "Ravi posted the letter.",
+    "Ravi was posting the letter."
+   ],
+   "correct_index": 0,
+   "explanation": "'Had been posted' is past perfect passive, so active is 'had posted'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Change into active voice: Let the door be shut.",
+   "options": [
+    "Shut the door.",
+    "The door is shut.",
+    "The door must shut.",
+    "Let you shut the door."
+   ],
+   "correct_index": 0,
+   "explanation": "'Let + object + be + past participle' is the passive of an imperative.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Change into indirect speech: Sita said, \"I like mangoes.\"",
+   "options": [
+    "Sita said that she liked mangoes.",
+    "Sita said that I liked mangoes.",
+    "Sita said that she likes mangoes then.",
+    "Sita told that she had liked mangoes."
+   ],
+   "correct_index": 0,
+   "explanation": "Present becomes past and 'I' becomes 'she'.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Change into indirect speech: She said to me, \"Where are you going?\"",
+   "options": [
+    "She asked me where I was going.",
+    "She asked me where was I going.",
+    "She said me where I was going.",
+    "She asked me where you were going."
+   ],
+   "correct_index": 0,
+   "explanation": "A reported question uses 'asked' and statement word order.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Change into indirect speech: The doctor said to him, \"Do not smoke.\"",
+   "options": [
+    "The doctor advised him not to smoke.",
+    "The doctor advised him do not smoke.",
+    "The doctor said him not smoking.",
+    "The doctor advised that he not to smoke."
+   ],
+   "correct_index": 0,
+   "explanation": "A negative command becomes 'not to' + verb.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Change into indirect speech: He said, \"I bought a car yesterday.\"",
+   "options": [
+    "He said that he had bought a car the previous day.",
+    "He said that he bought a car yesterday.",
+    "He said that he has bought a car the previous day.",
+    "He said that I had bought a car the previous day."
+   ],
+   "correct_index": 0,
+   "explanation": "Simple past becomes past perfect and 'yesterday' becomes 'the previous day'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Change into indirect speech: She said, \"What a beautiful garden it is!\"",
+   "options": [
+    "She exclaimed that it was a very beautiful garden.",
+    "She asked what a beautiful garden it was.",
+    "She exclaimed that what a beautiful garden it was.",
+    "She said that how beautiful the garden is."
+   ],
+   "correct_index": 0,
+   "explanation": "An exclamation becomes 'exclaimed that' with 'very' + adjective.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Change into indirect speech: The teacher said, \"The earth moves round the sun.\"",
+   "options": [
+    "The teacher said that the earth moves round the sun.",
+    "The teacher said that the earth moved round the sun.",
+    "The teacher said that the earth had moved round the sun.",
+    "The teacher told that the earth was moving round the sun."
+   ],
+   "correct_index": 0,
+   "explanation": "A universal truth stays in the present tense.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Change into direct speech: He asked me if I had seen the film.",
+   "options": [
+    "He said to me, \"Have you seen the film?\"",
+    "He said to me, \"Had I seen the film?\"",
+    "He said to me, \"If you have seen the film?\"",
+    "He said to me, \"Do you see the film?\""
+   ],
+   "correct_index": 0,
+   "explanation": "'If' shows a yes/no question; 'had seen' goes back to 'have seen'.",
+   "difficulty": "medium"
+  }
+ ]
+}

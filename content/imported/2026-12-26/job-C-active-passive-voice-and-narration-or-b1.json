@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "english-language-and-comprehension",
+ "topicId": "active-passive-voice-and-narration",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Passive voice କୁ ବଦଳାନ୍ତୁ: The gardener waters the plants.",
+   "options": [
+    "The plants are watered by the gardener.",
+    "The plants were watered by the gardener.",
+    "The plants are being watered by the gardener.",
+    "The plants have been watered by the gardener."
+   ],
+   "correct_index": 0,
+   "explanation": "Simple present passive: is/are + past participle।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Passive voice କୁ ବଦଳାନ୍ତୁ: The police caught the thief.",
+   "options": [
+    "The thief was caught by the police.",
+    "The thief is caught by the police.",
+    "The thief had been caught by the police.",
+    "The thief has been caught by the police."
+   ],
+   "correct_index": 0,
+   "explanation": "Simple past passive: was/were + past participle।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Passive voice କୁ ବଦଳାନ୍ତୁ: The workers are repairing the road.",
+   "options": [
+    "The road is being repaired by the workers.",
+    "The road is repaired by the workers.",
+    "The road was being repaired by the workers.",
+    "The road has been repaired by the workers."
+   ],
+   "correct_index": 0,
+   "explanation": "Present continuous passive: is being + past participle।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Passive voice କୁ ବଦଳାନ୍ତୁ: Has she completed the work?",
+   "options": [
+    "Has the work been completed by her?",
+    "Is the work completed by her?",
+    "Was the work completed by her?",
+    "Had the work been completed by her?"
+   ],
+   "correct_index": 0,
+   "explanation": "Present perfect passive ପ୍ରଶ୍ନ: has + କର୍ତ୍ତା + been + past participle।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Passive voice କୁ ବଦଳାନ୍ତୁ: Who wrote this poem?",
+   "options": [
+    "By whom was this poem written?",
+    "By whom is this poem written?",
+    "Who was this poem written?",
+    "By whom has this poem been written?"
+   ],
+   "correct_index": 0,
+   "explanation": "'Who' ସ୍ଥାନରେ 'By whom' ଓ ଅତୀତ କାଳରେ 'was written' ଆସେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Passive voice କୁ ବଦଳାନ୍ତୁ: One should keep one's promises.",
+   "options": [
+    "Promises should be kept.",
+    "Promises should keep.",
+    "Promises should have been kept.",
+    "Promises are to be keeping."
+   ],
+   "correct_index": 0,
+   "explanation": "Modal passive: should be + past participle; 'one' କୁ ବାଦ୍ ଦିଆଯାଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Active voice କୁ ବଦଳାନ୍ତୁ: The letter had been posted by Ravi.",
+   "options": [
+    "Ravi had posted the letter.",
+    "Ravi has posted the letter.",
+    "Ravi posted the letter.",
+    "Ravi was posting the letter."
+   ],
+   "correct_index": 0,
+   "explanation": "'Had been posted' past perfect passive, ତେଣୁ active ହେବ 'had posted'।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Active voice କୁ ବଦଳାନ୍ତୁ: Let the door be shut.",
+   "options": [
+    "Shut the door.",
+    "The door is shut.",
+    "The door must shut.",
+    "Let you shut the door."
+   ],
+   "correct_index": 0,
+   "explanation": "'Let + object + be + past participle' ଆଦେଶସୂଚକ ବାକ୍ୟର passive।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Indirect speech କୁ ବଦଳାନ୍ତୁ: Sita said, \"I like mangoes.\"",
+   "options": [
+    "Sita said that she liked mangoes.",
+    "Sita said that I liked mangoes.",
+    "Sita said that she likes mangoes then.",
+    "Sita told that she had liked mangoes."
+   ],
+   "correct_index": 0,
+   "explanation": "Present ଅତୀତ ହୁଏ ଓ 'I' ସ୍ଥାନରେ 'she' ଆସେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Indirect speech କୁ ବଦଳାନ୍ତୁ: She said to me, \"Where are you going?\"",
+   "options": [
+    "She asked me where I was going.",
+    "She asked me where was I going.",
+    "She said me where I was going.",
+    "She asked me where you were going."
+   ],
+   "correct_index": 0,
+   "explanation": "Reported question ରେ 'asked' ଓ ସାଧାରଣ ବାକ୍ୟ କ୍ରମ ଆସେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Indirect speech କୁ ବଦଳାନ୍ତୁ: The doctor said to him, \"Do not smoke.\"",
+   "options": [
+    "The doctor advised him not to smoke.",
+    "The doctor advised him do not smoke.",
+    "The doctor said him not smoking.",
+    "The doctor advised that he not to smoke."
+   ],
+   "correct_index": 0,
+   "explanation": "ନିଷେଧ ଆଦେଶ 'not to' + verb ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Indirect speech କୁ ବଦଳାନ୍ତୁ: He said, \"I bought a car yesterday.\"",
+   "options": [
+    "He said that he had bought a car the previous day.",
+    "He said that he bought a car yesterday.",
+    "He said that he has bought a car the previous day.",
+    "He said that I had bought a car the previous day."
+   ],
+   "correct_index": 0,
+   "explanation": "Simple past ରୁ past perfect ଓ 'yesterday' ରୁ 'the previous day' ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Indirect speech କୁ ବଦଳାନ୍ତୁ: She said, \"What a beautiful garden it is!\"",
+   "options": [
+    "She exclaimed that it was a very beautiful garden.",
+    "She asked what a beautiful garden it was.",
+    "She exclaimed that what a beautiful garden it was.",
+    "She said that how beautiful the garden is."
+   ],
+   "correct_index": 0,
+   "explanation": "ବିସ୍ମୟସୂଚକ ବାକ୍ୟ 'exclaimed that' ଓ 'very' + adjective ହୁଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Indirect speech କୁ ବଦଳାନ୍ତୁ: The teacher said, \"The earth moves round the sun.\"",
+   "options": [
+    "The teacher said that the earth moves round the sun.",
+    "The teacher said that the earth moved round the sun.",
+    "The teacher said that the earth had moved round the sun.",
+    "The teacher told that the earth was moving round the sun."
+   ],
+   "correct_index": 0,
+   "explanation": "ଚିରନ୍ତନ ସତ୍ୟ present tense ରେ ରହେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Direct speech କୁ ବଦଳାନ୍ତୁ: He asked me if I had seen the film.",
+   "options": [
+    "He said to me, \"Have you seen the film?\"",
+    "He said to me, \"Had I seen the film?\"",
+    "He said to me, \"If you have seen the film?\"",
+    "He said to me, \"Do you see the film?\""
+   ],
+   "correct_index": 0,
+   "explanation": "'If' ହଁ/ନା ପ୍ରଶ୍ନ ଦର୍ଶାଏ; 'had seen' ପୁଣି 'have seen' ହୁଏ।",
+   "difficulty": "medium"
+  }
+ ]
+}

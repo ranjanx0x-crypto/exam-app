@@ -1,18 +1,184 @@
-{ "kind": "set", "examId": "odisha-civil-services-examination-ocs", "subjectId": "polity-and-governance", "topicId": "public-policy-and-rights-issues", "language": "en", "difficulty": "medium",
+{
+  "kind": "set",
+  "examId": "odisha-civil-services-examination-ocs",
+  "subjectId": "polity-and-governance",
+  "topicId": "public-policy-and-rights-issues",
+  "language": "en",
+  "difficulty": "medium",
   "questions": [
-    { "text": "The Right to Information Act was enacted in:", "options": ["2002", "2005", "2009", "2013"], "correct_index": 1, "explanation": "The RTI Act came into force in October 2005.", "difficulty": "easy" },
-    { "text": "Under the RTI Act, information must normally be supplied within:", "options": ["7 days", "15 days", "30 days", "60 days"], "correct_index": 2, "explanation": "30 days; within 48 hours if it concerns a person's life or liberty." },
-    { "text": "The Supreme Court has held that the right to information flows from:", "options": ["Article 19(1)(a)", "Article 32", "Article 14", "Article 51A"], "correct_index": 0, "explanation": "It is part of the freedom of speech and expression.", "difficulty": "hard" },
-    { "text": "The Protection of Children from Sexual Offences (POCSO) Act was passed in:", "options": ["2005", "2009", "2015", "2012"], "correct_index": 3, "explanation": "POCSO, 2012 provides child-friendly procedures and special courts.", "difficulty": "hard" },
-    { "text": "The current Consumer Protection Act, which created the Central Consumer Protection Authority, is of:", "options": ["1986", "2019", "2005", "2015"], "correct_index": 1, "explanation": "The 2019 Act replaced the 1986 Act and covers e-commerce." },
-    { "text": "The Forest Rights Act, 2006 recognises the rights of:", "options": ["Forest-dwelling Scheduled Tribes and other traditional forest dwellers", "Timber companies", "Forest officers only", "Urban residents near forests"], "correct_index": 0, "explanation": "It recognises individual and community rights over forest land and produce." },
-    { "text": "The PESA Act, 1996 extends Panchayati Raj provisions to:", "options": ["Metropolitan cities", "Union territories", "Fifth Schedule (scheduled) areas", "Hill states only"], "correct_index": 2, "explanation": "It gives gram sabhas in tribal areas strong powers over resources.", "difficulty": "hard" },
-    { "text": "A Citizen's Charter is meant to:", "options": ["List the rights of officers", "Replace the Constitution", "Announce election results", "Set out service standards and grievance redress for citizens"], "correct_index": 3, "explanation": "It tells citizens what service to expect, by when, and how to complain." },
-    { "text": "Social audit is made mandatory by law under:", "options": ["The RTI Act", "MGNREGA", "The Companies Act", "The IT Act"], "correct_index": 1, "explanation": "Section 17 of MGNREGA requires gram sabhas to audit works.", "difficulty": "hard" },
-    { "text": "Under the Juvenile Justice Act, a 'child' is a person below the age of:", "options": ["18 years", "14 years", "16 years", "21 years"], "correct_index": 0, "explanation": "Anyone under 18 is a child, though 16–18 year-olds may be tried as adults for heinous offences." },
-    { "text": "The Rights of Persons with Disabilities Act, 2016 recognises how many types of disability?", "options": ["7", "14", "21", "25"], "correct_index": 2, "explanation": "It raised the list from 7 under the 1995 Act to 21.", "difficulty": "hard" },
-    { "text": "The Protection of Women from Domestic Violence Act was passed in:", "options": ["1961", "1995", "2013", "2005"], "correct_index": 3, "explanation": "It covers physical, emotional, sexual and economic abuse." },
-    { "text": "Free legal aid for the poor is a Directive Principle under:", "options": ["Article 21A", "Article 39A", "Article 44", "Article 48A"], "correct_index": 1, "explanation": "Article 39A was added in 1976; NALSA implements it.", "difficulty": "hard" },
-    { "text": "The Transgender Persons (Protection of Rights) Act was passed in:", "options": ["2019", "2014", "2016", "2022"], "correct_index": 0, "explanation": "It followed the 2014 NALSA judgment recognising a third gender.", "difficulty": "hard" },
-    { "text": "The Whistle Blowers Protection Act, protecting people who expose corruption, was passed in:", "options": ["2005", "2010", "2014", "2018"], "correct_index": 2, "explanation": "It provides safeguards for those who disclose wrongdoing by public servants.", "difficulty": "hard" }
-  ] }
+    {
+      "text": "The Right to Information Act was enacted in:",
+      "options": [
+        "2002",
+        "2005",
+        "2009",
+        "2013"
+      ],
+      "correct_index": 1,
+      "explanation": "The RTI Act came into force in October 2005.",
+      "difficulty": "easy"
+    },
+    {
+      "text": "Under the RTI Act, information must normally be supplied within:",
+      "options": [
+        "7 days",
+        "15 days",
+        "30 days",
+        "60 days"
+      ],
+      "correct_index": 2,
+      "explanation": "30 days; within 48 hours if it concerns a person's life or liberty."
+    },
+    {
+      "text": "The Supreme Court has held that the right to information flows from:",
+      "options": [
+        "Article 19(1)(a)",
+        "Article 32",
+        "Article 14",
+        "Article 51A"
+      ],
+      "correct_index": 0,
+      "explanation": "It is part of the freedom of speech and expression.",
+      "difficulty": "hard"
+    },
+    {
+      "text": "The Protection of Children from Sexual Offences (POCSO) Act was passed in:",
+      "options": [
+        "2005",
+        "2009",
+        "2015",
+        "2012"
+      ],
+      "correct_index": 3,
+      "explanation": "POCSO, 2012 provides child-friendly procedures and special courts.",
+      "difficulty": "hard"
+    },
+    {
+      "text": "The current Consumer Protection Act, which created the Central Consumer Protection Authority, is of:",
+      "options": [
+        "1986",
+        "2019",
+        "2005",
+        "2015"
+      ],
+      "correct_index": 1,
+      "explanation": "The 2019 Act replaced the 1986 Act and covers e-commerce."
+    },
+    {
+      "text": "The Forest Rights Act, 2006 recognises the rights of:",
+      "options": [
+        "Forest-dwelling Scheduled Tribes and other traditional forest dwellers",
+        "Timber companies",
+        "Forest officers only",
+        "Urban residents near forests"
+      ],
+      "correct_index": 0,
+      "explanation": "It recognises individual and community rights over forest land and produce."
+    },
+    {
+      "text": "The PESA Act, 1996 extends Panchayati Raj provisions to:",
+      "options": [
+        "Metropolitan cities",
+        "Union territories",
+        "Fifth Schedule (scheduled) areas",
+        "Hill states only"
+      ],
+      "correct_index": 2,
+      "explanation": "It gives gram sabhas in tribal areas strong powers over resources.",
+      "difficulty": "hard"
+    },
+    {
+      "text": "A Citizen's Charter is meant to:",
+      "options": [
+        "List the rights of officers",
+        "Replace the Constitution",
+        "Announce election results",
+        "Set out service standards and grievance redress for citizens"
+      ],
+      "correct_index": 3,
+      "explanation": "It tells citizens what service to expect, by when, and how to complain."
+    },
+    {
+      "text": "Which law first made social audit of its works mandatory?",
+      "options": [
+        "The RTI Act",
+        "MGNREGA",
+        "The Companies Act",
+        "The IT Act"
+      ],
+      "correct_index": 1,
+      "explanation": "Section 17 of MGNREGA, 2005 required gram sabhas to audit works. The VB-G RAM G Act replaced MGNREGA from 1 July 2026.",
+      "difficulty": "hard"
+    },
+    {
+      "text": "Under the Juvenile Justice Act, a 'child' is a person below the age of:",
+      "options": [
+        "18 years",
+        "14 years",
+        "16 years",
+        "21 years"
+      ],
+      "correct_index": 0,
+      "explanation": "Anyone under 18 is a child, though 16–18 year-olds may be tried as adults for heinous offences."
+    },
+    {
+      "text": "The Rights of Persons with Disabilities Act, 2016 recognises how many types of disability?",
+      "options": [
+        "7",
+        "14",
+        "21",
+        "25"
+      ],
+      "correct_index": 2,
+      "explanation": "It raised the list from 7 under the 1995 Act to 21.",
+      "difficulty": "hard"
+    },
+    {
+      "text": "The Protection of Women from Domestic Violence Act was passed in:",
+      "options": [
+        "1961",
+        "1995",
+        "2013",
+        "2005"
+      ],
+      "correct_index": 3,
+      "explanation": "It covers physical, emotional, sexual and economic abuse."
+    },
+    {
+      "text": "Free legal aid for the poor is a Directive Principle under:",
+      "options": [
+        "Article 21A",
+        "Article 39A",
+        "Article 44",
+        "Article 48A"
+      ],
+      "correct_index": 1,
+      "explanation": "Article 39A was added in 1976; NALSA implements it.",
+      "difficulty": "hard"
+    },
+    {
+      "text": "The Transgender Persons (Protection of Rights) Act was passed in:",
+      "options": [
+        "2019",
+        "2014",
+        "2016",
+        "2022"
+      ],
+      "correct_index": 0,
+      "explanation": "It followed the 2014 NALSA judgment recognising a third gender.",
+      "difficulty": "hard"
+    },
+    {
+      "text": "The Whistle Blowers Protection Act, protecting people who expose corruption, was passed in:",
+      "options": [
+        "2005",
+        "2010",
+        "2014",
+        "2018"
+      ],
+      "correct_index": 2,
+      "explanation": "It provides safeguards for those who disclose wrongdoing by public servants.",
+      "difficulty": "hard"
+    }
+  ]
+}

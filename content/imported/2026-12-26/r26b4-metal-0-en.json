@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "chemistry",
+ "topicId": "metals-and-metallurgy",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The chief ore from which aluminium is extracted is",
+   "options": [
+    "haematite",
+    "galena",
+    "bauxite",
+    "cinnabar"
+   ],
+   "correct_index": 2,
+   "explanation": "Bauxite is hydrated aluminium oxide.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The froth flotation process is used to concentrate",
+   "options": [
+    "sulphide ores",
+    "oxide ores",
+    "carbonate ores",
+    "native gold"
+   ],
+   "correct_index": 0,
+   "explanation": "Sulphide particles are wetted by oil and rise with the froth, while gangue is wetted by water.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Heating an ore strongly in a regular supply of air below its melting point is called",
+   "options": [
+    "calcination",
+    "smelting",
+    "leaching",
+    "roasting"
+   ],
+   "correct_index": 3,
+   "explanation": "Roasting converts sulphide ores to oxides; calcination is done in little or no air.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In the Hall-Heroult process, cryolite is added to alumina mainly to",
+   "options": [
+    "act as the reducing agent",
+    "lower the melting point and make the melt conduct",
+    "remove silica as slag",
+    "prevent rusting of the anode"
+   ],
+   "correct_index": 1,
+   "explanation": "Na₃AlF₆ or CaF₂ brings the melting point down to about 1140 K and increases conductivity.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the blast furnace, limestone is added in order to",
+   "options": [
+    "supply oxygen",
+    "remove silica as calcium silicate slag",
+    "reduce Fe₂O₃ directly",
+    "lower the carbon content"
+   ],
+   "correct_index": 1,
+   "explanation": "CaCO₃ gives CaO, which combines with SiO₂ to form fusible CaSiO₃.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ultra-pure nickel is obtained by",
+   "options": [
+    "the van Arkel method",
+    "zone refining",
+    "liquation",
+    "the Mond process"
+   ],
+   "correct_index": 3,
+   "explanation": "Nickel forms volatile Ni(CO)₄ with CO at 330-350 K, which decomposes to pure nickel at 450-470 K.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Zone refining is most suitable for purifying",
+   "options": [
+    "germanium and silicon",
+    "iron and copper",
+    "sodium and potassium",
+    "zinc and mercury"
+   ],
+   "correct_index": 0,
+   "explanation": "Impurities are more soluble in the melt than in the solid, so a moving heater sweeps them to one end; it suits semiconductors.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the leaching of gold with dilute NaCN in the presence of air, the metal finally recovered by adding zinc undergoes",
+   "options": [
+    "oxidation from Au to Au³⁺",
+    "a change from Au to [Au(CN)₂]⁻",
+    "reduction from [Au(CN)₂]⁻ to Au",
+    "no change of oxidation state"
+   ],
+   "correct_index": 2,
+   "explanation": "Zinc is more reactive and displaces gold: 2[Au(CN)₂]⁻ + Zn → [Zn(CN)₄]²⁻ + 2Au.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Brass is an alloy of",
+   "options": [
+    "copper and tin",
+    "iron and carbon",
+    "lead and tin",
+    "copper and zinc"
+   ],
+   "correct_index": 3,
+   "explanation": "Bronze is copper with tin, steel is iron with carbon and solder is lead with tin.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In an Ellingham diagram, a metal can reduce the oxide of another metal if its own oxide line lies",
+   "options": [
+    "above that of the other oxide",
+    "below that of the other oxide",
+    "parallel to the temperature axis",
+    "at zero ΔG°"
+   ],
+   "correct_index": 1,
+   "explanation": "A lower line means a more negative ΔG° of oxide formation, so the overall ΔG° of the reduction is negative.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In the electrolytic refining of copper, the anode is made of",
+   "options": [
+    "pure copper",
+    "graphite",
+    "impure copper",
+    "platinum"
+   ],
+   "correct_index": 2,
+   "explanation": "Impure copper dissolves at the anode and pure copper is deposited on the thin pure copper cathode.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Sulphide ore of copper is partly roasted and then self-reduced. The reaction giving the metal is",
+   "options": [
+    "Cu₂S + 2Cu₂O → 6Cu + SO₂",
+    "2CuO + C → 2Cu + CO₂",
+    "CuSO₄ + Fe → Cu + FeSO₄",
+    "CuS + H₂ → Cu + H₂S"
+   ],
+   "correct_index": 0,
+   "explanation": "The remaining cuprous sulphide reduces the cuprous oxide formed on roasting, with no external reducing agent.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Coating iron with a layer of zinc to prevent rusting is known as",
+   "options": [
+    "vulcanisation",
+    "galvanisation",
+    "tempering",
+    "amalgamation"
+   ],
+   "correct_index": 1,
+   "explanation": "Zinc protects iron even if scratched because it is oxidised first.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Baeyer's process of purifying bauxite uses hot concentrated",
+   "options": [
+    "HCl",
+    "NH₄Cl solution",
+    "NaOH solution",
+    "HNO₃"
+   ],
+   "correct_index": 2,
+   "explanation": "NaOH dissolves amphoteric alumina as sodium aluminate, leaving Fe₂O₃ behind.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A charge of 9650 C is passed through molten alumina. The mass of aluminium deposited is (Al = 27, F = 96500 C/mol)",
+   "options": [
+    "0.9 g",
+    "2.7 g",
+    "0.3 g",
+    "27 g"
+   ],
+   "correct_index": 0,
+   "explanation": "Charge is 0.1 mol of electrons and Al³⁺ needs 3 per atom, so mass = 0.1/3 × 27 = 0.9 g.",
+   "difficulty": "hard"
+  }
+ ]
+}

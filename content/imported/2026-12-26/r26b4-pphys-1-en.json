@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "biology",
+ "topicId": "plant-physiology",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The first stable product of CO₂ fixation in C₃ plants is",
+   "options": [
+    "oxaloacetic acid",
+    "malic acid",
+    "3-phosphoglyceric acid",
+    "phosphoenolpyruvate"
+   ],
+   "correct_index": 2,
+   "explanation": "RuBisCO adds CO₂ to RuBP to give two molecules of the 3-carbon acid PGA.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "How many ATP and NADPH are used in the Calvin cycle to make one molecule of glucose?",
+   "options": [
+    "18 ATP and 12 NADPH",
+    "12 ATP and 18 NADPH",
+    "38 ATP and 12 NADPH",
+    "6 ATP and 6 NADPH"
+   ],
+   "correct_index": 0,
+   "explanation": "Each CO₂ fixed needs 3 ATP and 2 NADPH, and glucose needs six turns.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Kranz anatomy is a feature of the leaves of",
+   "options": [
+    "wheat",
+    "rice",
+    "pea",
+    "maize"
+   ],
+   "correct_index": 3,
+   "explanation": "C₄ plants such as maize and sugarcane have large bundle sheath cells arranged like a wreath.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The oxygen released in photosynthesis comes from",
+   "options": [
+    "carbon dioxide",
+    "water",
+    "glucose",
+    "chlorophyll"
+   ],
+   "correct_index": 1,
+   "explanation": "Photolysis of water at photosystem II releases oxygen, protons and electrons.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Glycolysis takes place in the",
+   "options": [
+    "mitochondrial matrix",
+    "cytoplasm",
+    "inner mitochondrial membrane",
+    "stroma"
+   ],
+   "correct_index": 1,
+   "explanation": "Glycolysis occurs in the cytoplasm of all living cells and needs no oxygen.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The respiratory quotient of a fat such as tripalmitin is about",
+   "options": [
+    "1.0",
+    "1.3",
+    "0",
+    "0.7"
+   ],
+   "correct_index": 3,
+   "explanation": "Fats have little oxygen, so more O₂ is used than CO₂ released, for tripalmitin 102/145 or about 0.7.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which plant hormone is a gas that hastens fruit ripening?",
+   "options": [
+    "Ethylene",
+    "Auxin",
+    "Cytokinin",
+    "Gibberellin"
+   ],
+   "correct_index": 0,
+   "explanation": "Ethylene raises the respiration rate during ripening; ethephon is a source of it.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Closing of stomata under water stress is brought about mainly by",
+   "options": [
+    "gibberellic acid",
+    "indole acetic acid",
+    "abscisic acid",
+    "zeatin"
+   ],
+   "correct_index": 2,
+   "explanation": "ABA is the stress hormone; it causes K⁺ loss from guard cells, so they lose turgor.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Cutting the shoot tip of a hedge makes it bushy because",
+   "options": [
+    "cytokinins are destroyed",
+    "photosynthesis stops",
+    "ethylene production ceases",
+    "the auxin source is removed and lateral buds grow"
+   ],
+   "correct_index": 3,
+   "explanation": "Auxin from the apical bud causes apical dominance; without it the lateral buds are released.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Photorespiration in C₃ plants involves which three organelles?",
+   "options": [
+    "Chloroplast, nucleus and vacuole",
+    "Chloroplast, peroxisome and mitochondrion",
+    "Ribosome, Golgi body and lysosome",
+    "Mitochondrion, vacuole and nucleus"
+   ],
+   "correct_index": 1,
+   "explanation": "RuBisCO's oxygenase action forms phosphoglycolate, which is processed through these three organelles without making ATP or sugar.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the electron transport chain, the final acceptor of electrons is",
+   "options": [
+    "cytochrome c",
+    "ubiquinone",
+    "oxygen",
+    "NAD⁺"
+   ],
+   "correct_index": 2,
+   "explanation": "Complex IV passes electrons to oxygen, which joins with protons to form water.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In cyclic photophosphorylation",
+   "options": [
+    "only ATP is formed, using PS I",
+    "ATP and NADPH are formed, using both systems",
+    "oxygen is released, using PS II",
+    "only NADPH is formed, using PS I"
+   ],
+   "correct_index": 0,
+   "explanation": "Electrons from P700 return to PS I through the cytochrome complex, so no NADPH or O₂ is produced.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A short-day plant flowers when",
+   "options": [
+    "the light period exceeds a critical length",
+    "the dark period exceeds a critical length",
+    "it gets continuous light",
+    "the temperature falls below 0 °C"
+   ],
+   "correct_index": 1,
+   "explanation": "The critical factor is an uninterrupted dark period longer than a certain duration.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The opening and closing of stomata is controlled by",
+   "options": [
+    "companion cells",
+    "root hairs",
+    "guard cells",
+    "pith cells"
+   ],
+   "correct_index": 2,
+   "explanation": "Turgid guard cells open the pore and flaccid ones close it.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "One pyruvate completely oxidised through the link reaction and Krebs cycle gives directly",
+   "options": [
+    "4 NADH, 1 FADH₂ and 1 GTP",
+    "3 NADH, 1 FADH₂ and 1 GTP",
+    "4 NADH, 2 FADH₂ and 2 GTP",
+    "2 NADH, 2 FADH₂ and 1 GTP"
+   ],
+   "correct_index": 0,
+   "explanation": "The link reaction gives 1 NADH, and one turn of the Krebs cycle gives 3 NADH, 1 FADH₂ and 1 GTP.",
+   "difficulty": "hard"
+  }
+ ]
+}

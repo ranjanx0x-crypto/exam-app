@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "biology-zoology",
+ "topicId": "control-and-coordination",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The part of the brain that maintains balance and posture is the",
+   "options": [
+    "cerebrum",
+    "medulla oblongata",
+    "cerebellum",
+    "hypothalamus"
+   ],
+   "correct_index": 2,
+   "explanation": "The cerebellum coordinates muscle activity; the medulla controls breathing and heartbeat.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "During depolarisation of an axon membrane",
+   "options": [
+    "Na⁺ ions rush into the axon",
+    "K⁺ ions rush into the axon",
+    "Na⁺ ions are pumped out",
+    "Cl⁻ ions leave the axon"
+   ],
+   "correct_index": 0,
+   "explanation": "The stimulus opens voltage-gated Na⁺ channels and the inside becomes positive.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The sodium-potassium pump moves, for each ATP used,",
+   "options": [
+    "2 Na⁺ out and 3 K⁺ in",
+    "3 Na⁺ in and 2 K⁺ out",
+    "1 Na⁺ out and 1 K⁺ in",
+    "3 Na⁺ out and 2 K⁺ in"
+   ],
+   "correct_index": 3,
+   "explanation": "This active transport maintains the ionic gradients of the resting membrane.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Deficiency of insulin causes",
+   "options": [
+    "diabetes insipidus",
+    "diabetes mellitus",
+    "goitre",
+    "Addison's disease"
+   ],
+   "correct_index": 1,
+   "explanation": "Without insulin glucose uptake falls and blood sugar rises, with glucose lost in urine.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which hormone is made in the hypothalamus but released from the posterior pituitary?",
+   "options": [
+    "Thyroxine",
+    "Vasopressin",
+    "Prolactin",
+    "Growth hormone"
+   ],
+   "correct_index": 1,
+   "explanation": "Vasopressin (ADH) and oxytocin travel down axons to the neurohypophysis, where they are stored and released.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Blood calcium level is raised by",
+   "options": [
+    "calcitonin",
+    "insulin",
+    "aldosterone",
+    "parathyroid hormone"
+   ],
+   "correct_index": 3,
+   "explanation": "PTH draws calcium from bone and increases its reabsorption in the kidney; calcitonin lowers it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The gap between two neurons across which an impulse passes is",
+   "options": [
+    "a synapse",
+    "a node of Ranvier",
+    "a dendrite",
+    "a myelin sheath"
+   ],
+   "correct_index": 0,
+   "explanation": "At a chemical synapse neurotransmitters carry the signal across the synaptic cleft.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Impulses travel faster in myelinated fibres because",
+   "options": [
+    "the axon is filled with myelin",
+    "they need no ions",
+    "they jump from node to node",
+    "the synapses are absent"
+   ],
+   "correct_index": 2,
+   "explanation": "Saltatory conduction occurs as depolarisation takes place only at the nodes of Ranvier.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A knee-jerk reflex arc is unusual in that it",
+   "options": [
+    "does not involve the spinal cord",
+    "needs a decision by the cerebrum",
+    "has no effector",
+    "has no interneuron between sensory and motor neurons"
+   ],
+   "correct_index": 3,
+   "explanation": "The sensory neuron synapses directly with the motor neuron in the spinal cord, so it is monosynaptic.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The hormone for 'fight or flight' is secreted by the",
+   "options": [
+    "thyroid",
+    "adrenal medulla",
+    "pancreas",
+    "pineal gland"
+   ],
+   "correct_index": 1,
+   "explanation": "Adrenaline from the adrenal medulla raises heartbeat, breathing rate and blood glucose.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In the retina, sharp colour vision is mainly due to",
+   "options": [
+    "rods concentrated in the fovea",
+    "cones in the blind spot",
+    "cones concentrated in the fovea",
+    "rods in the cornea"
+   ],
+   "correct_index": 2,
+   "explanation": "The fovea contains densely packed cones only, so visual acuity is greatest there.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Steroid hormones differ from protein hormones because they",
+   "options": [
+    "enter the target cell and act on gene expression",
+    "bind only to receptors on the cell surface",
+    "always act through cyclic AMP",
+    "cannot cross the plasma membrane"
+   ],
+   "correct_index": 0,
+   "explanation": "Being lipid-soluble, they reach intracellular receptors, and the complex regulates genes.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Enlargement of the thyroid due to a lack of iodine in the diet is",
+   "options": [
+    "acromegaly",
+    "goitre",
+    "gigantism",
+    "tetany"
+   ],
+   "correct_index": 1,
+   "explanation": "Without iodine less thyroxine is made, TSH stays high and the gland swells.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Damage to the hair cells of the organ of Corti would affect",
+   "options": [
+    "sense of balance",
+    "vision",
+    "hearing",
+    "taste"
+   ],
+   "correct_index": 2,
+   "explanation": "The organ of Corti in the cochlea holds the auditory receptors; balance depends on the vestibular apparatus.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A patient passes large volumes of dilute, sugar-free urine and is always thirsty. The likely cause is low",
+   "options": [
+    "ADH",
+    "insulin",
+    "glucagon",
+    "cortisol"
+   ],
+   "correct_index": 0,
+   "explanation": "Lack of ADH reduces water reabsorption in the collecting ducts, causing diabetes insipidus.",
+   "difficulty": "hard"
+  }
+ ]
+}

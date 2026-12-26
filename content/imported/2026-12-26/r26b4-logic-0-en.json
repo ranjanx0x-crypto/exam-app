@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "mathematics",
+ "topicId": "logic",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The negation of p ∧ q is logically equivalent to",
+   "options": [
+    "¬p ∧ ¬q",
+    "p ∨ q",
+    "¬p ∨ ¬q",
+    "¬p ∨ q"
+   ],
+   "correct_index": 2,
+   "explanation": "By De Morgan's law, the negation of a conjunction is the disjunction of the negations.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The implication p → q is false only when",
+   "options": [
+    "p is true and q is false",
+    "p is false and q is true",
+    "both are false",
+    "both are true"
+   ],
+   "correct_index": 0,
+   "explanation": "A conditional fails only when a true hypothesis leads to a false conclusion.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The contrapositive of p → q is",
+   "options": [
+    "q → p",
+    "¬p → ¬q",
+    "p → ¬q",
+    "¬q → ¬p"
+   ],
+   "correct_index": 3,
+   "explanation": "The contrapositive reverses and negates both parts and is equivalent to the original.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "p → q is equivalent to",
+   "options": [
+    "p ∨ ¬q",
+    "¬p ∨ q",
+    "¬p ∧ q",
+    "p ∧ ¬q"
+   ],
+   "correct_index": 1,
+   "explanation": "Both are false only when p is true and q is false.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The negation of 'If it rains, then the match is cancelled' is",
+   "options": [
+    "If it does not rain, the match is not cancelled",
+    "It rains and the match is not cancelled",
+    "It does not rain and the match is cancelled",
+    "If the match is cancelled, it rains"
+   ],
+   "correct_index": 1,
+   "explanation": "The negation of p → q is p ∧ ¬q.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is a tautology?",
+   "options": [
+    "p ∧ ¬p",
+    "p → ¬p",
+    "p ∧ q",
+    "p ∨ ¬p"
+   ],
+   "correct_index": 3,
+   "explanation": "One of p and ¬p is always true, so their disjunction is always true.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The statement (p ∧ (p → q)) → q is",
+   "options": [
+    "a tautology",
+    "a contradiction",
+    "equivalent to p",
+    "equivalent to ¬q"
+   ],
+   "correct_index": 0,
+   "explanation": "This is modus ponens: whenever p and p → q hold, q holds.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "p ↔ q is true when",
+   "options": [
+    "p and q have different truth values",
+    "p is true only",
+    "p and q have the same truth value",
+    "q is false only"
+   ],
+   "correct_index": 2,
+   "explanation": "A biconditional means each implies the other, so both are true or both are false.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which sentence is a statement (proposition) in logic?",
+   "options": [
+    "Close the door",
+    "What is your name?",
+    "How beautiful the sky is!",
+    "7 is an even number"
+   ],
+   "correct_index": 3,
+   "explanation": "A statement must be either true or false; '7 is an even number' is a false statement.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The converse of 'If x = 3, then x² = 9' is",
+   "options": [
+    "If x ≠ 3, then x² ≠ 9",
+    "If x² = 9, then x = 3",
+    "If x² ≠ 9, then x ≠ 3",
+    "x = 3 and x² ≠ 9"
+   ],
+   "correct_index": 1,
+   "explanation": "The converse interchanges the two parts; here it is false since x may be -3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If p is true, q is false and r is true, which compound statement is false?",
+   "options": [
+    "(p ∨ q) ∧ r",
+    "q → (p ∧ r)",
+    "(p ∧ r) → q",
+    "¬q ∧ r"
+   ],
+   "correct_index": 2,
+   "explanation": "p ∧ r is true while q is false, so the implication is false; the others work out true.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The negation of 'Every student in the class passed' is",
+   "options": [
+    "At least one student in the class did not pass",
+    "No student in the class passed",
+    "Every student in the class failed",
+    "Some students in the class passed"
+   ],
+   "correct_index": 0,
+   "explanation": "The negation of 'for all x, P(x)' is 'there exists x for which P(x) is false'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The expression ¬(p ∨ q) ∨ (¬p ∧ q) simplifies to",
+   "options": [
+    "p",
+    "¬p",
+    "q",
+    "¬q"
+   ],
+   "correct_index": 1,
+   "explanation": "¬(p ∨ q) = ¬p ∧ ¬q, so the whole is ¬p ∧ (¬q ∨ q) = ¬p.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many rows does the truth table of a compound statement in 3 variables have?",
+   "options": [
+    "6",
+    "9",
+    "8",
+    "3"
+   ],
+   "correct_index": 2,
+   "explanation": "Each variable has 2 truth values, so there are 2³ = 8 rows.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If (p ∧ ¬q) → (¬p ∨ r) is false, the truth values of p, q and r are respectively",
+   "options": [
+    "T, F, F",
+    "T, T, F",
+    "F, F, T",
+    "T, F, T"
+   ],
+   "correct_index": 0,
+   "explanation": "The hypothesis must be true, so p is T and q is F; the conclusion must be false, so p is T and r is F.",
+   "difficulty": "hard"
+  }
+ ]
+}

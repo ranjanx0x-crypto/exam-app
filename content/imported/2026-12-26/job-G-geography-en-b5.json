@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "general-awareness",
+ "topicId": "geography",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which line of latitude passes nearly through the middle of India?",
+   "options": [
+    "Tropic of Cancer",
+    "Tropic of Capricorn",
+    "Equator",
+    "Arctic Circle"
+   ],
+   "correct_index": 0,
+   "explanation": "It passes through eight Indian states.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which river is also called the Tsangpo in Tibet?",
+   "options": [
+    "Brahmaputra",
+    "Indus",
+    "Sutlej",
+    "Kosi"
+   ],
+   "correct_index": 0,
+   "explanation": "The Brahmaputra flows east through Tibet as the Yarlung Tsangpo.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Nathu La pass lies in which Indian state?",
+   "options": [
+    "Sikkim",
+    "Himachal Pradesh",
+    "Arunachal Pradesh",
+    "Uttarakhand"
+   ],
+   "correct_index": 0,
+   "explanation": "It joins Sikkim with Tibet.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which soil is best suited for growing cotton in the Deccan?",
+   "options": [
+    "Black soil",
+    "Laterite soil",
+    "Desert soil",
+    "Peaty soil"
+   ],
+   "correct_index": 0,
+   "explanation": "Black (regur) soil holds moisture well.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Dhuandhar Falls near Jabalpur are on which river?",
+   "options": [
+    "Narmada",
+    "Son",
+    "Tapi",
+    "Chambal"
+   ],
+   "correct_index": 0,
+   "explanation": "The Narmada falls through the marble rocks at Bhedaghat.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which mountain range is considered one of the oldest fold mountains of India?",
+   "options": [
+    "Aravalli",
+    "Himalaya",
+    "Shiwalik",
+    "Patkai"
+   ],
+   "correct_index": 0,
+   "explanation": "The Aravallis are very old and much worn down; the Himalayas are young.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Winter rainfall on the Coromandel coast comes mainly from which monsoon?",
+   "options": [
+    "North-east monsoon",
+    "South-west monsoon",
+    "Western disturbances",
+    "Trade winds of the Pacific"
+   ],
+   "correct_index": 0,
+   "explanation": "These winds pick up moisture over the Bay of Bengal.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which continent has no permanent human population?",
+   "options": [
+    "Antarctica",
+    "Australia",
+    "Africa",
+    "South America"
+   ],
+   "correct_index": 0,
+   "explanation": "Only scientists and support staff stay there for a time.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In which layer of the atmosphere do almost all weather changes occur?",
+   "options": [
+    "Troposphere",
+    "Stratosphere",
+    "Mesosphere",
+    "Thermosphere"
+   ],
+   "correct_index": 0,
+   "explanation": "The lowest layer holds most of the water vapour.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If it is 12 noon at 0° longitude, what is the local time at 75° E?",
+   "options": [
+    "5 p.m.",
+    "7 a.m.",
+    "4 p.m.",
+    "5:30 p.m."
+   ],
+   "correct_index": 0,
+   "explanation": "75 × 4 minutes = 300 minutes = 5 hours ahead.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The Strait of Gibraltar joins the Atlantic Ocean with which sea?",
+   "options": [
+    "Mediterranean Sea",
+    "Red Sea",
+    "Black Sea",
+    "North Sea"
+   ],
+   "correct_index": 0,
+   "explanation": "It lies between Spain and Morocco.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Marble is formed by the metamorphism of which rock?",
+   "options": [
+    "Limestone",
+    "Granite",
+    "Sandstone",
+    "Shale"
+   ],
+   "correct_index": 0,
+   "explanation": "Heat and pressure change limestone to marble and sandstone to quartzite.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The Nagarjuna Sagar Dam is built across which river?",
+   "options": [
+    "Krishna",
+    "Kaveri",
+    "Godavari",
+    "Pennar"
+   ],
+   "correct_index": 0,
+   "explanation": "It lies between Telangana and Andhra Pradesh.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which planet takes the least time to go round the Sun?",
+   "options": [
+    "Mercury",
+    "Venus",
+    "Mars",
+    "Neptune"
+   ],
+   "correct_index": 0,
+   "explanation": "Mercury, nearest to the Sun, takes about 88 days.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which ocean current warms the coast of north-western Europe?",
+   "options": [
+    "North Atlantic Drift",
+    "Labrador Current",
+    "Canary Current",
+    "Benguela Current"
+   ],
+   "correct_index": 0,
+   "explanation": "It is an extension of the warm Gulf Stream; the others are cold currents.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "general-awareness",
+ "topicId": "general-science",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Pascal is the unit of which quantity?",
+   "options": [
+    "Pressure",
+    "Force",
+    "Energy",
+    "Power"
+   ],
+   "correct_index": 0,
+   "explanation": "1 Pa = 1 N/m².",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which mirror is used by dentists to see an enlarged image of teeth?",
+   "options": [
+    "Concave",
+    "Convex",
+    "Plane",
+    "Cylindrical"
+   ],
+   "correct_index": 0,
+   "explanation": "A concave mirror enlarges an object placed close to it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which gas is given out when an acid reacts with a metal carbonate?",
+   "options": [
+    "Carbon dioxide",
+    "Hydrogen",
+    "Oxygen",
+    "Chlorine"
+   ],
+   "correct_index": 0,
+   "explanation": "Acid + carbonate → salt + water + CO₂.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which part of a plant cell is absent in an animal cell?",
+   "options": [
+    "Cell wall",
+    "Nucleus",
+    "Cell membrane",
+    "Mitochondrion"
+   ],
+   "correct_index": 0,
+   "explanation": "The cell wall is made of cellulose and gives support.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pernicious anaemia is linked with lack of which vitamin?",
+   "options": [
+    "Vitamin B12",
+    "Vitamin C",
+    "Vitamin D",
+    "Vitamin E"
+   ],
+   "correct_index": 0,
+   "explanation": "Vitamin B12 is needed to form healthy red blood cells.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An electric iron rated 1,100 W works at 220 V. What current does it draw?",
+   "options": [
+    "5 A",
+    "0.2 A",
+    "11 A",
+    "2.5 A"
+   ],
+   "correct_index": 0,
+   "explanation": "I = P/V = 1100/220 = 5 A.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Plaster of Paris is obtained by heating which substance?",
+   "options": [
+    "Gypsum",
+    "Limestone",
+    "Bleaching powder",
+    "Rock salt"
+   ],
+   "correct_index": 0,
+   "explanation": "Gypsum loses part of its water at about 100°C (373 K).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which organ secretes insulin?",
+   "options": [
+    "Pancreas",
+    "Liver",
+    "Kidney",
+    "Thyroid"
+   ],
+   "correct_index": 0,
+   "explanation": "Insulin lowers blood sugar.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Why does the sky look blue in the daytime?",
+   "options": [
+    "Blue light is scattered most by air",
+    "Air reflects the colour of the sea",
+    "Ozone is blue",
+    "The Sun gives only blue light"
+   ],
+   "correct_index": 0,
+   "explanation": "Shorter wavelengths scatter more than longer ones.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which blood cells fight infection?",
+   "options": [
+    "White blood cells",
+    "Red blood cells",
+    "Platelets",
+    "Plasma cells of bone only"
+   ],
+   "correct_index": 0,
+   "explanation": "Red cells carry oxygen and platelets help clotting.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A solution has a pH of 3. It is:",
+   "options": [
+    "Acidic",
+    "Neutral",
+    "Basic",
+    "Salty only"
+   ],
+   "correct_index": 0,
+   "explanation": "A pH below 7 is acidic.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A body falls freely from rest. How far does it fall in 3 seconds? (g = 10 m/s²)",
+   "options": [
+    "45 m",
+    "30 m",
+    "90 m",
+    "15 m"
+   ],
+   "correct_index": 0,
+   "explanation": "s = ½ × 10 × 9 = 45.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which metal is liquid at room temperature?",
+   "options": [
+    "Mercury",
+    "Sodium",
+    "Lead",
+    "Tin"
+   ],
+   "correct_index": 0,
+   "explanation": "Mercury melts at about −39°C.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Malaria is caused by which type of organism?",
+   "options": [
+    "Protozoan",
+    "Virus",
+    "Bacterium",
+    "Fungus"
+   ],
+   "correct_index": 0,
+   "explanation": "Plasmodium is spread by the female Anopheles mosquito.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which process changes a solid directly into vapour, as in camphor?",
+   "options": [
+    "Sublimation",
+    "Evaporation",
+    "Condensation",
+    "Fusion"
+   ],
+   "correct_index": 0,
+   "explanation": "Sublimation skips the liquid state.",
+   "difficulty": "hard"
+  }
+ ]
+}

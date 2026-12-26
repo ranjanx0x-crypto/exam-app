@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "general-awareness",
+ "topicId": "indian-economy",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Farming, fishing and forestry belong to which sector of the economy?",
+   "options": [
+    "Primary",
+    "Secondary",
+    "Tertiary",
+    "Quaternary"
+   ],
+   "correct_index": 0,
+   "explanation": "They use natural resources directly.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "GDP minus depreciation gives which measure?",
+   "options": [
+    "Net Domestic Product",
+    "Gross National Product",
+    "Personal income",
+    "Per capita income"
+   ],
+   "correct_index": 0,
+   "explanation": "NDP = GDP − depreciation.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The benefit principle of taxation says that people should pay tax according to:",
+   "options": [
+    "The benefits they get from public services",
+    "Their ability to pay",
+    "Their age",
+    "The size of their family"
+   ],
+   "correct_index": 0,
+   "explanation": "The ability-to-pay principle is different: it looks at income and wealth.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In which year were 14 major banks nationalised in India?",
+   "options": [
+    "1969",
+    "1955",
+    "1980",
+    "1991"
+   ],
+   "correct_index": 0,
+   "explanation": "Six more were nationalised in 1980.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Second Five Year Plan is linked with which model?",
+   "options": [
+    "Mahalanobis model",
+    "Harrod–Domar model",
+    "Gadgil formula",
+    "Lewis model"
+   ],
+   "correct_index": 0,
+   "explanation": "It stressed heavy industry; the First Plan followed Harrod–Domar.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the RBI wants to reduce the money supply, what will it do?",
+   "options": [
+    "Sell government securities",
+    "Buy government securities",
+    "Lower the cash reserve ratio",
+    "Cut the repo rate"
+   ],
+   "correct_index": 0,
+   "explanation": "Selling securities draws money out of banks; the others add money.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which institution issues the ₹1 note in India?",
+   "options": [
+    "Ministry of Finance",
+    "Reserve Bank of India",
+    "State Bank of India",
+    "NITI Aayog"
+   ],
+   "correct_index": 0,
+   "explanation": "The one-rupee note is signed by the Finance Secretary; other notes are RBI notes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What does NABARD mainly deal with?",
+   "options": [
+    "Credit for agriculture and rural development",
+    "Export insurance",
+    "Share market control",
+    "Housing loans in cities"
+   ],
+   "correct_index": 0,
+   "explanation": "NABARD was set up in 1982.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "When the total spending of the government is more than its total receipts other than borrowings, the gap is called:",
+   "options": [
+    "Fiscal deficit",
+    "Revenue deficit",
+    "Trade deficit",
+    "Primary deficit"
+   ],
+   "correct_index": 0,
+   "explanation": "Fiscal deficit shows how much the government must borrow.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The White Revolution in India is related to which product?",
+   "options": [
+    "Milk",
+    "Cotton",
+    "Eggs",
+    "Fish"
+   ],
+   "correct_index": 0,
+   "explanation": "Operation Flood was led by Verghese Kurien.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A situation in which prices rise while growth is slow and unemployment is high is called:",
+   "options": [
+    "Stagflation",
+    "Deflation",
+    "Disinflation",
+    "Reflation"
+   ],
+   "correct_index": 0,
+   "explanation": "The word joins stagnation and inflation.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Workers without work during the off-season of farming face which unemployment?",
+   "options": [
+    "Seasonal",
+    "Structural",
+    "Frictional",
+    "Cyclical"
+   ],
+   "correct_index": 0,
+   "explanation": "Farm work depends on the season.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The Lorenz curve is used to measure what?",
+   "options": [
+    "Inequality of income",
+    "Rate of inflation",
+    "Growth of population",
+    "Tax revenue"
+   ],
+   "correct_index": 0,
+   "explanation": "The Gini coefficient is worked out from it.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which body regulates the stock market in India?",
+   "options": [
+    "SEBI",
+    "IRDAI",
+    "PFRDA",
+    "TRAI"
+   ],
+   "correct_index": 0,
+   "explanation": "SEBI got its legal powers in 1992.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Under GST, which tax is charged on goods moving from one state to another?",
+   "options": [
+    "IGST",
+    "CGST",
+    "SGST",
+    "UTGST"
+   ],
+   "correct_index": 0,
+   "explanation": "Integrated GST is collected by the Centre and shared.",
+   "difficulty": "hard"
+  }
+ ]
+}

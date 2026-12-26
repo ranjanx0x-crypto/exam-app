@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "word-building-and-indexing",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "'IMPORTANCE' ର ଅକ୍ଷରରୁ କେଉଁ ଶବ୍ଦ ତିଆରି ହୋଇପାରିବ ନାହିଁ?",
+   "options": [
+    "REMOTE",
+    "PRINCE",
+    "CARPET",
+    "MINARET"
+   ],
+   "correct_index": 0,
+   "explanation": "REMOTE ପାଇଁ ଦୁଇଟି E ଦରକାର, କିନ୍ତୁ IMPORTANCE ରେ ଗୋଟିଏ ଅଛି।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "'DEMOCRATIC' ର ଅକ୍ଷରରୁ କେଉଁ ଶବ୍ଦ ତିଆରି ହୋଇପାରିବ ନାହିଁ?",
+   "options": [
+    "DECREE",
+    "COMRADE",
+    "DIRECT",
+    "TRACED"
+   ],
+   "correct_index": 0,
+   "explanation": "DECREE ପାଇଁ ତିନୋଟି E ଦରକାର, କିନ୍ତୁ DEMOCRATIC ରେ ଗୋଟିଏ ଅଛି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'TRANSPARENT' ର ଅକ୍ଷରରୁ କେଉଁ ଶବ୍ଦ ତିଆରି ହୋଇପାରିବ?",
+   "options": [
+    "PARENT",
+    "TRAINER",
+    "PARTIES",
+    "SPIRIT"
+   ],
+   "correct_index": 0,
+   "explanation": "P, A, R, E, N, T ସବୁ ଅଛି; ଅନ୍ୟଗୁଡ଼ିକ ପାଇଁ I ଦରକାର।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅଭିଧାନ କ୍ରମରେ ସଜାନ୍ତୁ: Planet, Plant, Plane, Plank। ତୃତୀୟରେ ଆସେ କେଉଁଟି?",
+   "options": [
+    "Plank",
+    "Plane",
+    "Planet",
+    "Plant"
+   ],
+   "correct_index": 0,
+   "explanation": "କ୍ରମ: Plane, Planet, Plank, Plant।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଅଭିଧାନ କ୍ରମରେ ସଜାନ୍ତୁ: Contain, Contact, Contest, Content। ପ୍ରଥମେ ଆସେ କେଉଁଟି?",
+   "options": [
+    "Contact",
+    "Contain",
+    "Content",
+    "Contest"
+   ],
+   "correct_index": 0,
+   "explanation": "କ୍ରମ: Contact, Contain, Content, Contest।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅଭିଧାନ କ୍ରମରେ ସଜାନ୍ତୁ: Marble, March, Margin, Market। ଶେଷରେ ଆସେ କେଉଁଟି?",
+   "options": [
+    "Market",
+    "Margin",
+    "March",
+    "Marble"
+   ],
+   "correct_index": 0,
+   "explanation": "କ୍ରମ: Marble, March, Margin, Market।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "EAR, OLD, AIN ପ୍ରତ୍ୟେକର ଆଗରେ କେଉଁ ଗୋଟିଏ ଅକ୍ଷର ଯୋଡ଼ିଲେ ନୂଆ ଶବ୍ଦ ହେବ?",
+   "options": [
+    "G",
+    "B",
+    "N",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "GEAR, GOLD ଓ GAIN ଶବ୍ଦ ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'MODERN' ଶବ୍ଦରେ କେତୋଟି ଅକ୍ଷର ଯୋଡ଼ି ମଧ୍ୟରେ ବର୍ଣ୍ଣମାଳା ପରି ସମାନ ସଂଖ୍ୟକ ଅକ୍ଷର ଅଛି (ଆଗ ବା ପଛ କ୍ରମରେ)?",
+   "options": [
+    "ଦୁଇ",
+    "ଏକ",
+    "ତିନି",
+    "ଶୂନ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଯୋଡ଼ି ଦୁଇଟି O–R (ମଝିରେ ଦୁଇ ଅକ୍ଷର) ଓ D–E (ମଝିରେ ଶୂନ)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'CARPENTER' ଶବ୍ଦରେ ପାଖାପାଖି ଥିବା ଅକ୍ଷରରୁ କେଉଁ ଶବ୍ଦ ଲୁଚି ରହିଛି?",
+   "options": [
+    "ENTER",
+    "CARE",
+    "TREE",
+    "PRINT"
+   ],
+   "correct_index": 0,
+   "explanation": "CARP-ENTER: E, N, T, E, R ପାଖାପାଖି ଅଛି।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "'STREAM' ର ପ୍ରଥମ ଓ ଶେଷ, ଦ୍ୱିତୀୟ ଓ ପଞ୍ଚମ, ତୃତୀୟ ଓ ଚତୁର୍ଥ ଅକ୍ଷର ଅଦଳବଦଳ କଲେ କ'ଣ ହେବ?",
+   "options": [
+    "MAERTS",
+    "MAERST",
+    "MATERS",
+    "MARETS"
+   ],
+   "correct_index": 0,
+   "explanation": "ତିନୋଟି ଅଦଳବଦଳ ମିଶି ଶବ୍ଦଟିକୁ ଓଲଟାଇ ଦିଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଇଂରାଜୀ ବର୍ଣ୍ଣମାଳାକୁ ଓଲଟା (Z ରୁ A) ଲେଖିଲେ ବାମରୁ ସପ୍ତମ ଅକ୍ଷର କ'ଣ?",
+   "options": [
+    "T",
+    "G",
+    "S",
+    "U"
+   ],
+   "correct_index": 0,
+   "explanation": "Z, Y, X, W, V, U, T: ସପ୍ତମଟି T।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'LISTEN' ର ଅକ୍ଷର ସଜାଇ 'ନୀରବ' ଅର୍ଥର ଇଂରାଜୀ ଶବ୍ଦ କଲେ ଚତୁର୍ଥ ଅକ୍ଷର କ'ଣ?",
+   "options": [
+    "E",
+    "L",
+    "N",
+    "I"
+   ],
+   "correct_index": 0,
+   "explanation": "ଶବ୍ଦଟି SILENT; ଚତୁର୍ଥ ଅକ୍ଷର E।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ଦୋକାନର ମାସିକ ବିକ୍ରି: ଜାନୁଆରୀ 40, ଫେବୃଆରୀ 44, ମାର୍ଚ୍ଚ 50, ଅପ୍ରେଲ 58। ବୃଦ୍ଧି ପ୍ରତିମାସ 2 ଲେଖାଏଁ ବଢ଼ିଲେ ମେ ମାସର ବିକ୍ରି କେତେ?",
+   "options": [
+    "68",
+    "66",
+    "70",
+    "64"
+   ],
+   "correct_index": 0,
+   "explanation": "ବୃଦ୍ଧି 4, 6, 8, ପରବର୍ତ୍ତୀ 10: 58 + 10 = 68।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'KNOWLEDGE' ର ଅକ୍ଷରରୁ କେଉଁ ଶବ୍ଦ ତିଆରି ହୋଇପାରିବ ନାହିଁ?",
+   "options": [
+    "LODGED",
+    "GOLDEN",
+    "GLOWED",
+    "KNEEL"
+   ],
+   "correct_index": 0,
+   "explanation": "LODGED ପାଇଁ ଦୁଇଟି D ଦରକାର, କିନ୍ତୁ KNOWLEDGE ରେ ଗୋଟିଏ ଅଛି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ନିୟମ: ସ୍ୱରବର୍ଣ୍ଣ = 2, ବ୍ୟଞ୍ଜନବର୍ଣ୍ଣ = 5। 'EDUCATION' ର ମୋଟ କେତେ?",
+   "options": [
+    "30",
+    "27",
+    "33",
+    "45"
+   ],
+   "correct_index": 0,
+   "explanation": "5 ସ୍ୱରବର୍ଣ୍ଣ × 2 + 4 ବ୍ୟଞ୍ଜନବର୍ଣ୍ଣ × 5 = 30।",
+   "difficulty": "hard"
+  }
+ ]
+}

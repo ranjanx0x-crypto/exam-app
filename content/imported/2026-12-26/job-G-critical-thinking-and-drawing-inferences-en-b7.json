@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "critical-thinking-and-drawing-inferences",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "All the shops in a lane are closed. Ravi's shop is in that lane. What must be true?",
+   "options": [
+    "Ravi's shop is closed",
+    "Ravi is on holiday",
+    "Ravi's shop is open",
+    "It is a Sunday"
+   ],
+   "correct_index": 0,
+   "explanation": "What holds for all shops in the lane holds for Ravi's.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Statement: \"Use a helmet; it can save your life,\" says a road sign. Which assumption is made?",
+   "options": [
+    "A helmet gives protection in an accident",
+    "All riders already wear helmets",
+    "Helmets are given free",
+    "Accidents never happen"
+   ],
+   "correct_index": 0,
+   "explanation": "The advice makes sense only if helmets protect.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: Many people fell ill after drinking water from one tube well. What is the best immediate action?",
+   "options": [
+    "Stop use of that well and test its water",
+    "Close all wells in the state",
+    "Ask people to move to another village",
+    "Wait to see if more fall ill"
+   ],
+   "correct_index": 0,
+   "explanation": "It removes the likely source at once without overreacting.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Five friends stand in a row. Asha is left of Bina, Charu is right of Bina, Diya is left of Asha, and Esha is at the far right. Who is in the middle?",
+   "options": [
+    "Bina",
+    "Asha",
+    "Charu",
+    "Diya"
+   ],
+   "correct_index": 0,
+   "explanation": "The order is Diya, Asha, Bina, Charu, Esha.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "No honest trader uses false weights. Gopal uses false weights. What follows?",
+   "options": [
+    "Gopal is not an honest trader",
+    "Gopal is not a trader at all",
+    "All traders are dishonest",
+    "Gopal sells good things"
+   ],
+   "correct_index": 0,
+   "explanation": "If he were an honest trader he would not use false weights.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If a student studies daily, he passes. Mohan passed. What can we say for certain?",
+   "options": [
+    "We cannot be sure whether he studied daily",
+    "He studied daily",
+    "He did not study daily",
+    "He copied in the exam"
+   ],
+   "correct_index": 0,
+   "explanation": "Passing may have other causes; the rule works in one direction only.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: Should plastic bags be banned? Which is the stronger argument?",
+   "options": [
+    "Yes, they block drains and harm animals",
+    "Yes, they look ugly in photographs",
+    "No, my shop has many of them",
+    "No, people like the colours"
+   ],
+   "correct_index": 0,
+   "explanation": "It gives a real, relevant public reason.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Among four sisters, exactly one broke a vase. A says \"B did it.\" B says \"D did it.\" C says \"I did not.\" D says \"B is lying.\" If only one statement is true, who broke it?",
+   "options": [
+    "C",
+    "A",
+    "B",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "B and D contradict each other, so one of them is the true one; C's statement is then false, so C did it.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Sales of umbrellas rise every July. What is the most likely reason?",
+   "options": [
+    "The rainy season",
+    "School examinations",
+    "A rise in salaries",
+    "Lower temperature at night"
+   ],
+   "correct_index": 0,
+   "explanation": "July is a month of heavy monsoon rain in most of India.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In an exam P scored more than Q, R scored less than Q, and S scored more than P. Who scored the second highest?",
+   "options": [
+    "P",
+    "Q",
+    "S",
+    "R"
+   ],
+   "correct_index": 0,
+   "explanation": "The order is S > P > Q > R.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Assertion (A): Iron nails rust faster in coastal towns. Reason (R): Salt in moist air speeds up rusting. Choose the correct option.",
+   "options": [
+    "Both are true and R explains A",
+    "Both are true but R does not explain A",
+    "A is true, R is false",
+    "A is false, R is true"
+   ],
+   "correct_index": 0,
+   "explanation": "Salt makes moisture a better conductor, so rusting is faster.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A farmer must cross a river with a goat, a wolf and a cabbage, one at a time. Which must he take first?",
+   "options": [
+    "The goat",
+    "The wolf",
+    "The cabbage",
+    "Any of them"
+   ],
+   "correct_index": 0,
+   "explanation": "The wolf and cabbage are safe together; every other pair left behind is not.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: \"Only graduates may apply.\" Kiran's application was accepted as valid. What follows?",
+   "options": [
+    "Kiran is a graduate",
+    "Kiran got the job",
+    "All graduates applied",
+    "Kiran has a master's degree"
+   ],
+   "correct_index": 0,
+   "explanation": "A valid applicant must be a graduate.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A shop sells more ice cream on days when more people drown in the river. What is the best explanation?",
+   "options": [
+    "Hot weather increases both swimming and ice-cream sales",
+    "Ice cream causes drowning",
+    "Drowning increases ice-cream sales",
+    "The shop is near the river"
+   ],
+   "correct_index": 0,
+   "explanation": "Two things may rise together because of a third cause.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Rahul is taller than Sunil but shorter than Tarun. Who is the shortest?",
+   "options": [
+    "Sunil",
+    "Rahul",
+    "Tarun",
+    "Cannot be known"
+   ],
+   "correct_index": 0,
+   "explanation": "Tarun > Rahul > Sunil.",
+   "difficulty": "easy"
+  }
+ ]
+}

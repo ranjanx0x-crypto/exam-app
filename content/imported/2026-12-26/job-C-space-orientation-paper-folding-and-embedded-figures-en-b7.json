@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "space-orientation-paper-folding-and-embedded-figures",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A man walks 9 m north, turns right and walks 12 m. How far is he from the start?",
+   "options": [
+    "15 m",
+    "21 m",
+    "18 m",
+    "13 m"
+   ],
+   "correct_index": 0,
+   "explanation": "√(9² + 12²) = 15.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Facing east, Rita turns 135° clockwise and then 45° anticlockwise. Which direction does she face now?",
+   "options": [
+    "South",
+    "South-west",
+    "West",
+    "North"
+   ],
+   "correct_index": 0,
+   "explanation": "The net turn is 90° clockwise from east, i.e. south.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A sheet is folded in half twice and one hole is punched through all layers. How many holes appear when it is opened?",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "Two folds make 4 layers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many small cubes are needed to make a larger cube with 4 small cubes along each edge?",
+   "options": [
+    "64",
+    "16",
+    "48",
+    "96"
+   ],
+   "correct_index": 0,
+   "explanation": "4³ = 64.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A cube painted on all sides is cut into 125 equal small cubes. How many have exactly one face painted?",
+   "options": [
+    "54",
+    "36",
+    "27",
+    "48"
+   ],
+   "correct_index": 0,
+   "explanation": "6 × (5 − 2)² = 54.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For the same cube cut into 125 pieces after painting, how many small cubes have no paint?",
+   "options": [
+    "27",
+    "54",
+    "8",
+    "64"
+   ],
+   "correct_index": 0,
+   "explanation": "(5 − 2)³ = 27.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "On a standard die, opposite faces add to 7. If 1, 2 and 3 are the three faces you can see, what is the sum of the hidden faces?",
+   "options": [
+    "15",
+    "14",
+    "12",
+    "21"
+   ],
+   "correct_index": 0,
+   "explanation": "All faces total 21; 21 − 6 = 15.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A clock seen in a mirror shows 8:20. What is the actual time?",
+   "options": [
+    "3:40",
+    "4:40",
+    "3:20",
+    "2:40"
+   ],
+   "correct_index": 0,
+   "explanation": "11:60 − 8:20 = 3:40.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which capital letter looks the same in a mirror placed beside it?",
+   "options": [
+    "M",
+    "R",
+    "S",
+    "F"
+   ],
+   "correct_index": 0,
+   "explanation": "M has a vertical line of symmetry.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "How many triangles are formed when both diagonals of a square are drawn?",
+   "options": [
+    "8",
+    "4",
+    "6",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "4 small and 4 made of two small ones.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many squares of all sizes are there in a 4 × 4 grid?",
+   "options": [
+    "30",
+    "16",
+    "20",
+    "25"
+   ],
+   "correct_index": 0,
+   "explanation": "16 + 9 + 4 + 1 = 30.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Amit walks 10 m south, turns left for 6 m, turns left for 10 m. In which direction is he from the start?",
+   "options": [
+    "East",
+    "West",
+    "North",
+    "South"
+   ],
+   "correct_index": 0,
+   "explanation": "South, then east, then north: he ends 6 m east.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A sheet is folded once along its vertical middle line and a small triangle pointing right is cut near the top of the folded half. What appears near the top when opened?",
+   "options": [
+    "Two triangles pointing in opposite directions",
+    "Two triangles both pointing right",
+    "One triangle only",
+    "Four triangles"
+   ],
+   "correct_index": 0,
+   "explanation": "The two cuts are mirror images across the fold.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many edges does a cuboid have?",
+   "options": [
+    "12",
+    "8",
+    "6",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "4 at the top, 4 at the bottom and 4 upright.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which word, written in capitals, looks the same in a water image (upside-down reflection)?",
+   "options": [
+    "CHOICE",
+    "MATHS",
+    "TIGER",
+    "WATER"
+   ],
+   "correct_index": 0,
+   "explanation": "C, H, O, I and E are all the same above and below a horizontal line.",
+   "difficulty": "hard"
+  }
+ ]
+}

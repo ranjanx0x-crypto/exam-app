@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "word-building-and-trends",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which word CANNOT be formed from the letters of 'IMPORTANCE'?",
+   "options": [
+    "REMOTE",
+    "PRINCE",
+    "CARPET",
+    "MINARET"
+   ],
+   "correct_index": 0,
+   "explanation": "REMOTE needs two E's, but IMPORTANCE has only one.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which word CANNOT be formed from the letters of 'DEMOCRATIC'?",
+   "options": [
+    "DECREE",
+    "COMRADE",
+    "DIRECT",
+    "TRACED"
+   ],
+   "correct_index": 0,
+   "explanation": "DECREE needs three E's, but DEMOCRATIC has only one.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which word CAN be formed from the letters of 'TRANSPARENT'?",
+   "options": [
+    "PARENT",
+    "TRAINER",
+    "PARTIES",
+    "SPIRIT"
+   ],
+   "correct_index": 0,
+   "explanation": "All of P, A, R, E, N, T are present; the others need an I.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Arrange in dictionary order: Planet, Plant, Plane, Plank. Which comes third?",
+   "options": [
+    "Plank",
+    "Plane",
+    "Planet",
+    "Plant"
+   ],
+   "correct_index": 0,
+   "explanation": "Order: Plane, Planet, Plank, Plant.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Arrange in dictionary order: Contain, Contact, Contest, Content. Which comes first?",
+   "options": [
+    "Contact",
+    "Contain",
+    "Content",
+    "Contest"
+   ],
+   "correct_index": 0,
+   "explanation": "Order: Contact, Contain, Content, Contest.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Arrange in dictionary order: Marble, March, Margin, Market. Which comes last?",
+   "options": [
+    "Market",
+    "Margin",
+    "March",
+    "Marble"
+   ],
+   "correct_index": 0,
+   "explanation": "Order: Marble, March, Margin, Market.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which one letter can be placed before each of these to make new words: EAR, OLD, AIN?",
+   "options": [
+    "G",
+    "B",
+    "N",
+    "D"
+   ],
+   "correct_index": 0,
+   "explanation": "GEAR, GOLD and GAIN are words.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many pairs of letters in 'MODERN' have as many letters between them as in the alphabet (forward or backward)?",
+   "options": [
+    "Two",
+    "One",
+    "Three",
+    "None"
+   ],
+   "correct_index": 0,
+   "explanation": "The pairs are O–R (two letters between) and D–E (none between).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which word is hidden in 'CARPENTER' as letters standing together?",
+   "options": [
+    "ENTER",
+    "CARE",
+    "TREE",
+    "PRINT"
+   ],
+   "correct_index": 0,
+   "explanation": "CARP-ENTER: E, N, T, E, R stand together.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If the first and last letters of 'STREAM' are interchanged, then the second and fifth, and the third and fourth, what is the result?",
+   "options": [
+    "MAERTS",
+    "MAERST",
+    "MATERS",
+    "MARETS"
+   ],
+   "correct_index": 0,
+   "explanation": "All three swaps together reverse the word.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which letter is seventh from the left in the English alphabet written backwards (Z to A)?",
+   "options": [
+    "T",
+    "G",
+    "S",
+    "U"
+   ],
+   "correct_index": 0,
+   "explanation": "Z, Y, X, W, V, U, T: the seventh is T.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Rearrange the letters of 'LISTEN' to make a word meaning 'quiet'. What is its fourth letter?",
+   "options": [
+    "E",
+    "L",
+    "N",
+    "I"
+   ],
+   "correct_index": 0,
+   "explanation": "The word is SILENT; its fourth letter is E.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Monthly sales of a shop (units): Jan 40, Feb 44, Mar 50, Apr 58. If the rise keeps growing by 2 each month, what will May's sales be?",
+   "options": [
+    "68",
+    "66",
+    "70",
+    "64"
+   ],
+   "correct_index": 0,
+   "explanation": "Rises are 4, 6, 8, so the next is 10: 58 + 10 = 68.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which word CANNOT be formed from the letters of 'KNOWLEDGE'?",
+   "options": [
+    "LODGED",
+    "GOLDEN",
+    "GLOWED",
+    "KNEEL"
+   ],
+   "correct_index": 0,
+   "explanation": "LODGED needs two D's, but KNOWLEDGE has only one.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Code letters by the rule: vowel = 2, consonant = 5. What is the total for 'EDUCATION'?",
+   "options": [
+    "30",
+    "27",
+    "33",
+    "45"
+   ],
+   "correct_index": 0,
+   "explanation": "5 vowels × 2 + 4 consonants × 5 = 30.",
+   "difficulty": "hard"
+  }
+ ]
+}

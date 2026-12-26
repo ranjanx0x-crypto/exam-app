@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.12.19 — 2026-12-26 — First sets for seven exams, part 3
+- 138 new sets (69 EN + 69 OR, 2,070 Q live, 0 duplicate drops), same number in each language: CUET 17, OJEE 15, IBPS PO 11, CBSE Class 12 10, CHSE +2 Science 10, NEET 5, JEE Main 1.
+- OJEE, NEET and JEE Main now have a set in every topic. Still without one: CUET 6, CHSE 7, CBSE 12 2, IBPS PO 1 and RRB NTPC 1. Most of these are textbook-based literature topics or current affairs.
+- **Shared sets:** 842 different questions were written, each in English and Odia. CBSE 12 and CUET share six economics sets; CBSE 12 and CHSE share report writing; OJEE and NEET share three biology sets. The NEET sets on diversity and structural organisation and the CUET set on current challenges are built mostly from questions in the OJEE and CBSE 12 sets.
+- Checks: IBPS PO inequality, quadratic, simplification and input-output answers were computed by script. All other answers, including the accountancy and economics sums, were worked out by hand or written from knowledge and not looked up. The scheme limits and banking rules in IBPS PO are the ones most worth a spot check, because they can change.
+
 ## 0.12.18 — 2026-12-26 — First sets for nine exams, part 2
 - 369 new sets (184 EN + 185 OR, 5,532 Q live, 3 duplicate drops), as EN / OR: CBSE Class 10 40 / 41, JEE Main 39 / 39, NEET 26 / 26, OJEE 24 / 24, IBPS PO 19 / 19, CUET 14 / 14, CHSE +2 Science 13 / 13, CBSE Class 12 7 / 7, RRB NTPC 2 / 2.
 - CBSE Class 10 now has a set in every topic. Still without one: JEE Main 1 topic, RRB NTPC 1 (current events), NEET 5, IBPS PO 12, CBSE 12 12, OJEE 15, CHSE 17, CUET 23.

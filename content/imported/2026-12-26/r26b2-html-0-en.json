@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "information-technology",
+ "topicId": "html-web-pages-and-basic-tags",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which HTML tag creates a hyperlink?",
+   "options": [
+    "<link>",
+    "<href>",
+    "<a>",
+    "<url>"
+   ],
+   "correct_index": 2,
+   "explanation": "The anchor tag <a> with the href attribute creates a clickable link.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which tag gives the largest heading by default?",
+   "options": [
+    "<h1>",
+    "<h6>",
+    "<head>",
+    "<header>"
+   ],
+   "correct_index": 0,
+   "explanation": "Headings range from <h1>, the largest, to <h6>, the smallest.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The text shown on the browser's title bar or tab is written inside",
+   "options": [
+    "<head1>",
+    "<caption>",
+    "<body>",
+    "<title>"
+   ],
+   "correct_index": 3,
+   "explanation": "The <title> element, placed in the head section, sets the tab or title bar text.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is an empty element, needing no closing tag?",
+   "options": [
+    "<p>",
+    "<br>",
+    "<b>",
+    "<table>"
+   ],
+   "correct_index": 1,
+   "explanation": "<br> only inserts a line break and holds no content, so it has no closing tag.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "To merge three cells horizontally in a table row we use",
+   "options": [
+    "rowspan=\"3\"",
+    "colspan=\"3\"",
+    "merge=\"3\"",
+    "cellspacing=\"3\""
+   ],
+   "correct_index": 1,
+   "explanation": "colspan makes one cell extend over several columns, while rowspan extends it over rows.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which tag creates a numbered list?",
+   "options": [
+    "<ul>",
+    "<dl>",
+    "<nl>",
+    "<ol>"
+   ],
+   "correct_index": 3,
+   "explanation": "<ol> is an ordered list; <ul> gives bullets and <dl> gives a description list.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which attribute of <img> supplies text shown when the image cannot be loaded?",
+   "options": [
+    "alt",
+    "src",
+    "title",
+    "name"
+   ],
+   "correct_index": 0,
+   "explanation": "The alt attribute holds the alternative text; src holds the path of the image.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which markup correctly displays H₂O with 2 as a subscript?",
+   "options": [
+    "H<sup>2</sup>O",
+    "H<small>2</small>O",
+    "H<sub>2</sub>O",
+    "H<down>2</down>O"
+   ],
+   "correct_index": 2,
+   "explanation": "<sub> lowers the text; <sup> would raise it as in a power.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which value of the target attribute opens a link in a new tab or window?",
+   "options": [
+    "_self",
+    "_parent",
+    "_top",
+    "_blank"
+   ],
+   "correct_index": 3,
+   "explanation": "_self, the default, opens the link in the same frame; _blank opens a new browsing window or tab.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a form, which input type allows only one option to be chosen from a group?",
+   "options": [
+    "checkbox",
+    "radio",
+    "text",
+    "submit"
+   ],
+   "correct_index": 1,
+   "explanation": "Radio buttons sharing the same name allow a single choice; checkboxes allow many.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which form method appends the entered data to the URL?",
+   "options": [
+    "POST",
+    "PUT",
+    "GET",
+    "SEND"
+   ],
+   "correct_index": 2,
+   "explanation": "GET sends the data as a query string visible in the URL, so it is unsuitable for passwords.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "HTML files are usually saved with the extension",
+   "options": [
+    ".html or .htm",
+    ".http",
+    ".txtm",
+    ".web"
+   ],
+   "correct_index": 0,
+   "explanation": "Browsers recognise web page files by the extensions .html and .htm.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What does the entity &lt; display in a browser?",
+   "options": [
+    ">",
+    "<",
+    "&",
+    "\""
+   ],
+   "correct_index": 1,
+   "explanation": "&lt; stands for the less-than sign, which cannot be typed directly without being read as a tag.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Within a table, which tag defines a header cell?",
+   "options": [
+    "<tr>",
+    "<td>",
+    "<th>",
+    "<thead1>"
+   ],
+   "correct_index": 2,
+   "explanation": "<th> marks a header cell, usually shown bold and centred; <td> is a normal data cell.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A page lists <ol type=\"A\" start=\"3\"> with two items. How are the items labelled?",
+   "options": [
+    "C and D",
+    "A and B",
+    "3 and 4",
+    "c and d"
+   ],
+   "correct_index": 0,
+   "explanation": "type=\"A\" gives capital letters and start=\"3\" begins from the third letter, C.",
+   "difficulty": "hard"
+  }
+ ]
+}

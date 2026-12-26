@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "information-technology",
+ "topicId": "html-web-pages-and-basic-tags",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "କେଉଁ HTML ଟ୍ୟାଗ୍ ହାଇପରଲିଙ୍କ ସୃଷ୍ଟି କରେ?",
+   "options": [
+    "<link>",
+    "<href>",
+    "<a>",
+    "<url>"
+   ],
+   "correct_index": 2,
+   "explanation": "href ଆଟ୍ରିବ୍ୟୁଟ୍ ସହ ଆଙ୍କର ଟ୍ୟାଗ୍ <a> କ୍ଲିକ୍ କରିହେଉଥିବା ଲିଙ୍କ ସୃଷ୍ଟି କରେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "କେଉଁ ଟ୍ୟାଗ୍ ସାଧାରଣତଃ ସବୁଠାରୁ ବଡ଼ ଶୀର୍ଷକ ଦିଏ?",
+   "options": [
+    "<h1>",
+    "<h6>",
+    "<head>",
+    "<header>"
+   ],
+   "correct_index": 0,
+   "explanation": "ଶୀର୍ଷକ <h1> (ସବୁଠାରୁ ବଡ଼) ରୁ <h6> (ସବୁଠାରୁ ଛୋଟ) ପର୍ଯ୍ୟନ୍ତ ଥାଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ବ୍ରାଉଜରର ଟାଇଟଲ୍ ବାର୍ ବା ଟ୍ୟାବ୍‌ରେ ଦେଖାଯାଉଥିବା ଲେଖା କେଉଁଥିରେ ଲେଖାଯାଏ?",
+   "options": [
+    "<head1>",
+    "<caption>",
+    "<body>",
+    "<title>"
+   ],
+   "correct_index": 3,
+   "explanation": "head ଅଂଶରେ ଥିବା <title> ଉପାଦାନ ଟ୍ୟାବ୍ ବା ଟାଇଟଲ୍ ବାର୍‌ର ଲେଖା ନିର୍ଦ୍ଧାରଣ କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁଟି ଖାଲି ଉପାଦାନ, ଯାହାର ବନ୍ଦ ଟ୍ୟାଗ୍ ଦରକାର ନାହିଁ?",
+   "options": [
+    "<p>",
+    "<br>",
+    "<b>",
+    "<table>"
+   ],
+   "correct_index": 1,
+   "explanation": "<br> କେବଳ ଧାଡ଼ି ଭାଙ୍ଗେ ଓ କିଛି ବିଷୟବସ୍ତୁ ରଖେ ନାହିଁ, ତେଣୁ ବନ୍ଦ ଟ୍ୟାଗ୍ ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଟେବୁଲ୍‌ର ଗୋଟିଏ ଧାଡ଼ିରେ ତିନୋଟି ସେଲ୍ ଭୂସମାନ୍ତର ଭାବେ ମିଶାଇବାକୁ କ'ଣ ବ୍ୟବହାର ହୁଏ?",
+   "options": [
+    "rowspan=\"3\"",
+    "colspan=\"3\"",
+    "merge=\"3\"",
+    "cellspacing=\"3\""
+   ],
+   "correct_index": 1,
+   "explanation": "colspan ଗୋଟିଏ ସେଲ୍‌କୁ ଏକାଧିକ ସ୍ତମ୍ଭ ଉପରେ ଏବଂ rowspan ଏକାଧିକ ଧାଡ଼ି ଉପରେ ବିସ୍ତାର କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁ ଟ୍ୟାଗ୍ କ୍ରମାଙ୍କଯୁକ୍ତ ତାଲିକା ତିଆରି କରେ?",
+   "options": [
+    "<ul>",
+    "<dl>",
+    "<nl>",
+    "<ol>"
+   ],
+   "correct_index": 3,
+   "explanation": "<ol> କ୍ରମିକ ତାଲିକା; <ul> ବୁଲେଟ୍ ଓ <dl> ବର୍ଣ୍ଣନା ତାଲିକା ଦିଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଚିତ୍ର ଲୋଡ୍ ନହେଲେ ଦେଖାଯାଉଥିବା ଲେଖା <img> ର କେଉଁ ଆଟ୍ରିବ୍ୟୁଟ୍ ଦିଏ?",
+   "options": [
+    "alt",
+    "src",
+    "title",
+    "name"
+   ],
+   "correct_index": 0,
+   "explanation": "alt ଆଟ୍ରିବ୍ୟୁଟ୍ ବିକଳ୍ପ ଲେଖା ରଖେ; src ଚିତ୍ରର ପଥ ରଖେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2 କୁ ସବସ୍କ୍ରିପ୍ଟ କରି H₂O ଠିକ୍ ଭାବେ ଦେଖାଇବା ପାଇଁ କେଉଁଟି ସଠିକ୍?",
+   "options": [
+    "H<sup>2</sup>O",
+    "H<small>2</small>O",
+    "H<sub>2</sub>O",
+    "H<down>2</down>O"
+   ],
+   "correct_index": 2,
+   "explanation": "<sub> ଲେଖାକୁ ତଳକୁ ନିଏ; <sup> ଘାତ ଭଳି ଉପରକୁ ନିଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "target ଆଟ୍ରିବ୍ୟୁଟ୍‌ର କେଉଁ ମୂଲ୍ୟ ଲିଙ୍କକୁ ନୂଆ ଟ୍ୟାବ୍ ବା ୱିଣ୍ଡୋରେ ଖୋଲେ?",
+   "options": [
+    "_self",
+    "_parent",
+    "_top",
+    "_blank"
+   ],
+   "correct_index": 3,
+   "explanation": "ଡିଫଲ୍ଟ _self ସେହି ଫ୍ରେମ୍‌ରେ ଖୋଲେ; _blank ନୂଆ ୱିଣ୍ଡୋ ବା ଟ୍ୟାବ୍ ଖୋଲେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଫର୍ମରେ କେଉଁ input type ଗୋଟିଏ ଗୋଷ୍ଠୀରୁ କେବଳ ଗୋଟିଏ ବିକଳ୍ପ ବାଛିବାକୁ ଦିଏ?",
+   "options": [
+    "checkbox",
+    "radio",
+    "text",
+    "submit"
+   ],
+   "correct_index": 1,
+   "explanation": "ସମାନ name ଥିବା ରେଡିଓ ବଟନ୍‌ରୁ କେବଳ ଗୋଟିଏ ବାଛିହୁଏ; checkbox ରୁ ଅନେକ ବାଛିହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁ ଫର୍ମ ମେଥଡ୍ ଦିଆଯାଇଥିବା ଡାଟାକୁ URL ସହ ଯୋଡ଼େ?",
+   "options": [
+    "POST",
+    "PUT",
+    "GET",
+    "SEND"
+   ],
+   "correct_index": 2,
+   "explanation": "GET ଡାଟାକୁ URL ରେ ଦୃଶ୍ୟମାନ କ୍ୱେରି ଷ୍ଟ୍ରିଂ ଭାବେ ପଠାଏ, ତେଣୁ ପାସୱାର୍ଡ ପାଇଁ ଅନୁପଯୁକ୍ତ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "HTML ଫାଇଲ୍ ସାଧାରଣତଃ କେଉଁ ଏକ୍ସଟେନସନ୍‌ରେ ସେଭ୍ କରାଯାଏ?",
+   "options": [
+    ".html ବା .htm",
+    ".http",
+    ".txtm",
+    ".web"
+   ],
+   "correct_index": 0,
+   "explanation": "ବ୍ରାଉଜର .html ଓ .htm ଏକ୍ସଟେନସନ୍‌ରୁ ୱେବ୍ ପେଜ୍ ଫାଇଲ୍ ଚିହ୍ନେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ବ୍ରାଉଜରରେ &lt; ଏଣ୍ଟିଟି କ'ଣ ଦେଖାଏ?",
+   "options": [
+    ">",
+    "<",
+    "&",
+    "\""
+   ],
+   "correct_index": 1,
+   "explanation": "&lt; less-than ଚିହ୍ନ ପାଇଁ ବ୍ୟବହୃତ ହୁଏ, କାରଣ ସିଧା ଲେଖିଲେ ଏହା ଟ୍ୟାଗ୍ ଭାବେ ପଢ଼ାଯାଇପାରେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଟେବୁଲ୍ ଭିତରେ କେଉଁ ଟ୍ୟାଗ୍ ହେଡର୍ ସେଲ୍ ସୂଚାଏ?",
+   "options": [
+    "<tr>",
+    "<td>",
+    "<th>",
+    "<thead1>"
+   ],
+   "correct_index": 2,
+   "explanation": "<th> ହେଡର୍ ସେଲ୍, ଯାହା ସାଧାରଣତଃ ମୋଟା ଓ ମଝିରେ ଦେଖାଯାଏ; <td> ସାଧାରଣ ଡାଟା ସେଲ୍।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ପେଜ୍‌ରେ ଦୁଇଟି ଆଇଟମ୍ ସହ <ol type=\"A\" start=\"3\"> ଅଛି। ଆଇଟମ୍ ଦୁଇଟିର ଲେବଲ୍ କ'ଣ ହେବ?",
+   "options": [
+    "C ଓ D",
+    "A ଓ B",
+    "3 ଓ 4",
+    "c ଓ d"
+   ],
+   "correct_index": 0,
+   "explanation": "type=\"A\" ବଡ଼ ଅକ୍ଷର ଦିଏ ଏବଂ start=\"3\" ତୃତୀୟ ଅକ୍ଷର C ରୁ ଆରମ୍ଭ କରେ।",
+   "difficulty": "hard"
+  }
+ ]
+}

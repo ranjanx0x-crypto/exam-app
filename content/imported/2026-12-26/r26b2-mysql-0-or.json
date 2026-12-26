@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "information-technology",
+ "topicId": "introduction-to-mysql",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "MySQL ର emp ଟେବୁଲ୍‌ର ଗଠନ କେଉଁ କମାଣ୍ଡ ଦେଖାଏ?",
+   "options": [
+    "SHOW emp;",
+    "SELECT emp;",
+    "DESC emp;",
+    "VIEW emp;"
+   ],
+   "correct_index": 2,
+   "explanation": "DESC ବା DESCRIBE ସ୍ତମ୍ଭର ନାମ, ପ୍ରକାର, NULL ସ୍ଥିତି ଓ କୀ ଦେଖାଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଏଥିମଧ୍ୟରୁ କେଉଁଟି DDL କମାଣ୍ଡ?",
+   "options": [
+    "CREATE",
+    "INSERT",
+    "UPDATE",
+    "SELECT"
+   ],
+   "correct_index": 0,
+   "explanation": "CREATE ଡାଟାବେସ୍ ଅବଜେକ୍ଟ ଗଠନ କରେ; INSERT ଓ UPDATE ଥିବା ଡାଟା ବଦଳାଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "R ଅକ୍ଷରରୁ ଆରମ୍ଭ ହେଉଥିବା ନାମ କେଉଁ କ୍ୱେରି ଦେଖାଏ?",
+   "options": [
+    "SELECT name FROM s WHERE name = 'R%';",
+    "SELECT name FROM s WHERE name LIKE '%R';",
+    "SELECT name FROM s WHERE name LIKE 'R_';",
+    "SELECT name FROM s WHERE name LIKE 'R%';"
+   ],
+   "correct_index": 3,
+   "explanation": "LIKE ସହ % R ପରେ ଯେକୌଣସି ସଂଖ୍ୟକ ଅକ୍ଷର ସହ ମେଳ ଖାଏ; 'R_' କେବଳ ଦୁଇ ଅକ୍ଷରର ନାମ ସହ ମେଳ ଖାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "comm ସ୍ତମ୍ଭରେ କୌଣସି ମୂଲ୍ୟ ନଥିବା ଧାଡ଼ି କିପରି ମିଳିବ?",
+   "options": [
+    "WHERE comm = NULL",
+    "WHERE comm IS NULL",
+    "WHERE comm = 0",
+    "WHERE comm LIKE NULL"
+   ],
+   "correct_index": 1,
+   "explanation": "NULL ସହ = ତୁଳନା କେବେ ସଫଳ ହୁଏ ନାହିଁ, ତେଣୁ IS NULL ବ୍ୟବହାର କରିବାକୁ ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "bonus ସ୍ତମ୍ଭରେ 10, 20, NULL ଓ 30 ଅଛି। AVG(bonus) କେତେ ଦେବ?",
+   "options": [
+    "15",
+    "20",
+    "NULL",
+    "60"
+   ],
+   "correct_index": 1,
+   "explanation": "ଆଗ୍ରିଗେଟ୍ ଫଙ୍କସନ୍ NULL କୁ ଛାଡ଼ିଦିଏ, ତେଣୁ ହାରାହାରି (10 + 20 + 30) / 3 = 20।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "10, 20, NULL ଓ 30 ଥିବା bonus ସ୍ତମ୍ଭ ପାଇଁ COUNT(*) ଓ COUNT(bonus) ଯଥାକ୍ରମେ କେତେ?",
+   "options": [
+    "3 ଓ 4",
+    "4 ଓ 4",
+    "3 ଓ 3",
+    "4 ଓ 3"
+   ],
+   "correct_index": 3,
+   "explanation": "COUNT(*) ସବୁ ଧାଡ଼ି ଗଣେ, କିନ୍ତୁ COUNT(bonus) NULL ଥିବା ଧାଡ଼ି ଛାଡ଼େ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କେଉଁ କ୍ଲଜ୍ କ୍ୱେରିର ଫଳକୁ କ୍ରମରେ ସଜାଏ?",
+   "options": [
+    "ORDER BY",
+    "GROUP BY",
+    "SORT BY",
+    "HAVING"
+   ],
+   "correct_index": 0,
+   "explanation": "ORDER BY ସାଧାରଣତଃ ଆରୋହୀ କ୍ରମରେ, କିମ୍ବା DESC ଦେଲେ ଅବରୋହୀ କ୍ରମରେ ସଜାଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "emp ଟେବୁଲ୍‌ରେ phone ନାମକ ନୂଆ ସ୍ତମ୍ଭ କେଉଁ କମାଣ୍ଡ ଯୋଗ କରେ?",
+   "options": [
+    "UPDATE emp ADD phone CHAR(10);",
+    "INSERT INTO emp phone CHAR(10);",
+    "ALTER TABLE emp ADD phone CHAR(10);",
+    "CREATE COLUMN phone IN emp;"
+   ],
+   "correct_index": 2,
+   "explanation": "ALTER TABLE ଥିବା ଟେବୁଲ୍‌ର ଗଠନ ବଦଳାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "WHERE କ୍ଲଜ୍ ବିନା DELETE FROM emp; ର ଫଳ କ'ଣ?",
+   "options": [
+    "ଟେବୁଲ୍‌ଟି ନିଜେ ହଟିଯାଏ",
+    "କେବଳ ପ୍ରଥମ ଧାଡ଼ି ହଟେ",
+    "ସର୍ବଦା ସିଣ୍ଟାକ୍ସ ତ୍ରୁଟି ଦିଏ",
+    "ସବୁ ଧାଡ଼ି ହଟେ କିନ୍ତୁ ଟେବୁଲ୍ ରହେ"
+   ],
+   "correct_index": 3,
+   "explanation": "DELETE କେବଳ ଧାଡ଼ି ହଟାଏ; ଟେବୁଲ୍‌ର ଗଠନ ହଟାଇବାକୁ DROP TABLE ଦରକାର।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "WHERE sal BETWEEN 2000 AND 5000 କେଉଁ ଦରମା ବାଛେ?",
+   "options": [
+    "2000 ରୁ ଅଧିକ ଓ 5000 ରୁ କମ୍",
+    "2000 ରୁ 5000, ଉଭୟ ସହିତ",
+    "2000 ରୁ କିନ୍ତୁ 5000 ତଳକୁ",
+    "କେବଳ 2000 ବା 5000"
+   ],
+   "correct_index": 1,
+   "explanation": "BETWEEN ଉଭୟ ସୀମା ମୂଲ୍ୟକୁ ସାମିଲ କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "SELECT ଫଳରୁ ଦୋହରା ମୂଲ୍ୟ କେଉଁ କୀୱାର୍ଡ ହଟାଏ?",
+   "options": [
+    "UNIQUE KEY",
+    "DIFFERENT",
+    "DISTINCT",
+    "ONLY"
+   ],
+   "correct_index": 2,
+   "explanation": "SELECT DISTINCT city ପ୍ରତ୍ୟେକ ସହରକୁ ଥରେ ମାତ୍ର ଦେଖାଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଗ୍ରୁପ୍ କରିବା ପରେ 5 ରୁ ଅଧିକ କର୍ମଚାରୀ ଥିବା ବିଭାଗ ଦେଖାଇବାକୁ କ'ଣ ଯୋଡ଼ାଯାଏ?",
+   "options": [
+    "HAVING COUNT(*) > 5",
+    "WHERE COUNT(*) > 5",
+    "ORDER BY COUNT(*) > 5",
+    "LIMIT 5"
+   ],
+   "correct_index": 0,
+   "explanation": "WHERE ଗ୍ରୁପ୍ ପୂର୍ବରୁ ଧାଡ଼ି ଛାଣେ ଓ ଆଗ୍ରିଗେଟ୍ ନେଇପାରେ ନାହିଁ; HAVING ଗ୍ରୁପ୍ ଛାଣେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କେଉଁ ଡାଟା ଟାଇପ୍ ସ୍ଥିର ଦୈର୍ଘ୍ୟର ଷ୍ଟ୍ରିଂ ରଖେ?",
+   "options": [
+    "VARCHAR",
+    "CHAR",
+    "INT",
+    "DATE"
+   ],
+   "correct_index": 1,
+   "explanation": "CHAR(n) ସର୍ବଦା n ଅକ୍ଷର ସଂରକ୍ଷଣ କରେ, VARCHAR(n) କେବଳ ଆବଶ୍ୟକ ଦୈର୍ଘ୍ୟ ନିଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁ ନିର୍ଦ୍ଦେଶ ପ୍ରତ୍ୟେକ ଦରମାକୁ 10% ବଢ଼ାଏ?",
+   "options": [
+    "ALTER emp SET sal = sal * 1.10;",
+    "UPDATE emp WHERE sal = sal * 1.10;",
+    "UPDATE emp SET sal = sal * 1.10;",
+    "INSERT emp SET sal + 10%;"
+   ],
+   "correct_index": 2,
+   "explanation": "UPDATE ସହ SET ଥିବା ମୂଲ୍ୟ ବଦଳାଏ; 1.10 ଗୁଣିଲେ 10% ବଢ଼େ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "MySQL ରେ SELECT MOD(23, 4) + ROUND(6.7); କେତେ ଦେବ?",
+   "options": [
+    "10",
+    "9",
+    "12",
+    "9.7"
+   ],
+   "correct_index": 0,
+   "explanation": "MOD(23, 4) = 3 ଏବଂ ROUND(6.7) = 7, ତେଣୁ ଫଳ 10।",
+   "difficulty": "hard"
+  }
+ ]
+}

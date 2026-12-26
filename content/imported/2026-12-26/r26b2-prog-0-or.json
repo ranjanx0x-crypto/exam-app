@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "information-technology",
+ "topicId": "programming-fundamentals",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଫ୍ଲୋଚାର୍ଟରେ କେଉଁ ଚିହ୍ନ ନିଷ୍ପତ୍ତି (decision) କୁ ସୂଚାଏ?",
+   "options": [
+    "ଆୟତକ୍ଷେତ୍ର",
+    "ଡିମ୍ବାକୃତି",
+    "ହୀରାକୃତି (Diamond)",
+    "ସାମାନ୍ତରିକ ଚତୁର୍ଭୁଜ"
+   ],
+   "correct_index": 2,
+   "explanation": "ହୀରାକୃତି ଚିହ୍ନ ସର୍ତ୍ତ ଓ ଶାଖା ଦେଖାଏ; ଆୟତକ୍ଷେତ୍ର ପ୍ରକ୍ରିୟା ଓ ଡିମ୍ବାକୃତି ଆରମ୍ଭ ବା ଶେଷ ଦେଖାଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Java ରେ 17 / 5 + 17 % 5 ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "5",
+    "5.4",
+    "3",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "ପୂର୍ଣ୍ଣସଂଖ୍ୟା ଭାଗଫଳ 3 ଏବଂ ଭାଗଶେଷ 2, ତେଣୁ ଯୋଗଫଳ 5।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Java ରେ for(int i=2; i<=20; i+=4) ଲୁପ୍‌ଟି କେତେ ଥର ଚାଲିବ?",
+   "options": [
+    "4",
+    "6",
+    "18",
+    "5"
+   ],
+   "correct_index": 3,
+   "explanation": "i ର ମୂଲ୍ୟ 2, 6, 10, 14 ଓ 18 ହୁଏ, ତେଣୁ ଲୁପ୍ 5 ଥର ଚାଲେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁ ଲୁପ୍ ସର୍ବଦା ଅତିକମ୍‌ରେ ଥରେ ଚାଲେ?",
+   "options": [
+    "while",
+    "do-while",
+    "for",
+    "ଏଥିମଧ୍ୟରୁ କେହି ନୁହେଁ"
+   ],
+   "correct_index": 1,
+   "explanation": "do-while ଲୁପ୍ ନିଜ ଅଂଶ ଚଳାଇବା ପରେ ସର୍ତ୍ତ ପରୀକ୍ଷା କରେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଯେଉଁ ତ୍ରୁଟିରେ ପ୍ରୋଗ୍ରାମ୍ ଚାଲେ କିନ୍ତୁ ଭୁଲ ଫଳ ଦିଏ, ତାହାକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "ସିଣ୍ଟାକ୍ସ ତ୍ରୁଟି",
+    "ଲଜିକାଲ୍ ତ୍ରୁଟି",
+    "କମ୍ପାଇଲ୍-ଟାଇମ୍ ତ୍ରୁଟି",
+    "ଲିଙ୍କିଂ ତ୍ରୁଟି"
+   ],
+   "correct_index": 1,
+   "explanation": "ଲଜିକାଲ୍ ତ୍ରୁଟି ଭୁଲ ଯୁକ୍ତିରୁ ଆସେ, ତେଣୁ ଅନୁବାଦକ ଏହାକୁ ଧରିପାରେ ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Java ରେ int x = 5; ପରେ int y = x++ + ++x; ହେଲେ y କେତେ?",
+   "options": [
+    "11",
+    "10",
+    "13",
+    "12"
+   ],
+   "correct_index": 3,
+   "explanation": "x++ 5 ଦିଏ ଓ x କୁ 6 କରେ; ++x x କୁ 7 କରି 7 ଦିଏ, ତେଣୁ y = 5 + 7 = 12।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସମ୍ପୂର୍ଣ୍ଣ ଉଚ୍ଚସ୍ତରୀୟ ପ୍ରୋଗ୍ରାମ୍‌କୁ ଚଳାଇବା ପୂର୍ବରୁ ମେସିନ୍ କୋଡ୍‌ରେ ପରିଣତ କରୁଥିବା ଅନୁବାଦକ କିଏ?",
+   "options": [
+    "କମ୍ପାଇଲର",
+    "ଇଣ୍ଟରପ୍ରିଟର",
+    "ଆସେମ୍ବଲର",
+    "ଏଡିଟର"
+   ],
+   "correct_index": 0,
+   "explanation": "କମ୍ପାଇଲର ସମଗ୍ର ପ୍ରୋଗ୍ରାମ୍ ଏକାଥରେ ଅନୁବାଦ କରେ, ଇଣ୍ଟରପ୍ରିଟର ଗୋଟି ଗୋଟି ନିର୍ଦ୍ଦେଶ ଧରି କାମ କରେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Java ରେ int ଡାଟା ଟାଇପ୍‌ର ଆକାର କେତେ?",
+   "options": [
+    "2 ବାଇଟ୍",
+    "8 ବାଇଟ୍",
+    "4 ବାଇଟ୍",
+    "ଅପରେଟିଂ ସିଷ୍ଟମ୍ ଉପରେ ନିର୍ଭର କରେ"
+   ],
+   "correct_index": 2,
+   "explanation": "Java ରେ ସବୁ ପ୍ଲାଟଫର୍ମରେ int 32 ବିଟ୍ ବା 4 ବାଇଟ୍।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଡାଟା ଓ ତାହା ଉପରେ କାମ କରୁଥିବା ମେଥଡ୍‌କୁ ଗୋଟିଏ ଏକକରେ ବାନ୍ଧିବାକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "ଇନହେରିଟାନ୍ସ",
+    "ପଲିମର୍ଫିଜିମ୍",
+    "ରିକର୍ସନ୍",
+    "ଏନକାପସୁଲେସନ୍"
+   ],
+   "correct_index": 3,
+   "explanation": "କ୍ଲାସ୍ ଡାଟା ଓ ମେଥଡ୍‌କୁ ଏକାଠି ବାନ୍ଧେ, ଏହା ହିଁ ଏନକାପସୁଲେସନ୍।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "s ର ଶେଷ ମୂଲ୍ୟ କେତେ? int s=0; for(int i=1;i<=10;i++){ if(i%3==0) continue; s+=i; }",
+   "options": [
+    "55",
+    "37",
+    "18",
+    "27"
+   ],
+   "correct_index": 1,
+   "explanation": "1 ରୁ 10 ର ଯୋଗଫଳ 55; ଛାଡ଼ି ଦିଆଯାଇଥିବା 3, 6, 9 ର ଯୋଗଫଳ 18, ତେଣୁ 37 ରହେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "switch ବ୍ଲକ୍‌ରେ କେଉଁ ନିର୍ଦ୍ଦେଶ ପରବର୍ତ୍ତୀ case କୁ ଯିବା ରୋକେ?",
+   "options": [
+    "continue",
+    "default",
+    "break",
+    "exit case"
+   ],
+   "correct_index": 2,
+   "explanation": "break ନଥିଲେ ନିୟନ୍ତ୍ରଣ ପରବର୍ତ୍ତୀ case ର ନିର୍ଦ୍ଦେଶକୁ ଚାଲିଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏଥିମଧ୍ୟରୁ କେଉଁଟି Java ରେ ଏକ ବୈଧ ଭେରିଏବଲ୍ ନାମ?",
+   "options": [
+    "total_marks",
+    "2ndValue",
+    "class",
+    "net price"
+   ],
+   "correct_index": 0,
+   "explanation": "ନାମ ଅଙ୍କରୁ ଆରମ୍ଭ ହୋଇପାରିବ ନାହିଁ, ଖାଲି ସ୍ଥାନ ରହିପାରିବ ନାହିଁ କିମ୍ବା class ଭଳି କୀୱାର୍ଡ ହୋଇପାରିବ ନାହିଁ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "int a = 10, b = 20; ହେଲେ Java ରେ (a > 5 && b < 15) || !(a == b) କ'ଣ ଦେବ?",
+   "options": [
+    "false",
+    "true",
+    "10",
+    "କମ୍ପାଇଲ୍-ଟାଇମ୍ ତ୍ରୁଟି"
+   ],
+   "correct_index": 1,
+   "explanation": "ପ୍ରଥମ ଅଂଶ false, କିନ୍ତୁ a == b false ହେତୁ ତାହାର ନକାରାତ୍ମକ true, ତେଣୁ OR ର ଫଳ true।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Java ରେ int[] m = new int[8]; ଘୋଷଣା କରାଗଲା। ଶେଷ ଉପାଦାନର ଇଣ୍ଡେକ୍ସ କେତେ?",
+   "options": [
+    "8",
+    "0",
+    "7",
+    "9"
+   ],
+   "correct_index": 2,
+   "explanation": "ଆରେ ଇଣ୍ଡେକ୍ସ 0 ରୁ ଆରମ୍ଭ ହୁଏ, ତେଣୁ 8 ଟି ଉପାଦାନ 0 ରୁ 7 ରେ ରହନ୍ତି।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Java ସୋର୍ସ ଫାଇଲ୍‌ର କମ୍ପାଇଲ୍ ହୋଇଥିବା ଫଳକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "ବାଇଟକୋଡ୍",
+    "ଆସେମ୍ବ୍ଲି କୋଡ୍",
+    "ସୁଡୋକୋଡ୍",
+    "ସୋର୍ସ କୋଡ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "javac କମ୍ପାଇଲର ପ୍ଲାଟଫର୍ମ-ନିରପେକ୍ଷ ବାଇଟକୋଡ୍ ତିଆରି କରେ, ଯାହାକୁ Java Virtual Machine ଚଳାଏ।",
+   "difficulty": "medium"
+  }
+ ]
+}

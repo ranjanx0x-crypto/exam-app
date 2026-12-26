@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "information-technology",
+ "topicId": "database-fundamentals",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "In a relational database, a row of a table is called",
+   "options": [
+    "an attribute",
+    "a domain",
+    "a tuple",
+    "a schema"
+   ],
+   "correct_index": 2,
+   "explanation": "A row or record is a tuple; a column is an attribute.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The number of attributes in a relation is its",
+   "options": [
+    "degree",
+    "cardinality",
+    "domain",
+    "key"
+   ],
+   "correct_index": 0,
+   "explanation": "Degree counts columns, while cardinality counts rows.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A table has 5 columns and 12 rows. If 3 rows are deleted and 1 column is added, its degree and cardinality become",
+   "options": [
+    "9 and 6",
+    "5 and 9",
+    "6 and 12",
+    "6 and 9"
+   ],
+   "correct_index": 3,
+   "explanation": "Degree becomes 5 + 1 = 6 and cardinality becomes 12 - 3 = 9.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which statement about a primary key is correct?",
+   "options": [
+    "It may be NULL in one row",
+    "It must be unique and cannot be NULL",
+    "It must always be a number",
+    "A table may have several primary keys"
+   ],
+   "correct_index": 1,
+   "explanation": "A primary key identifies each row, so it must be unique and not NULL, and a table has only one.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An attribute in one table that refers to the primary key of another table is",
+   "options": [
+    "a candidate key",
+    "a foreign key",
+    "an alternate key",
+    "a composite key"
+   ],
+   "correct_index": 1,
+   "explanation": "A foreign key links two tables and maintains referential integrity.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a STUDENT table, both AdmnNo and AadhaarNo are unique. If AdmnNo is made the primary key, AadhaarNo is",
+   "options": [
+    "a foreign key",
+    "a composite key",
+    "not a key",
+    "an alternate key"
+   ],
+   "correct_index": 3,
+   "explanation": "Candidate keys that are not chosen as the primary key are called alternate keys.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Unnecessary repetition of the same data in many places is called data",
+   "options": [
+    "redundancy",
+    "integrity",
+    "security",
+    "independence"
+   ],
+   "correct_index": 0,
+   "explanation": "Redundancy wastes storage and can lead to inconsistent copies.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which of these is a DBMS?",
+   "options": [
+    "MS Paint",
+    "HTML",
+    "MySQL",
+    "Mozilla Firefox"
+   ],
+   "correct_index": 2,
+   "explanation": "MySQL is a relational database management system; the others are a drawing tool, a markup language and a browser.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The set of all permitted values for an attribute is called its",
+   "options": [
+    "degree",
+    "instance",
+    "view",
+    "domain"
+   ],
+   "correct_index": 3,
+   "explanation": "For example, the domain of a month number is the integers 1 to 12.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Relation A has 4 rows and 3 columns; relation B has 5 rows and 2 columns. Their Cartesian product has",
+   "options": [
+    "9 rows and 5 columns",
+    "20 rows and 5 columns",
+    "20 rows and 6 columns",
+    "9 rows and 6 columns"
+   ],
+   "correct_index": 1,
+   "explanation": "In a Cartesian product rows multiply (4 × 5 = 20) and columns add (3 + 2 = 5).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An order row refers to a customer number that does not exist in the CUSTOMER table. Which rule is violated?",
+   "options": [
+    "Entity integrity",
+    "Domain constraint",
+    "Referential integrity",
+    "Data independence"
+   ],
+   "correct_index": 2,
+   "explanation": "Referential integrity requires every non-NULL foreign key value to match an existing primary key value.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A key made up of two or more attributes together is",
+   "options": [
+    "a composite key",
+    "a foreign key",
+    "an alternate key",
+    "a single key"
+   ],
+   "correct_index": 0,
+   "explanation": "When no one column is unique, a combination such as (RollNo, Subject) can identify rows.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is NOT an advantage of a DBMS over separate files?",
+   "options": [
+    "It reduces data redundancy",
+    "It needs no hardware or software cost",
+    "It allows controlled sharing of data",
+    "It improves data consistency"
+   ],
+   "correct_index": 1,
+   "explanation": "A DBMS brings extra cost for software, hardware and trained staff; the other three are real advantages.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The structure or design of a database, as opposed to the data stored in it at a moment, is called its",
+   "options": [
+    "instance",
+    "cardinality",
+    "schema",
+    "query"
+   ],
+   "correct_index": 2,
+   "explanation": "The schema seldom changes, while the instance is the data present at a given time.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a table of marks with columns RollNo, Subject and Marks, each student has many subjects. The best primary key is",
+   "options": [
+    "(RollNo, Subject)",
+    "RollNo",
+    "Subject",
+    "Marks"
+   ],
+   "correct_index": 0,
+   "explanation": "RollNo repeats for each subject and Subject repeats for each student, but the pair is unique.",
+   "difficulty": "hard"
+  }
+ ]
+}

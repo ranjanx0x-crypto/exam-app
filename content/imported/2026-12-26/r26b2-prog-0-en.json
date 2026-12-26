@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "information-technology",
+ "topicId": "programming-fundamentals",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which symbol represents a decision in a flowchart?",
+   "options": [
+    "Rectangle",
+    "Oval",
+    "Diamond",
+    "Parallelogram"
+   ],
+   "correct_index": 2,
+   "explanation": "A diamond shows a condition with branches; a rectangle shows a process and an oval shows start or stop.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In Java, what is the value of the expression 17 / 5 + 17 % 5?",
+   "options": [
+    "5",
+    "5.4",
+    "3",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "Integer division gives 3 and the remainder is 2, so the sum is 5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In Java, how many times does the loop for(int i=2; i<=20; i+=4) run?",
+   "options": [
+    "4",
+    "6",
+    "18",
+    "5"
+   ],
+   "correct_index": 3,
+   "explanation": "The variable i takes the values 2, 6, 10, 14 and 18, so the body runs 5 times.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which loop always executes its body at least once?",
+   "options": [
+    "while",
+    "do-while",
+    "for",
+    "None of these"
+   ],
+   "correct_index": 1,
+   "explanation": "The do-while loop tests its condition after running the body.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "An error that lets a program run but produces a wrong result is called",
+   "options": [
+    "a syntax error",
+    "a logical error",
+    "a compile-time error",
+    "a linking error"
+   ],
+   "correct_index": 1,
+   "explanation": "Logical errors come from faulty reasoning, so the translator cannot detect them.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In Java, if int x = 5; then int y = x++ + ++x; what is y?",
+   "options": [
+    "11",
+    "10",
+    "13",
+    "12"
+   ],
+   "correct_index": 3,
+   "explanation": "x++ gives 5 and makes x 6; ++x makes x 7 and gives 7, so y = 5 + 7 = 12.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A translator that converts a whole high-level program into machine code before running it is",
+   "options": [
+    "a compiler",
+    "an interpreter",
+    "an assembler",
+    "an editor"
+   ],
+   "correct_index": 0,
+   "explanation": "A compiler translates the complete program at once, while an interpreter works statement by statement.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the size of the int data type in Java?",
+   "options": [
+    "2 bytes",
+    "8 bytes",
+    "4 bytes",
+    "It depends on the operating system"
+   ],
+   "correct_index": 2,
+   "explanation": "Java fixes int at 32 bits, or 4 bytes, on every platform.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Wrapping data and the methods that work on it into a single unit is called",
+   "options": [
+    "inheritance",
+    "polymorphism",
+    "recursion",
+    "encapsulation"
+   ],
+   "correct_index": 3,
+   "explanation": "A class binds data and methods together, which is encapsulation.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the final value of s? int s=0; for(int i=1;i<=10;i++){ if(i%3==0) continue; s+=i; }",
+   "options": [
+    "55",
+    "37",
+    "18",
+    "27"
+   ],
+   "correct_index": 1,
+   "explanation": "The sum 1 to 10 is 55; the skipped multiples 3, 6 and 9 add to 18, leaving 37.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which statement in a switch block prevents execution from falling into the next case?",
+   "options": [
+    "continue",
+    "default",
+    "break",
+    "exit case"
+   ],
+   "correct_index": 2,
+   "explanation": "Without break, control passes on to the statements of the following case.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is a valid variable name in Java?",
+   "options": [
+    "total_marks",
+    "2ndValue",
+    "class",
+    "net price"
+   ],
+   "correct_index": 0,
+   "explanation": "A name cannot start with a digit, contain a space or be a keyword such as class.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "For int a = 10, b = 20; what does (a > 5 && b < 15) || !(a == b) give in Java?",
+   "options": [
+    "false",
+    "true",
+    "10",
+    "A compile-time error"
+   ],
+   "correct_index": 1,
+   "explanation": "The first bracket is false, but a == b is false, so its negation is true and the OR is true.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In Java, an array is declared as int[] m = new int[8]; The index of its last element is",
+   "options": [
+    "8",
+    "0",
+    "7",
+    "9"
+   ],
+   "correct_index": 2,
+   "explanation": "Array indexes start from 0, so 8 elements occupy indexes 0 to 7.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The compiled output of a Java source file is called",
+   "options": [
+    "bytecode",
+    "assembly code",
+    "pseudocode",
+    "source code"
+   ],
+   "correct_index": 0,
+   "explanation": "The compiler javac produces platform-independent bytecode, which the Java Virtual Machine runs.",
+   "difficulty": "medium"
+  }
+ ]
+}

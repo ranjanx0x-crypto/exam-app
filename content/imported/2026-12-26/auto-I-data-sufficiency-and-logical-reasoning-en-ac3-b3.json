@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "reasoning-ability",
+ "topicId": "data-sufficiency-and-logical-reasoning",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Statement: 'If you want to reach the office on time, leave home by 8 a.m.' says a father to his daughter.\nAssumptions: I. Leaving later may make her late. II. The daughter wants to reach on time.\nWhich is implicit?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both",
+    "Neither"
+   ],
+   "correct_index": 0,
+   "explanation": "The advice links time and reaching early. 'If you want' leaves her wish open, so II is not assumed.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: Every employee who completed the course got a certificate. Arun did not get a certificate.\nWhich conclusion follows?",
+   "options": [
+    "Arun did not complete the course",
+    "Arun failed the final test",
+    "Arun never joined the course",
+    "Arun will get it next year"
+   ],
+   "correct_index": 0,
+   "explanation": "If he had completed it he would have a certificate; nothing says why he did not finish.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Argument: 'Town X built more parks and its crime fell. So Town Y should build parks to cut crime.' Which fact would weaken this most?",
+   "options": [
+    "Town X doubled its police force in the same year",
+    "Town Y has fewer schools than Town X",
+    "People in Town X like the parks",
+    "Parks need regular care"
+   ],
+   "correct_index": 0,
+   "explanation": "It gives another likely cause for the fall in crime.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: Many passengers have complained that trains on the line are overcrowded in the morning.\nCourses of action: I. Run extra trains in the morning. II. Stop all passengers from using the line.\nWhich should follow?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both",
+    "Neither"
+   ],
+   "correct_index": 0,
+   "explanation": "I solves the problem; II removes the service instead of improving it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: I. Heavy snowfall blocked the mountain highway. II. Prices of vegetables rose in the hill town.\nWhat is the most likely relation?",
+   "options": [
+    "I is the cause and II is its effect",
+    "II is the cause and I is its effect",
+    "Both are effects of rising demand",
+    "I cannot affect II"
+   ],
+   "correct_index": 0,
+   "explanation": "A blocked road cuts supply, and short supply raises prices.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Five boxes P, Q, R, S and T are stacked. Which statements are needed to know the bottom box?\nI. P is just above Q, and R is just above P.\nII. S is above R, and T is just above S.",
+   "options": [
+    "Both I and II",
+    "I alone",
+    "II alone",
+    "Not known even with both"
+   ],
+   "correct_index": 0,
+   "explanation": "Together the order from the top is T, S, R, P, Q, so Q is at the bottom.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Who is the tallest among A, B, C and D?\nI. A is taller than B and C.\nII. D is shorter than C.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough",
+    "II alone is enough",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "I leaves D open; II puts D below C, so A is the tallest.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: Should small shops be made to accept digital payments?\nArgument I: Yes, it leaves a record and cuts the use of cash. Argument II: No, my uncle does not like phones.\nWhich argument is strong?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both",
+    "Neither"
+   ],
+   "correct_index": 0,
+   "explanation": "I gives a general, relevant reason; II rests on one person's taste.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a certain code, how is 'river' written?\nI. 'deep river flows' is written as 'ka mo ti'.\nII. 'river is deep' is written as 'mo ti sa'.",
+   "options": [
+    "Even both are not enough",
+    "Both together are needed",
+    "I alone is enough",
+    "II alone is enough"
+   ],
+   "correct_index": 0,
+   "explanation": "The common words 'deep' and 'river' share 'mo' and 'ti', but we cannot tell which is which.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these is an opinion rather than a fact?",
+   "options": [
+    "Cricket is the most exciting sport",
+    "A cricket team has eleven players on the field",
+    "A standard over has six legal balls",
+    "India won the men's Cricket World Cup in 1983"
+   ],
+   "correct_index": 0,
+   "explanation": "'Most exciting' is a personal judgement that cannot be checked.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Statement: The bank will close all accounts that have not been updated with KYC papers by March.\nWhich inference is certainly true?",
+   "options": [
+    "An account without updated KYC by March will be closed",
+    "Every account with updated KYC will stay open for ever",
+    "Most customers have not updated their KYC",
+    "The bank is short of customers"
+   ],
+   "correct_index": 0,
+   "explanation": "The others add claims that the notice does not make.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Four friends sit in a row facing north. Who sits at the left end?\nI. Mita is second from the right end and Nila is just to her left.\nII. Oja is not at the left end; the fourth friend is Pia.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough",
+    "II alone is enough",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "I puts Nila second and Mita third; II then leaves Pia at the left end.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: 'Buy one, get one free – only till Sunday!' says a shop's poster.\nAssumptions: I. A time limit makes people buy sooner. II. All customers live near the shop.\nWhich is implicit?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both",
+    "Neither"
+   ],
+   "correct_index": 0,
+   "explanation": "The limit is stated to hurry buyers; where they live does not matter to the offer.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Argument: 'All good managers listen to their staff. Rekha listens to her staff. So Rekha is a good manager.' What is wrong with it?",
+   "options": [
+    "People who are not good managers may also listen",
+    "It attacks Rekha personally",
+    "It relies on a small survey",
+    "Nothing is wrong; it is valid"
+   ],
+   "correct_index": 0,
+   "explanation": "The first statement does not say that only good managers listen.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: Whenever the alarm rings, the guard checks the gate. The guard did not check the gate last night.\nWhat follows?",
+   "options": [
+    "The alarm did not ring last night",
+    "The alarm was broken",
+    "The guard was asleep",
+    "The gate was open"
+   ],
+   "correct_index": 0,
+   "explanation": "If it had rung, the guard would have checked the gate.",
+   "difficulty": "medium"
+  }
+ ]
+}

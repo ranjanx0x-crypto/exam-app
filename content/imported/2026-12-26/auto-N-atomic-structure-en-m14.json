@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physical-chemistry",
+ "topicId": "atomic-structure",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The charge-to-mass ratio of the electron was measured by:",
+   "options": [
+    "J. J. Thomson",
+    "R. A. Millikan",
+    "Rutherford",
+    "Bohr"
+   ],
+   "correct_index": 0,
+   "explanation": "Millikan measured the charge by the oil-drop method.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The ratio of energies of photons of wavelengths 200 nm and 600 nm is:",
+   "options": [
+    "3 : 1",
+    "1 : 3",
+    "9 : 1",
+    "1 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "E = hc/λ.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of electrons with l = 1 in a chlorine atom (Z = 17) is:",
+   "options": [
+    "11",
+    "6",
+    "5",
+    "17"
+   ],
+   "correct_index": 0,
+   "explanation": "2p⁶ and 3p⁵.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The spin quantum number was needed to explain the:",
+   "options": [
+    "doublets in spectral lines",
+    "mass of the nucleus",
+    "size of the atom",
+    "charge of the proton"
+   ],
+   "correct_index": 0,
+   "explanation": "Its values are +½ and −½.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The shortest wavelength in the Lyman series of hydrogen is x. The shortest in the Balmer series is:",
+   "options": [
+    "4x",
+    "x/4",
+    "2x",
+    "9x"
+   ],
+   "correct_index": 0,
+   "explanation": "1/λ = R/n²: R and R/4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which pair has the same number of electrons?",
+   "options": [
+    "CO and N₂",
+    "NO and N₂",
+    "O₂ and N₂",
+    "CO and O₂"
+   ],
+   "correct_index": 0,
+   "explanation": "Both have 14.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The orbital with n = 4 and l = 3 is:",
+   "options": [
+    "4f",
+    "4d",
+    "4p",
+    "3f"
+   ],
+   "correct_index": 0,
+   "explanation": "l = 3 stands for f.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The work function of a metal is 2 eV. The greatest kinetic energy of electrons released by 3.5 eV photons is:",
+   "options": [
+    "1.5 eV",
+    "5.5 eV",
+    "3.5 eV",
+    "2 eV"
+   ],
+   "correct_index": 0,
+   "explanation": "3.5 − 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The angular momentum of an electron in the third Bohr orbit is:",
+   "options": [
+    "3h/2π",
+    "h/2π",
+    "3h/π",
+    "9h/2π"
+   ],
+   "correct_index": 0,
+   "explanation": "mvr = nh/2π.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Pauli's exclusion principle says no two electrons in an atom can have:",
+   "options": [
+    "all four quantum numbers the same",
+    "the same energy",
+    "the same n",
+    "the same spin"
+   ],
+   "correct_index": 0,
+   "explanation": "So an orbital holds at most two electrons.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If an electron's de Broglie wavelength is λ at kinetic energy K, at kinetic energy 4K it is:",
+   "options": [
+    "λ/2",
+    "2λ",
+    "λ/4",
+    "4λ"
+   ],
+   "correct_index": 0,
+   "explanation": "λ = h/√(2mK).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The total number of orbitals in the fourth shell is:",
+   "options": [
+    "16",
+    "8",
+    "4",
+    "32"
+   ],
+   "correct_index": 0,
+   "explanation": "n² = 16.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The transition in hydrogen that gives the photon of highest energy is:",
+   "options": [
+    "n = 2 → 1",
+    "n = 3 → 2",
+    "n = 4 → 3",
+    "n = 5 → 4"
+   ],
+   "correct_index": 0,
+   "explanation": "10.2 eV against 1.9 eV or less.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Isotopes of an element differ in the number of:",
+   "options": [
+    "neutrons",
+    "protons",
+    "electrons",
+    "shells"
+   ],
+   "correct_index": 0,
+   "explanation": "Their chemical behaviour is nearly the same.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The region where the probability of finding an electron is zero is called a:",
+   "options": [
+    "node",
+    "orbital",
+    "shell",
+    "nucleus"
+   ],
+   "correct_index": 0,
+   "explanation": "A 2s orbital has one such spherical surface.",
+   "difficulty": "medium"
+  }
+ ]
+}

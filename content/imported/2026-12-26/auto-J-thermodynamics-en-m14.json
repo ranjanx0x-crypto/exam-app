@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-mechanics-heat-and-waves",
+ "topicId": "thermodynamics",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A gas does 100 J of work while its internal energy falls by 40 J. The heat absorbed is:",
+   "options": [
+    "60 J",
+    "140 J",
+    "40 J",
+    "100 J"
+   ],
+   "correct_index": 0,
+   "explanation": "Q = −40 + 100.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The efficiency of a Carnot engine is 1/4. If the sink is cooled by 50 K it becomes 5/12 (source fixed). The source temperature is:",
+   "options": [
+    "300 K",
+    "225 K",
+    "400 K",
+    "600 K"
+   ],
+   "correct_index": 0,
+   "explanation": "50/T = 5/12 − 3/12.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Work done on a gas in slow isothermal compression is given out as:",
+   "options": [
+    "heat",
+    "light",
+    "internal energy",
+    "sound"
+   ],
+   "correct_index": 0,
+   "explanation": "ΔU = 0 for an ideal gas.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The ratio of work done to heat supplied for a diatomic gas (rigid) at constant pressure is:",
+   "options": [
+    "2/7",
+    "5/7",
+    "3/5",
+    "2/5"
+   ],
+   "correct_index": 0,
+   "explanation": "R/Cp = R/(7R/2).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Heat of 80 cal melts 1 g of ice at 0 °C. The entropy rise is about:",
+   "options": [
+    "0.293 cal/K",
+    "80 cal/K",
+    "0.80 cal/K",
+    "3.41 cal/K"
+   ],
+   "correct_index": 0,
+   "explanation": "80/273.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a P–V diagram, an isochoric process is a line that is:",
+   "options": [
+    "parallel to the P axis",
+    "parallel to the V axis",
+    "a hyperbola",
+    "a circle"
+   ],
+   "correct_index": 0,
+   "explanation": "The volume does not change.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An ideal refrigerator between −3 °C and 27 °C has a coefficient of performance of:",
+   "options": [
+    "9",
+    "10",
+    "0.1",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "270/30.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A perpetual motion machine of the second kind would break the:",
+   "options": [
+    "second law of thermodynamics",
+    "first law of thermodynamics",
+    "zeroth law",
+    "law of gravitation"
+   ],
+   "correct_index": 0,
+   "explanation": "It would turn all heat from one source into work.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A gas does work 50R while its internal energy rises by 150R. The heat supplied is:",
+   "options": [
+    "200R",
+    "100R",
+    "150R",
+    "50R"
+   ],
+   "correct_index": 0,
+   "explanation": "Q = ΔU + W.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A reversible process must be:",
+   "options": [
+    "very slow and without friction",
+    "very fast",
+    "with friction",
+    "explosive"
+   ],
+   "correct_index": 0,
+   "explanation": "It is called quasi-static.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two Carnot engines work in series between 900 K and 400 K with the middle temperature T. For equal efficiencies T is:",
+   "options": [
+    "600 K",
+    "650 K",
+    "500 K",
+    "700 K"
+   ],
+   "correct_index": 0,
+   "explanation": "T = √(900 × 400).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In that series arrangement, equal work from both engines needs T to be:",
+   "options": [
+    "650 K",
+    "600 K",
+    "500 K",
+    "700 K"
+   ],
+   "correct_index": 0,
+   "explanation": "T = (900 + 400)/2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For an ideal gas, Cp is greater than Cv because at constant pressure:",
+   "options": [
+    "some heat goes into work of expansion",
+    "the gas loses mass",
+    "no heat is needed",
+    "the gas becomes liquid"
+   ],
+   "correct_index": 0,
+   "explanation": "The extra is R per mole per kelvin.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1 mole of ideal gas goes from (P, V) to (2P, 2V) along a straight line on the P–V graph. The work done is:",
+   "options": [
+    "1.5PV",
+    "PV",
+    "3PV",
+    "2PV"
+   ],
+   "correct_index": 0,
+   "explanation": "The average pressure 1.5P × V.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which quantity is a path function?",
+   "options": [
+    "heat",
+    "internal energy",
+    "temperature",
+    "entropy"
+   ],
+   "correct_index": 0,
+   "explanation": "Work is a path function too.",
+   "difficulty": "medium"
+  }
+ ]
+}

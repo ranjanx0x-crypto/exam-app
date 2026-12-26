@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physics-i-mechanics-heat-and-waves",
+ "topicId": "kinematics",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A particle starts from rest and its acceleration is a = 2t (m/s²). The distance covered in 3 s is:",
+   "options": [
+    "9 m",
+    "18 m",
+    "6 m",
+    "27 m"
+   ],
+   "correct_index": 0,
+   "explanation": "v = t² and x = t³/3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A body moving at 20 m/s is brought to rest in 4 s uniformly. The distance covered is:",
+   "options": [
+    "40 m",
+    "80 m",
+    "20 m",
+    "60 m"
+   ],
+   "correct_index": 0,
+   "explanation": "Average speed 10 m/s × 4 s.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two stones are thrown at the same speed at 30° and 60°. The ratio of their greatest heights is:",
+   "options": [
+    "1 : 3",
+    "1 : 1",
+    "3 : 1",
+    "1 : √3"
+   ],
+   "correct_index": 0,
+   "explanation": "H varies as sin² θ: 1/4 to 3/4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A stone is dropped into a well and the splash is seen after 4 s (g = 10 m/s²). The depth is:",
+   "options": [
+    "80 m",
+    "40 m",
+    "160 m",
+    "20 m"
+   ],
+   "correct_index": 0,
+   "explanation": "½ × 10 × 16.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A man walks 30 m north, 40 m east and then 20 m down a pit. His displacement is about:",
+   "options": [
+    "53.9 m",
+    "50 m",
+    "90 m",
+    "70 m"
+   ],
+   "correct_index": 0,
+   "explanation": "√(900 + 1600 + 400).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A ball is thrown up at 30 m/s (g = 10 m/s²). It is at a height of 40 m at times:",
+   "options": [
+    "2 s and 4 s",
+    "1 s and 5 s",
+    "2 s and 3 s",
+    "only 4 s"
+   ],
+   "correct_index": 0,
+   "explanation": "30t − 5t² = 40.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The angular speed of a wheel making 120 turns a minute is:",
+   "options": [
+    "4π rad/s",
+    "2π rad/s",
+    "120π rad/s",
+    "240 rad/s"
+   ],
+   "correct_index": 0,
+   "explanation": "2 turns a second.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For a projectile, the speed at the highest point is u cos θ. The kinetic energy there, for θ = 45°, is what part of the initial value?",
+   "options": [
+    "1/2",
+    "1/4",
+    "1",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "cos² 45° = 1/2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A car goes round a circle of radius 100 m at 10 m/s while its speed grows at 1 m/s². Its total acceleration is:",
+   "options": [
+    "√2 m/s²",
+    "1 m/s²",
+    "2 m/s²",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "Centripetal 1 and tangential 1 at right angles.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these is a scalar?",
+   "options": [
+    "speed",
+    "velocity",
+    "displacement",
+    "acceleration"
+   ],
+   "correct_index": 0,
+   "explanation": "It has no direction.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "From a train moving at 15 m/s a ball is thrown straight up at 20 m/s (g = 10 m/s²). Before it comes back to the same level it moves horizontally:",
+   "options": [
+    "60 m",
+    "30 m",
+    "80 m",
+    "0 m"
+   ],
+   "correct_index": 0,
+   "explanation": "Flight time 4 s × 15.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If the range of a projectile equals its greatest height, then tan θ is:",
+   "options": [
+    "4",
+    "1",
+    "2",
+    "1/4"
+   ],
+   "correct_index": 0,
+   "explanation": "R = 4H/tan θ.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A body with uniform acceleration covers 24 m in the first 4 s and 64 m in the next 4 s. Its acceleration is:",
+   "options": [
+    "2.5 m/s²",
+    "10 m/s²",
+    "5 m/s²",
+    "1 m/s²"
+   ],
+   "correct_index": 0,
+   "explanation": "aT² = 40.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The path of a projectile seen from another projectile thrown with it (no air) is:",
+   "options": [
+    "a straight line",
+    "a parabola",
+    "a circle",
+    "an ellipse"
+   ],
+   "correct_index": 0,
+   "explanation": "Their relative acceleration is zero.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The distance fallen by a freely falling body from rest in the 4th second (g = 10 m/s²) is:",
+   "options": [
+    "35 m",
+    "45 m",
+    "80 m",
+    "25 m"
+   ],
+   "correct_index": 0,
+   "explanation": "80 − 45.",
+   "difficulty": "hard"
+  }
+ ]
+}

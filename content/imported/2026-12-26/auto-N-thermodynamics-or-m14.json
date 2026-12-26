@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physics-i-mechanics-heat-and-waves",
+ "topicId": "thermodynamics",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "ଗ୍ୟାସ 100 J କାର୍ଯ୍ୟ କରେ ଓ ଆନ୍ତରିକ ଶକ୍ତି 40 J କମେ। ଶୋଷିତ ତାପ:",
+   "options": [
+    "60 J",
+    "140 J",
+    "40 J",
+    "100 J"
+   ],
+   "correct_index": 0,
+   "explanation": "Q = −40 + 100।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କାର୍ନୋ ଇଞ୍ଜିନର ଦକ୍ଷତା 1/4। ସିଙ୍କ୍ 50 K ଥଣ୍ଡା କଲେ 5/12 ହୁଏ। ଉତ୍ସ ତାପମାତ୍ରା:",
+   "options": [
+    "300 K",
+    "225 K",
+    "400 K",
+    "600 K"
+   ],
+   "correct_index": 0,
+   "explanation": "50/T = 5/12 − 3/12।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଧୀର ସମତାପୀ ସଙ୍କୋଚନରେ ଗ୍ୟାସ ଉପରେ କାର୍ଯ୍ୟ କେଉଁ ରୂପେ ବାହାରେ?",
+   "options": [
+    "ତାପ",
+    "ଆଲୋକ",
+    "ଆନ୍ତରିକ ଶକ୍ତି",
+    "ଧ୍ୱନି"
+   ],
+   "correct_index": 0,
+   "explanation": "ଆଦର୍ଶ ଗ୍ୟାସ ପାଇଁ ΔU = 0।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସ୍ଥିର ଚାପରେ ଦୃଢ଼ ଦ୍ୱିପରମାଣୁକ ଗ୍ୟାସର କାର୍ଯ୍ୟ ଓ ତାପର ଅନୁପାତ:",
+   "options": [
+    "2/7",
+    "5/7",
+    "3/5",
+    "2/5"
+   ],
+   "correct_index": 0,
+   "explanation": "R/Cp = R/(7R/2)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "80 cal ତାପ 0 °C ରେ 1 ଗ୍ରାମ ବରଫ ତରଳାଏ। ଏଣ୍ଟ୍ରୋପି ବୃଦ୍ଧି ପ୍ରାୟ:",
+   "options": [
+    "0.293 cal/K",
+    "80 cal/K",
+    "0.80 cal/K",
+    "3.41 cal/K"
+   ],
+   "correct_index": 0,
+   "explanation": "80/273।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "P–V ଚିତ୍ରରେ ସମଆୟତନିକ ପ୍ରକ୍ରିୟାର ରେଖା:",
+   "options": [
+    "P ଅକ୍ଷ ସହ ସମାନ୍ତର",
+    "V ଅକ୍ଷ ସହ ସମାନ୍ତର",
+    "ହାଇପରବୋଲା",
+    "ବୃତ୍ତ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଆୟତନ ବଦଳେ ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "−3 °C ଓ 27 °C ମଧ୍ୟରେ ଆଦର୍ଶ ରେଫ୍ରିଜରେଟରର କାର୍ଯ୍ୟ ଗୁଣାଙ୍କ:",
+   "options": [
+    "9",
+    "10",
+    "0.1",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "270/30।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଦ୍ୱିତୀୟ ପ୍ରକାର ଚିରନ୍ତନ ଯନ୍ତ୍ର କେଉଁ ନିୟମ ଭାଙ୍ଗେ?",
+   "options": [
+    "ତାପଗତିକୀର ଦ୍ୱିତୀୟ ନିୟମ",
+    "ତାପଗତିକୀର ପ୍ରଥମ ନିୟମ",
+    "ଶୂନ୍ୟତମ ନିୟମ",
+    "ମହାକର୍ଷଣ ନିୟମ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ଗୋଟିଏ ଉତ୍ସର ସମସ୍ତ ତାପକୁ କାର୍ଯ୍ୟ କରନ୍ତା।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଗ୍ୟାସ 50R କାର୍ଯ୍ୟ କରେ ଓ ΔU = 150R। ଦିଆଯାଇଥିବା ତାପ:",
+   "options": [
+    "200R",
+    "100R",
+    "150R",
+    "50R"
+   ],
+   "correct_index": 0,
+   "explanation": "Q = ΔU + W।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଉତ୍କ୍ରମଣୀୟ ପ୍ରକ୍ରିୟା ହେବା ଦରକାର:",
+   "options": [
+    "ବହୁତ ଧୀର ଓ ଘର୍ଷଣହୀନ",
+    "ବହୁତ ଶୀଘ୍ର",
+    "ଘର୍ଷଣ ସହ",
+    "ବିସ୍ଫୋରକ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହାକୁ କ୍ୱାସି-ଷ୍ଟାଟିକ୍ କୁହାଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦୁଇ କାର୍ନୋ ଇଞ୍ଜିନ୍ 900 K ଓ 400 K ମଧ୍ୟରେ ଶ୍ରେଣୀରେ। ସମାନ ଦକ୍ଷତା ପାଇଁ ମଧ୍ୟ ତାପମାତ୍ରା T:",
+   "options": [
+    "600 K",
+    "650 K",
+    "500 K",
+    "700 K"
+   ],
+   "correct_index": 0,
+   "explanation": "T = √(900 × 400)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସେହି ଶ୍ରେଣୀରେ ଉଭୟ ଇଞ୍ଜିନରୁ ସମାନ କାର୍ଯ୍ୟ ପାଇଁ T:",
+   "options": [
+    "650 K",
+    "600 K",
+    "500 K",
+    "700 K"
+   ],
+   "correct_index": 0,
+   "explanation": "T = (900 + 400)/2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଆଦର୍ଶ ଗ୍ୟାସର Cp, Cv ଠାରୁ ଅଧିକ, କାରଣ ସ୍ଥିର ଚାପରେ:",
+   "options": [
+    "କିଛି ତାପ ପ୍ରସାରଣ କାର୍ଯ୍ୟରେ ଯାଏ",
+    "ଗ୍ୟାସ ବସ୍ତୁତ୍ୱ ହରାଏ",
+    "ତାପ ଦରକାର ନାହିଁ",
+    "ଗ୍ୟାସ ତରଳ ହୁଏ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅତିରିକ୍ତ ପରିମାଣ ମୋଲ୍ ଓ କେଲଭିନ୍ ପିଛା R।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "P–V ଲେଖରେ ସରଳରେଖାରେ (P, V) ରୁ (2P, 2V) ଗଲେ କାର୍ଯ୍ୟ:",
+   "options": [
+    "1.5PV",
+    "PV",
+    "3PV",
+    "2PV"
+   ],
+   "correct_index": 0,
+   "explanation": "ହାରାହାରି ଚାପ 1.5P × V।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କେଉଁ ରାଶି ପଥ ଉପରେ ନିର୍ଭର କରେ?",
+   "options": [
+    "ତାପ",
+    "ଆନ୍ତରିକ ଶକ୍ତି",
+    "ତାପମାତ୍ରା",
+    "ଏଣ୍ଟ୍ରୋପି"
+   ],
+   "correct_index": 0,
+   "explanation": "କାର୍ଯ୍ୟ ମଧ୍ୟ ପଥ ଉପରେ ନିର୍ଭର କରେ।",
+   "difficulty": "medium"
+  }
+ ]
+}

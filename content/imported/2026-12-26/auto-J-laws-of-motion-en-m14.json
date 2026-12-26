@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-mechanics-heat-and-waves",
+ "topicId": "laws-of-motion",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A 3 kg block is on a wedge of angle 45° moving horizontally so that the block does not slide (smooth, g = 10 m/s²). The wedge's acceleration is:",
+   "options": [
+    "10 m/s²",
+    "7.07 m/s²",
+    "5 m/s²",
+    "30 m/s²"
+   ],
+   "correct_index": 0,
+   "explanation": "a = g tan 45°.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The SI unit of impulse is the same as that of:",
+   "options": [
+    "momentum",
+    "force",
+    "energy",
+    "power"
+   ],
+   "correct_index": 0,
+   "explanation": "Impulse equals the change in momentum.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A 10 kg box is pulled by 60 N at 60° above a smooth floor. Its acceleration is:",
+   "options": [
+    "3 m/s²",
+    "6 m/s²",
+    "5.2 m/s²",
+    "1.5 m/s²"
+   ],
+   "correct_index": 0,
+   "explanation": "60 cos 60°/10.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A monkey of 40 kg climbs a rope that breaks at 600 N (g = 10 m/s²). The greatest upward acceleration it can have is:",
+   "options": [
+    "5 m/s²",
+    "15 m/s²",
+    "10 m/s²",
+    "2.5 m/s²"
+   ],
+   "correct_index": 0,
+   "explanation": "600 − 400 = 40a.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A cricketer pulls the hands back while catching a ball to:",
+   "options": [
+    "increase the time and reduce the force",
+    "increase the force",
+    "reduce the ball's mass",
+    "change its direction"
+   ],
+   "correct_index": 0,
+   "explanation": "The change of momentum is the same.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A car on a road banked at θ with tan θ = 0.2 has no need of friction at radius 200 m when its speed is (g = 10 m/s²):",
+   "options": [
+    "20 m/s",
+    "40 m/s",
+    "10 m/s",
+    "28 m/s"
+   ],
+   "correct_index": 0,
+   "explanation": "v² = rg tan θ = 400.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two blocks of 4 kg and 2 kg are stacked on a smooth floor, with μ = 0.3 between them (g = 10 m/s², 2 kg on top). The greatest force on the lower block for them to move together is:",
+   "options": [
+    "18 N",
+    "6 N",
+    "12 N",
+    "20 N"
+   ],
+   "correct_index": 0,
+   "explanation": "a = μg = 3; F = 6 × 3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A person sitting in a boat cannot move it by pushing on it from inside because the force is:",
+   "options": [
+    "internal",
+    "too large",
+    "gravitational",
+    "frictional"
+   ],
+   "correct_index": 0,
+   "explanation": "Only an external force changes total momentum.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A ball of 0.2 kg hits a wall at 10 m/s at 60° to the normal and bounces at the same speed and angle. The change in momentum is:",
+   "options": [
+    "2 kg·m/s",
+    "4 kg·m/s",
+    "3.46 kg·m/s",
+    "1 kg·m/s"
+   ],
+   "correct_index": 0,
+   "explanation": "2mv cos 60°.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A body takes n times as long to slide down a rough 45° incline as a smooth one of the same length. The coefficient of friction is:",
+   "options": [
+    "1 − 1/n²",
+    "1/n²",
+    "n²",
+    "1 − n"
+   ],
+   "correct_index": 0,
+   "explanation": "t² ∝ 1/a and a = g(1 − μ)/√2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A 5 kg gun fires a 50 g bullet at 200 m/s. The gun's recoil is stopped in 0.1 s by a force of:",
+   "options": [
+    "100 N",
+    "10 N",
+    "50 N",
+    "1,000 N"
+   ],
+   "correct_index": 0,
+   "explanation": "Momentum 10 kg·m/s in 0.1 s.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A frame moving with constant velocity relative to an inertial frame is:",
+   "options": [
+    "inertial",
+    "non-inertial",
+    "rotating",
+    "accelerated"
+   ],
+   "correct_index": 0,
+   "explanation": "Newton's laws hold in both.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A rope of length 2 m and mass 4 kg hangs from the ceiling (g = 10 m/s²). The tension 0.5 m from its lower end is:",
+   "options": [
+    "10 N",
+    "40 N",
+    "30 N",
+    "20 N"
+   ],
+   "correct_index": 0,
+   "explanation": "It holds 1 kg below it.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A lift of 500 kg goes down with acceleration 2 m/s² (g = 10 m/s²). The cable tension is:",
+   "options": [
+    "4,000 N",
+    "6,000 N",
+    "5,000 N",
+    "1,000 N"
+   ],
+   "correct_index": 0,
+   "explanation": "500 × (10 − 2).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Rolling friction is usually:",
+   "options": [
+    "less than sliding friction",
+    "more than static friction",
+    "equal to sliding friction",
+    "zero always"
+   ],
+   "correct_index": 0,
+   "explanation": "That is why ball bearings are used.",
+   "difficulty": "medium"
+  }
+ ]
+}

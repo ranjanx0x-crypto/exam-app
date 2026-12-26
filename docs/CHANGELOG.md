@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.12.25 — 2026-12-26 — Scheduled fill: 410 more sets
+- Same number in English and Odia. Per language: CBSE Class 10 45 (second sets for every topic), NEET 28, JEE 27, CBSE 12 27, CUET 26, OJEE 25, CHSE 20, RRB NTPC 5, CHSL 1, CGL 1. Matching topics share the same questions.
+- Checked: most calculated answers by script, the rest by reasoning while writing. No facts were looked up online and there was no second reading.
+- Two other sessions filled some of the same topics at the same time. Result: about 31 near-repeat questions across those English sets (CBSE 12 and CUET economics, RRB NTPC), 4 sets per language instead of 3 in RRB NTPC relationships and analytical reasoning, and 3 English sets with 14 questions (CBSE 12 balance of payments, CUET open economy, NTPC art and culture). Not yet cleaned up.
+- Still missing to 3 sets per topic and language when this run stopped (18:38): 1,150, including current affairs and textbook lessons that stay empty.
+
 ## 0.12.24 — 2026-12-26 — SSC, railway and bank exams: 206 more sets
 - Second sets, English and Odia: CHSL 37 topics, SSC CGL 39, RRB NTPC 19, IBPS PO 4. Third sets: IBPS PO 4. Matching topics share the same questions across CHSL, CGL and NTPC.
 - IBPS PO inequality, quadratic equations, number series and simplification sets were made and solved by script.

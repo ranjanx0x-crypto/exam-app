@@ -1,18 +1,175 @@
-{ "kind": "set", "examId": "ossc-combined-graduate-level-cgl-examination", "subjectId": "general-knowledge", "topicId": "indian-economy", "language": "en", "difficulty": "easy",
+{
+  "kind": "set",
+  "examId": "ossc-combined-graduate-level-cgl-examination",
+  "subjectId": "general-knowledge",
+  "topicId": "indian-economy",
+  "language": "en",
+  "difficulty": "easy",
   "questions": [
-    { "text": "The central bank of India is the:", "options": ["State Bank of India", "Reserve Bank of India", "NABARD", "SEBI"], "correct_index": 1, "explanation": "The RBI, set up in 1935, is India's central bank." },
-    { "text": "GDP stands for:", "options": ["Gross Domestic Product", "General Development Plan", "Gross Development Price", "Government Debt Payment"], "correct_index": 0, "explanation": "GDP is the value of final goods and services produced within a country." },
-    { "text": "The Union Budget is presented in Parliament by the:", "options": ["Prime Minister", "Finance Minister", "RBI Governor", "President"], "correct_index": 1, "explanation": "The Finance Minister presents the Annual Financial Statement (Article 112)." },
-    { "text": "GST was introduced in India in:", "options": ["2014", "2016", "2017", "2019"], "correct_index": 2, "explanation": "GST came into force on 1 July 2017." },
-    { "text": "NITI Aayog replaced the:", "options": ["Finance Commission", "Planning Commission", "Election Commission", "RBI"], "correct_index": 1, "explanation": "NITI Aayog replaced the Planning Commission on 1 January 2015." },
-    { "text": "A general and sustained rise in prices is called:", "options": ["Deflation", "Inflation", "Recession", "Devaluation"], "correct_index": 1, "explanation": "Inflation is a sustained rise in the general price level." },
-    { "text": "The market regulator for shares in India is:", "options": ["RBI", "SEBI", "IRDAI", "PFRDA"], "correct_index": 1, "explanation": "SEBI regulates securities markets; IRDAI regulates insurance." },
-    { "text": "India's currency notes (except ₹1) are issued by the:", "options": ["Ministry of Finance", "RBI", "SBI", "Security Printing Press alone"], "correct_index": 1, "explanation": "The RBI issues notes; the ₹1 note is issued by the Government of India." },
-    { "text": "MGNREGA guarantees how many days of wage employment a year per rural household?", "options": ["50", "100", "150", "200"], "correct_index": 1, "explanation": "100 days of wage employment." },
-    { "text": "The Green Revolution mainly increased production of:", "options": ["Milk", "Wheat and rice", "Fish", "Cotton"], "correct_index": 1, "explanation": "High-yielding varieties raised wheat and rice output in the 1960s–70s." },
-    { "text": "The White Revolution relates to:", "options": ["Milk", "Eggs", "Cotton", "Salt"], "correct_index": 0, "explanation": "Operation Flood (Verghese Kurien) increased milk production." },
-    { "text": "Pradhan Mantri Jan Dhan Yojana is about:", "options": ["Housing", "Bank accounts for all", "Crop insurance", "Roads"], "correct_index": 1, "explanation": "It aims at financial inclusion through basic bank accounts (2014)." },
-    { "text": "The sector that includes agriculture is the:", "options": ["Primary sector", "Secondary sector", "Tertiary sector", "Quaternary sector"], "correct_index": 0, "explanation": "Primary = agriculture, mining, fishing; secondary = manufacturing; tertiary = services." },
-    { "text": "The Finance Commission is set up under Article:", "options": ["280", "312", "324", "356"], "correct_index": 0, "explanation": "Article 280: every five years, to recommend sharing of taxes." },
-    { "text": "Banks were nationalised in India first in:", "options": ["1947", "1955", "1969", "1991"], "correct_index": 2, "explanation": "14 major banks were nationalised in 1969 (6 more in 1980)." }
-  ] }
+    {
+      "text": "The central bank of India is the:",
+      "options": [
+        "State Bank of India",
+        "Reserve Bank of India",
+        "NABARD",
+        "SEBI"
+      ],
+      "correct_index": 1,
+      "explanation": "The RBI, set up in 1935, is India's central bank."
+    },
+    {
+      "text": "GDP stands for:",
+      "options": [
+        "Gross Domestic Product",
+        "General Development Plan",
+        "Gross Development Price",
+        "Government Debt Payment"
+      ],
+      "correct_index": 0,
+      "explanation": "GDP is the value of final goods and services produced within a country."
+    },
+    {
+      "text": "The Union Budget is presented in Parliament by the:",
+      "options": [
+        "Prime Minister",
+        "Finance Minister",
+        "RBI Governor",
+        "President"
+      ],
+      "correct_index": 1,
+      "explanation": "The Finance Minister presents the Annual Financial Statement (Article 112)."
+    },
+    {
+      "text": "GST was introduced in India in:",
+      "options": [
+        "2014",
+        "2016",
+        "2017",
+        "2019"
+      ],
+      "correct_index": 2,
+      "explanation": "GST came into force on 1 July 2017."
+    },
+    {
+      "text": "NITI Aayog replaced the:",
+      "options": [
+        "Finance Commission",
+        "Planning Commission",
+        "Election Commission",
+        "RBI"
+      ],
+      "correct_index": 1,
+      "explanation": "NITI Aayog replaced the Planning Commission on 1 January 2015."
+    },
+    {
+      "text": "A general and sustained rise in prices is called:",
+      "options": [
+        "Deflation",
+        "Inflation",
+        "Recession",
+        "Devaluation"
+      ],
+      "correct_index": 1,
+      "explanation": "Inflation is a sustained rise in the general price level."
+    },
+    {
+      "text": "The market regulator for shares in India is:",
+      "options": [
+        "RBI",
+        "SEBI",
+        "IRDAI",
+        "PFRDA"
+      ],
+      "correct_index": 1,
+      "explanation": "SEBI regulates securities markets; IRDAI regulates insurance."
+    },
+    {
+      "text": "India's currency notes (except ₹1) are issued by the:",
+      "options": [
+        "Ministry of Finance",
+        "RBI",
+        "SBI",
+        "Security Printing Press alone"
+      ],
+      "correct_index": 1,
+      "explanation": "The RBI issues notes; the ₹1 note is issued by the Government of India."
+    },
+    {
+      "text": "Under MGNREGA, 2005, how many days of wage employment a year were guaranteed to a rural household?",
+      "options": [
+        "50",
+        "100",
+        "150",
+        "200"
+      ],
+      "correct_index": 1,
+      "explanation": "The Act of 2005 guaranteed at least 100 days of unskilled manual work per rural household per year. The VB-G RAM G Act, which replaced it from 1 July 2026, raised this to 125 days."
+    },
+    {
+      "text": "The Green Revolution mainly increased production of:",
+      "options": [
+        "Milk",
+        "Wheat and rice",
+        "Fish",
+        "Cotton"
+      ],
+      "correct_index": 1,
+      "explanation": "High-yielding varieties raised wheat and rice output in the 1960s–70s."
+    },
+    {
+      "text": "The White Revolution relates to:",
+      "options": [
+        "Milk",
+        "Eggs",
+        "Cotton",
+        "Salt"
+      ],
+      "correct_index": 0,
+      "explanation": "Operation Flood (Verghese Kurien) increased milk production."
+    },
+    {
+      "text": "Pradhan Mantri Jan Dhan Yojana is about:",
+      "options": [
+        "Housing",
+        "Bank accounts for all",
+        "Crop insurance",
+        "Roads"
+      ],
+      "correct_index": 1,
+      "explanation": "It aims at financial inclusion through basic bank accounts (2014)."
+    },
+    {
+      "text": "The sector that includes agriculture is the:",
+      "options": [
+        "Primary sector",
+        "Secondary sector",
+        "Tertiary sector",
+        "Quaternary sector"
+      ],
+      "correct_index": 0,
+      "explanation": "Primary = agriculture, mining, fishing; secondary = manufacturing; tertiary = services."
+    },
+    {
+      "text": "The Finance Commission is set up under Article:",
+      "options": [
+        "280",
+        "312",
+        "324",
+        "356"
+      ],
+      "correct_index": 0,
+      "explanation": "Article 280: every five years, to recommend sharing of taxes."
+    },
+    {
+      "text": "Banks were nationalised in India first in:",
+      "options": [
+        "1947",
+        "1955",
+        "1969",
+        "1991"
+      ],
+      "correct_index": 2,
+      "explanation": "14 major banks were nationalised in 1969 (6 more in 1980)."
+    }
+  ]
+}

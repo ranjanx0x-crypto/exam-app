@@ -1,18 +1,178 @@
-{ "kind": "set", "examId": "osssc-combined-recruitment-examination-cre", "subjectId": "reasoning", "topicId": "syllogism", "language": "en", "difficulty": "hard",
+{
+  "kind": "set",
+  "examId": "osssc-combined-recruitment-examination-cre",
+  "subjectId": "reasoning",
+  "topicId": "syllogism",
+  "language": "en",
+  "difficulty": "hard",
   "questions": [
-    { "text": "Statements: All pens are books. Some books are bags. Conclusions: I. Some pens are bags. II. Some bags are books.", "options": ["Only II follows", "Only I follows", "Both I and II follow", "Neither I nor II follows"], "correct_index": 0, "explanation": "'Some books are bags' converts to 'some bags are books' (II). The bags may lie outside the pens, so I is not certain.", "difficulty": "medium" },
-    { "text": "Statements: All cats are dogs. No dog is a rat. Conclusions: I. No cat is a rat. II. Some rats are cats.", "options": ["Only I follows", "Only II follows", "Both I and II follow", "Neither I nor II follows"], "correct_index": 0, "explanation": "Cats lie inside dogs and dogs are wholly separate from rats, so no cat is a rat. II contradicts I.", "difficulty": "medium" },
-    { "text": "Statements: Some apples are mangoes. All mangoes are fruits. Conclusions: I. Some apples are fruits. II. All fruits are mangoes.", "options": ["Only I follows", "Only II follows", "Both I and II follow", "Neither I nor II follows"], "correct_index": 0, "explanation": "The apples that are mangoes are also fruits (I). 'All mangoes are fruits' cannot be reversed to 'all fruits are mangoes'.", "difficulty": "medium" },
-    { "text": "Statements: No teacher is a doctor. All doctors are singers. Conclusions: I. Some singers are not teachers. II. No singer is a teacher.", "options": ["Only I follows", "Only II follows", "Both I and II follow", "Neither I nor II follows"], "correct_index": 0, "explanation": "The singers who are doctors are not teachers, so I follows. Other singers may be teachers, so II is not certain." },
-    { "text": "Statements: All roses are flowers. Some flowers are red. Conclusions: I. Some roses are red. II. Some roses are not red.", "options": ["Neither I nor II follows", "Either I or II follows", "Only I follows", "Both I and II follow"], "correct_index": 0, "explanation": "The red flowers may or may not include roses. I and II are not a complementary pair (both could be true at once), so 'either-or' does not apply." },
-    { "text": "Statements: Some boys are tall. No tall person is weak. Conclusions: I. Some boys are not weak. II. All weak persons are boys.", "options": ["Only I follows", "Only II follows", "Both I and II follow", "Neither I nor II follows"], "correct_index": 0, "explanation": "The tall boys are not weak, so I follows. Nothing links weak persons to boys, so II does not." },
-    { "text": "Statements: All A are B. All B are C. Some C are D. Conclusions: I. Some A are D. II. All A are C.", "options": ["Only II follows", "Only I follows", "Both I and II follow", "Neither I nor II follows"], "correct_index": 0, "explanation": "A ⊂ B ⊂ C, so all A are C. The D part of C may lie outside A." },
-    { "text": "Statements: Some pens are pencils. Some pencils are erasers. Conclusions: I. Some pens are erasers. II. No pen is an eraser.", "options": ["Either I or II follows", "Only I follows", "Only II follows", "Neither I nor II follows"], "correct_index": 0, "explanation": "Neither is certain alone, but I ('some') and II ('no') about the same two terms form a complementary pair: one of them must be true." },
-    { "text": "Statements: All chairs are tables. All tables are desks. Conclusions: I. All chairs are desks. II. Some desks are chairs.", "options": ["Both I and II follow", "Only I follows", "Only II follows", "Neither I nor II follows"], "correct_index": 0, "explanation": "Chairs ⊂ tables ⊂ desks gives I; converting 'all chairs are desks' gives 'some desks are chairs' (II)." },
-    { "text": "Statements: No bird is a fish. Some fish are whales. Conclusions: I. Some whales are not birds. II. No whale is a bird.", "options": ["Only I follows", "Only II follows", "Both I and II follow", "Neither I nor II follows"], "correct_index": 0, "explanation": "The whales that are fish cannot be birds (I). Other whales outside fish may be birds, so II is not certain." },
-    { "text": "Statements: Some doctors are lawyers. All lawyers are honest. No honest person is greedy. Conclusions: I. Some doctors are not greedy. II. No lawyer is greedy.", "options": ["Both I and II follow", "Only I follows", "Only II follows", "Neither I nor II follows"], "correct_index": 0, "explanation": "Lawyers ⊂ honest, and honest is separate from greedy, so no lawyer is greedy (II). The doctors who are lawyers are therefore not greedy (I)." },
-    { "text": "Statements: All students are readers. Some readers are writers. Conclusions: I. All writers being students is a possibility. II. Some students are writers.", "options": ["Only I follows", "Only II follows", "Both I and II follow", "Neither I nor II follows"], "correct_index": 0, "explanation": "The writers could all lie inside the student circle, so the possibility in I holds. But it is not certain that any student is a writer, so II fails." },
-    { "text": "Statements: Only a few cars are blue. All blue things are costly. Conclusions: I. Some cars are costly. II. Some cars are not blue.", "options": ["Both I and II follow", "Only I follows", "Only II follows", "Neither I nor II follows"], "correct_index": 0, "explanation": "'Only a few cars are blue' means some cars are blue AND some are not (II). The blue cars are costly (I)." },
-    { "text": "Statements: All metals are conductors. No conductor is plastic. Some plastics are toys. Conclusions: I. Some toys are not metals. II. No metal is plastic.", "options": ["Both I and II follow", "Only I follows", "Only II follows", "Neither I nor II follows"], "correct_index": 0, "explanation": "Metals ⊂ conductors, separate from plastic: no metal is plastic (II). The toys that are plastic cannot be metals (I)." },
-    { "text": "Statements: Some keys are locks. No lock is a door. Conclusions: I. Some keys are not doors. II. Some doors being keys is a possibility.", "options": ["Both I and II follow", "Only I follows", "Only II follows", "Neither I nor II follows"], "correct_index": 0, "explanation": "The keys that are locks are not doors (I). Keys that are not locks may overlap with doors, so II is possible." }
-  ] }
+    {
+      "text": "Statements: All pens are books. Some books are bags. Conclusions: I. Some pens are bags. II. Some bags are books.",
+      "options": [
+        "Only II follows",
+        "Only I follows",
+        "Both I and II follow",
+        "Neither I nor II follows"
+      ],
+      "correct_index": 0,
+      "explanation": "'Some books are bags' converts to 'some bags are books' (II). The bags may lie outside the pens, so I is not certain.",
+      "difficulty": "medium"
+    },
+    {
+      "text": "Statements: All cats are dogs. No dog is a rat. Conclusions: I. No cat is a rat. II. Some rats are cats.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Both I and II follow",
+        "Neither I nor II follows"
+      ],
+      "correct_index": 0,
+      "explanation": "Cats lie inside dogs and dogs are wholly separate from rats, so no cat is a rat. II contradicts I.",
+      "difficulty": "medium"
+    },
+    {
+      "text": "Statements: Some apples are mangoes. All mangoes are fruits. Conclusions: I. Some apples are fruits. II. All fruits are mangoes.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Both I and II follow",
+        "Neither I nor II follows"
+      ],
+      "correct_index": 0,
+      "explanation": "The apples that are mangoes are also fruits (I). 'All mangoes are fruits' cannot be reversed to 'all fruits are mangoes'.",
+      "difficulty": "medium"
+    },
+    {
+      "text": "Statements: No teacher is a doctor. All doctors are singers. Conclusions: I. Some singers are not teachers. II. No singer is a teacher.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Both I and II follow",
+        "Neither I nor II follows"
+      ],
+      "correct_index": 0,
+      "explanation": "The singers who are doctors are not teachers, so I follows. Other singers may be teachers, so II is not certain."
+    },
+    {
+      "text": "Statements: All roses are flowers. Some flowers are red. Conclusions: I. Some roses are red. II. All flowers are roses.",
+      "options": [
+        "Neither I nor II follows",
+        "Either I or II follows",
+        "Only I follows",
+        "Both I and II follow"
+      ],
+      "correct_index": 0,
+      "explanation": "The red flowers may not include any rose, and \"All roses are flowers\" cannot be reversed as \"All flowers are roses\"."
+    },
+    {
+      "text": "Statements: Some boys are tall. No tall person is weak. Conclusions: I. Some boys are not weak. II. All weak persons are boys.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Both I and II follow",
+        "Neither I nor II follows"
+      ],
+      "correct_index": 0,
+      "explanation": "The tall boys are not weak, so I follows. Nothing links weak persons to boys, so II does not."
+    },
+    {
+      "text": "Statements: All A are B. All B are C. Some C are D. Conclusions: I. Some A are D. II. All A are C.",
+      "options": [
+        "Only II follows",
+        "Only I follows",
+        "Both I and II follow",
+        "Neither I nor II follows"
+      ],
+      "correct_index": 0,
+      "explanation": "A ⊂ B ⊂ C, so all A are C. The D part of C may lie outside A."
+    },
+    {
+      "text": "Statements: Some pens are pencils. Some pencils are erasers. Conclusions: I. Some pens are erasers. II. No pen is an eraser.",
+      "options": [
+        "Either I or II follows",
+        "Only I follows",
+        "Only II follows",
+        "Neither I nor II follows"
+      ],
+      "correct_index": 0,
+      "explanation": "Neither is certain alone, but I ('some') and II ('no') about the same two terms form a complementary pair: one of them must be true."
+    },
+    {
+      "text": "Statements: All chairs are tables. All tables are desks. Conclusions: I. All chairs are desks. II. Some desks are chairs.",
+      "options": [
+        "Both I and II follow",
+        "Only I follows",
+        "Only II follows",
+        "Neither I nor II follows"
+      ],
+      "correct_index": 0,
+      "explanation": "Chairs ⊂ tables ⊂ desks gives I; converting 'all chairs are desks' gives 'some desks are chairs' (II)."
+    },
+    {
+      "text": "Statements: No bird is a fish. Some fish are whales. Conclusions: I. Some whales are not birds. II. No whale is a bird.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Both I and II follow",
+        "Neither I nor II follows"
+      ],
+      "correct_index": 0,
+      "explanation": "The whales that are fish cannot be birds (I). Other whales outside fish may be birds, so II is not certain."
+    },
+    {
+      "text": "Statements: Some doctors are lawyers. All lawyers are honest. No honest person is greedy. Conclusions: I. Some doctors are not greedy. II. No lawyer is greedy.",
+      "options": [
+        "Both I and II follow",
+        "Only I follows",
+        "Only II follows",
+        "Neither I nor II follows"
+      ],
+      "correct_index": 0,
+      "explanation": "Lawyers ⊂ honest, and honest is separate from greedy, so no lawyer is greedy (II). The doctors who are lawyers are therefore not greedy (I)."
+    },
+    {
+      "text": "Statements: All students are readers. Some readers are writers. Conclusions: I. All writers being students is a possibility. II. Some students are writers.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Both I and II follow",
+        "Neither I nor II follows"
+      ],
+      "correct_index": 0,
+      "explanation": "The writers could all lie inside the student circle, so the possibility in I holds. But it is not certain that any student is a writer, so II fails."
+    },
+    {
+      "text": "Statements: Only a few cars are blue. All blue things are costly. Conclusions: I. Some cars are costly. II. Some cars are not blue.",
+      "options": [
+        "Both I and II follow",
+        "Only I follows",
+        "Only II follows",
+        "Neither I nor II follows"
+      ],
+      "correct_index": 0,
+      "explanation": "'Only a few cars are blue' means some cars are blue AND some are not (II). The blue cars are costly (I)."
+    },
+    {
+      "text": "Statements: All metals are conductors. No conductor is plastic. Some plastics are toys. Conclusions: I. Some toys are not metals. II. No metal is plastic.",
+      "options": [
+        "Both I and II follow",
+        "Only I follows",
+        "Only II follows",
+        "Neither I nor II follows"
+      ],
+      "correct_index": 0,
+      "explanation": "Metals ⊂ conductors, separate from plastic: no metal is plastic (II). The toys that are plastic cannot be metals (I)."
+    },
+    {
+      "text": "Statements: Some keys are locks. No lock is a door. Conclusions: I. Some keys are not doors. II. Some doors being keys is a possibility.",
+      "options": [
+        "Both I and II follow",
+        "Only I follows",
+        "Only II follows",
+        "Neither I nor II follows"
+      ],
+      "correct_index": 0,
+      "explanation": "The keys that are locks are not doors (I). Keys that are not locks may overlap with doors, so II is possible."
+    }
+  ]
+}

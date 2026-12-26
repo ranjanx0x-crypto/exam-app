@@ -1,18 +1,181 @@
-{ "kind": "set", "examId": "bse-odisha-class-10-hsc-examination", "subjectId": "geography-and-economics", "topicId": "sectors-of-the-indian-economy", "language": "en", "difficulty": "medium",
+{
+  "kind": "set",
+  "examId": "bse-odisha-class-10-hsc-examination",
+  "subjectId": "geography-and-economics",
+  "topicId": "sectors-of-the-indian-economy",
+  "language": "en",
+  "difficulty": "medium",
   "questions": [
-    { "text": "Agriculture belongs to which sector of the economy?", "options": ["Secondary", "Primary", "Tertiary", "Quaternary"], "correct_index": 1, "explanation": "The primary sector uses natural resources directly.", "difficulty": "easy" },
-    { "text": "Manufacturing belongs to the:", "options": ["Secondary sector", "Primary sector", "Tertiary sector", "Service sector"], "correct_index": 0, "explanation": "The secondary sector turns raw materials into goods.", "difficulty": "easy" },
-    { "text": "Banking, transport and trade belong to the:", "options": ["Primary sector", "Secondary sector", "Tertiary sector", "Unorganised sector only"], "correct_index": 2, "explanation": "These are services that support the other sectors." },
-    { "text": "The organised sector is one where:", "options": ["Work is irregular and unregistered", "Workers have no paid leave", "Only family members work", "Enterprises are registered and jobs are regular with benefits"], "correct_index": 3, "explanation": "Organised-sector workers get fixed hours, paid leave and provident fund." },
-    { "text": "When more people work on a farm than are actually needed, it is called:", "options": ["Seasonal unemployment", "Disguised unemployment", "Educated unemployment", "Full employment"], "correct_index": 1, "explanation": "Removing the extra workers would not reduce output." },
-    { "text": "GDP is the value of all:", "options": ["Final goods and services produced in a country in a year", "Goods imported in a year", "Taxes collected", "Money in banks"], "correct_index": 0, "explanation": "Only final goods are counted to avoid double counting." },
-    { "text": "In the public sector, enterprises are:", "options": ["Owned by individuals", "Owned by foreign companies", "Owned and run by the government", "Owned by cooperatives only"], "correct_index": 2, "explanation": "Indian Railways and India Post are examples." },
-    { "text": "Which of these is a private-sector company?", "options": ["Indian Railways", "India Post", "Tata Steel", "BSNL"], "correct_index": 2, "explanation": "Tata Steel is owned by private shareholders; the others are government-owned." },
-    { "text": "MGNREGA guarantees rural households how many days of paid work in a year?", "options": ["50", "75", "150", "100"], "correct_index": 3, "explanation": "At least 100 days of unskilled manual work." },
-    { "text": "Workers in the unorganised sector usually have:", "options": ["Fixed hours and pensions", "Low pay and no job security", "Paid holidays", "Government protection in all cases"], "correct_index": 1, "explanation": "Small, scattered units often ignore labour rules." },
-    { "text": "Intermediate goods are left out when calculating GDP because:", "options": ["Counting them would count the same value twice", "They are imported", "They are not taxed", "They have no value"], "correct_index": 0, "explanation": "Their value is already included in the final product.", "difficulty": "hard" },
-    { "text": "Which sector still employs the largest number of workers in India?", "options": ["Secondary", "Tertiary", "Public", "Primary"], "correct_index": 3, "explanation": "Agriculture employs the most people, though its GDP share is smaller.", "difficulty": "hard" },
-    { "text": "Which sector has the largest share of India's GDP today?", "options": ["Primary", "Tertiary", "Secondary", "Mining"], "correct_index": 1, "explanation": "Services contribute more than half of GDP." },
-    { "text": "'Underemployment' means that people are:", "options": ["Working more than needed", "Fully employed", "Working below their potential or not getting enough work", "Retired"], "correct_index": 2, "explanation": "Hidden underemployment is common in farming and petty trade.", "difficulty": "hard" },
-    { "text": "Which of these is a tertiary-sector activity?", "options": ["Transport", "Mining", "Fishing", "Weaving cloth in a mill"], "correct_index": 0, "explanation": "Transport is a service; mining and fishing are primary, weaving is secondary.", "difficulty": "hard" }
-  ] }
+    {
+      "text": "Agriculture belongs to which sector of the economy?",
+      "options": [
+        "Secondary",
+        "Primary",
+        "Tertiary",
+        "Quaternary"
+      ],
+      "correct_index": 1,
+      "explanation": "The primary sector uses natural resources directly.",
+      "difficulty": "easy"
+    },
+    {
+      "text": "Manufacturing belongs to the:",
+      "options": [
+        "Secondary sector",
+        "Primary sector",
+        "Tertiary sector",
+        "Service sector"
+      ],
+      "correct_index": 0,
+      "explanation": "The secondary sector turns raw materials into goods.",
+      "difficulty": "easy"
+    },
+    {
+      "text": "Banking, transport and trade belong to the:",
+      "options": [
+        "Primary sector",
+        "Secondary sector",
+        "Tertiary sector",
+        "Unorganised sector only"
+      ],
+      "correct_index": 2,
+      "explanation": "These are services that support the other sectors."
+    },
+    {
+      "text": "The organised sector is one where:",
+      "options": [
+        "Work is irregular and unregistered",
+        "Workers have no paid leave",
+        "Only family members work",
+        "Enterprises are registered and jobs are regular with benefits"
+      ],
+      "correct_index": 3,
+      "explanation": "Organised-sector workers get fixed hours, paid leave and provident fund."
+    },
+    {
+      "text": "When more people work on a farm than are actually needed, it is called:",
+      "options": [
+        "Seasonal unemployment",
+        "Disguised unemployment",
+        "Educated unemployment",
+        "Full employment"
+      ],
+      "correct_index": 1,
+      "explanation": "Removing the extra workers would not reduce output."
+    },
+    {
+      "text": "GDP is the value of all:",
+      "options": [
+        "Final goods and services produced in a country in a year",
+        "Goods imported in a year",
+        "Taxes collected",
+        "Money in banks"
+      ],
+      "correct_index": 0,
+      "explanation": "Only final goods are counted to avoid double counting."
+    },
+    {
+      "text": "In the public sector, enterprises are:",
+      "options": [
+        "Owned by individuals",
+        "Owned by foreign companies",
+        "Owned and run by the government",
+        "Owned by cooperatives only"
+      ],
+      "correct_index": 2,
+      "explanation": "Indian Railways and India Post are examples."
+    },
+    {
+      "text": "Which of these is a private-sector company?",
+      "options": [
+        "Indian Railways",
+        "India Post",
+        "Tata Steel",
+        "BSNL"
+      ],
+      "correct_index": 2,
+      "explanation": "Tata Steel is owned by private shareholders; the others are government-owned."
+    },
+    {
+      "text": "Under MGNREGA, 2005, how many days of wage employment a year were guaranteed to a rural household?",
+      "options": [
+        "50",
+        "75",
+        "150",
+        "100"
+      ],
+      "correct_index": 3,
+      "explanation": "The Act of 2005 guaranteed at least 100 days of unskilled manual work per rural household per year. The VB-G RAM G Act, which replaced it from 1 July 2026, raised this to 125 days."
+    },
+    {
+      "text": "Workers in the unorganised sector usually have:",
+      "options": [
+        "Fixed hours and pensions",
+        "Low pay and no job security",
+        "Paid holidays",
+        "Government protection in all cases"
+      ],
+      "correct_index": 1,
+      "explanation": "Small, scattered units often ignore labour rules."
+    },
+    {
+      "text": "Intermediate goods are left out when calculating GDP because:",
+      "options": [
+        "Counting them would count the same value twice",
+        "They are imported",
+        "They are not taxed",
+        "They have no value"
+      ],
+      "correct_index": 0,
+      "explanation": "Their value is already included in the final product.",
+      "difficulty": "hard"
+    },
+    {
+      "text": "Which sector still employs the largest number of workers in India?",
+      "options": [
+        "Secondary",
+        "Tertiary",
+        "Public",
+        "Primary"
+      ],
+      "correct_index": 3,
+      "explanation": "Agriculture employs the most people, though its GDP share is smaller.",
+      "difficulty": "hard"
+    },
+    {
+      "text": "Which sector has the largest share of India's GDP today?",
+      "options": [
+        "Primary",
+        "Tertiary",
+        "Secondary",
+        "Mining"
+      ],
+      "correct_index": 1,
+      "explanation": "Services contribute more than half of GDP."
+    },
+    {
+      "text": "'Underemployment' means that people are:",
+      "options": [
+        "Working more than needed",
+        "Fully employed",
+        "Working below their potential or not getting enough work",
+        "Retired"
+      ],
+      "correct_index": 2,
+      "explanation": "Hidden underemployment is common in farming and petty trade.",
+      "difficulty": "hard"
+    },
+    {
+      "text": "Which of these is a tertiary-sector activity?",
+      "options": [
+        "Transport",
+        "Mining",
+        "Fishing",
+        "Weaving cloth in a mill"
+      ],
+      "correct_index": 0,
+      "explanation": "Transport is a service; mining and fishing are primary, weaving is secondary.",
+      "difficulty": "hard"
+    }
+  ]
+}

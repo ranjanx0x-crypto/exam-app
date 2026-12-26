@@ -1,18 +1,181 @@
-{ "kind": "set", "examId": "odisha-civil-services-examination-ocs", "subjectId": "economy", "topicId": "poverty-inclusion-and-social-sector", "language": "en", "difficulty": "medium",
+{
+  "kind": "set",
+  "examId": "odisha-civil-services-examination-ocs",
+  "subjectId": "economy",
+  "topicId": "poverty-inclusion-and-social-sector",
+  "language": "en",
+  "difficulty": "medium",
   "questions": [
-    { "text": "MGNREGA guarantees how many days of wage employment per rural household in a year?", "options": ["50", "100", "150", "200"], "correct_index": 1, "explanation": "At least 100 days of unskilled manual work per household per year.", "difficulty": "easy" },
-    { "text": "The Mahatma Gandhi National Rural Employment Guarantee Act was enacted in:", "options": ["2005", "2009", "2013", "2001"], "correct_index": 0, "explanation": "Passed in 2005 and implemented from February 2006." },
-    { "text": "The National Food Security Act was passed in:", "options": ["2005", "2009", "2013", "2016"], "correct_index": 2, "explanation": "The NFSA, 2013 gives legal entitlement to subsidised food grains." },
-    { "text": "Pradhan Mantri Jan Dhan Yojana (2014) mainly aims at:", "options": ["Free housing", "Crop insurance", "Skill training", "Financial inclusion through bank accounts for all"], "correct_index": 3, "explanation": "It opened zero-balance bank accounts with RuPay cards and insurance cover." },
-    { "text": "The global Multidimensional Poverty Index measures deprivation in:", "options": ["Health, education and standard of living", "Income only", "Land, cattle and housing", "Employment and wages only"], "correct_index": 0, "explanation": "UNDP and OPHI use 10 indicators across these three dimensions." },
-    { "text": "The 2009 expert group that revised the poverty line to include spending on health and education was headed by:", "options": ["Y. K. Alagh", "D. T. Lakdawala", "Suresh Tendulkar", "C. Rangarajan"], "correct_index": 2, "explanation": "The Tendulkar Committee moved away from a calorie-only basis.", "difficulty": "hard" },
-    { "text": "The Gini coefficient measures:", "options": ["Inflation", "Income inequality", "Literacy", "Population growth"], "correct_index": 1, "explanation": "0 means perfect equality and 1 means maximum inequality." },
-    { "text": "The Self-Help Group–Bank Linkage Programme (1992) was launched by:", "options": ["RBI", "SIDBI", "SEBI", "NABARD"], "correct_index": 3, "explanation": "NABARD's pilot linked SHGs to bank credit and became the world's largest microfinance programme.", "difficulty": "hard" },
-    { "text": "Odisha's KALIA scheme mainly supports:", "options": ["Farmers and landless agricultural households", "College students", "Industrial workers", "Senior citizens only"], "correct_index": 0, "explanation": "KALIA (Krushak Assistance for Livelihood and Income Augmentation) gives financial help to farmers." },
-    { "text": "Odisha's Mission Shakti is associated with:", "options": ["Sports training", "Women's self-help groups and empowerment", "Road construction", "Forest protection"], "correct_index": 1, "explanation": "It promotes women's SHGs, credit and livelihoods." },
-    { "text": "The Right to Education Act provides free and compulsory education to children aged:", "options": ["3–10 years", "6–14 years", "5–15 years", "6–18 years"], "correct_index": 1, "explanation": "Article 21A and the RTE Act, 2009 cover ages 6 to 14." },
-    { "text": "Ayushman Bharat PM-JAY provides health cover of up to how much per family per year?", "options": ["Rs 1 lakh", "Rs 2 lakh", "Rs 5 lakh", "Rs 10 lakh"], "correct_index": 2, "explanation": "Cover of Rs 5 lakh per family per year for secondary and tertiary hospital care.", "difficulty": "hard" },
-    { "text": "Disguised unemployment is most common in:", "options": ["Agriculture", "Information technology", "Banking", "Mining"], "correct_index": 0, "explanation": "More family members work on a farm than are needed, so their marginal output is near zero.", "difficulty": "hard" },
-    { "text": "The Mid-Day Meal scheme was renamed in 2021 as:", "options": ["POSHAN Abhiyaan", "ICDS", "PM POSHAN", "Anna Yojana"], "correct_index": 2, "explanation": "It is now PM POSHAN (Pradhan Mantri Poshan Shakti Nirman).", "difficulty": "hard" },
-    { "text": "The Integrated Child Development Services (ICDS) scheme delivers services mainly through:", "options": ["Primary schools", "Post offices", "Gram panchayat offices", "Anganwadi centres"], "correct_index": 3, "explanation": "Anganwadis provide nutrition, pre-school education and health services to children under 6 and mothers." }
-  ] }
+    {
+      "text": "Under MGNREGA, 2005, how many days of wage employment a year were guaranteed to a rural household?",
+      "options": [
+        "50",
+        "100",
+        "150",
+        "200"
+      ],
+      "correct_index": 1,
+      "explanation": "The Act of 2005 guaranteed at least 100 days of unskilled manual work per rural household per year. The VB-G RAM G Act, which replaced it from 1 July 2026, raised this to 125 days.",
+      "difficulty": "easy"
+    },
+    {
+      "text": "The Mahatma Gandhi National Rural Employment Guarantee Act was enacted in:",
+      "options": [
+        "2005",
+        "2009",
+        "2013",
+        "2001"
+      ],
+      "correct_index": 0,
+      "explanation": "Passed in 2005 and implemented from February 2006."
+    },
+    {
+      "text": "The National Food Security Act was passed in:",
+      "options": [
+        "2005",
+        "2009",
+        "2013",
+        "2016"
+      ],
+      "correct_index": 2,
+      "explanation": "The NFSA, 2013 gives legal entitlement to subsidised food grains."
+    },
+    {
+      "text": "Pradhan Mantri Jan Dhan Yojana (2014) mainly aims at:",
+      "options": [
+        "Free housing",
+        "Crop insurance",
+        "Skill training",
+        "Financial inclusion through bank accounts for all"
+      ],
+      "correct_index": 3,
+      "explanation": "It opened zero-balance bank accounts with RuPay cards and insurance cover."
+    },
+    {
+      "text": "The global Multidimensional Poverty Index measures deprivation in:",
+      "options": [
+        "Health, education and standard of living",
+        "Income only",
+        "Land, cattle and housing",
+        "Employment and wages only"
+      ],
+      "correct_index": 0,
+      "explanation": "UNDP and OPHI use 10 indicators across these three dimensions."
+    },
+    {
+      "text": "The 2009 expert group that revised the poverty line to include spending on health and education was headed by:",
+      "options": [
+        "Y. K. Alagh",
+        "D. T. Lakdawala",
+        "Suresh Tendulkar",
+        "C. Rangarajan"
+      ],
+      "correct_index": 2,
+      "explanation": "The Tendulkar Committee moved away from a calorie-only basis.",
+      "difficulty": "hard"
+    },
+    {
+      "text": "The Gini coefficient measures:",
+      "options": [
+        "Inflation",
+        "Income inequality",
+        "Literacy",
+        "Population growth"
+      ],
+      "correct_index": 1,
+      "explanation": "0 means perfect equality and 1 means maximum inequality."
+    },
+    {
+      "text": "The Self-Help Group–Bank Linkage Programme (1992) was launched by:",
+      "options": [
+        "RBI",
+        "SIDBI",
+        "SEBI",
+        "NABARD"
+      ],
+      "correct_index": 3,
+      "explanation": "NABARD's pilot linked SHGs to bank credit and became the world's largest microfinance programme.",
+      "difficulty": "hard"
+    },
+    {
+      "text": "Odisha's KALIA scheme mainly supports:",
+      "options": [
+        "Farmers and landless agricultural households",
+        "College students",
+        "Industrial workers",
+        "Senior citizens only"
+      ],
+      "correct_index": 0,
+      "explanation": "KALIA (Krushak Assistance for Livelihood and Income Augmentation) gives financial help to farmers."
+    },
+    {
+      "text": "Odisha's Mission Shakti is associated with:",
+      "options": [
+        "Sports training",
+        "Women's self-help groups and empowerment",
+        "Road construction",
+        "Forest protection"
+      ],
+      "correct_index": 1,
+      "explanation": "It promotes women's SHGs, credit and livelihoods."
+    },
+    {
+      "text": "The Right to Education Act provides free and compulsory education to children aged:",
+      "options": [
+        "3–10 years",
+        "6–14 years",
+        "5–15 years",
+        "6–18 years"
+      ],
+      "correct_index": 1,
+      "explanation": "Article 21A and the RTE Act, 2009 cover ages 6 to 14."
+    },
+    {
+      "text": "Ayushman Bharat PM-JAY provides health cover of up to how much per family per year?",
+      "options": [
+        "Rs 1 lakh",
+        "Rs 2 lakh",
+        "Rs 5 lakh",
+        "Rs 10 lakh"
+      ],
+      "correct_index": 2,
+      "explanation": "Cover of Rs 5 lakh per family per year for secondary and tertiary hospital care.",
+      "difficulty": "hard"
+    },
+    {
+      "text": "Disguised unemployment is most common in:",
+      "options": [
+        "Agriculture",
+        "Information technology",
+        "Banking",
+        "Mining"
+      ],
+      "correct_index": 0,
+      "explanation": "More family members work on a farm than are needed, so their marginal output is near zero.",
+      "difficulty": "hard"
+    },
+    {
+      "text": "The Mid-Day Meal scheme was renamed in 2021 as:",
+      "options": [
+        "POSHAN Abhiyaan",
+        "ICDS",
+        "PM POSHAN",
+        "Anna Yojana"
+      ],
+      "correct_index": 2,
+      "explanation": "It is now PM POSHAN (Pradhan Mantri Poshan Shakti Nirman).",
+      "difficulty": "hard"
+    },
+    {
+      "text": "The Integrated Child Development Services (ICDS) scheme delivers services mainly through:",
+      "options": [
+        "Primary schools",
+        "Post offices",
+        "Gram panchayat offices",
+        "Anganwadi centres"
+      ],
+      "correct_index": 3,
+      "explanation": "Anganwadis provide nutrition, pre-school education and health services to children under 6 and mothers."
+    }
+  ]
+}

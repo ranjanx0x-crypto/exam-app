@@ -1,18 +1,175 @@
-{ "kind": "set", "examId": "osssc-combined-recruitment-examination-cre", "subjectId": "general-knowledge", "topicId": "indian-economy", "language": "en", "difficulty": "hard",
+{
+  "kind": "set",
+  "examId": "osssc-combined-recruitment-examination-cre",
+  "subjectId": "general-knowledge",
+  "topicId": "indian-economy",
+  "language": "en",
+  "difficulty": "hard",
   "questions": [
-    { "text": "NITI Aayog replaced the Planning Commission on:", "options": ["15 August 2014", "1 January 2015", "1 April 2015", "26 January 2015"], "correct_index": 1, "explanation": "NITI Aayog was set up on 1 January 2015; the Prime Minister is its chairperson." },
-    { "text": "Which Five-Year Plan was based on the Mahalanobis model with emphasis on heavy industry?", "options": ["First", "Second", "Third", "Fifth"], "correct_index": 1, "explanation": "The Second Plan (1956–61). The First Plan (Harrod-Domar) focused on agriculture." },
-    { "text": "The 'Green Revolution' in India first showed its biggest gains in:", "options": ["Rice and pulses", "Wheat", "Oilseeds", "Cotton"], "correct_index": 1, "explanation": "High-yielding wheat varieties in Punjab, Haryana and western UP showed the largest early gains in the late 1960s." },
-    { "text": "Banks were nationalised in India in two phases. In 1969, how many banks were nationalised?", "options": ["6", "10", "14", "20"], "correct_index": 2, "explanation": "14 banks in July 1969; 6 more in April 1980." },
-    { "text": "The Statutory Liquidity Ratio (SLR) requires banks to keep a portion of deposits in:", "options": ["Cash with the RBI only", "Liquid assets such as cash, gold and approved government securities", "Foreign currency", "Loans to agriculture"], "correct_index": 1, "explanation": "SLR is kept by the bank itself in liquid assets. CRR is cash kept with the RBI." },
-    { "text": "MGNREGA guarantees how many days of wage employment per rural household per year?", "options": ["50", "100", "150", "200"], "correct_index": 1, "explanation": "At least 100 days of unskilled manual work per household per financial year." },
-    { "text": "The economic reforms of 1991 are associated with the policy of:", "options": ["Nationalisation", "Liberalisation, Privatisation and Globalisation (LPG)", "License-permit raj", "Import substitution only"], "correct_index": 1, "explanation": "The 1991 reforms under PM Narasimha Rao and FM Manmohan Singh introduced LPG." },
-    { "text": "Which sector contributes the largest share of India's GDP?", "options": ["Agriculture", "Industry", "Services", "Mining"], "correct_index": 2, "explanation": "The services (tertiary) sector contributes more than half of India's GVA." },
-    { "text": "The headquarters of the Reserve Bank of India is in:", "options": ["New Delhi", "Kolkata", "Mumbai", "Chennai"], "correct_index": 2, "explanation": "RBI was set up in 1935 in Kolkata and moved its central office to Mumbai in 1937." },
-    { "text": "'Pradhan Mantri Jan Dhan Yojana' mainly aims at:", "options": ["Crop insurance", "Financial inclusion through bank accounts", "Housing for all", "Skill training"], "correct_index": 1, "explanation": "Launched in 2014 to give every household a basic bank account with RuPay card and insurance cover." },
-    { "text": "In India, currency notes (except ₹1) are issued by:", "options": ["Ministry of Finance", "Reserve Bank of India", "State Bank of India", "Security Printing Press"], "correct_index": 1, "explanation": "RBI issues notes; ₹1 notes and coins are issued by the Government of India (Ministry of Finance)." },
-    { "text": "Which of the following is a direct tax?", "options": ["GST", "Customs duty", "Income tax", "Excise duty"], "correct_index": 2, "explanation": "Income tax is paid directly by the person on whom it is levied; the others are indirect." },
-    { "text": "The Kisan Credit Card scheme was launched in:", "options": ["1991", "1998", "2004", "2014"], "correct_index": 1, "explanation": "Introduced in 1998 (NABARD, on R.V. Gupta Committee recommendations) to give farmers timely credit." },
-    { "text": "SEBI regulates:", "options": ["Banks", "Insurance companies", "Securities and capital markets", "Foreign trade"], "correct_index": 2, "explanation": "SEBI (statutory since 1992) regulates stock markets. IRDAI regulates insurance; RBI regulates banks." },
-    { "text": "Which index is used in India to measure retail inflation and for the RBI's inflation target?", "options": ["WPI", "CPI (Combined)", "IIP", "GDP deflator"], "correct_index": 1, "explanation": "The RBI targets CPI (Combined) inflation, published by the NSO." }
-  ] }
+    {
+      "text": "NITI Aayog replaced the Planning Commission on:",
+      "options": [
+        "15 August 2014",
+        "1 January 2015",
+        "1 April 2015",
+        "26 January 2015"
+      ],
+      "correct_index": 1,
+      "explanation": "NITI Aayog was set up on 1 January 2015; the Prime Minister is its chairperson."
+    },
+    {
+      "text": "Which Five-Year Plan was based on the Mahalanobis model with emphasis on heavy industry?",
+      "options": [
+        "First",
+        "Second",
+        "Third",
+        "Fifth"
+      ],
+      "correct_index": 1,
+      "explanation": "The Second Plan (1956–61). The First Plan (Harrod-Domar) focused on agriculture."
+    },
+    {
+      "text": "The 'Green Revolution' in India first showed its biggest gains in:",
+      "options": [
+        "Rice and pulses",
+        "Wheat",
+        "Oilseeds",
+        "Cotton"
+      ],
+      "correct_index": 1,
+      "explanation": "High-yielding wheat varieties in Punjab, Haryana and western UP showed the largest early gains in the late 1960s."
+    },
+    {
+      "text": "Banks were nationalised in India in two phases. In 1969, how many banks were nationalised?",
+      "options": [
+        "6",
+        "10",
+        "14",
+        "20"
+      ],
+      "correct_index": 2,
+      "explanation": "14 banks in July 1969; 6 more in April 1980."
+    },
+    {
+      "text": "The Statutory Liquidity Ratio (SLR) requires banks to keep a portion of deposits in:",
+      "options": [
+        "Cash with the RBI only",
+        "Liquid assets such as cash, gold and approved government securities",
+        "Foreign currency",
+        "Loans to agriculture"
+      ],
+      "correct_index": 1,
+      "explanation": "SLR is kept by the bank itself in liquid assets. CRR is cash kept with the RBI."
+    },
+    {
+      "text": "Under MGNREGA, 2005, how many days of wage employment a year were guaranteed to a rural household?",
+      "options": [
+        "50",
+        "100",
+        "150",
+        "200"
+      ],
+      "correct_index": 1,
+      "explanation": "The Act of 2005 guaranteed at least 100 days of unskilled manual work per rural household per year. The VB-G RAM G Act, which replaced it from 1 July 2026, raised this to 125 days."
+    },
+    {
+      "text": "The economic reforms of 1991 are associated with the policy of:",
+      "options": [
+        "Nationalisation",
+        "Liberalisation, Privatisation and Globalisation (LPG)",
+        "License-permit raj",
+        "Import substitution only"
+      ],
+      "correct_index": 1,
+      "explanation": "The 1991 reforms under PM Narasimha Rao and FM Manmohan Singh introduced LPG."
+    },
+    {
+      "text": "Which sector contributes the largest share of India's GDP?",
+      "options": [
+        "Agriculture",
+        "Industry",
+        "Services",
+        "Mining"
+      ],
+      "correct_index": 2,
+      "explanation": "The services (tertiary) sector contributes more than half of India's GVA."
+    },
+    {
+      "text": "The headquarters of the Reserve Bank of India is in:",
+      "options": [
+        "New Delhi",
+        "Kolkata",
+        "Mumbai",
+        "Chennai"
+      ],
+      "correct_index": 2,
+      "explanation": "RBI was set up in 1935 in Kolkata and moved its central office to Mumbai in 1937."
+    },
+    {
+      "text": "'Pradhan Mantri Jan Dhan Yojana' mainly aims at:",
+      "options": [
+        "Crop insurance",
+        "Financial inclusion through bank accounts",
+        "Housing for all",
+        "Skill training"
+      ],
+      "correct_index": 1,
+      "explanation": "Launched in 2014 to give every household a basic bank account with RuPay card and insurance cover."
+    },
+    {
+      "text": "In India, currency notes (except ₹1) are issued by:",
+      "options": [
+        "Ministry of Finance",
+        "Reserve Bank of India",
+        "State Bank of India",
+        "Security Printing Press"
+      ],
+      "correct_index": 1,
+      "explanation": "RBI issues notes; ₹1 notes and coins are issued by the Government of India (Ministry of Finance)."
+    },
+    {
+      "text": "Which of the following is a direct tax?",
+      "options": [
+        "GST",
+        "Customs duty",
+        "Income tax",
+        "Excise duty"
+      ],
+      "correct_index": 2,
+      "explanation": "Income tax is paid directly by the person on whom it is levied; the others are indirect."
+    },
+    {
+      "text": "The Kisan Credit Card scheme was launched in:",
+      "options": [
+        "1991",
+        "1998",
+        "2004",
+        "2014"
+      ],
+      "correct_index": 1,
+      "explanation": "Introduced in 1998 (NABARD, on R.V. Gupta Committee recommendations) to give farmers timely credit."
+    },
+    {
+      "text": "SEBI regulates:",
+      "options": [
+        "Banks",
+        "Insurance companies",
+        "Securities and capital markets",
+        "Foreign trade"
+      ],
+      "correct_index": 2,
+      "explanation": "SEBI (statutory since 1992) regulates stock markets. IRDAI regulates insurance; RBI regulates banks."
+    },
+    {
+      "text": "Which index is used in India to measure retail inflation and for the RBI's inflation target?",
+      "options": [
+        "WPI",
+        "CPI (Combined)",
+        "IIP",
+        "GDP deflator"
+      ],
+      "correct_index": 1,
+      "explanation": "The RBI targets CPI (Combined) inflation, published by the NSO."
+    }
+  ]
+}

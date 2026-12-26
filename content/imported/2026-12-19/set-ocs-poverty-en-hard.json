@@ -1,18 +1,175 @@
-{ "kind": "set", "examId": "odisha-civil-services-examination-ocs", "subjectId": "economy", "topicId": "poverty-inclusion-and-social-sector", "language": "en", "difficulty": "hard",
+{
+  "kind": "set",
+  "examId": "odisha-civil-services-examination-ocs",
+  "subjectId": "economy",
+  "topicId": "poverty-inclusion-and-social-sector",
+  "language": "en",
+  "difficulty": "hard",
   "questions": [
-    { "text": "By the Tendulkar method, India's poverty ratio in 2011-12 was about:", "options": ["21.9%", "29.5%", "37.2%", "27.5%"], "correct_index": 0, "explanation": "The Rangarajan method gave 29.5% for the same year; 37.2% was the Tendulkar figure for 2004-05." },
-    { "text": "NITI Aayog's national Multidimensional Poverty Index covers which dimensions?", "options": ["Health, education and standard of living", "Income, consumption and wealth", "Employment, housing and credit", "Nutrition, gender and caste"], "correct_index": 0, "explanation": "It uses 12 indicators, including nutrition, schooling, cooking fuel, sanitation, housing and bank accounts." },
-    { "text": "MGNREGA guarantees each rural household:", "options": ["At least 100 days of unskilled wage work a year", "100 days of work for each adult member", "A fixed monthly allowance", "200 days of work in drought years only"], "correct_index": 0, "explanation": "The guarantee is per household. If work is not given within 15 days, an unemployment allowance is due." },
-    { "text": "Ayushman Bharat PM-JAY provides health cover of up to:", "options": ["Rs 5 lakh per family per year", "Rs 1 lakh per person per year", "Rs 10 lakh per family per year", "Rs 2 lakh per family for life"], "correct_index": 0, "explanation": "It covers secondary and tertiary hospital care and is cashless at empanelled hospitals." },
-    { "text": "A Gini coefficient of 0 means:", "options": ["Perfect equality", "Perfect inequality", "Zero poverty", "Zero growth"], "correct_index": 0, "explanation": "A value of 1 (or 100) means one person has all the income." },
-    { "text": "On a Lorenz curve diagram, a larger area between the curve and the line of equality shows:", "options": ["Greater inequality", "Greater equality", "Higher average income", "Lower poverty"], "correct_index": 0, "explanation": "The Gini coefficient is this area divided by the whole area under the line of equality." },
-    { "text": "Odisha's KALIA scheme (2018) mainly supports:", "options": ["Small and marginal farmers and landless agricultural households", "Urban street vendors", "Industrial workers", "Senior citizens only"], "correct_index": 0, "explanation": "KALIA stands for Krushak Assistance for Livelihood and Income Augmentation." },
-    { "text": "Odisha's Mission Shakti, started in 2001, is mainly about:", "options": ["Women's self-help groups", "School nutrition", "Rural roads", "Forest protection"], "correct_index": 0, "explanation": "It now has its own government department and covers lakhs of women's SHGs." },
-    { "text": "The SHG-Bank Linkage Programme, a key part of microfinance in India, was started in 1992 by:", "options": ["NABARD", "RBI", "SIDBI", "State Bank of India"], "correct_index": 0, "explanation": "It links informal self-help groups to formal bank credit." },
-    { "text": "The mid-day meal scheme was renamed in 2021 as:", "options": ["PM POSHAN", "POSHAN Abhiyaan", "Saksham Anganwadi", "PM Matru Vandana"], "correct_index": 0, "explanation": "PM POSHAN gives hot cooked meals in government schools. POSHAN Abhiyaan (2018) is the national nutrition mission." },
-    { "text": "Stand-Up India gives bank loans of Rs 10 lakh to Rs 1 crore to:", "options": ["SC/ST and women entrepreneurs for greenfield enterprises", "All new startups without conditions", "Farmers for land purchase", "Exporters only"], "correct_index": 0, "explanation": "Each bank branch is to back at least one SC/ST and one woman borrower." },
-    { "text": "The Kuznets curve suggests that, as an economy grows, income inequality:", "options": ["First rises and then falls", "Falls steadily", "Rises steadily", "Stays constant"], "correct_index": 0, "explanation": "It is an inverted-U relationship between per capita income and inequality." },
-    { "text": "Pradhan Mantri Jan Dhan Yojana (2014) is mainly a scheme for:", "options": ["Financial inclusion through basic bank accounts", "Crop insurance", "Pensions for the unorganised sector", "Housing for all"], "correct_index": 0, "explanation": "Zero-balance accounts come with a RuPay card and accident cover, and are used for direct benefit transfers." },
-    { "text": "The National Rural Livelihoods Mission (2011), now DAY-NRLM, works mainly through:", "options": ["Women's self-help groups and their federations", "Large public works", "Direct cash transfers to farmers", "Private skill-training companies only"], "correct_index": 0, "explanation": "It replaced the Swarnjayanti Gram Swarozgar Yojana (SGSY)." },
-    { "text": "A district's poverty headcount ratio falls from 40% to 30% while its population rises from 20 lakh to 25 lakh. The number of poor people:", "options": ["Falls by 50,000", "Falls by 2 lakh", "Rises by 50,000", "Stays the same"], "correct_index": 0, "explanation": "The poor go from 8 lakh (40% of 20 lakh) to 7.5 lakh (30% of 25 lakh), a fall of 50,000." }
-  ] }
+    {
+      "text": "By the Tendulkar method, India's poverty ratio in 2011-12 was about:",
+      "options": [
+        "21.9%",
+        "29.5%",
+        "37.2%",
+        "27.5%"
+      ],
+      "correct_index": 0,
+      "explanation": "The Rangarajan method gave 29.5% for the same year; 37.2% was the Tendulkar figure for 2004-05."
+    },
+    {
+      "text": "NITI Aayog's national Multidimensional Poverty Index covers which dimensions?",
+      "options": [
+        "Health, education and standard of living",
+        "Income, consumption and wealth",
+        "Employment, housing and credit",
+        "Nutrition, gender and caste"
+      ],
+      "correct_index": 0,
+      "explanation": "It uses 12 indicators, including nutrition, schooling, cooking fuel, sanitation, housing and bank accounts."
+    },
+    {
+      "text": "MGNREGA, 2005 guaranteed each rural household:",
+      "options": [
+        "At least 100 days of unskilled wage work a year",
+        "100 days of work for each adult member",
+        "A fixed monthly allowance",
+        "200 days of work in drought years only"
+      ],
+      "correct_index": 0,
+      "explanation": "The guarantee was per household, not per adult. The VB-G RAM G Act, which replaced MGNREGA from 1 July 2026, raised it to 125 days."
+    },
+    {
+      "text": "Ayushman Bharat PM-JAY provides health cover of up to:",
+      "options": [
+        "Rs 5 lakh per family per year",
+        "Rs 1 lakh per person per year",
+        "Rs 10 lakh per family per year",
+        "Rs 2 lakh per family for life"
+      ],
+      "correct_index": 0,
+      "explanation": "It covers secondary and tertiary hospital care and is cashless at empanelled hospitals."
+    },
+    {
+      "text": "A Gini coefficient of 0 means:",
+      "options": [
+        "Perfect equality",
+        "Perfect inequality",
+        "Zero poverty",
+        "Zero growth"
+      ],
+      "correct_index": 0,
+      "explanation": "A value of 1 (or 100) means one person has all the income."
+    },
+    {
+      "text": "On a Lorenz curve diagram, a larger area between the curve and the line of equality shows:",
+      "options": [
+        "Greater inequality",
+        "Greater equality",
+        "Higher average income",
+        "Lower poverty"
+      ],
+      "correct_index": 0,
+      "explanation": "The Gini coefficient is this area divided by the whole area under the line of equality."
+    },
+    {
+      "text": "Odisha's KALIA scheme (2018) mainly supports:",
+      "options": [
+        "Small and marginal farmers and landless agricultural households",
+        "Urban street vendors",
+        "Industrial workers",
+        "Senior citizens only"
+      ],
+      "correct_index": 0,
+      "explanation": "KALIA stands for Krushak Assistance for Livelihood and Income Augmentation."
+    },
+    {
+      "text": "Odisha's Mission Shakti, started in 2001, is mainly about:",
+      "options": [
+        "Women's self-help groups",
+        "School nutrition",
+        "Rural roads",
+        "Forest protection"
+      ],
+      "correct_index": 0,
+      "explanation": "It now has its own government department and covers lakhs of women's SHGs."
+    },
+    {
+      "text": "The SHG-Bank Linkage Programme, a key part of microfinance in India, was started in 1992 by:",
+      "options": [
+        "NABARD",
+        "RBI",
+        "SIDBI",
+        "State Bank of India"
+      ],
+      "correct_index": 0,
+      "explanation": "It links informal self-help groups to formal bank credit."
+    },
+    {
+      "text": "The mid-day meal scheme was renamed in 2021 as:",
+      "options": [
+        "PM POSHAN",
+        "POSHAN Abhiyaan",
+        "Saksham Anganwadi",
+        "PM Matru Vandana"
+      ],
+      "correct_index": 0,
+      "explanation": "PM POSHAN gives hot cooked meals in government schools. POSHAN Abhiyaan (2018) is the national nutrition mission."
+    },
+    {
+      "text": "Stand-Up India gives bank loans of Rs 10 lakh to Rs 1 crore to:",
+      "options": [
+        "SC/ST and women entrepreneurs for greenfield enterprises",
+        "All new startups without conditions",
+        "Farmers for land purchase",
+        "Exporters only"
+      ],
+      "correct_index": 0,
+      "explanation": "Each bank branch is to back at least one SC/ST and one woman borrower."
+    },
+    {
+      "text": "The Kuznets curve suggests that, as an economy grows, income inequality:",
+      "options": [
+        "First rises and then falls",
+        "Falls steadily",
+        "Rises steadily",
+        "Stays constant"
+      ],
+      "correct_index": 0,
+      "explanation": "It is an inverted-U relationship between per capita income and inequality."
+    },
+    {
+      "text": "Pradhan Mantri Jan Dhan Yojana (2014) is mainly a scheme for:",
+      "options": [
+        "Financial inclusion through basic bank accounts",
+        "Crop insurance",
+        "Pensions for the unorganised sector",
+        "Housing for all"
+      ],
+      "correct_index": 0,
+      "explanation": "Zero-balance accounts come with a RuPay card and accident cover, and are used for direct benefit transfers."
+    },
+    {
+      "text": "The National Rural Livelihoods Mission (2011), now DAY-NRLM, works mainly through:",
+      "options": [
+        "Women's self-help groups and their federations",
+        "Large public works",
+        "Direct cash transfers to farmers",
+        "Private skill-training companies only"
+      ],
+      "correct_index": 0,
+      "explanation": "It replaced the Swarnjayanti Gram Swarozgar Yojana (SGSY)."
+    },
+    {
+      "text": "A district's poverty headcount ratio falls from 40% to 30% while its population rises from 20 lakh to 25 lakh. The number of poor people:",
+      "options": [
+        "Falls by 50,000",
+        "Falls by 2 lakh",
+        "Rises by 50,000",
+        "Stays the same"
+      ],
+      "correct_index": 0,
+      "explanation": "The poor go from 8 lakh (40% of 20 lakh) to 7.5 lakh (30% of 25 lakh), a fall of 50,000."
+    }
+  ]
+}

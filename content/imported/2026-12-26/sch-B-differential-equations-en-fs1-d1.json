@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-12-examination",
+ "subjectId": "mathematics",
+ "topicId": "differential-equations",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The solution of x dy/dx + 2y = x² (x > 0) is:",
+   "options": [
+    "y = x²/4 + C/x²",
+    "y = x²/2 + C/x²",
+    "y = x⁴/4 + C",
+    "y = x²/4 + Cx²"
+   ],
+   "correct_index": 0,
+   "explanation": "x²y = ∫x³ dx = x⁴/4 + C.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The curve through (0, 2) with dy/dx = −x/y is a:",
+   "options": [
+    "circle of radius 2",
+    "parabola",
+    "straight line",
+    "hyperbola"
+   ],
+   "correct_index": 0,
+   "explanation": "y dy + x dx = 0 gives x² + y² = 4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The differential equation of the family y² = 4ax (a arbitrary) is:",
+   "options": [
+    "2x dy/dx = y",
+    "x dy/dx = 2y",
+    "dy/dx = 2a",
+    "y dy/dx = x"
+   ],
+   "correct_index": 0,
+   "explanation": "2y y′ = 4a, so y² = 2xy y′ and y = 2x y′.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If dy/dx = 3x² and y = 5 at x = 1, then y at x = 2 is:",
+   "options": [
+    "12",
+    "13",
+    "8",
+    "17"
+   ],
+   "correct_index": 0,
+   "explanation": "y = x³ + 4, so y(2) = 12.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A body cools from 80 °C to 60 °C in 10 min in a room at 40 °C. By Newton's law, after 10 more minutes it is at:",
+   "options": [
+    "50 °C",
+    "40 °C",
+    "45 °C",
+    "55 °C"
+   ],
+   "correct_index": 0,
+   "explanation": "The excess falls 40 → 20 → 10 °C.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of arbitrary constants in a particular solution of a second-order differential equation is:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "A particular solution has fixed values in place of the constants.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The solution of dy/dx = (x + y)/x with y(1) = 0 (x > 0) is:",
+   "options": [
+    "y = x ln x",
+    "y = ln x",
+    "y = x + ln x",
+    "y = x² − 1"
+   ],
+   "correct_index": 0,
+   "explanation": "With y = vx, x dv/dx = 1, so v = ln x + C and C = 0.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which equation is linear in y?",
+   "options": [
+    "dy/dx + y sin x = x²",
+    "dy/dx + y² = x",
+    "y dy/dx = x",
+    "dy/dx = cos y"
+   ],
+   "correct_index": 0,
+   "explanation": "y and dy/dx occur only in the first power and are not multiplied together.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The integrating factor of dy/dx + y tan x = sec x (0 < x < π/2) is:",
+   "options": [
+    "sec x",
+    "cos x",
+    "tan x",
+    "e^(sec x)"
+   ],
+   "correct_index": 0,
+   "explanation": "e^(∫tan x dx) = e^(ln sec x) = sec x.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "y = e^(3x) is a solution of:",
+   "options": [
+    "y″ − 9y = 0",
+    "y″ + 9y = 0",
+    "y′ + 3y = 0",
+    "y″ − 3y = 0"
+   ],
+   "correct_index": 0,
+   "explanation": "y″ = 9e^(3x) = 9y.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The slope of a curve at (x, y) is y/x². If it passes through (1, e), its equation is:",
+   "options": [
+    "y = e^(2 − 1/x)",
+    "y = e^(1/x)",
+    "y = e^x",
+    "y = e^(1 − 1/x)"
+   ],
+   "correct_index": 0,
+   "explanation": "ln y = −1/x + C, and 1 = −1 + C gives C = 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The solution of (1 + x²) dy/dx = 1 with y(0) = 0 is:",
+   "options": [
+    "y = tan⁻¹ x",
+    "y = ln(1 + x²)",
+    "y = sin⁻¹ x",
+    "y = x + x³/3"
+   ],
+   "correct_index": 0,
+   "explanation": "∫dx/(1 + x²) = tan⁻¹ x + C, and C = 0.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The solution of dy/dx + 3y = 0 with y(0) = 4 is:",
+   "options": [
+    "y = 4e^(−3x)",
+    "y = 4e^(3x)",
+    "y = 4 − 3x",
+    "y = 3e^(−4x)"
+   ],
+   "correct_index": 0,
+   "explanation": "dy/y = −3 dx gives y = Ce^(−3x), and C = 4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A radioactive substance loses 20% of its mass in 10 years, decaying at a rate proportional to its mass. After 30 years the fraction left is:",
+   "options": [
+    "0.512",
+    "0.4",
+    "0.64",
+    "0.488"
+   ],
+   "correct_index": 0,
+   "explanation": "0.8³ = 0.512.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The solution of dy/dx = y² with y(0) = 1 is, near x = 0:",
+   "options": [
+    "y = 1/(1 − x)",
+    "y = 1/(1 + x)",
+    "y = 1 + x",
+    "y = e^x"
+   ],
+   "correct_index": 0,
+   "explanation": "−1/y = x + C, and y(0) = 1 gives C = −1.",
+   "difficulty": "hard"
+  }
+ ]
+}

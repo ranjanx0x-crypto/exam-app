@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "mathematics",
+ "topicId": "sets-relations-and-functions",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "3 ଉପାଦାନର ସେଟ୍ ଉପରେ ସ୍ୱତୁଲ୍ୟ (reflexive) ସମ୍ବନ୍ଧ ସଂଖ୍ୟା:",
+   "options": [
+    "64",
+    "512",
+    "8",
+    "32"
+   ],
+   "correct_index": 0,
+   "explanation": "3ଟି କର୍ଣ୍ଣ ଯୋଡ଼ି ନିଶ୍ଚିତ, ବାକି 6ଟି ମୁକ୍ତ: 2⁶ = 64।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3 ଉପାଦାନର ସେଟ୍ ଉପରେ ସମମିତ (symmetric) ସମ୍ବନ୍ଧ ସଂଖ୍ୟା:",
+   "options": [
+    "64",
+    "512",
+    "8",
+    "128"
+   ],
+   "correct_index": 0,
+   "explanation": "3 କର୍ଣ୍ଣ ଓ 3 ଅନ୍ୟ ଯୋଡ଼ିର ପସନ୍ଦ: 2⁶ = 64।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "4 ଉପାଦାନର ସେଟରୁ ନିଜକୁ ଏକୈକ ଆଚ୍ଛାଦକ ଫଳନ ସଂଖ୍ୟା:",
+   "options": [
+    "24",
+    "16",
+    "256",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "4! = 24।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "f(x) = x² − 1 ଓ g(x) = 3x + 1 ହେଲେ g(f(2)):",
+   "options": [
+    "10",
+    "48",
+    "7",
+    "22"
+   ],
+   "correct_index": 0,
+   "explanation": "f(2) = 3, g(3) = 10।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "f(x) = 1/√(x² − 5x + 6) ର ପରିସର (domain):",
+   "options": [
+    "(−∞, 2) ∪ (3, ∞)",
+    "(2, 3)",
+    "[2, 3]",
+    "(−∞, 2] ∪ [3, ∞)"
+   ],
+   "correct_index": 0,
+   "explanation": "(x − 2)(x − 3) ଧନାତ୍ମକ ହେବା ଦରକାର।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "f : R → R, f(x) = x³ ଫଳନଟି:",
+   "options": [
+    "ଏକୈକ ଓ ଆଚ୍ଛାଦକ",
+    "ଏକୈକ କିନ୍ତୁ ଆଚ୍ଛାଦକ ନୁହେଁ",
+    "ଆଚ୍ଛାଦକ କିନ୍ତୁ ଏକୈକ ନୁହେଁ",
+    "ଏକୈକ କି ଆଚ୍ଛାଦକ ନୁହେଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତ୍ୟେକ ବାସ୍ତବ ସଂଖ୍ୟାର ଠିକ୍ ଗୋଟିଏ ବାସ୍ତବ ଘନମୂଳ ଅଛି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପୂର୍ଣ୍ଣସଂଖ୍ୟା ସେଟରେ a − b, 5 ଦ୍ୱାରା ବିଭାଜ୍ୟ ହେଲେ a R b। ସମତୁଲ୍ୟ ଶ୍ରେଣୀ ସଂଖ୍ୟା:",
+   "options": [
+    "5",
+    "4",
+    "10",
+    "ଅସଂଖ୍ୟ"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତ୍ୟେକ ଭାଗଶେଷ 0, 1, 2, 3, 4 ପାଇଁ ଗୋଟିଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ବାସ୍ତବ ସଂଖ୍ୟା ସେଟରେ 'ଠାରୁ ଛୋଟ' ସମ୍ବନ୍ଧ:",
+   "options": [
+    "କେବଳ ସଂକ୍ରାମୀ",
+    "କେବଳ ସ୍ୱତୁଲ୍ୟ",
+    "କେବଳ ସମମିତ",
+    "ସମତୁଲ୍ୟ ସମ୍ବନ୍ଧ"
+   ],
+   "correct_index": 0,
+   "explanation": "a < b ଓ b < c ରୁ a < c; କିନ୍ତୁ a < a ମିଥ୍ୟା।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "f(x) = (4x + 3)/(6x − 4), x ≠ 2/3 ହେଲେ f⁻¹(x):",
+   "options": [
+    "f(x)",
+    "1/f(x)",
+    "−f(x)",
+    "(6x − 4)/(4x + 3)"
+   ],
+   "correct_index": 0,
+   "explanation": "y(6x − 4) = 4x + 3 ରୁ x = (4y + 3)/(6y − 4)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "f(x + 1/x) = x² + 1/x² (x ≠ 0) ହେଲେ f(5):",
+   "options": [
+    "23",
+    "25",
+    "27",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "f(t) = t² − 2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "R ରୁ R କୁ ବୃହତ୍ତମ ପୂର୍ଣ୍ଣାଙ୍କ ଫଳନ f(x) = [x]:",
+   "options": [
+    "ଏକୈକ କି ଆଚ୍ଛାଦକ ନୁହେଁ",
+    "କେବଳ ଏକୈକ",
+    "କେବଳ ଆଚ୍ଛାଦକ",
+    "ଏକୈକ ଓ ଆଚ୍ଛାଦକ"
+   ],
+   "correct_index": 0,
+   "explanation": "[1.2] = [1.5] = 1, ଓ ମୂଲ୍ୟ କେବଳ ପୂର୍ଣ୍ଣସଂଖ୍ୟା।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "{1, 2, 3} ଉପରେ R = {(1, 2), (2, 1)}। ଏହା:",
+   "options": [
+    "ସମମିତ କିନ୍ତୁ ସଂକ୍ରାମୀ ନୁହେଁ",
+    "ସଂକ୍ରାମୀ କିନ୍ତୁ ସମମିତ ନୁହେଁ",
+    "ସ୍ୱତୁଲ୍ୟ",
+    "ସମତୁଲ୍ୟ ସମ୍ବନ୍ଧ"
+   ],
+   "correct_index": 0,
+   "explanation": "ସଂକ୍ରାମୀ ହେବାକୁ (1, 1) ଦରକାର।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁ ଫଳନଟି ଯୁଗ୍ମ (even)?",
+   "options": [
+    "x(2ˣ − 1)/(2ˣ + 1)",
+    "x³ + x",
+    "x² + x",
+    "log(x + √(x² + 1))"
+   ],
+   "correct_index": 0,
+   "explanation": "(2ˣ − 1)/(2ˣ + 1) ଅଯୁଗ୍ମ; ଅଯୁଗ୍ମ × ଅଯୁଗ୍ମ = ଯୁଗ୍ମ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "f(x) = 5x − 2 ହେଲେ f⁻¹(8):",
+   "options": [
+    "2",
+    "38",
+    "1/38",
+    "6/5"
+   ],
+   "correct_index": 0,
+   "explanation": "5x − 2 = 8 ରୁ x = 2।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2 ଉପାଦାନର ସେଟ୍ ଉପରେ ସମ୍ବନ୍ଧ ସଂଖ୍ୟା:",
+   "options": [
+    "16",
+    "4",
+    "8",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "A × A ରେ 4 ଯୋଡ଼ି, ତେଣୁ 2⁴ = 16 ଉପସେଟ୍।",
+   "difficulty": "medium"
+  }
+ ]
+}

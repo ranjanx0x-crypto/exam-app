@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "mathematics",
+ "topicId": "differential-equations",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "x dy/dx + 2y = x² (x > 0) ର ସମାଧାନ:",
+   "options": [
+    "y = x²/4 + C/x²",
+    "y = x²/2 + C/x²",
+    "y = x⁴/4 + C",
+    "y = x²/4 + Cx²"
+   ],
+   "correct_index": 0,
+   "explanation": "x²y = ∫x³ dx = x⁴/4 + C.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "dy/dx = −x/y ଓ (0, 2) ଦେଇ ଯାଉଥିବା ବକ୍ର:",
+   "options": [
+    "2 ବ୍ୟାସାର୍ଦ୍ଧର ବୃତ୍ତ",
+    "ପାରାବୋଲା",
+    "ସରଳରେଖା",
+    "ହାଇପରବୋଲା"
+   ],
+   "correct_index": 0,
+   "explanation": "y dy + x dx = 0 ରୁ x² + y² = 4।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "y² = 4ax (a ଯେକୌଣସି) ପରିବାରର ଅବକଳ ସମୀକରଣ:",
+   "options": [
+    "2x dy/dx = y",
+    "x dy/dx = 2y",
+    "dy/dx = 2a",
+    "y dy/dx = x"
+   ],
+   "correct_index": 0,
+   "explanation": "2y y′ = 4a, ତେଣୁ y = 2x y′।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "dy/dx = 3x² ଓ x = 1 ରେ y = 5 ହେଲେ x = 2 ରେ y:",
+   "options": [
+    "12",
+    "13",
+    "8",
+    "17"
+   ],
+   "correct_index": 0,
+   "explanation": "y = x³ + 4, y(2) = 12।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "40 °C କୋଠରୀରେ ଏକ ବସ୍ତୁ 10 min ରେ 80 °C ରୁ 60 °C ହୁଏ। ନିଉଟନ ନିୟମରେ ଆଉ 10 min ପରେ:",
+   "options": [
+    "50 °C",
+    "40 °C",
+    "45 °C",
+    "55 °C"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅତିରିକ୍ତ ତାପମାତ୍ରା 40 → 20 → 10 °C ହୁଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଦ୍ୱିତୀୟ କ୍ରମର ଅବକଳ ସମୀକରଣର ବିଶେଷ ସମାଧାନରେ ଯାଦୃଚ୍ଛିକ ସ୍ଥିରାଙ୍କ ସଂଖ୍ୟା:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "ବିଶେଷ ସମାଧାନରେ ସ୍ଥିରାଙ୍କର ମୂଲ୍ୟ ନିର୍ଦ୍ଦିଷ୍ଟ ଥାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "dy/dx = (x + y)/x, y(1) = 0 (x > 0) ର ସମାଧାନ:",
+   "options": [
+    "y = x ln x",
+    "y = ln x",
+    "y = x + ln x",
+    "y = x² − 1"
+   ],
+   "correct_index": 0,
+   "explanation": "y = vx ନେଲେ x dv/dx = 1; v = ln x + C, C = 0।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କେଉଁ ସମୀକରଣଟି y ରେ ରୈଖିକ?",
+   "options": [
+    "dy/dx + y sin x = x²",
+    "dy/dx + y² = x",
+    "y dy/dx = x",
+    "dy/dx = cos y"
+   ],
+   "correct_index": 0,
+   "explanation": "y ଓ dy/dx କେବଳ ପ୍ରଥମ ଘାତରେ ଓ ପରସ୍ପର ଗୁଣିତ ନୁହନ୍ତି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "dy/dx + y tan x = sec x (0 < x < π/2) ର ସମାକଳନ ଗୁଣକ:",
+   "options": [
+    "sec x",
+    "cos x",
+    "tan x",
+    "e^(sec x)"
+   ],
+   "correct_index": 0,
+   "explanation": "e^(∫tan x dx) = e^(ln sec x) = sec x.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "y = e^(3x) କାହାର ସମାଧାନ?",
+   "options": [
+    "y″ − 9y = 0",
+    "y″ + 9y = 0",
+    "y′ + 3y = 0",
+    "y″ − 3y = 0"
+   ],
+   "correct_index": 0,
+   "explanation": "y″ = 9e^(3x) = 9y।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(x, y) ରେ ବକ୍ରର ଢାଲ y/x²। ଏହା (1, e) ଦେଇ ଗଲେ ସମୀକରଣ:",
+   "options": [
+    "y = e^(2 − 1/x)",
+    "y = e^(1/x)",
+    "y = e^x",
+    "y = e^(1 − 1/x)"
+   ],
+   "correct_index": 0,
+   "explanation": "ln y = −1/x + C; 1 = −1 + C ରୁ C = 2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(1 + x²) dy/dx = 1, y(0) = 0 ର ସମାଧାନ:",
+   "options": [
+    "y = tan⁻¹ x",
+    "y = ln(1 + x²)",
+    "y = sin⁻¹ x",
+    "y = x + x³/3"
+   ],
+   "correct_index": 0,
+   "explanation": "∫dx/(1 + x²) = tan⁻¹ x + C, C = 0।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "dy/dx + 3y = 0, y(0) = 4 ର ସମାଧାନ:",
+   "options": [
+    "y = 4e^(−3x)",
+    "y = 4e^(3x)",
+    "y = 4 − 3x",
+    "y = 3e^(−4x)"
+   ],
+   "correct_index": 0,
+   "explanation": "dy/y = −3 dx ରୁ y = Ce^(−3x), C = 4।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ତେଜସ୍କ୍ରିୟ ପଦାର୍ଥ (ହାର ବସ୍ତୁତ୍ୱ ସମାନୁପାତୀ) 10 ବର୍ଷରେ 20% ବସ୍ତୁତ୍ୱ ହରାଏ। 30 ବର୍ଷ ପରେ ବାକି ଅଂଶ:",
+   "options": [
+    "0.512",
+    "0.4",
+    "0.64",
+    "0.488"
+   ],
+   "correct_index": 0,
+   "explanation": "0.8³ = 0.512।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "dy/dx = y², y(0) = 1 ର x = 0 ନିକଟରେ ସମାଧାନ:",
+   "options": [
+    "y = 1/(1 − x)",
+    "y = 1/(1 + x)",
+    "y = 1 + x",
+    "y = e^x"
+   ],
+   "correct_index": 0,
+   "explanation": "−1/y = x + C; y(0) = 1 ରୁ C = −1।",
+   "difficulty": "hard"
+  }
+ ]
+}

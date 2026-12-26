@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-algebra",
+ "topicId": "sets-relations-and-functions",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The number of reflexive relations on a set of 3 elements is:",
+   "options": [
+    "64",
+    "512",
+    "8",
+    "32"
+   ],
+   "correct_index": 0,
+   "explanation": "The 3 diagonal pairs are fixed; the other 6 are free: 2⁶ = 64.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The number of symmetric relations on a set of 3 elements is:",
+   "options": [
+    "64",
+    "512",
+    "8",
+    "128"
+   ],
+   "correct_index": 0,
+   "explanation": "There are 3 diagonal and 3 off-diagonal choices: 2⁶ = 64.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of bijections from a set of 4 elements to itself is:",
+   "options": [
+    "24",
+    "16",
+    "256",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "4! = 24.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If f(x) = x² − 1 and g(x) = 3x + 1, then g(f(2)) is:",
+   "options": [
+    "10",
+    "48",
+    "7",
+    "22"
+   ],
+   "correct_index": 0,
+   "explanation": "f(2) = 3 and g(3) = 10.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The domain of f(x) = 1/√(x² − 5x + 6) is:",
+   "options": [
+    "(−∞, 2) ∪ (3, ∞)",
+    "(2, 3)",
+    "[2, 3]",
+    "(−∞, 2] ∪ [3, ∞)"
+   ],
+   "correct_index": 0,
+   "explanation": "(x − 2)(x − 3) must be positive.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The function f : R → R, f(x) = x³ is:",
+   "options": [
+    "one-one and onto",
+    "one-one but not onto",
+    "onto but not one-one",
+    "neither one-one nor onto"
+   ],
+   "correct_index": 0,
+   "explanation": "Every real number has exactly one real cube root.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "On the set of integers, a R b if a − b is divisible by 5. The number of equivalence classes is:",
+   "options": [
+    "5",
+    "4",
+    "10",
+    "infinite"
+   ],
+   "correct_index": 0,
+   "explanation": "One class for each remainder 0, 1, 2, 3, 4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The relation 'is less than' on the set of real numbers is:",
+   "options": [
+    "transitive only",
+    "reflexive only",
+    "symmetric only",
+    "an equivalence relation"
+   ],
+   "correct_index": 0,
+   "explanation": "a < b and b < c give a < c, but a < a is false and a < b does not give b < a.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If f(x) = (4x + 3)/(6x − 4), x ≠ 2/3, then f⁻¹(x) equals:",
+   "options": [
+    "f(x)",
+    "1/f(x)",
+    "−f(x)",
+    "(6x − 4)/(4x + 3)"
+   ],
+   "correct_index": 0,
+   "explanation": "Solving y(6x − 4) = 4x + 3 gives x = (4y + 3)/(6y − 4).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If f(x + 1/x) = x² + 1/x² (x ≠ 0), then f(5) is:",
+   "options": [
+    "23",
+    "25",
+    "27",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "f(t) = t² − 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The greatest integer function f(x) = [x] from R to R is:",
+   "options": [
+    "neither one-one nor onto",
+    "one-one only",
+    "onto only",
+    "a bijection"
+   ],
+   "correct_index": 0,
+   "explanation": "[1.2] = [1.5] = 1, and values are only integers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A relation R on {1, 2, 3} is {(1, 2), (2, 1)}. It is:",
+   "options": [
+    "symmetric but not transitive",
+    "transitive but not symmetric",
+    "reflexive",
+    "an equivalence relation"
+   ],
+   "correct_index": 0,
+   "explanation": "(1, 2) and (2, 1) would need (1, 1) for transitivity.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which function is even?",
+   "options": [
+    "x(2ˣ − 1)/(2ˣ + 1)",
+    "x³ + x",
+    "x² + x",
+    "log(x + √(x² + 1))"
+   ],
+   "correct_index": 0,
+   "explanation": "(2ˣ − 1)/(2ˣ + 1) is odd, and odd times odd is even.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If f(x) = 5x − 2, then f⁻¹(8) is:",
+   "options": [
+    "2",
+    "38",
+    "1/38",
+    "6/5"
+   ],
+   "correct_index": 0,
+   "explanation": "5x − 2 = 8 gives x = 2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The number of relations on a set of 2 elements is:",
+   "options": [
+    "16",
+    "4",
+    "8",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "A × A has 4 pairs, so there are 2⁴ = 16 subsets.",
+   "difficulty": "medium"
+  }
+ ]
+}

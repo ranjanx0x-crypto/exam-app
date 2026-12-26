@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-calculus-geometry-and-others",
+ "topicId": "statistics-and-probability",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "Two dice are thrown. The probability that the sum is 9 is:",
+   "options": [
+    "1/9",
+    "1/12",
+    "1/6",
+    "5/36"
+   ],
+   "correct_index": 0,
+   "explanation": "(3,6), (4,5), (5,4), (6,3): 4/36.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two cards are drawn one after the other without replacement. The probability that the first is a king and the second a queen is:",
+   "options": [
+    "4/663",
+    "1/169",
+    "8/663",
+    "1/221"
+   ],
+   "correct_index": 0,
+   "explanation": "(4/52)(4/51) = 4/663.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "P(A) = 1/2, P(B) = 1/3 and P(A|B) = 1/4. Then P(A ∪ B) is:",
+   "options": [
+    "3/4",
+    "5/6",
+    "2/3",
+    "11/12"
+   ],
+   "correct_index": 0,
+   "explanation": "P(A ∩ B) = 1/12, so 1/2 + 1/3 − 1/12 = 3/4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If A and B are independent with P(A) = 0.3 and P(B) = 0.6, the probability that neither happens is:",
+   "options": [
+    "0.28",
+    "0.18",
+    "0.72",
+    "0.10"
+   ],
+   "correct_index": 0,
+   "explanation": "0.7 × 0.4 = 0.28.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Factory X makes 60% of the bulbs with 2% defective, and Y makes 40% with 3% defective. A defective bulb is found. The chance that it came from X is:",
+   "options": [
+    "1/2",
+    "3/5",
+    "2/5",
+    "1/3"
+   ],
+   "correct_index": 0,
+   "explanation": "By Bayes: 0.012/(0.012 + 0.012) = 1/2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A family has two children and at least one is a boy. The probability that both are boys is:",
+   "options": [
+    "1/3",
+    "1/4",
+    "1/2",
+    "2/3"
+   ],
+   "correct_index": 0,
+   "explanation": "The equally likely cases are BB, BG, GB.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A random variable takes the values 1, 2, 3 with probabilities 0.2, 0.5, 0.3. Its variance is:",
+   "options": [
+    "0.49",
+    "2.1",
+    "4.9",
+    "0.7"
+   ],
+   "correct_index": 0,
+   "explanation": "E(X) = 2.1, E(X²) = 4.9, variance = 4.9 − 4.41.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Three coins are tossed together. The probability of at least one tail is:",
+   "options": [
+    "7/8",
+    "1/8",
+    "3/8",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "1 − P(HHH) = 1 − 1/8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bag A has 4 white and 2 black balls, bag B has 3 white and 5 black. One ball is drawn from each. The probability that both are white is:",
+   "options": [
+    "1/4",
+    "5/12",
+    "1/3",
+    "7/24"
+   ],
+   "correct_index": 0,
+   "explanation": "(4/6)(3/8) = 12/48.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If P(A) = 0.4 and P(A ∪ B) = 0.7 with A and B mutually exclusive, then P(B) is:",
+   "options": [
+    "0.3",
+    "0.5",
+    "0.28",
+    "0.11"
+   ],
+   "correct_index": 0,
+   "explanation": "P(B) = 0.7 − 0.4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A pair of dice is thrown and the sum is known to be 6. The probability that one die shows 2 is:",
+   "options": [
+    "2/5",
+    "1/5",
+    "1/3",
+    "2/11"
+   ],
+   "correct_index": 0,
+   "explanation": "Of (1,5), (2,4), (3,3), (4,2), (5,1), two contain a 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The expected number shown by one fair die is:",
+   "options": [
+    "3.5",
+    "3",
+    "4",
+    "21"
+   ],
+   "correct_index": 0,
+   "explanation": "(1 + 2 + 3 + 4 + 5 + 6)/6 = 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two numbers are picked at random without replacement from 1, 2, 3, 4, 5. The probability that their product is even is:",
+   "options": [
+    "7/10",
+    "3/10",
+    "2/5",
+    "3/5"
+   ],
+   "correct_index": 0,
+   "explanation": "The product is odd only when both are odd: 3 of 10 pairs.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For any event E, P(E) + P(not E) is:",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "E and its complement together cover all outcomes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A number is chosen at random from 1 to 20. The probability that it is prime is:",
+   "options": [
+    "2/5",
+    "9/20",
+    "1/2",
+    "7/20"
+   ],
+   "correct_index": 0,
+   "explanation": "Primes: 2, 3, 5, 7, 11, 13, 17, 19, that is 8 of 20.",
+   "difficulty": "medium"
+  }
+ ]
+}

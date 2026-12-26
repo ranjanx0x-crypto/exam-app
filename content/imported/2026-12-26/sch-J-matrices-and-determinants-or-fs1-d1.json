@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-algebra",
+ "topicId": "matrices-and-determinants",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A = [[1, 2], [3, 4]] ହେଲେ A² ର ଉପାଦାନଗୁଡ଼ିକର ସମଷ୍ଟି:",
+   "options": [
+    "54",
+    "30",
+    "44",
+    "58"
+   ],
+   "correct_index": 0,
+   "explanation": "A² = [[7, 10], [15, 22]]।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A ଏକ 3 × 3 ମ୍ୟାଟ୍ରିକ୍ସ ଓ |A| = 5 ହେଲେ |adj(2A)|:",
+   "options": [
+    "1600",
+    "400",
+    "200",
+    "1000"
+   ],
+   "correct_index": 0,
+   "explanation": "det(2A) = 40; ଆଡଜଏଣ୍ଟର ନିର୍ଣ୍ଣାୟକ 40² = 1600।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "[[2, 1], [5, 3]] ର ବିପରୀତ ମ୍ୟାଟ୍ରିକ୍ସ:",
+   "options": [
+    "[[3, −1], [−5, 2]]",
+    "[[3, 1], [5, 2]]",
+    "[[−3, 1], [5, −2]]",
+    "[[2, −1], [−5, 3]]"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିର୍ଣ୍ଣାୟକ 1; କର୍ଣ୍ଣ ଅଦଳବଦଳ ଓ ଅନ୍ୟ ଚିହ୍ନ ବଦଳ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A = [[1, 1], [0, 1]] ହେଲେ A¹⁰⁰:",
+   "options": [
+    "[[1, 100], [0, 1]]",
+    "[[1, 1], [0, 1]]",
+    "[[100, 100], [0, 100]]",
+    "[[1, 2¹⁰⁰], [0, 1]]"
+   ],
+   "correct_index": 0,
+   "explanation": "ଆଗମନ ପ୍ରଣାଳୀରେ Aⁿ = [[1, n], [0, 1]]।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "[[1, 1, 1], [2, 3, 4], [4, 9, 16]] ର ନିର୍ଣ୍ଣାୟକ:",
+   "options": [
+    "2",
+    "−2",
+    "6",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "ଭାଣ୍ଡରମଣ୍ଡ ରୂପ: (3 − 2)(4 − 2)(4 − 3) = 2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A ଓ B ସମାନ କ୍ରମର ସମମିତ ମ୍ୟାଟ୍ରିକ୍ସ ହେଲେ AB − BA:",
+   "options": [
+    "ବିଷମ-ସମମିତ",
+    "ସମମିତ",
+    "ସର୍ବଦା ଶୂନ୍ୟ",
+    "ଏକକ ମ୍ୟାଟ୍ରିକ୍ସ"
+   ],
+   "correct_index": 0,
+   "explanation": "(AB − BA)ᵀ = BA − AB = −(AB − BA).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "12 ଉପାଦାନ ଥିବା ମ୍ୟାଟ୍ରିକ୍ସର ସମ୍ଭାବ୍ୟ କ୍ରମ ସଂଖ୍ୟା:",
+   "options": [
+    "6",
+    "4",
+    "12",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "12 ର ପ୍ରତ୍ୟେକ ଗୁଣନୀୟକ ପାଇଁ ଗୋଟିଏ: 1, 2, 3, 4, 6, 12।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁ k ପାଇଁ x + 2y = 0, 3x + ky = 0 ର x = y = 0 ବ୍ୟତୀତ ସମାଧାନ ଅଛି?",
+   "options": [
+    "6",
+    "2",
+    "−6",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିର୍ଣ୍ଣାୟକ k − 6 ଶୂନ୍ୟ ହେବା ଦରକାର।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(2, 3), (4, k) ଓ (6, 7) ଏକ ସରଳରେଖାରେ ଥିଲେ k:",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "ଢାଲ 1, ତେଣୁ k = 3 + 2 = 5।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କ୍ରାମର ନିୟମରେ ଅନନ୍ୟ ସମାଧାନ ମିଳେ ଯଦି ସହଗ ନିର୍ଣ୍ଣାୟକ:",
+   "options": [
+    "ଶୂନ୍ୟ ନୁହେଁ",
+    "ଶୂନ୍ୟ",
+    "କେବଳ 1",
+    "କେବଳ ଋଣାତ୍ମକ"
+   ],
+   "correct_index": 0,
+   "explanation": "x = D₁/D, ତେଣୁ D ≠ 0 ଦରକାର।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3 × 3 ମ୍ୟାଟ୍ରିକ୍ସ A ଓ ଏହାର ଟ୍ରାନ୍ସପୋଜର ସମଷ୍ଟି 2B। A ର କର୍ଣ୍ଣ 4, 5, 6 ହେଲେ B ର ଟ୍ରେସ୍:",
+   "options": [
+    "15",
+    "30",
+    "7.5",
+    "120"
+   ],
+   "correct_index": 0,
+   "explanation": "B, A ର ସମମିତ ଅଂଶ ଓ ଏହାର କର୍ଣ୍ଣ ସମାନ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ନିର୍ଣ୍ଣାୟକର ଦୁଇ ଧାଡ଼ି ଅଦଳବଦଳ କଲେ ମୂଲ୍ୟ:",
+   "options": [
+    "ଚିହ୍ନ ବଦଳାଏ",
+    "ଶୂନ୍ୟ ହୁଏ",
+    "ଦୁଇଗୁଣ ହୁଏ",
+    "ବଦଳେ ନାହିଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତ୍ୟେକ ଅଦଳବଦଳ ନିର୍ଣ୍ଣାୟକକୁ −1 ଗୁଣ କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A = [[cos θ, −sin θ], [sin θ, cos θ]] ହେଲେ A Aᵀ:",
+   "options": [
+    "I",
+    "A²",
+    "−I",
+    "ଶୂନ୍ୟ ମ୍ୟାଟ୍ରିକ୍ସ"
+   ],
+   "correct_index": 0,
+   "explanation": "A ଏକ ଲାମ୍ବିକ (ଘୂର୍ଣ୍ଣନ) ମ୍ୟାଟ୍ରିକ୍ସ, ତେଣୁ Aᵀ = A⁻¹।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "[[1, 2, 3], [4, 5, 6], [7, 8, 9]] ରେ 6 ର ସହଗୁଣକ (cofactor):",
+   "options": [
+    "6",
+    "−6",
+    "3",
+    "−3"
+   ],
+   "correct_index": 0,
+   "explanation": "−(1 × 8 − 2 × 7) = 6।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A ଏକ 2 × 2 ମ୍ୟାଟ୍ରିକ୍ସ ଓ |A| = 3 ହେଲେ |A⁻¹|:",
+   "options": [
+    "1/3",
+    "3",
+    "1/9",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "ବିପରୀତ ମ୍ୟାଟ୍ରିକ୍ସର ନିର୍ଣ୍ଣାୟକ ବ୍ୟୁତ୍କ୍ରମ।",
+   "difficulty": "medium"
+  }
+ ]
+}

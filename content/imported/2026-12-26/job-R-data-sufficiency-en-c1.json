@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "data-sufficiency",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the length of a rectangle? I. Its breadth is 6 cm. II. Its area is 54 cm².",
+   "options": [
+    "Both together are needed",
+    "I alone is enough, II alone is not",
+    "II alone is enough, I alone is not",
+    "Either I or II alone is enough"
+   ],
+   "correct_index": 0,
+   "explanation": "Length = 54 ÷ 6 = 9 cm uses both.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Is x greater than y? I. x − y = 3. II. x + y = 10.",
+   "options": [
+    "I alone is enough, II alone is not",
+    "II alone is enough, I alone is not",
+    "Both together are needed",
+    "Either I or II alone is enough"
+   ],
+   "correct_index": 0,
+   "explanation": "x − y = 3 is positive, so x > y; II says nothing about which is bigger.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the cost of one pen? I. 3 pens and 2 pencils cost ₹40. II. 6 pens and 4 pencils cost ₹80.",
+   "options": [
+    "Even both are not enough",
+    "Both together are needed",
+    "Either I or II alone is enough",
+    "I alone is enough, II alone is not"
+   ],
+   "correct_index": 0,
+   "explanation": "II is just twice I, so there is only one equation in two unknowns.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Is the integer n divisible by 6? I. n is divisible by 12. II. n is divisible by 3.",
+   "options": [
+    "I alone is enough, II alone is not",
+    "Both together are needed",
+    "Either I or II alone is enough",
+    "II alone is enough, I alone is not"
+   ],
+   "correct_index": 0,
+   "explanation": "Any multiple of 12 is a multiple of 6; a multiple of 3 may be odd.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many hours does a bus take from A to B? I. The distance is 180 km. II. The bus runs at a steady 45 km/h.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough, II alone is not",
+    "II alone is enough, I alone is not",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "Time = 180 ÷ 45 = 4 h.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the simple interest on a sum? I. The rate is 8% and the time is 3 years. II. The sum is ₹5,000.",
+   "options": [
+    "Both together are needed",
+    "II alone is enough, I alone is not",
+    "I alone is enough, II alone is not",
+    "Either I or II alone is enough"
+   ],
+   "correct_index": 0,
+   "explanation": "I = 5000 × 8 × 3 ÷ 100 = ₹1,200 needs both.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Who is the tallest among A, B and C? I. A is taller than B. II. C is shorter than A.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough, II alone is not",
+    "Even both are not enough",
+    "II alone is enough, I alone is not"
+   ],
+   "correct_index": 0,
+   "explanation": "A is taller than both B and C.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the value of the prime number p? I. p is an even number. II. p is less than 5.",
+   "options": [
+    "I alone is enough, II alone is not",
+    "II alone is enough, I alone is not",
+    "Both together are needed",
+    "Either I or II alone is enough"
+   ],
+   "correct_index": 0,
+   "explanation": "2 is the only even prime; II allows 2 or 3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Is triangle ABC right-angled at B? I. ∠A + ∠C = 90°. II. AB² + BC² = AC².",
+   "options": [
+    "Either I or II alone is enough",
+    "Both together are needed",
+    "I alone is enough, II alone is not",
+    "II alone is enough, I alone is not"
+   ],
+   "correct_index": 0,
+   "explanation": "I gives ∠B = 90°; II gives the same by the converse of Pythagoras.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What day is the 14th of a month? I. The last day of the month is a Wednesday. II. The third Saturday of the month is the 18th.",
+   "options": [
+    "II alone is enough, I alone is not",
+    "I alone is enough, II alone is not",
+    "Both together are needed",
+    "Either I or II alone is enough"
+   ],
+   "correct_index": 0,
+   "explanation": "18th Saturday gives 14th Tuesday; I does not tell the length of the month.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many marks did Rohan get? I. He got 12 marks more than Sohan. II. Sohan got 8 marks less than Mohan.",
+   "options": [
+    "Even both are not enough",
+    "Both together are needed",
+    "I alone is enough, II alone is not",
+    "Either I or II alone is enough"
+   ],
+   "correct_index": 0,
+   "explanation": "No actual mark is given for anyone.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What are the two consecutive positive integers? I. Their sum is 17. II. Their product is 72.",
+   "options": [
+    "Either I or II alone is enough",
+    "Both together are needed",
+    "I alone is enough, II alone is not",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "Each alone gives 8 and 9.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the volume of a cube? I. The area of one face is 49 cm². II. The sum of all its edges is 84 cm.",
+   "options": [
+    "Either I or II alone is enough",
+    "I alone is enough, II alone is not",
+    "II alone is enough, I alone is not",
+    "Both together are needed"
+   ],
+   "correct_index": 0,
+   "explanation": "Both give an edge of 7 cm, so the volume is 343 cm³.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How is Z related to Y? I. Y and Z are children of W. II. Z is a boy.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough, II alone is not",
+    "Even both are not enough",
+    "II alone is enough, I alone is not"
+   ],
+   "correct_index": 0,
+   "explanation": "Together: Z is Y's brother.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Is x² greater than x? I. x is greater than 1. II. x is positive.",
+   "options": [
+    "I alone is enough, II alone is not",
+    "II alone is enough, I alone is not",
+    "Both together are needed",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "For x > 1, x² > x always; for x = 1/2 it is smaller, so II fails.",
+   "difficulty": "hard"
+  }
+ ]
+}

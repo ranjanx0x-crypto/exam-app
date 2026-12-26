@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "statement-conclusion-courses-of-action-and-decision-maki",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Statement: All trains to Puri are full this week because of Rath Yatra. Conclusions: I. Many people travel to Puri for Rath Yatra. II. No one travels to Puri at other times.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The rush supports I; nothing is said about other times.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: No fruit in the basket is ripe. Some mangoes are in the basket. Conclusions: I. Some mangoes are not ripe. II. All mangoes are unripe.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "Only the mangoes in the basket are known to be unripe.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: A scholarship is given to every student who scores above 80% and has a family income below ₹2 lakh. Meera got no scholarship though she scored 90%. Conclusions: I. Meera's family income is not below ₹2 lakh. II. Meera did not apply in time.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "Every student meeting both conditions gets it, so one condition failed: income.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: Of the 60 workers in a unit, 45 are skilled and 25 are women. Conclusions: I. At least 10 women are skilled. II. Most men are unskilled.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "45 + 25 − 60 = 10. At most 15 of the 35 men can be unskilled, so II is false.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: Many passengers were hurt while boarding a moving train. Which course of action is most suitable?",
+   "options": [
+    "Run a safety drive and stop people from boarding moving trains",
+    "Stop all trains on the route",
+    "Close the station for good",
+    "Raise ticket prices"
+   ],
+   "correct_index": 0,
+   "explanation": "It deals directly with the cause and is practical.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: Drinking water in a town was found contaminated and 40 people fell ill. Which action should the municipality take first?",
+   "options": [
+    "Stop the bad supply and send safe water by tankers",
+    "Plan a new dam",
+    "Increase the water tax",
+    "Wait for more cases"
+   ],
+   "correct_index": 0,
+   "explanation": "Immediate harm must be stopped first.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: Sales of umbrellas rise every June. This June, sales are higher than last June. Conclusions: I. It rained more this June than last June. II. Umbrellas have become cheaper.",
+   "options": [
+    "Neither I nor II follows",
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow"
+   ],
+   "correct_index": 0,
+   "explanation": "Higher sales may have many causes; neither is certain.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: All roses are flowers. All flowers fade. Conclusions: I. All roses fade. II. Some things that fade are roses.",
+   "options": [
+    "Both I and II follow",
+    "Only I follows",
+    "Only II follows",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "Roses are inside flowers, which are inside things that fade.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: If the bridge is closed, the bus takes the long route. Today the bus took the long route. Conclusions: I. The bridge was closed today. II. The bridge was open today.",
+   "options": [
+    "Either I or II follows",
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow"
+   ],
+   "correct_index": 0,
+   "explanation": "The bus may take the long route for other reasons, so neither is certain; but one of the two opposite cases must be true.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A ticket clerk finds that a passenger has paid ₹100 extra by mistake and is walking away. What should the clerk do?",
+   "options": [
+    "Call the passenger back and return the money",
+    "Keep the money",
+    "Give it to the next passenger",
+    "Wait to see if the passenger returns"
+   ],
+   "correct_index": 0,
+   "explanation": "Honesty and prompt action are expected of a public servant.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "You are on duty and see an unattended bag on the platform. What should you do first?",
+   "options": [
+    "Keep people away and inform the railway police",
+    "Open it to find the owner's name",
+    "Carry it to your office",
+    "Ignore it"
+   ],
+   "correct_index": 0,
+   "explanation": "An unattended bag may be dangerous, so it must not be touched.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: Regular walking lowers the risk of heart disease, doctors say. Conclusions: I. People who walk never get heart disease. II. Walking can be good for the heart.",
+   "options": [
+    "Only II follows",
+    "Only I follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "A lower risk is not zero risk, so only II follows.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: Only employees with 10 years of service can apply for the post. Kiran has applied and her form was accepted as valid. Conclusions: I. Kiran will get the post. II. Kiran has the needed 10 years of service.",
+   "options": [
+    "Only II follows",
+    "Only I follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "A valid form needs 10 years of service; selection is not certain.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: The shop is open on all days except Tuesday. Today the shop is closed though there is no holiday or special closure. Conclusions: I. Today is Tuesday. II. The shop will open tomorrow if there is no special closure.",
+   "options": [
+    "Both I and II follow",
+    "Only I follows",
+    "Only II follows",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The only regular closed day is Tuesday, so tomorrow is Wednesday, an open day.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: Class attendance has dropped sharply since the school bus stopped running. Which action attacks the cause?",
+   "options": [
+    "Restart the bus or arrange other transport",
+    "Fine the absent students",
+    "Hold more tests",
+    "Shorten the school day"
+   ],
+   "correct_index": 0,
+   "explanation": "The drop is linked to transport, so transport must be fixed.",
+   "difficulty": "medium"
+  }
+ ]
+}

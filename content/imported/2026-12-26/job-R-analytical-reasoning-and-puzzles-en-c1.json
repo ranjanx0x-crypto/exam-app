@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "analytical-reasoning-and-puzzles",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "If 5 March is a Sunday, what day is 25 March of the same year?",
+   "options": [
+    "Saturday",
+    "Sunday",
+    "Friday",
+    "Monday"
+   ],
+   "correct_index": 0,
+   "explanation": "20 days = 2 weeks + 6 days, so Sunday + 6 = Saturday.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the smaller angle between the hands of a clock at 7:20 (in degrees)?",
+   "options": [
+    "100",
+    "90",
+    "110",
+    "80"
+   ],
+   "correct_index": 0,
+   "explanation": "Hour hand 220°, minute hand 120°; difference 100°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Five books lie in a pile. Red is above blue, green is below blue, yellow is above red and white is at the bottom. Which is in the middle?",
+   "options": [
+    "Blue",
+    "Red",
+    "Green",
+    "Yellow"
+   ],
+   "correct_index": 0,
+   "explanation": "From the top: yellow, red, blue, green, white.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Every one of 9 people at a party shakes hands once with every other. How many handshakes are there?",
+   "options": [
+    "36",
+    "72",
+    "45",
+    "81"
+   ],
+   "correct_index": 0,
+   "explanation": "9 × 8 ÷ 2 = 36.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Four friends A, B, C and D play chess, carrom, hockey and cricket, one each. A plays neither chess nor carrom. B plays cricket. C does not play chess. Who plays chess?",
+   "options": [
+    "D",
+    "A",
+    "C",
+    "B"
+   ],
+   "correct_index": 0,
+   "explanation": "A plays hockey, B cricket and C carrom, so D plays chess.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A snail climbs 3 m up a 12 m pole each day and slips 2 m at night. On which day does it reach the top?",
+   "options": [
+    "10th",
+    "12th",
+    "9th",
+    "11th"
+   ],
+   "correct_index": 0,
+   "explanation": "After 9 days it is at 9 m; on the 10th day it climbs 3 m to the top.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a queue, Mina is 14th from the front and 23rd from the back. How many people are in the queue?",
+   "options": [
+    "36",
+    "37",
+    "35",
+    "38"
+   ],
+   "correct_index": 0,
+   "explanation": "14 + 23 − 1 = 36.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A farm has only cows and hens: 30 heads and 84 legs. How many cows are there?",
+   "options": [
+    "12",
+    "18",
+    "14",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "(84 − 60) ÷ 2 = 12.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Six people sit in a row. P and Q are at the two ends. R is next to P, S is next to Q, and T sits next to R. U takes the last seat. Who sits next to S other than Q?",
+   "options": [
+    "U",
+    "T",
+    "R",
+    "P"
+   ],
+   "correct_index": 0,
+   "explanation": "The order is P, R, T, U, S, Q.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Today is Wednesday. What day will it be after 100 days?",
+   "options": [
+    "Friday",
+    "Thursday",
+    "Saturday",
+    "Wednesday"
+   ],
+   "correct_index": 0,
+   "explanation": "100 = 14 × 7 + 2; Wednesday + 2 = Friday.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A clock strikes once at 1, twice at 2 and so on. How many strikes does it make in 24 hours?",
+   "options": [
+    "156",
+    "78",
+    "144",
+    "300"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × (1 + 2 + … + 12) = 2 × 78 = 156.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which year will have the same calendar as 2025?",
+   "options": [
+    "2031",
+    "2030",
+    "2032",
+    "2036"
+   ],
+   "correct_index": 0,
+   "explanation": "Odd days from 2025 to 2030 total 5 + 1 (leap 2028) + 1 = 7, so 2031 starts on the same day.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "P is heavier than Q, R is lighter than S, S is lighter than Q. Who is the lightest?",
+   "options": [
+    "R",
+    "S",
+    "Q",
+    "P"
+   ],
+   "correct_index": 0,
+   "explanation": "P > Q > S > R.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A wooden log is cut into 8 pieces. If each cut takes 5 minutes, how long does the cutting take?",
+   "options": [
+    "35 minutes",
+    "40 minutes",
+    "45 minutes",
+    "30 minutes"
+   ],
+   "correct_index": 0,
+   "explanation": "8 pieces need 7 cuts: 7 × 5 = 35.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Ages: Anu is 4 years older than Bina, and Bina is twice as old as Chitra. If the three ages add to 44, how old is Bina?",
+   "options": [
+    "16 years",
+    "8 years",
+    "20 years",
+    "18 years"
+   ],
+   "correct_index": 0,
+   "explanation": "With Chitra c: (2c + 4) + 2c + c = 44, c = 8, Bina 16.",
+   "difficulty": "medium"
+  }
+ ]
+}

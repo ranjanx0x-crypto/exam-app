@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "reasoning-ability",
+ "topicId": "input-output",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Input: island ladder pencil valley yellow rocket. Rule: In each step the word that comes last in the dictionary among the remaining words moves to the left block, so that finally the words are in reverse dictionary order. What is the arrangement after step 2?",
+   "options": [
+    "yellow valley island ladder pencil rocket",
+    "yellow valley ladder island pencil rocket",
+    "yellow valley island rocket pencil ladder",
+    "yellow valley rocket island ladder pencil"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) yellow island ladder pencil valley rocket; (2) yellow valley island ladder pencil rocket; (3) yellow valley rocket island ladder pencil; (4) yellow valley rocket pencil island ladder; (5) yellow valley rocket pencil ladder island.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: island ladder pencil valley yellow rocket. Rule: In each step the word that comes last in the dictionary among the remaining words moves to the left block, so that finally the words are in reverse dictionary order. Which step gives the final arrangement?",
+   "options": [
+    "Step 5",
+    "Step 6",
+    "Step 4",
+    "Step 7"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) yellow island ladder pencil valley rocket; (2) yellow valley island ladder pencil rocket; (3) yellow valley rocket island ladder pencil; (4) yellow valley rocket pencil island ladder; (5) yellow valley rocket pencil ladder island.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: island ladder pencil valley yellow rocket. Rule: In each step the word that comes last in the dictionary among the remaining words moves to the left block, so that finally the words are in reverse dictionary order. After step 3, which element is fifth from the left?",
+   "options": [
+    "ladder",
+    "valley",
+    "pencil",
+    "yellow"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) yellow island ladder pencil valley rocket; (2) yellow valley island ladder pencil rocket; (3) yellow valley rocket island ladder pencil; (4) yellow valley rocket pencil island ladder; (5) yellow valley rocket pencil ladder island.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: island ladder pencil valley yellow rocket. Rule: In each step the word that comes last in the dictionary among the remaining words moves to the left block, so that finally the words are in reverse dictionary order. In the final arrangement, which element is second from the right?",
+   "options": [
+    "ladder",
+    "pencil",
+    "yellow",
+    "island"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) yellow island ladder pencil valley rocket; (2) yellow valley island ladder pencil rocket; (3) yellow valley rocket island ladder pencil; (4) yellow valley rocket pencil island ladder; (5) yellow valley rocket pencil ladder island.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: island ladder pencil valley yellow rocket. Rule: In each step the word that comes last in the dictionary among the remaining words moves to the left block, so that finally the words are in reverse dictionary order. After step 3, how many elements are between yellow and rocket?",
+   "options": [
+    "1",
+    "3",
+    "4",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) yellow island ladder pencil valley rocket; (2) yellow valley island ladder pencil rocket; (3) yellow valley rocket island ladder pencil; (4) yellow valley rocket pencil island ladder; (5) yellow valley rocket pencil ladder island.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Input: 45 68 29 28 70 48 22 36. Rule: In each step the smallest remaining number moves to the left block and the largest remaining number moves to the right end, so that finally the numbers are in increasing order. What is the arrangement after step 3?",
+   "options": [
+    "22 28 29 45 36 48 68 70",
+    "22 45 29 28 36 48 68 70",
+    "68 28 29 45 36 48 22 70",
+    "22 28 29 45 48 36 68 70"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) 22 45 68 29 28 48 36 70; (2) 22 28 45 29 48 36 68 70; (3) 22 28 29 45 36 48 68 70; (4) 22 28 29 36 45 48 68 70.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: 45 68 29 28 70 48 22 36. Rule: In each step the smallest remaining number moves to the left block and the largest remaining number moves to the right end, so that finally the numbers are in increasing order. Which step gives the final arrangement?",
+   "options": [
+    "Step 4",
+    "Step 5",
+    "Step 3",
+    "Step 6"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) 22 45 68 29 28 48 36 70; (2) 22 28 45 29 48 36 68 70; (3) 22 28 29 45 36 48 68 70; (4) 22 28 29 36 45 48 68 70.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: 45 68 29 28 70 48 22 36. Rule: In each step the smallest remaining number moves to the left block and the largest remaining number moves to the right end, so that finally the numbers are in increasing order. After step 1, which element is fifth from the left?",
+   "options": [
+    "28",
+    "70",
+    "68",
+    "36"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) 22 45 68 29 28 48 36 70; (2) 22 28 45 29 48 36 68 70; (3) 22 28 29 45 36 48 68 70; (4) 22 28 29 36 45 48 68 70.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: 45 68 29 28 70 48 22 36. Rule: In each step the smallest remaining number moves to the left block and the largest remaining number moves to the right end, so that finally the numbers are in increasing order. In the final arrangement, which element is seventh from the right?",
+   "options": [
+    "28",
+    "48",
+    "68",
+    "22"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) 22 45 68 29 28 48 36 70; (2) 22 28 45 29 48 36 68 70; (3) 22 28 29 45 36 48 68 70; (4) 22 28 29 36 45 48 68 70.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: 45 68 29 28 70 48 22 36. Rule: In each step the smallest remaining number moves to the left block and the largest remaining number moves to the right end, so that finally the numbers are in increasing order. After step 3, how many elements are between 28 and 70?",
+   "options": [
+    "5",
+    "1",
+    "3",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) 22 45 68 29 28 48 36 70; (2) 22 28 45 29 48 36 68 70; (3) 22 28 29 45 36 48 68 70; (4) 22 28 29 36 45 48 68 70.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Input: window orange hammer bridge 20 90 64 92. Rule: In odd-numbered steps the smallest remaining number moves to the left block; in even-numbered steps the word that comes first in the dictionary among the remaining words moves next to it. Steps go on until everything is arranged. What is the arrangement after step 3?",
+   "options": [
+    "20 bridge 64 window orange hammer 90 92",
+    "20 bridge 64 window orange 90 hammer 92",
+    "20 bridge 64 window 90 hammer orange 92",
+    "90 bridge 64 window orange hammer 20 92"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) 20 window orange hammer bridge 90 64 92; (2) 20 bridge window orange hammer 90 64 92; (3) 20 bridge 64 window orange hammer 90 92; (4) 20 bridge 64 hammer window orange 90 92; (5) 20 bridge 64 hammer 90 window orange 92; (6) 20 bridge 64 hammer 90 orange window 92; (7) 20 bridge 64 hammer 90 orange 92 window.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: window orange hammer bridge 20 90 64 92. Rule: In odd-numbered steps the smallest remaining number moves to the left block; in even-numbered steps the word that comes first in the dictionary among the remaining words moves next to it. Steps go on until everything is arranged. Which step gives the final arrangement?",
+   "options": [
+    "Step 7",
+    "Step 8",
+    "Step 6",
+    "Step 9"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) 20 window orange hammer bridge 90 64 92; (2) 20 bridge window orange hammer 90 64 92; (3) 20 bridge 64 window orange hammer 90 92; (4) 20 bridge 64 hammer window orange 90 92; (5) 20 bridge 64 hammer 90 window orange 92; (6) 20 bridge 64 hammer 90 orange window 92; (7) 20 bridge 64 hammer 90 orange 92 window.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: window orange hammer bridge 20 90 64 92. Rule: In odd-numbered steps the smallest remaining number moves to the left block; in even-numbered steps the word that comes first in the dictionary among the remaining words moves next to it. Steps go on until everything is arranged. After step 6, which element is fifth from the left?",
+   "options": [
+    "90",
+    "92",
+    "64",
+    "hammer"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) 20 window orange hammer bridge 90 64 92; (2) 20 bridge window orange hammer 90 64 92; (3) 20 bridge 64 window orange hammer 90 92; (4) 20 bridge 64 hammer window orange 90 92; (5) 20 bridge 64 hammer 90 window orange 92; (6) 20 bridge 64 hammer 90 orange window 92; (7) 20 bridge 64 hammer 90 orange 92 window.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: window orange hammer bridge 20 90 64 92. Rule: In odd-numbered steps the smallest remaining number moves to the left block; in even-numbered steps the word that comes first in the dictionary among the remaining words moves next to it. Steps go on until everything is arranged. In the final arrangement, which element is fifth from the right?",
+   "options": [
+    "hammer",
+    "64",
+    "20",
+    "bridge"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) 20 window orange hammer bridge 90 64 92; (2) 20 bridge window orange hammer 90 64 92; (3) 20 bridge 64 window orange hammer 90 92; (4) 20 bridge 64 hammer window orange 90 92; (5) 20 bridge 64 hammer 90 window orange 92; (6) 20 bridge 64 hammer 90 orange window 92; (7) 20 bridge 64 hammer 90 orange 92 window.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Input: window orange hammer bridge 20 90 64 92. Rule: In odd-numbered steps the smallest remaining number moves to the left block; in even-numbered steps the word that comes first in the dictionary among the remaining words moves next to it. Steps go on until everything is arranged. After step 2, how many elements are between 20 and window?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "Steps: (1) 20 window orange hammer bridge 90 64 92; (2) 20 bridge window orange hammer 90 64 92; (3) 20 bridge 64 window orange hammer 90 92; (4) 20 bridge 64 hammer window orange 90 92; (5) 20 bridge 64 hammer 90 window orange 92; (6) 20 bridge 64 hammer 90 orange window 92; (7) 20 bridge 64 hammer 90 orange 92 window.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "coding-decoding",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଏକ ସଙ୍କେତ ଭାଷାରେ: 'new parents write teachers' = 'dir pim hus gam', 'old stories many teachers' = 'rok gam tav wex', 'many children old new' = 'hus rok sel tav', 'many children parents tell' = 'sel bez dir rok'। (ସଙ୍କେତର କ୍ରମ ଯେକୌଣସି ହୋଇପାରେ।) 'write' ର ସଙ୍କେତ କ'ଣ?",
+   "options": [
+    "pim",
+    "rok",
+    "tav",
+    "dir"
+   ],
+   "correct_index": 0,
+   "explanation": "ବାକ୍ୟଗୁଡ଼ିକ ତୁଳନା କଲେ: write = pim।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତ ଭାଷାରେ: 'new parents write teachers' = 'dir pim hus gam', 'old stories many teachers' = 'rok gam tav wex', 'many children old new' = 'hus rok sel tav', 'many children parents tell' = 'sel bez dir rok'। (ସଙ୍କେତର କ୍ରମ ଯେକୌଣସି ହୋଇପାରେ।) 'wex' ର ଅର୍ଥ କ'ଣ?",
+   "options": [
+    "stories",
+    "new",
+    "old",
+    "write"
+   ],
+   "correct_index": 0,
+   "explanation": "ବାକ୍ୟଗୁଡ଼ିକ ତୁଳନା କଲେ: stories = wex।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତ ଭାଷାରେ: 'new parents write teachers' = 'dir pim hus gam', 'old stories many teachers' = 'rok gam tav wex', 'many children old new' = 'hus rok sel tav', 'many children parents tell' = 'sel bez dir rok'। (ସଙ୍କେତର କ୍ରମ ଯେକୌଣସି ହୋଇପାରେ।) 'children old' ପାଇଁ କେଉଁ ସଙ୍କେତ?",
+   "options": [
+    "sel tav",
+    "sel gam",
+    "rok tav",
+    "bez hus"
+   ],
+   "correct_index": 0,
+   "explanation": "ବାକ୍ୟଗୁଡ଼ିକ ତୁଳନା କଲେ: children = sel, old = tav।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତ ଭାଷାରେ: 'new parents write teachers' = 'dir pim hus gam', 'old stories many teachers' = 'rok gam tav wex', 'many children old new' = 'hus rok sel tav', 'many children parents tell' = 'sel bez dir rok'। (ସଙ୍କେତର କ୍ରମ ଯେକୌଣସି ହୋଇପାରେ।) 'parents' ର ସଙ୍କେତ କ'ଣ?",
+   "options": [
+    "dir",
+    "tav",
+    "wex",
+    "pim"
+   ],
+   "correct_index": 0,
+   "explanation": "ବାକ୍ୟଗୁଡ଼ିକ ତୁଳନା କଲେ: parents = dir।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତ ଭାଷାରେ: 'new parents write teachers' = 'dir pim hus gam', 'old stories many teachers' = 'rok gam tav wex', 'many children old new' = 'hus rok sel tav', 'many children parents tell' = 'sel bez dir rok'। (ସଙ୍କେତର କ୍ରମ ଯେକୌଣସି ହୋଇପାରେ।) 'gam rok' କେଉଁ ଶବ୍ଦଗୁଡ଼ିକ ପାଇଁ?",
+   "options": [
+    "teachers many",
+    "teachers tell",
+    "new many",
+    "write stories"
+   ],
+   "correct_index": 0,
+   "explanation": "ବାକ୍ୟଗୁଡ଼ିକ ତୁଳନା କଲେ: teachers = gam, many = rok।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତରେ FLAME କୁ HPDOI ଲେଖାଯାଏ। ସେହି ସଙ୍କେତରେ FRUIT କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "WLXUI",
+    "WLWUI",
+    "WKXUI",
+    "WLXVI"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମ: ଶବ୍ଦକୁ ଓଲଟାଇ ପ୍ରତି ଅକ୍ଷରରେ +3। ତେଣୁ FRUIT → WLXUI।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତରେ TRAIN କୁ RPYGL ଲେଖାଯାଏ। ସେହି ସଙ୍କେତରେ HONEY କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "FMLCW",
+    "EMLCW",
+    "FNLCW",
+    "FMNCW"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମ: ପ୍ରତି ଅକ୍ଷରରୁ −2। ତେଣୁ HONEY → FMLCW।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତରେ GRAPE କୁ HTDTJ ଲେଖାଯାଏ। କେଉଁ ଶବ୍ଦକୁ FCUXM ଲେଖାଯାଏ?",
+   "options": [
+    "EARTH",
+    "GARTH",
+    "FARTH",
+    "EAQTH"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମ: କ୍ରମରେ ଅକ୍ଷରଗୁଡ଼ିକରେ +1, +2, +3, +4, +5। ତେଣୁ EARTH → FCUXM।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତରେ RIVER କୁ IREVI ଲେଖାଯାଏ। ସେହି ସଙ୍କେତରେ BREAD କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "YIVZW",
+    "YHVZW",
+    "YIVZV",
+    "ZIVZW"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମ: ପ୍ରତି ଅକ୍ଷର ବର୍ଣ୍ଣମାଳାର ଶେଷରୁ ସମାନ ସ୍ଥାନର ଅକ୍ଷର ହୁଏ (A ↔ Z)। ତେଣୁ BREAD → YIVZW।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତରେ LIGHT କୁ OFJEW ଲେଖାଯାଏ। ସେହି ସଙ୍କେତରେ VOICE କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "YLLZH",
+    "YLNZH",
+    "YLLAH",
+    "YLMZH"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମ: ପାଳି କରି +3 ଓ −3। ତେଣୁ VOICE → YLLZH।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତରେ CLOUD କୁ GPSYH ଲେଖାଯାଏ। କେଉଁ ଶବ୍ଦକୁ FVYWL ଲେଖାଯାଏ?",
+   "options": [
+    "BRUSH",
+    "BRUUH",
+    "CRUSH",
+    "BRUSJ"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମ: ପ୍ରତି ଅକ୍ଷରରେ +4। ତେଣୁ BRUSH → FVYWL।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତରେ MANGO କୁ PHOBN ଲେଖାଯାଏ। ସେହି ସଙ୍କେତରେ OCEAN କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "OBFDP",
+    "OCFDP",
+    "OAFDP",
+    "OBFCP"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମ: ଶବ୍ଦକୁ ଓଲଟାଇ ପ୍ରତି ଅକ୍ଷରରେ +1। ତେଣୁ OCEAN → OBFDP।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ସଙ୍କେତରେ TOWEL କୁ QLTBI ଲେଖାଯାଏ। ସେହି ସଙ୍କେତରେ CHAIR କୁ କିପରି ଲେଖାଯିବ?",
+   "options": [
+    "ZEXFO",
+    "ZEYFO",
+    "ZDXFO",
+    "AEXFO"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମ: ପ୍ରତି ଅକ୍ଷରରୁ −3। ତେଣୁ CHAIR → ZEXFO।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯଦି WATER = 72 ଓ BAD = 10, ତେବେ STONE = କେତେ? (A = 1, B = 2, … Z = 26)",
+   "options": [
+    "78",
+    "83",
+    "75",
+    "80"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅକ୍ଷର ସ୍ଥାନର ଯୋଗ + ଅକ୍ଷର ସଂଖ୍ୟା: 73 + 5 = 78।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯଦି PLANT = 126 ଓ BAD = 14, ତେବେ GLASS = କେତେ? (A = 1, B = 2, … Z = 26)",
+   "options": [
+    "116",
+    "115",
+    "121",
+    "118"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅକ୍ଷର ସ୍ଥାନ ଯୋଗର ଦୁଇଗୁଣ: 2 × 58 = 116।",
+   "difficulty": "hard"
+  }
+ ]
+}

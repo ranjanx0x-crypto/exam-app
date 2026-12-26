@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "reasoning-ability",
+ "topicId": "puzzles",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Seven boxes T, U, V, W, X, Y, Z are kept one above another. Exactly one box is between W and V. Box Z is number 1 from the bottom. Exactly 2 boxes are between U and Y. Exactly 3 boxes are between X and Y. Exactly 2 boxes are between W and T. Box V is somewhere above box T. Which box is at the top?",
+   "options": [
+    "W",
+    "Z",
+    "V",
+    "Y"
+   ],
+   "correct_index": 0,
+   "explanation": "From bottom to top: Z, X, U, T, V, Y, W.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Seven boxes T, U, V, W, X, Y, Z are kept one above another. Exactly one box is between W and V. Box Z is number 1 from the bottom. Exactly 2 boxes are between U and Y. Exactly 3 boxes are between X and Y. Exactly 2 boxes are between W and T. Box V is somewhere above box T. What is the position of box Y counted from the bottom?",
+   "options": [
+    "6",
+    "5",
+    "4",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "From bottom to top: Z, X, U, T, V, Y, W.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Seven boxes T, U, V, W, X, Y, Z are kept one above another. Exactly one box is between W and V. Box Z is number 1 from the bottom. Exactly 2 boxes are between U and Y. Exactly 3 boxes are between X and Y. Exactly 2 boxes are between W and T. Box V is somewhere above box T. How many boxes are between X and Y?",
+   "options": [
+    "3",
+    "4",
+    "0",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "From bottom to top: Z, X, U, T, V, Y, W.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Seven boxes T, U, V, W, X, Y, Z are kept one above another. Exactly one box is between W and V. Box Z is number 1 from the bottom. Exactly 2 boxes are between U and Y. Exactly 3 boxes are between X and Y. Exactly 2 boxes are between W and T. Box V is somewhere above box T. Which box is just below X?",
+   "options": [
+    "Z",
+    "Y",
+    "U",
+    "T"
+   ],
+   "correct_index": 0,
+   "explanation": "From bottom to top: Z, X, U, T, V, Y, W.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Seven boxes T, U, V, W, X, Y, Z are kept one above another. Exactly one box is between W and V. Box Z is number 1 from the bottom. Exactly 2 boxes are between U and Y. Exactly 3 boxes are between X and Y. Exactly 2 boxes are between W and T. Box V is somewhere above box T. Which statement is true?",
+   "options": [
+    "V is above X",
+    "V is above Y",
+    "X is above T",
+    "X is above W"
+   ],
+   "correct_index": 0,
+   "explanation": "From bottom to top: Z, X, U, T, V, Y, W.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Six people A, B, C, D, E, F each have an exam on a different day from Monday to Saturday. Exactly one person has the exam between B and A. Exactly 2 people have the exam between D and C. C has the exam on the day just after F. B has the exam on Saturday. Whose exam is the last?",
+   "options": [
+    "B",
+    "F",
+    "D",
+    "E"
+   ],
+   "correct_index": 0,
+   "explanation": "Monday onwards: F, C, E, A, D, B.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Six people A, B, C, D, E, F each have an exam on a different day from Monday to Saturday. Exactly one person has the exam between B and A. Exactly 2 people have the exam between D and C. C has the exam on the day just after F. B has the exam on Saturday. On which day is the exam of C?",
+   "options": [
+    "Tuesday",
+    "Friday",
+    "Wednesday",
+    "Thursday"
+   ],
+   "correct_index": 0,
+   "explanation": "Monday onwards: F, C, E, A, D, B.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Six people A, B, C, D, E, F each have an exam on a different day from Monday to Saturday. Exactly one person has the exam between B and A. Exactly 2 people have the exam between D and C. C has the exam on the day just after F. B has the exam on Saturday. How many people have exams between C and B?",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "Monday onwards: F, C, E, A, D, B.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Six people A, B, C, D, E, F each have an exam on a different day from Monday to Saturday. Exactly one person has the exam between B and A. Exactly 2 people have the exam between D and C. C has the exam on the day just after F. B has the exam on Saturday. Whose exam is on the day just before that of B?",
+   "options": [
+    "D",
+    "F",
+    "C",
+    "E"
+   ],
+   "correct_index": 0,
+   "explanation": "Monday onwards: F, C, E, A, D, B.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Six people A, B, C, D, E, F each have an exam on a different day from Monday to Saturday. Exactly one person has the exam between B and A. Exactly 2 people have the exam between D and C. C has the exam on the day just after F. B has the exam on Saturday. Which statement is true?",
+   "options": [
+    "E is after F",
+    "C is after D",
+    "F is after C",
+    "E is after A"
+   ],
+   "correct_index": 0,
+   "explanation": "Monday onwards: F, C, E, A, D, B.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Five teachers P, Q, R, S, T come to a school from Monday to Friday, one on each day. Each teaches a different subject: Physics, History, English, Botany, Civics. P does not teach History. R comes on the day just before the Physics teacher. P does not teach Physics. S comes on the day just before the English teacher. R comes on the day just after S. The Civics teacher comes on Friday. Exactly one person comes between P and T. P does not teach Botany. The History teacher comes on Monday. Which subject does S teach?",
+   "options": [
+    "History",
+    "Civics",
+    "English",
+    "Botany"
+   ],
+   "correct_index": 0,
+   "explanation": "Monday onwards: S (History), R (English), T (Physics), Q (Botany), P (Civics).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Five teachers P, Q, R, S, T come to a school from Monday to Friday, one on each day. Each teaches a different subject: Physics, History, English, Botany, Civics. P does not teach History. R comes on the day just before the Physics teacher. P does not teach Physics. S comes on the day just before the English teacher. R comes on the day just after S. The Civics teacher comes on Friday. Exactly one person comes between P and T. P does not teach Botany. The History teacher comes on Monday. Who teaches Physics?",
+   "options": [
+    "T",
+    "S",
+    "R",
+    "Q"
+   ],
+   "correct_index": 0,
+   "explanation": "Monday onwards: S (History), R (English), T (Physics), Q (Botany), P (Civics).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Five teachers P, Q, R, S, T come to a school from Monday to Friday, one on each day. Each teaches a different subject: Physics, History, English, Botany, Civics. P does not teach History. R comes on the day just before the Physics teacher. P does not teach Physics. S comes on the day just before the English teacher. R comes on the day just after S. The Civics teacher comes on Friday. Exactly one person comes between P and T. P does not teach Botany. The History teacher comes on Monday. On which day does R come?",
+   "options": [
+    "Tuesday",
+    "Friday",
+    "Monday",
+    "Thursday"
+   ],
+   "correct_index": 0,
+   "explanation": "Monday onwards: S (History), R (English), T (Physics), Q (Botany), P (Civics).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Five teachers P, Q, R, S, T come to a school from Monday to Friday, one on each day. Each teaches a different subject: Physics, History, English, Botany, Civics. P does not teach History. R comes on the day just before the Physics teacher. P does not teach Physics. S comes on the day just before the English teacher. R comes on the day just after S. The Civics teacher comes on Friday. Exactly one person comes between P and T. P does not teach Botany. The History teacher comes on Monday. Who comes on the day just before the Botany teacher?",
+   "options": [
+    "T",
+    "S",
+    "R",
+    "Q"
+   ],
+   "correct_index": 0,
+   "explanation": "Monday onwards: S (History), R (English), T (Physics), Q (Botany), P (Civics).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Five teachers P, Q, R, S, T come to a school from Monday to Friday, one on each day. Each teaches a different subject: Physics, History, English, Botany, Civics. P does not teach History. R comes on the day just before the Physics teacher. P does not teach Physics. S comes on the day just before the English teacher. R comes on the day just after S. The Civics teacher comes on Friday. Exactly one person comes between P and T. P does not teach Botany. The History teacher comes on Monday. Which combination is correct?",
+   "options": [
+    "Q – Botany – Thursday",
+    "P – Physics – Friday",
+    "T – Physics – Monday",
+    "S – Botany – Monday"
+   ],
+   "correct_index": 0,
+   "explanation": "Monday onwards: S (History), R (English), T (Physics), Q (Botany), P (Civics).",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "coding-decoding",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "In a code language: 'new parents write teachers' is 'dir pim hus gam', 'old stories many teachers' is 'rok gam tav wex', 'many children old new' is 'hus rok sel tav', 'many children parents tell' is 'sel bez dir rok'. (Codes may be in any order.) What is the code for 'write'?",
+   "options": [
+    "pim",
+    "rok",
+    "tav",
+    "dir"
+   ],
+   "correct_index": 0,
+   "explanation": "Comparing the sentences: write = pim.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code language: 'new parents write teachers' is 'dir pim hus gam', 'old stories many teachers' is 'rok gam tav wex', 'many children old new' is 'hus rok sel tav', 'many children parents tell' is 'sel bez dir rok'. (Codes may be in any order.) What does 'wex' mean?",
+   "options": [
+    "stories",
+    "new",
+    "old",
+    "write"
+   ],
+   "correct_index": 0,
+   "explanation": "Comparing the sentences: stories = wex.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code language: 'new parents write teachers' is 'dir pim hus gam', 'old stories many teachers' is 'rok gam tav wex', 'many children old new' is 'hus rok sel tav', 'many children parents tell' is 'sel bez dir rok'. (Codes may be in any order.) Which code stands for 'children old'?",
+   "options": [
+    "sel tav",
+    "sel gam",
+    "rok tav",
+    "bez hus"
+   ],
+   "correct_index": 0,
+   "explanation": "Comparing the sentences: children = sel, old = tav.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a code language: 'new parents write teachers' is 'dir pim hus gam', 'old stories many teachers' is 'rok gam tav wex', 'many children old new' is 'hus rok sel tav', 'many children parents tell' is 'sel bez dir rok'. (Codes may be in any order.) What is the code for 'parents'?",
+   "options": [
+    "dir",
+    "tav",
+    "wex",
+    "pim"
+   ],
+   "correct_index": 0,
+   "explanation": "Comparing the sentences: parents = dir.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code language: 'new parents write teachers' is 'dir pim hus gam', 'old stories many teachers' is 'rok gam tav wex', 'many children old new' is 'hus rok sel tav', 'many children parents tell' is 'sel bez dir rok'. (Codes may be in any order.) 'gam rok' stands for which words?",
+   "options": [
+    "teachers many",
+    "teachers tell",
+    "new many",
+    "write stories"
+   ],
+   "correct_index": 0,
+   "explanation": "Comparing the sentences: teachers = gam, many = rok.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a code, FLAME is written as HPDOI. How is FRUIT written in that code?",
+   "options": [
+    "WLXUI",
+    "WLWUI",
+    "WKXUI",
+    "WLXVI"
+   ],
+   "correct_index": 0,
+   "explanation": "Rule: the word is reversed and each letter moves +3. So FRUIT → WLXUI.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code, TRAIN is written as RPYGL. How is HONEY written in that code?",
+   "options": [
+    "FMLCW",
+    "EMLCW",
+    "FNLCW",
+    "FMNCW"
+   ],
+   "correct_index": 0,
+   "explanation": "Rule: -2 to each letter. So HONEY → FMLCW.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code, GRAPE is written as HTDTJ. Which word is written as FCUXM?",
+   "options": [
+    "EARTH",
+    "GARTH",
+    "FARTH",
+    "EAQTH"
+   ],
+   "correct_index": 0,
+   "explanation": "Rule: +1, +2, +3, +4, +5 to the letters in order. So EARTH → FCUXM.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a code, RIVER is written as IREVI. How is BREAD written in that code?",
+   "options": [
+    "YIVZW",
+    "YHVZW",
+    "YIVZV",
+    "ZIVZW"
+   ],
+   "correct_index": 0,
+   "explanation": "Rule: each letter is replaced by the letter at the same place from the end of the alphabet (A ↔ Z). So BREAD → YIVZW.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code, LIGHT is written as OFJEW. How is VOICE written in that code?",
+   "options": [
+    "YLLZH",
+    "YLNZH",
+    "YLLAH",
+    "YLMZH"
+   ],
+   "correct_index": 0,
+   "explanation": "Rule: alternately +3 and −3. So VOICE → YLLZH.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code, CLOUD is written as GPSYH. Which word is written as FVYWL?",
+   "options": [
+    "BRUSH",
+    "BRUUH",
+    "CRUSH",
+    "BRUSJ"
+   ],
+   "correct_index": 0,
+   "explanation": "Rule: +4 to each letter. So BRUSH → FVYWL.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a code, MANGO is written as PHOBN. How is OCEAN written in that code?",
+   "options": [
+    "OBFDP",
+    "OCFDP",
+    "OAFDP",
+    "OBFCP"
+   ],
+   "correct_index": 0,
+   "explanation": "Rule: the word is reversed and each letter moves +1. So OCEAN → OBFDP.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code, TOWEL is written as QLTBI. How is CHAIR written in that code?",
+   "options": [
+    "ZEXFO",
+    "ZEYFO",
+    "ZDXFO",
+    "AEXFO"
+   ],
+   "correct_index": 0,
+   "explanation": "Rule: -3 to each letter. So CHAIR → ZEXFO.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If WATER = 72 and BAD = 10, what is STONE? (A = 1, B = 2, … Z = 26)",
+   "options": [
+    "78",
+    "83",
+    "75",
+    "80"
+   ],
+   "correct_index": 0,
+   "explanation": "Sum of letter positions + number of letters: 73 + 5 = 78.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If PLANT = 126 and BAD = 14, what is GLASS? (A = 1, B = 2, … Z = 26)",
+   "options": [
+    "116",
+    "115",
+    "121",
+    "118"
+   ],
+   "correct_index": 0,
+   "explanation": "Twice the sum of letter positions: 2 × 58 = 116.",
+   "difficulty": "hard"
+  }
+ ]
+}

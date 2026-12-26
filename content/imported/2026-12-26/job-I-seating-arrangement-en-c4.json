@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "reasoning-ability",
+ "topicId": "seating-arrangement",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Eight people A, B, C, D, E, F, G, H sit round a circular table facing away from the centre. A sits second to the left of E. G sits opposite A. A is not a neighbour of F. C sits immediately to the left of H. C and D are neighbours. Who sits immediately to the left of B?",
+   "options": [
+    "A",
+    "E",
+    "C",
+    "G"
+   ],
+   "correct_index": 0,
+   "explanation": "Clockwise order: A, B, E, F, G, D, C, H.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Eight people A, B, C, D, E, F, G, H sit round a circular table facing away from the centre. A sits second to the left of E. G sits opposite A. A is not a neighbour of F. C sits immediately to the left of H. C and D are neighbours. Who sits third to the right of E?",
+   "options": [
+    "D",
+    "A",
+    "B",
+    "F"
+   ],
+   "correct_index": 0,
+   "explanation": "Clockwise order: A, B, E, F, G, D, C, H.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Eight people A, B, C, D, E, F, G, H sit round a circular table facing away from the centre. A sits second to the left of E. G sits opposite A. A is not a neighbour of F. C sits immediately to the left of H. C and D are neighbours. Who sits opposite H?",
+   "options": [
+    "F",
+    "E",
+    "C",
+    "G"
+   ],
+   "correct_index": 0,
+   "explanation": "Clockwise order: A, B, E, F, G, D, C, H.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Eight people A, B, C, D, E, F, G, H sit round a circular table facing away from the centre. A sits second to the left of E. G sits opposite A. A is not a neighbour of F. C sits immediately to the left of H. C and D are neighbours. Counting clockwise from D, how many people sit between D and H?",
+   "options": [
+    "1",
+    "4",
+    "2",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "Clockwise order: A, B, E, F, G, D, C, H.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Eight people A, B, C, D, E, F, G, H sit round a circular table facing away from the centre. A sits second to the left of E. G sits opposite A. A is not a neighbour of F. C sits immediately to the left of H. C and D are neighbours. If G and H exchange places, who sits immediately to the right of G?",
+   "options": [
+    "A",
+    "H",
+    "D",
+    "F"
+   ],
+   "correct_index": 0,
+   "explanation": "Clockwise order: A, B, E, F, G, D, C, H.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Eight people K, L, M, N, O, P, Q, R sit in a row facing north. P sits third from the left end. R sits third to the left of O. M sits immediately to the right of P. K sits at one of the ends. L sits second to the right of N. Who sits at the right end?",
+   "options": [
+    "L",
+    "K",
+    "M",
+    "Q"
+   ],
+   "correct_index": 0,
+   "explanation": "From left to right: K, R, P, M, O, N, Q, L.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Eight people K, L, M, N, O, P, Q, R sit in a row facing north. P sits third from the left end. R sits third to the left of O. M sits immediately to the right of P. K sits at one of the ends. L sits second to the right of N. Who sits third to the right of R?",
+   "options": [
+    "O",
+    "M",
+    "Q",
+    "N"
+   ],
+   "correct_index": 0,
+   "explanation": "From left to right: K, R, P, M, O, N, Q, L.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Eight people K, L, M, N, O, P, Q, R sit in a row facing north. P sits third from the left end. R sits third to the left of O. M sits immediately to the right of P. K sits at one of the ends. L sits second to the right of N. How many people sit between R and N?",
+   "options": [
+    "3",
+    "2",
+    "0",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "From left to right: K, R, P, M, O, N, Q, L.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Eight people K, L, M, N, O, P, Q, R sit in a row facing north. P sits third from the left end. R sits third to the left of O. M sits immediately to the right of P. K sits at one of the ends. L sits second to the right of N. Who are the two neighbours of O?",
+   "options": [
+    "M, N",
+    "R, P",
+    "Q, L",
+    "P, M"
+   ],
+   "correct_index": 0,
+   "explanation": "From left to right: K, R, P, M, O, N, Q, L.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Eight people K, L, M, N, O, P, Q, R sit in a row facing north. P sits third from the left end. R sits third to the left of O. M sits immediately to the right of P. K sits at one of the ends. L sits second to the right of N. If K and P exchange places, who sits immediately to the right of K?",
+   "options": [
+    "M",
+    "L",
+    "O",
+    "Q"
+   ],
+   "correct_index": 0,
+   "explanation": "From left to right: K, R, P, M, O, N, Q, L.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Six people S, T, U, V, W, X sit round a circular table facing the centre. X and U are neighbours. S and V are neighbours. S sits opposite T. X sits immediately to the right of T. Who sits immediately to the left of T?",
+   "options": [
+    "W",
+    "U",
+    "X",
+    "S"
+   ],
+   "correct_index": 0,
+   "explanation": "Clockwise order: S, U, X, T, W, V.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Six people S, T, U, V, W, X sit round a circular table facing the centre. X and U are neighbours. S and V are neighbours. S sits opposite T. X sits immediately to the right of T. Who sits third to the right of U?",
+   "options": [
+    "W",
+    "S",
+    "X",
+    "T"
+   ],
+   "correct_index": 0,
+   "explanation": "Clockwise order: S, U, X, T, W, V.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Six people S, T, U, V, W, X sit round a circular table facing the centre. X and U are neighbours. S and V are neighbours. S sits opposite T. X sits immediately to the right of T. Who sits opposite V?",
+   "options": [
+    "X",
+    "W",
+    "S",
+    "T"
+   ],
+   "correct_index": 0,
+   "explanation": "Clockwise order: S, U, X, T, W, V.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Six people S, T, U, V, W, X sit round a circular table facing the centre. X and U are neighbours. S and V are neighbours. S sits opposite T. X sits immediately to the right of T. Counting clockwise from W, how many people sit between W and S?",
+   "options": [
+    "1",
+    "2",
+    "5",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "Clockwise order: S, U, X, T, W, V.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Six people S, T, U, V, W, X sit round a circular table facing the centre. X and U are neighbours. S and V are neighbours. S sits opposite T. X sits immediately to the right of T. If X and V exchange places, who sits immediately to the right of X?",
+   "options": [
+    "W",
+    "S",
+    "U",
+    "V"
+   ],
+   "correct_index": 0,
+   "explanation": "Clockwise order: S, U, X, T, W, V.",
+   "difficulty": "hard"
+  }
+ ]
+}

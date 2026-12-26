@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "analytical-reasoning-and-puzzles",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Five people A, B, C, D, E sit in a row facing north. A is not a neighbour of B. C sits immediately to the right of D. Exactly three persons are between B and E. D sits third from the left end. Who sits at the right end?",
+   "options": [
+    "B",
+    "E",
+    "D",
+    "A"
+   ],
+   "correct_index": 0,
+   "explanation": "From left to right: E, A, D, C, B.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Five people A, B, C, D, E sit in a row facing north. A is not a neighbour of B. C sits immediately to the right of D. Exactly three persons are between B and E. D sits third from the left end. Who sits third to the right of E?",
+   "options": [
+    "C",
+    "D",
+    "A",
+    "B"
+   ],
+   "correct_index": 0,
+   "explanation": "From left to right: E, A, D, C, B.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Five people A, B, C, D, E sit in a row facing north. A is not a neighbour of B. C sits immediately to the right of D. Exactly three persons are between B and E. D sits third from the left end. How many people sit between A and B?",
+   "options": [
+    "2",
+    "5",
+    "3",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "From left to right: E, A, D, C, B.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Five people A, B, C, D, E sit in a row facing north. A is not a neighbour of B. C sits immediately to the right of D. Exactly three persons are between B and E. D sits third from the left end. Who are the two neighbours of D?",
+   "options": [
+    "A, C",
+    "C, B",
+    "E, A",
+    "A, E"
+   ],
+   "correct_index": 0,
+   "explanation": "From left to right: E, A, D, C, B.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Five people A, B, C, D, E sit in a row facing north. A is not a neighbour of B. C sits immediately to the right of D. Exactly three persons are between B and E. D sits third from the left end. If E and C exchange places, who sits immediately to the right of E?",
+   "options": [
+    "B",
+    "D",
+    "C",
+    "A"
+   ],
+   "correct_index": 0,
+   "explanation": "From left to right: E, A, D, C, B.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Five boxes P, Q, R, S, T are kept one above another. Box T is somewhere above box R. Exactly 2 boxes are between Q and S. Exactly 3 boxes are between S and R. Exactly one box is between Q and T. Which box is at the top?",
+   "options": [
+    "S",
+    "P",
+    "Q",
+    "T"
+   ],
+   "correct_index": 0,
+   "explanation": "From bottom to top: R, Q, P, T, S.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Five boxes P, Q, R, S, T are kept one above another. Box T is somewhere above box R. Exactly 2 boxes are between Q and S. Exactly 3 boxes are between S and R. Exactly one box is between Q and T. What is the position of box T counted from the bottom?",
+   "options": [
+    "4",
+    "1",
+    "3",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "From bottom to top: R, Q, P, T, S.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Five boxes P, Q, R, S, T are kept one above another. Box T is somewhere above box R. Exactly 2 boxes are between Q and S. Exactly 3 boxes are between S and R. Exactly one box is between Q and T. How many boxes are between R and T?",
+   "options": [
+    "2",
+    "5",
+    "3",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "From bottom to top: R, Q, P, T, S.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Five boxes P, Q, R, S, T are kept one above another. Box T is somewhere above box R. Exactly 2 boxes are between Q and S. Exactly 3 boxes are between S and R. Exactly one box is between Q and T. Which box is just below P?",
+   "options": [
+    "Q",
+    "S",
+    "T",
+    "R"
+   ],
+   "correct_index": 0,
+   "explanation": "From bottom to top: R, Q, P, T, S.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Five boxes P, Q, R, S, T are kept one above another. Box T is somewhere above box R. Exactly 2 boxes are between Q and S. Exactly 3 boxes are between S and R. Exactly one box is between Q and T. Which statement is true?",
+   "options": [
+    "Q is above R",
+    "R is above S",
+    "Q is above T",
+    "R is above T"
+   ],
+   "correct_index": 0,
+   "explanation": "From bottom to top: R, Q, P, T, S.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Six people U, V, W, X, Y, Z sit round a circular table facing the centre. U is not a neighbour of Y. Z sits immediately to the left of U. Y sits opposite W. Z sits opposite X. Who sits immediately to the left of V?",
+   "options": [
+    "X",
+    "Y",
+    "U",
+    "Z"
+   ],
+   "correct_index": 0,
+   "explanation": "Clockwise order: U, Z, Y, V, X, W.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Six people U, V, W, X, Y, Z sit round a circular table facing the centre. U is not a neighbour of Y. Z sits immediately to the left of U. Y sits opposite W. Z sits opposite X. Who sits third to the right of Y?",
+   "options": [
+    "W",
+    "X",
+    "U",
+    "Z"
+   ],
+   "correct_index": 0,
+   "explanation": "Clockwise order: U, Z, Y, V, X, W.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Six people U, V, W, X, Y, Z sit round a circular table facing the centre. U is not a neighbour of Y. Z sits immediately to the left of U. Y sits opposite W. Z sits opposite X. Who sits opposite W?",
+   "options": [
+    "Y",
+    "X",
+    "V",
+    "Z"
+   ],
+   "correct_index": 0,
+   "explanation": "Clockwise order: U, Z, Y, V, X, W.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Six people U, V, W, X, Y, Z sit round a circular table facing the centre. U is not a neighbour of Y. Z sits immediately to the left of U. Y sits opposite W. Z sits opposite X. Counting clockwise from Z, how many people sit between Z and X?",
+   "options": [
+    "2",
+    "5",
+    "3",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "Clockwise order: U, Z, Y, V, X, W.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Six people U, V, W, X, Y, Z sit round a circular table facing the centre. U is not a neighbour of Y. Z sits immediately to the left of U. Y sits opposite W. Z sits opposite X. If X and Z exchange places, who sits immediately to the right of X?",
+   "options": [
+    "U",
+    "V",
+    "Y",
+    "W"
+   ],
+   "correct_index": 0,
+   "explanation": "Clockwise order: U, Z, Y, V, X, W.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "reasoning-ability",
+ "topicId": "syllogism",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Statements: All spoons are plates. All roads are spoons. Conclusions: I. Some roads are spoons. II. No plate is a spoon.",
+   "options": [
+    "Only conclusion I follows",
+    "Neither I nor II follows",
+    "Both I and II follow",
+    "Either I or II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "I is true in every possible diagram; II fails in at least one possible diagram.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: No lane is a park. All parks are doctors. Conclusions: I. All lanes are doctors. II. Some parks are doctors.",
+   "options": [
+    "Only conclusion II follows",
+    "Either I or II follows",
+    "Only conclusion I follows",
+    "Both I and II follow"
+   ],
+   "correct_index": 0,
+   "explanation": "I fails in at least one possible diagram; II is true in every possible diagram.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: All players are singers. No star is a player. Conclusions: I. All stars are singers. II. Some singers are stars.",
+   "options": [
+    "Neither I nor II follows",
+    "Both I and II follow",
+    "Only conclusion II follows",
+    "Only conclusion I follows"
+   ],
+   "correct_index": 0,
+   "explanation": "I fails in at least one possible diagram; II fails in at least one possible diagram.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: All lamps are mirrors. All mirrors are boats. Conclusions: I. Some mirrors are boats. II. Some lamps are mirrors.",
+   "options": [
+    "Both I and II follow",
+    "Either I or II follows",
+    "Only conclusion I follows",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "I is true in every possible diagram; II is true in every possible diagram.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: No net is a ship. Some coins are nets. Conclusions: I. Some ships are coins. II. No coin is a ship.",
+   "options": [
+    "Either I or II follows",
+    "Both I and II follow",
+    "Only conclusion II follows",
+    "Only conclusion I follows"
+   ],
+   "correct_index": 0,
+   "explanation": "Neither is certain alone, but in every possible diagram exactly one of the two is true.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: Some notes are purses. All purses are drums. Conclusions: I. Some notes are drums. II. Some drums are not purses.",
+   "options": [
+    "Only conclusion I follows",
+    "Either I or II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "I is true in every possible diagram; II fails in at least one possible diagram.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: Some bells are flutes. Some tables are bells. Conclusions: I. Some tables are flutes. II. Some flutes are bells.",
+   "options": [
+    "Only conclusion II follows",
+    "Only conclusion I follows",
+    "Neither I nor II follows",
+    "Either I or II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "I fails in at least one possible diagram; II is true in every possible diagram.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: All chairs are desks. Some leaves are desks. Conclusions: I. No chair is a leaf. II. All chairs are leaves.",
+   "options": [
+    "Neither I nor II follows",
+    "Only conclusion I follows",
+    "Either I or II follows",
+    "Only conclusion II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "I fails in at least one possible diagram; II fails in at least one possible diagram.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: All roots are fruits. Some roots are shirts. Conclusions: I. Some fruits are shirts. II. Some shirts are roots.",
+   "options": [
+    "Both I and II follow",
+    "Only conclusion I follows",
+    "Only conclusion II follows",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "I is true in every possible diagram; II is true in every possible diagram.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: Some caps are shoes. All cups are shoes. Conclusions: I. Some cups are caps. II. No cup is a cap.",
+   "options": [
+    "Either I or II follows",
+    "Only conclusion II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "Neither is certain alone, but in every possible diagram exactly one of the two is true.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: All roads are spoons. Some roads are lanes. Conclusions: I. Some spoons are roads. II. All spoons are lanes.",
+   "options": [
+    "Only conclusion I follows",
+    "Either I or II follows",
+    "Neither I nor II follows",
+    "Only conclusion II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "I is true in every possible diagram; II fails in at least one possible diagram.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: No doctor is a park. No doctor is a singer. Conclusions: I. Some parks are singers. II. No singer is a doctor.",
+   "options": [
+    "Only conclusion II follows",
+    "Neither I nor II follows",
+    "Only conclusion I follows",
+    "Both I and II follow"
+   ],
+   "correct_index": 0,
+   "explanation": "I fails in at least one possible diagram; II is true in every possible diagram.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: All players are stars. No star is a lamp. Conclusions: I. Some stars are not players. II. No star is a player.",
+   "options": [
+    "Neither I nor II follows",
+    "Only conclusion I follows",
+    "Only conclusion II follows",
+    "Both I and II follow"
+   ],
+   "correct_index": 0,
+   "explanation": "I fails in at least one possible diagram; II fails in at least one possible diagram.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: No mirror is a boat. Some ships are boats. Conclusions: I. No boat is a mirror. II. Some ships are not mirrors.",
+   "options": [
+    "Both I and II follow",
+    "Only conclusion II follows",
+    "Only conclusion I follows",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "I is true in every possible diagram; II is true in every possible diagram.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: Some coins are nets. Some coins are notes. Conclusions: I. No net is a note. II. Some nets are notes.",
+   "options": [
+    "Either I or II follows",
+    "Only conclusion II follows",
+    "Only conclusion I follows",
+    "Both I and II follow"
+   ],
+   "correct_index": 0,
+   "explanation": "Neither is certain alone, but in every possible diagram exactly one of the two is true.",
+   "difficulty": "hard"
+  }
+ ]
+}

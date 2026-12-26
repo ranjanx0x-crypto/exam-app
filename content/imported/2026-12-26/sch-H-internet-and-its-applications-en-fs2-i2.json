@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "information-technology",
+ "topicId": "internet-and-its-applications",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which protocol is used to copy files between a computer and a server?",
+   "options": [
+    "FTP",
+    "SMTP",
+    "POP3",
+    "DNS"
+   ],
+   "correct_index": 0,
+   "explanation": "FTP stands for File Transfer Protocol.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Google and Bing are examples of:",
+   "options": [
+    "search engines",
+    "operating systems",
+    "programming languages",
+    "antivirus software"
+   ],
+   "correct_index": 0,
+   "explanation": "They find web pages that match given words.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The company that gives you access to the Internet is an:",
+   "options": [
+    "ISP",
+    "URL",
+    "IDE",
+    "OTP"
+   ],
+   "correct_index": 0,
+   "explanation": "ISP means Internet Service Provider.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the URL https://www.example.org/docs/a.html, the path of the file is:",
+   "options": [
+    "/docs/a.html",
+    "https",
+    "www.example.org",
+    ".org"
+   ],
+   "correct_index": 0,
+   "explanation": "The part before it gives the protocol and domain name.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Unwanted e-mail sent in bulk is called:",
+   "options": [
+    "spam",
+    "draft",
+    "cookie",
+    "blog"
+   ],
+   "correct_index": 0,
+   "explanation": "Mail services move such messages to a spam folder.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How do BCC and CC differ in an e-mail?",
+   "options": [
+    "CC addresses are visible to all; BCC are not",
+    "BCC is faster",
+    "CC cannot carry files",
+    "BCC works only in offices"
+   ],
+   "correct_index": 0,
+   "explanation": "BCC means blind carbon copy.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many different addresses are possible with a 32-bit IPv4 address?",
+   "options": [
+    "2³²",
+    "32²",
+    "2⁸",
+    "2¹²⁸"
+   ],
+   "correct_index": 0,
+   "explanation": "Each bit has 2 values; 2¹²⁸ is for IPv6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these is NOT a valid IPv4 address?",
+   "options": [
+    "192.168.300.1",
+    "10.0.0.5",
+    "172.16.4.20",
+    "8.8.8.8"
+   ],
+   "correct_index": 0,
+   "explanation": "Each part must lie between 0 and 255.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Storing files on remote servers and using them through the Internet is:",
+   "options": [
+    "cloud storage",
+    "disk formatting",
+    "web hosting only",
+    "offline backup"
+   ],
+   "correct_index": 0,
+   "explanation": "Google Drive and OneDrive are examples.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which domain extension is normally used by Indian government sites?",
+   "options": [
+    ".gov.in",
+    ".com",
+    ".org",
+    ".net"
+   ],
+   "correct_index": 0,
+   "explanation": "Such names are given only to government bodies.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Talking to a person face to face over the Internet with sound and picture is:",
+   "options": [
+    "video conferencing",
+    "e-mailing",
+    "blogging",
+    "browsing"
+   ],
+   "correct_index": 0,
+   "explanation": "It needs a camera, a microphone and a connection.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which protocol lets a mail program download messages from the server?",
+   "options": [
+    "POP3",
+    "HTTP",
+    "SMTP",
+    "Telnet"
+   ],
+   "correct_index": 0,
+   "explanation": "POP3 receives mail while SMTP sends it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A web server and a web browser differ in that the server:",
+   "options": [
+    "stores and sends pages on request",
+    "displays pages to the user",
+    "runs only on phones",
+    "types the web address"
+   ],
+   "correct_index": 0,
+   "explanation": "The browser asks for the page and shows it.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The first page that opens when you visit a website is its:",
+   "options": [
+    "home page",
+    "search page",
+    "index card",
+    "bookmark"
+   ],
+   "correct_index": 0,
+   "explanation": "It usually has links to the other pages.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In Indian banking, the IMPS service is used mainly for:",
+   "options": [
+    "instant bank transfers at any hour",
+    "filing income tax",
+    "opening e-mail accounts",
+    "booking train tickets"
+   ],
+   "correct_index": 0,
+   "explanation": "IMPS is the Immediate Payment Service.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "information-technology",
+ "topicId": "database-fundamentals",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A column of a table in a relational database is called:",
+   "options": [
+    "an attribute",
+    "a tuple",
+    "a domain",
+    "a schema"
+   ],
+   "correct_index": 0,
+   "explanation": "A row is a tuple.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The number of rows in a relation is its:",
+   "options": [
+    "cardinality",
+    "degree",
+    "domain",
+    "key"
+   ],
+   "correct_index": 0,
+   "explanation": "It changes when rows are added or deleted.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "All attributes that could serve as the primary key are called:",
+   "options": [
+    "candidate keys",
+    "foreign keys",
+    "null keys",
+    "duplicate keys"
+   ],
+   "correct_index": 0,
+   "explanation": "One of them is chosen as the primary key.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A person responsible for managing and securing a database is the:",
+   "options": [
+    "database administrator",
+    "end user",
+    "web designer",
+    "data entry clerk"
+   ],
+   "correct_index": 0,
+   "explanation": "The DBA gives access rights and takes backups.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Relation P has degree 3 and cardinality 6; Q has degree 4 and cardinality 5. The degree of P × Q is:",
+   "options": [
+    "7",
+    "12",
+    "30",
+    "11"
+   ],
+   "correct_index": 0,
+   "explanation": "Degrees add (3 + 4) while cardinalities multiply (30).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Data that has been processed to be meaningful is called:",
+   "options": [
+    "information",
+    "redundancy",
+    "metadata",
+    "input"
+   ],
+   "correct_index": 0,
+   "explanation": "Marks are data; the class average is information.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A customer's address is changed in one file but not in another. This problem is:",
+   "options": [
+    "data inconsistency",
+    "data security",
+    "data sharing",
+    "data independence"
+   ],
+   "correct_index": 0,
+   "explanation": "It arises from storing the same data in more than one place.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The relational model stores data in the form of:",
+   "options": [
+    "tables",
+    "trees",
+    "graphs",
+    "pictures"
+   ],
+   "correct_index": 0,
+   "explanation": "The hierarchical model uses trees and the network model graphs.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which operation picks only certain columns of a relation?",
+   "options": [
+    "Projection",
+    "Selection",
+    "Union",
+    "Cartesian product"
+   ],
+   "correct_index": 0,
+   "explanation": "Selection picks rows that satisfy a condition.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which would be the best primary key for a table of all vehicles in Odisha?",
+   "options": [
+    "Registration number",
+    "Colour",
+    "Owner's name",
+    "Year of purchase"
+   ],
+   "correct_index": 0,
+   "explanation": "It is different for every vehicle.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A NULL value in a table means that the value is:",
+   "options": [
+    "unknown or missing",
+    "zero",
+    "a blank space",
+    "negative"
+   ],
+   "correct_index": 0,
+   "explanation": "It is different from both 0 and an empty string.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the tables DEPT(DeptNo, Name) and EMP(EmpNo, Name, DeptNo), the foreign key is:",
+   "options": [
+    "DeptNo in EMP",
+    "DeptNo in DEPT",
+    "EmpNo in EMP",
+    "Name in DEPT"
+   ],
+   "correct_index": 0,
+   "explanation": "It refers to the primary key of DEPT.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which is an example of a database in daily life?",
+   "options": [
+    "Railway reservation records",
+    "A single photograph",
+    "A calculator",
+    "A printer"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a large, organised collection of related data.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Two or more users working on the same database at the same time is called:",
+   "options": [
+    "concurrent access",
+    "data mining",
+    "normalisation",
+    "encryption"
+   ],
+   "correct_index": 0,
+   "explanation": "The DBMS controls it so that updates do not clash.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which rule says that a primary key can never be NULL?",
+   "options": [
+    "Entity integrity",
+    "Referential integrity",
+    "Domain constraint",
+    "Check constraint"
+   ],
+   "correct_index": 0,
+   "explanation": "Otherwise a row could not be identified.",
+   "difficulty": "medium"
+  }
+ ]
+}

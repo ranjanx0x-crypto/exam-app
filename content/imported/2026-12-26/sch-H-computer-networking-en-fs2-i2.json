@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "information-technology",
+ "topicId": "computer-networking",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A network spread over a country or the whole world is a:",
+   "options": [
+    "WAN",
+    "LAN",
+    "PAN",
+    "MAN"
+   ],
+   "correct_index": 0,
+   "explanation": "The Internet is the largest wide area network.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which transmission medium carries data as pulses of light?",
+   "options": [
+    "Optical fibre",
+    "Coaxial cable",
+    "Twisted pair",
+    "Radio wave"
+   ],
+   "correct_index": 0,
+   "explanation": "It is fast and not affected by electrical noise.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a bus topology, failure of the main cable:",
+   "options": [
+    "stops the whole network",
+    "affects one computer only",
+    "has no effect",
+    "increases the speed"
+   ],
+   "correct_index": 0,
+   "explanation": "All nodes share a single backbone.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many direct links are needed to join 6 computers in a full mesh?",
+   "options": [
+    "15",
+    "12",
+    "6",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "n(n − 1)/2 = 6 × 5/2 = 15.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which device converts digital signals to analog and back for a telephone line?",
+   "options": [
+    "Modem",
+    "Hub",
+    "Repeater",
+    "Switch"
+   ],
+   "correct_index": 0,
+   "explanation": "The name comes from modulator–demodulator.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A repeater is used in a network to:",
+   "options": [
+    "regenerate a weak signal",
+    "block viruses",
+    "store web pages",
+    "give IP addresses"
+   ],
+   "correct_index": 0,
+   "explanation": "It lets the signal travel over a longer distance.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How does a switch differ from a hub?",
+   "options": [
+    "It sends data only to the intended device",
+    "It sends data to every device",
+    "It works without power",
+    "It joins only two computers"
+   ],
+   "correct_index": 0,
+   "explanation": "A switch learns MAC addresses; a hub broadcasts to all ports.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Walkie-talkie communication, in which both sides can send but only one at a time, is:",
+   "options": [
+    "half duplex",
+    "full duplex",
+    "simplex",
+    "multiplex"
+   ],
+   "correct_index": 0,
+   "explanation": "A telephone call is full duplex and radio broadcast is simplex.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A 20 MB file is sent over a 40 Mbps link. Taking 1 byte = 8 bits and ignoring overhead, the time needed is:",
+   "options": [
+    "4 seconds",
+    "0.5 second",
+    "2 seconds",
+    "8 seconds"
+   ],
+   "correct_index": 0,
+   "explanation": "160 Mb ÷ 40 Mbps = 4 s.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bluetooth connecting a phone to an earphone forms a:",
+   "options": [
+    "PAN",
+    "MAN",
+    "WAN",
+    "LAN"
+   ],
+   "correct_index": 0,
+   "explanation": "A personal area network covers a few metres around a person.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a client–server network, the server:",
+   "options": [
+    "provides services to other computers",
+    "only receives services",
+    "must have no hard disk",
+    "is the same as every client"
+   ],
+   "correct_index": 0,
+   "explanation": "In a peer-to-peer network, all computers have equal status.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which OSI layer is responsible for end-to-end delivery and error recovery between hosts?",
+   "options": [
+    "Transport",
+    "Physical",
+    "Data link",
+    "Presentation"
+   ],
+   "correct_index": 0,
+   "explanation": "TCP works at this layer.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The amount of data that can be carried in a given time over a link is its:",
+   "options": [
+    "bandwidth",
+    "topology",
+    "protocol",
+    "address"
+   ],
+   "correct_index": 0,
+   "explanation": "It is usually measured in bits per second.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A set of rules that computers follow to exchange data is a:",
+   "options": [
+    "protocol",
+    "topology",
+    "gateway",
+    "packet"
+   ],
+   "correct_index": 0,
+   "explanation": "TCP/IP, HTTP and FTP are examples.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A device that joins two networks using different protocols is a:",
+   "options": [
+    "gateway",
+    "hub",
+    "repeater",
+    "network card"
+   ],
+   "correct_index": 0,
+   "explanation": "It translates between the two sets of rules.",
+   "difficulty": "medium"
+  }
+ ]
+}

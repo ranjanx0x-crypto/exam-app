@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "information-technology",
+ "topicId": "internet-and-its-applications",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "କମ୍ପ୍ୟୁଟର ଓ ସର୍ଭର ମଧ୍ୟରେ ଫାଇଲ୍ କପି ପାଇଁ କେଉଁ ପ୍ରୋଟୋକଲ୍?",
+   "options": [
+    "FTP",
+    "SMTP",
+    "POP3",
+    "DNS"
+   ],
+   "correct_index": 0,
+   "explanation": "FTP ଅର୍ଥ File Transfer Protocol।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Google ଓ Bing କାହାର ଉଦାହରଣ?",
+   "options": [
+    "ସର୍ଚ୍ଚ ଇଞ୍ଜିନ୍",
+    "ଅପରେଟିଂ ସିଷ୍ଟମ",
+    "ପ୍ରୋଗ୍ରାମିଂ ଭାଷା",
+    "ଆଣ୍ଟିଭାଇରସ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ଦିଆଯାଇଥିବା ଶବ୍ଦ ସହ ମେଳ ଖାଉଥିବା ପେଜ୍ ଖୋଜେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଆପଣଙ୍କୁ ଇଣ୍ଟରନେଟ୍ ସୁବିଧା ଦେଉଥିବା କମ୍ପାନୀ:",
+   "options": [
+    "ISP",
+    "URL",
+    "IDE",
+    "OTP"
+   ],
+   "correct_index": 0,
+   "explanation": "ISP ଅର୍ଥ Internet Service Provider।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "URL https://www.example.org/docs/a.html ରେ ଫାଇଲର ପାଥ୍:",
+   "options": [
+    "/docs/a.html",
+    "https",
+    "www.example.org",
+    ".org"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ପୂର୍ବରୁ ପ୍ରୋଟୋକଲ୍ ଓ ଡୋମେନ୍ ନାମ ଥାଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଅଯାଚିତ ବହୁଳ ଇ-ମେଲକୁ କୁହାଯାଏ:",
+   "options": [
+    "ସ୍ପାମ୍",
+    "ଡ୍ରାଫ୍ଟ",
+    "କୁକି",
+    "ବ୍ଲଗ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ମେଲ୍ ସେବା ଏହାକୁ ସ୍ପାମ୍ ଫୋଲ୍ଡରକୁ ପଠାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଇ-ମେଲରେ CC ଓ BCC ର ପାର୍ଥକ୍ୟ:",
+   "options": [
+    "CC ଠିକଣା ସମସ୍ତେ ଦେଖନ୍ତି; BCC ନୁହେଁ",
+    "BCC ଅଧିକ ଦ୍ରୁତ",
+    "CC ଫାଇଲ୍ ପଠାଇପାରେ ନାହିଁ",
+    "BCC କେବଳ ଅଫିସରେ ଚାଲେ"
+   ],
+   "correct_index": 0,
+   "explanation": "BCC ଅର୍ଥ blind carbon copy।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "32-ବିଟ୍ IPv4 ଠିକଣାରେ କେତୋଟି ଭିନ୍ନ ଠିକଣା ସମ୍ଭବ?",
+   "options": [
+    "2³²",
+    "32²",
+    "2⁸",
+    "2¹²⁸"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତି ବିଟ୍‌ର 2 ମୂଲ୍ୟ; 2¹²⁸ IPv6 ପାଇଁ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କେଉଁଟି ବୈଧ IPv4 ଠିକଣା ନୁହେଁ?",
+   "options": [
+    "192.168.300.1",
+    "10.0.0.5",
+    "172.16.4.20",
+    "8.8.8.8"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତି ଅଂଶ 0 ରୁ 255 ମଧ୍ୟରେ ହେବା ଦରକାର।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଦୂର ସର୍ଭରରେ ଫାଇଲ୍ ରଖି ଇଣ୍ଟରନେଟ୍ ଦେଇ ବ୍ୟବହାର କରିବା:",
+   "options": [
+    "କ୍ଲାଉଡ୍ ଷ୍ଟୋରେଜ୍",
+    "ଡିସ୍କ ଫର୍ମାଟିଂ",
+    "କେବଳ ୱେବ୍ ହୋଷ୍ଟିଂ",
+    "ଅଫଲାଇନ୍ ବ୍ୟାକଅପ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "Google Drive ଓ OneDrive ଏହାର ଉଦାହରଣ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଭାରତ ସରକାରଙ୍କ ସାଇଟ୍ ସାଧାରଣତଃ କେଉଁ ଡୋମେନ୍ ବ୍ୟବହାର କରେ?",
+   "options": [
+    ".gov.in",
+    ".com",
+    ".org",
+    ".net"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହି ନାମ କେବଳ ସରକାରୀ ସଂସ୍ଥାକୁ ଦିଆଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଇଣ୍ଟରନେଟ୍‌ରେ ଶବ୍ଦ ଓ ଚିତ୍ର ସହ ସାମ୍ନାସାମ୍ନି କଥାବାର୍ତ୍ତା:",
+   "options": [
+    "ଭିଡିଓ କନଫରେନ୍ସିଂ",
+    "ଇ-ମେଲିଂ",
+    "ବ୍ଲଗିଂ",
+    "ବ୍ରାଉଜିଂ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏଥିପାଇଁ କ୍ୟାମେରା, ମାଇକ୍ ଓ ସଂଯୋଗ ଦରକାର।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ମେଲ୍ ପ୍ରୋଗ୍ରାମ୍ କେଉଁ ପ୍ରୋଟୋକଲ୍‌ରେ ସର୍ଭରରୁ ବାର୍ତ୍ତା ଡାଉନଲୋଡ୍ କରେ?",
+   "options": [
+    "POP3",
+    "HTTP",
+    "SMTP",
+    "Telnet"
+   ],
+   "correct_index": 0,
+   "explanation": "POP3 ମେଲ୍ ଗ୍ରହଣ କରେ, SMTP ପଠାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ୱେବ୍ ସର୍ଭର ଓ ବ୍ରାଉଜରର ପାର୍ଥକ୍ୟ, ସର୍ଭର:",
+   "options": [
+    "ଅନୁରୋଧରେ ପେଜ୍ ରଖି ପଠାଏ",
+    "ବ୍ୟବହାରକାରୀଙ୍କୁ ପେଜ୍ ଦେଖାଏ",
+    "କେବଳ ଫୋନ୍‌ରେ ଚାଲେ",
+    "ୱେବ୍ ଠିକଣା ଟାଇପ୍ କରେ"
+   ],
+   "correct_index": 0,
+   "explanation": "ବ୍ରାଉଜର ପେଜ୍ ମାଗି ଦେଖାଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ୱେବସାଇଟ୍ ଖୋଲିଲେ ପ୍ରଥମେ ଆସୁଥିବା ପେଜ୍:",
+   "options": [
+    "ହୋମ୍ ପେଜ୍",
+    "ସର୍ଚ୍ଚ ପେଜ୍",
+    "ଇଣ୍ଡେକ୍ସ କାର୍ଡ",
+    "ବୁକମାର୍କ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏଥିରେ ସାଧାରଣତଃ ଅନ୍ୟ ପେଜର ଲିଙ୍କ୍ ଥାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "IMPS ସେବା ମୁଖ୍ୟତଃ କ'ଣ ପାଇଁ?",
+   "options": [
+    "ଯେକୌଣସି ସମୟରେ ତୁରନ୍ତ ବ୍ୟାଙ୍କ ହସ୍ତାନ୍ତର",
+    "ଆୟକର ଦାଖଲ",
+    "ଇ-ମେଲ୍ ଖାତା ଖୋଲିବା",
+    "ଟ୍ରେନ୍ ଟିକେଟ୍ ବୁକିଂ"
+   ],
+   "correct_index": 0,
+   "explanation": "IMPS ଅର୍ଥ Immediate Payment Service।",
+   "difficulty": "medium"
+  }
+ ]
+}

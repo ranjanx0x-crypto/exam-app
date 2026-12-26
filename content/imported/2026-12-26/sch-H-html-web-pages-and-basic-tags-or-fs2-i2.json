@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "information-technology",
+ "topicId": "html-web-pages-and-basic-tags",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "HTML ର ପୂର୍ଣ୍ଣ ରୂପ:",
+   "options": [
+    "HyperText Markup Language",
+    "HighText Machine Language",
+    "HyperText Making Links",
+    "Home Tool Markup Language"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ୱେବ୍ ପେଜର ଗଠନ ବର୍ଣ୍ଣନା କରେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଦର୍ଶକ ବ୍ରାଉଜରରେ ଦେଖୁଥିବା ବିଷୟ କେଉଁ ଟ୍ୟାଗ୍ ଭିତରେ?",
+   "options": [
+    "<body>",
+    "<head>",
+    "<meta>",
+    "<title>"
+   ],
+   "correct_index": 0,
+   "explanation": "head ରେ ପେଜ୍ ବିଷୟରେ ସୂଚନା ଥାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ନୂଆ ଅନୁଚ୍ଛେଦ ପାଇଁ କେଉଁ ଟ୍ୟାଗ୍?",
+   "options": [
+    "<p>",
+    "<pre>",
+    "<br>",
+    "<hr>"
+   ],
+   "correct_index": 0,
+   "explanation": "<br> କେବଳ ଧାଡ଼ି ଭାଙ୍ଗେ, <hr> ରେଖା ଟାଣେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ବୁଲେଟ୍ ତାଲିକା ପାଇଁ କେଉଁ ଟ୍ୟାଗ୍?",
+   "options": [
+    "<ul>",
+    "<ol>",
+    "<dl>",
+    "<li>"
+   ],
+   "correct_index": 0,
+   "explanation": "ଭିତରର ପ୍ରତି ଦଫା <li> ବ୍ୟବହାର କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'Home' ଶବ୍ଦକୁ index.html ସହ ଠିକ୍ ଯୋଡ଼ୁଥିବା କୋଡ୍:",
+   "options": [
+    "<a href=\"index.html\">Home</a>",
+    "<a src=\"index.html\">Home</a>",
+    "<link>index.html</link>",
+    "<a href=\"Home\">index.html</a>"
+   ],
+   "correct_index": 0,
+   "explanation": "href ଠିକଣା ଦିଏ; ଟ୍ୟାଗ୍ ମଝିର ପାଠ୍ୟ ଦେଖାଯାଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଇମେଜ୍ ଟ୍ୟାଗରେ ଛବିର ଠିକଣା କିଏ ଦିଏ?",
+   "options": [
+    "src",
+    "alt",
+    "href",
+    "width"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉଦାହରଣ: <img src=\"sun.png\" alt=\"Sun\">।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଟେବୁଲରେ ଧାଡ଼ି ପାଇଁ ଟ୍ୟାଗ୍:",
+   "options": [
+    "<tr>",
+    "<td>",
+    "<th>",
+    "<table>"
+   ],
+   "correct_index": 0,
+   "explanation": "<td> ଧାଡ଼ି ଭିତରର ତଥ୍ୟ ସେଲ୍।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଟେବୁଲରେ 3 <tr>, ପ୍ରତ୍ୟେକରେ 4 <td>, କୌଣସି ମର୍ଜ୍ ନାହିଁ। ତଥ୍ୟ ସେଲ୍ ସଂଖ୍ୟା:",
+   "options": [
+    "12",
+    "7",
+    "4",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "3 ଧାଡ଼ି × 4 ସେଲ୍।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "HTML ରେ ଶୀର୍ଷକର କେତୋଟି ସ୍ତର ଅଛି?",
+   "options": [
+    "6",
+    "3",
+    "5",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "<h1> ରୁ <h6>, ବଡ଼ରୁ ଛୋଟ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁ ଟ୍ୟାଗ୍ ଯୋଡ଼ି ଠିକ୍ ଭାବେ ନେଷ୍ଟେଡ୍?",
+   "options": [
+    "<b><i>Hi</i></b>",
+    "<b><i>Hi</b></i>",
+    "<i><b>Hi</i></b>",
+    "<b>Hi<i></b></i>"
+   ],
+   "correct_index": 0,
+   "explanation": "ଶେଷରେ ଖୋଲାଯାଇଥିବା ଟ୍ୟାଗ୍ ପ୍ରଥମେ ବନ୍ଦ ହେବ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "2 ଉପରେ ଥାଇ x² ଦେଖାଉଥିବା ମାର୍କଅପ୍:",
+   "options": [
+    "x<sup>2</sup>",
+    "x<sub>2</sub>",
+    "x<up>2</up>",
+    "x<small>2</small>"
+   ],
+   "correct_index": 0,
+   "explanation": "sup ଉପରଲେଖା, sub ତଳଲେଖା।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଟାଇପ୍ କରାଯାଇଥିବା ଅକ୍ଷର ଲୁଚାଉଥିବା input ଟାଇପ୍:",
+   "options": [
+    "password",
+    "text",
+    "hidden",
+    "checkbox"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅକ୍ଷର ବଦଳରେ ବିନ୍ଦୁ ବା ତାରା ଦେଖାଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଫର୍ମରେ ଏକାଠି ଅନେକ ସଉକ ବାଛିବାକୁ ହେଲେ ଉପଯୁକ୍ତ input ଟାଇପ୍:",
+   "options": [
+    "checkbox",
+    "radio",
+    "submit",
+    "password"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏକ ଗୋଷ୍ଠୀର radio ରେ ଗୋଟିଏ ହିଁ ବାଛିହୁଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "HTML ରେ <!-- text --> ଭାବେ ଲେଖା ଟିପ୍ପଣୀ:",
+   "options": [
+    "ବ୍ରାଉଜର ନ ଦେଖାଉଥିବା କମେଣ୍ଟ",
+    "ଶୀର୍ଷକ",
+    "ଲିଙ୍କ୍",
+    "ତ୍ରୁଟି"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ସୋର୍ସ କୋଡ୍ ପଢ଼ୁଥିବା ଲୋକଙ୍କୁ ସାହାଯ୍ୟ କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "HTML ପେଜର ରଙ୍ଗ ଓ ଲେଆଉଟ୍ ପାଇଁ ମୁଖ୍ୟତଃ କେଉଁ ଭାଷା?",
+   "options": [
+    "CSS",
+    "SQL",
+    "Java",
+    "C"
+   ],
+   "correct_index": 0,
+   "explanation": "CSS ଶୈଳୀକୁ ବିଷୟରୁ ଅଲଗା ରଖେ।",
+   "difficulty": "medium"
+  }
+ ]
+}

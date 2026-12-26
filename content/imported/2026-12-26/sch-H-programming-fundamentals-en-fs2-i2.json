@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "information-technology",
+ "topicId": "programming-fundamentals",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A step-by-step method for solving a problem is called:",
+   "options": [
+    "an algorithm",
+    "a compiler",
+    "a variable",
+    "a browser"
+   ],
+   "correct_index": 0,
+   "explanation": "A flowchart shows the same steps in pictures.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In Java, which keyword is used to create an object?",
+   "options": [
+    "new",
+    "this",
+    "class",
+    "void"
+   ],
+   "correct_index": 0,
+   "explanation": "For example: Student s = new Student();",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In Java, what is printed by System.out.println(10 + 20 + \"A\" + 5 + 5);?",
+   "options": [
+    "30A55",
+    "1020A55",
+    "30A10",
+    "1020A10"
+   ],
+   "correct_index": 0,
+   "explanation": "Numbers are added before the string; after it, everything is joined as text.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The method where execution of a Java application starts is:",
+   "options": [
+    "main()",
+    "start()",
+    "run()",
+    "init()"
+   ],
+   "correct_index": 0,
+   "explanation": "Its header is public static void main(String[] args).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which data type stores only true or false in Java?",
+   "options": [
+    "boolean",
+    "char",
+    "int",
+    "String"
+   ],
+   "correct_index": 0,
+   "explanation": "It is used in conditions.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the output of: int n = 4, f = 1; while (n > 0) { f = f * n; n--; } System.out.print(f);?",
+   "options": [
+    "24",
+    "10",
+    "16",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "f becomes 4, 12, 24 and 24, which is 4!.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A mistake in the grammar of a programming language, such as a missing semicolon, is a:",
+   "options": [
+    "syntax error",
+    "logical error",
+    "runtime error",
+    "rounding error"
+   ],
+   "correct_index": 0,
+   "explanation": "The compiler reports it before the program runs.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Dividing an integer by zero in a running Java program causes:",
+   "options": [
+    "an ArithmeticException",
+    "a syntax error",
+    "the answer 0",
+    "an infinite loop"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a runtime error, which try–catch can handle.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A class that gets the properties of another class shows:",
+   "options": [
+    "inheritance",
+    "encapsulation",
+    "compilation",
+    "iteration"
+   ],
+   "correct_index": 0,
+   "explanation": "In Java the keyword is extends.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many times is \"Hi\" printed? for(int i=0;i<3;i++) for(int j=0;j<=i;j++) System.out.print(\"Hi\");",
+   "options": [
+    "6",
+    "9",
+    "3",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "The inner loop runs 1, 2 and 3 times.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which operator gives the remainder of a division in Java?",
+   "options": [
+    "%",
+    "/",
+    "&",
+    "^"
+   ],
+   "correct_index": 0,
+   "explanation": "For example, 17 % 5 is 2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In Java, a constant variable is declared with the keyword:",
+   "options": [
+    "final",
+    "const",
+    "static",
+    "fixed"
+   ],
+   "correct_index": 0,
+   "explanation": "A final variable cannot be given a new value.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The oval symbol in a flowchart shows:",
+   "options": [
+    "start or stop",
+    "input or output",
+    "a decision",
+    "a process"
+   ],
+   "correct_index": 0,
+   "explanation": "Input and output use a parallelogram.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "For int[] a = {5, 8, 2, 9}; the value of a[1] + a[a.length - 1] is:",
+   "options": [
+    "17",
+    "14",
+    "10",
+    "11"
+   ],
+   "correct_index": 0,
+   "explanation": "Index starts at 0: a[1] = 8 and a[3] = 9.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Having several methods with the same name but different parameters in one class is:",
+   "options": [
+    "method overloading",
+    "method overriding",
+    "inheritance",
+    "recursion"
+   ],
+   "correct_index": 0,
+   "explanation": "Overriding redefines a parent's method in a child class.",
+   "difficulty": "medium"
+  }
+ ]
+}

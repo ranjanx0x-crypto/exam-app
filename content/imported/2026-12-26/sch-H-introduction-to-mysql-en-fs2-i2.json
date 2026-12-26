@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "information-technology",
+ "topicId": "introduction-to-mysql",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "SQL stands for:",
+   "options": [
+    "Structured Query Language",
+    "Simple Query Logic",
+    "System Question Language",
+    "Sorted Query List"
+   ],
+   "correct_index": 0,
+   "explanation": "It is used to create and query databases.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which command makes a database named school the current one?",
+   "options": [
+    "USE school;",
+    "OPEN school;",
+    "SELECT school;",
+    "SHOW school;"
+   ],
+   "correct_index": 0,
+   "explanation": "Later commands then apply to that database.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is a DML command?",
+   "options": [
+    "INSERT",
+    "CREATE",
+    "ALTER",
+    "DROP"
+   ],
+   "correct_index": 0,
+   "explanation": "INSERT, UPDATE and DELETE work on the data; the others change structure.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which pattern finds names whose second letter is 'a'?",
+   "options": [
+    "LIKE '_a%'",
+    "LIKE '%a%'",
+    "LIKE 'a_%'",
+    "LIKE '%a_'"
+   ],
+   "correct_index": 0,
+   "explanation": "An underscore stands for exactly one character.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which command removes a table together with its structure?",
+   "options": [
+    "DROP TABLE",
+    "DELETE FROM",
+    "REMOVE TABLE",
+    "UPDATE"
+   ],
+   "correct_index": 0,
+   "explanation": "DELETE removes only rows.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Marks in a column are 40, 55, 70 and 35. SELECT MAX(marks) - MIN(marks) returns:",
+   "options": [
+    "35",
+    "30",
+    "105",
+    "70"
+   ],
+   "correct_index": 0,
+   "explanation": "70 − 35 = 35.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ORDER BY marks DESC lists the rows with marks from:",
+   "options": [
+    "highest to lowest",
+    "lowest to highest",
+    "A to Z",
+    "oldest to newest"
+   ],
+   "correct_index": 0,
+   "explanation": "The default order is ascending (ASC).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which condition selects students of either Puri or Cuttack?",
+   "options": [
+    "city IN ('Puri', 'Cuttack')",
+    "city = 'Puri' AND city = 'Cuttack'",
+    "city BETWEEN 'Puri'",
+    "city NOT IN ('Puri')"
+   ],
+   "correct_index": 0,
+   "explanation": "IN matches any value in the list; AND could never be true here.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which data type is suitable for a date of birth?",
+   "options": [
+    "DATE",
+    "INT",
+    "CHAR(1)",
+    "FLOAT"
+   ],
+   "correct_index": 0,
+   "explanation": "MySQL stores it in the form YYYY-MM-DD.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What does SELECT LENGTH('Odisha') * 2; return?",
+   "options": [
+    "12",
+    "6",
+    "8",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "The word has 6 letters.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which query counts the students in each class?",
+   "options": [
+    "SELECT class, COUNT(*) FROM stu GROUP BY class;",
+    "SELECT COUNT(class) FROM stu;",
+    "SELECT class FROM stu ORDER BY class;",
+    "SELECT SUM(class) FROM stu;"
+   ],
+   "correct_index": 0,
+   "explanation": "GROUP BY makes one group per class.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table A has 6 rows and table B has 4 rows. SELECT * FROM A, B; without a condition returns how many rows?",
+   "options": [
+    "24",
+    "10",
+    "6",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "It forms the Cartesian product, 6 × 4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which constraint does not allow an empty value in a column?",
+   "options": [
+    "NOT NULL",
+    "DEFAULT",
+    "CHECK",
+    "UNIQUE"
+   ],
+   "correct_index": 0,
+   "explanation": "UNIQUE stops repetition but permits NULL in MySQL.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which statement adds a record to the table stu(roll, name)?",
+   "options": [
+    "INSERT INTO stu VALUES (5, 'Mita');",
+    "ADD INTO stu (5, 'Mita');",
+    "UPDATE stu VALUES (5, 'Mita');",
+    "INSERT stu = (5, 'Mita');"
+   ],
+   "correct_index": 0,
+   "explanation": "Text values are written inside quotes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which command lists all tables in the current database?",
+   "options": [
+    "SHOW TABLES;",
+    "LIST TABLES;",
+    "DESC TABLES;",
+    "SELECT TABLES;"
+   ],
+   "correct_index": 0,
+   "explanation": "SHOW DATABASES lists the databases.",
+   "difficulty": "medium"
+  }
+ ]
+}

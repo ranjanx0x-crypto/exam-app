@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "information-technology",
+ "topicId": "html-web-pages-and-basic-tags",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "HTML stands for:",
+   "options": [
+    "HyperText Markup Language",
+    "HighText Machine Language",
+    "HyperText Making Links",
+    "Home Tool Markup Language"
+   ],
+   "correct_index": 0,
+   "explanation": "It describes the structure of a web page.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Content that a visitor sees in the browser window is placed inside:",
+   "options": [
+    "<body>",
+    "<head>",
+    "<meta>",
+    "<title>"
+   ],
+   "correct_index": 0,
+   "explanation": "The head holds information about the page.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which tag begins a new paragraph?",
+   "options": [
+    "<p>",
+    "<pre>",
+    "<br>",
+    "<hr>"
+   ],
+   "correct_index": 0,
+   "explanation": "<br> only breaks a line and <hr> draws a line.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which tag creates a bulleted list?",
+   "options": [
+    "<ul>",
+    "<ol>",
+    "<dl>",
+    "<li>"
+   ],
+   "correct_index": 0,
+   "explanation": "Each item inside it uses <li>.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which code correctly links the word 'Home' to index.html?",
+   "options": [
+    "<a href=\"index.html\">Home</a>",
+    "<a src=\"index.html\">Home</a>",
+    "<link>index.html</link>",
+    "<a href=\"Home\">index.html</a>"
+   ],
+   "correct_index": 0,
+   "explanation": "The href attribute gives the address; the text between the tags is shown.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In an image tag, the address of the picture is given by:",
+   "options": [
+    "src",
+    "alt",
+    "href",
+    "width"
+   ],
+   "correct_index": 0,
+   "explanation": "For example, <img src=\"sun.png\" alt=\"Sun\">.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which tag defines a row in a table?",
+   "options": [
+    "<tr>",
+    "<td>",
+    "<th>",
+    "<table>"
+   ],
+   "correct_index": 0,
+   "explanation": "<td> is a data cell inside the row.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A table has 3 <tr> tags, each with 4 <td> tags and no merging. The number of data cells is:",
+   "options": [
+    "12",
+    "7",
+    "4",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "3 rows × 4 cells.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many levels of headings does HTML have?",
+   "options": [
+    "6",
+    "3",
+    "5",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "They run from <h1> to <h6>, largest to smallest.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which pair of tags is correctly nested?",
+   "options": [
+    "<b><i>Hi</i></b>",
+    "<b><i>Hi</b></i>",
+    "<i><b>Hi</i></b>",
+    "<b>Hi<i></b></i>"
+   ],
+   "correct_index": 0,
+   "explanation": "The tag opened last must be closed first.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which markup shows x² with 2 raised?",
+   "options": [
+    "x<sup>2</sup>",
+    "x<sub>2</sub>",
+    "x<up>2</up>",
+    "x<small>2</small>"
+   ],
+   "correct_index": 0,
+   "explanation": "sup is superscript and sub is subscript.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which input type hides the characters typed by the user?",
+   "options": [
+    "password",
+    "text",
+    "hidden",
+    "checkbox"
+   ],
+   "correct_index": 0,
+   "explanation": "Dots or stars appear in place of the characters.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A form should let a user choose several hobbies at once. The best input type is:",
+   "options": [
+    "checkbox",
+    "radio",
+    "submit",
+    "password"
+   ],
+   "correct_index": 0,
+   "explanation": "Radio buttons in one group allow a single choice.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Notes written as <!-- text --> in HTML are:",
+   "options": [
+    "comments not shown by the browser",
+    "headings",
+    "links",
+    "errors"
+   ],
+   "correct_index": 0,
+   "explanation": "They help people who read the source code.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which language is mainly used to set colours and layout of an HTML page?",
+   "options": [
+    "CSS",
+    "SQL",
+    "Java",
+    "C"
+   ],
+   "correct_index": 0,
+   "explanation": "CSS keeps the style separate from the content.",
+   "difficulty": "medium"
+  }
+ ]
+}

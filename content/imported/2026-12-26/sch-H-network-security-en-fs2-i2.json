@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "information-technology",
+ "topicId": "network-security",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Software that detects and removes harmful programs is:",
+   "options": [
+    "antivirus",
+    "browser",
+    "compiler",
+    "spreadsheet"
+   ],
+   "correct_index": 0,
+   "explanation": "It must be updated often to know new threats.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Changing readable data into a coded form is called:",
+   "options": [
+    "encryption",
+    "compression",
+    "decryption",
+    "formatting"
+   ],
+   "correct_index": 0,
+   "explanation": "The coded text is called cipher text.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which password is the strongest?",
+   "options": [
+    "t7#Lq!92vR",
+    "password123",
+    "01012008",
+    "qwerty"
+   ],
+   "correct_index": 0,
+   "explanation": "It is long and mixes letters, digits and symbols with no pattern.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the Caesar cipher with a shift of 3, the word DOG becomes:",
+   "options": [
+    "GRJ",
+    "ALD",
+    "GRI",
+    "FQI"
+   ],
+   "correct_index": 0,
+   "explanation": "D→G, O→R and G→J.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "RSA is an example of:",
+   "options": [
+    "asymmetric (public key) encryption",
+    "symmetric key encryption",
+    "a hash function",
+    "a firewall"
+   ],
+   "correct_index": 0,
+   "explanation": "It uses one key to lock and a different key to unlock.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A virus differs from a worm because a virus:",
+   "options": [
+    "needs a host file to spread",
+    "spreads by itself",
+    "is always harmless",
+    "is a kind of hardware"
+   ],
+   "correct_index": 0,
+   "explanation": "It runs when the infected file is opened.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Trying every possible password until one works is a:",
+   "options": [
+    "brute force attack",
+    "phishing attack",
+    "denial of service",
+    "spam attack"
+   ],
+   "correct_index": 0,
+   "explanation": "Limiting login attempts helps stop it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A 4-digit PIN allows how many different combinations?",
+   "options": [
+    "10,000",
+    "9,999",
+    "5,040",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "10⁴ = 10,000, from 0000 to 9999.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which is the safest action when an unknown mail asks you to open an attachment?",
+   "options": [
+    "Do not open it; delete or report it",
+    "Open it quickly",
+    "Forward it to friends",
+    "Reply with your password"
+   ],
+   "correct_index": 0,
+   "explanation": "Attachments are a common way to spread malware.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Confidentiality in information security means that data is:",
+   "options": [
+    "seen only by authorised persons",
+    "always available",
+    "never changed",
+    "stored on paper"
+   ],
+   "correct_index": 0,
+   "explanation": "Keeping data unaltered is integrity.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Programs that secretly collect a user's information and send it out are:",
+   "options": [
+    "spyware",
+    "freeware",
+    "firmware",
+    "shareware"
+   ],
+   "correct_index": 0,
+   "explanation": "A keylogger is one kind of spyware.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A VPN protects a user on public Wi-Fi mainly by:",
+   "options": [
+    "sending data through an encrypted tunnel",
+    "removing viruses from files",
+    "making the battery last longer",
+    "blocking all websites"
+   ],
+   "correct_index": 0,
+   "explanation": "Others on the network cannot read the traffic.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A person who tests a system's security with the owner's permission is:",
+   "options": [
+    "an ethical hacker",
+    "a cracker",
+    "a spammer",
+    "a phisher"
+   ],
+   "correct_index": 0,
+   "explanation": "The aim is to find and repair weak points.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fingerprint and face recognition are examples of:",
+   "options": [
+    "biometric authentication",
+    "data encryption",
+    "network topology",
+    "file compression"
+   ],
+   "correct_index": 0,
+   "explanation": "They use something the user is, not something he knows.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Regularly saving a second copy of important files protects against:",
+   "options": [
+    "loss of data",
+    "slow typing",
+    "high electricity use",
+    "screen damage"
+   ],
+   "correct_index": 0,
+   "explanation": "A backup can be restored after a crash or ransomware attack.",
+   "difficulty": "easy"
+  }
+ ]
+}

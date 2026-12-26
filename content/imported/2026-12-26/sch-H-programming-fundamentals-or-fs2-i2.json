@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "information-technology",
+ "topicId": "programming-fundamentals",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ସମସ୍ୟା ସମାଧାନର ପଦକ୍ଷେପ-କ୍ରମ ପଦ୍ଧତି:",
+   "options": [
+    "ଆଲଗୋରିଦମ୍",
+    "କମ୍ପାଇଲର",
+    "ଭେରିଏବଲ୍",
+    "ବ୍ରାଉଜର"
+   ],
+   "correct_index": 0,
+   "explanation": "ଫ୍ଲୋଚାର୍ଟ ସେହି ପଦକ୍ଷେପକୁ ଚିତ୍ରରେ ଦେଖାଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Java ରେ ଅବଜେକ୍ଟ ତିଆରି ପାଇଁ କେଉଁ କିୱାର୍ଡ?",
+   "options": [
+    "new",
+    "this",
+    "class",
+    "void"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉଦାହରଣ: Student s = new Student();",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Java ରେ System.out.println(10 + 20 + \"A\" + 5 + 5); କ'ଣ ଛାପେ?",
+   "options": [
+    "30A55",
+    "1020A55",
+    "30A10",
+    "1020A10"
+   ],
+   "correct_index": 0,
+   "explanation": "ଷ୍ଟ୍ରିଙ୍ଗ୍ ପୂର୍ବରୁ ସଂଖ୍ୟା ଯୋଗ ହୁଏ; ପରେ ସବୁ ପାଠ୍ୟ ଭାବେ ଯୋଡ଼ାଯାଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Java ଆପ୍ଲିକେସନ୍ କେଉଁ ମେଥଡରୁ ଆରମ୍ଭ ହୁଏ?",
+   "options": [
+    "main()",
+    "start()",
+    "run()",
+    "init()"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହାର ହେଡର୍ public static void main(String[] args)।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Java ରେ କେବଳ true ବା false ରଖୁଥିବା ଡାଟା ଟାଇପ୍:",
+   "options": [
+    "boolean",
+    "char",
+    "int",
+    "String"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ସର୍ତ୍ତରେ ବ୍ୟବହାର ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଆଉଟପୁଟ୍ କ'ଣ: int n = 4, f = 1; while (n > 0) { f = f * n; n--; } System.out.print(f);?",
+   "options": [
+    "24",
+    "10",
+    "16",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "f ହୁଏ 4, 12, 24 ଓ 24, ଅର୍ଥାତ୍ 4!।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସେମିକୋଲନ୍ ଛାଡ଼ିବା ପରି ଭାଷାର ବ୍ୟାକରଣ ଭୁଲ:",
+   "options": [
+    "ସିଣ୍ଟାକ୍ସ ଏରର୍",
+    "ଲଜିକାଲ୍ ଏରର୍",
+    "ରନଟାଇମ୍ ଏରର୍",
+    "ରାଉଣ୍ଡିଂ ଏରର୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରୋଗ୍ରାମ୍ ଚାଲିବା ପୂର୍ବରୁ କମ୍ପାଇଲର ଏହା ଜଣାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଚାଲୁଥିବା Java ପ୍ରୋଗ୍ରାମରେ ପୂର୍ଣ୍ଣସଂଖ୍ୟାକୁ ଶୂନ୍ୟରେ ଭାଗ କଲେ:",
+   "options": [
+    "an ArithmeticException",
+    "ସିଣ୍ଟାକ୍ସ ଏରର୍",
+    "ଉତ୍ତର 0",
+    "ଅସୀମ ଲୁପ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ରନଟାଇମ୍ ଏରର୍, ଯାହା try–catch ସମ୍ଭାଳେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଅନ୍ୟ କ୍ଲାସର ଗୁଣ ପାଉଥିବା କ୍ଲାସ୍ କ'ଣ ଦର୍ଶାଏ?",
+   "options": [
+    "ଇନହେରିଟାନ୍ସ",
+    "ଏନକ୍ୟାପସୁଲେସନ୍",
+    "କମ୍ପାଇଲେସନ୍",
+    "ଇଟେରେସନ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "Java ରେ କିୱାର୍ଡ extends।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "\"Hi\" କେତେଥର ଛପାଯାଏ? for(int i=0;i<3;i++) for(int j=0;j<=i;j++) System.out.print(\"Hi\");",
+   "options": [
+    "6",
+    "9",
+    "3",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "ଭିତର ଲୁପ୍ 1, 2 ଓ 3 ଥର ଚାଲେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Java ରେ ଭାଗଶେଷ ଦେଉଥିବା ଅପରେଟର୍:",
+   "options": [
+    "%",
+    "/",
+    "&",
+    "^"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉଦାହରଣ: 17 % 5 = 2।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Java ରେ ସ୍ଥିର (constant) ଭେରିଏବଲ୍ ଘୋଷଣା ପାଇଁ କିୱାର୍ଡ:",
+   "options": [
+    "final",
+    "const",
+    "static",
+    "fixed"
+   ],
+   "correct_index": 0,
+   "explanation": "final ଭେରିଏବଲକୁ ନୂଆ ମୂଲ୍ୟ ଦିଆଯାଇପାରେ ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଫ୍ଲୋଚାର୍ଟରେ ଡିମ୍ବାକାର ଚିହ୍ନ ଦର୍ଶାଏ:",
+   "options": [
+    "ଆରମ୍ଭ ବା ଶେଷ",
+    "ଇନପୁଟ୍ ବା ଆଉଟପୁଟ୍",
+    "ନିଷ୍ପତ୍ତି",
+    "ପ୍ରକ୍ରିୟା"
+   ],
+   "correct_index": 0,
+   "explanation": "ଇନପୁଟ୍-ଆଉଟପୁଟ୍ ପାଇଁ ସମାନ୍ତର ଚତୁର୍ଭୁଜ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "int[] a = {5, 8, 2, 9}; ହେଲେ a[1] + a[a.length - 1] ର ମୂଲ୍ୟ:",
+   "options": [
+    "17",
+    "14",
+    "10",
+    "11"
+   ],
+   "correct_index": 0,
+   "explanation": "ଇଣ୍ଡେକ୍ସ 0 ରୁ ଆରମ୍ଭ: a[1] = 8, a[3] = 9।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ କ୍ଲାସରେ ସମାନ ନାମ କିନ୍ତୁ ଭିନ୍ନ ପାରାମିଟର ଥିବା ଅନେକ ମେଥଡ୍:",
+   "options": [
+    "ମେଥଡ୍ ଓଭରଲୋଡିଂ",
+    "ମେଥଡ୍ ଓଭରରାଇଡିଂ",
+    "ଇନହେରିଟାନ୍ସ",
+    "ରିକର୍ସନ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ଓଭରରାଇଡିଂ ଚାଇଲ୍ଡ କ୍ଲାସରେ ପ୍ୟାରେଣ୍ଟର ମେଥଡକୁ ପୁନଃ ସଂଜ୍ଞା ଦିଏ।",
+   "difficulty": "medium"
+  }
+ ]
+}

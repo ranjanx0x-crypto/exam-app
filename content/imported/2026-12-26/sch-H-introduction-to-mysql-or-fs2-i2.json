@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "information-technology",
+ "topicId": "introduction-to-mysql",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "SQL ର ପୂର୍ଣ୍ଣ ରୂପ:",
+   "options": [
+    "Structured Query Language",
+    "Simple Query Logic",
+    "System Question Language",
+    "Sorted Query List"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ଡାଟାବେସ୍ ତିଆରି ଓ ପ୍ରଶ୍ନ ପାଇଁ ବ୍ୟବହାର ହୁଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "school ଡାଟାବେସକୁ ଚଳିତ କରିବାକୁ କମାଣ୍ଡ:",
+   "options": [
+    "USE school;",
+    "OPEN school;",
+    "SELECT school;",
+    "SHOW school;"
+   ],
+   "correct_index": 0,
+   "explanation": "ପରବର୍ତ୍ତୀ କମାଣ୍ଡ ସେହି ଡାଟାବେସରେ ଲାଗୁ ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁଟି DML କମାଣ୍ଡ?",
+   "options": [
+    "INSERT",
+    "CREATE",
+    "ALTER",
+    "DROP"
+   ],
+   "correct_index": 0,
+   "explanation": "INSERT, UPDATE, DELETE ତଥ୍ୟ ଉପରେ; ଅନ୍ୟଗୁଡ଼ିକ ଗଠନ ବଦଳାନ୍ତି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯେଉଁ ନାମର ଦ୍ୱିତୀୟ ଅକ୍ଷର 'a', କେଉଁ ପ୍ୟାଟର୍ନ ଖୋଜେ?",
+   "options": [
+    "LIKE '_a%'",
+    "LIKE '%a%'",
+    "LIKE 'a_%'",
+    "LIKE '%a_'"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅଣ୍ଡରସ୍କୋର୍ ଠିକ୍ ଗୋଟିଏ ଅକ୍ଷର ବୁଝାଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଗଠନ ସହ ଟେବୁଲ୍ ହଟାଉଥିବା କମାଣ୍ଡ:",
+   "options": [
+    "DROP TABLE",
+    "DELETE FROM",
+    "REMOVE TABLE",
+    "UPDATE"
+   ],
+   "correct_index": 0,
+   "explanation": "DELETE କେବଳ ଧାଡ଼ି ହଟାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସ୍ତମ୍ଭରେ ନମ୍ବର 40, 55, 70 ଓ 35। SELECT MAX(marks) - MIN(marks) ଦିଏ:",
+   "options": [
+    "35",
+    "30",
+    "105",
+    "70"
+   ],
+   "correct_index": 0,
+   "explanation": "70 − 35 = 35।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ORDER BY marks DESC ଧାଡ଼ି ଦେଖାଏ:",
+   "options": [
+    "ସର୍ବାଧିକରୁ ସର୍ବନିମ୍ନ",
+    "ସର୍ବନିମ୍ନରୁ ସର୍ବାଧିକ",
+    "A ରୁ Z",
+    "ପୁରୁଣାରୁ ନୂଆ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଡିଫଲ୍ଟ କ୍ରମ ASC (ବଢ଼ୁଥିବା)।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପୁରୀ ବା କଟକର ଛାତ୍ର ବାଛୁଥିବା ସର୍ତ୍ତ:",
+   "options": [
+    "city IN ('Puri', 'Cuttack')",
+    "city = 'Puri' AND city = 'Cuttack'",
+    "city BETWEEN 'Puri'",
+    "city NOT IN ('Puri')"
+   ],
+   "correct_index": 0,
+   "explanation": "IN ତାଲିକାର ଯେକୌଣସି ମୂଲ୍ୟ ମେଳାଏ; AND ଏଠାରେ କେବେ ସତ୍ୟ ହେବ ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଜନ୍ମ ତାରିଖ ପାଇଁ ଉପଯୁକ୍ତ ଡାଟା ଟାଇପ୍:",
+   "options": [
+    "DATE",
+    "INT",
+    "CHAR(1)",
+    "FLOAT"
+   ],
+   "correct_index": 0,
+   "explanation": "MySQL ଏହାକୁ YYYY-MM-DD ରୂପରେ ରଖେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "SELECT LENGTH('Odisha') * 2; କ'ଣ ଦିଏ?",
+   "options": [
+    "12",
+    "6",
+    "8",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "ଶବ୍ଦରେ 6 ଅକ୍ଷର।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପ୍ରତି ଶ୍ରେଣୀର ଛାତ୍ର ଗଣୁଥିବା କ୍ୱେରୀ:",
+   "options": [
+    "SELECT class, COUNT(*) FROM stu GROUP BY class;",
+    "SELECT COUNT(class) FROM stu;",
+    "SELECT class FROM stu ORDER BY class;",
+    "SELECT SUM(class) FROM stu;"
+   ],
+   "correct_index": 0,
+   "explanation": "GROUP BY ପ୍ରତି ଶ୍ରେଣୀ ପାଇଁ ଗୋଟିଏ ଗୋଷ୍ଠୀ କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଟେବୁଲ୍ A ରେ 6 ଓ B ରେ 4 ଧାଡ଼ି। ସର୍ତ୍ତ ବିନା SELECT * FROM A, B; କେତେ ଧାଡ଼ି ଦିଏ?",
+   "options": [
+    "24",
+    "10",
+    "6",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା କାର୍ଟେସିଆନ୍ ପ୍ରଡକ୍ଟ, 6 × 4।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସ୍ତମ୍ଭରେ ଖାଲି ମୂଲ୍ୟ ଅନୁମତି ନ ଦେଉଥିବା କନଷ୍ଟ୍ରେଣ୍ଟ:",
+   "options": [
+    "NOT NULL",
+    "DEFAULT",
+    "CHECK",
+    "UNIQUE"
+   ],
+   "correct_index": 0,
+   "explanation": "UNIQUE ପୁନରାବୃତ୍ତି ଅଟକାଏ, କିନ୍ତୁ MySQL ରେ NULL ଅନୁମତି ଦିଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "stu(roll, name) ଟେବୁଲରେ ରେକର୍ଡ ଯୋଡ଼ୁଥିବା ଉକ୍ତି:",
+   "options": [
+    "INSERT INTO stu VALUES (5, 'Mita');",
+    "ADD INTO stu (5, 'Mita');",
+    "UPDATE stu VALUES (5, 'Mita');",
+    "INSERT stu = (5, 'Mita');"
+   ],
+   "correct_index": 0,
+   "explanation": "ପାଠ୍ୟ ମୂଲ୍ୟ ଉଦ୍ଧୃତି ଚିହ୍ନ ଭିତରେ ଲେଖାଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଚଳିତ ଡାଟାବେସର ସବୁ ଟେବୁଲ୍ ଦେଖାଉଥିବା କମାଣ୍ଡ:",
+   "options": [
+    "SHOW TABLES;",
+    "LIST TABLES;",
+    "DESC TABLES;",
+    "SELECT TABLES;"
+   ],
+   "correct_index": 0,
+   "explanation": "SHOW DATABASES ଡାଟାବେସ୍ ତାଲିକା ଦିଏ।",
+   "difficulty": "medium"
+  }
+ ]
+}

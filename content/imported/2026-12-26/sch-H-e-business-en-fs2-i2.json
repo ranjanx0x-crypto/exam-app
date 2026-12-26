@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "information-technology",
+ "topicId": "e-business",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Buying and selling goods over the Internet is called:",
+   "options": [
+    "e-commerce",
+    "e-learning",
+    "e-waste",
+    "e-mail"
+   ],
+   "correct_index": 0,
+   "explanation": "It is one part of e-business.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which is a benefit of e-business to a seller?",
+   "options": [
+    "A wider market open all day",
+    "No need for quality",
+    "No need to deliver goods",
+    "No competition"
+   ],
+   "correct_index": 0,
+   "explanation": "A website can reach buyers anywhere at any hour.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Freelancers offering their services to companies on a website is an example of:",
+   "options": [
+    "C2B",
+    "B2C",
+    "B2B",
+    "G2C"
+   ],
+   "correct_index": 0,
+   "explanation": "Here the individual sells and the business buys.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Paying the delivery person when the goods arrive is known as:",
+   "options": [
+    "cash on delivery",
+    "net banking",
+    "credit sale",
+    "wire transfer"
+   ],
+   "correct_index": 0,
+   "explanation": "It suits buyers who do not wish to pay online.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A dealer lists a phone at ₹15,000 online, gives 10% off and charges ₹60 for delivery. The buyer pays:",
+   "options": [
+    "₹13,560",
+    "₹13,500",
+    "₹13,440",
+    "₹15,060"
+   ],
+   "correct_index": 0,
+   "explanation": "15,000 − 1,500 + 60 = 13,560.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A list where an online buyer keeps chosen items before paying is the:",
+   "options": [
+    "shopping cart",
+    "payment gateway",
+    "site map",
+    "domain name"
+   ],
+   "correct_index": 0,
+   "explanation": "The buyer checks out from the cart.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a debit card payment, the money is taken:",
+   "options": [
+    "at once from the buyer's bank account",
+    "as a loan from the card company",
+    "from the seller's account",
+    "after one year"
+   ],
+   "correct_index": 0,
+   "explanation": "A credit card gives a short-term loan instead.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The CVV printed on a payment card should be:",
+   "options": [
+    "kept secret",
+    "shared with callers",
+    "posted online",
+    "used as a phone PIN"
+   ],
+   "correct_index": 0,
+   "explanation": "It helps prove that the buyer holds the card.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The use of the Internet to give government services to citizens is:",
+   "options": [
+    "e-governance",
+    "e-tailing",
+    "e-publishing",
+    "e-auction"
+   ],
+   "correct_index": 0,
+   "explanation": "DigiLocker is one example in India.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which system helps a business manage all contacts with its customers?",
+   "options": [
+    "CRM",
+    "CPU",
+    "DNS",
+    "HTML"
+   ],
+   "correct_index": 0,
+   "explanation": "CRM means Customer Relationship Management.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Managing the flow of goods from raw material suppliers to final customers is:",
+   "options": [
+    "supply chain management",
+    "web hosting",
+    "data mining",
+    "digital signing"
+   ],
+   "correct_index": 0,
+   "explanation": "It covers purchase, production, storage and delivery.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A QR code shown at a shop counter for UPI holds the:",
+   "options": [
+    "shop's payment address",
+    "buyer's PIN",
+    "price of every item",
+    "buyer's password"
+   ],
+   "correct_index": 0,
+   "explanation": "The buyer scans it, enters the amount and approves with a PIN.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "To RECEIVE money by UPI, a person must:",
+   "options": [
+    "do nothing with the PIN",
+    "enter the UPI PIN",
+    "share the OTP",
+    "give the card number"
+   ],
+   "correct_index": 0,
+   "explanation": "The PIN is needed only to send money; requests to enter it to receive are frauds.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which is a concern for buyers in e-commerce?",
+   "options": [
+    "Privacy of personal data",
+    "Too few shops",
+    "Fixed opening hours",
+    "Need to travel far"
+   ],
+   "correct_index": 0,
+   "explanation": "Sites store names, addresses and payment details.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Selling goods by letting buyers raise their bids on a website is an:",
+   "options": [
+    "online auction",
+    "online survey",
+    "online refund",
+    "online backup"
+   ],
+   "correct_index": 0,
+   "explanation": "The item goes to the highest bidder.",
+   "difficulty": "medium"
+  }
+ ]
+}

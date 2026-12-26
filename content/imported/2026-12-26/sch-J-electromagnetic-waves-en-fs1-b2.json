@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-electricity-optics-and-modern-physics",
+ "topicId": "electromagnetic-waves",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A parallel plate capacitor is being charged by a conduction current of 0.2 A in the wires. The displacement current between its plates is:",
+   "options": [
+    "0.2 A",
+    "zero",
+    "0.4 A",
+    "0.1 A"
+   ],
+   "correct_index": 0,
+   "explanation": "The displacement current equals the conduction current, so current is continuous.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In an electromagnetic wave in vacuum the peak electric field is 120 V/m. The peak magnetic field is:",
+   "options": [
+    "4 × 10⁻⁷ T",
+    "3.6 × 10¹⁰ T",
+    "2.5 × 10⁶ T",
+    "1.2 × 10⁻⁸ T"
+   ],
+   "correct_index": 0,
+   "explanation": "B₀ = E₀/c = 120/(3 × 10⁸) = 4 × 10⁻⁷ T.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which list is in the order of increasing wavelength?",
+   "options": [
+    "gamma rays, X-rays, visible light, microwaves",
+    "X-rays, gamma rays, visible light, microwaves",
+    "microwaves, visible light, X-rays, gamma rays",
+    "gamma rays, visible light, X-rays, microwaves"
+   ],
+   "correct_index": 0,
+   "explanation": "Gamma rays have the shortest wavelength and microwaves the longest here.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Light of intensity 900 W/m² falls normally on a perfectly reflecting surface. The radiation pressure is:",
+   "options": [
+    "6 × 10⁻⁶ Pa",
+    "3 × 10⁻⁶ Pa",
+    "1.5 × 10⁻⁶ Pa",
+    "2.7 × 10¹¹ Pa"
+   ],
+   "correct_index": 0,
+   "explanation": "P = 2I/c = 1800/(3 × 10⁸) = 6 × 10⁻⁶ Pa.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The speed of an electromagnetic wave in a medium of relative permittivity 2.25 and relative permeability 1 is:",
+   "options": [
+    "2 × 10⁸ m/s",
+    "1.33 × 10⁸ m/s",
+    "4.5 × 10⁸ m/s",
+    "3 × 10⁸ m/s"
+   ],
+   "correct_index": 0,
+   "explanation": "v = c/√(ε_r μ_r) = 3 × 10⁸/1.5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The radiation used in household water purifiers to kill germs is:",
+   "options": [
+    "ultraviolet",
+    "infrared",
+    "microwave",
+    "radio wave"
+   ],
+   "correct_index": 0,
+   "explanation": "Ultraviolet light damages the DNA of microbes.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A plane electromagnetic wave travels along +x with its electric field along +y at some instant. The magnetic field at that instant is along:",
+   "options": [
+    "+z",
+    "−z",
+    "+x",
+    "−y"
+   ],
+   "correct_index": 0,
+   "explanation": "The wave moves along E × B, and ŷ × ẑ = x̂.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Sunlight of intensity about 1000 W/m² reaches a surface. The peak electric field of the wave is nearly (ε₀ = 8.85 × 10⁻¹² F/m):",
+   "options": [
+    "868 V/m",
+    "614 V/m",
+    "434 V/m",
+    "1000 V/m"
+   ],
+   "correct_index": 0,
+   "explanation": "I = ½ε₀cE₀², so E₀ = √(2000/(8.85 × 10⁻¹² × 3 × 10⁸)).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The electric field of a wave is E = 30 sin(500x + 1.5 × 10¹¹ t) V/m along y. The wave travels along:",
+   "options": [
+    "−x with B₀ = 10⁻⁷ T",
+    "+x with B₀ = 10⁻⁷ T",
+    "−x with B₀ = 9 × 10⁹ T",
+    "+z with B₀ = 10⁻⁷ T"
+   ],
+   "correct_index": 0,
+   "explanation": "The signs of kx and ωt are the same, so it moves along −x; B₀ = 30/(3 × 10⁸).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Infrared waves are often called heat waves because they:",
+   "options": [
+    "are readily absorbed by water molecules, raising their thermal motion",
+    "have the highest frequency in the spectrum",
+    "need a hot medium to travel",
+    "are given out only by the Sun"
+   ],
+   "correct_index": 0,
+   "explanation": "Absorption increases molecular vibration and so heats the body.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Microwaves are preferred for radar because, owing to their short wavelength, they:",
+   "options": [
+    "can be sent as a narrow beam with little bending",
+    "travel faster than light",
+    "pass through metals",
+    "are visible at night"
+   ],
+   "correct_index": 0,
+   "explanation": "Diffraction is small for short wavelengths, so the beam stays narrow.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A beam delivers 6 × 10⁵ J of energy to a black surface that absorbs it fully. The momentum given to the surface is:",
+   "options": [
+    "2 × 10⁻³ kg m/s",
+    "4 × 10⁻³ kg m/s",
+    "1 × 10⁻³ kg m/s",
+    "1.8 × 10¹⁴ kg m/s"
+   ],
+   "correct_index": 0,
+   "explanation": "p = U/c = 6 × 10⁵/(3 × 10⁸) = 2 × 10⁻³ kg m/s.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "X-rays are commonly produced when:",
+   "options": [
+    "fast electrons are stopped by a heavy metal target",
+    "a current flows in a long aerial",
+    "a hot body cools slowly",
+    "a magnetron is switched on"
+   ],
+   "correct_index": 0,
+   "explanation": "Sudden slowing of electrons and inner-shell transitions give X-rays.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "An electromagnetic wave is produced by a charge that is:",
+   "options": [
+    "accelerating",
+    "at rest",
+    "moving with constant velocity",
+    "inside a conductor at rest"
+   ],
+   "correct_index": 0,
+   "explanation": "Only an accelerated (for example oscillating) charge radiates.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The expression for the displacement current is:",
+   "options": [
+    "ε₀ dΦ_E/dt",
+    "μ₀ dΦ_E/dt",
+    "ε₀ dΦ_B/dt",
+    "dΦ_E/dt"
+   ],
+   "correct_index": 0,
+   "explanation": "Maxwell added this term to Ampere's law for changing electric flux.",
+   "difficulty": "medium"
+  }
+ ]
+}

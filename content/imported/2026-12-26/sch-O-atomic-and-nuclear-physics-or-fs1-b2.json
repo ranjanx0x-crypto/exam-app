@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "physics",
+ "topicId": "atomic-and-nuclear-physics",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "2.0 eV କାର୍ଯ୍ୟ ଫଳନର ଧାତୁରେ 400 nm ଆଲୋକ ପଡ଼େ (hc = 1240 eV nm)। ଫଟୋଇଲେକ୍ଟ୍ରନର ସର୍ବାଧିକ ଗତିଜ ଶକ୍ତି:",
+   "options": [
+    "1.1 eV",
+    "3.1 eV",
+    "5.1 eV",
+    "2.0 eV"
+   ],
+   "correct_index": 0,
+   "explanation": "1240/400 = 3.1 eV; 3.1 − 2.0 = 1.1 eV।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ଧାତୁର କାର୍ଯ୍ୟ ଫଳନ 3.1 eV। ଦେହଳୀ ତରଙ୍ଗଦୈର୍ଘ୍ୟ ପ୍ରାୟ (hc = 1240 eV nm):",
+   "options": [
+    "400 nm",
+    "310 nm",
+    "620 nm",
+    "250 nm"
+   ],
+   "correct_index": 0,
+   "explanation": "λ₀ = hc/W = 1240/3.1 = 400 nm।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "100 V ରେ ତ୍ୱରାନ୍ୱିତ ଇଲେକ୍ଟ୍ରନର ଡି ବ୍ରଗ୍ଲି ତରଙ୍ଗଦୈର୍ଘ୍ୟ ପ୍ରାୟ:",
+   "options": [
+    "0.123 nm",
+    "1.23 nm",
+    "0.0123 nm",
+    "12.3 nm"
+   ],
+   "correct_index": 0,
+   "explanation": "λ = 1.227/√V nm = 0.123 nm।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପ୍ରୋଟନ ଓ ଆଲଫା କଣିକା ସ୍ଥିର ଅବସ୍ଥାରୁ ସମାନ ବିଭବାନ୍ତରରେ ତ୍ୱରାନ୍ୱିତ ହୁଅନ୍ତି। ଡି ବ୍ରଗ୍ଲି ତରଙ୍ଗଦୈର୍ଘ୍ୟର ଅନୁପାତ:",
+   "options": [
+    "2√2 : 1",
+    "1 : 2√2",
+    "2 : 1",
+    "√2 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "λ = h/√(2mqV); √(4 × 2) = 2√2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "663 nm ତରଙ୍ଗଦୈର୍ଘ୍ୟର ଫୋଟନର ସଂବେଗ (h = 6.63 × 10⁻³⁴ J s):",
+   "options": [
+    "1 × 10⁻²⁷ kg m/s",
+    "1 × 10⁻²⁴ kg m/s",
+    "3 × 10⁻¹⁹ kg m/s",
+    "4.4 × 10⁻²⁷ kg m/s"
+   ],
+   "correct_index": 0,
+   "explanation": "p = h/λ = 1 × 10⁻²⁷ kg m/s।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3.3 mW ର ଏକ ଲେଜର 600 nm ଆଲୋକ ଦିଏ। ପ୍ରତି ସେକେଣ୍ଡରେ ଫୋଟନ ସଂଖ୍ୟା ପ୍ରାୟ (h = 6.6 × 10⁻³⁴ J s):",
+   "options": [
+    "1 × 10¹⁶",
+    "3.3 × 10¹⁹",
+    "1 × 10¹³",
+    "6 × 10¹⁶"
+   ],
+   "correct_index": 0,
+   "explanation": "ଫୋଟନ ଶକ୍ତି = 3.3 × 10⁻¹⁹ J; 3.3 × 10⁻³/3.3 × 10⁻¹⁹ = 10¹⁶।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଷ୍ଟପିଂ ବିଭବ ବନାମ ଆଲୋକ ଆବୃତ୍ତି ଗ୍ରାଫର ଢାଲ ଦିଏ:",
+   "options": [
+    "h/e",
+    "h",
+    "e/h",
+    "W/e"
+   ],
+   "correct_index": 0,
+   "explanation": "eV₀ = hν − W, ତେଣୁ V₀ = (h/e)ν − W/e।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ମୁକ୍ତ ଇଲେକ୍ଟ୍ରନର ଗତିଜ ଶକ୍ତି ଚାରିଗୁଣ କଲେ ଡି ବ୍ରଗ୍ଲି ତରଙ୍ଗଦୈର୍ଘ୍ୟ ହେବ:",
+   "options": [
+    "ଅଧା",
+    "ଦୁଇଗୁଣ",
+    "ଏକ-ଚତୁର୍ଥାଂଶ",
+    "ଚାରିଗୁଣ"
+   ],
+   "correct_index": 0,
+   "explanation": "λ ∝ 1/√K, ଓ √4 = 2।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "hν ଶକ୍ତିର ଫୋଟନ ଧାତୁରୁ ସର୍ବାଧିକ K ଗତିଜ ଶକ୍ତିର ଇଲେକ୍ଟ୍ରନ ବାହାର କରେ। ଆବୃତ୍ତି ଦୁଇଗୁଣ କଲେ ସର୍ବାଧିକ ଗତିଜ ଶକ୍ତି:",
+   "options": [
+    "K + hν",
+    "2K",
+    "K/2",
+    "K − hν"
+   ],
+   "correct_index": 0,
+   "explanation": "K' = 2hν − W = K + hν।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ହାଇଡ୍ରୋଜେନ ପରମାଣୁକୁ ଭୂମି ଅବସ୍ଥାରୁ n = 3 କୁ ନେବା ପାଇଁ ଶକ୍ତି:",
+   "options": [
+    "12.09 eV",
+    "10.2 eV",
+    "1.51 eV",
+    "13.6 eV"
+   ],
+   "correct_index": 0,
+   "explanation": "13.6(1 − 1/9) = 12.09 eV।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "n = 4 ଅବସ୍ଥାର ହାଇଡ୍ରୋଜେନ ପରମାଣୁଗୁଡ଼ିକ ସମସ୍ତ ସମ୍ଭାବ୍ୟ ପଥରେ ଭୂମି ଅବସ୍ଥାକୁ ଫେରନ୍ତି। ବର୍ଣ୍ଣରେଖା ସଂଖ୍ୟା:",
+   "options": [
+    "6",
+    "3",
+    "4",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "n(n − 1)/2 = 6।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ହାଇଡ୍ରୋଜେନର ଲାଇମାନ୍ ଓ ବାମର୍ ଶ୍ରେଣୀର ସର୍ବନିମ୍ନ ତରଙ୍ଗଦୈର୍ଘ୍ୟର ଅନୁପାତ:",
+   "options": [
+    "1 : 4",
+    "4 : 1",
+    "1 : 2",
+    "5 : 27"
+   ],
+   "correct_index": 0,
+   "explanation": "ଶ୍ରେଣୀ ସୀମା: 1/λ = R ଓ R/4, ତେଣୁ λ = 1/R ଓ 4/R।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପ୍ରତି ନ୍ୟୁକ୍ଲିୟନ ବନ୍ଧନ ଶକ୍ତି ²H ପାଇଁ 1.1 MeV ଓ ⁴He ପାଇଁ 7.0 MeV। ଦୁଇଟି ²H ମିଶି ⁴He ହେଲେ ମୁକ୍ତ ଶକ୍ତି:",
+   "options": [
+    "23.6 MeV",
+    "5.9 MeV",
+    "25.8 MeV",
+    "28 MeV"
+   ],
+   "correct_index": 0,
+   "explanation": "4 × 7.0 − 4 × 1.1 = 23.6 MeV।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "5 MeV ଆଲଫା କଣିକା ସୁନା ନ୍ୟୁକ୍ଲିୟସ (Z = 79) ସହ ସିଧା ଧକ୍କାରେ ନିକଟତମ ଦୂରତା ପ୍ରାୟ:",
+   "options": [
+    "4.6 × 10⁻¹⁴ m",
+    "2.3 × 10⁻¹⁴ m",
+    "4.6 × 10⁻¹⁰ m",
+    "9.1 × 10⁻¹⁵ m"
+   ],
+   "correct_index": 0,
+   "explanation": "d = k(2e)(79e)/K ≈ 4.55 × 10⁻¹⁴ m।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ଛୋଟ ଆଲୋକ ଉତ୍ସକୁ ଫଟୋସେଲରୁ 1 m ରୁ 2 m କୁ ଘୁଞ୍ଚାଇଲେ ଆଲୋକ-ବୈଦ୍ୟୁତିକ ସ୍ରୋତ ପ୍ରାୟ:",
+   "options": [
+    "ଏକ-ଚତୁର୍ଥାଂଶ",
+    "ଅଧା",
+    "ଦୁଇଗୁଣ",
+    "ଅପରିବର୍ତ୍ତିତ"
+   ],
+   "correct_index": 0,
+   "explanation": "ସ୍ରୋତ ∝ ତୀବ୍ରତା ∝ 1/r²।",
+   "difficulty": "medium"
+  }
+ ]
+}

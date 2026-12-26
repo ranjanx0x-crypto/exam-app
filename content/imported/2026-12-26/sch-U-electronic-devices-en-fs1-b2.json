@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "physics",
+ "topicId": "electronic-devices",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A photodiode is made of a material of band gap 2.48 eV. The longest wavelength it can detect is about (hc = 1240 eV nm):",
+   "options": [
+    "500 nm",
+    "600 nm",
+    "300 nm",
+    "1000 nm"
+   ],
+   "correct_index": 0,
+   "explanation": "λ = 1240/2.48 = 500 nm; longer waves have too little energy.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A photodiode is normally operated in:",
+   "options": [
+    "reverse bias",
+    "forward bias",
+    "zero bias only",
+    "breakdown always"
+   ],
+   "correct_index": 0,
+   "explanation": "The change in the small reverse current due to light is easy to measure.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A solar cell produces an emf when light falls on it because:",
+   "options": [
+    "the junction field separates the electron–hole pairs made by light",
+    "a battery is connected across it",
+    "it is heated by the light",
+    "it is used in reverse breakdown"
+   ],
+   "correct_index": 0,
+   "explanation": "No external bias is needed.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In an unbiased p–n junction in equilibrium, the diffusion and drift currents are:",
+   "options": [
+    "equal and opposite",
+    "both zero at all times",
+    "equal and in the same direction",
+    "unequal"
+   ],
+   "correct_index": 0,
+   "explanation": "The net current is zero because the two balance.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "When the forward voltage of a diode rises from 0.70 V to 0.80 V its current rises by 5 mA. Its dynamic resistance is:",
+   "options": [
+    "20 Ω",
+    "140 Ω",
+    "160 Ω",
+    "50 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "r = ΔV/ΔI = 0.1/0.005 = 20 Ω.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The barrier potential of a junction is 0.6 V and its depletion layer is 0.3 μm wide. The average field in the layer is:",
+   "options": [
+    "2 × 10⁶ V/m",
+    "1.8 × 10⁵ V/m",
+    "5 × 10⁵ V/m",
+    "2 × 10⁵ V/m"
+   ],
+   "correct_index": 0,
+   "explanation": "E = V/d = 0.6/(0.3 × 10⁻⁶).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The donor energy level in an n-type semiconductor lies:",
+   "options": [
+    "just below the conduction band",
+    "just above the valence band",
+    "exactly at the middle of the gap",
+    "inside the valence band"
+   ],
+   "correct_index": 0,
+   "explanation": "A little energy (about 0.05 eV in silicon) frees the extra electron.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "When a p–n junction is forward biased, the depletion layer:",
+   "options": [
+    "becomes narrower and the barrier falls",
+    "becomes wider and the barrier rises",
+    "becomes narrower and the barrier rises",
+    "does not change"
+   ],
+   "correct_index": 0,
+   "explanation": "The applied voltage opposes the barrier potential.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In silicon the current carried by electrons is larger than that carried by an equal number of holes because electrons have:",
+   "options": [
+    "higher mobility",
+    "larger charge",
+    "greater effective mass",
+    "lower drift speed"
+   ],
+   "correct_index": 0,
+   "explanation": "I = neAv, and for the same field electrons drift faster.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these, added to pure germanium, gives a p-type semiconductor?",
+   "options": [
+    "indium",
+    "arsenic",
+    "antimony",
+    "phosphorus"
+   ],
+   "correct_index": 0,
+   "explanation": "Indium has three valence electrons and leaves a hole.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A centre-tapped full-wave rectifier uses at least:",
+   "options": [
+    "two diodes",
+    "one diode",
+    "four diodes",
+    "three diodes"
+   ],
+   "correct_index": 0,
+   "explanation": "Each diode conducts in one half cycle; a bridge type needs four.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a solid the energy gap between the valence and conduction bands is 6 eV. The solid is:",
+   "options": [
+    "an insulator",
+    "a semiconductor",
+    "a conductor",
+    "a superconductor"
+   ],
+   "correct_index": 0,
+   "explanation": "Gaps above about 3 eV mark insulators; diamond is an example.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In p-type silicon the majority and minority carriers are respectively:",
+   "options": [
+    "holes and electrons",
+    "electrons and holes",
+    "protons and electrons",
+    "holes and positive ions"
+   ],
+   "correct_index": 0,
+   "explanation": "A trivalent impurity creates many holes; electrons come only from thermal pairs.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two ideal diodes in series with 100 Ω are connected to a 10 V battery so that one is forward and the other reverse biased. The current is:",
+   "options": [
+    "zero",
+    "0.1 A",
+    "0.2 A",
+    "0.05 A"
+   ],
+   "correct_index": 0,
+   "explanation": "The reverse biased ideal diode is an open switch and blocks the series path.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The part of the depletion region on the n-side of a p–n junction contains:",
+   "options": [
+    "fixed positive donor ions",
+    "fixed negative acceptor ions",
+    "free electrons only",
+    "free holes only"
+   ],
+   "correct_index": 0,
+   "explanation": "Electrons that crossed to the p-side leave positively charged donors behind.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "physics",
+ "topicId": "atomic-and-nuclear-physics",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "Light of 400 nm falls on a metal of work function 2.0 eV (hc = 1240 eV nm). The greatest kinetic energy of the photoelectrons is:",
+   "options": [
+    "1.1 eV",
+    "3.1 eV",
+    "5.1 eV",
+    "2.0 eV"
+   ],
+   "correct_index": 0,
+   "explanation": "1240/400 = 3.1 eV; 3.1 − 2.0 = 1.1 eV.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The work function of a metal is 3.1 eV. Its threshold wavelength is about (hc = 1240 eV nm):",
+   "options": [
+    "400 nm",
+    "310 nm",
+    "620 nm",
+    "250 nm"
+   ],
+   "correct_index": 0,
+   "explanation": "λ₀ = hc/W = 1240/3.1 = 400 nm.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The de Broglie wavelength of an electron accelerated through 100 V is about:",
+   "options": [
+    "0.123 nm",
+    "1.23 nm",
+    "0.0123 nm",
+    "12.3 nm"
+   ],
+   "correct_index": 0,
+   "explanation": "λ = 1.227/√V nm = 0.123 nm.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A proton and an alpha particle are accelerated from rest through the same potential difference. The ratio of their de Broglie wavelengths is:",
+   "options": [
+    "2√2 : 1",
+    "1 : 2√2",
+    "2 : 1",
+    "√2 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "λ = h/√(2mqV), and √(4 × 2) = 2√2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The momentum of a photon of wavelength 663 nm is (h = 6.63 × 10⁻³⁴ J s):",
+   "options": [
+    "1 × 10⁻²⁷ kg m/s",
+    "1 × 10⁻²⁴ kg m/s",
+    "3 × 10⁻¹⁹ kg m/s",
+    "4.4 × 10⁻²⁷ kg m/s"
+   ],
+   "correct_index": 0,
+   "explanation": "p = h/λ = 6.63 × 10⁻³⁴/(6.63 × 10⁻⁷).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A laser of power 3.3 mW gives light of 600 nm. The number of photons it emits per second is about (h = 6.6 × 10⁻³⁴ J s):",
+   "options": [
+    "1 × 10¹⁶",
+    "3.3 × 10¹⁹",
+    "1 × 10¹³",
+    "6 × 10¹⁶"
+   ],
+   "correct_index": 0,
+   "explanation": "Photon energy = 3.3 × 10⁻¹⁹ J; 3.3 × 10⁻³/3.3 × 10⁻¹⁹ = 10¹⁶.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The slope of the graph of stopping potential against frequency of light gives:",
+   "options": [
+    "h/e",
+    "h",
+    "e/h",
+    "W/e"
+   ],
+   "correct_index": 0,
+   "explanation": "eV₀ = hν − W, so V₀ = (h/e)ν − W/e.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If the kinetic energy of a free electron is made four times, its de Broglie wavelength becomes:",
+   "options": [
+    "half",
+    "double",
+    "one fourth",
+    "four times"
+   ],
+   "correct_index": 0,
+   "explanation": "λ ∝ 1/√K, and √4 = 2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Photons of energy hν release electrons of maximum kinetic energy K from a metal. If the frequency is doubled, the maximum kinetic energy becomes:",
+   "options": [
+    "K + hν",
+    "2K",
+    "K/2",
+    "K − hν"
+   ],
+   "correct_index": 0,
+   "explanation": "K' = 2hν − W = (hν − W) + hν = K + hν.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The energy needed to raise a hydrogen atom from the ground state to n = 3 is:",
+   "options": [
+    "12.09 eV",
+    "10.2 eV",
+    "1.51 eV",
+    "13.6 eV"
+   ],
+   "correct_index": 0,
+   "explanation": "13.6(1 − 1/9) = 12.09 eV.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Hydrogen atoms in the n = 4 state return to the ground state by all possible paths. The number of spectral lines is:",
+   "options": [
+    "6",
+    "3",
+    "4",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "n(n − 1)/2 = 4 × 3/2 = 6.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The ratio of the shortest wavelength of the Lyman series to that of the Balmer series of hydrogen is:",
+   "options": [
+    "1 : 4",
+    "4 : 1",
+    "1 : 2",
+    "5 : 27"
+   ],
+   "correct_index": 0,
+   "explanation": "Series limits: 1/λ = R and R/4, so λ is 1/R and 4/R.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The binding energy per nucleon is 1.1 MeV for ²H and 7.0 MeV for ⁴He. When two ²H nuclei fuse into one ⁴He, the energy released is:",
+   "options": [
+    "23.6 MeV",
+    "5.9 MeV",
+    "25.8 MeV",
+    "28 MeV"
+   ],
+   "correct_index": 0,
+   "explanation": "4 × 7.0 − 4 × 1.1 = 23.6 MeV.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The distance of closest approach of a 5 MeV alpha particle to a gold nucleus (Z = 79) in a head-on collision is about:",
+   "options": [
+    "4.6 × 10⁻¹⁴ m",
+    "2.3 × 10⁻¹⁴ m",
+    "4.6 × 10⁻¹⁰ m",
+    "9.1 × 10⁻¹⁵ m"
+   ],
+   "correct_index": 0,
+   "explanation": "d = k(2e)(79e)/K = 9 × 10⁹ × 158 × 1.6 × 10⁻¹⁹/(5 × 10⁶) ≈ 4.55 × 10⁻¹⁴ m.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A small point source of light is moved from 1 m to 2 m from a photocell. The photoelectric current becomes about:",
+   "options": [
+    "one fourth",
+    "one half",
+    "double",
+    "unchanged"
+   ],
+   "correct_index": 0,
+   "explanation": "Current ∝ intensity ∝ 1/r².",
+   "difficulty": "medium"
+  }
+ ]
+}

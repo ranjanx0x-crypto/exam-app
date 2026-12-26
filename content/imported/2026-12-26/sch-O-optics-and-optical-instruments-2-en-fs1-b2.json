@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "physics",
+ "topicId": "optics-and-optical-instruments",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "An equiconvex lens of refractive index 1.5 has both radii of curvature 20 cm. Its focal length in air is:",
+   "options": [
+    "20 cm",
+    "10 cm",
+    "40 cm",
+    "30 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "1/f = 0.5 × (2/20) = 1/20.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a compound microscope the objective magnifies 20 times and the eyepiece has focal length 5 cm. With the final image at 25 cm, the total magnification is:",
+   "options": [
+    "120",
+    "100",
+    "25",
+    "80"
+   ],
+   "correct_index": 0,
+   "explanation": "Eyepiece: 1 + 25/5 = 6, and 20 × 6 = 120.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A small lamp is at the bottom of a tank of water (n = 4/3) of depth √7 m. The radius of the circle on the surface through which light comes out is:",
+   "options": [
+    "3 m",
+    "4 m",
+    "√7 m",
+    "2 m"
+   ],
+   "correct_index": 0,
+   "explanation": "r = h/√(n² − 1) = √7/(√7/3) = 3 m.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A convex lens of focal length 10 cm and a concave lens of focal length 15 cm are in contact. An object at 60 cm from the pair forms its image at:",
+   "options": [
+    "60 cm, real",
+    "30 cm, real",
+    "20 cm, virtual",
+    "60 cm, virtual"
+   ],
+   "correct_index": 0,
+   "explanation": "1/f = 1/10 − 1/15 = 1/30, f = 30 cm; the object is at 2f.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In Young's experiment the slits are 0.5 mm apart, the screen is 1.5 m away and the wavelength is 600 nm. The fringe width is:",
+   "options": [
+    "1.8 mm",
+    "0.9 mm",
+    "3.6 mm",
+    "2.4 mm"
+   ],
+   "correct_index": 0,
+   "explanation": "β = λD/d = 600 × 10⁻⁹ × 1.5/(0.5 × 10⁻³) = 1.8 mm.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two coherent waves have intensities in the ratio 9 : 1. The ratio of maximum to minimum intensity in their interference is:",
+   "options": [
+    "4 : 1",
+    "9 : 1",
+    "16 : 1",
+    "10 : 8"
+   ],
+   "correct_index": 0,
+   "explanation": "Amplitudes are 3 : 1, so the ratio is (3 + 1)²/(3 − 1)² = 4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Light of 500 nm falls on a single slit 0.2 mm wide. On a screen 1 m away the width of the central maximum is:",
+   "options": [
+    "5 mm",
+    "2.5 mm",
+    "10 mm",
+    "1 mm"
+   ],
+   "correct_index": 0,
+   "explanation": "Width = 2λD/a = 2 × 500 × 10⁻⁹/(0.2 × 10⁻³) = 5 mm.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Light of 650 nm and 520 nm is used together in a double slit experiment. The first bright fringes of the two to coincide (after the centre) are:",
+   "options": [
+    "4th of 650 nm and 5th of 520 nm",
+    "5th of 650 nm and 4th of 520 nm",
+    "2nd of 650 nm and 3rd of 520 nm",
+    "3rd of 650 nm and 4th of 520 nm"
+   ],
+   "correct_index": 0,
+   "explanation": "n₁ × 650 = n₂ × 520 gives n₁ : n₂ = 4 : 5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The fringe width in a double slit pattern is 2 mm. The distance between the 2nd bright and the 5th dark fringe on the same side is:",
+   "options": [
+    "5 mm",
+    "6 mm",
+    "7 mm",
+    "4 mm"
+   ],
+   "correct_index": 0,
+   "explanation": "The 5th dark fringe is at 4.5β and the 2nd bright at 2β; 2.5 × 2 = 5 mm.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The phenomenon that proves light waves are transverse is:",
+   "options": [
+    "polarisation",
+    "interference",
+    "diffraction",
+    "refraction"
+   ],
+   "correct_index": 0,
+   "explanation": "Longitudinal waves such as sound cannot be polarised.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The wavefront of light reaching the Earth from a distant star is:",
+   "options": [
+    "plane",
+    "spherical with small radius",
+    "cylindrical",
+    "elliptical"
+   ],
+   "correct_index": 0,
+   "explanation": "At a very great distance a small part of a sphere is practically flat.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The lower half of a convex lens is covered with black paper. The image of an object is then:",
+   "options": [
+    "complete but less bright",
+    "only the upper half",
+    "only the lower half",
+    "not formed at all"
+   ],
+   "correct_index": 0,
+   "explanation": "Every part of the lens forms the full image; only the light is reduced.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A thin prism of angle 6° and refractive index 1.5 deviates a ray by:",
+   "options": [
+    "3°",
+    "9°",
+    "4°",
+    "1.5°"
+   ],
+   "correct_index": 0,
+   "explanation": "δ = (n − 1)A = 0.5 × 6° = 3°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a single slit diffraction pattern, if the slit is made narrower the central maximum becomes:",
+   "options": [
+    "wider and less bright",
+    "narrower and brighter",
+    "wider and brighter",
+    "unchanged"
+   ],
+   "correct_index": 0,
+   "explanation": "Angular width is 2λ/a, so a smaller a spreads less light over a wider band.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Light goes from air into a slab of thickness 6 cm and refractive index 1.5 at normal incidence. The time it takes to cross the slab is:",
+   "options": [
+    "3 × 10⁻¹⁰ s",
+    "2 × 10⁻¹⁰ s",
+    "1.3 × 10⁻¹⁰ s",
+    "9 × 10⁻¹⁰ s"
+   ],
+   "correct_index": 0,
+   "explanation": "t = nd/c = 1.5 × 0.06/(3 × 10⁸).",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-electricity-optics-and-modern-physics",
+ "topicId": "optics",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Lenses of power +5 D and −2.5 D are placed in contact. The focal length of the combination is:",
+   "options": [
+    "40 cm",
+    "20 cm",
+    "13.3 cm",
+    "−40 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "P = 2.5 D, f = 1/2.5 = 0.4 m.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A convex lens forms a real image of the same size as an object kept 30 cm from it. The focal length is:",
+   "options": [
+    "15 cm",
+    "30 cm",
+    "60 cm",
+    "7.5 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "Equal size means the object is at 2f, so f = 15 cm.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Optical fibres carry light over long distances by:",
+   "options": [
+    "total internal reflection",
+    "dispersion",
+    "diffraction",
+    "polarisation"
+   ],
+   "correct_index": 0,
+   "explanation": "The core has a higher refractive index than the cladding, so light is totally reflected inside.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "At what distance from a concave mirror of focal length 20 cm must an object be placed to get an erect image twice its size?",
+   "options": [
+    "10 cm",
+    "30 cm",
+    "40 cm",
+    "15 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "For m = +2, v = −2u; with u = −10 cm, 1/v = −1/20 + 1/10 = 1/20.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The smallest plane mirror in which a person 1.8 m tall can see the full image is of height:",
+   "options": [
+    "0.9 m",
+    "1.8 m",
+    "0.6 m",
+    "1.2 m"
+   ],
+   "correct_index": 0,
+   "explanation": "By the law of reflection half the person's height is enough.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The image formed by a convex mirror of a real object is always:",
+   "options": [
+    "virtual, erect and smaller",
+    "real, inverted and smaller",
+    "virtual, erect and larger",
+    "real, erect and equal"
+   ],
+   "correct_index": 0,
+   "explanation": "The image lies behind the mirror between the pole and the focus.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The fringe width in a double slit set-up is 2.4 mm in air. If the whole set-up is put in water (n = 4/3), it becomes:",
+   "options": [
+    "1.8 mm",
+    "3.2 mm",
+    "2.4 mm",
+    "1.2 mm"
+   ],
+   "correct_index": 0,
+   "explanation": "The wavelength falls by 4/3, so β = 2.4 × 3/4 = 1.8 mm.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Light reflected from a glass surface of refractive index √3 is completely polarised when the angle of incidence is:",
+   "options": [
+    "60°",
+    "30°",
+    "45°",
+    "53°"
+   ],
+   "correct_index": 0,
+   "explanation": "Brewster's law: tan i = n = √3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a double slit pattern the intensity at the centre is I₀. At a point where the path difference is λ/3 the intensity is:",
+   "options": [
+    "I₀/4",
+    "I₀/2",
+    "3I₀/4",
+    "I₀/3"
+   ],
+   "correct_index": 0,
+   "explanation": "Phase difference is 120°, and I = I₀ cos² 60° = I₀/4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "When light passes from air into glass, the quantity that does not change is its:",
+   "options": [
+    "frequency",
+    "wavelength",
+    "speed",
+    "direction, at every angle"
+   ],
+   "correct_index": 0,
+   "explanation": "Frequency is fixed by the source; speed and wavelength change.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Two sources of light are called coherent if they have:",
+   "options": [
+    "the same frequency and a constant phase difference",
+    "the same intensity only",
+    "the same size only",
+    "different colours"
+   ],
+   "correct_index": 0,
+   "explanation": "A steady interference pattern needs a phase difference that does not change with time.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If white light is used in Young's experiment, the central fringe is:",
+   "options": [
+    "white",
+    "red",
+    "violet",
+    "dark"
+   ],
+   "correct_index": 0,
+   "explanation": "The path difference is zero for all colours at the centre.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Light of wavelength 600 nm in air enters glass of refractive index 1.5. Its wavelength in glass is:",
+   "options": [
+    "400 nm",
+    "900 nm",
+    "600 nm",
+    "300 nm"
+   ],
+   "correct_index": 0,
+   "explanation": "λ' = λ/n = 600/1.5 = 400 nm.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The angular width of a fringe in Young's experiment with slit separation 0.3 mm and light of 600 nm is:",
+   "options": [
+    "2 × 10⁻³ rad",
+    "5 × 10⁻³ rad",
+    "1.8 × 10⁻³ rad",
+    "2 × 10⁻² rad"
+   ],
+   "correct_index": 0,
+   "explanation": "θ = λ/d = 600 × 10⁻⁹/(0.3 × 10⁻³).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two plane mirrors are inclined at 60°. The number of images of an object placed on the bisector between them is:",
+   "options": [
+    "5",
+    "6",
+    "3",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "n = 360/60 − 1 = 5.",
+   "difficulty": "hard"
+  }
+ ]
+}

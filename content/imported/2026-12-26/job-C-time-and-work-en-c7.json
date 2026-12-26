@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "quantitative-aptitude-arithmetic",
+ "topicId": "time-and-work",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A does a job in 12 days and B in 24 days. In how many days do they finish it together?",
+   "options": [
+    "8 days",
+    "18 days",
+    "9 days",
+    "6 days"
+   ],
+   "correct_index": 0,
+   "explanation": "1/12 + 1/24 = 1/8.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A and B together finish a job in 8 days; B alone takes 12 days. How long does A alone take?",
+   "options": [
+    "24 days",
+    "20 days",
+    "16 days",
+    "18 days"
+   ],
+   "correct_index": 0,
+   "explanation": "1/8 − 1/12 = 1/24.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "15 workers build a wall in 16 days. How many workers are needed to build it in 10 days?",
+   "options": [
+    "24",
+    "20",
+    "25",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "15 × 16/10 = 24.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A is three times as fast as B and takes 24 days less than B for a job. How long do they take together?",
+   "options": [
+    "9 days",
+    "12 days",
+    "8 days",
+    "18 days"
+   ],
+   "correct_index": 0,
+   "explanation": "3x − x = 24, so A 12, B 36; 1/12 + 1/36 = 1/9.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A does a job in 15 days, B in 20. They work together for 4 days and then A leaves. In how many more days does B finish it?",
+   "options": [
+    "10 2/3 days",
+    "12",
+    "8",
+    "9 1/3"
+   ],
+   "correct_index": 0,
+   "explanation": "Done 4 × 7/60 = 28/60; left 32/60 × 20 = 10 2/3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pipes A and B fill a tank in 12 and 18 minutes, and pipe C empties it in 9 minutes. With all open, how long does it take to fill?",
+   "options": [
+    "36 minutes",
+    "24 minutes",
+    "30 minutes",
+    "18 minutes"
+   ],
+   "correct_index": 0,
+   "explanation": "3/36 + 2/36 − 4/36 = 1/36.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A earns ₹500 a day. If A can do in 6 days what B does in 9, what daily wage is fair for B (same rate per work)?",
+   "options": [
+    "₹333.33",
+    "₹750",
+    "₹300",
+    "₹400"
+   ],
+   "correct_index": 0,
+   "explanation": "B does 2/3 of A's daily work: 500 × 2/3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3 men and 4 women do a job in 12 days; 5 men and 2 women do it in 10 days. How long will 6 men and 1 woman take?",
+   "options": [
+    "9 3/13 days",
+    "9",
+    "8 1/2",
+    "9 1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "36m + 48w = 50m + 20w gives m = 2w; work 120w, 13w a day.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A completes 3/8 of a job in 9 days. How long does the whole job take?",
+   "options": [
+    "24 days",
+    "21 days",
+    "27 days",
+    "18 days"
+   ],
+   "correct_index": 0,
+   "explanation": "9 × 8/3 = 24.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Working 6 hours a day, 10 men finish a job in 18 days. How many days will 12 men take working 9 hours a day?",
+   "options": [
+    "10 days",
+    "12 days",
+    "15 days",
+    "9 days"
+   ],
+   "correct_index": 0,
+   "explanation": "10 × 18 × 6/(12 × 9) = 10.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A and B work on alternate days, A starting. A alone takes 9 days and B alone 12. In how many days is the job done?",
+   "options": [
+    "10 1/4 days",
+    "10 1/2",
+    "10",
+    "10 2/7"
+   ],
+   "correct_index": 0,
+   "explanation": "After 10 days 35/36 is done; A does 1/36 in 1/4 day.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A tap fills a tank in 6 hours. After half is filled, three more such taps are opened. What is the total time?",
+   "options": [
+    "3 h 45 min",
+    "4 h",
+    "3 h 15 min",
+    "4 h 15 min"
+   ],
+   "correct_index": 0,
+   "explanation": "3 h + 3/4 h.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If 5 machines make 200 toys in 4 hours, how many toys do 8 machines make in 6 hours?",
+   "options": [
+    "480",
+    "320",
+    "400",
+    "520"
+   ],
+   "correct_index": 0,
+   "explanation": "10 toys per machine-hour × 48.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A is 25% more efficient than B. If B takes 20 days, how long does A take?",
+   "options": [
+    "16 days",
+    "15 days",
+    "25 days",
+    "18 days"
+   ],
+   "correct_index": 0,
+   "explanation": "20 ÷ 1.25 = 16.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Food for 60 soldiers lasts 40 days. After 10 days, 15 more join. How many more days will the food last?",
+   "options": [
+    "24 days",
+    "30 days",
+    "20 days",
+    "26 days"
+   ],
+   "correct_index": 0,
+   "explanation": "60 × 30/75 = 24.",
+   "difficulty": "medium"
+  }
+ ]
+}

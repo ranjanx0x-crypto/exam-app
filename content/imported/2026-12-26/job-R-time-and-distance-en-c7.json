@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "mathematics",
+ "topicId": "time-and-distance",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "How many metres does a scooter at 45 km/h cover in 12 seconds?",
+   "options": [
+    "150",
+    "540",
+    "125",
+    "180"
+   ],
+   "correct_index": 0,
+   "explanation": "45 × 5/18 = 12.5 m/s; × 12 = 150.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A 240 m train passes a 360 m bridge in 30 seconds. What is its speed?",
+   "options": [
+    "72 km/h",
+    "60 km/h",
+    "80 km/h",
+    "43.2 km/h"
+   ],
+   "correct_index": 0,
+   "explanation": "600/30 = 20 m/s = 72.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A car goes 90 km at 45 km/h and then 160 km at 80 km/h. What is its average speed?",
+   "options": [
+    "62.5 km/h",
+    "60 km/h",
+    "57.6 km/h",
+    "65 km/h"
+   ],
+   "correct_index": 0,
+   "explanation": "250/(2 + 2) = 62.5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two trains 160 m and 140 m long run in the same direction at 72 and 54 km/h. How long does the faster take to pass the slower?",
+   "options": [
+    "60 seconds",
+    "30 seconds",
+    "45 seconds",
+    "75 seconds"
+   ],
+   "correct_index": 0,
+   "explanation": "300 ÷ (18 × 5/18) = 60.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A boat's speed in still water is 11 km/h and the stream flows at 3 km/h. How long does it take to go 56 km downstream?",
+   "options": [
+    "4 hours",
+    "7 hours",
+    "5 hours",
+    "3.5 hours"
+   ],
+   "correct_index": 0,
+   "explanation": "56/(11 + 3) = 4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A thief is 300 m ahead of a policeman. The thief runs at 9 km/h and the policeman at 12 km/h. How far does the thief run before being caught?",
+   "options": [
+    "900 m",
+    "1,200 m",
+    "600 m",
+    "750 m"
+   ],
+   "correct_index": 0,
+   "explanation": "Time 0.3/3 = 0.1 h; 9 × 0.1 = 0.9 km.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Walking at 5 km/h, how long does a man take to walk 3.5 km?",
+   "options": [
+    "42 minutes",
+    "35 minutes",
+    "45 minutes",
+    "40 minutes"
+   ],
+   "correct_index": 0,
+   "explanation": "3.5/5 × 60 = 42.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In a 200 m race A beats B by 20 m. What is the ratio of their speeds?",
+   "options": [
+    "10 : 9",
+    "9 : 10",
+    "11 : 10",
+    "20 : 19"
+   ],
+   "correct_index": 0,
+   "explanation": "200 : 180 = 10 : 9.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A man rows 30 km upstream and 44 km downstream in 10 hours, and 40 km upstream and 55 km downstream in 13 hours. What is his speed in still water?",
+   "options": [
+    "8 km/h",
+    "5 km/h",
+    "11 km/h",
+    "7.5 km/h"
+   ],
+   "correct_index": 0,
+   "explanation": "Upstream 5, downstream 11: (5 + 11)/2 = 8.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A bus leaves at 9 a.m. at 40 km/h. A car follows from the same place at 11 a.m. at 60 km/h. When does the car catch the bus?",
+   "options": [
+    "3 p.m.",
+    "2 p.m.",
+    "4 p.m.",
+    "1 p.m."
+   ],
+   "correct_index": 0,
+   "explanation": "80 km gap ÷ 20 km/h = 4 h after 11 a.m.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If a train's speed rises by 10 km/h, it takes 1 hour less for 200 km. What was its original speed?",
+   "options": [
+    "40 km/h",
+    "50 km/h",
+    "30 km/h",
+    "45 km/h"
+   ],
+   "correct_index": 0,
+   "explanation": "200/40 − 200/50 = 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A train crosses a man standing on a platform in 8 seconds and the 180 m platform in 20 seconds. How long is the train?",
+   "options": [
+    "120 m",
+    "150 m",
+    "100 m",
+    "144 m"
+   ],
+   "correct_index": 0,
+   "explanation": "180/12 = 15 m/s; 15 × 8 = 120.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A and B run round a 600 m circular track from the same point in the same direction at 5 m/s and 3 m/s. After how long do they first meet?",
+   "options": [
+    "5 minutes",
+    "2 minutes",
+    "4 minutes",
+    "6 minutes"
+   ],
+   "correct_index": 0,
+   "explanation": "600/(5 − 3) = 300 s.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A man covers 2/5 of a 100 km trip by bus and the rest by train at 60 km/h. How long is the train part?",
+   "options": [
+    "1 hours",
+    "1.5 hours",
+    "2 hours",
+    "0.67 hours"
+   ],
+   "correct_index": 0,
+   "explanation": "60 km ÷ 60 km/h = 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The speeds of two cars are in the ratio 5 : 6. The slower takes 36 minutes for a trip. How long does the faster take?",
+   "options": [
+    "30 minutes",
+    "32 minutes",
+    "43.2 minutes",
+    "28 minutes"
+   ],
+   "correct_index": 0,
+   "explanation": "36 × 5/6 = 30.",
+   "difficulty": "medium"
+  }
+ ]
+}

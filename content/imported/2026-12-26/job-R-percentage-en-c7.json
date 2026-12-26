@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "mathematics",
+ "topicId": "percentage",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What per cent of 2.5 kg is 400 g?",
+   "options": [
+    "16%",
+    "6.25%",
+    "20%",
+    "12%"
+   ],
+   "correct_index": 0,
+   "explanation": "400/2500 × 100 = 16.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A number increased by 35% becomes 324. What is the number?",
+   "options": [
+    "240",
+    "210.6",
+    "250",
+    "260"
+   ],
+   "correct_index": 0,
+   "explanation": "324/1.35 = 240.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A shop's sales fell by 37.5% in May. By what per cent must they rise in June to come back to the old level?",
+   "options": [
+    "60%",
+    "37.5%",
+    "62.5%",
+    "50%"
+   ],
+   "correct_index": 0,
+   "explanation": "37.5/62.5 × 100 = 60.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In an exam 65% passed in English, 60% in Maths and 15% failed in both. What per cent passed in both?",
+   "options": [
+    "40%",
+    "25%",
+    "45%",
+    "35%"
+   ],
+   "correct_index": 0,
+   "explanation": "65 + 60 − 85 = 40.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A price is raised by 40% and then cut by 25%. What is the net change?",
+   "options": [
+    "5% increase",
+    "15% increase",
+    "5% decrease",
+    "10% increase"
+   ],
+   "correct_index": 0,
+   "explanation": "1.4 × 0.75 = 1.05.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In an election with two candidates, 8% of the votes were invalid. The winner got 60% of the valid votes and won by 1,840 votes. How many votes were cast?",
+   "options": [
+    "10,000",
+    "9,200",
+    "11,500",
+    "12,000"
+   ],
+   "correct_index": 0,
+   "explanation": "20% of valid = 1840, valid = 9,200; 9200/0.92.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If 45% of a number is 171, what is 80% of it?",
+   "options": [
+    "304",
+    "380",
+    "342",
+    "288"
+   ],
+   "correct_index": 0,
+   "explanation": "171/0.45 = 380; 380 × 0.8.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Petrol price rises by 20%, but a man wants to spend only 8% more. By what per cent must he cut his use?",
+   "options": [
+    "10%",
+    "12%",
+    "11.11%",
+    "8%"
+   ],
+   "correct_index": 0,
+   "explanation": "1.08/1.2 = 0.9.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The side of a square is increased by 15%. By what per cent does its area rise?",
+   "options": [
+    "32.25%",
+    "30%",
+    "15%",
+    "225%"
+   ],
+   "correct_index": 0,
+   "explanation": "1.15² = 1.3225.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A student got 275 marks out of 500 in one paper and 60% in another of 300 marks. What is the overall percentage?",
+   "options": [
+    "56.875%",
+    "57.5%",
+    "55%",
+    "58%"
+   ],
+   "correct_index": 0,
+   "explanation": "(275 + 180)/800 × 100.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Out of 1,500 students 44% are girls. How many boys are there?",
+   "options": [
+    "840",
+    "660",
+    "900",
+    "800"
+   ],
+   "correct_index": 0,
+   "explanation": "56% of 1500.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A's income is 60% of B's and B's is 75% of C's. If C earns ₹40,000, what does A earn?",
+   "options": [
+    "₹18,000",
+    "₹24,000",
+    "₹30,000",
+    "₹16,000"
+   ],
+   "correct_index": 0,
+   "explanation": "40000 × 0.75 × 0.6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A book of 640 pages is 35% read. How many pages are left?",
+   "options": [
+    "416",
+    "224",
+    "384",
+    "400"
+   ],
+   "correct_index": 0,
+   "explanation": "65% of 640.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The number of seats in a hall is raised by 25% and the ticket price by 10%. By what per cent does the full-house income rise?",
+   "options": [
+    "37.5%",
+    "35%",
+    "32.5%",
+    "40%"
+   ],
+   "correct_index": 0,
+   "explanation": "1.25 × 1.1 = 1.375.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If 12.5% of x equals 7.5% of 200, what is x?",
+   "options": [
+    "120",
+    "150",
+    "100",
+    "125"
+   ],
+   "correct_index": 0,
+   "explanation": "15/0.125 = 120.",
+   "difficulty": "medium"
+  }
+ ]
+}

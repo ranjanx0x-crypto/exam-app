@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "quantitative-aptitude",
+ "topicId": "percentage-profit-and-loss",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A shop's sales fell by 37.5% in May. By what per cent must they rise in June to come back to the old level?",
+   "options": [
+    "60%",
+    "37.5%",
+    "62.5%",
+    "50%"
+   ],
+   "correct_index": 0,
+   "explanation": "37.5/62.5 × 100 = 60.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In an exam 65% passed in English, 60% in Maths and 15% failed in both. What per cent passed in both?",
+   "options": [
+    "40%",
+    "25%",
+    "45%",
+    "35%"
+   ],
+   "correct_index": 0,
+   "explanation": "65 + 60 − 85 = 40.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A price is raised by 40% and then cut by 25%. What is the net change?",
+   "options": [
+    "5% increase",
+    "15% increase",
+    "5% decrease",
+    "10% increase"
+   ],
+   "correct_index": 0,
+   "explanation": "1.4 × 0.75 = 1.05.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In an election with two candidates, 8% of the votes were invalid. The winner got 60% of the valid votes and won by 1,840 votes. How many votes were cast?",
+   "options": [
+    "10,000",
+    "9,200",
+    "11,500",
+    "12,000"
+   ],
+   "correct_index": 0,
+   "explanation": "20% of valid = 1840, valid = 9,200; 9200/0.92.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Petrol price rises by 20%, but a man wants to spend only 8% more. By what per cent must he cut his use?",
+   "options": [
+    "10%",
+    "12%",
+    "11.11%",
+    "8%"
+   ],
+   "correct_index": 0,
+   "explanation": "1.08/1.2 = 0.9.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The side of a square is increased by 15%. By what per cent does its area rise?",
+   "options": [
+    "32.25%",
+    "30%",
+    "15%",
+    "225%"
+   ],
+   "correct_index": 0,
+   "explanation": "1.15² = 1.3225.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A's income is 60% of B's and B's is 75% of C's. If C earns ₹40,000, what does A earn?",
+   "options": [
+    "₹18,000",
+    "₹24,000",
+    "₹30,000",
+    "₹16,000"
+   ],
+   "correct_index": 0,
+   "explanation": "40000 × 0.75 × 0.6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of seats in a hall is raised by 25% and the ticket price by 10%. By what per cent does the full-house income rise?",
+   "options": [
+    "37.5%",
+    "35%",
+    "32.5%",
+    "40%"
+   ],
+   "correct_index": 0,
+   "explanation": "1.25 × 1.1 = 1.375.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Marked price ₹2,400, discount 15%, profit 20%. What is the cost price?",
+   "options": [
+    "₹1,700",
+    "₹2,040",
+    "₹1,632",
+    "₹1,800"
+   ],
+   "correct_index": 0,
+   "explanation": "2400 × 0.85/1.2 = 1,700.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two cycles are sold for ₹4,800 each, one at 20% profit and the other at 20% loss. What is the overall result?",
+   "options": [
+    "Loss of ₹400",
+    "No profit, no loss",
+    "Profit of ₹400",
+    "Loss of ₹200"
+   ],
+   "correct_index": 0,
+   "explanation": "Costs 4,000 + 6,000 = 10,000; sales 9,600.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Lemons are bought at 6 for ₹20 and sold at 4 for ₹18. What is the profit per cent?",
+   "options": [
+    "35%",
+    "30%",
+    "25.93%",
+    "40%"
+   ],
+   "correct_index": 0,
+   "explanation": "4.5 ÷ (20/6) = 1.35.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Selling an item for ₹690 gives twice as much profit as selling it for ₹645. What is the cost price?",
+   "options": [
+    "₹600",
+    "₹555",
+    "₹620",
+    "₹615"
+   ],
+   "correct_index": 0,
+   "explanation": "690 − C = 2(645 − C) gives C = 600.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A trader marks goods 60% above cost and allows two successive discounts of 25% and 10%. What is the profit per cent?",
+   "options": [
+    "8%",
+    "25%",
+    "12%",
+    "5%"
+   ],
+   "correct_index": 0,
+   "explanation": "1.6 × 0.75 × 0.9 = 1.08.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "By selling 40 oranges a man loses the selling price of 8 oranges. What is the loss per cent?",
+   "options": [
+    "16.67%",
+    "20%",
+    "25%",
+    "12.5%"
+   ],
+   "correct_index": 0,
+   "explanation": "Cost = SP of 48; 8/48.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A sells to B at 15% profit, and B sells to C at 5% loss for ₹4,370. What did A pay?",
+   "options": [
+    "₹4,000",
+    "₹4,600",
+    "₹3,800",
+    "₹3,956"
+   ],
+   "correct_index": 0,
+   "explanation": "4370/0.95 = 4,600; /1.15 = 4,000.",
+   "difficulty": "hard"
+  }
+ ]
+}

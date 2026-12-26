@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "quantitative-aptitude-arithmetic",
+ "topicId": "profit-loss-and-discount",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A bag bought for ₹850 is sold for ₹714. What is the loss per cent?",
+   "options": [
+    "16%",
+    "19.05%",
+    "14%",
+    "18%"
+   ],
+   "correct_index": 0,
+   "explanation": "136/850 × 100 = 16.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What single discount equals successive discounts of 30% and 10%?",
+   "options": [
+    "37%",
+    "40%",
+    "33%",
+    "43%"
+   ],
+   "correct_index": 0,
+   "explanation": "1 − 0.7 × 0.9 = 0.37.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Marked price ₹2,400, discount 15%, profit 20%. What is the cost price?",
+   "options": [
+    "₹1,700",
+    "₹2,040",
+    "₹1,632",
+    "₹1,800"
+   ],
+   "correct_index": 0,
+   "explanation": "2400 × 0.85/1.2 = 1,700.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two cycles are sold for ₹4,800 each, one at 20% profit and the other at 20% loss. What is the overall result?",
+   "options": [
+    "Loss of ₹400",
+    "No profit, no loss",
+    "Profit of ₹400",
+    "Loss of ₹200"
+   ],
+   "correct_index": 0,
+   "explanation": "Costs 4,000 + 6,000 = 10,000; sales 9,600.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Lemons are bought at 6 for ₹20 and sold at 4 for ₹18. What is the profit per cent?",
+   "options": [
+    "35%",
+    "30%",
+    "25.93%",
+    "40%"
+   ],
+   "correct_index": 0,
+   "explanation": "4.5 ÷ (20/6) = 1.35.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Selling an item for ₹690 gives twice as much profit as selling it for ₹645. What is the cost price?",
+   "options": [
+    "₹600",
+    "₹555",
+    "₹620",
+    "₹615"
+   ],
+   "correct_index": 0,
+   "explanation": "690 − C = 2(645 − C) gives C = 600.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "At what price must a ₹560 article be sold to gain 12.5%?",
+   "options": [
+    "₹630",
+    "₹616",
+    "₹640",
+    "₹572.5"
+   ],
+   "correct_index": 0,
+   "explanation": "560 × 1.125 = 630.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A shop offers 'buy 3, get 1 free'. What discount per cent is this?",
+   "options": [
+    "25%",
+    "33.33%",
+    "20%",
+    "30%"
+   ],
+   "correct_index": 0,
+   "explanation": "1 free out of 4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A trader marks goods 60% above cost and allows two successive discounts of 25% and 10%. What is the profit per cent?",
+   "options": [
+    "8%",
+    "25%",
+    "12%",
+    "5%"
+   ],
+   "correct_index": 0,
+   "explanation": "1.6 × 0.75 × 0.9 = 1.08.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If the selling price is 4/5 of the cost price, what is the loss per cent?",
+   "options": [
+    "20%",
+    "25%",
+    "80%",
+    "15%"
+   ],
+   "correct_index": 0,
+   "explanation": "1 − 4/5 = 1/5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A table and a chair cost ₹3,500. The table is sold at 20% profit and the chair at 10% loss, with ₹250 profit in all. What did the table cost?",
+   "options": [
+    "₹2,000",
+    "₹1,500",
+    "₹2,250",
+    "₹1,750"
+   ],
+   "correct_index": 0,
+   "explanation": "0.2t − 0.1(3500 − t) = 250 gives t = 2,000.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "By selling 40 oranges a man loses the selling price of 8 oranges. What is the loss per cent?",
+   "options": [
+    "16.67%",
+    "20%",
+    "25%",
+    "12.5%"
+   ],
+   "correct_index": 0,
+   "explanation": "Cost = SP of 48; 8/48.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A shirt sold at 8% loss would give 10% profit if sold for ₹108 more. What is its cost?",
+   "options": [
+    "₹600",
+    "₹540",
+    "₹1,080",
+    "₹650"
+   ],
+   "correct_index": 0,
+   "explanation": "18% of cost = 108.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A discount of ₹450 is given on a marked price of ₹3,600. What is the discount per cent?",
+   "options": [
+    "12.5%",
+    "14.29%",
+    "15%",
+    "8%"
+   ],
+   "correct_index": 0,
+   "explanation": "450/3600 × 100.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A sells to B at 15% profit, and B sells to C at 5% loss for ₹4,370. What did A pay?",
+   "options": [
+    "₹4,000",
+    "₹4,600",
+    "₹3,800",
+    "₹3,956"
+   ],
+   "correct_index": 0,
+   "explanation": "4370/0.95 = 4,600; /1.15 = 4,000.",
+   "difficulty": "hard"
+  }
+ ]
+}

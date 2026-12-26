@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "mathematics",
+ "topicId": "simple-and-compound-interest-profit-and-loss",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the simple interest on ₹9,600 at 7.5% per annum for 2 years?",
+   "options": [
+    "₹1,440",
+    "₹720",
+    "₹1,400",
+    "₹1,540"
+   ],
+   "correct_index": 0,
+   "explanation": "9600 × 7.5 × 2/100 = 1,440.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What sum gives ₹1,680 as simple interest at 6% per annum in 4 years?",
+   "options": [
+    "₹7,000",
+    "₹6,720",
+    "₹7,500",
+    "₹28,000"
+   ],
+   "correct_index": 0,
+   "explanation": "1680 × 100/24 = 7,000.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the compound interest on ₹15,000 at 8% per annum for 2 years?",
+   "options": [
+    "₹2,496",
+    "₹2,400",
+    "₹2,592",
+    "₹2,450"
+   ],
+   "correct_index": 0,
+   "explanation": "15000 × (1.08² − 1) = 2,496.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The difference between compound and simple interest on a sum for 2 years at 5% is ₹35. What is the sum?",
+   "options": [
+    "₹14,000",
+    "₹7,000",
+    "₹3,500",
+    "₹17,500"
+   ],
+   "correct_index": 0,
+   "explanation": "P × (0.05)² = 35.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A sum becomes 9/5 of itself in 8 years at simple interest. What is the rate?",
+   "options": [
+    "10%",
+    "8%",
+    "12.5%",
+    "22.5%"
+   ],
+   "correct_index": 0,
+   "explanation": "Interest is 4/5 of the sum: 80/8 = 10.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A sum doubles in 5 years at compound interest. In how many years will it become 16 times?",
+   "options": [
+    "20 years",
+    "40 years",
+    "80 years",
+    "25 years"
+   ],
+   "correct_index": 0,
+   "explanation": "16 = 2⁴, so 4 × 5 = 20.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "At compound interest a sum amounts to ₹13,310 in 3 years and ₹14,641 in 4 years. What is the sum?",
+   "options": [
+    "₹10,000",
+    "₹11,000",
+    "₹12,100",
+    "₹9,317"
+   ],
+   "correct_index": 0,
+   "explanation": "Rate = 1331/13310 = 10%; 13310/1.1³ = 10,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A bag bought for ₹850 is sold for ₹714. What is the loss per cent?",
+   "options": [
+    "16%",
+    "19.05%",
+    "14%",
+    "18%"
+   ],
+   "correct_index": 0,
+   "explanation": "136/850 × 100 = 16.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What single discount equals successive discounts of 30% and 10%?",
+   "options": [
+    "37%",
+    "40%",
+    "33%",
+    "43%"
+   ],
+   "correct_index": 0,
+   "explanation": "1 − 0.7 × 0.9 = 0.37.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Marked price ₹2,400, discount 15%, profit 20%. What is the cost price?",
+   "options": [
+    "₹1,700",
+    "₹2,040",
+    "₹1,632",
+    "₹1,800"
+   ],
+   "correct_index": 0,
+   "explanation": "2400 × 0.85/1.2 = 1,700.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two cycles are sold for ₹4,800 each, one at 20% profit and the other at 20% loss. What is the overall result?",
+   "options": [
+    "Loss of ₹400",
+    "No profit, no loss",
+    "Profit of ₹400",
+    "Loss of ₹200"
+   ],
+   "correct_index": 0,
+   "explanation": "Costs 4,000 + 6,000 = 10,000; sales 9,600.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Lemons are bought at 6 for ₹20 and sold at 4 for ₹18. What is the profit per cent?",
+   "options": [
+    "35%",
+    "30%",
+    "25.93%",
+    "40%"
+   ],
+   "correct_index": 0,
+   "explanation": "4.5 ÷ (20/6) = 1.35.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Selling an item for ₹690 gives twice as much profit as selling it for ₹645. What is the cost price?",
+   "options": [
+    "₹600",
+    "₹555",
+    "₹620",
+    "₹615"
+   ],
+   "correct_index": 0,
+   "explanation": "690 − C = 2(645 − C) gives C = 600.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A shop offers 'buy 3, get 1 free'. What discount per cent is this?",
+   "options": [
+    "25%",
+    "33.33%",
+    "20%",
+    "30%"
+   ],
+   "correct_index": 0,
+   "explanation": "1 free out of 4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A trader marks goods 60% above cost and allows two successive discounts of 25% and 10%. What is the profit per cent?",
+   "options": [
+    "8%",
+    "25%",
+    "12%",
+    "5%"
+   ],
+   "correct_index": 0,
+   "explanation": "1.6 × 0.75 × 0.9 = 1.08.",
+   "difficulty": "hard"
+  }
+ ]
+}

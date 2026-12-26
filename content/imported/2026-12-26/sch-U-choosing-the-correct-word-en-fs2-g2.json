@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "english-language",
+ "topicId": "choosing-the-correct-word",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Choose the word or words that best fill the blank.\n\nQuestion: The train will arrive ____ 6 o'clock.",
+   "options": [
+    "at",
+    "on",
+    "in",
+    "by the"
+   ],
+   "correct_index": 0,
+   "explanation": "We use \"at\" for a point of clock time.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Choose the word or words that best fill the blank.\n\nQuestion: Each of the boys ____ given a prize yesterday.",
+   "options": [
+    "was",
+    "were",
+    "have been",
+    "are"
+   ],
+   "correct_index": 0,
+   "explanation": "\"Each\" takes a singular verb, and \"yesterday\" needs the past tense.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the word or words that best fill the blank.\n\nQuestion: The doctor advised him to ____ from smoking.",
+   "options": [
+    "abstain",
+    "obtain",
+    "sustain",
+    "contain"
+   ],
+   "correct_index": 0,
+   "explanation": "To abstain from something is to keep away from it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the word or words that best fill the blank.\n\nQuestion: By the time we reach the hall, the film ____.",
+   "options": [
+    "will have started",
+    "will start",
+    "had started",
+    "starts"
+   ],
+   "correct_index": 0,
+   "explanation": "An action completed before a future moment takes the future perfect.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Choose the word or words that best fill the blank.\n\nQuestion: The judge was praised for being completely ____ in the case.",
+   "options": [
+    "disinterested",
+    "uninterested",
+    "interesting",
+    "interested"
+   ],
+   "correct_index": 0,
+   "explanation": "Disinterested means impartial; uninterested means bored.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the word or words that best fill the blank.\n\nQuestion: There is ____ milk left in the jug, so we cannot make tea.",
+   "options": [
+    "little",
+    "a little",
+    "few",
+    "a few"
+   ],
+   "correct_index": 0,
+   "explanation": "\"Little\" without \"a\" means almost none, with an uncountable noun.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the word or words that best fill the blank.\n\nQuestion: The minister's evasive answer did nothing to ____ the fears of the public.",
+   "options": [
+    "allay",
+    "alloy",
+    "allege",
+    "allure"
+   ],
+   "correct_index": 0,
+   "explanation": "To allay fears is to reduce them.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Choose the word or words that best fill the blank.\n\nQuestion: Mohan is taller ____ his brother.",
+   "options": [
+    "than",
+    "then",
+    "to",
+    "from"
+   ],
+   "correct_index": 0,
+   "explanation": "A comparative adjective is followed by \"than\".",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Choose the word or words that best fill the blank.\n\nQuestion: She is senior ____ me by three years.",
+   "options": [
+    "to",
+    "than",
+    "from",
+    "over"
+   ],
+   "correct_index": 0,
+   "explanation": "Senior, junior, prior and superior take \"to\".",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the word or words that best fill the blank.\n\nQuestion: The scheme was ____ in theory but failed completely in practice.",
+   "options": [
+    "sound",
+    "deaf",
+    "vague",
+    "hollow"
+   ],
+   "correct_index": 0,
+   "explanation": "\"Sound\" here means well reasoned, which contrasts with failure in practice.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Choose the word or words that best fill the blank.\n\nQuestion: If I ____ you, I would accept the offer.",
+   "options": [
+    "were",
+    "am",
+    "was being",
+    "have been"
+   ],
+   "correct_index": 0,
+   "explanation": "An imaginary condition uses \"were\" for all persons.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the word or words that best fill the blank.\n\nQuestion: The rain had a calming ____ on the angry crowd.",
+   "options": [
+    "effect",
+    "affect",
+    "effort",
+    "defect"
+   ],
+   "correct_index": 0,
+   "explanation": "\"Effect\" is the noun; \"affect\" is normally a verb.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the word or words that best fill the blank.\n\nQuestion: Scarcely had the bell rung ____ the students rushed out.",
+   "options": [
+    "when",
+    "than",
+    "then",
+    "while"
+   ],
+   "correct_index": 0,
+   "explanation": "\"Scarcely ... when\" is the fixed pair.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Choose the word or words that best fill the blank.\n\nQuestion: The old bridge was considered unsafe and was therefore ____.",
+   "options": [
+    "demolished",
+    "abolished",
+    "vanished",
+    "polished"
+   ],
+   "correct_index": 0,
+   "explanation": "Buildings are demolished; customs or laws are abolished.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Choose the word or words that best fill the blank.\n\nQuestion: You had better ____ a doctor about that cough.",
+   "options": [
+    "see",
+    "to see",
+    "seeing",
+    "saw"
+   ],
+   "correct_index": 0,
+   "explanation": "\"Had better\" is followed by the plain verb without \"to\".",
+   "difficulty": "medium"
+  }
+ ]
+}

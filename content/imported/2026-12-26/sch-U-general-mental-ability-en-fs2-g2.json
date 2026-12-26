@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "general-aptitude-test",
+ "topicId": "general-mental-ability",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Find the next term: 5, 11, 23, 47, 95, ?",
+   "options": [
+    "191",
+    "190",
+    "189",
+    "185"
+   ],
+   "correct_index": 0,
+   "explanation": "Each term is twice the previous one plus 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If TABLE is coded as UCEPJ, then CHAIR is coded as:",
+   "options": [
+    "DJDMW",
+    "DIBJS",
+    "DJDLV",
+    "EJDMW"
+   ],
+   "correct_index": 0,
+   "explanation": "The letters move forward by 1, 2, 3, 4 and 5 places.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "At what time between 4 and 5 o'clock will the hands of a clock coincide?",
+   "options": [
+    "21 9/11 minutes past 4",
+    "20 minutes past 4",
+    "22 1/2 minutes past 4",
+    "24 minutes past 4"
+   ],
+   "correct_index": 0,
+   "explanation": "20 × 12/11 = 240/11 = 21 9/11 minutes.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which one is different from the others: Copper, Iron, Bronze, Aluminium?",
+   "options": [
+    "Bronze",
+    "Copper",
+    "Iron",
+    "Aluminium"
+   ],
+   "correct_index": 0,
+   "explanation": "Bronze is an alloy; the rest are elements.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Kavita faces east, turns 90° clockwise and then 135° anticlockwise. She now faces:",
+   "options": [
+    "north-east",
+    "south-east",
+    "north-west",
+    "south"
+   ],
+   "correct_index": 0,
+   "explanation": "The net turn is 45° anticlockwise from east.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If 4 @ 3 = 25, 5 @ 2 = 29 and 6 @ 1 = 37, then 7 @ 4 = ?",
+   "options": [
+    "65",
+    "53",
+    "33",
+    "28"
+   ],
+   "correct_index": 0,
+   "explanation": "The rule is a² + b²: 49 + 16 = 65.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Complete the analogy: Doctor : Hospital :: Judge : ?",
+   "options": [
+    "Court",
+    "Law",
+    "Lawyer",
+    "Prison"
+   ],
+   "correct_index": 0,
+   "explanation": "The second term is the place of work.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many triangles are formed when both diagonals of a square are drawn?",
+   "options": [
+    "8",
+    "4",
+    "6",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "There are 4 small triangles and 4 made of two small ones each.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the odd pair: 7–50, 8–65, 9–82, 11–120.",
+   "options": [
+    "11–120",
+    "7–50",
+    "8–65",
+    "9–82"
+   ],
+   "correct_index": 0,
+   "explanation": "The rule is n² + 1, and 11² + 1 = 122.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Six friends sit round a table facing the centre. A is opposite D, B is immediately to the right of A, and C is between B and D. Who can sit opposite B?",
+   "options": [
+    "E or F",
+    "A or D",
+    "only C",
+    "only D"
+   ],
+   "correct_index": 0,
+   "explanation": "B and C fill one side between A and D, so E and F are on the other side, facing B and C.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a class, 25 students play cricket, 18 play football and 7 play both. If every student plays at least one game, the class has:",
+   "options": [
+    "36",
+    "43",
+    "50",
+    "29"
+   ],
+   "correct_index": 0,
+   "explanation": "25 + 18 − 7 = 36.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two trains pass a post at the same time. One returns to the post every 12 minutes, the other every 18 minutes. After how many minutes do they next pass it together?",
+   "options": [
+    "36",
+    "216",
+    "30",
+    "72"
+   ],
+   "correct_index": 0,
+   "explanation": "The LCM of 12 and 18 is 36.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which letter comes next: B, E, H, K, N, ?",
+   "options": [
+    "Q",
+    "P",
+    "R",
+    "O"
+   ],
+   "correct_index": 0,
+   "explanation": "Each letter is three places ahead of the last.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In a certain month the 3rd is a Friday. What day is the 25th?",
+   "options": [
+    "Saturday",
+    "Friday",
+    "Sunday",
+    "Thursday"
+   ],
+   "correct_index": 0,
+   "explanation": "22 days later is 3 weeks and 1 day.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the next term: 81, 64, 49, 36, 25, ?",
+   "options": [
+    "16",
+    "18",
+    "20",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "These are squares of 9, 8, 7, 6, 5 and then 4.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "general-aptitude-test",
+ "topicId": "general-knowledge",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which is the longest river of peninsular India?",
+   "options": [
+    "Godavari",
+    "Krishna",
+    "Mahanadi",
+    "Kaveri"
+   ],
+   "correct_index": 0,
+   "explanation": "The Godavari is about 1,465 km long.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The Dandi March led by Mahatma Gandhi began on 12 March of which year?",
+   "options": [
+    "1930",
+    "1920",
+    "1942",
+    "1919"
+   ],
+   "correct_index": 0,
+   "explanation": "It opened the Civil Disobedience Movement against the salt law.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which Indian state is the home of the Bihu festival?",
+   "options": [
+    "Assam",
+    "Punjab",
+    "Kerala",
+    "Gujarat"
+   ],
+   "correct_index": 0,
+   "explanation": "Bihu is celebrated three times a year in Assam.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Who was the chairman of the Drafting Committee of the Constitution of India?",
+   "options": [
+    "B. R. Ambedkar",
+    "Rajendra Prasad",
+    "Jawaharlal Nehru",
+    "Vallabhbhai Patel"
+   ],
+   "correct_index": 0,
+   "explanation": "Rajendra Prasad was President of the Constituent Assembly itself.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Ajanta caves in Maharashtra are best known for their:",
+   "options": [
+    "Buddhist paintings",
+    "Mughal gardens",
+    "iron pillars",
+    "sea fort"
+   ],
+   "correct_index": 0,
+   "explanation": "The murals mostly show stories of the Buddha and the Jatakas.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is the smallest state of India by area?",
+   "options": [
+    "Goa",
+    "Sikkim",
+    "Tripura",
+    "Mizoram"
+   ],
+   "correct_index": 0,
+   "explanation": "Goa covers about 3,702 sq km; Sikkim is next.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which pair of a national park and its state is correct?",
+   "options": [
+    "Kanha – Madhya Pradesh",
+    "Gir – Rajasthan",
+    "Kaziranga – West Bengal",
+    "Periyar – Karnataka"
+   ],
+   "correct_index": 0,
+   "explanation": "Gir is in Gujarat, Kaziranga in Assam and Periyar in Kerala.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The headquarters of the World Health Organization is in:",
+   "options": [
+    "Geneva",
+    "New York",
+    "Paris",
+    "Rome"
+   ],
+   "correct_index": 0,
+   "explanation": "Paris has UNESCO and Rome has the FAO.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Arrange in order of time: (1) Quit India Movement (2) Non-Cooperation Movement (3) Partition of Bengal (4) Jallianwala Bagh massacre.",
+   "options": [
+    "3, 4, 2, 1",
+    "3, 2, 4, 1",
+    "4, 3, 2, 1",
+    "2, 4, 3, 1"
+   ],
+   "correct_index": 0,
+   "explanation": "1905, 1919, 1920 and 1942.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many players of one team are on the field in kabaddi at the start of play?",
+   "options": [
+    "7",
+    "5",
+    "9",
+    "11"
+   ],
+   "correct_index": 0,
+   "explanation": "Each side fields seven players, with others as substitutes.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Who wrote India's national song 'Vande Mataram'?",
+   "options": [
+    "Bankim Chandra Chattopadhyay",
+    "Rabindranath Tagore",
+    "Sarojini Naidu",
+    "Muhammad Iqbal"
+   ],
+   "correct_index": 0,
+   "explanation": "It appears in his novel Anandamath.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The imaginary line at 0° longitude passes through:",
+   "options": [
+    "Greenwich",
+    "Cairo",
+    "Tokyo",
+    "New York"
+   ],
+   "correct_index": 0,
+   "explanation": "It is the Prime Meridian.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which Fundamental Right was removed from the list and made a legal right by the 44th Amendment (1978)?",
+   "options": [
+    "Right to property",
+    "Right to equality",
+    "Right against exploitation",
+    "Right to freedom of religion"
+   ],
+   "correct_index": 0,
+   "explanation": "It is now protected under Article 300A.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which mountain range separates the Indo-Gangetic plain from the Deccan plateau?",
+   "options": [
+    "Vindhya range",
+    "Aravalli range",
+    "Nilgiri hills",
+    "Garo hills"
+   ],
+   "correct_index": 0,
+   "explanation": "The Vindhyas run east to west across central India.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "C. V. Raman received the Nobel Prize in Physics in 1930 for work on the:",
+   "options": [
+    "scattering of light",
+    "structure of stars",
+    "laws of motion",
+    "splitting of the atom"
+   ],
+   "correct_index": 0,
+   "explanation": "The change in wavelength of scattered light is called the Raman effect.",
+   "difficulty": "medium"
+  }
+ ]
+}

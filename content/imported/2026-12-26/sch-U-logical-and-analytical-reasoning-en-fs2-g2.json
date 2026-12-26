@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "general-aptitude-test",
+ "topicId": "logical-and-analytical-reasoning",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Statements: All roses are flowers. All flowers fade. Conclusions: I. All roses fade. II. All things that fade are roses. Which follows?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "correct_index": 0,
+   "explanation": "I follows by chaining the statements; II wrongly reverses them.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If it rains, the match is cancelled. The match was not cancelled. What can be concluded?",
+   "options": [
+    "It did not rain.",
+    "It rained.",
+    "It may have rained.",
+    "The match was lost."
+   ],
+   "correct_index": 0,
+   "explanation": "If P implies Q and Q is false, P is false.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Five students scored different marks. Anu scored more than Bina but less than Chitra. Dev scored less than Bina. Esha scored the most. Who came second?",
+   "options": [
+    "Chitra",
+    "Anu",
+    "Bina",
+    "Dev"
+   ],
+   "correct_index": 0,
+   "explanation": "The order is Esha, Chitra, Anu, Bina, Dev.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: \"Buy the new Volt battery; it lasts longer.\" Assumption I: People want batteries that last longer. Assumption II: No other battery is sold. Which is implicit?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "correct_index": 0,
+   "explanation": "The advertisement appeals to a wish for long life; it says nothing of others being unavailable.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which argument contains circular reasoning?",
+   "options": [
+    "This book is true because it says that it is true.",
+    "The road is wet, so it may have rained.",
+    "She studied hard and so she passed.",
+    "Most birds fly, so this bird probably flies."
+   ],
+   "correct_index": 0,
+   "explanation": "The conclusion is used as its own proof.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Is x even? Statement I: 3x is even. Statement II: x + 2 is even. (x is an integer.)",
+   "options": [
+    "Each statement alone is sufficient",
+    "Only I is sufficient",
+    "Only II is sufficient",
+    "Both together are needed"
+   ],
+   "correct_index": 0,
+   "explanation": "3 is odd, so 3x is even only if x is even; subtracting 2 keeps parity.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "On an island, knights always tell the truth and liars always lie. A says, \"B is a liar.\" B says, \"A and I are of the same type.\" What are they?",
+   "options": [
+    "A is a knight, B is a liar",
+    "A is a liar, B is a knight",
+    "Both are knights",
+    "Both are liars"
+   ],
+   "correct_index": 0,
+   "explanation": "If B told the truth, A would be a knight calling B a liar, a contradiction; so B lies and A is truthful.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Cause and effect: I. The price of onions rose sharply. II. Heavy rain destroyed much of the onion crop.",
+   "options": [
+    "II is the cause and I its effect",
+    "I is the cause and II its effect",
+    "Both are effects of a common cause",
+    "The two are unrelated"
+   ],
+   "correct_index": 0,
+   "explanation": "Loss of the crop reduces supply and pushes up the price.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Four boxes are stacked. The red box is above the blue one, the green box is below the blue one, and the yellow box is at the top. Which box is third from the top?",
+   "options": [
+    "Blue",
+    "Red",
+    "Green",
+    "Yellow"
+   ],
+   "correct_index": 0,
+   "explanation": "From the top: yellow, red, blue, green.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Some A are B. No B is C. Which conclusion must be true?",
+   "options": [
+    "Some A are not C",
+    "No A is C",
+    "All A are C",
+    "Some A are C"
+   ],
+   "correct_index": 0,
+   "explanation": "The A's that are B cannot be C; nothing is known of the other A's.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Course of action: A school finds that its drinking water is polluted. The best immediate step is to:",
+   "options": [
+    "stop its use and supply safe water",
+    "close the school for the year",
+    "wait for complaints",
+    "punish the students"
+   ],
+   "correct_index": 0,
+   "explanation": "It removes the danger at once without an extreme step.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The day after tomorrow is Saturday. What day was yesterday?",
+   "options": [
+    "Wednesday",
+    "Thursday",
+    "Tuesday",
+    "Friday"
+   ],
+   "correct_index": 0,
+   "explanation": "Today is Thursday, so yesterday was Wednesday.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Three labelled boxes hold apples, oranges and a mixture, but every label is wrong. You draw one fruit from the box marked 'Mixture' and it is an apple. The box marked 'Oranges' holds:",
+   "options": [
+    "the mixture",
+    "only apples",
+    "only oranges",
+    "cannot be decided"
+   ],
+   "correct_index": 0,
+   "explanation": "'Mixture' holds apples; 'Oranges' cannot hold oranges, so it holds the mixture.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which statement is the exact opposite (negation) of \"All the lights are on\"?",
+   "options": [
+    "At least one light is off",
+    "All the lights are off",
+    "No light is off",
+    "Some lights are on"
+   ],
+   "correct_index": 0,
+   "explanation": "A single light that is off makes the statement false.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Strong or weak? \"Should smoking be banned in public places?\" Argument I: Yes, it harms the health of others. Argument II: No, some films show smoking.",
+   "options": [
+    "Only I is strong",
+    "Only II is strong",
+    "Both are strong",
+    "Neither is strong"
+   ],
+   "correct_index": 0,
+   "explanation": "I gives a direct reason; II is not relevant to the question.",
+   "difficulty": "medium"
+  }
+ ]
+}

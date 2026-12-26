@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "general-aptitude-test",
+ "topicId": "general-science-and-environment-literacy",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which vitamin is made in human skin in sunlight?",
+   "options": [
+    "Vitamin D",
+    "Vitamin C",
+    "Vitamin K",
+    "Vitamin B12"
+   ],
+   "correct_index": 0,
+   "explanation": "Ultraviolet light converts a cholesterol compound into it.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The ozone layer is found mainly in the:",
+   "options": [
+    "stratosphere",
+    "troposphere",
+    "mesosphere",
+    "thermosphere"
+   ],
+   "correct_index": 0,
+   "explanation": "It absorbs most of the Sun's harmful ultraviolet rays.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which international agreement was made to phase out substances that deplete ozone?",
+   "options": [
+    "Montreal Protocol",
+    "Ramsar Convention",
+    "Paris Agreement",
+    "Basel Convention"
+   ],
+   "correct_index": 0,
+   "explanation": "It was signed in 1987; Ramsar is about wetlands.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Acid rain is caused mainly by oxides of:",
+   "options": [
+    "sulphur and nitrogen",
+    "calcium and magnesium",
+    "iron and copper",
+    "hydrogen and helium"
+   ],
+   "correct_index": 0,
+   "explanation": "They dissolve in rain to form sulphuric and nitric acids.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The process by which green plants make food is:",
+   "options": [
+    "photosynthesis",
+    "respiration",
+    "transpiration",
+    "digestion"
+   ],
+   "correct_index": 0,
+   "explanation": "Carbon dioxide and water form glucose using light energy.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A person who cannot see distant objects clearly but sees near ones well has:",
+   "options": [
+    "myopia, corrected by a concave lens",
+    "hypermetropia, corrected by a convex lens",
+    "myopia, corrected by a convex lens",
+    "cataract, corrected by a concave lens"
+   ],
+   "correct_index": 0,
+   "explanation": "A concave lens spreads the rays so the image falls on the retina.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is a biodegradable waste?",
+   "options": [
+    "Vegetable peels",
+    "Plastic bottles",
+    "Glass pieces",
+    "Aluminium foil"
+   ],
+   "correct_index": 0,
+   "explanation": "Microbes can break it down into simple substances.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The pH of a neutral solution at 25 °C is:",
+   "options": [
+    "7",
+    "0",
+    "1",
+    "14"
+   ],
+   "correct_index": 0,
+   "explanation": "Below 7 is acidic and above 7 is basic.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Sound cannot travel through:",
+   "options": [
+    "vacuum",
+    "water",
+    "steel",
+    "air"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a mechanical wave and needs a material medium.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The high level of oxygen-demanding waste in a river is shown by a high value of:",
+   "options": [
+    "biochemical oxygen demand",
+    "dissolved oxygen",
+    "albedo",
+    "salinity"
+   ],
+   "correct_index": 0,
+   "explanation": "More organic waste means microbes use more oxygen to decompose it.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which human organ produces bile?",
+   "options": [
+    "Liver",
+    "Pancreas",
+    "Stomach",
+    "Kidney"
+   ],
+   "correct_index": 0,
+   "explanation": "Bile is stored in the gall bladder and helps digest fats.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The SI unit of electric power is the:",
+   "options": [
+    "watt",
+    "volt",
+    "joule",
+    "ohm"
+   ],
+   "correct_index": 0,
+   "explanation": "One watt is one joule per second.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "World Environment Day is observed every year on:",
+   "options": [
+    "5 June",
+    "22 April",
+    "16 September",
+    "22 March"
+   ],
+   "correct_index": 0,
+   "explanation": "22 April is Earth Day, 16 September Ozone Day and 22 March Water Day.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Iodine deficiency in the diet can lead to:",
+   "options": [
+    "goitre",
+    "scurvy",
+    "rickets",
+    "anaemia"
+   ],
+   "correct_index": 0,
+   "explanation": "The thyroid gland swells when it lacks iodine to make its hormone.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which gas is given out when a metal such as zinc reacts with dilute hydrochloric acid?",
+   "options": [
+    "Hydrogen",
+    "Oxygen",
+    "Chlorine",
+    "Carbon dioxide"
+   ],
+   "correct_index": 0,
+   "explanation": "Zinc displaces hydrogen from the acid and forms zinc chloride.",
+   "difficulty": "medium"
+  }
+ ]
+}

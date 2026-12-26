@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "computer-knowledge",
+ "topicId": "internet-e-mail-and-e-banking",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Moving a file from your computer to a website or server is called:",
+   "options": [
+    "Uploading",
+    "Downloading",
+    "Browsing",
+    "Buffering"
+   ],
+   "correct_index": 0,
+   "explanation": "Downloading is the reverse: from the server to your computer.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In an e-mail, who can see the addresses placed in Bcc?",
+   "options": [
+    "Only the sender",
+    "All receivers",
+    "Only those in Cc",
+    "Only those in To"
+   ],
+   "correct_index": 0,
+   "explanation": "Other receivers cannot see Bcc addresses.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many digits does a standard debit card number in India usually have?",
+   "options": [
+    "16",
+    "12",
+    "10",
+    "14"
+   ],
+   "correct_index": 0,
+   "explanation": "Most cards have 16 digits; the CVV is a separate 3-digit number.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is a search engine?",
+   "options": [
+    "DuckDuckGo",
+    "MS Word",
+    "WinRAR",
+    "VLC Player"
+   ],
+   "correct_index": 0,
+   "explanation": "DuckDuckGo searches the web; the others are desktop programs.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which protocol is made for moving files between two computers on a network?",
+   "options": [
+    "FTP",
+    "SMTP",
+    "POP3",
+    "DNS"
+   ],
+   "correct_index": 0,
+   "explanation": "FTP is the File Transfer Protocol.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the main difference between IMAP and POP3?",
+   "options": [
+    "IMAP keeps mail on the server in step across devices",
+    "IMAP only sends mail",
+    "POP3 works without internet",
+    "POP3 is used for web pages"
+   ],
+   "correct_index": 0,
+   "explanation": "POP3 usually downloads mail to one device.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which body runs UPI in India?",
+   "options": [
+    "NPCI",
+    "SEBI",
+    "NABARD",
+    "UIDAI"
+   ],
+   "correct_index": 0,
+   "explanation": "NPCI is the National Payments Corporation of India.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which system settles each large transfer one by one in real time?",
+   "options": [
+    "RTGS",
+    "NEFT",
+    "ECS",
+    "MICR"
+   ],
+   "correct_index": 0,
+   "explanation": "RTGS means Real Time Gross Settlement; NEFT works in batches.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What does 'https' in a web address show?",
+   "options": [
+    "The connection is encrypted",
+    "The site is free",
+    "The site is Indian",
+    "The page has video"
+   ],
+   "correct_index": 0,
+   "explanation": "It protects data in transit but does not prove the site is honest.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the 'domain' part in the address info@nic.in?",
+   "options": [
+    "nic.in",
+    "info",
+    "@",
+    "info@"
+   ],
+   "correct_index": 0,
+   "explanation": "The domain comes after the @ sign.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Small text files that a website stores in your browser are called:",
+   "options": [
+    "Cookies",
+    "Plug-ins",
+    "Bookmarks",
+    "Widgets"
+   ],
+   "correct_index": 0,
+   "explanation": "Cookies remember log-ins and choices.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which service changes a domain name into an IP address?",
+   "options": [
+    "DNS",
+    "DHCP",
+    "HTTP",
+    "SMTP"
+   ],
+   "correct_index": 0,
+   "explanation": "DNS works like the phone book of the internet.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "You get a UPI 'collect request' from a stranger who says you will receive a prize. Entering your PIN will:",
+   "options": [
+    "Send money from your account",
+    "Bring money to your account",
+    "Only check your balance",
+    "Block the stranger"
+   ],
+   "correct_index": 0,
+   "explanation": "A PIN is needed only to pay, never to receive.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which part of a URL is 'www.example.org' in https://www.example.org/news?",
+   "options": [
+    "Host name",
+    "Protocol",
+    "Path",
+    "Query"
+   ],
+   "correct_index": 0,
+   "explanation": "https is the protocol and /news the path.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An unwanted bulk e-mail is called:",
+   "options": [
+    "Spam",
+    "Draft",
+    "Attachment",
+    "Signature"
+   ],
+   "correct_index": 0,
+   "explanation": "Mail services move spam to a separate folder.",
+   "difficulty": "hard"
+  }
+ ]
+}

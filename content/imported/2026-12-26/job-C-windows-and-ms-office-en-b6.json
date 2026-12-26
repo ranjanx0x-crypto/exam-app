@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "computer-knowledge",
+ "topicId": "windows-and-ms-office",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which key combination opens File Explorer in Windows?",
+   "options": [
+    "Windows + E",
+    "Windows + F",
+    "Ctrl + E",
+    "Alt + E"
+   ],
+   "correct_index": 0,
+   "explanation": "Windows + E opens File Explorer.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which shortcut locks a Windows computer?",
+   "options": [
+    "Windows + L",
+    "Ctrl + L",
+    "Alt + F4",
+    "Windows + D"
+   ],
+   "correct_index": 0,
+   "explanation": "Windows + D shows the desktop and Alt + F4 closes a window.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In MS Excel, what does =MAX(4, 9, 2) + MIN(4, 9, 2) return?",
+   "options": [
+    "11",
+    "13",
+    "9",
+    "15"
+   ],
+   "correct_index": 0,
+   "explanation": "9 + 2 = 11.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If cell C1 has the formula =A1*$B$1 and is copied to C2, what will C2 contain?",
+   "options": [
+    "=A2*$B$1",
+    "=A1*$B$1",
+    "=A2*$B$2",
+    "=B1*$B$1"
+   ],
+   "correct_index": 0,
+   "explanation": "A1 is relative and changes; $B$1 is absolute and stays.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which MS Word feature sends the same letter to many people with different names?",
+   "options": [
+    "Mail Merge",
+    "Macro",
+    "Track Changes",
+    "Thesaurus"
+   ],
+   "correct_index": 0,
+   "explanation": "Mail Merge joins a letter with a list of names.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What does Ctrl + Z do?",
+   "options": [
+    "Undoes the last action",
+    "Repeats the last action",
+    "Closes the file",
+    "Zooms the page"
+   ],
+   "correct_index": 0,
+   "explanation": "Ctrl + Y does the opposite (redo).",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In PowerPoint, which key starts the slide show from the first slide?",
+   "options": [
+    "F5",
+    "F1",
+    "F7",
+    "F12"
+   ],
+   "correct_index": 0,
+   "explanation": "Shift + F5 starts from the current slide.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which extension does an Excel workbook of recent versions have by default?",
+   "options": [
+    ".xlsx",
+    ".docx",
+    ".pptx",
+    ".accdb"
+   ],
+   "correct_index": 0,
+   "explanation": ".docx is Word, .pptx PowerPoint and .accdb Access.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In Excel, what does the error #DIV/0! mean?",
+   "options": [
+    "A number is being divided by zero",
+    "The column is too narrow",
+    "The cell name is wrong",
+    "A value is not found in the list"
+   ],
+   "correct_index": 0,
+   "explanation": "A narrow column shows #### and a missing lookup shows #N/A.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Where do deleted files from the hard disk go first in Windows?",
+   "options": [
+    "Recycle Bin",
+    "Clipboard",
+    "Control Panel",
+    "Task Manager"
+   ],
+   "correct_index": 0,
+   "explanation": "They can be restored from the Recycle Bin.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which Excel function counts only the cells that contain numbers?",
+   "options": [
+    "COUNT",
+    "COUNTA",
+    "COUNTBLANK",
+    "SUM"
+   ],
+   "correct_index": 0,
+   "explanation": "COUNTA counts all non-empty cells.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which shortcut makes selected text bold in MS Word?",
+   "options": [
+    "Ctrl + B",
+    "Ctrl + I",
+    "Ctrl + U",
+    "Ctrl + D"
+   ],
+   "correct_index": 0,
+   "explanation": "Ctrl + I is italic and Ctrl + U underline.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which tool shows running programs and lets you end one that has stopped responding?",
+   "options": [
+    "Task Manager",
+    "Device Manager",
+    "Disk Cleanup",
+    "Notepad"
+   ],
+   "correct_index": 0,
+   "explanation": "It opens with Ctrl + Shift + Esc.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In Excel, =IF(7>5, \"Yes\", \"No\") returns:",
+   "options": [
+    "Yes",
+    "No",
+    "TRUE",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "The test is true, so the second argument is returned.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In MS Word, which feature lets you see the edits made by another person?",
+   "options": [
+    "Track Changes",
+    "WordArt",
+    "Drop Cap",
+    "Page Break"
+   ],
+   "correct_index": 0,
+   "explanation": "Track Changes marks insertions and deletions.",
+   "difficulty": "medium"
+  }
+ ]
+}

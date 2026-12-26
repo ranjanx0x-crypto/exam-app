@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-awareness",
+ "topicId": "computers-abbreviations-organisations-and-transport-syst",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "CPU ର କେଉଁ ଅଂଶ ନିର୍ଦ୍ଦେଶ ଓ ତଥ୍ୟର ପ୍ରବାହକୁ ପରିଚାଳନା କରେ?",
+   "options": [
+    "କଣ୍ଟ୍ରୋଲ୍ ୟୁନିଟ୍",
+    "ALU",
+    "ହାର୍ଡ ଡିସ୍କ",
+    "ମନିଟର"
+   ],
+   "correct_index": 0,
+   "explanation": "କଣ୍ଟ୍ରୋଲ୍ ୟୁନିଟ୍ ନିର୍ଦ୍ଦେଶ ଆଣେ ଓ ବୁଝେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "କେଉଁ ମେମୋରୀ ସବୁଠାରୁ ଦ୍ରୁତ?",
+   "options": [
+    "CPU ରେଜିଷ୍ଟର",
+    "କ୍ୟାସ୍",
+    "RAM",
+    "ହାର୍ଡ ଡିସ୍କ"
+   ],
+   "correct_index": 0,
+   "explanation": "ରେଜିଷ୍ଟର ପ୍ରୋସେସର ଭିତରେ ଥାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କମ୍ପ୍ୟୁଟର ଚାଲୁ ବେଳେ ROM ରେ ଥିବା ପ୍ରୋଗ୍ରାମ୍ ପ୍ରଥମେ କ'ଣ କରେ?",
+   "options": [
+    "ପାୱାର-ଅନ୍ ସେଲ୍‌ଫ ଟେଷ୍ଟ",
+    "ୱେବ୍ ବ୍ରାଉଜର ଖୋଲେ",
+    "ଡିସ୍କ ଫର୍ମାଟ୍ କରେ",
+    "ଅପଡେଟ୍ ଇନଷ୍ଟଲ୍ କରେ"
+   ],
+   "correct_index": 0,
+   "explanation": "BIOS ଅପରେଟିଂ ସିଷ୍ଟମ୍ ଲୋଡ୍ ପୂର୍ବରୁ ହାର୍ଡୱେୟାର ଯାଞ୍ଚ (POST) କରେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ହାର୍ଡ ଡିସ୍କର କିଛି ଅଂଶକୁ RAM ପରି ବ୍ୟବହାର କରିବାକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "ଭର୍ଚୁଆଲ୍ ମେମୋରୀ",
+    "କ୍ୟାସ୍ ମେମୋରୀ",
+    "ଫ୍ଲାସ୍ ମେମୋରୀ",
+    "ରିଡ୍-ଓନ୍ଲି ମେମୋରୀ"
+   ],
+   "correct_index": 0,
+   "explanation": "RAM ପୂର୍ଣ୍ଣ ହେଲେ ମଧ୍ୟ ଏହା ପ୍ରୋଗ୍ରାମ୍ ଚଳାଇବାକୁ ଦିଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Windows ରେ File Explorer ଖୋଲିବାକୁ କେଉଁ କୀ ଦବାଯାଏ?",
+   "options": [
+    "Windows + E",
+    "Windows + F",
+    "Ctrl + E",
+    "Alt + E"
+   ],
+   "correct_index": 0,
+   "explanation": "Windows + E ଦବାଇଲେ File Explorer ଖୋଲେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଭିନ୍ନ ଭିନ୍ନ ନାମରେ ସମାନ ଚିଠି ବହୁ ଲୋକଙ୍କୁ ପଠାଇବାକୁ MS Word ର କେଉଁ ସୁବିଧା ଅଛି?",
+   "options": [
+    "Mail Merge",
+    "Macro",
+    "Track Changes",
+    "Thesaurus"
+   ],
+   "correct_index": 0,
+   "explanation": "Mail Merge ଚିଠିକୁ ନାମ ତାଲିକା ସହ ଯୋଡ଼େ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Excel ରେ #DIV/0! ତ୍ରୁଟିର ଅର୍ଥ କ'ଣ?",
+   "options": [
+    "ଏକ ସଂଖ୍ୟାକୁ ଶୂନ ଦ୍ୱାରା ଭାଗ କରାଯାଉଛି",
+    "ସ୍ତମ୍ଭର ଓସାର କମ୍",
+    "ସେଲ୍‌ର ନାମ ଭୁଲ",
+    "ତାଲିକାରେ ମୂଲ୍ୟ ମିଳୁନାହିଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "କମ୍ ଓସାର ସ୍ତମ୍ଭରେ #### ଓ ମୂଲ୍ୟ ନ ମିଳିଲେ #N/A ଦେଖାଯାଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ନେଟୱର୍କରେ ଦୁଇ କମ୍ପ୍ୟୁଟର ମଧ୍ୟରେ ଫାଇଲ୍ ସ୍ଥାନାନ୍ତର ପାଇଁ କେଉଁ ପ୍ରୋଟୋକଲ୍?",
+   "options": [
+    "FTP",
+    "SMTP",
+    "POP3",
+    "DNS"
+   ],
+   "correct_index": 0,
+   "explanation": "FTP ହେଉଛି File Transfer Protocol।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଭାରତରେ UPI କିଏ ପରିଚାଳନା କରେ?",
+   "options": [
+    "NPCI",
+    "SEBI",
+    "NABARD",
+    "UIDAI"
+   ],
+   "correct_index": 0,
+   "explanation": "NPCI ହେଉଛି National Payments Corporation of India।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁ ବ୍ୟବସ୍ଥା ବଡ଼ ଟଙ୍କା ସ୍ଥାନାନ୍ତରକୁ ଗୋଟି ଗୋଟି ସଙ୍ଗେ ସଙ୍ଗେ ସମାଧାନ କରେ?",
+   "options": [
+    "RTGS",
+    "NEFT",
+    "ECS",
+    "MICR"
+   ],
+   "correct_index": 0,
+   "explanation": "RTGS ଅର୍ଥ Real Time Gross Settlement; NEFT ବ୍ୟାଚ୍‌ରେ କାମ କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁ ସେବା ଡୋମେନ୍ ନାମକୁ IP ଠିକଣାରେ ବଦଳାଏ?",
+   "options": [
+    "DNS",
+    "DHCP",
+    "HTTP",
+    "SMTP"
+   ],
+   "correct_index": 0,
+   "explanation": "DNS ଇଣ୍ଟରନେଟ୍‌ର ଫୋନ୍ ବହି ପରି କାମ କରେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କେଉଁ ଟୋପୋଲୋଜିରେ ସବୁ ଡିଭାଇସ୍ ଏକ କେନ୍ଦ୍ରୀୟ ହବ୍ ବା ସୁଇଚ୍ ସହ ଯୋଡ଼ା ହୁଏ?",
+   "options": [
+    "ଷ୍ଟାର",
+    "ରିଙ୍ଗ",
+    "ବସ୍",
+    "ମେଶ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "କେନ୍ଦ୍ର ଖରାପ ହେଲେ ସମଗ୍ର ନେଟୱର୍କ ବନ୍ଦ ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଟେଲିଫୋନ୍ ଲାଇନ୍ ପାଇଁ ଡିଜିଟାଲ୍ ସଙ୍କେତକୁ ଆନାଲଗ୍ ଓ ପୁଣି ଡିଜିଟାଲ୍ କରେ କେଉଁ ଡିଭାଇସ୍?",
+   "options": [
+    "ମୋଡେମ୍",
+    "ରିପିଟର",
+    "ହବ୍",
+    "ମନିଟର"
+   ],
+   "correct_index": 0,
+   "explanation": "Modem ହେଉଛି modulator-demodulator ର ସଂକ୍ଷେପ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଫାଇଲ୍ ଲକ୍ କରି ଟଙ୍କା ମାଗୁଥିବା ମାଲୱେୟାରକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "ରାନସମୱେୟାର",
+    "ଆଡୱେୟାର",
+    "ସ୍ପାଇୱେୟାର",
+    "କୀଲଗର"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମିତ ବ୍ୟାକଅପ୍ ସର୍ବୋତ୍ତମ ସୁରକ୍ଷା।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଲଗ୍-ଇନ୍ ପାଇଁ ପାସୱାର୍ଡ ପରେ OTP ବ୍ୟବହାର କରିବା କାହାର ଉଦାହରଣ?",
+   "options": [
+    "ଟୁ-ଫ୍ୟାକ୍ଟର ଅଥେଣ୍ଟିକେସନ୍",
+    "ଡାଟା କମ୍ପ୍ରେସନ୍",
+    "ଡିଫ୍ରାଗମେଣ୍ଟେସନ୍",
+    "ମଲ୍ଟିଟାସ୍କିଂ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏଥିରେ ଆପଣ ଜାଣିଥିବା ଓ ଆପଣଙ୍କ ପାଖରେ ଥିବା ଦୁଇଟି ଜିନିଷ ଲାଗେ।",
+   "difficulty": "medium"
+  }
+ ]
+}

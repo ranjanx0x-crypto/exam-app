@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "computer-knowledge",
+ "topicId": "windows-and-ms-office",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Windows ରେ File Explorer ଖୋଲିବାକୁ କେଉଁ କୀ ଦବାଯାଏ?",
+   "options": [
+    "Windows + E",
+    "Windows + F",
+    "Ctrl + E",
+    "Alt + E"
+   ],
+   "correct_index": 0,
+   "explanation": "Windows + E ଦବାଇଲେ File Explorer ଖୋଲେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "କେଉଁ ଶର୍ଟକଟ୍ Windows କମ୍ପ୍ୟୁଟରକୁ ଲକ୍ କରେ?",
+   "options": [
+    "Windows + L",
+    "Ctrl + L",
+    "Alt + F4",
+    "Windows + D"
+   ],
+   "correct_index": 0,
+   "explanation": "Windows + D ଡେସ୍କଟପ୍ ଦେଖାଏ ଓ Alt + F4 ୱିଣ୍ଡୋ ବନ୍ଦ କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "MS Excel ରେ =MAX(4, 9, 2) + MIN(4, 9, 2) ର ଫଳ କେତେ?",
+   "options": [
+    "11",
+    "13",
+    "9",
+    "15"
+   ],
+   "correct_index": 0,
+   "explanation": "9 + 2 = 11।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "C1 ସେଲ୍‌ର ସୂତ୍ର =A1*$B$1 କୁ C2 କୁ କପି କଲେ C2 ରେ କ'ଣ ହେବ?",
+   "options": [
+    "=A2*$B$1",
+    "=A1*$B$1",
+    "=A2*$B$2",
+    "=B1*$B$1"
+   ],
+   "correct_index": 0,
+   "explanation": "A1 ଆପେକ୍ଷିକ, ତେଣୁ ବଦଳେ; $B$1 ସ୍ଥିର ରହେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଭିନ୍ନ ଭିନ୍ନ ନାମରେ ସମାନ ଚିଠି ବହୁ ଲୋକଙ୍କୁ ପଠାଇବାକୁ MS Word ର କେଉଁ ସୁବିଧା ଅଛି?",
+   "options": [
+    "Mail Merge",
+    "Macro",
+    "Track Changes",
+    "Thesaurus"
+   ],
+   "correct_index": 0,
+   "explanation": "Mail Merge ଚିଠିକୁ ନାମ ତାଲିକା ସହ ଯୋଡ଼େ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ctrl + Z କ'ଣ କରେ?",
+   "options": [
+    "ଶେଷ କାମକୁ ପୂର୍ବାବସ୍ଥାକୁ ଫେରାଏ",
+    "ଶେଷ କାମକୁ ପୁଣି କରେ",
+    "ଫାଇଲ୍ ବନ୍ଦ କରେ",
+    "ପୃଷ୍ଠା ବଡ଼ କରେ"
+   ],
+   "correct_index": 0,
+   "explanation": "Ctrl + Y ଏହାର ବିପରୀତ (redo) କରେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "PowerPoint ରେ ପ୍ରଥମ ସ୍ଲାଇଡ୍‌ରୁ ସ୍ଲାଇଡ୍ ଶୋ ଆରମ୍ଭ କରିବାକୁ କେଉଁ କୀ?",
+   "options": [
+    "F5",
+    "F1",
+    "F7",
+    "F12"
+   ],
+   "correct_index": 0,
+   "explanation": "Shift + F5 ବର୍ତ୍ତମାନ ସ୍ଲାଇଡ୍‌ରୁ ଆରମ୍ଭ କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ନୂଆ ସଂସ୍କରଣର Excel ୱର୍କବୁକ୍‌ର ଏକ୍ସଟେନସନ୍ ସାଧାରଣତଃ କ'ଣ?",
+   "options": [
+    ".xlsx",
+    ".docx",
+    ".pptx",
+    ".accdb"
+   ],
+   "correct_index": 0,
+   "explanation": ".docx Word, .pptx PowerPoint ଓ .accdb Access ର।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Excel ରେ #DIV/0! ତ୍ରୁଟିର ଅର୍ଥ କ'ଣ?",
+   "options": [
+    "ଏକ ସଂଖ୍ୟାକୁ ଶୂନ ଦ୍ୱାରା ଭାଗ କରାଯାଉଛି",
+    "ସ୍ତମ୍ଭର ଓସାର କମ୍",
+    "ସେଲ୍‌ର ନାମ ଭୁଲ",
+    "ତାଲିକାରେ ମୂଲ୍ୟ ମିଳୁନାହିଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "କମ୍ ଓସାର ସ୍ତମ୍ଭରେ #### ଓ ମୂଲ୍ୟ ନ ମିଳିଲେ #N/A ଦେଖାଯାଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Windows ରେ ହାର୍ଡ ଡିସ୍କରୁ ଡିଲିଟ୍ ହୋଇଥିବା ଫାଇଲ୍ ପ୍ରଥମେ କେଉଁଠାକୁ ଯାଏ?",
+   "options": [
+    "Recycle Bin",
+    "Clipboard",
+    "Control Panel",
+    "Task Manager"
+   ],
+   "correct_index": 0,
+   "explanation": "Recycle Bin ରୁ ସେଗୁଡ଼ିକ ଫେରାଇ ଅଣାଯାଇପାରେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "କେଉଁ Excel ଫଙ୍କସନ୍ କେବଳ ସଂଖ୍ୟା ଥିବା ସେଲ୍ ଗଣେ?",
+   "options": [
+    "COUNT",
+    "COUNTA",
+    "COUNTBLANK",
+    "SUM"
+   ],
+   "correct_index": 0,
+   "explanation": "COUNTA ଖାଲି ନ ଥିବା ସମସ୍ତ ସେଲ୍ ଗଣେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "MS Word ରେ ବଛାଯାଇଥିବା ଲେଖାକୁ ମୋଟା (bold) କରିବାକୁ କେଉଁ ଶର୍ଟକଟ୍?",
+   "options": [
+    "Ctrl + B",
+    "Ctrl + I",
+    "Ctrl + U",
+    "Ctrl + D"
+   ],
+   "correct_index": 0,
+   "explanation": "Ctrl + I ଇଟାଲିକ୍ ଓ Ctrl + U ଅଣ୍ଡରଲାଇନ୍।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଚାଲୁଥିବା ପ୍ରୋଗ୍ରାମ୍ ଦେଖାଇ ଅଟକିଯାଇଥିବା ପ୍ରୋଗ୍ରାମ୍ ବନ୍ଦ କରିବାକୁ କେଉଁ ଟୁଲ୍?",
+   "options": [
+    "Task Manager",
+    "Device Manager",
+    "Disk Cleanup",
+    "Notepad"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା Ctrl + Shift + Esc ରେ ଖୋଲେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Excel ରେ =IF(7>5, \"Yes\", \"No\") ର ଫଳ କ'ଣ?",
+   "options": [
+    "Yes",
+    "No",
+    "TRUE",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "ସର୍ତ୍ତ ସତ, ତେଣୁ ଦ୍ୱିତୀୟ ଆର୍ଗୁମେଣ୍ଟ ମିଳେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "MS Word ରେ ଅନ୍ୟ ଜଣଙ୍କ ସମ୍ପାଦନା ଦେଖିବାକୁ କେଉଁ ସୁବିଧା?",
+   "options": [
+    "Track Changes",
+    "WordArt",
+    "Drop Cap",
+    "Page Break"
+   ],
+   "correct_index": 0,
+   "explanation": "Track Changes ଯୋଡ଼ା ଓ କଟା ଅଂଶ ଚିହ୍ନିତ କରେ।",
+   "difficulty": "medium"
+  }
+ ]
+}

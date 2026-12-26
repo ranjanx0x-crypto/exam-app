@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "computer-knowledge",
+ "topicId": "internet-e-mail-and-e-banking",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ନିଜ କମ୍ପ୍ୟୁଟରରୁ ଫାଇଲ୍‌କୁ ୱେବସାଇଟ୍ ବା ସର୍ଭରକୁ ପଠାଇବାକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "ଅପଲୋଡ୍",
+    "ଡାଉନଲୋଡ୍",
+    "ବ୍ରାଉଜିଂ",
+    "ବଫରିଂ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଡାଉନଲୋଡ୍ ଏହାର ବିପରୀତ: ସର୍ଭରରୁ ନିଜ କମ୍ପ୍ୟୁଟରକୁ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଇ-ମେଲ୍‌ର Bcc ରେ ଥିବା ଠିକଣା କିଏ ଦେଖିପାରନ୍ତି?",
+   "options": [
+    "କେବଳ ପ୍ରେରକ",
+    "ସମସ୍ତ ଗ୍ରାହକ",
+    "କେବଳ Cc ରେ ଥିବା ଲୋକ",
+    "କେବଳ To ରେ ଥିବା ଲୋକ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅନ୍ୟ ଗ୍ରାହକମାନେ Bcc ଠିକଣା ଦେଖିପାରନ୍ତି ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଭାରତରେ ଡେବିଟ୍ କାର୍ଡ ନମ୍ବରରେ ସାଧାରଣତଃ କେତୋଟି ଅଙ୍କ ଥାଏ?",
+   "options": [
+    "16",
+    "12",
+    "10",
+    "14"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅଧିକାଂଶ କାର୍ଡରେ 16 ଅଙ୍କ ଥାଏ; CVV ଏକ ଅଲଗା 3 ଅଙ୍କିଆ ସଂଖ୍ୟା।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏଥିମଧ୍ୟରୁ କେଉଁଟି ସର୍ଚ୍ଚ ଇଞ୍ଜିନ୍?",
+   "options": [
+    "DuckDuckGo",
+    "MS Word",
+    "WinRAR",
+    "VLC Player"
+   ],
+   "correct_index": 0,
+   "explanation": "DuckDuckGo ୱେବ୍ ଖୋଜେ; ଅନ୍ୟଗୁଡ଼ିକ ଡେସ୍କଟପ୍ ପ୍ରୋଗ୍ରାମ୍।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ନେଟୱର୍କରେ ଦୁଇ କମ୍ପ୍ୟୁଟର ମଧ୍ୟରେ ଫାଇଲ୍ ସ୍ଥାନାନ୍ତର ପାଇଁ କେଉଁ ପ୍ରୋଟୋକଲ୍?",
+   "options": [
+    "FTP",
+    "SMTP",
+    "POP3",
+    "DNS"
+   ],
+   "correct_index": 0,
+   "explanation": "FTP ହେଉଛି File Transfer Protocol।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "IMAP ଓ POP3 ମଧ୍ୟରେ ମୁଖ୍ୟ ପାର୍ଥକ୍ୟ କ'ଣ?",
+   "options": [
+    "IMAP ମେଲ୍‌କୁ ସର୍ଭରରେ ରଖି ସବୁ ଡିଭାଇସ୍‌ରେ ସମାନ ରଖେ",
+    "IMAP କେବଳ ମେଲ୍ ପଠାଏ",
+    "POP3 ଇଣ୍ଟରନେଟ୍ ବିନା କାମ କରେ",
+    "POP3 ୱେବ୍ ପୃଷ୍ଠା ପାଇଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "POP3 ସାଧାରଣତଃ ଗୋଟିଏ ଡିଭାଇସ୍‌କୁ ମେଲ୍ ଡାଉନଲୋଡ୍ କରେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଭାରତରେ UPI କିଏ ପରିଚାଳନା କରେ?",
+   "options": [
+    "NPCI",
+    "SEBI",
+    "NABARD",
+    "UIDAI"
+   ],
+   "correct_index": 0,
+   "explanation": "NPCI ହେଉଛି National Payments Corporation of India।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁ ବ୍ୟବସ୍ଥା ବଡ଼ ଟଙ୍କା ସ୍ଥାନାନ୍ତରକୁ ଗୋଟି ଗୋଟି ସଙ୍ଗେ ସଙ୍ଗେ ସମାଧାନ କରେ?",
+   "options": [
+    "RTGS",
+    "NEFT",
+    "ECS",
+    "MICR"
+   ],
+   "correct_index": 0,
+   "explanation": "RTGS ଅର୍ଥ Real Time Gross Settlement; NEFT ବ୍ୟାଚ୍‌ରେ କାମ କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ୱେବ୍ ଠିକଣାରେ 'https' କ'ଣ ଦର୍ଶାଏ?",
+   "options": [
+    "ସଂଯୋଗଟି ଏନକ୍ରିପ୍ଟେଡ୍",
+    "ସାଇଟ୍‌ଟି ମାଗଣା",
+    "ସାଇଟ୍‌ଟି ଭାରତୀୟ",
+    "ପୃଷ୍ଠାରେ ଭିଡିଓ ଅଛି"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ତଥ୍ୟକୁ ସୁରକ୍ଷିତ ପଠାଏ, କିନ୍ତୁ ସାଇଟ୍ ସାଧୁ ବୋଲି ପ୍ରମାଣ କରେ ନାହିଁ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "info@nic.in ଠିକଣାରେ 'ଡୋମେନ୍' ଅଂଶ କେଉଁଟି?",
+   "options": [
+    "nic.in",
+    "info",
+    "@",
+    "info@"
+   ],
+   "correct_index": 0,
+   "explanation": "@ ଚିହ୍ନ ପରେ ଡୋମେନ୍ ଆସେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ୱେବସାଇଟ୍ ଆପଣଙ୍କ ବ୍ରାଉଜରରେ ରଖୁଥିବା ଛୋଟ ଟେକ୍ସଟ୍ ଫାଇଲ୍‌କୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "କୁକିଜ୍",
+    "ପ୍ଲଗ୍-ଇନ୍",
+    "ବୁକମାର୍କ",
+    "ୱିଜେଟ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "କୁକିଜ୍ ଲଗ୍-ଇନ୍ ଓ ପସନ୍ଦ ମନେ ରଖେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁ ସେବା ଡୋମେନ୍ ନାମକୁ IP ଠିକଣାରେ ବଦଳାଏ?",
+   "options": [
+    "DNS",
+    "DHCP",
+    "HTTP",
+    "SMTP"
+   ],
+   "correct_index": 0,
+   "explanation": "DNS ଇଣ୍ଟରନେଟ୍‌ର ଫୋନ୍ ବହି ପରି କାମ କରେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଜଣେ ଅଜଣା ଲୋକ ପୁରସ୍କାର ଦେବେ କହି UPI 'collect request' ପଠାଇଲେ। ଆପଣ PIN ଦେଲେ କ'ଣ ହେବ?",
+   "options": [
+    "ଆପଣଙ୍କ ଖାତାରୁ ଟଙ୍କା ଚାଲିଯିବ",
+    "ଆପଣଙ୍କ ଖାତାକୁ ଟଙ୍କା ଆସିବ",
+    "କେବଳ ବାଲାନ୍ସ ଦେଖାଇବ",
+    "ଅଜଣା ଲୋକ ବ୍ଲକ୍ ହେବେ"
+   ],
+   "correct_index": 0,
+   "explanation": "PIN କେବଳ ଟଙ୍କା ପଠାଇବାକୁ ଦରକାର, ପାଇବାକୁ ନୁହେଁ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "https://www.example.org/news ରେ 'www.example.org' କେଉଁ ଅଂଶ?",
+   "options": [
+    "ହୋଷ୍ଟ ନାମ",
+    "ପ୍ରୋଟୋକଲ୍",
+    "ପାଥ୍",
+    "କ୍ୱେରୀ"
+   ],
+   "correct_index": 0,
+   "explanation": "https ପ୍ରୋଟୋକଲ୍ ଓ /news ପାଥ୍।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବହୁ ସଂଖ୍ୟାରେ ଆସୁଥିବା ଅନାବଶ୍ୟକ ଇ-ମେଲ୍‌କୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "ସ୍ପାମ୍",
+    "ଡ୍ରାଫ୍ଟ",
+    "ଆଟାଚମେଣ୍ଟ",
+    "ସିଗ୍ନେଚର"
+   ],
+   "correct_index": 0,
+   "explanation": "ମେଲ୍ ସେବା ସ୍ପାମ୍‌କୁ ଅଲଗା ଫୋଲ୍ଡରକୁ ପଠାଏ।",
+   "difficulty": "hard"
+  }
+ ]
+}

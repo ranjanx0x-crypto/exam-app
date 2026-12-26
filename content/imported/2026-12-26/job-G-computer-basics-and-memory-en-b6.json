@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "computer-knowledge",
+ "topicId": "computer-basics-and-memory",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which part of the CPU directs the flow of instructions and data?",
+   "options": [
+    "Control Unit",
+    "ALU",
+    "Hard disk",
+    "Monitor"
+   ],
+   "correct_index": 0,
+   "explanation": "The Control Unit fetches and decodes instructions.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "How many bits are there in 4 bytes?",
+   "options": [
+    "32",
+    "16",
+    "8",
+    "64"
+   ],
+   "correct_index": 0,
+   "explanation": "1 byte = 8 bits.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the decimal value of the binary number 110101?",
+   "options": [
+    "53",
+    "51",
+    "55",
+    "45"
+   ],
+   "correct_index": 0,
+   "explanation": "32 + 16 + 4 + 1 = 53.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which memory is the fastest?",
+   "options": [
+    "CPU registers",
+    "Cache",
+    "RAM",
+    "Hard disk"
+   ],
+   "correct_index": 0,
+   "explanation": "Registers are inside the processor itself.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the hexadecimal form of decimal 45?",
+   "options": [
+    "2D",
+    "2C",
+    "3D",
+    "D2"
+   ],
+   "correct_index": 0,
+   "explanation": "45 = 2 × 16 + 13, and 13 = D.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which device is used to read marks shaded on an OMR answer sheet?",
+   "options": [
+    "Optical mark reader",
+    "Bar code reader",
+    "Magnetic ink reader",
+    "Plotter"
+   ],
+   "correct_index": 0,
+   "explanation": "OMR senses light reflected from the marks.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is an output device?",
+   "options": [
+    "Projector",
+    "Scanner",
+    "Microphone",
+    "Joystick"
+   ],
+   "correct_index": 0,
+   "explanation": "A projector shows output on a screen; the others give input.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What does the program stored in ROM that starts the computer do first?",
+   "options": [
+    "Power-On Self Test",
+    "Opens a web browser",
+    "Formats the disk",
+    "Installs updates"
+   ],
+   "correct_index": 0,
+   "explanation": "The BIOS checks the hardware (POST) before loading the operating system.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which generation of computers first used transistors?",
+   "options": [
+    "Second",
+    "First",
+    "Third",
+    "Fourth"
+   ],
+   "correct_index": 0,
+   "explanation": "First: vacuum tubes; second: transistors; third: ICs; fourth: microprocessors.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A program that converts a whole high-level program into machine code at one time is a:",
+   "options": [
+    "Compiler",
+    "Interpreter",
+    "Assembler",
+    "Loader"
+   ],
+   "correct_index": 0,
+   "explanation": "An interpreter works line by line.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "When a computer uses part of the hard disk as if it were RAM, it is called:",
+   "options": [
+    "Virtual memory",
+    "Cache memory",
+    "Flash memory",
+    "Read-only memory"
+   ],
+   "correct_index": 0,
+   "explanation": "It lets programs run even when RAM is full.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which memory can be erased with ultraviolet light and used again?",
+   "options": [
+    "EPROM",
+    "PROM",
+    "DRAM",
+    "SRAM"
+   ],
+   "correct_index": 0,
+   "explanation": "EPROM means Erasable Programmable ROM; PROM can be written only once.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A solid state drive is faster than a hard disk mainly because it:",
+   "options": [
+    "Has no moving parts",
+    "Uses a laser beam",
+    "Has a larger platter",
+    "Spins faster"
+   ],
+   "correct_index": 0,
+   "explanation": "It uses flash memory chips, so no head has to move.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Arrange from smallest to largest: MB, KB, TB, GB.",
+   "options": [
+    "KB, MB, GB, TB",
+    "MB, KB, GB, TB",
+    "KB, GB, MB, TB",
+    "TB, GB, MB, KB"
+   ],
+   "correct_index": 0,
+   "explanation": "Each unit is 1024 times the one before it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many different values can be shown with 7 bits?",
+   "options": [
+    "128",
+    "127",
+    "256",
+    "49"
+   ],
+   "correct_index": 0,
+   "explanation": "2^7 = 128.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "computer-knowledge",
+ "topicId": "networking-and-cyber-security",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A network inside one building is usually a:",
+   "options": [
+    "LAN",
+    "WAN",
+    "MAN",
+    "GPS"
+   ],
+   "correct_index": 0,
+   "explanation": "LAN is a Local Area Network.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In which topology is every device joined to a central hub or switch?",
+   "options": [
+    "Star",
+    "Ring",
+    "Bus",
+    "Mesh"
+   ],
+   "correct_index": 0,
+   "explanation": "If the centre fails, the whole star network stops.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many layers are there in the OSI model?",
+   "options": [
+    "7",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "From Physical (1) to Application (7).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which device changes digital signals to analogue and back for a telephone line?",
+   "options": [
+    "Modem",
+    "Repeater",
+    "Hub",
+    "Monitor"
+   ],
+   "correct_index": 0,
+   "explanation": "Modem is short for modulator-demodulator.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is NOT a valid IPv4 address?",
+   "options": [
+    "192.168.300.5",
+    "10.0.0.8",
+    "172.16.4.1",
+    "8.8.8.8"
+   ],
+   "correct_index": 0,
+   "explanation": "Each part must be between 0 and 255; 300 is too large.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Malware that locks files and asks for money is called:",
+   "options": [
+    "Ransomware",
+    "Adware",
+    "Spyware",
+    "Keylogger"
+   ],
+   "correct_index": 0,
+   "explanation": "Regular backups are the best protection.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is the strongest password?",
+   "options": [
+    "t7#Kq9!vLm2x",
+    "password123",
+    "12345678",
+    "ramesh1998"
+   ],
+   "correct_index": 0,
+   "explanation": "It is long and mixes letters, digits and symbols.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A program that looks useful but hides harmful code is a:",
+   "options": [
+    "Trojan horse",
+    "Firewall",
+    "Patch",
+    "Compiler"
+   ],
+   "correct_index": 0,
+   "explanation": "Unlike a worm, a Trojan does not copy itself.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which attack floods a server with requests so that real users cannot use it?",
+   "options": [
+    "Denial of service",
+    "Phishing",
+    "Eavesdropping",
+    "Shoulder surfing"
+   ],
+   "correct_index": 0,
+   "explanation": "When many computers attack together it is a DDoS attack.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What does the word 'patch' mean in cyber security?",
+   "options": [
+    "An update that fixes a weakness",
+    "A stolen password",
+    "A copy of a virus",
+    "A broken cable"
+   ],
+   "correct_index": 0,
+   "explanation": "Installing patches early closes known holes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The MAC address of a device belongs to which OSI layer?",
+   "options": [
+    "Data Link",
+    "Network",
+    "Transport",
+    "Session"
+   ],
+   "correct_index": 0,
+   "explanation": "IP addresses belong to the Network layer.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which cable carries data as light?",
+   "options": [
+    "Optical fibre",
+    "Coaxial cable",
+    "Twisted pair",
+    "Power cable"
+   ],
+   "correct_index": 0,
+   "explanation": "Light travels by total internal reflection.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Using a password and then an OTP to log in is an example of:",
+   "options": [
+    "Two-factor authentication",
+    "Data compression",
+    "Defragmentation",
+    "Multitasking"
+   ],
+   "correct_index": 0,
+   "explanation": "It uses something you know and something you have.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Port 443 is the usual port for which service?",
+   "options": [
+    "HTTPS",
+    "HTTP",
+    "FTP",
+    "DNS"
+   ],
+   "correct_index": 0,
+   "explanation": "HTTP uses port 80, FTP 21 and DNS 53.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A private network that connects branch offices across countries is a:",
+   "options": [
+    "WAN",
+    "LAN",
+    "PAN",
+    "CAN"
+   ],
+   "correct_index": 0,
+   "explanation": "WAN is a Wide Area Network.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "computer-knowledge",
+ "topicId": "networking-and-cyber-security",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଗୋଟିଏ କୋଠା ଭିତରର ନେଟୱର୍କ ସାଧାରଣତଃ କ'ଣ?",
+   "options": [
+    "LAN",
+    "WAN",
+    "MAN",
+    "GPS"
+   ],
+   "correct_index": 0,
+   "explanation": "LAN ହେଉଛି Local Area Network।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "କେଉଁ ଟୋପୋଲୋଜିରେ ସବୁ ଡିଭାଇସ୍ ଏକ କେନ୍ଦ୍ରୀୟ ହବ୍ ବା ସୁଇଚ୍ ସହ ଯୋଡ଼ା ହୁଏ?",
+   "options": [
+    "ଷ୍ଟାର",
+    "ରିଙ୍ଗ",
+    "ବସ୍",
+    "ମେଶ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "କେନ୍ଦ୍ର ଖରାପ ହେଲେ ସମଗ୍ର ନେଟୱର୍କ ବନ୍ଦ ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "OSI ମଡେଲରେ କେତୋଟି ସ୍ତର ଅଛି?",
+   "options": [
+    "7",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "Physical (1) ରୁ Application (7) ପର୍ଯ୍ୟନ୍ତ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଟେଲିଫୋନ୍ ଲାଇନ୍ ପାଇଁ ଡିଜିଟାଲ୍ ସଙ୍କେତକୁ ଆନାଲଗ୍ ଓ ପୁଣି ଡିଜିଟାଲ୍ କରେ କେଉଁ ଡିଭାଇସ୍?",
+   "options": [
+    "ମୋଡେମ୍",
+    "ରିପିଟର",
+    "ହବ୍",
+    "ମନିଟର"
+   ],
+   "correct_index": 0,
+   "explanation": "Modem ହେଉଛି modulator-demodulator ର ସଂକ୍ଷେପ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏଥିମଧ୍ୟରୁ କେଉଁଟି ବୈଧ IPv4 ଠିକଣା ନୁହେଁ?",
+   "options": [
+    "192.168.300.5",
+    "10.0.0.8",
+    "172.16.4.1",
+    "8.8.8.8"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତି ଅଂଶ 0 ରୁ 255 ମଧ୍ୟରେ ହେବା ଦରକାର; 300 ଅଧିକ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଫାଇଲ୍ ଲକ୍ କରି ଟଙ୍କା ମାଗୁଥିବା ମାଲୱେୟାରକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "ରାନସମୱେୟାର",
+    "ଆଡୱେୟାର",
+    "ସ୍ପାଇୱେୟାର",
+    "କୀଲଗର"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମିତ ବ୍ୟାକଅପ୍ ସର୍ବୋତ୍ତମ ସୁରକ୍ଷା।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁଟି ସବୁଠାରୁ ଶକ୍ତିଶାଳୀ ପାସୱାର୍ଡ?",
+   "options": [
+    "t7#Kq9!vLm2x",
+    "password123",
+    "12345678",
+    "ramesh1998"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ଲମ୍ବା ଓ ଅକ୍ଷର, ଅଙ୍କ, ଚିହ୍ନର ମିଶ୍ରଣ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଉପଯୋଗୀ ଦେଖାଯାଉଥିବା କିନ୍ତୁ କ୍ଷତିକାରକ କୋଡ୍ ଲୁଚାଇଥିବା ପ୍ରୋଗ୍ରାମ୍ କ'ଣ?",
+   "options": [
+    "ଟ୍ରୋଜାନ ହର୍ସ",
+    "ଫାୟାରୱାଲ୍",
+    "ପ୍ୟାଚ୍",
+    "କମ୍ପାଇଲର"
+   ],
+   "correct_index": 0,
+   "explanation": "ୱର୍ମ ପରି ଟ୍ରୋଜାନ ନିଜେ ନିଜର ନକଲ କରେ ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁ ଆକ୍ରମଣରେ ସର୍ଭରକୁ ଅତ୍ୟଧିକ ଅନୁରୋଧ ପଠାଇ ଅଚଳ କରାଯାଏ?",
+   "options": [
+    "ଡିନାଏଲ୍ ଅଫ୍ ସର୍ଭିସ୍",
+    "ଫିସିଂ",
+    "ଇଭ୍‌ସଡ୍ରପିଂ",
+    "ସୋଲ୍‌ଡର ସର୍ଫିଂ"
+   ],
+   "correct_index": 0,
+   "explanation": "ବହୁ କମ୍ପ୍ୟୁଟର ଏକାଠି ଆକ୍ରମଣ କଲେ ତାହା DDoS।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସାଇବର ସୁରକ୍ଷାରେ 'patch' ଅର୍ଥ କ'ଣ?",
+   "options": [
+    "ଦୁର୍ବଳତା ଠିକ୍ କରୁଥିବା ଅପଡେଟ୍",
+    "ଚୋରି ହୋଇଥିବା ପାସୱାର୍ଡ",
+    "ଭାଇରସ୍‌ର ନକଲ",
+    "ଭଙ୍ଗା କେବଲ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ଶୀଘ୍ର ପ୍ୟାଚ୍ ଇନଷ୍ଟଲ୍ କଲେ ଜଣାଥିବା ଦୁର୍ବଳତା ବନ୍ଦ ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଡିଭାଇସ୍‌ର MAC ଠିକଣା OSI ର କେଉଁ ସ୍ତର ସହ ଜଡ଼ିତ?",
+   "options": [
+    "Data Link",
+    "Network",
+    "Transport",
+    "Session"
+   ],
+   "correct_index": 0,
+   "explanation": "IP ଠିକଣା Network ସ୍ତରର।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କେଉଁ କେବଲ୍ ଆଲୋକ ରୂପରେ ଡାଟା ବହନ କରେ?",
+   "options": [
+    "ଅପ୍ଟିକାଲ୍ ଫାଇବର",
+    "କୋଆକ୍ସିଆଲ୍ କେବଲ୍",
+    "ଟ୍ୱିଷ୍ଟେଡ୍ ପେୟାର",
+    "ପାୱାର କେବଲ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ପୂର୍ଣ୍ଣ ଆଭ୍ୟନ୍ତରୀଣ ପ୍ରତିଫଳନ ଦ୍ୱାରା ଆଲୋକ ଯାଏ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଲଗ୍-ଇନ୍ ପାଇଁ ପାସୱାର୍ଡ ପରେ OTP ବ୍ୟବହାର କରିବା କାହାର ଉଦାହରଣ?",
+   "options": [
+    "ଟୁ-ଫ୍ୟାକ୍ଟର ଅଥେଣ୍ଟିକେସନ୍",
+    "ଡାଟା କମ୍ପ୍ରେସନ୍",
+    "ଡିଫ୍ରାଗମେଣ୍ଟେସନ୍",
+    "ମଲ୍ଟିଟାସ୍କିଂ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏଥିରେ ଆପଣ ଜାଣିଥିବା ଓ ଆପଣଙ୍କ ପାଖରେ ଥିବା ଦୁଇଟି ଜିନିଷ ଲାଗେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପୋର୍ଟ 443 ସାଧାରଣତଃ କେଉଁ ସେବା ପାଇଁ?",
+   "options": [
+    "HTTPS",
+    "HTTP",
+    "FTP",
+    "DNS"
+   ],
+   "correct_index": 0,
+   "explanation": "HTTP ପୋର୍ଟ 80, FTP 21 ଓ DNS 53 ବ୍ୟବହାର କରେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ବିଭିନ୍ନ ଦେଶର ଶାଖା କାର୍ଯ୍ୟାଳୟକୁ ଯୋଡ଼ୁଥିବା ନେଟୱର୍କ କେଉଁ ପ୍ରକାର?",
+   "options": [
+    "WAN",
+    "LAN",
+    "PAN",
+    "CAN"
+   ],
+   "correct_index": 0,
+   "explanation": "WAN ହେଉଛି Wide Area Network।",
+   "difficulty": "medium"
+  }
+ ]
+}

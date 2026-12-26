@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-awareness",
+ "topicId": "computers-abbreviations-organisations-and-transport-syst",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which part of the CPU directs the flow of instructions and data?",
+   "options": [
+    "Control Unit",
+    "ALU",
+    "Hard disk",
+    "Monitor"
+   ],
+   "correct_index": 0,
+   "explanation": "The Control Unit fetches and decodes instructions.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which memory is the fastest?",
+   "options": [
+    "CPU registers",
+    "Cache",
+    "RAM",
+    "Hard disk"
+   ],
+   "correct_index": 0,
+   "explanation": "Registers are inside the processor itself.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What does the program stored in ROM that starts the computer do first?",
+   "options": [
+    "Power-On Self Test",
+    "Opens a web browser",
+    "Formats the disk",
+    "Installs updates"
+   ],
+   "correct_index": 0,
+   "explanation": "The BIOS checks the hardware (POST) before loading the operating system.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "When a computer uses part of the hard disk as if it were RAM, it is called:",
+   "options": [
+    "Virtual memory",
+    "Cache memory",
+    "Flash memory",
+    "Read-only memory"
+   ],
+   "correct_index": 0,
+   "explanation": "It lets programs run even when RAM is full.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which key combination opens File Explorer in Windows?",
+   "options": [
+    "Windows + E",
+    "Windows + F",
+    "Ctrl + E",
+    "Alt + E"
+   ],
+   "correct_index": 0,
+   "explanation": "Windows + E opens File Explorer.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which MS Word feature sends the same letter to many people with different names?",
+   "options": [
+    "Mail Merge",
+    "Macro",
+    "Track Changes",
+    "Thesaurus"
+   ],
+   "correct_index": 0,
+   "explanation": "Mail Merge joins a letter with a list of names.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In Excel, what does the error #DIV/0! mean?",
+   "options": [
+    "A number is being divided by zero",
+    "The column is too narrow",
+    "The cell name is wrong",
+    "A value is not found in the list"
+   ],
+   "correct_index": 0,
+   "explanation": "A narrow column shows #### and a missing lookup shows #N/A.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which protocol is made for moving files between two computers on a network?",
+   "options": [
+    "FTP",
+    "SMTP",
+    "POP3",
+    "DNS"
+   ],
+   "correct_index": 0,
+   "explanation": "FTP is the File Transfer Protocol.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which body runs UPI in India?",
+   "options": [
+    "NPCI",
+    "SEBI",
+    "NABARD",
+    "UIDAI"
+   ],
+   "correct_index": 0,
+   "explanation": "NPCI is the National Payments Corporation of India.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which system settles each large transfer one by one in real time?",
+   "options": [
+    "RTGS",
+    "NEFT",
+    "ECS",
+    "MICR"
+   ],
+   "correct_index": 0,
+   "explanation": "RTGS means Real Time Gross Settlement; NEFT works in batches.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which service changes a domain name into an IP address?",
+   "options": [
+    "DNS",
+    "DHCP",
+    "HTTP",
+    "SMTP"
+   ],
+   "correct_index": 0,
+   "explanation": "DNS works like the phone book of the internet.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In which topology is every device joined to a central hub or switch?",
+   "options": [
+    "Star",
+    "Ring",
+    "Bus",
+    "Mesh"
+   ],
+   "correct_index": 0,
+   "explanation": "If the centre fails, the whole star network stops.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which device changes digital signals to analogue and back for a telephone line?",
+   "options": [
+    "Modem",
+    "Repeater",
+    "Hub",
+    "Monitor"
+   ],
+   "correct_index": 0,
+   "explanation": "Modem is short for modulator-demodulator.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Malware that locks files and asks for money is called:",
+   "options": [
+    "Ransomware",
+    "Adware",
+    "Spyware",
+    "Keylogger"
+   ],
+   "correct_index": 0,
+   "explanation": "Regular backups are the best protection.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Using a password and then an OTP to log in is an example of:",
+   "options": [
+    "Two-factor authentication",
+    "Data compression",
+    "Defragmentation",
+    "Multitasking"
+   ],
+   "correct_index": 0,
+   "explanation": "It uses something you know and something you have.",
+   "difficulty": "medium"
+  }
+ ]
+}

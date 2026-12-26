@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "statistics-paper-ii-jso-si-posts",
+ "topicId": "analysis-of-variance",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "In ANOVA, F is the ratio of two:",
+   "options": [
+    "Variance estimates",
+    "Means",
+    "Medians",
+    "Standard scores"
+   ],
+   "correct_index": 0,
+   "explanation": "F = MS between ÷ MS within.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "MS between = 36 and MS within = 9. What is F?",
+   "options": [
+    "4",
+    "0.25",
+    "27",
+    "45"
+   ],
+   "correct_index": 0,
+   "explanation": "36 ÷ 9 = 4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The null hypothesis of a one-way ANOVA with three groups is:",
+   "options": [
+    "μ₁ = μ₂ = μ₃",
+    "μ₁ ≠ μ₂ ≠ μ₃",
+    "σ₁ > σ₂ > σ₃",
+    "μ₁ + μ₂ + μ₃ = 0"
+   ],
+   "correct_index": 0,
+   "explanation": "It states that all population means are equal.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A one-way ANOVA has 4 groups of 6 observations each. SST = 200 and SSB = 60. What is F (to 2 decimals)?",
+   "options": [
+    "2.86",
+    "3.33",
+    "2.33",
+    "7.00"
+   ],
+   "correct_index": 0,
+   "explanation": "MSB = 60/3 = 20, MSW = 140/20 = 7, F = 2.86.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "With 3 groups and an error df of 21, how many observations are there in all?",
+   "options": [
+    "24",
+    "21",
+    "18",
+    "23"
+   ],
+   "correct_index": 0,
+   "explanation": "N − 3 = 21, so N = 24.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For an F-test in ANOVA the rejection region is in the:",
+   "options": [
+    "Right tail",
+    "Left tail",
+    "Both tails",
+    "Centre"
+   ],
+   "correct_index": 0,
+   "explanation": "Only large values of F go against H₀.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which value can an F ratio never take?",
+   "options": [
+    "−2",
+    "0.5",
+    "1",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "A ratio of two variances cannot be negative.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two groups are compared by a t-test giving t = 2.5. A one-way ANOVA on the same data gives F =",
+   "options": [
+    "6.25",
+    "2.5",
+    "5",
+    "1.58"
+   ],
+   "correct_index": 0,
+   "explanation": "For two groups F = t² (pooled t-test).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Variation within the samples in ANOVA is mainly due to:",
+   "options": [
+    "Chance (error)",
+    "Treatments",
+    "Sample size",
+    "Correction factor"
+   ],
+   "correct_index": 0,
+   "explanation": "Within-group variation is the error part.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a two-way ANOVA with 3 rows and 5 columns (one value per cell), SS total = 100, SS rows = 20 and SS columns = 40. The error mean square is:",
+   "options": [
+    "5",
+    "40",
+    "8",
+    "2.67"
+   ],
+   "correct_index": 0,
+   "explanation": "Error SS = 40 with (3 − 1)(5 − 1) = 8 df; 40/8 = 5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If all the sample means are exactly equal, the between-group sum of squares is:",
+   "options": [
+    "0",
+    "1",
+    "Equal to SST",
+    "Negative"
+   ],
+   "correct_index": 0,
+   "explanation": "There is no deviation of group means from the grand mean.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "One basic assumption of ANOVA is that the populations have equal:",
+   "options": [
+    "Variances",
+    "Means",
+    "Sizes",
+    "Ranges"
+   ],
+   "correct_index": 0,
+   "explanation": "This is called homogeneity of variance.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two groups of 4 values have means 10 and 14. What is the between-group sum of squares?",
+   "options": [
+    "32",
+    "16",
+    "8",
+    "64"
+   ],
+   "correct_index": 0,
+   "explanation": "Grand mean 12: 4 × (2² + 2²) = 32.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which identity holds in one-way ANOVA?",
+   "options": [
+    "SST = SSB + SSW",
+    "SST = SSB × SSW",
+    "SST = SSB − SSW",
+    "SST = SSB ÷ SSW"
+   ],
+   "correct_index": 0,
+   "explanation": "The total variation splits into between and within parts.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the calculated F is less than the table value, we:",
+   "options": [
+    "Do not reject H₀",
+    "Reject H₀",
+    "Accept H₁",
+    "Repeat the count"
+   ],
+   "correct_index": 0,
+   "explanation": "The differences in means are not significant.",
+   "difficulty": "medium"
+  }
+ ]
+}

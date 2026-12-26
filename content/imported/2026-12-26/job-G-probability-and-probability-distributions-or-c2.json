@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "statistics-paper-ii-jso-si-posts",
+ "topicId": "probability-and-probability-distributions",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଦୁଇଟି ନିରପେକ୍ଷ ମୁଦ୍ରା ପକାଗଲା। ଠିକ୍ ଗୋଟିଏ ହେଡ୍ ର ସମ୍ଭାବନା କେତେ?",
+   "options": [
+    "1/2",
+    "1/4",
+    "3/4",
+    "1/3"
+   ],
+   "correct_index": 0,
+   "explanation": "4 ଫଳାଫଳରୁ HT ଓ TH।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "P(A) = 0.6 ଓ P(B∣A) = 0.5। P(A ∩ B) କେତେ?",
+   "options": [
+    "0.3",
+    "0.1",
+    "1.1",
+    "0.83"
+   ],
+   "correct_index": 0,
+   "explanation": "0.6 × 0.5 = 0.3।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ଦ୍ୱିପଦ ଚଳରେ n = 10 ଓ p = 0.3। ଏହାର ପ୍ରସରଣ କେତେ?",
+   "options": [
+    "2.1",
+    "3",
+    "0.21",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "npq = 10 × 0.3 × 0.7 = 2.1।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ବ୍ୟାଗରେ 5 ଲାଲ ଓ 3 ସବୁଜ ବଲ। ପୁନଃସ୍ଥାପନ ବିନା ଦୁଇଟି ନିଆଗଲା। ଉଭୟ ଲାଲ ହେବାର ସମ୍ଭାବନା କେତେ?",
+   "options": [
+    "5/14",
+    "25/64",
+    "5/8",
+    "3/28"
+   ],
+   "correct_index": 0,
+   "explanation": "5/8 × 4/7 = 5/14।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସାଧାରଣ ବକ୍ର ତଳର ମୋଟ କ୍ଷେତ୍ରଫଳ:",
+   "options": [
+    "1",
+    "0.5",
+    "100",
+    "0.6827"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ମୋଟ ସମ୍ଭାବନା ଦର୍ଶାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସାଧାରଣ ବଣ୍ଟନରେ μ ± σ ମଧ୍ୟରେ ପ୍ରାୟ କେତେ ପ୍ରତିଶତ ମୂଲ୍ୟ ରହେ?",
+   "options": [
+    "68.27%",
+    "95.45%",
+    "99.73%",
+    "50%"
+   ],
+   "correct_index": 0,
+   "explanation": "1σ ରେ 68.27%, 2σ ରେ 95.45%, 3σ ରେ 99.73%।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ପଏସନ ଚଳର ମାଧ୍ୟ 3। P(X = 0) କେତେ? (e⁻³ ≈ 0.0498)",
+   "options": [
+    "0.0498",
+    "0.1494",
+    "0.9502",
+    "0.333"
+   ],
+   "correct_index": 0,
+   "explanation": "P(0) = e⁻³।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "E(X) = 5 ହେଲେ E(3X + 4) କେତେ?",
+   "options": [
+    "19",
+    "15",
+    "9",
+    "27"
+   ],
+   "correct_index": 0,
+   "explanation": "3 × 5 + 4 = 19।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Var(X) = 4 ହେଲେ Var(3X − 7) କେତେ?",
+   "options": [
+    "36",
+    "12",
+    "5",
+    "29"
+   ],
+   "correct_index": 0,
+   "explanation": "Var(aX + b) = a² Var(X) = 9 × 4।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ତିନି ଛାତ୍ର ସ୍ୱାଧୀନ ଭାବେ 1/2, 1/3 ଓ 1/4 ସମ୍ଭାବନାରେ ଏକ ପ୍ରଶ୍ନ ସମାଧାନ କରନ୍ତି। ପ୍ରଶ୍ନଟି ସମାଧାନ ହେବାର ସମ୍ଭାବନା କେତେ?",
+   "options": [
+    "3/4",
+    "1/4",
+    "1/24",
+    "13/12"
+   ],
+   "correct_index": 0,
+   "explanation": "1 − 1/2 × 2/3 × 3/4 = 3/4।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ଲୁଡୁ ଗୋଟି ଥରେ ଗଡ଼ାଗଲା। ମୌଳିକ ସଂଖ୍ୟା ଆସିବାର ସମ୍ଭାବନା କେତେ?",
+   "options": [
+    "1/2",
+    "1/3",
+    "2/3",
+    "1/6"
+   ],
+   "correct_index": 0,
+   "explanation": "2, 3 ଓ 5 ମୌଳିକ: 3/6।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ନିରପେକ୍ଷ ମୁଦ୍ରା 4 ଥର ପକାଗଲା। ଠିକ୍ ଦୁଇଟି ହେଡ୍ ର ସମ୍ଭାବନା କେତେ?",
+   "options": [
+    "3/8",
+    "1/2",
+    "1/4",
+    "5/16"
+   ],
+   "correct_index": 0,
+   "explanation": "C(4,2)/16 = 6/16 = 3/8।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଉଚ୍ଚତା ସାଧାରଣ ବଣ୍ଟିତ, ମାଧ୍ୟ 160 ସେମି, SD 5 ସେମି। z = −1.4 ର ଉଚ୍ଚତା କେତେ?",
+   "options": [
+    "153 ସେମି",
+    "167 ସେମି",
+    "155 ସେମି",
+    "158.6 ସେମି"
+   ],
+   "correct_index": 0,
+   "explanation": "160 − 1.4 × 5 = 153।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ମେସିନ A ଓ B 60% ଓ 40% ବୋଲ୍ଟ ତିଆରି କରନ୍ତି; A ର 2% ଓ B ର 3% ତ୍ରୁଟିଯୁକ୍ତ। ଯାଦୃଚ୍ଛିକ ବୋଲ୍ଟ ତ୍ରୁଟିଯୁକ୍ତ ହେବାର ସମ୍ଭାବନା କେତେ?",
+   "options": [
+    "0.024",
+    "0.025",
+    "0.05",
+    "0.012"
+   ],
+   "correct_index": 0,
+   "explanation": "0.6 × 0.02 + 0.4 × 0.03 = 0.024।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ବିଚ୍ଛିନ୍ନ ଚଳ 0, 1, 2 ମୂଲ୍ୟ k, 2k, 3k ସମ୍ଭାବନାରେ ନିଏ। k କେତେ?",
+   "options": [
+    "1/6",
+    "1/3",
+    "1/5",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "k + 2k + 3k = 1।",
+   "difficulty": "medium"
+  }
+ ]
+}

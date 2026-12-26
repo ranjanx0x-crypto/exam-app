@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "statistics-paper-ii-jso-si-posts",
+ "topicId": "measures-of-central-tendency-and-dispersion",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the median of 7, 3, 12, 9, 5?",
+   "options": [
+    "7",
+    "9",
+    "12",
+    "7.2"
+   ],
+   "correct_index": 0,
+   "explanation": "In order: 3, 5, 7, 9, 12.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The mean of 10 values is 24. One value, 42, is removed. What is the new mean?",
+   "options": [
+    "22",
+    "20",
+    "24",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "(240 − 42)/9 = 22.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A mean of 50 for 20 values was found with 45 wrongly taken as 65. What is the correct mean?",
+   "options": [
+    "49",
+    "51",
+    "48",
+    "49.5"
+   ],
+   "correct_index": 0,
+   "explanation": "(1000 − 65 + 45)/20 = 49.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the range of 15, 42, 8, 27 and 36?",
+   "options": [
+    "34",
+    "27",
+    "42",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "42 − 8 = 34.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "SD = 6 and mean = 40. What is the coefficient of variation?",
+   "options": [
+    "15%",
+    "6.67%",
+    "24%",
+    "34%"
+   ],
+   "correct_index": 0,
+   "explanation": "6/40 × 100 = 15%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two groups of equal size have means 10 and 14 and the same SD of 3. What is the combined variance?",
+   "options": [
+    "13",
+    "9",
+    "11",
+    "25"
+   ],
+   "correct_index": 0,
+   "explanation": "Combined mean 12: 3² + 2² = 13.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which average is best for finding the most popular shoe size?",
+   "options": [
+    "Mode",
+    "Mean",
+    "Median",
+    "Harmonic mean"
+   ],
+   "correct_index": 0,
+   "explanation": "The mode is the value that occurs most often.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A car covers equal distances at 40 and 60 km/h. The average speed is found by which mean?",
+   "options": [
+    "Harmonic mean",
+    "Arithmetic mean",
+    "Geometric mean",
+    "Median"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 40 × 60/100 = 48 km/h.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the geometric mean of 4, 8 and 16?",
+   "options": [
+    "8",
+    "9.33",
+    "6.86",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "(4 × 8 × 16)^(1/3) = 512^(1/3) = 8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Σx = 60 and Σx² = 440 for n = 10. What is the variance?",
+   "options": [
+    "8",
+    "38",
+    "44",
+    "2.83"
+   ],
+   "correct_index": 0,
+   "explanation": "440/10 − 6² = 8.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The sum of deviations of all values from their mean is:",
+   "options": [
+    "0",
+    "1",
+    "The mean",
+    "The variance"
+   ],
+   "correct_index": 0,
+   "explanation": "Positive and negative deviations cancel.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Modal class 30–40 has f₁ = 20, f₀ = 12 and f₂ = 16. What is the mode?",
+   "options": [
+    "36.67",
+    "33.33",
+    "35",
+    "36"
+   ],
+   "correct_index": 0,
+   "explanation": "30 + (8/12) × 10 = 36.67.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which measure can be found for an open-ended frequency table without assuming class limits?",
+   "options": [
+    "Median",
+    "Mean",
+    "Standard deviation",
+    "Range"
+   ],
+   "correct_index": 0,
+   "explanation": "The median depends on the middle class, not on the open ends.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the mean deviation about the mean of 2, 4, 6, 8, 10?",
+   "options": [
+    "2.4",
+    "2",
+    "2.83",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "(4 + 2 + 0 + 2 + 4)/5 = 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The second quartile of a data set is the same as its:",
+   "options": [
+    "Median",
+    "Mean",
+    "Mode",
+    "Range"
+   ],
+   "correct_index": 0,
+   "explanation": "Q₂ has half the values below it.",
+   "difficulty": "medium"
+  }
+ ]
+}

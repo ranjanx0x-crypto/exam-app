@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "statistics-paper-ii-jso-si-posts",
+ "topicId": "analysis-of-variance",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ANOVA ରେ F ହେଉଛି ଦୁଇଟି କାହାର ଅନୁପାତ?",
+   "options": [
+    "ପ୍ରସରଣ ଆକଳନ",
+    "ମାଧ୍ୟ",
+    "ମଧ୍ୟମା",
+    "ମାନକ ସ୍କୋର"
+   ],
+   "correct_index": 0,
+   "explanation": "F = ଦଳ ମଧ୍ୟ MS ÷ ଦଳ ଭିତର MS।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଦଳ ମଧ୍ୟ MS = 36 ଓ ଦଳ ଭିତର MS = 9। F କେତେ?",
+   "options": [
+    "4",
+    "0.25",
+    "27",
+    "45"
+   ],
+   "correct_index": 0,
+   "explanation": "36 ÷ 9 = 4।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ତିନି ଦଳର ଏକ-ମାର୍ଗୀ ANOVA ର ଶୂନ୍ୟ ପରିକଳ୍ପନା:",
+   "options": [
+    "μ₁ = μ₂ = μ₃",
+    "μ₁ ≠ μ₂ ≠ μ₃",
+    "σ₁ > σ₂ > σ₃",
+    "μ₁ + μ₂ + μ₃ = 0"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା କହେ ଯେ ସବୁ ସମଷ୍ଟି ମାଧ୍ୟ ସମାନ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ-ମାର୍ଗୀ ANOVA ରେ 4 ଦଳ, ପ୍ରତି ଦଳରେ 6 ପର୍ଯ୍ୟବେକ୍ଷଣ। SST = 200, SSB = 60। F କେତେ (2 ଦଶମିକ)?",
+   "options": [
+    "2.86",
+    "3.33",
+    "2.33",
+    "7.00"
+   ],
+   "correct_index": 0,
+   "explanation": "MSB = 60/3 = 20, MSW = 140/20 = 7, F = 2.86।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "3 ଦଳ ଓ ତ୍ରୁଟି df 21 ହେଲେ ମୋଟ ପର୍ଯ୍ୟବେକ୍ଷଣ କେତେ?",
+   "options": [
+    "24",
+    "21",
+    "18",
+    "23"
+   ],
+   "correct_index": 0,
+   "explanation": "N − 3 = 21, ତେଣୁ N = 24।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ANOVA ର F-ପରୀକ୍ଷଣରେ ଅସ୍ୱୀକାର କ୍ଷେତ୍ର କେଉଁଠି?",
+   "options": [
+    "ଡାହାଣ ଲାଞ୍ଜ",
+    "ବାମ ଲାଞ୍ଜ",
+    "ଉଭୟ ଲାଞ୍ଜ",
+    "କେନ୍ଦ୍ର"
+   ],
+   "correct_index": 0,
+   "explanation": "କେବଳ F ର ବଡ଼ ମୂଲ୍ୟ H₀ ବିରୋଧୀ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "F ଅନୁପାତ କେଉଁ ମୂଲ୍ୟ କେବେ ନେଇପାରିବ ନାହିଁ?",
+   "options": [
+    "−2",
+    "0.5",
+    "1",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୁଇ ପ୍ରସରଣର ଅନୁପାତ ଋଣାତ୍ମକ ହୋଇପାରେ ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦୁଇ ଦଳର t-ପରୀକ୍ଷଣରେ t = 2.5। ସେହି ତଥ୍ୟରେ ଏକ-ମାର୍ଗୀ ANOVA ର F =",
+   "options": [
+    "6.25",
+    "2.5",
+    "5",
+    "1.58"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୁଇ ଦଳ ପାଇଁ F = t² (ମିଳିତ t-ପରୀକ୍ଷଣ)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ANOVA ରେ ନମୁନା ଭିତରର ପରିବର୍ତ୍ତନ ମୁଖ୍ୟତଃ କାହା ଯୋଗୁଁ?",
+   "options": [
+    "ସଂଯୋଗ (ତ୍ରୁଟି)",
+    "ଉପଚାର",
+    "ନମୁନା ଆକାର",
+    "ସଂଶୋଧନ ଗୁଣକ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦଳ ଭିତର ପରିବର୍ତ୍ତନ ତ୍ରୁଟି ଅଂଶ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3 ଧାଡ଼ି ଓ 5 ସ୍ତମ୍ଭର ଦ୍ୱି-ମାର୍ଗୀ ANOVA ରେ (ପ୍ରତି କୋଷ୍ଠରେ ଗୋଟିଏ ମୂଲ୍ୟ) ମୋଟ SS = 100, ଧାଡ଼ି SS = 20, ସ୍ତମ୍ଭ SS = 40। ତ୍ରୁଟି ମାଧ୍ୟ ବର୍ଗ କେତେ?",
+   "options": [
+    "5",
+    "40",
+    "8",
+    "2.67"
+   ],
+   "correct_index": 0,
+   "explanation": "ତ୍ରୁଟି SS = 40, df = (3 − 1)(5 − 1) = 8; 40/8 = 5।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସବୁ ନମୁନା ମାଧ୍ୟ ଠିକ୍ ସମାନ ହେଲେ ଦଳ ମଧ୍ୟ ବର୍ଗ ସମଷ୍ଟି କେତେ?",
+   "options": [
+    "0",
+    "1",
+    "SST ସହ ସମାନ",
+    "ଋଣାତ୍ମକ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦଳ ମାଧ୍ୟର ସମଗ୍ର ମାଧ୍ୟରୁ କୌଣସି ବିଚ୍ୟୁତି ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ANOVA ର ଏକ ମୂଳ ଧାରଣା ହେଉଛି ସମଷ୍ଟିଗୁଡ଼ିକର କ'ଣ ସମାନ?",
+   "options": [
+    "ପ୍ରସରଣ",
+    "ମାଧ୍ୟ",
+    "ଆକାର",
+    "ପରିସର"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହାକୁ ପ୍ରସରଣର ସମରୂପତା କୁହାଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "4 ମୂଲ୍ୟର ଦୁଇ ଦଳର ମାଧ୍ୟ 10 ଓ 14। ଦଳ ମଧ୍ୟ ବର୍ଗ ସମଷ୍ଟି କେତେ?",
+   "options": [
+    "32",
+    "16",
+    "8",
+    "64"
+   ],
+   "correct_index": 0,
+   "explanation": "ସମଗ୍ର ମାଧ୍ୟ 12: 4 × (2² + 2²) = 32।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ-ମାର୍ଗୀ ANOVA ରେ କେଉଁ ସମ୍ବନ୍ଧ ସତ୍ୟ?",
+   "options": [
+    "SST = SSB + SSW",
+    "SST = SSB × SSW",
+    "SST = SSB − SSW",
+    "SST = SSB ÷ SSW"
+   ],
+   "correct_index": 0,
+   "explanation": "ମୋଟ ପରିବର୍ତ୍ତନ ଦଳ ମଧ୍ୟ ଓ ଦଳ ଭିତର ଅଂଶରେ ଭାଗ ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଗଣିତ F ସାରଣୀ ମୂଲ୍ୟଠାରୁ କମ୍ ହେଲେ ଆମେ:",
+   "options": [
+    "H₀ କୁ ଅଗ୍ରାହ୍ୟ କରୁ ନାହିଁ",
+    "H₀ କୁ ଅଗ୍ରାହ୍ୟ କରୁ",
+    "H₁ କୁ ଗ୍ରହଣ କରୁ",
+    "ପୁଣି ଗଣନା କରୁ"
+   ],
+   "correct_index": 0,
+   "explanation": "ମାଧ୍ୟଗୁଡ଼ିକର ପାର୍ଥକ୍ୟ ସାର୍ଥକ ନୁହେଁ।",
+   "difficulty": "medium"
+  }
+ ]
+}

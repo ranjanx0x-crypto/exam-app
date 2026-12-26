@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "statistics-paper-ii-jso-si-posts",
+ "topicId": "collection-classification-and-presentation-of-data",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Classifying people by religion or gender is which type of classification?",
+   "options": [
+    "Qualitative",
+    "Quantitative",
+    "Chronological",
+    "Geographical"
+   ],
+   "correct_index": 0,
+   "explanation": "These are attributes, not measurements.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Data arranged by years are classified:",
+   "options": [
+    "Chronologically",
+    "Geographically",
+    "Qualitatively",
+    "Spatially"
+   ],
+   "correct_index": 0,
+   "explanation": "Classification by time is chronological.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a table, the headings of the columns are called:",
+   "options": [
+    "Captions",
+    "Stubs",
+    "Footnotes",
+    "Source notes"
+   ],
+   "correct_index": 0,
+   "explanation": "Row headings are stubs; column headings are captions.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The highest value is 98, the lowest 18, and 8 equal classes are needed. The class width is:",
+   "options": [
+    "10",
+    "8",
+    "12",
+    "80"
+   ],
+   "correct_index": 0,
+   "explanation": "(98 − 18)/8 = 10.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A class 20–40 has frequency 30 in a table of unequal classes. What is its frequency density?",
+   "options": [
+    "1.5",
+    "0.67",
+    "30",
+    "15"
+   ],
+   "correct_index": 0,
+   "explanation": "30 ÷ 20 = 1.5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a pie chart, an item of ₹45,000 has a sector of 54°. What is the total?",
+   "options": [
+    "₹3,00,000",
+    "₹2,43,000",
+    "₹3,60,000",
+    "₹2,70,000"
+   ],
+   "correct_index": 0,
+   "explanation": "45,000 × 360/54 = 3,00,000.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A class has mid-value 42 and width 6. Its limits are:",
+   "options": [
+    "39–45",
+    "36–48",
+    "40–46",
+    "42–48"
+   ],
+   "correct_index": 0,
+   "explanation": "42 ± 3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Cumulative frequencies (less than) are 5, 14, 30, 42, 50 for five classes. The frequency of the third class is:",
+   "options": [
+    "16",
+    "30",
+    "12",
+    "14"
+   ],
+   "correct_index": 0,
+   "explanation": "30 − 14 = 16.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The 'less than' and 'more than' ogives meet at a point whose x-value is the:",
+   "options": [
+    "Median",
+    "Mean",
+    "Mode",
+    "Range"
+   ],
+   "correct_index": 0,
+   "explanation": "They cross where the cumulative frequency is N/2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A questionnaire is sent by post mainly when the respondents are:",
+   "options": [
+    "Literate and widely spread",
+    "Illiterate",
+    "Very few and nearby",
+    "Small children"
+   ],
+   "correct_index": 0,
+   "explanation": "They must be able to read and write the answers themselves.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A trial of a questionnaire on a small group before the main survey is a:",
+   "options": [
+    "Pilot survey",
+    "Census",
+    "Sample frame",
+    "Secondary survey"
+   ],
+   "correct_index": 0,
+   "explanation": "It helps to correct unclear questions.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which diagram best shows the parts of a total for several years side by side?",
+   "options": [
+    "Sub-divided bar diagram",
+    "Histogram",
+    "Ogive",
+    "Scatter diagram"
+   ],
+   "correct_index": 0,
+   "explanation": "Each bar is a total divided into its parts.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which variable is continuous?",
+   "options": [
+    "Weight of a student",
+    "Number of children in a family",
+    "Number of cars sold",
+    "Goals in a match"
+   ],
+   "correct_index": 0,
+   "explanation": "Weight can take any value in an interval; the others are counts.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The relative frequency of a class is 0.18 in 250 observations. What is its frequency?",
+   "options": [
+    "45",
+    "18",
+    "72",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "0.18 × 250 = 45.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a histogram of equal classes, the area of each bar is proportional to the class:",
+   "options": [
+    "Frequency",
+    "Mid-value",
+    "Lower limit",
+    "Upper limit"
+   ],
+   "correct_index": 0,
+   "explanation": "Width is constant, so area varies with frequency.",
+   "difficulty": "medium"
+  }
+ ]
+}

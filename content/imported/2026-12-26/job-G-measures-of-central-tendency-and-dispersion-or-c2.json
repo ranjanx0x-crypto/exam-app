@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "statistics-paper-ii-jso-si-posts",
+ "topicId": "measures-of-central-tendency-and-dispersion",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "7, 3, 12, 9, 5 ର ମଧ୍ୟମା କେତେ?",
+   "options": [
+    "7",
+    "9",
+    "12",
+    "7.2"
+   ],
+   "correct_index": 0,
+   "explanation": "କ୍ରମରେ: 3, 5, 7, 9, 12।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "10 ମୂଲ୍ୟର ମାଧ୍ୟ 24। 42 ମୂଲ୍ୟଟି ବାଦ ଦେଲେ ନୂଆ ମାଧ୍ୟ କେତେ?",
+   "options": [
+    "22",
+    "20",
+    "24",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "(240 − 42)/9 = 22।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "20 ମୂଲ୍ୟର ମାଧ୍ୟ 50 ମିଳିଲା, କିନ୍ତୁ 45 କୁ ଭୁଲରେ 65 ନିଆଯାଇଥିଲା। ଠିକ୍ ମାଧ୍ୟ କେତେ?",
+   "options": [
+    "49",
+    "51",
+    "48",
+    "49.5"
+   ],
+   "correct_index": 0,
+   "explanation": "(1000 − 65 + 45)/20 = 49।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "15, 42, 8, 27 ଓ 36 ର ପରିସର କେତେ?",
+   "options": [
+    "34",
+    "27",
+    "42",
+    "50"
+   ],
+   "correct_index": 0,
+   "explanation": "42 − 8 = 34।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "SD = 6 ଓ ମାଧ୍ୟ = 40। ପରିବର୍ତ୍ତନ ଗୁଣାଙ୍କ କେତେ?",
+   "options": [
+    "15%",
+    "6.67%",
+    "24%",
+    "34%"
+   ],
+   "correct_index": 0,
+   "explanation": "6/40 × 100 = 15%।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସମାନ ଆକାରର ଦୁଇ ଦଳର ମାଧ୍ୟ 10 ଓ 14, SD ଉଭୟର 3। ମିଳିତ ପ୍ରସରଣ କେତେ?",
+   "options": [
+    "13",
+    "9",
+    "11",
+    "25"
+   ],
+   "correct_index": 0,
+   "explanation": "ମିଳିତ ମାଧ୍ୟ 12: 3² + 2² = 13।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସବୁଠାରୁ ଅଧିକ ବିକ୍ରି ଜୋତା ମାପ ଜାଣିବାକୁ କେଉଁ ମାଧ୍ୟ ଭଲ?",
+   "options": [
+    "ବହୁଲକ",
+    "ମାଧ୍ୟ",
+    "ମଧ୍ୟମା",
+    "ହରାତ୍ମକ ମାଧ୍ୟ"
+   ],
+   "correct_index": 0,
+   "explanation": "ବହୁଲକ ସବୁଠାରୁ ଅଧିକ ଥର ଆସୁଥିବା ମୂଲ୍ୟ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ କାର ସମାନ ଦୂରତା 40 ଓ 60 କିମି/ଘଣ୍ଟାରେ ଯାଏ। ହାରାହାରି ବେଗ କେଉଁ ମାଧ୍ୟରୁ ମିଳେ?",
+   "options": [
+    "ହରାତ୍ମକ ମାଧ୍ୟ",
+    "ସମାନ୍ତର ମାଧ୍ୟ",
+    "ଗୁଣୋତ୍ତର ମାଧ୍ୟ",
+    "ମଧ୍ୟମା"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 40 × 60/100 = 48 କିମି/ଘଣ୍ଟା।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "4, 8 ଓ 16 ର ଗୁଣୋତ୍ତର ମାଧ୍ୟ କେତେ?",
+   "options": [
+    "8",
+    "9.33",
+    "6.86",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "(4 × 8 × 16)^(1/3) = 512^(1/3) = 8।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "n = 10 ପାଇଁ Σx = 60 ଓ Σx² = 440। ପ୍ରସରଣ କେତେ?",
+   "options": [
+    "8",
+    "38",
+    "44",
+    "2.83"
+   ],
+   "correct_index": 0,
+   "explanation": "440/10 − 6² = 8।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସବୁ ମୂଲ୍ୟର ମାଧ୍ୟରୁ ବିଚ୍ୟୁତିର ଯୋଗ:",
+   "options": [
+    "0",
+    "1",
+    "ମାଧ୍ୟ",
+    "ପ୍ରସରଣ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଧନାତ୍ମକ ଓ ଋଣାତ୍ମକ ବିଚ୍ୟୁତି କଟିଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବହୁଲକ ଶ୍ରେଣୀ 30–40 ରେ f₁ = 20, f₀ = 12, f₂ = 16। ବହୁଲକ କେତେ?",
+   "options": [
+    "36.67",
+    "33.33",
+    "35",
+    "36"
+   ],
+   "correct_index": 0,
+   "explanation": "30 + (8/12) × 10 = 36.67।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଖୋଲା ଶ୍ରେଣୀ ଥିବା ସାରଣୀରୁ ସୀମା ଅନୁମାନ ନ କରି କେଉଁ ମାପ ମିଳେ?",
+   "options": [
+    "ମଧ୍ୟମା",
+    "ମାଧ୍ୟ",
+    "ମାନକ ବିଚ୍ୟୁତି",
+    "ପରିସର"
+   ],
+   "correct_index": 0,
+   "explanation": "ମଧ୍ୟମା ମଝି ଶ୍ରେଣୀ ଉପରେ ନିର୍ଭର, ଖୋଲା ମୁଣ୍ଡ ଉପରେ ନୁହେଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2, 4, 6, 8, 10 ର ମାଧ୍ୟ ଚାରିପାଖେ ମାଧ୍ୟ ବିଚ୍ୟୁତି କେତେ?",
+   "options": [
+    "2.4",
+    "2",
+    "2.83",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "(4 + 2 + 0 + 2 + 4)/5 = 2.4।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ତଥ୍ୟର ଦ୍ୱିତୀୟ ଚତୁର୍ଥକ ସମାନ:",
+   "options": [
+    "ମଧ୍ୟମା",
+    "ମାଧ୍ୟ",
+    "ବହୁଲକ",
+    "ପରିସର"
+   ],
+   "correct_index": 0,
+   "explanation": "Q₂ ତଳେ ଅଧା ମୂଲ୍ୟ ଥାଏ।",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "statistics-paper-ii-jso-si-posts",
+ "topicId": "correlation-and-regression",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "If Y always falls as X rises along a straight line, r is:",
+   "options": [
+    "−1",
+    "+1",
+    "0",
+    "0.5"
+   ],
+   "correct_index": 0,
+   "explanation": "This is perfect negative correlation.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Cov(X, Y) = −18, σₓ = 6 and σᵧ = 4. What is r?",
+   "options": [
+    "−0.75",
+    "0.75",
+    "−0.33",
+    "−1.33"
+   ],
+   "correct_index": 0,
+   "explanation": "−18/(6 × 4) = −0.75.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "bᵧₓ = 1.6 and r = 0.8. What is bₓᵧ?",
+   "options": [
+    "0.4",
+    "0.5",
+    "2",
+    "1.28"
+   ],
+   "correct_index": 0,
+   "explanation": "bₓᵧ = r²/bᵧₓ = 0.64/1.6 = 0.4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The line of Y on X is Y = 5 + 0.6X. What is Y when X = 20?",
+   "options": [
+    "17",
+    "12",
+    "25",
+    "5.6"
+   ],
+   "correct_index": 0,
+   "explanation": "5 + 12 = 17.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For 8 pairs of ranks, Σd² = 21. What is Spearman's coefficient?",
+   "options": [
+    "0.75",
+    "0.25",
+    "0.625",
+    "0.875"
+   ],
+   "correct_index": 0,
+   "explanation": "1 − 6 × 21/(8 × 63) = 1 − 0.25 = 0.75.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The coefficient of determination is 0.81 and the variables move in opposite directions. What is r?",
+   "options": [
+    "−0.9",
+    "0.9",
+    "−0.81",
+    "0.656"
+   ],
+   "correct_index": 0,
+   "explanation": "r = −√0.81 = −0.9.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Regression lines are 2x + 3y = 18 and x + y = 7. What is ȳ?",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "Solving gives x = 3 and y = 4, the point of means.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which diagram gives a quick visual idea of correlation?",
+   "options": [
+    "Scatter diagram",
+    "Pie chart",
+    "Histogram",
+    "Ogive"
+   ],
+   "correct_index": 0,
+   "explanation": "Pairs (x, y) are plotted as points.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The geometric mean of the two regression coefficients gives the size of:",
+   "options": [
+    "r",
+    "r²",
+    "σₓ",
+    "Covariance"
+   ],
+   "correct_index": 0,
+   "explanation": "r = ±√(bᵧₓ × bₓᵧ).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Regression coefficients are unaffected by a change of:",
+   "options": [
+    "Origin but not scale",
+    "Scale but not origin",
+    "Both origin and scale",
+    "Neither"
+   ],
+   "correct_index": 0,
+   "explanation": "r is free of both, but b changes with scale.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Ice cream sales and drowning cases both rise in summer, though neither causes the other. Such correlation is called:",
+   "options": [
+    "Spurious correlation",
+    "Perfect correlation",
+    "Partial correlation",
+    "Negative correlation"
+   ],
+   "correct_index": 0,
+   "explanation": "A third factor, hot weather, drives both.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Σxy = 40, Σx² = 80 and Σy² = 45, where x and y are deviations from their means. What is r?",
+   "options": [
+    "0.67",
+    "0.5",
+    "0.89",
+    "0.32"
+   ],
+   "correct_index": 0,
+   "explanation": "40/√(80 × 45) = 40/60 = 0.67.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "With the same data, r between X and Y compared with r between Y and X is:",
+   "options": [
+    "Equal",
+    "Opposite in sign",
+    "Its reciprocal",
+    "Always larger"
+   ],
+   "correct_index": 0,
+   "explanation": "Correlation is symmetric.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If one regression coefficient is greater than 1 in size, the other must be:",
+   "options": [
+    "Less than 1 in size",
+    "Also greater than 1",
+    "Exactly 1",
+    "Zero"
+   ],
+   "correct_index": 0,
+   "explanation": "Their product r² cannot exceed 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The least squares line makes which quantity smallest?",
+   "options": [
+    "Sum of squares of errors",
+    "Sum of errors",
+    "Largest error",
+    "Number of points"
+   ],
+   "correct_index": 0,
+   "explanation": "The name 'least squares' comes from this.",
+   "difficulty": "medium"
+  }
+ ]
+}

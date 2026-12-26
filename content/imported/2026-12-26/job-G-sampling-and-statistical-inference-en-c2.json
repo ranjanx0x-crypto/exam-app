@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "statistics-paper-ii-jso-si-posts",
+ "topicId": "sampling-and-statistical-inference",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "σ = 20 and n = 100. What is the standard error of the sample mean?",
+   "options": [
+    "2",
+    "0.2",
+    "20",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "SE = σ/√n = 20/10 = 2.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "σ = 12. What is the smallest n for which the standard error of the mean is not more than 1.5?",
+   "options": [
+    "64",
+    "36",
+    "81",
+    "48"
+   ],
+   "correct_index": 0,
+   "explanation": "√n ≥ 12/1.5 = 8, so n ≥ 64.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The probability of rejecting H₀ when it is true is called the:",
+   "options": [
+    "Level of significance",
+    "Power of the test",
+    "Confidence level",
+    "Degrees of freedom"
+   ],
+   "correct_index": 0,
+   "explanation": "It is the probability of a Type I error, α.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the probability of a Type II error is 0.15, what is the power of the test?",
+   "options": [
+    "0.85",
+    "0.15",
+    "0.95",
+    "0.05"
+   ],
+   "correct_index": 0,
+   "explanation": "Power = 1 − β = 0.85.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For which hypothesis is the critical region placed in both tails?",
+   "options": [
+    "H₁: μ ≠ μ₀",
+    "H₁: μ > μ₀",
+    "H₁: μ < μ₀",
+    "H₁: μ ≥ μ₀"
+   ],
+   "correct_index": 0,
+   "explanation": "A 'not equal' alternative is tested by a two-tailed test.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x̄ = 53, μ₀ = 50, σ = 9 and n = 36. What is the value of z?",
+   "options": [
+    "2",
+    "3",
+    "1.5",
+    "0.33"
+   ],
+   "correct_index": 0,
+   "explanation": "z = (53 − 50)/(9/6) = 2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a survey the whole population is divided into groups, a few groups are chosen at random and everyone in them is studied. This is:",
+   "options": [
+    "Cluster sampling",
+    "Stratified sampling",
+    "Quota sampling",
+    "Systematic sampling"
+   ],
+   "correct_index": 0,
+   "explanation": "In stratified sampling some units are taken from every group; here only some whole groups are taken.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A population of 600 men and 400 women is sampled by proportional allocation with n = 50. How many women are chosen?",
+   "options": [
+    "20",
+    "25",
+    "30",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "50 × 400/1000 = 20.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For fixed confidence and σ, to cut the width of a confidence interval for μ to one-third, n must be multiplied by:",
+   "options": [
+    "9",
+    "3",
+    "6",
+    "√3"
+   ],
+   "correct_index": 0,
+   "explanation": "Width varies as 1/√n, so n must become 3² = 9 times.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An estimator whose expected value equals the parameter is called:",
+   "options": [
+    "Unbiased",
+    "Consistent",
+    "Efficient",
+    "Sufficient"
+   ],
+   "correct_index": 0,
+   "explanation": "E(estimator) = parameter is the definition of unbiasedness.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a coin test, 20 heads and 30 tails appear in 50 tosses. What is χ² for a fair coin?",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "0.5"
+   ],
+   "correct_index": 0,
+   "explanation": "Expected 25 each: 25/25 + 25/25 = 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A one-sample t-test with n = 16 has how many degrees of freedom?",
+   "options": [
+    "15",
+    "16",
+    "14",
+    "17"
+   ],
+   "correct_index": 0,
+   "explanation": "df = n − 1 = 15.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Errors that remain even in a complete census are called:",
+   "options": [
+    "Non-sampling errors",
+    "Sampling errors",
+    "Standard errors",
+    "Type I errors"
+   ],
+   "correct_index": 0,
+   "explanation": "Wrong recording or non-response can occur without any sampling.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two independent samples have n₁ = 10 and n₂ = 14. The degrees of freedom of the pooled t-test are:",
+   "options": [
+    "22",
+    "24",
+    "23",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "n₁ + n₂ − 2 = 22.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "From a population of 5 units, how many ordered samples of size 2 can be drawn with replacement?",
+   "options": [
+    "25",
+    "10",
+    "20",
+    "32"
+   ],
+   "correct_index": 0,
+   "explanation": "With replacement: N^n = 5² = 25.",
+   "difficulty": "hard"
+  }
+ ]
+}

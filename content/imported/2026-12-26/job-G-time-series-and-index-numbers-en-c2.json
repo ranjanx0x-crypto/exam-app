@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "statistics-paper-ii-jso-si-posts",
+ "topicId": "time-series-and-index-numbers",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The long-term general movement of a time series is called:",
+   "options": [
+    "Secular trend",
+    "Seasonal variation",
+    "Cyclical variation",
+    "Random variation"
+   ],
+   "correct_index": 0,
+   "explanation": "Population growth over decades is a typical trend.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Find the first 3-yearly moving average of 12, 18, 21, 24, 30.",
+   "options": [
+    "17",
+    "18",
+    "21",
+    "15"
+   ],
+   "correct_index": 0,
+   "explanation": "(12 + 18 + 21)/3 = 17.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many trend values does a 5-yearly moving average give for 20 years of data?",
+   "options": [
+    "16",
+    "15",
+    "20",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "20 − 5 + 1 = 16.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The trend line is y = 40 + 2.5t with origin 2015 and t in years. What is the trend value for 2023?",
+   "options": [
+    "60",
+    "57.5",
+    "62.5",
+    "65"
+   ],
+   "correct_index": 0,
+   "explanation": "t = 8: 40 + 20 = 60.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Simple aggregative index: prices total ₹250 in the base year and ₹310 now. The index is:",
+   "options": [
+    "124",
+    "160",
+    "120",
+    "80.6"
+   ],
+   "correct_index": 0,
+   "explanation": "310/250 × 100 = 124.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The base-year price of an item is ₹40 and the current price ₹50. What is its price relative?",
+   "options": [
+    "125",
+    "80",
+    "110",
+    "90"
+   ],
+   "correct_index": 0,
+   "explanation": "50/40 × 100 = 125.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Food has weight 60 and index 150; other items have weight 40 and index 120. The cost-of-living index is:",
+   "options": [
+    "138",
+    "135",
+    "132",
+    "270"
+   ],
+   "correct_index": 0,
+   "explanation": "(60 × 150 + 40 × 120)/100 = 138.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Paasche's price index uses as weights the:",
+   "options": [
+    "Current-year quantities",
+    "Base-year quantities",
+    "Current-year prices",
+    "Base-year prices"
+   ],
+   "correct_index": 0,
+   "explanation": "Paasche = Σp₁q₁/Σp₀q₁ × 100.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fisher's ideal index is which mean of the Laspeyres and Paasche indices?",
+   "options": [
+    "Geometric mean",
+    "Arithmetic mean",
+    "Harmonic mean",
+    "Weighted mean"
+   ],
+   "correct_index": 0,
+   "explanation": "Fisher = √(L × P).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If Laspeyres' index is 144 and Fisher's index is 132, what is Paasche's index?",
+   "options": [
+    "121",
+    "120",
+    "138",
+    "126"
+   ],
+   "correct_index": 0,
+   "explanation": "P = 132²/144 = 121.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The time-reversal test requires that:",
+   "options": [
+    "P₀₁ × P₁₀ = 1",
+    "P₀₁ + P₁₀ = 1",
+    "P₀₁ × Q₀₁ = 1",
+    "P₀₁ = P₁₀"
+   ],
+   "correct_index": 0,
+   "explanation": "The forward and backward indices (as ratios) must be reciprocals.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the additive model of a time series, the components are related as:",
+   "options": [
+    "Y = T + S + C + I",
+    "Y = T × S × C × I",
+    "Y = T + S × C − I",
+    "Y = T ÷ S ÷ C"
+   ],
+   "correct_index": 0,
+   "explanation": "The effects are assumed to add up independently.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The CPI rises from 200 to 230. To keep the same real wage, a wage of ₹18,000 must become:",
+   "options": [
+    "₹20,700",
+    "₹21,600",
+    "₹18,540",
+    "₹23,000"
+   ],
+   "correct_index": 0,
+   "explanation": "18,000 × 230/200 = 20,700.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Quarterly seasonal indices (in %) under the multiplicative model must add up to:",
+   "options": [
+    "400",
+    "100",
+    "1,200",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "The four indices must average 100.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An index with base 2010 = 100 is 160 in 2020 and 184 in 2023. With the base shifted to 2020, the 2023 index is:",
+   "options": [
+    "115",
+    "124",
+    "184",
+    "87"
+   ],
+   "correct_index": 0,
+   "explanation": "184/160 × 100 = 115.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "statistics-paper-ii-jso-si-posts",
+ "topicId": "moments-skewness-and-kurtosis",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "For a symmetric distribution, the third central moment is:",
+   "options": [
+    "0",
+    "1",
+    "3",
+    "−1"
+   ],
+   "correct_index": 0,
+   "explanation": "All odd central moments vanish under symmetry.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "μ₂ = 4 and μ₄ = 48. What is β₂?",
+   "options": [
+    "3",
+    "12",
+    "0.75",
+    "192"
+   ],
+   "correct_index": 0,
+   "explanation": "β₂ = μ₄/μ₂² = 48/16 = 3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A distribution with β₂ = 4.2 is:",
+   "options": [
+    "Leptokurtic",
+    "Platykurtic",
+    "Mesokurtic",
+    "Symmetric"
+   ],
+   "correct_index": 0,
+   "explanation": "β₂ above 3 means more peaked than normal.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The first two raw moments about 0 are 3 and 25. What is the standard deviation?",
+   "options": [
+    "4",
+    "16",
+    "5",
+    "22"
+   ],
+   "correct_index": 0,
+   "explanation": "Variance = 25 − 9 = 16, SD = 4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a negatively skewed distribution:",
+   "options": [
+    "Mean < Median < Mode",
+    "Mean > Median > Mode",
+    "Mean = Median = Mode",
+    "Median < Mean < Mode"
+   ],
+   "correct_index": 0,
+   "explanation": "The long left tail pulls the mean down.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Mean = 45, mode = 51 and SD = 15. What is Karl Pearson's skewness?",
+   "options": [
+    "−0.4",
+    "0.4",
+    "−0.2",
+    "−6"
+   ],
+   "correct_index": 0,
+   "explanation": "(45 − 51)/15 = −0.4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pearson's skewness is 0.4, SD = 10 and mean = 50. What is the mode?",
+   "options": [
+    "46",
+    "54",
+    "48",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "Mode = 50 − 0.4 × 10 = 46.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Q₁ = 20, median = 30 and Q₃ = 40. Bowley's skewness is:",
+   "options": [
+    "0",
+    "0.5",
+    "1",
+    "−0.5"
+   ],
+   "correct_index": 0,
+   "explanation": "(20 + 40 − 60)/20 = 0.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Kurtosis measures the:",
+   "options": [
+    "Peakedness or tail weight of a curve",
+    "Centre of a distribution",
+    "Lack of symmetry",
+    "Range of the data"
+   ],
+   "correct_index": 0,
+   "explanation": "Lack of symmetry is measured by skewness.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Each observation is divided by 3. The variance becomes:",
+   "options": [
+    "1/9 of the original",
+    "1/3 of the original",
+    "Unchanged",
+    "3 times the original"
+   ],
+   "correct_index": 0,
+   "explanation": "The second central moment scales with the square of the factor.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "γ₂ = β₂ − 3 is called the:",
+   "options": [
+    "Excess of kurtosis",
+    "Coefficient of variation",
+    "Skewness",
+    "Standard error"
+   ],
+   "correct_index": 0,
+   "explanation": "It is zero for the normal curve.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "μ₂ = 9 and μ₃ = 13.5. What is γ₁ = μ₃/μ₂^(3/2)?",
+   "options": [
+    "0.5",
+    "1.5",
+    "0.25",
+    "0.17"
+   ],
+   "correct_index": 0,
+   "explanation": "9^(3/2) = 27; 13.5/27 = 0.5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the second central moment of 2, 4, 6?",
+   "options": [
+    "2.67",
+    "4",
+    "8",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "(4 + 0 + 4)/3 = 2.67.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Income in most countries is skewed:",
+   "options": [
+    "Positively",
+    "Negatively",
+    "Not at all",
+    "In a U shape"
+   ],
+   "correct_index": 0,
+   "explanation": "A few very high incomes make a long right tail.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The central moments of a distribution are taken about its:",
+   "options": [
+    "Mean",
+    "Origin",
+    "Mode",
+    "Largest value"
+   ],
+   "correct_index": 0,
+   "explanation": "Moments about any other point are raw moments.",
+   "difficulty": "medium"
+  }
+ ]
+}

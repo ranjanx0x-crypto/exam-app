@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "biology",
+ "topicId": "biology-and-human-welfare",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Pneumonia is commonly caused by:",
+   "options": [
+    "Streptococcus pneumoniae and Haemophilus influenzae",
+    "Salmonella typhi and Entamoeba histolytica",
+    "Plasmodium vivax and Ascaris",
+    "Trichophyton and Epidermophyton"
+   ],
+   "correct_index": 0,
+   "explanation": "The alveoli of the lungs get filled with fluid.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Amoebiasis is spread mainly by:",
+   "options": [
+    "houseflies that carry the parasite to food",
+    "mosquito bites",
+    "dog bites",
+    "handshakes only"
+   ],
+   "correct_index": 0,
+   "explanation": "The cause is Entamoeba histolytica in the large intestine.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ringworm is caused by:",
+   "options": [
+    "fungi such as Microsporum",
+    "a worm",
+    "a virus",
+    "a bacterium"
+   ],
+   "correct_index": 0,
+   "explanation": "Heat and moisture help it to grow in skin folds.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The infective stage of Plasmodium that enters the human body is the:",
+   "options": [
+    "sporozoite",
+    "gametocyte",
+    "zygote",
+    "trophozoite"
+   ],
+   "correct_index": 0,
+   "explanation": "They first multiply in liver cells.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The skin and the mucus lining of the airways belong to which barrier of innate immunity?",
+   "options": [
+    "physical barrier",
+    "physiological barrier",
+    "cellular barrier",
+    "cytokine barrier"
+   ],
+   "correct_index": 0,
+   "explanation": "Stomach acid and tears are physiological barriers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Interferons, which protect non-infected cells from virus, are examples of:",
+   "options": [
+    "cytokine barriers",
+    "physical barriers",
+    "antibodies",
+    "vaccines"
+   ],
+   "correct_index": 0,
+   "explanation": "They are proteins secreted by virus-infected cells.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Vaccination works because the body forms:",
+   "options": [
+    "memory B and T cells",
+    "extra red cells",
+    "more platelets",
+    "new organs"
+   ],
+   "correct_index": 0,
+   "explanation": "They respond quickly at the next exposure.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "HIV makes viral DNA from its RNA using the enzyme:",
+   "options": [
+    "reverse transcriptase",
+    "DNA ligase",
+    "restriction endonuclease",
+    "RNA polymerase III"
+   ],
+   "correct_index": 0,
+   "explanation": "HIV is a retrovirus.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Cocaine is obtained from:",
+   "options": [
+    "Erythroxylum coca",
+    "Papaver somniferum",
+    "Cannabis sativa",
+    "Atropa belladonna"
+   ],
+   "correct_index": 0,
+   "explanation": "It interferes with the transport of dopamine.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Natural cannabinoids act mainly on which body system?",
+   "options": [
+    "cardiovascular system",
+    "skeletal system",
+    "excretory system",
+    "digestive system only"
+   ],
+   "correct_index": 0,
+   "explanation": "Their receptors, however, are present mainly in the brain.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A tumour that stays in its original place and does little damage is called:",
+   "options": [
+    "benign",
+    "malignant",
+    "metastatic",
+    "oncogenic"
+   ],
+   "correct_index": 0,
+   "explanation": "Malignant tumours invade nearby tissue.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The spleen is a:",
+   "options": [
+    "secondary lymphoid organ",
+    "primary lymphoid organ",
+    "endocrine gland",
+    "digestive gland"
+   ],
+   "correct_index": 0,
+   "explanation": "It filters blood and stores red cells.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The confirmatory test for AIDS after a positive ELISA has commonly been the:",
+   "options": [
+    "Western blot",
+    "Widal test",
+    "Mantoux test",
+    "ECG"
+   ],
+   "correct_index": 0,
+   "explanation": "ELISA is the screening test.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Allergy symptoms are caused by the release from mast cells of:",
+   "options": [
+    "histamine and serotonin",
+    "insulin and glucagon",
+    "haemoglobin",
+    "bile"
+   ],
+   "correct_index": 0,
+   "explanation": "Antihistamines and steroids reduce the symptoms.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "MALT forms about what share of the lymphoid tissue in the human body?",
+   "options": [
+    "50%",
+    "5%",
+    "90%",
+    "10%"
+   ],
+   "correct_index": 0,
+   "explanation": "MALT is mucosa-associated lymphoid tissue.",
+   "difficulty": "medium"
+  }
+ ]
+}

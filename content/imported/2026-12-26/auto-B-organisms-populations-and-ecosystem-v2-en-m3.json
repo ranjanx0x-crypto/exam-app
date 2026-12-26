@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-12-examination",
+ "subjectId": "biology",
+ "topicId": "organisms-populations-and-ecosystem",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Barnacles growing on the back of a whale show:",
+   "options": [
+    "commensalism",
+    "mutualism",
+    "parasitism",
+    "competition"
+   ],
+   "correct_index": 0,
+   "explanation": "The barnacle benefits and the whale is neither helped nor harmed.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The cuckoo laying its eggs in a crow's nest is an example of:",
+   "options": [
+    "brood parasitism",
+    "mutualism",
+    "predation",
+    "amensalism"
+   ],
+   "correct_index": 0,
+   "explanation": "The crow hatches and feeds the young cuckoo.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The principle that two closely related species competing for the same limited resource cannot live together indefinitely was given by:",
+   "options": [
+    "Gause",
+    "Haeckel",
+    "Tansley",
+    "Verhulst"
+   ],
+   "correct_index": 0,
+   "explanation": "This is the competitive exclusion principle.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Logistic growth plotted against time gives a curve that is:",
+   "options": [
+    "S-shaped (sigmoid)",
+    "J-shaped",
+    "a straight line",
+    "bell-shaped"
+   ],
+   "correct_index": 0,
+   "explanation": "Growth slows as the population nears carrying capacity.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In logistic growth the growth rate dN/dt is highest when N equals:",
+   "options": [
+    "K/2",
+    "K",
+    "K/4",
+    "2K"
+   ],
+   "correct_index": 0,
+   "explanation": "rN(K − N)/K is a parabola in N with its peak at K/2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which process raises the size of a population?",
+   "options": [
+    "immigration",
+    "emigration",
+    "mortality",
+    "predation"
+   ],
+   "correct_index": 0,
+   "explanation": "Births and immigration add; deaths and emigration reduce.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a laboratory population of 80 fruit flies, 8 died in a week. The death rate per fly per week is:",
+   "options": [
+    "0.1",
+    "0.8",
+    "0.01",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "8/80 = 0.1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Lichens are a mutualistic association between a fungus and:",
+   "options": [
+    "algae or cyanobacteria",
+    "roots of trees",
+    "mosses",
+    "insects"
+   ],
+   "correct_index": 0,
+   "explanation": "The alga makes food and the fungus gives shelter and minerals.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Calotropis is not grazed by cattle because it makes:",
+   "options": [
+    "poisonous cardiac glycosides",
+    "sweet nectar",
+    "strong thorns",
+    "sticky pollen"
+   ],
+   "correct_index": 0,
+   "explanation": "Such chemicals are a defence against herbivores.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In the wasp and fig relationship, the wasp uses the fig fruit to:",
+   "options": [
+    "lay its eggs",
+    "hide from rain only",
+    "store honey",
+    "catch prey"
+   ],
+   "correct_index": 0,
+   "explanation": "In return it pollinates the fig flowers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the interaction (+, −) where one organism lives on or in another and takes food from it, the relation is:",
+   "options": [
+    "parasitism",
+    "mutualism",
+    "commensalism",
+    "competition"
+   ],
+   "correct_index": 0,
+   "explanation": "Predation is also (+, −), but the predator kills its prey.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Prickly pear cactus in Australia was brought under control by introducing a:",
+   "options": [
+    "cactus-feeding moth",
+    "grazing goat",
+    "fungal spray",
+    "seed-eating bird"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a natural predator from the cactus's home region.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Population density in a lake can be estimated as fish caught per trap. This is a measure of:",
+   "options": [
+    "relative density",
+    "absolute density",
+    "birth rate",
+    "carrying capacity"
+   ],
+   "correct_index": 0,
+   "explanation": "The exact number is not needed for comparison.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An age pyramid shaped like a bell shows a population that is:",
+   "options": [
+    "stable",
+    "expanding",
+    "declining",
+    "extinct"
+   ],
+   "correct_index": 0,
+   "explanation": "An urn shape shows decline.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Mediterranean orchid Ophrys gets pollinated by 'pseudocopulation' because its petal looks like a:",
+   "options": [
+    "female bee",
+    "male wasp",
+    "leaf",
+    "spider's web"
+   ],
+   "correct_index": 0,
+   "explanation": "The male bee is deceived and carries pollen between flowers.",
+   "difficulty": "medium"
+  }
+ ]
+}

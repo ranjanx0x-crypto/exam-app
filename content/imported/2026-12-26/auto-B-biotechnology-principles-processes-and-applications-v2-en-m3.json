@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-12-examination",
+ "subjectId": "biology",
+ "topicId": "biotechnology-principles-processes-and-applications",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The first restriction endonuclease whose action depended on a specific DNA sequence was:",
+   "options": [
+    "Hind II",
+    "EcoRI",
+    "BamHI",
+    "Sal I"
+   ],
+   "correct_index": 0,
+   "explanation": "It recognises a sequence of six base pairs.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the name EcoRI, the letters 'co' come from the:",
+   "options": [
+    "species name coli",
+    "word 'code'",
+    "word 'copy'",
+    "strain number"
+   ],
+   "correct_index": 0,
+   "explanation": "E is from Escherichia, R from strain RY 13 and I is the order of isolation.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these double-stranded sequences (5′ → 3′ on one strand) is palindromic?",
+   "options": [
+    "GGATCC",
+    "GGTTCC",
+    "AAGGTT",
+    "GATTAC"
+   ],
+   "correct_index": 0,
+   "explanation": "Its complement read 5′ → 3′ is also GGATCC (the BamHI site).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "DNA bands in a gel are seen under UV light after staining with:",
+   "options": [
+    "ethidium bromide",
+    "safranin",
+    "iodine",
+    "methylene blue only"
+   ],
+   "correct_index": 0,
+   "explanation": "The bands glow bright orange.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Cutting out a piece of gel and taking the DNA from it is called:",
+   "options": [
+    "elution",
+    "ligation",
+    "annealing",
+    "transformation"
+   ],
+   "correct_index": 0,
+   "explanation": "The recovered DNA is joined to a cloning vector.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The sequence in a vector from which replication starts is the:",
+   "options": [
+    "ori",
+    "ampR",
+    "rop",
+    "EcoRI site"
+   ],
+   "correct_index": 0,
+   "explanation": "It also controls the copy number of the linked DNA.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Foreign DNA is ligated at the BamHI site in the tetR gene of pBR322. The recombinant bacteria will grow on:",
+   "options": [
+    "ampicillin medium but not tetracycline medium",
+    "tetracycline medium but not ampicillin medium",
+    "both media",
+    "neither medium"
+   ],
+   "correct_index": 0,
+   "explanation": "The insert breaks tetR while ampR still works.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In blue-white selection, recombinant colonies are:",
+   "options": [
+    "white, because β-galactosidase is not made",
+    "blue, because β-galactosidase is not made",
+    "blue, because the insert is coloured",
+    "white, because all the cells are dead"
+   ],
+   "correct_index": 0,
+   "explanation": "The insert inactivates the enzyme gene (insertional inactivation).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bacterial cells are made competent to take up DNA by treating them with:",
+   "options": [
+    "calcium ions",
+    "chloride of gold",
+    "ethanol only",
+    "agarose"
+   ],
+   "correct_index": 0,
+   "explanation": "This is followed by a heat shock at 42 °C.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bombarding plant cells with DNA-coated gold or tungsten particles is called:",
+   "options": [
+    "biolistics or gene gun",
+    "micro-injection",
+    "electrophoresis",
+    "spooling"
+   ],
+   "correct_index": 0,
+   "explanation": "It suits plants; micro-injection is used for animal cell nuclei.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "To isolate DNA from a fungal cell, the wall is broken with:",
+   "options": [
+    "chitinase",
+    "lysozyme",
+    "cellulase",
+    "amylase"
+   ],
+   "correct_index": 0,
+   "explanation": "Lysozyme is for bacteria and cellulase for plants.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Purified DNA is finally precipitated by adding chilled:",
+   "options": [
+    "ethanol",
+    "water",
+    "acetone and salt only",
+    "benzene"
+   ],
+   "correct_index": 0,
+   "explanation": "It appears as fine threads that can be spooled.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A stirred-tank bioreactor mainly helps by giving:",
+   "options": [
+    "even mixing and oxygen throughout the culture",
+    "complete darkness",
+    "very high pressure",
+    "a dry medium"
+   ],
+   "correct_index": 0,
+   "explanation": "It has agitator, oxygen, foam, temperature and pH control systems.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The steps of separation and purification after the biosynthetic stage are together called:",
+   "options": [
+    "downstream processing",
+    "upstream processing",
+    "gene cloning",
+    "insertional inactivation"
+   ],
+   "correct_index": 0,
+   "explanation": "Quality testing and preservatives come in this stage.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The first recombinant DNA (1972) was built by:",
+   "options": [
+    "Stanley Cohen and Herbert Boyer",
+    "Watson and Crick",
+    "Meselson and Stahl",
+    "Jacob and Monod"
+   ],
+   "correct_index": 0,
+   "explanation": "They linked an antibiotic resistance gene with a plasmid of Salmonella typhimurium.",
+   "difficulty": "medium"
+  }
+ ]
+}

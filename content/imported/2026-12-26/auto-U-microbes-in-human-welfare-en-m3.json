@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "biology",
+ "topicId": "microbes-in-human-welfare",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Toddy, a traditional drink of southern India, is made by fermenting the sap of:",
+   "options": [
+    "palm",
+    "sugarcane",
+    "bamboo",
+    "neem"
+   ],
+   "correct_index": 0,
+   "explanation": "Microbes in the sap ferment its sugar.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Dosa and idli batter rises because fermenting bacteria release:",
+   "options": [
+    "carbon dioxide",
+    "oxygen",
+    "nitrogen",
+    "methane"
+   ],
+   "correct_index": 0,
+   "explanation": "The trapped gas gives the puffed look.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Baker's yeast is:",
+   "options": [
+    "Saccharomyces cerevisiae",
+    "Penicillium notatum",
+    "Aspergillus niger",
+    "Clostridium butylicum"
+   ],
+   "correct_index": 0,
+   "explanation": "It is used for making bread and ethanol.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which pair of microbe and product is correct?",
+   "options": [
+    "Clostridium butylicum – butyric acid",
+    "Acetobacter aceti – lactic acid",
+    "Lactobacillus – acetic acid",
+    "Aspergillus niger – butyric acid"
+   ],
+   "correct_index": 0,
+   "explanation": "Acetobacter gives acetic, Lactobacillus lactic and Aspergillus citric acid.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bottled juices are clearer than home-made ones because makers add:",
+   "options": [
+    "pectinases and proteases",
+    "lipases only",
+    "streptokinase",
+    "statins"
+   ],
+   "correct_index": 0,
+   "explanation": "They break down pectin and proteins that cause cloudiness.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Lipases are added to detergents to remove:",
+   "options": [
+    "oily stains",
+    "ink stains",
+    "rust stains",
+    "starch stains"
+   ],
+   "correct_index": 0,
+   "explanation": "Lipases break fats.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Chain and Florey are remembered for:",
+   "options": [
+    "showing the full use of penicillin as a medicine",
+    "discovering yeast",
+    "making the first biogas plant",
+    "finding vitamin C"
+   ],
+   "correct_index": 0,
+   "explanation": "They shared the 1945 Nobel Prize with Fleming.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In sewage treatment, activated sludge is:",
+   "options": [
+    "the settled flocs from the aeration tank effluent",
+    "the grit removed first",
+    "the clean water released to rivers",
+    "the gas formed in the digester"
+   ],
+   "correct_index": 0,
+   "explanation": "A small part is pumped back as inoculum.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In the anaerobic sludge digester, bacteria produce a mixture of:",
+   "options": [
+    "methane, hydrogen sulphide and carbon dioxide",
+    "oxygen and nitrogen",
+    "chlorine and hydrogen",
+    "ozone and oxygen"
+   ],
+   "correct_index": 0,
+   "explanation": "This mixture is biogas.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Trichoderma species are useful in farming mainly as:",
+   "options": [
+    "biocontrol agents against plant pathogens",
+    "chemical fertilisers",
+    "weed killers",
+    "insect pollinators"
+   ],
+   "correct_index": 0,
+   "explanation": "These free-living fungi are common in root ecosystems.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ladybird beetles are used in biological control to get rid of:",
+   "options": [
+    "aphids",
+    "mosquitoes",
+    "rats",
+    "locusts"
+   ],
+   "correct_index": 0,
+   "explanation": "Dragonflies are used against mosquitoes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Cyanobacteria such as Anabaena and Nostoc raise soil fertility in paddy fields because they:",
+   "options": [
+    "fix atmospheric nitrogen",
+    "kill all weeds",
+    "absorb phosphorus from rocks only",
+    "release methane"
+   ],
+   "correct_index": 0,
+   "explanation": "They also add organic matter to the soil.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The bacterium in the root nodules of legumes is:",
+   "options": [
+    "Rhizobium",
+    "Azospirillum",
+    "Azotobacter",
+    "Streptococcus"
+   ],
+   "correct_index": 0,
+   "explanation": "It is symbiotic; Azospirillum and Azotobacter live free in soil.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which drink is made by distilling the fermented broth?",
+   "options": [
+    "rum",
+    "wine",
+    "beer",
+    "toddy"
+   ],
+   "correct_index": 0,
+   "explanation": "Whisky, brandy and rum are distilled; wine and beer are not.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Large vessels used to grow microbes on an industrial scale are called:",
+   "options": [
+    "fermentors",
+    "incinerators",
+    "autoclaves",
+    "centrifuges"
+   ],
+   "correct_index": 0,
+   "explanation": "Beverages and antibiotics are made in them.",
+   "difficulty": "medium"
+  }
+ ]
+}

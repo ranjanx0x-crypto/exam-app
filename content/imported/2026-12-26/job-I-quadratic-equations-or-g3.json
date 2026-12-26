@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "quantitative-aptitude",
+ "topicId": "quadratic-equations",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "I. x² − 8x + 16 = 0  II. y² + 16y + 63 = 0। ଉଭୟ ସମୀକରଣ ସମାଧାନ କରି x ଓ y ର ଠିକ୍ ସମ୍ପର୍କ ବାଛନ୍ତୁ।",
+   "options": [
+    "x > y",
+    "x ≤ y",
+    "x < y",
+    "x = y, କିମ୍ବା ସମ୍ପର୍କ ସ୍ଥିର କରାଯାଇପାରିବ ନାହିଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "x = 4, 4; y = −7, −9।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "I. 3x² + 17x − 56 = 0  II. y² − 15y + 54 = 0। ଉଭୟ ସମୀକରଣ ସମାଧାନ କରି x ଓ y ର ଠିକ୍ ସମ୍ପର୍କ ବାଛନ୍ତୁ।",
+   "options": [
+    "x < y",
+    "x ≥ y",
+    "x = y, କିମ୍ବା ସମ୍ପର୍କ ସ୍ଥିର କରାଯାଇପାରିବ ନାହିଁ",
+    "x ≤ y"
+   ],
+   "correct_index": 0,
+   "explanation": "x = 7/3, −8; y = 6, 9।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "I. x² − 7x − 60 = 0  II. 3y² + 38y + 80 = 0। ଉଭୟ ସମୀକରଣ ସମାଧାନ କରି x ଓ y ର ଠିକ୍ ସମ୍ପର୍କ ବାଛନ୍ତୁ।",
+   "options": [
+    "x = y, କିମ୍ବା ସମ୍ପର୍କ ସ୍ଥିର କରାଯାଇପାରିବ ନାହିଁ",
+    "x ≤ y",
+    "x > y",
+    "x ≥ y"
+   ],
+   "correct_index": 0,
+   "explanation": "x = −5, 12; y = −8/3, −10।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "I. x² − 9x + 8 = 0  II. 3y² + 12y − 15 = 0। ଉଭୟ ସମୀକରଣ ସମାଧାନ କରି x ଓ y ର ଠିକ୍ ସମ୍ପର୍କ ବାଛନ୍ତୁ।",
+   "options": [
+    "x ≥ y",
+    "x < y",
+    "x > y",
+    "x = y, କିମ୍ବା ସମ୍ପର୍କ ସ୍ଥିର କରାଯାଇପାରିବ ନାହିଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "x = 1, 8; y = 1, −5।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "I. x² + 9x + 18 = 0  II. 3y² + 13y + 12 = 0। ଉଭୟ ସମୀକରଣ ସମାଧାନ କରି x ଓ y ର ଠିକ୍ ସମ୍ପର୍କ ବାଛନ୍ତୁ।",
+   "options": [
+    "x ≤ y",
+    "x ≥ y",
+    "x > y",
+    "x = y, କିମ୍ବା ସମ୍ପର୍କ ସ୍ଥିର କରାଯାଇପାରିବ ନାହିଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "x = −3, −6; y = −4/3, −3।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "I. 3x² − 21x + 18 = 0  II. 3y² − 3y − 6 = 0। ଉଭୟ ସମୀକରଣ ସମାଧାନ କରି x ଓ y ର ଠିକ୍ ସମ୍ପର୍କ ବାଛନ୍ତୁ।",
+   "options": [
+    "x = y, କିମ୍ବା ସମ୍ପର୍କ ସ୍ଥିର କରାଯାଇପାରିବ ନାହିଁ",
+    "x ≤ y",
+    "x < y",
+    "x > y"
+   ],
+   "correct_index": 0,
+   "explanation": "x = 1, 6; y = 2, −1।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "I. x² + 3x − 4 = 0  II. 3y² − 18y + 24 = 0। ଉଭୟ ସମୀକରଣ ସମାଧାନ କରି x ଓ y ର ଠିକ୍ ସମ୍ପର୍କ ବାଛନ୍ତୁ।",
+   "options": [
+    "x < y",
+    "x > y",
+    "x = y, କିମ୍ବା ସମ୍ପର୍କ ସ୍ଥିର କରାଯାଇପାରିବ ନାହିଁ",
+    "x ≥ y"
+   ],
+   "correct_index": 0,
+   "explanation": "x = 1, −4; y = 2, 4।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "I. 3x² − 21x + 30 = 0  II. 3y² + y − 10 = 0। ଉଭୟ ସମୀକରଣ ସମାଧାନ କରି x ଓ y ର ଠିକ୍ ସମ୍ପର୍କ ବାଛନ୍ତୁ।",
+   "options": [
+    "x > y",
+    "x < y",
+    "x ≥ y",
+    "x ≤ y"
+   ],
+   "correct_index": 0,
+   "explanation": "x = 2, 5; y = 5/3, −2।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "I. 2x² − 14x − 88 = 0  II. y² + 3y − 28 = 0। ଉଭୟ ସମୀକରଣ ସମାଧାନ କରି x ଓ y ର ଠିକ୍ ସମ୍ପର୍କ ବାଛନ୍ତୁ।",
+   "options": [
+    "x = y, କିମ୍ବା ସମ୍ପର୍କ ସ୍ଥିର କରାଯାଇପାରିବ ନାହିଁ",
+    "x ≤ y",
+    "x ≥ y",
+    "x < y"
+   ],
+   "correct_index": 0,
+   "explanation": "x = −4, 11; y = 4, −7।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "I. 2x² − 12x + 16 = 0  II. y² − 14y + 40 = 0। ଉଭୟ ସମୀକରଣ ସମାଧାନ କରି x ଓ y ର ଠିକ୍ ସମ୍ପର୍କ ବାଛନ୍ତୁ।",
+   "options": [
+    "x ≤ y",
+    "x < y",
+    "x > y",
+    "x = y, କିମ୍ବା ସମ୍ପର୍କ ସ୍ଥିର କରାଯାଇପାରିବ ନାହିଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "x = 2, 4; y = 4, 10।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "I. x² − 10x + 16 = 0  II. y² + y − 6 = 0। ଉଭୟ ସମୀକରଣ ସମାଧାନ କରି x ଓ y ର ଠିକ୍ ସମ୍ପର୍କ ବାଛନ୍ତୁ।",
+   "options": [
+    "x ≥ y",
+    "x ≤ y",
+    "x = y, କିମ୍ବା ସମ୍ପର୍କ ସ୍ଥିର କରାଯାଇପାରିବ ନାହିଁ",
+    "x > y"
+   ],
+   "correct_index": 0,
+   "explanation": "x = 8, 2; y = 2, −3।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "I. x² + 2x − 80 = 0  II. 3y² − 45y + 108 = 0। ଉଭୟ ସମୀକରଣ ସମାଧାନ କରି x ଓ y ର ଠିକ୍ ସମ୍ପର୍କ ବାଛନ୍ତୁ।",
+   "options": [
+    "x = y, କିମ୍ବା ସମ୍ପର୍କ ସ୍ଥିର କରାଯାଇପାରିବ ନାହିଁ",
+    "x ≤ y",
+    "x > y",
+    "x < y"
+   ],
+   "correct_index": 0,
+   "explanation": "x = 8, −10; y = 3, 12।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "I. 2x² − 30x + 88 = 0  II. 3y² + 29y + 56 = 0। ଉଭୟ ସମୀକରଣ ସମାଧାନ କରି x ଓ y ର ଠିକ୍ ସମ୍ପର୍କ ବାଛନ୍ତୁ।",
+   "options": [
+    "x > y",
+    "x ≥ y",
+    "x ≤ y",
+    "x = y, କିମ୍ବା ସମ୍ପର୍କ ସ୍ଥିର କରାଯାଇପାରିବ ନାହିଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "x = 4, 11; y = −8/3, −7।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "I. x² + 11x + 30 = 0  II. y² + 3y + 2 = 0। ଉଭୟ ସମୀକରଣ ସମାଧାନ କରି x ଓ y ର ଠିକ୍ ସମ୍ପର୍କ ବାଛନ୍ତୁ।",
+   "options": [
+    "x < y",
+    "x = y, କିମ୍ବା ସମ୍ପର୍କ ସ୍ଥିର କରାଯାଇପାରିବ ନାହିଁ",
+    "x ≥ y",
+    "x > y"
+   ],
+   "correct_index": 0,
+   "explanation": "x = −5, −6; y = −2, −1।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "I. x² + 5x + 4 = 0  II. 3y² + 5y − 8 = 0। ଉଭୟ ସମୀକରଣ ସମାଧାନ କରି x ଓ y ର ଠିକ୍ ସମ୍ପର୍କ ବାଛନ୍ତୁ।",
+   "options": [
+    "x = y, କିମ୍ବା ସମ୍ପର୍କ ସ୍ଥିର କରାଯାଇପାରିବ ନାହିଁ",
+    "x ≤ y",
+    "x ≥ y",
+    "x > y"
+   ],
+   "correct_index": 0,
+   "explanation": "x = −1, −4; y = −8/3, 1।",
+   "difficulty": "hard"
+  }
+ ]
+}

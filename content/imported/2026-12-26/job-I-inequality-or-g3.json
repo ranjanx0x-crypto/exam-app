@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "reasoning-ability",
+ "topicId": "inequality",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଉକ୍ତି: L < G < Q ≤ J ≤ E ≤ K। ସିଦ୍ଧାନ୍ତ: I. K > G II. K < L। କେଉଁଟି ଠିକ୍?",
+   "options": [
+    "କେବଳ ସିଦ୍ଧାନ୍ତ I ସତ",
+    "I ଓ II ଉଭୟ ସତ",
+    "I କିମ୍ବା II ମଧ୍ୟରୁ ଗୋଟିଏ ସତ",
+    "I କିମ୍ବା II କୌଣସିଟି ସତ ନୁହେଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉକ୍ତିରୁ ମିଳେ: K > G; K > L।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଉକ୍ତି: S > W ≥ L ≥ H ≥ J = R। ସିଦ୍ଧାନ୍ତ: I. S < J II. H ≥ R। କେଉଁଟି ଠିକ୍?",
+   "options": [
+    "କେବଳ ସିଦ୍ଧାନ୍ତ II ସତ",
+    "I କିମ୍ବା II ମଧ୍ୟରୁ ଗୋଟିଏ ସତ",
+    "I କିମ୍ବା II କୌଣସିଟି ସତ ନୁହେଁ",
+    "କେବଳ ସିଦ୍ଧାନ୍ତ I ସତ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉକ୍ତିରୁ ମିଳେ: S > J; H ≥ R।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଉକ୍ତି: A > D > U ≥ P ≤ C < Q। ସିଦ୍ଧାନ୍ତ: I. P > A II. Q < A। କେଉଁଟି ଠିକ୍?",
+   "options": [
+    "I କିମ୍ବା II କୌଣସିଟି ସତ ନୁହେଁ",
+    "କେବଳ ସିଦ୍ଧାନ୍ତ I ସତ",
+    "I କିମ୍ବା II ମଧ୍ୟରୁ ଗୋଟିଏ ସତ",
+    "I ଓ II ଉଭୟ ସତ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉକ୍ତିରୁ ମିଳେ: P < A; Q ଓ A ମଧ୍ୟରେ ସ୍ଥିର ସମ୍ପର୍କ ନାହିଁ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଉକ୍ତି: C > J ≥ V > L > Q = R। ସିଦ୍ଧାନ୍ତ: I. L < J II. R < V। କେଉଁଟି ଠିକ୍?",
+   "options": [
+    "I ଓ II ଉଭୟ ସତ",
+    "I କିମ୍ବା II କୌଣସିଟି ସତ ନୁହେଁ",
+    "I କିମ୍ବା II ମଧ୍ୟରୁ ଗୋଟିଏ ସତ",
+    "କେବଳ ସିଦ୍ଧାନ୍ତ II ସତ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉକ୍ତିରୁ ମିଳେ: L < J; R < V।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଉକ୍ତି: Q ≥ D ≥ P ≥ L ≥ E < V। ସିଦ୍ଧାନ୍ତ: I. V < Q II. V ≥ Q। କେଉଁଟି ଠିକ୍?",
+   "options": [
+    "I କିମ୍ବା II ମଧ୍ୟରୁ ଗୋଟିଏ ସତ",
+    "I ଓ II ଉଭୟ ସତ",
+    "କେବଳ ସିଦ୍ଧାନ୍ତ II ସତ",
+    "କେବଳ ସିଦ୍ଧାନ୍ତ I ସତ"
+   ],
+   "correct_index": 0,
+   "explanation": "V ଓ Q ମଧ୍ୟରେ ସ୍ଥିର ସମ୍ପର୍କ ନାହିଁ; ଦୁଇଟି ସିଦ୍ଧାନ୍ତ ମିଶି ସବୁ ସମ୍ଭାବନାକୁ ଧରନ୍ତି, ତେଣୁ ଗୋଟିଏ ନିଶ୍ଚୟ ସତ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଉକ୍ତି: S ≤ H ≤ L < T > F > E। ସିଦ୍ଧାନ୍ତ: I. L < S II. S > T। କେଉଁଟି ଠିକ୍?",
+   "options": [
+    "I କିମ୍ବା II କୌଣସିଟି ସତ ନୁହେଁ",
+    "କେବଳ ସିଦ୍ଧାନ୍ତ II ସତ",
+    "କେବଳ ସିଦ୍ଧାନ୍ତ I ସତ",
+    "I କିମ୍ବା II ମଧ୍ୟରୁ ଗୋଟିଏ ସତ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉକ୍ତିରୁ ମିଳେ: L ≥ S; S < T।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଉକ୍ତି: W < J ≤ N ≤ M ≤ C ≥ S। ସିଦ୍ଧାନ୍ତ: I. M ≥ J II. M < S। କେଉଁଟି ଠିକ୍?",
+   "options": [
+    "କେବଳ ସିଦ୍ଧାନ୍ତ I ସତ",
+    "କେବଳ ସିଦ୍ଧାନ୍ତ II ସତ",
+    "I ଓ II ଉଭୟ ସତ",
+    "I କିମ୍ବା II କୌଣସିଟି ସତ ନୁହେଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉକ୍ତିରୁ ମିଳେ: M ≥ J; M ଓ S ମଧ୍ୟରେ ସ୍ଥିର ସମ୍ପର୍କ ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଉକ୍ତି: S < T ≤ N ≤ D ≤ J < F। ସିଦ୍ଧାନ୍ତ: I. T > F II. S < D। କେଉଁଟି ଠିକ୍?",
+   "options": [
+    "କେବଳ ସିଦ୍ଧାନ୍ତ II ସତ",
+    "I କିମ୍ବା II କୌଣସିଟି ସତ ନୁହେଁ",
+    "କେବଳ ସିଦ୍ଧାନ୍ତ I ସତ",
+    "I କିମ୍ବା II ମଧ୍ୟରୁ ଗୋଟିଏ ସତ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉକ୍ତିରୁ ମିଳେ: T < F; S < D।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଉକ୍ତି: G > U > J > S ≥ R = H। ସିଦ୍ଧାନ୍ତ: I. U > R II. G > R। କେଉଁଟି ଠିକ୍?",
+   "options": [
+    "I ଓ II ଉଭୟ ସତ",
+    "I କିମ୍ବା II କୌଣସିଟି ସତ ନୁହେଁ",
+    "କେବଳ ସିଦ୍ଧାନ୍ତ I ସତ",
+    "କେବଳ ସିଦ୍ଧାନ୍ତ II ସତ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉକ୍ତିରୁ ମିଳେ: U > R; G > R।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଉକ୍ତି: K < L ≤ U ≤ S = C ≥ F। ସିଦ୍ଧାନ୍ତ: I. S ≤ L II. S > L। କେଉଁଟି ଠିକ୍?",
+   "options": [
+    "I କିମ୍ବା II ମଧ୍ୟରୁ ଗୋଟିଏ ସତ",
+    "I କିମ୍ବା II କୌଣସିଟି ସତ ନୁହେଁ",
+    "I ଓ II ଉଭୟ ସତ",
+    "କେବଳ ସିଦ୍ଧାନ୍ତ I ସତ"
+   ],
+   "correct_index": 0,
+   "explanation": "S ≥ L; ଦୁଇଟି ସିଦ୍ଧାନ୍ତ ମିଶି ସବୁ ସମ୍ଭାବନାକୁ ଧରନ୍ତି, ତେଣୁ ଗୋଟିଏ ନିଶ୍ଚୟ ସତ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଉକ୍ତି: S ≤ J ≤ V = D ≥ T ≥ M। ସିଦ୍ଧାନ୍ତ: I. V < M II. S < V। କେଉଁଟି ଠିକ୍?",
+   "options": [
+    "I କିମ୍ବା II କୌଣସିଟି ସତ ନୁହେଁ",
+    "I କିମ୍ବା II ମଧ୍ୟରୁ ଗୋଟିଏ ସତ",
+    "କେବଳ ସିଦ୍ଧାନ୍ତ I ସତ",
+    "I ଓ II ଉଭୟ ସତ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉକ୍ତିରୁ ମିଳେ: V ≥ M; S ≤ V।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଉକ୍ତି: A ≤ F ≤ V < N < M < H। ସିଦ୍ଧାନ୍ତ: I. A > V II. N > A। କେଉଁଟି ଠିକ୍?",
+   "options": [
+    "କେବଳ ସିଦ୍ଧାନ୍ତ II ସତ",
+    "କେବଳ ସିଦ୍ଧାନ୍ତ I ସତ",
+    "I କିମ୍ବା II ମଧ୍ୟରୁ ଗୋଟିଏ ସତ",
+    "I ଓ II ଉଭୟ ସତ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉକ୍ତିରୁ ମିଳେ: A ≤ V; N > A।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଉକ୍ତି: T = A < K ≤ Q < V ≤ W। ସିଦ୍ଧାନ୍ତ: I. W > Q II. A > Q। କେଉଁଟି ଠିକ୍?",
+   "options": [
+    "କେବଳ ସିଦ୍ଧାନ୍ତ I ସତ",
+    "I କିମ୍ବା II କୌଣସିଟି ସତ ନୁହେଁ",
+    "I ଓ II ଉଭୟ ସତ",
+    "I କିମ୍ବା II ମଧ୍ୟରୁ ଗୋଟିଏ ସତ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉକ୍ତିରୁ ମିଳେ: W > Q; A < Q।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଉକ୍ତି: S > W ≥ R = G > U ≥ A। ସିଦ୍ଧାନ୍ତ: I. S > A II. A < G। କେଉଁଟି ଠିକ୍?",
+   "options": [
+    "I ଓ II ଉଭୟ ସତ",
+    "କେବଳ ସିଦ୍ଧାନ୍ତ II ସତ",
+    "I କିମ୍ବା II କୌଣସିଟି ସତ ନୁହେଁ",
+    "କେବଳ ସିଦ୍ଧାନ୍ତ I ସତ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉକ୍ତିରୁ ମିଳେ: S > A; A < G।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଉକ୍ତି: V = M ≥ A > G < W < Q। ସିଦ୍ଧାନ୍ତ: I. Q ≥ A II. Q < A। କେଉଁଟି ଠିକ୍?",
+   "options": [
+    "I କିମ୍ବା II ମଧ୍ୟରୁ ଗୋଟିଏ ସତ",
+    "କେବଳ ସିଦ୍ଧାନ୍ତ II ସତ",
+    "କେବଳ ସିଦ୍ଧାନ୍ତ I ସତ",
+    "I କିମ୍ବା II କୌଣସିଟି ସତ ନୁହେଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "Q ଓ A ମଧ୍ୟରେ ସ୍ଥିର ସମ୍ପର୍କ ନାହିଁ; ଦୁଇଟି ସିଦ୍ଧାନ୍ତ ମିଶି ସବୁ ସମ୍ଭାବନାକୁ ଧରନ୍ତି, ତେଣୁ ଗୋଟିଏ ନିଶ୍ଚୟ ସତ।",
+   "difficulty": "hard"
+  }
+ ]
+}

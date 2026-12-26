@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "data-analysis-and-interpretation",
+ "topicId": "bar-and-line-graph",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Line graph – loans given by a bank (₹ crore): 2018 216, 2019 156, 2020 72, 2021 96, 2022 240. What is the average loan amount?",
+   "options": [
+    "156",
+    "168",
+    "150",
+    "72"
+   ],
+   "correct_index": 0,
+   "explanation": "780 ÷ 5 = 156.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Line graph – loans given by a bank (₹ crore): 2018 216, 2019 156, 2020 72, 2021 96, 2022 240. By what per cent is the loan amount of 2022 more than that of 2021?",
+   "options": [
+    "150%",
+    "60%",
+    "144%",
+    "125%"
+   ],
+   "correct_index": 0,
+   "explanation": "(240 − 96) ÷ 96 × 100 = 150%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Line graph – loans given by a bank (₹ crore): 2018 216, 2019 156, 2020 72, 2021 96, 2022 240. What is the ratio of the highest value to the lowest value?",
+   "options": [
+    "10 : 3",
+    "3 : 10",
+    "13 : 6",
+    "13 : 3"
+   ],
+   "correct_index": 0,
+   "explanation": "240 : 72 = 10 : 3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Line graph – loans given by a bank (₹ crore): 2018 216, 2019 156, 2020 72, 2021 96, 2022 240. The loan amount of 2019 is what per cent of the total?",
+   "options": [
+    "20%",
+    "25%",
+    "9.23%",
+    "16%"
+   ],
+   "correct_index": 0,
+   "explanation": "156 ÷ 780 × 100 = 20%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Line graph – loans given by a bank (₹ crore): 2018 216, 2019 156, 2020 72, 2021 96, 2022 240. For how many of the five is the value above the average?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "The average is 156. Number of values above it: 2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Line graph – loans given by a bank (₹ crore): 2018 216, 2019 156, 2020 72, 2021 96, 2022 240. By what per cent is the loan amount of 2019 less than that of 2022?",
+   "options": [
+    "35%",
+    "53.85%",
+    "65%",
+    "42%"
+   ],
+   "correct_index": 0,
+   "explanation": "(240 − 156) ÷ 240 × 100 = 35%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Line graph – loans given by a bank (₹ crore): 2018 216, 2019 156, 2020 72, 2021 96, 2022 240. In which case was the per cent rise over the one just before it the greatest?",
+   "options": [
+    "2022",
+    "2019",
+    "2020",
+    "2021"
+   ],
+   "correct_index": 0,
+   "explanation": "Rise in 2022: (240 − 96) ÷ 96 ≈ 150%, the greatest.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bar graph – units sold in a month: Shop A – laptops 300, phones 120; Shop B – laptops 200, phones 150; Shop C – laptops 210, phones 290; Shop D – laptops 220, phones 280; Shop E – laptops 190, phones 160. What is the average of laptops?",
+   "options": [
+    "224",
+    "200",
+    "234",
+    "214"
+   ],
+   "correct_index": 0,
+   "explanation": "1120 ÷ 5 = 224.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Bar graph – units sold in a month: Shop A – laptops 300, phones 120; Shop B – laptops 200, phones 150; Shop C – laptops 210, phones 290; Shop D – laptops 220, phones 280; Shop E – laptops 190, phones 160. In Shop A, by what per cent is the figure for laptops more than that for phones?",
+   "options": [
+    "150%",
+    "60%",
+    "180%",
+    "160%"
+   ],
+   "correct_index": 0,
+   "explanation": "(300 − 120) ÷ 120 × 100 = 150%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bar graph – units sold in a month: Shop A – laptops 300, phones 120; Shop B – laptops 200, phones 150; Shop C – laptops 210, phones 290; Shop D – laptops 220, phones 280; Shop E – laptops 190, phones 160. What is the ratio of laptops of Shop A to phones of Shop C?",
+   "options": [
+    "30 : 29",
+    "29 : 30",
+    "7 : 4",
+    "5 : 2"
+   ],
+   "correct_index": 0,
+   "explanation": "300 : 290 = 30 : 29.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bar graph – units sold in a month: Shop A – laptops 300, phones 120; Shop B – laptops 200, phones 150; Shop C – laptops 210, phones 290; Shop D – laptops 220, phones 280; Shop E – laptops 190, phones 160. In Shop C, the figure for phones is what per cent of the total of both?",
+   "options": [
+    "58%",
+    "42%",
+    "138.1%",
+    "46%"
+   ],
+   "correct_index": 0,
+   "explanation": "290 ÷ 500 × 100 = 58%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bar graph – units sold in a month: Shop A – laptops 300, phones 120; Shop B – laptops 200, phones 150; Shop C – laptops 210, phones 290; Shop D – laptops 220, phones 280; Shop E – laptops 190, phones 160. Where is the difference between laptops and phones the greatest?",
+   "options": [
+    "Shop A",
+    "Shop B",
+    "Shop D",
+    "Shop E"
+   ],
+   "correct_index": 0,
+   "explanation": "The difference is 180 in Shop A, the greatest.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bar graph – units sold in a month: Shop A – laptops 300, phones 120; Shop B – laptops 200, phones 150; Shop C – laptops 210, phones 290; Shop D – laptops 220, phones 280; Shop E – laptops 190, phones 160. By what per cent is the total of laptops more than the total of phones?",
+   "options": [
+    "12%",
+    "10.71%",
+    "6%",
+    "22%"
+   ],
+   "correct_index": 0,
+   "explanation": "(1120 − 1000) ÷ 1000 × 100 = 12%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bar graph – units sold in a month: Shop A – laptops 300, phones 120; Shop B – laptops 200, phones 150; Shop C – laptops 210, phones 290; Shop D – laptops 220, phones 280; Shop E – laptops 190, phones 160. What is the sum of laptops of Shop D and phones of Shop C?",
+   "options": [
+    "510",
+    "490",
+    "520",
+    "505"
+   ],
+   "correct_index": 0,
+   "explanation": "220 + 290 = 510.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bar graph – cars made by a factory (hundreds): 2011 70, 2012 95, 2013 55, 2014 100, 2015 120. By what per cent is the output of 2015 more than that of 2014?",
+   "options": [
+    "20%",
+    "16.67%",
+    "60%",
+    "25%"
+   ],
+   "correct_index": 0,
+   "explanation": "(120 − 100) ÷ 100 × 100 = 20%.",
+   "difficulty": "medium"
+  }
+ ]
+}

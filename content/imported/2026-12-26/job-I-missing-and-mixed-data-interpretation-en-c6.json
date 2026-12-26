@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "data-analysis-and-interpretation",
+ "topicId": "missing-and-mixed-data-interpretation",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Table – units sold (some values are missing): Shop A – phones 200, laptops 75; Shop B – phones ?, laptops 150; Shop C – phones 195, laptops 155; Shop D – phones 120, laptops ?; Shop E – phones 75, laptops 120. The average of phones is 138, and the total of laptops is 600. What is the phones of Shop B?",
+   "options": [
+    "100",
+    "105",
+    "95",
+    "138"
+   ],
+   "correct_index": 0,
+   "explanation": "5 × 138 − 590 = 100.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table – units sold (some values are missing): Shop A – phones 200, laptops 75; Shop B – phones ?, laptops 150; Shop C – phones 195, laptops 155; Shop D – phones 120, laptops ?; Shop E – phones 75, laptops 120. The average of phones is 138, and the total of laptops is 600. In Shop D, by what per cent is the figure for phones more than that for laptops?",
+   "options": [
+    "20%",
+    "16.67%",
+    "30%",
+    "22%"
+   ],
+   "correct_index": 0,
+   "explanation": "Missing: phones of Shop B = 100, laptops of Shop D = 100. (120 − 100) ÷ 100 × 100 = 20%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table – units sold (some values are missing): Shop A – phones 200, laptops 75; Shop B – phones ?, laptops 150; Shop C – phones 195, laptops 155; Shop D – phones 120, laptops ?; Shop E – phones 75, laptops 120. The average of phones is 138, and the total of laptops is 600. What is the ratio of phones of Shop D to laptops of Shop A?",
+   "options": [
+    "8 : 5",
+    "5 : 8",
+    "2 : 1",
+    "6 : 5"
+   ],
+   "correct_index": 0,
+   "explanation": "Missing: phones of Shop B = 100, laptops of Shop D = 100. 120 : 75 = 8 : 5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table – units sold (some values are missing): Shop A – phones 200, laptops 75; Shop B – phones ?, laptops 150; Shop C – phones 195, laptops 155; Shop D – phones 120, laptops ?; Shop E – phones 75, laptops 120. The average of phones is 138, and the total of laptops is 600. In Shop B, the figure for laptops is what per cent of the total of both?",
+   "options": [
+    "60%",
+    "40%",
+    "150%",
+    "66%"
+   ],
+   "correct_index": 0,
+   "explanation": "Missing: phones of Shop B = 100, laptops of Shop D = 100. 150 ÷ 250 × 100 = 60%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Table – units sold (some values are missing): Shop A – phones 200, laptops 75; Shop B – phones ?, laptops 150; Shop C – phones 195, laptops 155; Shop D – phones 120, laptops ?; Shop E – phones 75, laptops 120. The average of phones is 138, and the total of laptops is 600. Where is the difference between phones and laptops the greatest?",
+   "options": [
+    "Shop A",
+    "Shop C",
+    "Shop D",
+    "Shop B"
+   ],
+   "correct_index": 0,
+   "explanation": "Missing: phones of Shop B = 100, laptops of Shop D = 100. The difference is 125 in Shop A, the greatest.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table – units sold (some values are missing): Shop A – phones 200, laptops 75; Shop B – phones ?, laptops 150; Shop C – phones 195, laptops 155; Shop D – phones 120, laptops ?; Shop E – phones 75, laptops 120. The average of phones is 138, and the total of laptops is 600. By what per cent is the total of phones more than the total of laptops?",
+   "options": [
+    "15%",
+    "13.04%",
+    "7.5%",
+    "17%"
+   ],
+   "correct_index": 0,
+   "explanation": "Missing: phones of Shop B = 100, laptops of Shop D = 100. (690 − 600) ÷ 600 × 100 = 15%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Table – units sold (some values are missing): Shop A – phones 200, laptops 75; Shop B – phones ?, laptops 150; Shop C – phones 195, laptops 155; Shop D – phones 120, laptops ?; Shop E – phones 75, laptops 120. The average of phones is 138, and the total of laptops is 600. What is the sum of phones of Shop C and laptops of Shop B?",
+   "options": [
+    "345",
+    "255",
+    "350",
+    "335"
+   ],
+   "correct_index": 0,
+   "explanation": "Missing: phones of Shop B = 100, laptops of Shop D = 100. 195 + 150 = 345.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Table – trade (₹ crore) (some values are missing): 2010 – exports 104, imports 128; 2011 – exports ?, imports 104; 2012 – exports 216, imports 88; 2013 – exports 240, imports ?; 2014 – exports 280, imports 120. The average of exports is 211.2, and the total of imports is 640. What is the exports of 2011?",
+   "options": [
+    "216",
+    "224",
+    "208",
+    "211.2"
+   ],
+   "correct_index": 0,
+   "explanation": "5 × 211.2 − 840 = 216.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table – trade (₹ crore) (some values are missing): 2010 – exports 104, imports 128; 2011 – exports ?, imports 104; 2012 – exports 216, imports 88; 2013 – exports 240, imports ?; 2014 – exports 280, imports 120. The average of exports is 211.2, and the total of imports is 640. In 2013, by what per cent is the figure for exports more than that for imports?",
+   "options": [
+    "20%",
+    "16.67%",
+    "40%",
+    "22%"
+   ],
+   "correct_index": 0,
+   "explanation": "Missing: exports of 2011 = 216, imports of 2013 = 200. (240 − 200) ÷ 200 × 100 = 20%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table – trade (₹ crore) (some values are missing): 2010 – exports 104, imports 128; 2011 – exports ?, imports 104; 2012 – exports 216, imports 88; 2013 – exports 240, imports ?; 2014 – exports 280, imports 120. The average of exports is 211.2, and the total of imports is 640. What is the ratio of exports of 2013 to imports of 2010?",
+   "options": [
+    "15 : 8",
+    "8 : 15",
+    "13 : 25",
+    "6 : 5"
+   ],
+   "correct_index": 0,
+   "explanation": "Missing: exports of 2011 = 216, imports of 2013 = 200. 240 : 128 = 15 : 8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table – trade (₹ crore) (some values are missing): 2010 – exports 104, imports 128; 2011 – exports ?, imports 104; 2012 – exports 216, imports 88; 2013 – exports 240, imports ?; 2014 – exports 280, imports 120. The average of exports is 211.2, and the total of imports is 640. In 2011, the figure for imports is what per cent of the total of both?",
+   "options": [
+    "32.5%",
+    "67.5%",
+    "48.15%",
+    "26%"
+   ],
+   "correct_index": 0,
+   "explanation": "Missing: exports of 2011 = 216, imports of 2013 = 200. 104 ÷ 320 × 100 = 32.5%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Table – trade (₹ crore) (some values are missing): 2010 – exports 104, imports 128; 2011 – exports ?, imports 104; 2012 – exports 216, imports 88; 2013 – exports 240, imports ?; 2014 – exports 280, imports 120. The average of exports is 211.2, and the total of imports is 640. Where is the difference between exports and imports the greatest?",
+   "options": [
+    "2014",
+    "2012",
+    "2011",
+    "2010"
+   ],
+   "correct_index": 0,
+   "explanation": "Missing: exports of 2011 = 216, imports of 2013 = 200. The difference is 160 in 2014, the greatest.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Table – trade (₹ crore) (some values are missing): 2010 – exports 104, imports 128; 2011 – exports ?, imports 104; 2012 – exports 216, imports 88; 2013 – exports 240, imports ?; 2014 – exports 280, imports 120. The average of exports is 211.2, and the total of imports is 640. By what per cent is the total of exports more than the total of imports?",
+   "options": [
+    "65%",
+    "39.39%",
+    "32.5%",
+    "59%"
+   ],
+   "correct_index": 0,
+   "explanation": "Missing: exports of 2011 = 216, imports of 2013 = 200. (1056 − 640) ÷ 640 × 100 = 65%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Table – trade (₹ crore) (some values are missing): 2010 – exports 104, imports 128; 2011 – exports ?, imports 104; 2012 – exports 216, imports 88; 2013 – exports 240, imports ?; 2014 – exports 280, imports 120. The average of exports is 211.2, and the total of imports is 640. What is the sum of exports of 2012 and imports of 2011?",
+   "options": [
+    "320",
+    "304",
+    "328",
+    "352"
+   ],
+   "correct_index": 0,
+   "explanation": "Missing: exports of 2011 = 216, imports of 2013 = 200. 216 + 104 = 320.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Pie chart – land under crops (total 8,400 hectares): rice 10%, wheat 10%, maize 40%, cotton 15%, jute 25%. The value for maize is what per cent more than that for wheat?",
+   "options": [
+    "300%",
+    "30%",
+    "75%",
+    "360%"
+   ],
+   "correct_index": 0,
+   "explanation": "(40 − 10) ÷ 10 × 100 = 300%.",
+   "difficulty": "medium"
+  }
+ ]
+}

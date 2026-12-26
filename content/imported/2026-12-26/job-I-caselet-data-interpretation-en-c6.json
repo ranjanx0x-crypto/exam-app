@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "data-analysis-and-interpretation",
+ "topicId": "caselet-data-interpretation",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Ravi earns ₹40,000 a month. He spends 30% on rent. Of the rest he spends 40% on food and saves what is left. How much does he spend on food?",
+   "options": [
+    "₹11,200",
+    "₹16,000",
+    "₹16,800",
+    "₹11,700"
+   ],
+   "correct_index": 0,
+   "explanation": "(40,000 − 12,000) × 40% = ₹11,200.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ravi earns ₹40,000 a month. He spends 30% on rent. Of the rest he spends 40% on food and saves what is left. How much does he save?",
+   "options": [
+    "₹16,800",
+    "₹11,200",
+    "₹28,000",
+    "₹17,800"
+   ],
+   "correct_index": 0,
+   "explanation": "28,000 − 11,200 = ₹16,800.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ravi earns ₹40,000 a month. He spends 30% on rent. Of the rest he spends 40% on food and saves what is left. What per cent of his income does he save?",
+   "options": [
+    "42%",
+    "60%",
+    "30%",
+    "47%"
+   ],
+   "correct_index": 0,
+   "explanation": "16,800 ÷ 40,000 × 100 = 42%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Ravi earns ₹40,000 a month. He spends 30% on rent. Of the rest he spends 40% on food and saves what is left. How much does he pay as rent?",
+   "options": [
+    "₹12,000",
+    "₹28,000",
+    "₹12,500",
+    "₹11,500"
+   ],
+   "correct_index": 0,
+   "explanation": "40,000 × 30% = ₹12,000.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Ravi earns ₹40,000 a month. He spends 30% on rent. Of the rest he spends 40% on food and saves what is left. If his income rises by 20% and the percentages stay the same, how much will he save?",
+   "options": [
+    "₹20,160",
+    "₹18,800",
+    "₹16,800",
+    "₹13,440"
+   ],
+   "correct_index": 0,
+   "explanation": "16,800 × 120% = ₹20,160.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A bank has 600 employees, of whom 55% are men and the rest women. 30% of the men and 30% of the women are graduates. How many women are there?",
+   "options": [
+    "270",
+    "330",
+    "240",
+    "324"
+   ],
+   "correct_index": 0,
+   "explanation": "600 × 45% = 270.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A bank has 600 employees, of whom 55% are men and the rest women. 30% of the men and 30% of the women are graduates. How many men are graduates?",
+   "options": [
+    "99",
+    "81",
+    "231",
+    "111"
+   ],
+   "correct_index": 0,
+   "explanation": "330 × 30% = 99.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A bank has 600 employees, of whom 55% are men and the rest women. 30% of the men and 30% of the women are graduates. What per cent of all employees are graduates?",
+   "options": [
+    "30%",
+    "40%",
+    "25%",
+    "36%"
+   ],
+   "correct_index": 0,
+   "explanation": "(99 + 81) ÷ 600 × 100 = 30%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A bank has 600 employees, of whom 55% are men and the rest women. 30% of the men and 30% of the women are graduates. What is the ratio of graduate men to graduate women?",
+   "options": [
+    "11 : 9",
+    "9 : 11",
+    "1 : 1",
+    "20 : 11"
+   ],
+   "correct_index": 0,
+   "explanation": "99 : 81 = 11 : 9.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A bank has 600 employees, of whom 55% are men and the rest women. 30% of the men and 30% of the women are graduates. How many women are not graduates?",
+   "options": [
+    "189",
+    "231",
+    "81",
+    "171"
+   ],
+   "correct_index": 0,
+   "explanation": "270 − 81 = 189.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a survey of 200 people, 50 drink tea, 100 drink coffee and 40 drink both. How many drink neither?",
+   "options": [
+    "90",
+    "130",
+    "40",
+    "100"
+   ],
+   "correct_index": 0,
+   "explanation": "200 − (50 + 100 − 40) = 90.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a survey of 200 people, 50 drink tea, 100 drink coffee and 40 drink both. How many drink only tea?",
+   "options": [
+    "10",
+    "50",
+    "60",
+    "90"
+   ],
+   "correct_index": 0,
+   "explanation": "50 − 40 = 10.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In a survey of 200 people, 50 drink tea, 100 drink coffee and 40 drink both. How many drink exactly one of the two?",
+   "options": [
+    "70",
+    "110",
+    "150",
+    "80"
+   ],
+   "correct_index": 0,
+   "explanation": "50 + 100 − 2 × 40 = 70.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a survey of 200 people, 50 drink tea, 100 drink coffee and 40 drink both. What per cent of the people drink both?",
+   "options": [
+    "20%",
+    "80%",
+    "40%",
+    "26.67%"
+   ],
+   "correct_index": 0,
+   "explanation": "40 ÷ 200 × 100 = 20%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a survey of 200 people, 50 drink tea, 100 drink coffee and 40 drink both. What is the ratio of those who drink only tea to those who drink only coffee?",
+   "options": [
+    "1 : 6",
+    "6 : 1",
+    "1 : 2",
+    "1 : 4"
+   ],
+   "correct_index": 0,
+   "explanation": "10 : 60 = 1 : 6.",
+   "difficulty": "hard"
+  }
+ ]
+}

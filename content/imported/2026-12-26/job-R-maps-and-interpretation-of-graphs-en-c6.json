@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "maps-and-interpretation-of-graphs",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Bar graph – trees planted by a village (hundreds): 2013 21, 2014 18, 2015 45, 2016 12, 2017 48. What is the average number of trees?",
+   "options": [
+    "28.8",
+    "34.8",
+    "25.8",
+    "45"
+   ],
+   "correct_index": 0,
+   "explanation": "144 ÷ 5 = 28.8.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Bar graph – trees planted by a village (hundreds): 2013 21, 2014 18, 2015 45, 2016 12, 2017 48. By what per cent is the number of trees of 2015 more than that of 2014?",
+   "options": [
+    "150%",
+    "60%",
+    "27%",
+    "125%"
+   ],
+   "correct_index": 0,
+   "explanation": "(45 − 18) ÷ 18 × 100 = 150%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bar graph – trees planted by a village (hundreds): 2013 21, 2014 18, 2015 45, 2016 12, 2017 48. What is the ratio of the highest value to the lowest value?",
+   "options": [
+    "4 : 1",
+    "1 : 4",
+    "3 : 2",
+    "16 : 15"
+   ],
+   "correct_index": 0,
+   "explanation": "48 : 12 = 4 : 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bar graph – trees planted by a village (hundreds): 2013 21, 2014 18, 2015 45, 2016 12, 2017 48. The number of trees of 2014 is what per cent of the total?",
+   "options": [
+    "12.5%",
+    "14.29%",
+    "31.25%",
+    "13.75%"
+   ],
+   "correct_index": 0,
+   "explanation": "18 ÷ 144 × 100 = 12.5%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bar graph – trees planted by a village (hundreds): 2013 21, 2014 18, 2015 45, 2016 12, 2017 48. For how many of the five is the value above the average?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "The average is 28.8. Number of values above it: 2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bar graph – trees planted by a village (hundreds): 2013 21, 2014 18, 2015 45, 2016 12, 2017 48. By what per cent is the number of trees of 2014 less than that of 2017?",
+   "options": [
+    "62.5%",
+    "166.67%",
+    "37.5%",
+    "56.25%"
+   ],
+   "correct_index": 0,
+   "explanation": "(48 − 18) ÷ 48 × 100 = 62.5%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bar graph – trees planted by a village (hundreds): 2013 21, 2014 18, 2015 45, 2016 12, 2017 48. In which case was the per cent rise over the one just before it the greatest?",
+   "options": [
+    "2017",
+    "2014",
+    "2015",
+    "2016"
+   ],
+   "correct_index": 0,
+   "explanation": "Rise in 2017: (48 − 12) ÷ 12 ≈ 300%, the greatest.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Pie chart – books in a library (total 6,000): science 10%, history 15%, novels 35%, poetry 10%, law 30%. What is the value for novels?",
+   "options": [
+    "2,100",
+    "1,800",
+    "2,400",
+    "2,105"
+   ],
+   "correct_index": 0,
+   "explanation": "6,000 × 35% = 2,100.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Pie chart – books in a library (total 6,000): science 10%, history 15%, novels 35%, poetry 10%, law 30%. What is the central angle for history?",
+   "options": [
+    "54°",
+    "36°",
+    "72°",
+    "15°"
+   ],
+   "correct_index": 0,
+   "explanation": "15% × 360° = 54°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pie chart – books in a library (total 6,000): science 10%, history 15%, novels 35%, poetry 10%, law 30%. The value for history is what per cent more than that for science?",
+   "options": [
+    "50%",
+    "5%",
+    "33.33%",
+    "55%"
+   ],
+   "correct_index": 0,
+   "explanation": "(15 − 10) ÷ 10 × 100 = 50%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pie chart – books in a library (total 6,000): science 10%, history 15%, novels 35%, poetry 10%, law 30%. What is the difference between the values for novels and law?",
+   "options": [
+    "300",
+    "420",
+    "600",
+    "900"
+   ],
+   "correct_index": 0,
+   "explanation": "5% × 6,000 = 300.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pie chart – books in a library (total 6,000): science 10%, history 15%, novels 35%, poetry 10%, law 30%. What is the ratio of history and novels together to science and law together?",
+   "options": [
+    "5 : 4",
+    "4 : 5",
+    "5 : 13",
+    "3 : 2"
+   ],
+   "correct_index": 0,
+   "explanation": "50 : 40 = 5 : 4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a survey of 300 people, 60 drink tea, 70 drink coffee and 30 drink both. How many drink neither?",
+   "options": [
+    "200",
+    "230",
+    "30",
+    "210"
+   ],
+   "correct_index": 0,
+   "explanation": "300 − (60 + 70 − 30) = 200.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a survey of 300 people, 60 drink tea, 70 drink coffee and 30 drink both. How many drink only tea?",
+   "options": [
+    "30",
+    "60",
+    "40",
+    "90"
+   ],
+   "correct_index": 0,
+   "explanation": "60 − 30 = 30.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In a survey of 300 people, 60 drink tea, 70 drink coffee and 30 drink both. How many drink exactly one of the two?",
+   "options": [
+    "70",
+    "100",
+    "130",
+    "80"
+   ],
+   "correct_index": 0,
+   "explanation": "60 + 70 − 2 × 30 = 70.",
+   "difficulty": "medium"
+  }
+ ]
+}

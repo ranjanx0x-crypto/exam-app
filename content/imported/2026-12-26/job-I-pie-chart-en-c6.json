@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "data-analysis-and-interpretation",
+ "topicId": "pie-chart",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Pie chart – how students come to a college (total 1,800): bus 10%, train 10%, car 35%, cycle 30%, walking 15%. What is the value for bus?",
+   "options": [
+    "180",
+    "630",
+    "270",
+    "90"
+   ],
+   "correct_index": 0,
+   "explanation": "1,800 × 10% = 180.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Pie chart – how students come to a college (total 1,800): bus 10%, train 10%, car 35%, cycle 30%, walking 15%. What is the central angle for walking?",
+   "options": [
+    "54°",
+    "36°",
+    "72°",
+    "15°"
+   ],
+   "correct_index": 0,
+   "explanation": "15% × 360° = 54°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pie chart – how students come to a college (total 1,800): bus 10%, train 10%, car 35%, cycle 30%, walking 15%. The value for walking is what per cent more than that for train?",
+   "options": [
+    "50%",
+    "5%",
+    "33.33%",
+    "60%"
+   ],
+   "correct_index": 0,
+   "explanation": "(15 − 10) ÷ 10 × 100 = 50%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pie chart – how students come to a college (total 1,800): bus 10%, train 10%, car 35%, cycle 30%, walking 15%. What is the difference between the values for bus and car?",
+   "options": [
+    "450",
+    "126",
+    "540",
+    "630"
+   ],
+   "correct_index": 0,
+   "explanation": "25% × 1,800 = 450.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pie chart – how students come to a college (total 1,800): bus 10%, train 10%, car 35%, cycle 30%, walking 15%. What is the ratio of walking and bus together to train and car together?",
+   "options": [
+    "5 : 9",
+    "9 : 5",
+    "3 : 2",
+    "5 : 2"
+   ],
+   "correct_index": 0,
+   "explanation": "25 : 45 = 5 : 9.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Pie chart – votes in a club election (total 4,200): P 20%, Q 15%, R 20%, S 10%, T 35%. What is the value for P?",
+   "options": [
+    "840",
+    "1,470",
+    "1,050",
+    "630"
+   ],
+   "correct_index": 0,
+   "explanation": "4,200 × 20% = 840.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Pie chart – votes in a club election (total 4,200): P 20%, Q 15%, R 20%, S 10%, T 35%. What is the central angle for Q?",
+   "options": [
+    "54°",
+    "36°",
+    "72°",
+    "15°"
+   ],
+   "correct_index": 0,
+   "explanation": "15% × 360° = 54°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pie chart – votes in a club election (total 4,200): P 20%, Q 15%, R 20%, S 10%, T 35%. The value for Q is what per cent more than that for S?",
+   "options": [
+    "50%",
+    "5%",
+    "33.33%",
+    "60%"
+   ],
+   "correct_index": 0,
+   "explanation": "(15 − 10) ÷ 10 × 100 = 50%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pie chart – votes in a club election (total 4,200): P 20%, Q 15%, R 20%, S 10%, T 35%. What is the difference between the values for P and T?",
+   "options": [
+    "630",
+    "294",
+    "840",
+    "1,050"
+   ],
+   "correct_index": 0,
+   "explanation": "15% × 4,200 = 630.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pie chart – votes in a club election (total 4,200): P 20%, Q 15%, R 20%, S 10%, T 35%. What is the ratio of Q and P together to S and T together?",
+   "options": [
+    "7 : 9",
+    "9 : 7",
+    "5 : 11",
+    "3 : 2"
+   ],
+   "correct_index": 0,
+   "explanation": "35 : 45 = 7 : 9.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Pie chart – a farmer's income in rupees (total 96,000): paddy 20%, milk 10%, fish 25%, fruit 10%, poultry 35%. What is the value for paddy?",
+   "options": [
+    "19,200",
+    "9,600",
+    "24,000",
+    "14,400"
+   ],
+   "correct_index": 0,
+   "explanation": "96,000 × 20% = 19,200.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Pie chart – a farmer's income in rupees (total 96,000): paddy 20%, milk 10%, fish 25%, fruit 10%, poultry 35%. What is the central angle for poultry?",
+   "options": [
+    "126°",
+    "90°",
+    "144°",
+    "108°"
+   ],
+   "correct_index": 0,
+   "explanation": "35% × 360° = 126°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pie chart – a farmer's income in rupees (total 96,000): paddy 20%, milk 10%, fish 25%, fruit 10%, poultry 35%. The value for poultry is what per cent more than that for fish?",
+   "options": [
+    "40%",
+    "10%",
+    "28.57%",
+    "32%"
+   ],
+   "correct_index": 0,
+   "explanation": "(35 − 25) ÷ 25 × 100 = 40%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pie chart – a farmer's income in rupees (total 96,000): paddy 20%, milk 10%, fish 25%, fruit 10%, poultry 35%. What is the difference between the values for paddy and milk?",
+   "options": [
+    "9,600",
+    "11,520",
+    "14,400",
+    "19,200"
+   ],
+   "correct_index": 0,
+   "explanation": "10% × 96,000 = 9,600.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pie chart – a farmer's income in rupees (total 96,000): paddy 20%, milk 10%, fish 25%, fruit 10%, poultry 35%. What is the ratio of poultry and paddy together to fish and milk together?",
+   "options": [
+    "11 : 7",
+    "7 : 11",
+    "2 : 1",
+    "7 : 5"
+   ],
+   "correct_index": 0,
+   "explanation": "55 : 35 = 11 : 7.",
+   "difficulty": "hard"
+  }
+ ]
+}

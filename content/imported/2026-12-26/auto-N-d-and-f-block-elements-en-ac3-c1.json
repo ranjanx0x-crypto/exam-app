@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "inorganic-chemistry",
+ "topicId": "d-and-f-block-elements",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which element is a transition metal?",
+   "options": [
+    "Iron",
+    "Calcium",
+    "Aluminium",
+    "Lead"
+   ],
+   "correct_index": 0,
+   "explanation": "Iron (3d⁶4s²) has a partly filled d subshell.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The outer electronic configuration of Cu (Z = 29) is 3d¹⁰4s¹. That of Cu²⁺ is:",
+   "options": [
+    "3d⁹",
+    "3d¹⁰",
+    "3d⁸4s¹",
+    "3d⁷4s²"
+   ],
+   "correct_index": 0,
+   "explanation": "The 4s electron is lost first, then one 3d electron.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these ions has the lowest spin-only magnetic moment?",
+   "options": [
+    "Ti³⁺",
+    "V³⁺",
+    "Cr³⁺",
+    "Mn³⁺"
+   ],
+   "correct_index": 0,
+   "explanation": "Unpaired electrons are 1, 2, 3 and 4 respectively.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In acidic solution, 25 mL of 0.02 M KMnO₄ reacts completely with 20 mL of an oxalic acid solution. The molarity of the oxalic acid is:",
+   "options": [
+    "0.0625 M",
+    "0.025 M",
+    "0.010 M",
+    "0.125 M"
+   ],
+   "correct_index": 0,
+   "explanation": "2 MnO₄⁻ need 5 C₂O₄²⁻: 0.5 mmol × 5/2 = 1.25 mmol in 20 mL.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The green colour of the solution formed when acidified dichromate oxidises SO₂ is due to:",
+   "options": [
+    "Cr³⁺ ions",
+    "CrO₄²⁻ ions",
+    "Mn²⁺ ions",
+    "Cu²⁺ ions"
+   ],
+   "correct_index": 0,
+   "explanation": "Orange Cr₂O₇²⁻ is reduced to green Cr³⁺.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bronze is an alloy of:",
+   "options": [
+    "copper and tin",
+    "copper and nickel",
+    "iron and carbon",
+    "lead and tin"
+   ],
+   "correct_index": 0,
+   "explanation": "Transition metals of similar size form alloys easily; bronze is mainly copper with tin.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Mischmetall, used in lighter flints, is an alloy made mainly of:",
+   "options": [
+    "lanthanoid metals with some iron",
+    "uranium and thorium",
+    "copper and zinc",
+    "chromium and nickel"
+   ],
+   "correct_index": 0,
+   "explanation": "It has about 95% lanthanoid metal, about 5% iron and traces of other elements.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The atomic radii of Nb and Ta are almost the same because of:",
+   "options": [
+    "the filling of 4f orbitals before Ta",
+    "the same number of protons",
+    "their half-filled d orbitals",
+    "their being in the same period"
+   ],
+   "correct_index": 0,
+   "explanation": "Lanthanoid contraction cancels the increase in size expected in the next period.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Actinoids show more oxidation states than lanthanoids because the:",
+   "options": [
+    "5f, 6d and 7s levels have similar energies",
+    "4f electrons are strongly bound",
+    "actinoids are all gases",
+    "actinoids have no d orbitals"
+   ],
+   "correct_index": 0,
+   "explanation": "Electrons from all three levels can take part in bonding.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which reaction shows that KMnO₄ decomposes on heating?",
+   "options": [
+    "2KMnO₄ → K₂MnO₄ + MnO₂ + O₂",
+    "2KMnO₄ → 2KMnO₃ + O₂",
+    "KMnO₄ → K + MnO₂ + O₂",
+    "4KMnO₄ → 4KO₂ + 4MnO₂"
+   ],
+   "correct_index": 0,
+   "explanation": "At about 513 K it gives green manganate, manganese dioxide and oxygen.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Among CrO, Cr₂O₃ and CrO₃, the correct description in the same order is:",
+   "options": [
+    "basic, amphoteric, acidic",
+    "acidic, amphoteric, basic",
+    "all basic",
+    "amphoteric, basic, acidic"
+   ],
+   "correct_index": 0,
+   "explanation": "Acidic character rises with the oxidation state: +2, +3, +6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which catalyst is used in the contact process for sulphuric acid?",
+   "options": [
+    "V₂O₅",
+    "Fe",
+    "Ni",
+    "ZnO"
+   ],
+   "correct_index": 0,
+   "explanation": "Vanadium(V) oxide speeds up the oxidation of SO₂ to SO₃.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Why is Mn³⁺ a stronger oxidising agent than Cr³⁺ in water?",
+   "options": [
+    "Mn³⁺ gains an electron to reach the stable d⁵ state",
+    "Mn³⁺ has no unpaired electrons",
+    "Cr³⁺ has a d⁵ configuration",
+    "Cr³⁺ is not a metal ion"
+   ],
+   "correct_index": 0,
+   "explanation": "Mn³⁺ (d⁴) → Mn²⁺ (d⁵) is favoured, while Cr³⁺ (d³) is already stable in water.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of unpaired electrons in Co³⁺ (Z = 27) as a free gaseous ion is:",
+   "options": [
+    "4",
+    "3",
+    "6",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "Co³⁺ is 3d⁶: one pair and four single electrons.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Chromite ore FeCr₂O₄ is fused with Na₂CO₃ in air, and the product is treated with acid and then KCl. The final orange crystals are:",
+   "options": [
+    "K₂Cr₂O₇",
+    "K₂CrO₄",
+    "KMnO₄",
+    "CrCl₃"
+   ],
+   "correct_index": 0,
+   "explanation": "Na₂CrO₄ → Na₂Cr₂O₇ → the less soluble K₂Cr₂O₇ crystallises.",
+   "difficulty": "hard"
+  }
+ ]
+}

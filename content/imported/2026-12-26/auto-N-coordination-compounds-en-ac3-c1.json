@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "inorganic-chemistry",
+ "topicId": "coordination-compounds",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The species written inside the square brackets of a complex is called the:",
+   "options": [
+    "coordination sphere",
+    "ionisation sphere",
+    "counter ion",
+    "double salt"
+   ],
+   "correct_index": 0,
+   "explanation": "It holds the central metal and its ligands and does not ionise.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Mohr's salt, FeSO₄·(NH₄)₂SO₄·6H₂O, is not a complex because in water it:",
+   "options": [
+    "gives the tests of all its simple ions",
+    "does not dissolve",
+    "gives no Fe²⁺ ions",
+    "is a covalent solid"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a double salt and breaks up fully into Fe²⁺, NH₄⁺ and SO₄²⁻.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The IUPAC name of [Co(NH₃)₄Cl₂]Cl is:",
+   "options": [
+    "tetraamminedichloridocobalt(III) chloride",
+    "tetraamminedichloridocobalt(II) chloride",
+    "dichloridotetraamminecobalt(III) chloride",
+    "tetraamminecobalt(III) trichloride"
+   ],
+   "correct_index": 0,
+   "explanation": "Ligands are named in alphabetical order (ammine, chlorido) and Co is +3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In [Fe(H₂O)₆]²⁺ (high spin), the number of unpaired electrons is:",
+   "options": [
+    "4",
+    "0",
+    "2",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "Fe²⁺ is d⁶ and water is a weak-field ligand: t₂g⁴ e_g².",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Haemoglobin, which carries oxygen in blood, is a complex of:",
+   "options": [
+    "iron",
+    "cobalt",
+    "magnesium",
+    "copper"
+   ],
+   "correct_index": 0,
+   "explanation": "It has Fe²⁺ in a porphyrin ring.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The ligand SCN⁻ is called ambidentate because it can bind:",
+   "options": [
+    "through either S or N",
+    "through both ends to one metal at once",
+    "only through C",
+    "to six metals together"
+   ],
+   "correct_index": 0,
+   "explanation": "It gives thiocyanato-S or thiocyanato-N complexes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A solution of [Ni(H₂O)₆]²⁺ is green but [Ni(CN)₄]²⁻ is colourless because in the cyanide complex:",
+   "options": [
+    "the splitting is large and visible light is not absorbed",
+    "nickel is in the zero oxidation state",
+    "there are no d electrons",
+    "nickel has five unpaired electrons"
+   ],
+   "correct_index": 0,
+   "explanation": "CN⁻ is a strong-field ligand, all electrons are paired and the absorption lies outside the visible range.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The secondary valency of platinum in PtCl₄·6NH₃, which gives 4 mol of AgCl per mole, is:",
+   "options": [
+    "6",
+    "4",
+    "2",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "All four Cl⁻ are outside: [Pt(NH₃)₆]Cl₄, so six ligands are bound.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In metal carbonyls, the metal–carbon bond has:",
+   "options": [
+    "both σ and π character",
+    "only ionic character",
+    "only σ character",
+    "only hydrogen bonds"
+   ],
+   "correct_index": 0,
+   "explanation": "CO gives a lone pair to the metal (σ) and takes back d electrons into π* orbitals.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these octahedral complexes is chiral (optically active)?",
+   "options": [
+    "cis-[CoCl₂(en)₂]⁺",
+    "trans-[CoCl₂(en)₂]⁺",
+    "[Co(NH₃)₆]³⁺",
+    "[CoCl(NH₃)₅]²⁺"
+   ],
+   "correct_index": 0,
+   "explanation": "The cis form has no plane of symmetry; the trans form has one.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Gold is extracted from its ore by dissolving it as the complex:",
+   "options": [
+    "[Au(CN)₂]⁻",
+    "[AuCl₄]⁻",
+    "[Au(NH₃)₂]⁺",
+    "[Au(H₂O)₂]⁺"
+   ],
+   "correct_index": 0,
+   "explanation": "Gold dissolves in aerated cyanide solution and is recovered with zinc.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The effective overall charge x in [Fe(CN)₅(NO)]ˣ, with Fe²⁺ and NO⁺, is:",
+   "options": [
+    "2−",
+    "3−",
+    "4−",
+    "1−"
+   ],
+   "correct_index": 0,
+   "explanation": "+2 + 1 − 5 = −2; this is the nitroprusside ion.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The coordination number of the metal in [Pt(en)₂]²⁺ is:",
+   "options": [
+    "4",
+    "2",
+    "6",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "Each en binds through two nitrogen atoms: 2 × 2 = 4.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The hybridisation and shape of [Fe(CO)₅] are:",
+   "options": [
+    "dsp³, trigonal bipyramidal",
+    "sp³, tetrahedral",
+    "d²sp³, octahedral",
+    "dsp², square planar"
+   ],
+   "correct_index": 0,
+   "explanation": "Fe(0) has d⁸ with paired electrons and five CO ligands.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which complex ion absorbs light of the shortest wavelength?",
+   "options": [
+    "[Co(CN)₆]³⁻",
+    "[Co(NH₃)₆]³⁺",
+    "[Co(H₂O)₆]³⁺",
+    "[CoF₆]³⁻"
+   ],
+   "correct_index": 0,
+   "explanation": "CN⁻ gives the largest splitting, so the highest energy and shortest wavelength are absorbed.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "chemistry",
+ "topicId": "electrochemistry",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "In an electrolytic cell, the cathode is connected to which terminal of the battery?",
+   "options": [
+    "Negative",
+    "Positive",
+    "Neutral",
+    "Either one"
+   ],
+   "correct_index": 0,
+   "explanation": "Electrons are pushed into the cathode, where reduction takes place.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The unit of molar conductivity is:",
+   "options": [
+    "S cm² mol⁻¹",
+    "S cm⁻¹",
+    "S cm mol⁻¹",
+    "Ω cm² mol"
+   ],
+   "correct_index": 0,
+   "explanation": "Λm = κ × 1000/M with κ in S cm⁻¹ gives S cm² mol⁻¹.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The oxidation number of sulphur in Na₂S₂O₃ (average) is:",
+   "options": [
+    "+2",
+    "+4",
+    "+6",
+    "−2"
+   ],
+   "correct_index": 0,
+   "explanation": "2(+1) + 2x + 3(−2) = 0 gives x = +2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How long must a current of 5 A flow to deposit 1.27 g of copper from CuSO₄ solution (Cu = 63.5, F = 96500)?",
+   "options": [
+    "772 s",
+    "386 s",
+    "1,544 s",
+    "193 s"
+   ],
+   "correct_index": 0,
+   "explanation": "0.02 mol Cu needs 0.04 F = 3860 C; 3860/5 = 772 s.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The same charge is passed through AgNO₃ and CuSO₄ solutions. If 2.16 g of Ag (108) is deposited, the mass of Cu (63.5) deposited is:",
+   "options": [
+    "0.635 g",
+    "1.27 g",
+    "0.318 g",
+    "2.16 g"
+   ],
+   "correct_index": 0,
+   "explanation": "0.02 mol of electrons deposits 0.01 mol of Cu = 0.635 g.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For the electrode Ag⁺(0.001 M) | Ag with E° = 0.80 V, the electrode potential at 298 K (0.059 V) is:",
+   "options": [
+    "0.623 V",
+    "0.977 V",
+    "0.741 V",
+    "0.859 V"
+   ],
+   "correct_index": 0,
+   "explanation": "E = 0.80 + 0.059 log(0.001) = 0.80 − 0.177 = 0.623 V.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these cells is used in hearing aids and watches and keeps an almost constant voltage?",
+   "options": [
+    "Mercury cell",
+    "Lead storage battery",
+    "Daniell cell",
+    "Hydrogen–oxygen fuel cell"
+   ],
+   "correct_index": 0,
+   "explanation": "Its overall reaction has no ions in solution whose concentration changes, so it stays at about 1.35 V.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a dry cell (Leclanché cell), the anode is made of:",
+   "options": [
+    "zinc",
+    "graphite",
+    "manganese dioxide",
+    "copper"
+   ],
+   "correct_index": 0,
+   "explanation": "The zinc container is oxidised; the graphite rod in MnO₂ is the cathode.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In which reaction does hydrogen peroxide act as a reducing agent?",
+   "options": [
+    "2MnO₄⁻ + 5H₂O₂ + 6H⁺ → 2Mn²⁺ + 5O₂ + 8H₂O",
+    "2Fe²⁺ + H₂O₂ + 2H⁺ → 2Fe³⁺ + 2H₂O",
+    "PbS + 4H₂O₂ → PbSO₄ + 4H₂O",
+    "2I⁻ + H₂O₂ + 2H⁺ → I₂ + 2H₂O"
+   ],
+   "correct_index": 0,
+   "explanation": "Oxygen goes from −1 to 0 in O₂, so H₂O₂ is oxidised and reduces MnO₄⁻.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which reaction is a disproportionation?",
+   "options": [
+    "Cl₂ + 2OH⁻ → Cl⁻ + ClO⁻ + H₂O",
+    "Zn + Cu²⁺ → Zn²⁺ + Cu",
+    "2Na + Cl₂ → 2NaCl",
+    "CaCO₃ → CaO + CO₂"
+   ],
+   "correct_index": 0,
+   "explanation": "Chlorine goes from 0 to both −1 and +1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The equilibrium constant of a cell reaction at 298 K can be found from E° because at equilibrium:",
+   "options": [
+    "E(cell) = 0, so E° = (0.059/n) log K",
+    "E° = 0, so K = 1 always",
+    "E(cell) = E°",
+    "ΔG° = 0 for every cell"
+   ],
+   "correct_index": 0,
+   "explanation": "A dead cell is at equilibrium: Q = K and E(cell) = 0 in the Nernst equation.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "When aqueous copper sulphate is electrolysed with copper electrodes:",
+   "options": [
+    "the anode loses mass and the cathode gains it",
+    "oxygen is given off at the anode",
+    "hydrogen is given off at the cathode",
+    "the solution slowly loses its colour"
+   ],
+   "correct_index": 0,
+   "explanation": "Copper dissolves at the anode and is deposited at the cathode; this is used to refine copper.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The conductivity of 0.001 M acetic acid is 4.95 × 10⁻⁵ S/cm and Λ°m is 390.5 S cm²/mol. Its degree of dissociation is about:",
+   "options": [
+    "0.127",
+    "0.0127",
+    "0.254",
+    "0.495"
+   ],
+   "correct_index": 0,
+   "explanation": "Λm = 4.95 × 10⁻⁵ × 1000/0.001 = 49.5; α = 49.5/390.5 = 0.127.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Blocks of magnesium are joined to underground iron pipes because magnesium:",
+   "options": [
+    "is oxidised in place of iron",
+    "is less reactive than iron",
+    "stops water from reaching the soil",
+    "makes the iron harder"
+   ],
+   "correct_index": 0,
+   "explanation": "This is cathodic protection with a sacrificial anode.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The reaction of a galvanic cell is spontaneous when:",
+   "options": [
+    "E(cell) is positive and ΔG negative",
+    "E(cell) is negative and ΔG positive",
+    "both are positive",
+    "both are negative"
+   ],
+   "correct_index": 0,
+   "explanation": "ΔG = −nFE, so the signs are opposite.",
+   "difficulty": "medium"
+  }
+ ]
+}

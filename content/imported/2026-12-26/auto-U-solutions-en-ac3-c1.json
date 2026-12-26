@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "chemistry",
+ "topicId": "solutions",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A solution contains 10 g of solute in 90 g of solvent. Its mass percentage is:",
+   "options": [
+    "10%",
+    "11.1%",
+    "9%",
+    "90%"
+   ],
+   "correct_index": 0,
+   "explanation": "10/(10 + 90) × 100 = 10%.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "15 ppm by mass of chloroform (M = 119.5) in water is a molality of about:",
+   "options": [
+    "1.25 × 10⁻⁴ m",
+    "1.25 × 10⁻² m",
+    "1.5 × 10⁻⁵ m",
+    "7.9 × 10⁻³ m"
+   ],
+   "correct_index": 0,
+   "explanation": "15 ppm = 0.015 g per kg of water; 0.015/119.5 = 1.25 × 10⁻⁴ mol.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The molality of a 3 M solution of NaCl (M = 58.5) of density 1.25 g/mL is about:",
+   "options": [
+    "2.79 m",
+    "2.40 m",
+    "3.00 m",
+    "3.75 m"
+   ],
+   "correct_index": 0,
+   "explanation": "1 L weighs 1250 g with 175.5 g NaCl, so water is 1074.5 g; 3/1.0745 = 2.79.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Henry's law constant for CO₂ in water at 298 K is 1.67 × 10³ bar. The mole fraction of CO₂ in water under a CO₂ pressure of 2.5 bar is:",
+   "options": [
+    "1.5 × 10⁻³",
+    "6.7 × 10⁻²",
+    "4.2 × 10³",
+    "1.5 × 10⁻⁵"
+   ],
+   "correct_index": 0,
+   "explanation": "x = p/K_H = 2.5/1670 = 1.5 × 10⁻³.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Scuba divers use tanks in which part of the nitrogen is replaced by helium because:",
+   "options": [
+    "helium is less soluble in blood",
+    "helium supports breathing",
+    "helium is heavier than nitrogen",
+    "helium reacts with carbon dioxide"
+   ],
+   "correct_index": 0,
+   "explanation": "Less dissolved gas means fewer bubbles in the blood on coming up (the bends).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The boiling point of a solution of 3 g of a non-electrolyte in 100 g of water is 100.26 °C (K_b = 0.52 K kg/mol). Its molar mass is:",
+   "options": [
+    "60 g/mol",
+    "30 g/mol",
+    "90 g/mol",
+    "180 g/mol"
+   ],
+   "correct_index": 0,
+   "explanation": "M = 0.52 × 3 × 1000/(0.26 × 100) = 60.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Common salt is spread on icy roads because it:",
+   "options": [
+    "lowers the freezing point of water",
+    "raises the freezing point of water",
+    "gives out a lot of heat",
+    "raises the vapour pressure of ice"
+   ],
+   "correct_index": 0,
+   "explanation": "Freezing point depression makes the ice melt below 0 °C.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0.6 mL of acetic acid (M = 60, density 1.06 g/mL) in 1 L of water lowers the freezing point by 0.0205 K (K_f = 1.86). The van't Hoff factor is about:",
+   "options": [
+    "1.04",
+    "2.00",
+    "0.50",
+    "1.50"
+   ],
+   "correct_index": 0,
+   "explanation": "Moles = 0.636/60 = 0.0106; calculated ΔT = 0.0197 K; i = 0.0205/0.0197 = 1.04.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which mixture forms a minimum-boiling azeotrope?",
+   "options": [
+    "Ethanol and water",
+    "Nitric acid and water",
+    "Hydrochloric acid and water",
+    "Benzene and toluene"
+   ],
+   "correct_index": 0,
+   "explanation": "A large positive deviation gives a minimum-boiling azeotrope; about 95% ethanol is the example.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two liquids A and B have P°(A) = 450 and P°(B) = 700 mm Hg. The total vapour pressure of the ideal solution is 600 mm Hg. The mole fraction of A in the liquid is:",
+   "options": [
+    "0.40",
+    "0.60",
+    "0.30",
+    "0.70"
+   ],
+   "correct_index": 0,
+   "explanation": "600 = 700 − 250x, so x = 0.40.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A raw mango kept in strong salt solution shrivels because of:",
+   "options": [
+    "loss of water by osmosis",
+    "gain of water by osmosis",
+    "evaporation of salt",
+    "diffusion of air"
+   ],
+   "correct_index": 0,
+   "explanation": "Water moves out to the more concentrated solution.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A 5% (by mass) solution of cane sugar (M = 342) is isotonic with a 0.877% solution of X in the same solvent, both of equal density. The molar mass of X is about:",
+   "options": [
+    "60 g/mol",
+    "120 g/mol",
+    "180 g/mol",
+    "342 g/mol"
+   ],
+   "correct_index": 0,
+   "explanation": "Equal molarity: 5/342 = 0.877/M, so M = 60.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Assuming complete ionisation, which 0.05 m aqueous solution has the highest boiling point?",
+   "options": [
+    "K₄[Fe(CN)₆]",
+    "K₂SO₄",
+    "AlCl₃",
+    "NaCl"
+   ],
+   "correct_index": 0,
+   "explanation": "It gives 5 ions per formula unit, more than 3, 4 or 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The value of the molal freezing point depression constant K_f depends on:",
+   "options": [
+    "the nature of the solvent",
+    "the nature of the solute",
+    "the molality of the solution",
+    "the volume of the solution"
+   ],
+   "correct_index": 0,
+   "explanation": "K_f is a property of the solvent, 1.86 K kg/mol for water.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many grams of ethylene glycol (M = 62) must be added to 4 kg of water to stop it freezing at −6 °C (K_f = 1.86)?",
+   "options": [
+    "800 g",
+    "400 g",
+    "1,240 g",
+    "200 g"
+   ],
+   "correct_index": 0,
+   "explanation": "Moles = 6 × 4/1.86 = 12.9; mass = 12.9 × 62 = 800 g.",
+   "difficulty": "hard"
+  }
+ ]
+}

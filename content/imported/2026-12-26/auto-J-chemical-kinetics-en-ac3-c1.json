@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physical-chemistry",
+ "topicId": "chemical-kinetics",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "For the reaction A + 2B → C, the rate in terms of B is:",
+   "options": [
+    "−½ d[B]/dt",
+    "−2 d[B]/dt",
+    "+½ d[B]/dt",
+    "−d[B]/dt"
+   ],
+   "correct_index": 0,
+   "explanation": "The rate of change is divided by the coefficient, with a minus sign for a reactant.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The rate constant of a reaction is 3 × 10⁻³ mol L⁻¹ s⁻¹. The order of the reaction is:",
+   "options": [
+    "zero",
+    "first",
+    "second",
+    "half"
+   ],
+   "correct_index": 0,
+   "explanation": "For zero order k has the unit of rate, mol L⁻¹ s⁻¹.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The decomposition of ammonia on a hot platinum surface at high pressure is a reaction of:",
+   "options": [
+    "zero order",
+    "first order",
+    "second order",
+    "third order"
+   ],
+   "correct_index": 0,
+   "explanation": "The surface is fully covered, so the rate does not depend on pressure.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A first-order reaction is 40% complete in 50 minutes. Its rate constant is (ln 5/3 = 0.511):",
+   "options": [
+    "1.02 × 10⁻² min⁻¹",
+    "1.83 × 10⁻² min⁻¹",
+    "8.0 × 10⁻³ min⁻¹",
+    "2.55 × 10⁻² min⁻¹"
+   ],
+   "correct_index": 0,
+   "explanation": "k = ln(100/60)/50 = 0.511/50 = 0.0102 min⁻¹.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The half-life of a radioactive isotope is 5,730 years. The fraction left after 11,460 years is:",
+   "options": [
+    "1/4",
+    "1/2",
+    "1/8",
+    "1/16"
+   ],
+   "correct_index": 0,
+   "explanation": "Two half-lives leave (1/2)² = 1/4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these does NOT change the rate constant?",
+   "options": [
+    "Concentration of the reactant",
+    "Temperature",
+    "A catalyst",
+    "The nature of the reactants"
+   ],
+   "correct_index": 0,
+   "explanation": "Concentration changes the rate, not k.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "For a reaction, k = 2 × 10⁻² s⁻¹ at all concentrations. Starting from 1.0 mol/L, the concentration after 100 s is (e⁻² = 0.135):",
+   "options": [
+    "0.135 mol/L",
+    "0.50 mol/L",
+    "0.20 mol/L",
+    "0.865 mol/L"
+   ],
+   "correct_index": 0,
+   "explanation": "The unit s⁻¹ shows first order: [A] = e^(−kt) = e⁻² = 0.135.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "On a potential energy diagram, the energy of the activated complex is:",
+   "options": [
+    "higher than that of reactants and products",
+    "lower than that of both",
+    "equal to that of the products",
+    "always zero"
+   ],
+   "correct_index": 0,
+   "explanation": "It lies at the top of the energy barrier.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The rate of a reaction becomes 4 times when the temperature rises from 293 K to 313 K. Eₐ (R = 8.314, ln 4 = 1.386) is about:",
+   "options": [
+    "52.8 kJ/mol",
+    "26.4 kJ/mol",
+    "105.6 kJ/mol",
+    "12.7 kJ/mol"
+   ],
+   "correct_index": 0,
+   "explanation": "Eₐ = 8.314 × 1.386 × 293 × 313/20 = 52.8 kJ/mol.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For a first-order gas reaction A(g) → products, a plot of log[A] against t is a straight line of slope:",
+   "options": [
+    "−k/2.303",
+    "−k",
+    "k/2.303",
+    "−2.303/k"
+   ],
+   "correct_index": 0,
+   "explanation": "log[A] = log[A]₀ − kt/2.303.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The rate law of a reaction must be found:",
+   "options": [
+    "by experiment",
+    "from the balanced equation alone",
+    "from the enthalpy change",
+    "from the equilibrium constant"
+   ],
+   "correct_index": 0,
+   "explanation": "Orders need not match the coefficients in the equation.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For NO + O₃ → products with rate = k[NO][O₃], the volume of the vessel is halved at constant temperature. The rate becomes:",
+   "options": [
+    "4 times",
+    "2 times",
+    "8 times",
+    "half"
+   ],
+   "correct_index": 0,
+   "explanation": "Both concentrations double: 2 × 2 = 4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A catalyst does not change:",
+   "options": [
+    "the ΔG and equilibrium constant of a reaction",
+    "the path of the reaction",
+    "the activation energy",
+    "the time taken to reach equilibrium"
+   ],
+   "correct_index": 0,
+   "explanation": "It speeds up the forward and backward reactions equally.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The half-life of a reaction is halved when the initial concentration is doubled. The order of the reaction is:",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "Half-life varies as [A]₀^(1−n); 1 − n = −1 gives n = 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The slowest step of a reaction mechanism is called the:",
+   "options": [
+    "rate-determining step",
+    "propagation step",
+    "catalytic step",
+    "equilibrium step"
+   ],
+   "correct_index": 0,
+   "explanation": "The overall reaction cannot go faster than its slowest step.",
+   "difficulty": "easy"
+  }
+ ]
+}

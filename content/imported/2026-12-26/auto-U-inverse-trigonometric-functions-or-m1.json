@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "mathematics",
+ "topicId": "inverse-trigonometric-functions",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "cos⁻¹(cos(7π/6)) ର ମୂଲ୍ୟ:",
+   "options": [
+    "5π/6",
+    "7π/6",
+    "π/6",
+    "−π/6"
+   ],
+   "correct_index": 0,
+   "explanation": "cos(7π/6) = cos(2π − 7π/6) = cos(5π/6)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "tan⁻¹(tan(3π/4)) ର ମୂଲ୍ୟ:",
+   "options": [
+    "−π/4",
+    "3π/4",
+    "π/4",
+    "−3π/4"
+   ],
+   "correct_index": 0,
+   "explanation": "tan(3π/4) = −1, ଯାହାର ମୁଖ୍ୟ ମୂଲ୍ୟ −π/4।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "tan⁻¹ √3 + sec⁻¹ 2 ର ମୂଲ୍ୟ:",
+   "options": [
+    "2π/3",
+    "π/3",
+    "π/2",
+    "π"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତ୍ୟେକ ପଦ π/3।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "sin⁻¹ x ର ମୁଖ୍ୟ ମୂଲ୍ୟର ବିସ୍ତାର:",
+   "options": [
+    "[−π/2, π/2]",
+    "[0, π]",
+    "(−π/2, π/2)",
+    "(0, π)"
+   ],
+   "correct_index": 0,
+   "explanation": "x = −1 ଓ x = 1 ରେ ଉଭୟ ପ୍ରାନ୍ତ ମୂଲ୍ୟ ମିଳେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "tan(sin⁻¹(5/13)) ର ମୂଲ୍ୟ:",
+   "options": [
+    "5/12",
+    "12/5",
+    "5/13",
+    "12/13"
+   ],
+   "correct_index": 0,
+   "explanation": "ତୃତୀୟ ବାହୁ 12, ତେଣୁ tan = 5/12।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "sin(π/3 − sin⁻¹(−1/2)) ର ମୂଲ୍ୟ:",
+   "options": [
+    "1",
+    "1/2",
+    "0",
+    "√3/2"
+   ],
+   "correct_index": 0,
+   "explanation": "sin⁻¹(−1/2) = −π/6, ତେଣୁ କୋଣ π/2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯେକୌଣସି ବାସ୍ତବ x ପାଇଁ tan⁻¹ x + cot⁻¹ x:",
+   "options": [
+    "π/2",
+    "π",
+    "0",
+    "π/4"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହି ଦୁଇଟି ପୂରକ କୋଣ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0 < x < 1 ପାଇଁ tan⁻¹(2x/(1 − x²)):",
+   "options": [
+    "2 tan⁻¹ x",
+    "tan⁻¹ x",
+    "2 sin⁻¹ x",
+    "tan⁻¹ 2x"
+   ],
+   "correct_index": 0,
+   "explanation": "x = tan θ ନେଲେ ରାଶିଟି tan 2θ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "sin⁻¹ x + sin⁻¹ y = π/2 ହେଲେ x² + y²:",
+   "options": [
+    "1",
+    "2",
+    "0",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "y = sin(π/2 − sin⁻¹ x) = √(1 − x²)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "2 tan⁻¹(1/3) + tan⁻¹(1/7) ର ମୂଲ୍ୟ:",
+   "options": [
+    "π/4",
+    "π/2",
+    "π/3",
+    "π/6"
+   ],
+   "correct_index": 0,
+   "explanation": "2 tan⁻¹(1/3) = tan⁻¹(3/4); tan⁻¹(3/4) + tan⁻¹(1/7) = tan⁻¹ 1।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "cos⁻¹(x − 1) ର ପରିସର (domain):",
+   "options": [
+    "[0, 2]",
+    "[−1, 1]",
+    "[1, 2]",
+    "[−2, 0]"
+   ],
+   "correct_index": 0,
+   "explanation": "−1 ≤ x − 1 ≤ 1 ରୁ 0 ≤ x ≤ 2।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "cot(tan⁻¹ a + cot⁻¹ a) ର ମୂଲ୍ୟ:",
+   "options": [
+    "0",
+    "1",
+    "a",
+    "ସଂଜ୍ଞାୟିତ ନୁହେଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "cot(π/2) = 0।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "0 < x < π ପାଇଁ tan⁻¹(√((1 − cos x)/(1 + cos x))) ର ସରଳତମ ରୂପ:",
+   "options": [
+    "x/2",
+    "x",
+    "π/2 − x",
+    "2x"
+   ],
+   "correct_index": 0,
+   "explanation": "ବର୍ଗମୂଳଟି tan(x/2) ସହ ସମାନ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "cosec⁻¹(−2) ର ମୁଖ୍ୟ ମୂଲ୍ୟ:",
+   "options": [
+    "−π/6",
+    "π/6",
+    "−π/3",
+    "7π/6"
+   ],
+   "correct_index": 0,
+   "explanation": "sin(−π/6) = −1/2।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "tan⁻¹ 2x + tan⁻¹ 3x = π/4 ଓ x > 0 ହେଲେ x:",
+   "options": [
+    "1/6",
+    "1",
+    "1/5",
+    "1/3"
+   ],
+   "correct_index": 0,
+   "explanation": "5x/(1 − 6x²) = 1 ରୁ (6x − 1)(x + 1) = 0।",
+   "difficulty": "hard"
+  }
+ ]
+}

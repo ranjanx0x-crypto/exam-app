@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "mathematics",
+ "topicId": "applications-of-derivatives",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The slope of the normal to the curve y = 2x² + 3 sin x at x = 0 is:",
+   "options": [
+    "−1/3",
+    "3",
+    "1/3",
+    "−3"
+   ],
+   "correct_index": 0,
+   "explanation": "y′ = 4x + 3 cos x = 3 at x = 0, so the normal has slope −1/3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The interval on which f(x) = x³ − 6x² + 9x + 15 is decreasing is:",
+   "options": [
+    "(1, 3)",
+    "(−∞, 1)",
+    "(3, ∞)",
+    "(0, 2)"
+   ],
+   "correct_index": 0,
+   "explanation": "f′(x) = 3(x − 1)(x − 3), which is negative between 1 and 3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The radius of a balloon grows at 3 cm/s. How fast (in cm²/s) does its surface area grow when the radius is 10 cm?",
+   "options": [
+    "240π",
+    "120π",
+    "400π",
+    "80π"
+   ],
+   "correct_index": 0,
+   "explanation": "S = 4πr², so dS/dt = 8πr·dr/dt = 8π × 10 × 3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Sand falls at 12 cm³/s and forms a cone whose height is always one-sixth of the base radius. How fast (in cm/s) does the height grow when it is 4 cm?",
+   "options": [
+    "1/(48π)",
+    "1/(12π)",
+    "1/(36π)",
+    "1/(24π)"
+   ],
+   "correct_index": 0,
+   "explanation": "V = ⅓π(6h)²h = 12πh³, so 12 = 36πh²·dh/dt and dh/dt = 12/(576π).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The maximum value of (log x)/x for x > 0 is:",
+   "options": [
+    "1/e",
+    "e",
+    "1",
+    "2/e"
+   ],
+   "correct_index": 0,
+   "explanation": "The derivative (1 − log x)/x² is zero at x = e, where the value is 1/e.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The function f(x) = x³ + ax has a turning point at x = 2. The value of a is:",
+   "options": [
+    "−12",
+    "12",
+    "−6",
+    "−4"
+   ],
+   "correct_index": 0,
+   "explanation": "f′(2) = 3(4) + a = 0.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The curve y = x² − 5x + 4 has a horizontal tangent at x equal to:",
+   "options": [
+    "5/2",
+    "5",
+    "2",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "dy/dx = 2x − 5 = 0.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An open box is made from a square sheet of side 18 cm by cutting equal squares from the corners and folding up. The side of each cut square for greatest volume is:",
+   "options": [
+    "3 cm",
+    "6 cm",
+    "9 cm",
+    "2 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "V = x(18 − 2x)²; V′ = (18 − 2x)(18 − 6x) = 0 gives x = 3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The function f(x) = x − sin x on R is:",
+   "options": [
+    "increasing",
+    "decreasing",
+    "increasing only for x > 0",
+    "constant"
+   ],
+   "correct_index": 0,
+   "explanation": "f′(x) = 1 − cos x is never negative.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The total revenue is R(x) = 3x² + 36x + 5 rupees. The marginal revenue at x = 5 is:",
+   "options": [
+    "₹66",
+    "₹96",
+    "₹30",
+    "₹90"
+   ],
+   "correct_index": 0,
+   "explanation": "R′(x) = 6x + 36 = 66 at x = 5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The absolute minimum of f(x) = 2x³ − 15x² + 36x + 1 on [1, 5] is:",
+   "options": [
+    "24",
+    "28",
+    "29",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "The values at 1, 2, 3, 5 are 24, 29, 28 and 56.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two positive numbers x and y satisfy x + y = 60. The product xy³ is greatest when:",
+   "options": [
+    "x = 15, y = 45",
+    "x = 45, y = 15",
+    "x = 30, y = 30",
+    "x = 20, y = 40"
+   ],
+   "correct_index": 0,
+   "explanation": "P = (60 − y)y³; P′ = 180y² − 4y³ = 0 gives y = 45.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If f′(c) = 0 and f″(c) > 0, then at x = c the function has a:",
+   "options": [
+    "local minimum",
+    "local maximum",
+    "point of inflection",
+    "discontinuity"
+   ],
+   "correct_index": 0,
+   "explanation": "This is the second derivative test.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A stone dropped in a lake makes a circular wave whose radius grows at 5 cm/s. How fast (in cm²/s) does the enclosed area grow when the radius is 8 cm?",
+   "options": [
+    "80π",
+    "40π",
+    "64π",
+    "16π"
+   ],
+   "correct_index": 0,
+   "explanation": "dA/dt = 2πr·dr/dt = 2π × 8 × 5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "f(x) = x² − kx + 5 is increasing on (2, 4) for every k satisfying:",
+   "options": [
+    "k ≤ 4",
+    "k ≥ 4",
+    "k ≤ 8",
+    "k ≥ 8"
+   ],
+   "correct_index": 0,
+   "explanation": "f′(x) = 2x − k must not be negative on (2, 4), so k ≤ 4.",
+   "difficulty": "hard"
+  }
+ ]
+}

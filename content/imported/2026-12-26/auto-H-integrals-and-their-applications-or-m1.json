@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "mathematics",
+ "topicId": "integrals-and-their-applications",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "ନିର୍ଣ୍ଣୟ କର: ∫ log x dx =",
+   "options": [
+    "x log x − x + C",
+    "1/x + C",
+    "x log x + C",
+    "(log x)²/2 + C"
+   ],
+   "correct_index": 0,
+   "explanation": "1 କୁ ଦ୍ୱିତୀୟ ଫଳନ ନେଇ ଖଣ୍ଡଶଃ ସମାକଳନ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0 ରୁ π/2 ପର୍ଯ୍ୟନ୍ତ ∫ cos² x dx ର ମୂଲ୍ୟ:",
+   "options": [
+    "π/4",
+    "π/2",
+    "1/2",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "cos² x = (1 + cos 2x)/2, ତେଣୁ π/4।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "−1 ରୁ 1 ପର୍ଯ୍ୟନ୍ତ ∫ x³ cos x dx ର ମୂଲ୍ୟ:",
+   "options": [
+    "0",
+    "2",
+    "1",
+    "−1"
+   ],
+   "correct_index": 0,
+   "explanation": "ସମାକଳ୍ୟ ଏକ ଅଯୁଗ୍ମ ଫଳନ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ନିର୍ଣ୍ଣୟ କର: ∫ dx/(x² − 9) =",
+   "options": [
+    "(1/6) log |(x − 3)/(x + 3)| + C",
+    "(1/3) log |(x − 3)/(x + 3)| + C",
+    "(1/6) log |(x + 3)/(x − 3)| + C",
+    "(1/3) tan⁻¹(x/3) + C"
+   ],
+   "correct_index": 0,
+   "explanation": "∫ dx/(x² − a²) = (1/2a) log |(x − a)/(x + a)|, a = 3।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ନିର୍ଣ୍ଣୟ କର: ∫ 2x/(1 + x²) dx =",
+   "options": [
+    "log(1 + x²) + C",
+    "tan⁻¹ x + C",
+    "(1 + x²)²/2 + C",
+    "2 log(1 + x²) + C"
+   ],
+   "correct_index": 0,
+   "explanation": "ଲବଟି ହରର ଅବକଳଜ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ନିର୍ଣ୍ଣୟ କର: ∫ e^x (sin x + cos x) dx =",
+   "options": [
+    "e^x sin x + C",
+    "e^x cos x + C",
+    "−e^x sin x + C",
+    "e^x (sin x − cos x) + C"
+   ],
+   "correct_index": 0,
+   "explanation": "∫ e^x [f + f′] dx = e^x f + C, f = sin x।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "y = x ଓ y = x² ମଧ୍ୟସ୍ଥ କ୍ଷେତ୍ରଫଳ (ବର୍ଗ ଏକକ):",
+   "options": [
+    "1/6",
+    "1/3",
+    "1/2",
+    "1/12"
+   ],
+   "correct_index": 0,
+   "explanation": "0 ରୁ 1 ∫ (x − x²) dx = 1/2 − 1/3।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ନିର୍ଣ୍ଣୟ କର: ∫ sec² (3x) dx =",
+   "options": [
+    "(1/3) tan 3x + C",
+    "3 tan 3x + C",
+    "tan 3x + C",
+    "(1/3) sec 3x + C"
+   ],
+   "correct_index": 0,
+   "explanation": "tan 3x ର ଅବକଳଜ 3 sec² 3x।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1 ରୁ e ପର୍ଯ୍ୟନ୍ତ ∫ (1/x) dx ର ମୂଲ୍ୟ:",
+   "options": [
+    "1",
+    "e",
+    "e − 1",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "log e − log 1 = 1।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0 ରୁ 4 ପର୍ଯ୍ୟନ୍ତ ∫ |x − 2| dx ର ମୂଲ୍ୟ:",
+   "options": [
+    "4",
+    "0",
+    "2",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "2 କ୍ଷେତ୍ରଫଳର ଦୁଇଟି ତ୍ରିଭୁଜ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "sin ବକ୍ରର ଗୋଟିଏ ଖିଲାଣ x-ଅକ୍ଷ ସହ କେତେ ବର୍ଗ ଏକକ କ୍ଷେତ୍ରଫଳ ଆବଦ୍ଧ କରେ?",
+   "options": [
+    "2",
+    "1",
+    "π",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "0 ରୁ π [−cos x] = 1 + 1।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ନିର୍ଣ୍ଣୟ କର: ∫ dx/√(4 − x²) =",
+   "options": [
+    "sin⁻¹(x/2) + C",
+    "(1/2) sin⁻¹(x/2) + C",
+    "tan⁻¹(x/2) + C",
+    "sin⁻¹ x + C"
+   ],
+   "correct_index": 0,
+   "explanation": "a = 2 ପାଇଁ ମାନକ ସୂତ୍ର।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "0 ରୁ π/2 ପର୍ଯ୍ୟନ୍ତ ∫ √(sin x)/(√(sin x) + √(cos x)) dx ର ମୂଲ୍ୟ:",
+   "options": [
+    "π/4",
+    "π/2",
+    "0",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "x ସ୍ଥାନରେ π/2 − x ନେଇ ଯୋଗ କଲେ 2I = π/2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x² + y² = 16 ବୃତ୍ତର ପ୍ରଥମ ପାଦରେ ଥିବା କ୍ଷେତ୍ରଫଳ (ବର୍ଗ ଏକକ):",
+   "options": [
+    "4π",
+    "16π",
+    "8π",
+    "2π"
+   ],
+   "correct_index": 0,
+   "explanation": "16π ର ଏକ-ଚତୁର୍ଥାଂଶ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ନିର୍ଣ୍ଣୟ କର: ∫ dx/(x(x + 1)) =",
+   "options": [
+    "log |x/(x + 1)| + C",
+    "log |x(x + 1)| + C",
+    "log |(x + 1)/x| + C",
+    "1/(x + 1) + C"
+   ],
+   "correct_index": 0,
+   "explanation": "ଆଂଶିକ ଭଗ୍ନାଂଶ: 1/x − 1/(x + 1)।",
+   "difficulty": "hard"
+  }
+ ]
+}

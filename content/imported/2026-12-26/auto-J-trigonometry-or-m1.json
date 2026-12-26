@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-calculus-geometry-and-others",
+ "topicId": "trigonometry",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "cos⁻¹(cos(7π/6)) ର ମୂଲ୍ୟ:",
+   "options": [
+    "5π/6",
+    "7π/6",
+    "π/6",
+    "−π/6"
+   ],
+   "correct_index": 0,
+   "explanation": "cos(7π/6) = cos(2π − 7π/6) = cos(5π/6)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "tan⁻¹(tan(3π/4)) ର ମୂଲ୍ୟ:",
+   "options": [
+    "−π/4",
+    "3π/4",
+    "π/4",
+    "−3π/4"
+   ],
+   "correct_index": 0,
+   "explanation": "tan(3π/4) = −1, ଯାହାର ମୁଖ୍ୟ ମୂଲ୍ୟ −π/4।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "tan(sin⁻¹(5/13)) ର ମୂଲ୍ୟ:",
+   "options": [
+    "5/12",
+    "12/5",
+    "5/13",
+    "12/13"
+   ],
+   "correct_index": 0,
+   "explanation": "ତୃତୀୟ ବାହୁ 12, ତେଣୁ tan = 5/12।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "sin⁻¹ x + sin⁻¹ y = π/2 ହେଲେ x² + y²:",
+   "options": [
+    "1",
+    "2",
+    "0",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "y = sin(π/2 − sin⁻¹ x) = √(1 − x²)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "2 tan⁻¹(1/3) + tan⁻¹(1/7) ର ମୂଲ୍ୟ:",
+   "options": [
+    "π/4",
+    "π/2",
+    "π/3",
+    "π/6"
+   ],
+   "correct_index": 0,
+   "explanation": "2 tan⁻¹(1/3) = tan⁻¹(3/4); tan⁻¹(3/4) + tan⁻¹(1/7) = tan⁻¹ 1।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "sin 10° sin 50° sin 70° ର ମୂଲ୍ୟ:",
+   "options": [
+    "1/8",
+    "1/4",
+    "√3/8",
+    "1/16"
+   ],
+   "correct_index": 0,
+   "explanation": "sin θ sin(60° − θ) sin(60° + θ) = (1/4) sin 3θ, θ = 10°।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "tan A + cot A = 4 ହେଲେ tan⁴ A + cot⁴ A:",
+   "options": [
+    "194",
+    "196",
+    "256",
+    "14"
+   ],
+   "correct_index": 0,
+   "explanation": "ବର୍ଗ କଲେ 14; ପୁଣି ବର୍ଗ କଲେ 196 − 2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "|sin x| ଫଳନର ଆବର୍ତ୍ତକାଳ:",
+   "options": [
+    "π",
+    "2π",
+    "π/2",
+    "4π"
+   ],
+   "correct_index": 0,
+   "explanation": "|sin(x + π)| = |sin x|।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "cos 12° + cos 84° + cos 156° + cos 132° ର ମୂଲ୍ୟ:",
+   "options": [
+    "−1/2",
+    "1/2",
+    "1/8",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "(12°, 132°) ଓ (84°, 156°) ଯୋଡ଼ିରୁ 2 cos 72° cos 60° + 2 cos 120° cos 36° = cos 72° − cos 36° = −1/2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "sin A = 1/√10 ଓ sin B = 1/√5 (A, B ସୂକ୍ଷ୍ମ କୋଣ) ହେଲେ A + B:",
+   "options": [
+    "45°",
+    "60°",
+    "30°",
+    "90°"
+   ],
+   "correct_index": 0,
+   "explanation": "tan A = 1/3 ଓ tan B = 1/2, ତେଣୁ tan(A + B) = 1।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "sin² 22.5° ର ମୂଲ୍ୟ:",
+   "options": [
+    "(2 − √2)/4",
+    "(2 + √2)/4",
+    "√2/4",
+    "1/4"
+   ],
+   "correct_index": 0,
+   "explanation": "(1 − cos 45°)/2।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "sin² x + 4 cosec² x ର ସର୍ବନିମ୍ନ ମୂଲ୍ୟ:",
+   "options": [
+    "5",
+    "4",
+    "3",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "t = sin² x, (0, 1] ରେ t + 4/t ହ୍ରାସମାନ; ତେଣୁ t = 1 ରେ ସର୍ବନିମ୍ନ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "3, 4 ଓ 5 ବାହୁର ତ୍ରିଭୁଜର ପରିବୃତ୍ତ ବ୍ୟାସାର୍ଦ୍ଧ:",
+   "options": [
+    "5/2",
+    "1",
+    "2",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "ସମକୋଣୀ ତ୍ରିଭୁଜର କର୍ଣ୍ଣର ଅଧା।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "sin θ + cosec θ = 2 ହେଲେ sin⁵ θ + cosec⁵ θ:",
+   "options": [
+    "2",
+    "32",
+    "10",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "sin θ = 1 ହେବ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "cos x + cos² x = 1 ହେଲେ sin² x + sin⁴ x:",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "1/2"
+   ],
+   "correct_index": 0,
+   "explanation": "cos x = sin² x, ତେଣୁ ଯୋଗ cos x + cos² x।",
+   "difficulty": "hard"
+  }
+ ]
+}

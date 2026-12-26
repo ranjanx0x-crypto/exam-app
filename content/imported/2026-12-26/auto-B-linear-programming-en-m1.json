@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-12-examination",
+ "subjectId": "mathematics",
+ "topicId": "linear-programming",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The maximum of Z = 5x + 3y subject to 3x + 5y ≤ 15, 5x + 2y ≤ 10, x, y ≥ 0 is:",
+   "options": [
+    "235/19",
+    "10",
+    "9",
+    "245/19"
+   ],
+   "correct_index": 0,
+   "explanation": "The corner (20/19, 45/19) gives 100/19 + 135/19; the others give 10, 9 and 0.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The feasible region has corners (0, 0), (4, 0), (2, 3) and (0, 4). The maximum of Z = 6x + 5y is:",
+   "options": [
+    "27",
+    "24",
+    "20",
+    "32"
+   ],
+   "correct_index": 0,
+   "explanation": "Values are 0, 24, 27 and 20.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In an LPP, each set of values of x and y that satisfies all constraints is called:",
+   "options": [
+    "a feasible solution",
+    "an objective function",
+    "an infeasible solution",
+    "a decision variable"
+   ],
+   "correct_index": 0,
+   "explanation": "Among these, the one that optimises Z is the optimal solution.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The half-plane 2x + 3y < 6 contains which point?",
+   "options": [
+    "(1, 1)",
+    "(3, 0)",
+    "(2, 1)",
+    "(0, 2)"
+   ],
+   "correct_index": 0,
+   "explanation": "2 + 3 = 5 < 6; the others give 6, 7 and 6.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A factory makes x type A and y type B toys. Each A takes 2 hours and each B 3 hours, with at most 60 hours available. The constraint is:",
+   "options": [
+    "2x + 3y ≤ 60",
+    "2x + 3y ≥ 60",
+    "3x + 2y ≤ 60",
+    "x + y ≤ 60"
+   ],
+   "correct_index": 0,
+   "explanation": "'At most' means ≤.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The minimum of Z = 3x + 9y with corners (0, 10), (5, 5), (15, 15) and (0, 20) is:",
+   "options": [
+    "60",
+    "90",
+    "45",
+    "180"
+   ],
+   "correct_index": 0,
+   "explanation": "Values are 90, 60, 180 and 180.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For the corners (0, 10), (5, 5), (15, 15) and (0, 20), Z = 3x + 9y is greatest at:",
+   "options": [
+    "every point of the segment joining (15, 15) and (0, 20)",
+    "(15, 15) only",
+    "(0, 20) only",
+    "(5, 5) only"
+   ],
+   "correct_index": 0,
+   "explanation": "Both corners give 180, so all points between them do too.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The lines x + 2y = 10 and 3x + y = 15 meet at:",
+   "options": [
+    "(4, 3)",
+    "(3, 4)",
+    "(2, 4)",
+    "(5, 0)"
+   ],
+   "correct_index": 0,
+   "explanation": "4 + 6 = 10 and 12 + 3 = 15.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The maximum of Z = 4x + y subject to x + y ≤ 50, 3x + y ≤ 90, x, y ≥ 0 is:",
+   "options": [
+    "120",
+    "110",
+    "50",
+    "200"
+   ],
+   "correct_index": 0,
+   "explanation": "Corners (30, 0), (20, 30), (0, 50) give 120, 110 and 50.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The word 'linear' in linear programming means that:",
+   "options": [
+    "all relations used are of first degree",
+    "the answer is always a line",
+    "there is only one variable",
+    "the region is unbounded"
+   ],
+   "correct_index": 0,
+   "explanation": "The objective function and constraints have degree one.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If the feasible region is unbounded, then the maximum of Z:",
+   "options": [
+    "may or may not exist",
+    "never exists",
+    "always exists",
+    "is always zero"
+   ],
+   "correct_index": 0,
+   "explanation": "If it exists, it still occurs at a corner point.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The minimum of Z = 2x + 3y subject to x + y ≥ 4, 2x + y ≥ 5, x, y ≥ 0 is:",
+   "options": [
+    "8",
+    "11",
+    "15",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "Corners (4, 0), (1, 3), (0, 5) give 8, 11 and 15.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The area (in square units) of the region x + y ≤ 6, x ≥ 0, y ≥ 0 is:",
+   "options": [
+    "18",
+    "36",
+    "12",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "A right triangle with legs 6 and 6.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Z = ax + 2y is the same at the corners (4, 3) and (2, 6). The value of a is:",
+   "options": [
+    "3",
+    "2",
+    "6",
+    "3/2"
+   ],
+   "correct_index": 0,
+   "explanation": "4a + 6 = 2a + 12.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A diet needs at least 8 units of vitamin A. Food X has 2 units per kg and food Y has 1 unit per kg. For x kg of X and y kg of Y the constraint is:",
+   "options": [
+    "2x + y ≥ 8",
+    "2x + y ≤ 8",
+    "x + 2y ≥ 8",
+    "x + y ≥ 8"
+   ],
+   "correct_index": 0,
+   "explanation": "'At least' means ≥.",
+   "difficulty": "medium"
+  }
+ ]
+}

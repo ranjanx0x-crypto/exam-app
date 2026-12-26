@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-calculus-geometry-and-others",
+ "topicId": "limit-continuity-and-differentiability",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "lim (x → 0) (e^(3x) − 1)/(sin 2x) ର ମୂଲ୍ୟ:",
+   "options": [
+    "3/2",
+    "2/3",
+    "1",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "(e^(3x) − 1) ≈ 3x ଓ sin 2x ≈ 2x।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "lim (x → 0) (tan x − sin x)/x³ ର ମୂଲ୍ୟ:",
+   "options": [
+    "1/2",
+    "1",
+    "0",
+    "1/6"
+   ],
+   "correct_index": 0,
+   "explanation": "tan x(1 − cos x)/x³ → 1 × 1/2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "lim (x → ∞) (√(x² + 6x) − x) ର ମୂଲ୍ୟ:",
+   "options": [
+    "3",
+    "6",
+    "0",
+    "∞"
+   ],
+   "correct_index": 0,
+   "explanation": "ଯୁଗ୍ମକ ଗୁଣନରେ 6x/(√(x² + 6x) + x) → 3।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "f(x) = |x² − 4| କେତୋଟି ବିନ୍ଦୁରେ ଅବକଳନୀୟ ନୁହେଁ?",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "x = ±2 ରେ x² − 4 ର ଚିହ୍ନ ବଦଳେ, ତେଣୁ ଦୁଇଟି କୋଣ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x < 1 ପାଇଁ f(x) = ax² + b ଓ x ≥ 1 ପାଇଁ 2x + 1, x = 1 ରେ ଅବକଳନୀୟ ହେଲେ (a, b):",
+   "options": [
+    "(1, 2)",
+    "(2, 1)",
+    "(1, 1)",
+    "(2, 3)"
+   ],
+   "correct_index": 0,
+   "explanation": "2a = 2 ଓ a + b = 3।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "lim (x → 2) (x⁵ − 32)/(x − 2) ର ମୂଲ୍ୟ:",
+   "options": [
+    "80",
+    "32",
+    "16",
+    "160"
+   ],
+   "correct_index": 0,
+   "explanation": "5 × 2⁴ = 80।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "f(x) = x³ + 2x ଓ g ତାହାର ପ୍ରତିଲୋମ ହେଲେ g′(3):",
+   "options": [
+    "1/5",
+    "5",
+    "1/29",
+    "1/3"
+   ],
+   "correct_index": 0,
+   "explanation": "f(1) = 3 ଓ f′(1) = 5, ତେଣୁ g′(3) = 1/5।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x = a(θ − sin θ) ଓ y = a(1 − cos θ) ହେଲେ dy/dx:",
+   "options": [
+    "cot(θ/2)",
+    "tan(θ/2)",
+    "−cot(θ/2)",
+    "sin θ"
+   ],
+   "correct_index": 0,
+   "explanation": "sin θ/(1 − cos θ) = cot(θ/2)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "f(x) = |x − 1| + |x − 2| କେତୋଟି ବିନ୍ଦୁରେ ଅବକଳନୀୟ ନୁହେଁ?",
+   "options": [
+    "ଠିକ୍ ଦୁଇଟି ବିନ୍ଦୁରେ",
+    "ଠିକ୍ ଗୋଟିଏ ବିନ୍ଦୁରେ",
+    "କୌଣସି ବିନ୍ଦୁରେ ନୁହେଁ",
+    "ଅସଂଖ୍ୟ ବିନ୍ଦୁରେ"
+   ],
+   "correct_index": 0,
+   "explanation": "x = 1 ଓ x = 2 ରେ ଲେଖଚିତ୍ରର କୋଣ ଅଛି।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "y = (sin x)^x ହେଲେ dy/dx:",
+   "options": [
+    "(sin x)^x [log(sin x) + x cot x]",
+    "(sin x)^x log(sin x)",
+    "x (sin x)^(x − 1) cos x",
+    "(sin x)^x [log(sin x) + x tan x]"
+   ],
+   "correct_index": 0,
+   "explanation": "log ନେଲେ log y = x log(sin x); ଏହାକୁ ଅବକଳନ କର।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "cos x ସାପେକ୍ଷରେ sin² x ର ଅବକଳଜ:",
+   "options": [
+    "−2 cos x",
+    "2 cos x",
+    "2 sin x",
+    "−2 sin x"
+   ],
+   "correct_index": 0,
+   "explanation": "sin² x = 1 − cos² x; u = cos x ନେଲେ ଅବକଳଜ −2u।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x ≠ 0 ପାଇଁ f(x) = (1 − cos 4x)/x², 0 ରେ ସନ୍ତତ ହେଲେ f(0):",
+   "options": [
+    "8",
+    "4",
+    "16",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "2 sin² 2x/x² → 2 × 4 = 8।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "y = sin⁻¹ x ହେଲେ (1 − x²) d²y/dx²:",
+   "options": [
+    "x dy/dx",
+    "−x dy/dx",
+    "dy/dx",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "y′ = (1 − x²)^(−1/2) ଓ y″ = x(1 − x²)^(−3/2)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "f(x) = x³ − 6x² + 9x + 15 କେଉଁ ଅନ୍ତରାଳରେ ହ୍ରାସମାନ?",
+   "options": [
+    "(1, 3)",
+    "(−∞, 1)",
+    "(3, ∞)",
+    "(0, 2)"
+   ],
+   "correct_index": 0,
+   "explanation": "f′(x) = 3(x − 1)(x − 3), ଯାହା 1 ଓ 3 ମଧ୍ୟରେ ଋଣାତ୍ମକ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x > 0 ପାଇଁ (log x)/x ର ସର୍ବାଧିକ ମୂଲ୍ୟ:",
+   "options": [
+    "1/e",
+    "e",
+    "1",
+    "2/e"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅବକଳଜ (1 − log x)/x², x = e ରେ ଶୂନ; ସେଠାରେ ମୂଲ୍ୟ 1/e।",
+   "difficulty": "hard"
+  }
+ ]
+}

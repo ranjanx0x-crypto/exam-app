@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-calculus-geometry-and-others",
+ "topicId": "three-dimensional-geometry",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "x/2 = y/2 = z/1 ଓ (x − 5)/4 = (y − 2)/1 = (z − 3)/8 ରେଖା ମଧ୍ୟସ୍ଥ କୋଣ:",
+   "options": [
+    "cos⁻¹(2/3)",
+    "cos⁻¹(1/3)",
+    "cos⁻¹(3/4)",
+    "60°"
+   ],
+   "correct_index": 0,
+   "explanation": "(8 + 2 + 8)/(3 × 9) = 2/3।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(1 − x)/3 = (y − 2)/2 = (z − 3)/2 ଓ (x − 1)/k = (y − 1)/1 = (z − 6)/(−5) ଲମ୍ବ ହେବା ପାଇଁ k:",
+   "options": [
+    "−8/3",
+    "8/3",
+    "−10/7",
+    "3/8"
+   ],
+   "correct_index": 0,
+   "explanation": "−3k + 2 − 10 = 0।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ରେଖା ତିନି ଅକ୍ଷ ସହ ସମାନ କୋଣ କରେ। ପ୍ରତ୍ୟେକ ଦିଗ କୋସାଇନ୍:",
+   "options": [
+    "±1/√3",
+    "±1/3",
+    "±1",
+    "±1/√2"
+   ],
+   "correct_index": 0,
+   "explanation": "3l² = 1।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A(1, 2, −1) ଓ B(−1, 1, 1) ର ସଂଯୋଗକୁ 2 : 1 ରେ ଅନ୍ତର୍ବିଭାଜନ କରୁଥିବା ବିନ୍ଦୁ:",
+   "options": [
+    "(−1/3, 4/3, 1/3)",
+    "(1/3, 5/3, −1/3)",
+    "(0, 3/2, 0)",
+    "(−1, 4, 1)"
+   ],
+   "correct_index": 0,
+   "explanation": "(2B + A)/3 = (−1, 4, 1)/3।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "r = i + j + λ(2i − j + k) ଓ r = 2i + j − k + μ(3i − 5j + 2k) ମଧ୍ୟସ୍ଥ ସର୍ବନିମ୍ନ ଦୂରତା:",
+   "options": [
+    "10/√59",
+    "10/59",
+    "√59/10",
+    "1/√59"
+   ],
+   "correct_index": 0,
+   "explanation": "ସଦିଶ ଗୁଣଫଳ 3i − j − 7k ଓ (i − k) ସହ ଏହାର ଅଦିଶ ଗୁଣଫଳ 10।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x + y + z = 9 ସମତଳରେ (1, 2, 3) ବିନ୍ଦୁର ପ୍ରତିବିମ୍ବ:",
+   "options": [
+    "(3, 4, 5)",
+    "(2, 3, 4)",
+    "(4, 5, 6)",
+    "(5, 4, 3)"
+   ],
+   "correct_index": 0,
+   "explanation": "ଲମ୍ବପାଦ (2, 3, 4); ପୁଣି ସମାନ ଦୂରତା ଯାଅ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "2x − y + z = 6 ଓ x + y + 2z = 7 ସମତଳ ମଧ୍ୟସ୍ଥ କୋଣ:",
+   "options": [
+    "60°",
+    "45°",
+    "30°",
+    "90°"
+   ],
+   "correct_index": 0,
+   "explanation": "(2 − 1 + 2)/(√6 × √6) = 1/2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(1, 0, 0), (0, 2, 0), (0, 0, 3) ଦେଇ ଯାଉଥିବା ସମତଳର ସମୀକରଣ:",
+   "options": [
+    "6x + 3y + 2z = 6",
+    "x + 2y + 3z = 1",
+    "x + 2y + 3z = 6",
+    "6x + 3y + 2z = 1"
+   ],
+   "correct_index": 0,
+   "explanation": "x/1 + y/2 + z/3 = 1।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x − 2y + 4z = 9 ସମତଳରୁ (2, 1, −1) ବିନ୍ଦୁର ଦୂରତା:",
+   "options": [
+    "13/√21",
+    "9/√21",
+    "5/√21",
+    "13/21"
+   ],
+   "correct_index": 0,
+   "explanation": "|2 − 2 − 4 − 9|/√(1 + 4 + 16)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ମୂଳବିନ୍ଦୁରୁ (x − 3)/1 = (y − 3)/1 = (z + 3)/1 ରେଖାକୁ ଲମ୍ବପାଦ:",
+   "options": [
+    "(2, 2, −4)",
+    "(3, 3, −3)",
+    "(1, 1, −5)",
+    "(4, 4, −2)"
+   ],
+   "correct_index": 0,
+   "explanation": "(3 + t) + (3 + t) + (−3 + t) = 0 ରୁ t = −1।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(x + 1)/2 = (y − 2)/3 = (z − 1)/4 ରେଖା yz-ସମତଳକୁ ଛେଦ କରେ:",
+   "options": [
+    "(0, 7/2, 3)",
+    "(0, 2, 1)",
+    "(0, 5, 5)",
+    "(0, 1/2, −1)"
+   ],
+   "correct_index": 0,
+   "explanation": "x = 0 ରୁ ପାରାମିଟର 1/2।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(x − 2)/3 = (y − 1)/2 = (z − 4)/k ରେଖା 2x − y + z = 5 ସମତଳ ସହ ସମାନ୍ତର ହେବା ପାଇଁ k:",
+   "options": [
+    "−4",
+    "4",
+    "8",
+    "−8"
+   ],
+   "correct_index": 0,
+   "explanation": "6 − 2 + k = 0।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ରେଖା ଅକ୍ଷ ସହ α, β, γ କୋଣ କଲେ sin² α + sin² β + sin² γ:",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "3 − (cos² α + cos² β + cos² γ) = 3 − 1।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(1, 2, 3), (4, 0, 4) ଓ (−2, 4, 2) ବିନ୍ଦୁଗୁଡ଼ିକ:",
+   "options": [
+    "ଏକରେଖୀୟ",
+    "ସମକୋଣୀ ତ୍ରିଭୁଜ ଗଠନ କରନ୍ତି",
+    "ସମବାହୁ ତ୍ରିଭୁଜ ଗଠନ କରନ୍ତି",
+    "ସମଦ୍ୱିବାହୁ ସମକୋଣୀ ତ୍ରିଭୁଜ ଗଠନ କରନ୍ତି"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରଥମ ବିନ୍ଦୁରୁ ସଂଯୋଗ (3, −2, 1) ଓ (−3, 2, −1)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x + 2y − 2z = 4 ଓ x + 2y − 2z = −5 ସମାନ୍ତର ସମତଳ ମଧ୍ୟସ୍ଥ ଦୂରତା:",
+   "options": [
+    "3",
+    "9",
+    "1",
+    "1/3"
+   ],
+   "correct_index": 0,
+   "explanation": "|4 + 5|/3 = 3।",
+   "difficulty": "hard"
+  }
+ ]
+}

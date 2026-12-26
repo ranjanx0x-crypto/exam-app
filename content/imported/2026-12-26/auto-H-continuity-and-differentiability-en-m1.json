@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "mathematics",
+ "topicId": "continuity-and-differentiability",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The derivative of log(cos x) with respect to x is:",
+   "options": [
+    "−tan x",
+    "tan x",
+    "−cot x",
+    "sec x"
+   ],
+   "correct_index": 0,
+   "explanation": "(1/cos x)(−sin x) = −tan x.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If x = a(θ − sin θ) and y = a(1 − cos θ), then dy/dx equals:",
+   "options": [
+    "cot(θ/2)",
+    "tan(θ/2)",
+    "−cot(θ/2)",
+    "sin θ"
+   ],
+   "correct_index": 0,
+   "explanation": "sin θ/(1 − cos θ) = cot(θ/2).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The function f(x) = |x − 1| + |x − 2| is not differentiable at:",
+   "options": [
+    "exactly two points",
+    "exactly one point",
+    "no point",
+    "infinitely many points"
+   ],
+   "correct_index": 0,
+   "explanation": "The graph has corners at x = 1 and x = 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If y = tan⁻¹(2x), then dy/dx equals:",
+   "options": [
+    "2/(1 + 4x²)",
+    "1/(1 + 4x²)",
+    "2/(1 + x²)",
+    "2/(1 + 2x²)"
+   ],
+   "correct_index": 0,
+   "explanation": "By the chain rule, 1/(1 + (2x)²) × 2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If y = (sin x)^x, then dy/dx equals:",
+   "options": [
+    "(sin x)^x [log(sin x) + x cot x]",
+    "(sin x)^x log(sin x)",
+    "x (sin x)^(x − 1) cos x",
+    "(sin x)^x [log(sin x) + x tan x]"
+   ],
+   "correct_index": 0,
+   "explanation": "Take logs: log y = x log(sin x), and differentiate.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If x = 2at and y = at², then dy/dx is:",
+   "options": [
+    "t",
+    "1/t",
+    "2t",
+    "t/2"
+   ],
+   "correct_index": 0,
+   "explanation": "(2at)/(2a) = t.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If y = A e^(2x) + B e^(−2x), then d²y/dx² equals:",
+   "options": [
+    "4y",
+    "2y",
+    "−4y",
+    "y"
+   ],
+   "correct_index": 0,
+   "explanation": "Each differentiation twice multiplies both terms by 4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The derivative of sin² x with respect to cos x is:",
+   "options": [
+    "−2 cos x",
+    "2 cos x",
+    "2 sin x",
+    "−2 sin x"
+   ],
+   "correct_index": 0,
+   "explanation": "sin² x = 1 − cos² x; with u = cos x the derivative is −2u.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Every differentiable function is:",
+   "options": [
+    "continuous",
+    "constant",
+    "increasing",
+    "bounded"
+   ],
+   "correct_index": 0,
+   "explanation": "Differentiability implies continuity; the converse is false.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If √x + √y = √a, then dy/dx equals:",
+   "options": [
+    "−√(y/x)",
+    "√(y/x)",
+    "−√(x/y)",
+    "√(x/y)"
+   ],
+   "correct_index": 0,
+   "explanation": "1/(2√x) + y′/(2√y) = 0.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If f(x) = (1 − cos 4x)/x² for x ≠ 0 is continuous at 0, then f(0) is:",
+   "options": [
+    "8",
+    "4",
+    "16",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "2 sin² 2x/x² → 2 × 4 = 8.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The derivative of 5^x is:",
+   "options": [
+    "5^x log 5",
+    "x·5^(x − 1)",
+    "5^x",
+    "5^x/log 5"
+   ],
+   "correct_index": 0,
+   "explanation": "d(a^x)/dx = a^x log a.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If y = sin⁻¹ x, then (1 − x²) d²y/dx² equals:",
+   "options": [
+    "x dy/dx",
+    "−x dy/dx",
+    "dy/dx",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "y′ = (1 − x²)^(−1/2) and y″ = x(1 − x²)^(−3/2).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "At which point is f(x) = 1/(x − 4) not continuous?",
+   "options": [
+    "x = 4",
+    "x = 0",
+    "x = −4",
+    "x = 1"
+   ],
+   "correct_index": 0,
+   "explanation": "The function is not defined at x = 4.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If y = log(x + √(x² + 1)), then dy/dx is:",
+   "options": [
+    "1/√(x² + 1)",
+    "1/(x² + 1)",
+    "x/√(x² + 1)",
+    "1/(x + √(x² + 1))"
+   ],
+   "correct_index": 0,
+   "explanation": "The factor 1 + x/√(x² + 1) cancels with the log's denominator.",
+   "difficulty": "hard"
+  }
+ ]
+}

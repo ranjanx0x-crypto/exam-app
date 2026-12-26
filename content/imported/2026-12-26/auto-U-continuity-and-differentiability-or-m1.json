@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "mathematics",
+ "topicId": "continuity-and-differentiability",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "x ସାପେକ୍ଷରେ log(cos x) ର ଅବକଳଜ:",
+   "options": [
+    "−tan x",
+    "tan x",
+    "−cot x",
+    "sec x"
+   ],
+   "correct_index": 0,
+   "explanation": "(1/cos x)(−sin x) = −tan x।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x = a(θ − sin θ) ଓ y = a(1 − cos θ) ହେଲେ dy/dx:",
+   "options": [
+    "cot(θ/2)",
+    "tan(θ/2)",
+    "−cot(θ/2)",
+    "sin θ"
+   ],
+   "correct_index": 0,
+   "explanation": "sin θ/(1 − cos θ) = cot(θ/2)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "f(x) = |x − 1| + |x − 2| କେତୋଟି ବିନ୍ଦୁରେ ଅବକଳନୀୟ ନୁହେଁ?",
+   "options": [
+    "ଠିକ୍ ଦୁଇଟି ବିନ୍ଦୁରେ",
+    "ଠିକ୍ ଗୋଟିଏ ବିନ୍ଦୁରେ",
+    "କୌଣସି ବିନ୍ଦୁରେ ନୁହେଁ",
+    "ଅସଂଖ୍ୟ ବିନ୍ଦୁରେ"
+   ],
+   "correct_index": 0,
+   "explanation": "x = 1 ଓ x = 2 ରେ ଲେଖଚିତ୍ରର କୋଣ ଅଛି।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "y = tan⁻¹(2x) ହେଲେ dy/dx:",
+   "options": [
+    "2/(1 + 4x²)",
+    "1/(1 + 4x²)",
+    "2/(1 + x²)",
+    "2/(1 + 2x²)"
+   ],
+   "correct_index": 0,
+   "explanation": "ଶୃଙ୍ଖଳ ନିୟମରେ 1/(1 + (2x)²) × 2।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "y = (sin x)^x ହେଲେ dy/dx:",
+   "options": [
+    "(sin x)^x [log(sin x) + x cot x]",
+    "(sin x)^x log(sin x)",
+    "x (sin x)^(x − 1) cos x",
+    "(sin x)^x [log(sin x) + x tan x]"
+   ],
+   "correct_index": 0,
+   "explanation": "log ନେଲେ log y = x log(sin x); ଏହାକୁ ଅବକଳନ କର।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x = 2at ଓ y = at² ହେଲେ dy/dx:",
+   "options": [
+    "t",
+    "1/t",
+    "2t",
+    "t/2"
+   ],
+   "correct_index": 0,
+   "explanation": "(2at)/(2a) = t।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "y = A e^(2x) + B e^(−2x) ହେଲେ d²y/dx²:",
+   "options": [
+    "4y",
+    "2y",
+    "−4y",
+    "y"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୁଇଥର ଅବକଳନ କଲେ ଉଭୟ ପଦ 4 ଗୁଣ ହୁଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "cos x ସାପେକ୍ଷରେ sin² x ର ଅବକଳଜ:",
+   "options": [
+    "−2 cos x",
+    "2 cos x",
+    "2 sin x",
+    "−2 sin x"
+   ],
+   "correct_index": 0,
+   "explanation": "sin² x = 1 − cos² x; u = cos x ନେଲେ ଅବକଳଜ −2u।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପ୍ରତ୍ୟେକ ଅବକଳନୀୟ ଫଳନ:",
+   "options": [
+    "ସନ୍ତତ",
+    "ସ୍ଥିର",
+    "ବର୍ଦ୍ଧମାନ",
+    "ସୀମିତ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅବକଳନୀୟତାରୁ ସନ୍ତତତା ମିଳେ; ବିପରୀତଟି ସତ୍ୟ ନୁହେଁ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "√x + √y = √a ହେଲେ dy/dx:",
+   "options": [
+    "−√(y/x)",
+    "√(y/x)",
+    "−√(x/y)",
+    "√(x/y)"
+   ],
+   "correct_index": 0,
+   "explanation": "1/(2√x) + y′/(2√y) = 0।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x ≠ 0 ପାଇଁ f(x) = (1 − cos 4x)/x², 0 ରେ ସନ୍ତତ ହେଲେ f(0):",
+   "options": [
+    "8",
+    "4",
+    "16",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "2 sin² 2x/x² → 2 × 4 = 8।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "5^x ର ଅବକଳଜ:",
+   "options": [
+    "5^x log 5",
+    "x·5^(x − 1)",
+    "5^x",
+    "5^x/log 5"
+   ],
+   "correct_index": 0,
+   "explanation": "d(a^x)/dx = a^x log a।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "y = sin⁻¹ x ହେଲେ (1 − x²) d²y/dx²:",
+   "options": [
+    "x dy/dx",
+    "−x dy/dx",
+    "dy/dx",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "y′ = (1 − x²)^(−1/2) ଓ y″ = x(1 − x²)^(−3/2)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "f(x) = 1/(x − 4) କେଉଁ ବିନ୍ଦୁରେ ସନ୍ତତ ନୁହେଁ?",
+   "options": [
+    "x = 4",
+    "x = 0",
+    "x = −4",
+    "x = 1"
+   ],
+   "correct_index": 0,
+   "explanation": "x = 4 ରେ ଫଳନ ସଂଜ୍ଞାୟିତ ନୁହେଁ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "y = log(x + √(x² + 1)) ହେଲେ dy/dx:",
+   "options": [
+    "1/√(x² + 1)",
+    "1/(x² + 1)",
+    "x/√(x² + 1)",
+    "1/(x + √(x² + 1))"
+   ],
+   "correct_index": 0,
+   "explanation": "1 + x/√(x² + 1) ଗୁଣନୀୟକଟି log ର ହର ସହ କଟିଯାଏ।",
+   "difficulty": "hard"
+  }
+ ]
+}

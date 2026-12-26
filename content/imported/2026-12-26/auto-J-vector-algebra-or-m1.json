@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-calculus-geometry-and-others",
+ "topicId": "vector-algebra",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "i + 2j + 3k ଓ 2i + 4j + pk ସମାନ୍ତର ହେବା ପାଇଁ p:",
+   "options": [
+    "6",
+    "3",
+    "−6",
+    "3/2"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦ୍ୱିତୀୟ ସଦିଶ ପ୍ରଥମର ଦୁଇଗୁଣ ହେବ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "|a| = 2, |b| = 3 ଓ a · b = 3 ହେଲେ a ଓ b ମଧ୍ୟସ୍ଥ କୋଣ:",
+   "options": [
+    "60°",
+    "30°",
+    "45°",
+    "90°"
+   ],
+   "correct_index": 0,
+   "explanation": "cos θ = 3/6 = 1/2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "|a| = 10, |b| = 2 ଓ a · b = 12 ହେଲେ |a × b|:",
+   "options": [
+    "16",
+    "8",
+    "20",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "|a × b|² = 400 − 144 = 256।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(1, 1, 1), (1, 2, 3), (2, 3, 1) ଶୀର୍ଷର ତ୍ରିଭୁଜର କ୍ଷେତ୍ରଫଳ (ବର୍ଗ ଏକକ):",
+   "options": [
+    "√21/2",
+    "√21",
+    "√17/2",
+    "3/2"
+   ],
+   "correct_index": 0,
+   "explanation": "(j + 2k) × (i + 2j) = −4i + 2j − k, ପରିମାଣ √21; ଏହାର ଅଧା।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଅଶୂନ ସଦିଶ a ଓ b ପାଇଁ |a + b| = |a − b| ହେଲେ a ଓ b:",
+   "options": [
+    "ଲମ୍ବ",
+    "ସମାନ୍ତର",
+    "ସମାନ",
+    "ବିପରୀତ"
+   ],
+   "correct_index": 0,
+   "explanation": "ବର୍ଗ କଲେ 4a · b = 0।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "2i − 3j + 4k ଓ −4i + 6j − 8k ସଦିଶ ଦୁଇଟି:",
+   "options": [
+    "ଏକରେଖୀୟ",
+    "ଲମ୍ବ",
+    "ସମାନ",
+    "ଏକକ ସଦିଶ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦ୍ୱିତୀୟଟି ପ୍ରଥମର −2 ଗୁଣ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "|a| = 3, |b| = 5, |c| = 7 ଓ a + b + c = 0 ହେଲେ a ଓ b ମଧ୍ୟସ୍ଥ କୋଣ:",
+   "options": [
+    "60°",
+    "120°",
+    "30°",
+    "45°"
+   ],
+   "correct_index": 0,
+   "explanation": "49 = 9 + 25 + 2a · b ରୁ a · b = 7.5 = 15 cos θ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯେକୌଣସି ସଦିଶ a ପାଇଁ |a × i|² + |a × j|² + |a × k|²:",
+   "options": [
+    "2|a|²",
+    "|a|²",
+    "3|a|²",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତ୍ୟେକ ଉପାଂଶର ବର୍ଗ ଦୁଇଥର ଗଣାଯାଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "[a b c] = 4 ହେଲେ [a + b b + c c + a]:",
+   "options": [
+    "8",
+    "4",
+    "16",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅଦିଶ ତ୍ରିଗୁଣ ଗୁଣଫଳ ଦୁଇଗୁଣ ହୁଏ: 2[a b c]।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "a × (b × c) ର ମୂଲ୍ୟ:",
+   "options": [
+    "(a · c)b − (a · b)c",
+    "(a · b)c − (a · c)b",
+    "(a · c)b − (b · c)a",
+    "(a × b) × c"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ସଦିଶ ତ୍ରିଗୁଣ ଗୁଣଫଳର ସୂତ୍ର।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "3i + 2j − k ବଳ ଏକ ବସ୍ତୁକୁ (1, 0, 2) ରୁ (4, 3, 1) କୁ ନିଏ। କୃତ କାର୍ଯ୍ୟ:",
+   "options": [
+    "16",
+    "14",
+    "13",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "ବିସ୍ଥାପନ 3i + 3j − k: 9 + 6 + 1 = 16।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "a ଓ b ଏକକ ସଦିଶ ଓ a + 2b, 5a − 4b ସହ ଲମ୍ବ ହେଲେ a ଓ b ମଧ୍ୟସ୍ଥ କୋଣ:",
+   "options": [
+    "60°",
+    "45°",
+    "30°",
+    "90°"
+   ],
+   "correct_index": 0,
+   "explanation": "5 + 6 cos θ − 8 = 0, ତେଣୁ cos θ = 1/2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ସାମାନ୍ତରିକ ଚତୁର୍ଭୁଜର କର୍ଣ୍ଣ 2i + 3j ଓ 4i − j। କ୍ଷେତ୍ରଫଳ (ବର୍ଗ ଏକକ):",
+   "options": [
+    "7",
+    "14",
+    "10",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "½|(2)(−1) − (3)(4)| = 7।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2, 3 ଓ 6 ପରିମାଣର ପରସ୍ପର ଲମ୍ବ ସଦିଶ a, b, c ପାଇଁ |a + b + c|:",
+   "options": [
+    "7",
+    "11",
+    "49",
+    "√11"
+   ],
+   "correct_index": 0,
+   "explanation": "√(4 + 9 + 36) = 7।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଗୋଟିଏ ଶୀର୍ଷରୁ i + j, j + k ଓ k + i ଧାର ଥିବା ଚତୁଃଫଳକର ଆୟତନ:",
+   "options": [
+    "1/3",
+    "2",
+    "1/6",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "ତ୍ରିଗୁଣ ଗୁଣଫଳ 2, ଓ 2/6 = 1/3।",
+   "difficulty": "hard"
+  }
+ ]
+}

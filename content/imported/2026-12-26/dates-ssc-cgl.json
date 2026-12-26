@@ -1,0 +1,42 @@
+{
+ "kind": "calendar",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "checkedOn": "2026-12-26",
+ "events": [
+  {
+   "type": "notification",
+   "date": "2026-05-21",
+   "title": "CGL 2026 notice released",
+   "title_or": "CGL ୨୦୨୬ ବିଜ୍ଞପ୍ତି ପ୍ରକାଶିତ",
+   "sourceUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf"
+  },
+  {
+   "type": "exam",
+   "date": "2026-09-30",
+   "title": "CGL 2026 Tier-I exam begins",
+   "title_or": "CGL ୨୦୨୬ ଟିୟର-୧ ପରୀକ୍ଷା ଆରମ୍ଭ",
+   "sourceUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/cgle_2026_city_live_21092026.pdf"
+  },
+  {
+   "type": "exam",
+   "date": "2026-10-28",
+   "title": "CGL 2026 Tier-I exam ended (30 Sep to 28 Oct)",
+   "title_or": "CGL ୨୦୨୬ ଟିୟର-୧ ପରୀକ୍ଷା ଶେଷ (୩୦ ସେପ୍ଟେମ୍ବରରୁ ୨୮ ଅକ୍ଟୋବର)",
+   "sourceUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_04112026.pdf"
+  },
+  {
+   "type": "result",
+   "date": "2026-11-04",
+   "title": "CGL 2026 Tier-I tentative answer key released",
+   "title_or": "CGL ୨୦୨୬ ଟିୟର-୧ ଅସ୍ଥାୟୀ ଉତ୍ତର ସୂଚୀ ପ୍ରକାଶିତ",
+   "sourceUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_04112026.pdf"
+  },
+  {
+   "type": "lastDate",
+   "date": "2026-11-07",
+   "title": "CGL 2026 Tier-I: last day to challenge the answer key",
+   "title_or": "CGL ୨୦୨୬ ଟିୟର-୧: ଉତ୍ତର ସୂଚୀରେ ଆପତ୍ତି ଜଣାଇବାର ଶେଷ ଦିନ",
+   "sourceUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_04112026.pdf"
+  }
+ ]
+}

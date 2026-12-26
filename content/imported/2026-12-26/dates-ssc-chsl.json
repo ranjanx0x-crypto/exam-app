@@ -1,0 +1,42 @@
+{
+ "kind": "calendar",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "checkedOn": "2026-12-26",
+ "events": [
+  {
+   "type": "notification",
+   "date": "2026-09-07",
+   "title": "CHSL 2026 notice released",
+   "title_or": "CHSL ୨୦୨୬ ବିଜ୍ଞପ୍ତି ପ୍ରକାଶିତ",
+   "sourceUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsle_2026.pdf"
+  },
+  {
+   "type": "lastDate",
+   "date": "2026-10-07",
+   "title": "CHSL 2026: last day to apply",
+   "title_or": "CHSL ୨୦୨୬: ଆବେଦନର ଶେଷ ଦିନ",
+   "sourceUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsle_2026.pdf"
+  },
+  {
+   "type": "admitCard",
+   "date": "2026-11-23",
+   "title": "CHSL 2026 Tier-I: exam city and admit card notice",
+   "title_or": "CHSL ୨୦୨୬ ଟିୟର-୧: ପରୀକ୍ଷା ସହର ଓ ଆଡମିଟ କାର୍ଡ ବିଜ୍ଞପ୍ତି",
+   "sourceUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_23112026.pdf"
+  },
+  {
+   "type": "exam",
+   "date": "2026-12-03",
+   "title": "CHSL 2026 Tier-I exam begins",
+   "title_or": "CHSL ୨୦୨୬ ଟିୟର-୧ ପରୀକ୍ଷା ଆରମ୍ଭ",
+   "sourceUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_23112026.pdf"
+  },
+  {
+   "type": "exam",
+   "date": "2026-12-31",
+   "title": "CHSL 2026 Tier-I: last exam day (3 to 31 Dec)",
+   "title_or": "CHSL ୨୦୨୬ ଟିୟର-୧: ପରୀକ୍ଷାର ଶେଷ ଦିନ (୩ ରୁ ୩୧ ଡିସେମ୍ବର)",
+   "sourceUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_23112026.pdf"
+  }
+ ]
+}

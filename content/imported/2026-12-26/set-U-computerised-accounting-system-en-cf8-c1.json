@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "accountancy",
+ "topicId": "computerised-accounting-system",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "In a computerised accounting system, the ledger balances are updated:",
+   "options": [
+    "Automatically when a voucher is saved",
+    "Only at the year end",
+    "Only after manual posting",
+    "Only after printing"
+   ],
+   "correct_index": 0,
+   "explanation": "The software posts each entry itself.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Account codes such as 1 for assets, 11 for fixed assets and 111 for land are an example of:",
+   "options": [
+    "Hierarchical grouping of accounts",
+    "Data encryption",
+    "Bank reconciliation",
+    "Depreciation"
+   ],
+   "correct_index": 0,
+   "explanation": "Each extra digit marks a sub-group.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Codes such as 'CTC' for Cuttack and 'BBS' for Bhubaneswar are called:",
+   "options": [
+    "Mnemonic codes",
+    "Sequential codes",
+    "Block codes",
+    "Binary codes"
+   ],
+   "correct_index": 0,
+   "explanation": "They use letters that help one remember the name.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Giving the numbers 100–199 to small pumps and 200–299 to large pumps is an example of:",
+   "options": [
+    "Block codes",
+    "Mnemonic codes",
+    "Sequential codes",
+    "Password codes"
+   ],
+   "correct_index": 0,
+   "explanation": "A range of numbers is kept for each group.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Payment of rent in cash is entered through a:",
+   "options": [
+    "Payment voucher",
+    "Receipt voucher",
+    "Contra voucher",
+    "Sales voucher"
+   ],
+   "correct_index": 0,
+   "explanation": "Cash goes out of the business.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Cash deposited into the firm's own bank account is entered through a:",
+   "options": [
+    "Contra voucher",
+    "Payment voucher",
+    "Journal voucher",
+    "Purchase voucher"
+   ],
+   "correct_index": 0,
+   "explanation": "Both the cash and bank accounts are affected.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Depreciation on machinery is normally entered through a:",
+   "options": [
+    "Journal voucher",
+    "Contra voucher",
+    "Receipt voucher",
+    "Payment voucher"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a non-cash adjustment.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ready-to-use accounting software is best suited to:",
+   "options": [
+    "Small firms with simple, low-volume transactions",
+    "Very large firms with unusual needs",
+    "Firms without a computer",
+    "Only government offices"
+   ],
+   "correct_index": 0,
+   "explanation": "It is cheap and easy to learn but hard to change.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Software made from the beginning for one large organisation's own needs is called:",
+   "options": [
+    "Tailor-made software",
+    "Ready-to-use software",
+    "System software",
+    "Antivirus software"
+   ],
+   "correct_index": 0,
+   "explanation": "It costs more but fits the user exactly.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is a limitation of computerised accounting?",
+   "options": [
+    "Data can be lost if the system fails without a backup",
+    "Reports are always late",
+    "It cannot add numbers",
+    "It needs no training"
+   ],
+   "correct_index": 0,
+   "explanation": "Regular backups are therefore needed.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A record in the software of who changed an entry and when is called:",
+   "options": [
+    "Audit trail",
+    "Trial balance",
+    "Cash book",
+    "Pay slip"
+   ],
+   "correct_index": 0,
+   "explanation": "It helps find errors and fraud.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Basic pay is ₹30,000, DA 40% and HRA 10% of basic; PF deduction is 12% of basic plus DA. A payroll sheet shows net pay of:",
+   "options": [
+    "₹39,960",
+    "₹45,000",
+    "₹41,400",
+    "₹40,560"
+   ],
+   "correct_index": 0,
+   "explanation": "45,000 − 5,040",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a spreadsheet, cells B2 to B5 hold 400, 250, 150 and 200. The formula =SUM(B2:B5)*10% gives:",
+   "options": [
+    "100",
+    "1,000",
+    "10",
+    "60"
+   ],
+   "correct_index": 0,
+   "explanation": "10% of 1,000",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which spreadsheet function gives depreciation by the straight line method?",
+   "options": [
+    "SLN",
+    "DB",
+    "PMT",
+    "NPV"
+   ],
+   "correct_index": 0,
+   "explanation": "SLN takes cost, salvage value and life.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "=SLN(110000, 10000, 5) returns:",
+   "options": [
+    "20,000",
+    "22,000",
+    "24,000",
+    "18,000"
+   ],
+   "correct_index": 0,
+   "explanation": "(1,10,000 − 10,000)/5",
+   "difficulty": "hard"
+  }
+ ]
+}

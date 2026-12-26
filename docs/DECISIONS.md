@@ -11,6 +11,7 @@
 | 2026-12-14 | App name: **Pariksha Sathi** | App title and Android label updated. Check Play Store / trademark for conflicts before release. |
 | 2026-12-14 | Premium: **Rs 49/month, Rs 399/year** (Play subscriptions) | Configure base plans in Play Console (M12). |
 | 2026-12-14 | Application ID: decide later | Placeholder `com.examprep.exam_app` until M15; changing it then means a new Firebase Android app + SHA registration. |
+| 2026-12-26 | Application ID: **`in.prepodisha.app`** (permanent) | Set in the app and registered in dev Firebase. Older test APKs (`com.examprep.exam_app`) are a separate app: uninstall them. |
 
 | 2026-12-14 | Content must be generated **automatically**: exams, syllabi and questions by AI | Pipeline `pipeline/` (M10). |
 | 2026-12-14 | AI provider: **Claude API** (`claude-opus-5-5`), owner's own API key | Key stored only as GitHub secret `ANTHROPIC_API_KEY`, entered by the owner. Server-side refusal fallback enabled. |
@@ -20,5 +21,4 @@
 | 2026-12-14 | **Free only**: generate content with Claude Code on the owner's PC (Claude Pro plan), not the paid API | `content/PROMPT.md` + `pipeline/src/local.js` (Firebase CLI login, no keys). Daily scheduled task on the PC; PC must be on; uses Pro usage limits. The paid API workflow stays available but manual-only (no schedule). Supersedes the two "Claude API" / "GitHub Actions" rows above for daily use. |
 
 ## Still open
-- Android application ID (permanent after first Play upload).
 - Play Console account type (personal vs organisation).

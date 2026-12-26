@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.12.20 — 2026-12-26 — Permanent app ID, release signing fix
+- App ID is now `in.prepodisha.app` (owner decision), registered in the dev Firebase project with the DEV key fingerprints.
+- Fixed: release builds were always signed with the DEV key, even with an upload key configured. They now use the upload key when present, and the release workflow fails if the bundle is not signed with it. Not yet run with a real upload key.
+- The new test APK installs next to older ones (different ID); uninstall the old app.
+
 ## 0.12.19 — 2026-12-26 — First sets for seven exams, part 3
 - 138 new sets (69 EN + 69 OR, 2,070 Q live, 0 duplicate drops), same number in each language: CUET 17, OJEE 15, IBPS PO 11, CBSE Class 12 10, CHSE +2 Science 10, NEET 5, JEE Main 1.
 - OJEE, NEET and JEE Main now have a set in every topic. Still without one: CUET 6, CHSE 7, CBSE 12 2, IBPS PO 1 and RRB NTPC 1. Most of these are textbook-based literature topics or current affairs.

@@ -14,7 +14,7 @@ Owner does: sign-ins, OTPs/codes, payments, accepting terms, pasting secrets. Ne
 - Launcher icon: `python app/tool/make_icon.py <res dir> <preview dir>` (no deps).
 - Firebase: project `exam-app-dev-7c0de`, Firestore asia-south1, Google sign-in, admin site https://exam-app-dev-7c0de.web.app
 - Owner uid 8hhYBO03u7ZJEGhzflkkK9ZoJDZ2 has admin claim. Plan: Spark (Blaze later).
-- App ID `com.examprep.exam_app` is provisional (decide before Play upload).
+- App ID is `in.prepodisha.app` (permanent, owner decision 2026-12-26). The Kotlin namespace stays `com.examprep.exam_app`.
 
 ## Commands (PowerShell)
 - Flutter: `$env:Path="C:\Users\Sasmi\dev\flutter\bin;C:\Program Files\Git\cmd;$env:Path"`; format with

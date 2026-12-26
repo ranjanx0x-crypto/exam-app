@@ -49,6 +49,13 @@ jobs:
           ARGS="$ARGS --dart-define=ADMOB_BANNER_ID=${{ secrets.ADMOB_BANNER_ID || 'ca-app-pub-2017644860240554/8192464440' }}"
           flutter build appbundle $ARGS
           rm -f "$RUNNER_TEMP/upload.jks"
+      - name: Check the bundle is signed with the upload key
+        run: |
+          CERT=$(keytool -printcert -jarfile build/app/outputs/bundle/release/app-release.aab)
+          echo "$CERT" | grep -E "Owner|SHA1|SHA256"
+          if ! echo "$CERT" | grep -q "Owner:" || echo "$CERT" | grep -q "Android Debug"; then
+            echo "::error::Bundle is not signed with the upload key"; exit 1
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: PrepOdisha-release-aab

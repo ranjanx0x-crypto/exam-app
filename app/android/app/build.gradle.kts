@@ -19,6 +19,7 @@ plugins {
 }
 
 android {
+    // Code package only, never shown to users ("in" is a reserved word in Kotlin).
     namespace = "com.examprep.exam_app"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
@@ -29,8 +30,8 @@ android {
     }
 
     defaultConfig {
-        // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "com.examprep.exam_app"
+        // Permanent Play Store ID (owner decision 2026-12-26). Never change it.
+        applicationId = "in.prepodisha.app"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
@@ -58,12 +59,21 @@ android {
             keyAlias = "androiddebugkey"
             keyPassword = "android"
         }
+        // Play upload key, only when one is configured (see top of file).
+        if (uploadStore != null) {
+            create("upload") {
+                storeFile = file(uploadStore)
+                storePassword = signing("storePassword", "UPLOAD_STORE_PASSWORD")
+                keyAlias = signing("keyAlias", "UPLOAD_KEY_ALIAS") ?: "upload"
+                keyPassword = signing("keyPassword", "UPLOAD_KEY_PASSWORD")
+            }
+        }
     }
 
     buildTypes {
         release {
-            // Real upload key is added in milestone 15 (from key.properties / CI secrets).
-            signingConfig = signingConfigs.getByName("debug")
+            // Upload key when configured, else the DEV key (test APKs only).
+            signingConfig = signingConfigs.getByName(if (uploadStore != null) "upload" else "debug")
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
     }

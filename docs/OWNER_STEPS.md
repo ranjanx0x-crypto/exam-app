@@ -5,7 +5,7 @@ Everything else is built and tested. Do these when you are ready; tell Claude wh
 ## A. Play Console (one-time USD 25) — needed for release, subscriptions and ads
 ⏳ Blocked: Play sign-up first asks you to turn on **2-step verification** on the Google account (myaccount.google.com → Security).
 1. https://play.google.com/console → sign up (personal or organisation account; organisation needs a D-U-N-S number). Pay USD 25. Verify identity (takes 1–3 days).
-2. Decide the **application ID** for ever (suggestion: `in.prepodisha.app`). Tell Claude; it updates the app, Firebase and the signing setup.
+2. ✅ **Application ID** decided 2026-12-26: `in.prepodisha.app` (set in the app and dev Firebase).
 3. Create app → name "PrepOdisha", default language English (India), App, Free.
 4. Tell Claude when done: it gives you the upload bundle (`.aab`) and the listing text (`docs/store/`).
 
@@ -33,5 +33,5 @@ See `docs/RELEASE.md` sections 1–3 (upload key: one PowerShell command; you ty
 
 ## E. Restrict Firebase API keys (free, 5 minutes)
 Google Cloud console → project exam-app-dev-7c0de → APIs & Services → Credentials → each "API key":
-Android key → Application restrictions: Android apps → package `com.examprep.exam_app` + SHA-1 of the signing key.
+Android key → Application restrictions: Android apps → package `in.prepodisha.app` + SHA-1 of the signing key.
 Browser key → Websites → `exam-app-dev-7c0de.web.app/*`.

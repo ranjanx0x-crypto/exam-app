@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "accountancy",
+ "topicId": "accounting-ratios",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Current ratio is",
+   "options": [
+    "quick assets ÷ current liabilities",
+    "total debt ÷ equity",
+    "current assets ÷ current liabilities",
+    "net profit ÷ sales"
+   ],
+   "correct_index": 2,
+   "explanation": "It measures the firm's ability to pay its short-term obligations.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Current assets are ₹6,00,000, inventory ₹1,50,000 and current liabilities ₹3,00,000. The quick ratio is",
+   "options": [
+    "1.5 : 1",
+    "2 : 1",
+    "0.5 : 1",
+    "2.5 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "Quick assets = 6,00,000 - 1,50,000 = 4,50,000, and 4,50,000/3,00,000 = 1.5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Current ratio is 2 : 1. Paying a trade creditor in cash will",
+   "options": [
+    "decrease the ratio",
+    "leave it unchanged",
+    "make it zero",
+    "increase the ratio"
+   ],
+   "correct_index": 3,
+   "explanation": "Equal cuts in both sides raise a ratio above 1; for example 200/100 becomes 150/50 = 3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Debt-equity ratio is a type of",
+   "options": [
+    "liquidity ratio",
+    "solvency ratio",
+    "profitability ratio",
+    "activity ratio"
+   ],
+   "correct_index": 1,
+   "explanation": "It shows the long-term financial strength of the business.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Revenue from operations is ₹10,00,000 and gross profit is 25% of it. Average inventory is ₹1,50,000. Inventory turnover ratio is",
+   "options": [
+    "6.67 times",
+    "5 times",
+    "4 times",
+    "1.67 times"
+   ],
+   "correct_index": 1,
+   "explanation": "Cost of revenue = 7,50,000, and 7,50,000/1,50,000 = 5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Long-term debt is ₹4,00,000, share capital ₹5,00,000 and reserves ₹3,00,000. Debt-equity ratio is",
+   "options": [
+    "0.8 : 1",
+    "2 : 1",
+    "1.33 : 1",
+    "0.5 : 1"
+   ],
+   "correct_index": 3,
+   "explanation": "Equity = 5,00,000 + 3,00,000 = 8,00,000, and 4,00,000/8,00,000 = 0.5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which item is left out while finding quick assets?",
+   "options": [
+    "Inventory",
+    "Cash",
+    "Trade receivables",
+    "Bank balance"
+   ],
+   "correct_index": 0,
+   "explanation": "Inventory and prepaid expenses cannot be turned into cash quickly, so they are excluded.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Net profit after interest and tax is ₹1,20,000, tax ₹40,000 and interest on long-term debt ₹40,000. The interest coverage ratio is",
+   "options": [
+    "4 times",
+    "3 times",
+    "5 times",
+    "1 time"
+   ],
+   "correct_index": 2,
+   "explanation": "Profit before interest and tax = 1,20,000 + 40,000 + 40,000 = 2,00,000, and 2,00,000/40,000 = 5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Cost of revenue is ₹6,00,000, operating expenses ₹1,00,000 and revenue ₹10,00,000. The operating ratio is",
+   "options": [
+    "60%",
+    "30%",
+    "10%",
+    "70%"
+   ],
+   "correct_index": 3,
+   "explanation": "(6,00,000 + 1,00,000)/10,00,000 × 100 = 70%; the operating profit ratio is then 30%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Current ratio is 2.5, quick ratio is 1.5 and current liabilities are ₹80,000. Inventory (no prepaid expenses) is",
+   "options": [
+    "₹1,20,000",
+    "₹80,000",
+    "₹2,00,000",
+    "₹40,000"
+   ],
+   "correct_index": 1,
+   "explanation": "Current assets = 2,00,000 and quick assets = 1,20,000, so inventory = 80,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A generally accepted ideal for the current ratio is",
+   "options": [
+    "1 : 2",
+    "5 : 1",
+    "2 : 1",
+    "0.5 : 1"
+   ],
+   "correct_index": 2,
+   "explanation": "The ideal for the quick ratio is taken as 1 : 1.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A high trade receivables turnover ratio shows",
+   "options": [
+    "quick collection from customers",
+    "slow collection from customers",
+    "large unsold stock",
+    "heavy long-term debt"
+   ],
+   "correct_index": 0,
+   "explanation": "Collections are made more times in the year, so the average collection period is short.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Credit revenue is ₹12,00,000 and trade receivables turnover is 8 times. If closing receivables are ₹40,000 more than opening, closing receivables are",
+   "options": [
+    "₹1,50,000",
+    "₹1,70,000",
+    "₹1,30,000",
+    "₹1,90,000"
+   ],
+   "correct_index": 1,
+   "explanation": "Average = 12,00,000/8 = 1,50,000, so opening is 1,30,000 and closing 1,70,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Return on investment relates profit before interest and tax to",
+   "options": [
+    "total sales",
+    "current assets",
+    "capital employed",
+    "gross profit"
+   ],
+   "correct_index": 2,
+   "explanation": "ROI = (profit before interest and tax ÷ capital employed) × 100.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Opening inventory is ₹90,000, closing ₹1,10,000 and turnover 6 times. If gross profit is 20% of revenue, revenue is",
+   "options": [
+    "₹7,50,000",
+    "₹6,00,000",
+    "₹7,20,000",
+    "₹5,00,000"
+   ],
+   "correct_index": 0,
+   "explanation": "Average inventory = 1,00,000, cost = 6,00,000 = 80% of revenue, so revenue = 7,50,000.",
+   "difficulty": "hard"
+  }
+ ]
+}

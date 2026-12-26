@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.12.28 — 2026-12-26 — Scheduled fill, part 2: 64 more sets
+- Per language, English and Odia: JEE 9, NEET 9, OJEE 14. JEE, NEET and OJEE now have at least two sets in every topic; motion, laws of motion, thermodynamics and atomic structure have three in JEE and NEET.
+- Checked like part 1: calculations by script, the rest by reasoning. No online look-ups, no second reading.
+- Still missing to 3 sets per topic and language: OJEE 96, JEE 98, NEET 88, CBSE Class 10 90.
+
 ## 0.12.27 — 2026-12-26 — SSC, railway and bank exams: 180 more sets
 - English and Odia: IBPS PO 70 sets, SSC CGL 46, RRB NTPC 34, CHSL 30. CGL statistics and all NTPC topics except current affairs now have at least 2 sets.
 - IBPS PO reasoning and data interpretation sets were made and solved by script (each puzzle has exactly one solution). Maths and English sets are shared between exams where the topic matches.

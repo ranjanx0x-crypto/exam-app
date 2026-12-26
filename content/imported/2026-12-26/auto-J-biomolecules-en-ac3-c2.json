@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "organic-chemistry",
+ "topicId": "biomolecules",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which of these is a monosaccharide?",
+   "options": [
+    "Fructose",
+    "Maltose",
+    "Lactose",
+    "Glycogen"
+   ],
+   "correct_index": 0,
+   "explanation": "Fructose cannot be hydrolysed further; maltose and lactose are disaccharides.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Animals store carbohydrate in the liver and muscles as:",
+   "options": [
+    "glycogen",
+    "starch",
+    "cellulose",
+    "sucrose"
+   ],
+   "correct_index": 0,
+   "explanation": "Glycogen is a highly branched polymer of α-glucose, often called animal starch.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Glucose is oxidised by nitric acid to:",
+   "options": [
+    "saccharic acid",
+    "gluconic acid",
+    "lactic acid",
+    "n-hexane"
+   ],
+   "correct_index": 0,
+   "explanation": "HNO₃ oxidises both the –CHO and the –CH₂OH ends to –COOH.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which amino acid is basic?",
+   "options": [
+    "Lysine",
+    "Glutamic acid",
+    "Alanine",
+    "Glycine"
+   ],
+   "correct_index": 0,
+   "explanation": "Lysine has an extra –NH₂ group; glutamic acid has an extra –COOH group.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many different tripeptides can be made using glycine, alanine and valine, each once?",
+   "options": [
+    "6",
+    "3",
+    "9",
+    "27"
+   ],
+   "correct_index": 0,
+   "explanation": "The order matters: 3! = 6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Vitamins A, D, E and K are grouped together because they:",
+   "options": [
+    "are soluble in fat",
+    "are soluble in water",
+    "contain cobalt",
+    "are proteins"
+   ],
+   "correct_index": 0,
+   "explanation": "They are stored in the liver and fatty tissue.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Lack of vitamin D in children causes:",
+   "options": [
+    "rickets",
+    "beriberi",
+    "scurvy",
+    "night blindness"
+   ],
+   "correct_index": 0,
+   "explanation": "Vitamin D helps to take up calcium for bones.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The bond that joins nucleotides in a strand of DNA is a:",
+   "options": [
+    "phosphodiester bond",
+    "peptide bond",
+    "hydrogen bond",
+    "glycosidic bond only"
+   ],
+   "correct_index": 0,
+   "explanation": "It links the 3′ and 5′ carbons of neighbouring sugars; hydrogen bonds hold the two strands.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The sequence of one DNA strand is 5′-ATGCCA-3′. The complementary strand read 5′ → 3′ is:",
+   "options": [
+    "TGGCAT",
+    "TACGGT",
+    "ATGCCA",
+    "ACCGTA"
+   ],
+   "correct_index": 0,
+   "explanation": "The partner is 3′-TACGGT-5′, which reads TGGCAT from its 5′ end.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Boiling an egg makes the white solid because the protein is:",
+   "options": [
+    "denatured and coagulated",
+    "hydrolysed to amino acids",
+    "changed into starch",
+    "dissolved in fat"
+   ],
+   "correct_index": 0,
+   "explanation": "Heat breaks the weak bonds of the folded shape, but the peptide chain stays.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the Haworth structure of glucose, the ring is called pyranose because it has:",
+   "options": [
+    "five carbons and one oxygen",
+    "four carbons and one oxygen",
+    "six carbon atoms only",
+    "five carbons and one nitrogen"
+   ],
+   "correct_index": 0,
+   "explanation": "It resembles pyran; the five-membered ring of fructose is a furanose.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Keratin of hair and myosin of muscle are examples of:",
+   "options": [
+    "fibrous proteins",
+    "globular proteins",
+    "polysaccharides",
+    "nucleic acids"
+   ],
+   "correct_index": 0,
+   "explanation": "Their chains lie side by side as fibres and do not dissolve in water.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Glucose pentaacetate does not react with hydroxylamine. This shows that glucose:",
+   "options": [
+    "has a cyclic structure without a free –CHO group",
+    "has no –OH groups",
+    "is a ketose",
+    "has five carbon atoms"
+   ],
+   "correct_index": 0,
+   "explanation": "A free aldehyde would have formed an oxime.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A double-stranded DNA sample has 1,000 base pairs with 300 adenine bases. The number of hydrogen bonds is:",
+   "options": [
+    "2,700",
+    "2,500",
+    "3,000",
+    "2,300"
+   ],
+   "correct_index": 0,
+   "explanation": "300 A–T pairs × 2 + 700 G–C pairs × 3 = 2,700.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which hormone lowers the level of glucose in blood?",
+   "options": [
+    "Insulin",
+    "Glucagon",
+    "Adrenaline",
+    "Thyroxine"
+   ],
+   "correct_index": 0,
+   "explanation": "Insulin moves glucose into cells; glucagon raises blood glucose.",
+   "difficulty": "medium"
+  }
+ ]
+}

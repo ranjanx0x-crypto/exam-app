@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "organic-chemistry",
+ "topicId": "organic-compounds-containing-nitrogen",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The general formula of a primary amine is:",
+   "options": [
+    "RNH₂",
+    "R₂NH",
+    "R₃N",
+    "R₄N⁺"
+   ],
+   "correct_index": 0,
+   "explanation": "One hydrogen of ammonia is replaced by an alkyl or aryl group.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Aniline turns brown on standing in air because it is:",
+   "options": [
+    "oxidised",
+    "hydrolysed",
+    "polymerised by water",
+    "changed into nitrobenzene"
+   ],
+   "correct_index": 0,
+   "explanation": "The electron-rich ring is oxidised slowly by air and light.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which amine gives the carbylamine test?",
+   "options": [
+    "C₂H₅NH₂",
+    "(C₂H₅)₂NH",
+    "(C₂H₅)₃N",
+    "C₆H₅NHCH₃"
+   ],
+   "correct_index": 0,
+   "explanation": "Only primary amines, aliphatic or aromatic, give foul-smelling isocyanides with CHCl₃ and KOH.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Among 4-nitroaniline, aniline and 4-methoxyaniline, the order of basic strength is:",
+   "options": [
+    "4-methoxyaniline > aniline > 4-nitroaniline",
+    "4-nitroaniline > aniline > 4-methoxyaniline",
+    "aniline > 4-methoxyaniline > 4-nitroaniline",
+    "aniline > 4-nitroaniline > 4-methoxyaniline"
+   ],
+   "correct_index": 0,
+   "explanation": "–OCH₃ gives electrons to the ring and nitrogen; –NO₂ takes them away.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Propan-1-amine boils higher than its isomer trimethylamine because:",
+   "options": [
+    "it has N–H bonds and forms hydrogen bonds",
+    "it has a larger molar mass",
+    "it is ionic",
+    "it is aromatic"
+   ],
+   "correct_index": 0,
+   "explanation": "Tertiary amines have no hydrogen on nitrogen.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Aniline is treated with excess conc. H₂SO₄ and heated to 453–473 K. The main product is:",
+   "options": [
+    "4-aminobenzenesulphonic acid",
+    "benzenesulphonic acid",
+    "3-aminobenzenesulphonic acid",
+    "2,4,6-trisulphoaniline"
+   ],
+   "correct_index": 0,
+   "explanation": "This is sulphanilic acid, which exists as a zwitterion.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Ethanamine reacts with nitrous acid at room temperature to give mainly:",
+   "options": [
+    "ethanol and nitrogen",
+    "a stable diazonium salt",
+    "nitroethane",
+    "N-nitrosoethanamide"
+   ],
+   "correct_index": 0,
+   "explanation": "The aliphatic diazonium salt breaks up at once; the N₂ measured is used to estimate amino acids.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Benzenediazonium fluoroborate on heating gives:",
+   "options": [
+    "fluorobenzene",
+    "phenol",
+    "benzene",
+    "biphenyl"
+   ],
+   "correct_index": 0,
+   "explanation": "This is the Balz–Schiemann reaction: ArN₂⁺BF₄⁻ → ArF + BF₃ + N₂.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An organic compound A (C₂H₅NO) with Br₂ and KOH gives B, which with CHCl₃ and KOH gives a foul smell. B is:",
+   "options": [
+    "CH₃NH₂",
+    "C₂H₅NH₂",
+    "CH₃CONH₂",
+    "(CH₃)₂NH"
+   ],
+   "correct_index": 0,
+   "explanation": "A is ethanamide; the Hofmann reaction removes one carbon to give the primary amine CH₃NH₂.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Methylamine in water turns red litmus blue because it:",
+   "options": [
+    "takes H⁺ from water and leaves OH⁻",
+    "gives H⁺ to water",
+    "oxidises litmus",
+    "dissolves without any reaction"
+   ],
+   "correct_index": 0,
+   "explanation": "CH₃NH₂ + H₂O ⇌ CH₃NH₃⁺ + OH⁻.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "N,N-Dimethylaniline and methylamine can be told apart by:",
+   "options": [
+    "the carbylamine test",
+    "red litmus alone",
+    "Tollens' reagent",
+    "sodium hydrogencarbonate"
+   ],
+   "correct_index": 0,
+   "explanation": "Methylamine is primary and gives a foul isocyanide; the tertiary amine does not.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Repeated reaction of ammonia with excess methyl iodide finally gives:",
+   "options": [
+    "tetramethylammonium iodide",
+    "methylamine only",
+    "dimethylamine only",
+    "nitromethane"
+   ],
+   "correct_index": 0,
+   "explanation": "Each N–H is replaced in turn, ending with a quaternary ammonium salt.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Aniline → (acetic anhydride) A → (conc. HNO₃ + H₂SO₄, 288 K) B → (H⁺/H₂O) C. The main product C is:",
+   "options": [
+    "4-nitroaniline",
+    "3-nitroaniline",
+    "2,4,6-trinitroaniline",
+    "4-nitroacetanilide"
+   ],
+   "correct_index": 0,
+   "explanation": "Acetylation protects –NH₂, nitration goes to para, and hydrolysis frees the amine.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The –NH₂ group in aniline is, for electrophilic substitution,:",
+   "options": [
+    "activating and ortho–para directing",
+    "deactivating and meta directing",
+    "activating and meta directing",
+    "without any effect"
+   ],
+   "correct_index": 0,
+   "explanation": "Its lone pair raises electron density at the ortho and para positions.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which reagent converts benzamide into benzylamine (benzenemethanamine)?",
+   "options": [
+    "LiAlH₄, then water",
+    "Br₂ and KOH",
+    "NaNO₂ and HCl",
+    "CHCl₃ and KOH"
+   ],
+   "correct_index": 0,
+   "explanation": "Reduction keeps the carbon; Br₂/KOH would give aniline, with one carbon less.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-12-examination",
+ "subjectId": "chemistry",
+ "topicId": "aldehydes-ketones-and-carboxylic-acids",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The functional group of a ketone is:",
+   "options": [
+    ">C=O between two carbon atoms",
+    "–CHO",
+    "–COOH",
+    "–OH"
+   ],
+   "correct_index": 0,
+   "explanation": "In a ketone the carbonyl carbon is joined to two alkyl or aryl groups.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Formalin, used to preserve biological specimens, is a solution of:",
+   "options": [
+    "methanal",
+    "ethanal",
+    "propanone",
+    "methanoic acid"
+   ],
+   "correct_index": 0,
+   "explanation": "It is about 40% formaldehyde in water.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Wolff–Kishner reduction uses:",
+   "options": [
+    "hydrazine, then KOH in ethylene glycol with heat",
+    "zinc amalgam and HCl",
+    "H₂ over Pd–BaSO₄",
+    "NaBH₄ in methanol"
+   ],
+   "correct_index": 0,
+   "explanation": "It changes C=O to CH₂ under basic conditions; Clemmensen does so in acid.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which compound will NOT react with sodium hydrogensulphite solution easily?",
+   "options": [
+    "Benzophenone",
+    "Ethanal",
+    "Propanone",
+    "Methanal"
+   ],
+   "correct_index": 0,
+   "explanation": "Two bulky phenyl groups hinder attack on the carbonyl carbon and reduce its positive charge.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Ethanal reacts with HCN to give a compound which on acid hydrolysis forms:",
+   "options": [
+    "2-hydroxypropanoic acid (lactic acid)",
+    "propanoic acid",
+    "ethanoic acid",
+    "2-aminopropanoic acid"
+   ],
+   "correct_index": 0,
+   "explanation": "The cyanohydrin CH₃CH(OH)CN is hydrolysed to CH₃CH(OH)COOH.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Compound C₅H₁₀O forms a 2,4-DNP derivative, does not reduce Tollens' reagent, gives no iodoform test. It is:",
+   "options": [
+    "pentan-3-one",
+    "pentan-2-one",
+    "pentanal",
+    "3-methylbutan-2-one"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a ketone without a CH₃CO– group.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The boiling points of aldehydes are lower than those of alcohols of similar mass because aldehydes:",
+   "options": [
+    "have no hydrogen bonds between their molecules",
+    "are ionic",
+    "are non-polar",
+    "exist as dimers"
+   ],
+   "correct_index": 0,
+   "explanation": "They have only dipole–dipole forces, with no H on oxygen.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which acid is present in vinegar?",
+   "options": [
+    "Ethanoic acid",
+    "Methanoic acid",
+    "Oxalic acid",
+    "Benzoic acid"
+   ],
+   "correct_index": 0,
+   "explanation": "Vinegar is a 6–8% solution of ethanoic acid; methanoic acid is found in ant stings.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Methanoic acid, unlike ethanoic acid, reduces Tollens' reagent because it:",
+   "options": [
+    "has a hydrogen on the carbonyl carbon, like an aldehyde",
+    "is a weaker acid",
+    "has an α-hydrogen atom",
+    "forms a dimer"
+   ],
+   "correct_index": 0,
+   "explanation": "HCOOH contains an H–C=O unit and is oxidised to CO₂.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Toluene is changed directly into benzaldehyde by chromyl chloride in CS₂ followed by water. This is the:",
+   "options": [
+    "Etard reaction",
+    "Gattermann–Koch reaction",
+    "Stephen reaction",
+    "Kolbe reaction"
+   ],
+   "correct_index": 0,
+   "explanation": "CrO₂Cl₂ forms a brown complex which water breaks to give benzaldehyde.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Benzene with CO and HCl in the presence of anhydrous AlCl₃ gives:",
+   "options": [
+    "benzaldehyde",
+    "benzoic acid",
+    "acetophenone",
+    "chlorobenzene"
+   ],
+   "correct_index": 0,
+   "explanation": "This is the Gattermann–Koch reaction, which adds a –CHO group.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which order of acid strength is correct?",
+   "options": [
+    "CF₃COOH > CCl₃COOH > CHCl₂COOH > CH₂ClCOOH",
+    "CH₂ClCOOH > CHCl₂COOH > CCl₃COOH > CF₃COOH",
+    "CCl₃COOH > CF₃COOH > CH₂ClCOOH > CHCl₂COOH",
+    "CHCl₂COOH > CF₃COOH > CCl₃COOH > CH₂ClCOOH"
+   ],
+   "correct_index": 0,
+   "explanation": "More halogen atoms, and more electronegative ones, stabilise the carboxylate ion better.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The gas given off when ethanoic acid reacts with magnesium is:",
+   "options": [
+    "hydrogen",
+    "oxygen",
+    "carbon dioxide",
+    "methane"
+   ],
+   "correct_index": 0,
+   "explanation": "Acids give hydrogen with active metals; CO₂ comes with carbonates.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The aldol condensation of propanone in the presence of Ba(OH)₂, followed by heating, gives:",
+   "options": [
+    "4-methylpent-3-en-2-one",
+    "but-2-enal",
+    "3-phenylprop-2-enal",
+    "hexane-2,5-dione"
+   ],
+   "correct_index": 0,
+   "explanation": "The ketol 4-hydroxy-4-methylpentan-2-one loses water to give mesityl oxide.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Benzoic acid undergoes nitration mainly at the:",
+   "options": [
+    "meta position",
+    "ortho position",
+    "para position",
+    "side chain"
+   ],
+   "correct_index": 0,
+   "explanation": "–COOH withdraws electrons and directs to the meta position.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "organic-chemistry",
+ "topicId": "organic-compounds-containing-oxygen",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The acid strength of alcohols follows the order:",
+   "options": [
+    "primary > secondary > tertiary",
+    "tertiary > secondary > primary",
+    "secondary > primary > tertiary",
+    "all are equal"
+   ],
+   "correct_index": 0,
+   "explanation": "Alkyl groups push electrons to oxygen and make loss of H⁺ harder.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Phenol reacts with dilute HNO₃ at low temperature to give:",
+   "options": [
+    "a mixture of o- and p-nitrophenol",
+    "only m-nitrophenol",
+    "only picric acid",
+    "nitrobenzene"
+   ],
+   "correct_index": 0,
+   "explanation": "The –OH group directs to ortho and para; concentrated acid is needed for picric acid.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Propene with water in the presence of dilute acid gives mainly:",
+   "options": [
+    "propan-2-ol",
+    "propan-1-ol",
+    "propanal",
+    "propane-1,2-diol"
+   ],
+   "correct_index": 0,
+   "explanation": "Addition follows Markovnikov's rule through the secondary carbocation.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Compound A (C₄H₁₀O) gives no gas with sodium and with excess HI on heating gives only iodoethane. A is:",
+   "options": [
+    "ethoxyethane",
+    "1-methoxypropane",
+    "butan-1-ol",
+    "2-methylpropan-2-ol"
+   ],
+   "correct_index": 0,
+   "explanation": "No reaction with Na means an ether, and only C₂H₅I means both groups are ethyl.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In the reaction of phenol with chloroform and aqueous NaOH, the species that attacks the ring is:",
+   "options": [
+    "dichlorocarbene, :CCl₂",
+    "the CHCl₂⁺ ion",
+    "the CCl₃• radical",
+    "the Cl⁺ ion"
+   ],
+   "correct_index": 0,
+   "explanation": "OH⁻ removes H⁺ from CHCl₃, and loss of Cl⁻ gives the electrophile :CCl₂.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Acid-catalysed dehydration of 3,3-dimethylbutan-2-ol gives mainly 2,3-dimethylbut-2-ene because:",
+   "options": [
+    "a methyl shift gives a more stable tertiary carbocation",
+    "the alcohol is primary",
+    "the reaction goes through a free radical",
+    "water adds back to the alkene"
+   ],
+   "correct_index": 0,
+   "explanation": "The secondary cation rearranges by a 1,2-methyl shift before losing H⁺.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The Wolff–Kishner reduction uses:",
+   "options": [
+    "hydrazine, then KOH in ethylene glycol with heat",
+    "zinc amalgam and HCl",
+    "H₂ over Pd–BaSO₄",
+    "NaBH₄ in methanol"
+   ],
+   "correct_index": 0,
+   "explanation": "It changes C=O to CH₂ under basic conditions; Clemmensen does so in acid.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which compound will NOT react with sodium hydrogensulphite solution easily?",
+   "options": [
+    "Benzophenone",
+    "Ethanal",
+    "Propanone",
+    "Methanal"
+   ],
+   "correct_index": 0,
+   "explanation": "Two bulky phenyl groups hinder attack on the carbonyl carbon and reduce its positive charge.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Ethanal reacts with HCN to give a compound which on acid hydrolysis forms:",
+   "options": [
+    "2-hydroxypropanoic acid (lactic acid)",
+    "propanoic acid",
+    "ethanoic acid",
+    "2-aminopropanoic acid"
+   ],
+   "correct_index": 0,
+   "explanation": "The cyanohydrin CH₃CH(OH)CN is hydrolysed to CH₃CH(OH)COOH.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Compound C₅H₁₀O forms a 2,4-DNP derivative, does not reduce Tollens' reagent, gives no iodoform test. It is:",
+   "options": [
+    "pentan-3-one",
+    "pentan-2-one",
+    "pentanal",
+    "3-methylbutan-2-one"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a ketone without a CH₃CO– group.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Methanoic acid, unlike ethanoic acid, reduces Tollens' reagent because it:",
+   "options": [
+    "has a hydrogen on the carbonyl carbon, like an aldehyde",
+    "is a weaker acid",
+    "has an α-hydrogen atom",
+    "forms a dimer"
+   ],
+   "correct_index": 0,
+   "explanation": "HCOOH contains an H–C=O unit and is oxidised to CO₂.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Toluene is changed directly into benzaldehyde by chromyl chloride in CS₂ followed by water. This is the:",
+   "options": [
+    "Etard reaction",
+    "Gattermann–Koch reaction",
+    "Stephen reaction",
+    "Kolbe reaction"
+   ],
+   "correct_index": 0,
+   "explanation": "CrO₂Cl₂ forms a brown complex which water breaks to give benzaldehyde.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Benzene with CO and HCl in the presence of anhydrous AlCl₃ gives:",
+   "options": [
+    "benzaldehyde",
+    "benzoic acid",
+    "acetophenone",
+    "chlorobenzene"
+   ],
+   "correct_index": 0,
+   "explanation": "This is the Gattermann–Koch reaction, which adds a –CHO group.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which order of acid strength is correct?",
+   "options": [
+    "CF₃COOH > CCl₃COOH > CHCl₂COOH > CH₂ClCOOH",
+    "CH₂ClCOOH > CHCl₂COOH > CCl₃COOH > CF₃COOH",
+    "CCl₃COOH > CF₃COOH > CH₂ClCOOH > CHCl₂COOH",
+    "CHCl₂COOH > CF₃COOH > CCl₃COOH > CH₂ClCOOH"
+   ],
+   "correct_index": 0,
+   "explanation": "More halogen atoms, and more electronegative ones, stabilise the carboxylate ion better.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The aldol condensation of propanone in the presence of Ba(OH)₂, followed by heating, gives:",
+   "options": [
+    "4-methylpent-3-en-2-one",
+    "but-2-enal",
+    "3-phenylprop-2-enal",
+    "hexane-2,5-dione"
+   ],
+   "correct_index": 0,
+   "explanation": "The ketol 4-hydroxy-4-methylpentan-2-one loses water to give mesityl oxide.",
+   "difficulty": "hard"
+  }
+ ]
+}

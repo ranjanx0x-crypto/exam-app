@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "chemistry",
+ "topicId": "alcohols-phenols-and-ethers",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Glycerol is a:",
+   "options": [
+    "trihydric alcohol",
+    "monohydric alcohol",
+    "dihydric phenol",
+    "cyclic ether"
+   ],
+   "correct_index": 0,
+   "explanation": "It is propane-1,2,3-triol, with three –OH groups.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The acid strength of alcohols follows the order:",
+   "options": [
+    "primary > secondary > tertiary",
+    "tertiary > secondary > primary",
+    "secondary > primary > tertiary",
+    "all are equal"
+   ],
+   "correct_index": 0,
+   "explanation": "Alkyl groups push electrons to oxygen and make loss of H⁺ harder.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Phenol reacts with dilute HNO₃ at low temperature to give:",
+   "options": [
+    "a mixture of o- and p-nitrophenol",
+    "only m-nitrophenol",
+    "only picric acid",
+    "nitrobenzene"
+   ],
+   "correct_index": 0,
+   "explanation": "The –OH group directs to ortho and para; concentrated acid is needed for picric acid.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which test tells phenol from ethanol?",
+   "options": [
+    "Neutral FeCl₃ gives a violet colour with phenol",
+    "Sodium gives hydrogen only with phenol",
+    "Both turn blue litmus deep red",
+    "Ethanol decolourises bromine water at once"
+   ],
+   "correct_index": 0,
+   "explanation": "Phenols form coloured complexes with Fe³⁺; both react with sodium.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Propene with water in the presence of dilute acid gives mainly:",
+   "options": [
+    "propan-2-ol",
+    "propan-1-ol",
+    "propanal",
+    "propane-1,2-diol"
+   ],
+   "correct_index": 0,
+   "explanation": "Addition follows Markovnikov's rule through the secondary carbocation.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Compound A (C₄H₁₀O) gives no gas with sodium and with excess HI on heating gives only iodoethane. A is:",
+   "options": [
+    "ethoxyethane",
+    "1-methoxypropane",
+    "butan-1-ol",
+    "2-methylpropan-2-ol"
+   ],
+   "correct_index": 0,
+   "explanation": "No reaction with Na means an ether, and only C₂H₅I means both groups are ethyl.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Denatured alcohol is ethanol made unfit for drinking by adding:",
+   "options": [
+    "copper sulphate and pyridine",
+    "sugar and salt",
+    "sodium and water",
+    "chlorine and lime"
+   ],
+   "correct_index": 0,
+   "explanation": "Copper sulphate gives colour and pyridine a foul smell.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In the reaction of phenol with chloroform and aqueous NaOH, the species that attacks the ring is:",
+   "options": [
+    "dichlorocarbene, :CCl₂",
+    "the CHCl₂⁺ ion",
+    "the CCl₃• radical",
+    "the Cl⁺ ion"
+   ],
+   "correct_index": 0,
+   "explanation": "OH⁻ removes H⁺ from CHCl₃, and loss of Cl⁻ gives the electrophile :CCl₂.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which compound is formed when phenol reacts with acetyl chloride in the presence of pyridine?",
+   "options": [
+    "phenyl ethanoate",
+    "benzoic acid",
+    "anisole",
+    "chlorobenzene"
+   ],
+   "correct_index": 0,
+   "explanation": "The –OH is acetylated to an ester, and pyridine removes HCl.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The C–O–H bond angle in methanol (about 108.9°) is a little less than 109.5° because of:",
+   "options": [
+    "repulsion between the lone pairs on oxygen",
+    "hydrogen bonding in the vapour",
+    "sp² hybridisation of oxygen",
+    "the large size of the methyl group"
+   ],
+   "correct_index": 0,
+   "explanation": "Lone pair–lone pair repulsion presses the bonds slightly together.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Ethanol for industry is made from molasses by:",
+   "options": [
+    "fermentation by yeast",
+    "cracking at high temperature",
+    "electrolysis",
+    "reduction with LiAlH₄"
+   ],
+   "correct_index": 0,
+   "explanation": "Invertase splits sucrose, and zymase turns glucose and fructose into ethanol and CO₂.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is the correct IUPAC name of C₆H₅–O–C₂H₅?",
+   "options": [
+    "ethoxybenzene",
+    "phenoxymethane",
+    "ethylphenol",
+    "phenylethanol"
+   ],
+   "correct_index": 0,
+   "explanation": "The smaller group with oxygen is the alkoxy part, and the ring is the parent.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Acid-catalysed dehydration of 3,3-dimethylbutan-2-ol gives mainly 2,3-dimethylbut-2-ene because:",
+   "options": [
+    "a methyl shift gives a more stable tertiary carbocation",
+    "the alcohol is primary",
+    "the reaction goes through a free radical",
+    "water adds back to the alkene"
+   ],
+   "correct_index": 0,
+   "explanation": "The secondary cation rearranges by a 1,2-methyl shift before losing H⁺.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Ethers behave as Lewis bases because the oxygen atom has:",
+   "options": [
+    "lone pairs of electrons",
+    "an empty d orbital",
+    "a positive charge",
+    "an acidic hydrogen"
+   ],
+   "correct_index": 0,
+   "explanation": "It can donate a lone pair, for example to H⁺ or BF₃.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which alcohol cannot be oxidised to a ketone or an aldehyde without breaking a C–C bond?",
+   "options": [
+    "2-methylbutan-2-ol",
+    "butan-2-ol",
+    "butan-1-ol",
+    "cyclohexanol"
+   ],
+   "correct_index": 0,
+   "explanation": "It is tertiary: the carbon bearing –OH has no hydrogen to lose.",
+   "difficulty": "medium"
+  }
+ ]
+}

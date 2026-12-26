@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "biology-zoology",
+ "topicId": "sex-determination-and-genetic-disorders",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "In humans, the sex of a child is determined by",
+   "options": [
+    "the type of ovum released",
+    "the mother's age",
+    "the type of sperm that fertilises the ovum",
+    "the size of the zygote"
+   ],
+   "correct_index": 2,
+   "explanation": "All ova carry X, while sperms carry X or Y, so the sperm decides the sex.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In birds, sex determination is of which type?",
+   "options": [
+    "ZZ male and ZW female",
+    "XX female and XY male",
+    "XX female and XO male",
+    "ZZ female and ZW male"
+   ],
+   "correct_index": 0,
+   "explanation": "Female birds are heterogametic (ZW) and males are homogametic (ZZ).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A male grasshopper (XO type) has 23 chromosomes in its body cells. How many will a female have?",
+   "options": [
+    "23",
+    "22",
+    "46",
+    "24"
+   ],
+   "correct_index": 3,
+   "explanation": "Females are XX and males have only one X, so the female has one chromosome more.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Down syndrome is caused by",
+   "options": [
+    "monosomy of the X chromosome",
+    "trisomy of chromosome 21",
+    "trisomy of chromosome 18",
+    "deletion in chromosome 5"
+   ],
+   "correct_index": 1,
+   "explanation": "An extra copy of chromosome 21, usually due to non-disjunction, causes Down syndrome.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A sterile female with short stature and rudimentary ovaries has the karyotype",
+   "options": [
+    "47, XXY",
+    "45, X",
+    "47, XYY",
+    "47, XXX"
+   ],
+   "correct_index": 1,
+   "explanation": "These are features of Turner's syndrome, where one X chromosome is absent.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many Barr bodies are expected in a somatic cell of a person with Klinefelter's syndrome (47, XXY)?",
+   "options": [
+    "0",
+    "2",
+    "3",
+    "1"
+   ],
+   "correct_index": 3,
+   "explanation": "Barr bodies equal the number of X chromosomes minus one, that is 2 - 1 = 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A colour-blind woman marries a man with normal vision. What is expected among their children?",
+   "options": [
+    "All sons colour-blind, all daughters carriers",
+    "All children colour-blind",
+    "Half the sons colour-blind, all daughters normal and not carriers",
+    "All daughters colour-blind, all sons normal"
+   ],
+   "correct_index": 0,
+   "explanation": "Sons get their only X from the mother (affected); daughters get one affected X from her and a normal X from the father.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A woman whose father was a haemophiliac, but who is herself normal, marries a normal man. The probability that a given son is haemophilic is",
+   "options": [
+    "1/4",
+    "0",
+    "1/2",
+    "1"
+   ],
+   "correct_index": 2,
+   "explanation": "She must be a carrier, so each son has a 1/2 chance of receiving the affected X.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Sickle-cell anaemia results from substitution at the sixth position of the beta-globin chain of",
+   "options": [
+    "valine by glutamic acid",
+    "glycine by valine",
+    "lysine by glutamic acid",
+    "glutamic acid by valine"
+   ],
+   "correct_index": 3,
+   "explanation": "A GAG to GUG change in the codon replaces glutamic acid with valine.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two normal parents have a child with phenylketonuria. The probability that their next child will be affected is",
+   "options": [
+    "1/2",
+    "1/4",
+    "3/4",
+    "0"
+   ],
+   "correct_index": 1,
+   "explanation": "PKU is autosomal recessive; both parents are carriers, so each child has a 1/4 chance.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Phenylketonuria is due to the lack of an enzyme that converts phenylalanine into",
+   "options": [
+    "tryptophan",
+    "melanin directly",
+    "tyrosine",
+    "valine"
+   ],
+   "correct_index": 2,
+   "explanation": "Phenylalanine hydroxylase normally converts phenylalanine to tyrosine; without it phenylalanine accumulates.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Haemophilia is a disorder in which",
+   "options": [
+    "blood fails to clot normally",
+    "haemoglobin has an abnormal shape",
+    "red cells are not formed",
+    "white cells multiply without control"
+   ],
+   "correct_index": 0,
+   "explanation": "A protein in the clotting cascade is defective, so even a small cut can bleed for a long time.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In honeybees, a drone develops from",
+   "options": [
+    "a fertilised egg and is diploid",
+    "an unfertilised egg and is haploid",
+    "a fertilised egg and is haploid",
+    "an unfertilised egg and is diploid"
+   ],
+   "correct_index": 1,
+   "explanation": "Honeybees show haplodiploidy: males arise by parthenogenesis from unfertilised eggs.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Alpha-thalassemia is associated with genes HBA1 and HBA2 located on chromosome",
+   "options": [
+    "11",
+    "21",
+    "16",
+    "X"
+   ],
+   "correct_index": 2,
+   "explanation": "Alpha-globin genes lie on chromosome 16, while the beta-globin gene HBB is on chromosome 11.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a pedigree, an affected father passes a trait to all his daughters but to none of his sons, and the mother is unaffected. The trait is most likely",
+   "options": [
+    "X-linked dominant",
+    "Y-linked",
+    "autosomal recessive",
+    "X-linked recessive"
+   ],
+   "correct_index": 0,
+   "explanation": "Daughters always receive the father's X and sons never do; with an unaffected mother, all daughters showing it points to a dominant X-linked gene.",
+   "difficulty": "hard"
+  }
+ ]
+}

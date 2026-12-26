@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "biology-zoology",
+ "topicId": "reproductive-health",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The presence of which hormone in urine is the basis of common pregnancy test kits?",
+   "options": [
+    "LH",
+    "FSH",
+    "hCG",
+    "Oxytocin"
+   ],
+   "correct_index": 2,
+   "explanation": "Human chorionic gonadotropin is secreted by the placental tissue soon after implantation and appears in urine.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "How do copper-releasing IUDs such as CuT mainly prevent conception?",
+   "options": [
+    "Cu ions reduce sperm motility and fertilising capacity",
+    "They block the vas deferens",
+    "They stop the secretion of FSH from the pituitary",
+    "They dissolve the ovum in the oviduct"
+   ],
+   "correct_index": 0,
+   "explanation": "Copper ions suppress the motility and fertilising capacity of sperms, and the device increases phagocytosis of sperms in the uterus.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In vasectomy, which structure is cut and tied?",
+   "options": [
+    "Urethra",
+    "Epididymis",
+    "Seminiferous tubule",
+    "Vas deferens"
+   ],
+   "correct_index": 3,
+   "explanation": "A small part of the vas deferens is removed or tied so that sperms cannot reach the semen.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In which technique is an embryo with more than 8 blastomeres transferred into the uterus?",
+   "options": [
+    "ZIFT",
+    "IUT",
+    "GIFT",
+    "IUI"
+   ],
+   "correct_index": 1,
+   "explanation": "Intra-uterine transfer is used for embryos with more than 8 blastomeres; ZIFT is for the zygote or embryos up to 8 blastomeres.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A woman cannot produce ova but can provide a suitable environment for fertilisation and development. Which technique suits her best?",
+   "options": [
+    "ICSI using her own ovum",
+    "GIFT",
+    "Tubectomy",
+    "Amniocentesis"
+   ],
+   "correct_index": 1,
+   "explanation": "In gamete intra-fallopian transfer, an ovum from a donor is placed in the fallopian tube of the woman who cannot produce one.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these sexually transmitted infections is caused by a virus?",
+   "options": [
+    "Syphilis",
+    "Gonorrhoea",
+    "Chlamydiasis",
+    "Genital herpes"
+   ],
+   "correct_index": 3,
+   "explanation": "Genital herpes is caused by herpes simplex virus; the other three are bacterial.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Amniocentesis is legally banned in India for which purpose?",
+   "options": [
+    "Determining the sex of the foetus",
+    "Detecting Down syndrome",
+    "Detecting haemophilia",
+    "Detecting sickle-cell anaemia"
+   ],
+   "correct_index": 0,
+   "explanation": "Sex determination leads to female foeticide, so it is banned; the test itself is allowed for detecting genetic disorders.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Saheli, developed at CDRI Lucknow, is a contraceptive pill that is",
+   "options": [
+    "steroidal and taken daily",
+    "progesterone-only and taken monthly",
+    "non-steroidal and taken once a week",
+    "an injectable hormone"
+   ],
+   "correct_index": 2,
+   "explanation": "Saheli contains centchroman, a non-steroidal compound, and is a once-a-week pill.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Combined oral contraceptive pills act mainly by",
+   "options": [
+    "killing sperms in the vagina",
+    "blocking the oviduct physically",
+    "increasing uterine contractions",
+    "inhibiting ovulation and implantation"
+   ],
+   "correct_index": 3,
+   "explanation": "The progestogen-oestrogen combination inhibits ovulation and implantation and alters cervical mucus.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Lactational amenorrhoea as a natural contraceptive method is reliable only up to about how long after delivery?",
+   "options": [
+    "1 month",
+    "6 months",
+    "12 months",
+    "24 months"
+   ],
+   "correct_index": 1,
+   "explanation": "During intense breast-feeding ovulation is usually absent, but the method is effective only up to about six months after parturition.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "During the periodic abstinence method, couples avoid coitus from day 10 to day 17 of the cycle because",
+   "options": [
+    "menstruation occurs in this period",
+    "the corpus luteum degenerates then",
+    "ovulation is expected in this period",
+    "the uterus is contracting strongly"
+   ],
+   "correct_index": 2,
+   "explanation": "Ovulation occurs around day 14 in a 28-day cycle, so days 10 to 17 form the fertile period.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Untreated sexually transmitted infections in women can directly lead to",
+   "options": [
+    "pelvic inflammatory disease and infertility",
+    "night blindness",
+    "goitre",
+    "haemophilia"
+   ],
+   "correct_index": 0,
+   "explanation": "Spread of infection to the reproductive tract can cause pelvic inflammatory disease, ectopic pregnancy and infertility.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which contraceptive also gives protection against sexually transmitted infections?",
+   "options": [
+    "Oral pill",
+    "Condom",
+    "Copper-T",
+    "Tubectomy"
+   ],
+   "correct_index": 1,
+   "explanation": "Condoms act as a physical barrier to body fluids and so reduce the spread of STIs including HIV.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In ICSI, fertilisation is achieved by",
+   "options": [
+    "placing semen in the uterus",
+    "mixing many sperms with ova in a dish",
+    "injecting a single sperm directly into the ovum",
+    "transferring a zygote to the oviduct"
+   ],
+   "correct_index": 2,
+   "explanation": "In intra-cytoplasmic sperm injection, one sperm is injected into the cytoplasm of the ovum in the laboratory.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Emergency contraceptive pills are most effective when taken within what time after unprotected coitus?",
+   "options": [
+    "72 hours",
+    "10 days",
+    "One month",
+    "Two weeks"
+   ],
+   "correct_index": 0,
+   "explanation": "Progestogens, combined pills or IUDs used within 72 hours of coitus are effective as emergency contraception.",
+   "difficulty": "medium"
+  }
+ ]
+}

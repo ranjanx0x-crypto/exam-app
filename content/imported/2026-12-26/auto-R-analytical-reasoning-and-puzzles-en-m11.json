@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "analytical-reasoning-and-puzzles",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "If 5 March is a Wednesday, what day is 25 March of the same year?",
+   "options": [
+    "Tuesday",
+    "Wednesday",
+    "Monday",
+    "Thursday"
+   ],
+   "correct_index": 0,
+   "explanation": "20 days = 2 weeks and 6 days.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a queue, Mohan is 14th from the front and 23rd from the back. The number of people is:",
+   "options": [
+    "36",
+    "37",
+    "35",
+    "38"
+   ],
+   "correct_index": 0,
+   "explanation": "14 + 23 − 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Seven people P–V sit in a row facing north. P is in the middle, Q is at the left end, R is just right of P and S is just left of P. If T is between Q and S and U is at the right end, V sits:",
+   "options": [
+    "between R and U",
+    "between Q and T",
+    "between P and R",
+    "at the left end"
+   ],
+   "correct_index": 0,
+   "explanation": "The order is Q, T, S, P, R, V, U.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The angle between the hands of a clock at 4:00 is:",
+   "options": [
+    "120°",
+    "90°",
+    "100°",
+    "150°"
+   ],
+   "correct_index": 0,
+   "explanation": "4 × 30°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The angle between the hands of a clock at 5:20 is:",
+   "options": [
+    "40°",
+    "30°",
+    "50°",
+    "45°"
+   ],
+   "correct_index": 0,
+   "explanation": "Hour hand 160°, minute hand 120°.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A walks 5 km east, turns left and walks 12 km. The distance from the start is:",
+   "options": [
+    "13 km",
+    "17 km",
+    "7 km",
+    "12 km"
+   ],
+   "correct_index": 0,
+   "explanation": "√(25 + 144).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a class of 60, 36 read English papers, 30 read Odia papers and 8 read neither. Those who read both number:",
+   "options": [
+    "14",
+    "6",
+    "22",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "36 + 30 − 52.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which year had the same calendar as 2015?",
+   "options": [
+    "2009",
+    "2010",
+    "2012",
+    "2013"
+   ],
+   "correct_index": 0,
+   "explanation": "The odd days from 2009 to 2014 are 7 (one leap year, 2012).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Five boxes are of different weights. A is heavier than B but lighter than C. D is the lightest. E is lighter than C and heavier than A. The second heaviest is:",
+   "options": [
+    "E",
+    "A",
+    "C",
+    "B"
+   ],
+   "correct_index": 0,
+   "explanation": "From heaviest: C, E, A, B, D.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "At what time between 3 and 4 do the hands of a clock coincide?",
+   "options": [
+    "16 4/11 minutes past 3",
+    "15 minutes past 3",
+    "17 3/11 minutes past 3",
+    "16 minutes past 3"
+   ],
+   "correct_index": 0,
+   "explanation": "15 × 12/11 minutes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The number of odd days in 100 years (from year 1 to 100) is:",
+   "options": [
+    "5",
+    "3",
+    "1",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "76 + 2 × 24 = 124 = 17 weeks and 5 days.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a tournament of 16 players where a loser is out at once, the number of matches needed to find the winner is:",
+   "options": [
+    "15",
+    "16",
+    "8",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "Each match removes one player.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Mina's age is twice Tina's. Three years ago it was three times. Tina is now:",
+   "options": [
+    "6 years",
+    "9 years",
+    "3 years",
+    "12 years"
+   ],
+   "correct_index": 0,
+   "explanation": "2x − 3 = 3(x − 3).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Raj faces north, turns 45° clockwise, then 180° anticlockwise. He now faces:",
+   "options": [
+    "south-west",
+    "north-west",
+    "south-east",
+    "north-east"
+   ],
+   "correct_index": 0,
+   "explanation": "North-east turned right round is south-west.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A clock strikes once at 1, twice at 2 and so on. The number of strikes from 1 to 12 is:",
+   "options": [
+    "78",
+    "66",
+    "72",
+    "144"
+   ],
+   "correct_index": 0,
+   "explanation": "12 × 13/2.",
+   "difficulty": "medium"
+  }
+ ]
+}

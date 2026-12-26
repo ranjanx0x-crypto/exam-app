@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "relationships",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A is the brother of B. B is the daughter of C. How is A related to C?",
+   "options": [
+    "Son",
+    "Brother",
+    "Father",
+    "Nephew"
+   ],
+   "correct_index": 0,
+   "explanation": "A and B share a parent.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Your father's mother's only son is your:",
+   "options": [
+    "father",
+    "uncle",
+    "brother",
+    "grandfather"
+   ],
+   "correct_index": 0,
+   "explanation": "An only son of your grandmother is your father.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If P $ Q means P is the wife of Q and P # Q means P is the son of Q, then in A # B $ C, C is A's:",
+   "options": [
+    "father",
+    "son",
+    "uncle",
+    "brother"
+   ],
+   "correct_index": 0,
+   "explanation": "A is the son of B, and B is the wife of C.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Pointing to a girl, Suresh said, 'She is the daughter of my grandfather's only son.' Suresh has no uncle. The girl is his:",
+   "options": [
+    "sister",
+    "cousin",
+    "aunt",
+    "niece"
+   ],
+   "correct_index": 0,
+   "explanation": "The only son is Suresh's father.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "M is the father of N. N is the sister of O. O is the husband of P. How is P related to M?",
+   "options": [
+    "Daughter-in-law",
+    "Daughter",
+    "Sister",
+    "Niece"
+   ],
+   "correct_index": 0,
+   "explanation": "O is M's son and P is his wife.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Your sister's son is your:",
+   "options": [
+    "nephew",
+    "cousin",
+    "uncle",
+    "grandson"
+   ],
+   "correct_index": 0,
+   "explanation": "A sister's daughter is a niece.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A family has a man, his wife, their three sons, each son's wife and two children of each son. The number of members is:",
+   "options": [
+    "14",
+    "11",
+    "12",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "2 + 3 + 3 + 6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Ritu's mother is the only daughter of Leela. How is Leela related to Ritu?",
+   "options": [
+    "Grandmother",
+    "Aunt",
+    "Sister",
+    "Mother"
+   ],
+   "correct_index": 0,
+   "explanation": "She is the mother's mother.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "X says, 'Y's father is the only son of my father.' X is a man. Y is X's:",
+   "options": [
+    "child",
+    "brother",
+    "father",
+    "cousin"
+   ],
+   "correct_index": 0,
+   "explanation": "The only son of X's father is X himself.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Your wife's brother is your:",
+   "options": [
+    "brother-in-law",
+    "cousin",
+    "nephew",
+    "uncle"
+   ],
+   "correct_index": 0,
+   "explanation": "He is a relation by marriage.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "D is E's mother. E is F's brother. F is G's daughter. How is G related to D?",
+   "options": [
+    "Husband",
+    "Brother",
+    "Son",
+    "Father"
+   ],
+   "correct_index": 0,
+   "explanation": "D is the mother of E and F, so G is the father.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A lady is the only daughter of my grandfather's only child, who is my father. She is my:",
+   "options": [
+    "sister",
+    "aunt",
+    "mother",
+    "cousin"
+   ],
+   "correct_index": 0,
+   "explanation": "She is my father's daughter.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "K is L's sister, L is M's mother and M is N's father. How is K related to N?",
+   "options": [
+    "Grandmother's sister",
+    "Mother",
+    "Aunt (father's sister)",
+    "Grandmother"
+   ],
+   "correct_index": 0,
+   "explanation": "L is N's grandmother.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Anu's father's brother has a son, Raju. Raju is Anu's:",
+   "options": [
+    "cousin",
+    "brother-in-law",
+    "uncle",
+    "nephew"
+   ],
+   "correct_index": 0,
+   "explanation": "An uncle's child is a cousin.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a couple's family, the husband has two sisters and the wife has one brother. Their son has how many aunts and uncles by blood?",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "Two aunts and one uncle.",
+   "difficulty": "hard"
+  }
+ ]
+}

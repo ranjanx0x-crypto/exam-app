@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "chemistry",
+ "topicId": "states-of-matter-and-solutions",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "Temperature being fixed, a sample of gas at 2 atm filling 6 L is squeezed to 3 L. Its pressure is:",
+   "options": [
+    "4 atm",
+    "1 atm",
+    "3 atm",
+    "6 atm"
+   ],
+   "correct_index": 0,
+   "explanation": "P₁V₁ = P₂V₂.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Dalton's law of partial pressures applies to gases that:",
+   "options": [
+    "do not react with each other",
+    "react at once",
+    "are coloured",
+    "are liquids"
+   ],
+   "correct_index": 0,
+   "explanation": "NH₃ and HCl react, so it does not hold for them.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The rate of diffusion of H₂ compared with that of O₂ is:",
+   "options": [
+    "4 times",
+    "16 times",
+    "2 times",
+    "8 times"
+   ],
+   "correct_index": 0,
+   "explanation": "√(32/2) = 4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of atoms in a face-centred cubic unit cell is:",
+   "options": [
+    "4",
+    "2",
+    "1",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "8 × 1/8 + 6 × 1/2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The coordination number of each ion in NaCl is:",
+   "options": [
+    "6",
+    "8",
+    "4",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "Each Na⁺ has six Cl⁻ neighbours.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Raoult's law says the partial vapour pressure of a volatile component is proportional to its:",
+   "options": [
+    "mole fraction in solution",
+    "molar mass",
+    "density",
+    "colour"
+   ],
+   "correct_index": 0,
+   "explanation": "p = x p°.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two solutions with the same osmotic pressure are:",
+   "options": [
+    "isotonic",
+    "hypertonic",
+    "saturated",
+    "ideal"
+   ],
+   "correct_index": 0,
+   "explanation": "0.9% saline is isotonic with blood.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "6 g of urea (M = 60) in 100 g water freezes at (K_f = 1.86 K kg/mol):",
+   "options": [
+    "−1.86 °C",
+    "−0.186 °C",
+    "−3.72 °C",
+    "−0.93 °C"
+   ],
+   "correct_index": 0,
+   "explanation": "The solution is 1 m.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The packing efficiency of a close-packed (hcp or ccp) structure is:",
+   "options": [
+    "74%",
+    "68%",
+    "52.4%",
+    "90%"
+   ],
+   "correct_index": 0,
+   "explanation": "A bcc structure has 68%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Adding a little B to Si gives a semiconductor of:",
+   "options": [
+    "p-type",
+    "n-type",
+    "no change",
+    "metallic type"
+   ],
+   "correct_index": 0,
+   "explanation": "Boron has one electron less and leaves a hole.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A liquid boils when its vapour pressure equals the:",
+   "options": [
+    "external pressure",
+    "surface tension",
+    "osmotic pressure",
+    "critical pressure"
+   ],
+   "correct_index": 0,
+   "explanation": "So water boils below 100 °C on hills.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the van der Waals equation, the term an²/V² corrects for:",
+   "options": [
+    "attraction between molecules",
+    "volume of molecules",
+    "temperature",
+    "colour of the gas"
+   ],
+   "correct_index": 0,
+   "explanation": "b corrects for the size of molecules.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Glass is an example of a solid that is:",
+   "options": [
+    "amorphous",
+    "ionic crystalline",
+    "metallic",
+    "covalent crystalline"
+   ],
+   "correct_index": 0,
+   "explanation": "It softens over a range of temperature.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The volume of 1 mol of ideal gas at 1 atm and 546 K (22.4 L at 273 K) is:",
+   "options": [
+    "44.8 L",
+    "11.2 L",
+    "22.4 L",
+    "89.6 L"
+   ],
+   "correct_index": 0,
+   "explanation": "The volume doubles with temperature.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A Schottky defect in a crystal:",
+   "options": [
+    "lowers its density",
+    "raises its density",
+    "leaves density unchanged",
+    "adds extra ions"
+   ],
+   "correct_index": 0,
+   "explanation": "Equal numbers of cations and anions are missing.",
+   "difficulty": "hard"
+  }
+ ]
+}

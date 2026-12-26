@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "chemistry",
+ "topicId": "metals-and-metallurgy",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The impurities of earth and sand with an ore are called:",
+   "options": [
+    "gangue",
+    "flux",
+    "slag",
+    "matte"
+   ],
+   "correct_index": 0,
+   "explanation": "Flux joins with gangue to give slag.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Haematite is an ore of:",
+   "options": [
+    "iron",
+    "copper",
+    "zinc",
+    "lead"
+   ],
+   "correct_index": 0,
+   "explanation": "Its formula is Fe₂O₃.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In froth flotation, the ore particles are wetted by:",
+   "options": [
+    "oil",
+    "water",
+    "acid",
+    "air only"
+   ],
+   "correct_index": 0,
+   "explanation": "Gangue is wetted by water and sinks.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Heating carbonate ores in a limited supply of air is:",
+   "options": [
+    "calcination",
+    "roasting",
+    "smelting",
+    "leaching"
+   ],
+   "correct_index": 0,
+   "explanation": "CO₂ is driven off.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "NaCN is added in the flotation of a mixture of ZnS and PbS as a:",
+   "options": [
+    "depressant for ZnS",
+    "frother",
+    "collector",
+    "flux"
+   ],
+   "correct_index": 0,
+   "explanation": "It keeps ZnS from forming froth.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The slag in the blast furnace is mainly:",
+   "options": [
+    "CaSiO₃",
+    "CaCO₃",
+    "FeO",
+    "Al₂O₃"
+   ],
+   "correct_index": 0,
+   "explanation": "CaO joins with SiO₂.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The van Arkel method is used to purify:",
+   "options": [
+    "zirconium and titanium",
+    "sodium and potassium",
+    "iron and copper",
+    "gold and silver"
+   ],
+   "correct_index": 0,
+   "explanation": "A volatile iodide is made and then broken down.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The purest form of commercial iron is:",
+   "options": [
+    "wrought iron",
+    "cast iron",
+    "pig iron",
+    "steel"
+   ],
+   "correct_index": 0,
+   "explanation": "It is made from cast iron in a reverberatory furnace.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Aluminium cannot be got by reducing alumina with carbon because aluminium:",
+   "options": [
+    "holds oxygen more strongly than carbon at usual temperatures",
+    "is a gas",
+    "does not form an oxide",
+    "dissolves in carbon"
+   ],
+   "correct_index": 0,
+   "explanation": "Electrolysis is used instead.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bronze is an alloy of copper and:",
+   "options": [
+    "tin",
+    "zinc",
+    "nickel only",
+    "iron"
+   ],
+   "correct_index": 0,
+   "explanation": "Brass has zinc.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The anode in the Hall–Héroult cell is made of:",
+   "options": [
+    "graphite",
+    "pure aluminium",
+    "copper",
+    "platinum"
+   ],
+   "correct_index": 0,
+   "explanation": "It burns away as CO and CO₂ and must be replaced.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The distillation method of refining suits metals such as:",
+   "options": [
+    "zinc and mercury",
+    "iron and tungsten",
+    "platinum",
+    "chromium"
+   ],
+   "correct_index": 0,
+   "explanation": "They have low boiling points.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the thermite process, aluminium acts as the:",
+   "options": [
+    "reducing agent",
+    "oxidising agent",
+    "catalyst",
+    "flux"
+   ],
+   "correct_index": 0,
+   "explanation": "It removes oxygen from Cr₂O₃ or Fe₂O₃.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Copper matte contains mainly:",
+   "options": [
+    "Cu₂S and FeS",
+    "CuO and Fe₂O₃",
+    "Cu and Fe",
+    "CuSO₄ and FeSO₄"
+   ],
+   "correct_index": 0,
+   "explanation": "It is then put in a silica-lined converter.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Magnetic separation is suited to separate:",
+   "options": [
+    "tinstone from wolframite",
+    "sand from clay",
+    "gold from quartz",
+    "salt from water"
+   ],
+   "correct_index": 0,
+   "explanation": "Wolframite is magnetic and tinstone (SnO₂) is not.",
+   "difficulty": "hard"
+  }
+ ]
+}

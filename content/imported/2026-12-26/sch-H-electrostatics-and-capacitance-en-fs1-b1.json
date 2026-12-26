@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "physics",
+ "topicId": "electrostatics-and-capacitance",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A point charge q is placed at the centre of one face of a closed cube. The electric flux through the whole cube is:",
+   "options": [
+    "q/2ε₀",
+    "q/ε₀",
+    "q/6ε₀",
+    "q/8ε₀"
+   ],
+   "correct_index": 0,
+   "explanation": "Two such cubes placed together enclose the charge, so each gets half of q/ε₀.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "64 identical charged drops, each at a potential of 2 V, merge into one big drop. The potential of the big drop is:",
+   "options": [
+    "32 V",
+    "8 V",
+    "128 V",
+    "16 V"
+   ],
+   "correct_index": 0,
+   "explanation": "Charge becomes 64q and radius 4r, so V = 16 × 2 = 32 V.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A 4 μF capacitor charged to 100 V is connected across an uncharged 6 μF capacitor. The energy lost is:",
+   "options": [
+    "12 mJ",
+    "8 mJ",
+    "20 mJ",
+    "6 mJ"
+   ],
+   "correct_index": 0,
+   "explanation": "Loss = ½ × C₁C₂/(C₁ + C₂) × V² = ½ × 2.4 × 10⁻⁶ × 10⁴ = 12 mJ.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A dipole of moment 4 × 10⁻⁹ C m makes 30° with a uniform field of 5 × 10⁴ N/C. The torque on it is:",
+   "options": [
+    "1 × 10⁻⁴ N m",
+    "2 × 10⁻⁴ N m",
+    "1.7 × 10⁻⁴ N m",
+    "4 × 10⁻⁴ N m"
+   ],
+   "correct_index": 0,
+   "explanation": "τ = pE sin 30° = 2 × 10⁻⁴ × ½ = 1 × 10⁻⁴ N m.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A slab of dielectric constant 4 and thickness d/2 is placed between the plates (separation d) of a capacitor C. The new capacitance is:",
+   "options": [
+    "1.6C",
+    "2.5C",
+    "4C",
+    "2C"
+   ],
+   "correct_index": 0,
+   "explanation": "C' = 2KC/(K + 1) = 8C/5 = 1.6C.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Three charges of 2 μC each are brought from infinity to the corners of an equilateral triangle of side 0.6 m. The work done is:",
+   "options": [
+    "0.18 J",
+    "0.06 J",
+    "0.12 J",
+    "0.36 J"
+   ],
+   "correct_index": 0,
+   "explanation": "W = 3kq²/a = 3 × 9 × 10⁹ × 4 × 10⁻¹²/0.6 = 0.18 J.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The potential in a region is V = 3x² − 4y (volt, x and y in metre). The field at (1, 2) is, in V/m:",
+   "options": [
+    "−6î + 4ĵ",
+    "6î − 4ĵ",
+    "−6î − 4ĵ",
+    "3î − 8ĵ"
+   ],
+   "correct_index": 0,
+   "explanation": "E = −∂V/∂x î − ∂V/∂y ĵ = −6x î + 4 ĵ.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A particle of charge 2e is accelerated from rest through 100 V. Its kinetic energy becomes:",
+   "options": [
+    "200 eV",
+    "100 eV",
+    "50 eV",
+    "400 eV"
+   ],
+   "correct_index": 0,
+   "explanation": "KE = qV = 2e × 100 V = 200 eV.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Two large parallel sheets carry surface charge densities +σ and −σ. The electric field in the region outside both sheets is:",
+   "options": [
+    "zero",
+    "σ/ε₀",
+    "σ/2ε₀",
+    "2σ/ε₀"
+   ],
+   "correct_index": 0,
+   "explanation": "Outside, the two fields σ/2ε₀ are opposite and cancel.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Charged conducting spheres of radii 2 cm and 6 cm are joined by a long thin wire. The ratio of their surface charge densities (small : large) is:",
+   "options": [
+    "3 : 1",
+    "1 : 3",
+    "9 : 1",
+    "1 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "At equal potential σ ∝ 1/r, so σ₁ : σ₂ = 6 : 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A parallel plate capacitor is charged and the battery is removed. If the plate separation is doubled, the stored energy:",
+   "options": [
+    "is doubled",
+    "is halved",
+    "remains the same",
+    "becomes four times"
+   ],
+   "correct_index": 0,
+   "explanation": "Q is constant and C is halved, so U = Q²/2C doubles.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The electric potential inside a charged hollow conducting sphere is:",
+   "options": [
+    "the same as on its surface",
+    "zero everywhere",
+    "greatest at the centre",
+    "decreasing towards the centre"
+   ],
+   "correct_index": 0,
+   "explanation": "E = 0 inside, so the potential does not change from its surface value.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Capacitors of 2, 3 and 6 μF are joined in series across 12 V. The charge on the 3 μF capacitor is:",
+   "options": [
+    "12 μC",
+    "36 μC",
+    "24 μC",
+    "4 μC"
+   ],
+   "correct_index": 0,
+   "explanation": "C = 1 μF, and in series each capacitor has Q = CV = 12 μC.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A bob of mass 0.4 g and charge 2 μC hangs by a thread in a horizontal field of 2000 N/C. The thread makes with the vertical an angle of (g = 10 m/s²):",
+   "options": [
+    "45°",
+    "30°",
+    "60°",
+    "37°"
+   ],
+   "correct_index": 0,
+   "explanation": "tan θ = qE/mg = 4 × 10⁻³/4 × 10⁻³ = 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An electric dipole is placed in a non-uniform electric field. In general it experiences:",
+   "options": [
+    "both a force and a torque",
+    "only a torque",
+    "only a force",
+    "neither"
+   ],
+   "correct_index": 0,
+   "explanation": "The two ends feel unequal forces, so there is a net force as well as a torque.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-electricity-optics-and-modern-physics",
+ "topicId": "electromagnetic-induction-and-alternating-currents",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The flux through a coil is φ = 5t² + 3t + 2 (weber, t in second). The size of the induced emf at t = 2 s is:",
+   "options": [
+    "23 V",
+    "28 V",
+    "13 V",
+    "20 V"
+   ],
+   "correct_index": 0,
+   "explanation": "e = dφ/dt = 10t + 3 = 23 V.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The mutual inductance of two coils is 1.5 H. When the current in one changes from 0 to 20 A in 0.5 s, the emf induced in the other is:",
+   "options": [
+    "60 V",
+    "30 V",
+    "15 V",
+    "600 V"
+   ],
+   "correct_index": 0,
+   "explanation": "e = M ΔI/Δt = 1.5 × 40 = 60 V.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The resonant angular frequency of a series LCR circuit with L = 100 mH and C = 10 μF is:",
+   "options": [
+    "1000 rad/s",
+    "100 rad/s",
+    "159 rad/s",
+    "10000 rad/s"
+   ],
+   "correct_index": 0,
+   "explanation": "ω₀ = 1/√(LC) = 1/√(10⁻⁶) = 1000 rad/s.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A series LCR circuit has R = 10 Ω, L = 0.1 H and resonant frequency ω₀ = 1000 rad/s. Its quality factor is:",
+   "options": [
+    "10",
+    "100",
+    "1",
+    "0.1"
+   ],
+   "correct_index": 0,
+   "explanation": "Q = ω₀L/R = 100/10 = 10.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A step-down transformer of efficiency 80% works from 220 V and delivers 110 W. The current in the primary is:",
+   "options": [
+    "0.625 A",
+    "0.5 A",
+    "0.4 A",
+    "0.8 A"
+   ],
+   "correct_index": 0,
+   "explanation": "Input = 110/0.8 = 137.5 W; I = 137.5/220 = 0.625 A.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The average power used by a pure inductor over a full ac cycle is:",
+   "options": [
+    "zero",
+    "V₀I₀/2",
+    "V₀I₀",
+    "V₀I₀/√2"
+   ],
+   "correct_index": 0,
+   "explanation": "Voltage and current differ in phase by 90°, and cos 90° = 0.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Lenz's law is a consequence of the conservation of:",
+   "options": [
+    "energy",
+    "charge",
+    "linear momentum",
+    "mass"
+   ],
+   "correct_index": 0,
+   "explanation": "Work must be done against the opposing induced current.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The peak voltage of a 220 V (rms) ac supply is about:",
+   "options": [
+    "311 V",
+    "220 V",
+    "156 V",
+    "440 V"
+   ],
+   "correct_index": 0,
+   "explanation": "V₀ = √2 × 220 ≈ 311 V.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If the frequency of the ac supply is halved, the reactance of a capacitor:",
+   "options": [
+    "is doubled",
+    "is halved",
+    "stays the same",
+    "becomes four times"
+   ],
+   "correct_index": 0,
+   "explanation": "X_C = 1/ωC varies inversely with frequency.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A 50 μF capacitor charged to 100 V is connected to a 20 mH ideal inductor. The maximum current in the circuit is:",
+   "options": [
+    "5 A",
+    "2.5 A",
+    "10 A",
+    "0.5 A"
+   ],
+   "correct_index": 0,
+   "explanation": "½CV² = ½LI², so I = V√(C/L) = 100 × 0.05 = 5 A.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A coil of 100 turns and area 0.1 m² rotates at 50 revolutions per second in a field of 0.05 T. The peak emf is about:",
+   "options": [
+    "157 V",
+    "50 V",
+    "25 V",
+    "314 V"
+   ],
+   "correct_index": 0,
+   "explanation": "e₀ = NBAω = 100 × 0.05 × 0.1 × 100π ≈ 157 V.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a series LCR circuit at resonance, the current is:",
+   "options": [
+    "in phase with the applied voltage",
+    "ahead of the voltage by 90°",
+    "behind the voltage by 90°",
+    "zero"
+   ],
+   "correct_index": 0,
+   "explanation": "X_L = X_C, so the circuit behaves as a pure resistor.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A coil draws 2 A from a 100 V dc supply but only 1 A from a 100 V, 50 Hz ac supply. Its inductive reactance at 50 Hz is about:",
+   "options": [
+    "86.6 Ω",
+    "50 Ω",
+    "100 Ω",
+    "150 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "R = 50 Ω, Z = 100 Ω, X_L = √(100² − 50²) = 86.6 Ω.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A transformer has 500 turns in the primary and 50 in the secondary. If the primary is at 220 V ac, the secondary voltage (ideal case) is:",
+   "options": [
+    "22 V",
+    "2200 V",
+    "44 V",
+    "11 V"
+   ],
+   "correct_index": 0,
+   "explanation": "V_s = 220 × 50/500 = 22 V.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A square loop of side 10 cm and resistance 0.5 Ω is pulled out of a 0.2 T field at 5 m/s with one side cutting the lines. The induced current is:",
+   "options": [
+    "0.2 A",
+    "0.1 A",
+    "0.5 A",
+    "2 A"
+   ],
+   "correct_index": 0,
+   "explanation": "e = Blv = 0.2 × 0.1 × 5 = 0.1 V; I = 0.1/0.5 = 0.2 A.",
+   "difficulty": "hard"
+  }
+ ]
+}

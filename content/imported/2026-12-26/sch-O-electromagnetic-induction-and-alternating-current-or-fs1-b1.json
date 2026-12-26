@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "physics",
+ "topicId": "electromagnetic-induction-and-alternating-current",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "0.5 m ଲମ୍ବର ଦଣ୍ଡ 0.4 T ଲମ୍ବ କ୍ଷେତ୍ରରେ ଏକ ପ୍ରାନ୍ତ ଚାରିପଟେ 20 rad/s ରେ ଘୂରେ। ପ୍ରାନ୍ତ ମଧ୍ୟରେ emf:",
+   "options": [
+    "1 V",
+    "2 V",
+    "4 V",
+    "0.5 V"
+   ],
+   "correct_index": 0,
+   "explanation": "e = ½Bωl² = ½ × 0.4 × 20 × 0.25 = 1 V।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ କୁଣ୍ଡଳୀର ଫ୍ଲକ୍ସ φ = 5t² + 3t + 2 (Wb, t s ରେ)। t = 2 s ରେ ପ୍ରେରିତ emf ର ପରିମାଣ:",
+   "options": [
+    "23 V",
+    "28 V",
+    "13 V",
+    "20 V"
+   ],
+   "correct_index": 0,
+   "explanation": "e = dφ/dt = 10t + 3 = 23 V।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦୁଇ କୁଣ୍ଡଳୀର ପାରସ୍ପରିକ ପ୍ରେରକତ୍ୱ 1.5 H। ଗୋଟିଏରେ ସ୍ରୋତ 0.5 s ରେ 0 ରୁ 20 A ହେଲେ ଅନ୍ୟଟିରେ emf:",
+   "options": [
+    "60 V",
+    "30 V",
+    "15 V",
+    "600 V"
+   ],
+   "correct_index": 0,
+   "explanation": "e = M ΔI/Δt = 1.5 × 40 = 60 V।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "L = 100 mH ଓ C = 10 μF ର ଶ୍ରେଣୀ LCR ପରିପଥର ଅନୁନାଦ କୌଣିକ ଆବୃତ୍ତି:",
+   "options": [
+    "1000 rad/s",
+    "100 rad/s",
+    "159 rad/s",
+    "10000 rad/s"
+   ],
+   "correct_index": 0,
+   "explanation": "ω₀ = 1/√(LC) = 1000 rad/s।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶ୍ରେଣୀ LCR ପରିପଥର R = 10 Ω, L = 0.1 H, ω₀ = 1000 rad/s। ଗୁଣାଙ୍କ (Q):",
+   "options": [
+    "10",
+    "100",
+    "1",
+    "0.1"
+   ],
+   "correct_index": 0,
+   "explanation": "Q = ω₀L/R = 100/10 = 10।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "80% ଦକ୍ଷତାର ଏକ ଷ୍ଟେପ୍-ଡାଉନ୍ ଟ୍ରାନ୍ସଫର୍ମର 220 V ରେ ଚାଲି 110 W ଦିଏ। ପ୍ରାଇମେରୀ ସ୍ରୋତ:",
+   "options": [
+    "0.625 A",
+    "0.5 A",
+    "0.4 A",
+    "0.8 A"
+   ],
+   "correct_index": 0,
+   "explanation": "ଇନପୁଟ = 110/0.8 = 137.5 W; I = 0.625 A।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "220 V (rms) ac ଯୋଗାଣର ଶିଖର ଭୋଲ୍ଟେଜ ପ୍ରାୟ:",
+   "options": [
+    "311 V",
+    "220 V",
+    "156 V",
+    "440 V"
+   ],
+   "correct_index": 0,
+   "explanation": "V₀ = √2 × 220 ≈ 311 V।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ac ଆବୃତ୍ତି ଅଧା କଲେ ଧାରିତ୍ରର ରିଆକ୍ଟାନ୍ସ:",
+   "options": [
+    "ଦୁଇଗୁଣ ହୁଏ",
+    "ଅଧା ହୁଏ",
+    "ସମାନ ରହେ",
+    "ଚାରିଗୁଣ ହୁଏ"
+   ],
+   "correct_index": 0,
+   "explanation": "X_C = 1/ωC ଆବୃତ୍ତିର ବିପରୀତ ଅନୁପାତୀ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "100 V ରେ ଚାର୍ଜିତ 50 μF ଧାରିତ୍ରକୁ 20 mH ଆଦର୍ଶ ପ୍ରେରକ ସହ ଯୋଡ଼ାଗଲା। ସର୍ବାଧିକ ସ୍ରୋତ:",
+   "options": [
+    "5 A",
+    "2.5 A",
+    "10 A",
+    "0.5 A"
+   ],
+   "correct_index": 0,
+   "explanation": "½CV² = ½LI², I = V√(C/L) = 100 × 0.05 = 5 A।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "100 ପାକ ଓ 0.1 m² କ୍ଷେତ୍ରଫଳର କୁଣ୍ଡଳୀ 0.05 T ରେ ପ୍ରତି ସେକେଣ୍ଡରେ 50 ଥର ଘୂରେ। ଶିଖର emf ପ୍ରାୟ:",
+   "options": [
+    "157 V",
+    "50 V",
+    "25 V",
+    "314 V"
+   ],
+   "correct_index": 0,
+   "explanation": "e₀ = NBAω = 100 × 0.05 × 0.1 × 100π ≈ 157 V।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅନୁନାଦରେ ଶ୍ରେଣୀ LCR ପରିପଥରେ ସ୍ରୋତ:",
+   "options": [
+    "ପ୍ରୟୋଗ ଭୋଲ୍ଟେଜ ସହ ସମକଳାରେ",
+    "ଭୋଲ୍ଟେଜଠାରୁ 90° ଆଗରେ",
+    "ଭୋଲ୍ଟେଜଠାରୁ 90° ପଛରେ",
+    "ଶୂନ୍ୟ"
+   ],
+   "correct_index": 0,
+   "explanation": "X_L = X_C, ତେଣୁ ପରିପଥ ବିଶୁଦ୍ଧ ପ୍ରତିରୋଧ ପରି କାମ କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ କୁଣ୍ଡଳୀ 100 V dc ରୁ 2 A କିନ୍ତୁ 100 V, 50 Hz ac ରୁ 1 A ନିଏ। 50 Hz ରେ ପ୍ରେରକ ରିଆକ୍ଟାନ୍ସ ପ୍ରାୟ:",
+   "options": [
+    "86.6 Ω",
+    "50 Ω",
+    "100 Ω",
+    "150 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "R = 50 Ω, Z = 100 Ω, X_L = √(100² − 50²) = 86.6 Ω।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଟ୍ରାନ୍ସଫର୍ମରର ପ୍ରାଇମେରୀରେ 500 ଓ ସେକେଣ୍ଡାରୀରେ 50 ପାକ। ପ୍ରାଇମେରୀ 220 V ac ହେଲେ ଆଦର୍ଶ ସେକେଣ୍ଡାରୀ ଭୋଲ୍ଟେଜ:",
+   "options": [
+    "22 V",
+    "2200 V",
+    "44 V",
+    "11 V"
+   ],
+   "correct_index": 0,
+   "explanation": "V_s = 220 × 50/500 = 22 V।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "10 cm ବାହୁ ଓ 0.5 Ω ପ୍ରତିରୋଧର ବର୍ଗ ଲୁପ୍‌କୁ 0.2 T କ୍ଷେତ୍ରରୁ 5 m/s ରେ ଟାଣି ବାହାର କରାଗଲା (ଗୋଟିଏ ବାହୁ ରେଖା କାଟେ)। ପ୍ରେରିତ ସ୍ରୋତ:",
+   "options": [
+    "0.2 A",
+    "0.1 A",
+    "0.5 A",
+    "2 A"
+   ],
+   "correct_index": 0,
+   "explanation": "e = Blv = 0.1 V; I = 0.1/0.5 = 0.2 A।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "200 ପାକର କୁଣ୍ଡଳୀରେ ପ୍ରତି ପାକର ଫ୍ଲକ୍ସ 0.02 s ରେ 5 mWb ରୁ 1 mWb ହୁଏ। ହାରାହାରି ପ୍ରେରିତ emf:",
+   "options": [
+    "40 V",
+    "0.2 V",
+    "20 V",
+    "80 V"
+   ],
+   "correct_index": 0,
+   "explanation": "e = NΔφ/Δt = 200 × 4 × 10⁻³/0.02 = 40 V।",
+   "difficulty": "medium"
+  }
+ ]
+}

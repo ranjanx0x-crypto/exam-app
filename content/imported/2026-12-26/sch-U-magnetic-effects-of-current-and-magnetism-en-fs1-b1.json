@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "physics",
+ "topicId": "magnetic-effects-of-current-and-magnetism",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A circular coil of 100 turns and radius 10 cm carries 0.5 A. The magnetic field at its centre is about:",
+   "options": [
+    "3.14 × 10⁻⁴ T",
+    "6.28 × 10⁻⁴ T",
+    "1 × 10⁻⁴ T",
+    "3.14 × 10⁻⁵ T"
+   ],
+   "correct_index": 0,
+   "explanation": "B = μ₀NI/2r = 4π × 10⁻⁷ × 50/0.2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two long parallel wires 10 cm apart carry 5 A and 10 A in the same direction. The force per metre on each is:",
+   "options": [
+    "1 × 10⁻⁴ N, attractive",
+    "1 × 10⁻⁴ N, repulsive",
+    "1 × 10⁻⁵ N, attractive",
+    "2 × 10⁻⁴ N, repulsive"
+   ],
+   "correct_index": 0,
+   "explanation": "F/l = 2 × 10⁻⁷ × 50/0.1 = 10⁻⁴ N/m; like currents attract.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A galvanometer of 50 Ω gives full deflection for 2 mA. To convert it into a 0–10 V voltmeter, the series resistance needed is:",
+   "options": [
+    "4950 Ω",
+    "5050 Ω",
+    "5000 Ω",
+    "450 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "R = V/I − G = 5000 − 50 = 4950 Ω.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The time period of a charged particle moving in a circle in a uniform magnetic field (speed much less than light) does not depend on its:",
+   "options": [
+    "speed",
+    "mass",
+    "charge",
+    "magnetic field"
+   ],
+   "correct_index": 0,
+   "explanation": "T = 2πm/qB contains no speed or radius.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A long solenoid of length 50 cm has 1000 turns and carries 2 A. The field well inside it is about:",
+   "options": [
+    "5.0 × 10⁻³ T",
+    "2.5 × 10⁻³ T",
+    "1.3 × 10⁻³ T",
+    "1.0 × 10⁻² T"
+   ],
+   "correct_index": 0,
+   "explanation": "B = μ₀nI = 4π × 10⁻⁷ × 2000 × 2 ≈ 5.0 × 10⁻³ T.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a velocity selector E = 6 × 10⁴ V/m and B = 0.02 T are crossed. Charged particles that pass undeflected have speed:",
+   "options": [
+    "3 × 10⁶ m/s",
+    "1.2 × 10³ m/s",
+    "3 × 10⁵ m/s",
+    "6 × 10⁶ m/s"
+   ],
+   "correct_index": 0,
+   "explanation": "qE = qvB gives v = E/B = 3 × 10⁶ m/s.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A wire carrying current I has a semicircular part of radius R whose straight ends lie along the diameter line. The field at the centre is:",
+   "options": [
+    "μ₀I/4R",
+    "μ₀I/2R",
+    "μ₀I/4πR",
+    "μ₀I/2πR"
+   ],
+   "correct_index": 0,
+   "explanation": "The straight parts give no field at the centre; the half circle gives half of μ₀I/2R.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The susceptibility of a paramagnetic salt is 1.2 × 10⁻⁵ at 300 K. By Curie's law, at 400 K it is:",
+   "options": [
+    "0.9 × 10⁻⁵",
+    "1.6 × 10⁻⁵",
+    "1.2 × 10⁻⁵",
+    "0.68 × 10⁻⁵"
+   ],
+   "correct_index": 0,
+   "explanation": "χ ∝ 1/T, so χ = 1.2 × 10⁻⁵ × 300/400.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The magnetic susceptibility of a diamagnetic material is:",
+   "options": [
+    "small and negative",
+    "small and positive",
+    "large and positive",
+    "exactly zero"
+   ],
+   "correct_index": 0,
+   "explanation": "Such materials are weakly repelled by a magnet.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A charged particle enters a uniform magnetic field at 60° to the field lines. Its path is a:",
+   "options": [
+    "helix",
+    "circle",
+    "straight line",
+    "parabola"
+   ],
+   "correct_index": 0,
+   "explanation": "The parallel component of velocity is unchanged while the perpendicular part moves in a circle.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "For an electron of mass m and charge e revolving round a nucleus, the ratio of magnetic moment to angular momentum is:",
+   "options": [
+    "e/2m",
+    "e/m",
+    "2e/m",
+    "e/4m"
+   ],
+   "correct_index": 0,
+   "explanation": "μ = evr/2 and L = mvr, so μ/L = e/2m.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A long straight wire of radius 2 cm carries 10 A spread uniformly over its cross-section. The field 1 cm from its axis is:",
+   "options": [
+    "5 × 10⁻⁵ T",
+    "1 × 10⁻⁴ T",
+    "2 × 10⁻⁴ T",
+    "2.5 × 10⁻⁵ T"
+   ],
+   "correct_index": 0,
+   "explanation": "Inside, B = μ₀Ir/2πa² = 2 × 10⁻⁷ × 10 × 0.01/(4 × 10⁻⁴).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A proton moves at 2 × 10⁶ m/s at right angles to a field of 0.5 T. The magnetic force on it is:",
+   "options": [
+    "1.6 × 10⁻¹³ N",
+    "3.2 × 10⁻¹³ N",
+    "8 × 10⁻¹⁴ N",
+    "1.6 × 10⁻¹⁹ N"
+   ],
+   "correct_index": 0,
+   "explanation": "F = qvB = 1.6 × 10⁻¹⁹ × 2 × 10⁶ × 0.5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A galvanometer of 99 Ω is to pass only one-hundredth of the main current. The shunt needed is:",
+   "options": [
+    "1 Ω",
+    "0.99 Ω",
+    "9.9 Ω",
+    "100 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "S = I_gG/(I − I_g) = 99 × 0.01/0.99 = 1 Ω.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A straight wire 0.4 m long carries 5 A at 30° to a uniform field of 0.3 T. The force on it is:",
+   "options": [
+    "0.3 N",
+    "0.6 N",
+    "0.52 N",
+    "0.15 N"
+   ],
+   "correct_index": 0,
+   "explanation": "F = BIl sin 30° = 0.3 × 5 × 0.4 × 0.5 = 0.3 N.",
+   "difficulty": "medium"
+  }
+ ]
+}

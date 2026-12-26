@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "physics",
+ "topicId": "electricity-and-magnetism",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A point charge q is placed at the centre of one face of a closed cube. The electric flux through the whole cube is:",
+   "options": [
+    "q/2ε₀",
+    "q/ε₀",
+    "q/6ε₀",
+    "q/8ε₀"
+   ],
+   "correct_index": 0,
+   "explanation": "Two such cubes placed together enclose the charge, so each gets half of q/ε₀.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "64 identical charged drops, each at a potential of 2 V, merge into one big drop. The potential of the big drop is:",
+   "options": [
+    "32 V",
+    "8 V",
+    "128 V",
+    "16 V"
+   ],
+   "correct_index": 0,
+   "explanation": "Charge becomes 64q and radius 4r, so V = 16 × 2 = 32 V.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A 4 μF capacitor charged to 100 V is connected across an uncharged 6 μF capacitor. The energy lost is:",
+   "options": [
+    "12 mJ",
+    "8 mJ",
+    "20 mJ",
+    "6 mJ"
+   ],
+   "correct_index": 0,
+   "explanation": "Loss = ½ × C₁C₂/(C₁ + C₂) × V² = ½ × 2.4 × 10⁻⁶ × 10⁴ = 12 mJ.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A dipole of moment 4 × 10⁻⁹ C m makes 30° with a uniform field of 5 × 10⁴ N/C. The torque on it is:",
+   "options": [
+    "1 × 10⁻⁴ N m",
+    "2 × 10⁻⁴ N m",
+    "1.7 × 10⁻⁴ N m",
+    "4 × 10⁻⁴ N m"
+   ],
+   "correct_index": 0,
+   "explanation": "τ = pE sin 30° = 2 × 10⁻⁴ × ½ = 1 × 10⁻⁴ N m.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A wire is stretched uniformly so that its length increases by 20%. Its resistance increases by:",
+   "options": [
+    "44%",
+    "20%",
+    "40%",
+    "10%"
+   ],
+   "correct_index": 0,
+   "explanation": "Volume is constant, so R ∝ l²; 1.2² = 1.44.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A battery of emf 12 V and internal resistance 2 Ω is connected to a variable resistor. The greatest power it can deliver to the resistor is:",
+   "options": [
+    "18 W",
+    "36 W",
+    "72 W",
+    "12 W"
+   ],
+   "correct_index": 0,
+   "explanation": "Maximum power is at R = r: P = E²/4r = 144/8 = 18 W.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a balanced Wheatstone bridge the arms are 10 Ω and 20 Ω in one branch, and 15 Ω and 30 Ω in the other. The resistance seen by the battery is:",
+   "options": [
+    "18 Ω",
+    "75 Ω",
+    "25 Ω",
+    "12 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "No current flows in the galvanometer: 30 Ω ∥ 45 Ω = 18 Ω.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Cells of 12 V (1 Ω) and 6 V (2 Ω) are joined in parallel with like terminals together. The equivalent emf is:",
+   "options": [
+    "10 V",
+    "9 V",
+    "18 V",
+    "8 V"
+   ],
+   "correct_index": 0,
+   "explanation": "E = (12/1 + 6/2)/(1/1 + 1/2) = 15/1.5 = 10 V.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bulbs marked 60 W–220 V and 100 W–220 V are connected in series to 220 V. Which glows brighter?",
+   "options": [
+    "the 60 W bulb",
+    "the 100 W bulb",
+    "both equally",
+    "neither glows"
+   ],
+   "correct_index": 0,
+   "explanation": "In series P = I²R, and the 60 W bulb has the larger resistance.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A circular coil of 100 turns and radius 10 cm carries 0.5 A. The magnetic field at its centre is about:",
+   "options": [
+    "3.14 × 10⁻⁴ T",
+    "6.28 × 10⁻⁴ T",
+    "1 × 10⁻⁴ T",
+    "3.14 × 10⁻⁵ T"
+   ],
+   "correct_index": 0,
+   "explanation": "B = μ₀NI/2r = 4π × 10⁻⁷ × 50/0.2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two long parallel wires 10 cm apart carry 5 A and 10 A in the same direction. The force per metre on each is:",
+   "options": [
+    "1 × 10⁻⁴ N, attractive",
+    "1 × 10⁻⁴ N, repulsive",
+    "1 × 10⁻⁵ N, attractive",
+    "2 × 10⁻⁴ N, repulsive"
+   ],
+   "correct_index": 0,
+   "explanation": "F/l = 2 × 10⁻⁷ × 50/0.1 = 10⁻⁴ N/m; like currents attract.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A galvanometer of 50 Ω gives full deflection for 2 mA. To convert it into a 0–10 V voltmeter, the series resistance needed is:",
+   "options": [
+    "4950 Ω",
+    "5050 Ω",
+    "5000 Ω",
+    "450 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "R = V/I − G = 5000 − 50 = 4950 Ω.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The time period of a charged particle moving in a circle in a uniform magnetic field (speed much less than light) does not depend on its:",
+   "options": [
+    "speed",
+    "mass",
+    "charge",
+    "magnetic field"
+   ],
+   "correct_index": 0,
+   "explanation": "T = 2πm/qB contains no speed or radius.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A slab of dielectric constant 4 and thickness d/2 is placed between the plates (separation d) of a capacitor C. The new capacitance is:",
+   "options": [
+    "1.6C",
+    "2.5C",
+    "4C",
+    "2C"
+   ],
+   "correct_index": 0,
+   "explanation": "C' = 2KC/(K + 1) = 8C/5 = 1.6C.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Twelve wires of 1 Ω each form the edges of a cube. The resistance between two diagonally opposite corners of the cube is:",
+   "options": [
+    "5/6 Ω",
+    "7/12 Ω",
+    "3/4 Ω",
+    "6/5 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "By symmetry V = I/3 + I/6 + I/3 = 5I/6.",
+   "difficulty": "hard"
+  }
+ ]
+}

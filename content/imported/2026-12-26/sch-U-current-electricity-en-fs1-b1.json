@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "physics",
+ "topicId": "current-electricity",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A wire of cross-section 2 × 10⁻⁶ m² with 10²⁹ free electrons per m³ carries 3.2 A. The drift speed is:",
+   "options": [
+    "1 × 10⁻⁴ m/s",
+    "2 × 10⁻⁴ m/s",
+    "1 × 10⁻³ m/s",
+    "5 × 10⁻⁵ m/s"
+   ],
+   "correct_index": 0,
+   "explanation": "v = I/neA = 3.2/(10²⁹ × 1.6 × 10⁻¹⁹ × 2 × 10⁻⁶) = 10⁻⁴ m/s.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A wire is stretched uniformly so that its length increases by 20%. Its resistance increases by:",
+   "options": [
+    "44%",
+    "20%",
+    "40%",
+    "10%"
+   ],
+   "correct_index": 0,
+   "explanation": "Volume is constant, so R ∝ l²; 1.2² = 1.44.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A battery of emf 12 V and internal resistance 2 Ω is connected to a variable resistor. The greatest power it can deliver to the resistor is:",
+   "options": [
+    "18 W",
+    "36 W",
+    "72 W",
+    "12 W"
+   ],
+   "correct_index": 0,
+   "explanation": "Maximum power is at R = r: P = E²/4r = 144/8 = 18 W.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a balanced Wheatstone bridge the arms are 10 Ω and 20 Ω in one branch, and 15 Ω and 30 Ω in the other. The resistance seen by the battery is:",
+   "options": [
+    "18 Ω",
+    "75 Ω",
+    "25 Ω",
+    "12 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "No current flows in the galvanometer: 30 Ω ∥ 45 Ω = 18 Ω.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Cells of 12 V (1 Ω) and 6 V (2 Ω) are joined in parallel with like terminals together. The equivalent emf is:",
+   "options": [
+    "10 V",
+    "9 V",
+    "18 V",
+    "8 V"
+   ],
+   "correct_index": 0,
+   "explanation": "E = (12/1 + 6/2)/(1/1 + 1/2) = 15/1.5 = 10 V.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a metre bridge an unknown X is in the left gap and 30 Ω in the right gap. The balance point is 40 cm from the left end. X is:",
+   "options": [
+    "20 Ω",
+    "45 Ω",
+    "12 Ω",
+    "18 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "X/30 = 40/60, so X = 20 Ω.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A coil has resistance 10 Ω at 20 °C and temperature coefficient 4 × 10⁻³ per °C (at 20 °C). Its resistance at 70 °C is:",
+   "options": [
+    "12 Ω",
+    "12.8 Ω",
+    "10.2 Ω",
+    "14 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "R = 10(1 + 4 × 10⁻³ × 50) = 12 Ω.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Twelve wires of 1 Ω each form the edges of a cube. The resistance between two diagonally opposite corners of the cube is:",
+   "options": [
+    "5/6 Ω",
+    "7/12 Ω",
+    "3/4 Ω",
+    "6/5 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "By symmetry V = I/3 + I/6 + I/3 = 5I/6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A battery of emf 8 V and internal resistance 0.5 Ω is charged from a 120 V dc supply through a 15.5 Ω resistor. Its terminal voltage during charging is:",
+   "options": [
+    "11.5 V",
+    "4.5 V",
+    "8 V",
+    "15 V"
+   ],
+   "correct_index": 0,
+   "explanation": "I = 112/16 = 7 A; V = 8 + 7 × 0.5 = 11.5 V.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "When a pure semiconductor is heated, its resistivity falls mainly because:",
+   "options": [
+    "the number of charge carriers rises",
+    "the relaxation time rises",
+    "the electrons become lighter",
+    "the length decreases"
+   ],
+   "correct_index": 0,
+   "explanation": "The rise in carrier density outweighs the fall in relaxation time.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The resistance of a heater rated 1100 W, 220 V is:",
+   "options": [
+    "44 Ω",
+    "5 Ω",
+    "22 Ω",
+    "88 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "R = V²/P = 48400/1100 = 44 Ω.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Kirchhoff's loop rule is a consequence of the conservation of:",
+   "options": [
+    "energy",
+    "charge",
+    "momentum",
+    "mass"
+   ],
+   "correct_index": 0,
+   "explanation": "The net change in potential energy round a closed loop is zero.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Three equal resistors in series across a supply use 10 W in all. If they are joined in parallel across the same supply, the total power is:",
+   "options": [
+    "90 W",
+    "30 W",
+    "60 W",
+    "270 W"
+   ],
+   "correct_index": 0,
+   "explanation": "3R becomes R/3, nine times smaller, so the power is 9 × 10 W.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A wire of resistance 16 Ω is bent into a circle. The resistance between the ends of a diameter is:",
+   "options": [
+    "4 Ω",
+    "8 Ω",
+    "16 Ω",
+    "2 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "Two halves of 8 Ω are in parallel: 4 Ω.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A uniform wire of 60 Ω is cut into 5 equal pieces, which are then joined in parallel. The combined resistance is:",
+   "options": [
+    "2.4 Ω",
+    "12 Ω",
+    "3 Ω",
+    "300 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "Each piece is 12 Ω, and 12/5 = 2.4 Ω.",
+   "difficulty": "medium"
+  }
+ ]
+}

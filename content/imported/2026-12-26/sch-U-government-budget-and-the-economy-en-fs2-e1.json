@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "economics",
+ "topicId": "government-budget-and-the-economy",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which is a revenue receipt of the government?",
+   "options": [
+    "Dividends from public sector units",
+    "Loan from the World Bank",
+    "Small savings collections",
+    "Sale of shares in a public company"
+   ],
+   "correct_index": 0,
+   "explanation": "Dividends create no liability and reduce no asset.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "GST is classed as an indirect tax because:",
+   "options": [
+    "its burden can be shifted to the final buyer",
+    "it is paid only by companies",
+    "it depends on a person's income",
+    "it is collected once in five years"
+   ],
+   "correct_index": 0,
+   "explanation": "The seller pays it to the government but recovers it in the price.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Payment of interest on public debt is a:",
+   "options": [
+    "revenue expenditure",
+    "capital expenditure",
+    "capital receipt",
+    "revenue receipt"
+   ],
+   "correct_index": 0,
+   "explanation": "It neither creates an asset nor reduces a liability.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Repayment of an old loan by the government is capital expenditure because it:",
+   "options": [
+    "reduces a liability",
+    "creates a physical asset",
+    "recurs every month",
+    "is paid out of taxes"
+   ],
+   "correct_index": 0,
+   "explanation": "Spending that creates assets or reduces liabilities is capital expenditure.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Revenue expenditure is ₹1,250 crore and revenue receipts are ₹980 crore. The revenue deficit is:",
+   "options": [
+    "₹270 crore",
+    "₹2,230 crore",
+    "₹980 crore",
+    "₹1,250 crore"
+   ],
+   "correct_index": 0,
+   "explanation": "1250 − 980 = 270.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Primary deficit is ₹3,200 crore and fiscal deficit is ₹5,000 crore. If revenue deficit is ₹2,500 crore, interest payments are:",
+   "options": [
+    "₹1,800 crore",
+    "₹2,500 crore",
+    "₹700 crore",
+    "₹8,200 crore"
+   ],
+   "correct_index": 0,
+   "explanation": "Interest = fiscal − primary = 1800; the revenue deficit is not needed.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Setting up public enterprises in backward regions mainly serves the budget objective of:",
+   "options": [
+    "reducing regional inequality",
+    "controlling inflation",
+    "raising imports",
+    "reducing the tax base"
+   ],
+   "correct_index": 0,
+   "explanation": "It brings jobs and income to areas private firms tend to ignore.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A budget in which estimated revenue equals estimated expenditure is a:",
+   "options": [
+    "balanced budget",
+    "surplus budget",
+    "deficit budget",
+    "zero-based budget"
+   ],
+   "correct_index": 0,
+   "explanation": "Neither side is larger than the other.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fees, fines and escheat received by the government are:",
+   "options": [
+    "non-tax revenue receipts",
+    "direct taxes",
+    "indirect taxes",
+    "capital receipts"
+   ],
+   "correct_index": 0,
+   "explanation": "They are regular income of the state other than taxes.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A government has a revenue deficit of ₹400 crore and capital expenditure of ₹700 crore; its non-debt capital receipts are ₹150 crore. Its fiscal deficit is:",
+   "options": [
+    "₹950 crore",
+    "₹1,100 crore",
+    "₹1,250 crore",
+    "₹550 crore"
+   ],
+   "correct_index": 0,
+   "explanation": "FD = RD + capital expenditure − non-debt capital receipts = 400 + 700 − 150.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Providing free primary health care through the budget is mainly an example of the government's:",
+   "options": [
+    "allocation function",
+    "stabilisation function",
+    "monetary function",
+    "borrowing function"
+   ],
+   "correct_index": 0,
+   "explanation": "Resources are directed to services the market would undersupply.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A large fiscal deficit year after year is a concern mainly because it leads to:",
+   "options": [
+    "a growing burden of debt and interest",
+    "a fall in government spending",
+    "a rise in tax rates by law",
+    "a surplus budget"
+   ],
+   "correct_index": 0,
+   "explanation": "Past borrowing has to be repaid with interest, needing more borrowing.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which transaction changes the government's fiscal deficit but NOT its revenue deficit?",
+   "options": [
+    "Building a new bridge",
+    "Paying more salaries",
+    "Raising food subsidies",
+    "Collecting more income tax"
+   ],
+   "correct_index": 0,
+   "explanation": "A bridge is capital expenditure, which is outside the revenue account.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which pair consists only of direct taxes?",
+   "options": [
+    "Income tax and corporation tax",
+    "Income tax and GST",
+    "Customs duty and corporation tax",
+    "GST and customs duty"
+   ],
+   "correct_index": 0,
+   "explanation": "Both are paid by the person or company on whom they are levied.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Grants given by the central government to states for building roads are recorded by the centre as:",
+   "options": [
+    "revenue expenditure",
+    "capital expenditure",
+    "capital receipt",
+    "non-tax revenue"
+   ],
+   "correct_index": 0,
+   "explanation": "All grants are treated as revenue expenditure, even if the state creates an asset.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "economics",
+ "topicId": "open-economy-macroeconomics",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The price of one currency in terms of another is the:",
+   "options": [
+    "foreign exchange rate",
+    "rate of interest",
+    "terms of trade",
+    "repo rate"
+   ],
+   "correct_index": 0,
+   "explanation": "For example, ₹85 = 1 US dollar states such a rate.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A country exports goods of $350 million and imports goods of $420 million. Its balance of trade is:",
+   "options": [
+    "a deficit of $70 million",
+    "a surplus of $70 million",
+    "a deficit of $770 million",
+    "balanced"
+   ],
+   "correct_index": 0,
+   "explanation": "350 − 420 = −70, a deficit.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Under a flexible exchange rate system, the rate is determined by:",
+   "options": [
+    "demand for and supply of foreign exchange",
+    "an order of the central bank",
+    "the gold held by the country",
+    "the World Bank"
+   ],
+   "correct_index": 0,
+   "explanation": "The market clears without official intervention.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Borrowing by an Indian company from a foreign bank is recorded in India's:",
+   "options": [
+    "capital account, credit side",
+    "capital account, debit side",
+    "current account, credit side",
+    "current account, debit side"
+   ],
+   "correct_index": 0,
+   "explanation": "It brings foreign exchange in and raises a liability to foreigners.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Autonomous receipts are ₹760 crore and autonomous payments ₹900 crore. The balance of payments shows a:",
+   "options": [
+    "deficit of ₹140 crore",
+    "surplus of ₹140 crore",
+    "deficit of ₹1,660 crore",
+    "deficit of zero, as it always balances"
+   ],
+   "correct_index": 0,
+   "explanation": "A BoP deficit is judged only on autonomous transactions: 760 − 900 = −140.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A gift of money received from relatives abroad is entered in the BoP as a:",
+   "options": [
+    "current transfer in the current account",
+    "loan in the capital account",
+    "merchandise export",
+    "portfolio investment"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a one-sided receipt with nothing to repay.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The rupee moves from ₹86 to ₹82 per US dollar in the market. Which statement is right?",
+   "options": [
+    "The rupee has appreciated and imports become cheaper.",
+    "The rupee has depreciated and imports become dearer.",
+    "The rupee has been devalued by the government.",
+    "The dollar has appreciated against the rupee."
+   ],
+   "correct_index": 0,
+   "explanation": "Fewer rupees now buy a dollar.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An Indian pays ₹4,150 for a book priced at $50. Later the same $50 book costs ₹4,250. The change in the rupee price of one dollar is:",
+   "options": [
+    "a rise of ₹2",
+    "a fall of ₹2",
+    "a rise of ₹100",
+    "a rise of ₹5"
+   ],
+   "correct_index": 0,
+   "explanation": "₹83 to ₹85 per dollar.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Foreigners buying shares of Indian companies in the stock market without gaining control is called:",
+   "options": [
+    "portfolio investment",
+    "foreign direct investment",
+    "external assistance",
+    "unilateral transfer"
+   ],
+   "correct_index": 0,
+   "explanation": "Direct investment, in contrast, gives a lasting say in management.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A rise in the national income of India is likely to increase its demand for foreign exchange because:",
+   "options": [
+    "spending on imports rises with income",
+    "exports always rise with income",
+    "foreigners visit India more",
+    "the RBI must sell gold"
+   ],
+   "correct_index": 0,
+   "explanation": "Imports depend on domestic income through the propensity to import.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of the following supplies foreign exchange to India?",
+   "options": [
+    "A foreign tourist paying a hotel bill in Puri",
+    "An Indian buying a house in Dubai",
+    "An Indian firm importing crude oil",
+    "Repayment of a foreign loan by India"
+   ],
+   "correct_index": 0,
+   "explanation": "Spending by foreign tourists is an export of services.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An official fall in the value of a currency is called devaluation. An official rise in its value under a fixed rate system is called:",
+   "options": [
+    "revaluation",
+    "appreciation",
+    "inflation",
+    "arbitrage"
+   ],
+   "correct_index": 0,
+   "explanation": "Appreciation is a market-led rise under a flexible system.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The current account shows a deficit of ₹300 crore and net capital inflow is ₹380 crore. With no errors and omissions, official foreign reserves will:",
+   "options": [
+    "rise by ₹80 crore",
+    "fall by ₹80 crore",
+    "rise by ₹680 crore",
+    "not change"
+   ],
+   "correct_index": 0,
+   "explanation": "380 − 300 = 80 crore is an overall surplus added to reserves.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A merit of a fixed exchange rate is that it:",
+   "options": [
+    "gives certainty to traders and investors",
+    "needs no foreign reserves",
+    "corrects BoP deficits by itself",
+    "changes from hour to hour"
+   ],
+   "correct_index": 0,
+   "explanation": "Fixed rates remove exchange risk but require reserves to defend them.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Exports of software services from India appear in the BoP under:",
+   "options": [
+    "invisibles in the current account",
+    "merchandise in the current account",
+    "foreign investment",
+    "reserve assets"
+   ],
+   "correct_index": 0,
+   "explanation": "Services are invisible items of trade.",
+   "difficulty": "medium"
+  }
+ ]
+}

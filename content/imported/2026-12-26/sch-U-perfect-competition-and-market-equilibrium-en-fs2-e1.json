@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "economics",
+ "topicId": "perfect-competition-and-market-equilibrium",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Total revenue from selling 12 units is ₹180. Average revenue is:",
+   "options": [
+    "₹15",
+    "₹12",
+    "₹168",
+    "₹192"
+   ],
+   "correct_index": 0,
+   "explanation": "AR = TR ÷ q = 180 ÷ 12.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The total revenue curve of a perfectly competitive firm is:",
+   "options": [
+    "an upward-sloping straight line from the origin",
+    "a horizontal straight line",
+    "an inverted U-shaped curve",
+    "a rectangular hyperbola"
+   ],
+   "correct_index": 0,
+   "explanation": "The price is constant, so TR = p × q rises at a constant rate.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Demand is q = 700 − p and supply is q = 500 + 3p for p ≥ 15, and zero for p < 15. The equilibrium price and quantity are:",
+   "options": [
+    "₹50 and 650",
+    "₹50 and 750",
+    "₹100 and 600",
+    "₹15 and 685"
+   ],
+   "correct_index": 0,
+   "explanation": "700 − p = 500 + 3p gives p = 50 and q = 650.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Market demand rises while supply is perfectly elastic. In the new equilibrium:",
+   "options": [
+    "quantity rises and price is unchanged",
+    "both price and quantity rise",
+    "price rises and quantity is unchanged",
+    "price falls and quantity rises"
+   ],
+   "correct_index": 0,
+   "explanation": "A horizontal supply curve keeps the price fixed at that level.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The demand for a good falls and its supply falls by a greater extent. The equilibrium price will:",
+   "options": [
+    "rise",
+    "fall",
+    "stay the same",
+    "become zero"
+   ],
+   "correct_index": 0,
+   "explanation": "At the old price supply is now less than demand, so excess demand pushes the price up.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In the price-taking behaviour of a firm, the main reason a single firm cannot charge more than the market price is that:",
+   "options": [
+    "buyers can get the identical product from others",
+    "the government fixes every price",
+    "its costs are the highest",
+    "buyers do not know the price"
+   ],
+   "correct_index": 0,
+   "explanation": "With identical goods and full information, it would lose all its buyers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The short-run supply curve of a perfectly competitive firm is the:",
+   "options": [
+    "rising part of MC at or above minimum AVC",
+    "whole of the MC curve",
+    "falling part of the AC curve",
+    "rising part of AFC"
+   ],
+   "correct_index": 0,
+   "explanation": "Below minimum AVC the firm produces nothing.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A competitive firm sells 50 units at ₹20. Its AVC is ₹16 and total fixed cost is ₹300. Its profit is:",
+   "options": [
+    "a loss of ₹100",
+    "a profit of ₹200",
+    "a loss of ₹300",
+    "zero"
+   ],
+   "correct_index": 0,
+   "explanation": "TR = 1000 and TC = 800 + 300 = 1100, so the loss is ₹100.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In the situation where price is above minimum AVC but below ATC, the firm in the short run should:",
+   "options": [
+    "continue, as it recovers part of fixed cost",
+    "close at once, as it makes a loss",
+    "raise its price",
+    "produce where MC is lowest"
+   ],
+   "correct_index": 0,
+   "explanation": "Closing would mean losing the entire fixed cost, a bigger loss.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A straight-line supply curve that passes through the origin has price elasticity:",
+   "options": [
+    "equal to one",
+    "greater than one",
+    "less than one",
+    "equal to zero"
+   ],
+   "correct_index": 0,
+   "explanation": "For q = kp, the percentage changes in q and p are always the same.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An increase in the wages paid to workers will, other things being equal, shift a good's supply curve to the:",
+   "options": [
+    "left, raising the equilibrium price",
+    "right, lowering the equilibrium price",
+    "left, lowering the equilibrium price",
+    "right, raising the equilibrium price"
+   ],
+   "correct_index": 0,
+   "explanation": "Higher input cost raises MC, so less is supplied at each price.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A minimum wage fixed above the equilibrium wage in the labour market is likely to cause:",
+   "options": [
+    "excess supply of labour",
+    "excess demand for labour",
+    "a fall in the wage",
+    "no change in employment or wage"
+   ],
+   "correct_index": 0,
+   "explanation": "More people offer to work but firms hire fewer at the higher wage.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A market has 100 identical firms, each with supply q = 2p − 4 for p ≥ 2. Market demand is Q = 1,400 − 100p. The equilibrium price is:",
+   "options": [
+    "₹6",
+    "₹8",
+    "₹14",
+    "₹4.50"
+   ],
+   "correct_index": 0,
+   "explanation": "Market supply = 200p − 400; 200p − 400 = 1400 − 100p gives p = 6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If existing firms in a perfectly competitive industry earn more than normal profit, then in the long run:",
+   "options": [
+    "new firms enter and the price falls",
+    "some firms leave and the price rises",
+    "the number of firms cannot change",
+    "the profit keeps rising"
+   ],
+   "correct_index": 0,
+   "explanation": "Entry raises supply until only normal profit remains.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Rationing of goods through fair price shops is commonly used along with a:",
+   "options": [
+    "price ceiling",
+    "price floor",
+    "unit tax",
+    "devaluation"
+   ],
+   "correct_index": 0,
+   "explanation": "A ceiling creates excess demand, so the limited supply must be shared out.",
+   "difficulty": "easy"
+  }
+ ]
+}

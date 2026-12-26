@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "economics",
+ "topicId": "introduction-and-theory-of-consumer-behaviour",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The three central problems of an economy arise mainly because resources are:",
+   "options": [
+    "scarce and have alternative uses",
+    "unlimited but costly",
+    "owned by the government",
+    "always fully employed"
+   ],
+   "correct_index": 0,
+   "explanation": "Scarcity together with alternative uses forces an economy to choose.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "An economy can produce either 15 units of cloth and 2 of wheat, or 12 units of cloth and 3 of wheat, using all resources. The opportunity cost of the third unit of wheat is:",
+   "options": [
+    "3 units of cloth",
+    "12 units of cloth",
+    "15 units of cloth",
+    "4 units of cloth"
+   ],
+   "correct_index": 0,
+   "explanation": "Cloth given up = 15 − 12 = 3 units.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A consumer spends ₹300 on X and Y, with Px = ₹15 and Py = ₹10. The slope of the budget line, with X on the horizontal axis, is:",
+   "options": [
+    "−1.5",
+    "−0.67",
+    "−20",
+    "−30"
+   ],
+   "correct_index": 0,
+   "explanation": "Slope = −Px/Py = −15/10 = −1.5; income does not affect it.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If a consumer's income doubles and both prices also double, the budget line will:",
+   "options": [
+    "remain unchanged",
+    "shift outward in parallel",
+    "shift inward in parallel",
+    "become steeper"
+   ],
+   "correct_index": 0,
+   "explanation": "Both intercepts (income ÷ price) stay the same.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Total utility from 4 units is 50 utils and from 5 units is 54 utils. The marginal utility of the fifth unit is:",
+   "options": [
+    "4 utils",
+    "54 utils",
+    "10.8 utils",
+    "104 utils"
+   ],
+   "correct_index": 0,
+   "explanation": "MU₅ = TU₅ − TU₄ = 54 − 50 = 4.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "When marginal utility becomes negative, total utility:",
+   "options": [
+    "falls",
+    "rises at a falling rate",
+    "is at its maximum",
+    "stays constant"
+   ],
+   "correct_index": 0,
+   "explanation": "Each extra unit now takes utility away from the total.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Ink pens and ink are complementary goods. If the price of ink pens rises, the demand curve for ink will:",
+   "options": [
+    "shift to the left",
+    "shift to the right",
+    "not move at all",
+    "become vertical"
+   ],
+   "correct_index": 0,
+   "explanation": "Fewer pens are bought, so less ink is demanded at every price of ink.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "At a price of ₹10 the demands of consumers A and B are 8 and 12 units; at ₹15 they are 5 and 9 units. By how many units does market demand fall when the price rises from ₹10 to ₹15, if only A and B are in the market?",
+   "options": [
+    "6",
+    "3",
+    "14",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "Market demand falls from 8 + 12 = 20 to 5 + 9 = 14 units.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The price elasticity of demand for a good is 2 (absolute value). If its price rises by 5% from ₹40, and 200 units were bought earlier, the new quantity demanded is:",
+   "options": [
+    "180 units",
+    "190 units",
+    "195 units",
+    "220 units"
+   ],
+   "correct_index": 0,
+   "explanation": "Quantity falls by 2 × 5% = 10% of 200 = 20 units.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A demand curve that is a horizontal straight line, parallel to the quantity axis, has price elasticity equal to:",
+   "options": [
+    "infinity",
+    "zero",
+    "one",
+    "less than one"
+   ],
+   "correct_index": 0,
+   "explanation": "The smallest rise in price would reduce the quantity demanded to zero.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For which good is demand likely to be the least price elastic?",
+   "options": [
+    "Common salt",
+    "Air conditioners",
+    "One particular brand of soap",
+    "Foreign holidays"
+   ],
+   "correct_index": 0,
+   "explanation": "Salt is a necessity with no close substitute and takes a tiny share of income.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Total spending on a good rises from ₹600 to ₹660 when its price falls from ₹6 to ₹5.50. Its demand in this range is:",
+   "options": [
+    "elastic, greater than one",
+    "inelastic, less than one",
+    "unitary elastic",
+    "perfectly inelastic"
+   ],
+   "correct_index": 0,
+   "explanation": "Price and total spending moved in opposite directions, so demand is elastic.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Indifference curves further away from the origin represent:",
+   "options": [
+    "a higher level of satisfaction",
+    "a lower level of satisfaction",
+    "a higher price of both goods",
+    "the same satisfaction with less income"
+   ],
+   "correct_index": 0,
+   "explanation": "With monotonic preferences, bundles with more goods are preferred.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which statement is a normative economic statement?",
+   "options": [
+    "The government should give free tablets to all students.",
+    "A rise in price reduces the quantity demanded.",
+    "Resources have alternative uses.",
+    "A tax on petrol raises its market price."
+   ],
+   "correct_index": 0,
+   "explanation": "It states what ought to be, a value judgement that cannot be tested by facts.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "On a downward-sloping straight-line demand curve touching both axes, the price elasticity at its midpoint is:",
+   "options": [
+    "1",
+    "0",
+    "0.5",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "Elasticity = lower segment ÷ upper segment, and the two are equal at the midpoint.",
+   "difficulty": "medium"
+  }
+ ]
+}

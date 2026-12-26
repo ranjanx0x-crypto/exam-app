@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "economics",
+ "topicId": "money-and-banking",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The exchange of goods directly for goods is called:",
+   "options": [
+    "barter",
+    "credit",
+    "clearing",
+    "discounting"
+   ],
+   "correct_index": 0,
+   "explanation": "Barter needs no money but needs a double coincidence of wants.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If banks must keep 25% of deposits as reserves, the money (credit) multiplier is:",
+   "options": [
+    "4",
+    "2.5",
+    "25",
+    "0.25"
+   ],
+   "correct_index": 0,
+   "explanation": "Multiplier = 1/LRR = 1/0.25 = 4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Initial deposits of ₹8,000 crore finally create total deposits of ₹64,000 crore. The legal reserve ratio is:",
+   "options": [
+    "12.5%",
+    "8%",
+    "10%",
+    "80%"
+   ],
+   "correct_index": 0,
+   "explanation": "Multiplier = 64000/8000 = 8, so LRR = 1/8 = 12.5%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The rate at which the RBI lends short-term funds to commercial banks against securities is the:",
+   "options": [
+    "repo rate",
+    "reverse repo rate",
+    "cash reserve ratio",
+    "base lending spread"
+   ],
+   "correct_index": 0,
+   "explanation": "In a reverse repo it is the banks that park funds with the RBI.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "To control inflation, the RBI in its open market operations will:",
+   "options": [
+    "sell government securities",
+    "buy government securities",
+    "print more currency notes",
+    "lower the repo rate"
+   ],
+   "correct_index": 0,
+   "explanation": "Selling securities takes money out of the banking system and reduces credit.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The part of deposits that a commercial bank must keep with the RBI as cash is the:",
+   "options": [
+    "cash reserve ratio",
+    "statutory liquidity ratio",
+    "repo rate",
+    "bank rate"
+   ],
+   "correct_index": 0,
+   "explanation": "SLR, in contrast, is kept by the bank itself in liquid assets.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which function of the RBI is described by the phrase 'banker to the government'?",
+   "options": [
+    "It keeps government accounts and manages public debt.",
+    "It accepts deposits from the public.",
+    "It fixes income tax rates.",
+    "It prepares the Union Budget."
+   ],
+   "correct_index": 0,
+   "explanation": "It carries out receipts, payments and borrowing for the government.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is NOT part of the M1 measure of money supply?",
+   "options": [
+    "Fixed (time) deposits with banks",
+    "Notes held by the public",
+    "Coins held by the public",
+    "Demand deposits with banks"
+   ],
+   "correct_index": 0,
+   "explanation": "Time deposits are less liquid and are added in M3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Deposits held by one bank with another bank are left out of money supply because they:",
+   "options": [
+    "are not held by the public",
+    "are always very small",
+    "earn no interest",
+    "are kept in foreign currency"
+   ],
+   "correct_index": 0,
+   "explanation": "Money supply counts only money held by the public, not by money creators.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Prices of all goods being expressed in rupees shows the use of money as a:",
+   "options": [
+    "unit of account",
+    "store of value",
+    "medium of exchange",
+    "standard of deferred payment"
+   ],
+   "correct_index": 0,
+   "explanation": "A common measure lets us compare the values of different goods.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "LRR is 20%. A bank gets a fresh deposit of ₹1,000 and lends the rest after keeping reserves; the loan returns as a deposit. The total of deposits after these two rounds is:",
+   "options": [
+    "₹1,800",
+    "₹5,000",
+    "₹2,000",
+    "₹1,200"
+   ],
+   "correct_index": 0,
+   "explanation": "1000 + 80% of 1000 = 1800.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Paper notes are called fiat money because they:",
+   "options": [
+    "serve as money by order of the government",
+    "are made of a precious material",
+    "can be exchanged for gold on demand",
+    "are issued by commercial banks"
+   ],
+   "correct_index": 0,
+   "explanation": "Their value comes from legal backing, not from the paper itself.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A rise in the repo rate is likely to make borrowing from commercial banks:",
+   "options": [
+    "costlier, so demand for loans falls",
+    "cheaper, so demand for loans rises",
+    "costlier, so demand for loans rises",
+    "unchanged in cost"
+   ],
+   "correct_index": 0,
+   "explanation": "Banks pass their higher cost of funds on to borrowers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The currency–deposit ratio of the public is 0.5 and the reserve–deposit ratio of banks is 0.1. The money multiplier (1 + cdr)/(cdr + rdr) is:",
+   "options": [
+    "2.5",
+    "10",
+    "1.5",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "1.5/0.6 = 2.5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In the process of credit creation, a bank's loans usually lead to new deposits because:",
+   "options": [
+    "the money lent is spent and comes back to banks",
+    "borrowers keep the loan as cash at home",
+    "the RBI prints notes equal to each loan",
+    "loans never have to be repaid"
+   ],
+   "correct_index": 0,
+   "explanation": "Sellers who receive the money deposit it, which allows more lending.",
+   "difficulty": "medium"
+  }
+ ]
+}

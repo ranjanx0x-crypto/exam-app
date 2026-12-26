@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "economics",
+ "topicId": "production-and-costs",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A production function shows the relation between:",
+   "options": [
+    "physical inputs and maximum output",
+    "cost and revenue",
+    "price and quantity sold",
+    "wages and profit"
+   ],
+   "correct_index": 0,
+   "explanation": "It gives the highest output from given inputs with a given technology.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Average product of 6 workers is 12 units and of 7 workers is 11 units. The marginal product of the 7th worker is:",
+   "options": [
+    "5 units",
+    "1 unit",
+    "11 units",
+    "−1 unit"
+   ],
+   "correct_index": 0,
+   "explanation": "TP₇ − TP₆ = 77 − 72 = 5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the third stage of the law of variable proportions:",
+   "options": [
+    "marginal product is negative",
+    "average product is rising",
+    "total product rises at a rising rate",
+    "marginal product is at its maximum"
+   ],
+   "correct_index": 0,
+   "explanation": "Total product falls in this stage, so a sensible firm avoids it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is a variable cost for a bakery?",
+   "options": [
+    "Cost of flour",
+    "Yearly licence fee",
+    "Insurance of the building",
+    "Salary of the permanent manager"
+   ],
+   "correct_index": 0,
+   "explanation": "Use of flour changes directly with the output of bread.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "At an output of 20 units AFC is ₹15 and at 30 units ATC is ₹40. AVC at 30 units is:",
+   "options": [
+    "₹30",
+    "₹25",
+    "₹10",
+    "₹55"
+   ],
+   "correct_index": 0,
+   "explanation": "TFC = 20 × 15 = ₹300, so AFC at 30 units = ₹10 and AVC = 40 − 10 = ₹30.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "AVC is ₹18 at 5 units and ₹20 at 6 units. The marginal cost of the 6th unit is:",
+   "options": [
+    "₹30",
+    "₹2",
+    "₹20",
+    "₹38"
+   ],
+   "correct_index": 0,
+   "explanation": "TVC₆ − TVC₅ = 120 − 90 = ₹30.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The vertical distance between the total cost curve and the total variable cost curve:",
+   "options": [
+    "remains constant and equals total fixed cost",
+    "falls as output rises",
+    "rises as output rises",
+    "becomes zero at high output"
+   ],
+   "correct_index": 0,
+   "explanation": "TC − TVC = TFC, which does not change with output.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The area under the marginal cost curve up to a given output equals:",
+   "options": [
+    "total variable cost",
+    "total fixed cost",
+    "total cost",
+    "average variable cost"
+   ],
+   "correct_index": 0,
+   "explanation": "Marginal costs add up to variable cost only, as fixed cost does not change.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The shape of the average fixed cost curve is a:",
+   "options": [
+    "rectangular hyperbola",
+    "horizontal straight line",
+    "U-shaped curve",
+    "straight line through the origin"
+   ],
+   "correct_index": 0,
+   "explanation": "AFC × output is always the same amount, TFC.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For the production function q = 5L + 2K, the marginal product of labour when L = 4 and K = 10 is:",
+   "options": [
+    "5",
+    "2",
+    "20",
+    "40"
+   ],
+   "correct_index": 0,
+   "explanation": "One more unit of labour always adds 5 units here, whatever L and K are.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Returns to scale are a long-run idea because in the long run:",
+   "options": [
+    "all inputs can be varied",
+    "only labour can be varied",
+    "fixed cost is very high",
+    "technology cannot change"
+   ],
+   "correct_index": 0,
+   "explanation": "Scale changes only when all inputs change in the same proportion.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A firm uses its own shop, which could have been let at ₹8,000 a month, and pays ₹20,000 as wages and ₹5,000 for materials. Its economic cost per month is:",
+   "options": [
+    "₹33,000",
+    "₹25,000",
+    "₹28,000",
+    "₹17,000"
+   ],
+   "correct_index": 0,
+   "explanation": "Economic cost = explicit ₹25,000 + implicit ₹8,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Marginal cost starts rising after some level of output mainly because of:",
+   "options": [
+    "the law of diminishing marginal product",
+    "a rise in fixed cost",
+    "a fall in the product's price",
+    "the law of demand"
+   ],
+   "correct_index": 0,
+   "explanation": "When each extra worker adds less output, each extra unit needs more labour cost.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "When marginal cost is less than average cost, average cost is:",
+   "options": [
+    "falling",
+    "rising",
+    "at its minimum",
+    "equal to fixed cost"
+   ],
+   "correct_index": 0,
+   "explanation": "An additional unit cheaper than the average pulls the average down.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "At zero output in the short run, a firm's total cost is:",
+   "options": [
+    "equal to total fixed cost",
+    "zero",
+    "equal to total variable cost",
+    "equal to marginal cost"
+   ],
+   "correct_index": 0,
+   "explanation": "Fixed cost must be paid even when nothing is produced; variable cost is zero.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "economics",
+ "topicId": "determination-of-income-and-employment",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The MPC can take a value:",
+   "options": [
+    "between 0 and 1",
+    "only above 1",
+    "between −1 and 0",
+    "of any size"
+   ],
+   "correct_index": 0,
+   "explanation": "People spend part of any extra income and save the rest.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Consumption is C = 80 + 0.6Y. Saving at Y = ₹500 crore is:",
+   "options": [
+    "₹120 crore",
+    "₹380 crore",
+    "₹200 crore",
+    "₹280 crore"
+   ],
+   "correct_index": 0,
+   "explanation": "S = 500 − (80 + 300) = 120.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "MPS is 0.25. How much must investment increase to raise income by ₹1,200 crore?",
+   "options": [
+    "₹300 crore",
+    "₹480 crore",
+    "₹900 crore",
+    "₹4,800 crore"
+   ],
+   "correct_index": 0,
+   "explanation": "k = 1/0.25 = 4; ΔI = 1200/4 = 300.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Autonomous investment is investment that:",
+   "options": [
+    "does not depend on the level of income",
+    "rises in step with income",
+    "is made only by foreigners",
+    "is always zero"
+   ],
+   "correct_index": 0,
+   "explanation": "Its curve is a horizontal line when drawn against income.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The 45° line in the income–expenditure diagram joins points where:",
+   "options": [
+    "spending equals income",
+    "saving equals consumption",
+    "investment is zero",
+    "income is at full employment"
+   ],
+   "correct_index": 0,
+   "explanation": "Both axes have the same scale, so height equals horizontal distance.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "When MPC is 0.9 instead of 0.8, the same rise in investment raises income by:",
+   "options": [
+    "twice as much",
+    "the same amount",
+    "half as much",
+    "ten times as much"
+   ],
+   "correct_index": 0,
+   "explanation": "The multiplier rises from 5 to 10.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Deficient demand refers to a situation where aggregate demand is:",
+   "options": [
+    "less than output at full employment",
+    "more than output at full employment",
+    "equal to output at full employment",
+    "always zero"
+   ],
+   "correct_index": 0,
+   "explanation": "It causes a deflationary gap and involuntary unemployment.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which measure helps correct excess demand?",
+   "options": [
+    "Raising the cash reserve ratio",
+    "Lowering income tax",
+    "Raising government spending",
+    "Buying securities from the public"
+   ],
+   "correct_index": 0,
+   "explanation": "A higher CRR leaves banks with less to lend, so spending falls.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Autonomous consumption is ₹50 crore, MPC 0.75 and equilibrium income ₹1,000 crore in a two-sector economy. Investment is:",
+   "options": [
+    "₹200 crore",
+    "₹250 crore",
+    "₹300 crore",
+    "₹150 crore"
+   ],
+   "correct_index": 0,
+   "explanation": "I = S = 1000 − (50 + 750) = 200.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If income is ₹2,000 and consumption is ₹1,700, APS is:",
+   "options": [
+    "0.15",
+    "0.85",
+    "0.30",
+    "1.15"
+   ],
+   "correct_index": 0,
+   "explanation": "APS = S/Y = 300/2000 = 0.15.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The minimum value of the investment multiplier is:",
+   "options": [
+    "1",
+    "0",
+    "10",
+    "infinity"
+   ],
+   "correct_index": 0,
+   "explanation": "When MPC = 0, k = 1/(1 − 0) = 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If planned spending is less than planned output, firms will find that their stocks:",
+   "options": [
+    "pile up unplanned, so they cut output",
+    "run down, so they raise output",
+    "do not change",
+    "run down, so they cut output"
+   ],
+   "correct_index": 0,
+   "explanation": "Unsold goods add to inventories and signal lower production.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "As income rises, the average propensity to consume for C = a + bY (a > 0):",
+   "options": [
+    "falls",
+    "rises",
+    "stays constant",
+    "becomes negative"
+   ],
+   "correct_index": 0,
+   "explanation": "APC = a/Y + b, and a/Y gets smaller as Y grows.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "At the point where the consumption curve cuts the 45° line, saving is:",
+   "options": [
+    "zero",
+    "maximum",
+    "negative",
+    "equal to consumption"
+   ],
+   "correct_index": 0,
+   "explanation": "C = Y there, so nothing is saved.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In an economy S = −100 + 0.4Y and I = ₹60 crore. Consumption at equilibrium income is:",
+   "options": [
+    "₹340 crore",
+    "₹400 crore",
+    "₹240 crore",
+    "₹60 crore"
+   ],
+   "correct_index": 0,
+   "explanation": "S = I gives Y = 160/0.4 = 400; C = 400 − 60 = 340.",
+   "difficulty": "hard"
+  }
+ ]
+}

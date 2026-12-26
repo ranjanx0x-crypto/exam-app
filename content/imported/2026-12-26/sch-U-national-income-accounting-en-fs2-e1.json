@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "economics",
+ "topicId": "national-income-accounting",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "GNP at market price is ₹8,400 crore, depreciation ₹600 crore and net indirect taxes ₹500 crore. National income (NNP at factor cost) is:",
+   "options": [
+    "₹7,300 crore",
+    "₹7,800 crore",
+    "₹7,900 crore",
+    "₹9,500 crore"
+   ],
+   "correct_index": 0,
+   "explanation": "8400 − 600 − 500 = 7300.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The national income of a country includes the factor income earned by its:",
+   "options": [
+    "normal residents, inside and outside the country",
+    "citizens living inside the country only",
+    "foreign visitors",
+    "government employees only"
+   ],
+   "correct_index": 0,
+   "explanation": "'National' refers to residents wherever they earn; 'domestic' refers to the territory.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Compensation of employees ₹500 cr, rent ₹80 cr, interest ₹70 cr, profit ₹150 cr, mixed income ₹200 cr and net factor income from abroad ₹(−)30 cr. National income is:",
+   "options": [
+    "₹970 cr",
+    "₹1,000 cr",
+    "₹1,030 cr",
+    "₹770 cr"
+   ],
+   "correct_index": 0,
+   "explanation": "NDP at FC = 500 + 80 + 70 + 150 + 200 = 1000; adding −30 gives 970.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An old-age pension paid by the government to a citizen is excluded from national income because it is:",
+   "options": [
+    "a transfer payment",
+    "an intermediate good",
+    "a capital gain",
+    "an indirect tax"
+   ],
+   "correct_index": 0,
+   "explanation": "No good or service is supplied in return for it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The money received from selling a second-hand car is not included in national income, but the dealer's commission is, because the commission:",
+   "options": [
+    "is payment for a current productive service",
+    "is a transfer payment",
+    "raises the value of the car",
+    "is paid in cash"
+   ],
+   "correct_index": 0,
+   "explanation": "The car was counted when it was first produced; the dealer's service is new.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A miller buys wheat for ₹2,000 and sells the flour for ₹3,200. A baker buys the flour and sells bread for ₹4,500. The value added by the baker is:",
+   "options": [
+    "₹1,300",
+    "₹2,500",
+    "₹4,500",
+    "₹1,200"
+   ],
+   "correct_index": 0,
+   "explanation": "4500 − 3200 = 1300.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Real GDP is ₹4,000 crore and the GDP deflator is 125. Nominal GDP is:",
+   "options": [
+    "₹5,000 crore",
+    "₹3,200 crore",
+    "₹4,125 crore",
+    "₹4,000 crore"
+   ],
+   "correct_index": 0,
+   "explanation": "Nominal GDP = 4000 × 125/100 = 5000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Change in stock during a year is ₹(−)20 lakh. This means that:",
+   "options": [
+    "closing stock is less than opening stock",
+    "closing stock is more than opening stock",
+    "sales were less than output",
+    "output was zero"
+   ],
+   "correct_index": 0,
+   "explanation": "Change in stock = closing stock − opening stock.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Sales are ₹900 lakh, opening stock ₹60 lakh, closing stock ₹90 lakh and intermediate consumption ₹380 lakh. Gross value added at market price is:",
+   "options": [
+    "₹550 lakh",
+    "₹520 lakh",
+    "₹490 lakh",
+    "₹610 lakh"
+   ],
+   "correct_index": 0,
+   "explanation": "Output = 900 + 30 = 930; 930 − 380 = 550.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Milk bought by a sweet shop to make sweets is:",
+   "options": [
+    "an intermediate good",
+    "a final consumer good",
+    "a capital good",
+    "a free good"
+   ],
+   "correct_index": 0,
+   "explanation": "It is used up in further production within the year.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which is a flow variable?",
+   "options": [
+    "Monthly salary",
+    "Balance in a bank account on 31 March",
+    "Number of machines in a factory",
+    "Population on a given date"
+   ],
+   "correct_index": 0,
+   "explanation": "A flow is measured over a period of time.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of the following is NOT counted in India's domestic product?",
+   "options": [
+    "Profit of an Indian bank's branch in London",
+    "Salary paid to Indians by a foreign bank in Mumbai",
+    "Output of a Japanese car plant in Haryana",
+    "Rice grown in Odisha for own use"
+   ],
+   "correct_index": 0,
+   "explanation": "It arises outside the domestic territory; it is part of factor income from abroad.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Consumption of fixed capital means:",
+   "options": [
+    "fall in the value of fixed assets through normal use",
+    "purchase of new machines",
+    "loss of machines in an earthquake",
+    "use of raw materials"
+   ],
+   "correct_index": 0,
+   "explanation": "It covers normal wear and tear and expected obsolescence, not sudden disasters.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the expenditure method, a machine bought by a firm for its own use is recorded under:",
+   "options": [
+    "gross fixed capital formation",
+    "private final consumption",
+    "intermediate consumption",
+    "change in stock"
+   ],
+   "correct_index": 0,
+   "explanation": "A machine is a final good that adds to the stock of fixed capital.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Indirect taxes are ₹120 crore and subsidies are ₹150 crore. Then GDP at factor cost is:",
+   "options": [
+    "₹30 crore more than GDP at market price",
+    "₹30 crore less than GDP at market price",
+    "₹270 crore less than GDP at market price",
+    "equal to GDP at market price"
+   ],
+   "correct_index": 0,
+   "explanation": "Net indirect tax = −30, and GDP(FC) = GDP(MP) − (−30).",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "biology-zoology",
+ "topicId": "sex-determination-and-genetic-disorders",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Human skin colour, controlled by several genes adding their effects, is an example of:",
+   "options": [
+    "polygenic inheritance",
+    "pleiotropy",
+    "codominance",
+    "sex linkage"
+   ],
+   "correct_index": 0,
+   "explanation": "Such traits show a continuous range.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "One gene that affects several traits, as in phenylketonuria, shows:",
+   "options": [
+    "pleiotropy",
+    "polygenic inheritance",
+    "multiple allelism",
+    "linkage"
+   ],
+   "correct_index": 0,
+   "explanation": "It causes mental retardation and also less hair and skin pigment.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Klinefelter's syndrome has the karyotype:",
+   "options": [
+    "47, XXY",
+    "45, X0",
+    "47, XYY",
+    "46, XX"
+   ],
+   "correct_index": 0,
+   "explanation": "The extra X gives a male with some feminine development.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Haemophilia is inherited as a:",
+   "options": [
+    "sex-linked recessive trait",
+    "autosomal dominant trait",
+    "autosomal recessive trait",
+    "Y-linked trait"
+   ],
+   "correct_index": 0,
+   "explanation": "The gene is on the X chromosome, so males are affected more.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A carrier of sickle-cell anaemia has the genotype:",
+   "options": [
+    "HbᴬHbˢ",
+    "HbᴬHbᴬ",
+    "HbˢHbˢ",
+    "HbᴬHb⁰"
+   ],
+   "correct_index": 0,
+   "explanation": "Only the HbˢHbˢ person shows the disease.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Failure of chromatids to separate at cell division results in:",
+   "options": [
+    "aneuploidy",
+    "point mutation",
+    "linkage",
+    "incomplete dominance"
+   ],
+   "correct_index": 0,
+   "explanation": "One or more chromosomes are gained or lost.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A diagram that traces a trait through several generations of a family is a:",
+   "options": [
+    "pedigree chart",
+    "Punnett square",
+    "karyotype",
+    "linkage map"
+   ],
+   "correct_index": 0,
+   "explanation": "It is used because controlled crosses are not possible in humans.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which human chromosome pair decides the sex?",
+   "options": [
+    "23rd pair",
+    "21st pair",
+    "11th pair",
+    "1st pair"
+   ],
+   "correct_index": 0,
+   "explanation": "It is XX in females and XY in males.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In which type of sex determination does the female produce two kinds of eggs?",
+   "options": [
+    "ZW type",
+    "XY type",
+    "XO type",
+    "haplo-diploidy"
+   ],
+   "correct_index": 0,
+   "explanation": "This is female heterogamety, as in birds.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Colour blindness is more common in men than in women because:",
+   "options": [
+    "men have only one X chromosome",
+    "the gene is on the Y chromosome",
+    "the gene is dominant in men",
+    "men have two copies of the gene"
+   ],
+   "correct_index": 0,
+   "explanation": "One recessive allele is enough to show the trait in a male.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Thalassaemia is a disorder in which:",
+   "options": [
+    "too little of a globin chain is made",
+    "blood does not clot",
+    "an extra chromosome 21 is present",
+    "red blood cells increase greatly"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a quantitative problem; sickle-cell anaemia is a qualitative one.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many autosomes does a normal human sperm carry?",
+   "options": [
+    "22",
+    "23",
+    "44",
+    "46"
+   ],
+   "correct_index": 0,
+   "explanation": "22 autosomes and one X or Y.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A carrier woman for haemophilia marries a normal man. The chance that their son has the disease is:",
+   "options": [
+    "1/2",
+    "1/4",
+    "1",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "A son gets one of her two X chromosomes.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Autosomal recessive disorders include:",
+   "options": [
+    "sickle-cell anaemia",
+    "haemophilia",
+    "colour blindness",
+    "Klinefelter's syndrome"
+   ],
+   "correct_index": 0,
+   "explanation": "Haemophilia and colour blindness are X-linked.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Y chromosome of a child always comes from the:",
+   "options": [
+    "father",
+    "mother",
+    "maternal grandfather",
+    "either parent"
+   ],
+   "correct_index": 0,
+   "explanation": "Mothers have only X chromosomes to give.",
+   "difficulty": "medium"
+  }
+ ]
+}

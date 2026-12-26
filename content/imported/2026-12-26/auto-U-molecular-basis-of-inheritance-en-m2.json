@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "biology",
+ "topicId": "molecular-basis-of-inheritance",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The transforming principle was first seen in Streptococcus pneumoniae by:",
+   "options": [
+    "Frederick Griffith",
+    "Erwin Chargaff",
+    "Rosalind Franklin",
+    "Friedrich Miescher"
+   ],
+   "correct_index": 0,
+   "explanation": "Heat-killed S strain changed live R strain into S in mice (1928).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The packing unit of about 200 base pairs of DNA with a histone octamer is the:",
+   "options": [
+    "nucleosome",
+    "ribosome",
+    "centromere",
+    "replication fork"
+   ],
+   "correct_index": 0,
+   "explanation": "Nucleosomes look like beads on a string.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "During replication the lagging strand is made in pieces because DNA polymerase:",
+   "options": [
+    "adds nucleotides only in the 5′ → 3′ direction",
+    "works only on RNA",
+    "adds nucleotides only in the 3′ → 5′ direction",
+    "cannot use a primer"
+   ],
+   "correct_index": 0,
+   "explanation": "The two template strands run in opposite directions.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these is a stop codon?",
+   "options": [
+    "UAA",
+    "AUG",
+    "UUU",
+    "GGG"
+   ],
+   "correct_index": 0,
+   "explanation": "UAA, UAG and UGA end translation.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In eukaryotes, mRNA (as hnRNA) is made by:",
+   "options": [
+    "RNA polymerase II",
+    "RNA polymerase I",
+    "RNA polymerase III",
+    "DNA polymerase"
+   ],
+   "correct_index": 0,
+   "explanation": "Polymerase I makes most rRNA, and III makes tRNA and 5S rRNA.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Removal of introns and joining of exons in hnRNA is called:",
+   "options": [
+    "splicing",
+    "capping",
+    "tailing",
+    "translation"
+   ],
+   "correct_index": 0,
+   "explanation": "Capping adds methyl guanosine and tailing adds adenylate residues.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The gene that makes the repressor of the lac operon is:",
+   "options": [
+    "the i gene",
+    "the z gene",
+    "the y gene",
+    "the a gene"
+   ],
+   "correct_index": 0,
+   "explanation": "z, y and a code for β-galactosidase, permease and transacetylase.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "After two generations of E. coli in ¹⁴N medium, starting from fully ¹⁵N DNA, the ratio of hybrid to light DNA is:",
+   "options": [
+    "1 : 1",
+    "1 : 3",
+    "3 : 1",
+    "all hybrid"
+   ],
+   "correct_index": 0,
+   "explanation": "Of four molecules, two keep one old strand each.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "RNA is less stable than DNA chiefly because RNA has:",
+   "options": [
+    "a 2′-OH group on the sugar",
+    "a phosphate group",
+    "guanine",
+    "a five-carbon sugar"
+   ],
+   "correct_index": 0,
+   "explanation": "The reactive 2′-OH makes RNA easy to break down.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Human Genome Project estimated the human genome to have about:",
+   "options": [
+    "3 billion base pairs",
+    "3 million base pairs",
+    "30 billion base pairs",
+    "300 million base pairs"
+   ],
+   "correct_index": 0,
+   "explanation": "The haploid genome is about 3 × 10⁹ bp.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A change in a single base from GAG to GUG in a gene's message is a:",
+   "options": [
+    "point mutation",
+    "frameshift mutation",
+    "chromosomal deletion",
+    "trisomy"
+   ],
+   "correct_index": 0,
+   "explanation": "This substitution causes sickle-cell anaemia.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The genetic code is called degenerate because:",
+   "options": [
+    "some amino acids have more than one codon",
+    "one codon codes for many amino acids",
+    "codons overlap",
+    "it differs in every species"
+   ],
+   "correct_index": 0,
+   "explanation": "For example, leucine has six codons.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An mRNA has 300 nucleotides from the start codon to the stop codon, both included. The polypeptide first made has how many amino acids?",
+   "options": [
+    "99",
+    "100",
+    "98",
+    "300"
+   ],
+   "correct_index": 0,
+   "explanation": "100 codons, less one stop codon.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The two strands of DNA are held together by:",
+   "options": [
+    "hydrogen bonds",
+    "peptide bonds",
+    "phosphodiester bonds",
+    "glycosidic bonds"
+   ],
+   "correct_index": 0,
+   "explanation": "A–T has two and G–C has three.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "VNTR belongs to a class of DNA known as:",
+   "options": [
+    "minisatellite",
+    "exon",
+    "structural gene",
+    "promoter"
+   ],
+   "correct_index": 0,
+   "explanation": "It is used as a probe in DNA fingerprinting.",
+   "difficulty": "hard"
+  }
+ ]
+}

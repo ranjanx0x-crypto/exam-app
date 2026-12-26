@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "biology",
+ "topicId": "evolution",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The hypothesis that life came from pre-existing non-living organic molecules was proposed by:",
+   "options": [
+    "Oparin and Haldane",
+    "Watson and Crick",
+    "Hardy and Weinberg",
+    "Schleiden and Schwann"
+   ],
+   "correct_index": 0,
+   "explanation": "They held that chemical evolution came before the first cells.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Swan-necked flasks were used to disprove spontaneous generation by:",
+   "options": [
+    "Louis Pasteur",
+    "Robert Koch",
+    "Stanley Miller",
+    "Hugo de Vries"
+   ],
+   "correct_index": 0,
+   "explanation": "Life appeared only when microbes could enter the flask.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Thorns of Bougainvillea and tendrils of Cucurbita are an example of:",
+   "options": [
+    "homology",
+    "analogy",
+    "convergent evolution",
+    "genetic drift"
+   ],
+   "correct_index": 0,
+   "explanation": "Both are modified stems from the same position, used differently.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Sudden large heritable changes were called mutations and seen as the cause of evolution by:",
+   "options": [
+    "Hugo de Vries",
+    "Charles Darwin",
+    "Alfred Wallace",
+    "Thomas Malthus"
+   ],
+   "correct_index": 0,
+   "explanation": "His work was on evening primrose.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a population the frequency of the dominant allele is 0.7. The expected frequency of homozygous dominant individuals is:",
+   "options": [
+    "0.49",
+    "0.70",
+    "0.42",
+    "0.09"
+   ],
+   "correct_index": 0,
+   "explanation": "p² = 0.7² = 0.49.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Selection in which most individuals get the mean value of a character is called:",
+   "options": [
+    "stabilising selection",
+    "directional selection",
+    "disruptive selection",
+    "artificial selection"
+   ],
+   "correct_index": 0,
+   "explanation": "The curve becomes taller and narrower around the mean.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A new colony started by a few individuals, whose allele frequencies differ from the parent population, shows:",
+   "options": [
+    "founder effect",
+    "industrial melanism",
+    "balanced polymorphism",
+    "parallel evolution"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a special case of genetic drift.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Australian marsupials that evolved from one ancestral stock into many forms show:",
+   "options": [
+    "adaptive radiation",
+    "genetic drift",
+    "saltation",
+    "spontaneous generation"
+   ],
+   "correct_index": 0,
+   "explanation": "They spread from one point to fill different habitats.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Archaeopteryx is regarded as a link between:",
+   "options": [
+    "reptiles and birds",
+    "fishes and amphibians",
+    "amphibians and reptiles",
+    "birds and mammals"
+   ],
+   "correct_index": 0,
+   "explanation": "It had teeth and a long tail like reptiles, and feathers like birds.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The correct order of these human ancestors from earliest to latest is:",
+   "options": [
+    "Australopithecus, Homo habilis, Homo erectus, Homo sapiens",
+    "Homo habilis, Australopithecus, Homo erectus, Homo sapiens",
+    "Australopithecus, Homo erectus, Homo habilis, Homo sapiens",
+    "Homo erectus, Homo habilis, Australopithecus, Homo sapiens"
+   ],
+   "correct_index": 0,
+   "explanation": "Homo habilis came after Australopithecus, and Homo erectus came next.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The brain capacity of Homo erectus was about:",
+   "options": [
+    "900 cc",
+    "1400 cc",
+    "500 cc",
+    "1650 cc"
+   ],
+   "correct_index": 0,
+   "explanation": "Neanderthals had about 1400 cc.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The gases used in Miller's experiment were methane, ammonia, water vapour and:",
+   "options": [
+    "hydrogen",
+    "oxygen",
+    "chlorine",
+    "helium"
+   ],
+   "correct_index": 0,
+   "explanation": "The early atmosphere was reducing and had no free oxygen.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bacteria that survive an antibiotic and then spread are an example of evolution by:",
+   "options": [
+    "human activity that acts as a selecting agent",
+    "use and disuse of organs",
+    "special creation",
+    "geographical isolation only"
+   ],
+   "correct_index": 0,
+   "explanation": "Resistant variants already present are favoured when the drug is used.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The eye of an octopus and the eye of a mammal are:",
+   "options": [
+    "analogous organs from convergent evolution",
+    "homologous organs from divergent evolution",
+    "vestigial organs",
+    "organs with the same origin"
+   ],
+   "correct_index": 0,
+   "explanation": "They do the same job but arose separately.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The movement of alleles from one population to another by migration is called:",
+   "options": [
+    "gene flow",
+    "gene cloning",
+    "speciation",
+    "linkage"
+   ],
+   "correct_index": 0,
+   "explanation": "It can change allele frequencies in both populations.",
+   "difficulty": "medium"
+  }
+ ]
+}

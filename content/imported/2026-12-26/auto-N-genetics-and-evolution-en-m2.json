@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "biology",
+ "topicId": "genetics-and-evolution",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "In the cross AaBb × AaBb, the fraction of offspring that are AaBb is:",
+   "options": [
+    "1/4",
+    "1/16",
+    "9/16",
+    "1/8"
+   ],
+   "correct_index": 0,
+   "explanation": "1/2 × 1/2 = 1/4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The chromosomal theory of inheritance was proposed by:",
+   "options": [
+    "Sutton and Boveri",
+    "Beadle and Tatum",
+    "Hershey and Chase",
+    "Punnett and Bateson"
+   ],
+   "correct_index": 0,
+   "explanation": "They saw that chromosomes and genes behave alike at meiosis.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Human skin colour, controlled by several genes adding their effects, is an example of:",
+   "options": [
+    "polygenic inheritance",
+    "pleiotropy",
+    "codominance",
+    "sex linkage"
+   ],
+   "correct_index": 0,
+   "explanation": "Such traits show a continuous range.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "One gene that affects several traits, as in phenylketonuria, shows:",
+   "options": [
+    "pleiotropy",
+    "polygenic inheritance",
+    "multiple allelism",
+    "linkage"
+   ],
+   "correct_index": 0,
+   "explanation": "It causes mental retardation and also less hair and skin pigment.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a dihybrid cross of pure round yellow and wrinkled green peas, how many of 320 F₂ seeds are expected to be wrinkled and yellow?",
+   "options": [
+    "60",
+    "180",
+    "20",
+    "80"
+   ],
+   "correct_index": 0,
+   "explanation": "3/16 of 320 = 60.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A tall pea plant with violet flowers (TtVv) is crossed with a dwarf white one (ttvv). The share of tall white offspring is:",
+   "options": [
+    "1/4",
+    "1/2",
+    "3/16",
+    "1/16"
+   ],
+   "correct_index": 0,
+   "explanation": "A dihybrid test cross gives 1 : 1 : 1 : 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A man with haemophilia marries a woman who is not a carrier. Among their children:",
+   "options": [
+    "all daughters are carriers and all sons are normal",
+    "all sons have the disease",
+    "half of the sons have the disease",
+    "all daughters have the disease"
+   ],
+   "correct_index": 0,
+   "explanation": "Sons get his Y and daughters his only X.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "During replication the lagging strand is made in pieces because DNA polymerase:",
+   "options": [
+    "adds nucleotides only in the 5′ → 3′ direction",
+    "works only on RNA",
+    "adds nucleotides only in the 3′ → 5′ direction",
+    "cannot use a primer"
+   ],
+   "correct_index": 0,
+   "explanation": "The two template strands run in opposite directions.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "After two generations of E. coli in ¹⁴N medium, starting from fully ¹⁵N DNA, the ratio of hybrid to light DNA is:",
+   "options": [
+    "1 : 1",
+    "1 : 3",
+    "3 : 1",
+    "all hybrid"
+   ],
+   "correct_index": 0,
+   "explanation": "Of four molecules, two keep one old strand each.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An mRNA has 300 nucleotides from the start codon to the stop codon, both included. The polypeptide first made has how many amino acids?",
+   "options": [
+    "99",
+    "100",
+    "98",
+    "300"
+   ],
+   "correct_index": 0,
+   "explanation": "100 codons, less one stop codon.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a population the frequency of the dominant allele is 0.7. The expected frequency of homozygous dominant individuals is:",
+   "options": [
+    "0.49",
+    "0.70",
+    "0.42",
+    "0.09"
+   ],
+   "correct_index": 0,
+   "explanation": "p² = 0.7² = 0.49.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A new colony started by a few individuals, whose allele frequencies differ from the parent population, shows:",
+   "options": [
+    "founder effect",
+    "industrial melanism",
+    "balanced polymorphism",
+    "parallel evolution"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a special case of genetic drift.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The correct order of these human ancestors from earliest to latest is:",
+   "options": [
+    "Australopithecus, Homo habilis, Homo erectus, Homo sapiens",
+    "Homo habilis, Australopithecus, Homo erectus, Homo sapiens",
+    "Australopithecus, Homo erectus, Homo habilis, Homo sapiens",
+    "Homo erectus, Homo habilis, Australopithecus, Homo sapiens"
+   ],
+   "correct_index": 0,
+   "explanation": "Homo habilis came after Australopithecus, and Homo erectus came next.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The eye of an octopus and the eye of a mammal are:",
+   "options": [
+    "analogous organs from convergent evolution",
+    "homologous organs from divergent evolution",
+    "vestigial organs",
+    "organs with the same origin"
+   ],
+   "correct_index": 0,
+   "explanation": "They do the same job but arose separately.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If 9% of a population at equilibrium shows a recessive trait, the percentage of carriers (heterozygotes) is:",
+   "options": [
+    "42%",
+    "21%",
+    "49%",
+    "18%"
+   ],
+   "correct_index": 0,
+   "explanation": "q = 0.3, p = 0.7 and 2pq = 0.42.",
+   "difficulty": "hard"
+  }
+ ]
+}

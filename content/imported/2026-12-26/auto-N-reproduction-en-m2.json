@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "biology",
+ "topicId": "reproduction",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A typical dithecous anther has how many microsporangia?",
+   "options": [
+    "4",
+    "2",
+    "1",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "Two are in each lobe.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In most angiosperms the embryo sac develops from:",
+   "options": [
+    "one functional megaspore",
+    "all four megaspores",
+    "a nucellus cell without meiosis",
+    "two megaspores"
+   ],
+   "correct_index": 0,
+   "explanation": "This is monosporic development; the other three degenerate.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In over 60% of angiosperms, pollen is shed at the:",
+   "options": [
+    "2-celled stage",
+    "1-celled stage",
+    "3-celled stage",
+    "4-celled stage"
+   ],
+   "correct_index": 0,
+   "explanation": "These are the vegetative cell and the generative cell.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Vallisneria is pollinated by:",
+   "options": [
+    "water",
+    "bats",
+    "beetles",
+    "birds"
+   ],
+   "correct_index": 0,
+   "explanation": "Male flowers float to the female flowers at the water surface.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The ploidy of the nucellus, the synergid and the primary endosperm nucleus is, in order:",
+   "options": [
+    "2n, n, 3n",
+    "n, 2n, 3n",
+    "2n, 2n, 3n",
+    "n, n, 2n"
+   ],
+   "correct_index": 0,
+   "explanation": "The nucellus is parent tissue; synergids lie in the haploid embryo sac.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which device prevents both autogamy and geitonogamy?",
+   "options": [
+    "dioecy: male and female flowers on separate plants",
+    "monoecy: both on one plant",
+    "closed flowers",
+    "bisexual flowers opening together"
+   ],
+   "correct_index": 0,
+   "explanation": "Papaya is dioecious; maize is monoecious and stops only autogamy.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A flower's embryo sac nuclei are formed by how many successive mitotic divisions of the functional megaspore?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "1 → 2 → 4 → 8 nuclei.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many sperms are formed from 50 primary spermatocytes?",
+   "options": [
+    "200",
+    "100",
+    "50",
+    "400"
+   ],
+   "correct_index": 0,
+   "explanation": "Each gives four sperms by meiosis.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The second meiotic division of the human ovum is completed when:",
+   "options": [
+    "a sperm enters the secondary oocyte",
+    "the girl is born",
+    "the Graafian follicle forms",
+    "the zygote is implanted"
+   ],
+   "correct_index": 0,
+   "explanation": "The oocyte is released arrested at metaphase II.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The menstrual flow begins when there is a fall in the level of:",
+   "options": [
+    "progesterone",
+    "FSH",
+    "GnRH",
+    "prolactin"
+   ],
+   "correct_index": 0,
+   "explanation": "The corpus luteum breaks down if there is no fertilisation.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In the embryo at the blastocyst stage, the baby itself develops from the:",
+   "options": [
+    "inner cell mass",
+    "trophoblast",
+    "zona pellucida",
+    "corpus luteum"
+   ],
+   "correct_index": 0,
+   "explanation": "The outer trophoblast attaches to the uterus wall.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which hormone is produced in women only during pregnancy?",
+   "options": [
+    "human placental lactogen",
+    "oestrogen",
+    "LH",
+    "cortisol"
+   ],
+   "correct_index": 0,
+   "explanation": "hCG, hPL and relaxin are made only in pregnancy.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The Graafian follicle is recognised by its fluid-filled cavity called the:",
+   "options": [
+    "antrum",
+    "acrosome",
+    "blastocoel",
+    "lumen"
+   ],
+   "correct_index": 0,
+   "explanation": "The antrum first appears in the tertiary follicle.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these IUDs releases a hormone?",
+   "options": [
+    "LNG-20",
+    "CuT",
+    "Multiload 375",
+    "Lippes loop"
+   ],
+   "correct_index": 0,
+   "explanation": "It makes the uterus unfit for implantation.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Diaphragms, cervical caps and vaults prevent conception by:",
+   "options": [
+    "blocking the entry of sperms through the cervix",
+    "stopping ovulation",
+    "dissolving the embryo",
+    "cutting the oviduct"
+   ],
+   "correct_index": 0,
+   "explanation": "They are reusable barriers for women.",
+   "difficulty": "hard"
+  }
+ ]
+}

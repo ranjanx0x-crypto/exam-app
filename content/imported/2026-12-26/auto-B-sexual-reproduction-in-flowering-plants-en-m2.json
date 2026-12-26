@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-12-examination",
+ "subjectId": "biology",
+ "topicId": "sexual-reproduction-in-flowering-plants",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A typical dithecous anther has how many microsporangia?",
+   "options": [
+    "4",
+    "2",
+    "1",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "Two are in each lobe.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In most angiosperms the embryo sac develops from:",
+   "options": [
+    "one functional megaspore",
+    "all four megaspores",
+    "a nucellus cell without meiosis",
+    "two megaspores"
+   ],
+   "correct_index": 0,
+   "explanation": "This is monosporic development; the other three degenerate.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In over 60% of angiosperms, pollen is shed at the:",
+   "options": [
+    "2-celled stage",
+    "1-celled stage",
+    "3-celled stage",
+    "4-celled stage"
+   ],
+   "correct_index": 0,
+   "explanation": "These are the vegetative cell and the generative cell.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Vallisneria is pollinated by:",
+   "options": [
+    "water",
+    "bats",
+    "beetles",
+    "birds"
+   ],
+   "correct_index": 0,
+   "explanation": "Male flowers float to the female flowers at the water surface.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The ploidy of the nucellus, the synergid and the primary endosperm nucleus is, in order:",
+   "options": [
+    "2n, n, 3n",
+    "n, 2n, 3n",
+    "2n, 2n, 3n",
+    "n, n, 2n"
+   ],
+   "correct_index": 0,
+   "explanation": "The nucellus is parent tissue; synergids lie in the haploid embryo sac.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The single cotyledon of a grass embryo is called the:",
+   "options": [
+    "scutellum",
+    "coleoptile",
+    "epiblast",
+    "coleorhiza"
+   ],
+   "correct_index": 0,
+   "explanation": "The coleoptile covers the plumule and the coleorhiza the radicle.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Remains of the nucellus that persist in a seed, as in black pepper, are the:",
+   "options": [
+    "perisperm",
+    "pericarp",
+    "endosperm",
+    "testa"
+   ],
+   "correct_index": 0,
+   "explanation": "Beet seeds have it too.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Apple is called a false fruit because in it:",
+   "options": [
+    "the thalamus also forms part of the fruit",
+    "there are no seeds",
+    "the ovary is absent",
+    "fertilisation never occurs"
+   ],
+   "correct_index": 0,
+   "explanation": "A true fruit develops only from the ovary.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fruits formed without fertilisation, such as banana, are called:",
+   "options": [
+    "parthenocarpic",
+    "polyembryonic",
+    "dehiscent",
+    "cleistogamous"
+   ],
+   "correct_index": 0,
+   "explanation": "Such fruits are seedless.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The occurrence of more than one embryo in a seed, as in Citrus, is:",
+   "options": [
+    "polyembryony",
+    "parthenocarpy",
+    "double fertilisation",
+    "xenogamy"
+   ],
+   "correct_index": 0,
+   "explanation": "In Citrus, nucellar cells grow into extra embryos.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which device prevents both autogamy and geitonogamy?",
+   "options": [
+    "dioecy: male and female flowers on separate plants",
+    "monoecy: both on one plant",
+    "closed flowers",
+    "bisexual flowers opening together"
+   ],
+   "correct_index": 0,
+   "explanation": "Papaya is dioecious; maize is monoecious and stops only autogamy.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The pollen tube usually enters the ovule through the:",
+   "options": [
+    "micropyle",
+    "chalaza",
+    "hilum",
+    "funicle"
+   ],
+   "correct_index": 0,
+   "explanation": "It then enters a synergid through the filiform apparatus.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pollen grains are stored for years in pollen banks in:",
+   "options": [
+    "liquid nitrogen at −196 °C",
+    "water at 4 °C",
+    "alcohol at 0 °C",
+    "dry ice at −20 °C"
+   ],
+   "correct_index": 0,
+   "explanation": "They are used later in crop breeding.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A flower's embryo sac nuclei are formed by how many successive mitotic divisions of the functional megaspore?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "1 → 2 → 4 → 8 nuclei.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Yucca and a species of moth cannot complete their life cycles without each other. The moth:",
+   "options": [
+    "pollinates the flower and lays eggs in its ovary",
+    "eats all the pollen",
+    "only takes nectar",
+    "lives in the roots"
+   ],
+   "correct_index": 0,
+   "explanation": "Its larvae feed on some of the developing seeds.",
+   "difficulty": "medium"
+  }
+ ]
+}

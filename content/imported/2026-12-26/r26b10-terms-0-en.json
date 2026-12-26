@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "general-economy-and-banking-awareness",
+ "topicId": "financial-awareness-and-banking-terms",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A loan account is normally classified as an NPA when interest or principal stays overdue for more than",
+   "options": [
+    "30 days",
+    "180 days",
+    "90 days",
+    "365 days"
+   ],
+   "correct_index": 2,
+   "explanation": "The 90-day overdue norm applies to term loans in general; crop loans follow crop seasons.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "KYC in banking stands for",
+   "options": [
+    "Know Your Customer",
+    "Keep Your Cash",
+    "Know Your Credit",
+    "Key Yearly Charges"
+   ],
+   "correct_index": 0,
+   "explanation": "Banks verify identity and address to prevent fraud and money laundering.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A cheque in India is valid for how long from the date written on it?",
+   "options": [
+    "6 months",
+    "1 month",
+    "1 year",
+    "3 months"
+   ],
+   "correct_index": 3,
+   "explanation": "Since April 2012, cheques, drafts and pay orders are valid for three months; after that they become stale.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A cheque bearing a future date is called a",
+   "options": [
+    "stale cheque",
+    "post-dated cheque",
+    "bearer cheque",
+    "crossed cheque"
+   ],
+   "correct_index": 1,
+   "explanation": "The bank will not pay it before the date written on it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "CASA ratio of a bank shows",
+   "options": [
+    "capital against risky assets",
+    "share of current and savings deposits in total deposits",
+    "cash kept with the RBI",
+    "loans as a share of deposits"
+   ],
+   "correct_index": 1,
+   "explanation": "A higher CASA ratio means cheaper funds, since these deposits carry low or no interest.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pledge as a charge on security usually applies to",
+   "options": [
+    "land and buildings",
+    "goods that stay with the borrower",
+    "shares that are never handed over",
+    "movable goods in the lender's possession"
+   ],
+   "correct_index": 3,
+   "explanation": "In hypothecation the borrower keeps the goods, and a mortgage covers immovable property.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The facility to withdraw more than the balance in a current account is",
+   "options": [
+    "overdraft",
+    "standing instruction",
+    "lien",
+    "remittance"
+   ],
+   "correct_index": 0,
+   "explanation": "Interest is charged only on the amount overdrawn and for the period used.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Dishonour of a cheque for insufficient funds is punishable under which section of the Negotiable Instruments Act, 1881?",
+   "options": [
+    "Section 131",
+    "Section 6",
+    "Section 138",
+    "Section 420"
+   ],
+   "correct_index": 2,
+   "explanation": "It provides for imprisonment up to two years, or a fine up to twice the cheque amount, or both.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Capital Adequacy Ratio of a bank is",
+   "options": [
+    "total deposits ÷ total loans",
+    "net profit ÷ total assets",
+    "cash ÷ demand liabilities",
+    "capital funds ÷ risk-weighted assets"
+   ],
+   "correct_index": 3,
+   "explanation": "It is also called CRAR and shows whether capital can absorb likely losses.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Basel norms are framed by the Basel Committee, which works at the",
+   "options": [
+    "World Bank",
+    "Bank for International Settlements",
+    "International Monetary Fund",
+    "World Trade Organization"
+   ],
+   "correct_index": 1,
+   "explanation": "The BIS is based in Basel, Switzerland, and the committee sets standards on bank capital and risk.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The SARFAESI Act, 2002 lets banks",
+   "options": [
+    "print currency notes",
+    "fix the repo rate",
+    "recover dues by taking over secured assets without a court",
+    "sell insurance policies"
+   ],
+   "correct_index": 2,
+   "explanation": "It also provides for asset reconstruction companies that buy bad loans.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two parallel lines drawn across the face of a cheque mean that it",
+   "options": [
+    "must be paid through a bank account",
+    "can be paid in cash to anyone",
+    "is cancelled",
+    "is valid for one day only"
+   ],
+   "correct_index": 0,
+   "explanation": "Crossing makes the cheque safer because the money can be traced to an account.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If a bank has gross NPAs of ₹60 crore, provisions of ₹20 crore and gross advances of ₹1,020 crore, its net NPA ratio is about",
+   "options": [
+    "6%",
+    "4%",
+    "5.9%",
+    "2%"
+   ],
+   "correct_index": 1,
+   "explanation": "Net NPA = 60 - 20 = 40; net advances = 1,020 - 20 = 1,000; the ratio is 40/1,000 = 4%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bancassurance means",
+   "options": [
+    "insurance of bank deposits",
+    "bank loans to insurance firms",
+    "selling insurance products through banks",
+    "a bank owned by an insurer"
+   ],
+   "correct_index": 2,
+   "explanation": "Banks earn fee income and insurers get access to a wide customer base.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The practice of continually giving new loans so that a borrower can repay old ones and avoid default is",
+   "options": [
+    "evergreening",
+    "securitisation",
+    "hedging",
+    "factoring"
+   ],
+   "correct_index": 0,
+   "explanation": "It hides bad loans and delays their recognition as NPAs, so the RBI discourages it.",
+   "difficulty": "hard"
+  }
+ ]
+}

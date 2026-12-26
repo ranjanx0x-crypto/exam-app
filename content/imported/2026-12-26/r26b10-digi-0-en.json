@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "general-economy-and-banking-awareness",
+ "topicId": "digital-banking-and-payments",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "UPI was developed by the",
+   "options": [
+    "Reserve Bank of India",
+    "State Bank of India",
+    "National Payments Corporation of India",
+    "SEBI"
+   ],
+   "correct_index": 2,
+   "explanation": "NPCI launched the Unified Payments Interface in 2016.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "An IFSC code has how many characters?",
+   "options": [
+    "11",
+    "9",
+    "12",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "The first four letters show the bank, the fifth is zero and the last six show the branch.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The minimum amount for an RTGS transfer by a customer is",
+   "options": [
+    "₹1 lakh",
+    "₹50,000",
+    "no minimum",
+    "₹2 lakh"
+   ],
+   "correct_index": 3,
+   "explanation": "RTGS is meant for high-value payments; NEFT has no minimum limit.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "NEFT differs from RTGS in that NEFT settles transactions",
+   "options": [
+    "one by one in real time",
+    "in half-hourly batches",
+    "only once a week",
+    "only in foreign currency"
+   ],
+   "correct_index": 1,
+   "explanation": "RTGS settles each transaction individually and at once on a gross basis.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "MICR code printed on cheques is used for",
+   "options": [
+    "withdrawing cash from ATMs",
+    "faster clearing of cheques",
+    "logging in to net banking",
+    "checking the credit score"
+   ],
+   "correct_index": 1,
+   "explanation": "Magnetic Ink Character Recognition lets machines read and sort cheques by bank and branch.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "An MICR code has how many digits?",
+   "options": [
+    "11",
+    "6",
+    "12",
+    "9"
+   ],
+   "correct_index": 3,
+   "explanation": "They show the city, bank and branch in groups of three digits each.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "*99# service allows a customer to",
+   "options": [
+    "do basic banking on a phone without internet",
+    "apply for a passport",
+    "buy shares",
+    "file income tax returns"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a USSD-based mobile banking service of NPCI that works on ordinary feature phones.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The e-Rupee issued by the RBI is an example of a",
+   "options": [
+    "private cryptocurrency",
+    "prepaid wallet",
+    "central bank digital currency",
+    "credit card"
+   ],
+   "correct_index": 2,
+   "explanation": "It is a digital form of legal tender and a liability of the RBI, unlike private crypto assets.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A white label ATM is one that is",
+   "options": [
+    "owned by the RBI",
+    "used only for deposits",
+    "kept only inside bank branches",
+    "owned and run by a non-bank company"
+   ],
+   "correct_index": 3,
+   "explanation": "Authorised non-bank entities set them up, and customers of any bank can use them.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In the Aadhaar Enabled Payment System, a customer approves a transaction with",
+   "options": [
+    "a cheque",
+    "a biometric such as a fingerprint",
+    "a UPI PIN only",
+    "a signature on paper"
+   ],
+   "correct_index": 1,
+   "explanation": "AePS works at a micro-ATM with the Aadhaar number, bank name and biometric.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "IMPS became popular because it",
+   "options": [
+    "works only on bank working days",
+    "needs a visit to the branch",
+    "transfers money instantly, 24 × 7",
+    "is only for amounts above ₹2 lakh"
+   ],
+   "correct_index": 2,
+   "explanation": "Immediate Payment Service, launched by NPCI in 2010, works round the clock through mobile, internet and ATM.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Replacing card details with a unique code for online merchants, so that the real number is not stored, is",
+   "options": [
+    "tokenisation",
+    "hashing of cheques",
+    "card skimming",
+    "truncation"
+   ],
+   "correct_index": 0,
+   "explanation": "RBI rules on card-on-file tokenisation reduce the damage from data leaks at merchants.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Stealing data from the magnetic strip of a card with a hidden device at an ATM is called",
+   "options": [
+    "phishing",
+    "skimming",
+    "vishing",
+    "spoofing"
+   ],
+   "correct_index": 1,
+   "explanation": "Phishing uses fake mails or sites and vishing uses phone calls, whereas skimming copies the card itself.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "RuPay is",
+   "options": [
+    "a mobile phone brand",
+    "a foreign bank",
+    "a domestic card payment network of India",
+    "a stock exchange"
+   ],
+   "correct_index": 2,
+   "explanation": "RuPay, launched by NPCI in 2012, is India's own card scheme like Visa and Mastercard.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Under the Cheque Truncation System, what is sent to the paying bank for clearing?",
+   "options": [
+    "An electronic image of the cheque with key data",
+    "The physical cheque by courier",
+    "Cash equal to the cheque amount",
+    "A letter from the drawer"
+   ],
+   "correct_index": 0,
+   "explanation": "The physical movement of the cheque stops at the presenting bank, which speeds up collection.",
+   "difficulty": "hard"
+  }
+ ]
+}

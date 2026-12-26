@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "economics",
+ "topicId": "introduction-and-theory-of-consumer-behaviour",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The central problem 'for whom to produce' relates to the",
+   "options": [
+    "choice of technique",
+    "choice of goods",
+    "distribution of output",
+    "growth of resources"
+   ],
+   "correct_index": 2,
+   "explanation": "It asks how the output is shared among people in the economy.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "When total utility is maximum, marginal utility is",
+   "options": [
+    "zero",
+    "maximum",
+    "negative",
+    "equal to price always"
+   ],
+   "correct_index": 0,
+   "explanation": "Total utility stops rising at the point where the last unit adds nothing.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A consumer has income of ₹200 and buys goods X at ₹10 and Y at ₹20. If X is on the horizontal axis, the slope of the budget line is",
+   "options": [
+    "-2",
+    "-10",
+    "-20",
+    "-1/2"
+   ],
+   "correct_index": 3,
+   "explanation": "Slope = -Px/Py = -10/20 = -1/2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Indifference curves are convex to the origin because of",
+   "options": [
+    "increasing total utility",
+    "diminishing marginal rate of substitution",
+    "constant prices",
+    "rising income"
+   ],
+   "correct_index": 1,
+   "explanation": "The consumer gives up less and less of Y for each extra unit of X.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Price of a good falls from ₹10 to ₹8 and demand rises from 100 to 130 units. Price elasticity of demand by the percentage method is",
+   "options": [
+    "0.67",
+    "1.5",
+    "3",
+    "2"
+   ],
+   "correct_index": 1,
+   "explanation": "Demand rises 30% while price falls 20%, so elasticity = 30/20 = 1.5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Tea and coffee are",
+   "options": [
+    "complementary goods",
+    "inferior goods",
+    "free goods",
+    "substitute goods"
+   ],
+   "correct_index": 3,
+   "explanation": "A rise in the price of one raises the demand for the other.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A movement down along the same demand curve is caused by",
+   "options": [
+    "a fall in the good's own price",
+    "a rise in income",
+    "a change in taste",
+    "a fall in the price of a substitute"
+   ],
+   "correct_index": 0,
+   "explanation": "Changes in own price move us along the curve; other factors shift it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "At the optimum with goods X and Y, MUx = 40, Px = ₹8 and Py = ₹5. MUy must be",
+   "options": [
+    "64",
+    "20",
+    "25",
+    "32"
+   ],
+   "correct_index": 2,
+   "explanation": "At equilibrium MUx/Px = MUy/Py, so 40/8 = 5 = MUy/5 and MUy = 25.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If MUx/Px is greater than MUy/Py, a consumer should",
+   "options": [
+    "buy more of Y and less of X",
+    "buy nothing more",
+    "buy equal amounts of both",
+    "buy more of X and less of Y"
+   ],
+   "correct_index": 3,
+   "explanation": "A rupee on X gives more utility, so spending moves to X until the ratios are equal.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A point inside the production possibility frontier shows",
+   "options": [
+    "full use of resources",
+    "under-use of resources",
+    "an impossible combination",
+    "economic growth"
+   ],
+   "correct_index": 1,
+   "explanation": "More of both goods can be made with the same resources if they are fully used.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A good whose demand falls as income rises is",
+   "options": [
+    "a normal good",
+    "a luxury",
+    "an inferior good",
+    "a complementary good"
+   ],
+   "correct_index": 2,
+   "explanation": "Consumers shift to better goods as income rises, for example from coarse to fine grains.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If a rise in the price of a good leaves total spending on it unchanged, its demand is",
+   "options": [
+    "unitary elastic",
+    "perfectly inelastic",
+    "perfectly elastic",
+    "inelastic"
+   ],
+   "correct_index": 0,
+   "explanation": "With elasticity 1 the fall in quantity just offsets the rise in price.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A study of the general price level belongs to",
+   "options": [
+    "microeconomics",
+    "macroeconomics",
+    "consumer theory",
+    "theory of the firm"
+   ],
+   "correct_index": 1,
+   "explanation": "Macroeconomics deals with aggregates such as price level, national income and employment.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Demand is q = 60 - 4p. At p = ₹5 the point elasticity of demand (in absolute value) is",
+   "options": [
+    "2",
+    "4",
+    "0.5",
+    "1"
+   ],
+   "correct_index": 2,
+   "explanation": "q = 40 at p = 5, so elasticity = 4 × 5/40 = 0.5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two indifference curves of the same consumer cannot intersect because it would",
+   "options": [
+    "violate the consistency of preferences",
+    "make income negative",
+    "make prices equal",
+    "raise the budget"
+   ],
+   "correct_index": 0,
+   "explanation": "The common point would imply equal satisfaction for bundles of which one is clearly preferred.",
+   "difficulty": "hard"
+  }
+ ]
+}

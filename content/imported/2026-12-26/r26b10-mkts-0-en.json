@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "general-economy-and-banking-awareness",
+ "topicId": "financial-markets-and-institutions",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The money market deals in funds with a maturity of up to",
+   "options": [
+    "five years",
+    "ten years",
+    "one year",
+    "thirty years"
+   ],
+   "correct_index": 2,
+   "explanation": "Treasury bills, commercial paper and call money are money market instruments; longer funds belong to the capital market.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The regulator of the securities market in India is",
+   "options": [
+    "SEBI",
+    "IRDAI",
+    "PFRDA",
+    "NABARD"
+   ],
+   "correct_index": 0,
+   "explanation": "SEBI got statutory powers under the SEBI Act, 1992; IRDAI regulates insurance and PFRDA pensions.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Treasury bills in India are issued for which periods?",
+   "options": [
+    "30, 60 and 90 days",
+    "1, 3 and 5 years",
+    "7, 14 and 28 days",
+    "91, 182 and 364 days"
+   ],
+   "correct_index": 3,
+   "explanation": "They are zero-coupon instruments sold at a discount and redeemed at face value.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The first public sale of shares by a company is known as an",
+   "options": [
+    "FPO",
+    "IPO",
+    "OFS",
+    "NFO"
+   ],
+   "correct_index": 1,
+   "explanation": "An FPO is a later issue by a listed company, and an NFO is a new mutual fund scheme.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "When interest rates in the market rise, the price of existing bonds",
+   "options": [
+    "rises",
+    "falls",
+    "stays the same",
+    "doubles"
+   ],
+   "correct_index": 1,
+   "explanation": "New bonds pay more, so older bonds with a lower coupon sell only at a lower price.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "BSE's benchmark index, the Sensex, is made up of how many companies?",
+   "options": [
+    "50",
+    "100",
+    "500",
+    "30"
+   ],
+   "correct_index": 3,
+   "explanation": "The NIFTY 50 of the NSE has 50 companies.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Deposits of a bank customer are insured by DICGC up to",
+   "options": [
+    "₹5 lakh",
+    "₹1 lakh",
+    "₹10 lakh",
+    "₹2 lakh"
+   ],
+   "correct_index": 0,
+   "explanation": "The limit per depositor per bank, covering principal and interest, was raised from ₹1 lakh to ₹5 lakh in 2020.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Small Finance Banks must lend at least what share of their credit to the priority sector under the original 2014 guidelines?",
+   "options": [
+    "40%",
+    "60%",
+    "75%",
+    "100%"
+   ],
+   "correct_index": 2,
+   "explanation": "The 2014 licensing guidelines set 75%, much above the 40% target for ordinary commercial banks.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Payments banks in India are NOT allowed to",
+   "options": [
+    "accept demand deposits",
+    "issue debit cards",
+    "offer mobile banking",
+    "give loans"
+   ],
+   "correct_index": 3,
+   "explanation": "They may take small deposits and provide payment services but cannot lend or issue credit cards.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The headquarters of NABARD is in",
+   "options": [
+    "New Delhi",
+    "Mumbai",
+    "Kolkata",
+    "Lucknow"
+   ],
+   "correct_index": 1,
+   "explanation": "NABARD, set up in July 1982, has its head office in Mumbai; SIDBI is in Lucknow.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Commercial paper is",
+   "options": [
+    "a share with voting rights",
+    "a long-term government bond",
+    "an unsecured short-term promissory note issued by companies",
+    "a bank's fixed deposit receipt"
+   ],
+   "correct_index": 2,
+   "explanation": "Highly rated firms use it to raise working capital at a discount to face value.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An investor who expects prices to fall and sells shares hoping to buy them back cheaper is called a",
+   "options": [
+    "bear",
+    "bull",
+    "stag",
+    "lame duck"
+   ],
+   "correct_index": 0,
+   "explanation": "A bull expects prices to rise, and a stag applies for new issues to sell at once on listing.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A one-year zero-coupon bill of face value ₹1,00,000 is sold for ₹94,000. Its yield is about",
+   "options": [
+    "6.00%",
+    "6.38%",
+    "5.64%",
+    "9.40%"
+   ],
+   "correct_index": 1,
+   "explanation": "Yield = 6,000/94,000 × 100 = 6.38%, as the return is measured on the price paid.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The market where existing securities are traded among investors is the",
+   "options": [
+    "primary market",
+    "call money market",
+    "secondary market",
+    "commodity market"
+   ],
+   "correct_index": 2,
+   "explanation": "In the primary market new securities are issued; stock exchanges form the secondary market.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which body is the industry association of mutual funds in India?",
+   "options": [
+    "AMFI",
+    "SEBI",
+    "CIBIL",
+    "NSDL"
+   ],
+   "correct_index": 0,
+   "explanation": "The Association of Mutual Funds in India represents the industry, while SEBI is the statutory regulator.",
+   "difficulty": "hard"
+  }
+ ]
+}

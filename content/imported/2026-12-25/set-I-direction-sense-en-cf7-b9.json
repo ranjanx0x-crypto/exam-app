@@ -62,8 +62,8 @@
     "East",
     "West"
    ],
-   "correct_index": 0,
-   "explanation": "Morning shadow points west; west is on the left when facing south.",
+   "correct_index": 1,
+   "explanation": "Morning shadow points west; west is on the left when facing north.",
    "difficulty": "hard"
   },
   {

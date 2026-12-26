@@ -74,7 +74,7 @@
     "SQPR",
     "QSRP"
    ],
-   "correct_index": 0,
+   "correct_index": 1,
    "explanation": "\"Not only did he (Q) complete the work on time (S), but he also helped (P) his colleagues (R).\" \"Not only\" is paired with \"but also\".",
    "difficulty": "medium"
   },
@@ -86,7 +86,7 @@
     "QPSR",
     "PQSR"
    ],
-   "correct_index": 0,
+   "correct_index": 2,
    "explanation": "\"The Prime Minister inaugurated (Q) the new bridge (P) over the river (S) on Monday (R).\" \"Over the river\" describes the bridge, so it follows P.",
    "difficulty": "easy"
   },
@@ -98,7 +98,7 @@
     "SPQR",
     "QSPR"
    ],
-   "correct_index": 0,
+   "correct_index": 3,
    "explanation": "\"Having finished his homework (Q), Arjun (S) went out to play cricket (P) with his friends (R).\" The participle phrase must be followed by its doer, Arjun.",
    "difficulty": "medium"
   },
@@ -122,7 +122,7 @@
     "SPQR",
     "PSQR"
    ],
-   "correct_index": 0,
+   "correct_index": 3,
    "explanation": "P introduces the parcel, S opens \"it\", Q explains what \"he\" (the brother) wrote, and R gives her reaction.",
    "difficulty": "medium"
   },
@@ -134,7 +134,7 @@
     "QSRP",
     "SQRP"
    ],
-   "correct_index": 0,
+   "correct_index": 2,
    "explanation": "Q introduces water, S states its role, R draws the consequence with \"Therefore\", and P gives the advice that follows.",
    "difficulty": "medium"
   },
@@ -146,7 +146,7 @@
     "PQSR",
     "QPRS"
    ],
-   "correct_index": 0,
+   "correct_index": 1,
    "explanation": "Q states the problem, P gives the solution, S describes the library (\"It\"), and R gives the result.",
    "difficulty": "medium"
   },
@@ -170,7 +170,7 @@
     "QPRS",
     "QPSR"
    ],
-   "correct_index": 0,
+   "correct_index": 3,
    "explanation": "Q gives the cause, P its result (\"As a result\"), S refers back to this \"long-lasting waste\", and R gives the response (\"therefore\").",
    "difficulty": "hard"
   },

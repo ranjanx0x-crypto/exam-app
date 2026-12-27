@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "quantitative-aptitude-advanced-maths",
+ "topicId": "mensuration-2d-and-3d",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The length of a rectangle is 25% more than its breadth. If its perimeter is 90 cm, what is its area?",
+   "options": [
+    "500 cm²",
+    "450 cm²",
+    "520 cm²",
+    "480 cm²"
+   ],
+   "correct_index": 0,
+   "explanation": "Breadth b: 2(1.25b + b) = 90, so b = 20, length = 25 and area = 500 cm².",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A wire bent into a circle encloses 1386 cm². If the same wire is bent into a square, what is the square's area? (π = 22/7)",
+   "options": [
+    "1089 cm²",
+    "1386 cm²",
+    "1156 cm²",
+    "1024 cm²"
+   ],
+   "correct_index": 0,
+   "explanation": "r² = 441, r = 21, circumference = 132 cm; side = 33 cm and area = 1089 cm².",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many tiles of size 30 cm × 20 cm are needed to cover a floor 6 m × 4.5 m?",
+   "options": [
+    "450",
+    "400",
+    "480",
+    "540"
+   ],
+   "correct_index": 0,
+   "explanation": "(600 × 450) ÷ (30 × 20) = 450.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A rectangular tank 8 m long and 5 m wide holds 60,000 litres of water. How deep is the water?",
+   "options": [
+    "1.5 m",
+    "1.2 m",
+    "2 m",
+    "15 m"
+   ],
+   "correct_index": 0,
+   "explanation": "60,000 litres = 60 m³; depth = 60 ÷ 40 = 1.5 m.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The radii of two cylinders are in the ratio 2 : 3 and their heights in the ratio 5 : 4. What is the ratio of their volumes?",
+   "options": [
+    "5 : 9",
+    "10 : 12",
+    "4 : 9",
+    "9 : 5"
+   ],
+   "correct_index": 0,
+   "explanation": "(2² × 5) : (3² × 4) = 20 : 36 = 5 : 9.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A hemispherical bowl of radius 9 cm is full of oil. How many cylindrical bottles of radius 1.5 cm and height 4 cm can it fill?",
+   "options": [
+    "54",
+    "27",
+    "81",
+    "48"
+   ],
+   "correct_index": 0,
+   "explanation": "(2/3 × 729) ÷ (2.25 × 4) = 486 ÷ 9 = 54; π cancels.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The radius of a circle is reduced by 10%. By what per cent does its area fall?",
+   "options": [
+    "19%",
+    "10%",
+    "20%",
+    "21%"
+   ],
+   "correct_index": 0,
+   "explanation": "New area = 0.9 × 0.9 = 0.81 of the old one, a fall of 19%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A roller of diameter 84 cm and length 1 m takes 500 complete turns to level a ground. What is the area of the ground? (π = 22/7)",
+   "options": [
+    "1,320 m²",
+    "1,280 m²",
+    "2,640 m²",
+    "660 m²"
+   ],
+   "correct_index": 0,
+   "explanation": "One turn covers 22/7 × 0.84 × 1 = 2.64 m²; 500 turns cover 1,320 m².",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A right circular cone and a cylinder have the same radius and the same volume. If the cylinder is 5 cm high, how high is the cone?",
+   "options": [
+    "15 cm",
+    "5 cm",
+    "10 cm",
+    "20 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "(1/3)πr²h = πr² × 5, so h = 15 cm.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The area of a square is equal to that of a rectangle 32 cm by 18 cm. What is the square's perimeter?",
+   "options": [
+    "96 cm",
+    "100 cm",
+    "88 cm",
+    "72 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "32 × 18 = 576 = 24², so the perimeter = 96 cm.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A cylindrical well 3.5 m in radius is dug 10 m deep. How much earth is taken out? (π = 22/7)",
+   "options": [
+    "385 m³",
+    "220 m³",
+    "350 m³",
+    "770 m³"
+   ],
+   "correct_index": 0,
+   "explanation": "πr²h = 22/7 × 12.25 × 10 = 385 m³.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Four cows are tied at the four corners of a square field of side 28 m, each with a 14 m rope. What area is left ungrazed? (π = 22/7)",
+   "options": [
+    "168 m²",
+    "616 m²",
+    "196 m²",
+    "154 m²"
+   ],
+   "correct_index": 0,
+   "explanation": "Four quarter circles make one circle: 784 − 22/7 × 196 = 784 − 616 = 168 m².",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The cost of painting the four walls of a room 6 m long, 4 m wide and 3 m high at ₹25 per m² is:",
+   "options": [
+    "₹1,500",
+    "₹1,800",
+    "₹750",
+    "₹2,100"
+   ],
+   "correct_index": 0,
+   "explanation": "Wall area = 2 × (6 + 4) × 3 = 60 m²; cost = 60 × 25 = ₹1,500.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The surface areas of two spheres are in the ratio 9 : 25. What is the ratio of their volumes?",
+   "options": [
+    "27 : 125",
+    "9 : 25",
+    "3 : 5",
+    "81 : 625"
+   ],
+   "correct_index": 0,
+   "explanation": "The radii are in the ratio 3 : 5, so the volumes are in the ratio 27 : 125.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "One side of a right-angled triangle is 20 cm and its hypotenuse is 29 cm. What is its area?",
+   "options": [
+    "210 cm²",
+    "290 cm²",
+    "420 cm²",
+    "200 cm²"
+   ],
+   "correct_index": 0,
+   "explanation": "Other side = √(841 − 400) = 21 cm; area = ½ × 20 × 21 = 210 cm².",
+   "difficulty": "medium"
+  }
+ ]
+}

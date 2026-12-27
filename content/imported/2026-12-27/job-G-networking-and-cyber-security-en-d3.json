@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "computer-knowledge",
+ "topicId": "networking-and-cyber-security",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "Poisoning DNS records so that users typing a genuine website address land on a fake site is known as:",
+   "options": [
+    "Pharming",
+    "Phishing",
+    "Spamming",
+    "Sniffing"
+   ],
+   "correct_index": 0,
+   "explanation": "Pharming redirects traffic without the user clicking any malicious link.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The WannaCry attack of 2017, which encrypted files and demanded Bitcoin, was an example of:",
+   "options": [
+    "Ransomware",
+    "Adware",
+    "Spyware",
+    "Rootkit"
+   ],
+   "correct_index": 0,
+   "explanation": "Ransomware encrypts the victim's data and demands a ransom for the key.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The national cyber crime helpline number for reporting online financial fraud in India is:",
+   "options": [
+    "1930",
+    "112",
+    "100",
+    "1098"
+   ],
+   "correct_index": 0,
+   "explanation": "1930 is the cyber fraud helpline; 112 is the general emergency number and 1098 is Childline.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A Distributed Denial of Service (DDoS) attack mainly harms which element of the CIA triad?",
+   "options": [
+    "Availability",
+    "Non-repudiation",
+    "Integrity",
+    "Confidentiality"
+   ],
+   "correct_index": 0,
+   "explanation": "DDoS floods a service so genuine users cannot reach it.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Software that secretly records every key a user presses is called a:",
+   "options": [
+    "Keylogger",
+    "Compiler",
+    "Proxy server",
+    "Firewall"
+   ],
+   "correct_index": 0,
+   "explanation": "Keyloggers are a form of spyware used to steal passwords.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A digital signature on a document is created using:",
+   "options": [
+    "The sender's private key",
+    "The receiver's private key",
+    "The sender's public key",
+    "The receiver's public key"
+   ],
+   "correct_index": 0,
+   "explanation": "The sender signs with their private key; anyone verifies with the sender's public key.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A 'zero-day' vulnerability is:",
+   "options": [
+    "A flaw unknown to the vendor, for which no patch exists yet",
+    "A bug fixed on the same day it was found",
+    "A password that expires immediately",
+    "A virus that activates at midnight"
+   ],
+   "correct_index": 0,
+   "explanation": "The vendor has had 'zero days' to fix it, so attackers can exploit it freely.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Watching over a person's shoulder at an ATM to learn the PIN is called:",
+   "options": [
+    "Shoulder surfing",
+    "Spamming",
+    "Pharming",
+    "Sniffing"
+   ],
+   "correct_index": 0,
+   "explanation": "The thief simply watches the victim, which is why the keypad should be covered by hand.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which preparation is most useful for recovering data after a ransomware attack?",
+   "options": [
+    "Regular backups kept disconnected from the computer",
+    "Renaming the files",
+    "Lowering the screen brightness",
+    "Keeping copies in another folder on the same disk"
+   ],
+   "correct_index": 0,
+   "explanation": "Copies that stay connected may also be encrypted, while a disconnected backup stays safe.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An unknown buyer says, \"Scan this QR and enter your UPI PIN to receive the money.\" Why is this a fraud?",
+   "options": [
+    "No PIN is needed to receive money through UPI",
+    "The PIN is only for unlocking the screen",
+    "QR codes work only in banks",
+    "UPI does not work at night"
+   ],
+   "correct_index": 0,
+   "explanation": "Entering the PIN sends money out of your account. It is not needed for receiving.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An SMS says, \"Your electricity will be cut today, open this link.\" This kind of attack is called:",
+   "options": [
+    "Smishing",
+    "Vishing",
+    "Brute force",
+    "Keylogging"
+   ],
+   "correct_index": 0,
+   "explanation": "Phishing through SMS is called smishing, while vishing is done by phone call.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A phone suddenly loses its network, and soon money is taken from the owner's account. Which fraud is most likely?",
+   "options": [
+    "SIM swap",
+    "DDoS",
+    "SQL injection",
+    "Adware"
+   ],
+   "correct_index": 0,
+   "explanation": "The fraudster gets a new SIM for the number and receives the OTPs, so the original SIM stops working.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Why should security patches for software be installed quickly?",
+   "options": [
+    "To close weaknesses that have become known",
+    "To increase disk space",
+    "To enlarge the screen",
+    "To erase passwords"
+   ],
+   "correct_index": 0,
+   "explanation": "Once a weakness is public, attackers target systems that still run the old version.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which statement about the Incognito mode of a browser is correct?",
+   "options": [
+    "It keeps no local history, but the ISP can still see activity",
+    "It blocks all viruses",
+    "It deletes the IP address",
+    "It makes the user completely invisible"
+   ],
+   "correct_index": 0,
+   "explanation": "It only avoids saving history and cookies on the device. It does not hide activity on the network.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Stealing data from a phone, or infecting it, through a public USB charging point is called:",
+   "options": [
+    "Juice jacking",
+    "Clickjacking",
+    "Spoofing",
+    "Tailgating"
+   ],
+   "correct_index": 0,
+   "explanation": "A USB cable carries data as well as power, so using your own adapter is safer.",
+   "difficulty": "medium"
+  }
+ ]
+}

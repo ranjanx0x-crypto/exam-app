@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "quantitative-aptitude-advanced-maths",
+ "topicId": "trigonometry-and-heights-and-distances",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the value of 2 tan 45° + cos 60° − sin 30°?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "5/2"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 1 + 1/2 − 1/2 = 2.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If cos θ = 5/13 and θ is acute, what is tan θ?",
+   "options": [
+    "12/5",
+    "5/12",
+    "12/13",
+    "13/5"
+   ],
+   "correct_index": 0,
+   "explanation": "The opposite side is √(169 − 25) = 12, so tan θ = 12/5.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the value of cos 1° × cos 2° × cos 3° × … × cos 90°?",
+   "options": [
+    "0",
+    "1",
+    "1/2",
+    "−1"
+   ],
+   "correct_index": 0,
+   "explanation": "One factor, cos 90°, is 0, so the product is 0.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If sin(A + B) = 1 and cos(A − B) = √3/2, with A > B and both acute, what is A?",
+   "options": [
+    "60°",
+    "30°",
+    "45°",
+    "75°"
+   ],
+   "correct_index": 0,
+   "explanation": "A + B = 90° and A − B = 30°, so A = 60°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Simplify: (1 − sin²θ)(1 + tan²θ).",
+   "options": [
+    "1",
+    "sin²θ",
+    "tan²θ",
+    "cos²θ"
+   ],
+   "correct_index": 0,
+   "explanation": "cos²θ × sec²θ = 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the value of sin 65°/cos 25° + tan 20°/cot 70°?",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "sin 65° = cos 25° and tan 20° = cot 70°, so 1 + 1 = 2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If tan θ + cot θ = 4, what is tan²θ + cot²θ?",
+   "options": [
+    "14",
+    "16",
+    "18",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "4² − 2 tan θ cot θ = 16 − 2 = 14.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A kite is flying at a height of 75 m with its string at 60° to the ground. How long is the string, if it is straight?",
+   "options": [
+    "50√3 m",
+    "150",
+    "75√3",
+    "25√3"
+   ],
+   "correct_index": 0,
+   "explanation": "Length = 75/sin 60° = 150/√3 = 50√3 m.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A tree breaks and its top touches the ground 8 m from the foot at 30°. What was the height of the tree?",
+   "options": [
+    "8√3 m",
+    "16",
+    "8",
+    "4√3"
+   ],
+   "correct_index": 0,
+   "explanation": "Standing part = 8/√3, broken part = 16/√3; total = 24/√3 = 8√3 m.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What is the value of 4 sin²30° − 3 tan²30° + cos²45°?",
+   "options": [
+    "1/2",
+    "1",
+    "0",
+    "3/2"
+   ],
+   "correct_index": 0,
+   "explanation": "4 × 1/4 − 3 × 1/3 + 1/2 = 1/2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If sin θ − cos θ = 1/5 and θ is acute, what is sin θ + cos θ?",
+   "options": [
+    "7/5",
+    "1",
+    "6/5",
+    "8/5"
+   ],
+   "correct_index": 0,
+   "explanation": "(sin θ + cos θ)² = 2 − 1/25 = 49/25, so the value is 7/5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If 5 cot θ = 12, what is (13 sin θ + 13 cos θ) for acute θ?",
+   "options": [
+    "17",
+    "13",
+    "7",
+    "60"
+   ],
+   "correct_index": 0,
+   "explanation": "cot θ = 12/5 gives sin θ = 5/13 and cos θ = 12/13; the sum is 5 + 12 = 17.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A man 1.8 m tall stands 24 m from a lamp post and sees its top at 45°. How high is the lamp post?",
+   "options": [
+    "25.8 m",
+    "24 m",
+    "22.2 m",
+    "27.6 m"
+   ],
+   "correct_index": 0,
+   "explanation": "24 × tan 45° + 1.8 = 25.8 m.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "sec²θ − 1 divided by tan θ, for 0° < θ < 90°, is equal to:",
+   "options": [
+    "tan θ",
+    "cot θ",
+    "sec θ",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "sec²θ − 1 = tan²θ, and tan²θ ÷ tan θ = tan θ.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "From the top of a 45 m tower, the angle of depression of a boat is 30°. How far is the boat from the foot of the tower?",
+   "options": [
+    "45√3 m",
+    "15√3",
+    "90",
+    "45"
+   ],
+   "correct_index": 0,
+   "explanation": "Distance = 45/tan 30° = 45√3 m.",
+   "difficulty": "hard"
+  }
+ ]
+}

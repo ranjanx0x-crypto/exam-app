@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "mathematical-operations",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଯଦି P ଅର୍ଥ +, Q ଅର୍ଥ ×, R ଅର୍ଥ −, S ଅର୍ଥ ÷, ତେବେ 50 S 5 Q 4 P 15 ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "55",
+    "57",
+    "50",
+    "52"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରକୃତ ଚିହ୍ନ ବସାଇଲେ: 50 ÷ 5 × 4 + 15 = 55।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯଦି P ଅର୍ଥ ×, Q ଅର୍ଥ ÷, R ଅର୍ଥ +, S ଅର୍ଥ −, ତେବେ 32 Q 8 P 9 R 21 ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "57",
+    "61",
+    "47",
+    "67"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରକୃତ ଚିହ୍ନ ବସାଇଲେ: 32 ÷ 8 × 9 + 21 = 57।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯଦି P ଅର୍ଥ −, Q ଅର୍ଥ +, R ଅର୍ଥ ÷, S ଅର୍ଥ ×, ତେବେ 70 R 7 S 3 Q 27 ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "57",
+    "61",
+    "47",
+    "51"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରକୃତ ଚିହ୍ନ ବସାଇଲେ: 70 ÷ 7 × 3 + 27 = 57।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯଦି P ଅର୍ଥ ×, Q ଅର୍ଥ −, R ଅର୍ଥ +, S ଅର୍ଥ ÷, ତେବେ 32 S 8 P 5 R 12 ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "32",
+    "38",
+    "27",
+    "36"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରକୃତ ଚିହ୍ନ ବସାଇଲେ: 32 ÷ 8 × 5 + 12 = 32।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯଦି P ଅର୍ଥ ×, Q ଅର୍ଥ −, R ଅର୍ଥ +, S ଅର୍ଥ ÷, ତେବେ 25 R 7 P 81 S 9 ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "88",
+    "94",
+    "83",
+    "82"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରକୃତ ଚିହ୍ନ ବସାଇଲେ: 25 + 7 × 81 ÷ 9 = 88।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "× ଓ ÷ ଚିହ୍ନକୁ ପରସ୍ପର ବଦଳାଇଲେ 24 + 4 ÷ 56 × 7 ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "56",
+    "66",
+    "53",
+    "62"
+   ],
+   "correct_index": 0,
+   "explanation": "ବଦଳ ପରେ: 24 + 4 × 56 ÷ 7 = 56।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "+ ଓ ÷ ଚିହ୍ନକୁ ପରସ୍ପର ବଦଳାଇଲେ 45 + 9 × 7 ÷ 9 ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "44",
+    "52",
+    "34",
+    "48"
+   ],
+   "correct_index": 0,
+   "explanation": "ବଦଳ ପରେ: 45 ÷ 9 × 7 + 9 = 44।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "+ ଓ × ଚିହ୍ନକୁ ପରସ୍ପର ବଦଳାଇଲେ 72 ÷ 8 + 4 × 39 ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "75",
+    "165",
+    "72",
+    "85"
+   ],
+   "correct_index": 0,
+   "explanation": "ବଦଳ ପରେ: 72 ÷ 8 × 4 + 39 = 75।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "× ଓ ÷ ଚିହ୍ନକୁ ପରସ୍ପର ବଦଳାଇଲେ 7 + 7 ÷ 24 × 2 ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "91",
+    "88",
+    "85",
+    "97"
+   ],
+   "correct_index": 0,
+   "explanation": "ବଦଳ ପରେ: 7 + 7 × 24 ÷ 2 = 91।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "− ଓ ÷ ଚିହ୍ନକୁ ପରସ୍ପର ବଦଳାଇଲେ 90 − 9 × 7 ÷ 17 ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "53",
+    "50",
+    "57",
+    "43"
+   ],
+   "correct_index": 0,
+   "explanation": "ବଦଳ ପରେ: 90 ÷ 9 × 7 − 17 = 53।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯଦି a # b = a² − b, ତେବେ (10 # 3) # 2 କେତେ?",
+   "options": [
+    "9407",
+    "-1",
+    "97",
+    "9397"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମରେ ସଂଖ୍ୟା ବସାଅ। 10 # 3 = 97; 97 # 2 = 9407।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯଦି a @ b = 2a + 3b, ତେବେ (12 @ 4) @ 3 କେତେ?",
+   "options": [
+    "81",
+    "44",
+    "36",
+    "71"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମରେ ସଂଖ୍ୟା ବସାଅ। 12 @ 4 = 36; 36 @ 3 = 81।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯଦି a △ b = ab − (a + b), ତେବେ 12 △ 4 କେତେ?",
+   "options": [
+    "32",
+    "38",
+    "35",
+    "26"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମରେ ସଂଖ୍ୟା ବସାଅ। a = 12, b = 4: 32।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯଦି a ◊ b = a² + b² − ab, ତେବେ 12 ◊ 4 କେତେ?",
+   "options": [
+    "112",
+    "122",
+    "115",
+    "106"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମରେ ସଂଖ୍ୟା ବସାଅ। a = 12, b = 4: 112।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯଦି a ★ b = (a + b)(a − b), ତେବେ 12 ★ 4 କେତେ?",
+   "options": [
+    "128",
+    "-128",
+    "131",
+    "138"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମରେ ସଂଖ୍ୟା ବସାଅ। a = 12, b = 4: 128।",
+   "difficulty": "hard"
+  }
+ ]
+}

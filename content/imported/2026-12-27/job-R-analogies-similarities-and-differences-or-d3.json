@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "analogies-similarities-and-differences",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ପକ୍ଷୀ : ବସା :: ମହୁମାଛି : ?",
+   "options": [
+    "ମହୁଫେଣା",
+    "ମହୁ",
+    "ଫୁଲ",
+    "ମହମ"
+   ],
+   "correct_index": 0,
+   "explanation": "ବାସସ୍ଥାନ: ମହୁମାଛି ମହୁଫେଣାରେ ରହେ ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ଅକ୍ଷର: Z, X, U, Q, ?",
+   "options": [
+    "L",
+    "M",
+    "K",
+    "N"
+   ],
+   "correct_index": 0,
+   "explanation": "2, 3, 4, 5 ସ୍ଥାନ ପଛକୁ: Q − 5 = L ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଭୁଲ୍ ପଦଟି ବାଛ: 3, 7, 15, 31, 62, 127",
+   "options": [
+    "62",
+    "15",
+    "31",
+    "127"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତ୍ୟେକ ପଦ ପୂର୍ବର ଦୁଇଗୁଣ ଓ 1 ଅଧିକ: 31 × 2 + 1 = 63, 62 ନୁହେଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କନଷ୍ଟେବଳ : ପୋଲିସ :: ସୈନିକ : ?",
+   "options": [
+    "ସେନା",
+    "ଯୁଦ୍ଧ",
+    "ବନ୍ଧୁକ",
+    "କୋର୍ଟ"
+   ],
+   "correct_index": 0,
+   "explanation": "କନଷ୍ଟେବଳ ପୋଲିସରେ ଓ ସୈନିକ ସେନାରେ କାମ କରନ୍ତି।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ସମ୍ପର୍କ ଦେଖି ଉତ୍ତର ବାଛ — 5 : 124 :: 7 : ?",
+   "options": [
+    "342",
+    "336",
+    "343",
+    "344"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦ୍ୱିତୀୟ ସଂଖ୍ୟା ପ୍ରଥମର ଘନରୁ 1 କମ୍: 343 − 1 = 342।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଅଲଗାଟି ବାଛ: ଗିଟାର, ବଂଶୀ, ଭାୟୋଲିନ, ସିତାର",
+   "options": [
+    "ବଂଶୀ",
+    "ଗିଟାର",
+    "ଭାୟୋଲିନ",
+    "ସିତାର"
+   ],
+   "correct_index": 0,
+   "explanation": "ବଂଶୀ ଫୁଙ୍କି ବଜାଯାଏ; ଅନ୍ୟଗୁଡ଼ିକ ତାର ବାଦ୍ୟ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅଲଗାଟି ବାଛ: 121, 144, 169, 190",
+   "options": [
+    "190",
+    "121",
+    "144",
+    "169"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅନ୍ୟଗୁଡ଼ିକ 11, 12 ଓ 13 ର ବର୍ଗ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଥର୍ମୋମିଟର : ତାପମାତ୍ରା :: ବାରୋମିଟର : ?",
+   "options": [
+    "ବାୟୁଚାପ",
+    "ଆର୍ଦ୍ରତା",
+    "ପବନ ବେଗ",
+    "ବର୍ଷା"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତ୍ୟେକ ଯନ୍ତ୍ର ସହ ସେ ମାପୁଥିବା ରାଶି ଯୋଡ଼ା ଯାଇଛି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "8 : 81 :: 11 : ?",
+   "options": [
+    "144",
+    "121",
+    "132",
+    "100"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମ (n + 1)²: 9² = 81 ଓ 12² = 144।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ACE : BDF :: GIK : ?",
+   "options": [
+    "HJL",
+    "HIL",
+    "IKM",
+    "HJM"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତ୍ୟେକ ଅକ୍ଷର ଗୋଟିଏ ସ୍ଥାନ ଆଗକୁ ଯାଏ: G→H, I→J, K→L।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅଲଗାଟି ବାଛ: 27, 64, 125, 196",
+   "options": [
+    "196",
+    "27",
+    "64",
+    "125"
+   ],
+   "correct_index": 0,
+   "explanation": "27, 64, 125 ହେଉଛି 3, 4, 5 ର ଘନ; 196 = 14², ଘନ ନୁହେଁ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଅଲଗା ଯୋଡ଼ିଟି ବାଛ: 7–56, 9–90, 6–42, 8–64",
+   "options": [
+    "8–64",
+    "7–56",
+    "9–90",
+    "6–42"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅନ୍ୟଗୁଡ଼ିକରେ ଦ୍ୱିତୀୟ ସଂଖ୍ୟା n(n + 1): 7 × 8, 9 × 10, 6 × 7। 8 ପାଇଁ 72 ହେବା କଥା।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅଲଗା ଅକ୍ଷର ସମୂହ ବାଛ: BDG, HJM, NPS, TVX",
+   "options": [
+    "TVX",
+    "BDG",
+    "HJM",
+    "NPS"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅନ୍ୟଗୁଡ଼ିକ +2, +3 ନିୟମ ମାନନ୍ତି। T +2 = V, କିନ୍ତୁ V +3 = Y, X ନୁହେଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ମୂର୍ତ୍ତିକାର : ମୂର୍ତ୍ତି :: କବି : ?",
+   "options": [
+    "କବିତା",
+    "କଲମ",
+    "ପାଠକ",
+    "ମଞ୍ଚ"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତ୍ୟେକ ବ୍ୟକ୍ତି ସହ ତାଙ୍କ ସୃଷ୍ଟି ଯୋଡ଼ା ଯାଇଛି।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "6 : 222 :: 5 : ?",
+   "options": [
+    "130",
+    "125",
+    "150",
+    "120"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମ n³ + n: 216 + 6 = 222 ଓ 125 + 5 = 130।",
+   "difficulty": "hard"
+  }
+ ]
+}

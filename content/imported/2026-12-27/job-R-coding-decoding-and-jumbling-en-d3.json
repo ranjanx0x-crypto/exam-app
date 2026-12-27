@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "coding-decoding-and-jumbling",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "In a code language: 'new parents write teachers' is 'dir pim hus gam', 'old stories many teachers' is 'rok gam tav wex', 'many children old new' is 'hus rok sel tav', 'many children parents tell' is 'sel bez dir rok'. (Codes may be in any order.) What is the code for 'write'?",
+   "options": [
+    "pim",
+    "rok",
+    "dir",
+    "tav"
+   ],
+   "correct_index": 0,
+   "explanation": "Comparing the sentences: write = pim.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code, FLAME is written as HPDOI. How is FRUIT written in that code?",
+   "options": [
+    "WLXUI",
+    "WLWUI",
+    "WKXUI",
+    "WLXVI"
+   ],
+   "correct_index": 0,
+   "explanation": "Rule: the word is reversed and each letter moves +3. So FRUIT → WLXUI.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code, TRAIN is written as RPYGL. How is HONEY written in that code?",
+   "options": [
+    "FMLCW",
+    "FMNCW",
+    "EMLCW",
+    "FNLCW"
+   ],
+   "correct_index": 0,
+   "explanation": "Rule: -2 to each letter. So HONEY → FMLCW.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code, GRAPE is written as HTDTJ. Which word is written as FCUXM?",
+   "options": [
+    "EARTH",
+    "GARTH",
+    "FARTH",
+    "EAQTH"
+   ],
+   "correct_index": 0,
+   "explanation": "Rule: +1, +2, +3, +4, +5 to the letters in order. So EARTH → FCUXM.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a code, RIVER is written as IREVI. How is BREAD written in that code?",
+   "options": [
+    "YIVZW",
+    "YHVZW",
+    "ZIVZW",
+    "YIVZV"
+   ],
+   "correct_index": 0,
+   "explanation": "Rule: each letter is replaced by the letter at the same place from the end of the alphabet (A ↔ Z). So BREAD → YIVZW.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code, LIGHT is written as OFJEW. How is VOICE written in that code?",
+   "options": [
+    "YLLZH",
+    "YLMZH",
+    "YLLAH",
+    "YLNZH"
+   ],
+   "correct_index": 0,
+   "explanation": "Rule: alternately +3 and −3. So VOICE → YLLZH.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code, CLOUD is written as GPSYH. Which word is written as FVYWL?",
+   "options": [
+    "BRUSH",
+    "CRUSH",
+    "BRUSJ",
+    "BRUUH"
+   ],
+   "correct_index": 0,
+   "explanation": "Rule: +4 to each letter. So BRUSH → FVYWL.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a code, MANGO is written as PHOBN. How is OCEAN written in that code?",
+   "options": [
+    "OBFDP",
+    "OAFDP",
+    "OBFCP",
+    "OCFDP"
+   ],
+   "correct_index": 0,
+   "explanation": "Rule: the word is reversed and each letter moves +1. So OCEAN → OBFDP.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code, TOWEL is written as QLTBI. How is CHAIR written in that code?",
+   "options": [
+    "ZEXFO",
+    "AEXFO",
+    "ZEYFO",
+    "ZDXFO"
+   ],
+   "correct_index": 0,
+   "explanation": "Rule: -3 to each letter. So CHAIR → ZEXFO.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If WATER = 72 and BAD = 10, what is STONE? (A = 1, B = 2, … Z = 26)",
+   "options": [
+    "78",
+    "80",
+    "83",
+    "75"
+   ],
+   "correct_index": 0,
+   "explanation": "Sum of letter positions + number of letters: 73 + 5 = 78.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If PLANT = 126 and BAD = 14, what is GLASS? (A = 1, B = 2, … Z = 26)",
+   "options": [
+    "116",
+    "118",
+    "121",
+    "115"
+   ],
+   "correct_index": 0,
+   "explanation": "Twice the sum of letter positions: 2 × 58 = 116.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If MONDAY is written as OMDNYA, how is FRIDAY written?",
+   "options": [
+    "RFDIYA",
+    "YADIRF",
+    "FRDIYA",
+    "RFIDYA"
+   ],
+   "correct_index": 0,
+   "explanation": "Letters change places in pairs: FR→RF, ID→DI, AY→YA.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If HEAT = 34 (sum of the letter positions), then COLD = ?",
+   "options": [
+    "34",
+    "30",
+    "32",
+    "36"
+   ],
+   "correct_index": 0,
+   "explanation": "3 + 15 + 12 + 4 = 34.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If A = 26, B = 25, … Z = 1, what is the sum of the letter values of BAD?",
+   "options": [
+    "74",
+    "73",
+    "7",
+    "75"
+   ],
+   "correct_index": 0,
+   "explanation": "B = 25, A = 26 and D = 23, which add up to 74.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a language \"ko li ma\" means \"bring cold water\", \"li ra to\" means \"cold winter night\" and \"ma su pa\" means \"water the plants\". Which is the code for \"bring\"?",
+   "options": [
+    "ko",
+    "su",
+    "li",
+    "ma"
+   ],
+   "correct_index": 0,
+   "explanation": "li stands for cold and ma for water, so ko is left for \"bring\".",
+   "difficulty": "medium"
+  }
+ ]
+}

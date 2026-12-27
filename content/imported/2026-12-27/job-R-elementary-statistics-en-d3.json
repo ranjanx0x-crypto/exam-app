@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "mathematics",
+ "topicId": "elementary-statistics",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the mean of 6, 9, 12, 15 and 18?",
+   "options": [
+    "12",
+    "15",
+    "10",
+    "60"
+   ],
+   "correct_index": 0,
+   "explanation": "The sum is 60; 60/5 = 12.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the median of 14, 8, 21, 11, 17 and 25?",
+   "options": [
+    "15.5",
+    "16",
+    "14",
+    "17"
+   ],
+   "correct_index": 0,
+   "explanation": "In order they are 8, 11, 14, 17, 21, 25; (14 + 17)/2 = 15.5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the mode of 4, 7, 4, 9, 7, 4 and 2?",
+   "options": [
+    "4",
+    "9",
+    "2",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "4 occurs most often, three times.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If the median is 24 and the mean is 26, what is the mode by the empirical formula?",
+   "options": [
+    "20",
+    "25",
+    "28",
+    "22"
+   ],
+   "correct_index": 0,
+   "explanation": "3 × 24 − 2 × 26 = 72 − 52 = 20.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The mean of 8 numbers is 15. If the number 22 is removed, what is the mean of the rest?",
+   "options": [
+    "14",
+    "12",
+    "14.5",
+    "13"
+   ],
+   "correct_index": 0,
+   "explanation": "(120 − 22)/7 = 98/7 = 14.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The mean of 10 numbers is 20. If 3 is added to each number, what is the new mean?",
+   "options": [
+    "23",
+    "20.3",
+    "50",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "If every number rises by 3, the mean also rises by 3.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the class mark of the class 25–35?",
+   "options": [
+    "30",
+    "35",
+    "10",
+    "25"
+   ],
+   "correct_index": 0,
+   "explanation": "(25 + 35)/2 = 30.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The values 5, 10 and 15 have frequencies 2, 3 and 5. What is the mean?",
+   "options": [
+    "11.5",
+    "11",
+    "10",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "(10 + 30 + 75)/10 = 11.5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the range of 37, 12, 45, 29 and 51?",
+   "options": [
+    "39",
+    "33",
+    "51",
+    "14"
+   ],
+   "correct_index": 0,
+   "explanation": "51 − 12 = 39.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Classes and frequencies: 0–10: 5, 10–20: 8, 20–30: 12, 30–40: 5. Which is the median class?",
+   "options": [
+    "20–30",
+    "10–20",
+    "0–10",
+    "30–40"
+   ],
+   "correct_index": 0,
+   "explanation": "N/2 = 15; the cumulative frequencies are 5, 13, 25.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the mean of the first 10 even natural numbers?",
+   "options": [
+    "11",
+    "12",
+    "10",
+    "5.5"
+   ],
+   "correct_index": 0,
+   "explanation": "The sum is 110; 110/10 = 11.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the mean of 8, x, 12 and 16 is 13, then x = ?",
+   "options": [
+    "16",
+    "13",
+    "14",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "The sum is 52; 52 − 36 = 16.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Classes and frequencies: 15–20: 3, 20–25: 8, 25–30: 5. What is the mode?",
+   "options": [
+    "23.125",
+    "24",
+    "21.875",
+    "22.5"
+   ],
+   "correct_index": 0,
+   "explanation": "20 + (8 − 3)/(16 − 3 − 5) × 5 = 20 + 25/8 = 23.125.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The average mark of 30 boys is 60 and that of 20 girls is 70. What is the combined average?",
+   "options": [
+    "64",
+    "65",
+    "66",
+    "62"
+   ],
+   "correct_index": 0,
+   "explanation": "(1800 + 1400)/50 = 64.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Table — Patients in four departments of a hospital (Mon / Tue / Wed): Medicine 120 / 150 / 135; Surgery 60 / 45 / 75; Eye 40 / 50 / 60; Child 80 / 100 / 90.\nWhat is the ratio of the three-day totals of Surgery and Eye?",
+   "options": [
+    "6 : 5",
+    "4 : 3",
+    "5 : 6",
+    "3 : 2"
+   ],
+   "correct_index": 0,
+   "explanation": "Surgery had 180 and Eye 150, which gives 6 : 5.",
+   "difficulty": "medium"
+  }
+ ]
+}

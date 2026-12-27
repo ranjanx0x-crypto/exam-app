@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "quantitative-aptitude",
+ "topicId": "percentage-profit-and-loss",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Fresh grapes have 80% water and dry grapes 10% water. How many kg of dry grapes come from 90 kg of fresh grapes?",
+   "options": [
+    "20",
+    "22.5",
+    "18",
+    "16.2"
+   ],
+   "correct_index": 0,
+   "explanation": "Solid 18 kg = 90%",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The value of a machine falls 10% every year. If it is now worth ₹72,900, its value three years ago was:",
+   "options": [
+    "₹1,00,000",
+    "₹94,770",
+    "₹97,200",
+    "₹90,000"
+   ],
+   "correct_index": 0,
+   "explanation": "72,900/0.729",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a test 32% failed in Reasoning, 28% failed in English and 12% failed in both. If 416 passed in both, the number of candidates was:",
+   "options": [
+    "800",
+    "650",
+    "1,000",
+    "750"
+   ],
+   "correct_index": 0,
+   "explanation": "Failed 48%, passed 52%",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A man saves 20% of his income. His income rises by 15% and his spending by 5%. His savings rise by:",
+   "options": [
+    "55%",
+    "10%",
+    "31%",
+    "11%"
+   ],
+   "correct_index": 0,
+   "explanation": "20 → 115 − 84 = 31",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The price of rice falls by 20%, so a family can buy 5 kg more for ₹800. The new price per kg is:",
+   "options": [
+    "₹32",
+    "₹30",
+    "₹40",
+    "₹36"
+   ],
+   "correct_index": 0,
+   "explanation": "20% of 800 = 160 buys 5 kg",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A student needs 35% to pass. She gets 118 marks and fails by 22. The maximum marks are:",
+   "options": [
+    "400",
+    "350",
+    "450",
+    "500"
+   ],
+   "correct_index": 0,
+   "explanation": "140 = 35%",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two successive discounts of 20% and 15% followed by 10% tax on a ₹2,500 item give a final price of:",
+   "options": [
+    "₹1,870",
+    "₹1,787.50",
+    "₹1,925",
+    "₹1,700"
+   ],
+   "correct_index": 0,
+   "explanation": "2,500 × 0.8 × 0.85 × 1.1",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What single discount equals successive discounts of 20%, 10% and 5%?",
+   "options": [
+    "31.6%",
+    "35%",
+    "32.4%",
+    "30.6%"
+   ],
+   "correct_index": 0,
+   "explanation": "1 − 0.8 × 0.9 × 0.95 = 1 − 0.684 = 31.6%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A shopkeeper marks goods 60% above cost and gives two successive discounts of 15% and 10%. What is his gain per cent?",
+   "options": [
+    "22.4%",
+    "25%",
+    "35%",
+    "20.4%"
+   ],
+   "correct_index": 0,
+   "explanation": "1.6 × 0.85 × 0.9 = 1.224.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two watches are sold for ₹2,400 each, one at 20% profit and the other at 20% loss. What is the overall result?",
+   "options": [
+    "₹200 loss",
+    "₹96 loss",
+    "No profit, no loss",
+    "₹200 profit"
+   ],
+   "correct_index": 0,
+   "explanation": "Costs are 2000 and 3000, total 5000; selling total 4800, so the loss is 200.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A sells an article to B at 10% profit and B sells it to C at 20% profit. If C pays ₹3,300, what did A pay?",
+   "options": [
+    "₹2,500",
+    "₹2,750",
+    "₹2,310",
+    "₹2,400"
+   ],
+   "correct_index": 0,
+   "explanation": "3300/(1.1 × 1.2) = 2500.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A shop offers \"buy 4, get 1 free\" on shirts. If it still makes 20% profit, by what per cent is the marked price above the cost price?",
+   "options": [
+    "50%",
+    "60%",
+    "40%",
+    "45%"
+   ],
+   "correct_index": 0,
+   "explanation": "4 × MP = 5 × CP × 1.2, so MP = 1.5 CP.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A trader sells an item at 15% profit. Had he sold it for ₹84 more, he would have gained 22%. What is the cost price?",
+   "options": [
+    "₹1,200",
+    "₹1,400",
+    "₹1,000",
+    "₹1,120"
+   ],
+   "correct_index": 0,
+   "explanation": "7% of the cost is 84, so the cost is 1200.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The profit after selling an article for ₹425 equals the loss after selling it for ₹355. What is the cost price?",
+   "options": [
+    "₹390",
+    "₹395",
+    "₹400",
+    "₹385"
+   ],
+   "correct_index": 0,
+   "explanation": "The cost is midway: (425 + 355)/2 = 390.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What percentage above cost must a trader mark his goods to gain 20% after allowing 4% discount?",
+   "options": [
+    "25%",
+    "24.8%",
+    "24%",
+    "26%"
+   ],
+   "correct_index": 0,
+   "explanation": "1.20/0.96 = 1.25.",
+   "difficulty": "hard"
+  }
+ ]
+}

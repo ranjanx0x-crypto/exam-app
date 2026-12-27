@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "general-economy-and-banking-awareness",
+ "topicId": "monetary-policy-and-inflation",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The RBI was nationalised in:",
+   "options": [
+    "1949",
+    "1935",
+    "1947",
+    "1969"
+   ],
+   "correct_index": 0,
+   "explanation": "It became fully government-owned on 1 January 1949.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The Cash Reserve Ratio (CRR) is the share of deposits that banks must:",
+   "options": [
+    "Keep with the RBI as cash",
+    "Lend to agriculture",
+    "Invest in shares",
+    "Keep as gold in their vaults"
+   ],
+   "correct_index": 0,
+   "explanation": "CRR balances are held with the RBI and earn no interest.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A rise in the repo rate generally tends to:",
+   "options": [
+    "Reduce inflation by making credit costlier",
+    "Raise inflation",
+    "Increase bank lending",
+    "Lower deposit rates"
+   ],
+   "correct_index": 0,
+   "explanation": "Costlier borrowing cools demand and eases price rises.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'Stagflation' refers to:",
+   "options": [
+    "High inflation together with stagnant growth and high unemployment",
+    "Falling prices with rapid growth",
+    "Stable prices and full employment",
+    "A sudden rise in exports"
+   ],
+   "correct_index": 0,
+   "explanation": "It combines inflation with economic stagnation.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'Too much money chasing too few goods' describes:",
+   "options": [
+    "Demand-pull inflation",
+    "Cost-push inflation",
+    "Deflation",
+    "Stagflation"
+   ],
+   "correct_index": 0,
+   "explanation": "Excess demand pulls prices up.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'Fiat money' is money that:",
+   "options": [
+    "Has value because the government declares it legal tender",
+    "Is backed fully by gold",
+    "Is issued only by private banks",
+    "Exists only in digital form"
+   ],
+   "correct_index": 0,
+   "explanation": "Its value rests on government decree and public trust, not on a commodity.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Under the Statutory Liquidity Ratio (SLR), banks must hold:",
+   "options": [
+    "Liquid assets such as cash, gold and approved securities with themselves",
+    "Cash with the RBI only",
+    "Foreign currency abroad",
+    "Loans to priority sectors"
+   ],
+   "correct_index": 0,
+   "explanation": "SLR assets are kept by the bank itself, unlike CRR balances held with the RBI.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Deflation means:",
+   "options": [
+    "A general fall in prices",
+    "A general rise in prices",
+    "A rise in money supply",
+    "A fall in interest rates only"
+   ],
+   "correct_index": 0,
+   "explanation": "Deflation is a sustained fall in the general price level.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A bank has deposits of ₹500 crore. If the CRR is 4%, how much must it keep with the RBI?",
+   "options": [
+    "₹20 crore",
+    "₹4 crore",
+    "₹40 crore",
+    "₹125 crore"
+   ],
+   "correct_index": 0,
+   "explanation": "4% of ₹500 crore is ₹20 crore.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If banks must hold 10% of deposits as reserves and lend out the rest, the maximum deposit multiplier is:",
+   "options": [
+    "10",
+    "9",
+    "5",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "The multiplier is 1 ÷ 0.10 = 10, assuming no cash leaks out and no excess reserves are held.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Narrow money (M1) consists mainly of:",
+   "options": [
+    "Currency with the public and demand deposits",
+    "Gold and foreign currency",
+    "Only notes held by banks",
+    "Fixed deposits with banks"
+   ],
+   "correct_index": 0,
+   "explanation": "M1 also includes 'other deposits' with the RBI, which are small; time deposits come in M3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "'Bad money drives good money out of circulation' is the statement of:",
+   "options": [
+    "Gresham's law",
+    "Okun's law",
+    "Engel's law",
+    "Say's law"
+   ],
+   "correct_index": 0,
+   "explanation": "People spend the money of lower real value and hoard the better one.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Core inflation leaves out changes in the prices of:",
+   "options": [
+    "Food and fuel",
+    "Transport and rent",
+    "Clothing and housing",
+    "Health and education"
+   ],
+   "correct_index": 0,
+   "explanation": "Food and fuel prices swing sharply, so core inflation shows the underlying trend.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Money removes the main problem of barter, which is the need for:",
+   "options": [
+    "Double coincidence of wants",
+    "Gold reserves",
+    "Written contracts",
+    "Government approval"
+   ],
+   "correct_index": 0,
+   "explanation": "In barter each side must want exactly what the other offers.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Treasury bills of the Government of India are:",
+   "options": [
+    "Short-term, issued at a discount and redeemed at face value",
+    "Long-term bonds with yearly interest",
+    "Shares of public companies",
+    "Loans from the World Bank"
+   ],
+   "correct_index": 0,
+   "explanation": "They have maturities of 91, 182 and 364 days and pay no separate interest.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "analogies-similarities-and-differences",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Bird : Nest :: Bee : ?",
+   "options": [
+    "Hive",
+    "Honey",
+    "Flower",
+    "Wax"
+   ],
+   "correct_index": 0,
+   "explanation": "Home of the creature: a bee lives in a hive.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the odd one out: Apple, Mango, Banana, Potato",
+   "options": [
+    "Potato",
+    "Apple",
+    "Mango",
+    "Banana"
+   ],
+   "correct_index": 0,
+   "explanation": "Potato is a vegetable (tuber); the others are fruits.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the wrong term: 3, 7, 15, 31, 62, 127",
+   "options": [
+    "62",
+    "15",
+    "31",
+    "127"
+   ],
+   "correct_index": 0,
+   "explanation": "Each term is double the last plus 1: 31 × 2 + 1 = 63, not 62.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Constable : Police :: Soldier : ?",
+   "options": [
+    "Army",
+    "War",
+    "Rifle",
+    "Court"
+   ],
+   "correct_index": 0,
+   "explanation": "A constable serves in the police; a soldier serves in the army.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "5 : 124 :: 7 : ?",
+   "options": [
+    "342",
+    "344",
+    "343",
+    "336"
+   ],
+   "correct_index": 0,
+   "explanation": "The second number is the cube minus 1: 343 − 1 = 342.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the odd one out:  Guitar, Flute, Violin, Sitar",
+   "options": [
+    "Flute",
+    "Sitar",
+    "Guitar",
+    "Violin"
+   ],
+   "correct_index": 0,
+   "explanation": "The flute is a wind instrument; the others have strings.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the odd one out: 121, 144, 169, 190",
+   "options": [
+    "190",
+    "144",
+    "169",
+    "121"
+   ],
+   "correct_index": 0,
+   "explanation": "The others are the squares of 11, 12 and 13.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Thermometer : Temperature :: Barometer : ?",
+   "options": [
+    "Air pressure",
+    "Humidity",
+    "Wind speed",
+    "Rainfall"
+   ],
+   "correct_index": 0,
+   "explanation": "Each instrument is paired with what it measures.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "8 : 81 :: 11 : ?",
+   "options": [
+    "144",
+    "121",
+    "132",
+    "100"
+   ],
+   "correct_index": 0,
+   "explanation": "The rule is (n + 1)²: 9² = 81 and 12² = 144.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ACE : BDF :: GIK : ?",
+   "options": [
+    "HJL",
+    "HIL",
+    "IKM",
+    "HJM"
+   ],
+   "correct_index": 0,
+   "explanation": "Each letter moves one place forward: G→H, I→J, K→L.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the odd one out: 27, 64, 125, 196",
+   "options": [
+    "196",
+    "27",
+    "64",
+    "125"
+   ],
+   "correct_index": 0,
+   "explanation": "27, 64 and 125 are the cubes of 3, 4 and 5; 196 is 14², not a cube.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the odd pair: 7–56, 9–90, 6–42, 8–64",
+   "options": [
+    "8–64",
+    "7–56",
+    "9–90",
+    "6–42"
+   ],
+   "correct_index": 0,
+   "explanation": "In the others the second number is n(n + 1): 7 × 8, 9 × 10, 6 × 7. For 8 it should be 72.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the odd letter group: BDG, HJM, NPS, TVX",
+   "options": [
+    "TVX",
+    "BDG",
+    "HJM",
+    "NPS"
+   ],
+   "correct_index": 0,
+   "explanation": "The others follow +2, +3. T +2 is V, but V +3 is Y, not X.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Sculptor : Statue :: Poet : ?",
+   "options": [
+    "Poem",
+    "Pen",
+    "Reader",
+    "Stage"
+   ],
+   "correct_index": 0,
+   "explanation": "Each person is paired with the thing he or she creates.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "6 : 222 :: 5 : ?",
+   "options": [
+    "130",
+    "125",
+    "150",
+    "120"
+   ],
+   "correct_index": 0,
+   "explanation": "The rule is n³ + n: 216 + 6 = 222 and 125 + 5 = 130.",
+   "difficulty": "hard"
+  }
+ ]
+}

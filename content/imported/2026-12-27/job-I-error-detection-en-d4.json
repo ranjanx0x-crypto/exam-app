@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "english-language",
+ "topicId": "error-detection",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Find the part that has an error: (A) Each of the boys / (B) have submitted / (C) the assignment / (D) on time.",
+   "options": [
+    "(B) have submitted",
+    "(A) Each of the boys",
+    "(C) the assignment",
+    "(D) on time"
+   ],
+   "correct_index": 0,
+   "explanation": "'Each' takes a singular verb: has submitted.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Find the part that has an error: (A) No sooner did the bell ring / (B) when the students / (C) rushed out / (D) of the class.",
+   "options": [
+    "(B) when the students",
+    "(C) rushed out",
+    "(D) of the class",
+    "(A) No sooner did the bell ring"
+   ],
+   "correct_index": 0,
+   "explanation": "'No sooner' is paired with 'than', not 'when'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the part that has an error: (A) The scenery / (B) of Kashmir / (C) are enchanting / (D) in every season.",
+   "options": [
+    "(C) are enchanting",
+    "(B) of Kashmir",
+    "(A) The scenery",
+    "(D) in every season"
+   ],
+   "correct_index": 0,
+   "explanation": "'Scenery' is an uncountable singular noun: is enchanting.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the part that has an error: (A) If I would have known / (B) about your illness, / (C) I would have / (D) visited you.",
+   "options": [
+    "(A) If I would have known",
+    "(C) I would have",
+    "(D) visited you",
+    "(B) about your illness"
+   ],
+   "correct_index": 0,
+   "explanation": "The if-clause needs the past perfect: If I had known.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the part that has an error: (A) The teacher asked / (B) the new student / (C) where did he live / (D) before the holidays.",
+   "options": [
+    "(C) where did he live",
+    "(B) the new student",
+    "(D) before the holidays",
+    "(A) The teacher asked"
+   ],
+   "correct_index": 0,
+   "explanation": "An indirect question uses statement order: where he lived.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the part that has an error: (A) Neither the manager / (B) nor the clerks / (C) was present / (D) when the auditors came.",
+   "options": [
+    "(C) was present",
+    "(D) when the auditors came",
+    "(B) nor the clerks",
+    "(A) Neither the manager"
+   ],
+   "correct_index": 0,
+   "explanation": "With neither...nor the verb agrees with the nearer subject 'clerks': were present.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the part that has an error: (A) Hardly had he / (B) stepped out / (C) than it started / (D) raining heavily.",
+   "options": [
+    "(C) than it started",
+    "(A) Hardly had he",
+    "(D) raining heavily",
+    "(B) stepped out"
+   ],
+   "correct_index": 0,
+   "explanation": "'Hardly' is paired with 'when', not 'than'.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the part that has an error: (A) One of the / (B) bank's oldest branch / (C) is being moved / (D) to a new building.",
+   "options": [
+    "(B) bank's oldest branch",
+    "(A) One of the",
+    "(C) is being moved",
+    "(D) to a new building"
+   ],
+   "correct_index": 0,
+   "explanation": "'One of the' needs a plural noun: 'branches'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the part that has an error: (A) The manager, along with / (B) his assistants, were / (C) waiting for / (D) the auditors.",
+   "options": [
+    "(B) his assistants, were",
+    "(A) The manager, along with",
+    "(C) waiting for",
+    "(D) the auditors"
+   ],
+   "correct_index": 0,
+   "explanation": "The subject is 'the manager', so the verb is 'was'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the part that has an error: (A) The new policy is / (B) superior than / (C) the one that / (D) it replaced.",
+   "options": [
+    "(B) superior than",
+    "(A) The new policy is",
+    "(C) the one that",
+    "(D) it replaced"
+   ],
+   "correct_index": 0,
+   "explanation": "'Superior' takes 'to', not 'than'.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the part that has an error: (A) The customer / (B) has submitted the form / (C) yesterday / (D) at the counter.",
+   "options": [
+    "(B) has submitted the form",
+    "(A) The customer",
+    "(C) yesterday",
+    "(D) at the counter"
+   ],
+   "correct_index": 0,
+   "explanation": "A finished past time such as 'yesterday' needs the simple past 'submitted'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the part that has an error: (A) There are less / (B) applicants this year / (C) than there were / (D) last year.",
+   "options": [
+    "(A) There are less",
+    "(B) applicants this year",
+    "(C) than there were",
+    "(D) last year"
+   ],
+   "correct_index": 0,
+   "explanation": "Use 'fewer' with things we can count, such as applicants.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the part that has an error: (A) The committee insisted / (B) that the report / (C) is submitted / (D) before the deadline, and it was.",
+   "options": [
+    "(C) is submitted",
+    "(A) The committee insisted",
+    "(B) that the report",
+    "(D) before the deadline, and it was"
+   ],
+   "correct_index": 0,
+   "explanation": "After 'insisted that' for a demand, use the subjunctive 'be submitted' or 'should be submitted'.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Find the part that has an error: (A) He is one of those officers / (B) who believes / (C) in listening / (D) to customers.",
+   "options": [
+    "(B) who believes",
+    "(A) He is one of those officers",
+    "(C) in listening",
+    "(D) to customers"
+   ],
+   "correct_index": 0,
+   "explanation": "'Who' refers to 'officers', which is plural, so the verb is 'believe'.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the part that has an error: (A) Walking into the hall, / (B) the lights / (C) suddenly / (D) went off.",
+   "options": [
+    "(A) Walking into the hall,",
+    "(B) the lights",
+    "(C) suddenly",
+    "(D) went off"
+   ],
+   "correct_index": 0,
+   "explanation": "The lights were not walking. Write 'As I walked into the hall'.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "mathematics",
+ "topicId": "elementary-algebra-geometry-and-trigonometry",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "x + 1/x = 6 ହେଲେ x² + 1/x² ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "34",
+    "36",
+    "38",
+    "32"
+   ],
+   "correct_index": 0,
+   "explanation": "(x + 1/x)² − 2 = 36 − 2 = 34।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "x² + 1/x² = 27 ହେଲେ x − 1/x ର ଧନାତ୍ମକ ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "5",
+    "√29",
+    "7",
+    "25"
+   ],
+   "correct_index": 0,
+   "explanation": "(x − 1/x)² = 27 − 2 = 25, ତେଣୁ 5।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x² − 9x + 20 = 0 ର ମୂଳ p ଓ q। p² + q² କେତେ?",
+   "options": [
+    "41",
+    "61",
+    "81",
+    "101"
+   ],
+   "correct_index": 0,
+   "explanation": "p + q = 9, pq = 20, ତେଣୁ p² + q² = 81 − 40 = 41।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(√7 + √5)/(√7 − √5) ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "6 + √35",
+    "12 + √35",
+    "6 − √35",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "ଲବ ଓ ହରକୁ √7 + √5 ରେ ଗୁଣିଲେ (12 + 2√35)/2 = 6 + √35।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2^x × 8 = 128 ହେଲେ x କେତେ?",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "128 ÷ 8 = 16 = 2⁴, ତେଣୁ x = 4।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଦୁଇ ପରିପୂରକ କୋଣର (ସମଷ୍ଟି 90°) ପାର୍ଥକ୍ୟ 18°। ବଡ଼ କୋଣଟି କେତେ?",
+   "options": [
+    "54°",
+    "36°",
+    "99°",
+    "72°"
+   ],
+   "correct_index": 0,
+   "explanation": "(90 + 18) ÷ 2 = 54°।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଏକ ବହୁଭୁଜର ଅନ୍ତଃକୋଣର ସମଷ୍ଟି 1260°। ତାହାର କେତୋଟି ବାହୁ?",
+   "options": [
+    "9",
+    "7",
+    "8",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "(n − 2) × 180 = 1260, ତେଣୁ n = 9।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ତ୍ରିଭୁଜ ABC ରେ AB = AC ଓ ∠A = 40°। BC କୁ D ପର୍ଯ୍ୟନ୍ତ ବଢ଼ାଇଲେ ∠ACD କେତେ?",
+   "options": [
+    "110°",
+    "70°",
+    "140°",
+    "100°"
+   ],
+   "correct_index": 0,
+   "explanation": "∠C = (180 − 40)/2 = 70°, ତେଣୁ ବହିଃକୋଣ 110°।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ତ୍ରିଭୁଜ ABC ରେ D ଓ E ହେଉଛି AB ଓ AC ର ମଧ୍ୟବିନ୍ଦୁ। ABC ର କ୍ଷେତ୍ରଫଳ 48 ବର୍ଗ ସେମି ହେଲେ DBCE ର କେତେ?",
+   "options": [
+    "36 ବର୍ଗ ସେମି",
+    "24 ବର୍ଗ ସେମି",
+    "12 ବର୍ଗ ସେମି",
+    "32 ବର୍ଗ ସେମି"
+   ],
+   "correct_index": 0,
+   "explanation": "ତ୍ରିଭୁଜ ADE ର କ୍ଷେତ୍ରଫଳ 1/4 ଅଂଶ (12), ତେଣୁ DBCE = 36 ବର୍ଗ ସେମି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "AB ବୃତ୍ତର ବ୍ୟାସ ଓ C ବୃତ୍ତ ଉପରେ ଏକ ବିନ୍ଦୁ। ∠CAB = 34° ହେଲେ ∠CBA କେତେ?",
+   "options": [
+    "56°",
+    "34°",
+    "146°",
+    "66°"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅର୍ଦ୍ଧବୃତ୍ତର କୋଣ 90°, ତେଣୁ ∠CBA = 90 − 34 = 56°।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2 tan 45° + cos 60° − sin 30° ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "5/2"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 1 + 1/2 − 1/2 = 2।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "cos θ = 5/13 ଓ θ ସୂକ୍ଷ୍ମକୋଣ ହେଲେ tan θ କେତେ?",
+   "options": [
+    "12/5",
+    "5/12",
+    "12/13",
+    "13/5"
+   ],
+   "correct_index": 0,
+   "explanation": "ସମ୍ମୁଖ ବାହୁ √(169 − 25) = 12, ତେଣୁ tan θ = 12/5।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଏକ ଗୁଡ଼ି 75 ମି ଉଚ୍ଚରେ ଉଡ଼ୁଛି ଓ ସୂତା ଭୂମି ସହ 60° କୋଣ କରେ। ସିଧା ସୂତାର ଲମ୍ବ କେତେ?",
+   "options": [
+    "50√3 ମିଟର",
+    "150",
+    "75√3",
+    "25√3"
+   ],
+   "correct_index": 0,
+   "explanation": "ଲମ୍ବ = 75/sin 60° = 150/√3 = 50√3 ମି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "4 sin²30° − 3 tan²30° + cos²45° ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "1/2",
+    "1",
+    "0",
+    "3/2"
+   ],
+   "correct_index": 0,
+   "explanation": "4 × 1/4 − 3 × 1/3 + 1/2 = 1/2।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "45 ମି ଉଚ୍ଚ ଟାୱାର ଶୀର୍ଷରୁ ଏକ ଡଙ୍ଗାର ଅବନତି କୋଣ 30°। ଟାୱାର ମୂଳରୁ ଡଙ୍ଗାର ଦୂରତା କେତେ?",
+   "options": [
+    "45√3 ମିଟର",
+    "15√3",
+    "90",
+    "45"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୂରତା = 45/tan 30° = 45√3 ମି।",
+   "difficulty": "hard"
+  }
+ ]
+}

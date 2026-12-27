@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "english-language",
+ "topicId": "error-detection",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଯେଉଁ ଅଂଶରେ ଭୁଲ ଅଛି ତାହା ବାଛନ୍ତୁ: (A) Each of the boys / (B) have submitted / (C) the assignment / (D) on time.",
+   "options": [
+    "(B) have submitted",
+    "(C) the assignment",
+    "(A) Each of the boys",
+    "(D) on time"
+   ],
+   "correct_index": 0,
+   "explanation": "'Each' ସହ ଏକବଚନ କ୍ରିୟା ଆସେ: has submitted।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଯେଉଁ ଅଂଶରେ ଭୁଲ ଅଛି ତାହା ବାଛନ୍ତୁ: (A) No sooner did the bell ring / (B) when the students / (C) rushed out / (D) of the class.",
+   "options": [
+    "(B) when the students",
+    "(C) rushed out",
+    "(D) of the class",
+    "(A) No sooner did the bell ring"
+   ],
+   "correct_index": 0,
+   "explanation": "'No sooner' ସହ 'when' ନୁହେଁ 'than' ବ୍ୟବହୃତ ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯେଉଁ ଅଂଶରେ ଭୁଲ ଅଛି ତାହା ବାଛନ୍ତୁ: (A) The scenery / (B) of Kashmir / (C) are enchanting / (D) in every season.",
+   "options": [
+    "(C) are enchanting",
+    "(D) in every season",
+    "(B) of Kashmir",
+    "(A) The scenery"
+   ],
+   "correct_index": 0,
+   "explanation": "'Scenery' ଅଗଣନୀୟ ଏକବଚନ ବିଶେଷ୍ୟ: is enchanting।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯେଉଁ ଅଂଶରେ ଭୁଲ ଅଛି ତାହା ବାଛନ୍ତୁ: (A) If I would have known / (B) about your illness, / (C) I would have / (D) visited you.",
+   "options": [
+    "(A) If I would have known",
+    "(B) about your illness",
+    "(C) I would have",
+    "(D) visited you"
+   ],
+   "correct_index": 0,
+   "explanation": "If-ବାକ୍ୟାଂଶରେ past perfect ଦରକାର: If I had known।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯେଉଁ ଅଂଶରେ ଭୁଲ ଅଛି ତାହା ବାଛନ୍ତୁ: (A) The teacher asked / (B) the new student / (C) where did he live / (D) before the holidays.",
+   "options": [
+    "(C) where did he live",
+    "(D) before the holidays",
+    "(B) the new student",
+    "(A) The teacher asked"
+   ],
+   "correct_index": 0,
+   "explanation": "Indirect question ରେ ସାଧାରଣ ବାକ୍ୟ କ୍ରମ ଆସେ: where he lived।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଯେଉଁ ଅଂଶରେ ଭୁଲ ଅଛି ତାହା ବାଛନ୍ତୁ: (A) Neither the manager / (B) nor the clerks / (C) was present / (D) when the auditors came.",
+   "options": [
+    "(C) was present",
+    "(B) nor the clerks",
+    "(A) Neither the manager",
+    "(D) when the auditors came"
+   ],
+   "correct_index": 0,
+   "explanation": "Neither...nor ରେ କ୍ରିୟା ନିକଟତମ କର୍ତ୍ତା 'clerks' ଅନୁସାରେ ହୁଏ: were present।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯେଉଁ ଅଂଶରେ ଭୁଲ ଅଛି ତାହା ବାଛନ୍ତୁ: (A) Hardly had he / (B) stepped out / (C) than it started / (D) raining heavily.",
+   "options": [
+    "(C) than it started",
+    "(A) Hardly had he",
+    "(D) raining heavily",
+    "(B) stepped out"
+   ],
+   "correct_index": 0,
+   "explanation": "'Hardly' ସହ 'than' ନୁହେଁ 'when' ଆସେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଭୁଲ ଥିବା ଅଂଶ ବାଛ: (A) One of the / (B) bank's oldest branch / (C) is being moved / (D) to a new building.",
+   "options": [
+    "(B) bank's oldest branch",
+    "(A) One of the",
+    "(C) is being moved",
+    "(D) to a new building"
+   ],
+   "correct_index": 0,
+   "explanation": "'One of the' ପରେ ବହୁବଚନ ବିଶେଷ୍ୟ 'branches' ଦରକାର।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଭୁଲ ଥିବା ଅଂଶ ବାଛ: (A) The manager, along with / (B) his assistants, were / (C) waiting for / (D) the auditors.",
+   "options": [
+    "(B) his assistants, were",
+    "(A) The manager, along with",
+    "(C) waiting for",
+    "(D) the auditors"
+   ],
+   "correct_index": 0,
+   "explanation": "କର୍ତ୍ତା 'the manager' ଏକବଚନ, ତେଣୁ କ୍ରିୟା 'was' ହେବ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଭୁଲ ଥିବା ଅଂଶ ବାଛ: (A) The new policy is / (B) superior than / (C) the one that / (D) it replaced.",
+   "options": [
+    "(B) superior than",
+    "(A) The new policy is",
+    "(C) the one that",
+    "(D) it replaced"
+   ],
+   "correct_index": 0,
+   "explanation": "'Superior' ସହ 'than' ନୁହେଁ, 'to' ବସେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଭୁଲ ଥିବା ଅଂଶ ବାଛ: (A) The customer / (B) has submitted the form / (C) yesterday / (D) at the counter.",
+   "options": [
+    "(B) has submitted the form",
+    "(A) The customer",
+    "(C) yesterday",
+    "(D) at the counter"
+   ],
+   "correct_index": 0,
+   "explanation": "'yesterday' ଭଳି ଶେଷ ହୋଇଥିବା ସମୟ ପାଇଁ simple past 'submitted' ଦରକାର।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଭୁଲ ଥିବା ଅଂଶ ବାଛ: (A) There are less / (B) applicants this year / (C) than there were / (D) last year.",
+   "options": [
+    "(A) There are less",
+    "(B) applicants this year",
+    "(C) than there were",
+    "(D) last year"
+   ],
+   "correct_index": 0,
+   "explanation": "ଗଣିହେଉଥିବା ବିଶେଷ୍ୟ (applicants) ସହ 'fewer' ବସେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଭୁଲ ଥିବା ଅଂଶ ବାଛ: (A) The committee insisted / (B) that the report / (C) is submitted / (D) before the deadline, and it was.",
+   "options": [
+    "(C) is submitted",
+    "(A) The committee insisted",
+    "(B) that the report",
+    "(D) before the deadline, and it was"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦାବି ଅର୍ଥରେ 'insisted that' ପରେ 'be submitted' ବା 'should be submitted' ହୁଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଭୁଲ ଥିବା ଅଂଶ ବାଛ: (A) He is one of those officers / (B) who believes / (C) in listening / (D) to customers.",
+   "options": [
+    "(B) who believes",
+    "(A) He is one of those officers",
+    "(C) in listening",
+    "(D) to customers"
+   ],
+   "correct_index": 0,
+   "explanation": "'Who' ବହୁବଚନ 'officers' କୁ ବୁଝାଏ, ତେଣୁ କ୍ରିୟା 'believe' ହେବ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଭୁଲ ଥିବା ଅଂଶ ବାଛ: (A) Walking into the hall, / (B) the lights / (C) suddenly / (D) went off.",
+   "options": [
+    "(A) Walking into the hall,",
+    "(B) the lights",
+    "(C) suddenly",
+    "(D) went off"
+   ],
+   "correct_index": 0,
+   "explanation": "ଆଲୋକ ଚାଲୁନଥିଲା; 'As I walked into the hall' ଲେଖିବା ଠିକ୍।",
+   "difficulty": "hard"
+  }
+ ]
+}

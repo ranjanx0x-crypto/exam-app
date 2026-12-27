@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "quantitative-aptitude",
+ "topicId": "time-work-speed-and-distance",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "A is 60% more efficient than B. If B does a job in 24 days, A does it in:",
+   "options": [
+    "15 days",
+    "14 days",
+    "9.6 days",
+    "16 days"
+   ],
+   "correct_index": 0,
+   "explanation": "24/1.6",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A, B and C can do a job in 30, 45 and 90 days. A works daily and is helped by B and C on every third day. The job is done in:",
+   "options": [
+    "23 days",
+    "22.5 days",
+    "24 days",
+    "20 days"
+   ],
+   "correct_index": 0,
+   "explanation": "21 days = 14/15; A does the last 1/15 in 2 days.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A and B can do a job in 18 and 27 days. A leaves 3 days before the job is finished. The job takes in all:",
+   "options": [
+    "12.6 days",
+    "10.8 days",
+    "13.8 days",
+    "11.4 days"
+   ],
+   "correct_index": 0,
+   "explanation": "(1 + 3/18) ÷ (1/18 + 1/27)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "4 men or 7 women can do a job in 29 days. 12 men and 8 women will do it in:",
+   "options": [
+    "7 days",
+    "8 days",
+    "9 days",
+    "6 days"
+   ],
+   "correct_index": 0,
+   "explanation": "29 ÷ (12/4 + 8/7)",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A contractor has 40 days for a road. 60 men finish only 1/3 of it in 20 days. How many more men are needed to finish on time?",
+   "options": [
+    "60",
+    "30",
+    "120",
+    "90"
+   ],
+   "correct_index": 0,
+   "explanation": "2/3 in 20 days needs 120 men.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "16 men working 9 hours a day finish a job in 14 days. How many days will 12 men working 8 hours a day take?",
+   "options": [
+    "21",
+    "19",
+    "18",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "16 × 9 × 14/96",
+   "difficulty": "medium"
+  },
+  {
+   "text": "P and Q together finish a job in 18 days, Q and R in 24 days, and R and P in 36 days. In how many days do all three together finish it?",
+   "options": [
+    "16 days",
+    "12 days",
+    "18 days",
+    "26 days"
+   ],
+   "correct_index": 0,
+   "explanation": "2(P + Q + R) = 1/18 + 1/24 + 1/36 = 1/8, so together they do 1/16 per day.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A tap fills a tank in 8 hours, but a leak makes it take 10 hours. The leak alone empties the full tank in:",
+   "options": [
+    "40 hours",
+    "80 hours",
+    "20 hours",
+    "18 hours"
+   ],
+   "correct_index": 0,
+   "explanation": "1/8 − 1/10 = 1/40",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two trains 150 m and 130 m long run in opposite directions at 54 km/h and 72 km/h. In how much time do they cross each other?",
+   "options": [
+    "8 seconds",
+    "7 seconds",
+    "12 seconds",
+    "10 seconds"
+   ],
+   "correct_index": 0,
+   "explanation": "Relative speed = 126 km/h = 35 m/s; 280/35 = 8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A boat goes 24 km downstream in 2 hours and returns in 3 hours. What is the speed of the current?",
+   "options": [
+    "2 km/h",
+    "10 km/h",
+    "4 km/h",
+    "3 km/h"
+   ],
+   "correct_index": 0,
+   "explanation": "(12 − 8)/2 = 2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A thief is seen 300 m ahead by a policeman. The thief runs at 10 km/h and the policeman at 12 km/h. How far will the thief run before he is caught?",
+   "options": [
+    "1.5 km",
+    "1.8 km",
+    "1.2 km",
+    "2 km"
+   ],
+   "correct_index": 0,
+   "explanation": "Time = 0.3/2 = 0.15 h; the thief runs 10 × 0.15 = 1.5 km.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A train crosses a 250 m platform in 24 seconds and a pole in 14 seconds. What is the length of the train?",
+   "options": [
+    "350 m",
+    "325 m",
+    "300 m",
+    "400 m"
+   ],
+   "correct_index": 0,
+   "explanation": "It covers 250 m in the extra 10 s: 25 m/s; length = 25 × 14 = 350.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If a student walks at 4 km/h he reaches school 10 minutes late; at 5 km/h he is 5 minutes early. How far is the school?",
+   "options": [
+    "5 km",
+    "6 km",
+    "4.5 km",
+    "4 km"
+   ],
+   "correct_index": 0,
+   "explanation": "d/4 − d/5 = 15/60, so d = 20 × 1/4 = 5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Without stoppages a bus runs at 60 km/h and with stoppages at 50 km/h. How many minutes per hour does it stop?",
+   "options": [
+    "10 minutes",
+    "12 minutes",
+    "8 minutes",
+    "15 minutes"
+   ],
+   "correct_index": 0,
+   "explanation": "The lost 10 km takes 10/60 h = 10 minutes at 60 km/h.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A man rows 18 km upstream in 6 hours. If the current flows at 3 km/h, how long will he take to row back?",
+   "options": [
+    "2 hours",
+    "2.5 hours",
+    "3 hours",
+    "4 hours"
+   ],
+   "correct_index": 0,
+   "explanation": "Upstream 3 km/h, still water 6, downstream 9: 18/9 = 2.",
+   "difficulty": "hard"
+  }
+ ]
+}

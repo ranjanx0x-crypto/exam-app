@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "general-awareness",
+ "topicId": "general-science-and-life-science-up-to-class-10",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the SI unit of luminous intensity?",
+   "options": [
+    "Candela",
+    "Lumen",
+    "Lux",
+    "Joule"
+   ],
+   "correct_index": 0,
+   "explanation": "Candela is one of the seven SI base units. Lumen measures light flow and lux measures light on a surface.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which vitamin helps blood to clot?",
+   "options": [
+    "Vitamin K",
+    "Vitamin A",
+    "Vitamin D",
+    "Vitamin C"
+   ],
+   "correct_index": 0,
+   "explanation": "The liver needs vitamin K to make clotting factors such as prothrombin.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Dry ice is the solid form of:",
+   "options": [
+    "carbon dioxide",
+    "water",
+    "nitrogen",
+    "ammonia"
+   ],
+   "correct_index": 0,
+   "explanation": "Solid carbon dioxide turns straight into gas at about −78°C, so it leaves no liquid.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which is the longest bone in the human body?",
+   "options": [
+    "Femur (thigh bone)",
+    "Tibia",
+    "Humerus",
+    "Radius"
+   ],
+   "correct_index": 0,
+   "explanation": "The femur runs from the hip to the knee and is also the strongest bone.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A yellow turmeric stain on a shirt turns reddish-brown when washed with soap because soap solution is:",
+   "options": [
+    "basic",
+    "acidic",
+    "neutral",
+    "salty"
+   ],
+   "correct_index": 0,
+   "explanation": "Turmeric is a natural indicator that turns reddish-brown in a basic solution.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A convex lens has a focal length of 50 cm. What is its power?",
+   "options": [
+    "+2 D",
+    "−2 D",
+    "+0.5 D",
+    "+5 D"
+   ],
+   "correct_index": 0,
+   "explanation": "Power = 1/f in metres = 1/0.5 = +2 dioptres; a convex lens has positive power.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "When an iron nail rusts fully, its mass:",
+   "options": [
+    "increases",
+    "decreases",
+    "stays the same",
+    "becomes zero"
+   ],
+   "correct_index": 0,
+   "explanation": "Iron joins with oxygen and water to form rust, so the mass of the nail with its rust goes up.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How much electrical energy does a 100 W bulb use in 5 hours?",
+   "options": [
+    "0.5 kWh",
+    "5 kWh",
+    "20 kWh",
+    "0.05 kWh"
+   ],
+   "correct_index": 0,
+   "explanation": "100 W × 5 h = 500 Wh = 0.5 kWh, or half a unit.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which plant tissue carries water from the roots to the leaves?",
+   "options": [
+    "Xylem",
+    "Phloem",
+    "Epidermis",
+    "Cambium"
+   ],
+   "correct_index": 0,
+   "explanation": "Xylem carries water and minerals upward; phloem carries food.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Brass is an alloy of copper and:",
+   "options": [
+    "zinc",
+    "tin",
+    "iron",
+    "nickel"
+   ],
+   "correct_index": 0,
+   "explanation": "Copper and zinc make brass; copper and tin make bronze.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If sound travels at 340 m/s and an echo is heard 2 seconds after a shout, how far away is the cliff?",
+   "options": [
+    "340 m",
+    "680 m",
+    "170 m",
+    "1,360 m"
+   ],
+   "correct_index": 0,
+   "explanation": "The sound goes and returns, 340 × 2 = 680 m, so the cliff is 340 m away.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Who proposed the double-helix model of DNA in 1953?",
+   "options": [
+    "Watson and Crick",
+    "Mendel and Darwin",
+    "Schleiden and Schwann",
+    "Pasteur and Koch"
+   ],
+   "correct_index": 0,
+   "explanation": "James Watson and Francis Crick gave the model. Schleiden and Schwann gave the cell theory.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which gas is passed over dry slaked lime to make bleaching powder?",
+   "options": [
+    "Chlorine",
+    "Oxygen",
+    "Hydrogen",
+    "Sulphur dioxide"
+   ],
+   "correct_index": 0,
+   "explanation": "Chlorine acts on dry slaked lime, Ca(OH)₂, and gives bleaching powder.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The basic filtering unit of the human kidney is the:",
+   "options": [
+    "nephron",
+    "neuron",
+    "alveolus",
+    "villus"
+   ],
+   "correct_index": 0,
+   "explanation": "Each kidney has about ten lakh nephrons. Alveoli are in the lungs and villi in the small intestine.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An astronaut has a mass of 72 kg on the Earth. What is the astronaut's mass on the Moon, where gravity is one-sixth?",
+   "options": [
+    "72 kg",
+    "12 kg",
+    "432 kg",
+    "0 kg"
+   ],
+   "correct_index": 0,
+   "explanation": "Mass does not change with place; only the weight becomes one-sixth.",
+   "difficulty": "hard"
+  }
+ ]
+}

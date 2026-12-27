@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "mathematics",
+ "topicId": "vectors-and-three-dimensional-geometry",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "a = 3i + j − 2k, b = i − 4j + 5k ହେଲେ a + b =",
+   "options": [
+    "4i − 3j + 3k",
+    "2i + 5j − 7k",
+    "4i + 5j + 3k",
+    "4i − 3j − 7k"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉପାଂଶଗୁଡ଼ିକ ଯୋଡ଼।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "2i ଓ 3i + 4j ସଂଲଗ୍ନ ବାହୁ ଥିବା ତ୍ରିଭୁଜର କ୍ଷେତ୍ରଫଳ:",
+   "options": [
+    "4",
+    "8",
+    "3",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "½ × |8k|.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "a ଓ b ଏକକ ସଦିଶ ଏବଂ |a + b| = 1 ହେଲେ ମଧ୍ୟବର୍ତ୍ତୀ କୋଣ:",
+   "options": [
+    "120°",
+    "60°",
+    "90°",
+    "150°"
+   ],
+   "correct_index": 0,
+   "explanation": "1 = 2 + 2 cos θ.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "i + j, j + k, k + i ଧାର ଥିବା ସମାନ୍ତର ଷଟଫଳକର ଆୟତନ:",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉପାଂଶର ନିର୍ଣ୍ଣାୟକ 2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "a × b ଏକ ସଦିଶ ଯାହା:",
+   "options": [
+    "a ଓ b ଉଭୟ ପ୍ରତି ଲମ୍ବ",
+    "a ସହ ସମାନ୍ତର",
+    "a ଓ b ର ସମତଳରେ",
+    "b × a ସହ ସମାନ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏବଂ b × a = −(a × b)।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କର: (i + j) · (i − j) =",
+   "options": [
+    "0",
+    "2",
+    "−2",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "1 − 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବଳ F = 2i + 3j − k ଏକ କଣିକାକୁ (1, 0, 2) ରୁ (4, 2, 3) କୁ ନିଏ। କାର୍ଯ୍ୟ:",
+   "options": [
+    "11",
+    "13",
+    "12",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "F · (3i + 2j + k) = 6 + 6 − 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(x − 4)/3 = (2 − y)/5 = z/7 ରେଖାର ଦିଗ ଅନୁପାତ:",
+   "options": [
+    "3, −5, 7",
+    "3, 5, 7",
+    "4, 2, 0",
+    "−3, −5, 7"
+   ],
+   "correct_index": 0,
+   "explanation": "(2 − y)/5 = (y − 2)/(−5).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "(x − 1)/2 = y/p = z/3 ଓ x/3 = (y − 2)/(−4) = (z + 1)/2 ପରସ୍ପର ଲମ୍ବ ହେବେ ଯଦି p =",
+   "options": [
+    "3",
+    "−3",
+    "4",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "6 − 4p + 6 = 0.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "r = a + λb ସଦିଶ ସମୀକରଣ ସୂଚାଏ:",
+   "options": [
+    "a ଦେଇ b ସହ ସମାନ୍ତର ଏକ ରେଖା",
+    "b ଦେଇ a ସହ ସମାନ୍ତର ଏକ ରେଖା",
+    "b ପ୍ରତି ଲମ୍ବ ଏକ ସମତଳ",
+    "a କେନ୍ଦ୍ର ଥିବା ଏକ ଗୋଲକ"
+   ],
+   "correct_index": 0,
+   "explanation": "λ ସବୁ ବାସ୍ତବ ମୂଲ୍ୟ ନିଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "i − 2j + 2k ଦିଗରେ 9 ପରିମାଣର ସଦିଶ:",
+   "options": [
+    "3i − 6j + 6k",
+    "9i − 18j + 18k",
+    "i − 2j + 2k",
+    "3i + 6j + 6k"
+   ],
+   "correct_index": 0,
+   "explanation": "9 × (i − 2j + 2k)/3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(2, −3, 5) ଓ (4, 7, 1) ର ମଧ୍ୟବିନ୍ଦୁ:",
+   "options": [
+    "(3, 2, 3)",
+    "(6, 4, 6)",
+    "(1, 5, −2)",
+    "(3, 5, 3)"
+   ],
+   "correct_index": 0,
+   "explanation": "ସ୍ଥାନାଙ୍କର ହାରାହାରି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସମାନ୍ତର ରେଖା r = λ(i + 2j + 2k) ଓ r = 3i + λ(i + 2j + 2k) ର ସର୍ବନିମ୍ନ ଦୂରତା:",
+   "options": [
+    "2√2",
+    "3",
+    "√2",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "|3i × (i + 2j + 2k)|/3 = 6√2/3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "|a| = 4, |b| = 3 ଓ ମଧ୍ୟବର୍ତ୍ତୀ କୋଣ 30° ହେଲେ |a × b| =",
+   "options": [
+    "6",
+    "12",
+    "6√3",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "4 × 3 × 1/2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "a, b, c ପରସ୍ପର ଲମ୍ବ ଏକକ ସଦିଶ ହେଲେ |a + b + c| =",
+   "options": [
+    "√3",
+    "3",
+    "1",
+    "√2"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହାର ବର୍ଗ 1 + 1 + 1।",
+   "difficulty": "hard"
+  }
+ ]
+}

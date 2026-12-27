@@ -1,7 +1,8 @@
 // Writes full lessons with the owner's free Gemini key, one topic at a time.
 //
 //   node src/lessons.js check                 is a key saved, and does it work
-//   node src/lessons.js write [--limit N] [--publish] [--topic id] [--exam id]
+//   node src/lessons.js write [--limit N] [--publish] [--wait] [--topic id] [--exam id]
+//                                         --wait: when the free limit is empty, try again every hour
 //   node src/lessons.js publish               publish finished drafts
 //
 // Each topic takes 3 requests: English lesson, fact check, Odia lesson.
@@ -98,6 +99,21 @@ export class Gemini {
   }
 }
 
+/** Only what the app's lesson view can show: no code marks or rules, one paragraph per plain line. */
+export function tidy(text) {
+  const out = [];
+  let plain = false;
+  for (const raw of text.replace(/\r/g, '').split('\n')) {
+    if (/^\s*(```.*|-{3,}|\*{3,})\s*$/.test(raw)) continue;
+    const line = raw.replace(/`/g, '').trimEnd();
+    const isPlain = line.trim() !== '' && !/^\s*(#{1,4}\s|[-*]\s|\d+\.\s)/.test(line);
+    if (isPlain && plain) out.push('');
+    out.push(line);
+    plain = isPlain;
+  }
+  return out.join('\n').replace(/\n{3,}/g, '\n\n').trim();
+}
+
 const clean = (t) => t.replace(/\r/g, '').replace(/^```(?:markdown)?\n([\s\S]*?)\n```$/, '$1').trim();
 
 /** Returns the problem with a lesson, or null when it is fine. */
@@ -121,7 +137,7 @@ export function lessonProblem(text, lang) {
 
 const teacher = (rules, sample) => `You are a patient teacher writing lessons for an exam app in Odisha, India. Follow these rules exactly:
 ${rules}
-Write plain text formulas (for example 3/4 × 100), never LaTeX. For English-language topics, keep English example sentences in English. Output only the lesson.
+Never say what a named exam usually asks or how many questions it has, unless it is given to you. Write plain text formulas (for example 3/4 × 100), never LaTeX. For English-language topics, keep English example sentences in English. Output only the lesson.
 
 A finished lesson that shows the wanted depth and style (another topic, do not copy it):
 ${sample}`;
@@ -199,7 +215,7 @@ async function loadJobs(store) {
 export async function publishLesson(store, cfg, job, lesson) {
   const meta = { aiGenerated: true, model: lesson.model, runId: `lessons-${new Date().toISOString().slice(0, 10)}` };
   for (const t of job.targets) {
-    await importOne(store, cfg, { kind: 'notes', ...t, title_en: job.topic, title_or: job.topicOr, body_en: lesson.en, body_or: lesson.or }, meta);
+    await importOne(store, cfg, { kind: 'notes', ...t, title_en: job.topic, title_or: job.topicOr, body_en: tidy(lesson.en), body_or: tidy(lesson.or) }, meta);
   }
 }
 
@@ -233,35 +249,61 @@ async function main(argv) {
     writeFileSync(path(job, 'json'), JSON.stringify({ ...saved, published: true }, null, 1));
     console.log(`LIVE ${job.key} (${job.targets.length} exams)`);
   };
-  if (cmd === 'publish') {
+  const publishAll = async () => {
     for (const job of jobs) if (existsSync(path(job, 'json'))) await publish(job);
-    return;
-  }
+  };
+  if (cmd === 'publish') return publishAll();
+  // Also picks up lessons whose publishing failed in an earlier run.
+  if (argv.includes('--publish')) await publishAll();
   const prompt = readFileSync(join(repo, 'content', 'PROMPT.md'), 'utf8').replace(/\r/g, '');
   const read = (l) => readFileSync(join(repo, 'content', 'lessons', `percentage.${l}.md`), 'utf8').replace(/\r/g, '');
   const parts = { rules: prompt.split('## Study notes quality (strict)')[1].split('\n## ')[0].trim(), sampleEn: read('en'), sampleOr: read('or') };
-  const open = jobs.filter((j) => !existsSync(path(j, 'json')) && !existsSync(path(j, 'review.txt')));
+  const todo = () => jobs.filter((j) => !existsSync(path(j, 'json')) && !existsSync(path(j, 'review.txt')));
+  const open = todo();
   console.log(`${jobs.length} lessons, ${open.length} still to write`);
   let left = Number(opt('--limit') ?? open.length);
   let fails = 0;
-  for (const job of open) {
-    if (left-- <= 0) break;
+  const failed = new Map(); // a topic gets 3 tries in one run
+  const pause = async (why) => {
+    console.log(`WAIT ${new Date().toLocaleString()} ${why}; next try in 1 hour`);
+    await ai.sleep(3600000);
+    ai.models = [...MODELS];
+    fails = 0;
+  };
+  for (;;) {
+    const job = todo().find((j) => (failed.get(j.key) ?? 0) < 3);
+    if (!job || left <= 0) break;
     try {
       const lesson = await writeLesson(ai, job, parts);
       writeFileSync(path(job, 'json'), JSON.stringify(lesson, null, 1));
       console.log(`OK   ${job.key}`);
+      left--;
       fails = 0;
-      if (argv.includes('--publish')) await publish(job);
+      if (argv.includes('--publish')) {
+        await publish(job).catch((e) => console.log(`NOT LIVE YET ${job.key}: ${e.message}`));
+      }
     } catch (e) {
+      const wait = argv.includes('--wait');
       if (e instanceof OutOfQuota) {
+        if (wait) {
+          await pause(e.message);
+          continue;
+        }
         console.log(`STOP ${e.message}`);
         return;
       }
       if (e.review) writeFileSync(path(job, 'review.txt'), e.review);
       console.log(`FAIL ${job.key}: ${e.message}`);
-      if (/refused the key/.test(e.message) || ++fails >= 4) return;
+      if (/refused the key/.test(e.message)) return;
+      failed.set(job.key, (failed.get(job.key) ?? 0) + 1);
+      if (++fails >= 4) {
+        if (!wait) return;
+        await pause('4 failures in a row');
+      }
     }
   }
+  if (argv.includes('--publish')) await publishAll();
+  console.log(`DONE ${todo().length} lessons left without a draft`);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

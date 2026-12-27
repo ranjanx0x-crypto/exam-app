@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "statistics-paper-ii-jso-si-posts",
+ "topicId": "collection-classification-and-presentation-of-data",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Data already published by a government department and used by a student are called:",
+   "options": [
+    "Secondary data",
+    "Primary data",
+    "Raw data",
+    "Experimental data"
+   ],
+   "correct_index": 0,
+   "explanation": "The student did not collect them; another agency did.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The mid-values of successive classes are 15, 25, 35 and 45. The first class (exclusive) is:",
+   "options": [
+    "10–20",
+    "15–25",
+    "5–25",
+    "12–18"
+   ],
+   "correct_index": 0,
+   "explanation": "The width is 10, so the limits are 15 ± 5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Classes 0–10, 10–30 and 30–60 have frequencies 8, 20 and 24. The tallest rectangle of the histogram is on the class:",
+   "options": [
+    "10–30",
+    "0–10",
+    "30–60",
+    "0–10 and 30–60 are equally tall"
+   ],
+   "correct_index": 0,
+   "explanation": "Densities are 0.8, 1.0 and 0.8.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a pie chart, an item forms 35% of the total. Its central angle is:",
+   "options": [
+    "126°",
+    "35°",
+    "105°",
+    "130°"
+   ],
+   "correct_index": 0,
+   "explanation": "0.35 × 360°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The mode of a grouped distribution can be located graphically from a:",
+   "options": [
+    "Histogram",
+    "Pie chart",
+    "Ogive",
+    "Scatter diagram"
+   ],
+   "correct_index": 0,
+   "explanation": "The modal class is the tallest rectangle; lines joined across its neighbours give the mode.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is a discrete variable?",
+   "options": [
+    "Number of children in a family",
+    "Height of a tree",
+    "Temperature of a room",
+    "Time taken to run a race"
+   ],
+   "correct_index": 0,
+   "explanation": "It takes only whole-number values.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'More than' cumulative frequencies for the lower limits 0, 10, 20, 30 are 60, 52, 34 and 10. The frequency of 10–20 is:",
+   "options": [
+    "18",
+    "8",
+    "24",
+    "52"
+   ],
+   "correct_index": 0,
+   "explanation": "52 − 34.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two attributes, each with two classes, are shown together in a table. This is:",
+   "options": [
+    "A 2 × 2 contingency table",
+    "A simple frequency array",
+    "A time series table",
+    "A cumulative table"
+   ],
+   "correct_index": 0,
+   "explanation": "Rows show one attribute and columns the other, giving 4 cells.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a schedule method, the form is filled in by the:",
+   "options": [
+    "Enumerator",
+    "Respondent alone",
+    "Publisher of the report",
+    "Statistician who analyses the data"
+   ],
+   "correct_index": 0,
+   "explanation": "A questionnaire is filled in by the respondent, a schedule by the enumerator.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A sample of 64 values is grouped by Sturges' rule k = 1 + 3.322 log₁₀N (log₁₀64 = 1.806). The number of classes is about:",
+   "options": [
+    "7",
+    "6",
+    "8",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "1 + 3.322 × 1.806 ≈ 7.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Pictorial representation of data by pictures of the items counted is a:",
+   "options": [
+    "Pictogram",
+    "Cartogram",
+    "Histogram",
+    "Frequency curve"
+   ],
+   "correct_index": 0,
+   "explanation": "A cartogram shows data on a map.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Marks 5, 12, 18, 22, 25, 29, 31, 38 are put in classes 0–10, 10–20, 20–30, 30–40. The frequency of 20–30 is:",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "22, 25 and 29 fall in this class.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A bar diagram differs from a histogram because in a bar diagram:",
+   "options": [
+    "Only the height of a bar matters",
+    "The bars must touch each other",
+    "The area shows the frequency density",
+    "Only continuous variables are shown"
+   ],
+   "correct_index": 0,
+   "explanation": "A histogram is two-dimensional: its areas carry the meaning.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two pie charts compare budgets of ₹4 lakh and ₹9 lakh. The radii of the circles should be in the ratio:",
+   "options": [
+    "2 : 3",
+    "4 : 9",
+    "16 : 81",
+    "1 : 2"
+   ],
+   "correct_index": 0,
+   "explanation": "Areas are proportional to the totals, so radii go as √4 : √9.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The place in a table where the figures themselves are entered is called the:",
+   "options": [
+    "Body",
+    "Title",
+    "Head note",
+    "Source note"
+   ],
+   "correct_index": 0,
+   "explanation": "The body holds the numerical data; the other parts explain it.",
+   "difficulty": "medium"
+  }
+ ]
+}

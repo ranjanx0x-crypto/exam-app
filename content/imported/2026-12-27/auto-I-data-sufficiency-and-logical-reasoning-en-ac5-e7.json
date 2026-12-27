@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "reasoning-ability",
+ "topicId": "data-sufficiency-and-logical-reasoning",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "Statement: 'Please switch off the lights when you leave the room', says a notice in an office. Assumptions: I. People may forget to switch off the lights. II. The office has no fans. Which is implicit?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither"
+   ],
+   "correct_index": 0,
+   "explanation": "A reminder is needed only if people may forget.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: Several villages on the river bank were flooded after the dam gates were opened at night without warning. Courses of action: I. A warning system must be used before gates are opened. II. All dams must be broken down. Which follows?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither"
+   ],
+   "correct_index": 0,
+   "explanation": "The fault was the lack of warning; breaking all dams is extreme.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Who among P, Q and R is the youngest? I. P is older than Q. II. R is older than P.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough",
+    "II alone is enough",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "R > P > Q, so Q is the youngest.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: Sales of umbrellas in the city rose by 60% in June. Which of these, if true, best explains the rise?",
+   "options": [
+    "The monsoon came two weeks early",
+    "Umbrellas are made in many colours",
+    "The city has a large railway station",
+    "Raincoats were sold in the same shops"
+   ],
+   "correct_index": 0,
+   "explanation": "Early rain makes people buy umbrellas in June.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Argument: 'Every team that won the cup had a foreign coach. So we shall win if we hire a foreign coach.' The flaw is that it:",
+   "options": [
+    "ignores losing teams that also had foreign coaches",
+    "praises foreign coaches",
+    "is too short",
+    "talks about a cup"
+   ],
+   "correct_index": 0,
+   "explanation": "What all winners share need not cause the win.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a code, how is 'tea' written? I. 'hot tea now' is written as 'su ri ka'. II. 'drink hot tea' is written as 'ka su mo'.",
+   "options": [
+    "Even both are not enough",
+    "Both together are needed",
+    "I alone is enough",
+    "II alone is enough"
+   ],
+   "correct_index": 0,
+   "explanation": "'hot' and 'tea' share the codes 'su' and 'ka', and we cannot tell which is which.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: No one who has not paid the fee can sit the examination. Kabir is sitting the examination. Which conclusion follows?",
+   "options": [
+    "Kabir has paid the fee",
+    "Kabir will pass",
+    "Everyone who paid is sitting the examination",
+    "Kabir has not paid the fee"
+   ],
+   "correct_index": 0,
+   "explanation": "If he had not paid, he could not sit it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "On which floor of a four-storey building (floors 1 to 4, one person on each) does Anu live? I. Bijay lives on floor 2 and Anu lives above him. II. Charu lives just above Anu.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough",
+    "II alone is enough",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "From I Anu is on 3 or 4; with Charu above her, it is 3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: Should plastic bags be banned? Argument I: Yes, they block drains and harm animals. Argument II: No, they come in many colours. Which argument is strong?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither"
+   ],
+   "correct_index": 0,
+   "explanation": "Colour has nothing to do with the harm caused.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: I. The number of tourists visiting the hill town fell this summer. II. The only road to the town was closed by a landslide in April. Which is right?",
+   "options": [
+    "II is the cause and I is its effect",
+    "I is the cause and II is its effect",
+    "Both are effects of tourism",
+    "They are not related"
+   ],
+   "correct_index": 0,
+   "explanation": "Tourists could not reach the town.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "What day of the week is the 20th of a month? I. The 1st of the month is a Sunday. II. The month has 30 days.",
+   "options": [
+    "I alone is enough",
+    "II alone is enough",
+    "Both together are needed",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "The 15th is a Sunday, so the 20th is a Friday.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: A bank found that most of its late payers were customers who had not given a phone number. It decided to send payment reminders by post. Assumption: Late payers may pay on time if they are reminded. Is the assumption implicit?",
+   "options": [
+    "Yes, or the reminders would serve no purpose",
+    "No, as the bank wants to lose money",
+    "No, as reminders are never read",
+    "Yes, because post is cheaper than phone"
+   ],
+   "correct_index": 0,
+   "explanation": "An action takes for granted that it may work.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Five friends sit in a row facing north. Who sits in the middle? I. K is second from the left and L is just to the right of K. II. M is at the right end.",
+   "options": [
+    "I alone is enough",
+    "II alone is enough",
+    "Both together are needed",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "L is third from the left, which is the middle.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statement: 'Our new course has helped 500 students; join today!' Which fact would most weaken the claim that the course helps?",
+   "options": [
+    "Students who did not join improved just as much",
+    "The course has a new logo",
+    "The classes are held in the evening",
+    "Some students live far away"
+   ],
+   "correct_index": 0,
+   "explanation": "Then the gain cannot be put down to the course.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: Only employees with a pass may enter the plant. Which of these must be true?",
+   "options": [
+    "An employee without a pass may not enter",
+    "Every employee has a pass",
+    "Visitors with a pass may enter",
+    "All pass holders are inside now"
+   ],
+   "correct_index": 0,
+   "explanation": "'Only' makes the pass a necessary condition.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "computer-knowledge",
+ "topicId": "internet-e-mail-and-e-banking",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ୱେବ୍ ପୃଷ୍ଠା ଖୋଲି ପଢ଼ିବା ପାଇଁ ବ୍ୟବହୃତ ସଫ୍ଟୱେର:",
+   "options": [
+    "ବ୍ରାଉଜର",
+    "କମ୍ପାଇଲର",
+    "ସ୍ପ୍ରେଡସିଟ୍",
+    "ଚିତ୍ର ଏଡିଟର"
+   ],
+   "correct_index": 0,
+   "explanation": "Chrome, Firefox ଓ Edge ବ୍ରାଉଜର।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଇ-ମେଲରେ ବାର୍ତ୍ତାର ବିଷୟ ଲେଖାଯାଉଥିବା ଘର:",
+   "options": [
+    "Subject ଧାଡ଼ି",
+    "To ଘର",
+    "ସ୍ୱାକ୍ଷର",
+    "ସଂଲଗ୍ନ (Attachment)"
+   ],
+   "correct_index": 0,
+   "explanation": "ସ୍ପଷ୍ଟ Subject ପାଠକଙ୍କୁ ମେଲ୍ ବିଷୟ ଜଣାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଜଣେ ବ୍ୟକ୍ତି CC ପ୍ରାପକ ଭାବେ ମେଲ୍ ପାଆନ୍ତି। ଏହାର ଅର୍ଥ:",
+   "options": [
+    "ସେ ନକଲ ପାଇଛନ୍ତି ବୋଲି ସମସ୍ତ ପ୍ରାପକ ଦେଖିପାରନ୍ତି",
+    "ଅନ୍ୟ କେହି ଠିକଣା ଦେଖିପାରନ୍ତି ନାହିଁ",
+    "ମେଲ୍ ଖୋଲିହେବ ନାହିଁ",
+    "ମେଲ୍ ଟି ସ୍ପାମ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "CC ଠିକଣା ସମସ୍ତେ ଦେଖନ୍ତି; BCC ଲୁଚି ରହେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଇ-ମେଲ ଠିକଣା 'info@sample.org' ରେ ୟୁଜର ନାମ କେଉଁଟି?",
+   "options": [
+    "info",
+    "sample",
+    "org",
+    "@"
+   ],
+   "correct_index": 0,
+   "explanation": "@ ଚିହ୍ନ ପୂର୍ବରୁ ୟୁଜର ନାମ ଥାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପାଇଥିବା ମେଲକୁ ଅନ୍ୟ ବ୍ୟକ୍ତିଙ୍କୁ ପଠାଇବାକୁ ବ୍ୟବହୃତ ହୁଏ:",
+   "options": [
+    "Forward",
+    "Reply",
+    "Delete",
+    "Archive"
+   ],
+   "correct_index": 0,
+   "explanation": "Reply ପ୍ରେରକଙ୍କୁ ଯାଏ; Forward ଅନ୍ୟଙ୍କୁ ଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "IPv6 ଠିକଣା କେତେ ବିଟ୍ ର?",
+   "options": [
+    "128",
+    "32",
+    "64",
+    "256"
+   ],
+   "correct_index": 0,
+   "explanation": "IPv4 ରେ 32 ବିଟ୍ ଥିବାରୁ ଠିକଣା କମ୍ ପଡ଼ିଲା।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ୱେବସାଇଟରୁ ନିଜ କମ୍ପ୍ୟୁଟରକୁ ଫାଇଲ ଆଣିବାକୁ କୁହାଯାଏ:",
+   "options": [
+    "ଡାଉନଲୋଡ",
+    "ଅପଲୋଡ",
+    "ଫର୍ମାଟିଂ",
+    "କେବଳ ବ୍ରାଉଜିଂ"
+   ],
+   "correct_index": 0,
+   "explanation": "ସର୍ଭରକୁ ଫାଇଲ ପଠାଇବା ଅପଲୋଡ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଭାରତ ସରକାରଙ୍କ ୱେବସାଇଟ୍ କେଉଁ ଡୋମେନ ବ୍ୟବହାର କରେ?",
+   "options": [
+    ".gov.in",
+    ".com",
+    ".net",
+    ".edu.us"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା କେବଳ ସରକାରୀ ସଂସ୍ଥାକୁ ଦିଆଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଇଣ୍ଟରନେଟ ବ୍ୟାଙ୍କିଂରେ 'beneficiary' ଯୋଡ଼ାଯାଏ ଯାହା ଫଳରେ ଗ୍ରାହକ:",
+   "options": [
+    "ସେହି ବ୍ୟକ୍ତିଙ୍କ ଖାତାକୁ ଅର୍ଥ ପଠାଇପାରିବେ",
+    "ନୂଆ କାର୍ଡ ପାଇବେ",
+    "ବ୍ୟାଙ୍କ ଶାଖା ବଦଳାଇବେ",
+    "ଅଧିକ ସୁଧ ପାଇବେ"
+   ],
+   "correct_index": 0,
+   "explanation": "ନାମ, ଖାତା ନମ୍ବର ଓ IFSC ଥରେ ଦିଆଯାଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସାରା ବିଶ୍ୱରେ ଯୋଡ଼ା ହୋଇଥିବା ନେଟୱାର୍କଗୁଡ଼ିକ ଗଢ଼ନ୍ତି:",
+   "options": [
+    "ଇଣ୍ଟରନେଟ",
+    "ଗୋଟିଏ କାର୍ଯ୍ୟାଳୟର ଇଣ୍ଟ୍ରାନେଟ",
+    "ମଦରବୋର୍ଡ",
+    "ଡାଟାବେସ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଇଣ୍ଟ୍ରାନେଟ ଗୋଟିଏ ସଂସ୍ଥାର ନିଜସ୍ୱ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ନେଟ୍ ବ୍ୟାଙ୍କିଂରେ କାମ ନ ହେଲେ ସେସନ ଶୀଘ୍ର ବନ୍ଦ ହୁଏ, ମୁଖ୍ୟତଃ:",
+   "options": [
+    "ବ୍ୟବହାରକାରୀ ଉଠିଗଲେ ଅପବ୍ୟବହାର ରୋକିବାକୁ",
+    "କାଗଜ ବଞ୍ଚାଇବାକୁ",
+    "ସୁଧ ହାର ବଢ଼ାଇବାକୁ",
+    "ପୃଷ୍ଠାକୁ ରଙ୍ଗୀନ କରିବାକୁ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହାକୁ session time-out କୁହାଯାଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ଦୃଢ଼ ପାସୱାର୍ଡରେ ରହିବା ଉଚିତ:",
+   "options": [
+    "ଅକ୍ଷର, ସଂଖ୍ୟା ଓ ଚିହ୍ନର ମିଶ୍ରଣ",
+    "କେବଳ ବ୍ୟବହାରକାରୀଙ୍କ ନାମ",
+    "'password' ଶବ୍ଦ",
+    "କେବଳ ଜନ୍ମ ତାରିଖ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଲମ୍ବା ଓ ମିଶ୍ରିତ ପାସୱାର୍ଡ ଅନୁମାନ କରିବା କଷ୍ଟ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "HTML ବିଷୟରେ କେଉଁ କଥା ଠିକ୍?",
+   "options": [
+    "ଏହା ୱେବ୍ ପୃଷ୍ଠା ପାଇଁ ଏକ ମାର୍କଅପ୍ ଭାଷା",
+    "ଏହା ଏକ ଭାଇରସ",
+    "ଏହା ଏକ ବ୍ୟାଙ୍କ ଦେୟ ବ୍ୟବସ୍ଥା",
+    "ଏହା ଏକ ହାର୍ଡୱେର ପୋର୍ଟ"
+   ],
+   "correct_index": 0,
+   "explanation": "HTML ର ପୂର୍ଣ୍ଣ ରୂପ HyperText Markup Language।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଇ-ମେଲ ଖାତାର Drafts ଫୋଲ୍ଡରରେ ଥାଏ:",
+   "options": [
+    "ଲେଖାଯାଇଥିବା କିନ୍ତୁ ପଠାଯାଇନଥିବା ମେଲ୍",
+    "ପଠାଯାଇଥିବା ମେଲ୍",
+    "ଅନାବଶ୍ୟକ ମେଲ୍",
+    "ଡିଲିଟ୍ ହୋଇଥିବା ମେଲ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହାକୁ ପରେ ଶେଷ କରି ପଠାଯାଇପାରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶାଖା ନ ଯାଇ ଚେକ୍ ବହି ଅନୁରୋଧ, ବଳକା ଯାଞ୍ଚ ଓ ଅର୍ଥ ପଠାଇବା କାହାର ଉଦାହରଣ?",
+   "options": [
+    "ଇ-ବ୍ୟାଙ୍କିଂ ସେବା",
+    "ବିନିମୟ",
+    "ୱାର୍ଡ ପ୍ରୋସେସିଂ",
+    "ଅଫଲାଇନ ବ୍ୟାକଅପ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ୱେବସାଇଟ୍ ବା ମୋବାଇଲ ଆପ୍ ରେ ହୋଇପାରେ।",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "statistics-paper-ii-jso-si-posts",
+ "topicId": "correlation-and-regression",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "bᵧₓ = 1.6 and bₓᵧ = 0.4. The value of r is:",
+   "options": [
+    "0.8",
+    "0.64",
+    "1",
+    "−0.8"
+   ],
+   "correct_index": 0,
+   "explanation": "√0.64, with the common sign +.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x̄ = 20, ȳ = 50 and bᵧₓ = 1.5. The estimate of Y for X = 26 is:",
+   "options": [
+    "59",
+    "56",
+    "89",
+    "41"
+   ],
+   "correct_index": 0,
+   "explanation": "50 + 1.5 × 6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two variables move in the same direction. Their correlation is:",
+   "options": [
+    "Positive",
+    "Negative",
+    "Zero",
+    "Always 1"
+   ],
+   "correct_index": 0,
+   "explanation": "Both rise or both fall together.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The correlation between X and Y = 5 − 2X is:",
+   "options": [
+    "−1",
+    "1",
+    "−2",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "Y falls exactly along a straight line as X rises.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The lines of regression are y = 0.8x + 4 (Y on X) and x = 0.45y + 6 (X on Y). r² is:",
+   "options": [
+    "0.36",
+    "0.6",
+    "1.25",
+    "0.64"
+   ],
+   "correct_index": 0,
+   "explanation": "0.8 × 0.45.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two judges rank 5 singers in exactly opposite orders. The rank correlation is:",
+   "options": [
+    "−1",
+    "0",
+    "1",
+    "−0.5"
+   ],
+   "correct_index": 0,
+   "explanation": "Σd² = 40; 1 − 240/120.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "n = 5, Σx = 15, Σy = 25, Σxy = 85 and Σx² = 55. bᵧₓ is:",
+   "options": [
+    "1",
+    "2",
+    "0.5",
+    "1.5"
+   ],
+   "correct_index": 0,
+   "explanation": "(5 × 85 − 15 × 25)/(5 × 55 − 225) = 50/50.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "r = 0 between X and Y means there is:",
+   "options": [
+    "No linear relation",
+    "No relation of any kind",
+    "A perfect relation",
+    "An error in the data"
+   ],
+   "correct_index": 0,
+   "explanation": "A curved relation, such as y = x² for values balanced about 0, can still exist.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The coefficient of determination is 0.64. The share of the variation in Y NOT explained by X is:",
+   "options": [
+    "36%",
+    "64%",
+    "20%",
+    "80%"
+   ],
+   "correct_index": 0,
+   "explanation": "1 − 0.64.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The covariance of X and Y is −18, and their variances are 9 and 100. r is:",
+   "options": [
+    "−0.6",
+    "0.6",
+    "−0.02",
+    "−0.18"
+   ],
+   "correct_index": 0,
+   "explanation": "−18/(3 × 10).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the line Y = a + bX fitted by least squares, b is the:",
+   "options": [
+    "Average change in Y per unit change in X",
+    "Value of Y when X = 0",
+    "Correlation of X and Y",
+    "Mean of Y"
+   ],
+   "correct_index": 0,
+   "explanation": "b is the slope; a is the value at X = 0.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The arithmetic mean of the two (positive) regression coefficients is always:",
+   "options": [
+    "greater than or equal to r",
+    "less than r",
+    "equal to r²",
+    "equal to 1"
+   ],
+   "correct_index": 0,
+   "explanation": "AM ≥ GM, and the GM of the coefficients is r.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Spearman's method is most useful when the data are:",
+   "options": [
+    "Qualities that can be ranked",
+    "Grouped in many classes",
+    "Single values over time",
+    "Only yes or no answers"
+   ],
+   "correct_index": 0,
+   "explanation": "Beauty or honesty can be ranked even if they cannot be measured.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "bᵧₓ = 0.9, σₓ = 4 and σᵧ = 6. The correlation coefficient is:",
+   "options": [
+    "0.6",
+    "1.35",
+    "0.9",
+    "0.67"
+   ],
+   "correct_index": 0,
+   "explanation": "r = bᵧₓ σₓ/σᵧ.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For 9 pairs of ranks, Spearman's coefficient is 0.75. The value of Σd² is:",
+   "options": [
+    "30",
+    "180",
+    "20",
+    "90"
+   ],
+   "correct_index": 0,
+   "explanation": "6Σd²/720 = 0.25.",
+   "difficulty": "hard"
+  }
+ ]
+}

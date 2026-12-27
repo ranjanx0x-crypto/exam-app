@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "statistics-paper-ii-jso-si-posts",
+ "topicId": "analysis-of-variance",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଏକମୁଖୀ ANOVA ରେ k ସମୂହ ଓ N ପର୍ଯ୍ୟବେକ୍ଷଣ ଅଛି। ସମୂହ ମଧ୍ୟସ୍ଥ ସ୍ୱାଧୀନତା ମାତ୍ରା:",
+   "options": [
+    "k − 1",
+    "N − k",
+    "N − 1",
+    "k"
+   ],
+   "correct_index": 0,
+   "explanation": "k ଟି ସମୂହ ମାଧ୍ୟ ଓ ଗୋଟିଏ ପ୍ରତିବନ୍ଧ ଅଛି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "SST = 180, SSB = 60, 4 ସମୂହ ଓ 24 ପର୍ଯ୍ୟବେକ୍ଷଣ। F:",
+   "options": [
+    "3.33",
+    "2",
+    "10",
+    "0.3"
+   ],
+   "correct_index": 0,
+   "explanation": "MSB = 60/3 = 20 ଓ MSW = 120/20 = 6।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ANOVA ର ପୂର୍ଣ୍ଣ ରୂପ:",
+   "options": [
+    "Analysis of variance",
+    "Analysis of variables",
+    "Average of variance",
+    "Addition of variables"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା ମୋଟ ପରିବର୍ତ୍ତନକୁ ବିଭିନ୍ନ କାରଣ ଅନୁସାରେ ଭାଗ କରେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ତିନି ସମୂହର ମୂଲ୍ୟ (1, 3), (4, 6) ଓ (7, 9)। ସମୂହ ଅଭ୍ୟନ୍ତର ବର୍ଗ ଯୋଗଫଳ:",
+   "options": [
+    "6",
+    "36",
+    "42",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତ୍ୟେକ ସମୂହରୁ 1 + 1 = 2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(1, 3), (4, 6) ଓ (7, 9) ସମୂହ ପାଇଁ ସମୂହ ମଧ୍ୟସ୍ଥ ବର୍ଗ ଯୋଗଫଳ:",
+   "options": [
+    "36",
+    "18",
+    "6",
+    "42"
+   ],
+   "correct_index": 0,
+   "explanation": "ମାଧ୍ୟ 2, 5, 8 ଓ ସର୍ବମୋଟ ମାଧ୍ୟ 5: 2(9 + 0 + 9)।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଗୋଟିଏ ANOVA ବଦଳରେ ଅନେକ ପୃଥକ t-ପରୀକ୍ଷା ନ କରିବାର ମୁଖ୍ୟ କାରଣ:",
+   "options": [
+    "ପ୍ରଥମ ପ୍ରକାର ତ୍ରୁଟିର ମୋଟ ସମ୍ଭାବନା ବଢ଼ାଏ",
+    "ଦୁଇ ମାଧ୍ୟ ତୁଳନା କରିପାରେ ନାହିଁ",
+    "କୌଣସି ଧାରଣା ଦରକାର କରେ ନାହିଁ",
+    "ସର୍ବଦା F = 1 ଦିଏ"
+   ],
+   "correct_index": 0,
+   "explanation": "5% ରେ ପ୍ରତ୍ୟେକ ପରୀକ୍ଷା ମିଥ୍ୟା ପ୍ରତ୍ୟାଖ୍ୟାନର ବିପଦ ଯୋଡ଼େ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "r ଧାଡ଼ି ଓ c ସ୍ତମ୍ଭର ଦ୍ୱିମୁଖୀ ANOVA (ପ୍ରତି କୋଷରେ ଗୋଟିଏ ମୂଲ୍ୟ) ରେ ତ୍ରୁଟିର ସ୍ୱାଧୀନତା ମାତ୍ରା:",
+   "options": [
+    "(r − 1)(c − 1)",
+    "rc − 1",
+    "r + c − 2",
+    "rc"
+   ],
+   "correct_index": 0,
+   "explanation": "rc − 1 − (r − 1) − (c − 1) = (r − 1)(c − 1).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକମୁଖୀ ସାରଣୀରେ F = 5, ସମୂହ ଅଭ୍ୟନ୍ତର MS = 8 ଓ 3 ସମୂହ। ସମୂହ ମଧ୍ୟସ୍ଥ ବର୍ଗ ଯୋଗଫଳ:",
+   "options": [
+    "80",
+    "40",
+    "120",
+    "13"
+   ],
+   "correct_index": 0,
+   "explanation": "MSB = 40 ଓ df = 2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସମସ୍ତ ପର୍ଯ୍ୟବେକ୍ଷଣକୁ 10 ରେ ଗୁଣିଲେ ANOVA ର F ଅନୁପାତ:",
+   "options": [
+    "ବଦଳେ ନାହିଁ",
+    "10 ଗୁଣ ହୁଏ",
+    "100 ଗୁଣ ହୁଏ",
+    "1/10 ହୁଏ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉଭୟ ମାଧ୍ୟ ବର୍ଗ 100 ରେ ଗୁଣନ ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କଞ୍ଚା ବର୍ଗ ଯୋଗଫଳ 1,250 ଓ ସଂଶୋଧନ ଗୁଣକ 1,200। ମୋଟ ବର୍ଗ ଯୋଗଫଳ:",
+   "options": [
+    "50",
+    "2450",
+    "1250",
+    "600"
+   ],
+   "correct_index": 0,
+   "explanation": "1,250 − 1,200.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଚାରି କିସମ ଗହମ ପ୍ରତ୍ୟେକ 5 ଖଣ୍ଡ ଜମିରେ ଚାଷ ହୁଏ। (କିସମ, ତ୍ରୁଟି) ର ସ୍ୱାଧୀନତା ମାତ୍ରା:",
+   "options": [
+    "(3, 16)",
+    "(4, 20)",
+    "(3, 19)",
+    "(4, 15)"
+   ],
+   "correct_index": 0,
+   "explanation": "4 − 1 ଓ 20 − 4।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକମୁଖୀ ANOVA ରେ F ପ୍ରାୟ 1 ହେଲେ ସୂଚାଏ ଯେ:",
+   "options": [
+    "ସମୂହ ମାଧ୍ୟଗୁଡ଼ିକ ବିଶେଷ ଭିନ୍ନ ନୁହେଁ",
+    "ସମୂହ ମାଧ୍ୟଗୁଡ଼ିକ ବହୁତ ଭିନ୍ନ",
+    "ସମସ୍ତ ପ୍ରସରଣ ଶୂନ",
+    "ତଥ୍ୟ ଭୁଲ"
+   ],
+   "correct_index": 0,
+   "explanation": "ସେତେବେଳେ ସମୂହ ମଧ୍ୟସ୍ଥ ପରିବର୍ତ୍ତନ ଆକସ୍ମିକ ପରିବର୍ତ୍ତନ ସହ ପ୍ରାୟ ସମାନ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦ୍ୱିମୁଖୀ ANOVA: ମୋଟ SS 200, ଧାଡ଼ି 60 (3 df), ସ୍ତମ୍ଭ 80 (4 df)। ତ୍ରୁଟି ମାଧ୍ୟ ବର୍ଗ:",
+   "options": [
+    "5",
+    "60",
+    "12",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "60/(3 × 4).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସମୂହ ମଧ୍ୟସ୍ଥ ମାଧ୍ୟ ବର୍ଗ କାହାର ପରିବର୍ତ୍ତନ ମାପେ?",
+   "options": [
+    "ନମୁନା ମାଧ୍ୟ",
+    "ଗୋଟିଏ ନମୁନା ଭିତରର ମୂଲ୍ୟ",
+    "ନମୁନା ଆକାର",
+    "ସଙ୍କଟ ମୂଲ୍ୟ"
+   ],
+   "correct_index": 0,
+   "explanation": "ନମୁନା ଭିତରର ପରିବର୍ତ୍ତନ ସମୂହ ଅଭ୍ୟନ୍ତର ମାଧ୍ୟ ବର୍ଗରେ ଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଫସଲ ଅମଳ ଉପରେ ତିନି ସାରର ପ୍ରଭାବ ପରୀକ୍ଷା କେଉଁ ପ୍ରକାର?",
+   "options": [
+    "ଏକମୁଖୀ ବର୍ଗୀକରଣ",
+    "ଦ୍ୱିମୁଖୀ ବର୍ଗୀକରଣ",
+    "କ୍ରମ ସହସମ୍ବନ୍ଧ",
+    "ସମୟ ଶ୍ରେଣୀ ବିଶ୍ଳେଷଣ"
+   ],
+   "correct_index": 0,
+   "explanation": "କେବଳ ଗୋଟିଏ କାରକ, ସାର, ଅଧ୍ୟୟନ ହୁଏ।",
+   "difficulty": "easy"
+  }
+ ]
+}

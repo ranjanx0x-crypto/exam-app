@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "computer-knowledge",
+ "topicId": "internet-e-mail-and-e-banking",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The software used to open and read web pages is a:",
+   "options": [
+    "Browser",
+    "Compiler",
+    "Spreadsheet",
+    "Editor of images"
+   ],
+   "correct_index": 0,
+   "explanation": "Chrome, Firefox and Edge are browsers.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In an e-mail, the box in which the topic of the message is written is the:",
+   "options": [
+    "Subject line",
+    "To field",
+    "Signature",
+    "Attachment"
+   ],
+   "correct_index": 0,
+   "explanation": "A clear subject tells the reader what the mail is about.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A person receives a mail as a CC recipient. This means that:",
+   "options": [
+    "All recipients can see that he or she got a copy",
+    "No one else can see the address",
+    "The mail cannot be opened",
+    "The mail is spam"
+   ],
+   "correct_index": 0,
+   "explanation": "CC addresses are visible to all; BCC addresses are hidden.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which part of the e-mail address 'info@sample.org' is the user name?",
+   "options": [
+    "info",
+    "sample",
+    "org",
+    "@"
+   ],
+   "correct_index": 0,
+   "explanation": "The user name comes before the @ sign.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "To send the same received mail on to another person, we use:",
+   "options": [
+    "Forward",
+    "Reply",
+    "Delete",
+    "Archive"
+   ],
+   "correct_index": 0,
+   "explanation": "Reply goes back to the sender; Forward goes to someone new.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "IPv6 addresses are how many bits long?",
+   "options": [
+    "128",
+    "32",
+    "64",
+    "256"
+   ],
+   "correct_index": 0,
+   "explanation": "IPv4 uses 32 bits, which gave too few addresses.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Copying a file from a website to your own computer is called:",
+   "options": [
+    "Downloading",
+    "Uploading",
+    "Formatting",
+    "Browsing only"
+   ],
+   "correct_index": 0,
+   "explanation": "Sending a file to a server is uploading.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which top-level domain is used by Indian government websites?",
+   "options": [
+    ".gov.in",
+    ".com",
+    ".net",
+    ".edu.us"
+   ],
+   "correct_index": 0,
+   "explanation": "It is given only to government bodies.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In internet banking, a 'beneficiary' is added so that the customer can:",
+   "options": [
+    "send money to that person's account",
+    "receive a new card",
+    "change the bank branch",
+    "earn more interest"
+   ],
+   "correct_index": 0,
+   "explanation": "The name, account number and IFSC are entered once.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two or more networks joined together all over the world form the:",
+   "options": [
+    "Internet",
+    "Intranet of one office",
+    "Motherboard",
+    "Database"
+   ],
+   "correct_index": 0,
+   "explanation": "An intranet is private to one organisation.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The maximum time for which an online session stays open without activity in net banking is kept short mainly to:",
+   "options": [
+    "prevent misuse if the user walks away",
+    "save paper",
+    "increase the interest rate",
+    "make the page colourful"
+   ],
+   "correct_index": 0,
+   "explanation": "This is called a session time-out.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A strong password should have:",
+   "options": [
+    "a mix of letters, numbers and symbols",
+    "only the user's name",
+    "the word 'password'",
+    "the birth date only"
+   ],
+   "correct_index": 0,
+   "explanation": "Long, mixed passwords are hard to guess.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which statement about HTML is right?",
+   "options": [
+    "It is a markup language for web pages",
+    "It is a type of virus",
+    "It is a bank payment system",
+    "It is a hardware port"
+   ],
+   "correct_index": 0,
+   "explanation": "HTML stands for HyperText Markup Language.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The Drafts folder of an e-mail account keeps:",
+   "options": [
+    "mails written but not yet sent",
+    "mails already sent",
+    "unwanted mails",
+    "deleted mails"
+   ],
+   "correct_index": 0,
+   "explanation": "They can be finished and sent later.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A cheque book request, balance check and fund transfer done without visiting a branch are examples of:",
+   "options": [
+    "e-banking services",
+    "barter",
+    "word processing",
+    "offline backup"
+   ],
+   "correct_index": 0,
+   "explanation": "They can be done through a website or a mobile app.",
+   "difficulty": "hard"
+  }
+ ]
+}

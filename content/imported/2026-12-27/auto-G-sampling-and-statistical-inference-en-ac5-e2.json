@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "statistics-paper-ii-jso-si-posts",
+ "topicId": "sampling-and-statistical-inference",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A numerical value that describes a whole population is called a:",
+   "options": [
+    "Parameter",
+    "Statistic",
+    "Sample",
+    "Variate"
+   ],
+   "correct_index": 0,
+   "explanation": "A statistic describes a sample; a parameter describes the population.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "σ = 20 and the 95% margin of error for the mean must be 4 (z = 1.96). The sample size needed is:",
+   "options": [
+    "97",
+    "96",
+    "49",
+    "100"
+   ],
+   "correct_index": 0,
+   "explanation": "(1.96 × 20/4)² = 96.04, rounded up.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A sample of 100 is drawn from a population with σ = 30. The standard error of the mean is:",
+   "options": [
+    "3",
+    "0.3",
+    "30",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "30/√100.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In simple random sampling every unit of the population has:",
+   "options": [
+    "An equal chance of selection",
+    "No chance of selection",
+    "A chance fixed by the investigator's liking",
+    "A chance that depends on its size only"
+   ],
+   "correct_index": 0,
+   "explanation": "This is what makes the sample free from personal bias.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A die is thrown 60 times and each face is expected 10 times. The observed counts are 8, 12, 10, 9, 11, 10. χ² is:",
+   "options": [
+    "1.0",
+    "10",
+    "0.1",
+    "2.0"
+   ],
+   "correct_index": 0,
+   "explanation": "(4 + 4 + 0 + 1 + 1 + 0)/10.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The degrees of freedom of the χ² goodness-of-fit test for a six-faced die (no parameter estimated) are:",
+   "options": [
+    "5",
+    "6",
+    "10",
+    "59"
+   ],
+   "correct_index": 0,
+   "explanation": "6 − 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A sample of 10 has mean 52 and s = 6.32 with s/√n = 2. For μ₀ = 48, t is:",
+   "options": [
+    "2",
+    "4",
+    "0.63",
+    "1.26"
+   ],
+   "correct_index": 0,
+   "explanation": "(52 − 48)/2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The two-tailed 5% critical value of z is:",
+   "options": [
+    "1.96",
+    "1.645",
+    "2.58",
+    "2.33"
+   ],
+   "correct_index": 0,
+   "explanation": "2.5% lies in each tail beyond ±1.96.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "To test the equality of two population variances from two normal samples we use the:",
+   "options": [
+    "F-test",
+    "z-test for proportions",
+    "paired t-test",
+    "sign test"
+   ],
+   "correct_index": 0,
+   "explanation": "The ratio s₁²/s₂² follows an F-distribution when the variances are equal.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Choosing the persons who are easiest to reach is called:",
+   "options": [
+    "Convenience sampling",
+    "Stratified sampling",
+    "Simple random sampling",
+    "Census"
+   ],
+   "correct_index": 0,
+   "explanation": "It is quick but may not represent the population.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The same 12 patients are measured before and after a treatment. The suitable test and its degrees of freedom are:",
+   "options": [
+    "Paired t-test, 11",
+    "Pooled t-test, 22",
+    "z-test, 24",
+    "χ² test, 1"
+   ],
+   "correct_index": 0,
+   "explanation": "The test works on 12 differences, so df = 12 − 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A 95% confidence interval for μ is 46 to 54. The sample mean and the margin of error are:",
+   "options": [
+    "50 and 4",
+    "50 and 8",
+    "46 and 8",
+    "54 and 4"
+   ],
+   "correct_index": 0,
+   "explanation": "The interval is x̄ ± margin.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The hypothesis that is tested for possible rejection is the:",
+   "options": [
+    "Null hypothesis",
+    "Alternative hypothesis",
+    "Composite sample",
+    "Power function"
+   ],
+   "correct_index": 0,
+   "explanation": "It usually states that there is no difference.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Compared with n = 25, a sample of n = 100 from the same population has a standard error that is:",
+   "options": [
+    "half as large",
+    "twice as large",
+    "one-fourth as large",
+    "four times as large"
+   ],
+   "correct_index": 0,
+   "explanation": "SE varies as 1/√n: 1/10 against 1/5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The list of all units from which a sample is drawn is called the:",
+   "options": [
+    "Sampling frame",
+    "Sampling error",
+    "Critical region",
+    "Pilot survey"
+   ],
+   "correct_index": 0,
+   "explanation": "A voters' list can be the frame for a survey of voters.",
+   "difficulty": "medium"
+  }
+ ]
+}

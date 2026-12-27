@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "statistics-paper-ii-jso-si-posts",
+ "topicId": "measures-of-central-tendency-and-dispersion",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The mean of 5, 8, x, 12 and 15 is 11. The value of x is:",
+   "options": [
+    "15",
+    "11",
+    "14",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "55 − 40.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The mean and SD of 8 observations are 10 and 3. The sum of squares of the observations is:",
+   "options": [
+    "872",
+    "800",
+    "72",
+    "728"
+   ],
+   "correct_index": 0,
+   "explanation": "8 × (9 + 100).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The mode of 4, 7, 4, 9, 7, 4, 2 is:",
+   "options": [
+    "4",
+    "7",
+    "9",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "4 occurs three times.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Marks have mean 50 and SD 8. Every mark is changed to y = 1.5x + 5. The new mean and SD are:",
+   "options": [
+    "80 and 12",
+    "80 and 17",
+    "75 and 12",
+    "75 and 8"
+   ],
+   "correct_index": 0,
+   "explanation": "Mean 75 + 5; SD 1.5 × 8.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A man travels 120 km at 40 km/h and returns at 30 km/h. His average speed is about:",
+   "options": [
+    "34.29 km/h",
+    "35 km/h",
+    "34.64 km/h",
+    "33.33 km/h"
+   ],
+   "correct_index": 0,
+   "explanation": "Harmonic mean: 2 × 40 × 30/70.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The weighted mean of 60, 70 and 80 with weights 2, 3 and 5 is:",
+   "options": [
+    "73",
+    "70",
+    "75",
+    "71"
+   ],
+   "correct_index": 0,
+   "explanation": "(120 + 210 + 400)/10.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The median of 11 different numbers is 35. If each of the 4 largest numbers is increased by 10, the new median is:",
+   "options": [
+    "35",
+    "45",
+    "39",
+    "36.4"
+   ],
+   "correct_index": 0,
+   "explanation": "The 6th value is not among the 4 largest, so it does not change.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these is a relative measure of dispersion?",
+   "options": [
+    "Coefficient of variation",
+    "Standard deviation",
+    "Range",
+    "Quartile deviation"
+   ],
+   "correct_index": 0,
+   "explanation": "It has no unit, so series in different units can be compared.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The variance of the first n natural numbers is 10. Then n is:",
+   "options": [
+    "11",
+    "10",
+    "12",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "(n² − 1)/12 = 10.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Q₁ = 24 and Q₃ = 42. The quartile deviation is:",
+   "options": [
+    "9",
+    "18",
+    "33",
+    "0.27"
+   ],
+   "correct_index": 0,
+   "explanation": "(42 − 24)/2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The arithmetic mean is most affected by:",
+   "options": [
+    "Extreme values",
+    "The middle value",
+    "The most frequent value",
+    "The order of the data"
+   ],
+   "correct_index": 0,
+   "explanation": "Every value enters the sum, so a very large or small one pulls the mean.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Two sections of 40 and 60 students have a combined mean of 58. The section of 40 has mean 52. The other mean is:",
+   "options": [
+    "62",
+    "64",
+    "60",
+    "61"
+   ],
+   "correct_index": 0,
+   "explanation": "(5800 − 2080)/60.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The population of a town grows 10%, 20% and 30% in three years. The average growth factor is found by the:",
+   "options": [
+    "Geometric mean",
+    "Arithmetic mean",
+    "Harmonic mean",
+    "Median"
+   ],
+   "correct_index": 0,
+   "explanation": "Growth factors multiply, so the GM of 1.1, 1.2 and 1.3 is used.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The mean deviation about the median of 1, 4, 6, 9 and 15 is:",
+   "options": [
+    "3.8",
+    "4",
+    "3.2",
+    "19"
+   ],
+   "correct_index": 0,
+   "explanation": "Median 6; (5 + 2 + 0 + 3 + 9)/5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For two positive numbers, AM = 10 and GM = 8. The numbers are:",
+   "options": [
+    "16 and 4",
+    "12 and 8",
+    "18 and 2",
+    "14 and 6"
+   ],
+   "correct_index": 0,
+   "explanation": "Sum 20, product 64.",
+   "difficulty": "hard"
+  }
+ ]
+}

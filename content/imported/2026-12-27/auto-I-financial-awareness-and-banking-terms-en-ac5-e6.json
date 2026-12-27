@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "general-economy-and-banking-awareness",
+ "topicId": "financial-awareness-and-banking-terms",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A fixed deposit differs from a recurring deposit because in a fixed deposit:",
+   "options": [
+    "the whole sum is deposited once",
+    "money is deposited every month",
+    "no interest is paid",
+    "money cannot be repaid"
+   ],
+   "correct_index": 0,
+   "explanation": "A recurring deposit takes a fixed sum each month.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The person to whom a cheque is payable is the:",
+   "options": [
+    "payee",
+    "drawer",
+    "drawee",
+    "endorser"
+   ],
+   "correct_index": 0,
+   "explanation": "The drawer writes the cheque and the drawee is the bank.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A loan of ₹50 lakh is an NPA in the 'loss' category. The provision needed is:",
+   "options": [
+    "₹50 lakh",
+    "₹5 lakh",
+    "₹12.5 lakh",
+    "nil"
+   ],
+   "correct_index": 0,
+   "explanation": "A loss asset must be fully provided for or written off.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A cheque on which the amount in words and in figures differ is normally:",
+   "options": [
+    "returned by the bank",
+    "paid twice",
+    "paid at the larger amount always",
+    "kept as security"
+   ],
+   "correct_index": 0,
+   "explanation": "In law the words prevail, but in practice banks return it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A bank has current deposits of ₹30 crore, savings deposits of ₹50 crore and term deposits of ₹120 crore. Its CASA ratio is:",
+   "options": [
+    "40%",
+    "25%",
+    "60%",
+    "67%"
+   ],
+   "correct_index": 0,
+   "explanation": "80/200.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A guarantor is a person who:",
+   "options": [
+    "promises to pay if the borrower does not",
+    "receives the loan",
+    "checks the bank's accounts",
+    "fixes the repo rate"
+   ],
+   "correct_index": 0,
+   "explanation": "The bank can claim the dues from the guarantor.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Money sent home by Indians working abroad is called:",
+   "options": [
+    "remittance",
+    "dividend",
+    "subsidy",
+    "customs duty"
+   ],
+   "correct_index": 0,
+   "explanation": "India is among the largest receivers in the world.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A borrower repays an instalment of ₹12,000, of which ₹4,500 is interest. The loan outstanding falls by:",
+   "options": [
+    "₹7,500",
+    "₹12,000",
+    "₹4,500",
+    "₹16,500"
+   ],
+   "correct_index": 0,
+   "explanation": "Only the principal part lowers the loan.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The rate below which banks normally could not lend, introduced in April 2016, is the:",
+   "options": [
+    "MCLR",
+    "LIBOR",
+    "CRR",
+    "SLR"
+   ],
+   "correct_index": 0,
+   "explanation": "It means Marginal Cost of Funds based Lending Rate and replaced the base rate.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A 'no frills' account has now been replaced by the:",
+   "options": [
+    "Basic Savings Bank Deposit Account",
+    "Demat account",
+    "NRE account",
+    "Escrow account"
+   ],
+   "correct_index": 0,
+   "explanation": "It needs no minimum balance.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An NRE account differs from an NRO account because the balance in an NRE account:",
+   "options": [
+    "can be freely sent abroad",
+    "cannot earn interest",
+    "is kept in gold",
+    "belongs to residents only"
+   ],
+   "correct_index": 0,
+   "explanation": "An NRO account mainly holds income earned in India.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Loan against a house, given to an elderly owner who gets regular payments, is a:",
+   "options": [
+    "reverse mortgage",
+    "crop loan",
+    "call loan",
+    "bridge deposit"
+   ],
+   "correct_index": 0,
+   "explanation": "The loan is settled later from the value of the house.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If a depositor has ₹4 lakh in one branch and ₹3 lakh in another branch of the same bank, in the same capacity, the deposit insurance limit of ₹5 lakh covers:",
+   "options": [
+    "₹5 lakh in all",
+    "₹7 lakh",
+    "₹4 lakh",
+    "₹3 lakh"
+   ],
+   "correct_index": 0,
+   "explanation": "Accounts in all branches of one bank are added together.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The document that a customer gets with details of all transactions in an account is a:",
+   "options": [
+    "bank statement",
+    "cheque leaf",
+    "loan deed",
+    "share certificate"
+   ],
+   "correct_index": 0,
+   "explanation": "A passbook serves the same purpose.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Priority sector lending target for domestic scheduled commercial banks is what share of adjusted net bank credit?",
+   "options": [
+    "40%",
+    "18%",
+    "75%",
+    "10%"
+   ],
+   "correct_index": 0,
+   "explanation": "Within it, 18% is for agriculture.",
+   "difficulty": "hard"
+  }
+ ]
+}

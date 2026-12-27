@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "general-economy-and-banking-awareness",
+ "topicId": "digital-banking-and-payments",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "IMPS stands for:",
+   "options": [
+    "Immediate Payment Service",
+    "Internet Money Payment System",
+    "Indian Mobile Payment Service",
+    "Instant Mail Payment Scheme"
+   ],
+   "correct_index": 0,
+   "explanation": "It was launched by NPCI in 2010.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A PIN for an ATM card should be:",
+   "options": [
+    "kept secret and never shared",
+    "written on the card",
+    "told to the bank by phone",
+    "the same as the birth year"
+   ],
+   "correct_index": 0,
+   "explanation": "No bank asks a customer for the PIN.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "To receive money on UPI, a person:",
+   "options": [
+    "does not need to enter the UPI PIN",
+    "must enter the UPI PIN",
+    "must share an OTP with the sender",
+    "must visit the bank"
+   ],
+   "correct_index": 0,
+   "explanation": "A request to enter the PIN means that money will go out.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The BHIM app was launched in December 2016 for:",
+   "options": [
+    "UPI payments",
+    "booking trains",
+    "paying only income tax",
+    "watching films"
+   ],
+   "correct_index": 0,
+   "explanation": "It was developed by NPCI.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a QR code payment at a shop, the QR code contains the:",
+   "options": [
+    "payment address of the merchant",
+    "customer's PIN",
+    "bank's cash balance",
+    "customer's photograph"
+   ],
+   "correct_index": 0,
+   "explanation": "Scanning it saves the customer from typing the address.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A debit card differs from a credit card because a debit card:",
+   "options": [
+    "uses money already in the holder's account",
+    "gives a loan every time",
+    "has no number",
+    "works only abroad"
+   ],
+   "correct_index": 0,
+   "explanation": "A credit card lets the holder pay later.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The machine at a shop counter that reads cards and takes payment is a:",
+   "options": [
+    "PoS terminal",
+    "passbook printer",
+    "cash counter",
+    "router"
+   ],
+   "correct_index": 0,
+   "explanation": "PoS stands for point of sale.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A person calls a mobile company posing as the customer and gets a duplicate SIM to receive the OTPs. This fraud is called:",
+   "options": [
+    "SIM swap",
+    "skimming",
+    "cheque kiting",
+    "hypothecation"
+   ],
+   "correct_index": 0,
+   "explanation": "A sudden loss of network can be a warning sign.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Internet banking lets a customer do all of these EXCEPT:",
+   "options": [
+    "draw paper notes from the screen",
+    "check the balance",
+    "transfer funds",
+    "pay bills"
+   ],
+   "correct_index": 0,
+   "explanation": "Cash needs an ATM or a branch.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The Bharat Bill Payment System (BBPS) allows people to:",
+   "options": [
+    "pay many kinds of bills at one place",
+    "print bank notes",
+    "buy company shares only",
+    "change their Aadhaar number"
+   ],
+   "correct_index": 0,
+   "explanation": "Electricity, water and phone bills can be paid through it.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "NEFT works:",
+   "options": [
+    "round the clock on all days",
+    "only on Mondays",
+    "only from 10 a.m. to 2 p.m.",
+    "only for amounts above ₹2 lakh"
+   ],
+   "correct_index": 0,
+   "explanation": "The 24 × 7 service began in December 2019.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A payment of ₹3,00,000 is made to a wrong account through an error in the account number. The customer should first:",
+   "options": [
+    "report it to the bank at once",
+    "wait for a year",
+    "close all accounts",
+    "send the amount again to the same number"
+   ],
+   "correct_index": 0,
+   "explanation": "Early reporting gives the best chance of getting the money back.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Software secretly put on a device to record what is typed is a:",
+   "options": [
+    "keylogger",
+    "firewall",
+    "browser",
+    "spreadsheet"
+   ],
+   "correct_index": 0,
+   "explanation": "It can steal passwords; virtual keyboards lower the risk.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "UPI AutoPay is most useful for:",
+   "options": [
+    "repeated payments such as monthly subscriptions",
+    "drawing cash at a branch",
+    "changing the bank's name",
+    "depositing old coins"
+   ],
+   "correct_index": 0,
+   "explanation": "The customer sets a mandate once.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Core banking means that a customer can:",
+   "options": [
+    "use the account from any branch of the bank",
+    "bank only at the home branch",
+    "open the bank's vault",
+    "own part of the bank"
+   ],
+   "correct_index": 0,
+   "explanation": "All branches are joined to one central system.",
+   "difficulty": "medium"
+  }
+ ]
+}

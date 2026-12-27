@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "statistics-paper-ii-jso-si-posts",
+ "topicId": "moments-skewness-and-kurtosis",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "Mean = 45, median = 48 and mode = 54. The distribution is:",
+   "options": [
+    "Negatively skewed",
+    "Positively skewed",
+    "Symmetric",
+    "Rectangular"
+   ],
+   "correct_index": 0,
+   "explanation": "Mean < median < mode means the longer tail is on the left.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Karl Pearson's coefficient of skewness is 0.5, mean 30 and SD 6. The mode is:",
+   "options": [
+    "27",
+    "33",
+    "24",
+    "28"
+   ],
+   "correct_index": 0,
+   "explanation": "30 − 0.5 × 6.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The raw moments about 0 are μ′₁ = 2, μ′₂ = 8 and μ′₃ = 40. The third central moment is:",
+   "options": [
+    "8",
+    "24",
+    "40",
+    "−8"
+   ],
+   "correct_index": 0,
+   "explanation": "μ₃ = 40 − 3 × 8 × 2 + 2 × 2³.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The zeroth central moment of any distribution is:",
+   "options": [
+    "1",
+    "0",
+    "the variance",
+    "the mean"
+   ],
+   "correct_index": 0,
+   "explanation": "Every deviation to the power 0 is 1, and the average of 1s is 1.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A curve more peaked than the normal curve, with heavier tails, has:",
+   "options": [
+    "γ₂ > 0",
+    "γ₂ < 0",
+    "γ₂ = 0",
+    "β₂ < 0"
+   ],
+   "correct_index": 0,
+   "explanation": "β₂ > 3, so γ₂ = β₂ − 3 is positive.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The first four central moments of a distribution are 0, 2.5, 0.7 and 18.75. The distribution is:",
+   "options": [
+    "Mesokurtic",
+    "Leptokurtic",
+    "Platykurtic",
+    "Symmetric"
+   ],
+   "correct_index": 0,
+   "explanation": "β₂ = 18.75/6.25 = 3; μ₃ is not 0, so it is not symmetric.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bowley's measure of skewness is based on:",
+   "options": [
+    "Quartiles",
+    "Moments",
+    "Mean and mode",
+    "Range"
+   ],
+   "correct_index": 0,
+   "explanation": "It is (Q₃ + Q₁ − 2M)/(Q₃ − Q₁).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the sum of Q₁ and Q₃ is 100, their difference is 40 and the median is 45, Bowley's coefficient is:",
+   "options": [
+    "0.25",
+    "0.5",
+    "−0.25",
+    "0.125"
+   ],
+   "correct_index": 0,
+   "explanation": "(100 − 90)/40.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For a symmetric distribution, all central moments of odd order are:",
+   "options": [
+    "zero",
+    "one",
+    "equal to the variance",
+    "negative"
+   ],
+   "correct_index": 0,
+   "explanation": "Positive and negative deviations cancel in pairs.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The fourth central moment of −2, −1, 0, 1, 2 is:",
+   "options": [
+    "6.8",
+    "2",
+    "34",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "(16 + 1 + 0 + 1 + 16)/5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Adding 7 to every observation changes the second central moment by:",
+   "options": [
+    "0",
+    "7",
+    "49",
+    "14"
+   ],
+   "correct_index": 0,
+   "explanation": "Central moments do not depend on the origin.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "β₁ = 0.25 and μ₂ = 4. The size of μ₃ is:",
+   "options": [
+    "4",
+    "16",
+    "2",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "μ₃² = β₁μ₂³ = 0.25 × 64 = 16.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Skewness of a distribution shows its:",
+   "options": [
+    "Lack of symmetry",
+    "Average size",
+    "Total frequency",
+    "Number of classes"
+   ],
+   "correct_index": 0,
+   "explanation": "A symmetric distribution has no skewness.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Pearson's coefficient of skewness is −0.4, variance 25 and mode 62. The mean is:",
+   "options": [
+    "60",
+    "64",
+    "52",
+    "57"
+   ],
+   "correct_index": 0,
+   "explanation": "62 − 0.4 × 5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For a distribution with μ₂ = 5 and β₂ = 2.4, the fourth central moment is:",
+   "options": [
+    "60",
+    "12",
+    "10.4",
+    "25"
+   ],
+   "correct_index": 0,
+   "explanation": "β₂μ₂² = 2.4 × 25.",
+   "difficulty": "hard"
+  }
+ ]
+}

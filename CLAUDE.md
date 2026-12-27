@@ -32,6 +32,14 @@ Owner does: sign-ins, OTPs/codes, payments, accepting terms, pasting secrets. Ne
 - Built-in browser panel can't save downloads. APK: owner downloads from the CI run's Artifacts.
 - Firebase CLI token: run `firebase projects:list` to refresh before REST calls.
 
+## Owner rules (2026-12-27), these come first
+- Only job exams: OSSC CGL, OSSSC CRE, Police SI, OCS, SSC CGL, SSC CHSL, RRB NTPC, IBPS PO. School, 12th and entrance are parked (hidden through `offeredCategories`); write nothing for them.
+- App quality and full lessons come before more question sets. Lessons teach a beginner from zero, page by page (`content/PROMPT.md`; sample `content/lessons/percentage.*.md`). Never publish summary-only lessons again.
+- Home stays one simple screen: pick exam, six buttons, one next step.
+- Papers and notices open inside the app. Only "Apply" or "official site" may leave it.
+- Import with paths from `pipeline/`: `../content/inbox/<file>`. Link form for boards without PDF addresses: `page#pdf=<notice text>`.
+- Scheduled tasks `prepodisha-auto-continue` and `pariksha-sathi-daily-content` are paused; ask the owner before resuming.
+
 ## Next (2026-12-16): all 15 milestones built; owner steps in `docs/OWNER_STEPS.md`, release in `docs/RELEASE.md`.
 - AdMob done (IDs in release workflow, privacy msgs, PG). Waiting on owner: 2-step verification → Play sign-up + USD 25, AdMob payment profile, app ID choice.
 - 2026-12-16: calendars/PYQ filled from official sites (OSSC/OSSSC/OPSC postback rule in PROMPT.md); new `topics` import (book chapters, BSE +31); content task now 11:00+19:00, 10 sets/8 notes per run. Police SI site was down.

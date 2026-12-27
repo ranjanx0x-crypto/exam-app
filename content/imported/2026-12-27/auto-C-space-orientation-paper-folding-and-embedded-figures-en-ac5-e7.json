@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "space-orientation-paper-folding-and-embedded-figures",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Facing west, a girl turns 90° clockwise and then 180°. Which direction does she face now?",
+   "options": [
+    "South",
+    "North",
+    "East",
+    "West"
+   ],
+   "correct_index": 0,
+   "explanation": "West → north → south.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A man walks 6 km east, 8 km south and then 6 km west. How far and in which direction is he from the start?",
+   "options": [
+    "8 km south",
+    "8 km north",
+    "10 km south-east",
+    "14 km south"
+   ],
+   "correct_index": 0,
+   "explanation": "The east and west moves cancel.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A cube has 6 faces. How many corners (vertices) does it have?",
+   "options": [
+    "8",
+    "6",
+    "12",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "A cube has 6 faces, 12 edges and 8 vertices.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A paper is folded once from top to bottom, and a semicircle is cut out from the middle of the folded edge. On opening, the hole is:",
+   "options": [
+    "a full circle in the middle",
+    "two semicircles at the top",
+    "a square",
+    "one semicircle at the bottom"
+   ],
+   "correct_index": 0,
+   "explanation": "The cut is mirrored across the fold.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a mirror placed to its right, which of these letters looks different?",
+   "options": [
+    "F",
+    "A",
+    "T",
+    "W"
+   ],
+   "correct_index": 0,
+   "explanation": "A, T and W have a vertical line of symmetry; F does not.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The time shown by a clock in a mirror is 2:25. The actual time is:",
+   "options": [
+    "9:35",
+    "10:35",
+    "9:25",
+    "3:35"
+   ],
+   "correct_index": 0,
+   "explanation": "11:60 − 2:25.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Rohan's shadow falls exactly to his left early in the morning on flat ground. Which direction is he facing?",
+   "options": [
+    "North",
+    "South",
+    "East",
+    "West"
+   ],
+   "correct_index": 0,
+   "explanation": "The morning shadow falls to the west; west is on the left when facing north.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A triangle is divided by lines drawn from its top corner to two points on the base. How many triangles are there in all?",
+   "options": [
+    "6",
+    "3",
+    "4",
+    "5"
+   ],
+   "correct_index": 0,
+   "explanation": "Choose any 2 of the 4 points on the base: C(4, 2).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "On a standard die, opposite faces add up to 7. If the bottom shows 6, the top shows:",
+   "options": [
+    "1",
+    "2",
+    "5",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "7 − 6.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An open box is to be made by folding a net. How many squares must the net have for a cube-shaped box without a lid?",
+   "options": [
+    "5",
+    "6",
+    "4",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "A closed cube needs 6; leave out the lid.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which shape is embedded (hidden) in every rectangle when one diagonal is drawn?",
+   "options": [
+    "Right-angled triangle",
+    "Circle",
+    "Pentagon",
+    "Equilateral triangle"
+   ],
+   "correct_index": 0,
+   "explanation": "The diagonal cuts it into two equal right-angled triangles.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Village P is north of Q, and R is east of Q. In which direction is R from P?",
+   "options": [
+    "South-east",
+    "North-east",
+    "South-west",
+    "North-west"
+   ],
+   "correct_index": 0,
+   "explanation": "From P one must go south and then east.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A strip of paper is folded into three equal parts and one hole is punched through all the layers. How many holes appear on opening?",
+   "options": [
+    "3",
+    "2",
+    "6",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "Three layers give three holes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many rectangles (squares included) are there in a strip of 4 equal squares in one row?",
+   "options": [
+    "10",
+    "4",
+    "8",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "4 + 3 + 2 + 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Sunil faces south-east and turns 135° anticlockwise. Which direction does he face now?",
+   "options": [
+    "North",
+    "South",
+    "West",
+    "North-east"
+   ],
+   "correct_index": 0,
+   "explanation": "South-east → east (45°) → north (90° more).",
+   "difficulty": "medium"
+  }
+ ]
+}

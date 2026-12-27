@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "statistics-paper-ii-jso-si-posts",
+ "topicId": "probability-and-probability-distributions",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A ଓ B ସ୍ୱାଧୀନ, P(A) = 0.3 ଓ P(B) = 0.6। P(A ∪ B):",
+   "options": [
+    "0.72",
+    "0.9",
+    "0.18",
+    "0.28"
+   ],
+   "correct_index": 0,
+   "explanation": "0.9 − 0.18.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ଦ୍ୱିପଦ ଚଳରାଶିର ମାଧ୍ୟ 4 ଓ ପ୍ରସରଣ 2। P(X = 0):",
+   "options": [
+    "1/256",
+    "1/16",
+    "1/128",
+    "1/64"
+   ],
+   "correct_index": 0,
+   "explanation": "q = 1/2 ଓ n = 8, ତେଣୁ (1/2)⁸।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ତିନୋଟି ନିରପେକ୍ଷ ମୁଦ୍ରା ପକାଯାଏ। ଅତି କମରେ ଦୁଇଟି ହେଡ୍ ର ସମ୍ଭାବନା:",
+   "options": [
+    "1/2",
+    "3/8",
+    "1/8",
+    "3/4"
+   ],
+   "correct_index": 0,
+   "explanation": "(3 + 1)/8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ମାଧ୍ୟ 100 ଓ ମାନକ ବିଚ୍ୟୁତି 15 ଥିବା ସାଧାରଣ ବଣ୍ଟନରେ ପ୍ରାୟ 95% ମୂଲ୍ୟ କାହା ମଧ୍ୟରେ?",
+   "options": [
+    "70.6 ଓ 129.4",
+    "85 ଓ 115",
+    "55 ଓ 145",
+    "92.5 ଓ 107.5"
+   ],
+   "correct_index": 0,
+   "explanation": "100 ± 1.96 × 15.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଅସମ୍ଭବ ଘଟଣାର ସମ୍ଭାବନା:",
+   "options": [
+    "0",
+    "1",
+    "1/2",
+    "−1"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା କେବେ ଘଟେ ନାହିଁ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଗୋଟିଏ ବାକ୍ସରେ 4 ଟି ଖରାପ ଓ 16 ଟି ଭଲ ବଲ୍ବ। ଦୁଇଟି ଏକାଠି ବାହାର କଲେ ଉଭୟ ଭଲ ହେବାର ସମ୍ଭାବନା:",
+   "options": [
+    "12/19",
+    "16/25",
+    "4/5",
+    "3/95"
+   ],
+   "correct_index": 0,
+   "explanation": "(16/20)(15/19).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ମାଧ୍ୟ 2 ଥିବା Poisson ଚଳରାଶି ପାଇଁ (e⁻² ≈ 0.135) P(X ≤ 1) ପ୍ରାୟ:",
+   "options": [
+    "0.405",
+    "0.270",
+    "0.135",
+    "0.541"
+   ],
+   "correct_index": 0,
+   "explanation": "e⁻²(1 + 2).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ଖେଳରେ 0.1 ସମ୍ଭାବନାରେ ₹50 ଓ 0.3 ସମ୍ଭାବନାରେ ₹10 ମିଳେ, ନଚେତ୍ କିଛି ନୁହେଁ। ପ୍ରତ୍ୟାଶିତ ପ୍ରାପ୍ତି:",
+   "options": [
+    "₹8",
+    "₹60",
+    "₹20",
+    "₹15"
+   ],
+   "correct_index": 0,
+   "explanation": "5 + 3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "X, 0, 1 ଓ 2 ମୂଲ୍ୟ k, 2k ଓ 5k ସମ୍ଭାବନାରେ ନିଏ। k:",
+   "options": [
+    "1/8",
+    "1/7",
+    "1/5",
+    "1/10"
+   ],
+   "correct_index": 0,
+   "explanation": "8k = 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "X ର E(X) = 3 ଓ E(X²) = 13। Var(X):",
+   "options": [
+    "4",
+    "10",
+    "2",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "13 − 9.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସାଧାରଣ ବଣ୍ଟନର ମାଧ୍ୟ, ମଧ୍ୟମା ଓ ବହୁଲକ:",
+   "options": [
+    "ସବୁ ସମାନ",
+    "ସବୁ ଭିନ୍ନ",
+    "1 : 2 : 3 ଅନୁପାତରେ",
+    "ସର୍ବଦା ଶୂନ"
+   ],
+   "correct_index": 0,
+   "explanation": "ବକ୍ରଟି ସମମିତ ଓ ଗୋଟିଏ ଶିଖର ଅଛି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦୁଇ ଥଳିରୁ ଗୋଟିଏରେ 2 ଧଳା ଓ 3 କଳା, ଅନ୍ୟଟିରେ 4 ଧଳା ଓ 1 କଳା ବଲ୍। ଯାଦୃଚ୍ଛିକ ଭାବେ ଥଳି ବାଛି ବଲ୍ କାଢ଼ିଲେ P(ଧଳା):",
+   "options": [
+    "3/5",
+    "1/2",
+    "2/5",
+    "8/25"
+   ],
+   "correct_index": 0,
+   "explanation": "(1/2)(2/5) + (1/2)(4/5).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "n = 20 ଓ p = 0.5 ଥିବା ଦ୍ୱିପଦ ବଣ୍ଟନର ପ୍ରସରଣ:",
+   "options": [
+    "5",
+    "10",
+    "2.5",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "npq.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "X ଓ Y ସ୍ୱାଧୀନ, ପ୍ରସରଣ 9 ଓ 16। X − Y ର ମାନକ ବିଚ୍ୟୁତି:",
+   "options": [
+    "5",
+    "√7",
+    "7",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "√(9 + 16): ବିୟୋଗ ପାଇଁ ମଧ୍ୟ ପ୍ରସରଣ ଯୋଗ ହୁଏ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "P(A ∩ B) = 0.12 ଓ P(B) = 0.4। B ଘଟିଲେ A ର ସମ୍ଭାବନା:",
+   "options": [
+    "0.3",
+    "0.48",
+    "0.28",
+    "0.52"
+   ],
+   "correct_index": 0,
+   "explanation": "0.12/0.4.",
+   "difficulty": "medium"
+  }
+ ]
+}

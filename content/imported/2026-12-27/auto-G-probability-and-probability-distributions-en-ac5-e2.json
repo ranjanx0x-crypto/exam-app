@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "statistics-paper-ii-jso-si-posts",
+ "topicId": "probability-and-probability-distributions",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A and B are independent with P(A) = 0.3 and P(B) = 0.6. P(A ∪ B) is:",
+   "options": [
+    "0.72",
+    "0.9",
+    "0.18",
+    "0.28"
+   ],
+   "correct_index": 0,
+   "explanation": "0.9 − 0.18.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A binomial variable has mean 4 and variance 2. P(X = 0) is:",
+   "options": [
+    "1/256",
+    "1/16",
+    "1/128",
+    "1/64"
+   ],
+   "correct_index": 0,
+   "explanation": "q = 1/2 and n = 8, so (1/2)⁸.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Three fair coins are tossed. The probability of at least two heads is:",
+   "options": [
+    "1/2",
+    "3/8",
+    "1/8",
+    "3/4"
+   ],
+   "correct_index": 0,
+   "explanation": "(3 + 1)/8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a normal distribution with mean 100 and SD 15, about 95% of values lie between:",
+   "options": [
+    "70.6 and 129.4",
+    "85 and 115",
+    "55 and 145",
+    "92.5 and 107.5"
+   ],
+   "correct_index": 0,
+   "explanation": "100 ± 1.96 × 15.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The probability of an impossible event is:",
+   "options": [
+    "0",
+    "1",
+    "1/2",
+    "−1"
+   ],
+   "correct_index": 0,
+   "explanation": "It can never happen.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A box has 4 defective and 16 good bulbs. Two are drawn together. The probability that both are good is:",
+   "options": [
+    "12/19",
+    "16/25",
+    "4/5",
+    "3/95"
+   ],
+   "correct_index": 0,
+   "explanation": "(16/20)(15/19).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For a Poisson variable with mean 2 (e⁻² ≈ 0.135), P(X ≤ 1) is about:",
+   "options": [
+    "0.405",
+    "0.270",
+    "0.135",
+    "0.541"
+   ],
+   "correct_index": 0,
+   "explanation": "e⁻²(1 + 2).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A game pays ₹50 with probability 0.1 and ₹10 with probability 0.3, otherwise nothing. The expected payment is:",
+   "options": [
+    "₹8",
+    "₹60",
+    "₹20",
+    "₹15"
+   ],
+   "correct_index": 0,
+   "explanation": "5 + 3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "X takes 0, 1 and 2 with probabilities k, 2k and 5k. k is:",
+   "options": [
+    "1/8",
+    "1/7",
+    "1/5",
+    "1/10"
+   ],
+   "correct_index": 0,
+   "explanation": "8k = 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "X has E(X) = 3 and E(X²) = 13. Var(X) is:",
+   "options": [
+    "4",
+    "10",
+    "2",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "13 − 9.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The mean, median and mode of a normal distribution are:",
+   "options": [
+    "all equal",
+    "all different",
+    "in the ratio 1 : 2 : 3",
+    "always zero"
+   ],
+   "correct_index": 0,
+   "explanation": "The curve is symmetric with one peak.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Of two bags, one has 2 white and 3 black balls and the other 4 white and 1 black. A bag is picked at random and a ball drawn. P(white) is:",
+   "options": [
+    "3/5",
+    "1/2",
+    "2/5",
+    "8/25"
+   ],
+   "correct_index": 0,
+   "explanation": "(1/2)(2/5) + (1/2)(4/5).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The variance of a binomial distribution with n = 20 and p = 0.5 is:",
+   "options": [
+    "5",
+    "10",
+    "2.5",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "npq.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "X and Y are independent with variances 9 and 16. The SD of X − Y is:",
+   "options": [
+    "5",
+    "√7",
+    "7",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "√(9 + 16): variances add even for a difference.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "P(A ∩ B) = 0.12 and P(B) = 0.4. P(A given B) is:",
+   "options": [
+    "0.3",
+    "0.48",
+    "0.28",
+    "0.52"
+   ],
+   "correct_index": 0,
+   "explanation": "0.12/0.4.",
+   "difficulty": "medium"
+  }
+ ]
+}

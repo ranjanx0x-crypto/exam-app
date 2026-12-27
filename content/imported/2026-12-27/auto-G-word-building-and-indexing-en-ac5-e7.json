@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "word-building-and-indexing",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Arrange in dictionary order: Compare, Compact, Company, Compass. Which word comes second?",
+   "options": [
+    "Company",
+    "Compact",
+    "Compare",
+    "Compass"
+   ],
+   "correct_index": 0,
+   "explanation": "Compact, Company, Compare, Compass.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Arrange in dictionary order: Station, Stable, Statue, Stamp. Which word comes third?",
+   "options": [
+    "Station",
+    "Stamp",
+    "Statue",
+    "Stable"
+   ],
+   "correct_index": 0,
+   "explanation": "Stable, Stamp, Station, Statue.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which word CANNOT be formed from the letters of THERMOMETER?",
+   "options": [
+    "MATE",
+    "METER",
+    "REMOTE",
+    "MOTHER"
+   ],
+   "correct_index": 0,
+   "explanation": "There is no A in THERMOMETER.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which word can be formed from the letters of RELATION, each used once only?",
+   "options": [
+    "RATION",
+    "NATION",
+    "TRADE",
+    "LETTER"
+   ],
+   "correct_index": 0,
+   "explanation": "NATION needs two Ns, TRADE needs a D and LETTER two Ts and two Es.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many pairs of letters in CHILDREN have as many letters between them in the word as in the alphabet (counted both ways)?",
+   "options": [
+    "Four",
+    "Two",
+    "Three",
+    "Five"
+   ],
+   "correct_index": 0,
+   "explanation": "The pairs are H–I, H–N, I–E and I–N.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If A = 1, B = 2 and so on, the sum of the letters of FACE is:",
+   "options": [
+    "15",
+    "14",
+    "16",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "6 + 1 + 3 + 5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The letters of MONKEY are arranged in alphabetical order. Which letter is third from the left?",
+   "options": [
+    "M",
+    "K",
+    "N",
+    "O"
+   ],
+   "correct_index": 0,
+   "explanation": "E, K, M, N, O, Y.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Find the next term in the trend: 6, 7, 9, 13, 21, ?",
+   "options": [
+    "37",
+    "29",
+    "36",
+    "42"
+   ],
+   "correct_index": 0,
+   "explanation": "The gaps double: 1, 2, 4, 8, 16.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A town's visitors were 200, 240, 288 in three years. If the trend (same percentage rise) goes on, the fourth year will have about:",
+   "options": [
+    "346",
+    "336",
+    "330",
+    "360"
+   ],
+   "correct_index": 0,
+   "explanation": "288 × 1.2 = 345.6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which letter can be placed at the end of each to make new words: CAR, BEAR, SEE?",
+   "options": [
+    "D",
+    "T",
+    "N",
+    "K"
+   ],
+   "correct_index": 0,
+   "explanation": "CARD, BEARD and SEED.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The first letter of each word is moved to the end and 'AY' is added: TRAIN becomes RAINTAY. What does LIGHT become?",
+   "options": [
+    "IGHTLAY",
+    "LIGHTAY",
+    "IGHTAYL",
+    "GHTLIAY"
+   ],
+   "correct_index": 0,
+   "explanation": "Move L to the end and add AY.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which word completes both: SUN(____) and (____)ING?",
+   "options": [
+    "BURN",
+    "DAY",
+    "SET",
+    "RISE"
+   ],
+   "correct_index": 0,
+   "explanation": "SUNBURN and BURNING. SUNSET fits, but SETING is not a word.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the word DEPOSIT, the letters are written in reverse order. Which letter will be fourth from the left?",
+   "options": [
+    "O",
+    "S",
+    "P",
+    "I"
+   ],
+   "correct_index": 0,
+   "explanation": "TISOPED: the middle letter of a 7-letter word stays in place.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which word comes last in a dictionary: Reflect, Reform, Refer, Refuse?",
+   "options": [
+    "Refuse",
+    "Reform",
+    "Reflect",
+    "Refer"
+   ],
+   "correct_index": 0,
+   "explanation": "Refer, Reflect, Reform, Refuse.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Arrange in dictionary order: Manage, Mandate, Mango, Manner. Which word comes third?",
+   "options": [
+    "Mango",
+    "Manner",
+    "Mandate",
+    "Manage"
+   ],
+   "correct_index": 0,
+   "explanation": "Manage, Mandate, Mango, Manner.",
+   "difficulty": "hard"
+  }
+ ]
+}

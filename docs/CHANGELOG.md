@@ -11,6 +11,14 @@
 - Lessons can have pages (`# Title` starts a page); `content/PROMPT.md` now asks for full teaching, not summaries.
 - Removed the "coming soon" daily test.
 
+## Content, 2026-12-27 (evening)
+
+- Previous papers: 60 official OCS papers (2015 to 2025) as direct PDFs; every link was tested and returned a PDF. OSSSC: 7 booklets listed, but the board's own download links are broken. OSSC, OUSSSC, SSC, RRB and IBPS: no official paper archive found.
+- Updates: short summaries in English and Odia, plus the notice PDF, for SSC CGL, SSC CHSL, OSSC, OSSSC and Police SI. OSSSC and Police SI notices are scans: their summaries use the notice titles, not the full text.
+- 66 waiting question sets for the job exams published (SSC CGL 28, IBPS PO 20, CHSL 12, RRB NTPC 6). 322 sets for parked exams stay in `content/inbox/`.
+- RRB NTPC: near-repeat questions in 6 sets replaced.
+- First full lesson: Percentage, 10 pages, English and Odia, in Police SI, OSSC CGL, SSC CHSL and RRB NTPC. All other lessons are still 300 to 400 word summaries.
+
 ## 0.12.34 — 2026-12-27 — 399 of the waiting third sets published
 - **Published:** 399 sets (200 Odia, 199 English): CUET 52, CHSE 51, CBSE 12 50, CHSL 38, SSC CGL 38, JEE 34, CBSE Class 10 34, RRB NTPC 28, IBPS PO 26, NEET 26, OJEE 22. Each of these topics now has 3 sets in that language.
 - **Still waiting in `content/inbox/` on the owner's PC:** 388 sets: OJEE 70, CBSE Class 10 56, CHSE 50, CUET 48, JEE 46, NEET 44, SSC CGL 28, IBPS PO 20, CHSL 12, CBSE 12 8, RRB NTPC 6. They are kept for the next day so the free daily limit is not used up for students.

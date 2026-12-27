@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "general-economy-and-banking-awareness",
+ "topicId": "banking-system-and-rbi",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Reverse repo rate is the rate at which:",
+   "options": [
+    "the RBI borrows from banks",
+    "banks lend to farmers",
+    "the RBI lends to the government",
+    "banks pay depositors"
+   ],
+   "correct_index": 0,
+   "explanation": "Banks park surplus funds with the RBI against government securities.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The headquarters of the Reserve Bank of India is in:",
+   "options": [
+    "Mumbai",
+    "New Delhi",
+    "Kolkata",
+    "Chennai"
+   ],
+   "correct_index": 0,
+   "explanation": "The central office moved from Calcutta to Bombay in 1937.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Section 22 of the RBI Act gives the RBI the sole right to:",
+   "options": [
+    "issue bank notes",
+    "collect income tax",
+    "run the stock exchange",
+    "print postage stamps"
+   ],
+   "correct_index": 0,
+   "explanation": "One-rupee notes and coins are issued by the Government of India.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Selling government securities in the open market by the RBI is meant to:",
+   "options": [
+    "absorb liquidity from banks",
+    "add liquidity to banks",
+    "lower tax rates",
+    "close weak banks"
+   ],
+   "correct_index": 0,
+   "explanation": "Banks pay for the securities, so money leaves the system.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The first Regional Rural Bank of India, Prathama Bank, was set up in 1975 at:",
+   "options": [
+    "Moradabad",
+    "Cuttack",
+    "Jaipur",
+    "Gorakhpur"
+   ],
+   "correct_index": 0,
+   "explanation": "It was sponsored by Syndicate Bank.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The rate for borrowing under the Marginal Standing Facility is normally:",
+   "options": [
+    "higher than the repo rate",
+    "lower than the reverse repo rate",
+    "zero",
+    "equal to the savings rate"
+   ],
+   "correct_index": 0,
+   "explanation": "It is an emergency overnight window for scheduled banks.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A cooperative bank works mainly on the principle of:",
+   "options": [
+    "mutual help among members",
+    "maximum profit for foreigners",
+    "one share, one vote",
+    "secret ownership"
+   ],
+   "correct_index": 0,
+   "explanation": "Voting is by member (one member, one vote), not by shares held.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which was the first bank set up in India, in 1770?",
+   "options": [
+    "Bank of Hindustan",
+    "State Bank of India",
+    "Punjab National Bank",
+    "Allahabad Bank"
+   ],
+   "correct_index": 0,
+   "explanation": "It was started in Calcutta and later closed.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The RBI's 'bank rate' is best described as the rate:",
+   "options": [
+    "at which it rediscounts bills or lends long-term",
+    "paid on savings accounts",
+    "charged by moneylenders",
+    "of inflation"
+   ],
+   "correct_index": 0,
+   "explanation": "Unlike repo, no collateral needs to be repurchased.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Raising the repo rate is generally used by the RBI to:",
+   "options": [
+    "control inflation",
+    "encourage more borrowing",
+    "increase money supply",
+    "reduce the value of notes"
+   ],
+   "correct_index": 0,
+   "explanation": "Dearer loans lower spending.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A bank has NDTL of ₹8,000 crore. If the CRR is cut from 4.5% to 4%, the funds released are:",
+   "options": [
+    "₹40 crore",
+    "₹320 crore",
+    "₹360 crore",
+    "₹400 crore"
+   ],
+   "correct_index": 0,
+   "explanation": "0.5% of 8,000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The Export-Import Bank of India mainly helps:",
+   "options": [
+    "foreign trade",
+    "school education",
+    "village roads",
+    "postal savings"
+   ],
+   "correct_index": 0,
+   "explanation": "It was set up in 1982 to finance exporters and importers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which institution mainly refinances housing loans in India?",
+   "options": [
+    "National Housing Bank",
+    "SIDBI",
+    "EXIM Bank",
+    "LIC"
+   ],
+   "correct_index": 0,
+   "explanation": "It was set up in 1988.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "When the RBI acts as 'banker's bank' it:",
+   "options": [
+    "keeps banks' reserves and lends to them",
+    "opens savings accounts for the public",
+    "sells insurance",
+    "collects rent"
+   ],
+   "correct_index": 0,
+   "explanation": "It also settles payments between banks.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If banks decide to keep extra cash above the CRR, the deposits created from a given amount of cash will:",
+   "options": [
+    "fall",
+    "rise",
+    "not change",
+    "become zero at once"
+   ],
+   "correct_index": 0,
+   "explanation": "Less money is lent out at each round.",
+   "difficulty": "hard"
+  }
+ ]
+}

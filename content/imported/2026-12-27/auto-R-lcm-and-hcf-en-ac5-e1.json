@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "subjectId": "mathematics",
+ "topicId": "lcm-and-hcf",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The HCF of 1.2, 0.72 and 0.24 is:",
+   "options": [
+    "0.24",
+    "0.12",
+    "1.2",
+    "0.024"
+   ],
+   "correct_index": 0,
+   "explanation": "HCF(120, 72, 24) = 24, then divide by 100.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The least number which leaves remainders 2, 3 and 4 when divided by 3, 4 and 5 is:",
+   "options": [
+    "59",
+    "61",
+    "119",
+    "47"
+   ],
+   "correct_index": 0,
+   "explanation": "Each remainder is 1 less than the divisor, so LCM − 1 = 60 − 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The HCF of 108, 288 and 360 is:",
+   "options": [
+    "36",
+    "18",
+    "12",
+    "72"
+   ],
+   "correct_index": 0,
+   "explanation": "108 = 36 × 3, 288 = 36 × 8 and 360 = 36 × 10.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Two numbers have LCM 2310 and HCF 30. If one is 210, the other is:",
+   "options": [
+    "330",
+    "300",
+    "270",
+    "390"
+   ],
+   "correct_index": 0,
+   "explanation": "2310 × 30/210.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The product of two numbers is 2028 and their HCF is 13. The number of such pairs is:",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "ab = 12 with a, b co-prime: (1, 12) and (3, 4).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The greatest 5-digit number exactly divisible by 12, 18 and 21 is:",
+   "options": [
+    "99792",
+    "99999",
+    "99750",
+    "99540"
+   ],
+   "correct_index": 0,
+   "explanation": "The LCM is 252; 252 × 396 = 99792.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Four lights blink every 4, 7, 12 and 84 seconds. They blink together at 5:00:00 p.m. They next blink together after:",
+   "options": [
+    "84 seconds",
+    "168 seconds",
+    "336 seconds",
+    "42 seconds"
+   ],
+   "correct_index": 0,
+   "explanation": "LCM(4, 7, 12, 84) = 84.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The HCF of two consecutive even numbers is:",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "their product"
+   ],
+   "correct_index": 0,
+   "explanation": "2n and 2n + 2 = 2(n + 1); n and n + 1 are co-prime.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The sum of two numbers is 45 and their difference is 1/9 of their sum. Their LCM is:",
+   "options": [
+    "100",
+    "200",
+    "250",
+    "150"
+   ],
+   "correct_index": 0,
+   "explanation": "The difference is 5, so the numbers are 25 and 20.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The least perfect square divisible by 10, 12 and 15 is:",
+   "options": [
+    "900",
+    "3600",
+    "225",
+    "400"
+   ],
+   "correct_index": 0,
+   "explanation": "The LCM is 60 = 2² × 3 × 5; multiply by 15.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Three numbers are in the ratio 2 : 3 : 4 and their LCM is 240. Their HCF is:",
+   "options": [
+    "20",
+    "40",
+    "12",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "12x = 240.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A milkman has 75 L, 45 L and 60 L of milk of three kinds. Filling equal cans without mixing and without leftover, the least number of cans is:",
+   "options": [
+    "12",
+    "15",
+    "9",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "HCF 15; 5 + 3 + 4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The least number which when divided by 5, 6, 7 and 8 leaves remainder 3, but is divisible by 9, is:",
+   "options": [
+    "1683",
+    "843",
+    "2523",
+    "3363"
+   ],
+   "correct_index": 0,
+   "explanation": "840k + 3: 843 is not divisible by 9, 1683 is.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The greatest number that divides 1657 and 2037 leaving remainders 6 and 5 is:",
+   "options": [
+    "127",
+    "123",
+    "235",
+    "305"
+   ],
+   "correct_index": 0,
+   "explanation": "HCF(1651, 2032) = 127.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two numbers are in the ratio 4 : 5 and their HCF is 16. The sum of the numbers is:",
+   "options": [
+    "144",
+    "320",
+    "80",
+    "64"
+   ],
+   "correct_index": 0,
+   "explanation": "64 + 80 = 144.",
+   "difficulty": "medium"
+  }
+ ]
+}

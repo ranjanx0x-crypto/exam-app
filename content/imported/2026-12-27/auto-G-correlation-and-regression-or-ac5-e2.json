@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "statistics-paper-ii-jso-si-posts",
+ "topicId": "correlation-and-regression",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "bᵧₓ = 1.6 ଓ bₓᵧ = 0.4। r ର ମୂଲ୍ୟ:",
+   "options": [
+    "0.8",
+    "0.64",
+    "1",
+    "−0.8"
+   ],
+   "correct_index": 0,
+   "explanation": "√0.64, ସାଧାରଣ ଚିହ୍ନ +।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x̄ = 20, ȳ = 50 ଓ bᵧₓ = 1.5। X = 26 ପାଇଁ Y ର ଆକଳନ:",
+   "options": [
+    "59",
+    "56",
+    "89",
+    "41"
+   ],
+   "correct_index": 0,
+   "explanation": "50 + 1.5 × 6.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଦୁଇ ଚଳରାଶି ଏକା ଦିଗରେ ବଦଳେ। ସେମାନଙ୍କ ସହସମ୍ବନ୍ଧ:",
+   "options": [
+    "ଧନାତ୍ମକ",
+    "ଋଣାତ୍ମକ",
+    "ଶୂନ",
+    "ସର୍ବଦା 1"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉଭୟ ଏକାଠି ବଢ଼ନ୍ତି ବା କମନ୍ତି।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "X ଓ Y = 5 − 2X ମଧ୍ୟରେ ସହସମ୍ବନ୍ଧ:",
+   "options": [
+    "−1",
+    "1",
+    "−2",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "X ବଢ଼ିଲେ Y ଠିକ୍ ସରଳରେଖାରେ କମେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପ୍ରତିଗମନ ରେଖା y = 0.8x + 4 (X ଉପରେ Y) ଓ x = 0.45y + 6 (Y ଉପରେ X)। r²:",
+   "options": [
+    "0.36",
+    "0.6",
+    "1.25",
+    "0.64"
+   ],
+   "correct_index": 0,
+   "explanation": "0.8 × 0.45.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦୁଇ ବିଚାରକ 5 ଗାୟକଙ୍କୁ ସମ୍ପୂର୍ଣ୍ଣ ଓଲଟା କ୍ରମରେ ରଖନ୍ତି। କ୍ରମ ସହସମ୍ବନ୍ଧ:",
+   "options": [
+    "−1",
+    "0",
+    "1",
+    "−0.5"
+   ],
+   "correct_index": 0,
+   "explanation": "Σd² = 40; 1 − 240/120.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "n = 5, Σx = 15, Σy = 25, Σxy = 85 ଓ Σx² = 55। bᵧₓ:",
+   "options": [
+    "1",
+    "2",
+    "0.5",
+    "1.5"
+   ],
+   "correct_index": 0,
+   "explanation": "(5 × 85 − 15 × 25)/(5 × 55 − 225) = 50/50.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "X ଓ Y ମଧ୍ୟରେ r = 0 ର ଅର୍ଥ:",
+   "options": [
+    "କୌଣସି ରୈଖିକ ସମ୍ବନ୍ଧ ନାହିଁ",
+    "କୌଣସି ପ୍ରକାର ସମ୍ବନ୍ଧ ନାହିଁ",
+    "ପୂର୍ଣ୍ଣ ସମ୍ବନ୍ଧ",
+    "ତଥ୍ୟରେ ତ୍ରୁଟି"
+   ],
+   "correct_index": 0,
+   "explanation": "ବକ୍ର ସମ୍ବନ୍ଧ, ଯେପରି 0 ଚାରିପାଖରେ ସମାନ ମୂଲ୍ୟ ପାଇଁ y = x², ତଥାପି ଥାଇପାରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ନିର୍ଣ୍ଣୟନ ଗୁଣାଙ୍କ 0.64। Y ର ଯେଉଁ ପରିବର୍ତ୍ତନ X ଦ୍ୱାରା ବୁଝାଯାଏ ନାହିଁ, ତାହା:",
+   "options": [
+    "36%",
+    "64%",
+    "20%",
+    "80%"
+   ],
+   "correct_index": 0,
+   "explanation": "1 − 0.64.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "X ଓ Y ର ସହପ୍ରସରଣ −18 ଏବଂ ପ୍ରସରଣ 9 ଓ 100। r:",
+   "options": [
+    "−0.6",
+    "0.6",
+    "−0.02",
+    "−0.18"
+   ],
+   "correct_index": 0,
+   "explanation": "−18/(3 × 10).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଲଘୁତମ ବର୍ଗ ରେଖା Y = a + bX ରେ b ହେଉଛି:",
+   "options": [
+    "X ର ଏକ ଏକକ ପରିବର୍ତ୍ତନରେ Y ର ହାରାହାରି ପରିବର୍ତ୍ତନ",
+    "X = 0 ବେଳେ Y ର ମୂଲ୍ୟ",
+    "X ଓ Y ର ସହସମ୍ବନ୍ଧ",
+    "Y ର ମାଧ୍ୟ"
+   ],
+   "correct_index": 0,
+   "explanation": "b ହେଉଛି ଢାଲ; a, X = 0 ବେଳର ମୂଲ୍ୟ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦୁଇଟି (ଧନାତ୍ମକ) ପ୍ରତିଗମନ ଗୁଣାଙ୍କର ସମାନ୍ତର ମାଧ୍ୟ ସର୍ବଦା:",
+   "options": [
+    "r ଠାରୁ ବଡ଼ ବା ସମାନ",
+    "r ଠାରୁ ଛୋଟ",
+    "r² ସହ ସମାନ",
+    "1 ସହ ସମାନ"
+   ],
+   "correct_index": 0,
+   "explanation": "ସମାନ୍ତର ମାଧ୍ୟ ≥ ଗୁଣୋତ୍ତର ମାଧ୍ୟ, ଏବଂ ଗୁଣୋତ୍ତର ମାଧ୍ୟ r।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Spearman ପଦ୍ଧତି କେଉଁ ତଥ୍ୟ ପାଇଁ ସବୁଠାରୁ ଉପଯୋଗୀ?",
+   "options": [
+    "କ୍ରମରେ ରଖାଯାଇପାରୁଥିବା ଗୁଣ",
+    "ଅନେକ ଶ୍ରେଣୀରେ ବିଭକ୍ତ",
+    "ସମୟ ସହ ଗୋଟିଏ ମୂଲ୍ୟ",
+    "କେବଳ ହଁ ବା ନା ଉତ୍ତର"
+   ],
+   "correct_index": 0,
+   "explanation": "ସୌନ୍ଦର୍ଯ୍ୟ ବା ସଚ୍ଚୋଟତା ମାପି ହୁଏ ନାହିଁ, କିନ୍ତୁ କ୍ରମରେ ରଖିହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "bᵧₓ = 0.9, σₓ = 4 ଓ σᵧ = 6। ସହସମ୍ବନ୍ଧ ଗୁଣାଙ୍କ:",
+   "options": [
+    "0.6",
+    "1.35",
+    "0.9",
+    "0.67"
+   ],
+   "correct_index": 0,
+   "explanation": "r = bᵧₓ σₓ/σᵧ.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "9 ଯୋଡ଼ି କ୍ରମ ପାଇଁ Spearman ଗୁଣାଙ୍କ 0.75। Σd² ର ମୂଲ୍ୟ:",
+   "options": [
+    "30",
+    "180",
+    "20",
+    "90"
+   ],
+   "correct_index": 0,
+   "explanation": "6Σd²/720 = 0.25.",
+   "difficulty": "hard"
+  }
+ ]
+}

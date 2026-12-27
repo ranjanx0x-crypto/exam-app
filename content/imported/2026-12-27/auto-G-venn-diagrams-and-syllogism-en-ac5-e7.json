@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "venn-diagrams-and-syllogism",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which diagram best shows the relation among Fruits, Mangoes and Tables?",
+   "options": [
+    "One circle inside another, and a third circle separate",
+    "Three circles one inside another",
+    "Three overlapping circles",
+    "Three separate circles"
+   ],
+   "correct_index": 0,
+   "explanation": "All mangoes are fruits; tables are neither.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which three are best shown by three circles one inside another?",
+   "options": [
+    "Living things, Birds, Parrots",
+    "Cows, Goats, Animals",
+    "Boys, Students, Players",
+    "Pens, Books, Trees"
+   ],
+   "correct_index": 0,
+   "explanation": "Every parrot is a bird and every bird is a living thing.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: All rivers are lakes. No lake is a sea. Conclusions: I. No river is a sea. II. Some lakes are rivers.",
+   "options": [
+    "Both I and II follow",
+    "Only I follows",
+    "Only II follows",
+    "Neither follows"
+   ],
+   "correct_index": 0,
+   "explanation": "Rivers lie inside lakes, and lakes are apart from seas.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: Some cups are plates. All plates are spoons. Conclusions: I. Some cups are spoons. II. All spoons are plates.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The cups that are plates are spoons too; the second statement cannot be turned round.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Statements: No shirt is a tie. Some ties are belts. Conclusions: I. Some belts are not shirts. II. No belt is a shirt.",
+   "options": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The belts that are ties cannot be shirts; other belts may be.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: All hens are birds. All crows are birds. Conclusions: I. Some hens are crows. II. No hen is a crow.",
+   "options": [
+    "Either I or II follows",
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow"
+   ],
+   "correct_index": 0,
+   "explanation": "From the statements alone neither is certain, but one of the two must be true.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statements: Some nurses are dancers. Some dancers are poets. Conclusions: I. Some nurses are poets. II. All dancers are nurses.",
+   "options": [
+    "Neither follows",
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow"
+   ],
+   "correct_index": 0,
+   "explanation": "Two 'some' statements give no certain link.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a class of 50, 30 play chess, 25 play carrom and 5 play neither. How many play both?",
+   "options": [
+    "10",
+    "5",
+    "15",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "30 + 25 − 45.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Of 120 people, 70 know Hindi, 60 know Odia and 40 know English. 30 know Hindi and Odia, 20 know Odia and English, 15 know Hindi and English, and 10 know all three. How many know none?",
+   "options": [
+    "5",
+    "10",
+    "15",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "70 + 60 + 40 − 30 − 20 − 15 + 10 = 115.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "All the students in the first row wear glasses. Rahul does not wear glasses. It follows that:",
+   "options": [
+    "Rahul is not in the first row",
+    "Rahul is in the last row",
+    "Rahul has poor marks",
+    "No one else wears glasses"
+   ],
+   "correct_index": 0,
+   "explanation": "If he were in the first row he would wear glasses.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a group, 40 people like tea only, 25 like coffee only and 15 like both. What per cent of the group likes coffee?",
+   "options": [
+    "50%",
+    "31.25%",
+    "25%",
+    "40%"
+   ],
+   "correct_index": 0,
+   "explanation": "(25 + 15)/80.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which diagram suits Fathers, Uncles and Women?",
+   "options": [
+    "Two overlapping circles and a separate third",
+    "Three separate circles",
+    "Three circles one inside another",
+    "One large circle holding two separate ones"
+   ],
+   "correct_index": 0,
+   "explanation": "A father can also be an uncle; neither is a woman.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'All that is written in this book is true.' Which finding would prove this statement false?",
+   "options": [
+    "One false sentence in the book",
+    "A true sentence in another book",
+    "A false sentence in another book",
+    "One true sentence in the book"
+   ],
+   "correct_index": 0,
+   "explanation": "A single exception is enough against 'all'.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Every bank in the town is closed on Sunday. Today the town's banks are open. It follows that:",
+   "options": [
+    "Today is not Sunday",
+    "Today is Monday",
+    "Tomorrow is Sunday",
+    "Shops are closed"
+   ],
+   "correct_index": 0,
+   "explanation": "On a Sunday they would be closed; which other day it is we cannot say.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a survey of 80 homes, 50 have a radio, 45 have a TV and every home has at least one. How many have only a TV?",
+   "options": [
+    "30",
+    "15",
+    "35",
+    "45"
+   ],
+   "correct_index": 0,
+   "explanation": "80 − 50.",
+   "difficulty": "hard"
+  }
+ ]
+}

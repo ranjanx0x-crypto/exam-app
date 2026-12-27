@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "data-analysis-and-interpretation",
+ "topicId": "quantitative-data-sufficiency",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "Decide which statements are enough to answer the question.\n\nQuestion: What is the area of a triangle? I. Its base is 10 cm. II. Its height on that base is 6 cm.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough, II alone is not",
+    "Either I or II alone is enough",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "Area = ½ × 10 × 6 = 30 cm².",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Decide which statements are enough to answer the question.\n\nQuestion: Is the positive integer n odd? I. n² + 1 is even. II. n + 4 is odd.",
+   "options": [
+    "Either I or II alone is enough",
+    "Both together are needed",
+    "I alone is enough, II alone is not",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "Each statement by itself shows that n is odd.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Decide which statements are enough to answer the question.\n\nQuestion: How much does one kg of rice cost? I. 5 kg of rice and 2 kg of dal cost ₹460. II. Dal costs ₹130 a kg.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough, II alone is not",
+    "II alone is enough, I alone is not",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "(460 − 260)/5 = ₹40.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Decide which statements are enough to answer the question.\n\nQuestion: What is the value of x − y? I. x + y = 12. II. x² − y² = 48.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough, II alone is not",
+    "II alone is enough, I alone is not",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "x − y = 48/12 = 4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Decide which statements are enough to answer the question.\n\nQuestion: What is the perimeter of a square field? I. Its area is 400 m². II. It has a gate 3 m wide.",
+   "options": [
+    "I alone is enough, II alone is not",
+    "II alone is enough, I alone is not",
+    "Both together are needed",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "Side 20 m, so the perimeter is 80 m.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Decide which statements are enough to answer the question.\n\nQuestion: What is the two-digit number? I. Its digits add up to 9. II. The number is a perfect square.",
+   "options": [
+    "Even both are not enough",
+    "Both together are needed",
+    "I alone is enough, II alone is not",
+    "II alone is enough, I alone is not"
+   ],
+   "correct_index": 0,
+   "explanation": "Both 36 and 81 fit the two statements.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Decide which statements are enough to answer the question.\n\nQuestion: In which year was Meera born? I. She was 6 years old on her birthday in 2010. II. Her brother is 3 years younger.",
+   "options": [
+    "I alone is enough, II alone is not",
+    "II alone is enough, I alone is not",
+    "Both together are needed",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "2010 − 6 = 2004.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Decide which statements are enough to answer the question.\n\nQuestion: What is the average speed of a car? I. It covered 150 km. II. It started at 8 a.m. and reached at 11 a.m. without stopping.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough, II alone is not",
+    "II alone is enough, I alone is not",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "150/3 = 50 km/h.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Decide which statements are enough to answer the question.\n\nQuestion: Is a greater than b? (a and b are not zero.) I. a/b = 2. II. a is positive.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough, II alone is not",
+    "II alone is enough, I alone is not",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "With I alone a and b may both be negative, as −4 and −2; II rules that out.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Decide which statements are enough to answer the question.\n\nQuestion: What was the discount per cent? I. The marked price was ₹800. II. The selling price was ₹680.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough, II alone is not",
+    "II alone is enough, I alone is not",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "120/800 = 15%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Decide which statements are enough to answer the question.\n\nQuestion: What is the sum of two numbers? I. Their average is 14. II. One is 6 more than the other.",
+   "options": [
+    "I alone is enough, II alone is not",
+    "II alone is enough, I alone is not",
+    "Both together are needed",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 14 = 28.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Decide which statements are enough to answer the question.\n\nQuestion: What is the length of a train? I. It passes a pole in 12 s. II. Its speed is 54 km/h.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough, II alone is not",
+    "II alone is enough, I alone is not",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "15 m/s × 12 s = 180 m.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Decide which statements are enough to answer the question.\n\nQuestion: How many children are in the group? I. If each gets 5 sweets, 3 are left over. II. If each gets 6 sweets, 4 more are needed.",
+   "options": [
+    "Both together are needed",
+    "I alone is enough, II alone is not",
+    "II alone is enough, I alone is not",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "5n + 3 = 6n − 4 gives n = 7.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Decide which statements are enough to answer the question.\n\nQuestion: What is Sita's rank from the top? I. There are 45 students. II. She is ranked above Gita, who is 20th from the bottom.",
+   "options": [
+    "Even both are not enough",
+    "Both together are needed",
+    "I alone is enough, II alone is not",
+    "II alone is enough, I alone is not"
+   ],
+   "correct_index": 0,
+   "explanation": "Gita is 26th from the top; Sita may be anywhere above her.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Decide which statements are enough to answer the question.\n\nQuestion: What is the radius of a sphere? I. Its surface area is 616 cm². II. Its volume is 1437⅓ cm³. (π = 22/7)",
+   "options": [
+    "Either I or II alone is enough",
+    "Both together are needed",
+    "I alone is enough, II alone is not",
+    "Even both are not enough"
+   ],
+   "correct_index": 0,
+   "explanation": "Each gives r = 7 cm.",
+   "difficulty": "medium"
+  }
+ ]
+}

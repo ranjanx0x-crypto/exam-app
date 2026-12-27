@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "statistics-paper-ii-jso-si-posts",
+ "topicId": "moments-skewness-and-kurtosis",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "ମାଧ୍ୟ = 45, ମଧ୍ୟମା = 48 ଓ ବହୁଲକ = 54। ବଣ୍ଟନଟି:",
+   "options": [
+    "ଋଣାତ୍ମକ ବିଷମ",
+    "ଧନାତ୍ମକ ବିଷମ",
+    "ସମମିତ",
+    "ଆୟତାକାର"
+   ],
+   "correct_index": 0,
+   "explanation": "ମାଧ୍ୟ < ମଧ୍ୟମା < ବହୁଲକ ଅର୍ଥ ଲମ୍ବା ଲାଞ୍ଜ ବାମ ପଟେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Karl Pearson ଙ୍କ ବିଷମତା ଗୁଣାଙ୍କ 0.5, ମାଧ୍ୟ 30 ଓ ମାନକ ବିଚ୍ୟୁତି 6। ବହୁଲକ:",
+   "options": [
+    "27",
+    "33",
+    "24",
+    "28"
+   ],
+   "correct_index": 0,
+   "explanation": "30 − 0.5 × 6.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0 ଚାରିପାଖରେ କଞ୍ଚା ଆଘୂର୍ଣ୍ଣ μ′₁ = 2, μ′₂ = 8 ଓ μ′₃ = 40। ତୃତୀୟ କେନ୍ଦ୍ରୀୟ ଆଘୂର୍ଣ୍ଣ:",
+   "options": [
+    "8",
+    "24",
+    "40",
+    "−8"
+   ],
+   "correct_index": 0,
+   "explanation": "μ₃ = 40 − 3 × 8 × 2 + 2 × 2³.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯେକୌଣସି ବଣ୍ଟନର ଶୂନ୍ୟତମ କେନ୍ଦ୍ରୀୟ ଆଘୂର୍ଣ୍ଣ:",
+   "options": [
+    "1",
+    "0",
+    "ପ୍ରସରଣ",
+    "ମାଧ୍ୟ"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତ୍ୟେକ ବିଚ୍ୟୁତିର 0 ଘାତ 1, ଏବଂ ହାରାହାରି 1।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ସାଧାରଣ (normal) ବକ୍ରଠାରୁ ଅଧିକ ଶିଖରଯୁକ୍ତ ଓ ଭାରୀ ଲାଞ୍ଜ ଥିବା ବକ୍ରର:",
+   "options": [
+    "γ₂ > 0",
+    "γ₂ < 0",
+    "γ₂ = 0",
+    "β₂ < 0"
+   ],
+   "correct_index": 0,
+   "explanation": "β₂ > 3, ତେଣୁ γ₂ = β₂ − 3 ଧନାତ୍ମକ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ବଣ୍ଟନର ପ୍ରଥମ ଚାରି କେନ୍ଦ୍ରୀୟ ଆଘୂର୍ଣ୍ଣ 0, 2.5, 0.7 ଓ 18.75। ବଣ୍ଟନଟି:",
+   "options": [
+    "ମେସୋକର୍ଟିକ",
+    "ଲେପ୍ଟୋକର୍ଟିକ",
+    "ପ୍ଲାଟିକର୍ଟିକ",
+    "ସମମିତ"
+   ],
+   "correct_index": 0,
+   "explanation": "β₂ = 18.75/6.25 = 3; μ₃ ଶୂନ ନୁହେଁ, ତେଣୁ ସମମିତ ନୁହେଁ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bowley ଙ୍କ ବିଷମତା ମାପ କାହା ଉପରେ ଆଧାରିତ?",
+   "options": [
+    "ଚତୁର୍ଥକ",
+    "ଆଘୂର୍ଣ୍ଣ",
+    "ମାଧ୍ୟ ଓ ବହୁଲକ",
+    "ପରିସର"
+   ],
+   "correct_index": 0,
+   "explanation": "It is (Q₃ + Q₁ − 2M)/(Q₃ − Q₁).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Q₁ ଓ Q₃ ର ଯୋଗଫଳ 100, ବିୟୋଗଫଳ 40 ଓ ମଧ୍ୟମା 45 ହେଲେ Bowley ଗୁଣାଙ୍କ:",
+   "options": [
+    "0.25",
+    "0.5",
+    "−0.25",
+    "0.125"
+   ],
+   "correct_index": 0,
+   "explanation": "(100 − 90)/40.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସମମିତ ବଣ୍ଟନ ପାଇଁ ସମସ୍ତ ଅଯୁଗ୍ମ କ୍ରମର କେନ୍ଦ୍ରୀୟ ଆଘୂର୍ଣ୍ଣ:",
+   "options": [
+    "ଶୂନ",
+    "ଏକ",
+    "ପ୍ରସରଣ ସହ ସମାନ",
+    "ଋଣାତ୍ମକ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଧନାତ୍ମକ ଓ ଋଣାତ୍ମକ ବିଚ୍ୟୁତି ଯୋଡ଼ିରେ କଟିଯାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "−2, −1, 0, 1, 2 ର ଚତୁର୍ଥ କେନ୍ଦ୍ରୀୟ ଆଘୂର୍ଣ୍ଣ:",
+   "options": [
+    "6.8",
+    "2",
+    "34",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "(16 + 1 + 0 + 1 + 16)/5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପ୍ରତ୍ୟେକ ପର୍ଯ୍ୟବେକ୍ଷଣରେ 7 ଯୋଗ କଲେ ଦ୍ୱିତୀୟ କେନ୍ଦ୍ରୀୟ ଆଘୂର୍ଣ୍ଣ କେତେ ବଦଳେ?",
+   "options": [
+    "0",
+    "7",
+    "49",
+    "14"
+   ],
+   "correct_index": 0,
+   "explanation": "କେନ୍ଦ୍ରୀୟ ଆଘୂର୍ଣ୍ଣ ମୂଳ ଉପରେ ନିର୍ଭର କରେ ନାହିଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "β₁ = 0.25 ଓ μ₂ = 4। μ₃ ର ପରିମାଣ:",
+   "options": [
+    "4",
+    "16",
+    "2",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "μ₃² = β₁μ₂³ = 0.25 × 64 = 16.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ବଣ୍ଟନର ବିଷମତା (skewness) ଦର୍ଶାଏ ଏହାର:",
+   "options": [
+    "ସମମିତିର ଅଭାବ",
+    "ହାରାହାରି ଆକାର",
+    "ମୋଟ ବାରମ୍ବାରତା",
+    "ଶ୍ରେଣୀ ସଂଖ୍ୟା"
+   ],
+   "correct_index": 0,
+   "explanation": "ସମମିତ ବଣ୍ଟନର ବିଷମତା ନାହିଁ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Pearson ବିଷମତା ଗୁଣାଙ୍କ −0.4, ପ୍ରସରଣ 25 ଓ ବହୁଲକ 62। ମାଧ୍ୟ:",
+   "options": [
+    "60",
+    "64",
+    "52",
+    "57"
+   ],
+   "correct_index": 0,
+   "explanation": "62 − 0.4 × 5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "μ₂ = 5 ଓ β₂ = 2.4 ଥିବା ବଣ୍ଟନର ଚତୁର୍ଥ କେନ୍ଦ୍ରୀୟ ଆଘୂର୍ଣ୍ଣ:",
+   "options": [
+    "60",
+    "12",
+    "10.4",
+    "25"
+   ],
+   "correct_index": 0,
+   "explanation": "β₂μ₂² = 2.4 × 25.",
+   "difficulty": "hard"
+  }
+ ]
+}

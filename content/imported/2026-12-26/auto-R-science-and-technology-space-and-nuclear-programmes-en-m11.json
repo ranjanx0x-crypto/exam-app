@@ -7,27 +7,27 @@
  "difficulty": "medium",
  "questions": [
   {
-   "text": "Chandrayaan-1, launched in 2008, helped to find evidence of what on the Moon?",
+   "text": "INS Vikrant, commissioned in September 2022, is India's first home-built:",
    "options": [
-    "water molecules",
-    "living cells",
-    "oil",
-    "coal"
+    "aircraft carrier",
+    "nuclear submarine",
+    "missile boat",
+    "survey ship"
    ],
    "correct_index": 0,
-   "explanation": "It carried 11 instruments, some from other countries.",
+   "explanation": "INS Vikrant was built at Cochin Shipyard and is the first aircraft carrier made in India.",
    "difficulty": "medium"
   },
   {
-   "text": "India's main rocket launch centre is at:",
+   "text": "The cryogenic upper stage of ISRO's GSLV rocket burns liquid hydrogen with:",
    "options": [
-    "Sriharikota",
-    "Chandipur",
-    "Pokhran",
-    "Hassan"
+    "liquid oxygen",
+    "liquid nitrogen",
+    "liquid helium",
+    "kerosene"
    ],
    "correct_index": 0,
-   "explanation": "It is the Satish Dhawan Space Centre.",
+   "explanation": "A cryogenic engine uses very cold liquid hydrogen as fuel and liquid oxygen as the oxidiser.",
    "difficulty": "medium"
   },
   {
@@ -43,27 +43,27 @@
    "difficulty": "medium"
   },
   {
-   "text": "BrahMos is a joint product of India and:",
+   "text": "Which body checks and regulates nuclear safety in India?",
    "options": [
-    "Russia",
-    "France",
-    "Israel",
-    "USA"
+    "AERB",
+    "ISRO",
+    "DRDO",
+    "CSIR"
    ],
    "correct_index": 0,
-   "explanation": "The name joins Brahmaputra and Moskva.",
+   "explanation": "The Atomic Energy Regulatory Board (AERB), set up in 1983, regulates nuclear and radiation safety.",
    "difficulty": "hard"
   },
   {
-   "text": "Tarapur in Maharashtra is known for India's first:",
+   "text": "The Kaiga nuclear power station is in:",
    "options": [
-    "nuclear power station",
-    "solar park",
-    "space centre",
-    "oil refinery"
+    "Karnataka",
+    "Gujarat",
+    "Rajasthan",
+    "Uttar Pradesh"
    ],
    "correct_index": 0,
-   "explanation": "It began working in 1969.",
+   "explanation": "Kaiga is in Karnataka. Kakrapar is in Gujarat, Rawatbhata in Rajasthan and Narora in Uttar Pradesh.",
    "difficulty": "medium"
   },
   {
@@ -91,39 +91,39 @@
    "difficulty": "medium"
   },
   {
-   "text": "The fuel used in the first stage of India's nuclear programme is:",
+   "text": "Astra, developed by DRDO, is a missile of which type?",
    "options": [
-    "natural uranium",
-    "thorium",
-    "plutonium only",
-    "hydrogen"
+    "air-to-air",
+    "anti-tank",
+    "surface-to-surface",
+    "submarine-launched"
    ],
    "correct_index": 0,
-   "explanation": "It is used in pressurised heavy water reactors.",
+   "explanation": "Astra is a beyond-visual-range air-to-air missile fired from fighter aircraft.",
    "difficulty": "hard"
   },
   {
-   "text": "The father of the Indian space programme is:",
+   "text": "ISRO was set up in the year:",
    "options": [
-    "Vikram Sarabhai",
-    "Satyendra Nath Bose",
-    "Meghnad Saha",
-    "Raja Ramanna"
+    "1969",
+    "1947",
+    "1958",
+    "1980"
    ],
    "correct_index": 0,
-   "explanation": "ISRO was formed in 1969.",
+   "explanation": "ISRO was formed on 15 August 1969. DRDO was formed in 1958.",
    "difficulty": "medium"
   },
   {
-   "text": "Bhabha Atomic Research Centre is at:",
+   "text": "INS Arihant of the Indian Navy is a:",
    "options": [
-    "Trombay",
-    "Kalpakkam",
-    "Kota",
-    "Narora"
+    "nuclear-powered submarine",
+    "training ship",
+    "hospital ship",
+    "coastal radar"
    ],
    "correct_index": 0,
-   "explanation": "It is in Mumbai.",
+   "explanation": "INS Arihant is India's first home-built nuclear-powered ballistic missile submarine.",
    "difficulty": "medium"
   },
   {
@@ -139,15 +139,15 @@
    "difficulty": "hard"
   },
   {
-   "text": "The Pokhran-II nuclear tests were carried out in:",
+   "text": "The small rover carried by Chandrayaan-3 was named:",
    "options": [
-    "1998",
-    "1974",
-    "1988",
-    "2004"
+    "Pragyan",
+    "Vikram",
+    "Vyommitra",
+    "Rohini"
    ],
    "correct_index": 0,
-   "explanation": "National Technology Day on 11 May marks them.",
+   "explanation": "The lander was Vikram and the rover that rolled out of it was Pragyan.",
    "difficulty": "medium"
   },
   {

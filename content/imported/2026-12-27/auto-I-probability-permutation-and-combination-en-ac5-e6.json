@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ibps-probationary-officer-po-examination",
+ "subjectId": "quantitative-aptitude",
+ "topicId": "probability-permutation-and-combination",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "In how many ways can the letters of the word MONDAY be arranged so that they begin with M and end with Y?",
+   "options": [
+    "24",
+    "120",
+    "720",
+    "48"
+   ],
+   "correct_index": 0,
+   "explanation": "The other 4 letters: 4!.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A coin is tossed twice. The probability of getting no head is:",
+   "options": [
+    "1/4",
+    "1/2",
+    "3/4",
+    "1/8"
+   ],
+   "correct_index": 0,
+   "explanation": "Only TT out of 4 outcomes.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A bag has 6 red, 4 blue and 5 green balls. Three balls are drawn at random. The probability that all are of different colours is:",
+   "options": [
+    "24/91",
+    "12/91",
+    "1/3",
+    "34/455"
+   ],
+   "correct_index": 0,
+   "explanation": "6 × 4 × 5/C(15, 3) = 120/455.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two dice are thrown. The probability that the sum is a multiple of 5 is:",
+   "options": [
+    "7/36",
+    "1/9",
+    "1/6",
+    "5/36"
+   ],
+   "correct_index": 0,
+   "explanation": "Sum 5: 4 ways; sum 10: 3 ways.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A card is drawn from a pack of 52. The probability that it is a red face card is:",
+   "options": [
+    "3/26",
+    "3/13",
+    "1/26",
+    "1/13"
+   ],
+   "correct_index": 0,
+   "explanation": "6 red face cards: 6/52.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The probability that A speaks the truth is 3/4 and that B does is 4/5. The probability that they contradict each other is:",
+   "options": [
+    "7/20",
+    "3/5",
+    "1/20",
+    "13/20"
+   ],
+   "correct_index": 0,
+   "explanation": "(3/4)(1/5) + (1/4)(4/5).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In how many ways can 8 different beads be made into a necklace?",
+   "options": [
+    "2520",
+    "5040",
+    "40320",
+    "1260"
+   ],
+   "correct_index": 0,
+   "explanation": "(8 − 1)!/2, as a necklace can be turned over.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Out of 7 consonants and 4 vowels, how many words of 3 consonants and 2 vowels can be formed?",
+   "options": [
+    "25,200",
+    "210",
+    "2,520",
+    "50,400"
+   ],
+   "correct_index": 0,
+   "explanation": "C(7, 3) × C(4, 2) × 5! = 35 × 6 × 120.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "From a box with tickets numbered 1 to 20, one is drawn. The probability that it is a multiple of 3 or 5 is:",
+   "options": [
+    "9/20",
+    "1/2",
+    "2/5",
+    "11/20"
+   ],
+   "correct_index": 0,
+   "explanation": "6 + 4 − 1 = 9.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Seven people sit in a row. The number of ways in which two particular people always sit together is:",
+   "options": [
+    "1440",
+    "720",
+    "5040",
+    "2880"
+   ],
+   "correct_index": 0,
+   "explanation": "6! × 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a class of 12 boys and 8 girls, two students are chosen. The probability that both are girls is:",
+   "options": [
+    "14/95",
+    "4/25",
+    "2/5",
+    "33/95"
+   ],
+   "correct_index": 0,
+   "explanation": "(8/20)(7/19).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A box has 3 defective and 9 good pens. Three pens are drawn. The probability that at least one is defective is:",
+   "options": [
+    "34/55",
+    "21/55",
+    "1/4",
+    "27/64"
+   ],
+   "correct_index": 0,
+   "explanation": "1 − C(9, 3)/C(12, 3) = 1 − 84/220.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of straight lines that can be drawn through 10 points, no three of which are in a line, is:",
+   "options": [
+    "45",
+    "90",
+    "10",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "C(10, 2).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "From 6 doctors and 4 engineers, a team of 3 with at least 2 doctors is chosen. The number of ways is:",
+   "options": [
+    "80",
+    "60",
+    "120",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "C(6, 2) × 4 + C(6, 3) = 60 + 20.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two cards are drawn one after the other with replacement from a pack of 52. The probability that both are hearts is:",
+   "options": [
+    "1/16",
+    "1/17",
+    "1/4",
+    "1/8"
+   ],
+   "correct_index": 0,
+   "explanation": "(1/4) × (1/4).",
+   "difficulty": "medium"
+  }
+ ]
+}

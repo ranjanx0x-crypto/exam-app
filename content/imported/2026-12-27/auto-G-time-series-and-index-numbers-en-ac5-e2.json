@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "statistics-paper-ii-jso-si-posts",
+ "topicId": "time-series-and-index-numbers",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "Prices were ₹20 in the base year and ₹26 now. The price relative is:",
+   "options": [
+    "130",
+    "76.9",
+    "106",
+    "126"
+   ],
+   "correct_index": 0,
+   "explanation": "26/20 × 100.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For n = 5 years coded −2 to 2, Σxy = 24 and Σx² = 10. The trend slope is:",
+   "options": [
+    "2.4",
+    "4.8",
+    "24",
+    "0.42"
+   ],
+   "correct_index": 0,
+   "explanation": "b = Σxy/Σx².",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Sales in a quarter were 540 and the seasonal index of that quarter is 120. The deseasonalised sales are:",
+   "options": [
+    "450",
+    "648",
+    "420",
+    "660"
+   ],
+   "correct_index": 0,
+   "explanation": "540/1.20.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Σp₀q₀ = 500 and Σp₁q₀ = 650. The Laspeyres index shows a price rise of:",
+   "options": [
+    "30%",
+    "130%",
+    "23%",
+    "15%"
+   ],
+   "correct_index": 0,
+   "explanation": "650/500 × 100 = 130.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The CPI is 250 (base 100). A worker earning ₹25,000 has a real wage of:",
+   "options": [
+    "₹10,000",
+    "₹62,500",
+    "₹15,000",
+    "₹22,500"
+   ],
+   "correct_index": 0,
+   "explanation": "25,000/2.5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The 5-yearly moving average of 10, 14, 12, 18, 16, 20 has as its second value:",
+   "options": [
+    "16",
+    "14",
+    "15",
+    "18"
+   ],
+   "correct_index": 0,
+   "explanation": "(14 + 12 + 18 + 16 + 20)/5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which component is studied when a shop compares sales in festival months of each year?",
+   "options": [
+    "Seasonal",
+    "Secular trend",
+    "Cyclical",
+    "Irregular"
+   ],
+   "correct_index": 0,
+   "explanation": "The pattern repeats within every year.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An index rises from 100 to 125 and then falls 20%. Its final value is:",
+   "options": [
+    "100",
+    "105",
+    "125",
+    "95"
+   ],
+   "correct_index": 0,
+   "explanation": "125 × 0.8.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The base year for an index number should be:",
+   "options": [
+    "A normal year, not too distant",
+    "A year of war or famine",
+    "The oldest year on record",
+    "A year with the highest prices"
+   ],
+   "correct_index": 0,
+   "explanation": "Unusual years make later comparisons misleading.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Three price relatives are 100, 120 and 150 with weights 5, 3 and 2. The weighted index is:",
+   "options": [
+    "116",
+    "123.3",
+    "120",
+    "111"
+   ],
+   "correct_index": 0,
+   "explanation": "(500 + 360 + 300)/10.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The method of least squares for a trend makes which quantity the smallest?",
+   "options": [
+    "Σ(Y − Yₜ)²",
+    "Σ(Y − Yₜ)",
+    "ΣY²",
+    "ΣYₜ"
+   ],
+   "correct_index": 0,
+   "explanation": "The sum of squared gaps between actual and trend values is least; the plain sum is 0.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Under the multiplicative model T = 200, S = 1.1, C = 0.9 and I = 1. Y is:",
+   "options": [
+    "198",
+    "203",
+    "220",
+    "180"
+   ],
+   "correct_index": 0,
+   "explanation": "200 × 1.1 × 0.9.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "With a chain index, each year is compared with:",
+   "options": [
+    "The year just before it",
+    "A fixed base year",
+    "The last year of the series",
+    "The average of all years"
+   ],
+   "correct_index": 0,
+   "explanation": "These link relatives are then multiplied to form the chain.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a time series with yearly data only, which component cannot be studied?",
+   "options": [
+    "Seasonal variation",
+    "Secular trend",
+    "Cyclical variation",
+    "Irregular variation"
+   ],
+   "correct_index": 0,
+   "explanation": "Seasonal changes happen within a year, so monthly or quarterly data are needed.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fisher's index is 120 and Laspeyres' index is 125. Paasche's index is:",
+   "options": [
+    "115.2",
+    "115",
+    "122.5",
+    "130.2"
+   ],
+   "correct_index": 0,
+   "explanation": "120²/125.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,8 +1,9 @@
+import http from 'node:http';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 
-import { Gemini, groupJobs, lessonProblem, OutOfQuota, tidy, writeLesson } from '../src/lessons.js';
+import { Gemini, groupJobs, lessonProblem, OutOfQuota, tidy, writeLesson, patientFetch } from '../src/lessons.js';
 
 const sample = (l) => readFileSync(new URL(`../../content/lessons/percentage.${l}.md`, import.meta.url), 'utf8').replace(/\r/g, '').trim();
 const reply = (status, body) => ({ ok: status === 200, status, text: async () => (status === 200 ? `data: ${JSON.stringify(body)}\n\n` : JSON.stringify(body)) });
@@ -55,4 +56,19 @@ test('formatting the app cannot show is cleaned before publishing', () => {
   assert.equal(tidy('# P\n\nT = 1\nSI = `2`\n---\n1. **Q `x`**\n   work\n   more\n- a\n  - b'), '# P\n\nT = 1\n\nSI = 2\n1. **Q x**\n   work\n\n   more\n- a\n  - b');
   assert.equal(tidy(sample('en')), sample('en'));
   assert.equal(tidy(sample('or')), sample('or'));
+});
+
+test('the patient connection returns the status and whole text, and reports a lost connection', async () => {
+  const server = http.createServer((req, res) => {
+    if (req.url === '/drop') return req.socket.destroy();
+    res.writeHead(429);
+    res.write('data: ');
+    setTimeout(() => res.end('ଓଡ଼ିଆ'), 50);
+  });
+  await new Promise((r) => server.listen(0, '127.0.0.1', r));
+  const base = `http://127.0.0.1:${server.address().port}`;
+  const res = await patientFetch(`${base}/x`, { method: 'POST', body: 'ଓଡ଼ିଆ' });
+  assert.deepEqual([res.ok, res.status, await res.text()], [false, 429, 'data: ଓଡ଼ିଆ']);
+  await assert.rejects(patientFetch(`${base}/drop`), /socket hang up|ECONNRESET/);
+  server.close();
 });

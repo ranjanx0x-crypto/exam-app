@@ -9,6 +9,8 @@
 // Drafts stay in content/lessons/auto/, so a stopped run goes on where it was.
 // Lessons the fact check rejects twice go to content/lessons/auto/<key>.review.txt.
 // The key is read from GEMINI_API_KEY (Windows user setting); never print it.
+import http from 'node:http';
+import https from 'node:https';
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
@@ -53,8 +55,31 @@ export function readStream(raw) {
   return { text, reason };
 }
 
+/**
+ * Like fetch, but waits for a silent server. Node's fetch gives up after five
+ * minutes without data, which is shorter than Gemini thinks about a whole paper.
+ */
+export function patientFetch(url, { method = 'GET', headers = {}, body, signal } = {}) {
+  return new Promise((done, fail) => {
+    const { request } = url.startsWith('http:') ? http : https;
+    const req = request(url, { method, headers, signal }, (res) => {
+      const parts = [];
+      res.on('data', (d) => parts.push(d));
+      res.on('error', fail);
+      res.on('end', () => done({
+        ok: res.statusCode >= 200 && res.statusCode < 300,
+        status: res.statusCode,
+        text: async () => Buffer.concat(parts).toString('utf8'),
+      }));
+    });
+    req.on('error', fail);
+    req.setSocketKeepAlive(true, 30000);
+    req.end(body);
+  });
+}
+
 export class Gemini {
-  constructor({ key, fetchImpl = fetch, sleep = (ms) => new Promise((r) => setTimeout(r, ms)), models = MODELS }) {
+  constructor({ key, fetchImpl = patientFetch, sleep = (ms) => new Promise((r) => setTimeout(r, ms)), models = MODELS }) {
     this.key = key;
     this.fetch = fetchImpl;
     this.sleep = sleep;
@@ -78,7 +103,7 @@ export class Gemini {
           signal: AbortSignal.timeout(1200000),
         });
       } catch (e) {
-        if (++tries > 2) throw new Error(`no answer from Gemini: ${e.name}`);
+        if (++tries > 2) throw new Error(`no answer from Gemini: ${e.code ?? e.name}`);
         await this.sleep(10000);
         continue;
       }

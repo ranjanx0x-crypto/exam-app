@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "science",
+ "topicId": "light-human-eye-and-the-colourful-world",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "In which is light slowest: diamond (2.42), water (1.33), glass (1.5) or ice (1.31)?",
+   "options": [
+    "Diamond",
+    "Water",
+    "Glass",
+    "Ice"
+   ],
+   "correct_index": 0,
+   "explanation": "The higher the refractive index, the lower the speed.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A ray strikes a mirror at 35° to the normal. What is the angle between the incident and reflected rays?",
+   "options": [
+    "70°",
+    "35°",
+    "55°",
+    "110°"
+   ],
+   "correct_index": 0,
+   "explanation": "The angles of incidence and reflection are equal; 35 + 35 = 70.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which is the lens formula?",
+   "options": [
+    "1/v − 1/u = 1/f",
+    "1/v + 1/u = 1/f",
+    "1/f + 1/v = 1/u",
+    "v − u = f"
+   ],
+   "correct_index": 0,
+   "explanation": "1/v + 1/u = 1/f is for mirrors.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "An object is 20 cm from a convex mirror of focal length 20 cm. How far behind the mirror is the image?",
+   "options": [
+    "10 cm",
+    "20 cm",
+    "Infinity",
+    "40 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "1/v = 1/20 + 1/20 = 1/10, so v = 10.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Hypermetropia (long-sightedness) is corrected using a:",
+   "options": [
+    "Convex lens",
+    "Concave lens",
+    "Cylindrical lens",
+    "Plane mirror"
+   ],
+   "correct_index": 0,
+   "explanation": "A convex lens converges light before it enters the eye.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Red light is used for danger signals because it:",
+   "options": [
+    "Is scattered the least and can be seen from far",
+    "Is the brightest colour",
+    "Travels fastest",
+    "Is cheapest"
+   ],
+   "correct_index": 0,
+   "explanation": "Its long wavelength passes through fog and smoke better.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Presbyopia, where both near and far vision weaken with age, is often corrected by:",
+   "options": [
+    "A bifocal lens",
+    "A plane lens",
+    "A concave lens only",
+    "No lens"
+   ],
+   "correct_index": 0,
+   "explanation": "The upper part corrects far vision, the lower part near vision.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The size of the pupil is controlled by the:",
+   "options": [
+    "Iris",
+    "Retina",
+    "Cornea",
+    "Lens"
+   ],
+   "correct_index": 0,
+   "explanation": "The iris adjusts how much light enters.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "We see the Sun about 2 minutes before it actually rises because of:",
+   "options": [
+    "Atmospheric refraction",
+    "Scattering",
+    "Dispersion",
+    "Reflection by clouds"
+   ],
+   "correct_index": 0,
+   "explanation": "The atmosphere bends sunlight over the horizon.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The near point of a hypermetropic person is 1 m. What lens power is needed to read at 25 cm?",
+   "options": [
+    "+3 D",
+    "−3 D",
+    "+1 D",
+    "+4 D"
+   ],
+   "correct_index": 0,
+   "explanation": "1/f = 1/v − 1/u = −1 + 4 = +3 D.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A person wears spectacles of power −2 D. The focal length and defect are:",
+   "options": [
+    "−50 cm, myopia",
+    "−20 cm, myopia",
+    "−200 cm, hypermetropia",
+    "+50 cm, hypermetropia"
+   ],
+   "correct_index": 0,
+   "explanation": "f = 1/(−2) m = −50 cm; a concave lens corrects myopia.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Myopia may be caused by:",
+   "options": [
+    "Elongation of the eyeball",
+    "Shortening of the eyeball",
+    "Absence of the retina",
+    "A cloudy lens"
+   ],
+   "correct_index": 0,
+   "explanation": "The image then forms in front of the retina.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "While looking at a very near object, the eye lens becomes:",
+   "options": [
+    "Thicker, with a shorter focal length",
+    "Thinner, with a longer focal length",
+    "Unchanged",
+    "Thinner, with a shorter focal length"
+   ],
+   "correct_index": 0,
+   "explanation": "Ciliary muscles contract and make the lens more curved.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The disease in which the eye lens of old people becomes milky and cloudy is:",
+   "options": [
+    "Cataract",
+    "Myopia",
+    "Night blindness",
+    "Colour blindness"
+   ],
+   "correct_index": 0,
+   "explanation": "Surgery with an artificial lens restores vision.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Most of the refraction of light entering the eye occurs at the:",
+   "options": [
+    "Cornea",
+    "Retina",
+    "Iris",
+    "Optic nerve"
+   ],
+   "correct_index": 0,
+   "explanation": "The lens only makes the fine adjustment of focus.",
+   "difficulty": "easy"
+  }
+ ]
+}

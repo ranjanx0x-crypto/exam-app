@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "mathematics",
+ "topicId": "statistics-and-probability",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the median of 14, 8, 21, 11, 17 and 25?",
+   "options": [
+    "15.5",
+    "16",
+    "14",
+    "17"
+   ],
+   "correct_index": 0,
+   "explanation": "In order they are 8, 11, 14, 17, 21, 25; (14 + 17)/2 = 15.5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the mode of 4, 7, 4, 9, 7, 4 and 2?",
+   "options": [
+    "4",
+    "9",
+    "2",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "4 occurs most often, three times.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If the median is 24 and the mean is 26, what is the mode by the empirical formula?",
+   "options": [
+    "20",
+    "25",
+    "28",
+    "22"
+   ],
+   "correct_index": 0,
+   "explanation": "3 × 24 − 2 × 26 = 72 − 52 = 20.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The mean of 10 numbers is 20. If 3 is added to each number, what is the new mean?",
+   "options": [
+    "23",
+    "20.3",
+    "50",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "If every number rises by 3, the mean also rises by 3.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The values 5, 10 and 15 have frequencies 2, 3 and 5. What is the mean?",
+   "options": [
+    "11.5",
+    "11",
+    "10",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "(10 + 30 + 75)/10 = 11.5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Classes and frequencies: 0–10: 5, 10–20: 8, 20–30: 12, 30–40: 5. Which is the median class?",
+   "options": [
+    "20–30",
+    "10–20",
+    "0–10",
+    "30–40"
+   ],
+   "correct_index": 0,
+   "explanation": "N/2 = 15; the cumulative frequencies are 5, 13, 25.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If the mean of 8, x, 12 and 16 is 13, then x = ?",
+   "options": [
+    "16",
+    "13",
+    "14",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "The sum is 52; 52 − 36 = 16.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Classes and frequencies: 15–20: 3, 20–25: 8, 25–30: 5. What is the mode?",
+   "options": [
+    "23.125",
+    "24",
+    "21.875",
+    "22.5"
+   ],
+   "correct_index": 0,
+   "explanation": "20 + (8 − 3)/(16 − 3 − 5) × 5 = 20 + 25/8 = 23.125.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The average mark of 30 boys is 60 and that of 20 girls is 70. What is the combined average?",
+   "options": [
+    "64",
+    "65",
+    "66",
+    "62"
+   ],
+   "correct_index": 0,
+   "explanation": "(1800 + 1400)/50 = 64.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A die is thrown once. What is the probability of getting a prime number?",
+   "options": [
+    "1/2",
+    "2/3",
+    "1/6",
+    "1/3"
+   ],
+   "correct_index": 0,
+   "explanation": "The primes are 2, 3 and 5; 3/6 = 1/2.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A ticket is drawn from tickets numbered 1 to 30. What is the probability that the number is a multiple of 4?",
+   "options": [
+    "7/30",
+    "1/4",
+    "2/15",
+    "4/15"
+   ],
+   "correct_index": 0,
+   "explanation": "4, 8, 12, 16, 20, 24 and 28 make 7 numbers.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two dice are thrown. What is the probability of a doublet (same number on both)?",
+   "options": [
+    "1/6",
+    "5/6",
+    "1/3",
+    "1/36"
+   ],
+   "correct_index": 0,
+   "explanation": "There are 6 doublets out of 36 outcomes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Three coins are tossed. What is the probability of getting exactly two heads?",
+   "options": [
+    "3/8",
+    "1/4",
+    "1/2",
+    "5/8"
+   ],
+   "correct_index": 0,
+   "explanation": "HHT, HTH, THH are 3 of the 8 outcomes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "One card is drawn from 52. What is the probability that it is a queen or an ace?",
+   "options": [
+    "2/13",
+    "1/26",
+    "1/13",
+    "4/13"
+   ],
+   "correct_index": 0,
+   "explanation": "There are 4 queens and 4 aces; 8/52 = 2/13.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A number is chosen from 1 to 50. What is the probability that it is a perfect square?",
+   "options": [
+    "7/50",
+    "4/25",
+    "3/25",
+    "1/5"
+   ],
+   "correct_index": 0,
+   "explanation": "1, 4, 9, 16, 25, 36 and 49 make 7 numbers.",
+   "difficulty": "medium"
+  }
+ ]
+}

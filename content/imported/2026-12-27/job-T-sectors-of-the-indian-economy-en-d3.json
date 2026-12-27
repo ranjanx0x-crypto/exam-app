@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "social-science",
+ "topicId": "sectors-of-the-indian-economy",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The organised sector is one where:",
+   "options": [
+    "Enterprises are registered and jobs are regular with benefits",
+    "Work is irregular and unregistered",
+    "Workers have no paid leave",
+    "Only family members work"
+   ],
+   "correct_index": 0,
+   "explanation": "Organised-sector workers get fixed hours, paid leave and provident fund.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "When more people work on a farm than are actually needed, it is called:",
+   "options": [
+    "Disguised unemployment",
+    "Seasonal unemployment",
+    "Educated unemployment",
+    "Full employment"
+   ],
+   "correct_index": 0,
+   "explanation": "Removing the extra workers would not reduce output.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "GDP is the value of all:",
+   "options": [
+    "Final goods and services produced in a country in a year",
+    "Goods imported in a year",
+    "Taxes collected",
+    "Money in banks"
+   ],
+   "correct_index": 0,
+   "explanation": "Only final goods are counted to avoid double counting.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the public sector, enterprises are:",
+   "options": [
+    "Owned and run by the government",
+    "Owned by individuals",
+    "Owned by foreign companies",
+    "Owned by cooperatives only"
+   ],
+   "correct_index": 0,
+   "explanation": "Indian Railways and India Post are examples.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is a private-sector company?",
+   "options": [
+    "Tata Steel",
+    "Indian Railways",
+    "India Post",
+    "BSNL"
+   ],
+   "correct_index": 0,
+   "explanation": "Tata Steel is owned by private shareholders; the others are government-owned.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Under MGNREGA, 2005, how many days of wage employment a year were guaranteed to a rural household?",
+   "options": [
+    "100",
+    "50",
+    "75",
+    "150"
+   ],
+   "correct_index": 0,
+   "explanation": "The Act of 2005 guaranteed at least 100 days of unskilled manual work per rural household per year. The VB-G RAM G Act, which replaced it from 1 July 2026, raised this to 125 days.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Workers in the unorganised sector usually have:",
+   "options": [
+    "Low pay and no job security",
+    "Fixed hours and pensions",
+    "Paid holidays",
+    "Government protection in all cases"
+   ],
+   "correct_index": 0,
+   "explanation": "Small, scattered units often ignore labour rules.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Intermediate goods are left out when calculating GDP because:",
+   "options": [
+    "Counting them would count the same value twice",
+    "They are imported",
+    "They are not taxed",
+    "They have no value"
+   ],
+   "correct_index": 0,
+   "explanation": "Their value is already included in the final product.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which sector still employs the largest number of workers in India?",
+   "options": [
+    "Primary",
+    "Secondary",
+    "Tertiary",
+    "Public"
+   ],
+   "correct_index": 0,
+   "explanation": "Agriculture employs the most people, though its GDP share is smaller.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which sector has the largest share of India's GDP today?",
+   "options": [
+    "Tertiary",
+    "Primary",
+    "Secondary",
+    "Mining"
+   ],
+   "correct_index": 0,
+   "explanation": "Services contribute more than half of GDP.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "'Underemployment' means that people are:",
+   "options": [
+    "Working below their potential or not getting enough work",
+    "Working more than needed",
+    "Fully employed",
+    "Retired"
+   ],
+   "correct_index": 0,
+   "explanation": "Hidden underemployment is common in farming and petty trade.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these is a tertiary-sector activity?",
+   "options": [
+    "Transport",
+    "Mining",
+    "Fishing",
+    "Weaving cloth in a mill"
+   ],
+   "correct_index": 0,
+   "explanation": "Transport is a service; mining and fishing are primary, weaving is secondary.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A country's GDP is ₹250 lakh crore, of which the tertiary sector gives ₹135 lakh crore. The share of the tertiary sector is:",
+   "options": [
+    "54%",
+    "35%",
+    "46%",
+    "60%"
+   ],
+   "correct_index": 0,
+   "explanation": "135 ÷ 250 × 100 = 54%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is a secondary sector activity?",
+   "options": [
+    "Making sugar from sugarcane",
+    "Selling sugar in a shop",
+    "Transporting sugar by truck",
+    "Growing sugarcane"
+   ],
+   "correct_index": 0,
+   "explanation": "Sugar is manufactured from a natural product, so the activity belongs to the secondary sector.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Truck drivers go on strike and farmers cannot send vegetables to the cities. This shows that the:",
+   "options": [
+    "three sectors depend on one another",
+    "primary sector needs no other sector",
+    "tertiary sector produces no value",
+    "secondary sector is not important"
+   ],
+   "correct_index": 0,
+   "explanation": "The primary sector depends on transport, which is a tertiary activity.",
+   "difficulty": "medium"
+  }
+ ]
+}

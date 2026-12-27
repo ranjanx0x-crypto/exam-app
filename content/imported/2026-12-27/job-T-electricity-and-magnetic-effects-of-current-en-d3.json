@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "science",
+ "topicId": "electricity-and-magnetic-effects-of-current",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A current of 3 A flows under 12 V. What is the resistance?",
+   "options": [
+    "4 Ω",
+    "36 Ω",
+    "0.25 Ω",
+    "9 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "R = V/I = 12/3 = 4.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A wire has resistance 10 Ω. It is stretched to double its length. What is its new resistance?",
+   "options": [
+    "40 Ω",
+    "20 Ω",
+    "10 Ω",
+    "5 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "The length doubles and the area halves, so R becomes 4 times.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A 1500 W heater runs 2 hours a day for 30 days. How many units (kWh) does it use?",
+   "options": [
+    "90",
+    "45",
+    "900",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "1.5 × 2 × 30 = 90.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A fan draws 0.25 A at 240 V. What is its power?",
+   "options": [
+    "60 W",
+    "120 W",
+    "960 W",
+    "24 W"
+   ],
+   "correct_index": 0,
+   "explanation": "P = VI = 240 × 0.25 = 60.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "How much heat is produced when 3 A flows through 4 Ω for 10 seconds?",
+   "options": [
+    "360 J",
+    "90 J",
+    "480 J",
+    "120 J"
+   ],
+   "correct_index": 0,
+   "explanation": "H = I²Rt = 9 × 4 × 10 = 360.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Three 9 Ω resistors are joined in parallel. What is the equivalent resistance?",
+   "options": [
+    "3 Ω",
+    "1 Ω",
+    "27 Ω",
+    "9 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "R/n = 9/3 = 3.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "What is the SI unit of resistivity?",
+   "options": [
+    "Ω m",
+    "Ω m²",
+    "Ω",
+    "Ω/m"
+   ],
+   "correct_index": 0,
+   "explanation": "ρ = RA/l, so Ω m²/m = Ω m.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the resistance of a bulb marked 200 V, 40 W?",
+   "options": [
+    "1000 Ω",
+    "5 Ω",
+    "8000 Ω",
+    "200 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "R = V²/P = 40000/40 = 1000.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If the current in a conductor becomes 3 times, the heat produced in the same time becomes:",
+   "options": [
+    "9 times",
+    "27 times",
+    "3 times",
+    "6 times"
+   ],
+   "correct_index": 0,
+   "explanation": "Heat is proportional to I²; 3² = 9.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Joule per coulomb is the same as which unit?",
+   "options": [
+    "Volt",
+    "Ohm",
+    "Ampere",
+    "Watt"
+   ],
+   "correct_index": 0,
+   "explanation": "V = W/Q.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The direction of force on a current-carrying conductor in a magnetic field is given by:",
+   "options": [
+    "Fleming's left-hand rule",
+    "Right-hand thumb rule",
+    "Lenz's law",
+    "Ohm's law"
+   ],
+   "correct_index": 0,
+   "explanation": "It is the principle behind electric motors.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An electric generator works on the principle of:",
+   "options": [
+    "Electromagnetic induction",
+    "Heating effect of current",
+    "Chemical effect of current",
+    "Static electricity"
+   ],
+   "correct_index": 0,
+   "explanation": "A changing magnetic field induces a current.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A fuse in a household circuit protects against:",
+   "options": [
+    "Overloading and short circuits",
+    "Low voltage only",
+    "Lightning only",
+    "Electric shock from batteries"
+   ],
+   "correct_index": 0,
+   "explanation": "Its wire melts when the current is too high.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The direction of induced current in a generator is given by:",
+   "options": [
+    "Fleming's right-hand rule",
+    "Fleming's left-hand rule",
+    "Right-hand thumb rule",
+    "Coulomb's law"
+   ],
+   "correct_index": 0,
+   "explanation": "Thumb = motion, forefinger = field, middle finger = induced current.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The magnetic field around a current-carrying wire becomes stronger when:",
+   "options": [
+    "The current increases",
+    "The current decreases",
+    "The wire is cut",
+    "The wire is painted"
+   ],
+   "correct_index": 0,
+   "explanation": "Field strength is proportional to the current.",
+   "difficulty": "medium"
+  }
+ ]
+}

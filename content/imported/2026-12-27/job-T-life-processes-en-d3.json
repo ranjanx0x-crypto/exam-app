@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "science",
+ "topicId": "life-processes",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "A variegated leaf (green and white) kept in sunlight is tested for starch with iodine. Only the green parts turn blue-black. This shows that photosynthesis needs:",
+   "options": [
+    "chlorophyll",
+    "oxygen",
+    "carbon dioxide",
+    "water"
+   ],
+   "correct_index": 0,
+   "explanation": "Both parts got the same light, water and air. Only the parts with chlorophyll made starch.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a photosynthesis experiment, potassium hydroxide is kept in the bell jar with the plant to:",
+   "options": [
+    "absorb carbon dioxide",
+    "absorb oxygen",
+    "supply water",
+    "give out light"
+   ],
+   "correct_index": 0,
+   "explanation": "Potassium hydroxide absorbs carbon dioxide, so the plant in that jar cannot make starch.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Many desert plants keep their stomata closed in the day. They take in carbon dioxide:",
+   "options": [
+    "at night and store it as an acid",
+    "through the roots in the day",
+    "only during rain",
+    "from the soil as carbonate"
+   ],
+   "correct_index": 0,
+   "explanation": "At night they take in CO₂ and make an intermediate acid, which is used in the day. This saves water.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Grass-eating animals have a longer small intestine than meat-eating animals because:",
+   "options": [
+    "cellulose takes longer to digest",
+    "they have no stomach",
+    "grass has more fat",
+    "meat has no protein"
+   ],
+   "correct_index": 0,
+   "explanation": "Cellulose in plant food is hard to digest, so a longer intestine is needed. Meat is easier to digest.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Even after we breathe out fully, some air remains in the lungs. This is useful because:",
+   "options": [
+    "oxygen and carbon dioxide can keep being exchanged",
+    "it helps digestion",
+    "it keeps the food warm",
+    "it stops the heart from beating fast"
+   ],
+   "correct_index": 0,
+   "explanation": "This residual air gives enough time for oxygen to be absorbed and carbon dioxide to be released.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Rings of cartilage in the wall of the windpipe:",
+   "options": [
+    "keep the air passage from collapsing",
+    "help in swallowing food",
+    "filter blood",
+    "produce oxygen"
+   ],
+   "correct_index": 0,
+   "explanation": "The rings keep the trachea open even when there is little air in it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fish breathe much faster than land animals because:",
+   "options": [
+    "water contains far less dissolved oxygen than air",
+    "fish have no blood",
+    "water is colder than air",
+    "fish do not need oxygen"
+   ],
+   "correct_index": 0,
+   "explanation": "The amount of oxygen dissolved in water is low compared with that in air, so fish must pass more water over the gills.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The wall of the left ventricle is thicker than that of the right ventricle because it:",
+   "options": [
+    "pumps blood to the whole body",
+    "pumps blood to the lungs",
+    "receives blood from the lungs",
+    "stores blood"
+   ],
+   "correct_index": 0,
+   "explanation": "The left ventricle must push blood to all parts of the body, which needs greater pressure.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Double circulation in humans means that:",
+   "options": [
+    "blood passes through the heart twice in one complete cycle",
+    "there are two hearts",
+    "the heart beats twice each second",
+    "each artery carries two kinds of blood"
+   ],
+   "correct_index": 0,
+   "explanation": "Blood goes heart → lungs → heart → body → heart, so it passes through the heart twice.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a healthy person, glucose is present in the first filtrate of the nephron but not in urine. The reason is that glucose is:",
+   "options": [
+    "reabsorbed in the tubule",
+    "too large to be filtered",
+    "destroyed by urea",
+    "used up by the bladder"
+   ],
+   "correct_index": 0,
+   "explanation": "As the filtrate flows along the tubule, glucose, amino acids, salts and much of the water are taken back into the blood.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Veins have valves so that:",
+   "options": [
+    "blood flows in one direction only, towards the heart",
+    "blood pressure becomes very high",
+    "oxygen enters the blood",
+    "blood cells are made"
+   ],
+   "correct_index": 0,
+   "explanation": "Blood in veins is at low pressure, and the valves stop it from flowing back.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A small cut stops bleeding after a few minutes mainly because of the action of:",
+   "options": [
+    "platelets",
+    "red blood cells",
+    "haemoglobin",
+    "urea"
+   ],
+   "correct_index": 0,
+   "explanation": "Platelets help the blood to clot at the injury and plug the leak.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In the iodine test, the presence of starch is shown by:",
+   "options": [
+    "Blue-black colour",
+    "Red colour",
+    "Yellow colour",
+    "Green colour"
+   ],
+   "correct_index": 0,
+   "explanation": "Iodine turns blue-black with starch.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Finger-like villi in the small intestine help by:",
+   "options": [
+    "Increasing the surface area for absorption",
+    "Producing bile",
+    "Storing food",
+    "Making enzymes only"
+   ],
+   "correct_index": 0,
+   "explanation": "More surface means faster absorption of digested food.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Anaerobic respiration in yeast produces:",
+   "options": [
+    "Ethanol and carbon dioxide",
+    "Lactic acid",
+    "Water and CO₂ only",
+    "Oxygen"
+   ],
+   "correct_index": 0,
+   "explanation": "This fermentation is used in baking and brewing.",
+   "difficulty": "medium"
+  }
+ ]
+}

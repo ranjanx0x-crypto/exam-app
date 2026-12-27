@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-10-examination",
+ "subjectId": "science",
+ "topicId": "reproduction-and-heredity",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "What is the correct order after pollen lands on the stigma?",
+   "options": [
+    "Pollen tube growth → fertilisation → zygote → embryo",
+    "Fertilisation → pollen tube growth → embryo → zygote",
+    "Embryo → zygote → fertilisation → pollen tube growth",
+    "Zygote → fertilisation → embryo → pollen tube growth"
+   ],
+   "correct_index": 0,
+   "explanation": "The pollen tube carries the male gamete to the ovule.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Why is vegetative propagation preferred for banana, rose and jasmine?",
+   "options": [
+    "They have lost the ability to make seeds and the quality stays the same",
+    "It gives more variation",
+    "It involves fusion of gametes",
+    "The plants need no water"
+   ],
+   "correct_index": 0,
+   "explanation": "The new plants are genetically similar to the parent and fruit earlier.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A bacterium divides by binary fission every 20 minutes. How many will one bacterium give in 2 hours?",
+   "options": [
+    "64",
+    "128",
+    "12",
+    "32"
+   ],
+   "correct_index": 0,
+   "explanation": "Six divisions give 2⁶ = 64.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How can small errors in DNA copying be useful to a species?",
+   "options": [
+    "They create variations that may survive a changed environment",
+    "They make all individuals identical",
+    "They kill every cell at once",
+    "They stop reproduction"
+   ],
+   "correct_index": 0,
+   "explanation": "Some variants may survive when conditions change.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "DNA is copied before a cell divides mainly so that:",
+   "options": [
+    "each new cell gets the full information for the body design",
+    "extra food is stored",
+    "the cell loses its nucleus",
+    "the cell becomes smaller"
+   ],
+   "correct_index": 0,
+   "explanation": "DNA holds the information for making proteins. Each daughter cell needs a complete copy of it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The thick wall around a Rhizopus spore helps it to:",
+   "options": [
+    "survive until it reaches a moist surface",
+    "attract insects",
+    "make its own food",
+    "swim in water"
+   ],
+   "correct_index": 0,
+   "explanation": "The wall protects the spore from heat and dryness until conditions are right for growth.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Oral contraceptive pills mainly prevent pregnancy by:",
+   "options": [
+    "stopping the release of eggs through hormonal changes",
+    "closing the vas deferens",
+    "killing sperm in the testes",
+    "removing the uterus"
+   ],
+   "correct_index": 0,
+   "explanation": "The hormones in the pills change the hormonal balance so that eggs are not released.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Flowers pollinated by wind usually have:",
+   "options": [
+    "light and plentiful pollen",
+    "strong scent and nectar",
+    "sticky, heavy pollen in small amounts",
+    "large bright petals"
+   ],
+   "correct_index": 0,
+   "explanation": "Much pollen is lost in the wind, so these plants make large amounts of light, dry pollen.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a Tt × tt cross, the ratio of tall to dwarf plants is:",
+   "options": [
+    "1 : 1",
+    "All tall",
+    "3 : 1",
+    "1 : 2"
+   ],
+   "correct_index": 0,
+   "explanation": "Half the offspring are Tt (tall) and half tt (dwarf).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A Tt × Tt cross gives 160 plants. About how many will be dwarf?",
+   "options": [
+    "40",
+    "120",
+    "53",
+    "80"
+   ],
+   "correct_index": 0,
+   "explanation": "Dwarf (tt) = 1/4 of 160 = 40.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "From RrYy × RrYy, 320 seeds are obtained. About how many will be wrinkled and green (rryy)?",
+   "options": [
+    "20",
+    "180",
+    "60",
+    "80"
+   ],
+   "correct_index": 0,
+   "explanation": "rryy = 1/16 of 320 = 20.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these is an acquired trait that is not inherited?",
+   "options": [
+    "Muscles built by exercise",
+    "Shape of the ear lobe",
+    "Blood group",
+    "Eye colour"
+   ],
+   "correct_index": 0,
+   "explanation": "Acquired traits do not change the DNA of germ cells.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Father is blood group A (IᴬIᴼ) and mother is B (IᴮIᴼ). Which groups are possible in their children?",
+   "options": [
+    "A, B, AB and O",
+    "Only AB",
+    "Only AB and O",
+    "Only A and B"
+   ],
+   "correct_index": 0,
+   "explanation": "The combinations are IᴬIᴮ, IᴬIᴼ, IᴮIᴼ and IᴼIᴼ.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Sexual reproduction produces more variation than asexual reproduction because:",
+   "options": [
+    "Genes of two parents combine",
+    "Only one cell takes part",
+    "DNA is not copied",
+    "It gives fewer offspring"
+   ],
+   "correct_index": 0,
+   "explanation": "New gene combinations arise in gamete formation and fertilisation.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Mendel crossed round-yellow with wrinkled-green peas and found round-green seeds in F2. This supports:",
+   "options": [
+    "Independent assortment",
+    "Inheritance of acquired traits",
+    "Sex determination",
+    "Natural selection"
+   ],
+   "correct_index": 0,
+   "explanation": "Seed shape and seed colour are inherited independently.",
+   "difficulty": "hard"
+  }
+ ]
+}

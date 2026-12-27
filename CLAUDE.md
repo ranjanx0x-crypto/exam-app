@@ -38,6 +38,7 @@ Owner does: sign-ins, OTPs/codes, payments, accepting terms, pasting secrets. Ne
 - Home stays one simple screen: pick exam, six buttons, one next step.
 - Papers and notices open inside the app. Only "Apply" or "official site" may leave it.
 - Import with paths from `pipeline/`: `../content/inbox/<file>`. Link form for boards without PDF addresses: `page#pdf=<notice text>`.
+- Full lessons are written by `node src/lessons.js write --publish` (from `pipeline/`) with the owner's free Gemini key, saved by the owner as the Windows user variable `GEMINI_API_KEY`. Never read, print or type the key. It stops when the free daily limit is used and goes on the next time. Read the first lessons before running it in bulk.
 - Scheduled tasks `prepodisha-auto-continue` and `pariksha-sathi-daily-content` are paused; ask the owner before resuming.
 
 ## Next (2026-12-16): all 15 milestones built; owner steps in `docs/OWNER_STEPS.md`, release in `docs/RELEASE.md`.

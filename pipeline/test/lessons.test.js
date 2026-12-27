@@ -1,0 +1,52 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { test } from 'node:test';
+
+import { Gemini, groupJobs, lessonProblem, OutOfQuota, writeLesson } from '../src/lessons.js';
+
+const sample = (l) => readFileSync(new URL(`../../content/lessons/percentage.${l}.md`, import.meta.url), 'utf8').replace(/\r/g, '').trim();
+const reply = (status, body) => ({ ok: status === 200, status, json: async () => body });
+const say = (text) => reply(200, { candidates: [{ finishReason: 'STOP', content: { parts: [{ text }] } }] });
+const daily = reply(429, { error: { message: 'quota', details: [{ quotaId: 'GenerateRequestsPerDayPerProject' }] } });
+
+test('the sample lessons pass, short or wrong ones do not', () => {
+  assert.equal(lessonProblem(sample('en'), 'en'), null);
+  assert.equal(lessonProblem(sample('or'), 'or'), null);
+  assert.match(lessonProblem('# One\nshort', 'en'), /pages/);
+  assert.match(lessonProblem(sample('en').replace(/# Key takeaways/, '# End'), 'en'), /takeaways/);
+  assert.match(lessonProblem(sample('en'), 'or'), /last page|Odia/);
+});
+
+test('daily limit moves to the next model, then stops; key stays out of the URL', async () => {
+  const urls = [];
+  const ai = new Gemini({ key: 'k', models: ['a', 'b'], sleep: async () => {}, fetchImpl: async (u) => (urls.push(u), u.includes('/a:') ? daily : say('hi')) });
+  assert.equal(await ai.ask('s', 'p'), 'hi');
+  assert.equal(ai.used, 'b');
+  assert.ok(urls.every((u) => !u.includes('key')));
+  const empty = new Gemini({ key: 'k', models: ['a'], sleep: async () => {}, fetchImpl: async () => daily });
+  await assert.rejects(empty.ask('s', 'p'), OutOfQuota);
+});
+
+test('a bad key and a cut-off answer are errors', async () => {
+  const bad = new Gemini({ key: 'k', fetchImpl: async () => reply(400, { error: { message: 'API key not valid' } }) });
+  await assert.rejects(bad.ask('s', 'p'), /refused the key/);
+  const cut = new Gemini({ key: 'k', fetchImpl: async () => reply(200, { candidates: [{ finishReason: 'MAX_TOKENS', content: { parts: [{ text: 'x' }] } }] }) });
+  await assert.rejects(cut.ask('s', 'p'), /incomplete/);
+});
+
+test('mistakes found by the check are corrected, or the lesson is held back', async () => {
+  const job = { topic: 'T', subject: 'S', exams: ['E'] };
+  const parts = { rules: 'r', sampleEn: 's', sampleOr: 's' };
+  const run = (answers) => writeLesson({ used: 'm', ask: async () => answers.shift() }, job, parts);
+  const done = await run([sample('en'), '1. 2+2 is 4', sample('en'), 'OK', sample('or')]);
+  assert.equal(done.or, sample('or'));
+  await assert.rejects(run([sample('en'), 'wrong', sample('en'), 'still wrong']), (e) => e.review.startsWith('still wrong'));
+});
+
+test('exams share a lesson only when id and name match; current affairs are skipped', () => {
+  const t = (id, en) => ({ id, name: { en, or: en } });
+  const ex = (id, topics) => ({ exam: { id, name: { en: id } }, subjects: [{ id: 's', name: { en: 'S' }, topics }] });
+  const jobs = groupJobs([ex('a', [t('x', 'Ratio'), t('c', 'Current Affairs')]), ex('b', [t('x', 'Ratio')]), ex('c', [t('x', 'Ratio and age')])]);
+  assert.equal(jobs.length, 2);
+  assert.equal(jobs[0].targets.length, 2);
+});

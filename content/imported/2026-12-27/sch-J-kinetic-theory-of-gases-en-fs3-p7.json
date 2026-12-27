@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-mechanics-heat-and-waves",
+ "topicId": "kinetic-theory-of-gases",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The absolute temperature of a gas is a measure of the average ______ of its molecules.",
+   "options": [
+    "translational kinetic energy",
+    "potential energy",
+    "mass",
+    "distance"
+   ],
+   "correct_index": 0,
+   "explanation": "Average energy = (3/2)kT.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The rms speed of a gas at 27 °C is v. At 327 °C it is:",
+   "options": [
+    "√2 v",
+    "2v",
+    "v/√2",
+    "12v"
+   ],
+   "correct_index": 0,
+   "explanation": "v ∝ √T, 300 K to 600 K.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The ratio of the rms speeds of hydrogen (M = 2) and oxygen (M = 32) at the same temperature is:",
+   "options": [
+    "4 : 1",
+    "16 : 1",
+    "1 : 4",
+    "2 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "√(32/2).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of degrees of freedom of a monatomic gas molecule is:",
+   "options": [
+    "3",
+    "5",
+    "6",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "Only translation along three axes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For a rigid diatomic gas, Cp/Cv is:",
+   "options": [
+    "1.4",
+    "1.67",
+    "1.33",
+    "1.29"
+   ],
+   "correct_index": 0,
+   "explanation": "(7/2)R/(5/2)R.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two moles of helium and one mole of oxygen (rigid) are mixed. Cv of the mixture per mole is:",
+   "options": [
+    "11R/6",
+    "2R",
+    "5R/3",
+    "3R/2"
+   ],
+   "correct_index": 0,
+   "explanation": "(2 × 3R/2 + 5R/2)/3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The pressure of a gas of density 1.2 kg/m³ and rms speed 500 m/s is:",
+   "options": [
+    "1.0 × 10⁵ Pa",
+    "3.0 × 10⁵ Pa",
+    "2.0 × 10⁵ Pa",
+    "1.5 × 10⁵ Pa"
+   ],
+   "correct_index": 0,
+   "explanation": "P = ρv²/3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The mean free path of gas molecules decreases when:",
+   "options": [
+    "the number density increases",
+    "the molecules become smaller",
+    "the gas is rarefied",
+    "the container is made larger"
+   ],
+   "correct_index": 0,
+   "explanation": "λ = 1/(√2 πd²n).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Speeds of five molecules are 1, 2, 3, 4 and 5 km/s. Their rms speed is:",
+   "options": [
+    "√11 km/s",
+    "3 km/s",
+    "√15 km/s",
+    "√55 km/s"
+   ],
+   "correct_index": 0,
+   "explanation": "√(55/5).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A vessel of gas at 300 K leaks until half the mass is left and is then heated to 400 K. The ratio of final to initial pressure is:",
+   "options": [
+    "2/3",
+    "3/4",
+    "4/3",
+    "3/8"
+   ],
+   "correct_index": 0,
+   "explanation": "(1/2)(400/300).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The average translational kinetic energy of a molecule at 300 K (k = 1.38 × 10⁻²³ J/K) is about:",
+   "options": [
+    "6.2 × 10⁻²¹ J",
+    "4.1 × 10⁻²¹ J",
+    "2.1 × 10⁻²¹ J",
+    "1.0 × 10⁻²⁰ J"
+   ],
+   "correct_index": 0,
+   "explanation": "(3/2)kT.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The pressure of a gas on the walls of its vessel is due to:",
+   "options": [
+    "change of momentum of molecules hitting the walls",
+    "attraction between the molecules",
+    "the weight of the vessel",
+    "chemical reaction at the walls"
+   ],
+   "correct_index": 0,
+   "explanation": "Force is the rate of change of momentum.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The molar specific heat Cv of a gas is 2.5R. When 2 moles are heated by 40 K at constant pressure (R = 8.3 J/mol K), the heat needed is:",
+   "options": [
+    "2324 J",
+    "1660 J",
+    "664 J",
+    "1162 J"
+   ],
+   "correct_index": 0,
+   "explanation": "n(Cv + R)ΔT = 2 × 3.5 × 8.3 × 40.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An air bubble doubles its volume in rising at constant temperature from the bottom of a lake. The pressure at the bottom is:",
+   "options": [
+    "2 atm",
+    "1 atm",
+    "3 atm",
+    "0.5 atm"
+   ],
+   "correct_index": 0,
+   "explanation": "P₁V = 1 atm × 2V at the surface.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A graph of PV/T against P for one mole of an ideal gas is:",
+   "options": [
+    "a line parallel to the P-axis at the value R",
+    "a line through the origin",
+    "a rectangular hyperbola",
+    "a circle"
+   ],
+   "correct_index": 0,
+   "explanation": "PV/T = R for every pressure.",
+   "difficulty": "medium"
+  }
+ ]
+}

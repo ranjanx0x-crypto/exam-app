@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-mechanics-heat-and-waves",
+ "topicId": "rotational-motion",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The SI unit of moment of inertia is:",
+   "options": [
+    "kg m²",
+    "kg m",
+    "kg m² s⁻¹",
+    "N m"
+   ],
+   "correct_index": 0,
+   "explanation": "I = Σmr².",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Two masses of 2 kg and 3 kg are 1 m apart. The distance of the centre of mass from the 2 kg mass is:",
+   "options": [
+    "0.6 m",
+    "0.4 m",
+    "0.5 m",
+    "0.67 m"
+   ],
+   "correct_index": 0,
+   "explanation": "3 × 1/(2 + 3).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A solid sphere rolls without slipping down an incline of 30°. Its acceleration (g = 9.8 m/s²) is:",
+   "options": [
+    "3.5 m/s²",
+    "4.9 m/s²",
+    "3.27 m/s²",
+    "2.45 m/s²"
+   ],
+   "correct_index": 0,
+   "explanation": "a = g sin θ/(1 + 2/5).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A wheel starts from rest and reaches 20 rad/s in 5 s with uniform angular acceleration. The angle turned is:",
+   "options": [
+    "50 rad",
+    "100 rad",
+    "25 rad",
+    "4 rad"
+   ],
+   "correct_index": 0,
+   "explanation": "θ = ½(0 + 20) × 5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A uniform rod of length L is hinged at one end and released from the horizontal. Its angular speed when vertical is:",
+   "options": [
+    "√(3g/L)",
+    "√(g/L)",
+    "√(2g/L)",
+    "√(3g/2L)"
+   ],
+   "correct_index": 0,
+   "explanation": "mgL/2 = ½(mL²/3)ω².",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A dancer pulls in the arms and the moment of inertia falls to half. The kinetic energy of rotation becomes:",
+   "options": [
+    "double",
+    "half",
+    "unchanged",
+    "four times"
+   ],
+   "correct_index": 0,
+   "explanation": "K = L²/2I with L constant.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The moment of inertia of a uniform disc of mass 4 kg and radius 0.5 m about a tangent in its plane is:",
+   "options": [
+    "1.25 kg m²",
+    "1.5 kg m²",
+    "0.25 kg m²",
+    "0.5 kg m²"
+   ],
+   "correct_index": 0,
+   "explanation": "MR²/4 + MR² = 5MR²/4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A force of 10 N acts at the rim of a pulley of radius 0.2 m and moment of inertia 0.4 kg m². The angular acceleration is:",
+   "options": [
+    "5 rad/s²",
+    "2 rad/s²",
+    "20 rad/s²",
+    "0.8 rad/s²"
+   ],
+   "correct_index": 0,
+   "explanation": "α = Fr/I.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The fraction of total kinetic energy that is rotational for a ring rolling without slipping is:",
+   "options": [
+    "1/2",
+    "2/7",
+    "1/3",
+    "2/5"
+   ],
+   "correct_index": 0,
+   "explanation": "I = MR² makes both parts equal.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The position is r = 2i + 3j (m) and the force F = 4i − j (N). The torque about the origin is:",
+   "options": [
+    "−14k N m",
+    "10k N m",
+    "14k N m",
+    "−10k N m"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × (−1) − 3 × 4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The radius of gyration of a thin rod of length 12 cm about its perpendicular bisector is:",
+   "options": [
+    "2√3 cm",
+    "6 cm",
+    "4√3 cm",
+    "3 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "k = L/√12.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A disc of mass M and radius R has a hole of radius R/2 cut so that the hole touches the rim. The centre of mass of the rest shifts from the centre by:",
+   "options": [
+    "R/6",
+    "R/4",
+    "R/3",
+    "R/8"
+   ],
+   "correct_index": 0,
+   "explanation": "(M/4)(R/2)/(3M/4).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A 60 kg person walks from one end to the other of a 40 kg boat 5 m long on still water. The boat moves back by:",
+   "options": [
+    "3 m",
+    "2 m",
+    "5 m",
+    "1.5 m"
+   ],
+   "correct_index": 0,
+   "explanation": "60 × 5/(60 + 40).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A cylinder and a sphere (both solid) are released together at the top of an incline and roll. The ratio of their speeds at the bottom, v_sphere : v_cylinder, is:",
+   "options": [
+    "√15 : √14",
+    "√14 : √15",
+    "1 : 1",
+    "15 : 14"
+   ],
+   "correct_index": 0,
+   "explanation": "v² = 2gh/(1 + k²/R²): 10/7 against 4/3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Opening a door is easiest when the push is given:",
+   "options": [
+    "far from the hinges and at right angles to the door",
+    "near the hinges",
+    "along the door towards the hinges",
+    "at the hinges"
+   ],
+   "correct_index": 0,
+   "explanation": "Torque = rF sin θ is greatest.",
+   "difficulty": "medium"
+  }
+ ]
+}

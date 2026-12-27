@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "mathematics-calculus-geometry-and-others",
+ "topicId": "statistics-and-probability",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "One card is drawn from a pack of 52. The probability that it is a king or a heart is:",
+   "options": [
+    "4/13",
+    "17/52",
+    "1/4",
+    "1/13"
+   ],
+   "correct_index": 0,
+   "explanation": "(4 + 13 − 1)/52.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A die is thrown. Given that the number is greater than 3, the probability that it is even is:",
+   "options": [
+    "2/3",
+    "1/2",
+    "1/3",
+    "3/4"
+   ],
+   "correct_index": 0,
+   "explanation": "4 and 6 out of 4, 5, 6.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A die is thrown 5 times. The probability of getting a six exactly twice is:",
+   "options": [
+    "1250/7776",
+    "625/7776",
+    "250/7776",
+    "3125/7776"
+   ],
+   "correct_index": 0,
+   "explanation": "10 × (1/6)² × (5/6)³.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Events A and B are independent if:",
+   "options": [
+    "P(A ∩ B) = P(A)P(B)",
+    "P(A ∩ B) = 0",
+    "P(A ∪ B) = 1",
+    "P(A) = P(B)"
+   ],
+   "correct_index": 0,
+   "explanation": "Then P(A given B) = P(A).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a college 40% of students study maths and 60% biology only. Of the maths students 30% are hostellers, of the others 20%. A hosteller is chosen at random. The probability that he or she studies maths is:",
+   "options": [
+    "1/2",
+    "2/5",
+    "3/5",
+    "3/10"
+   ],
+   "correct_index": 0,
+   "explanation": "0.12/(0.12 + 0.12).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A biased coin shows heads with probability 2/3. In two tosses the probability of at least one head is:",
+   "options": [
+    "8/9",
+    "4/9",
+    "1/9",
+    "2/3"
+   ],
+   "correct_index": 0,
+   "explanation": "1 − (1/3)².",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If P(A) = 0.5, P(A ∪ B) = 0.8 and A, B are independent, P(B) is:",
+   "options": [
+    "0.6",
+    "0.3",
+    "0.4",
+    "0.5"
+   ],
+   "correct_index": 0,
+   "explanation": "0.8 = 0.5 + p − 0.5p.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The mean of X that takes the values 1, 2, 5 with probabilities 0.5, 0.3, 0.2 is:",
+   "options": [
+    "2.1",
+    "2.67",
+    "1.6",
+    "2.5"
+   ],
+   "correct_index": 0,
+   "explanation": "0.5 + 0.6 + 1.0.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A letter is known to have come from CUTTACK or CALCUTTA. On the envelope only the two adjacent letters TA are visible. The probability that it came from CALCUTTA is:",
+   "options": [
+    "6/13",
+    "7/13",
+    "1/2",
+    "8/15"
+   ],
+   "correct_index": 0,
+   "explanation": "One of 6 pairs in CUTTACK, one of 7 in CALCUTTA: (1/7)/(1/6 + 1/7).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Four people are asked for the day of the week on which they were born. The probability that all four give different days is:",
+   "options": [
+    "120/343",
+    "4/7",
+    "1/35",
+    "24/343"
+   ],
+   "correct_index": 0,
+   "explanation": "7 × 6 × 5 × 4/7⁴.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Balls are drawn one by one without replacement from a bag of 4 white and 3 red balls. The probability that the first two are red and the third white is:",
+   "options": [
+    "4/35",
+    "12/343",
+    "1/7",
+    "8/35"
+   ],
+   "correct_index": 0,
+   "explanation": "(3/7)(2/6)(4/5).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If P(B) = 0.4 and P(A ∩ B) = 0.1, then P(not A given B) is:",
+   "options": [
+    "3/4",
+    "1/4",
+    "0.9",
+    "0.3"
+   ],
+   "correct_index": 0,
+   "explanation": "(0.4 − 0.1)/0.4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A test has 5 multiple-choice questions with 4 options each. A student guesses all. The probability of at least one correct answer is:",
+   "options": [
+    "781/1024",
+    "243/1024",
+    "5/1024",
+    "405/1024"
+   ],
+   "correct_index": 0,
+   "explanation": "1 − (3/4)⁵.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two dice are thrown. The probability of a doublet (same number on both) is:",
+   "options": [
+    "1/6",
+    "1/36",
+    "1/12",
+    "1/3"
+   ],
+   "correct_index": 0,
+   "explanation": "6 out of 36.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A box has 10 bulbs of which 2 are defective. Three are drawn together. The probability that none is defective is:",
+   "options": [
+    "7/15",
+    "8/15",
+    "64/125",
+    "7/24"
+   ],
+   "correct_index": 0,
+   "explanation": "56/120.",
+   "difficulty": "hard"
+  }
+ ]
+}

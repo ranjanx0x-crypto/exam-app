@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "jee-main",
+ "subjectId": "physics-mechanics-heat-and-waves",
+ "topicId": "kinetic-theory-of-gases",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଗ୍ୟାସର ପରମ ତାପମାତ୍ରା ଅଣୁଗୁଡ଼ିକର ହାରାହାରି ______ ର ମାପ।",
+   "options": [
+    "ସ୍ଥାନାନ୍ତରୀୟ ଗତିଜ ଶକ୍ତି",
+    "ସ୍ଥିତିଜ ଶକ୍ତି",
+    "ବସ୍ତୁତ୍ୱ",
+    "ଦୂରତା"
+   ],
+   "correct_index": 0,
+   "explanation": "ହାରାହାରି ଶକ୍ତି = (3/2)kT।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "27 °C ରେ ଗ୍ୟାସର rms ବେଗ v। 327 °C ରେ:",
+   "options": [
+    "√2 v",
+    "2v",
+    "v/√2",
+    "12v"
+   ],
+   "correct_index": 0,
+   "explanation": "v ∝ √T, 300 K ରୁ 600 K।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସମାନ ତାପମାତ୍ରାରେ ହାଇଡ୍ରୋଜେନ (M = 2) ଓ ଅମ୍ଳଜାନ (M = 32) ର rms ବେଗ ଅନୁପାତ:",
+   "options": [
+    "4 : 1",
+    "16 : 1",
+    "1 : 4",
+    "2 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "√(32/2).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକପରମାଣୁକ ଗ୍ୟାସ୍ ଅଣୁର ସ୍ୱାଧୀନତା ମାତ୍ରା:",
+   "options": [
+    "3",
+    "5",
+    "6",
+    "7"
+   ],
+   "correct_index": 0,
+   "explanation": "କେବଳ ତିନି ଅକ୍ଷରେ ସ୍ଥାନାନ୍ତର।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦୃଢ଼ ଦ୍ୱିପରମାଣୁକ ଗ୍ୟାସ୍ ପାଇଁ Cp/Cv:",
+   "options": [
+    "1.4",
+    "1.67",
+    "1.33",
+    "1.29"
+   ],
+   "correct_index": 0,
+   "explanation": "(7/2)R/(5/2)R.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2 ମୋଲ୍ ହିଲିୟମ୍ ଓ 1 ମୋଲ୍ ଅମ୍ଳଜାନ (ଦୃଢ଼) ମିଶିଲା। ମିଶ୍ରଣର ପ୍ରତି ମୋଲ୍ Cv:",
+   "options": [
+    "11R/6",
+    "2R",
+    "5R/3",
+    "3R/2"
+   ],
+   "correct_index": 0,
+   "explanation": "(2 × 3R/2 + 5R/2)/3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "1.2 kg/m³ ଘନତ୍ୱ ଓ 500 m/s rms ବେଗର ଗ୍ୟାସର ଚାପ:",
+   "options": [
+    "1.0 × 10⁵ Pa",
+    "3.0 × 10⁵ Pa",
+    "2.0 × 10⁵ Pa",
+    "1.5 × 10⁵ Pa"
+   ],
+   "correct_index": 0,
+   "explanation": "P = ρv²/3.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଗ୍ୟାସ୍ ଅଣୁର ମାଧ୍ୟ ମୁକ୍ତ ପଥ କମେ ଯେବେ:",
+   "options": [
+    "ସଂଖ୍ୟା ଘନତ୍ୱ ବଢ଼େ",
+    "ଅଣୁ ଛୋଟ ହୁଏ",
+    "ଗ୍ୟାସ୍ ପତଳା କରାଯାଏ",
+    "ପାତ୍ର ବଡ଼ କରାଯାଏ"
+   ],
+   "correct_index": 0,
+   "explanation": "λ = 1/(√2 πd²n).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପାଞ୍ଚ ଅଣୁର ବେଗ 1, 2, 3, 4 ଓ 5 km/s। rms ବେଗ:",
+   "options": [
+    "√11 km/s",
+    "3 km/s",
+    "√15 km/s",
+    "√55 km/s"
+   ],
+   "correct_index": 0,
+   "explanation": "√(55/5).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "300 K ରେ ଥିବା ଗ୍ୟାସର ଅଧା ବସ୍ତୁତ୍ୱ ବାହାରିଗଲା, ପରେ 400 K କୁ ଗରମ କରାଗଲା। ଶେଷ ଓ ଆରମ୍ଭ ଚାପର ଅନୁପାତ:",
+   "options": [
+    "2/3",
+    "3/4",
+    "4/3",
+    "3/8"
+   ],
+   "correct_index": 0,
+   "explanation": "(1/2)(400/300).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "300 K ରେ ଅଣୁର ହାରାହାରି ସ୍ଥାନାନ୍ତରୀୟ ଗତିଜ ଶକ୍ତି (k = 1.38 × 10⁻²³ J/K) ପ୍ରାୟ:",
+   "options": [
+    "6.2 × 10⁻²¹ J",
+    "4.1 × 10⁻²¹ J",
+    "2.1 × 10⁻²¹ J",
+    "1.0 × 10⁻²⁰ J"
+   ],
+   "correct_index": 0,
+   "explanation": "(3/2)kT.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପାତ୍ର କାନ୍ଥ ଉପରେ ଗ୍ୟାସର ଚାପର କାରଣ:",
+   "options": [
+    "କାନ୍ଥରେ ବାଜୁଥିବା ଅଣୁର ସଂବେଗ ପରିବର୍ତ୍ତନ",
+    "ଅଣୁ ମଧ୍ୟର ଆକର୍ଷଣ",
+    "ପାତ୍ରର ଓଜନ",
+    "କାନ୍ଥରେ ରାସାୟନିକ ପ୍ରତିକ୍ରିୟା"
+   ],
+   "correct_index": 0,
+   "explanation": "ବଳ ହେଉଛି ସଂବେଗ ପରିବର୍ତ୍ତନ ହାର।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଗ୍ୟାସର Cv = 2.5R। ସ୍ଥିର ଚାପରେ 2 ମୋଲକୁ 40 K ଗରମ କରିବାକୁ ତାପ (R = 8.3 J/mol K):",
+   "options": [
+    "2324 J",
+    "1660 J",
+    "664 J",
+    "1162 J"
+   ],
+   "correct_index": 0,
+   "explanation": "n(Cv + R)ΔT = 2 × 3.5 × 8.3 × 40.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସ୍ଥିର ତାପମାତ୍ରାରେ ହ୍ରଦ ତଳୁ ଉଠି ବାୟୁ ବୁଦ୍‌ବୁଦର ଆୟତନ ଦୁଇଗୁଣ ହୁଏ। ତଳେ ଚାପ:",
+   "options": [
+    "2 atm",
+    "1 atm",
+    "3 atm",
+    "0.5 atm"
+   ],
+   "correct_index": 0,
+   "explanation": "ପୃଷ୍ଠରେ P₁V = 1 atm × 2V।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ମୋଲ୍ ଆଦର୍ଶ ଗ୍ୟାସର PV/T ବନାମ P ଗ୍ରାଫ:",
+   "options": [
+    "R ମୂଲ୍ୟରେ P-ଅକ୍ଷ ସହ ସମାନ୍ତର ରେଖା",
+    "ମୂଳବିନ୍ଦୁ ଦେଇ ରେଖା",
+    "ଏକ ଅତିପରବଳୟ (hyperbola)",
+    "ଏକ ବୃତ୍ତ"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତି ଚାପରେ PV/T = R।",
+   "difficulty": "medium"
+  }
+ ]
+}

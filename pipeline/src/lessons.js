@@ -99,6 +99,7 @@ export class Gemini {
           body: JSON.stringify({
             systemInstruction: { parts: [{ text: system }] },
             contents: [{ role: 'user', parts: typeof prompt === 'string' ? [{ text: prompt }] : prompt }],
+            generationConfig: { maxOutputTokens: 65536 },
           }),
           signal: AbortSignal.timeout(1200000),
         });

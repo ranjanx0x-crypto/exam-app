@@ -54,10 +54,12 @@ export async function makeTest(ai, store, { pdf, examId, paperId, title }) {
   const out = join(outDir, `${paperId}.json`);
   if (!existsSync(out)) {
     const file = { inlineData: { mimeType: 'application/pdf', data: pdf.toString('base64') } };
-    const first = parseJson(await ai.ask(
+    // In two halves: a whole paper with explanations is too long for one answer.
+    const copy = async (part) => parseJson(await ai.ask(
       'You copy exam papers exactly and answer them carefully. Output only JSON.',
-      [file, { text: 'Copy every multiple-choice question of this paper in English, in order, word for word. If a question depends on a passage, table or statement list, include that whole text in "question". Use \\n between statements and list items, plain text formulas, no markdown. JSON array: [{"n": question number, "question": "", "options": ["", "", "", ""], "answer": 1-4 (position of the right option, worked out by you; 0 if none is right or you are unsure), "why": "one or two short sentences: why it is right", "needsFigure": true only if it cannot be solved without a drawing}]' }],
+      [file, { text: `Copy ${part} of this paper in English, in order, word for word. If a question depends on a passage, table or statement list, include that whole text in "question". Use \\n between statements and list items, plain text formulas, no markdown. JSON array: [{"n": question number, "question": "", "options": ["", "", "", ""], "answer": 1-4 (position of the right option, worked out by you; 0 if none is right or you are unsure), "why": "one or two short sentences: why it is right", "needsFigure": true only if it cannot be solved without a drawing}]. If there are none, output []` }],
     ));
+    const first = [...await copy('the multiple-choice questions numbered 1 to 50'), ...await copy('the multiple-choice questions numbered 51 and above')];
     const second = parseJson(await ai.ask(
       'You solve exam papers. Work out each answer carefully. Output only JSON.',
       [file, { text: 'Solve every multiple-choice question of this paper. JSON array: [{"n": question number, "answer": 1-4 (position of the right option; 0 if none is right or you are unsure)}]' }],

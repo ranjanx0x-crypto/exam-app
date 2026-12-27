@@ -237,14 +237,14 @@ export async function applyNotes(store, { exam, subject, topic, doc }, cfg, meta
     if (!t) throw new Error(`title_${lang} required`);
     if (t.length > 200) throw new Error(`title_${lang} too long`);
     if (b.length < 300) throw new Error(`body_${lang} too short (min 300 chars)`);
-    if (b.length > 20000) throw new Error(`body_${lang} too long (max 20000 chars)`);
+    if (b.length > 60000) throw new Error(`body_${lang} too long (max 60000 chars)`);
     if (/<\s*script|javascript:/i.test(b)) throw new Error(`body_${lang} contains unsafe markup`);
     title[lang] = t;
     body[lang] = b;
   }
   const words = body.en.split(/\s+/).length;
   const given = doc.read_minutes ?? doc.readMinutes;
-  const minutes = Number.isInteger(given) && given >= 1 && given <= 30 ? given : Math.min(30, Math.max(3, Math.round(words / 180)));
+  const minutes = Number.isInteger(given) && given >= 1 && given <= 60 ? given : Math.min(60, Math.max(3, Math.round(words / 180)));
   const id = noteId(exam.id, subject.id, topic.id);
   await store.saveNote(id, {
     examId: exam.id,
@@ -423,12 +423,12 @@ const PYQ_STATUS = ['official', 'not_published', 'not_found'];
 
 /**
  * Validates and publishes pyq/{examId}: links to official previous papers and
- * answer keys (last 5 sittings). Never stores question text. Links must be on
+ * answer keys. Never stores question text. Links must be on
  * official domains; "official" needs at least one link.
  */
 export async function applyPyq(store, exam, doc, meta) {
   if (!Array.isArray(doc.papers) || doc.papers.length === 0) throw new Error('papers must be a non-empty list');
-  if (doc.papers.length > 5) throw new Error('at most 5 papers');
+  if (doc.papers.length > 60) throw new Error('at most 60 papers');
   const papers = doc.papers.map((p, i) => {
     const ctx = `papers[${i}]`;
     const year = int(p.year, `${ctx}.year`, 1990, 2100);
@@ -469,7 +469,17 @@ export async function applyCalendar(store, exam, doc, meta) {
     if (!isOfficialUrl(e.sourceUrl)) throw new Error(`${ctx}.sourceUrl must be an official https link`);
     const title = { en: e.title.trim() };
     if (typeof e.title_or === 'string' && e.title_or.trim()) title.or = e.title_or.trim().slice(0, 160);
-    return { type: e.type, date: e.date, title, sourceUrl: e.sourceUrl };
+    const out = { type: e.type, date: e.date, title, sourceUrl: e.sourceUrl };
+    if (typeof e.brief === 'string' && e.brief.trim()) {
+      out.brief = { en: e.brief.trim().slice(0, 1200) };
+      if (typeof e.brief_or === 'string' && e.brief_or.trim()) out.brief.or = e.brief_or.trim().slice(0, 1200);
+    }
+    for (const k of ['pdfUrl', 'applyUrl']) {
+      if (e[k] == null || e[k] === '') continue;
+      if (!isOfficialUrl(e[k])) throw new Error(`${ctx}.${k} is not an official https link: ${e[k]}`);
+      out[k] = e[k];
+    }
+    return out;
   }).sort((a, b) => a.date.localeCompare(b.date));
   const before = await store.getDoc('examCalendar', exam.id);
   const old = new Set((before?.events ?? []).map(eventKey));

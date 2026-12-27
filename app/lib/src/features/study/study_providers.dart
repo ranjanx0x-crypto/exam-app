@@ -44,7 +44,12 @@ final selectedGoalProvider = NotifierProvider<SelectedGoal, String?>(
 
 /// Exam id Home is showing: the selected goal if still a goal, else the first.
 final activeGoalProvider = Provider<String?>((ref) {
-  final goals = ref.watch(userProfileProvider).value?.goalExams ?? const [];
+  final parked = ref.watch(parkedExamIdsProvider);
+  final goals = [
+    for (final id
+        in ref.watch(userProfileProvider).value?.goalExams ?? const [])
+      if (!parked.contains(id)) id,
+  ];
   final picked = ref.watch(selectedGoalProvider);
   if (picked != null && goals.contains(picked)) return picked;
   return goals.firstOrNull;

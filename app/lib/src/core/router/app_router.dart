@@ -12,6 +12,7 @@ import '../../features/content/quiz_screen.dart';
 import '../../features/guide/exam_guide_screen.dart';
 import '../../features/guide/prep_path_screen.dart';
 import '../../features/mock/mock_screen.dart';
+import '../../features/listen/listen_screen.dart';
 import '../../features/pyq/pyq_screen.dart';
 import '../../features/doubts/doubts_screen.dart';
 import '../../features/premium/premium_screen.dart';
@@ -49,6 +50,9 @@ abstract final class AppRoutes {
   static String doubts({String? topic}) => topic == null
       ? '/doubts'
       : '/doubts?topic=${Uri.encodeQueryComponent(topic)}';
+  static String listen(String examId, {String? topicId}) =>
+      '/listen/${Uri.encodeComponent(examId)}'
+      '${topicId == null ? '' : '?topic=${Uri.encodeQueryComponent(topicId)}'}';
   static String pyq(String examId) => '/pyq/${Uri.encodeComponent(examId)}';
 
   /// Reachable without signing in.
@@ -177,6 +181,13 @@ final routerProvider = Provider<GoRouter>((ref) {
         path: '/doubts',
         builder: (context, state) =>
             DoubtsScreen(topic: state.uri.queryParameters['topic']),
+      ),
+      GoRoute(
+        path: '/listen/:examId',
+        builder: (context, state) => ListenScreen(
+          examId: state.pathParameters['examId']!,
+          topicId: state.uri.queryParameters['topic'],
+        ),
       ),
       GoRoute(
         path: '/pyq/:examId',

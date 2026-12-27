@@ -1,7 +1,6 @@
 import 'package:exam_core/exam_core.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:url_launcher/url_launcher.dart';
 
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/brand.dart';
@@ -9,6 +8,7 @@ import '../../l10n/app_localizations.dart';
 import '../content/content_providers.dart';
 import '../study/study_providers.dart' show clockProvider;
 import 'tab_header.dart';
+import 'update_screen.dart';
 
 /// Exam calendar for the student's goal exams: official dates only, each
 /// with its source link (spec v2 §7). Filled by the daily content run.
@@ -21,15 +21,6 @@ class UpdatesTab extends ConsumerStatefulWidget {
 
 class _UpdatesTabState extends ConsumerState<UpdatesTab> {
   String _filter = 'all';
-
-  static String typeLabel(AppLocalizations l10n, ExamEventType t) =>
-      switch (t) {
-        ExamEventType.notification => l10n.evNotification,
-        ExamEventType.lastDate => l10n.evLastDate,
-        ExamEventType.exam => l10n.evExam,
-        ExamEventType.admitCard => l10n.evAdmitCard,
-        ExamEventType.result => l10n.evResult,
-      };
 
   @override
   Widget build(BuildContext context) {
@@ -113,35 +104,30 @@ class _UpdatesTabState extends ConsumerState<UpdatesTab> {
                     style: const TextStyle(fontWeight: FontWeight.w700),
                   ),
                   subtitle: Text(
-                    '${typeLabel(l10n, e.type)} · ${e.examName.resolve(lang)}'
-                    '\n${_when(l10n, e.daysFrom(today))}',
+                    '${eventTypeLabel(l10n, e.type)} · ${e.examName.resolve(lang)}'
+                    '\n${eventWhen(l10n, e.daysFrom(today))}',
                   ),
                   isThreeLine: true,
-                  trailing: IconButton(
-                    tooltip: l10n.evSource,
-                    icon: const Icon(Icons.open_in_new),
-                    onPressed: () => launchUrl(
-                      Uri.parse(e.sourceUrl),
-                      mode: LaunchMode.externalApplication,
+                  trailing: const Icon(Icons.chevron_right_rounded),
+                  onTap: () => Navigator.of(context).push(
+                    MaterialPageRoute<void>(
+                      builder: (_) => UpdateScreen(event: e, today: today),
                     ),
                   ),
                 ),
               ),
             Padding(
               padding: const EdgeInsets.all(16),
-              child: Text(l10n.updatesPushNote, style: text.bodySmall),
+              child: Text(
+                '${l10n.updatesPushNote}\n\n${l10n.notOfficial}',
+                style: text.bodySmall,
+              ),
             ),
           ],
         ],
       ),
     );
   }
-
-  static String _when(AppLocalizations l10n, int d) => d == 0
-      ? l10n.evToday
-      : d > 0
-      ? l10n.evInDays(d)
-      : l10n.evDaysAgo(-d);
 }
 
 class _DateBadge extends StatelessWidget {

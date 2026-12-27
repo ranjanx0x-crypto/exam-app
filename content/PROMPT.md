@@ -112,10 +112,13 @@ At most 5 rows; `official` needs at least one link. Importing again replaces the
 
 ## Study notes quality (strict)
 
-- A 5–10 minute read for this exam's level. Markdown only: `##`/`###` headings, `-` bullets, `1.` lists,
+- Teach the WHOLE topic to a student who knows nothing about it. Not a summary, not bullet facts.
+- 6–12 pages. Each page starts with `# Page title` and teaches one idea in plain paragraphs: what it is, why it
+  matters, how it works, then an everyday example. Explain every new word the first time it appears.
+- Order: start from zero → each part of the topic, easy to hard → solved examples step by step → how this exam asks it
+  → the last page only is `# Key takeaways` (short bullets, memory tips, common mistakes).
+- About 1,500–3,000 words per language. Markdown only: `#` (new page), `##`/`###` headings, `-` bullets, `1.` lists,
   `**bold**`, blank lines between paragraphs. No HTML, links, images or tables.
-- Sections in this order: `## Key ideas`, `## Formulas / facts`, `## Worked examples` (2–3, step by step),
-  `## Memory tips`, `## Common mistakes`. Skip a section only if it does not fit the topic.
 - Only well-established facts; nothing time-sensitive. Original wording; never copy textbooks.
 - `body_or` is a natural Odia version (not word-for-word); numbers and formulas may stay in digits/Latin.
 

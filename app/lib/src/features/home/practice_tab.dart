@@ -41,20 +41,21 @@ class PracticeTab extends ConsumerWidget {
                 childAspectRatio: .95,
                 children: [
                   _ModeCard(
-                    id: 'daily',
+                    id: 'listen',
                     color: const Color(0xFF1565C0),
-                    icon: Icons.event_available_rounded,
-                    title: l10n.dailyPracticeTitle,
-                    subtitle: l10n.dailyPracticeSub,
-                    soon: true,
-                    onTap: () => showComingSoon(context, l10n.actionDailyQuiz),
+                    icon: Icons.headphones_rounded,
+                    title: l10n.listen,
+                    subtitle: l10n.listenSub,
+                    onTap: goal == null
+                        ? () => context.push(AppRoutes.goals)
+                        : () => context.push(AppRoutes.listen(goal)),
                   ),
                   _ModeCard(
                     id: 'mock',
                     color: const Color(0xFF2E9E5B),
                     icon: Icons.timer_rounded,
-                    title: l10n.actionMock,
-                    subtitle: l10n.mockSub,
+                    title: l10n.fullTest,
+                    subtitle: l10n.fullTestSub,
                     onTap: goal == null
                         ? () => context.push(AppRoutes.goals)
                         : () => context.push(AppRoutes.mock(goal)),
@@ -194,7 +195,6 @@ class _ModeCard extends StatelessWidget {
     required this.title,
     required this.subtitle,
     required this.onTap,
-    this.soon = false,
   });
 
   final String id;
@@ -203,7 +203,6 @@ class _ModeCard extends StatelessWidget {
   final String title;
   final String subtitle;
   final VoidCallback onTap;
-  final bool soon;
 
   @override
   Widget build(BuildContext context) {
@@ -258,7 +257,7 @@ class _ModeCard extends StatelessWidget {
                   borderRadius: BorderRadius.circular(14),
                 ),
                 child: Text(
-                  soon ? l10n.comingSoon : l10n.start,
+                  l10n.start,
                   style: TextStyle(color: color, fontWeight: FontWeight.w800),
                 ),
               ),

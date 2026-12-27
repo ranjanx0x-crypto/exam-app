@@ -2,31 +2,18 @@ import 'package:exam_core/exam_core.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:url_launcher/url_launcher.dart';
 
 import '../../core/router/app_router.dart';
 import '../../l10n/app_localizations.dart';
 import '../content/content_providers.dart';
+import '../pdf/pdf_screen.dart';
 
-/// Previous papers: links to official papers/answer keys (never copies), and
+/// Previous papers: official papers/answer keys opened in the app, and
 /// five fixed practice tests in the exam's pattern, clearly labelled as new
 /// questions.
 class PyqScreen extends ConsumerWidget {
   const PyqScreen({super.key, required this.examId});
   final String examId;
-
-  Future<void> _open(BuildContext context, String url) async {
-    final msg = AppLocalizations.of(context).pyqOpenFailed;
-    final messenger = ScaffoldMessenger.of(context);
-    var ok = false;
-    try {
-      ok = await launchUrl(
-        Uri.parse(url),
-        mode: LaunchMode.externalApplication,
-      );
-    } catch (_) {}
-    if (!ok) messenger.showSnackBar(SnackBar(content: Text(msg)));
-  }
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -78,14 +65,29 @@ class PyqScreen extends ConsumerWidget {
                           for (final (label, url) in [
                             (l10n.pyqPaper, p.paperUrl),
                             (l10n.pyqKey, p.keyUrl),
-                            (l10n.pyqSource, p.sourceUrl),
                           ])
                             if (url != null)
-                              TextButton.icon(
-                                onPressed: () => _open(context, url),
-                                icon: const Icon(Icons.open_in_new, size: 16),
+                              FilledButton.icon(
+                                onPressed: () => openPdf(
+                                  context,
+                                  url: url,
+                                  title: '${p.title} · $label',
+                                ),
+                                icon: const Icon(
+                                  Icons.picture_as_pdf_rounded,
+                                  size: 18,
+                                ),
                                 label: Text(label),
                               ),
+                          if (p.paperUrl == null &&
+                              p.keyUrl == null &&
+                              p.sourceUrl != null)
+                            TextButton.icon(
+                              onPressed: () =>
+                                  openWebsite(context, p.sourceUrl!),
+                              icon: const Icon(Icons.open_in_new, size: 16),
+                              label: Text(l10n.pyqSource),
+                            ),
                         ],
                       ),
                     ],

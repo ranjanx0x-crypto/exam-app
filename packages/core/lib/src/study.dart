@@ -222,3 +222,29 @@ int currentStreak(int streakDays, String? lastStudyDate, String today) {
   if (gap == 1) return (streakDays + 1, today);
   return (1, today);
 }
+
+/// One page of a lesson: a `# ` line starts a page and is its title.
+class LessonPage {
+  const LessonPage({required this.title, required this.body});
+  final String? title;
+  final String body;
+}
+
+/// Splits a lesson into pages. Older one-page lessons have no `# ` line.
+List<LessonPage> lessonPages(String markdown) {
+  final pages = <(String?, List<String>)>[];
+  for (final line in markdown.replaceAll('\r', '').split('\n')) {
+    if (line.startsWith('# ')) {
+      pages.add((line.substring(2).trim(), []));
+    } else {
+      if (pages.isEmpty) pages.add((null, []));
+      pages.last.$2.add(line);
+    }
+  }
+  final out = [
+    for (final (title, lines) in pages)
+      if (title != null || lines.any((l) => l.trim().isNotEmpty))
+        LessonPage(title: title, body: lines.join('\n').trim()),
+  ];
+  return out.isEmpty ? [const LessonPage(title: null, body: '')] : out;
+}

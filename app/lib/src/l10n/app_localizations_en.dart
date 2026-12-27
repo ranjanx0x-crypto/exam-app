@@ -812,7 +812,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get pyqOfficialNote =>
-      'Links open the exam board\'s own website. We never copy or invent past papers.';
+      'Papers from the exam board\'s own website. They open here inside the app.';
 
   @override
   String get pyqPaper => 'Question paper';
@@ -1023,4 +1023,130 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get legalTerms => 'Terms of use';
+
+  @override
+  String get pdfOpen => 'Open PDF';
+
+  @override
+  String get pdfLoading => 'Loading the PDF…';
+
+  @override
+  String get pdfFailed =>
+      'The official website did not send this PDF. Try again, or open it on the website.';
+
+  @override
+  String get openWebsite => 'Open website';
+
+  @override
+  String get evBrief => 'In short';
+
+  @override
+  String get evNoBrief =>
+      'No summary yet. Read the official notice for full details.';
+
+  @override
+  String get evReadPdf => 'Read the notification (PDF)';
+
+  @override
+  String get evNoPdf => 'The PDF for this notice is not linked yet.';
+
+  @override
+  String get evApply => 'Apply on the official website';
+
+  @override
+  String get evOfficialSite => 'Official website';
+
+  @override
+  String get topicTests => 'Tests on this topic';
+
+  @override
+  String get startFullTest => 'Start full test';
+
+  @override
+  String get fullTest => 'Full test';
+
+  @override
+  String get fullTestSub => 'Whole exam pattern, with timer';
+
+  @override
+  String get homeLessons => 'Lessons';
+
+  @override
+  String get homeLessonsSub => 'Read every topic';
+
+  @override
+  String get homeTopicTests => 'Topic tests';
+
+  @override
+  String get homeTopicTestsSub => 'All question sets';
+
+  @override
+  String get homeChooseExam => 'Your exam';
+
+  @override
+  String get homeAllTopics => 'Everything in this exam';
+
+  @override
+  String get addExam => 'Add exam';
+
+  @override
+  String get listen => 'Listen';
+
+  @override
+  String get listenSub => 'Lessons and questions read aloud';
+
+  @override
+  String get listenLesson => 'Listen to this topic';
+
+  @override
+  String get listenLessons => 'Lessons';
+
+  @override
+  String get listenBoth => 'Lessons + questions';
+
+  @override
+  String get listenPlay => 'Play';
+
+  @override
+  String get listenPause => 'Pause';
+
+  @override
+  String get listenNext => 'Next topic';
+
+  @override
+  String get listenPrevious => 'Previous topic';
+
+  @override
+  String get listenSpeed => 'Speed';
+
+  @override
+  String get listenKeepOpen =>
+      'Topics play one after another. Keep this screen open while you listen. Start it before you drive.';
+
+  @override
+  String get listenNoVoice =>
+      'This phone has no voice for this language. In phone Settings, search for “Text-to-speech” and install the voice, or use the app in English.';
+
+  @override
+  String get listenNothing => 'Nothing to read aloud in this topic yet.';
+
+  @override
+  String get listenDone => 'You have reached the end.';
+
+  @override
+  String get notOfficial =>
+      'PrepOdisha is a private study app. It is not a government app and is not linked to OSSC, OSSSC, OPSC, SSC or any other board. Always check dates on the official website.';
+
+  @override
+  String fullTestN(int n) {
+    return 'Test $n';
+  }
+
+  @override
+  String lessonPageOf(int n, int total) {
+    return 'Page $n of $total';
+  }
+
+  @override
+  String get lessonNextPage => 'Next page';
 }

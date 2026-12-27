@@ -9,3 +9,4 @@ export 'src/mock.dart';
 export 'src/pyq.dart';
 export 'src/calendar.dart';
 export 'src/doubt.dart';
+export 'src/speech.dart';

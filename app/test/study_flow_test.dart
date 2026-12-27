@@ -53,6 +53,8 @@ void main() {
       profileRepo: profiles,
       study: study,
     );
+    await tester.ensureVisible(find.byKey(const Key('plan.topic.t1')));
+    await tester.pumpAndSettle();
     await tester.tap(find.byKey(const Key('plan.topic.t1')));
     await tester.pumpAndSettle();
     expect(find.byKey(const Key('topic.notes')), findsOneWidget);

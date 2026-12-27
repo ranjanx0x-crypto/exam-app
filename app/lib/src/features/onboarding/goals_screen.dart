@@ -38,6 +38,9 @@ class _GoalsScreenState extends ConsumerState<GoalsScreen> {
     final l10n = AppLocalizations.of(context);
     final uid = ref.read(authStateProvider).value?.uid;
     final picked = _picked ?? const {};
+    // Parked exams are hidden here but not forgotten.
+    final parked = (ref.read(userProfileProvider).value?.goalExams ?? const [])
+        .where(ref.read(parkedExamIdsProvider).contains);
     if (picked.isEmpty || uid == null) {
       setState(() => _error = l10n.goalsPickOne);
       return;
@@ -51,7 +54,7 @@ class _GoalsScreenState extends ConsumerState<GoalsScreen> {
           .read(userProfileRepositoryProvider)
           .saveGoals(
             uid,
-            examIds: picked.toList(),
+            examIds: {...picked, ...parked}.toList(),
             dailyMinutes: _minutes ?? 30,
           );
       // Onboarding: the router moves on once the profile updates.
@@ -70,7 +73,10 @@ class _GoalsScreenState extends ConsumerState<GoalsScreen> {
     final text = Theme.of(context).textTheme;
     final profile = ref.watch(userProfileProvider).value;
     final exams = ref.watch(examsProvider);
-    _picked ??= profile == null ? null : {...profile.goalExams};
+    final parked = ref.watch(parkedExamIdsProvider);
+    if (_picked == null && profile != null && exams.hasValue) {
+      _picked = profile.goalExams.toSet().difference(parked);
+    }
     _minutes ??= profile?.dailyMinutes;
     final picked = _picked ?? const <String>{};
     final minutes = _minutes ?? 30;
@@ -94,11 +100,22 @@ class _GoalsScreenState extends ConsumerState<GoalsScreen> {
               padding: const EdgeInsets.symmetric(vertical: 24),
               child: Text(l10n.goalsNoExams, key: const Key('goals.empty')),
             ),
-            AsyncData(:final value) => Column(
+            AsyncData(value: final all) => Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                for (final (i, c) in ExamCategory.values.indexed)
-                  if (value.any((e) => e.category == c)) ...[
+                for (final (i, c, value) in [
+                  for (final (i, c) in ExamCategory.values.indexed)
+                    (
+                      i,
+                      c,
+                      [
+                        for (final e in all)
+                          if (e.category == c && offeredCategories.contains(c))
+                            e,
+                      ],
+                    ),
+                ])
+                  if (value.isNotEmpty) ...[
                     Padding(
                       padding: const EdgeInsets.only(top: 12, bottom: 8),
                       child: Row(
@@ -114,7 +131,7 @@ class _GoalsScreenState extends ConsumerState<GoalsScreen> {
                       spacing: 8,
                       runSpacing: 8,
                       children: [
-                        for (final e in value.where((e) => e.category == c))
+                        for (final e in value)
                           FilterChip(
                             key: Key('goals.exam.${e.id}'),
                             label: Text(e.name.resolve(lang)),

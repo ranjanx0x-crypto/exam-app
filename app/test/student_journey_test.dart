@@ -67,6 +67,8 @@ void main() {
     expect(find.byKey(const Key('home.todayPlan')), findsOneWidget);
 
     // 4. Today's plan: read notes, mark read.
+    await tester.ensureVisible(find.byKey(const Key('plan.topic.t1')));
+    await tester.pumpAndSettle();
     await tester.tap(find.byKey(const Key('plan.topic.t1')));
     await settle(tester);
     expect(find.byKey(const Key('topic.notes')), findsOneWidget);
@@ -100,6 +102,7 @@ void main() {
       await settle(tester);
     }
     await tester.ensureVisible(find.byKey(const Key('home.action.mock')));
+    await settle(tester);
     await tester.tap(find.byKey(const Key('home.action.mock')));
     await settle(tester);
     await tester.tap(find.byKey(const Key('mock.start')));

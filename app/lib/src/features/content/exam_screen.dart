@@ -4,7 +4,9 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/router/app_router.dart';
 import '../../l10n/app_localizations.dart';
+import '../listen/listen_screen.dart' show setsFor;
 import 'content_providers.dart';
+import 'set_card.dart';
 
 import 'package:exam_core/exam_core.dart';
 
@@ -46,7 +48,37 @@ class ExamBody extends ConsumerWidget {
         child: Text(l10n.examNoSubjects),
       ),
       (AsyncData(), AsyncData(value: final list)) => ListView(
-        children: [for (final s in list) _SubjectTile(subject: s, lang: lang)],
+        children: [
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 16, 16, 8),
+            child: FilledButton.icon(
+              key: const Key('exam.fullTest'),
+              style: FilledButton.styleFrom(
+                minimumSize: const Size.fromHeight(56),
+              ),
+              onPressed: () => context.push(AppRoutes.mock(examId)),
+              icon: const Icon(Icons.timer_rounded),
+              label: Text(l10n.startFullTest),
+            ),
+          ),
+          if (ref.watch(guideProvider(examId)).value?.mock != null)
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
+              child: Wrap(
+                spacing: 8,
+                children: [
+                  for (var n = 1; n <= patternTestCount; n++)
+                    ActionChip(
+                      key: Key('exam.fullTest.$n'),
+                      label: Text(l10n.fullTestN(n)),
+                      onPressed: () =>
+                          context.push(AppRoutes.mock(examId, pattern: n)),
+                    ),
+                ],
+              ),
+            ),
+          for (final s in list) _SubjectTile(subject: s, lang: lang),
+        ],
       ),
       _ => const Center(child: CircularProgressIndicator()),
     };
@@ -73,27 +105,10 @@ class _SubjectTile extends StatelessWidget {
             children: t.sets.isEmpty
                 ? [ListTile(title: Text(l10n.topicNoSets))]
                 : [
-                    for (final s in t.sets)
-                      ListTile(
-                        key: Key('exam.set.${s.id}'),
-                        contentPadding: const EdgeInsets.only(
-                          left: 48,
-                          right: 16,
-                        ),
-                        title: Text(s.title.resolve(lang)),
-                        subtitle: Text(
-                          s.premium
-                              ? '${l10n.questionCount(s.questionCount)} · ${l10n.premiumLocked}'
-                              : l10n.questionCount(s.questionCount),
-                        ),
-                        leading: Icon(
-                          s.premium ? Icons.lock_outline : Icons.quiz_outlined,
-                        ),
-                        // Premium sets open once subscriptions exist (M12).
-                        enabled: !s.premium,
-                        onTap: s.premium
-                            ? null
-                            : () => context.push(AppRoutes.quiz(s.id)),
+                    for (final s in setsFor(t, lang))
+                      Padding(
+                        padding: const EdgeInsets.only(left: 28, right: 12),
+                        child: SetCard(set: s),
                       ),
                   ],
           ),

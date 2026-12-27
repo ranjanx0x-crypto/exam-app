@@ -69,12 +69,9 @@ Future<void> openMock(WidgetTester tester) async {
 void main() {
   testWidgets('guide: eligibility, stages, start preparation', (tester) async {
     await pumpApp(tester, signedIn: user, content: contentWithGuide());
-    await Scrollable.ensureVisible(
-      tester.element(find.byKey(const Key('home.guide'))),
-      alignment: 0.5,
-    );
+    await tester.tap(find.byKey(const Key('nav.learn')));
     await tester.pumpAndSettle();
-    await tester.tap(find.byKey(const Key('home.guide')));
+    await tester.tap(find.byKey(const Key('learn.guide')));
     await tester.pumpAndSettle();
     expect(find.text('21 to 32 years'), findsOneWidget);
     expect(find.text('Written test'), findsOneWidget);

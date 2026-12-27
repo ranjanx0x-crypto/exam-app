@@ -23,26 +23,6 @@ String categoryLabel(AppLocalizations l10n, ExamCategory c) => switch (c) {
   ExamCategory.other => l10n.categoryOther,
 };
 
-/// Honest placeholder for features without a backend yet.
-void showComingSoon(BuildContext context, String feature) {
-  final l10n = AppLocalizations.of(context);
-  showDialog<void>(
-    context: context,
-    builder: (context) => AlertDialog(
-      key: const Key('comingSoon'),
-      icon: const Icon(Icons.rocket_launch_rounded, color: Brand.gold),
-      title: Text(l10n.comingSoonTitle(feature)),
-      content: Text(l10n.comingSoonBody),
-      actions: [
-        TextButton(
-          onPressed: () => Navigator.of(context).pop(),
-          child: Text(l10n.ok),
-        ),
-      ],
-    ),
-  );
-}
-
 /// Signed-in shell: Home, Learn, Practice, Updates, Profile.
 class HomeScreen extends ConsumerStatefulWidget {
   const HomeScreen({super.key});
@@ -128,7 +108,13 @@ class GoalSwitcher extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
     final lang = Localizations.localeOf(context).languageCode;
-    final goals = ref.watch(userProfileProvider).value?.goalExams ?? const [];
+    final parked = ref.watch(parkedExamIdsProvider);
+    final goals = [
+      for (final id
+          in ref.watch(userProfileProvider).value?.goalExams ??
+              const <String>[])
+        if (!parked.contains(id)) id,
+    ];
     final exams = ref.watch(examsProvider).value ?? const [];
     String name(String id) =>
         exams.where((e) => e.id == id).firstOrNull?.name.resolve(lang) ?? id;
@@ -221,7 +207,8 @@ class NoGoal extends StatelessWidget {
   );
 }
 
-/// Personalised dashboard for the active goal exam.
+/// First page: pick an exam, then what to do for it. Kept to about one
+/// screen on purpose; details live in the other tabs.
 class HomeTab extends ConsumerWidget {
   const HomeTab({super.key, required this.onOpenTab});
 
@@ -230,15 +217,10 @@ class HomeTab extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
-    final lang = Localizations.localeOf(context).languageCode;
     final name = ref.watch(authStateProvider).value?.displayName ?? '';
     final firstName = name.split(' ').first;
     final goal = ref.watch(activeGoalProvider);
-    final exams = ref.watch(examsProvider).value ?? const [];
-    final exam = exams.where((e) => e.id == goal).firstOrNull;
     final plan = goal == null ? null : ref.watch(dailyPlanProvider(goal));
-    final p = plan?.value;
-    final stats = learnerStats(ref);
     final text = Theme.of(context).textTheme;
 
     return RefreshIndicator(
@@ -250,31 +232,14 @@ class HomeTab extends ConsumerWidget {
         padding: EdgeInsets.zero,
         children: [
           BrandHeader(
-            padding: const EdgeInsets.fromLTRB(20, 8, 8, 56),
+            padding: const EdgeInsets.fromLTRB(20, 6, 8, 14),
             child: Row(
-              crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      const SizedBox(height: 8),
-                      const BrandLogo(size: 26),
-                      const SizedBox(height: 6),
-                      Text(
-                        l10n.brandMotto,
-                        style: const TextStyle(
-                          color: Color(0xFFD5E0F7),
-                          fontSize: 12.5,
-                        ),
-                      ),
-                    ],
+                const Expanded(
+                  child: Align(
+                    alignment: Alignment.centerLeft,
+                    child: BrandLogo(size: 24),
                   ),
-                ),
-                const Icon(
-                  Icons.temple_hindu_rounded,
-                  size: 64,
-                  color: Color(0x40FFFFFF),
                 ),
                 IconButton(
                   key: const Key('home.settings'),
@@ -285,191 +250,35 @@ class HomeTab extends ConsumerWidget {
               ],
             ),
           ),
-          Transform.translate(
-            offset: const Offset(0, -40),
-            child: Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 16),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  // Greeting + goal exam card.
-                  Card(
-                    child: Padding(
-                      padding: const EdgeInsets.all(16),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            firstName.isEmpty
-                                ? l10n.homeGreetingNoName
-                                : l10n.homeGreeting(firstName),
-                            key: const Key('home.welcome'),
-                            style: text.headlineSmall?.copyWith(
-                              fontWeight: FontWeight.w800,
-                              color: Brand.blue,
-                            ),
-                          ),
-                          Text(l10n.homeLetsPrepare, style: text.bodyMedium),
-                          const SizedBox(height: 12),
-                          if (goal == null)
-                            const NoGoal()
-                          else
-                            InkWell(
-                              key: const Key('home.goalCard'),
-                              borderRadius: BorderRadius.circular(16),
-                              onTap: () => context.push(AppRoutes.goals),
-                              child: Container(
-                                padding: const EdgeInsets.all(12),
-                                decoration: BoxDecoration(
-                                  color: Brand.blueSoft,
-                                  borderRadius: BorderRadius.circular(16),
-                                ),
-                                child: Row(
-                                  children: [
-                                    const CircleAvatar(
-                                      radius: 22,
-                                      backgroundColor: Brand.blue,
-                                      child: Icon(
-                                        Icons.account_balance_rounded,
-                                        color: Brand.gold,
-                                      ),
-                                    ),
-                                    const SizedBox(width: 12),
-                                    Expanded(
-                                      child: Column(
-                                        crossAxisAlignment:
-                                            CrossAxisAlignment.start,
-                                        children: [
-                                          Text(
-                                            l10n.preparingFor,
-                                            style: text.bodySmall,
-                                          ),
-                                          Text(
-                                            exam?.name.resolve(lang) ?? goal,
-                                            style: text.titleMedium?.copyWith(
-                                              fontWeight: FontWeight.w800,
-                                              color: Brand.blue,
-                                            ),
-                                          ),
-                                        ],
-                                      ),
-                                    ),
-                                    const CircleAvatar(
-                                      radius: 14,
-                                      backgroundColor: Brand.blue,
-                                      child: Icon(
-                                        Icons.chevron_right_rounded,
-                                        size: 20,
-                                        color: Colors.white,
-                                      ),
-                                    ),
-                                  ],
-                                ),
-                              ),
-                            ),
-                        ],
-                      ),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 14, 16, 16),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Text(
+                  firstName.isEmpty
+                      ? l10n.homeGreetingNoName
+                      : l10n.homeGreeting(firstName),
+                  key: const Key('home.welcome'),
+                  style: text.titleLarge?.copyWith(fontWeight: FontWeight.w800),
+                ),
+                Text(l10n.homeChooseExam, style: text.bodyMedium),
+                const SizedBox(height: 10),
+                _ExamChooser(active: goal),
+                if (goal != null) ...[
+                  const SizedBox(height: 16),
+                  _HomeGrid(examId: goal, onOpenTab: onOpenTab),
+                  const SizedBox(height: 12),
+                  switch (plan!) {
+                    AsyncData(:final value) => _TodayPlanCard(plan: value),
+                    AsyncError() => Text(l10n.loadFailed),
+                    _ => const Padding(
+                      padding: EdgeInsets.all(24),
+                      child: Center(child: CircularProgressIndicator()),
                     ),
-                  ),
-                  const SizedBox(height: 14),
-                  if (plan != null)
-                    switch (plan) {
-                      AsyncData(:final value) => _TodayPlanCard(plan: value),
-                      AsyncError() => Text(l10n.loadFailed),
-                      _ => const Padding(
-                        padding: EdgeInsets.all(24),
-                        child: Center(child: CircularProgressIndicator()),
-                      ),
-                    },
-                  const SizedBox(height: 14),
-                  Row(
-                    children: [
-                      Expanded(
-                        child: _BigButton(
-                          key: const Key('home.action.daily'),
-                          icon: Icons.event_note_rounded,
-                          label: l10n.actionDailyTest,
-                          color: Brand.blue,
-                          onTap: () =>
-                              showComingSoon(context, l10n.actionDailyTest),
-                        ),
-                      ),
-                      const SizedBox(width: 12),
-                      Expanded(
-                        child: _BigButton(
-                          key: const Key('home.action.mock'),
-                          icon: Icons.local_fire_department_rounded,
-                          label: l10n.actionMock,
-                          color: const Color(0xFFE8590C),
-                          onTap: goal == null
-                              ? () => context.push(AppRoutes.goals)
-                              : () => context.push(AppRoutes.mock(goal)),
-                        ),
-                      ),
-                    ],
-                  ),
-                  if (goal != null) ...[
-                    const SizedBox(height: 14),
-                    Card(
-                      color: Brand.goldSoft,
-                      child: ListTile(
-                        key: const Key('home.guide'),
-                        leading: const Icon(
-                          Icons.map_rounded,
-                          color: Brand.onGold,
-                          size: 30,
-                        ),
-                        title: Text(
-                          l10n.guideTitle,
-                          style: const TextStyle(fontWeight: FontWeight.w800),
-                        ),
-                        subtitle: Text(l10n.pathTitle),
-                        trailing: const Icon(Icons.chevron_right_rounded),
-                        onTap: () => context.push(AppRoutes.guide(goal)),
-                      ),
-                    ),
-                  ],
-                  const SizedBox(height: 14),
-                  Card(
-                    key: const Key('home.stats'),
-                    child: Padding(
-                      padding: const EdgeInsets.symmetric(vertical: 14),
-                      child: Row(
-                        children: [
-                          _Stat(
-                            icon: Icons.track_changes_rounded,
-                            color: const Color(0xFF1B8A5A),
-                            value: stats.accuracy == null
-                                ? '–'
-                                : '${stats.accuracy}%',
-                            label: l10n.statAccuracy,
-                          ),
-                          _Stat(
-                            icon: Icons.local_fire_department_rounded,
-                            color: const Color(0xFFE8590C),
-                            value: '${stats.streak}',
-                            label: l10n.statDayStreak,
-                            keyName: 'home.streak',
-                          ),
-                          _Stat(
-                            icon: Icons.donut_large_rounded,
-                            color: Brand.blue,
-                            value: '${((p?.progress ?? 0) * 100).round()}%',
-                            label: l10n.statSyllabus,
-                            keyName: 'home.progress',
-                          ),
-                        ],
-                      ),
-                    ),
-                  ),
-                  if (p != null && p.weak.isNotEmpty) ...[
-                    const SizedBox(height: 18),
-                    Text(l10n.needsRevision, style: text.titleMedium),
-                    const SizedBox(height: 8),
-                    for (final t in p.weak.take(3)) WeakTile(topic: t),
-                  ],
+                  },
                 ],
-              ),
+              ],
             ),
           ),
         ],
@@ -478,84 +287,257 @@ class HomeTab extends ConsumerWidget {
   }
 }
 
-class _Stat extends StatelessWidget {
-  const _Stat({
-    required this.icon,
-    required this.color,
-    required this.value,
-    required this.label,
-    this.keyName,
-  });
-  final IconData icon;
-  final Color color;
-  final String value;
-  final String label;
-  final String? keyName;
-
-  @override
-  Widget build(BuildContext context) => Expanded(
-    child: Column(
-      children: [
-        Icon(icon, color: color, size: 26),
-        const SizedBox(height: 4),
-        Text(
-          value,
-          key: keyName == null ? null : Key(keyName!),
-          style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800),
-        ),
-        Text(
-          label,
-          textAlign: TextAlign.center,
-          style: Theme.of(context).textTheme.bodySmall,
-        ),
-      ],
-    ),
-  );
+/// Short name on the exam tiles; null for exams without one.
+String? shortExamName(String examId) {
+  for (final (part, name) in const [
+    ('osssc-', 'OSSSC CRE'),
+    ('ossc-', 'OSSC CGL'),
+    ('odisha-police-', 'Police SI'),
+    ('odisha-civil-', 'OPSC OCS'),
+    ('ssc-combined-graduate', 'SSC CGL'),
+    ('ssc-combined-higher', 'SSC CHSL'),
+    ('rrb-', 'RRB NTPC'),
+    ('ibps-', 'IBPS PO'),
+  ]) {
+    if (examId.startsWith(part)) return name;
+  }
+  return null;
 }
 
-class _BigButton extends StatelessWidget {
-  const _BigButton({
+IconData _examIcon(String examId) => switch (examId) {
+  _ when examId.startsWith('odisha-police') => Icons.local_police_rounded,
+  _ when examId.startsWith('odisha-civil') => Icons.account_balance_rounded,
+  _ when examId.startsWith('rrb-') => Icons.train_rounded,
+  _ when examId.startsWith('ibps-') => Icons.savings_rounded,
+  _ when examId.startsWith('ssc-') => Icons.public_rounded,
+  _ => Icons.temple_hindu_rounded,
+};
+
+/// All job exams, four in a row; one tap selects.
+class _ExamChooser extends ConsumerWidget {
+  const _ExamChooser({required this.active});
+  final String? active;
+
+  Future<void> _select(BuildContext context, WidgetRef ref, String id) async {
+    final profile = ref.read(userProfileProvider).value;
+    final uid = ref.read(authStateProvider).value?.uid;
+    ref.read(selectedGoalProvider.notifier).select(id);
+    if (uid == null || profile == null || profile.goalExams.contains(id)) {
+      return;
+    }
+    final msg = AppLocalizations.of(context).saveFailedRetry;
+    final messenger = ScaffoldMessenger.of(context);
+    try {
+      await ref
+          .read(userProfileRepositoryProvider)
+          .saveGoals(
+            uid,
+            examIds: [...profile.goalExams, id],
+            dailyMinutes: profile.dailyMinutes ?? 30,
+          );
+    } catch (_) {
+      messenger.showSnackBar(SnackBar(content: Text(msg)));
+    }
+  }
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final l10n = AppLocalizations.of(context);
+    final lang = Localizations.localeOf(context).languageCode;
+    final all = ref.watch(examsProvider);
+    final exams = [
+      for (final c in ExamCategory.values)
+        if (offeredCategories.contains(c))
+          for (final e in all.value ?? const <Exam>[])
+            if (e.category == c) e,
+    ];
+    if (exams.isEmpty) {
+      return all.isLoading
+          ? const Center(child: CircularProgressIndicator())
+          : Text(all.hasError ? l10n.loadFailed : l10n.goalsNoExams);
+    }
+    return LayoutBuilder(
+      key: const Key('home.goalCard'),
+      builder: (context, box) {
+        const gap = 8.0;
+        final width = (box.maxWidth - 3 * gap) / 4;
+        return Wrap(
+          spacing: gap,
+          runSpacing: gap,
+          children: [
+            for (final e in exams)
+              SizedBox(
+                width: width,
+                height: 84,
+                child: _ExamTile(
+                  key: Key('home.exam.${e.id}'),
+                  icon: _examIcon(e.id),
+                  label: shortExamName(e.id) ?? e.name.resolve(lang),
+                  selected: e.id == active,
+                  onTap: () => _select(context, ref, e.id),
+                ),
+              ),
+          ],
+        );
+      },
+    );
+  }
+}
+
+class _ExamTile extends StatelessWidget {
+  const _ExamTile({
     super.key,
     required this.icon,
     required this.label,
-    required this.color,
+    required this.selected,
     required this.onTap,
   });
   final IconData icon;
   final String label;
-  final Color color;
+  final bool selected;
   final VoidCallback onTap;
 
   @override
-  Widget build(BuildContext context) => Material(
-    color: color,
-    borderRadius: BorderRadius.circular(16),
-    child: InkWell(
-      borderRadius: BorderRadius.circular(16),
-      onTap: onTap,
-      child: Padding(
-        padding: const EdgeInsets.symmetric(vertical: 16, horizontal: 12),
-        child: Row(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            Icon(icon, color: Colors.white),
-            const SizedBox(width: 8),
-            Flexible(
-              child: Text(
-                label,
-                overflow: TextOverflow.ellipsis,
-                style: const TextStyle(
-                  color: Colors.white,
-                  fontWeight: FontWeight.w700,
-                  fontSize: 15,
+  Widget build(BuildContext context) => Semantics(
+    selected: selected,
+    button: true,
+    child: Material(
+      color: selected ? Brand.blue : Theme.of(context).cardTheme.color,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(16),
+        side: selected
+            ? BorderSide.none
+            : BorderSide(color: Theme.of(context).colorScheme.outlineVariant),
+      ),
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
+        onTap: onTap,
+        child: Padding(
+          padding: const EdgeInsets.all(6),
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              Icon(icon, color: selected ? Brand.gold : Brand.blue, size: 26),
+              const SizedBox(height: 6),
+              Flexible(
+                child: Text(
+                  label,
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  textAlign: TextAlign.center,
+                  style: TextStyle(
+                    fontSize: 12,
+                    height: 1.15,
+                    fontWeight: FontWeight.w700,
+                    color: selected ? Colors.white : null,
+                  ),
                 ),
               ),
-            ),
-          ],
+            ],
+          ),
         ),
       ),
     ),
   );
+}
+
+/// Six buttons for the chosen exam, three in a row.
+class _HomeGrid extends StatelessWidget {
+  const _HomeGrid({required this.examId, required this.onOpenTab});
+  final String examId;
+  final ValueChanged<int> onOpenTab;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    void go(String route) => context.push(route);
+    final items = [
+      (
+        'lessons',
+        Icons.menu_book_rounded,
+        l10n.homeLessons,
+        () => onOpenTab(1),
+      ),
+      (
+        'mock',
+        Icons.timer_rounded,
+        l10n.fullTest,
+        () => go(AppRoutes.mock(examId)),
+      ),
+      (
+        'topics',
+        Icons.quiz_rounded,
+        l10n.homeTopicTests,
+        () => go(AppRoutes.exam(examId)),
+      ),
+      (
+        'papers',
+        Icons.picture_as_pdf_rounded,
+        l10n.actionPapers,
+        () => go(AppRoutes.pyq(examId)),
+      ),
+      (
+        'listen',
+        Icons.headphones_rounded,
+        l10n.listen,
+        () => go(AppRoutes.listen(examId)),
+      ),
+      (
+        'updates',
+        Icons.campaign_rounded,
+        l10n.updatesTitle,
+        () => onOpenTab(3),
+      ),
+    ];
+    return LayoutBuilder(
+      builder: (context, box) {
+        const gap = 10.0;
+        final width = (box.maxWidth - 2 * gap) / 3;
+        return Wrap(
+          spacing: gap,
+          runSpacing: gap,
+          children: [
+            for (final (i, (id, icon, label, onTap)) in items.indexed)
+              SizedBox(
+                width: width,
+                height: 104,
+                child: Card(
+                  margin: EdgeInsets.zero,
+                  clipBehavior: Clip.antiAlias,
+                  child: InkWell(
+                    key: Key('home.action.$id'),
+                    onTap: onTap,
+                    child: Padding(
+                      padding: const EdgeInsets.all(8),
+                      child: Column(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          TintIcon(icon, tint: i % 5, size: 44),
+                          const SizedBox(height: 8),
+                          Flexible(
+                            child: Text(
+                              label,
+                              maxLines: 2,
+                              overflow: TextOverflow.ellipsis,
+                              textAlign: TextAlign.center,
+                              style: const TextStyle(
+                                fontWeight: FontWeight.w700,
+                                fontSize: 13,
+                                height: 1.15,
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+          ],
+        );
+      },
+    );
+  }
 }
 
 class _TodayPlanCard extends StatelessWidget {
@@ -615,7 +597,9 @@ class _TodayPlanCard extends StatelessWidget {
             ],
             const SizedBox(height: 8),
             Text(message, style: text.bodySmall),
-            for (final t in plan.today) _PlanTopicRow(topic: t),
+            // Only the next step here; the full list is in Lessons.
+            for (final t in plan.today.where((t) => !t.done).take(1))
+              _PlanTopicRow(topic: t),
           ],
         ),
       ),

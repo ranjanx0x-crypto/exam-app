@@ -5,7 +5,7 @@ import 'mock_test.dart' show bankSet, guideMap;
 
 void main() {
   test(
-    'index parses, sorts newest first, keeps 5, demotes link-less official',
+    'index parses, sorts newest first, keeps all, demotes link-less official',
     () {
       final idx = PyqIndex.fromMap('e', {
         'checkedOn': '2026-12-15',
@@ -26,7 +26,7 @@ void main() {
           },
         ],
       });
-      expect(idx.papers.length, 5);
+      expect(idx.papers.length, 9);
       expect(idx.papers.first.year, 2026);
       expect(idx.papers[0].status, PyqStatus.notFound);
       expect(idx.papers[0].paperUrl, isNull);

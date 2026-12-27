@@ -316,7 +316,7 @@ describe('previous year papers', () => {
       [{ year: 2024, title: 't', status: 'official', paperUrl: 'http://ossc.gov.in/a.pdf' }],
       [{ year: 2024, title: 't', status: 'official' }],
       [{ year: 2024, title: 't', status: 'maybe' }],
-      Array.from({ length: 6 }, (_, i) => ({ year: 2020 + i, title: 't', status: 'not_found' })),
+      Array.from({ length: 61 }, (_, i) => ({ year: 2020 + (i % 6), title: 't', status: 'not_found' })),
     ];
     for (const papers of bad) await assert.rejects(importOne(store, cfg, pyq(papers), meta));
     await assert.rejects(importOne(store, cfg, { ...pyq([]), examId: 'nope' }, meta), /unknown exam/);
@@ -341,6 +341,19 @@ describe('exam calendar + push', () => {
     const r2 = await importOne(store, cfg, cal([ev('notification', '2026-12-01'), ev('lastDate', '2026-12-30'), ev('exam', '2027-01-20')]), meta, { today: '2026-12-15', push: false });
     assert.match(r2, /3 events, 1 new, 0 pushes/);
     assert.equal(store.docs.examCalendar.get('ossc-cgl').events[0].title.or, 'ଓ notification 2026-12-01');
+  });
+
+  test('keeps brief, PDF and apply link; rejects unofficial ones', async () => {
+    const store = await seeded();
+    const e = { ...ev('lastDate', '2026-12-30'), brief: 'Graduates can apply.', brief_or: 'ସ୍ନାତକ', pdfUrl: 'https://ossc.gov.in/a.pdf', applyUrl: 'https://ossc.gov.in/apply' };
+    await importOne(store, cfg, cal([e]), meta, { push: false });
+    const saved = store.docs.examCalendar.get('ossc-cgl').events[0];
+    assert.deepEqual(saved.brief, { en: 'Graduates can apply.', or: 'ସ୍ନାତକ' });
+    assert.equal(saved.pdfUrl, e.pdfUrl);
+    assert.equal(saved.applyUrl, e.applyUrl);
+    for (const k of ['pdfUrl', 'applyUrl']) {
+      await assert.rejects(importOne(store, cfg, cal([{ ...e, [k]: 'https://blog.example.com/a.pdf' }]), meta), /official/);
+    }
   });
 
   test('rejects unofficial source, bad date, bad type', async () => {

@@ -69,7 +69,10 @@ class PyqPaper {
   final String? note;
 }
 
-/// pyq/{examId}: up to the last 5 sittings, newest first.
+/// Most papers kept per exam (one exam sitting can have several papers).
+const maxPyqPapers = 60;
+
+/// pyq/{examId}: official papers, newest first.
 class PyqIndex {
   const PyqIndex({required this.examId, required this.papers, this.checkedOn});
 
@@ -80,7 +83,7 @@ class PyqIndex {
     ]..sort((a, b) => b.year.compareTo(a.year));
     return PyqIndex(
       examId: examId,
-      papers: papers.take(5).toList(),
+      papers: papers.take(maxPyqPapers).toList(),
       checkedOn: m['checkedOn'] is String ? m['checkedOn'] as String : null,
     );
   }

@@ -21,6 +21,8 @@ void main() {
       study: study,
       doubts: doubts,
     );
+    await tester.ensureVisible(find.byKey(const Key('plan.topic.t1')));
+    await tester.pumpAndSettle();
     await tester.tap(find.byKey(const Key('plan.topic.t1')));
     await tester.pumpAndSettle();
     await tester.tap(find.byKey(const Key('topic.weak')));

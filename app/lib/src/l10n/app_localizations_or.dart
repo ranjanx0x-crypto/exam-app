@@ -814,7 +814,7 @@ class AppLocalizationsOr extends AppLocalizations {
 
   @override
   String get pyqOfficialNote =>
-      'ଲିଙ୍କ ପରୀକ୍ଷା ବୋର୍ଡର ନିଜ ୱେବସାଇଟ ଖୋଲେ। ଆମେ ପୂର୍ବ ପ୍ରଶ୍ନପତ୍ର କପି କିମ୍ବା ତିଆରି କରୁନାହୁଁ।';
+      'ପରୀକ୍ଷା ବୋର୍ଡର ନିଜ ୱେବସାଇଟର ପ୍ରଶ୍ନପତ୍ର। ଏହି ଆପ୍ ଭିତରେ ଖୋଲିବ।';
 
   @override
   String get pyqPaper => 'ପ୍ରଶ୍ନପତ୍ର';
@@ -1023,4 +1023,130 @@ class AppLocalizationsOr extends AppLocalizations {
 
   @override
   String get legalTerms => 'ବ୍ୟବହାର ସର୍ତ୍ତାବଳୀ';
+
+  @override
+  String get pdfOpen => 'PDF ଖୋଲନ୍ତୁ';
+
+  @override
+  String get pdfLoading => 'PDF ଆସୁଛି…';
+
+  @override
+  String get pdfFailed =>
+      'ସରକାରୀ ୱେବସାଇଟ୍ ଏହି PDF ଦେଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ କିମ୍ବା ୱେବସାଇଟରେ ଖୋଲନ୍ତୁ।';
+
+  @override
+  String get openWebsite => 'ୱେବସାଇଟ୍ ଖୋଲନ୍ତୁ';
+
+  @override
+  String get evBrief => 'ସଂକ୍ଷେପରେ';
+
+  @override
+  String get evNoBrief =>
+      'ସାରାଂଶ ଏପର୍ଯ୍ୟନ୍ତ ନାହିଁ। ପୂର୍ଣ୍ଣ ବିବରଣୀ ପାଇଁ ସରକାରୀ ବିଜ୍ଞପ୍ତି ପଢ଼ନ୍ତୁ।';
+
+  @override
+  String get evReadPdf => 'ବିଜ୍ଞପ୍ତି ପଢ଼ନ୍ତୁ (PDF)';
+
+  @override
+  String get evNoPdf => 'ଏହି ବିଜ୍ଞପ୍ତିର PDF ଏପର୍ଯ୍ୟନ୍ତ ଯୋଡ଼ା ହୋଇନାହିଁ।';
+
+  @override
+  String get evApply => 'ସରକାରୀ ୱେବସାଇଟରେ ଆବେଦନ କରନ୍ତୁ';
+
+  @override
+  String get evOfficialSite => 'ସରକାରୀ ୱେବସାଇଟ୍';
+
+  @override
+  String get topicTests => 'ଏହି ବିଷୟର ଟେଷ୍ଟ';
+
+  @override
+  String get startFullTest => 'ପୂର୍ଣ୍ଣ ଟେଷ୍ଟ ଆରମ୍ଭ କରନ୍ତୁ';
+
+  @override
+  String get fullTest => 'ପୂର୍ଣ୍ଣ ଟେଷ୍ଟ';
+
+  @override
+  String get fullTestSub => 'ପୂରା ପରୀକ୍ଷା ଢାଞ୍ଚା, ସମୟ ସହ';
+
+  @override
+  String get homeLessons => 'ପାଠ';
+
+  @override
+  String get homeLessonsSub => 'ସବୁ ବିଷୟ ପଢ଼ନ୍ତୁ';
+
+  @override
+  String get homeTopicTests => 'ବିଷୟ ଟେଷ୍ଟ';
+
+  @override
+  String get homeTopicTestsSub => 'ସବୁ ପ୍ରଶ୍ନ ସେଟ୍';
+
+  @override
+  String get homeChooseExam => 'ଆପଣଙ୍କ ପରୀକ୍ଷା';
+
+  @override
+  String get homeAllTopics => 'ଏହି ପରୀକ୍ଷାର ସବୁ ବିଷୟ';
+
+  @override
+  String get addExam => 'ପରୀକ୍ଷା ଯୋଡ଼ନ୍ତୁ';
+
+  @override
+  String get listen => 'ଶୁଣନ୍ତୁ';
+
+  @override
+  String get listenSub => 'ପାଠ ଓ ପ୍ରଶ୍ନ ଶୁଣନ୍ତୁ';
+
+  @override
+  String get listenLesson => 'ଏହି ବିଷୟ ଶୁଣନ୍ତୁ';
+
+  @override
+  String get listenLessons => 'ପାଠ';
+
+  @override
+  String get listenBoth => 'ପାଠ + ପ୍ରଶ୍ନ';
+
+  @override
+  String get listenPlay => 'ଚଲାନ୍ତୁ';
+
+  @override
+  String get listenPause => 'ବିରତି';
+
+  @override
+  String get listenNext => 'ପରବର୍ତ୍ତୀ ବିଷୟ';
+
+  @override
+  String get listenPrevious => 'ପୂର୍ବ ବିଷୟ';
+
+  @override
+  String get listenSpeed => 'ଗତି';
+
+  @override
+  String get listenKeepOpen =>
+      'ବିଷୟଗୁଡ଼ିକ ଗୋଟିଏ ପରେ ଗୋଟିଏ ଚାଲିବ। ଶୁଣିବା ସମୟରେ ଏହି ସ୍କ୍ରିନ୍ ଖୋଲା ରଖନ୍ତୁ। ଗାଡ଼ି ଚଲାଇବା ପୂର୍ବରୁ ଆରମ୍ଭ କରନ୍ତୁ।';
+
+  @override
+  String get listenNoVoice =>
+      'ଏହି ଫୋନରେ ଏହି ଭାଷାର ସ୍ୱର ନାହିଁ। ଫୋନ Settings ରେ “Text-to-speech” ଖୋଜି ସ୍ୱର ଇନଷ୍ଟଲ କରନ୍ତୁ, କିମ୍ବା ଆପ୍ ଇଂରାଜୀରେ ବ୍ୟବହାର କରନ୍ତୁ।';
+
+  @override
+  String get listenNothing => 'ଏହି ବିଷୟରେ ଶୁଣିବା ପାଇଁ ଏପର୍ଯ୍ୟନ୍ତ କିଛି ନାହିଁ।';
+
+  @override
+  String get listenDone => 'ଆପଣ ଶେଷରେ ପହଞ୍ଚିଛନ୍ତି।';
+
+  @override
+  String get notOfficial =>
+      'PrepOdisha ଏକ ଘରୋଇ ପଢ଼ା ଆପ୍। ଏହା ସରକାରୀ ଆପ୍ ନୁହେଁ ଏବଂ OSSC, OSSSC, OPSC, SSC କିମ୍ବା ଅନ୍ୟ କୌଣସି ବୋର୍ଡ ସହ ଜଡ଼ିତ ନୁହେଁ। ତାରିଖ ସରକାରୀ ୱେବସାଇଟରେ ଯାଞ୍ଚ କରନ୍ତୁ।';
+
+  @override
+  String fullTestN(int n) {
+    return 'ଟେଷ୍ଟ $n';
+  }
+
+  @override
+  String lessonPageOf(int n, int total) {
+    return 'ପୃଷ୍ଠା $n / $total';
+  }
+
+  @override
+  String get lessonNextPage => 'ପରବର୍ତ୍ତୀ ପୃଷ୍ଠା';
 }

@@ -8,6 +8,8 @@ import '../../core/theme/app_theme.dart';
 import '../../l10n/app_localizations.dart';
 import '../auth/auth_providers.dart';
 import '../content/content_providers.dart';
+import '../content/set_card.dart';
+import '../listen/listen_screen.dart' show freeSets, setsFor;
 import 'markdown_view.dart';
 import 'study_providers.dart';
 
@@ -30,6 +32,19 @@ class TopicScreen extends ConsumerStatefulWidget {
 
 class _TopicScreenState extends ConsumerState<TopicScreen> {
   bool _busy = false;
+  int _page = 0;
+  final _scroll = ScrollController();
+
+  @override
+  void dispose() {
+    _scroll.dispose();
+    super.dispose();
+  }
+
+  void _goPage(int page) {
+    setState(() => _page = page);
+    if (_scroll.hasClients) _scroll.jumpTo(0);
+  }
 
   TopicRef get _ref => (
     examId: widget.examId,
@@ -88,13 +103,6 @@ class _TopicScreenState extends ConsumerState<TopicScreen> {
     }
   }
 
-  /// Free set in the app language if any, else any free set.
-  SetSummary? _testSet(Topic t, String lang) {
-    final free = t.sets.where((s) => !s.premium);
-    return free.where((s) => s.id.contains('--$lang-')).firstOrNull ??
-        free.firstOrNull;
-  }
-
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
@@ -121,11 +129,12 @@ class _TopicScreenState extends ConsumerState<TopicScreen> {
         ),
       );
     }
-    final set = _testSet(t.topic, lang);
+    final set = freeSets(t.topic, lang).firstOrNull;
     final n = note.value;
 
     return Scaffold(
       body: CustomScrollView(
+        controller: _scroll,
         slivers: [
           SliverAppBar(
             pinned: true,
@@ -216,10 +225,28 @@ class _TopicScreenState extends ConsumerState<TopicScreen> {
                   ],
                 ),
                 const SizedBox(height: 14),
+                if (n != null || set != null) ...[
+                  FilledButton.icon(
+                    key: const Key('topic.listen'),
+                    style: FilledButton.styleFrom(
+                      minimumSize: const Size.fromHeight(48),
+                      backgroundColor: Brand.gold,
+                      foregroundColor: Brand.onGold,
+                    ),
+                    onPressed: () => context.push(
+                      AppRoutes.listen(widget.examId, topicId: widget.topicId),
+                    ),
+                    icon: const Icon(Icons.headphones_rounded),
+                    label: Text(l10n.listenLesson),
+                  ),
+                  const SizedBox(height: 14),
+                ],
                 switch (note) {
-                  AsyncData(value: final StudyNote note) => NotesMarkdown(
-                    note.body.resolve(lang),
+                  AsyncData(value: final StudyNote note) => _LessonPages(
                     key: const Key('topic.notes'),
+                    pages: lessonPages(note.body.resolve(lang)),
+                    page: _page,
+                    onPage: _goPage,
                   ),
                   AsyncData() => Card(
                     key: const Key('topic.noNotes'),
@@ -234,6 +261,18 @@ class _TopicScreenState extends ConsumerState<TopicScreen> {
                     child: Center(child: CircularProgressIndicator()),
                   ),
                 },
+                if (t.topic.sets.isNotEmpty) ...[
+                  const SizedBox(height: 18),
+                  Text(
+                    l10n.topicTests,
+                    style: text.titleMedium?.copyWith(
+                      fontWeight: FontWeight.w800,
+                    ),
+                  ),
+                  const SizedBox(height: 6),
+                  for (final s in setsFor(t.topic, lang))
+                    SetCard(set: s, keyPrefix: 'topic.set'),
+                ],
               ],
             ),
           ),
@@ -275,6 +314,74 @@ class _TopicScreenState extends ConsumerState<TopicScreen> {
           ),
         ),
       ),
+    );
+  }
+}
+
+/// A lesson read page by page, with Next/Previous under each page.
+class _LessonPages extends StatelessWidget {
+  const _LessonPages({
+    super.key,
+    required this.pages,
+    required this.page,
+    required this.onPage,
+  });
+  final List<LessonPage> pages;
+  final int page;
+  final ValueChanged<int> onPage;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final text = Theme.of(context).textTheme;
+    final i = page.clamp(0, pages.length - 1);
+    final p = pages[i];
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        if (pages.length > 1) ...[
+          Text(
+            l10n.lessonPageOf(i + 1, pages.length),
+            key: const Key('topic.page'),
+            style: text.bodySmall,
+          ),
+          const SizedBox(height: 6),
+          LinearProgressIndicator(value: (i + 1) / pages.length),
+          const SizedBox(height: 12),
+        ],
+        if (p.title != null) ...[
+          Text(
+            p.title!,
+            style: text.titleLarge?.copyWith(fontWeight: FontWeight.w800),
+          ),
+          const SizedBox(height: 10),
+        ],
+        NotesMarkdown(p.body),
+        if (pages.length > 1) ...[
+          const SizedBox(height: 12),
+          Row(
+            children: [
+              if (i > 0)
+                Expanded(
+                  child: OutlinedButton(
+                    key: const Key('topic.pagePrevious'),
+                    onPressed: () => onPage(i - 1),
+                    child: Text(l10n.previous),
+                  ),
+                ),
+              if (i > 0 && i < pages.length - 1) const SizedBox(width: 10),
+              if (i < pages.length - 1)
+                Expanded(
+                  child: FilledButton(
+                    key: const Key('topic.pageNext'),
+                    onPressed: () => onPage(i + 1),
+                    child: Text(l10n.lessonNextPage),
+                  ),
+                ),
+            ],
+          ),
+        ],
+      ],
     );
   }
 }

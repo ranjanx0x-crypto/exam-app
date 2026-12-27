@@ -217,6 +217,52 @@ void main() {
     expect(find.text('OSSC CGL'), findsWidgets);
   });
 
+  testWidgets('goals: parked school exams are hidden but kept in the profile', (
+    tester,
+  ) async {
+    const school = Exam(
+      id: 'neet',
+      name: LocalizedText({'en': 'NEET'}),
+      description: LocalizedText({'en': 'd'}),
+      order: 1,
+      category: ExamCategory.entrance,
+    );
+    const other = Exam(
+      id: 'jee',
+      name: LocalizedText({'en': 'JEE'}),
+      description: LocalizedText({'en': 'd'}),
+      order: 2,
+      category: ExamCategory.entrance,
+    );
+    const job = Exam(
+      id: 'ssc',
+      name: LocalizedText({'en': 'SSC'}),
+      description: LocalizedText({'en': 'd'}),
+      order: 3,
+      category: ExamCategory.centralGovt,
+    );
+    final profiles = FakeUserProfileRepository(
+      profile: UserProfile(
+        birthDate: '1999-01-01',
+        ageGroup: 'adult',
+        goalExams: const ['neet'],
+      ),
+    );
+    await pumpApp(
+      tester,
+      signedIn: const AuthUser(uid: 'u1', displayName: 'Asha'),
+      profileRepo: profiles,
+      content: FakeContentRepository(exams: [school, other, job]),
+    );
+    // Nothing chosen among job exams: pick one on the first page.
+    expect(find.byKey(const Key('home.exam.neet')), findsNothing);
+    expect(find.byKey(const Key('home.exam.jee')), findsNothing);
+    expect(find.byKey(const Key('home.action.mock')), findsNothing);
+    await tester.tap(find.byKey(const Key('home.exam.ssc')));
+    await tester.pumpAndSettle();
+    expect(profiles.goalsSaved['u1']!.$1, ['neet', 'ssc']);
+  });
+
   testWidgets('first launch: Odia picked before sign-in', (tester) async {
     await pumpApp(tester, languageChosen: false);
     expect(find.byKey(const Key('lang.or')), findsOneWidget);

@@ -7,7 +7,9 @@ import 'package:exam_app/src/core/settings/settings_repository.dart';
 import 'package:exam_app/src/features/auth/auth_providers.dart';
 import 'package:exam_app/src/features/auth/data/auth_repository.dart';
 import 'package:exam_app/src/features/content/content_providers.dart';
+import 'package:exam_app/src/features/listen/speaker.dart';
 import 'package:exam_app/src/features/mock/mock_providers.dart';
+import 'package:exam_app/src/features/pdf/pdf_files.dart';
 import 'package:exam_app/src/features/study/study_providers.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -30,6 +32,8 @@ Future<(FakeAuthRepository, FakeUserProfileRepository)> pumpApp(
   FakeDoubtRepository? doubts,
   PremiumState premium = const PremiumState(),
   DateTime? now,
+  Speaker? speaker,
+  PdfFiles? pdfFiles,
 }) async {
   SharedPreferences.setMockInitialValues({
     if (languageChosen) 'settings.languageChosen': true,
@@ -62,6 +66,8 @@ Future<(FakeAuthRepository, FakeUserProfileRepository)> pumpApp(
           doubts ?? FakeDoubtRepository(),
         ),
         mockRepositoryProvider.overrideWithValue(mocks ?? FakeMockRepository()),
+        if (speaker != null) speakerProvider.overrideWithValue(speaker),
+        if (pdfFiles != null) pdfFilesProvider.overrideWithValue(pdfFiles),
         clockProvider.overrideWithValue(() => now ?? DateTime(2026, 12, 14)),
       ],
       child: const ExamApp(),

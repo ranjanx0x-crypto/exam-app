@@ -23,6 +23,7 @@ class MeTab extends ConsumerWidget {
     final profile = ref.watch(userProfileProvider).value;
     final exams = ref.watch(examsProvider).value ?? const [];
     final stats = learnerStats(ref);
+    final parked = ref.watch(parkedExamIdsProvider);
     final name = user?.displayName ?? '';
     final photo = user?.photoUrl ?? '';
 
@@ -172,7 +173,9 @@ class MeTab extends ConsumerWidget {
                         title: Text(l10n.myExams),
                         subtitle: Text(
                           [
-                            for (final id in profile?.goalExams ?? const [])
+                            for (final id
+                                in (profile?.goalExams ?? const <String>[])
+                                    .where((id) => !parked.contains(id)))
                               exams
                                       .where((e) => e.id == id)
                                       .firstOrNull

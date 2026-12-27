@@ -13,6 +13,7 @@ const exam = Exam(
   name: LocalizedText({'en': 'Exam One'}),
   description: LocalizedText({'en': 'Desc'}),
   order: 1,
+  category: ExamCategory.odishaState,
 );
 
 const subject = Subject(
@@ -98,8 +99,6 @@ void main() {
       find.text('The syllabus for this exam is being prepared.'),
       findsOneWidget,
     );
-    expect(find.byKey(const Key('home.stats')), findsOneWidget);
-    expect(find.text('0%'), findsOneWidget);
   });
 
   testWidgets('full practice flow saves attempt and updates dashboard', (
@@ -154,15 +153,18 @@ void main() {
     // Topic test completes the topic and feeds the plan.
     final p = study.progress['e1--s1--t1']!;
     expect((p.bestPct, p.completedOn), (50, '2026-12-14'));
-    // Accuracy tile + the weak-topic score (50% < 60%).
-    expect(find.text('50%'), findsNWidgets(2));
-    expect(find.byKey(const Key('weak.t1')), findsOneWidget);
-    expect(find.text('100%'), findsOneWidget); // syllabus
     expect(
       find.text("Today's plan is done. Great work! Come back tomorrow."),
       findsNothing,
     ); // syllabus complete message wins
     expect(find.textContaining('finished the whole syllabus'), findsOneWidget);
+    // Weak topic (50% < 60%) is listed in Practice, accuracy in Profile.
+    await tester.tap(find.byKey(const Key('nav.practice')));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('weak.t1')), findsOneWidget);
+    await tester.tap(find.byKey(const Key('nav.me')));
+    await tester.pumpAndSettle();
+    expect(find.text('50%'), findsWidgets);
   });
 
   testWidgets('save failure is shown with retry', (tester) async {

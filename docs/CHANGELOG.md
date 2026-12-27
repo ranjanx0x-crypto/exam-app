@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.2.0 (2026-12-27)
+
+- Home: one simple screen. Tap one of the 8 job exams, then Lessons, Full test, Topic tests, Previous papers, Listen or Updates.
+- School, 12th and entrance exams are hidden for now (`offeredCategories` in `content_providers.dart`); saved data is kept.
+- Previous papers and notices open as PDFs inside the app, including OSSSC/OUSSSC notices that sit behind a page button (`page#pdf=<notice text>`).
+- Updates: summary, date, PDF, then Apply.
+- Listen: lessons and questions read aloud one topic after another with the phone's own voice.
+- Topics show every question set, each with "Start full test"; five numbered full tests per exam.
+- Lessons can have pages (`# Title` starts a page); `content/PROMPT.md` now asks for full teaching, not summaries.
+- Removed the "coming soon" daily test.
+
 ## 0.12.34 — 2026-12-27 — 399 of the waiting third sets published
 - **Published:** 399 sets (200 Odia, 199 English): CUET 52, CHSE 51, CBSE 12 50, CHSL 38, SSC CGL 38, JEE 34, CBSE Class 10 34, RRB NTPC 28, IBPS PO 26, NEET 26, OJEE 22. Each of these topics now has 3 sets in that language.
 - **Still waiting in `content/inbox/` on the owner's PC:** 388 sets: OJEE 70, CBSE Class 10 56, CHSE 50, CUET 48, JEE 46, NEET 44, SSC CGL 28, IBPS PO 20, CHSL 12, CBSE 12 8, RRB NTPC 6. They are kept for the next day so the free daily limit is not used up for students.

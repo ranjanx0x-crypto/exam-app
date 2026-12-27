@@ -1490,7 +1490,7 @@ abstract class AppLocalizations {
   /// No description provided for @pyqOfficialNote.
   ///
   /// In en, this message translates to:
-  /// **'Links open the exam board\'s own website. We never copy or invent past papers.'**
+  /// **'Papers from the exam board\'s own website. They open here inside the app.'**
   String get pyqOfficialNote;
 
   /// No description provided for @pyqPaper.
@@ -1864,6 +1864,240 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Terms of use'**
   String get legalTerms;
+
+  /// No description provided for @pdfOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'Open PDF'**
+  String get pdfOpen;
+
+  /// No description provided for @pdfLoading.
+  ///
+  /// In en, this message translates to:
+  /// **'Loading the PDF…'**
+  String get pdfLoading;
+
+  /// No description provided for @pdfFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'The official website did not send this PDF. Try again, or open it on the website.'**
+  String get pdfFailed;
+
+  /// No description provided for @openWebsite.
+  ///
+  /// In en, this message translates to:
+  /// **'Open website'**
+  String get openWebsite;
+
+  /// No description provided for @evBrief.
+  ///
+  /// In en, this message translates to:
+  /// **'In short'**
+  String get evBrief;
+
+  /// No description provided for @evNoBrief.
+  ///
+  /// In en, this message translates to:
+  /// **'No summary yet. Read the official notice for full details.'**
+  String get evNoBrief;
+
+  /// No description provided for @evReadPdf.
+  ///
+  /// In en, this message translates to:
+  /// **'Read the notification (PDF)'**
+  String get evReadPdf;
+
+  /// No description provided for @evNoPdf.
+  ///
+  /// In en, this message translates to:
+  /// **'The PDF for this notice is not linked yet.'**
+  String get evNoPdf;
+
+  /// No description provided for @evApply.
+  ///
+  /// In en, this message translates to:
+  /// **'Apply on the official website'**
+  String get evApply;
+
+  /// No description provided for @evOfficialSite.
+  ///
+  /// In en, this message translates to:
+  /// **'Official website'**
+  String get evOfficialSite;
+
+  /// No description provided for @topicTests.
+  ///
+  /// In en, this message translates to:
+  /// **'Tests on this topic'**
+  String get topicTests;
+
+  /// No description provided for @startFullTest.
+  ///
+  /// In en, this message translates to:
+  /// **'Start full test'**
+  String get startFullTest;
+
+  /// No description provided for @fullTest.
+  ///
+  /// In en, this message translates to:
+  /// **'Full test'**
+  String get fullTest;
+
+  /// No description provided for @fullTestSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Whole exam pattern, with timer'**
+  String get fullTestSub;
+
+  /// No description provided for @homeLessons.
+  ///
+  /// In en, this message translates to:
+  /// **'Lessons'**
+  String get homeLessons;
+
+  /// No description provided for @homeLessonsSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Read every topic'**
+  String get homeLessonsSub;
+
+  /// No description provided for @homeTopicTests.
+  ///
+  /// In en, this message translates to:
+  /// **'Topic tests'**
+  String get homeTopicTests;
+
+  /// No description provided for @homeTopicTestsSub.
+  ///
+  /// In en, this message translates to:
+  /// **'All question sets'**
+  String get homeTopicTestsSub;
+
+  /// No description provided for @homeChooseExam.
+  ///
+  /// In en, this message translates to:
+  /// **'Your exam'**
+  String get homeChooseExam;
+
+  /// No description provided for @homeAllTopics.
+  ///
+  /// In en, this message translates to:
+  /// **'Everything in this exam'**
+  String get homeAllTopics;
+
+  /// No description provided for @addExam.
+  ///
+  /// In en, this message translates to:
+  /// **'Add exam'**
+  String get addExam;
+
+  /// No description provided for @listen.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen'**
+  String get listen;
+
+  /// No description provided for @listenSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Lessons and questions read aloud'**
+  String get listenSub;
+
+  /// No description provided for @listenLesson.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen to this topic'**
+  String get listenLesson;
+
+  /// No description provided for @listenLessons.
+  ///
+  /// In en, this message translates to:
+  /// **'Lessons'**
+  String get listenLessons;
+
+  /// No description provided for @listenBoth.
+  ///
+  /// In en, this message translates to:
+  /// **'Lessons + questions'**
+  String get listenBoth;
+
+  /// No description provided for @listenPlay.
+  ///
+  /// In en, this message translates to:
+  /// **'Play'**
+  String get listenPlay;
+
+  /// No description provided for @listenPause.
+  ///
+  /// In en, this message translates to:
+  /// **'Pause'**
+  String get listenPause;
+
+  /// No description provided for @listenNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Next topic'**
+  String get listenNext;
+
+  /// No description provided for @listenPrevious.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous topic'**
+  String get listenPrevious;
+
+  /// No description provided for @listenSpeed.
+  ///
+  /// In en, this message translates to:
+  /// **'Speed'**
+  String get listenSpeed;
+
+  /// No description provided for @listenKeepOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'Topics play one after another. Keep this screen open while you listen. Start it before you drive.'**
+  String get listenKeepOpen;
+
+  /// No description provided for @listenNoVoice.
+  ///
+  /// In en, this message translates to:
+  /// **'This phone has no voice for this language. In phone Settings, search for “Text-to-speech” and install the voice, or use the app in English.'**
+  String get listenNoVoice;
+
+  /// No description provided for @listenNothing.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing to read aloud in this topic yet.'**
+  String get listenNothing;
+
+  /// No description provided for @listenDone.
+  ///
+  /// In en, this message translates to:
+  /// **'You have reached the end.'**
+  String get listenDone;
+
+  /// No description provided for @notOfficial.
+  ///
+  /// In en, this message translates to:
+  /// **'PrepOdisha is a private study app. It is not a government app and is not linked to OSSC, OSSSC, OPSC, SSC or any other board. Always check dates on the official website.'**
+  String get notOfficial;
+
+  /// No description provided for @fullTestN.
+  ///
+  /// In en, this message translates to:
+  /// **'Test {n}'**
+  String fullTestN(int n);
+
+  /// No description provided for @lessonPageOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Page {n} of {total}'**
+  String lessonPageOf(int n, int total);
+
+  /// No description provided for @lessonNextPage.
+  ///
+  /// In en, this message translates to:
+  /// **'Next page'**
+  String get lessonNextPage;
 }
 
 class _AppLocalizationsDelegate

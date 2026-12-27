@@ -23,6 +23,19 @@ final attemptRepositoryProvider = Provider<AttemptRepository>((ref) {
   return FirestoreAttemptRepository(FirebaseFirestore.instance);
 });
 
+/// Exam groups offered for now: job exams only. School, 12th and entrance
+/// exams are parked (27 Dec 2026); add their categories here to bring them
+/// back. Goals and progress saved for parked exams are kept.
+const offeredCategories = {ExamCategory.odishaState, ExamCategory.centralGovt};
+
+/// Goal exams that are parked now (hidden everywhere, kept in the profile).
+final parkedExamIdsProvider = Provider<Set<String>>(
+  (ref) => {
+    for (final e in ref.watch(examsProvider).value ?? const <Exam>[])
+      if (!offeredCategories.contains(e.category)) e.id,
+  },
+);
+
 final examsProvider = StreamProvider<List<Exam>>(
   (ref) => ref.watch(contentRepositoryProvider).watchExams(),
 );
@@ -60,7 +73,10 @@ final calendarProvider = FutureProvider<List<ExamEvent>>((ref) async {
   final goals = ref.watch(
     userProfileProvider.select((p) => p.value?.goalExams ?? const <String>[]),
   );
+  final parked = ref.watch(parkedExamIdsProvider);
   final repo = ref.watch(contentRepositoryProvider);
-  final lists = await Future.wait(goals.map(repo.getCalendar));
+  final lists = await Future.wait(
+    goals.where((id) => !parked.contains(id)).map(repo.getCalendar),
+  );
   return calendarView(lists.expand((l) => l), ref.read(clockProvider)());
 });

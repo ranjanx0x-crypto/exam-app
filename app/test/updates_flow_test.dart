@@ -58,7 +58,12 @@ void main() {
       findsOneWidget,
     );
     expect(find.textContaining('In 3 days'), findsOneWidget);
-    expect(find.byTooltip('Official source'), findsNWidgets(2));
+    // The source PDF opens from the update's own page, not a redirect.
+    await tester.tap(first);
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('update.title')), findsOneWidget);
+    expect(find.byKey(const Key('update.pdf')), findsOneWidget);
+    expect(find.byKey(const Key('update.apply')), findsNothing);
   });
 
   testWidgets('updates: honest empty state', (tester) async {

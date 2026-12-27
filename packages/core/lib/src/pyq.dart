@@ -30,6 +30,7 @@ class PyqPaper {
     this.keyUrl,
     this.sourceUrl,
     this.note,
+    this.testSetId,
   });
 
   factory PyqPaper.fromMap(Map<String, Object?> m) {
@@ -55,6 +56,7 @@ class PyqPaper {
       note: m['note'] is String && (m['note'] as String).isNotEmpty
           ? m['note'] as String
           : null,
+      testSetId: m['testSetId'] is String ? m['testSetId'] as String : null,
     );
   }
 
@@ -67,6 +69,9 @@ class PyqPaper {
   /// Official page the links were found on.
   final String? sourceUrl;
   final String? note;
+
+  /// Question set made from this paper, to take it as a test in the app.
+  final String? testSetId;
 }
 
 /// Most papers kept per exam (one exam sitting can have several papers).

@@ -60,7 +60,7 @@ export class Gemini {
           headers: { 'Content-Type': 'application/json', 'x-goog-api-key': this.key },
           body: JSON.stringify({
             systemInstruction: { parts: [{ text: system }] },
-            contents: [{ role: 'user', parts: [{ text: prompt }] }],
+            contents: [{ role: 'user', parts: typeof prompt === 'string' ? [{ text: prompt }] : prompt }],
           }),
           signal: AbortSignal.timeout(280000),
         });

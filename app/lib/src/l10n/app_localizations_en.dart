@@ -821,6 +821,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get pyqKey => 'Answer key';
 
   @override
+  String get pyqTakeTest => 'Take this paper as a test';
+
+  @override
+  String get pyqTestNote =>
+      'Real questions from this paper. The answers were worked out by AI, not given by the board. Questions with an unsure answer are left out.';
+
+  @override
   String get pyqSource => 'Official page';
 
   @override
@@ -830,7 +837,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get pyqNotFound => 'Not found on the official site yet';
 
   @override
-  String get pyqNone => 'No official papers listed for this exam yet.';
+  String get pyqNone =>
+      'The exam board has not put its old papers online. Take the full tests above: same pattern, time and marking.';
 
   @override
   String pyqChecked(String date) {

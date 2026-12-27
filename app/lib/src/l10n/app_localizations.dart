@@ -1505,6 +1505,18 @@ abstract class AppLocalizations {
   /// **'Answer key'**
   String get pyqKey;
 
+  /// No description provided for @pyqTakeTest.
+  ///
+  /// In en, this message translates to:
+  /// **'Take this paper as a test'**
+  String get pyqTakeTest;
+
+  /// No description provided for @pyqTestNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Real questions from this paper. The answers were worked out by AI, not given by the board. Questions with an unsure answer are left out.'**
+  String get pyqTestNote;
+
   /// No description provided for @pyqSource.
   ///
   /// In en, this message translates to:
@@ -1526,7 +1538,7 @@ abstract class AppLocalizations {
   /// No description provided for @pyqNone.
   ///
   /// In en, this message translates to:
-  /// **'No official papers listed for this exam yet.'**
+  /// **'The exam board has not put its old papers online. Take the full tests above: same pattern, time and marking.'**
   String get pyqNone;
 
   /// No description provided for @pyqChecked.

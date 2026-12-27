@@ -1,3 +1,4 @@
+import 'package:exam_app/src/features/content/quiz_screen.dart';
 import 'package:exam_core/exam_core.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
@@ -16,6 +17,13 @@ final pyq = PyqIndex.fromMap('e1', {
       'title': 'Exam 2024',
       'status': 'official',
       'keyUrl': 'https://www.ossc.gov.in/key.pdf',
+      'testSetId': 'set1',
+    },
+    {
+      'year': 2022,
+      'title': 'Exam 2022',
+      'status': 'official',
+      'sourceUrl': 'https://www.ossc.gov.in/page',
     },
     {'year': 2023, 'title': 'Exam 2023', 'status': 'not_published'},
   ],
@@ -46,7 +54,15 @@ void main() {
     await openPyq(tester);
     expect(find.text('Exam 2024'), findsOneWidget);
     expect(find.text('Answer key'), findsOneWidget);
-    expect(find.text('Not published officially'), findsOneWidget);
+    // Papers that cannot be opened here are not listed: no website buttons.
+    expect(find.text('Exam 2023'), findsNothing);
+    expect(find.text('Exam 2022'), findsNothing);
+    expect(find.text('Official page'), findsNothing);
+    await tester.tap(find.byKey(const Key('pyq.test.set1')));
+    await tester.pumpAndSettle();
+    expect(find.byType(QuizScreen), findsOneWidget);
+    GoRouter.of(tester.element(find.byType(Scaffold).last)).pop();
+    await tester.pumpAndSettle();
     await tester.scrollUntilVisible(
       find.byKey(const Key('pyq.pattern.1')),
       200,

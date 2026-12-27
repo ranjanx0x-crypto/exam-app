@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1 (2026-12-27)
+
+- Previous papers: a paper can be taken as a test in the app (`testSetId`, made by `pipeline/src/papers.js`). No website buttons on this page; exams whose board has no papers online show the full tests first.
+- RRB NTPC and IBPS PO: exam guide and 5 full tests (pattern from general knowledge, not from an official notice).
+
 ## 0.2.0 (2026-12-27)
 
 - Home: one simple screen. Tap one of the 8 job exams, then Lessons, Full test, Topic tests, Previous papers, Listen or Updates.

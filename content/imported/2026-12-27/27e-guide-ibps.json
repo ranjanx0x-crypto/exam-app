@@ -1,0 +1,91 @@
+{
+ "kind": "guide",
+ "examId": "ibps-probationary-officer-po-examination",
+ "officialSourceFound": false,
+ "sources": [],
+ "overview_en": "IBPS PO recruits Probationary Officers for public sector banks. It has a preliminary test, a main test and an interview.",
+ "overview_or": "IBPS PO ସରକାରୀ ବ୍ୟାଙ୍କର ପ୍ରୋବେସନାରୀ ଅଫିସର ପଦ ପାଇଁ ହୁଏ। ପ୍ରାରମ୍ଭିକ ପରୀକ୍ଷା, ମୁଖ୍ୟ ପରୀକ୍ଷା ଓ ସାକ୍ଷାତକାର ଥାଏ।",
+ "eligibility": [
+  {
+   "label_en": "Qualification",
+   "label_or": "ଯୋଗ୍ୟତା",
+   "value_en": "A degree in any subject.",
+   "value_or": "ଯେକୌଣସି ବିଷୟରେ ସ୍ନାତକ।"
+  },
+  {
+   "label_en": "Note",
+   "label_or": "ଟୀକା",
+   "value_en": "Check the latest official notice before you apply.",
+   "value_or": "ଆବେଦନ ପୂର୍ବରୁ ସର୍ବଶେଷ ସରକାରୀ ବିଜ୍ଞପ୍ତି ଦେଖନ୍ତୁ।"
+  }
+ ],
+ "stages": [
+  {
+   "name_en": "Prelims",
+   "name_or": "ପ୍ରାରମ୍ଭିକ",
+   "detail_en": "100 questions in 1 hour, with 20 minutes for each section.",
+   "detail_or": "1 ଘଣ୍ଟାରେ 100 ପ୍ରଶ୍ନ, ପ୍ରତି ବିଭାଗ ପାଇଁ 20 ମିନିଟ।"
+  },
+  {
+   "name_en": "Mains",
+   "name_or": "ମୁଖ୍ୟ",
+   "detail_en": "Objective papers and a short English writing test.",
+   "detail_or": "ବହୁବିକଳ୍ପ ପ୍ରଶ୍ନ ଓ ଛୋଟ ଇଂରାଜୀ ଲେଖା ପରୀକ୍ଷା।"
+  },
+  {
+   "name_en": "Interview",
+   "name_or": "ସାକ୍ଷାତକାର",
+   "detail_en": "For candidates who clear the main test.",
+   "detail_or": "ମୁଖ୍ୟ ପରୀକ୍ଷାରେ ଉତ୍ତୀର୍ଣ୍ଣ ପ୍ରାର୍ଥୀଙ୍କ ପାଇଁ।"
+  }
+ ],
+ "papers": [
+  {
+   "name_en": "Prelims",
+   "name_or": "ପ୍ରାରମ୍ଭିକ",
+   "duration_minutes": 60,
+   "total_marks": 100,
+   "negative_en": "One fourth of the marks cut for each wrong answer",
+   "negative_or": "ପ୍ରତି ଭୁଲ ଉତ୍ତର ପାଇଁ ଏକ ଚତୁର୍ଥାଂଶ ନମ୍ବର କଟିବ"
+  }
+ ],
+ "focus": [],
+ "mock": {
+  "name_en": "IBPS PO Prelims mock",
+  "name_or": "IBPS PO ପ୍ରାରମ୍ଭିକ ମକ",
+  "duration_minutes": 60,
+  "marks_per_question": 1,
+  "negative_mark": 0.25,
+  "difficulty": {
+   "easy": 25,
+   "medium": 45,
+   "hard": 30
+  },
+  "sections": [
+   {
+    "name_en": "English Language",
+    "name_or": "ଇଂରାଜୀ ଭାଷା",
+    "questions": 30,
+    "subjectIds": [
+     "english-language"
+    ]
+   },
+   {
+    "name_en": "Quantitative Aptitude",
+    "name_or": "ଗାଣିତିକ ଦକ୍ଷତା",
+    "questions": 35,
+    "subjectIds": [
+     "quantitative-aptitude"
+    ]
+   },
+   {
+    "name_en": "Reasoning Ability",
+    "name_or": "ରିଜନିଂ",
+    "questions": 35,
+    "subjectIds": [
+     "reasoning-ability"
+    ]
+   }
+  ]
+ }
+}

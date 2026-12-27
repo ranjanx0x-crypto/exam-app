@@ -1,0 +1,85 @@
+{
+ "kind": "guide",
+ "examId": "rrb-non-technical-popular-categories-ntpc-examination",
+ "officialSourceFound": false,
+ "sources": [],
+ "overview_en": "RRB NTPC recruits for non-technical railway posts such as clerk, station master and goods train manager. It has two computer-based tests, then a skill or aptitude test for some posts.",
+ "overview_or": "RRB NTPC ରେଳବାଇର କ୍ଲାର୍କ, ଷ୍ଟେସନ ମାଷ୍ଟର ଓ ମାଲଗାଡ଼ି ମ୍ୟାନେଜର ଭଳି ପଦ ପାଇଁ ହୁଏ। ଦୁଇଟି କମ୍ପ୍ୟୁଟର ପରୀକ୍ଷା ପରେ କିଛି ପଦ ପାଇଁ ଦକ୍ଷତା ପରୀକ୍ଷା ହୁଏ।",
+ "eligibility": [
+  {
+   "label_en": "Qualification",
+   "label_or": "ଯୋଗ୍ୟତା",
+   "value_en": "12th pass or a degree, depending on the post.",
+   "value_or": "ପଦ ଅନୁସାରେ ଦ୍ୱାଦଶ ପାସ୍ କିମ୍ବା ସ୍ନାତକ।"
+  },
+  {
+   "label_en": "Note",
+   "label_or": "ଟୀକା",
+   "value_en": "Check the latest official notice before you apply.",
+   "value_or": "ଆବେଦନ ପୂର୍ବରୁ ସର୍ବଶେଷ ସରକାରୀ ବିଜ୍ଞପ୍ତି ଦେଖନ୍ତୁ।"
+  }
+ ],
+ "stages": [
+  {
+   "name_en": "CBT 1",
+   "name_or": "CBT 1",
+   "detail_en": "100 questions in 90 minutes. Used to shortlist for CBT 2.",
+   "detail_or": "90 ମିନିଟରେ 100 ପ୍ରଶ୍ନ। CBT 2 ପାଇଁ ବଛାଯାଏ।"
+  },
+  {
+   "name_en": "CBT 2",
+   "name_or": "CBT 2",
+   "detail_en": "120 questions in 90 minutes.",
+   "detail_or": "90 ମିନିଟରେ 120 ପ୍ରଶ୍ନ।"
+  }
+ ],
+ "papers": [
+  {
+   "name_en": "CBT 1",
+   "name_or": "CBT 1",
+   "duration_minutes": 90,
+   "total_marks": 100,
+   "negative_en": "One third of a mark cut for each wrong answer",
+   "negative_or": "ପ୍ରତି ଭୁଲ ଉତ୍ତର ପାଇଁ ଏକ ତୃତୀୟାଂଶ ନମ୍ବର କଟିବ"
+  }
+ ],
+ "focus": [],
+ "mock": {
+  "name_en": "RRB NTPC CBT 1 mock",
+  "name_or": "RRB NTPC CBT 1 ମକ",
+  "duration_minutes": 90,
+  "marks_per_question": 1,
+  "negative_mark": 0.33,
+  "difficulty": {
+   "easy": 25,
+   "medium": 45,
+   "hard": 30
+  },
+  "sections": [
+   {
+    "name_en": "General Awareness",
+    "name_or": "ସାଧାରଣ ଜ୍ଞାନ",
+    "questions": 40,
+    "subjectIds": [
+     "general-awareness"
+    ]
+   },
+   {
+    "name_en": "Mathematics",
+    "name_or": "ଗଣିତ",
+    "questions": 30,
+    "subjectIds": [
+     "mathematics"
+    ]
+   },
+   {
+    "name_en": "General Intelligence and Reasoning",
+    "name_or": "ସାଧାରଣ ବୁଦ୍ଧିମତା ଓ ରିଜନିଂ",
+    "questions": 30,
+    "subjectIds": [
+     "general-intelligence-and-reasoning"
+    ]
+   }
+  ]
+ }
+}

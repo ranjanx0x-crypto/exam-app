@@ -441,6 +441,7 @@ export async function applyPyq(store, exam, doc, meta) {
       out[k] = p[k];
     }
     if (p.status === 'official' && !out.paperUrl && !out.keyUrl && !out.sourceUrl) throw new Error(`${ctx}: official needs a link`);
+    if (typeof p.testSetId === 'string' && /^pyq--[a-z0-9-]{3,100}$/.test(p.testSetId)) out.testSetId = p.testSetId;
     if (typeof p.note === 'string' && p.note.trim()) out.note = p.note.trim().slice(0, 300);
     return out;
   });

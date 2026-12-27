@@ -823,6 +823,13 @@ class AppLocalizationsOr extends AppLocalizations {
   String get pyqKey => 'ଉତ୍ତର ସୂଚୀ';
 
   @override
+  String get pyqTakeTest => 'ଏହି ପ୍ରଶ୍ନପତ୍ରର ଟେଷ୍ଟ ଦିଅନ୍ତୁ';
+
+  @override
+  String get pyqTestNote =>
+      'ଏହି ପ୍ରଶ୍ନପତ୍ରର ପ୍ରକୃତ ପ୍ରଶ୍ନ। ଉତ୍ତର AI ବାହାର କରିଛି, ବୋର୍ଡ ଦେଇନାହିଁ। ଅନିଶ୍ଚିତ ଉତ୍ତର ଥିବା ପ୍ରଶ୍ନ ବାଦ ଦିଆଯାଇଛି।';
+
+  @override
   String get pyqSource => 'ସରକାରୀ ପୃଷ୍ଠା';
 
   @override
@@ -833,7 +840,7 @@ class AppLocalizationsOr extends AppLocalizations {
 
   @override
   String get pyqNone =>
-      'ଏହି ପରୀକ୍ଷା ପାଇଁ ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ସରକାରୀ ପ୍ରଶ୍ନପତ୍ର ନାହିଁ।';
+      'ପରୀକ୍ଷା ବୋର୍ଡ ପୁରୁଣା ପ୍ରଶ୍ନପତ୍ର ଅନଲାଇନରେ ଦେଇନାହିଁ। ଉପରର ପୂର୍ଣ୍ଣ ଟେଷ୍ଟ ଦିଅନ୍ତୁ: ସେହି ଢାଞ୍ଚା, ସମୟ ଓ ମାର୍କିଂ।';
 
   @override
   String pyqChecked(String date) {

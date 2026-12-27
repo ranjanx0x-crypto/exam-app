@@ -245,11 +245,25 @@ export async function applyNotes(store, { exam, subject, topic, doc }, cfg, meta
   const words = body.en.split(/\s+/).length;
   const given = doc.read_minutes ?? doc.readMinutes;
   const minutes = Number.isInteger(given) && given >= 1 && given <= 60 ? given : Math.min(60, Math.max(3, Math.round(words / 180)));
-  const id = noteId(exam.id, subject.id, topic.id);
+  // A broad topic has several chapters: c1 is the topic's own note and lists
+  // them all, the others are saved beside it as <topic>--c2, <topic>--c3 ...
+  const chapterNo = doc.chapter ?? 1;
+  if (!Number.isInteger(chapterNo) || chapterNo < 1 || chapterNo > 20) throw new Error('chapter must be 1-20');
+  const topicId = chapterNo === 1 ? topic.id : `${topic.id}--c${chapterNo}`;
+  const chapters = (doc.chapters ?? []).map((c, i) => ({
+    topicId: c.n === 1 ? topic.id : `${topic.id}--c${c.n}`,
+    title: Object.fromEntries(cfg.languages.map((l) => {
+      const t = String(c[`title_${l}`] ?? '').trim();
+      if (!t || t.length > 200) throw new Error(`chapters[${i}].title_${l} required (<=200)`);
+      return [l, t];
+    })),
+  }));
+  const id = noteId(exam.id, subject.id, topicId);
   await store.saveNote(id, {
     examId: exam.id,
     subjectId: subject.id,
-    topicId: topic.id,
+    topicId,
+    ...(chapterNo === 1 && chapters.length > 1 ? { chapters } : {}),
     title,
     body,
     languages: Object.keys(body),

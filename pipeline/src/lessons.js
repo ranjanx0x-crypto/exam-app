@@ -5,7 +5,9 @@
 //                                         --wait: when the free limit is empty, try again every hour
 //   node src/lessons.js publish               publish finished drafts
 //
-// Each topic takes 3 requests: English lesson, fact check, Odia lesson.
+// Exams are done one after another (EXAM_ORDER). First Gemini plans the chapters
+// of each topic (content/lessons/auto/outlines.json): a narrow topic is one lesson,
+// a broad one several. Each lesson takes 3 requests: English lesson, fact check, Odia lesson.
 // Drafts stay in content/lessons/auto/, so a stopped run goes on where it was.
 // Lessons the fact check rejects twice go to content/lessons/auto/<key>.review.txt.
 // The key is read from GEMINI_API_KEY (Windows user setting); never print it.
@@ -28,6 +30,10 @@ export const MODELS = ['gemini-helium', 'gemini-4-hydrogen', 'gemini-3.8-flash']
 const PARKED = new Set(['school', 'entrance']);
 /** Exams the owner wants now (docs: CLAUDE.md, owner rules). */
 const EXAMS = ['ossc-', 'osssc-', 'odisha-police-', 'odisha-civil-', 'ssc-', 'rrb-', 'ibps-'];
+
+/** The owner wants one exam finished before the next. */
+const EXAM_ORDER = ['ossc-', 'osssc-', 'odisha-police-', 'odisha-civil-', 'ssc-combined-graduate', 'ssc-combined-higher', 'rrb-', 'ibps-'];
+const MAX_CHAPTERS = 12;
 
 export class OutOfQuota extends Error {}
 
@@ -187,9 +193,47 @@ Never say what a named exam usually asks or how many questions it has, unless it
 A finished lesson that shows the wanted depth and style (another topic, do not copy it):
 ${sample}`;
 
+const chapterText = (job) => (job.chapter
+  ? `\nThis lesson is chapter ${job.chapter} of ${job.outline.length} of this topic, like a chapter of a textbook: "${job.outline[job.chapter - 1].en}".`
+    + `\nTeach only this chapter, in full detail. It must cover: ${job.outline[job.chapter - 1].covers}`
+    + `\nOther chapters, taught elsewhere: ${job.outline.filter((_, i) => i !== job.chapter - 1).map((c) => c.en).join('; ')}`
+  : '');
+
+/** Checks a chapter plan: { topic key: [{ en, or, covers }] } for every asked key. */
+export function readOutlines(text, keys) {
+  const all = JSON.parse(text.slice(text.indexOf('{'), text.lastIndexOf('}') + 1));
+  const out = {};
+  for (const key of keys) {
+    const list = all[key];
+    const good = Array.isArray(list) && list.length >= 1 && list.length <= MAX_CHAPTERS
+      && list.every((c) => ['en', 'or', 'covers'].every((k) => typeof c?.[k] === 'string' && c[k].trim()) && c.en.length <= 150 && c.or.length <= 150 && /[\u0B00-\u0B7F]/.test(c.or));
+    if (good) out[key] = list.map((c) => ({ en: c.en.trim(), or: c.or.trim(), covers: c.covers.trim() }));
+  }
+  return out;
+}
+
+async function planChapters(ai, jobs) {
+  const text = await ai.ask(
+    'You plan textbooks for Indian government job exams. Output only JSON.',
+    `Plan the chapters for a complete textbook. Together the chapters of a topic must cover its ENTIRE syllabus for the exams named, in the depth those exams need, for a student who starts from zero. Each chapter becomes one lesson of about 3,000 to 4,500 words. A narrow topic (for example Coding-Decoding) is 1 chapter; a broad one (for example Indian History) up to ${MAX_CHAPTERS}. No revision, test or introduction-only chapters, no overlap between chapters, nothing that depends on this year's news.
+
+JSON object: {"<topic key>": [{"en": "short chapter title", "or": "the title in Odia script", "covers": "every subtopic this chapter must teach, separated by commas"}]}
+
+Topics:
+${jobs.map((j) => `${j.key} | ${j.topic} | subject: ${j.subject} | exams: ${j.exams.join(', ')}`).join('\n')}`,
+  );
+  return readOutlines(text, jobs.map((j) => j.key));
+}
+
+/** One job per chapter; a topic with one chapter stays one job. */
+export function chapterJobs(job, outline) {
+  if (!outline || outline.length < 2) return [job];
+  return outline.map((c, i) => ({ ...job, key: `${job.key}--c${i + 1}`, parent: job.key, chapter: i + 1, outline }));
+}
+
 /** Writes one topic. Returns { en, or, model } or throws. */
 export async function writeLesson(ai, job, { rules, sampleEn, sampleOr }) {
-  const what = `Topic: ${job.topic}\nSubject: ${job.subject}\nExams: ${job.exams.join(', ')}`;
+  const what = `Topic: ${job.topic}\nSubject: ${job.subject}\nExams: ${job.exams.join(', ')}${chapterText(job)}`;
   const draft = async (system, prompt, lang) => {
     let problem = '';
     for (let i = 0; i < 2; i++) {
@@ -257,10 +301,14 @@ async function loadJobs(store) {
   return jobs;
 }
 
-export async function publishLesson(store, cfg, job, lesson) {
+/** [ready] (chapters only): the numbers of the finished chapters, listed on chapter 1. */
+export async function publishLesson(store, cfg, job, lesson, ready = []) {
   const meta = { aiGenerated: true, model: lesson.model, runId: `lessons-${new Date().toISOString().slice(0, 10)}` };
   for (const t of job.targets) {
-    await importOne(store, cfg, { kind: 'notes', ...t, title_en: job.topic, title_or: job.topicOr, body_en: tidy(lesson.en), body_or: tidy(lesson.or) }, meta);
+    const c = job.outline?.[job.chapter - 1];
+    const extra = c ? { chapter: job.chapter } : {};
+    if (job.chapter === 1) extra.chapters = ready.map((n) => ({ n, title_en: job.outline[n - 1].en, title_or: job.outline[n - 1].or }));
+    await importOne(store, cfg, { kind: 'notes', ...t, ...extra, title_en: c?.en ?? job.topic, title_or: c?.or ?? job.topicOr, body_en: tidy(lesson.en), body_or: tidy(lesson.or) }, meta);
   }
 }
 
@@ -287,15 +335,29 @@ async function main(argv) {
   const jobs = (await loadJobs(store)).filter(
     (j) => (!opt('--topic') || j.key === opt('--topic')) && (!opt('--exam') || j.targets.some((t) => t.examId.startsWith(opt('--exam')))),
   );
+  const outlineFile = join(autoDir, 'outlines.json');
+  const outlines = existsSync(outlineFile) ? JSON.parse(readFileSync(outlineFile, 'utf8')) : {};
+  const has = (job, ext) => existsSync(path(job, ext));
+  const expand = (list) => list.flatMap((j) => chapterJobs(j, outlines[j.key]));
+  const save = (job, lesson) => writeFileSync(path(job, 'json'), JSON.stringify(lesson, null, 1));
   const publish = async (job) => {
     const saved = JSON.parse(readFileSync(path(job, 'json'), 'utf8'));
     if (saved.published) return;
-    await publishLesson(store, cfg, job, saved);
-    writeFileSync(path(job, 'json'), JSON.stringify({ ...saved, published: true }, null, 1));
+    if (!job.chapter) {
+      await publishLesson(store, cfg, job, saved);
+    } else {
+      // Chapter 1 is what the app opens and lists the others, so it goes last.
+      const all = chapterJobs({ ...job, key: job.parent }, job.outline);
+      if (!has(all[0], 'json')) return;
+      if (job.chapter > 1) await publishLesson(store, cfg, job, saved);
+      const ready = all.filter((c) => has(c, 'json') && (c.chapter === 1 || c.chapter === job.chapter || JSON.parse(readFileSync(path(c, 'json'), 'utf8')).published)).map((c) => c.chapter);
+      await publishLesson(store, cfg, all[0], JSON.parse(readFileSync(path(all[0], 'json'), 'utf8')), ready);
+    }
+    save(job, { ...saved, published: true });
     console.log(`LIVE ${job.key} (${job.targets.length} exams)`);
   };
   const publishAll = async () => {
-    for (const job of jobs) if (existsSync(path(job, 'json'))) await publish(job);
+    for (const job of expand(jobs)) if (has(job, 'json')) await publish(job);
   };
   if (cmd === 'publish') return publishAll();
   // Also picks up lessons whose publishing failed in an earlier run.
@@ -303,12 +365,25 @@ async function main(argv) {
   const prompt = readFileSync(join(repo, 'content', 'PROMPT.md'), 'utf8').replace(/\r/g, '');
   const read = (l) => readFileSync(join(repo, 'content', 'lessons', `percentage.${l}.md`), 'utf8').replace(/\r/g, '');
   const parts = { rules: prompt.split('## Study notes quality (strict)')[1].split('\n## ')[0].trim(), sampleEn: read('en'), sampleOr: read('or') };
-  const todo = () => jobs.filter((j) => !existsSync(path(j, 'json')) && !existsSync(path(j, 'review.txt')));
-  const open = todo();
-  console.log(`${jobs.length} lessons, ${open.length} still to write`);
-  let left = Number(opt('--limit') ?? open.length);
+  const examJobs = EXAM_ORDER.map((id) => jobs.filter((j) => j.targets.some((t) => t.examId.startsWith(id))));
+  const unwritten = (list) => expand(list).filter((j) => !has(j, 'json') && !has(j, 'review.txt'));
+  const unplanned = (list) => list.filter((j) => !outlines[j.key] && !has(j, 'json'));
+  const failed = new Map(); // a lesson or plan gets 3 tries in one run
+  const canTry = (key) => (failed.get(key) ?? 0) < 3;
+  /** The next piece of work: the first exam that still has any. */
+  const next = () => {
+    for (const list of examJobs) {
+      const plan = unplanned(list).filter((j) => canTry(`plan ${j.key}`)).slice(0, 14);
+      if (plan.length > 0) return { plan };
+      const job = unwritten(list.filter((j) => !unplanned([j]).length)).find((j) => canTry(j.key));
+      if (job) return { job };
+    }
+    return null;
+  };
+  const progress = () => EXAM_ORDER.map((id, i) => `${id}: ${expand(examJobs[i]).filter((j) => has(j, 'json')).length}/${expand(examJobs[i]).length}`).join('  ');
+  console.log(progress());
+  let left = Number(opt('--limit') ?? 100000);
   let fails = 0;
-  const failed = new Map(); // a topic gets 3 tries in one run
   const pause = async (why) => {
     console.log(`WAIT ${new Date().toLocaleString()} ${why}; next try in 1 hour`);
     await ai.sleep(3600000);
@@ -316,12 +391,22 @@ async function main(argv) {
     fails = 0;
   };
   for (;;) {
-    const job = todo().find((j) => (failed.get(j.key) ?? 0) < 3);
-    if (!job || left <= 0) break;
+    const work = next();
+    if (!work || left <= 0) break;
+    const { plan, job } = work;
     try {
+      if (plan) {
+        const got = await planChapters(ai, plan);
+        Object.assign(outlines, got);
+        writeFileSync(outlineFile, JSON.stringify(outlines, null, 1));
+        for (const j of plan) if (!got[j.key]) failed.set(`plan ${j.key}`, (failed.get(`plan ${j.key}`) ?? 0) + 1);
+        console.log(`PLAN ${Object.keys(got).length} of ${plan.length} topics: ${Object.values(got).flat().length} chapters`);
+        fails = 0;
+        continue;
+      }
       const lesson = await writeLesson(ai, job, parts);
-      writeFileSync(path(job, 'json'), JSON.stringify(lesson, null, 1));
-      console.log(`OK   ${job.key}`);
+      save(job, lesson);
+      console.log(`OK   ${job.key}   ${progress().split('  ').find((p) => !/: (\d+)\/\1$/.test(p)) ?? ''}`);
       left--;
       fails = 0;
       if (argv.includes('--publish')) {
@@ -338,9 +423,10 @@ async function main(argv) {
         return;
       }
       if (e.review) writeFileSync(path(job, 'review.txt'), e.review);
-      console.log(`FAIL ${job.key}: ${e.message}`);
+      const names = plan ? plan.map((j) => `plan ${j.key}`) : [job.key];
+      console.log(`FAIL ${plan ? 'chapter plan' : job.key}: ${e.message}`);
       if (/refused the key/.test(e.message)) return;
-      failed.set(job.key, (failed.get(job.key) ?? 0) + 1);
+      for (const n of names) failed.set(n, (failed.get(n) ?? 0) + 1);
       if (++fails >= 4) {
         if (!wait) return;
         await pause('4 failures in a row');
@@ -348,7 +434,7 @@ async function main(argv) {
     }
   }
   if (argv.includes('--publish')) await publishAll();
-  console.log(`DONE ${todo().length} lessons left without a draft`);
+  console.log(`DONE ${progress()}`);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

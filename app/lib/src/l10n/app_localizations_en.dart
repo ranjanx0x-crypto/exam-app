@@ -473,6 +473,14 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String chapterOf(int n, int total) {
+    return 'Chapter $n of $total';
+  }
+
+  @override
+  String get nextChapter => 'Next chapter';
+
+  @override
   String get notesMissing =>
       'Notes for this topic are being written. You can still take the topic test.';
 

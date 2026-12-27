@@ -78,6 +78,14 @@ class _ListenScreenState extends ConsumerState<ListenScreen> {
       final l = note.body.values.containsKey(lang) ? lang : 'en';
       out.add((l, SpeechChunk(t.name.resolve(l), pauseSeconds: 1)));
       out.addAll(lessonSpeech(note.body.resolve(l)).map((c) => (l, c)));
+      for (final chapter in note.chapters.skip(1)) {
+        final more = await ref
+            .read(studyRepositoryProvider)
+            .getNote(widget.examId, s.id, chapter.topicId);
+        if (more == null) continue;
+        out.add((l, SpeechChunk(chapter.title.resolve(l), pauseSeconds: 1)));
+        out.addAll(lessonSpeech(more.body.resolve(l)).map((c) => (l, c)));
+      }
     }
     if (_questions) {
       final repo = ref.read(contentRepositoryProvider);

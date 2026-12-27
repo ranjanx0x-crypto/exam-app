@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.2 (2026-12-27)
+
+- Broad topics are read chapter by chapter, like a book: chapter list, Next chapter, and audio through all chapters. Chapter 1 is the topic's own note and lists the others (`<topic>--c2`, `--c3` ...).
+- Lesson writer: plans the chapters of every topic, then finishes one exam before the next (OSSC CGL, OSSSC CRE, Police SI, OCS, SSC CGL, CHSL, NTPC, IBPS PO).
+
 ## 0.2.1 (2026-12-27)
 
 - Previous papers: a paper can be taken as a test in the app (`testSetId`, made by `pipeline/src/papers.js`). No website buttons on this page; exams whose board has no papers online show the full tests first.

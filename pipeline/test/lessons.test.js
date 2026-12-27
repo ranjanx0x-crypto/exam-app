@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 
-import { Gemini, groupJobs, lessonProblem, OutOfQuota, tidy, writeLesson, patientFetch } from '../src/lessons.js';
+import { Gemini, groupJobs, lessonProblem, OutOfQuota, tidy, writeLesson, patientFetch, readOutlines, chapterJobs, publishLesson } from '../src/lessons.js';
 
 const sample = (l) => readFileSync(new URL(`../../content/lessons/percentage.${l}.md`, import.meta.url), 'utf8').replace(/\r/g, '').trim();
 const reply = (status, body) => ({ ok: status === 200, status, text: async () => (status === 200 ? `data: ${JSON.stringify(body)}\n\n` : JSON.stringify(body)) });
@@ -71,4 +71,32 @@ test('the patient connection returns the status and whole text, and reports a lo
   assert.deepEqual([res.ok, res.status, await res.text()], [false, 429, 'data: ଓଡ଼ିଆ']);
   await assert.rejects(patientFetch(`${base}/drop`), /socket hang up|ECONNRESET/);
   server.close();
+});
+
+test('a chapter plan is checked topic by topic and becomes one job per chapter', () => {
+  const c = (en) => ({ en, or: 'ଅଧ୍ୟାୟ', covers: 'x, y' });
+  const got = readOutlines('```json\n' + JSON.stringify({ a: [c('A1'), c('A2')], b: [{ en: 'B', or: 'not odia', covers: 'x' }], z: [c('Z')] }) + '\n```', ['a', 'b']);
+  assert.deepEqual(Object.keys(got), ['a']);
+  const job = { key: 'a', topic: 'A', targets: [] };
+  assert.deepEqual(chapterJobs(job, got.a).map((j) => [j.key, j.chapter]), [['a--c1', 1], ['a--c2', 2]]);
+  assert.deepEqual(chapterJobs(job, [c('one')]), [job]);
+});
+
+test('chapter 1 is the topic note and lists the ready chapters; others are saved beside it', async () => {
+  const saved = {};
+  const topic = { id: 't', name: { en: 'T', or: 'T' } };
+  const store = {
+    listExams: async () => [{ id: 'e', name: { en: 'E' } }],
+    listSubjects: async () => [{ id: 's', name: { en: 'S' }, topics: [topic] }],
+    saveNote: async (id, d) => { saved[id] = d; },
+  };
+  const outline = [1, 2, 3].map((n) => ({ en: `C${n}`, or: `ଅ${n}`, covers: 'x' }));
+  const [c1, , c3] = chapterJobs({ key: 't', topic: 'T', topicOr: 'T', targets: [{ examId: 'e', subjectId: 's', topicId: 't' }] }, outline);
+  const lesson = { en: 'word '.repeat(100), or: 'ଶବ୍ଦ '.repeat(100), model: 'm' };
+  await publishLesson(store, { languages: ['en', 'or'] }, c3, lesson);
+  await publishLesson(store, { languages: ['en', 'or'] }, c1, lesson, [1, 3]);
+  assert.deepEqual(Object.keys(saved).sort(), ['e--s--t', 'e--s--t--c3']);
+  assert.deepEqual(saved['e--s--t'].chapters.map((c) => [c.topicId, c.title.en]), [['t', 'C1'], ['t--c3', 'C3']]);
+  assert.equal(saved['e--s--t--c3'].title.en, 'C3');
+  assert.equal(saved['e--s--t--c3'].chapters, undefined);
 });

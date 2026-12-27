@@ -38,6 +38,53 @@ void main() {
     expect(find.byKey(const Key('mock.unavailable')), findsOneWidget);
   });
 
+  testWidgets('a broad topic is read chapter by chapter', (tester) async {
+    StudyNote chapter(String topicId, String body, [Object? chapters]) =>
+        StudyNote.fromMap('e1--s1--$topicId', {
+          'examId': 'e1',
+          'subjectId': 's1',
+          'topicId': topicId,
+          'title': {'en': topicId},
+          'body': {'en': body},
+          'chapters': chapters,
+        });
+    final first = chapter('t1', '# Start\n\nFirst chapter text.', [
+      {
+        'topicId': 't1',
+        'title': {'en': 'Beginnings'},
+      },
+      {
+        'topicId': 't1--c3',
+        'title': {'en': 'Later times'},
+      },
+    ]);
+    final second = chapter('t1--c3', '# Go on\n\nSecond chapter text.');
+    await pumpApp(
+      tester,
+      signedIn: user,
+      content: content(),
+      study: FakeStudyRepository(notes: {first.id: first, second.id: second}),
+    );
+    await tester.ensureVisible(find.byKey(const Key('plan.topic.t1')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('plan.topic.t1')));
+    await tester.pumpAndSettle();
+    expect(find.text('Chapter 1 of 2'), findsOneWidget);
+    expect(find.text('Beginnings'), findsOneWidget);
+    await tester.ensureVisible(find.byKey(const Key('topic.nextChapter')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('topic.nextChapter')));
+    await tester.pumpAndSettle();
+    expect(find.text('Chapter 2 of 2'), findsOneWidget);
+    expect(find.text('Second chapter text.'), findsOneWidget);
+    expect(find.byKey(const Key('topic.nextChapter')), findsNothing);
+    await tester.tap(find.byKey(const Key('topic.chapters')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('topic.chapter.0')));
+    await tester.pumpAndSettle();
+    expect(find.text('First chapter text.'), findsOneWidget);
+  });
+
   testWidgets('plan topic: notes render, mark read keeps topic open, streak', (
     tester,
   ) async {

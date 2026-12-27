@@ -34,6 +34,7 @@ class StudyNote {
     required this.body,
     required this.readMinutes,
     this.aiGenerated = false,
+    this.chapters = const [],
   });
 
   factory StudyNote.fromMap(String id, Map<String, Object?> m) {
@@ -51,6 +52,15 @@ class StudyNote {
       body: LocalizedText.parse(m['body'], '$ctx.body'),
       readMinutes: minutes is num ? minutes.toInt() : 5,
       aiGenerated: m['aiGenerated'] == true,
+      chapters: [
+        if (m['chapters'] case final List<Object?> list)
+          for (final c in list)
+            if (c is Map && c['topicId'] is String)
+              LessonChapter(
+                topicId: c['topicId'] as String,
+                title: LocalizedText.parse(c['title'], '$ctx.chapters.title'),
+              ),
+      ],
     );
   }
 
@@ -64,6 +74,16 @@ class StudyNote {
   final LocalizedText body;
   final int readMinutes;
   final bool aiGenerated;
+
+  /// Chapters of a broad topic, in order. The first one is this note itself;
+  /// the others are notes of their own, loaded by [LessonChapter.topicId].
+  final List<LessonChapter> chapters;
+}
+
+class LessonChapter {
+  const LessonChapter({required this.topicId, required this.title});
+  final String topicId;
+  final LocalizedText title;
 }
 
 /// The signed-in user's progress on one topic

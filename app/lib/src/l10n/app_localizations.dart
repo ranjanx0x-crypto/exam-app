@@ -893,6 +893,18 @@ abstract class AppLocalizations {
   /// **'Daily goal: {n} min'**
   String dailyGoal(int n);
 
+  /// No description provided for @chapterOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Chapter {n} of {total}'**
+  String chapterOf(int n, int total);
+
+  /// No description provided for @nextChapter.
+  ///
+  /// In en, this message translates to:
+  /// **'Next chapter'**
+  String get nextChapter;
+
   /// No description provided for @notesMissing.
   ///
   /// In en, this message translates to:

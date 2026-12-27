@@ -33,6 +33,7 @@ class TopicScreen extends ConsumerStatefulWidget {
 class _TopicScreenState extends ConsumerState<TopicScreen> {
   bool _busy = false;
   int _page = 0;
+  int _chapter = 0;
   final _scroll = ScrollController();
 
   @override
@@ -44,6 +45,11 @@ class _TopicScreenState extends ConsumerState<TopicScreen> {
   void _goPage(int page) {
     setState(() => _page = page);
     if (_scroll.hasClients) _scroll.jumpTo(0);
+  }
+
+  void _goChapter(int chapter) {
+    _chapter = chapter;
+    _goPage(0);
   }
 
   TopicRef get _ref => (
@@ -109,6 +115,20 @@ class _TopicScreenState extends ConsumerState<TopicScreen> {
     final lang = Localizations.localeOf(context).languageCode;
     final topic = ref.watch(planTopicProvider(_ref));
     final note = ref.watch(noteProvider(_ref));
+    final chapters = note.value?.chapters ?? const <LessonChapter>[];
+    final chapter = chapters.isEmpty
+        ? 0
+        : _chapter.clamp(0, chapters.length - 1);
+    // The first chapter is the topic's own note; the others load when opened.
+    final shown = chapter == 0
+        ? note
+        : ref.watch(
+            noteProvider((
+              examId: widget.examId,
+              subjectId: widget.subjectId,
+              topicId: chapters[chapter].topicId,
+            )),
+          );
     final exam = ref.watch(examProvider(widget.examId)).value;
     final text = Theme.of(context).textTheme;
 
@@ -131,6 +151,7 @@ class _TopicScreenState extends ConsumerState<TopicScreen> {
     }
     final set = freeSets(t.topic, lang).firstOrNull;
     final n = note.value;
+    final minutes = shown.value?.readMinutes;
 
     return Scaffold(
       body: CustomScrollView(
@@ -206,10 +227,10 @@ class _TopicScreenState extends ConsumerState<TopicScreen> {
                   spacing: 8,
                   runSpacing: 8,
                   children: [
-                    if (n != null)
+                    if (minutes != null)
                       _Pill(
                         icon: Icons.schedule_rounded,
-                        label: l10n.readMinutes(n.readMinutes),
+                        label: l10n.readMinutes(minutes),
                       ),
                     if (n?.aiGenerated ?? false)
                       _Pill(
@@ -241,12 +262,45 @@ class _TopicScreenState extends ConsumerState<TopicScreen> {
                   ),
                   const SizedBox(height: 14),
                 ],
-                switch (note) {
+                if (chapters.length > 1) ...[
+                  Card(
+                    margin: EdgeInsets.zero,
+                    clipBehavior: Clip.antiAlias,
+                    child: ExpansionTile(
+                      key: const Key('topic.chapters'),
+                      title: Text(
+                        l10n.chapterOf(chapter + 1, chapters.length),
+                        style: text.bodySmall,
+                      ),
+                      subtitle: Text(
+                        chapters[chapter].title.resolve(lang),
+                        style: text.titleMedium?.copyWith(
+                          fontWeight: FontWeight.w800,
+                        ),
+                      ),
+                      children: [
+                        for (final (i, c) in chapters.indexed)
+                          ListTile(
+                            key: Key('topic.chapter.$i'),
+                            selected: i == chapter,
+                            leading: Text('${i + 1}'),
+                            title: Text(c.title.resolve(lang)),
+                            onTap: () => _goChapter(i),
+                          ),
+                      ],
+                    ),
+                  ),
+                  const SizedBox(height: 14),
+                ],
+                switch (shown) {
                   AsyncData(value: final StudyNote note) => _LessonPages(
                     key: const Key('topic.notes'),
                     pages: lessonPages(note.body.resolve(lang)),
                     page: _page,
                     onPage: _goPage,
+                    onNextChapter: chapter < chapters.length - 1
+                        ? () => _goChapter(chapter + 1)
+                        : null,
                   ),
                   AsyncData() => Card(
                     key: const Key('topic.noNotes'),
@@ -325,10 +379,12 @@ class _LessonPages extends StatelessWidget {
     required this.pages,
     required this.page,
     required this.onPage,
+    this.onNextChapter,
   });
   final List<LessonPage> pages;
   final int page;
   final ValueChanged<int> onPage;
+  final VoidCallback? onNextChapter;
 
   @override
   Widget build(BuildContext context) {
@@ -379,6 +435,15 @@ class _LessonPages extends StatelessWidget {
                   ),
                 ),
             ],
+          ),
+        ],
+        if (onNextChapter != null && i == pages.length - 1) ...[
+          const SizedBox(height: 10),
+          FilledButton.icon(
+            key: const Key('topic.nextChapter'),
+            onPressed: onNextChapter,
+            icon: const Icon(Icons.menu_book_rounded),
+            label: Text(l10n.nextChapter),
           ),
         ],
       ],

@@ -476,6 +476,14 @@ class AppLocalizationsOr extends AppLocalizations {
   }
 
   @override
+  String chapterOf(int n, int total) {
+    return 'ଅଧ୍ୟାୟ $n / $total';
+  }
+
+  @override
+  String get nextChapter => 'ପରବର୍ତ୍ତୀ ଅଧ୍ୟାୟ';
+
+  @override
   String get notesMissing =>
       'ଏହି ବିଷୟର ନୋଟ୍ସ ଲେଖାଯାଉଛି। ଆପଣ ତଥାପି ବିଷୟ ପରୀକ୍ଷା ଦେଇପାରିବେ।';
 

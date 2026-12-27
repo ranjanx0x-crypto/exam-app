@@ -273,6 +273,9 @@
       }
     }
   },
+  "chapterOf": "Chapter {n} of {total}",
+  "@chapterOf": {"placeholders": {"n": {"type": "int"}, "total": {"type": "int"}}},
+  "nextChapter": "Next chapter",
   "notesMissing": "Notes for this topic are being written. You can still take the topic test.",
   "readMinutes": "{n} min read",
   "@readMinutes": {

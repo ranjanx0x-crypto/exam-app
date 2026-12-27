@@ -4,6 +4,10 @@
 //   node src/lessons.js write [--limit N] [--publish] [--wait] [--topic id] [--exam id]
 //                                         --wait: when the free limit is empty, try again every hour
 //   node src/lessons.js publish               publish finished drafts
+// For lessons written by Claude while Gemini waits (neither takes the other's):
+//   node src/lessons.js claim [--exam id]     reserve the last open lesson of the first unfinished exam, print it
+//   node src/lessons.js add <key> <en.md> <or.md>    check, save and publish it
+//   node src/lessons.js outline <file.json>   save chapter plans { topic key: [{en, or, covers}] }
 //
 // Exams are done one after another (EXAM_ORDER). First Gemini plans the chapters
 // of each topic (content/lessons/auto/outlines.json): a narrow topic is one lesson,
@@ -317,7 +321,7 @@ async function main(argv) {
   const opt = (name) => (argv.includes(name) ? argv[argv.indexOf(name) + 1] : undefined);
   mkdirSync(autoDir, { recursive: true });
   const key = readKey();
-  if (cmd !== 'publish' && !key) {
+  if (['write', 'check'].includes(cmd) && !key) {
     console.log('NO KEY: GEMINI_API_KEY is not saved on this PC yet.');
     process.exitCode = 2;
     return;
@@ -328,7 +332,7 @@ async function main(argv) {
     console.log(`Key works (${ai.used}).`);
     return;
   }
-  if (cmd !== 'write' && cmd !== 'publish') throw new Error('use: check | write | publish');
+  if (!['write', 'publish', 'claim', 'add', 'outline'].includes(cmd)) throw new Error('use: check | write | publish | claim | add | outline');
   const store = new RestStore({ projectId: defaultProjectId(join(repo, '.firebaserc')) });
   const cfg = configFromEnv();
   const path = (job, ext) => join(autoDir, `${job.key}.${ext}`);
@@ -360,16 +364,50 @@ async function main(argv) {
     for (const job of expand(jobs)) if (has(job, 'json')) await publish(job);
   };
   if (cmd === 'publish') return publishAll();
+  if (cmd === 'outline') {
+    const got = readOutlines(readFileSync(argv[1], 'utf8'), jobs.map((j) => j.key).filter((k) => !outlines[k]));
+    writeFileSync(outlineFile, JSON.stringify({ ...outlines, ...got }, null, 1));
+    console.log(`saved plans for ${Object.keys(got).length} topics`);
+    return;
+  }
+  if (cmd === 'add') {
+    const job = expand(jobs).find((j) => j.key === argv[1]);
+    if (!job) throw new Error(`no lesson ${argv[1]}`);
+    if (has(job, 'json')) throw new Error(`${job.key} is already written`);
+    const [en, or] = [argv[2], argv[3]].map((f) => clean(readFileSync(f, 'utf8').replace(/\r/g, '')));
+    const problem = lessonProblem(en, 'en') ?? lessonProblem(or, 'or');
+    if (problem) throw new Error(`lesson ${problem}`);
+    save(job, { en, or, model: 'claude' });
+    return publish(job);
+  }
   // Also picks up lessons whose publishing failed in an earlier run.
   if (argv.includes('--publish')) await publishAll();
   const prompt = readFileSync(join(repo, 'content', 'PROMPT.md'), 'utf8').replace(/\r/g, '');
   const read = (l) => readFileSync(join(repo, 'content', 'lessons', `percentage.${l}.md`), 'utf8').replace(/\r/g, '');
   const parts = { rules: prompt.split('## Study notes quality (strict)')[1].split('\n## ')[0].trim(), sampleEn: read('en'), sampleOr: read('or') };
   const examJobs = EXAM_ORDER.map((id) => jobs.filter((j) => j.targets.some((t) => t.examId.startsWith(id))));
-  const unwritten = (list) => expand(list).filter((j) => !has(j, 'json') && !has(j, 'review.txt'));
+  // Reserved by the other writer in the last 3 hours.
+  const claimed = (j) => has(j, 'claim') && Date.now() - Date.parse(readFileSync(path(j, 'claim'), 'utf8')) < 3 * 3600000;
+  const unwritten = (list) => expand(list).filter((j) => !has(j, 'json') && !has(j, 'review.txt') && !claimed(j));
   const unplanned = (list) => list.filter((j) => !outlines[j.key] && !has(j, 'json'));
   const failed = new Map(); // a lesson or plan gets 3 tries in one run
   const canTry = (key) => (failed.get(key) ?? 0) < 3;
+  if (cmd === 'claim') {
+    for (const list of examJobs) {
+      const bare = unplanned(list);
+      if (bare.length > 0) {
+        console.log(`PLAN FIRST (outline command):\n${bare.map((j) => `${j.key} | ${j.topic} | ${j.subject} | ${j.exams.join(', ')}`).join('\n')}`);
+        return;
+      }
+      const job = unwritten(list).at(-1); // Gemini works from the start of the list
+      if (!job) continue;
+      writeFileSync(path(job, 'claim'), new Date().toISOString());
+      console.log(JSON.stringify({ key: job.key, topic: job.topic, subject: job.subject, exams: job.exams, chapter: job.chapter, outline: job.outline }, null, 1));
+      return;
+    }
+    console.log('NOTHING LEFT');
+    return;
+  }
   /** The next piece of work: the first exam that still has any. */
   const next = () => {
     for (const list of examJobs) {
@@ -397,14 +435,17 @@ async function main(argv) {
     try {
       if (plan) {
         const got = await planChapters(ai, plan);
-        Object.assign(outlines, got);
+        // Plans saved by Claude meanwhile win.
+        Object.assign(outlines, got, existsSync(outlineFile) ? JSON.parse(readFileSync(outlineFile, 'utf8')) : {});
         writeFileSync(outlineFile, JSON.stringify(outlines, null, 1));
         for (const j of plan) if (!got[j.key]) failed.set(`plan ${j.key}`, (failed.get(`plan ${j.key}`) ?? 0) + 1);
         console.log(`PLAN ${Object.keys(got).length} of ${plan.length} topics: ${Object.values(got).flat().length} chapters`);
         fails = 0;
         continue;
       }
+      if (!has(job, 'json')) writeFileSync(path(job, 'claim'), new Date().toISOString());
       const lesson = await writeLesson(ai, job, parts);
+      if (has(job, 'json')) continue;
       save(job, lesson);
       console.log(`OK   ${job.key}   ${progress().split('  ').find((p) => !/: (\d+)\/\1$/.test(p)) ?? ''}`);
       left--;

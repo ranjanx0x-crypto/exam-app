@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "critical-thinking-and-problem-solving",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "You notice an error in a report you already sent to senior officers. What should you do?",
+   "options": [
+    "Inform them promptly and send a corrected version",
+    "Hope nobody notices",
+    "Blame a junior colleague",
+    "Wait until someone asks"
+   ],
+   "correct_index": 0,
+   "explanation": "Owning and correcting mistakes quickly prevents wrong decisions based on the report.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two team members are in a conflict that is hurting the work. What should you do?",
+   "options": [
+    "Meet them together, hear both sides and set clear roles",
+    "Transfer both of them",
+    "Ignore it and hope it ends",
+    "Side with the senior one"
+   ],
+   "correct_index": 0,
+   "explanation": "Addressing the cause openly and clarifying roles restores teamwork.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An e-mail that looks official asks for your office password to 'avoid closure of your account'. You should:",
+   "options": [
+    "Not reply, and report it to the IT section",
+    "Send the password quickly",
+    "Forward it to all colleagues for advice",
+    "Send only half of the password"
+   ],
+   "correct_index": 0,
+   "explanation": "Genuine offices do not ask for passwords; this is a common phishing trick.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A village hand pump has been replaced three times and breaks down each time. The most sensible next step is to:",
+   "options": [
+    "Find out why it keeps failing before spending again",
+    "Tell people to use the pond",
+    "Paint the pump",
+    "Replace it a fourth time"
+   ],
+   "correct_index": 0,
+   "explanation": "Treating the root cause prevents the same failure from coming back.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Four schemes cost and serve: P ₹12 lakh, 3,000 people; Q ₹10 lakh, 2,000; R ₹6 lakh, 1,500; S ₹9 lakh, 2,500. If the benefits are equal in quality, which costs least per person?",
+   "options": [
+    "S",
+    "P",
+    "R",
+    "Q"
+   ],
+   "correct_index": 0,
+   "explanation": "The costs per person are ₹400, ₹500, ₹400 and ₹360.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An office has spent ₹40 lakh on software that needs ₹30 lakh more to finish. A ready product costing ₹10 lakh does the same job. The rational choice is to:",
+   "options": [
+    "Buy the ready product, as the ₹40 lakh is gone either way",
+    "Spend nothing and hide the matter",
+    "Do both",
+    "Finish the old software so that ₹40 lakh is not wasted"
+   ],
+   "correct_index": 0,
+   "explanation": "Money already spent is a sunk cost; only future costs and benefits should decide.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "\"Everyone who passes the test gets a certificate.\" Mohan did not pass the test. Which conclusion is valid?",
+   "options": [
+    "It cannot be said whether Mohan got a certificate",
+    "Only those who pass get certificates",
+    "Mohan did not get a certificate",
+    "Mohan got a certificate"
+   ],
+   "correct_index": 0,
+   "explanation": "The statement says nothing about those who do not pass; they might get one in another way.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: The government has raised the minimum support price of paddy by 7%. Conclusions: I. Paddy farmers' income may rise. II. The government wants to support paddy farmers.",
+   "options": [
+    "Both I and II follow",
+    "Neither I nor II follows",
+    "Only II follows",
+    "Only I follows"
+   ],
+   "correct_index": 0,
+   "explanation": "A higher MSP can raise farm income, and the move shows intent to support farmers; both follow.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: \"Use our toothpaste — nine out of ten dentists recommend it.\" Conclusions: I. The advertiser expects people to trust dentists' opinions. II. Dentists use no other toothpaste.",
+   "options": [
+    "Only I follows",
+    "Both I and II follow",
+    "Only II follows",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The ad relies on trust in dentists (I). \"Recommend\" does not mean they use only this brand (II).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: Of 120 students in a class, 70 passed Mathematics and 80 passed Science. Conclusions: I. At least 30 students passed both subjects. II. Some students failed both subjects.",
+   "options": [
+    "Only I follows",
+    "Both I and II follow",
+    "Neither I nor II follows",
+    "Only II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "70 + 80 − 120 = 30, so at least 30 passed both. It is possible that nobody failed both, so II does not follow.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: No doctor is a lawyer. Some lawyers are judges. Conclusions: I. Some judges are not doctors. II. No judge is a doctor.",
+   "options": [
+    "Only I follows",
+    "Both I and II follow",
+    "Only II follows",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The judges who are lawyers cannot be doctors, so I follows. Other judges may be doctors, so II does not.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: All pens are blue. Some blue things are costly. Conclusions: I. Some pens are costly. II. Some costly things are blue.",
+   "options": [
+    "Only II follows",
+    "Both I and II follow",
+    "Only I follows",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "The costly blue things may not be pens, so I does not follow. II is the converse of \"some blue things are costly\", so it follows.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: A is taller than B; B is taller than C; D is shorter than C. Conclusions: I. A is taller than D. II. D is the shortest of the four.",
+   "options": [
+    "Both I and II follow",
+    "Only I follows",
+    "Only II follows",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "Order: A > B > C > D, so both follow.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Statement: Onion prices rose sharply after untimely rain destroyed crops in the major producing states. Conclusions: I. The supply of onions fell. II. Untimely rain can affect crop prices.",
+   "options": [
+    "Both I and II follow",
+    "Neither I nor II follows",
+    "Only I follows",
+    "Only II follows"
+   ],
+   "correct_index": 0,
+   "explanation": "Crop loss reduced supply (I), and the statement itself shows rain affecting prices (II).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Of 60 people, 35 drink tea, 30 drink coffee and 10 drink neither. How many drink both?",
+   "options": [
+    "15",
+    "5",
+    "25",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "50 people drink at least one, so both = 35 + 30 − 50 = 15.",
+   "difficulty": "medium"
+  }
+ ]
+}

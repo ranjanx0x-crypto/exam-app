@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "quantitative-aptitude-advanced-maths",
+ "topicId": "geometry-triangles-and-circles",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Two complementary angles differ by 18°. What is the larger angle?",
+   "options": [
+    "54°",
+    "36°",
+    "99°",
+    "72°"
+   ],
+   "correct_index": 0,
+   "explanation": "(90 + 18) ÷ 2 = 54°.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The sum of the interior angles of a polygon is 1260°. How many sides does it have?",
+   "options": [
+    "9",
+    "7",
+    "8",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "(n − 2) × 180 = 1260 gives n = 9.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In triangle ABC, AB = AC and angle A = 40°. BC is produced to D. What is angle ACD?",
+   "options": [
+    "110°",
+    "70°",
+    "140°",
+    "100°"
+   ],
+   "correct_index": 0,
+   "explanation": "Angle C = (180 − 40)/2 = 70°, so the exterior angle is 110°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "From an outside point P, the tangent PT is 12 cm and a secant PAB has PA = 8 cm. What is the chord AB?",
+   "options": [
+    "10 cm",
+    "18 cm",
+    "6 cm",
+    "4 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "PT² = PA × PB, so PB = 144/8 = 18 cm and AB = 10 cm.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The hypotenuse of a right-angled triangle is 26 cm. How far is its circumcentre from each vertex?",
+   "options": [
+    "13 cm",
+    "26 cm",
+    "6.5 cm",
+    "8.67 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "The circumcentre is the mid-point of the hypotenuse, so the distance is 13 cm.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two parallel chords of 16 cm and 12 cm lie on opposite sides of the centre of a circle of radius 10 cm. How far apart are they?",
+   "options": [
+    "14 cm",
+    "2 cm",
+    "12 cm",
+    "16 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "Distances from the centre are √(100 − 64) = 6 and √(100 − 36) = 8, total 14 cm.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In triangle ABC, D and E are the mid-points of AB and AC. If the area of ABC is 48 cm², what is the area of the quadrilateral DBCE?",
+   "options": [
+    "36 cm²",
+    "24 cm²",
+    "12 cm²",
+    "32 cm²"
+   ],
+   "correct_index": 0,
+   "explanation": "Triangle ADE has 1/4 of the area (12 cm²), so DBCE = 36 cm².",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The medians AD and BE of triangle ABC meet at G at right angles. If AD = 9 cm and BE = 12 cm, what is the area of the triangle?",
+   "options": [
+    "72 cm²",
+    "54 cm²",
+    "108 cm²",
+    "48 cm²"
+   ],
+   "correct_index": 0,
+   "explanation": "AG = 6 and BG = 8, so triangle AGB = 24 cm², which is one third of the whole: 72 cm².",
+   "difficulty": "hard"
+  },
+  {
+   "text": "AB is a diameter of a circle and C is a point on it. If angle CAB = 34°, what is angle CBA?",
+   "options": [
+    "56°",
+    "34°",
+    "146°",
+    "66°"
+   ],
+   "correct_index": 0,
+   "explanation": "The angle in a semicircle is 90°, so angle CBA = 90 − 34 = 56°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The sides of a triangle are 8 cm, 15 cm and 17 cm. What is the length of its shortest altitude?",
+   "options": [
+    "120/17 cm",
+    "8 cm",
+    "60/17 cm",
+    "15/2 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "It is right-angled with area 60 cm²; the altitude on the longest side = 120/17 cm.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two circles of radii 7 cm and 2 cm have their centres 13 cm apart. How long is a direct common tangent?",
+   "options": [
+    "12 cm",
+    "√88",
+    "13 cm",
+    "9 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "√(13² − (7 − 2)²) = √144 = 12 cm.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which set of lengths can form a right-angled triangle?",
+   "options": [
+    "9, 40, 41",
+    "7, 20, 25",
+    "8, 14, 17",
+    "10, 20, 24"
+   ],
+   "correct_index": 0,
+   "explanation": "9² + 40² = 81 + 1600 = 1681 = 41².",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In a parallelogram, one angle is 30° less than twice the adjacent angle. What is the larger angle?",
+   "options": [
+    "110°",
+    "70°",
+    "120°",
+    "100°"
+   ],
+   "correct_index": 0,
+   "explanation": "x + 2x − 30 = 180 gives x = 70, so the larger angle is 110°.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Tangents PA and PB from P to a circle with centre O make angle APB = 50°. What is angle OAB?",
+   "options": [
+    "25°",
+    "50°",
+    "65°",
+    "40°"
+   ],
+   "correct_index": 0,
+   "explanation": "Angle AOB = 130° and OA = OB, so angle OAB = (180 − 130)/2 = 25°.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The perimeters of two similar triangles are 36 cm and 24 cm. If one side of the smaller is 8 cm, what is the matching side of the larger?",
+   "options": [
+    "12 cm",
+    "10 cm",
+    "16 cm",
+    "18 cm"
+   ],
+   "correct_index": 0,
+   "explanation": "Sides are in the ratio of the perimeters: 8 × 36/24 = 12 cm.",
+   "difficulty": "medium"
+  }
+ ]
+}

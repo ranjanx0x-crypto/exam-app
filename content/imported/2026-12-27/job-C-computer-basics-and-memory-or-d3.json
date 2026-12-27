@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "computer-knowledge",
+ "topicId": "computer-basics-and-memory",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "CPUର କେଉଁ ଅଂଶ ଗଣନା କରେ?",
+   "options": [
+    "ALU",
+    "କଣ୍ଟ୍ରୋଲ ୟୁନିଟ",
+    "ରେଜିଷ୍ଟର",
+    "କ୍ୟାଶ"
+   ],
+   "correct_index": 0,
+   "explanation": "ALU (Arithmetic Logic Unit) ଗଣନା ଓ ତର୍କ କାର୍ଯ୍ୟ କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବାଇନାରୀ 1101 ଦଶମିକରେ?",
+   "options": [
+    "13",
+    "11",
+    "12",
+    "14"
+   ],
+   "correct_index": 0,
+   "explanation": "8 + 4 + 1 = 13।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅପରେଟିଂ ସିଷ୍ଟମ କେଉଁ ପ୍ରକାର ସଫ୍ଟୱେର?",
+   "options": [
+    "ସିଷ୍ଟମ",
+    "ଆପ୍ଲିକେସନ",
+    "ହାର୍ଡୱେର",
+    "ଗେମ"
+   ],
+   "correct_index": 0,
+   "explanation": "ସିଷ୍ଟମ ସଫ୍ଟୱେର।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଟଚସ୍କ୍ରିନ କ'ଣ?",
+   "options": [
+    "ଇନପୁଟ ଓ ଆଉଟପୁଟ",
+    "କେବଳ ଇନପୁଟ",
+    "କେବଳ ଆଉଟପୁଟ",
+    "ସଞ୍ଚୟ ଉପକରଣ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୁଇଟି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ROMର ପୂର୍ଣ୍ଣ ରୂପ?",
+   "options": [
+    "Read Only Memory",
+    "Random Only Memory",
+    "Run On Memory",
+    "Read Output Memory"
+   ],
+   "correct_index": 0,
+   "explanation": "ROM ର ପୂର୍ଣ୍ଣ ରୂପ Read Only Memory।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବାଇନାରୀ 1011 + 110 ର ଯୋଗଫଳ କେତେ?",
+   "options": [
+    "10001",
+    "1121",
+    "10011",
+    "1111"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦଶମିକରେ 11 + 6 = 17, ଯାହା ବାଇନାରୀରେ 10001।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "16 GB ପେନ୍ ଡ୍ରାଇଭରେ 4 MB ର କେତୋଟି ଫଟୋ ରହିପାରିବ? (1 GB = 1024 MB, ସମସ୍ତ ସ୍ଥାନ ଖାଲି)",
+   "options": [
+    "4096",
+    "1024",
+    "4000",
+    "400"
+   ],
+   "correct_index": 0,
+   "explanation": "16 × 1024 ÷ 4 = 4096।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦ୍ରୁତରୁ ଧୀର କ୍ରମରେ ମେମୋରୀର ଠିକ୍ ସଜାଣି କେଉଁଟି?",
+   "options": [
+    "ରେଜିଷ୍ଟର, କ୍ୟାଶ୍, RAM, ହାର୍ଡ ଡିସ୍କ",
+    "ହାର୍ଡ ଡିସ୍କ, RAM, କ୍ୟାଶ୍, ରେଜିଷ୍ଟର",
+    "RAM, କ୍ୟାଶ୍, ରେଜିଷ୍ଟର, ହାର୍ଡ ଡିସ୍କ",
+    "କ୍ୟାଶ୍, ରେଜିଷ୍ଟର, ହାର୍ଡ ଡିସ୍କ, RAM"
+   ],
+   "correct_index": 0,
+   "explanation": "CPU ର ଯେତେ ନିକଟ, ମେମୋରୀ ସେତେ ଦ୍ରୁତ ଓ ଛୋଟ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସ୍କାନ୍ କରାଯାଇଥିବା ଛପା ପୃଷ୍ଠାକୁ ସମ୍ପାଦନଯୋଗ୍ୟ ଲେଖାରେ ବଦଳାଉଥିବା ପ୍ରଯୁକ୍ତି କେଉଁଟି?",
+   "options": [
+    "OCR",
+    "MICR",
+    "RFID",
+    "OMR"
+   ],
+   "correct_index": 0,
+   "explanation": "OCR (Optical Character Recognition) ଛବିରୁ ଅକ୍ଷର ଚିହ୍ନେ; OMR କେବଳ ଚିହ୍ନ ପଢ଼େ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ବ୍ୟାଙ୍କ ଚେକ୍‌ର ତଳେ ଥିବା ବିଶେଷ କାଳିର ସଂଖ୍ୟା ପଢ଼ିବାକୁ କେଉଁ ପ୍ରଯୁକ୍ତି ବ୍ୟବହୃତ ହୁଏ?",
+   "options": [
+    "MICR",
+    "GPS",
+    "QR କୋଡ୍",
+    "OMR"
+   ],
+   "correct_index": 0,
+   "explanation": "MICR ଅର୍ଥ Magnetic Ink Character Recognition; ଏଥିରେ ଚୁମ୍ବକୀୟ କାଳି ଥାଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ନୂଆ ପ୍ରିଣ୍ଟର ଯୋଡ଼ିଲେ ଅପରେଟିଂ ସିଷ୍ଟମ ସହ ତାହାର ଯୋଗାଯୋଗ ପାଇଁ କେଉଁ ସଫ୍ଟୱେର ଦରକାର?",
+   "options": [
+    "ଡିଭାଇସ୍ ଡ୍ରାଇଭର",
+    "ସ୍ପ୍ରେଡସିଟ୍",
+    "କମ୍ପାଇଲର",
+    "ଆଣ୍ଟିଭାଇରସ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ଡ୍ରାଇଭର ହାର୍ଡୱେର ଓ ଅପରେଟିଂ ସିଷ୍ଟମ ମଧ୍ୟରେ ଅନୁବାଦକ ଭଳି କାମ କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "କେଉଁଟି ମୁକ୍ତ ଉତ୍ସ (open source) ଅପରେଟିଂ ସିଷ୍ଟମ?",
+   "options": [
+    "Linux",
+    "macOS",
+    "Windows 11",
+    "MS Excel"
+   ],
+   "correct_index": 0,
+   "explanation": "Linux ର ମୂଳ କୋଡ୍ ସମସ୍ତଙ୍କ ପାଇଁ ଖୋଲା; Excel ଅପରେଟିଂ ସିଷ୍ଟମ ନୁହେଁ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "କାଗଜରେ ପିନ୍ ବାଡ଼େଇ ଛାପୁଥିବା ଇମ୍ପାକ୍ଟ ପ୍ରିଣ୍ଟର କେଉଁଟି?",
+   "options": [
+    "ଡଟ୍ ମ୍ୟାଟ୍ରିକ୍ସ",
+    "ଲେଜର",
+    "ଥର୍ମାଲ",
+    "ଇଙ୍କଜେଟ୍"
+   ],
+   "correct_index": 0,
+   "explanation": "ଡଟ୍ ମ୍ୟାଟ୍ରିକ୍ସର ପିନ୍ ରିବନ୍ ଉପରେ ବାଜେ, ତେଣୁ କାର୍ବନ କପି ମଧ୍ୟ ମିଳେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦଶମିକ 255 କୁ ହେକ୍ସାଡେସିମାଲରେ କିପରି ଲେଖାଯାଏ?",
+   "options": [
+    "FF",
+    "F0",
+    "EE",
+    "100"
+   ],
+   "correct_index": 0,
+   "explanation": "15 × 16 + 15 = 255, ତେଣୁ FF।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ହାର୍ଡ ଡିସ୍କ (HDD) ଠାରୁ SSD ଦ୍ରୁତ ହେବାର ମୁଖ୍ୟ କାରଣ କ'ଣ?",
+   "options": [
+    "ଏଥିରେ ଘୂରୁଥିବା ଯାନ୍ତ୍ରିକ ଅଂଶ ନାହିଁ",
+    "ଏହା ବଡ଼ ଆକାରର",
+    "ଏହା କେବଳ ପଢ଼ିହୁଏ",
+    "ଏହା ଆଲୋକ ବ୍ୟବହାର କରେ"
+   ],
+   "correct_index": 0,
+   "explanation": "SSD ଫ୍ଲାସ୍ ମେମୋରୀ ବ୍ୟବହାର କରେ, ତେଣୁ ହେଡ୍ ଘୁଞ୍ଚିବାକୁ ଅପେକ୍ଷା ନାହିଁ।",
+   "difficulty": "medium"
+  }
+ ]
+}

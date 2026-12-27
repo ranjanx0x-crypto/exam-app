@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "general-intelligence-and-reasoning",
+ "topicId": "number-and-figural-series",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା କେତେ? 4, 12, 36, 108, ?",
+   "options": [
+    "324",
+    "312",
+    "432",
+    "216"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତ୍ୟେକ ପଦକୁ 3 ଗୁଣନ କରାଯାଇଛି: 108 × 3 = 324।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା କେତେ? 7, 9, 13, 19, 27, ?",
+   "options": [
+    "37",
+    "35",
+    "36",
+    "39"
+   ],
+   "correct_index": 0,
+   "explanation": "ପାର୍ଥକ୍ୟ 2, 4, 6, 8, 10; 27 + 10 = 37।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା କେତେ? 512, 256, 128, 64, ?",
+   "options": [
+    "32",
+    "36",
+    "16",
+    "48"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତ୍ୟେକ ପଦ ପୂର୍ବ ପଦର ଅଧା।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା କେତେ? 3, 10, 24, 52, 108, ?",
+   "options": [
+    "220",
+    "212",
+    "224",
+    "216"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମ ×2 + 4: 108 × 2 + 4 = 220।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା କେତେ? 1, 2, 5, 14, 41, ?",
+   "options": [
+    "122",
+    "121",
+    "123",
+    "82"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମ ×3 − 1: 41 × 3 − 1 = 122।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା କେତେ? 12, 14, 18, 26, 42, ?",
+   "options": [
+    "74",
+    "68",
+    "84",
+    "58"
+   ],
+   "correct_index": 0,
+   "explanation": "ପାର୍ଥକ୍ୟ 2, 4, 8, 16, 32; 42 + 32 = 74।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା କେତେ? 90, 72, 56, 42, 30, ?",
+   "options": [
+    "20",
+    "22",
+    "18",
+    "24"
+   ],
+   "correct_index": 0,
+   "explanation": "ପଦଗୁଡ଼ିକ 9×10, 8×9, 7×8, 6×7, 5×6; ପରେ 4×5 = 20।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା କେତେ? 10, 5, 12, 6, 14, 7, ?",
+   "options": [
+    "16",
+    "14",
+    "15",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅଯୁଗ୍ମ ସ୍ଥାନରେ 10, 12, 14, 16 ଏବଂ ଯୁଗ୍ମ ସ୍ଥାନରେ ତାହାର ଅଧା ଅଛି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା କେତେ? 8, 9, 13, 22, 38, ?",
+   "options": [
+    "63",
+    "60",
+    "54",
+    "74"
+   ],
+   "correct_index": 0,
+   "explanation": "ପାର୍ଥକ୍ୟ 1, 4, 9, 16, 25; 38 + 25 = 63।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଶ୍ରେଣୀରେ ଭୁଲ ସଂଖ୍ୟାଟି ବାଛ: 5, 10, 17, 26, 36, 50",
+   "options": [
+    "36",
+    "26",
+    "50",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "ନିୟମ n² + 1: 5, 10, 17, 26, 37, 50; ତେଣୁ 36 ଭୁଲ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ଅକ୍ଷର କେଉଁଟି? D, G, J, M, ?",
+   "options": [
+    "P",
+    "N",
+    "Q",
+    "O"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତିଥର 3 ସ୍ଥାନ ଆଗକୁ: M ପରେ P।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ଯୋଡ଼ି କେଉଁଟି? BD, EG, HJ, KM, ?",
+   "options": [
+    "NP",
+    "MO",
+    "LN",
+    "NO"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୁଇ ଅକ୍ଷର ଯାକ 3 ସ୍ଥାନ ଆଗକୁ ଯାଏ: K→N, M→P।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପରବର୍ତ୍ତୀ ପଦ କେଉଁଟି? A2, C4, E8, G16, ?",
+   "options": [
+    "I32",
+    "I24",
+    "J32",
+    "H32"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅକ୍ଷର 2 ସ୍ଥାନ ଆଗକୁ ଯାଏ ଓ ସଂଖ୍ୟା ଦୁଇ ଗୁଣ ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶୂନ୍ୟସ୍ଥାନରେ କେଉଁ ଅକ୍ଷର ଆସିବ? a b c c b a a b c c ? a",
+   "options": [
+    "b",
+    "a",
+    "d",
+    "c"
+   ],
+   "correct_index": 0,
+   "explanation": "'abccba' ଢାଞ୍ଚା ବାରମ୍ବାର ଆସୁଛି, ତେଣୁ c c ପରେ b।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ଚିତ୍ର କ୍ରମରେ ବିନ୍ଦୁ ସଂଖ୍ୟା 1, 3, 6, 10, 15। 8ମ ଚିତ୍ରରେ କେତୋଟି ବିନ୍ଦୁ ରହିବ?",
+   "options": [
+    "36",
+    "28",
+    "45",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "n ତମ ଚିତ୍ରରେ n(n + 1)/2 ବିନ୍ଦୁ: 8 × 9 ÷ 2 = 36।",
+   "difficulty": "hard"
+  }
+ ]
+}

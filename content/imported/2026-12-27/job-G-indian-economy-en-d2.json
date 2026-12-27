@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "general-awareness",
+ "topicId": "indian-economy",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "In which year did the Reserve Bank of India start work?",
+   "options": [
+    "1935",
+    "1949",
+    "1921",
+    "1955"
+   ],
+   "correct_index": 0,
+   "explanation": "The RBI began on 1 April 1935 under the RBI Act, 1934, and was nationalised in 1949.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which body recommends the Minimum Support Price of crops to the government?",
+   "options": [
+    "CACP",
+    "FCI",
+    "NABARD",
+    "SEBI"
+   ],
+   "correct_index": 0,
+   "explanation": "The Commission for Agricultural Costs and Prices recommends the MSP; the FCI buys and stores the grain.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A Gini coefficient of 0 for a country's income means:",
+   "options": [
+    "perfect equality",
+    "perfect inequality",
+    "zero growth",
+    "zero income"
+   ],
+   "correct_index": 0,
+   "explanation": "The coefficient runs from 0 (everyone earns the same) to 1 (one person earns everything).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Eight people work on a small farm that needs only five. This is a case of:",
+   "options": [
+    "disguised unemployment",
+    "frictional unemployment",
+    "cyclical unemployment",
+    "structural unemployment"
+   ],
+   "correct_index": 0,
+   "explanation": "Three workers add nothing to output, so they are unemployed in a hidden way.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The price of a good rises by 20% and the quantity demanded falls by 10%. What is the price elasticity of demand, ignoring the sign?",
+   "options": [
+    "0.5",
+    "2",
+    "1",
+    "0.2"
+   ],
+   "correct_index": 0,
+   "explanation": "Elasticity = 10% ÷ 20% = 0.5, so demand is inelastic.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Per capita income is found by dividing the national income by the:",
+   "options": [
+    "total population",
+    "number of workers",
+    "number of taxpayers",
+    "number of households"
+   ],
+   "correct_index": 0,
+   "explanation": "It is the average income per person, not what each person really earns.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which of these counts as capital expenditure of the government?",
+   "options": [
+    "Building a new bridge",
+    "Paying salaries",
+    "Paying interest on loans",
+    "Giving a food subsidy"
+   ],
+   "correct_index": 0,
+   "explanation": "A bridge is a lasting asset. Salaries, interest and subsidies are revenue expenditure.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Under SLR, banks must keep a part of their deposits as:",
+   "options": [
+    "cash, gold or approved securities with themselves",
+    "cash with the RBI only",
+    "loans to farmers",
+    "shares of private firms"
+   ],
+   "correct_index": 0,
+   "explanation": "The Statutory Liquidity Ratio is held by the bank itself; the Cash Reserve Ratio is kept with the RBI.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The price index rises from 200 to 214 in a year. What is the rate of inflation?",
+   "options": [
+    "7%",
+    "14%",
+    "6.5%",
+    "12%"
+   ],
+   "correct_index": 0,
+   "explanation": "(214 − 200) ÷ 200 × 100 = 7%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Who was the Finance Minister when India began the economic reforms of 1991?",
+   "options": [
+    "Manmohan Singh",
+    "P. Chidambaram",
+    "Yashwant Sinha",
+    "Pranab Mukherjee"
+   ],
+   "correct_index": 0,
+   "explanation": "Manmohan Singh was Finance Minister in the government of P. V. Narasimha Rao.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Verghese Kurien is linked with which programme?",
+   "options": [
+    "Operation Flood",
+    "Green Revolution",
+    "Blue Revolution",
+    "Bhoodan Movement"
+   ],
+   "correct_index": 0,
+   "explanation": "Operation Flood (1970) built the milk grid. M. S. Swaminathan is linked with the Green Revolution.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which bank was set up in 1990 mainly to help small industries?",
+   "options": [
+    "SIDBI",
+    "NABARD",
+    "EXIM Bank",
+    "NHB"
+   ],
+   "correct_index": 0,
+   "explanation": "SIDBI is for small industries, NABARD for rural credit, EXIM Bank for foreign trade and NHB for housing.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A country exports goods worth ₹450 crore and imports goods worth ₹520 crore. Its balance of trade is:",
+   "options": [
+    "a deficit of ₹70 crore",
+    "a surplus of ₹70 crore",
+    "a deficit of ₹970 crore",
+    "balanced"
+   ],
+   "correct_index": 0,
+   "explanation": "Exports minus imports = 450 − 520 = −70, a deficit of ₹70 crore.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the same units, nominal GDP is 660 and real GDP is 550. What is the GDP deflator?",
+   "options": [
+    "120",
+    "110",
+    "83.3",
+    "100"
+   ],
+   "correct_index": 0,
+   "explanation": "GDP deflator = nominal ÷ real × 100 = 660 ÷ 550 × 100 = 120.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Currency held by the public plus demand deposits in banks gives which measure of money supply?",
+   "options": [
+    "M1",
+    "M0",
+    "Fiscal deficit",
+    "SLR"
+   ],
+   "correct_index": 0,
+   "explanation": "M1 = currency with the public + demand deposits + other deposits with the RBI. M0 is reserve money.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "subjectId": "quantitative-aptitude-advanced-maths",
+ "topicId": "trigonometry-and-heights-and-distances",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "2 tan 45° + cos 60° − sin 30° ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "5/2"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 1 + 1/2 − 1/2 = 2।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "cos θ = 5/13 ଓ θ ସୂକ୍ଷ୍ମକୋଣ ହେଲେ tan θ କେତେ?",
+   "options": [
+    "12/5",
+    "5/12",
+    "12/13",
+    "13/5"
+   ],
+   "correct_index": 0,
+   "explanation": "ସମ୍ମୁଖ ବାହୁ √(169 − 25) = 12, ତେଣୁ tan θ = 12/5।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "cos 1° × cos 2° × cos 3° × … × cos 90° ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "0",
+    "1",
+    "1/2",
+    "−1"
+   ],
+   "correct_index": 0,
+   "explanation": "ଗୋଟିଏ ଗୁଣକ cos 90° = 0, ତେଣୁ ଗୁଣଫଳ 0।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "sin(A + B) = 1, cos(A − B) = √3/2, A > B ଓ ଉଭୟ ସୂକ୍ଷ୍ମକୋଣ ହେଲେ A କେତେ?",
+   "options": [
+    "60°",
+    "30°",
+    "45°",
+    "75°"
+   ],
+   "correct_index": 0,
+   "explanation": "A + B = 90°, A − B = 30°, ତେଣୁ A = 60°।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସରଳ କର: (1 − sin²θ)(1 + tan²θ)",
+   "options": [
+    "1",
+    "sin²θ",
+    "tan²θ",
+    "cos²θ"
+   ],
+   "correct_index": 0,
+   "explanation": "cos²θ × sec²θ = 1।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "sin 65°/cos 25° + tan 20°/cot 70° ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "3"
+   ],
+   "correct_index": 0,
+   "explanation": "sin 65° = cos 25° ଓ tan 20° = cot 70°, ତେଣୁ 1 + 1 = 2।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "tan θ + cot θ = 4 ହେଲେ tan²θ + cot²θ କେତେ?",
+   "options": [
+    "14",
+    "16",
+    "18",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "4² − 2 tan θ cot θ = 16 − 2 = 14।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକ ଗୁଡ଼ି 75 ମି ଉଚ୍ଚରେ ଉଡ଼ୁଛି ଓ ସୂତା ଭୂମି ସହ 60° କୋଣ କରେ। ସିଧା ସୂତାର ଲମ୍ବ କେତେ?",
+   "options": [
+    "50√3 ମିଟର",
+    "150",
+    "75√3",
+    "25√3"
+   ],
+   "correct_index": 0,
+   "explanation": "ଲମ୍ବ = 75/sin 60° = 150/√3 = 50√3 ମି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏକ ଗଛ ଭାଙ୍ଗି ତାହାର ଅଗ୍ରଭାଗ ମୂଳରୁ 8 ମି ଦୂରରେ 30° କୋଣରେ ଭୂମି ଛୁଏଁ। ଗଛର ଉଚ୍ଚତା କେତେ ଥିଲା?",
+   "options": [
+    "8√3 ମିଟର",
+    "16",
+    "8",
+    "4√3"
+   ],
+   "correct_index": 0,
+   "explanation": "ଠିଆ ଅଂଶ = 8/√3, ଭଙ୍ଗା ଅଂଶ = 16/√3; ମୋଟ 24/√3 = 8√3 ମି।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "4 sin²30° − 3 tan²30° + cos²45° ର ମୂଲ୍ୟ କେତେ?",
+   "options": [
+    "1/2",
+    "1",
+    "0",
+    "3/2"
+   ],
+   "correct_index": 0,
+   "explanation": "4 × 1/4 − 3 × 1/3 + 1/2 = 1/2।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "sin θ − cos θ = 1/5 ଓ θ ସୂକ୍ଷ୍ମକୋଣ ହେଲେ sin θ + cos θ କେତେ?",
+   "options": [
+    "7/5",
+    "1",
+    "6/5",
+    "8/5"
+   ],
+   "correct_index": 0,
+   "explanation": "(sin θ + cos θ)² = 2 − 1/25 = 49/25, ତେଣୁ ମୂଲ୍ୟ 7/5।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "5 cot θ = 12 ଓ θ ସୂକ୍ଷ୍ମକୋଣ ହେଲେ 13 sin θ + 13 cos θ କେତେ?",
+   "options": [
+    "17",
+    "13",
+    "7",
+    "60"
+   ],
+   "correct_index": 0,
+   "explanation": "cot θ = 12/5, sin θ = 5/13, cos θ = 12/13; ସମଷ୍ଟି 5 + 12 = 17।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1.8 ମି ଉଚ୍ଚ ଜଣେ ଲୋକ ଆଲୋକ ଖୁଣ୍ଟରୁ 24 ମି ଦୂରରେ ଠିଆ ହୋଇ ତାହାର ଶୀର୍ଷକୁ 45° କୋଣରେ ଦେଖନ୍ତି। ଖୁଣ୍ଟର ଉଚ୍ଚତା କେତେ?",
+   "options": [
+    "25.8 ମିଟର",
+    "24 ମିଟର",
+    "22.2 ମିଟର",
+    "27.6 ମିଟର"
+   ],
+   "correct_index": 0,
+   "explanation": "24 × tan 45° + 1.8 = 25.8 ମି।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "0° < θ < 90° ପାଇଁ (sec²θ − 1) ÷ tan θ ସମାନ:",
+   "options": [
+    "tan θ",
+    "cot θ",
+    "sec θ",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "sec²θ − 1 = tan²θ, ତେଣୁ tan²θ ÷ tan θ = tan θ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "45 ମି ଉଚ୍ଚ ଟାୱାର ଶୀର୍ଷରୁ ଏକ ଡଙ୍ଗାର ଅବନତି କୋଣ 30°। ଟାୱାର ମୂଳରୁ ଡଙ୍ଗାର ଦୂରତା କେତେ?",
+   "options": [
+    "45√3 ମିଟର",
+    "15√3",
+    "90",
+    "45"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୂରତା = 45/tan 30° = 45√3 ମି।",
+   "difficulty": "hard"
+  }
+ ]
+}

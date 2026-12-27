@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "computer-knowledge",
+ "topicId": "computer-basics-and-memory",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which part of the CPU does calculations?",
+   "options": [
+    "ALU",
+    "Control Unit",
+    "Register",
+    "Cache"
+   ],
+   "correct_index": 0,
+   "explanation": "The Arithmetic Logic Unit.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Binary 1101 in decimal is:",
+   "options": [
+    "13",
+    "11",
+    "12",
+    "14"
+   ],
+   "correct_index": 0,
+   "explanation": "8 + 4 + 0 + 1 = 13.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An operating system is an example of:",
+   "options": [
+    "system software",
+    "application software",
+    "hardware",
+    "firmware only"
+   ],
+   "correct_index": 0,
+   "explanation": "It runs the computer itself.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A touchscreen is:",
+   "options": [
+    "both input and output",
+    "only input",
+    "only output",
+    "a storage device"
+   ],
+   "correct_index": 0,
+   "explanation": "It shows output and takes touch input.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ROM stands for:",
+   "options": [
+    "Read Only Memory",
+    "Random Only Memory",
+    "Run On Memory",
+    "Read Output Memory"
+   ],
+   "correct_index": 0,
+   "explanation": "Read Only Memory.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the sum of the binary numbers 1011 and 110?",
+   "options": [
+    "10001",
+    "10011",
+    "1121",
+    "1111"
+   ],
+   "correct_index": 0,
+   "explanation": "In decimal 11 + 6 = 17, which is 10001 in binary.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "How many 4 MB photos fit on an empty 16 GB pen drive? (1 GB = 1024 MB, all space usable)",
+   "options": [
+    "4096",
+    "1024",
+    "400",
+    "4000"
+   ],
+   "correct_index": 0,
+   "explanation": "16 × 1024 ÷ 4 = 4096.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which order runs from the fastest to the slowest memory?",
+   "options": [
+    "Register, cache, RAM, hard disk",
+    "Cache, register, hard disk, RAM",
+    "Hard disk, RAM, cache, register",
+    "RAM, cache, register, hard disk"
+   ],
+   "correct_index": 0,
+   "explanation": "The closer a memory is to the CPU, the faster and smaller it is.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which technology turns a scanned printed page into editable text?",
+   "options": [
+    "OCR",
+    "RFID",
+    "MICR",
+    "OMR"
+   ],
+   "correct_index": 0,
+   "explanation": "OCR (Optical Character Recognition) recognises letters in an image. OMR reads only marks.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which technology reads the numbers printed in special ink at the bottom of a bank cheque?",
+   "options": [
+    "MICR",
+    "QR code",
+    "OMR",
+    "GPS"
+   ],
+   "correct_index": 0,
+   "explanation": "MICR stands for Magnetic Ink Character Recognition.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which software lets the operating system communicate with a newly attached printer?",
+   "options": [
+    "Device driver",
+    "Antivirus",
+    "Compiler",
+    "Spreadsheet"
+   ],
+   "correct_index": 0,
+   "explanation": "A driver works as a translator between the hardware and the operating system.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is an open-source operating system?",
+   "options": [
+    "Linux",
+    "MS Excel",
+    "macOS",
+    "Windows 11"
+   ],
+   "correct_index": 0,
+   "explanation": "The source code of Linux is open to all. Excel is not an operating system.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which is an impact printer that prints by striking pins against a ribbon?",
+   "options": [
+    "Dot matrix",
+    "Inkjet",
+    "Laser",
+    "Thermal"
+   ],
+   "correct_index": 0,
+   "explanation": "The pins of a dot matrix printer strike the ribbon, so it can also make carbon copies.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How is the decimal number 255 written in hexadecimal?",
+   "options": [
+    "FF",
+    "100",
+    "EE",
+    "F0"
+   ],
+   "correct_index": 0,
+   "explanation": "15 × 16 + 15 = 255, so it is FF.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "What is the main reason an SSD is faster than a hard disk drive?",
+   "options": [
+    "It has no moving mechanical parts",
+    "It can only be read",
+    "It is larger in size",
+    "It works with light"
+   ],
+   "correct_index": 0,
+   "explanation": "An SSD uses flash memory, so there is no wait for a head to move.",
+   "difficulty": "medium"
+  }
+ ]
+}

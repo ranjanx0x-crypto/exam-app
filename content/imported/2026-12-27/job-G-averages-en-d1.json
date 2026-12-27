@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "ssc-combined-graduate-level-cgl-examination",
+ "subjectId": "quantitative-aptitude-arithmetic",
+ "topicId": "averages",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The average of 9 numbers is 34. If each number is increased by 6, what is the new average?",
+   "options": [
+    "40",
+    "34",
+    "43",
+    "88"
+   ],
+   "correct_index": 0,
+   "explanation": "Adding 6 to every number raises the average by 6: 34 + 6 = 40.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A driver goes up a road at 30 km/h and comes back down the same road at 70 km/h. What is the average speed?",
+   "options": [
+    "42 km/h",
+    "50 km/h",
+    "45 km/h",
+    "40 km/h"
+   ],
+   "correct_index": 0,
+   "explanation": "For equal distances, average speed = 2 × 30 × 70 ÷ 100 = 42 km/h.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The average of 6 numbers is 45. The average of the first four is 42. What is the average of the last two?",
+   "options": [
+    "51",
+    "48",
+    "49.5",
+    "54"
+   ],
+   "correct_index": 0,
+   "explanation": "(6 × 45 − 4 × 42) ÷ 2 = (270 − 168) ÷ 2 = 51.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A shopkeeper's average daily sale for 6 days was ₹4,200. What must the sale be on the 7th day to make the average ₹4,500?",
+   "options": [
+    "₹6,300",
+    "₹4,800",
+    "₹6,000",
+    "₹5,700"
+   ],
+   "correct_index": 0,
+   "explanation": "7 × 4,500 − 6 × 4,200 = 31,500 − 25,200 = ₹6,300.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The average of 5 consecutive odd numbers is 57. What is the product of the smallest and the largest?",
+   "options": [
+    "3233",
+    "3245",
+    "3249",
+    "3185"
+   ],
+   "correct_index": 0,
+   "explanation": "The numbers are 53, 55, 57, 59, 61, and 53 × 61 = 3233.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The average age of a husband and wife was 23 years when they married five years ago. The average age of husband, wife and one child is now 20 years. How old is the child?",
+   "options": [
+    "4 years",
+    "3 years",
+    "2 years",
+    "5 years"
+   ],
+   "correct_index": 0,
+   "explanation": "The couple's ages now total 46 + 10 = 56. All three total 60, so the child is 4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a hostel 35 students ate daily. When 7 more joined, the daily expense rose by ₹420 but the average per student fell by ₹10. What was the original daily expense?",
+   "options": [
+    "₹4,200",
+    "₹3,500",
+    "₹4,620",
+    "₹3,850"
+   ],
+   "correct_index": 0,
+   "explanation": "Let the old average be x: 42(x − 10) = 35x + 420, so x = 120 and the expense = 35 × 120 = ₹4,200.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The average of 25, 31, 37 and x equals the average of 30 and 36. What is x?",
+   "options": [
+    "39",
+    "33",
+    "41",
+    "36"
+   ],
+   "correct_index": 0,
+   "explanation": "The average is 33, so x = 4 × 33 − 93 = 39.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The average marks of 40 students were found to be 65. Later it was seen that 83 had been read as 53 and 47 as 77. What is the correct average?",
+   "options": [
+    "65",
+    "66.5",
+    "64.25",
+    "65.75"
+   ],
+   "correct_index": 0,
+   "explanation": "The errors are +30 and −30, which cancel, so the average stays 65.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The average weight of A, B and C is 54 kg. The average of A and B is 50 kg and of B and C is 57 kg. What is B's weight?",
+   "options": [
+    "52 kg",
+    "48 kg",
+    "50 kg",
+    "62 kg"
+   ],
+   "correct_index": 0,
+   "explanation": "B = (A + B) + (B + C) − (A + B + C) = 100 + 114 − 162 = 52 kg.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The average of 20 numbers is zero. At most how many of them can be greater than zero?",
+   "options": [
+    "19",
+    "10",
+    "20",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "Nineteen can be positive if the 20th is negative and equal in size to their sum.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The average of the squares of the first 10 natural numbers is:",
+   "options": [
+    "38.5",
+    "30.25",
+    "55",
+    "35"
+   ],
+   "correct_index": 0,
+   "explanation": "(n + 1)(2n + 1)/6 = 11 × 21 ÷ 6 = 38.5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A bowler's average is 12.4 runs per wicket. He takes 5 wickets for 26 runs in his next match and his average falls by 0.4. How many wickets had he taken before that match?",
+   "options": [
+    "85",
+    "80",
+    "75",
+    "90"
+   ],
+   "correct_index": 0,
+   "explanation": "12.4n + 26 = 12(n + 5), so 0.4n = 34 and n = 85.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a class the average score of boys is 71, of girls 73 and of the whole class 71.8. What per cent of the students are boys?",
+   "options": [
+    "60%",
+    "40%",
+    "55%",
+    "45%"
+   ],
+   "correct_index": 0,
+   "explanation": "Boys : girls = (73 − 71.8) : (71.8 − 71) = 1.2 : 0.8 = 3 : 2, so boys are 60%.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Out of three numbers, the first is three times the second, and the second is half of the third. If their average is 40, what is the largest number?",
+   "options": [
+    "60",
+    "40",
+    "80",
+    "72"
+   ],
+   "correct_index": 0,
+   "explanation": "Let the second be x: 3x + x + 2x = 120, x = 20, so the largest is 60.",
+   "difficulty": "medium"
+  }
+ ]
+}

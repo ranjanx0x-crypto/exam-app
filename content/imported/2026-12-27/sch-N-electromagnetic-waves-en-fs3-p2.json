@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physics-ii-electricity-optics-and-modern-physics",
+ "topicId": "electromagnetic-waves",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "In an electromagnetic wave the electric and magnetic fields oscillate:",
+   "options": [
+    "in the same phase and at right angles to each other",
+    "with a phase difference of 90° and parallel to each other",
+    "in opposite phase and along the direction of travel",
+    "in the same phase and along the direction of travel"
+   ],
+   "correct_index": 0,
+   "explanation": "Both are also perpendicular to the direction of travel.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which radiation is used to study the crystal structure of solids?",
+   "options": [
+    "X-rays",
+    "Microwaves",
+    "Infrared rays",
+    "Radio waves"
+   ],
+   "correct_index": 0,
+   "explanation": "Their wavelength is about the spacing between atoms.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A radio station broadcasts at 30 m wavelength. Its frequency is:",
+   "options": [
+    "10 MHz",
+    "1 MHz",
+    "100 MHz",
+    "90 MHz"
+   ],
+   "correct_index": 0,
+   "explanation": "f = c/λ = 3 × 10⁸/30.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The ozone layer protects living things because it absorbs:",
+   "options": [
+    "ultraviolet rays from the Sun",
+    "radio waves from space",
+    "visible light from the Sun",
+    "sound waves from aircraft"
+   ],
+   "correct_index": 0,
+   "explanation": "Ultraviolet rays can harm skin and eyes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The electric field between the plates of a capacitor of plate area 0.02 m² changes at 5 × 10¹¹ V/(m s). With ε₀ = 8.85 × 10⁻¹² the displacement current is about:",
+   "options": [
+    "0.089 A",
+    "0.89 A",
+    "4.4 A",
+    "0.0089 A"
+   ],
+   "correct_index": 0,
+   "explanation": "I_d = ε₀A dE/dt.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Electromagnetic waves carry momentum. For a wave of energy U the momentum is:",
+   "options": [
+    "U/c",
+    "Uc",
+    "U/c²",
+    "2U/c²"
+   ],
+   "correct_index": 0,
+   "explanation": "Hence light falling on a surface exerts pressure.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is NOT an electromagnetic wave?",
+   "options": [
+    "Ultrasonic wave",
+    "Ultraviolet ray",
+    "Gamma ray",
+    "Infrared ray"
+   ],
+   "correct_index": 0,
+   "explanation": "Ultrasound is a mechanical wave.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a plane wave the rms electric field is 6 V/m. The average energy density of the wave (ε₀ = 8.85 × 10⁻¹²) is about:",
+   "options": [
+    "3.2 × 10⁻¹⁰ J/m³",
+    "1.6 × 10⁻¹⁰ J/m³",
+    "5.3 × 10⁻¹¹ J/m³",
+    "6.4 × 10⁻¹⁰ J/m³"
+   ],
+   "correct_index": 0,
+   "explanation": "u = ε₀E²_rms (electric and magnetic parts are equal).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Gamma rays are produced mainly in:",
+   "options": [
+    "nuclear changes",
+    "vibration of molecules",
+    "oscillating currents in aerials",
+    "hot bodies at 500 °C"
+   ],
+   "correct_index": 0,
+   "explanation": "A nucleus left with extra energy gives it out as gamma rays.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The visible part of the spectrum lies roughly between:",
+   "options": [
+    "400 nm and 700 nm",
+    "40 nm and 70 nm",
+    "700 nm and 1 mm",
+    "1 nm and 400 nm"
+   ],
+   "correct_index": 0,
+   "explanation": "Violet is near 400 nm and red near 700 nm.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The magnetic field of a wave in vacuum is B = 4 × 10⁻⁷ sin(kx − ωt) T along z, the wave moving along x. The electric field has amplitude:",
+   "options": [
+    "120 V/m along y",
+    "120 V/m along x",
+    "1.33 × 10⁻¹⁵ V/m along y",
+    "75 V/m along z"
+   ],
+   "correct_index": 0,
+   "explanation": "E₀ = cB₀, and y × z = x gives the direction.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Maxwell added the displacement current to Ampere's law because:",
+   "options": [
+    "the law failed for a circuit with a charging capacitor",
+    "electrons do not move in metals",
+    "magnetic poles exist singly",
+    "light travels faster than c in glass"
+   ],
+   "correct_index": 0,
+   "explanation": "No conduction current crosses the gap between the plates.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Light of intensity 600 W/m² falls normally on a perfectly absorbing surface. The radiation pressure is:",
+   "options": [
+    "2 × 10⁻⁶ N/m²",
+    "4 × 10⁻⁶ N/m²",
+    "1.8 × 10¹¹ N/m²",
+    "1 × 10⁻⁶ N/m²"
+   ],
+   "correct_index": 0,
+   "explanation": "P = I/c for full absorption.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The frequency of a wave does not change when it goes from vacuum to glass, but its wavelength becomes:",
+   "options": [
+    "shorter",
+    "longer",
+    "zero",
+    "unchanged"
+   ],
+   "correct_index": 0,
+   "explanation": "λ = v/f and v is smaller in glass.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In which list are all the waves of wavelength longer than visible light?",
+   "options": [
+    "infrared, microwave, radio",
+    "ultraviolet, infrared, radio",
+    "X-ray, gamma, ultraviolet",
+    "microwave, X-ray, radio"
+   ],
+   "correct_index": 0,
+   "explanation": "Ultraviolet, X-rays and gamma rays are shorter.",
+   "difficulty": "medium"
+  }
+ ]
+}

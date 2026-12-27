@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physics-i-mechanics-heat-and-waves",
+ "topicId": "gravitation",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The value of G does not depend on:",
+   "options": [
+    "the medium between the bodies",
+    "the system of units",
+    "the units of mass",
+    "the units of length"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a universal constant.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "At a height equal to the Earth's radius above the surface, g becomes:",
+   "options": [
+    "g/4",
+    "g/2",
+    "g/8",
+    "2g"
+   ],
+   "correct_index": 0,
+   "explanation": "(R/2R)².",
+   "difficulty": "medium"
+  },
+  {
+   "text": "At what depth below the surface is g equal to 75% of its surface value (R = 6400 km)?",
+   "options": [
+    "1600 km",
+    "3200 km",
+    "800 km",
+    "4800 km"
+   ],
+   "correct_index": 0,
+   "explanation": "1 − d/R = 0.75.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A planet has twice the Earth's mass and twice its radius. The value of g on it is:",
+   "options": [
+    "g/2",
+    "g",
+    "2g",
+    "g/4"
+   ],
+   "correct_index": 0,
+   "explanation": "2/2².",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The orbital radius of a satellite is made 4 times. Its period becomes:",
+   "options": [
+    "8 times",
+    "4 times",
+    "16 times",
+    "2 times"
+   ],
+   "correct_index": 0,
+   "explanation": "T ∝ r^(3/2).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The total energy of a satellite is −E₀. The extra energy needed to free it from the Earth is:",
+   "options": [
+    "E₀",
+    "2E₀",
+    "E₀/2",
+    "zero"
+   ],
+   "correct_index": 0,
+   "explanation": "The total energy must rise to zero.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The work done to raise a mass m from the surface to a height 2R (R = Earth's radius) is:",
+   "options": [
+    "2mgR/3",
+    "mgR/2",
+    "2mgR",
+    "mgR/3"
+   ],
+   "correct_index": 0,
+   "explanation": "GMm(1/R − 1/3R).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An astronaut feels weightless in an orbiting satellite because the astronaut:",
+   "options": [
+    "falls freely along with the satellite",
+    "is beyond the pull of the Earth",
+    "has no mass there",
+    "is pushed up by air"
+   ],
+   "correct_index": 0,
+   "explanation": "There is no reaction from the floor.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two bodies of 10 kg and 20 kg attract each other. The forces on them are in the ratio:",
+   "options": [
+    "1 : 1",
+    "1 : 2",
+    "2 : 1",
+    "1 : 4"
+   ],
+   "correct_index": 0,
+   "explanation": "Action and reaction are equal.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The gravitational potential at the surface of the Earth (mass M, radius R) is:",
+   "options": [
+    "−GM/R",
+    "GM/R²",
+    "−GM/R²",
+    "GM/R"
+   ],
+   "correct_index": 0,
+   "explanation": "It is zero at infinity.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Masses m and 9m are a distance d apart. The gravitational field is zero at a distance from m equal to:",
+   "options": [
+    "d/4",
+    "d/3",
+    "d/10",
+    "3d/4"
+   ],
+   "correct_index": 0,
+   "explanation": "1/x² = 9/(d − x)².",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A geostationary satellite seen from the Earth appears:",
+   "options": [
+    "fixed at one point in the sky",
+    "to rise and set every day",
+    "to move from north to south",
+    "to circle the Earth in 90 minutes"
+   ],
+   "correct_index": 0,
+   "explanation": "Its period is 24 hours in the equatorial plane.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A satellite moves close to the surface of a planet of uniform density ρ. Its period is proportional to:",
+   "options": [
+    "1/√ρ",
+    "√ρ",
+    "ρ",
+    "1/ρ"
+   ],
+   "correct_index": 0,
+   "explanation": "T = √(3π/(Gρ)).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Three equal masses m are at the corners of an equilateral triangle of side a. The gravitational potential energy of the system is:",
+   "options": [
+    "−3Gm²/a",
+    "−Gm²/a",
+    "−3Gm²/a²",
+    "−6Gm²/a"
+   ],
+   "correct_index": 0,
+   "explanation": "There are three pairs.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two satellites of equal mass move in orbits of radii r and 4r. The ratio of their kinetic energies (inner : outer) is:",
+   "options": [
+    "4 : 1",
+    "2 : 1",
+    "1 : 4",
+    "16 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "K = GMm/(2r).",
+   "difficulty": "hard"
+  }
+ ]
+}

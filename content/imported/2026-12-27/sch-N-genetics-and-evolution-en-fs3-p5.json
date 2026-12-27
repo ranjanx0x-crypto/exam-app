@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "biology",
+ "topicId": "genetics-and-evolution",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "In a dihybrid cross RrYy × RrYy, 320 seeds are obtained. The expected number of wrinkled yellow seeds is:",
+   "options": [
+    "60",
+    "20",
+    "180",
+    "80"
+   ],
+   "correct_index": 0,
+   "explanation": "3/16 of 320.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A man of blood group O marries a woman of blood group AB. Their children can have the blood groups:",
+   "options": [
+    "A or B",
+    "AB or O",
+    "O only",
+    "A, B, AB or O"
+   ],
+   "correct_index": 0,
+   "explanation": "The father gives only i; the mother gives Iᴬ or Iᴮ.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The ABO blood group with both A and B antigens on the red cells shows:",
+   "options": [
+    "co-dominance",
+    "incomplete dominance",
+    "polygenic inheritance",
+    "sex linkage"
+   ],
+   "correct_index": 0,
+   "explanation": "Both alleles express themselves fully.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a test cross of AaBb the offspring are 45% AaBb, 45% aabb, 5% Aabb and 5% aaBb. This shows that the genes are:",
+   "options": [
+    "linked, about 10 map units apart",
+    "on different chromosomes",
+    "linked, about 45 map units apart",
+    "completely linked"
+   ],
+   "correct_index": 0,
+   "explanation": "Recombinants are 5% + 5%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Starch grain size in pea seeds, where Bb gives grains of middle size, is an example of:",
+   "options": [
+    "incomplete dominance",
+    "co-dominance",
+    "sex-linked inheritance",
+    "multiple allelism"
+   ],
+   "correct_index": 0,
+   "explanation": "The heterozygote is in between the two parents.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The probability that a couple, both carriers of an autosomal recessive disorder, have two children who are both normal in appearance is:",
+   "options": [
+    "9/16",
+    "3/4",
+    "1/16",
+    "1/4"
+   ],
+   "correct_index": 0,
+   "explanation": "(3/4)².",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A plant of genotype AABb produces gametes:",
+   "options": [
+    "AB and Ab",
+    "AA and Bb",
+    "AB only",
+    "AB, Ab, aB and ab"
+   ],
+   "correct_index": 0,
+   "explanation": "A is fixed; B and b separate.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a species of moth with ZW females, a mutation on the Z chromosome of the father will pass to:",
+   "options": [
+    "both sons and daughters",
+    "sons only",
+    "daughters only",
+    "neither"
+   ],
+   "correct_index": 0,
+   "explanation": "The ZZ father gives a Z to every offspring.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a lac operon whose repressor gene i is mutated so that no repressor is made, the structural genes are:",
+   "options": [
+    "transcribed even without lactose",
+    "never transcribed",
+    "transcribed only when lactose is present",
+    "removed from the DNA"
+   ],
+   "correct_index": 0,
+   "explanation": "Nothing blocks the operator.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The z gene of the lac operon codes for:",
+   "options": [
+    "β-galactosidase",
+    "permease",
+    "transacetylase",
+    "the repressor"
+   ],
+   "correct_index": 0,
+   "explanation": "It breaks lactose into glucose and galactose.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A polypeptide has 150 amino acids. The least number of nucleotides in its mRNA coding region, including the start and one stop codon, is:",
+   "options": [
+    "453",
+    "450",
+    "456",
+    "151"
+   ],
+   "correct_index": 0,
+   "explanation": "(150 + 1) × 3; AUG codes for the first amino acid.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Peptide bond formation in bacterial ribosomes is catalysed by:",
+   "options": [
+    "23S rRNA",
+    "tRNA",
+    "sigma factor",
+    "DNA ligase"
+   ],
+   "correct_index": 0,
+   "explanation": "This rRNA acts as an enzyme (ribozyme).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The insertion of three bases together into the middle of a coding sequence most likely:",
+   "options": [
+    "leaves the reading frame after that point unchanged",
+    "changes every codon after that point",
+    "stops transcription",
+    "removes the start codon"
+   ],
+   "correct_index": 0,
+   "explanation": "Bases are read in threes, so one codon is added.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In a population of 500 at Hardy–Weinberg equilibrium the frequency of the recessive allele is 0.4. The expected number of heterozygotes is:",
+   "options": [
+    "240",
+    "80",
+    "180",
+    "120"
+   ],
+   "correct_index": 0,
+   "explanation": "2pq = 2 × 0.6 × 0.4 = 0.48.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The vertebrate hearts and brains, similar in basic plan, are examples of:",
+   "options": [
+    "homology",
+    "analogy",
+    "convergent evolution",
+    "genetic drift"
+   ],
+   "correct_index": 0,
+   "explanation": "Homology points to common ancestry.",
+   "difficulty": "medium"
+  }
+ ]
+}

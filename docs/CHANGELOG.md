@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.12.34 — 2026-12-27 — 399 of the waiting third sets published
+- **Published:** 399 sets (200 Odia, 199 English): CUET 52, CHSE 51, CBSE 12 50, CHSL 38, SSC CGL 38, JEE 34, CBSE Class 10 34, RRB NTPC 28, IBPS PO 26, NEET 26, OJEE 22. Each of these topics now has 3 sets in that language.
+- **Still waiting in `content/inbox/` on the owner's PC:** 388 sets: OJEE 70, CBSE Class 10 56, CHSE 50, CUET 48, JEE 46, NEET 44, SSC CGL 28, IBPS PO 20, CHSL 12, CBSE 12 8, RRB NTPC 6. They are kept for the next day so the free daily limit is not used up for students.
+- Five analogy sets (CHSL, SSC CGL, RRB NTPC) went live with 11 to 14 questions instead of 15, because the importer dropped 13 questions.
+- The prepared clean-ups of older CBSE 12, CUET and RRB NTPC questions are still not applied.
+- Checked: every waiting file against the app's question rules by script, and every published topic read back from the live database. No new facts were looked up.
+
 ## 0.12.33 — 2026-12-27 — CBSE 10, CUET, SSC, bank, CHSE, CBSE 12 and railway: the last 182 third sets written, not published
 - **Published: 0.** The database's free daily limit was still used up (one test read answered 429), so nothing was imported and no live set changed.
 - **Writing is finished:** with the waiting sets, all 11 exams have 3 sets per topic and language. Only the three current affairs topics (CHSL, SSC CGL, RRB NTPC) stay at one, on purpose.

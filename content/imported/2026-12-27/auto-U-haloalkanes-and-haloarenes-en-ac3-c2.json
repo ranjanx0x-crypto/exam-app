@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "chemistry",
+ "topicId": "haloalkanes-and-haloarenes",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Which of these is a vinylic halide?",
+   "options": [
+    "CH₂=CHCl",
+    "CH₂=CH–CH₂Cl",
+    "C₆H₅CH₂Cl",
+    "CH₃CH₂Cl"
+   ],
+   "correct_index": 0,
+   "explanation": "The halogen is on an sp² carbon of a C=C bond; CH₂=CH–CH₂Cl is allylic.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Benzyl chloride undergoes S_N1 reactions easily because the:",
+   "options": [
+    "benzyl cation is stabilised by resonance",
+    "C–Cl bond is a double bond",
+    "benzene ring repels chlorine",
+    "chlorine is on an sp² carbon"
+   ],
+   "correct_index": 0,
+   "explanation": "The positive charge is spread over the ring.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Haloalkanes are only slightly soluble in water because they:",
+   "options": [
+    "cannot form hydrogen bonds with water",
+    "are all gases",
+    "are ionic compounds",
+    "react violently with water"
+   ],
+   "correct_index": 0,
+   "explanation": "The energy released on mixing is too little to break the hydrogen bonds of water.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A bromide A (C₄H₉Br) gives only one alkene B with alcoholic KOH, and B adds HBr to give A again as the main product. A also reacts very fast by S_N1. A is:",
+   "options": [
+    "2-bromo-2-methylpropane",
+    "1-bromobutane",
+    "2-bromobutane",
+    "1-bromo-2-methylpropane"
+   ],
+   "correct_index": 0,
+   "explanation": "The tertiary bromide gives only 2-methylpropene, and Markovnikov addition of HBr restores it.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Freon-12, once used as a refrigerant, has the formula:",
+   "options": [
+    "CCl₂F₂",
+    "CHCl₃",
+    "CCl₄",
+    "CHF₃"
+   ],
+   "correct_index": 0,
+   "explanation": "It is dichlorodifluoromethane, which damages the ozone layer.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The major product when 1-bromo-3-chloropropane reacts with one mole of NaI in acetone is:",
+   "options": [
+    "1-chloro-3-iodopropane",
+    "1-bromo-3-iodopropane",
+    "1,3-diiodopropane",
+    "cyclopropane"
+   ],
+   "correct_index": 0,
+   "explanation": "Bromide is a better leaving group than chloride.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The reagent used to convert ethanol to iodoethane in one step in the laboratory is:",
+   "options": [
+    "red phosphorus and iodine",
+    "iodine and light",
+    "KI and water",
+    "SOCl₂"
+   ],
+   "correct_index": 0,
+   "explanation": "Red P and I₂ form PI₃, which changes –OH to –I.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The order of boiling points of CH₃Cl, CH₃Br and CH₃I is:",
+   "options": [
+    "CH₃I > CH₃Br > CH₃Cl",
+    "CH₃Cl > CH₃Br > CH₃I",
+    "CH₃Br > CH₃I > CH₃Cl",
+    "all equal"
+   ],
+   "correct_index": 0,
+   "explanation": "Larger, heavier halogens have stronger van der Waals forces.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In the nitration of chlorobenzene the substituents enter mainly at the ortho and para positions although chlorine deactivates the ring because:",
+   "options": [
+    "its lone pairs stabilise the ortho and para intermediates by resonance",
+    "it has no lone pairs",
+    "it leaves the ring first",
+    "its inductive effect donates electrons"
+   ],
+   "correct_index": 0,
+   "explanation": "The −I effect slows the reaction, while the resonance effect decides the position.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A racemic mixture is optically inactive because:",
+   "options": [
+    "the rotations of the two enantiomers cancel",
+    "its molecules have no chiral carbon",
+    "it contains only one enantiomer",
+    "it absorbs all the light"
+   ],
+   "correct_index": 0,
+   "explanation": "It has equal amounts of the (+) and (−) forms.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The product of the reaction of bromobenzene with Mg in dry ether, followed by CO₂ and then dilute acid, is:",
+   "options": [
+    "benzoic acid",
+    "benzaldehyde",
+    "phenol",
+    "benzene"
+   ],
+   "correct_index": 0,
+   "explanation": "C₆H₅MgBr adds to CO₂, and acid frees C₆H₅COOH.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which halide will not give a precipitate with aqueous silver nitrate on warming?",
+   "options": [
+    "Chlorobenzene",
+    "Benzyl chloride",
+    "tert-Butyl chloride",
+    "Allyl chloride"
+   ],
+   "correct_index": 0,
+   "explanation": "The C–Cl bond in chlorobenzene is too strong to release Cl⁻.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The common name of trichloromethane is:",
+   "options": [
+    "chloroform",
+    "iodoform",
+    "carbon tetrachloride",
+    "methylene chloride"
+   ],
+   "correct_index": 0,
+   "explanation": "CHCl₃ is chloroform; CH₂Cl₂ is methylene chloride.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Free-radical monochlorination of 2-methylbutane gives how many structural isomers of C₅H₁₁Cl?",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "There are four kinds of hydrogen: two equivalent CH₃, one CH, one CH₂ and the end CH₃.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which reagent converts chloroethane into ethanol?",
+   "options": [
+    "aqueous KOH",
+    "alcoholic KOH",
+    "KCN",
+    "AgCN"
+   ],
+   "correct_index": 0,
+   "explanation": "In water OH⁻ acts as a nucleophile; in alcohol it acts mainly as a base and gives ethene.",
+   "difficulty": "medium"
+  }
+ ]
+}

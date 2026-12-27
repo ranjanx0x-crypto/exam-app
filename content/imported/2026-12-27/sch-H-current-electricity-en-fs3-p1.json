@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "physics",
+ "topicId": "current-electricity",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The reciprocal of resistivity is called:",
+   "options": [
+    "conductivity",
+    "conductance",
+    "permittivity",
+    "mobility"
+   ],
+   "correct_index": 0,
+   "explanation": "σ = 1/ρ; conductance is 1/R.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The charge through a wire varies as q = 3t² + 2t (coulomb, t in seconds). The current at t = 2 s is:",
+   "options": [
+    "14 A",
+    "16 A",
+    "8 A",
+    "12 A"
+   ],
+   "correct_index": 0,
+   "explanation": "I = dq/dt = 6t + 2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Resistors 3 Ω and 6 Ω in parallel are joined in series with 4 Ω across 12 V. The current from the source is:",
+   "options": [
+    "2 A",
+    "3 A",
+    "0.92 A",
+    "1.5 A"
+   ],
+   "correct_index": 0,
+   "explanation": "R = 2 + 4 = 6 Ω.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Resistors of 3 Ω and 6 Ω joined in parallel share a total current of 4.5 A. The current in the 6 Ω resistor is:",
+   "options": [
+    "1.5 A",
+    "3 A",
+    "2.25 A",
+    "0.75 A"
+   ],
+   "correct_index": 0,
+   "explanation": "I₆ = 4.5 × 3/(3 + 6).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two wires of the same material have lengths in the ratio 1 : 2 and radii in the ratio 2 : 1. Their resistances are in the ratio:",
+   "options": [
+    "1 : 8",
+    "1 : 4",
+    "8 : 1",
+    "1 : 2"
+   ],
+   "correct_index": 0,
+   "explanation": "R ∝ l/r², so (1/4) : (2/1) = 1 : 8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Four cells, each of emf 2 V and internal resistance 0.4 Ω, are joined in parallel to a 0.9 Ω resistor. The current through the resistor is:",
+   "options": [
+    "2 A",
+    "8 A",
+    "1.54 A",
+    "0.8 A"
+   ],
+   "correct_index": 0,
+   "explanation": "r = 0.4/4 = 0.1 Ω, so I = 2/(0.9 + 0.1).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A 2 kW heater is used for 3 hours a day. The energy used in 30 days is:",
+   "options": [
+    "180 kWh",
+    "60 kWh",
+    "90 kWh",
+    "18 kWh"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 3 × 30.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Manganin is used to make standard resistors because it has:",
+   "options": [
+    "a very small temperature coefficient of resistance",
+    "a very low melting point",
+    "a very low resistivity",
+    "a negative temperature coefficient like silicon"
+   ],
+   "correct_index": 0,
+   "explanation": "Its resistance hardly changes with temperature.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A current of 3 A in a copper wire gives a drift speed v. In a second copper wire of double the radius carrying 6 A, the drift speed is:",
+   "options": [
+    "v/2",
+    "v",
+    "2v",
+    "v/4"
+   ],
+   "correct_index": 0,
+   "explanation": "v ∝ I/A = 2/4.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The emf of a cell is best described as the:",
+   "options": [
+    "potential difference across it on open circuit",
+    "current it gives when short-circuited",
+    "force on a unit charge inside it",
+    "resistance of its electrolyte"
+   ],
+   "correct_index": 0,
+   "explanation": "With no current there is no drop across the internal resistance.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A wire has resistance 9 Ω. It is melted and drawn into a wire of one third the length. The new resistance is:",
+   "options": [
+    "1 Ω",
+    "3 Ω",
+    "27 Ω",
+    "81 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "At fixed volume R ∝ l², so 9/9.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A 10 V battery (r = 1 Ω) and a 4 V battery (r = 1 Ω) are connected in opposition with a 4 Ω resistor in one loop. The current is:",
+   "options": [
+    "1 A",
+    "2.33 A",
+    "1.5 A",
+    "0.6 A"
+   ],
+   "correct_index": 0,
+   "explanation": "(10 − 4)/(4 + 1 + 1).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "When a resistor is connected to a constant voltage source, halving its resistance makes the heat produced per second:",
+   "options": [
+    "double",
+    "half",
+    "four times",
+    "unchanged"
+   ],
+   "correct_index": 0,
+   "explanation": "P = V²/R.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a Wheatstone bridge P = 2 Ω, Q = 4 Ω, R = 3 Ω and S = 12 Ω (P/Q and R/S arms). To balance it, the resistance to be joined in parallel with S is:",
+   "options": [
+    "12 Ω",
+    "6 Ω",
+    "24 Ω",
+    "18 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "S must be 6 Ω; 12 Ω in parallel with 12 Ω gives 6 Ω.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An electric kettle boils a certain amount of water in 10 minutes with one coil and in 15 minutes with a second coil. With both coils in parallel on the same supply the time is:",
+   "options": [
+    "6 minutes",
+    "25 minutes",
+    "12.5 minutes",
+    "5 minutes"
+   ],
+   "correct_index": 0,
+   "explanation": "Powers add: 1/t = 1/10 + 1/15.",
+   "difficulty": "medium"
+  }
+ ]
+}

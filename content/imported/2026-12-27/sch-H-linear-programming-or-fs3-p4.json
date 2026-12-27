@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "mathematics",
+ "topicId": "linear-programming",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "LPP ରେ ନିର୍ଣ୍ଣୟ କରାଯାଉଥିବା ଚଳ x ଓ y କୁ କୁହାଯାଏ:",
+   "options": [
+    "ନିଷ୍ପତ୍ତି ଚଳ",
+    "ଯାଦୃଚ୍ଛିକ ଚଳ",
+    "ସ୍ଥିରାଙ୍କ",
+    "ପ୍ରତିବନ୍ଧ"
+   ],
+   "correct_index": 0,
+   "explanation": "ସେଗୁଡ଼ିକର ମୂଲ୍ୟ ଯୋଜନା ସ୍ଥିର କରେ।",
+   "difficulty": "easy"
+  },
+  {
+   "text": "କୋଣବିନ୍ଦୁ (0, 0), (6, 0), (4, 5), (0, 7) ରେ Z = 7x + 2y ର ସର୍ବାଧିକ ମୂଲ୍ୟ:",
+   "options": [
+    "42",
+    "38",
+    "14",
+    "48"
+   ],
+   "correct_index": 0,
+   "explanation": "(6, 0) ରେ 42, (4, 5) ରେ 38।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x + y ≤ 10, y ≤ 6, x, y ≥ 0 ରେ Z = 5x + 8y ର ସର୍ବାଧିକ ମୂଲ୍ୟ:",
+   "options": [
+    "68",
+    "50",
+    "48",
+    "80"
+   ],
+   "correct_index": 0,
+   "explanation": "At (4, 6): 20 + 48.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(3, 4) ବିନ୍ଦୁ କେଉଁ ଅଞ୍ଚଳରେ ଅଛି?",
+   "options": [
+    "x + 2y ≤ 12",
+    "2x + y ≤ 9",
+    "x + y ≤ 6",
+    "x − y ≥ 0"
+   ],
+   "correct_index": 0,
+   "explanation": "3 + 8 = 11 ≤ 12.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x + 2y ≥ 8, 3x + 2y ≥ 12, x, y ≥ 0 ରେ Z = 4x + 5y ର ସର୍ବନିମ୍ନ ମୂଲ୍ୟ:",
+   "options": [
+    "23",
+    "30",
+    "32",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "(2, 3) ରେ 8 + 15; ଅନ୍ୟ କୋଣରେ 30 ଓ 32।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x ≥ 0, y ≥ 0 ଅଞ୍ଚଳ ହେଉଛି:",
+   "options": [
+    "ପ୍ରଥମ ପାଦ",
+    "ଦ୍ୱିତୀୟ ପାଦ",
+    "ତୃତୀୟ ପାଦ",
+    "ସମଗ୍ର ସମତଳ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଉଭୟ ସ୍ଥାନାଙ୍କ ଋଣାତ୍ମକ ନୁହେଁ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦର୍ଜିଙ୍କର ସାର୍ଟ ପାଇଁ 2 m କପଡ଼ା ଓ 3 ଘଣ୍ଟା, କୋଟ୍ ପାଇଁ 4 m ଓ 2 ଘଣ୍ଟା ଦରକାର। 40 m କପଡ଼ା ଓ 36 ଘଣ୍ଟାରେ x ସାର୍ଟ ଓ y କୋଟ୍ ପାଇଁ ସର୍ତ୍ତ:",
+   "options": [
+    "2x + 4y ≤ 40, 3x + 2y ≤ 36",
+    "2x + 3y ≤ 40, 4x + 2y ≤ 36",
+    "2x + 4y ≥ 40, 3x + 2y ≥ 36",
+    "3x + 2y ≤ 40, 2x + 4y ≤ 36"
+   ],
+   "correct_index": 0,
+   "explanation": "ଗୋଟିଏ କପଡ଼ା, ଅନ୍ୟଟି ସମୟ ପାଇଁ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "2x + 4y ≤ 40, 3x + 2y ≤ 36, x, y ≥ 0 ରେ ଲାଭ Z = 100x + 150y ଟଙ୍କା। ସର୍ବାଧିକ ଲାଭ:",
+   "options": [
+    "₹1,700",
+    "₹1,500",
+    "₹1,200",
+    "₹1,900"
+   ],
+   "correct_index": 0,
+   "explanation": "At (8, 6): 800 + 900.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "2x + y = 10 ଓ y = 4 ର ଛେଦ କୋଣବିନ୍ଦୁ:",
+   "options": [
+    "(3, 4)",
+    "(4, 3)",
+    "(5, 4)",
+    "(2, 4)"
+   ],
+   "correct_index": 0,
+   "explanation": "2x = 6.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପ୍ରତିବନ୍ଧ 5x + 2y ≤ 20 ହେଲେ ମୂଳବିନ୍ଦୁ:",
+   "options": [
+    "ଏହାକୁ ସନ୍ତୁଷ୍ଟ କରେ",
+    "ଏହାକୁ ସନ୍ତୁଷ୍ଟ କରେ ନାହିଁ",
+    "ଏହାର ସୀମାରେଖା ଉପରେ ଥାଏ",
+    "ପରୀକ୍ଷା କରାଯାଇପାରେ ନାହିଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "0 ≤ 20 ସତ୍ୟ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x + y ≤ 8, x ≤ 5, y ≤ 6, x, y ≥ 0 ଅଞ୍ଚଳର କୋଣବିନ୍ଦୁ ସଂଖ୍ୟା:",
+   "options": [
+    "5",
+    "4",
+    "3",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "(0,0), (5,0), (5,3), (2,6), (0,6).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "x + y ≥ 4, x ≤ 3, y ≤ 5, x, y ≥ 0 ରେ Z = 3x + 2y ର ସର୍ବନିମ୍ନ ମୂଲ୍ୟ:",
+   "options": [
+    "8",
+    "11",
+    "10",
+    "19"
+   ],
+   "correct_index": 0,
+   "explanation": "(0, 4) ରେ; ଅନ୍ୟ କୋଣରେ 10, 19 ଓ 11।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଯେଉଁ ପ୍ରତିବନ୍ଧ ହଟାଇଲେ ସମ୍ଭାବ୍ୟ ଅଞ୍ଚଳ ବଦଳେ ନାହିଁ ତାହା:",
+   "options": [
+    "ଅନାବଶ୍ୟକ (redundant)",
+    "ବାନ୍ଧୁଥିବା (binding)",
+    "ସର୍ବୋତ୍ତମ (optimal)",
+    "ଅସୀମ (unbounded)"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅନ୍ୟ ପ୍ରତିବନ୍ଧ ତାହାକୁ ନିଶ୍ଚିତ କରନ୍ତି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "\"ବସ୍ ସଂଖ୍ୟା y, ଭ୍ୟାନ୍ ସଂଖ୍ୟା x ର ଦୁଇଗୁଣରୁ ଅଧିକ ନୁହେଁ\" ର ଗାଣିତିକ ରୂପ:",
+   "options": [
+    "y ≤ 2x",
+    "y ≥ 2x",
+    "x ≤ 2y",
+    "x ≥ 2y"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅଧିକ ନୁହେଁ ଅର୍ଥ ≤।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "x + y ≤ 7, x ≤ 5, y ≤ 4, x, y ≥ 0 ରେ Z = 6x + 6y ର ସର୍ବାଧିକ ମୂଲ୍ୟ ମିଳେ:",
+   "options": [
+    "(5, 2) ରୁ (3, 4) ରେଖାଖଣ୍ଡର ପ୍ରତ୍ୟେକ ବିନ୍ଦୁରେ",
+    "କେବଳ (5, 2) ରେ",
+    "କେବଳ (3, 4) ରେ",
+    "ମୂଳବିନ୍ଦୁରେ"
+   ],
+   "correct_index": 0,
+   "explanation": "Z, x + y = 7 ସହ ସମାନ୍ତର ଓ ତା ଉପରେ 42।",
+   "difficulty": "hard"
+  }
+ ]
+}

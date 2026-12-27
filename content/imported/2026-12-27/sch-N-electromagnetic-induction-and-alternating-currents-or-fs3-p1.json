@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physics-ii-electricity-optics-and-modern-physics",
+ "topicId": "electromagnetic-induction-and-alternating-currents",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ଚୁମ୍ବକୀୟ ଫ୍ଲକ୍ସର SI ଏକକ:",
+   "options": [
+    "ୱେବର",
+    "ଟେସଲା",
+    "ହେନରୀ",
+    "ଗାଉସ"
+   ],
+   "correct_index": 0,
+   "explanation": "1 Wb = 1 T m².",
+   "difficulty": "easy"
+  },
+  {
+   "text": "0.02 m² କୁଣ୍ଡଳୀର ତଳ 0.5 T କ୍ଷେତ୍ର ପ୍ରତି ଲମ୍ବ। ଗୋଟିଏ ଘେରର ଫ୍ଲକ୍ସ:",
+   "options": [
+    "0.01 Wb",
+    "0.025 Wb",
+    "25 Wb",
+    "ଶୂନ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅଭିଲମ୍ବ B ଦିଗରେ, ତେଣୁ Φ = BA।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "50 ଘେର, 10 cm ବ୍ୟାସାର୍ଦ୍ଧର କୁଣ୍ଡଳୀ ପ୍ରତି ଲମ୍ବ କ୍ଷେତ୍ର 0.2 T/s ହାରରେ ବଢ଼େ। ପ୍ରେରିତ emf ପ୍ରାୟ:",
+   "options": [
+    "0.314 V",
+    "3.14 V",
+    "0.628 V",
+    "1.0 V"
+   ],
+   "correct_index": 0,
+   "explanation": "e = N πr² dB/dt.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଚୁମ୍ବକର ଉତ୍ତର ମେରୁକୁ କୁଣ୍ଡଳୀ ଆଡ଼କୁ ଠେଲିଲେ ନିକଟସ୍ଥ ମୁହଁ ହୁଏ:",
+   "options": [
+    "ଉତ୍ତର ମେରୁ",
+    "ଦକ୍ଷିଣ ମେରୁ",
+    "କୁଣ୍ଡଳୀ ଖୋଲା ଥିଲେ ମାତ୍ର ଉତ୍ତର ମେରୁ",
+    "କୌଣସି ମେରୁ ନୁହେଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଲେଞ୍ଜଙ୍କ ନିୟମ ଅନୁଯାୟୀ ଏହା ପାଖକୁ ଆସିବାକୁ ବିରୋଧ କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସମାନ ଲମ୍ବ ଓ କ୍ଷେତ୍ରଫଳର ଦୀର୍ଘ ସଲେନଏଡରେ ଘେର ତିନି ଗୁଣ କଲେ ସ୍ୱ-ପ୍ରେରକତ୍ୱ:",
+   "options": [
+    "9 ଗୁଣ",
+    "3 ଗୁଣ",
+    "1/3",
+    "ଅପରିବର୍ତ୍ତିତ"
+   ],
+   "correct_index": 0,
+   "explanation": "L = μ₀N²A/l.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0.2 m ବ୍ୟାସାର୍ଦ୍ଧର ଧାତୁ ଚକତି ଅକ୍ଷ ସହ ସମାନ୍ତର 0.5 T କ୍ଷେତ୍ରରେ 10 rev/s ରେ ଘୁରେ। କେନ୍ଦ୍ର ଓ ଧାର ମଧ୍ୟରେ emf ପ୍ରାୟ:",
+   "options": [
+    "0.63 V",
+    "1.26 V",
+    "0.10 V",
+    "0.31 V"
+   ],
+   "correct_index": 0,
+   "explanation": "e = ½Bωr², ω = 20π rad/s।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "50 Hz ରେ 0.1 H ପ୍ରେରକର ପ୍ରତିଘାତ (reactance) ପ୍ରାୟ:",
+   "options": [
+    "31.4 Ω",
+    "5 Ω",
+    "3.14 Ω",
+    "314 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "X_L = 2πfL.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶୁଦ୍ଧ ଧାରକ ac ଉତ୍ସ ସହ ଯୋଡ଼ା ହେଲେ ସ୍ରୋତ:",
+   "options": [
+    "ଭୋଲ୍ଟେଜଠାରୁ 90° ଆଗରେ ଥାଏ",
+    "ଭୋଲ୍ଟେଜଠାରୁ 90° ପଛରେ ଥାଏ",
+    "ଭୋଲ୍ଟେଜ ସହ ସମାନ କଳାରେ ଥାଏ",
+    "ଭୋଲ୍ଟେଜଠାରୁ 45° ଆଗରେ ଥାଏ"
+   ],
+   "correct_index": 0,
+   "explanation": "i = C dv/dt ଏକ-ଚତୁର୍ଥାଂଶ ଚକ୍ର ଆଗରୁ ସର୍ବାଧିକ ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଶ୍ରେଣୀ LCR ପରିପଥରେ R, L ଓ C ର rms ଭୋଲ୍ଟେଜ 40 V, 90 V ଓ 60 V। ଉତ୍ସ ଭୋଲ୍ଟେଜ:",
+   "options": [
+    "50 V",
+    "190 V",
+    "70 V",
+    "110 V"
+   ],
+   "correct_index": 0,
+   "explanation": "V = √(40² + (90 − 60)²).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଟ୍ରାନ୍ସଫର୍ମର dc ରେ କାମ କରେ ନାହିଁ କାରଣ:",
+   "options": [
+    "କୋରରେ ଫ୍ଲକ୍ସ ବଦଳେ ନାହିଁ",
+    "dc ତମ୍ବାରେ ବହିପାରେ ନାହିଁ",
+    "ଲୁହା କୋର ରୋଧକ ହୋଇଯାଏ",
+    "ଗୌଣ କୁଣ୍ଡଳୀର ପ୍ରତିରୋଧ ଅସୀମ ହୁଏ"
+   ],
+   "correct_index": 0,
+   "explanation": "କେବଳ ପରିବର୍ତ୍ତନଶୀଳ ଫ୍ଲକ୍ସ emf ପ୍ରେରିତ କରେ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଆଦର୍ଶ ଟ୍ରାନ୍ସଫର୍ମରର ଘେର ଅନୁପାତ (ପ୍ରାଥମିକ : ଗୌଣ) 10 : 1, ଗୌଣରେ 5 A। ପ୍ରାଥମିକ ସ୍ରୋତ:",
+   "options": [
+    "0.5 A",
+    "50 A",
+    "5 A",
+    "2 A"
+   ],
+   "correct_index": 0,
+   "explanation": "I_p/I_s = N_s/N_p.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "R = 60 Ω ଓ X_L = 80 Ω ଶ୍ରେଣୀରେ 200 V rms ସହ ଯୋଡ଼ା। ହାରାହାରି କ୍ଷମତା:",
+   "options": [
+    "240 W",
+    "400 W",
+    "320 W",
+    "667 W"
+   ],
+   "correct_index": 0,
+   "explanation": "Z = 100 Ω, I = 2 A, P = I²R.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଦୂର ସ୍ଥାନକୁ ଅଧିକ ଭୋଲ୍ଟେଜରେ ବିଦ୍ୟୁତ୍ ପଠାଯାଏ ମୁଖ୍ୟତଃ:",
+   "options": [
+    "ଲାଇନରେ I²R କ୍ଷୟ କମାଇବା ପାଇଁ",
+    "ସ୍ରୋତ ବଢ଼ାଇବା ପାଇଁ",
+    "ଆବୃତ୍ତି ବଢ଼ାଇବା ପାଇଁ",
+    "ଲାଇନକୁ ଚୁମ୍ବକୀୟ କରିବା ପାଇଁ"
+   ],
+   "correct_index": 0,
+   "explanation": "ସମାନ କ୍ଷମତା ପାଇଁ ଅଧିକ ଭୋଲ୍ଟେଜରେ କମ୍ ସ୍ରୋତ ଦରକାର।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "1/π H ପ୍ରେରକ ଓ 100/π μF ଧାରକର ପ୍ରତିଘାତ କେଉଁ ଆବୃତ୍ତିରେ ସମାନ?",
+   "options": [
+    "50 Hz",
+    "100 Hz",
+    "314 Hz",
+    "25 Hz"
+   ],
+   "correct_index": 0,
+   "explanation": "f = 1/(2π√(LC)).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ସ୍ରୋତ ଓ ଭୋଲ୍ଟେଜର କଳା ପାର୍ଥକ୍ୟ 60° ଥିବା ପରିପଥର କ୍ଷମତା ଗୁଣାଙ୍କ:",
+   "options": [
+    "0.5",
+    "0.866",
+    "0.6",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "cos 60°.",
+   "difficulty": "medium"
+  }
+ ]
+}

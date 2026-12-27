@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "mathematics",
+ "topicId": "differential-equations",
+ "language": "or",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "(2, 6) ଦେଇ ଯାଉଥିବା x dy − y dx = 0 ର ସମାଧାନ:",
+   "options": [
+    "y = 3x",
+    "xy = 12",
+    "y = x + 4",
+    "y = x² + 2"
+   ],
+   "correct_index": 0,
+   "explanation": "y/x ସ୍ଥିର = 3।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "y(1) = 1 ସହ dy/dx + 2y/x = 4x ର ସମାଧାନ:",
+   "options": [
+    "y = x²",
+    "y = 2x² − 1",
+    "y = 1/x²",
+    "y = x² + x − 1"
+   ],
+   "correct_index": 0,
+   "explanation": "(x²y)′ = 4x³ ରୁ x²y = x⁴ + C, C = 0।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ମୂଳବିନ୍ଦୁ କେନ୍ଦ୍ର ଥିବା ସମସ୍ତ ବୃତ୍ତର ଅବକଳ ସମୀକରଣ:",
+   "options": [
+    "x + y y′ = 0",
+    "x − y y′ = 0",
+    "y + x y′ = 0",
+    "x y′ = y"
+   ],
+   "correct_index": 0,
+   "explanation": "x² + y² = r² କୁ ଅବକଳନ କର।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଜୀବାଣୁ ସଂଖ୍ୟା ଅନୁପାତରେ ବଢ଼େ। 5 ଘଣ୍ଟାରେ 1000 ରୁ 3000 ହେଲେ 10 ଘଣ୍ଟା ପରେ ସଂଖ୍ୟା:",
+   "options": [
+    "9000",
+    "6000",
+    "5000",
+    "27000"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତି 5 ଘଣ୍ଟାରେ 3 ଗୁଣ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "y = a e^x + b e^(2x) + c ପରିବାରର ଅବକଳ ସମୀକରଣର କ୍ରମ:",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "ତିନୋଟି ସ୍ୱାଧୀନ ସ୍ଥିରାଙ୍କ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "y(1) = 2 ସହ dy/dx = (x² + y²)/(xy) ର ସମାଧାନ (x > 0):",
+   "options": [
+    "y² = 2x²(log x + 2)",
+    "y² = x²(log x + 4)",
+    "y² = 2x² log x + 2",
+    "y = 2x + log x"
+   ],
+   "correct_index": 0,
+   "explanation": "y = vx ରଖିଲେ v dv = dx/x, ତେଣୁ v²/2 = log x + 2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "y(0) = 3 ସହ dy/dx = cos x ର ସମାଧାନ:",
+   "options": [
+    "y = sin x + 3",
+    "y = 3 sin x",
+    "y = −sin x + 3",
+    "y = sin x − 3"
+   ],
+   "correct_index": 0,
+   "explanation": "ସମାକଳନ କରି x = 0 ରଖ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଏଥିରୁ କେଉଁଟି ସମଘାତୀ (homogeneous) ଅବକଳ ସମୀକରଣ?",
+   "options": [
+    "dy/dx = (x² + xy)/y²",
+    "dy/dx = x + y²",
+    "dy/dx = (x + 1)/y",
+    "dy/dx = sin x + y"
+   ],
+   "correct_index": 0,
+   "explanation": "ଲବ ଓ ହର ଉଭୟର ଘାତ 2।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "y′ = y², y(0) = 1/2 ହେଲେ y(1) =",
+   "options": [
+    "1",
+    "2",
+    "3/2",
+    "−1"
+   ],
+   "correct_index": 0,
+   "explanation": "1/y = 2 − x.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "(x, y) ରେ ସ୍ପର୍ଶକର ଢାଲ 2y/x ଓ (1, 5) ଦେଇ ଯାଉଥିବା ବକ୍ର:",
+   "options": [
+    "y = 5x²",
+    "y = 5x",
+    "y² = 25x",
+    "y = x² + 4"
+   ],
+   "correct_index": 0,
+   "explanation": "dy/y = 2dx/x ରୁ y = Cx²।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "y″ = 0 ର ସାଧାରଣ ସମାଧାନ:",
+   "options": [
+    "y = ax + b",
+    "y = ax²",
+    "y = a",
+    "y = ae^x + b"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୁଇଥର ସମାକଳନ କର।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "y″ + 5(y′)² − 7y = log x ର କ୍ରମ ଓ ଘାତ:",
+   "options": [
+    "2 ଓ 1",
+    "2 ଓ 2",
+    "1 ଓ 2",
+    "1 ଓ 1"
+   ],
+   "correct_index": 0,
+   "explanation": "y″ ର ଘାତ 1।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "y dx − (x + 2y²) dy = 0 କୁ x ରେ ରୈଖିକ ଧରିଲେ ସମାକଳନ ଗୁଣକ (y > 0):",
+   "options": [
+    "1/y",
+    "y",
+    "e^y",
+    "1/y²"
+   ],
+   "correct_index": 0,
+   "explanation": "dx/dy − x/y = 2y.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଟାଙ୍କିରୁ ପାଣି ଅବଶିଷ୍ଟ ଆୟତନ V ଅନୁପାତରେ ବାହାରେ। ସମୀକରଣ (k > 0):",
+   "options": [
+    "dV/dt = −kV",
+    "dV/dt = kV",
+    "dV/dt = −k",
+    "dV/dt = −k/V"
+   ],
+   "correct_index": 0,
+   "explanation": "ଆୟତନ କମେ, ତେଣୁ ଚିହ୍ନ ବିଯୁକ୍ତ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0 ≤ x < π/2 ରେ cos²x dy/dx + y = tan x, y(0) = 0 ର ସମାଧାନ:",
+   "options": [
+    "y = tan x − 1 + e^(−tan x)",
+    "y = tan x + e^(tan x) − 1",
+    "y = tan x",
+    "y = 1 − e^(−tan x)"
+   ],
+   "correct_index": 0,
+   "explanation": "t = tan x ରଖ: dy/dt + y = t।",
+   "difficulty": "hard"
+  }
+ ]
+}

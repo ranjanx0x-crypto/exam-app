@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "biology-botany",
+ "topicId": "principles-of-inheritance-and-variation",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The physical appearance of an organism for a character is its:",
+   "options": [
+    "phenotype",
+    "genotype",
+    "karyotype",
+    "genome"
+   ],
+   "correct_index": 0,
+   "explanation": "Genotype is the genetic make-up.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In a dihybrid cross RrYy × RrYy, 320 seeds are obtained. The expected number of wrinkled yellow seeds is:",
+   "options": [
+    "60",
+    "20",
+    "180",
+    "80"
+   ],
+   "correct_index": 0,
+   "explanation": "3/16 of 320.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Mendel's law that is based on the fact that alleles do not blend and separate during gamete formation is the law of:",
+   "options": [
+    "segregation",
+    "independent assortment",
+    "dominance only",
+    "linkage"
+   ],
+   "correct_index": 0,
+   "explanation": "Each gamete gets only one allele of a pair.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A man of blood group O marries a woman of blood group AB. Their children can have the blood groups:",
+   "options": [
+    "A or B",
+    "AB or O",
+    "O only",
+    "A, B, AB or O"
+   ],
+   "correct_index": 0,
+   "explanation": "The father gives only i; the mother gives Iᴬ or Iᴮ.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The ABO blood group with both A and B antigens on the red cells shows:",
+   "options": [
+    "co-dominance",
+    "incomplete dominance",
+    "polygenic inheritance",
+    "sex linkage"
+   ],
+   "correct_index": 0,
+   "explanation": "Both alleles express themselves fully.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a test cross of AaBb the offspring are 45% AaBb, 45% aabb, 5% Aabb and 5% aaBb. This shows that the genes are:",
+   "options": [
+    "linked, about 10 map units apart",
+    "on different chromosomes",
+    "linked, about 45 map units apart",
+    "completely linked"
+   ],
+   "correct_index": 0,
+   "explanation": "Recombinants are 5% + 5%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Starch grain size in pea seeds, where Bb gives grains of middle size, is an example of:",
+   "options": [
+    "incomplete dominance",
+    "co-dominance",
+    "sex-linked inheritance",
+    "multiple allelism"
+   ],
+   "correct_index": 0,
+   "explanation": "The heterozygote is in between the two parents.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many different genotypes are possible for the ABO blood groups?",
+   "options": [
+    "6",
+    "4",
+    "3",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "Three alleles taken two at a time with repetition: 3 × 4/2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Fruit flies suit genetic studies because they:",
+   "options": [
+    "breed fast and give many offspring from one mating",
+    "live for several years",
+    "have no sex chromosomes",
+    "have more than 100 chromosomes"
+   ],
+   "correct_index": 0,
+   "explanation": "The life cycle is about two weeks.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The probability that a couple, both carriers of an autosomal recessive disorder, have two children who are both normal in appearance is:",
+   "options": [
+    "9/16",
+    "3/4",
+    "1/16",
+    "1/4"
+   ],
+   "correct_index": 0,
+   "explanation": "(3/4)².",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A plant of genotype AABb produces gametes:",
+   "options": [
+    "AB and Ab",
+    "AA and Bb",
+    "AB only",
+    "AB, Ab, aB and ab"
+   ],
+   "correct_index": 0,
+   "explanation": "A is fixed; B and b separate.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a species of moth with ZW females, a mutation on the Z chromosome of the father will pass to:",
+   "options": [
+    "both sons and daughters",
+    "sons only",
+    "daughters only",
+    "neither"
+   ],
+   "correct_index": 0,
+   "explanation": "The ZZ father gives a Z to every offspring.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A gain or loss of one or a few chromosomes is called:",
+   "options": [
+    "aneuploidy",
+    "polyploidy",
+    "point mutation",
+    "crossing over"
+   ],
+   "correct_index": 0,
+   "explanation": "Polyploidy means whole extra sets.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In Mendel's peas, which of these characters is recessive?",
+   "options": [
+    "Green seed colour",
+    "Violet flower",
+    "Inflated pod",
+    "Axial flower"
+   ],
+   "correct_index": 0,
+   "explanation": "Yellow seed colour is dominant over green.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "From the cross AaBbCc × aabbcc (genes unlinked), the fraction of offspring that are aabbcc is:",
+   "options": [
+    "1/8",
+    "1/64",
+    "1/16",
+    "1/4"
+   ],
+   "correct_index": 0,
+   "explanation": "(1/2)³.",
+   "difficulty": "hard"
+  }
+ ]
+}

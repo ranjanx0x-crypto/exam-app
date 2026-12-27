@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "biology-zoology",
+ "topicId": "evolution",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The theory of chemical evolution of life was proposed by:",
+   "options": [
+    "Oparin and Haldane",
+    "Watson and Crick",
+    "Hardy and Weinberg",
+    "Sutton and Boveri"
+   ],
+   "correct_index": 0,
+   "explanation": "They suggested that life came from non-living organic molecules.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The scientist who reached conclusions similar to Darwin's while working in the Malay Archipelago was:",
+   "options": [
+    "Alfred Wallace",
+    "Gregor Mendel",
+    "Louis Pasteur",
+    "Hugo de Vries"
+   ],
+   "correct_index": 0,
+   "explanation": "Their work was presented together in 1858.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a population of 500 at Hardy–Weinberg equilibrium the frequency of the recessive allele is 0.4. The expected number of heterozygotes is:",
+   "options": [
+    "240",
+    "80",
+    "180",
+    "120"
+   ],
+   "correct_index": 0,
+   "explanation": "2pq = 2 × 0.6 × 0.4 = 0.48.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The vertebrate hearts and brains, similar in basic plan, are examples of:",
+   "options": [
+    "homology",
+    "analogy",
+    "convergent evolution",
+    "genetic drift"
+   ],
+   "correct_index": 0,
+   "explanation": "Homology points to common ancestry.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Sweet potato (a root) and potato (a stem), both storing food, show:",
+   "options": [
+    "analogy",
+    "homology",
+    "adaptive radiation",
+    "vestigial change"
+   ],
+   "correct_index": 0,
+   "explanation": "Different organs do the same job.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If individuals of a population mate only with those of the same phenotype, Hardy–Weinberg equilibrium is disturbed because of:",
+   "options": [
+    "non-random mating",
+    "absence of mutation",
+    "a very large population",
+    "absence of migration"
+   ],
+   "correct_index": 0,
+   "explanation": "The principle assumes random mating.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Selection that moves the average of a character towards one extreme is called:",
+   "options": [
+    "directional selection",
+    "stabilising selection",
+    "disruptive selection",
+    "artificial selection"
+   ],
+   "correct_index": 0,
+   "explanation": "More individuals acquire a value other than the mean.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which human ancestor lived in Asia, Europe and west Asia about 1,00,000 to 40,000 years ago and buried the dead?",
+   "options": [
+    "Neanderthal man",
+    "Australopithecus",
+    "Homo habilis",
+    "Dryopithecus"
+   ],
+   "correct_index": 0,
+   "explanation": "Their brain size was about 1400 cc.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which condition would make the allele frequency of a gene stay constant from one generation to the next?",
+   "options": [
+    "A large, randomly mating population with no gene flow",
+    "A small isolated population",
+    "Strong selection against one phenotype",
+    "Steady migration from another population"
+   ],
+   "correct_index": 0,
+   "explanation": "It also needs no selection and no new mutation.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "According to Darwin, the fitness of an individual finally means its:",
+   "options": [
+    "reproductive fitness",
+    "body size",
+    "muscular strength",
+    "speed of running"
+   ],
+   "correct_index": 0,
+   "explanation": "Those that leave more offspring are selected.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The single-step large mutation of Hugo de Vries is called:",
+   "options": [
+    "saltation",
+    "speciation",
+    "panspermia",
+    "convergence"
+   ],
+   "correct_index": 0,
+   "explanation": "He worked on evening primrose.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Pesticide resistance that appears in insects within a few years is best explained by:",
+   "options": [
+    "selection of resistant variants already present",
+    "insects learning to avoid the chemical",
+    "inheritance of organs used more",
+    "the chemical turning into food"
+   ],
+   "correct_index": 0,
+   "explanation": "It is evolution caused by human action.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The dinosaurs disappeared from the Earth about:",
+   "options": [
+    "65 million years ago",
+    "6.5 million years ago",
+    "350 million years ago",
+    "10,000 years ago"
+   ],
+   "correct_index": 0,
+   "explanation": "This was the end of the Cretaceous period.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The use of similar DNA and proteins to trace common ancestry is called:",
+   "options": [
+    "biochemical evidence of evolution",
+    "fossil evidence",
+    "embryological evidence",
+    "geographical evidence"
+   ],
+   "correct_index": 0,
+   "explanation": "Closely related species have more similar molecules.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The gill-like clefts seen in the embryos of all vertebrates were used as support for evolution by:",
+   "options": [
+    "Ernst Haeckel",
+    "Louis Pasteur",
+    "S. L. Miller",
+    "G. H. Hardy"
+   ],
+   "correct_index": 0,
+   "explanation": "It is now known that embryos do not pass through the adult stages of other animals.",
+   "difficulty": "medium"
+  }
+ ]
+}

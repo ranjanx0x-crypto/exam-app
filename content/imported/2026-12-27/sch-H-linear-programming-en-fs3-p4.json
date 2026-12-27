@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "mathematics",
+ "topicId": "linear-programming",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The variables x and y whose values are to be found in an LPP are called:",
+   "options": [
+    "decision variables",
+    "random variables",
+    "constants",
+    "constraints"
+   ],
+   "correct_index": 0,
+   "explanation": "Their values decide the plan.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The maximum of Z = 7x + 2y with corners (0, 0), (6, 0), (4, 5) and (0, 7) is:",
+   "options": [
+    "42",
+    "38",
+    "14",
+    "48"
+   ],
+   "correct_index": 0,
+   "explanation": "Z = 42 at (6, 0) and 38 at (4, 5).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The maximum of Z = 5x + 8y subject to x + y ≤ 10, y ≤ 6, x, y ≥ 0 is:",
+   "options": [
+    "68",
+    "50",
+    "48",
+    "80"
+   ],
+   "correct_index": 0,
+   "explanation": "At (4, 6): 20 + 48.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The point (3, 4) lies in which region?",
+   "options": [
+    "x + 2y ≤ 12",
+    "2x + y ≤ 9",
+    "x + y ≤ 6",
+    "x − y ≥ 0"
+   ],
+   "correct_index": 0,
+   "explanation": "3 + 8 = 11 ≤ 12.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The minimum of Z = 4x + 5y subject to x + 2y ≥ 8, 3x + 2y ≥ 12, x, y ≥ 0 is:",
+   "options": [
+    "23",
+    "30",
+    "32",
+    "20"
+   ],
+   "correct_index": 0,
+   "explanation": "At (2, 3): 8 + 15; the other corners give 30 and 32.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The region x ≥ 0, y ≥ 0 is the:",
+   "options": [
+    "first quadrant",
+    "second quadrant",
+    "third quadrant",
+    "whole plane"
+   ],
+   "correct_index": 0,
+   "explanation": "Both coordinates are not negative.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A tailor needs 2 m of cloth and 3 hours for a shirt and 4 m and 2 hours for a coat. With 40 m of cloth and 36 hours, x shirts and y coats must satisfy:",
+   "options": [
+    "2x + 4y ≤ 40, 3x + 2y ≤ 36",
+    "2x + 3y ≤ 40, 4x + 2y ≤ 36",
+    "2x + 4y ≥ 40, 3x + 2y ≥ 36",
+    "3x + 2y ≤ 40, 2x + 4y ≤ 36"
+   ],
+   "correct_index": 0,
+   "explanation": "One line for cloth, one for time.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In the tailor problem 2x + 4y ≤ 40, 3x + 2y ≤ 36, x, y ≥ 0, the profit is Z = 100x + 150y rupees. The greatest profit is:",
+   "options": [
+    "₹1,700",
+    "₹1,500",
+    "₹1,200",
+    "₹1,900"
+   ],
+   "correct_index": 0,
+   "explanation": "At (8, 6): 800 + 900.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The corner of the feasible region where 2x + y = 10 meets y = 4 is:",
+   "options": [
+    "(3, 4)",
+    "(4, 3)",
+    "(5, 4)",
+    "(2, 4)"
+   ],
+   "correct_index": 0,
+   "explanation": "2x = 6.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If a constraint is 5x + 2y ≤ 20, the origin:",
+   "options": [
+    "satisfies it",
+    "does not satisfy it",
+    "lies on its boundary line",
+    "cannot be tested"
+   ],
+   "correct_index": 0,
+   "explanation": "0 ≤ 20 is true.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many corner points does the region x + y ≤ 8, x ≤ 5, y ≤ 6, x, y ≥ 0 have?",
+   "options": [
+    "5",
+    "4",
+    "3",
+    "6"
+   ],
+   "correct_index": 0,
+   "explanation": "(0,0), (5,0), (5,3), (2,6), (0,6).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "For Z = 3x + 2y on x + y ≥ 4, x ≤ 3, y ≤ 5, x, y ≥ 0, the minimum value is:",
+   "options": [
+    "8",
+    "11",
+    "10",
+    "19"
+   ],
+   "correct_index": 0,
+   "explanation": "At (0, 4); the other corners give 10, 19 and 11.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A constraint that does not change the feasible region when removed is called:",
+   "options": [
+    "redundant",
+    "binding",
+    "optimal",
+    "unbounded"
+   ],
+   "correct_index": 0,
+   "explanation": "The other constraints already ensure it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "\"The number of buses y is not more than twice the number of vans x\" is written as:",
+   "options": [
+    "y ≤ 2x",
+    "y ≥ 2x",
+    "x ≤ 2y",
+    "x ≥ 2y"
+   ],
+   "correct_index": 0,
+   "explanation": "Not more than means ≤.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The maximum of Z = 6x + 6y on x + y ≤ 7, x ≤ 5, y ≤ 4, x, y ≥ 0 occurs at:",
+   "options": [
+    "every point of the segment from (5, 2) to (3, 4)",
+    "(5, 2) only",
+    "(3, 4) only",
+    "the origin"
+   ],
+   "correct_index": 0,
+   "explanation": "Z is parallel to x + y = 7 and equals 42 along it.",
+   "difficulty": "hard"
+  }
+ ]
+}

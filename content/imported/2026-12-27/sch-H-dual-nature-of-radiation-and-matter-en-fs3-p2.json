@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "physics",
+ "topicId": "dual-nature-of-radiation-and-matter",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Electrons given out by a metal surface when light falls on it are called:",
+   "options": [
+    "photoelectrons",
+    "thermions",
+    "positrons",
+    "beta particles"
+   ],
+   "correct_index": 0,
+   "explanation": "Thermions come from heating.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The work function of sodium is 2.3 eV. Which photon can eject electrons from it?",
+   "options": [
+    "3.0 eV",
+    "2.2 eV",
+    "1.5 eV",
+    "2.0 eV"
+   ],
+   "correct_index": 0,
+   "explanation": "The photon energy must be greater than the work function.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Light of 6.2 eV falls on a metal and the stopping potential is 2.7 V. With light of 5.0 eV the stopping potential is:",
+   "options": [
+    "1.5 V",
+    "3.9 V",
+    "2.3 V",
+    "1.2 V"
+   ],
+   "correct_index": 0,
+   "explanation": "φ = 3.5 eV, so V₀ = 5.0 − 3.5.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Einstein's photoelectric equation is an example of the conservation of:",
+   "options": [
+    "energy",
+    "angular momentum",
+    "mass number",
+    "electric flux"
+   ],
+   "correct_index": 0,
+   "explanation": "hν = φ + K_max.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The threshold frequency of a metal is 5 × 10¹⁴ Hz (h = 6.63 × 10⁻³⁴ J s). Its work function is about:",
+   "options": [
+    "2.07 eV",
+    "3.31 eV",
+    "1.33 eV",
+    "4.14 eV"
+   ],
+   "correct_index": 0,
+   "explanation": "φ = hν₀ = 3.315 × 10⁻¹⁹ J.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A metal gives electrons of maximum kinetic energy 1 eV with light of frequency ν and 4 eV with light of frequency 2ν. The work function is:",
+   "options": [
+    "2 eV",
+    "3 eV",
+    "1 eV",
+    "5 eV"
+   ],
+   "correct_index": 0,
+   "explanation": "hν = 3 eV by subtraction, so φ = 3 − 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Photoelectric current saturates at high positive collector potential because:",
+   "options": [
+    "all the emitted electrons reach the collector",
+    "the metal has no electrons left",
+    "the photons lose their energy in air",
+    "the work function becomes zero"
+   ],
+   "correct_index": 0,
+   "explanation": "A larger potential cannot increase the number collected.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The accelerating potential of an electron is raised from 100 V to 400 V. Its de Broglie wavelength becomes:",
+   "options": [
+    "half",
+    "one-fourth",
+    "double",
+    "four times"
+   ],
+   "correct_index": 0,
+   "explanation": "λ ∝ 1/√V.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which particle has the longest de Broglie wavelength if all have the same speed?",
+   "options": [
+    "Electron",
+    "Proton",
+    "Neutron",
+    "Alpha particle"
+   ],
+   "correct_index": 0,
+   "explanation": "λ = h/(mv), so the lightest has the longest.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A 100 W lamp turns 5% of its power into light of 500 nm. The number of photons per second (h = 6.63 × 10⁻³⁴, c = 3 × 10⁸) is about:",
+   "options": [
+    "1.26 × 10¹⁹",
+    "2.5 × 10²⁰",
+    "1.26 × 10¹⁷",
+    "6.3 × 10¹⁸"
+   ],
+   "correct_index": 0,
+   "explanation": "n = Pλ/(hc) with P = 5 W.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If the frequency of light on a metal is below the threshold and its intensity is made 10 times, the photoelectric current is:",
+   "options": [
+    "zero",
+    "10 times larger",
+    "100 times larger",
+    "1/10 of the first value"
+   ],
+   "correct_index": 0,
+   "explanation": "One photon does not have enough energy, however many there are.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A photon differs from an electron in that it:",
+   "options": [
+    "cannot be at rest in any frame",
+    "carries negative charge",
+    "has no momentum",
+    "is bent by a magnetic field"
+   ],
+   "correct_index": 0,
+   "explanation": "A photon always moves at c in vacuum and has no charge.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Electrons of energy 150 eV have a de Broglie wavelength of about 0.1 nm. For a wavelength of 0.05 nm the energy must be:",
+   "options": [
+    "600 eV",
+    "300 eV",
+    "75 eV",
+    "37.5 eV"
+   ],
+   "correct_index": 0,
+   "explanation": "K ∝ 1/λ², so 4 × 150.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The graph of maximum kinetic energy of photoelectrons against frequency is a straight line of slope:",
+   "options": [
+    "h",
+    "φ",
+    "h/c",
+    "1/h"
+   ],
+   "correct_index": 0,
+   "explanation": "K_max = hν − φ; its cut on the energy axis is −φ.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Wave nature is not noticed for a moving cricket ball because its:",
+   "options": [
+    "wavelength is far too small to measure",
+    "momentum is zero",
+    "speed is greater than that of light",
+    "wavelength is several kilometres"
+   ],
+   "correct_index": 0,
+   "explanation": "λ = h/(mv) is of the order of 10⁻³⁴ m.",
+   "difficulty": "medium"
+  }
+ ]
+}

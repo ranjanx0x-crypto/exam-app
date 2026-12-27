@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "chse-odisha-class-12-2-science-examination",
+ "subjectId": "mathematics",
+ "topicId": "inverse-trigonometric-functions",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The value of tan⁻¹(1) + sin⁻¹(1/2) is:",
+   "options": [
+    "5π/12",
+    "π/2",
+    "7π/12",
+    "π/3"
+   ],
+   "correct_index": 0,
+   "explanation": "π/4 + π/6.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The domain of sin⁻¹(3x) is:",
+   "options": [
+    "[−1/3, 1/3]",
+    "[−3, 3]",
+    "[−1, 1]",
+    "[0, 1/3]"
+   ],
+   "correct_index": 0,
+   "explanation": "−1 ≤ 3x ≤ 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "sin⁻¹(sin 5π/6) equals:",
+   "options": [
+    "π/6",
+    "5π/6",
+    "−π/6",
+    "π/3"
+   ],
+   "correct_index": 0,
+   "explanation": "5π/6 is outside [−π/2, π/2]; sin 5π/6 = 1/2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If sin⁻¹x = π/5, then cos⁻¹x is:",
+   "options": [
+    "3π/10",
+    "4π/5",
+    "π/5",
+    "7π/10"
+   ],
+   "correct_index": 0,
+   "explanation": "Their sum is π/2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The value of sec⁻¹(2) is:",
+   "options": [
+    "π/3",
+    "π/6",
+    "π/4",
+    "2π/3"
+   ],
+   "correct_index": 0,
+   "explanation": "cos π/3 = 1/2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For 0 < x < 1, cos⁻¹((1 − x²)/(1 + x²)) equals:",
+   "options": [
+    "2 tan⁻¹x",
+    "tan⁻¹x",
+    "2 cos⁻¹x",
+    "π − 2 tan⁻¹x"
+   ],
+   "correct_index": 0,
+   "explanation": "Put x = tan θ.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The value of cot(tan⁻¹a + cot⁻¹a) is:",
+   "options": [
+    "0",
+    "1",
+    "a",
+    "2a"
+   ],
+   "correct_index": 0,
+   "explanation": "The bracket is π/2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The greatest value of sin⁻¹x + 2 cos⁻¹x on [−1, 1] is:",
+   "options": [
+    "3π/2",
+    "π",
+    "2π",
+    "5π/2"
+   ],
+   "correct_index": 0,
+   "explanation": "It is π/2 + cos⁻¹x, greatest at x = −1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "sin(2 sin⁻¹(0.6)) equals:",
+   "options": [
+    "0.96",
+    "1.2",
+    "0.48",
+    "0.36"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 0.6 × 0.8.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "cos(2 cos⁻¹(1/3)) equals:",
+   "options": [
+    "−7/9",
+    "7/9",
+    "2/3",
+    "−1/9"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × (1/9) − 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The value of tan⁻¹2 + tan⁻¹3 is:",
+   "options": [
+    "3π/4",
+    "−π/4",
+    "π/4",
+    "5π/4"
+   ],
+   "correct_index": 0,
+   "explanation": "tan of the sum is −1 and the sum lies between π/2 and π.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The value of cos⁻¹(cos 7π/6) is:",
+   "options": [
+    "5π/6",
+    "7π/6",
+    "π/6",
+    "−π/6"
+   ],
+   "correct_index": 0,
+   "explanation": "cos 7π/6 = cos 5π/6 and 5π/6 lies in [0, π].",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If sin⁻¹x + sin⁻¹y + sin⁻¹z = 3π/2, then x + y + z equals:",
+   "options": [
+    "3",
+    "0",
+    "1",
+    "3/2"
+   ],
+   "correct_index": 0,
+   "explanation": "Each term must be π/2, so x = y = z = 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The function sin⁻¹x on its domain is:",
+   "options": [
+    "increasing",
+    "decreasing",
+    "constant",
+    "first increasing, then decreasing"
+   ],
+   "correct_index": 0,
+   "explanation": "It rises from −π/2 at −1 to π/2 at 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The number of real solutions of cos⁻¹x = 2π is:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "infinite"
+   ],
+   "correct_index": 0,
+   "explanation": "cos⁻¹x never exceeds π.",
+   "difficulty": "medium"
+  }
+ ]
+}

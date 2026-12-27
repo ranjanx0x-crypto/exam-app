@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "neet-ug",
+ "subjectId": "physics-ii-electricity-optics-and-modern-physics",
+ "topicId": "atoms-and-nuclei",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The number of neutrons in ²³⁸₉₂U is:",
+   "options": [
+    "146",
+    "92",
+    "238",
+    "330"
+   ],
+   "correct_index": 0,
+   "explanation": "238 − 92.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Bohr's second postulate says that the angular momentum of the electron is a whole-number multiple of:",
+   "options": [
+    "h/2π",
+    "h",
+    "h/π",
+    "2πh"
+   ],
+   "correct_index": 0,
+   "explanation": "mvr = nh/2π.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The radius of the third Bohr orbit of He⁺ (a₀ = 0.53 Å) is about:",
+   "options": [
+    "2.39 Å",
+    "4.77 Å",
+    "0.80 Å",
+    "1.06 Å"
+   ],
+   "correct_index": 0,
+   "explanation": "r = 0.53 n²/Z.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The energy of the electron in the n = 2 state of hydrogen is:",
+   "options": [
+    "−3.4 eV",
+    "−6.8 eV",
+    "−13.6 eV",
+    "−1.51 eV"
+   ],
+   "correct_index": 0,
+   "explanation": "E = −13.6/n².",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which hydrogen spectral series lies in the ultraviolet region?",
+   "options": [
+    "Lyman",
+    "Paschen",
+    "Brackett",
+    "Pfund"
+   ],
+   "correct_index": 0,
+   "explanation": "It ends on n = 1; the other three are infrared.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The wavelength of the first line of the Balmer series is 656 nm. The wavelength of its second line is about:",
+   "options": [
+    "486 nm",
+    "434 nm",
+    "328 nm",
+    "410 nm"
+   ],
+   "correct_index": 0,
+   "explanation": "Ratio = (5/36)/(3/16) = 20/27.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In beta-minus decay the nucleus gives out an electron and:",
+   "options": [
+    "an antineutrino",
+    "a proton",
+    "an alpha particle",
+    "a positron"
+   ],
+   "correct_index": 0,
+   "explanation": "A neutron changes into a proton, an electron and an antineutrino.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The masses are: proton 1.00728 u, neutron 1.00867 u, deuteron 2.01355 u. With 1 u = 931.5 MeV, the binding energy of the deuteron is about:",
+   "options": [
+    "2.24 MeV",
+    "1.12 MeV",
+    "4.48 MeV",
+    "7.1 MeV"
+   ],
+   "correct_index": 0,
+   "explanation": "Mass defect = 0.0024 u.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The radius of a nucleus of mass number 64 (R₀ = 1.2 fm) is:",
+   "options": [
+    "4.8 fm",
+    "76.8 fm",
+    "9.6 fm",
+    "3.6 fm"
+   ],
+   "correct_index": 0,
+   "explanation": "R = R₀A^(1/3) = 1.2 × 4.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Each fission of ²³⁵U gives 200 MeV. The number of fissions per second in a 32 MW reactor (1 MeV = 1.6 × 10⁻¹³ J) is:",
+   "options": [
+    "1 × 10¹⁸",
+    "1 × 10²⁰",
+    "2 × 10¹⁸",
+    "6.4 × 10¹⁶"
+   ],
+   "correct_index": 0,
+   "explanation": "32 × 10⁶/(3.2 × 10⁻¹¹).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Rutherford's model could not explain why:",
+   "options": [
+    "atoms are stable and give line spectra",
+    "some alpha particles bounce back",
+    "most of the atom is empty",
+    "the nucleus is positively charged"
+   ],
+   "correct_index": 0,
+   "explanation": "A circling electron should radiate and spiral into the nucleus.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The ionisation energy of a hydrogen atom that is already in the n = 2 state, compared with one in the ground state, is:",
+   "options": [
+    "one-fourth",
+    "one-half",
+    "four times",
+    "the same"
+   ],
+   "correct_index": 0,
+   "explanation": "3.4 eV against 13.6 eV.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Energy is released when two light nuclei fuse because the product has:",
+   "options": [
+    "a higher binding energy per nucleon",
+    "a greater mass than the two nuclei",
+    "no neutrons",
+    "a smaller charge than each nucleus"
+   ],
+   "correct_index": 0,
+   "explanation": "The missing mass appears as energy.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the reaction ⁹₄Be + ⁴₂He → ¹²₆C + X, X is:",
+   "options": [
+    "a neutron",
+    "a proton",
+    "an electron",
+    "a deuteron"
+   ],
+   "correct_index": 0,
+   "explanation": "A = 13 − 12 = 1 and Z = 6 − 6 = 0.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The frequency of revolution of the electron in Bohr's model depends on n as:",
+   "options": [
+    "1/n³",
+    "1/n",
+    "1/n²",
+    "n²"
+   ],
+   "correct_index": 0,
+   "explanation": "f = v/(2πr) with v ∝ 1/n and r ∝ n².",
+   "difficulty": "hard"
+  }
+ ]
+}

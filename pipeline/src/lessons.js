@@ -40,6 +40,19 @@ export function readKey() {
   }
 }
 
+/** Joins the pieces of a streamed answer. */
+export function readStream(raw) {
+  let text = '';
+  let reason;
+  for (const line of raw.split(/\r?\n/)) {
+    if (!line.startsWith('data:')) continue;
+    const c = JSON.parse(line.slice(5)).candidates?.[0];
+    text += (c?.content?.parts ?? []).filter((p) => !p.thought).map((p) => p.text ?? '').join('');
+    reason = c?.finishReason ?? reason;
+  }
+  return { text, reason };
+}
+
 export class Gemini {
   constructor({ key, fetchImpl = fetch, sleep = (ms) => new Promise((r) => setTimeout(r, ms)), models = MODELS }) {
     this.key = key;
@@ -55,27 +68,33 @@ export class Gemini {
       const model = this.models[0];
       let res;
       try {
-        res = await this.fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+        res = await this.fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:streamGenerateContent?alt=sse`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', 'x-goog-api-key': this.key },
           body: JSON.stringify({
             systemInstruction: { parts: [{ text: system }] },
             contents: [{ role: 'user', parts: typeof prompt === 'string' ? [{ text: prompt }] : prompt }],
           }),
-          signal: AbortSignal.timeout(280000),
+          signal: AbortSignal.timeout(1200000),
         });
       } catch (e) {
         if (++tries > 2) throw new Error(`no answer from Gemini: ${e.name}`);
         await this.sleep(10000);
         continue;
       }
-      const body = await res.json().catch(() => ({}));
+      const raw = await res.text().catch(() => '');
       if (res.ok) {
-        const c = body.candidates?.[0];
-        const text = (c?.content?.parts ?? []).filter((p) => !p.thought).map((p) => p.text ?? '').join('');
-        if (c?.finishReason !== 'STOP' || !text.trim()) throw new Error(`incomplete answer (${c?.finishReason ?? 'empty'})`);
+        // Streamed, so a long answer never runs into a time limit.
+        const { text, reason } = readStream(raw);
+        if (reason !== 'STOP' || !text.trim()) throw new Error(`incomplete answer (${reason ?? 'empty'})`);
         this.used = model;
         return text.trim();
+      }
+      let body = {};
+      try {
+        body = [JSON.parse(raw)].flat()[0] ?? {};
+      } catch {
+        // not JSON: the status code is enough
       }
       const msg = String(body.error?.message ?? '');
       if (res.status === 401 || res.status === 403 || (res.status === 400 && /api key/i.test(msg))) {

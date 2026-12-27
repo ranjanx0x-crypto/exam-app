@@ -5,7 +5,7 @@ import { test } from 'node:test';
 import { Gemini, groupJobs, lessonProblem, OutOfQuota, tidy, writeLesson } from '../src/lessons.js';
 
 const sample = (l) => readFileSync(new URL(`../../content/lessons/percentage.${l}.md`, import.meta.url), 'utf8').replace(/\r/g, '').trim();
-const reply = (status, body) => ({ ok: status === 200, status, json: async () => body });
+const reply = (status, body) => ({ ok: status === 200, status, text: async () => (status === 200 ? `data: ${JSON.stringify(body)}\n\n` : JSON.stringify(body)) });
 const say = (text) => reply(200, { candidates: [{ finishReason: 'STOP', content: { parts: [{ text }] } }] });
 const daily = reply(429, { error: { message: 'quota', details: [{ quotaId: 'GenerateRequestsPerDayPerProject' }] } });
 

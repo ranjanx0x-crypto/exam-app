@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "mathematics",
+ "topicId": "matrices-and-determinants",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "If A is a 3 × 4 matrix and B is a 4 × 2 matrix, the order of AB is:",
+   "options": [
+    "3 × 2",
+    "4 × 4",
+    "2 × 3",
+    "3 × 4"
+   ],
+   "correct_index": 0,
+   "explanation": "Rows of A by columns of B.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If A is a square matrix of order 3 and |A| = 5, then |2A| is:",
+   "options": [
+    "40",
+    "10",
+    "30",
+    "80"
+   ],
+   "correct_index": 0,
+   "explanation": "2³ × 5.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The diagonal elements of a skew-symmetric matrix are all:",
+   "options": [
+    "0",
+    "1",
+    "−1",
+    "equal but non-zero"
+   ],
+   "correct_index": 0,
+   "explanation": "a_ii = −a_ii.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The matrix with rows (k, 4) and (3, 6) is singular when k is:",
+   "options": [
+    "2",
+    "8",
+    "−2",
+    "4.5"
+   ],
+   "correct_index": 0,
+   "explanation": "6k − 12 = 0.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If A has rows (1, 2) and (3, 4), then A² − 5A equals:",
+   "options": [
+    "2I",
+    "−2I",
+    "5I",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "A² − 5A − 2I = 0 (Cayley–Hamilton).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The determinant with rows (1, a, b + c), (1, b, c + a), (1, c, a + b) equals:",
+   "options": [
+    "0",
+    "abc",
+    "a + b + c",
+    "(a − b)(b − c)(c − a)"
+   ],
+   "correct_index": 0,
+   "explanation": "Adding column 2 to column 3 makes it proportional to column 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If A is a 3 × 3 matrix with A·(adj A) = 7I, then |A| and |A⁻¹| are:",
+   "options": [
+    "7 and 1/7",
+    "49 and 1/49",
+    "7 and 7",
+    "343 and 1/343"
+   ],
+   "correct_index": 0,
+   "explanation": "A(adj A) = |A|I.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If the matrix with rows (2, x) and (5, 3) is symmetric, x is:",
+   "options": [
+    "5",
+    "−5",
+    "3",
+    "2"
+   ],
+   "correct_index": 0,
+   "explanation": "a₁₂ = a₂₁.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If A has rows (cos θ, sin θ) and (−sin θ, cos θ), then A⁴ for θ = π/8 is the matrix with rows:",
+   "options": [
+    "(0, 1) and (−1, 0)",
+    "(1, 0) and (0, 1)",
+    "(−1, 0) and (0, −1)",
+    "(0, −1) and (1, 0)"
+   ],
+   "correct_index": 0,
+   "explanation": "A⁴ uses the angle 4θ = π/2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The cofactor of the element 4 in the determinant with rows (1, 2, 0), (4, 3, 1), (2, 5, 6) is:",
+   "options": [
+    "−12",
+    "12",
+    "−4",
+    "8"
+   ],
+   "correct_index": 0,
+   "explanation": "−(2 × 6 − 0 × 5).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If A is a 3 × 3 matrix with det A = 2, then det(adj(adj A)) is:",
+   "options": [
+    "16",
+    "4",
+    "8",
+    "64"
+   ],
+   "correct_index": 0,
+   "explanation": "det(adj A) = 4, and squaring again gives 16.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Every square matrix A can be written as the sum of:",
+   "options": [
+    "a symmetric and a skew-symmetric matrix",
+    "two identity matrices",
+    "two singular diagonal matrices",
+    "a zero and an identity matrix"
+   ],
+   "correct_index": 0,
+   "explanation": "½(A + A′) + ½(A − A′).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The equations 2x + 3y = 7 and 4x + ky = 14 have infinitely many solutions when k is:",
+   "options": [
+    "6",
+    "3",
+    "12",
+    "−6"
+   ],
+   "correct_index": 0,
+   "explanation": "All three ratios must be 1/2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If A is a row matrix of 4 elements and B is a column matrix of 4 elements, AB has:",
+   "options": [
+    "1",
+    "4",
+    "8",
+    "16"
+   ],
+   "correct_index": 0,
+   "explanation": "(1 × 4)(4 × 1) = 1 × 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The points (1, 5), (3, k) and (4, 11) lie on a line when k is:",
+   "options": [
+    "9",
+    "8",
+    "7",
+    "10"
+   ],
+   "correct_index": 0,
+   "explanation": "Slope 2: k = 5 + 2 × 2.",
+   "difficulty": "hard"
+  }
+ ]
+}

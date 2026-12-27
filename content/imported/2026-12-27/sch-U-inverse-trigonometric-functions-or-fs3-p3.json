@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "mathematics",
+ "topicId": "inverse-trigonometric-functions",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କର: tan⁻¹(1) + sin⁻¹(1/2) =",
+   "options": [
+    "5π/12",
+    "π/2",
+    "7π/12",
+    "π/3"
+   ],
+   "correct_index": 0,
+   "explanation": "π/4 + π/6.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "sin⁻¹(3x) ର ପରିସର (domain):",
+   "options": [
+    "[−1/3, 1/3]",
+    "[−3, 3]",
+    "[−1, 1]",
+    "[0, 1/3]"
+   ],
+   "correct_index": 0,
+   "explanation": "−1 ≤ 3x ≤ 1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କର: sin⁻¹(sin 5π/6) =",
+   "options": [
+    "π/6",
+    "5π/6",
+    "−π/6",
+    "π/3"
+   ],
+   "correct_index": 0,
+   "explanation": "5π/6 [−π/2, π/2] ବାହାରେ; sin 5π/6 = 1/2।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "sin⁻¹x = π/5 ହେଲେ cos⁻¹x =",
+   "options": [
+    "3π/10",
+    "4π/5",
+    "π/5",
+    "7π/10"
+   ],
+   "correct_index": 0,
+   "explanation": "ଦୁହିଁଙ୍କ ଯୋଗଫଳ π/2।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କର: sec⁻¹(2) =",
+   "options": [
+    "π/3",
+    "π/6",
+    "π/4",
+    "2π/3"
+   ],
+   "correct_index": 0,
+   "explanation": "cos π/3 = 1/2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "0 < x < 1 ପାଇଁ cos⁻¹((1 − x²)/(1 + x²)) =",
+   "options": [
+    "2 tan⁻¹x",
+    "tan⁻¹x",
+    "2 cos⁻¹x",
+    "π − 2 tan⁻¹x"
+   ],
+   "correct_index": 0,
+   "explanation": "x = tan θ ରଖ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କର: cot(tan⁻¹a + cot⁻¹a) =",
+   "options": [
+    "0",
+    "1",
+    "a",
+    "2a"
+   ],
+   "correct_index": 0,
+   "explanation": "ବନ୍ଧନୀ ଭିତର π/2।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "[−1, 1] ରେ sin⁻¹x + 2 cos⁻¹x ର ସର୍ବାଧିକ ମୂଲ୍ୟ:",
+   "options": [
+    "3π/2",
+    "π",
+    "2π",
+    "5π/2"
+   ],
+   "correct_index": 0,
+   "explanation": "ଏହା π/2 + cos⁻¹x, x = −1 ରେ ସର୍ବାଧିକ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କର: sin(2 sin⁻¹(0.6)) =",
+   "options": [
+    "0.96",
+    "1.2",
+    "0.48",
+    "0.36"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 0.6 × 0.8.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କର: cos(2 cos⁻¹(1/3)) =",
+   "options": [
+    "−7/9",
+    "7/9",
+    "2/3",
+    "−1/9"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × (1/9) − 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କର: tan⁻¹2 + tan⁻¹3 =",
+   "options": [
+    "3π/4",
+    "−π/4",
+    "π/4",
+    "5π/4"
+   ],
+   "correct_index": 0,
+   "explanation": "ଯୋଗର tan −1, ଯୋଗଟି π/2 ଓ π ମଧ୍ୟରେ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ମୂଲ୍ୟ ନିର୍ଣ୍ଣୟ କର: cos⁻¹(cos 7π/6) =",
+   "options": [
+    "5π/6",
+    "7π/6",
+    "π/6",
+    "−π/6"
+   ],
+   "correct_index": 0,
+   "explanation": "cos 7π/6 = cos 5π/6, 5π/6 [0, π] ରେ ଅଛି।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "sin⁻¹x + sin⁻¹y + sin⁻¹z = 3π/2 ହେଲେ x + y + z =",
+   "options": [
+    "3",
+    "0",
+    "1",
+    "3/2"
+   ],
+   "correct_index": 0,
+   "explanation": "ପ୍ରତ୍ୟେକ ପଦ π/2, ତେଣୁ x = y = z = 1।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "sin⁻¹x ନିଜ ପରିସରରେ:",
+   "options": [
+    "ବର୍ଦ୍ଧିଷ୍ଣୁ",
+    "କ୍ଷୟିଷ୍ଣୁ",
+    "ସ୍ଥିର",
+    "ପ୍ରଥମେ ବର୍ଦ୍ଧିଷ୍ଣୁ, ପରେ କ୍ଷୟିଷ୍ଣୁ"
+   ],
+   "correct_index": 0,
+   "explanation": "−1 ରେ −π/2 ରୁ 1 ରେ π/2 କୁ ବଢ଼େ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "cos⁻¹x = 2π ର ବାସ୍ତବ ସମାଧାନ ସଂଖ୍ୟା:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "ଅସୀମ"
+   ],
+   "correct_index": 0,
+   "explanation": "cos⁻¹x କେବେ π ଠାରୁ ଅଧିକ ନୁହେଁ।",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "biology",
+ "topicId": "microbes-in-human-welfare",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Curd is more nutritious than milk partly because lactic acid bacteria increase its:",
+   "options": [
+    "vitamin B₁₂",
+    "vitamin D",
+    "starch",
+    "cholesterol"
+   ],
+   "correct_index": 0,
+   "explanation": "They also check harmful microbes in the stomach.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which two drinks are made without distillation?",
+   "options": [
+    "wine and beer",
+    "whisky and brandy",
+    "rum and whisky",
+    "brandy and rum"
+   ],
+   "correct_index": 0,
+   "explanation": "Whisky, brandy and rum are distilled from the fermented broth.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Acetic acid is produced commercially with the help of:",
+   "options": [
+    "Acetobacter aceti",
+    "Clostridium butylicum",
+    "Aspergillus niger",
+    "Lactobacillus"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a bacterium.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "One water sample needs 8 mg of oxygen per litre for bacteria to oxidise its organic matter, and another needs 250 mg per litre. This tells us that:",
+   "options": [
+    "the second sample is more polluted",
+    "the first sample is more polluted",
+    "both are equally clean",
+    "the second sample has more dissolved oxygen"
+   ],
+   "correct_index": 0,
+   "explanation": "The oxygen need measured is the BOD.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "In secondary treatment of sewage the effluent is mechanically agitated and air is pumped in to:",
+   "options": [
+    "help aerobic microbes grow",
+    "kill all the microbes",
+    "remove floating plastic",
+    "produce methane"
+   ],
+   "correct_index": 0,
+   "explanation": "They form flocs and use up the organic matter.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which gas mixture is produced in the anaerobic digester of a sewage plant?",
+   "options": [
+    "methane, hydrogen sulphide and carbon dioxide",
+    "oxygen, nitrogen and ozone",
+    "chlorine and hydrogen",
+    "ammonia and oxygen"
+   ],
+   "correct_index": 0,
+   "explanation": "This mixture is biogas.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Bacillus thuringiensis (Bt) protects crops by killing:",
+   "options": [
+    "insect larvae such as butterfly caterpillars",
+    "weeds",
+    "rats",
+    "root fungi"
+   ],
+   "correct_index": 0,
+   "explanation": "Its toxin acts in the gut of the larvae.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Why are baculoviruses (Nucleopolyhedrovirus) preferred in integrated pest management?",
+   "options": [
+    "they are species-specific and spare useful insects",
+    "they kill every insect in the field",
+    "they also fertilise the soil",
+    "they grow without any host"
+   ],
+   "correct_index": 0,
+   "explanation": "They do not harm plants, mammals or birds.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Match the microbe with its product: (1) Trichoderma polysporum (2) Monascus purpureus (3) Aspergillus niger.",
+   "options": [
+    "1 cyclosporin A, 2 statins, 3 citric acid",
+    "1 statins, 2 cyclosporin A, 3 citric acid",
+    "1 citric acid, 2 statins, 3 cyclosporin A",
+    "1 cyclosporin A, 2 citric acid, 3 statins"
+   ],
+   "correct_index": 0,
+   "explanation": "Two of these are medicines, one an industrial acid.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Symbiotic nitrogen fixation takes place in:",
+   "options": [
+    "root nodules of legumes",
+    "leaves of maize",
+    "flowers of rice",
+    "stems of wheat"
+   ],
+   "correct_index": 0,
+   "explanation": "Rhizobium lives there and gets food from the plant.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Antibiotics are chemicals made by some microbes that:",
+   "options": [
+    "kill or slow the growth of other microbes",
+    "cure viral colds",
+    "give long-lasting immunity like vaccines",
+    "act as plant hormones"
+   ],
+   "correct_index": 0,
+   "explanation": "They do not act on viruses.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which feature makes cyanobacteria especially useful in flooded paddy fields?",
+   "options": [
+    "they photosynthesise and fix atmospheric nitrogen",
+    "they eat insect pests",
+    "they dry the soil quickly",
+    "they produce penicillin"
+   ],
+   "correct_index": 0,
+   "explanation": "They also add organic matter to the soil.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Roquefort cheese is ripened by growing on it specific:",
+   "options": [
+    "fungi",
+    "viruses",
+    "algae",
+    "protozoa"
+   ],
+   "correct_index": 0,
+   "explanation": "The fungi give it a particular flavour.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The biogas from a gobar gas plant comes mainly from dung because it:",
+   "options": [
+    "already contains methanogens from the rumen of cattle",
+    "is free of all bacteria",
+    "contains pure oxygen",
+    "cannot be decomposed"
+   ],
+   "correct_index": 0,
+   "explanation": "These bacteria act on cellulose without air.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "An advantage of biofertilisers over chemical fertilisers is that they:",
+   "options": [
+    "enrich the soil without polluting water",
+    "act instantly in any amount",
+    "need no living organisms",
+    "kill every pest"
+   ],
+   "correct_index": 0,
+   "explanation": "They are living organisms such as bacteria, fungi and cyanobacteria.",
+   "difficulty": "medium"
+  }
+ ]
+}

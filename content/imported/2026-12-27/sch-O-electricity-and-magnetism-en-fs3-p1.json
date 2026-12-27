@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "physics",
+ "topicId": "electricity-and-magnetism",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Two identical metal spheres carrying +8 μC and −2 μC are touched together and separated. The charge on each is then:",
+   "options": [
+    "+3 μC",
+    "+5 μC",
+    "+6 μC",
+    "−3 μC"
+   ],
+   "correct_index": 0,
+   "explanation": "Total charge 6 μC is shared equally.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two small identical conducting spheres carry charges +6 μC and −2 μC and attract with force F. They are touched and put back at the same distance. The new force is:",
+   "options": [
+    "F/3, repulsive",
+    "F/3, attractive",
+    "3F, repulsive",
+    "F, repulsive"
+   ],
+   "correct_index": 0,
+   "explanation": "The product changes from 12 to 2 × 2 = 4, and both charges are now positive.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The electric field 3 m from a point charge of 4 nC (k = 9 × 10⁹) is:",
+   "options": [
+    "4 N/C",
+    "12 N/C",
+    "36 N/C",
+    "1.33 N/C"
+   ],
+   "correct_index": 0,
+   "explanation": "E = kq/r² = 36/9.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "An infinitely long wire has linear charge density 2 × 10⁻⁸ C/m. The electric field 6 cm from it (1/4πε₀ = 9 × 10⁹) is:",
+   "options": [
+    "6000 N/C",
+    "3000 N/C",
+    "12000 N/C",
+    "360 N/C"
+   ],
+   "correct_index": 0,
+   "explanation": "E = 2kλ/r = 2 × 9 × 10⁹ × 2 × 10⁻⁸/0.06.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The electric field at a distance r (large) on the axis of a short dipole compared with that at the same distance on its equatorial line is:",
+   "options": [
+    "twice",
+    "half",
+    "equal",
+    "four times"
+   ],
+   "correct_index": 0,
+   "explanation": "2kp/r³ on the axis, kp/r³ on the equator.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Capacitors of 2 μF, 3 μF and 6 μF are connected in series across 12 V. The charge on each is:",
+   "options": [
+    "12 μC",
+    "132 μC",
+    "24 μC",
+    "6 μC"
+   ],
+   "correct_index": 0,
+   "explanation": "1/C = 1/2 + 1/3 + 1/6 = 1, so Q = 1 × 12 μC.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The charge through a wire varies as q = 3t² + 2t (coulomb, t in seconds). The current at t = 2 s is:",
+   "options": [
+    "14 A",
+    "16 A",
+    "8 A",
+    "12 A"
+   ],
+   "correct_index": 0,
+   "explanation": "I = dq/dt = 6t + 2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Resistors 3 Ω and 6 Ω in parallel are joined in series with 4 Ω across 12 V. The current from the source is:",
+   "options": [
+    "2 A",
+    "3 A",
+    "0.92 A",
+    "1.5 A"
+   ],
+   "correct_index": 0,
+   "explanation": "R = 2 + 4 = 6 Ω.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Resistors of 3 Ω and 6 Ω joined in parallel share a total current of 4.5 A. The current in the 6 Ω resistor is:",
+   "options": [
+    "1.5 A",
+    "3 A",
+    "2.25 A",
+    "0.75 A"
+   ],
+   "correct_index": 0,
+   "explanation": "I₆ = 4.5 × 3/(3 + 6).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Two wires of the same material have lengths in the ratio 1 : 2 and radii in the ratio 2 : 1. Their resistances are in the ratio:",
+   "options": [
+    "1 : 8",
+    "1 : 4",
+    "8 : 1",
+    "1 : 2"
+   ],
+   "correct_index": 0,
+   "explanation": "R ∝ l/r², so (1/4) : (2/1) = 1 : 8.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Four cells, each of emf 2 V and internal resistance 0.4 Ω, are joined in parallel to a 0.9 Ω resistor. The current through the resistor is:",
+   "options": [
+    "2 A",
+    "8 A",
+    "1.54 A",
+    "0.8 A"
+   ],
+   "correct_index": 0,
+   "explanation": "r = 0.4/4 = 0.1 Ω, so I = 2/(0.9 + 0.1).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A 2 kW heater is used for 3 hours a day. The energy used in 30 days is:",
+   "options": [
+    "180 kWh",
+    "60 kWh",
+    "90 kWh",
+    "18 kWh"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 3 × 30.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The magnetic field 10 cm from a long straight wire carrying 5 A (μ₀/4π = 10⁻⁷) is:",
+   "options": [
+    "1 × 10⁻⁵ T",
+    "5 × 10⁻⁵ T",
+    "1 × 10⁻⁶ T",
+    "3.14 × 10⁻⁵ T"
+   ],
+   "correct_index": 0,
+   "explanation": "B = 2 × 10⁻⁷ I/r.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The work done by a magnetic force on a moving charge is always:",
+   "options": [
+    "zero, as the force is perpendicular to the velocity",
+    "positive, as the charge speeds up",
+    "negative, as the charge slows down",
+    "equal to qvB times the path length"
+   ],
+   "correct_index": 0,
+   "explanation": "F = q v × B is always at right angles to v.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A proton (charge e, mass m) and a deuteron (charge e, mass 2m) with the same kinetic energy move in circles in the same field. The ratio of radii r_p : r_d is:",
+   "options": [
+    "1 : √2",
+    "√2 : 1",
+    "1 : 2",
+    "1 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "r = √(2mK)/(qB) ∝ √m.",
+   "difficulty": "hard"
+  }
+ ]
+}

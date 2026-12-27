@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "biology-zoology",
+ "topicId": "genetics-and-evolution",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The physical appearance of an organism for a character is its:",
+   "options": [
+    "phenotype",
+    "genotype",
+    "karyotype",
+    "genome"
+   ],
+   "correct_index": 0,
+   "explanation": "Genotype is the genetic make-up.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "In a dihybrid cross RrYy × RrYy, 320 seeds are obtained. The expected number of wrinkled yellow seeds is:",
+   "options": [
+    "60",
+    "20",
+    "180",
+    "80"
+   ],
+   "correct_index": 0,
+   "explanation": "3/16 of 320.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Mendel's law that is based on the fact that alleles do not blend and separate during gamete formation is the law of:",
+   "options": [
+    "segregation",
+    "independent assortment",
+    "dominance only",
+    "linkage"
+   ],
+   "correct_index": 0,
+   "explanation": "Each gamete gets only one allele of a pair.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A man of blood group O marries a woman of blood group AB. Their children can have the blood groups:",
+   "options": [
+    "A or B",
+    "AB or O",
+    "O only",
+    "A, B, AB or O"
+   ],
+   "correct_index": 0,
+   "explanation": "The father gives only i; the mother gives Iᴬ or Iᴮ.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The ABO blood group with both A and B antigens on the red cells shows:",
+   "options": [
+    "co-dominance",
+    "incomplete dominance",
+    "polygenic inheritance",
+    "sex linkage"
+   ],
+   "correct_index": 0,
+   "explanation": "Both alleles express themselves fully.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a test cross of AaBb the offspring are 45% AaBb, 45% aabb, 5% Aabb and 5% aaBb. This shows that the genes are:",
+   "options": [
+    "linked, about 10 map units apart",
+    "on different chromosomes",
+    "linked, about 45 map units apart",
+    "completely linked"
+   ],
+   "correct_index": 0,
+   "explanation": "Recombinants are 5% + 5%.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Starch grain size in pea seeds, where Bb gives grains of middle size, is an example of:",
+   "options": [
+    "incomplete dominance",
+    "co-dominance",
+    "sex-linked inheritance",
+    "multiple allelism"
+   ],
+   "correct_index": 0,
+   "explanation": "The heterozygote is in between the two parents.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "How many different genotypes are possible for the ABO blood groups?",
+   "options": [
+    "6",
+    "4",
+    "3",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "Three alleles taken two at a time with repetition: 3 × 4/2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The theory of chemical evolution of life was proposed by:",
+   "options": [
+    "Oparin and Haldane",
+    "Watson and Crick",
+    "Hardy and Weinberg",
+    "Sutton and Boveri"
+   ],
+   "correct_index": 0,
+   "explanation": "They suggested that life came from non-living organic molecules.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The scientist who reached conclusions similar to Darwin's while working in the Malay Archipelago was:",
+   "options": [
+    "Alfred Wallace",
+    "Gregor Mendel",
+    "Louis Pasteur",
+    "Hugo de Vries"
+   ],
+   "correct_index": 0,
+   "explanation": "Their work was presented together in 1858.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a population of 500 at Hardy–Weinberg equilibrium the frequency of the recessive allele is 0.4. The expected number of heterozygotes is:",
+   "options": [
+    "240",
+    "80",
+    "180",
+    "120"
+   ],
+   "correct_index": 0,
+   "explanation": "2pq = 2 × 0.6 × 0.4 = 0.48.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The vertebrate hearts and brains, similar in basic plan, are examples of:",
+   "options": [
+    "homology",
+    "analogy",
+    "convergent evolution",
+    "genetic drift"
+   ],
+   "correct_index": 0,
+   "explanation": "Homology points to common ancestry.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Sweet potato (a root) and potato (a stem), both storing food, show:",
+   "options": [
+    "analogy",
+    "homology",
+    "adaptive radiation",
+    "vestigial change"
+   ],
+   "correct_index": 0,
+   "explanation": "Different organs do the same job.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If individuals of a population mate only with those of the same phenotype, Hardy–Weinberg equilibrium is disturbed because of:",
+   "options": [
+    "non-random mating",
+    "absence of mutation",
+    "a very large population",
+    "absence of migration"
+   ],
+   "correct_index": 0,
+   "explanation": "The principle assumes random mating.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Selection that moves the average of a character towards one extreme is called:",
+   "options": [
+    "directional selection",
+    "stabilising selection",
+    "disruptive selection",
+    "artificial selection"
+   ],
+   "correct_index": 0,
+   "explanation": "More individuals acquire a value other than the mean.",
+   "difficulty": "medium"
+  }
+ ]
+}

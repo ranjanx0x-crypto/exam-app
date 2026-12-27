@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "mathematics",
+ "topicId": "continuity-and-differentiability",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The function f(x) = |x − 2| at x = 2 is:",
+   "options": [
+    "continuous but not differentiable",
+    "differentiable but not continuous",
+    "both continuous and differentiable",
+    "neither"
+   ],
+   "correct_index": 0,
+   "explanation": "Left slope −1, right slope +1.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If x = t² and y = t³, dy/dx at t = 2 is:",
+   "options": [
+    "3",
+    "6",
+    "4/3",
+    "12"
+   ],
+   "correct_index": 0,
+   "explanation": "3t²/2t = 3t/2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The second derivative of e^(3x) is:",
+   "options": [
+    "9e^(3x)",
+    "3e^(3x)",
+    "6e^(3x)",
+    "e^(3x)/9"
+   ],
+   "correct_index": 0,
+   "explanation": "3 × 3e^(3x).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If y = tan⁻¹(2x/(1 − x²)) for |x| < 1, dy/dx is:",
+   "options": [
+    "2/(1 + x²)",
+    "1/(1 + x²)",
+    "2/(1 − x²)",
+    "2x/(1 + x²)"
+   ],
+   "correct_index": 0,
+   "explanation": "y = 2 tan⁻¹x.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The number of points where f(x) = 1/(x² − 4) is discontinuous is:",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "x = 2 and x = −2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If f(x) = x² + ax + b (x ≤ 1) and 4x − 1 (x > 1) is differentiable at x = 1, (a, b) is:",
+   "options": [
+    "(2, 0)",
+    "(0, 2)",
+    "(2, 1)",
+    "(1, 1)"
+   ],
+   "correct_index": 0,
+   "explanation": "2 + a = 4 and 1 + a + b = 3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The derivative of log(log x) for x > 1 is:",
+   "options": [
+    "1/(x log x)",
+    "1/log x",
+    "x/log x",
+    "log x/x"
+   ],
+   "correct_index": 0,
+   "explanation": "(1/log x) × (1/x).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If y = sin⁻¹x, then (1 − x²)y″ equals:",
+   "options": [
+    "xy′",
+    "−xy′",
+    "y′",
+    "x²y′"
+   ],
+   "correct_index": 0,
+   "explanation": "Differentiate y′√(1 − x²) = 1.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "lim (x → 0) (sin 5x)/(sin 2x) is:",
+   "options": [
+    "5/2",
+    "2/5",
+    "1",
+    "0"
+   ],
+   "correct_index": 0,
+   "explanation": "5x/2x.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Rolle's theorem holds for f(x) = x² − 4x + 3 on [1, 3] with c equal to:",
+   "options": [
+    "2",
+    "1.5",
+    "2.5",
+    "1"
+   ],
+   "correct_index": 0,
+   "explanation": "2c − 4 = 0.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The derivative of e^(−2x) + 5 is:",
+   "options": [
+    "−2e^(−2x)",
+    "2e^(−2x)",
+    "−2e^(−2x) + 5",
+    "e^(−2x)"
+   ],
+   "correct_index": 0,
+   "explanation": "The constant 5 gives 0.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "If f(x) = (x² − 49)/(x − 7) for x ≠ 7 is made continuous at 7, f(7) must be:",
+   "options": [
+    "14",
+    "7",
+    "0",
+    "49"
+   ],
+   "correct_index": 0,
+   "explanation": "The limit of x + 7.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If y = (sin x)^x at x = π/2, dy/dx is:",
+   "options": [
+    "0",
+    "1",
+    "π/2",
+    "−1"
+   ],
+   "correct_index": 0,
+   "explanation": "y(ln sin x + x cot x) = 1 × (0 + 0).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "If √x + √y = 5, dy/dx at (4, 9) is:",
+   "options": [
+    "−3/2",
+    "−2/3",
+    "3/2",
+    "−9/4"
+   ],
+   "correct_index": 0,
+   "explanation": "−√y/√x.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "lim (x → 0) (tan x − sin x)/x³ is:",
+   "options": [
+    "1/2",
+    "1",
+    "0",
+    "1/6"
+   ],
+   "correct_index": 0,
+   "explanation": "tan x(1 − cos x)/x³ → 1 × 1/2.",
+   "difficulty": "hard"
+  }
+ ]
+}

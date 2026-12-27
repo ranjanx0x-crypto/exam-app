@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "physics",
+ "topicId": "magnetic-effects-of-current-and-magnetism",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The magnetic field 10 cm from a long straight wire carrying 5 A (μ₀/4π = 10⁻⁷) is:",
+   "options": [
+    "1 × 10⁻⁵ T",
+    "5 × 10⁻⁵ T",
+    "1 × 10⁻⁶ T",
+    "3.14 × 10⁻⁵ T"
+   ],
+   "correct_index": 0,
+   "explanation": "B = 2 × 10⁻⁷ I/r.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The work done by a magnetic force on a moving charge is always:",
+   "options": [
+    "zero, as the force is perpendicular to the velocity",
+    "positive, as the charge speeds up",
+    "negative, as the charge slows down",
+    "equal to qvB times the path length"
+   ],
+   "correct_index": 0,
+   "explanation": "F = q v × B is always at right angles to v.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two particles of equal charge and equal momentum but masses in the ratio 1 : 4 enter the same field at right angles. The radii of their paths are in the ratio:",
+   "options": [
+    "1 : 1",
+    "1 : 4",
+    "1 : 2",
+    "4 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "r = p/(qB).",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A proton (charge e, mass m) and a deuteron (charge e, mass 2m) with the same kinetic energy move in circles in the same field. The ratio of radii r_p : r_d is:",
+   "options": [
+    "1 : √2",
+    "√2 : 1",
+    "1 : 2",
+    "1 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "r = √(2mK)/(qB) ∝ √m.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A closed current loop of any shape in a uniform magnetic field experiences:",
+   "options": [
+    "no net force, but it may feel a torque",
+    "a net force along the field",
+    "a net force perpendicular to the field",
+    "neither force nor torque in any position"
+   ],
+   "correct_index": 0,
+   "explanation": "The sum of I dl × B round a closed loop is zero; torque is M × B.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The magnetic moment of a 20-turn circular coil of area 0.05 m² carrying 3 A is:",
+   "options": [
+    "3 A m²",
+    "0.15 A m²",
+    "1.5 A m²",
+    "300 A m²"
+   ],
+   "correct_index": 0,
+   "explanation": "M = NIA.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two concentric coplanar circular loops of radii 5 cm and 10 cm carry equal currents of 1 A in opposite directions. The field at the centre (μ₀ = 4π × 10⁻⁷) is about:",
+   "options": [
+    "6.28 × 10⁻⁶ T",
+    "1.88 × 10⁻⁵ T",
+    "1.26 × 10⁻⁵ T",
+    "zero"
+   ],
+   "correct_index": 0,
+   "explanation": "B = (μ₀I/2)(1/0.05 − 1/0.1).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A long wire carries 10 A. A second long parallel wire 2 cm away carries 10 A in the opposite direction. The field midway between them is:",
+   "options": [
+    "4 × 10⁻⁴ T",
+    "2 × 10⁻⁴ T",
+    "zero",
+    "1 × 10⁻⁴ T"
+   ],
+   "correct_index": 0,
+   "explanation": "Each gives 2 × 10⁻⁷ × 10/0.01 = 2 × 10⁻⁴ T and they add.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The current sensitivity of a moving coil galvanometer can be increased by:",
+   "options": [
+    "increasing the number of turns",
+    "using a stiffer spring",
+    "reducing the area of the coil",
+    "using a weaker magnet"
+   ],
+   "correct_index": 0,
+   "explanation": "Sensitivity = NAB/k.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A radial magnetic field is used in a moving coil galvanometer so that:",
+   "options": [
+    "the deflection is proportional to the current",
+    "the coil resistance becomes zero",
+    "the coil rotates without stopping",
+    "the torque is zero at every position"
+   ],
+   "correct_index": 0,
+   "explanation": "The plane of the coil is always parallel to the field, so τ = NIAB.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is a ferromagnetic material?",
+   "options": [
+    "Nickel",
+    "Aluminium",
+    "Copper",
+    "Water"
+   ],
+   "correct_index": 0,
+   "explanation": "Iron, cobalt and nickel are ferromagnetic.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The magnetisation of a rod is 2 × 10⁵ A/m when the magnetising field H is 500 A/m. Its susceptibility and relative permeability are:",
+   "options": [
+    "400 and 401",
+    "401 and 400",
+    "100 and 101",
+    "400 and 399"
+   ],
+   "correct_index": 0,
+   "explanation": "χ = M/H and μᵣ = 1 + χ.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Ampere's circuital law is most useful for finding the field of:",
+   "options": [
+    "a long solenoid",
+    "a short straight wire",
+    "a square loop at its corner",
+    "a single moving electron"
+   ],
+   "correct_index": 0,
+   "explanation": "It needs a high degree of symmetry.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A coil of 100 turns, each of area 4 × 10⁻³ m², carries 2 A in a field of 0.25 T. The torque when the normal of the coil makes 30° with the field is:",
+   "options": [
+    "0.1 N m",
+    "0.2 N m",
+    "0.173 N m",
+    "0.05 N m"
+   ],
+   "correct_index": 0,
+   "explanation": "τ = NIAB sin 30°.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "A current-carrying wire placed along the direction of a magnetic field feels:",
+   "options": [
+    "no force",
+    "maximum force",
+    "a force along its length",
+    "a force that depends on its thickness only"
+   ],
+   "correct_index": 0,
+   "explanation": "F = BIl sin θ and θ = 0.",
+   "difficulty": "medium"
+  }
+ ]
+}

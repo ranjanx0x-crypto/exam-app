@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cuet-ug",
+ "subjectId": "biology",
+ "topicId": "biodiversity-and-conservation",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "The number of different kinds of species in an area is called its species:",
+   "options": [
+    "richness",
+    "evenness",
+    "dominance",
+    "succession"
+   ],
+   "correct_index": 0,
+   "explanation": "Evenness tells how equally the individuals are shared.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "The large number of rice varieties grown in India is an example of:",
+   "options": [
+    "genetic diversity",
+    "species diversity",
+    "ecosystem diversity",
+    "functional diversity"
+   ],
+   "correct_index": 0,
+   "explanation": "All the varieties belong to one species.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Deserts, rain forests, mangroves and coral reefs in India together show:",
+   "options": [
+    "ecological diversity",
+    "genetic diversity",
+    "species evenness",
+    "ex situ conservation"
+   ],
+   "correct_index": 0,
+   "explanation": "It is diversity at the ecosystem level.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In S = CA^Z, two islands of the same region with Z = 0.5 have areas 100 km² and 400 km². The larger should have how many times the species of the smaller?",
+   "options": [
+    "2",
+    "4",
+    "16",
+    "1.5"
+   ],
+   "correct_index": 0,
+   "explanation": "4^0.5 = 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these is a method of ex situ conservation?",
+   "options": [
+    "seed bank",
+    "national park",
+    "wildlife sanctuary",
+    "sacred grove"
+   ],
+   "correct_index": 0,
+   "explanation": "The species is kept outside its natural home.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The African catfish Clarias gariepinus brought into India for fish farming is a threat to:",
+   "options": [
+    "native catfishes of our rivers",
+    "forest trees",
+    "coral reefs",
+    "migratory birds"
+   ],
+   "correct_index": 0,
+   "explanation": "It is an invasive alien species.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The four major causes of biodiversity loss, called the 'Evil Quartet', do NOT include:",
+   "options": [
+    "ex situ conservation",
+    "habitat loss and fragmentation",
+    "over-exploitation",
+    "co-extinctions"
+   ],
+   "correct_index": 0,
+   "explanation": "The fourth is alien species invasion.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Fragmentation of a forest badly affects:",
+   "options": [
+    "animals needing large territories, such as elephants",
+    "soil bacteria only",
+    "house sparrows only",
+    "weeds growing at forest edges"
+   ],
+   "correct_index": 0,
+   "explanation": "Migratory animals are also harmed.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Among these groups of vertebrates, the share of species facing extinction is highest in:",
+   "options": [
+    "amphibians",
+    "birds",
+    "mammals",
+    "they are all equal"
+   ],
+   "correct_index": 0,
+   "explanation": "Textbooks give about 32% for amphibians, 23% for mammals and 12% for birds.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Species confined to one region and found nowhere else are called:",
+   "options": [
+    "endemic",
+    "exotic",
+    "extinct",
+    "migratory"
+   ],
+   "correct_index": 0,
+   "explanation": "High endemism is one mark of a hotspot.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bees, birds and bats pollinating our crops for free is an example of:",
+   "options": [
+    "an ecosystem service",
+    "an alien invasion",
+    "over-exploitation",
+    "ex situ conservation"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a broadly utilitarian reason to protect nature.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In the rivet popper comparison, the rivets on the wings of the aeroplane stand for:",
+   "options": [
+    "key species with major roles in the ecosystem",
+    "species that are already extinct",
+    "introduced weeds",
+    "human visitors to forests"
+   ],
+   "correct_index": 0,
+   "explanation": "Losing them is a more serious threat than losing seat rivets.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these is a biosphere reserve in Odisha?",
+   "options": [
+    "Similipal",
+    "Nilgiri",
+    "Nanda Devi",
+    "Manas"
+   ],
+   "correct_index": 0,
+   "explanation": "Similipal is in Mayurbhanj district.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Wildlife sanctuaries and national parks protect species:",
+   "options": [
+    "in their natural habitat",
+    "in laboratories",
+    "only as frozen seeds",
+    "by moving them to other countries"
+   ],
+   "correct_index": 0,
+   "explanation": "This is in situ conservation.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The scientific reason why the tropics have been richer in species includes that they:",
+   "options": [
+    "receive more solar energy and so are more productive",
+    "have long frozen winters",
+    "have very seasonal, unstable climates",
+    "have no large rivers"
+   ],
+   "correct_index": 0,
+   "explanation": "A constant environment also favours niche specialisation.",
+   "difficulty": "medium"
+  }
+ ]
+}

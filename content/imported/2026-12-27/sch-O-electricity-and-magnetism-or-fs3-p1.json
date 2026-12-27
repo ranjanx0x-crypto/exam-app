@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "odisha-joint-entrance-examination-ojee",
+ "subjectId": "physics",
+ "topicId": "electricity-and-magnetism",
+ "language": "or",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "+8 μC ଓ −2 μC ଚାର୍ଜ ଥିବା ଦୁଇଟି ସମାନ ଧାତୁ ଗୋଲକକୁ ଛୁଆଁଇ ଅଲଗା କରାଗଲା। ପ୍ରତ୍ୟେକର ଚାର୍ଜ:",
+   "options": [
+    "+3 μC",
+    "+5 μC",
+    "+6 μC",
+    "−3 μC"
+   ],
+   "correct_index": 0,
+   "explanation": "ମୋଟ ଚାର୍ଜ 6 μC ସମାନ ଭାବେ ବଣ୍ଟା ହୁଏ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଦୁଇଟି ସମାନ ଛୋଟ ପରିବାହୀ ଗୋଲକରେ +6 μC ଓ −2 μC ଚାର୍ଜ; ଆକର୍ଷଣ ବଳ F। ଛୁଆଁଇ ପୁଣି ସେହି ଦୂରତାରେ ରଖିଲେ ବଳ:",
+   "options": [
+    "F/3, ବିକର୍ଷଣ",
+    "F/3, ଆକର୍ଷଣ",
+    "3F, ବିକର୍ଷଣ",
+    "F, ବିକର୍ଷଣ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଗୁଣଫଳ 12 ରୁ 2 × 2 = 4 ହୁଏ; ଏବେ ଉଭୟ ଚାର୍ଜ ଯୁକ୍ତ।",
+   "difficulty": "hard"
+  },
+  {
+   "text": "4 nC ବିନ୍ଦୁ ଚାର୍ଜଠାରୁ 3 m ଦୂରରେ ବୈଦ୍ୟୁତିକ କ୍ଷେତ୍ର (k = 9 × 10⁹):",
+   "options": [
+    "4 N/C",
+    "12 N/C",
+    "36 N/C",
+    "1.33 N/C"
+   ],
+   "correct_index": 0,
+   "explanation": "E = kq/r² = 36/9.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ଅସୀମ ଲମ୍ବ ତାରର ରେଖୀୟ ଚାର୍ଜ ଘନତ୍ୱ 2 × 10⁻⁸ C/m। ତାରଠାରୁ 6 cm ଦୂରରେ କ୍ଷେତ୍ର (1/4πε₀ = 9 × 10⁹):",
+   "options": [
+    "6000 N/C",
+    "3000 N/C",
+    "12000 N/C",
+    "360 N/C"
+   ],
+   "correct_index": 0,
+   "explanation": "E = 2kλ/r = 2 × 9 × 10⁹ × 2 × 10⁻⁸/0.06.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "କ୍ଷୁଦ୍ର ଦ୍ୱିପୋଲର ଅକ୍ଷରେ r ଦୂରତାରେ କ୍ଷେତ୍ର, ସମାନ ଦୂରତାରେ ନିରକ୍ଷୀୟ ରେଖାରେ କ୍ଷେତ୍ରର:",
+   "options": [
+    "ଦୁଇଗୁଣ",
+    "ଅଧା",
+    "ସମାନ",
+    "ଚାରିଗୁଣ"
+   ],
+   "correct_index": 0,
+   "explanation": "ଅକ୍ଷରେ 2kp/r³, ନିରକ୍ଷରେ kp/r³।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "2 μF, 3 μF ଓ 6 μF ଧାରକ 12 V ସହ ଶ୍ରେଣୀରେ ଯୋଡ଼ା। ପ୍ରତ୍ୟେକରେ ଚାର୍ଜ:",
+   "options": [
+    "12 μC",
+    "132 μC",
+    "24 μC",
+    "6 μC"
+   ],
+   "correct_index": 0,
+   "explanation": "1/C = 1/2 + 1/3 + 1/6 = 1, ତେଣୁ Q = 1 × 12 μC।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ତାରରେ ଚାର୍ଜ q = 3t² + 2t (କୁଲମ୍ବ, t ସେକେଣ୍ଡରେ)। t = 2 s ରେ ବିଦ୍ୟୁତ୍ ସ୍ରୋତ:",
+   "options": [
+    "14 A",
+    "16 A",
+    "8 A",
+    "12 A"
+   ],
+   "correct_index": 0,
+   "explanation": "I = dq/dt = 6t + 2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3 Ω ଓ 6 Ω ସମାନ୍ତର, ତା ସହ 4 Ω ଶ୍ରେଣୀରେ, 12 V ଉତ୍ସ। ଉତ୍ସରୁ ସ୍ରୋତ:",
+   "options": [
+    "2 A",
+    "3 A",
+    "0.92 A",
+    "1.5 A"
+   ],
+   "correct_index": 0,
+   "explanation": "R = 2 + 4 = 6 Ω.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "3 Ω ଓ 6 Ω ସମାନ୍ତର ପ୍ରତିରୋଧରେ ମୋଟ 4.5 A ସ୍ରୋତ ଯାଏ। 6 Ω ରେ ସ୍ରୋତ:",
+   "options": [
+    "1.5 A",
+    "3 A",
+    "2.25 A",
+    "0.75 A"
+   ],
+   "correct_index": 0,
+   "explanation": "I₆ = 4.5 × 3/(3 + 6).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "ଏକା ପଦାର୍ଥର ଦୁଇଟି ତାରର ଲମ୍ବ ଅନୁପାତ 1 : 2, ବ୍ୟାସାର୍ଦ୍ଧ ଅନୁପାତ 2 : 1। ପ୍ରତିରୋଧର ଅନୁପାତ:",
+   "options": [
+    "1 : 8",
+    "1 : 4",
+    "8 : 1",
+    "1 : 2"
+   ],
+   "correct_index": 0,
+   "explanation": "R ∝ l/r², ତେଣୁ (1/4) : 2 = 1 : 8।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ପ୍ରତ୍ୟେକ 2 V, 0.4 Ω ର ଚାରିଟି ସେଲ ସମାନ୍ତରରେ 0.9 Ω ସହ ଯୋଡ଼ା। ପ୍ରତିରୋଧରେ ସ୍ରୋତ:",
+   "options": [
+    "2 A",
+    "8 A",
+    "1.54 A",
+    "0.8 A"
+   ],
+   "correct_index": 0,
+   "explanation": "r = 0.4/4 = 0.1 Ω, so I = 2/(0.9 + 0.1).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "2 kW ହିଟର ଦିନକୁ 3 ଘଣ୍ଟା ଚାଲେ। 30 ଦିନରେ ଶକ୍ତି ବ୍ୟୟ:",
+   "options": [
+    "180 kWh",
+    "60 kWh",
+    "90 kWh",
+    "18 kWh"
+   ],
+   "correct_index": 0,
+   "explanation": "2 × 3 × 30.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "5 A ବହନ କରୁଥିବା ଦୀର୍ଘ ସିଧା ତାରଠାରୁ 10 cm ଦୂରରେ ଚୁମ୍ବକୀୟ କ୍ଷେତ୍ର (μ₀/4π = 10⁻⁷):",
+   "options": [
+    "1 × 10⁻⁵ T",
+    "5 × 10⁻⁵ T",
+    "1 × 10⁻⁶ T",
+    "3.14 × 10⁻⁵ T"
+   ],
+   "correct_index": 0,
+   "explanation": "B = 2 × 10⁻⁷ I/r.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "ଗତିଶୀଳ ଚାର୍ଜ ଉପରେ ଚୁମ୍ବକୀୟ ବଳର କାର୍ଯ୍ୟ ସର୍ବଦା:",
+   "options": [
+    "ଶୂନ, କାରଣ ବଳ ବେଗ ପ୍ରତି ଲମ୍ବ",
+    "ଯୁକ୍ତ, କାରଣ ଚାର୍ଜର ବେଗ ବଢ଼େ",
+    "ବିଯୁକ୍ତ, କାରଣ ଚାର୍ଜର ବେଗ କମେ",
+    "qvB ଓ ପଥ ଲମ୍ବର ଗୁଣଫଳ"
+   ],
+   "correct_index": 0,
+   "explanation": "F = q v × B ସର୍ବଦା v ପ୍ରତି ଲମ୍ବ।",
+   "difficulty": "medium"
+  },
+  {
+   "text": "ସମାନ ଗତିଜ ଶକ୍ତିର ପ୍ରୋଟନ (e, m) ଓ ଡିଉଟେରନ୍ (e, 2m) ଏକା କ୍ଷେତ୍ରରେ ବୃତ୍ତାକାରରେ ଘୁରନ୍ତି। r_p : r_d =",
+   "options": [
+    "1 : √2",
+    "√2 : 1",
+    "1 : 2",
+    "1 : 1"
+   ],
+   "correct_index": 0,
+   "explanation": "r = √(2mK)/(qB) ∝ √m.",
+   "difficulty": "hard"
+  }
+ ]
+}

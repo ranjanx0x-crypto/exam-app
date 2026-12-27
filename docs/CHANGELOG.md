@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.12.33 — 2026-12-27 — CBSE 10, CUET, SSC, bank, CHSE, CBSE 12 and railway: the last 182 third sets written, not published
+- **Published: 0.** The database's free daily limit was still used up (one test read answered 429), so nothing was imported and no live set changed.
+- **Writing is finished:** with the waiting sets, all 11 exams have 3 sets per topic and language. Only the three current affairs topics (CHSL, SSC CGL, RRB NTPC) stay at one, on purpose.
+- **Waiting in `content/inbox/` on the owner's PC:** 182 more sets, half English and half Odia: CBSE Class 10 56, CUET 36, SSC CGL 28, IBPS PO 20, CHSE 16, CHSL 12, CBSE 12 8, RRB NTPC 6. Together with the earlier ones 787 sets now wait to be published.
+- Matching topics share the same questions. The four CBSE 10 overview chapters mostly reuse questions from the single chapters.
+- Checked: every file by script (15 questions, four different options, right topic, repeats, same numbers in English and Odia). Calculated answers by script where a formula was given, the rest by reasoning while writing. No online look-ups and no second reading.
+
 ## 0.12.32 — 2026-12-27 — JEE, NEET, OJEE, CHSE and CUET: 206 third sets written, not published
 - **Published: 0.** The database's free daily limit was still used up (one test read answered 429), so nothing was imported and no live set changed.
 - **Waiting in `content/inbox/` on the owner's PC:** 206 more sets, half English and half Odia: OJEE 70, JEE 46, NEET 44, CHSE 34, CUET 12. Matching topics share the same questions. With the sets already waiting, JEE, NEET and OJEE reach 3 sets per topic and language.

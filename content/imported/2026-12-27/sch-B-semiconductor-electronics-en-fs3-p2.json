@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-12-examination",
+ "subjectId": "physics",
+ "topicId": "semiconductor-electronics",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "In an intrinsic semiconductor the number of electrons and holes are:",
+   "options": [
+    "equal",
+    "both zero at room temperature",
+    "in the ratio 2 : 1",
+    "in the ratio 1 : 2"
+   ],
+   "correct_index": 0,
+   "explanation": "Each broken bond gives one electron and one hole.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "A pentavalent atom added to silicon is called a:",
+   "options": [
+    "donor",
+    "acceptor",
+    "insulator",
+    "catalyst"
+   ],
+   "correct_index": 0,
+   "explanation": "Its fifth electron is nearly free.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "In a doped sample nᵢ = 2 × 10¹⁶ m⁻³ and the hole density is 8 × 10²² m⁻³. The electron density is:",
+   "options": [
+    "5 × 10⁹ m⁻³",
+    "4 × 10⁶ m⁻³",
+    "2.5 × 10⁹ m⁻³",
+    "1.6 × 10¹⁰ m⁻³"
+   ],
+   "correct_index": 0,
+   "explanation": "n_e = nᵢ²/n_h.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The arrow in the circuit symbol of a diode points:",
+   "options": [
+    "from the p-side to the n-side",
+    "from the n-side to the p-side",
+    "towards the positive terminal always",
+    "in the direction electrons flow in forward bias"
+   ],
+   "correct_index": 0,
+   "explanation": "It shows the direction of conventional current in forward bias.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A diode is forward biased when:",
+   "options": [
+    "p is at a higher potential than n",
+    "n is at a higher potential than p",
+    "both sides are earthed",
+    "it is kept in the dark"
+   ],
+   "correct_index": 0,
+   "explanation": "Then the applied voltage opposes the barrier.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A half-wave rectifier works from 50 Hz mains. The ripple frequency of its output is:",
+   "options": [
+    "50 Hz",
+    "100 Hz",
+    "25 Hz",
+    "zero"
+   ],
+   "correct_index": 0,
+   "explanation": "Only one pulse comes in each cycle.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Two silicon diodes (0.7 V each) and a 430 Ω resistor are in series, forward biased across 10 V. The current is:",
+   "options": [
+    "20 mA",
+    "23.3 mA",
+    "21.6 mA",
+    "10 mA"
+   ],
+   "correct_index": 0,
+   "explanation": "(10 − 1.4)/430.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The purpose of a capacitor joined across the load of a rectifier is to:",
+   "options": [
+    "smooth the output voltage",
+    "raise the mains frequency",
+    "change dc into ac",
+    "heat the diode"
+   ],
+   "correct_index": 0,
+   "explanation": "It supplies current while the rectified voltage falls.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The current through a p–n junction changes from 10 mA to 30 mA when the forward voltage changes from 0.70 V to 0.74 V. The dynamic resistance is:",
+   "options": [
+    "2 Ω",
+    "24.7 Ω",
+    "70 Ω",
+    "0.5 Ω"
+   ],
+   "correct_index": 0,
+   "explanation": "r = ΔV/ΔI = 0.04/0.02.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The band gap of germanium compared with that of silicon is:",
+   "options": [
+    "smaller",
+    "larger",
+    "equal",
+    "zero"
+   ],
+   "correct_index": 0,
+   "explanation": "About 0.7 eV against 1.1 eV.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "When pure silicon and copper are both cooled, the resistance:",
+   "options": [
+    "rises for silicon and falls for copper",
+    "falls for silicon and rises for copper",
+    "falls for both",
+    "rises for both"
+   ],
+   "correct_index": 0,
+   "explanation": "Silicon has fewer carriers when cold; copper has fewer lattice collisions.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "A semiconductor has equal electron and hole densities of 6 × 10¹⁹ m⁻³ with mobilities 0.4 and 0.2 m²/(V s). Its conductivity (e = 1.6 × 10⁻¹⁹ C) is:",
+   "options": [
+    "5.76 S/m",
+    "3.84 S/m",
+    "1.92 S/m",
+    "9.6 S/m"
+   ],
+   "correct_index": 0,
+   "explanation": "σ = e n(μ_e + μ_h).",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The colour of light given by an LED depends mainly on:",
+   "options": [
+    "the band gap of the semiconductor",
+    "the length of the connecting wires",
+    "the size of the plastic case",
+    "the reverse voltage applied"
+   ],
+   "correct_index": 0,
+   "explanation": "Photon energy is about equal to the band gap.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The peak value of the input to an ideal half-wave rectifier is 31.4 V. The average (dc) output voltage is:",
+   "options": [
+    "10 V",
+    "20 V",
+    "15.7 V",
+    "22.2 V"
+   ],
+   "correct_index": 0,
+   "explanation": "V_dc = V₀/π.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Inside the depletion region there are:",
+   "options": [
+    "immobile charged ions but almost no free carriers",
+    "only free electrons",
+    "only free holes",
+    "neutral atoms and many free carriers"
+   ],
+   "correct_index": 0,
+   "explanation": "Electrons and holes have recombined there.",
+   "difficulty": "medium"
+  }
+ ]
+}

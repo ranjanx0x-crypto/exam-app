@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-12-examination",
+ "subjectId": "mathematics",
+ "topicId": "differential-equations",
+ "language": "en",
+ "difficulty": "hard",
+ "questions": [
+  {
+   "text": "The solution of x dy − y dx = 0 passing through (2, 6) is:",
+   "options": [
+    "y = 3x",
+    "xy = 12",
+    "y = x + 4",
+    "y = x² + 2"
+   ],
+   "correct_index": 0,
+   "explanation": "y/x is constant = 3.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The solution of dy/dx + 2y/x = 4x with y(1) = 1 is:",
+   "options": [
+    "y = x²",
+    "y = 2x² − 1",
+    "y = 1/x²",
+    "y = x² + x − 1"
+   ],
+   "correct_index": 0,
+   "explanation": "(x²y)′ = 4x³ gives x²y = x⁴ + C, C = 0.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The differential equation of all circles with centre at the origin is:",
+   "options": [
+    "x + y y′ = 0",
+    "x − y y′ = 0",
+    "y + x y′ = 0",
+    "x y′ = y"
+   ],
+   "correct_index": 0,
+   "explanation": "Differentiate x² + y² = r².",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Bacteria grow at a rate proportional to their number. They increase from 1000 to 3000 in 5 hours. The number after 10 hours is:",
+   "options": [
+    "9000",
+    "6000",
+    "5000",
+    "27000"
+   ],
+   "correct_index": 0,
+   "explanation": "It becomes 3 times every 5 hours.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The order of the differential equation of the family y = a e^x + b e^(2x) + c is:",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "4"
+   ],
+   "correct_index": 0,
+   "explanation": "Three independent constants.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The solution of dy/dx = (x² + y²)/(xy) near x = 1 with y(1) = 2 satisfies:",
+   "options": [
+    "y² = 2x²(log x + 2)",
+    "y² = x²(log x + 4)",
+    "y² = 2x² log x + 2",
+    "y = 2x + log x"
+   ],
+   "correct_index": 0,
+   "explanation": "With y = vx, v dv = dx/x, so v²/2 = log x + 2.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The solution of dy/dx = cos x with y(0) = 3 is:",
+   "options": [
+    "y = sin x + 3",
+    "y = 3 sin x",
+    "y = −sin x + 3",
+    "y = sin x − 3"
+   ],
+   "correct_index": 0,
+   "explanation": "Integrate and put x = 0.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which of these is a homogeneous differential equation?",
+   "options": [
+    "dy/dx = (x² + xy)/y²",
+    "dy/dx = x + y²",
+    "dy/dx = (x + 1)/y",
+    "dy/dx = sin x + y"
+   ],
+   "correct_index": 0,
+   "explanation": "Numerator and denominator both have degree 2.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "If y′ = y² with y(0) = 1/2, then y(1) equals:",
+   "options": [
+    "1",
+    "2",
+    "3/2",
+    "−1"
+   ],
+   "correct_index": 0,
+   "explanation": "1/y = 2 − x.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The curve for which the tangent slope at (x, y) is 2y/x and which passes through (1, 5) is:",
+   "options": [
+    "y = 5x²",
+    "y = 5x",
+    "y² = 25x",
+    "y = x² + 4"
+   ],
+   "correct_index": 0,
+   "explanation": "dy/y = 2dx/x gives y = Cx².",
+   "difficulty": "hard"
+  },
+  {
+   "text": "The equation y″ = 0 has the general solution:",
+   "options": [
+    "y = ax + b",
+    "y = ax²",
+    "y = a",
+    "y = ae^x + b"
+   ],
+   "correct_index": 0,
+   "explanation": "Integrate twice.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The order and degree of y″ + 5(y′)² − 7y = log x are:",
+   "options": [
+    "2 and 1",
+    "2 and 2",
+    "1 and 2",
+    "1 and 1"
+   ],
+   "correct_index": 0,
+   "explanation": "y″ appears to the first power.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "For the equation y dx − (x + 2y²) dy = 0, treated as linear in x, the integrating factor is:",
+   "options": [
+    "1/y",
+    "y",
+    "e^y",
+    "1/y²"
+   ],
+   "correct_index": 0,
+   "explanation": "dx/dy − x/y = 2y.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Water leaves a tank at a rate proportional to the volume V left. The equation is (k > 0):",
+   "options": [
+    "dV/dt = −kV",
+    "dV/dt = kV",
+    "dV/dt = −k",
+    "dV/dt = −k/V"
+   ],
+   "correct_index": 0,
+   "explanation": "The volume falls, so the sign is minus.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The solution of cos²x dy/dx + y = tan x (0 ≤ x < π/2) with y(0) = 0 is:",
+   "options": [
+    "y = tan x − 1 + e^(−tan x)",
+    "y = tan x + e^(tan x) − 1",
+    "y = tan x",
+    "y = 1 − e^(−tan x)"
+   ],
+   "correct_index": 0,
+   "explanation": "With t = tan x: dy/dt + y = t.",
+   "difficulty": "hard"
+  }
+ ]
+}

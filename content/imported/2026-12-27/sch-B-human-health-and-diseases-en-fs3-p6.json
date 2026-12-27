@@ -1,0 +1,190 @@
+{
+ "kind": "set",
+ "examId": "cbse-class-12-examination",
+ "subjectId": "biology",
+ "topicId": "human-health-and-diseases",
+ "language": "en",
+ "difficulty": "medium",
+ "questions": [
+  {
+   "text": "Typhoid is caused by:",
+   "options": [
+    "Salmonella typhi",
+    "Entamoeba histolytica",
+    "Plasmodium vivax",
+    "Rhino virus"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a bacterium spread by contaminated food and water.",
+   "difficulty": "easy"
+  },
+  {
+   "text": "Which mosquito spreads dengue and chikungunya?",
+   "options": [
+    "Aedes",
+    "Female Anopheles only",
+    "Culex only",
+    "Mansonia only"
+   ],
+   "correct_index": 0,
+   "explanation": "Removing standing water controls it.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The most dangerous form of malaria is caused by:",
+   "options": [
+    "Plasmodium falciparum",
+    "Plasmodium vivax",
+    "Plasmodium ovale",
+    "Plasmodium malariae"
+   ],
+   "correct_index": 0,
+   "explanation": "It causes malignant malaria, which can be fatal.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The sexual union of Plasmodium gametes takes place in the:",
+   "options": [
+    "gut of the mosquito",
+    "human liver",
+    "human red blood cells",
+    "salivary glands of the mosquito"
+   ],
+   "correct_index": 0,
+   "explanation": "Gametocytes are taken up with the blood meal.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Acid in the stomach and saliva in the mouth are which type of innate barrier?",
+   "options": [
+    "physiological",
+    "physical",
+    "cellular",
+    "cytokine"
+   ],
+   "correct_index": 0,
+   "explanation": "They stop microbes from growing.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Antibodies are produced by:",
+   "options": [
+    "B-lymphocytes",
+    "platelets",
+    "red blood cells",
+    "neutrophils"
+   ],
+   "correct_index": 0,
+   "explanation": "T-cells help B-cells to produce them.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "The second exposure to the same pathogen gives a stronger and faster reaction, which is called the:",
+   "options": [
+    "anamnestic response",
+    "primary response",
+    "autoimmune response",
+    "inflammatory barrier"
+   ],
+   "correct_index": 0,
+   "explanation": "It depends on memory cells.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Which of these is an example of natural passive immunity?",
+   "options": [
+    "antibodies that a foetus gets through the placenta",
+    "immunity after a polio vaccine",
+    "immunity after recovering from measles",
+    "an injection of anti-rabies serum"
+   ],
+   "correct_index": 0,
+   "explanation": "IgG crosses the placenta.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "AIDS is NOT spread by:",
+   "options": [
+    "touching or shaking hands",
+    "sharing infected needles",
+    "transfusion of infected blood",
+    "an infected mother to her child through the placenta"
+   ],
+   "correct_index": 0,
+   "explanation": "HIV spreads through body fluids, not casual contact.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "HIV first multiplies in which cells, which act as a virus factory?",
+   "options": [
+    "macrophages",
+    "red blood cells",
+    "liver cells",
+    "platelets"
+   ],
+   "correct_index": 0,
+   "explanation": "It then attacks helper T-lymphocytes.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Genes in normal cells that can turn into cancer genes are called:",
+   "options": [
+    "proto-oncogenes",
+    "introns",
+    "promoters",
+    "jumping genes"
+   ],
+   "correct_index": 0,
+   "explanation": "Under some conditions they become oncogenes.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Which test takes a piece of the suspected tissue and examines it under a microscope?",
+   "options": [
+    "biopsy",
+    "ELISA",
+    "Widal test",
+    "ECG"
+   ],
+   "correct_index": 0,
+   "explanation": "It is used to confirm cancer.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Smoking raises carbon monoxide in the blood, and this directly:",
+   "options": [
+    "reduces the oxygen bound to haemoglobin",
+    "raises the number of antibodies",
+    "lowers the heart rate",
+    "kills all lung bacteria"
+   ],
+   "correct_index": 0,
+   "explanation": "CO binds haemoglobin much more strongly than oxygen.",
+   "difficulty": "hard"
+  },
+  {
+   "text": "Heroin, commonly called smack, is chemically:",
+   "options": [
+    "diacetylmorphine",
+    "nicotine",
+    "ethanol",
+    "amphetamine"
+   ],
+   "correct_index": 0,
+   "explanation": "It is a depressant made by acetylation of morphine.",
+   "difficulty": "medium"
+  },
+  {
+   "text": "Long-term heavy drinking of alcohol most typically damages the:",
+   "options": [
+    "liver (cirrhosis)",
+    "spleen",
+    "thymus",
+    "skin"
+   ],
+   "correct_index": 0,
+   "explanation": "It also harms the nervous system.",
+   "difficulty": "medium"
+  }
+ ]
+}

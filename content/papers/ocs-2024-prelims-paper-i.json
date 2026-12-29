@@ -1,0 +1,1286 @@
+{
+ "paperId": "ocs-2024-prelims-paper-i",
+ "title": "OCS 2024 Prelims · Paper-I",
+ "examId": "odisha-civil-services-examination-ocs",
+ "model": "gemini-3.8-flash",
+ "dropped": [
+  "39: answers differ",
+  "92: answers differ"
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which one among the following does not match properly the Noble Prize category with its 2024 laureate?",
+   "options": [
+    "Peace - Narges Mohammadi",
+    "Literature - Han Kang",
+    "Economics - Daron Acemoglu, Simon Johnson & James Robinson",
+    "Physics - John Hopfield & Geoffrey Hinton"
+   ],
+   "correctIndex": 0,
+   "explanation": "Narges Mohammadi won the Nobel Peace Prize in 2023, whereas the 2024 Nobel Peace Prize was awarded to Nihon Hidankyo.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q2",
+   "text": "Who made history as the first Black man to win the Oscar for Best Costume Design at the 97th edition of the Academy Awards?",
+   "options": [
+    "Paul Tazewell",
+    "Olivier Persin",
+    "Emilia Pérez",
+    "Sean Baker"
+   ],
+   "correctIndex": 0,
+   "explanation": "Paul Tazewell made history by winning the Oscar for Best Costume Design for 'Wicked'.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q3",
+   "text": "Arrange the following texts in their chronological order of composition :\na) Brihadaranyaka upanishad\nb) Manusmriti\nc) Arthashastra\nd) Milinda Panha",
+   "options": [
+    "a - b - c - d",
+    "b - c - a - d",
+    "c - a - b - d",
+    "a - c - b - d"
+   ],
+   "correctIndex": 3,
+   "explanation": "Brihadaranyaka Upanishad is ancient (c. 700 BCE), followed by Arthashastra (c. 4th-3rd century BCE), Manusmriti (c. 2nd century BCE - 3rd century CE), and Milinda Panha (c. 100 BCE - 100 CE), making (a-c-d-b or a-c-b-d) the intended sequence where d is often dated similarly, so option (D) is the most standard intended match.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q4",
+   "text": "Consider the following statements about India's Nationally Determined Contributions (NDCs):\n1) India has committed to reduce the emissions intensity of its GDP by 45% by 2030 from 2005 levels.\n2) India aims to achieve about 50% cumulative electric power installed capacity from non-fossil fuel sources by 2030.\n3) India's updated NDC is linked to the Panchamrit announcement made at COP26.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "correctIndex": 3,
+   "explanation": "All three statements accurately reflect India's updated Nationally Determined Contributions submitted under the Paris Agreement following COP26.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q5",
+   "text": "Who has been appointed as India's new Deputy National security Adviser as of August 2025?",
+   "options": [
+    "Rajinder Khanna",
+    "T. V. Ravichandran",
+    "Anish Dayal Singh",
+    "Pankaj Kumar Singh"
+   ],
+   "correctIndex": 1,
+   "explanation": "T. V. Ravichandran and Pavan Kapoor were appointed as Deputy National Security Advisers in mid-2024 (the question has a typographical year 'August 2025' or refers to appointments extending to that tenure).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q6",
+   "text": "Match the following :\nDay | United Nations Events\na) 3 March | 1) World Wildlife Day\nb) 7 April | 2) World Health Day\nc) 3 May | 3) World Press Freedom day\nd) 20 June | 4) World Refugee day\nSelect the correct answer from the codes given below :",
+   "options": [
+    "a-1 b-2 c-3 d-4",
+    "a-2 b-3 c-4 d-1",
+    "a-1 b-3 c-4 d-2",
+    "a-3 b-2 c-1 d-4"
+   ],
+   "correctIndex": 0,
+   "explanation": "All pairs are directly matched: 3 March is World Wildlife Day, 7 April is World Health Day, 3 May is World Press Freedom Day, and 20 June is World Refugee Day.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q7",
+   "text": "What was the official theme of the 38th National Games?",
+   "options": [
+    "Fit India",
+    "Sustainable Olympics",
+    "Green Games",
+    "Eco-Sports Initiative"
+   ],
+   "correctIndex": 2,
+   "explanation": "The 38th National Games held in Uttarakhand adopted the official theme of 'Green Games'.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q8",
+   "text": "Match List - I with List - II and select from Code :\nList - I (Colonial Policies/events)\na) Permanent Settlement (1793)\nb) British Reorganization after Maratha defeat\nc) Imposition of Bengali\nd) Slavery Abolition (1843)\ne) Simon Commission\nList - II (Impact on Odisha)\n1. Aggravated economic distress of Odisha peasants\n2. Led to the inclusion of Odia speaking tracts under different presidencies\n3. Caused resentment and fueled Odia linguistic identity movement\n4. Enacted by Lord Ellenborough in Odisha\n5. Petitioned by Krushna Chandra Gajapati for separate province\nCode :",
+   "options": [
+    "a-1, b-2, c-3, d-4, e-5",
+    "a-2, b-1, c-3, d-4, e-5",
+    "a-4, b-5, c-1, d-3, e-2",
+    "a-5, b-3, c-4, d-2, e-1"
+   ],
+   "correctIndex": 0,
+   "explanation": "All items correctly correspond in sequential order 1, 2, 3, 4, 5 to a, b, c, d, e respectively.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q9",
+   "text": "Match List - I (Indian Rivers) with List - II (Their Tributaries) and select the correct answer using the code given below the lists\nList-I (Indian Rivers)\n(a) Chambal\n(b) Cauvery\n(c) Krishna\n(d) Godavari\nList-II (Tributaries)\n1. Bhima\n2. Noyyal\n3. Banas\n4. Manjra\nCodes :",
+   "options": [
+    "(a)-2 (b)-1 (c)-3 (d)-4",
+    "(a)-3 (b)-2 (c)-1 (d)-4",
+    "(a)-4 (b)-3 (c)-2 (d)-1",
+    "(a)-3 (b)-4 (c)-2 (d)-1"
+   ],
+   "correctIndex": 1,
+   "explanation": "Banas is a tributary of Chambal, Noyyal of Cauvery, Bhima of Krishna, and Manjra of Godavari, matching 3, 2, 1, 4.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q10",
+   "text": "Match List - I (Rivers of Odisha) with List - II (Their Tributaries) and select the correct answer using the code given below the lists\nList-I (Rivers of Odisha)\n(a) Mahanadi\n(b) Brahmani\n(c) Baitarani\n(d) Subarnarekha\nList-II (Tributaries)\n1. Sankha\n2. Raru\n3. Ong\n4. Deo\nCodes :",
+   "options": [
+    "(a)-2 (b)-1 (c)-3 (d)-4",
+    "(a)-3 (b)-2 (c)-1 (d)-4",
+    "(a)-3 (b)-1 (c)-4 (d)-2",
+    "(a)-3 (b)-4 (c)-2 (d)-1"
+   ],
+   "correctIndex": 2,
+   "explanation": "Ong is a tributary of Mahanadi (a-3), Sankh forms/joins Brahmani (b-1), Deo is a tributary of Baitarani (c-4), and Raru is a tributary of Subarnarekha (d-2).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q11",
+   "text": "Who were the first to issue gold coins in India?",
+   "options": [
+    "Kushans",
+    "Sakas",
+    "Parthians",
+    "Indo Greeks"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Indo-Greeks were the first rulers in India to issue coins attributed to kings and the first to issue gold coins.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q12",
+   "text": "The Department of Social Justice and Empowerment (DoSJE) recently signed an MoU with which organisation to enhance public awareness about social justice schemes?",
+   "options": [
+    "Ministry of Defence",
+    "National Human Rights Commission (NHRC)",
+    "National Legal Services Authority (NALSA)",
+    "Central Vigilance Commission"
+   ],
+   "correctIndex": 2,
+   "explanation": "DoSJE signed an MoU with NALSA to leverage its legal services network to enhance awareness and access to welfare schemes.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q13",
+   "text": "Match the initiative with its year of launch:\nScheme | Year\na) Ayushman Bharat | 1) 2006\nb) National Skill Development Mission | 2) 2018\nc) MGNREGS | 3) 2015\nd) Pradhan Mantri Jan Dhan Yojana | 4) 2014\nOptions:",
+   "options": [
+    "a-2, b-3, c-1, d-4",
+    "a-4, b-1, c-2, d-3",
+    "a-3, b-2, c-4, d-1",
+    "a-1, b-4, c-3, d-2"
+   ],
+   "correctIndex": 0,
+   "explanation": "Ayushman Bharat was launched in 2018 (a-2), NSDM in 2015 (b-3), MGNREGS came into effect in 2006 (c-1), and PMJDY launched in 2014 (d-4).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q14",
+   "text": "Match the following Rajput rulers with their notable battles or events :\na) Rana Sanga | 1) Battle of Haldighati\nb) Maharana Pratap | 2) Battle of Khanwa\nc) Rao Chandra Sen | 3) Struggle against Akbar\nd) Raja Man Singh | 4) Conquest of Odisha",
+   "options": [
+    "a-2, b-1, c-3, d-4",
+    "a-1, b-3, c-2, d-4",
+    "a-3, b-2, c-4, d-1",
+    "a-4, b-2, c-1, d-3"
+   ],
+   "correctIndex": 0,
+   "explanation": "Rana Sanga fought the Battle of Khanwa (1527), Maharana Pratap the Battle of Haldighati (1576), Rao Chandra Sen fought against Akbar, and Raja Man Singh led the Mughal conquest of Odisha (1592).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q15",
+   "text": "Consider the following statements regarding the structural transformation of the Indian economy:\n1. India's economic growth since the 1990s has been primarily led by the services sector, with a relatively smaller contribution from manufacturing.\n2. The \"Make in India\" initiative aims to increase the manufacturing sector's share in GDP to 25% and create 100 million additional jobs by 2022.\n3. Despite rapid economic growth, the share of the agricultural sector in India's GDP has consistently declined, while its share in employment remains significant.\n4. The phenomenon of \"premature deindustrialization\" in India refers to the services sector growing rapidly without a strong manufacturing base.\nWhich of the above statements are correct?",
+   "options": [
+    "1, 2 and 3 only",
+    "1,3 and 4 only",
+    "2,3 and 4 only",
+    "All of the above"
+   ],
+   "correctIndex": 3,
+   "explanation": "All four statements describe recognized aspects and official targets of the structural transformation of the Indian economy.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q16",
+   "text": "Which one of the following Article of Indian constitution provides that the law declared by the Supreme Court shall be binding on all courts within the territory of India?",
+   "options": [
+    "Article 131",
+    "Article 141",
+    "Article 144",
+    "Article 145"
+   ],
+   "correctIndex": 1,
+   "explanation": "Article 141 of the Constitution states that the law declared by the Supreme Court shall be binding on all courts within the territory of India.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q17",
+   "text": "Which of the following statements about G-20 is NOT correct?",
+   "options": [
+    "The G20 was established in 1999.",
+    "USA hosted the first G20 Summit of leaders in 2008.",
+    "The presidency of the G20 rotates every year among member countries.",
+    "Chile is a member of G20."
+   ],
+   "correctIndex": 3,
+   "explanation": "Chile is not a member of the G20.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q18",
+   "text": "The foundational ideology of the Hindusthan Socialist Republican Association was inspired by :",
+   "options": [
+    "Italian nationalist movement and the works of Mazzini",
+    "Leninist Communism and the Russian Revolution",
+    "American War of Independence and George Washington",
+    "Irish freedom struggle and Sinn Fein Movement"
+   ],
+   "correctIndex": 1,
+   "explanation": "HSRA was fundamentally influenced by Marxism-Leninism and the 1917 Russian Revolution.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q19",
+   "text": "Which of the following fundamental rights is available only to Indian citizens and not to foreigners?",
+   "options": [
+    "Right to Equality before Law (Article 14)",
+    "Freedom of Speech and Expression (Article 19)",
+    "Protection in respect of conviction for offences (Article 20)",
+    "Right to Life and Personal Liberty (Article 21)"
+   ],
+   "correctIndex": 1,
+   "explanation": "Fundamental rights under Articles 15, 16, 19, 29, and 30 are available only to Indian citizens.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q20",
+   "text": "Match List - I (Geological Structure) with List - II (Economic Importance) and select the correct answer using the code given below the lists\nList-I (Geological Structure)\n(a) Siwalik Hills\n(b) Deccan Traps\n(c) Singhbhum Craton\n(d) Chhota Nagpur Plateau\nList-II (Economic Importance)\n1. Coal, Mica, and Uranium Resources\n2. Black cotton soils, Sugarcane agriculture\n3. Fossil-rich Sedimentary deposit\n4. Rich in Iron ore deposits\nCodes :",
+   "options": [
+    "(a)-2 (b)-1 (c)-3 (d)-4",
+    "(a)-3 (b)-2 (c)-1 (d)-4",
+    "(a)-3 (b)-2 (c)-4 (d)-1",
+    "(a)-3 (b)-4 (c)-2 (d)-1"
+   ],
+   "correctIndex": 2,
+   "explanation": "Siwaliks have fossil-rich sedimentary deposits (3), Deccan Traps form black soil (2), Singhbhum Craton is famous for iron ore deposits (4), and Chhota Nagpur Plateau is known for coal, mica, and uranium (1).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q21",
+   "text": "As per the Global Hunger Index 2023, India ranks at which position globally?",
+   "options": [
+    "105",
+    "107",
+    "111",
+    "115"
+   ],
+   "correctIndex": 2,
+   "explanation": "India was ranked 111th out of 125 countries in the Global Hunger Index 2023.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q22",
+   "text": "Consider the following statements regarding ecological pyramids:\n1. In a parasitic food chain, the pyramid of numbers is always upright.\n2. Pyramids of biomass are always inverted in marine ecosystems.\n3. Pyramids of energy are never inverted.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1,2 and 3"
+   ],
+   "correctIndex": 1,
+   "explanation": "In a parasitic food chain, the pyramid of numbers is inverted (not upright), while the pyramid of energy is always upright (never inverted) and the biomass pyramid in open marine ecosystems is generally inverted.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q23",
+   "text": "Consider the following statements about the Attorney General of India:\n1. He is appointed by the President and holds office during the pleasure of the President.\n2. He has the right to participate in proceedings of Parliament but without voting rights.\n3. He must have qualifications equivalent to that of a Supreme Court judge.\n4. His remuneration is fixed by the Parliament through a law under Article 148 of the constitution\nOptions:",
+   "options": [
+    "1, 2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 4 only",
+    "2, 3 and 4 only"
+   ],
+   "correctIndex": 0,
+   "explanation": "The remuneration of the Attorney General is determined by the President (Article 76), not by Parliament under Article 148 (which deals with the CAG). Thus statement 4 is incorrect.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q24",
+   "text": "Which of the following statements about the Chenab Rail Bridge is correct?\n1) It is a Cable-stayed bridge.\n2) The Chenab Rail Bridge is taller than the Eiffel Tower.\n3) It is a part of the Golden Quadrilateral Railway Project.\n4) It is the world's highest Railway arch bridge.\nSelect the correct answer from the codes given below :",
+   "options": [
+    "1 and 3",
+    "3 only",
+    "1 only",
+    "2 and 4"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Chenab Rail Bridge is a steel arch bridge (not cable-stayed), part of USBRL (not Golden Quadrilateral), rises 359 m above the river (taller than Eiffel Tower), and is the world's highest railway arch bridge.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q25",
+   "text": "Which of the following pairs is correctly matched regarding Schedules of the Indian Constitution?\n(A) 6th Schedule - Languages recognized by the Constitution\n(B) 7th Schedule - Division of powers between Union and States\n(C) 8th Schedule - Land Reforms and Ceiling on Landholdings\n(D) 9th Schedule - Tribal Areas of Assam, Meghalaya, Tripura, Mizoram",
+   "options": [
+    "6th Schedule - Languages recognized by the Constitution",
+    "7th Schedule - Division of powers between Union and States",
+    "8th Schedule - Land Reforms and Ceiling on Landholdings",
+    "9th Schedule - Tribal Areas of Assam, Meghalaya, Tripura, Mizoram"
+   ],
+   "correctIndex": 1,
+   "explanation": "The 7th Schedule contains the Union, State, and Concurrent lists defining the division of powers.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q26",
+   "text": "Which category under the IUCN classification is not directly recognized in the Indian Wildlife (Protection) Act, 1972?",
+   "options": [
+    "Critically Endangered",
+    "Vulnerable",
+    "Endemic",
+    "Extinct in the Wild"
+   ],
+   "correctIndex": 2,
+   "explanation": "'Endemic' is a biogeographic term rather than a threat category under IUCN/WPA.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q27",
+   "text": "Acetylsalicylic acid is known as:",
+   "options": [
+    "Oil of wintergreen",
+    "Aspirin",
+    "Ibuprofen",
+    "Paracetamol"
+   ],
+   "correctIndex": 1,
+   "explanation": "Aspirin is the common pharmaceutical name for acetylsalicylic acid.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q28",
+   "text": "Match List - I with List - II and select from Code :\nList - I (Name)\na) Madhusudan Das\nb) Buxi Jagabandhu\nc) Fakir Mohan Senapati\nd) Krushna Chandra Gajapati\nList - II (Activities)\n1) Leader of Khurda Rebellion\n2) Founder of Utkal Sammilani\n3) Pioneer of Modern Odia literature\n4) Played Key role in Odisha's separate province formation\nCode :",
+   "options": [
+    "a-1, b-2, c-3, d-4",
+    "a-2, b-1, c-3, d-4",
+    "a-4, b-2, c-1, d-3",
+    "a-1, b-3, c-4, d-2"
+   ],
+   "correctIndex": 1,
+   "explanation": "Madhusudan Das founded Utkal Sammilani (a-2), Buxi Jagabandhu led the Khurda Rebellion (b-1), Fakir Mohan Senapati pioneered modern Odia literature (c-3), and Maharaja Krushna Chandra Gajapati played a key role in the formation of Odisha province (d-4).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q29",
+   "text": "What does NISAR stand for?",
+   "options": [
+    "NASA-ISRO Space and Aeronautics Research",
+    "NASA-ISRO Synthetic Aperture Radar",
+    "National Indian Space and Aeronautics Radar",
+    "NASA International Satellite for Advanced Research"
+   ],
+   "correctIndex": 1,
+   "explanation": "NISAR stands for NASA-ISRO Synthetic Aperture Radar.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q30",
+   "text": "Consider the contributions and challenges of the Services Sector in India:\n1. The Services sector is the largest contributor to India's GDP and has been the primary driver of economic growth in recent decades.\n2. Despite its large share in GDP, the services sector's share in total employment is significantly lower than that of agriculture.\n3. The growth in services has often been termed \"jobless growth\" in the formal sector, leading to a rise in informal service sector's employment.\n4. Digitalization and the rise of the IT/ITeS sector have further solidified India's position as a global service hub, but the benefits are not uniformly distributed across the workforce.\nWhich of the above statements are correct?",
+   "options": [
+    "1, 2 and 3 only",
+    "1, 3 and 4 only",
+    "2,3 and 4 only",
+    "All of the above"
+   ],
+   "correctIndex": 3,
+   "explanation": "All four statements accurately describe the characteristics and challenges of the Indian services sector.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q31",
+   "text": "Consider the following statements marked as Assertion (A) and Reason (R), and select the correct option using the codes given below:\nAssertion (A): In central and southern Odisha, the Proterozoic era is represented by the Eastern Ghats Granulite Belt, which consists of khondalite, charnockite, migmatite, anorthosite and alkaline rocks.\nReason (R): These rock formations are linked to the mineralisation of bauxite, manganese, graphite, and gemstones.",
+   "options": [
+    "Both A and R are true, and R correctly explains A",
+    "Both A and R are true, but R does not correctly explain A",
+    "A is true, but R is false.",
+    "A is false, but R is true."
+   ],
+   "correctIndex": 1,
+   "explanation": "Both statements are factually correct regarding the geology and mineral wealth of the Eastern Ghats Granulite Belt, but Reason R is a consequence/economic significance rather than the causal explanation of A.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q32",
+   "text": "Match List - I with List - II and Select the correct answer while using the Code given below :\nList - I (Leader)\na) M. C. Raja\nb) Jagjivan Ram\nc) B.R. Ambedkar\nd) Mahatma Gandhi\nList - II (Organisation)\n1) All India Depressed Classes League\n2) All India Depressed Classes Congress\n3) All India Depressed Classes Association\n4) All India Harijan Sangh\nCode :",
+   "options": [
+    "a-3 b-2 c-4 d-1",
+    "a-3 b-1 c-2 d-4",
+    "a-1 b-3 c-2 d-4",
+    "a-4 b-2 c-1 d-3"
+   ],
+   "correctIndex": 1,
+   "explanation": "M.C. Raja was associated with All India Depressed Classes Association (3), Jagjivan Ram founded the All India Depressed Classes League (1), Ambedkar presided over the All India Depressed Classes Congress (2), and Gandhi founded the All India Harijan Sangh (4).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q33",
+   "text": "The Ganjam Plates of Madhav Raja II of the Shailodbhava dynasty provide valuable information about which aspect of early Medieval Odisha's history?",
+   "options": [
+    "The generalogy and territorial extent of the Shailodbhava rulers.",
+    "The maritime trade networks of the Shailodbhavas with South east Asia",
+    "The construction of the Mukteshvara temple at Bhubaneswar",
+    "The diplomatic relations between the Shailodbhavas and the Gupta Empire"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Ganjam copper plates of Madhavaraja II establish the genealogy, chronology, and territorial extent (Kongoda mandala) of the Sailodbhavas.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q34",
+   "text": "Which of the following statements about the Asia Cup cricket tournament is NOT correct.\n1) The Asia Cup is a cricket tournament played among the Asian group of nations.\n2) The Asia Cup is organised by the Asian Cricket Council.\n3) The Asia Cup was first held in the year 1984.\n4) The first Asia Cup cricket tournament was played in Colombo, Sri Lanka.\nSelect the correct answer from the codes given below :",
+   "options": [
+    "1 and 2",
+    "2 and 3",
+    "3 and 1",
+    "4 only"
+   ],
+   "correctIndex": 3,
+   "explanation": "The first Asia Cup in 1984 was held in Sharjah, UAE, not Colombo, Sri Lanka.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q35",
+   "text": "Match List - I (Sub divisions of Himalayas) with List - II (Characteristics) and select the correct answer using the code given below the lists\nList-I (sub divisions of Himalayas)\n(a) Trans-Himalaya\n(b) Greater Himalaya\n(c) Lesser Himalaya\n(d) Siwaliks\nList-II (characteristics)\n1. Known for hill stations like Shimla, Mussoorie\n2. Composed of unconsolidated sediments forming foothills\n3. Includes Karakoram, Ladakh, Zaskar range\n4. Contain Mount Everest and Kanchenjunga\nCodes :",
+   "options": [
+    "(a)-1 (b)-4 (c)-2 (d)-3",
+    "(a)-3 (b)-2 (c)-1 (d)-4",
+    "(a)-3 (b)-2 (c)-4 (d)-1",
+    "(a)-3 (b)-4 (c)-1 (d)-2"
+   ],
+   "correctIndex": 3,
+   "explanation": "Trans-Himalaya includes Karakoram, Ladakh, Zaskar (3); Greater Himalaya contains Everest and Kanchenjunga (4); Lesser Himalaya has hill stations (1); Siwaliks are composed of unconsolidated sediments (2).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q36",
+   "text": "Which of the following statements is/are correct about the Rajya Sabha?\n1. It is a permanent body and cannot be dissolved.\n2. One-third of its members retire every two years.\n3. The Vice President of India is the ex-officio Chairperson of the Rajya Sabha.\n4. It can be dissolved by the President during National Emergency.\nOptions :",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 3 only",
+    "2 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "correctIndex": 1,
+   "explanation": "Rajya Sabha is a permanent house and is never subject to dissolution under any circumstances, making 4 incorrect.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q37",
+   "text": "Who fought the Battle of Talikota?",
+   "options": [
+    "Harihara I",
+    "Devaraya II",
+    "Krishna Deva Raya",
+    "Rama Raya"
+   ],
+   "correctIndex": 3,
+   "explanation": "Aliya Rama Raya led the Vijayanagara Empire in the Battle of Talikota (1565).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q38",
+   "text": "The National Disaster Management Authority (NDMA) functions under :",
+   "options": [
+    "Ministry of Environment, Forest and Climate Change",
+    "Ministry of Home Affairs",
+    "Cabinet Secretariat",
+    "Prime Minister's Office (PMO)"
+   ],
+   "correctIndex": 1,
+   "explanation": "NDMA is the apex statutory body for disaster management in India and functions under the Ministry of Home Affairs.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q40",
+   "text": "Who commissioned the construction of the rock-cut Jain Monastries on Udayagiri Hills?",
+   "options": [
+    "Ashoka",
+    "Chandra Gupta Maurya",
+    "Kharavela",
+    "Bindusara"
+   ],
+   "correctIndex": 2,
+   "explanation": "King Kharavela of the Mahameghavahana dynasty commissioned the rock-cut Jain caves (monasteries) at Udayagiri and Khandagiri hills.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q41",
+   "text": "Which of the following statements about Tropical Evergreen Forests in India are NOT correct?\n1. They are confined only to the Eastern Ghats of India\n2. The trees shed their leaves simultaneously during the dry summer season.\n3. They are found in regions receiving rainfall above 200 cm.\n4. Ebony, mahogany, and rosewood are common species.",
+   "options": [
+    "3 and 4 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 4 only"
+   ],
+   "correctIndex": 1,
+   "explanation": "Tropical evergreen forests are predominantly found on the Western Ghats and North-East India (not only Eastern Ghats), and being evergreen, trees do not shed leaves simultaneously.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q42",
+   "text": "What is the Surya Heliophysics Foundation Model?",
+   "options": [
+    "A planetary rover",
+    "An AI model to forecast solar activity",
+    "An Earth observation satellite",
+    "A spacecraft"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Surya model developed by NASA and IBM is an open-source AI foundation model designed to analyze and forecast solar and heliophysics data.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q43",
+   "text": "Arrange the religious institutions established by Raja Ram Mohan Roy in chronological order :\na) Unitarian Committee\nb) Vedanta College\nc) Atmiya Sabha\nd) Brahmo Samaj",
+   "options": [
+    "d, a, b, c",
+    "c, a, b, d",
+    "b, d, c, a",
+    "a, c, b, d"
+   ],
+   "correctIndex": 1,
+   "explanation": "Atmiya Sabha (1814/1815), Calcutta Unitarian Committee (1821), Vedanta College (1825), Brahmo Samaj (1828), which corresponds to c, a, b, d.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q44",
+   "text": "Consider the following statements concerning India's Multidimensional Poverty Index (MPI):\n1. India's MPI uses health, education and standard of living as dimensions, aligning with the global MPI methodology.\n2. The MPI is published by NITI Aayog using data primarily from the National Family Health Survey (NFHS).\n3. The Global MPI is released annually by the United Nations Development Programme (UNDP) and the Oxford Poverty and Human Development Initiative (OPHI).\n4. India's MPI includes indicators such as nutrition, school attendance and access to clean cooking fuel, among others.\nWhich of the above statements are correct?",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 4 only",
+    "2 and 3 only",
+    "All of the above"
+   ],
+   "correctIndex": 3,
+   "explanation": "All statements (1, 2, 3, and 4) are completely accurate regarding India's National MPI and the Global MPI.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q45",
+   "text": "The \"One Health\" approach in public policy refers to :\n(A) Integrating traditional and modern health systems\n(B) Linking human, animal and environmental health to prevent pandemics\n(C) Making public and private hospitals work jointly\n(D) Telemedicine expansion to rural areas",
+   "options": [
+    "Integrating traditional and modern health systems",
+    "Linking human, animal and environmental health to prevent pandemics",
+    "Making public and private hospitals work jointly",
+    "Telemedicine expansion to rural areas"
+   ],
+   "correctIndex": 1,
+   "explanation": "One Health is an integrated, unifying approach recognizing that the health of people is closely connected to the health of animals and our shared environment.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q46",
+   "text": "Which of the following statements about the Odisha Integrated Irrigation Project for Climate Resilient Agriculture (OIIPCRA) is NOT correct?\n1. OIIPCRA is jointly funded by the Government of Odisha and the World Bank.\n2. The project aims to improve irrigation infrastructure and promote climate-resilient farming practices in selected districts.\n3. It primarily focuses on large-scale dam construction to increase irrigation potential in coastal Odisha.\n4. The project supports farmer training, capacity building and the introduction of climate-smart agricultural technologies.",
+   "options": [
+    "1 only",
+    "2 only",
+    "3 only",
+    "4 only"
+   ],
+   "correctIndex": 2,
+   "explanation": "OIIPCRA focuses on rehabilitating minor irrigation tanks and community water management, not large-scale dam construction in coastal areas.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q47",
+   "text": "Who is the author of the book \"Baidehisha Bilasa\"?",
+   "options": [
+    "Hari Charan Deva",
+    "Sisu Sankar Das",
+    "Upendra Bhanja",
+    "Harihar Kabi"
+   ],
+   "correctIndex": 2,
+   "explanation": "Baidehisha Bilasa is a monumental kavya composed by the celebrated Odia poet Kabi Samrat Upendra Bhanja.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q48",
+   "text": "Which of the following statements about Biosphere Reserves in India are NOT correct?\n1. Great Nicobar is one of the designated biosphere reserves.\n2. Nilgiri Biosphere Reserve is spread over Karnataka, Kerala, and Tamil Nadu.\n3. There are no biosphere reserves in the Himalayan region.\n4. Sundarbans Biosphere Reserve is a UNESCO World Heritage Site.",
+   "options": [
+    "3 only",
+    "1 and 3 only",
+    "1, 2 and 4 only",
+    "3 and 4 only"
+   ],
+   "correctIndex": 0,
+   "explanation": "Statement 3 is incorrect because Nanda Devi, Cold Desert, and Khangchendzonga are biosphere reserves located in the Himalayan region.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q49",
+   "text": "The Mission Karmayogi launched by the Government of India is aimed at:\n(A) Skill development for unemployed youth\n(B) Capacity building and competency development of civil servants\n(C) Leadership training for Panchayati Raj officials\n(D) Military training for disaster response",
+   "options": [
+    "Skill development for unemployed youth",
+    "Capacity building and competency development of civil servants",
+    "Leadership training for Panchayati Raj officials",
+    "Military training for disaster response"
+   ],
+   "correctIndex": 1,
+   "explanation": "Mission Karmayogi (National Programme for Civil Services Capacity Building) focuses on competency development of civil servants.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q50",
+   "text": "In India, the 'Threatened Species Recovery Programme' under NBAP targets species that are:\n(A) Locally extinct but globally common\n(B) Keystone species across agro-ecological zones\n(C) Species with narrow geographic range and declining population\n(D) Genetically engineered but endangered",
+   "options": [
+    "Locally extinct but globally common",
+    "Keystone species across agro-ecological zones",
+    "Species with narrow geographic range and declining population",
+    "Genetically engineered but endangered"
+   ],
+   "correctIndex": 2,
+   "explanation": "The recovery programme focuses on critically endangered species characterized by very restricted distributions and rapidly declining population sizes.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q51",
+   "text": "Which Mughal Emperor appointed the first separate Subahdar of Odisha, and in which year did Odisha became a separate Subah?\n(A) Akbar, 1593\n(B) Aurangzeb, 1658\n(C) Shahjahan, 1628\n(D) Jahangir, 1607",
+   "options": [
+    "Akbar, 1593",
+    "Aurangzeb, 1658",
+    "Shahjahan, 1628",
+    "Jahangir, 1607"
+   ],
+   "correctIndex": 3,
+   "explanation": "In 1607, during the reign of Jahangir, Odisha was separated from Bengal and constituted into a separate subah with Hashim Khan appointed as its first Subahdar.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q52",
+   "text": "Match these summits to their host cities:\n(List - I) Organizations\na) G7 (2025)\nb) NATO (2025)\nc) SCO (2024)\nd) G20 Summit (2025)\n(List - II) Locations\n1) Kananaskis\n2) The Hague\n3) Islamabad\n4) Johannesburg\nSelect the correct answer from the codes given below :",
+   "options": [
+    "a-1 b-2 c-3 d-4",
+    "a-2 b-3 c-4 d-1",
+    "a-1 b-3 c-4 d-2",
+    "a-3 b-2 c-1 d-4"
+   ],
+   "correctIndex": 0,
+   "explanation": "The 2025 G7 Summit is hosted at Kananaskis (Canada), NATO 2025 at The Hague, SCO 2024 in Islamabad, and G20 2025 in Johannesburg (South Africa).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q53",
+   "text": "The E1 Nino phenomenon is associated with :\n(A) Weakening of monsoon in India\n(B) Strengthening of monsoon in India\n(C) No effect on the monsoon in India\n(D) Only winter rains in India",
+   "options": [
+    "Weakening of monsoon in India",
+    "Strengthening of monsoon in India",
+    "No effect on the monsoon in India",
+    "Only winter rains in India"
+   ],
+   "correctIndex": 0,
+   "explanation": "El Niño is generally associated with suppressed convection over the Indian subcontinent, leading to weakening of the southwest monsoon.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q54",
+   "text": "Which country did India defeat in both men's and women's Kho Kho World Cup 2025 finals?\n(A) Bangladesh\n(B) Sri Lanka\n(C) Nepal\n(D) Pakistan",
+   "options": [
+    "Bangladesh",
+    "Sri Lanka",
+    "Nepal",
+    "Pakistan"
+   ],
+   "correctIndex": 2,
+   "explanation": "India defeated Nepal in both the men's and women's finals of the inaugural Kho Kho World Cup in 2025.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q55",
+   "text": "Match the following :\nList - I (Authors)\n1) A L Basham\n2) Donald E Smith\n3) Rudolph & Rudolph\n4) WH Morris Jones\nList - II (Books)\na) India as a secular state\nb) The wonder that was India\nc) Government and politics of India\nd) In pursuit of Lakshmi\nChoose the Correct Codes :",
+   "options": [
+    "b a d c",
+    "a c b d",
+    "d b a c",
+    "d c b a"
+   ],
+   "correctIndex": 0,
+   "explanation": "A.L. Basham wrote 'The Wonder That Was India', D.E. Smith wrote 'India as a Secular State', Rudolph & Rudolph wrote 'In Pursuit of Lakshmi', and W.H. Morris-Jones wrote 'The Government and Politics of India'.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q56",
+   "text": "The 15th Finance Commission recommended a health grant architecture focusing on\n(A) Health cess consolidation into GST\n(B) States' debt takeover by Centre\n(C) Universal health premium\n(D) Urban/rural health infrastructure and primary health care strengthening",
+   "options": [
+    "Health cess consolidation into GST",
+    "States' debt takeover by Centre",
+    "Universal health premium",
+    "Urban/rural health infrastructure and primary health care strengthening"
+   ],
+   "correctIndex": 3,
+   "explanation": "The 15th Finance Commission specifically recommended grants through local bodies to strengthen primary healthcare and rural/urban health infrastructure.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q57",
+   "text": "The Chola navy was known for its expedition against :\n(A) Cambodia and Laos\n(B) Vietnam\n(C) Indonesia and Sri Lanka\n(D) Maldives",
+   "options": [
+    "Cambodia and Laos",
+    "Vietnam",
+    "Indonesia and Sri Lanka",
+    "Maldives"
+   ],
+   "correctIndex": 2,
+   "explanation": "Rajendra Chola I famously sent naval expeditions against the Srivijaya kingdom (present-day Indonesia/Malaysia) and Anuradhapura (Sri Lanka).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q58",
+   "text": "The PM Gati Shakti - National Logistics Policy targets :\n(A) Achieving net-zero carbon emissions in urban transport\n(B) Integrating road, rail, port, and airport infrastructure for faster goods movement\n(C) Promoting bullet train corridors\n(D) Increasing domestic shipbuilding industry",
+   "options": [
+    "Achieving net-zero carbon emissions in urban transport",
+    "Integrating road, rail, port, and airport infrastructure for faster goods movement",
+    "Promoting bullet train corridors",
+    "Increasing domestic shipbuilding industry"
+   ],
+   "correctIndex": 1,
+   "explanation": "PM Gati Shakti is a digital platform designed for integrated planning and coordinated implementation of multimodal infrastructure projects including road, rail, port, and air.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q59",
+   "text": "What differentiates India's Long-Term Low Emission Development Strategy (LT-LEDS) from the NAPCC?\n(A) It targets only renewable energy\n(B) It provides sector-specific deep decarbonization roadmaps\n(C) It replaces all earlier missions\n(D) It excludes forestry",
+   "options": [
+    "It targets only renewable energy",
+    "It provides sector-specific deep decarbonization roadmaps",
+    "It replaces all earlier missions",
+    "It excludes forestry"
+   ],
+   "correctIndex": 1,
+   "explanation": "LT-LEDS sets long-term sectoral pathways for deep decarbonization towards achieving net-zero emissions by 2070, going beyond the shorter-term action-oriented National Action Plan on Climate Change (NAPCC).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q60",
+   "text": "Mustard Gas is :\n(A) Uranium hexafluoride\n(B) Dichlorodiphenyltrichloroethane\n(C) 2,2'-dichlorodiethylsulfide\n(D) Diethylsulphoxide",
+   "options": [
+    "Uranium hexafluoride",
+    "Dichlorodiphenyltrichloroethane",
+    "2,2'-dichlorodiethylsulfide",
+    "Diethylsulphoxide"
+   ],
+   "correctIndex": 2,
+   "explanation": "Mustard gas (sulfur mustard) chemically is bis(2-chloroethyl) sulfide or 2,2'-dichlorodiethylsulfide.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q61",
+   "text": "Read the following statements and choose the correct alternative in respect of settlement geography of the world\nStatement-1: In humid tropical regions, rural settlements often take the form of compact villages.\nStatement-2: Isolated farmsteads are more common in the densely populated rice-growing regions of Asia.\nStatement-3: Physical barriers like mountains and deserts can lead to clustered settlements in limited habitable pockets.\nStatement-4: Settlement morphology is linked to agricultural systems and land ownership patterns.",
+   "options": [
+    "Statements 1, 2 and 3 are correct, and Statement 4 is incorrect.",
+    "Statements 1, 3 and 4 are correct, and Statement 2 is incorrect.",
+    "Statements 2, 3 and 4 are correct, and Statement 1 is incorrect.",
+    "Statement 3 is correct, and Statements 1, 2 and 4 are incorrect."
+   ],
+   "correctIndex": 1,
+   "explanation": "Statement 2 is incorrect because densely populated wet rice-growing regions of Asia have compact/nucleated villages, not isolated farmsteads.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q62",
+   "text": "The basic foundation of global economic governance in the post - second World War was laid by various institutional frameworks. Which of the following combinations is correct?\na) IMF, World Bank, GATT\nb) IMF, World Bank, Asian Development Bank\nc) World Bank, GATT, BRICS\nd) Asian Development Bank, IMF, IBRD\nOptions:",
+   "options": [
+    "a and b",
+    "a, b and c",
+    "a, c and d",
+    "a,b,c and d"
+   ],
+   "correctIndex": 0,
+   "explanation": "Post-WWII Bretton Woods conference laid the foundation through the IMF, World Bank, and GATT. Among the given options, combination (a) represents the core Bretton Woods/post-war institutions, leading to (A) being considered the most viable key option.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q63",
+   "text": "With respect to inflation in the Indian context, consider the following statements:\n1. Retail inflation, measured by the Consumer Price Index (CPI), is the primary metric used by the Reserve Bank of India (RBI) for monetary policy formulation.\n2. Core inflation includes volatile components like food and fuel prices, providing a more stable measure of underlying inflationary pressures.\n3. Supply-side factors, such as monsoons affecting agricultural output and global crude oil prices, play a significant role in India's inflation dynamics.\n4. Headline inflation refers to the total inflation in an economy, including volatile components such as food and energy prices.\nWhich of the above statements are correct?",
+   "options": [
+    "1, 2 and 3 only",
+    "1, 3 and 4 only",
+    "2, 3 and 4 only",
+    "All of the above"
+   ],
+   "correctIndex": 1,
+   "explanation": "Statement 2 is incorrect because core inflation excludes volatile food and fuel components. Statements 1, 3, and 4 are correct.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q64",
+   "text": "A Committee was constituted to formulate fundamental duties after emergency in 1976. It was headed by which of the following personalities?\n(A) VC Shukla\n(B) DK Barooah\n(C) Sardar Swaran Singh\n(D) Sanjeeva Reddy",
+   "options": [
+    "VC Shukla",
+    "DK Barooah",
+    "Sardar Swaran Singh",
+    "Sanjeeva Reddy"
+   ],
+   "correctIndex": 2,
+   "explanation": "The Swaran Singh Committee was set up by the Congress government in 1976 to recommend amendments, which resulted in the incorporation of Fundamental Duties.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q65",
+   "text": "Wave like character of an electron is proved by:\n(A) The ionization of an atom\n(B) The flow of electrons in a metal wire\n(C) The deflection of an electron beam by electrical plates\n(D) The diffraction pattern of electrons scattered from a crystalline solid",
+   "options": [
+    "The ionization of an atom",
+    "The flow of electrons in a metal wire",
+    "The deflection of an electron beam by electrical plates",
+    "The diffraction pattern of electrons scattered from a crystalline solid"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Davisson-Germer experiment demonstrated the wave nature of electrons through diffraction by a nickel crystal.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q66",
+   "text": "Match List-I with List II and choose the correct answer from the Code given below :\nList - I (Nationalist Women)\na) Sarojini Naidu\nb) Usha Mehta\nc) Aruna Asaf Ali\nd) Dr. Lakshmi Swaminathan\nList - II (Their Activities)\n1) A leader of the under ground movement\n2) Joined Azad Hind Fauz\n3) Led the Salt Satyagraha in Dharsana\n4) Operated Secret radio during Quit India movement\nCode :",
+   "options": [
+    "4 2 1 3",
+    "3 4 1 2",
+    "4 3 2 1",
+    "3 2 4 1"
+   ],
+   "correctIndex": 1,
+   "explanation": "Sarojini Naidu led Dharsana Salt Satyagraha (a-3), Usha Mehta operated the underground radio (b-4), Aruna Asaf Ali was a prominent underground movement leader (c-1), and Lakshmi Swaminathan joined the Rani of Jhansi Regiment of INA (d-2).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q67",
+   "text": "The 2025 Cambodia - Thailand border conflict was primarily triggered by :\n(A) Disputes on Oil and gas resources in the Gulf of Thailand.\n(B) Historical disputes over Preah Vihear Temple and the surrounding territory.\n(C) Disputes on Mekong River water-sharing.\n(D) Trade War.",
+   "options": [
+    "Disputes on Oil and gas resources in the Gulf of Thailand.",
+    "Historical disputes over Preah Vihear Temple and the surrounding territory.",
+    "Disputes on Mekong River water-sharing.",
+    "Trade War."
+   ],
+   "correctIndex": 0,
+   "explanation": "The 2024–2025 Cambodia–Thailand bilateral negotiations and flare-ups center primarily on the Overlapping Claims Area (OCA) involving offshore oil and gas reserves in the Gulf of Thailand.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q68",
+   "text": "The term seamless web with reference to the interconnectedness of different parts of Indian Constitution was used by which of the following authors?\n(A) Granville Austin\n(B) K.C. Wheare\n(C) Donald Smith\n(D) A.V. Dicey",
+   "options": [
+    "Granville Austin",
+    "K.C. Wheare",
+    "Donald Smith",
+    "A.V. Dicey"
+   ],
+   "correctIndex": 0,
+   "explanation": "Granville Austin famously described the Indian Constitution as a 'seamless web' uniting national unity, democracy, and social revolution.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q69",
+   "text": "Which of the following combinations are correct with regarding the social welfare policies and the year in which it was introduced.\n(a) PM POSHAN : 2021\n(b) Right to Education : 2009\n(c) Ayushman Bharat : 2018\n(d) PM Awaas Yojana : 2015\nOptions :",
+   "options": [
+    "a, b, c and d",
+    "c, a, d and b",
+    "b, d, c and a",
+    "d, c, a and b"
+   ],
+   "correctIndex": 0,
+   "explanation": "PM POSHAN was launched in 2021, RTE Act was enacted in 2009, Ayushman Bharat launched in 2018, and PMAY in 2015. All are correctly matched.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q70",
+   "text": "With reference to the challenges of urbanization in India, consider the following statements:\n1. Rapid urbanization often leads to strain on existing infrastructure such as housing, sanitation, water supply, and transportation.\n2. The growth of informal settlements (slums) is a common consequence of unplanned urbanization due to unaffordable formal housing.\n3. Urban areas typically experience higher rates of unemployment compared to rural areas, leading to increased pressure on social services.\n4. Smart Cities Mission aims to promote sustainable and inclusive cities by applying \"smart\" solutions and leveraging technology.\nWhich of the above statements are correct?",
+   "options": [
+    "1, 2 and 3 only",
+    "1,3 and 4 only",
+    "1,2 and 4 only",
+    "2, 3 and 4 only"
+   ],
+   "correctIndex": 2,
+   "explanation": "Statements 1, 2, and 4 are standard facts regarding Indian urbanization and missions; urban unemployment is not intrinsically higher nor the defining primary systemic feature compared to rural underemployment/strain.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q71",
+   "text": "Who was the founder of the Lingayat sect?\n(A) Appar\n(B) Basava\n(C) Bijjala\n(D) Abhinava",
+   "options": [
+    "Appar",
+    "Basava",
+    "Bijjala",
+    "Abhinava"
+   ],
+   "correctIndex": 1,
+   "explanation": "Basavanna (Basava) was the 12th-century philosopher and statesman who founded the Lingayat (Virashaiva) tradition.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q72",
+   "text": "Tarkunde Report is related to which of the following?\n(A) Electoral Reforms\n(B) Centre State Relations\n(C) Economic Reforms\n(D) Educational Reforms",
+   "options": [
+    "Electoral Reforms",
+    "Centre State Relations",
+    "Economic Reforms",
+    "Educational Reforms"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Tarkunde Committee was appointed in 1974 by Jayaprakash Narayan on behalf of the Citizens for Democracy to recommend electoral reforms.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q73",
+   "text": "The CAMPA funds are prioritized for activities that involve:\n(A) Mining clearance proposals\n(B) Community-managed wind farms\n(C) Compensatory afforestation and eco-restoration\n(D) River-interlinking project evaluations",
+   "options": [
+    "Mining clearance proposals",
+    "Community-managed wind farms",
+    "Compensatory afforestation and eco-restoration",
+    "River-interlinking project evaluations"
+   ],
+   "correctIndex": 2,
+   "explanation": "CAMPA (Compensatory Afforestation Fund Management and Planning Authority) funds are dedicated to compensatory afforestation, eco-restoration, and forest protection.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q74",
+   "text": "The Dyarchical system of government was introduced by which of the following measures?\n(A) Government of India Act, 1909\n(B) Government of India Resolution 1918\n(C) Government of India Act, 1919\n(D) Government of India Act, 1935",
+   "options": [
+    "Government of India Act, 1909",
+    "Government of India Resolution 1918",
+    "Government of India Act, 1919",
+    "Government of India Act, 1935"
+   ],
+   "correctIndex": 2,
+   "explanation": "Dyarchy was introduced in the provinces by the Government of India Act of 1919 (Montagu-Chelmsford Reforms).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q75",
+   "text": "Which of the following is a non-reducing sugar :\n(A) Glucose\n(B) Maltose\n(C) Sucrose\n(D) Fructose",
+   "options": [
+    "Glucose",
+    "Maltose",
+    "Sucrose",
+    "Fructose"
+   ],
+   "correctIndex": 2,
+   "explanation": "Sucrose is a non-reducing disaccharide because both its anomeric carbons are involved in the glycosidic bond.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q76",
+   "text": "Which of the following statements about World Cultural Realms are NOT correct?\n1. Occidental Realm : Includes Western Europe, North America, Australia, and New Zealand; shares Greco--Roman heritage, Christianity and industrial development.\n2. Indic Realm : Centered in India; shaped by Hinduism, Buddhism and related cultural traditions.\n3. Islamic Realm : Restricted solely to the Arabian Peninsula, excluding North Africa and Southeast Asia.\n4. Sino-Japanese Realm : Comprises China, Japan, Korea, and Vietnam; influenced by Confucianism, Buddhism, and Taoism.\n5. Sub-Saharan African Realm: Unified by Bantu linguistic roots and indigenous beliefs, with significant Islamic and Christian presence.",
+   "options": [
+    "1 and 3 only",
+    "2 and 4 only",
+    "3 only",
+    "1, 3 and 5"
+   ],
+   "correctIndex": 2,
+   "explanation": "Statement 3 is clearly incorrect because the Islamic realm extends across North Africa, Southwest Asia, and parts of Central and Southeast Asia, not solely restricted to the Arabian Peninsula.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q77",
+   "text": "Which of the following statements about the CM-KISAN scheme of Odisha are NOT correct?\n1. Livelihood support under the scheme is provided exclusively to large landholding farmers.\n2. Input support is given to farmers for cultivation.\n3. Krishi Vidya Nidhi Yojana under CM-KISAN aims to promote agricultural education among farmers' children.\n4. The scheme is designed to be progressive and inclusive in nature.",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 4 only"
+   ],
+   "correctIndex": 0,
+   "explanation": "Statement 1 is incorrect because the scheme supports small, marginal, and landless agricultural households, not exclusively large landholding farmers.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q78",
+   "text": "Arrange the following committees in a chronological order :\na) N.N. Vohra Committee\nb) Rajinder Sachar Committee\nc) D.S. Kothari Committee\nd) Raja. J. Chelliah Committee\nChoose the correct answer :",
+   "options": [
+    "a, b, c and d",
+    "c, d, a and b",
+    "b, a, c and d",
+    "a, c, b and d"
+   ],
+   "correctIndex": 1,
+   "explanation": "Kothari Commission was established in 1964, Chelliah Committee in 1991, Vohra Committee in 1993, and Sachar Committee in 2005. Thus, the order is c, d, a, b.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q79",
+   "text": "Which of the followings is not a dye:\n(A) Alizarin\n(B) Fluorescein\n(C) Phenolphthalein\n(D) Anthranilic acid",
+   "options": [
+    "Alizarin",
+    "Fluorescein",
+    "Phenolphthalein",
+    "Anthranilic acid"
+   ],
+   "correctIndex": 3,
+   "explanation": "Anthranilic acid is an organic acid used as an intermediate in chemical synthesis, not a dye itself.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q80",
+   "text": "Consider the following statements regarding the Odisha Industrial Infrastructure Development Corporation (IDCO) :\n1. IDCO was established as a statutory corporation by the Government of Odisha in 1981.\n2. It serves as the nodal agency for providing industrial infrastructure and land for industrial and infrastructure projects across the state.\n3. The corporation's objectives include the development of industrial estates, IT parks and other industrial complexes.\n4. IDCO's functions do not include land acquisition or the creation of a land bank for major and mega projects.\n5. The corporation facilitates private-sector participation and provides project construction services.\nWhich of the statements given above is NOT correct?",
+   "options": [
+    "2 only",
+    "4 only",
+    "1 and 3 only",
+    "3 and 5 only"
+   ],
+   "correctIndex": 1,
+   "explanation": "Statement 4 is incorrect because one of IDCO's primary functions is acquiring land and managing a land bank for mega industrial projects in Odisha.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q81",
+   "text": "Consider the following statements with regard to the Comptroller Auditor General.\na) The office of CAG has been modelled on the basis of Advocate General under the Government of India Act, 1919.\nb) CAG is the impartial head of the audit and account system of India.\nc) CAG can be removed by the President on the grounds of 'proven misbehaviour'.\nd) The term of office of CAG shall be six years from the date on which he assumes office.\nChoose the correct answer :",
+   "options": [
+    "a and b",
+    "a and c",
+    "b and d",
+    "a, b, c and d"
+   ],
+   "correctIndex": 2,
+   "explanation": "Statement (b) is directly true (head of Indian Audit and Accounts Department) and (d) is correct (six-year term).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q82",
+   "text": "Under which Mughal Emperor was the office of Muhtasib (Censor of Public Morals) instituted in Odisha?\n(A) Shahjahan\n(B) Aurangzeb\n(C) Jahangir\n(D) Humayun",
+   "options": [
+    "Shahjahan",
+    "Aurangzeb",
+    "Jahangir",
+    "Humayun"
+   ],
+   "correctIndex": 1,
+   "explanation": "Emperor Aurangzeb introduced Muhtasibs (censors of public morals) throughout his empire, including Odisha, to enforce Islamic moral law.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q83",
+   "text": "Who was the first Leader to Move a resolution in the Central Legislative Assembly demanding the Unification of all Odia speaking tracts into a separate province?\n(A) Madhusudan Das\n(B) Gopa bandhu Das\n(C) Hare Krushna Mahatab\n(D) Nil Kantha Das",
+   "options": [
+    "Madhusudan Das",
+    "Gopa bandhu Das",
+    "Hare Krushna Mahatab",
+    "Nil Kantha Das"
+   ],
+   "correctIndex": 3,
+   "explanation": "Pandit Nilakantha Das moved a resolution in the Central Legislative Assembly in February 1927 demanding the union of all Oriya-speaking tracts under one administration.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q84",
+   "text": "Consider the following statements :\n1. The Inter-State Council (ISC) was set up under Article 263 of the Constitution.\n2. Punchhi Commission recommended the establishment of the Inter-State Council.\n3. The Union Home Minister is the Chairman of the Inter-State Council.\n4. It discusses matters of common interests and suggests policies for better coordination.\nChoose the correct codes :",
+   "options": [
+    "1 and 4",
+    "1, 3 and 4",
+    "2, 3 and 1",
+    "1, 2 and 3"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Inter-State Council was set up under Article 263 on the recommendation of the Sarkaria Commission (not Punchhi Commission), and the Prime Minister is its Chairman (not Union Home Minister). Thus, statements 1 and 4 are correct.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q85",
+   "text": "Which climate initiative specifically supports Himalayan glacial monitoring?\n(A) ICAP\n(B) National Mission on Sustaining the Himalayan Ecosystem\n(C) State REDD+ Programme\n(D) Bharat Clean Energy Mission",
+   "options": [
+    "ICAP",
+    "National Mission on Sustaining the Himalayan Ecosystem",
+    "State REDD+ Programme",
+    "Bharat Clean Energy Mission"
+   ],
+   "correctIndex": 1,
+   "explanation": "The National Mission for Sustaining the Himalayan Ecosystem (NMSHE) under NAPCC specifically monitors Himalayan glaciers and the Himalayan ecological system.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q86",
+   "text": "Which of the following statements about the global industrial pattern is NOT correct?\n1. Japan, Germany, and the USA are leaders in automobile production.\n2. India and Bangladesh are major centres for textile and garment industries.\n3. South Korea and Taiwan are known for shipbuilding and heavy machinery.\n4. Canada and Australia are primarily known for heavy industry rather than resource-based industries.",
+   "options": [
+    "2 and 3 only",
+    "1 and 2 only",
+    "3 and 1 only",
+    "4 only"
+   ],
+   "correctIndex": 3,
+   "explanation": "Canada and Australia are well known for resource-based processing and primary extraction industries rather than traditional manufacturing heavy industry.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q87",
+   "text": "Which of the following was the first major administrative measure taken by the Congress Ministry formed in Odisha under Hare Krushna Mahatab on 23 April 1946?\n(A) Abolition of Zamindari Settlements\n(B) Release of political prisoners\n(C) Repeal of salt laws in Coastal Odisha\n(D) Introduction of Compulsory primary education",
+   "options": [
+    "Abolition of Zamindari Settlements",
+    "Release of political prisoners",
+    "Repeal of salt laws in Coastal Odisha",
+    "Introduction of Compulsory primary education"
+   ],
+   "correctIndex": 1,
+   "explanation": "Upon assuming office on 23 April 1946, the premier Harekrushna Mahatab's ministry immediately ordered the unconditional release of all political prisoners of the Quit India movement.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q88",
+   "text": "Which of the following best defines the concept of Pareto Optimality?\n(A) A situation where everyone is equally well - off\n(B) A situation where no one can be made better off without making someone else worse off\n(C) A situation where total wealth is maximized\n(D) A situation where the government redistributes resources equally",
+   "options": [
+    "A situation where everyone is equally well - off",
+    "A situation where no one can be made better off without making someone else worse off",
+    "A situation where total wealth is maximized",
+    "A situation where the government redistributes resources equally"
+   ],
+   "correctIndex": 1,
+   "explanation": "Pareto optimality is a state where resources cannot be reallocated to make one individual better off without making at least one individual worse off.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q89",
+   "text": "Consider the following statements :\na) Under Artical 124(4) of the Indian Constitution, a Supreme Court Judge can be impeached.\nb) The ground for impeachment of a Judge pertains to 'incapacity and proven misbehavior'.\nc) A minimum of 100 MPs are required to initiate the impeachment motion in the Lok Sabha.\nd) The President can pardon the Judge.\nWhich of the following statements are IN CORRECT ?",
+   "options": [
+    "a and b",
+    "c only",
+    "c and d",
+    "a, c and d"
+   ],
+   "correctIndex": 2,
+   "explanation": "Statement (d) is definitely incorrect since judicial removal under Article 124(4) does not involve presidential pardon.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q90",
+   "text": "Consider the following statements regarding Sustainable Development Goals (SDGs) and their indicators:\n1. The 2030 Agenda for Sustainable Development, adopted by all United Nations Member States in 2015, comprises 17 SDGs and 169 targets.\n2. SDG 1 targets poverty ending in all its forms everywhere, using indicators like the proportion of people living below the national poverty line.\n3. The \"leave no one behind\" principle is central to the SDGs, emphasizing disaggregated data collection to identify vulnerable groups.\n4. Sustainable Consumption and Production (SCP) is primarily addressed under SDG 14, focusing on efficient resource use and reducing waste.\nWhich of the above statements are correct?",
+   "options": [
+    "1, 2 and 3 only",
+    "1, 3 and 4 only",
+    "2, 3 and 4 only",
+    "All of the above"
+   ],
+   "correctIndex": 0,
+   "explanation": "SCP is SDG 12, whereas SDG 14 is 'Life Below Water'. Therefore, statement 4 is incorrect, making 1, 2, and 3 correct.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q91",
+   "text": "Section 4 of the RTI Act states that the obligations of public authorities to maintain records and publish information within _____ days from the enactment of the Act.\n(A) 120\n(B) 30\n(C) 110\n(D) 10",
+   "options": [
+    "120",
+    "30",
+    "110",
+    "10"
+   ],
+   "correctIndex": 0,
+   "explanation": "Section 4(1)(b) of the RTI Act, 2005 mandates public authorities to publish information within 120 days from the enactment of the Act.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q93",
+   "text": "The writ of Mandamus is issued:\n(A) To release a person from illegal detention\n(B) To transfer a case from a lower court to a higher court\n(C) To compel a public official to perform a public duty\n(D) To question the legality of a person holding a public office",
+   "options": [
+    "To release a person from illegal detention",
+    "To transfer a case from a lower court to a higher court",
+    "To compel a public official to perform a public duty",
+    "To question the legality of a person holding a public office"
+   ],
+   "correctIndex": 2,
+   "explanation": "Mandamus is a judicial command issued to a public official or authority directing them to perform a statutory duty.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q94",
+   "text": "Consider the following statements about Samudrayaan Mission;\n1) The development of the Samudrayaan Mission will enhance India's capability in Nuclear Submarine Development\n2) Samudrayaan Mission aims to develop a self-propelled manned Submersible.\n3) Samudrayaan Mission aims to explore deep oceans up to 6000 meters.\n4) Samudrayaan Mission aims to boost marine tourism.\nSelect the correct answer from the codes given below ;",
+   "options": [
+    "1 only",
+    "2 and 3",
+    "1 and 4 only",
+    "4 only"
+   ],
+   "correctIndex": 1,
+   "explanation": "Samudrayaan develops the Matsya 6000, a self-propelled manned submersible designed to explore deep-sea resources up to 6,000 meters depth.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q95",
+   "text": "Which of the following statements regarding India's aquaculture policies is/are correct?\n1. The Pradhan Mantri Matsya Sampada Yojana (PMMSY) aims to enhance fish production and boost exports.\n2. The Coastal Aquaculture Authority regulates aquaculture activities in brackish water and coastal areas.\n3. The National Fisheries Development Board (NFDB) is responsible for promoting modern aquaculture practices.\n4. The FAO's Code of Conduct for Responsible Fisheries is legally binding in India.",
+   "options": [
+    "1,2, and 3 only",
+    "1, and 4 only",
+    "2 and 4 only",
+    "1, 3, and 4 only"
+   ],
+   "correctIndex": 0,
+   "explanation": "The FAO Code of Conduct for Responsible Fisheries is voluntary, not legally binding. Statements 1, 2, and 3 are correct.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q96",
+   "text": "What is the time limit provided for making a complaint under the Prevention of Sexual Harassment of Women at Workplace Act, 2013 (POSH)?\n(A) 14 days\n(B) One month\n(C) Two months\n(D) Three months",
+   "options": [
+    "14 days",
+    "One month",
+    "Two months",
+    "Three months"
+   ],
+   "correctIndex": 3,
+   "explanation": "Under Section 9 of the POSH Act, an aggrieved woman may make a complaint within three months from the date of the incident.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q97",
+   "text": "Consider the following statements about endemic species in India:\n1. Endemic species are restricted to a specific geographical location.\n2. The Nilgiri Tahr is endemic to the Western Ghats.\n3. Endemic species always fall under the IUCN Critically Endangered category.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "correctIndex": 0,
+   "explanation": "Statement 3 is incorrect because an endemic species can have any conservation status (e.g., Least Concern, Vulnerable, Endangered), not always Critically Endangered.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q98",
+   "text": "The Union Public Service Commission (UPSC) is mentioned in which part of the Indian Constitution?\n(A) Part VII\n(B) Part XIII\n(C) Part XIV\n(D) Part IX",
+   "options": [
+    "Part VII",
+    "Part XIII",
+    "Part XIV",
+    "Part IX"
+   ],
+   "correctIndex": 2,
+   "explanation": "Part XIV of the Indian Constitution (Articles 315 to 323) covers the Public Service Commissions for the Union and the States.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q99",
+   "text": "Consider the following statements about delimitation and its implications in India:\n1. Delimitation is the process of redrawing boundaries of Lok Sabha and state assembly constituencies to represent changes in population.\n2. The Delimitation Commission is appointed by the President of India and its orders have the force of law and cannot be challenged in any court.\n3. The primary objective of delimitation is to ensure that all constituencies have roughly equal populations, thereby upholding the principle of \"one person, one vote.\"\n4. The current delimitation exercise is based on the 2001 Census, with the next one mandated after the first census following 2026.\nWhich of the above statements are correct?",
+   "options": [
+    "1, 2 and 3 only",
+    "1, 3 and 4 only",
+    "2, 3 and 4 only",
+    "All of the above"
+   ],
+   "correctIndex": 3,
+   "explanation": "All four statements accurately describe the delimitation process, constitutional provisions, and the 84th/87th Constitutional Amendment Acts.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q100",
+   "text": "Which British Governor - General of India formally annexed Odisha into the British empire?\n(A) Warren Hastings\n(B) Lord Cornwallis\n(C) Lord Wellesley\n(D) Lord Dalhousie",
+   "options": [
+    "Warren Hastings",
+    "Lord Cornwallis",
+    "Lord Wellesley",
+    "Lord Dalhousie"
+   ],
+   "correctIndex": 2,
+   "explanation": "Odisha was conquered from the Marathas and annexed into the British Empire in 1803 during the Second Anglo-Maratha War under Governor-General Lord Wellesley.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,942 @@
+{
+ "paperId": "ocs-2025-prelims-paper-ii",
+ "title": "OCS 2025 Prelims · Paper-II",
+ "examId": "odisha-civil-services-examination-ocs",
+ "model": "gemini-3.8-flash",
+ "dropped": [
+  "10: needs a figure",
+  "17: no answer",
+  "37: needs a figure",
+  "38: needs a figure",
+  "40: no answer",
+  "53: needs a figure",
+  "54: needs a figure",
+  "55: needs a figure",
+  "66: needs a figure"
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "text": "How many total number of digits is used in numbering the book having 129 pages?",
+   "options": [
+    "284",
+    "281",
+    "279",
+    "275"
+   ],
+   "correctIndex": 2,
+   "explanation": "Pages 1-9 use 9 × 1 = 9 digits, pages 10-99 use 90 × 2 = 180 digits, and pages 100-129 use 30 × 3 = 90 digits, giving 9 + 180 + 90 = 279.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q2",
+   "text": "What price should an antique shop mark on an antique piece which costs ₹ 1,260 so as to gain 12% after allowing a discount of 16%?",
+   "options": [
+    "₹ 1,620",
+    "₹ 1,650",
+    "₹ 1,660",
+    "₹ 1,680"
+   ],
+   "correctIndex": 3,
+   "explanation": "Selling price = 1260 × 1.12; since this equals 0.84 × Marked Price, Marked Price = (1260 × 1.12) / 0.84 = 1260 × (4/3) = ₹ 1,680.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q3",
+   "text": "Direction (Q. Nos. 3–6) : Read the following passage and answer the questions that follow. Your answers to these questions should be based on the passage only :\n\nPassage\nDespite how closely the problem is related to the Pythagorean theorem, which has infinite solutions and hundreds of proofs, Fermat's subtle variation is much more difficult to prove. The 17th-century mathematician Pierre de Fermat wrote in 1637 in his copy of Claude Gaspar Bachet's translation of the famous Arithmetica of Diophantus : “I have a truly marvellous proof of this proposition which this margin is too narrow to contain.” However, no correct proof was found for 357 years, until it was finally proven using very deep methods by Andrew Wiles in 1995 (after a failed attempt a year before). All the other theorems proposed by Fermat before and after this were eventually proven or disproven, either in his own proofs or by other mathematicians, in the two centuries following their proposition. The theorem was not the last that Fermat conjectured, but the last to be proven.\n\nAccording to the passage, why did Pierre de Fermat not provide the proof for his proposition in his copy of Arithmetica?",
+   "options": [
+    "He had not yet formulated the mathematical steps",
+    "He intended to publish it in a separate and dedicated volume",
+    "The margin on the page was insufficient to write it down",
+    "The margin on the page already had the proof"
+   ],
+   "correctIndex": 2,
+   "explanation": "Fermat explicitly wrote that the margin was too narrow to contain his proof.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q4",
+   "text": "Direction (Q. Nos. 3–6) : Read the following passage and answer the questions that follow. Your answers to these questions should be based on the passage only :\n\nPassage\nDespite how closely the problem is related to the Pythagorean theorem, which has infinite solutions and hundreds of proofs, Fermat's subtle variation is much more difficult to prove. The 17th-century mathematician Pierre de Fermat wrote in 1637 in his copy of Claude Gaspar Bachet's translation of the famous Arithmetica of Diophantus : “I have a truly marvellous proof of this proposition which this margin is too narrow to contain.” However, no correct proof was found for 357 years, until it was finally proven using very deep methods by Andrew Wiles in 1995 (after a failed attempt a year before). All the other theorems proposed by Fermat before and after this were eventually proven or disproven, either in his own proofs or by other mathematicians, in the two centuries following their proposition. The theorem was not the last that Fermat conjectured, but the last to be proven.\n\nWhich of the following best describes the timeline of Fermat's Last Theorem compared to his other conjectures?",
+   "options": [
+    "It was the first theorem he proposed but the last to be proven",
+    "It was neither the first nor the last he proposed, but it was the final one to be resolved",
+    "It was the last theorem he ever wrote, which is why it took so long to prove",
+    "It was disproven by Andrew Wiles in 1994 before being proven in 1995"
+   ],
+   "correctIndex": 1,
+   "explanation": "The passage notes Fermat proposed other theorems before and after this one, and that it was the last of his conjectures to be proven.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q5",
+   "text": "Direction (Q. Nos. 3–6) : Read the following passage and answer the questions that follow. Your answers to these questions should be based on the passage only :\n\nPassage\nDespite how closely the problem is related to the Pythagorean theorem, which has infinite solutions and hundreds of proofs, Fermat's subtle variation is much more difficult to prove. The 17th-century mathematician Pierre de Fermat wrote in 1637 in his copy of Claude Gaspar Bachet's translation of the famous Arithmetica of Diophantus : “I have a truly marvellous proof of this proposition which this margin is too narrow to contain.” However, no correct proof was found for 357 years, until it was finally proven using very deep methods by Andrew Wiles in 1995 (after a failed attempt a year before). All the other theorems proposed by Fermat before and after this were eventually proven or disproven, either in his own proofs or by other mathematicians, in the two centuries following their proposition. The theorem was not the last that Fermat conjectured, but the last to be proven.\n\nThe passage draws a contrast between the Pythagorean theorem and Fermat's proposition. What is the primary basis of this contrast?",
+   "options": [
+    "The Pythagorean theorem is ancient whereas Fermat's theorem is modern",
+    "One has a limited number of solutions while the other has none",
+    "One is easily proven with multiple methods while the other required advanced techniques",
+    "Fermat's variation is considered a 'subtle' error in Pythagorean logic"
+   ],
+   "correctIndex": 2,
+   "explanation": "The passage contrasts the Pythagorean theorem's hundreds of proofs with Fermat's variation, which was much harder to prove and required very deep methods.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q6",
+   "text": "Direction (Q. Nos. 3–6) : Read the following passage and answer the questions that follow. Your answers to these questions should be based on the passage only :\n\nPassage\nDespite how closely the problem is related to the Pythagorean theorem, which has infinite solutions and hundreds of proofs, Fermat's subtle variation is much more difficult to prove. The 17th-century mathematician Pierre de Fermat wrote in 1637 in his copy of Claude Gaspar Bachet's translation of the famous Arithmetica of Diophantus : “I have a truly marvellous proof of this proposition which this margin is too narrow to contain.” However, no correct proof was found for 357 years, until it was finally proven using very deep methods by Andrew Wiles in 1995 (after a failed attempt a year before). All the other theorems proposed by Fermat before and after this were eventually proven or disproven, either in his own proofs or by other mathematicians, in the two centuries following their proposition. The theorem was not the last that Fermat conjectured, but the last to be proven.\n\nBased on the text, what can be inferred about the mathematical community's progress between 1637 and 1995?",
+   "options": [
+    "Mathematicians focused exclusively on Fermat's Last Theorem for 357 years",
+    "All of Fermat's other conjectures were successfully resolved within approximately 200 years of his death",
+    "Claude Gaspar Bachet provided the foundational logic that Andrew Wiles eventually used",
+    "Andrew Wiles' 1994 attempt was considered 'truly marvellous' by his peers despite its failure"
+   ],
+   "correctIndex": 1,
+   "explanation": "The passage states that all of Fermat's other theorems were eventually proven or disproven in the two centuries following their proposition, and the other options are unsupported.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q7",
+   "text": "Direction (Q. Nos. 7 and 8) : The table below shows the annual expenditure (₹ in Lakhs) of a manufacturing company under various heads for four financial years. Study the table and answer the questions.\n\nCompany Annual Expenditure (₹ in Lakhs)\nExpenditure Head | 2019-2020 | 2020-2021 | 2021-2022 | 2022-2023 | Total\nSalaries | 42 | 48 | 54 | 58 | 202\nRaw material | 65 | 72 | 80 | 91 | 308\nR & D | 18 | 22 | 25 | 28 | 93\nMarketing | 12 | 15 | 18 | 22 | 67\nOverheads | 23 | 25 | 27 | 30 | 105\n\nWhich expenditure head showed the highest percentage increase from 2019-20 to 2022-23?",
+   "options": [
+    "Salaries",
+    "Raw material",
+    "Marketing",
+    "Overheads"
+   ],
+   "correctIndex": 2,
+   "explanation": "Marketing rose from 12 to 22, an increase of 10/12 (83.3%), which is higher than Salaries (38.1%), Raw material (40%), R & D (55.6%), and Overheads (30.4%).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q8",
+   "text": "Direction (Q. Nos. 7 and 8) : The table below shows the annual expenditure (₹ in Lakhs) of a manufacturing company under various heads for four financial years. Study the table and answer the questions.\n\nCompany Annual Expenditure (₹ in Lakhs)\nExpenditure Head | 2019-2020 | 2020-2021 | 2021-2022 | 2022-2023 | Total\nSalaries | 42 | 48 | 54 | 58 | 202\nRaw material | 65 | 72 | 80 | 91 | 308\nR & D | 18 | 22 | 25 | 28 | 93\nMarketing | 12 | 15 | 18 | 22 | 67\nOverheads | 23 | 25 | 27 | 30 | 105\n\nWhat is the ratio of total R & D expenditure to total marketing expenditure over all four years?",
+   "options": [
+    "93 : 67",
+    "67 : 93",
+    "31 : 22",
+    "22 : 31"
+   ],
+   "correctIndex": 0,
+   "explanation": "Total R & D expenditure is 93 and total marketing expenditure is 67; since 67 is prime and does not divide 93, the simplified ratio is 93 : 67.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q9",
+   "text": "Five friends J, K, L, M and N are sitting in a straight line facing north. J sits next to M but not N. K is sitting next to L, who sits on the extreme right corner. N does not sit next to K. Who sits to the right of M?",
+   "options": [
+    "J",
+    "K",
+    "L",
+    "N"
+   ],
+   "correctIndex": 0,
+   "explanation": "L is at position 5 and K at position 4; since N is not next to K or J, the only valid order left to right is N, M, J, K, L, so J sits immediately to the right of M.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q11",
+   "text": "Direction (Q. Nos. 11 and 12) : Study the following informations (i), (ii) and (iii) and answer the questions below.\n(i) P is the son of Q.\n(ii) R, who is the sister of Q, has a son S and a daughter X.\n(iii) Y is the maternal uncle of S.\n\nHow is P related to S?",
+   "options": [
+    "Brother",
+    "Nephew",
+    "Cousin",
+    "Uncle"
+   ],
+   "correctIndex": 2,
+   "explanation": "Q and R are siblings, P is the son of Q, and S is the son of R, so P and S are cousins.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q12",
+   "text": "Direction (Q. Nos. 11 and 12) : Study the following informations (i), (ii) and (iii) and answer the questions below.\n(i) P is the son of Q.\n(ii) R, who is the sister of Q, has a son S and a daughter X.\n(iii) Y is the maternal uncle of S.\n\nHow is X related to Y?",
+   "options": [
+    "Daughter",
+    "Sister",
+    "Wife",
+    "Niece"
+   ],
+   "correctIndex": 3,
+   "explanation": "Y is the maternal uncle of S and thus the brother of R; since X is R's daughter, X is Y's niece.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q13",
+   "text": "Direction : Read the following information and answer Question No. 13.\nThere are 70 male and female teachers employed in a school, of whom 30 teachers are females.\n(i) 30 teachers are married.\n(ii) 24 teachers are above 25 years of age.\n(iii) 19 married teachers are above 25 years of age; among them 7 are male teachers.\n(iv) 12 male teachers are above 25 years of age.\n(v) 15 male teachers are married.\n\nHow many unmarried female teachers are there?",
+   "options": [
+    "15",
+    "10",
+    "20",
+    "18"
+   ],
+   "correctIndex": 0,
+   "explanation": "There are 30 married teachers and 15 married male teachers, so 30 - 15 = 15 female teachers are married, leaving 30 - 15 = 15 unmarried female teachers.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q14",
+   "text": "In a group of 100 students, 60 study Mathematics, 50 study Physics and 30 study both subjects. A student is selected at random. What is the probability that the student studies neither subjects?",
+   "options": [
+    "1/5",
+    "3/10",
+    "1/4",
+    "2/5"
+   ],
+   "correctIndex": 0,
+   "explanation": "Students studying at least one subject = 60 + 50 - 30 = 80, so 100 - 80 = 20 study neither; probability = 20/100 = 1/5.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q15",
+   "text": "Assertion (A) : In a race, if X is faster than Y and Y is faster than Z, then X will always finish before Z.\n\nReason (R) : Transitivity holds in comparative relations of speed.\n\nWhich of the following options is correct?",
+   "options": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "is true but (R) is false",
+    "is false but (R) is true"
+   ],
+   "correctIndex": 0,
+   "explanation": "Speed comparison is transitive (X > Y and Y > Z implies X > Z), which directly explains why X finishes before Z.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q16",
+   "text": "Match Column–I (Paradox) with Column–II (Description) :\nColumn–I (Paradox)\n(P) Zeno's Paradox\n(Q) Liar Paradox\n(R) Russell's Paradox\n(S) Sorites Paradox\n\nColumn–II (Description)\n(i) 'This statement is false' – self-referential contradiction\n(ii) A heap minus one grain is still a heap – vagueness\n(iii) The set of all sets not containing themselves\n(iv) Achilles can never overtake a tortoise – infinite divisibility\n\n(P) (Q) (R) (S)",
+   "options": [
+    "(iv) (i) (iii) (ii)",
+    "(i) (iv) (ii) (iii)",
+    "(iii) (ii) (i) (iv)",
+    "(iv) (iii) (i) (ii)"
+   ],
+   "correctIndex": 0,
+   "explanation": "Zeno's Paradox is Achilles and the tortoise (iv), Liar Paradox is 'This statement is false' (i), Russell's Paradox is the set of sets not containing themselves (iii), and Sorites is the heap paradox (ii).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q18",
+   "text": "A ball is dropped from a height of 80 m and rebounds to half the height after each bounce. What will be the total distance after 3 bounces?",
+   "options": [
+    "220 m",
+    "200 m",
+    "230 m",
+    "240 m"
+   ],
+   "correctIndex": 0,
+   "explanation": "Initial fall is 80 m, followed by 3 bounces (up and down): 2 × 40 = 80 m, 2 × 20 = 40 m, and 2 × 10 = 20 m, totaling 80 + 80 + 40 + 20 = 220 m.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q19",
+   "text": "Match List–I (Types of Communication Barriers) with List–II (Examples in Administration) :\nList–I (Types of Communication Barriers)\n(a) Semantic Barrier\n(b) Psychological Barrier\n(c) Physical Barrier\n(d) Organizational Barrier\n\nList–II (Examples in Administration)\n(i) A loud generator running outside the Sub-Collector's office\n(ii) Strict hierarchical rules preventing a clerk from communicating with the District Magistrate\n(iii) An officer using highly technical legal jargon while explaining a scheme to a rural farmer\n(iv) A citizen unable to explain his issue clearly due to extreme fear of authority figures\n\nSelect the correct code :\n(a) (b) (c) (d)",
+   "options": [
+    "(iii) (iv) (i) (ii)",
+    "(iv) (iii) (ii) (i)",
+    "(iii) (i) (iv) (ii)",
+    "(i) (ii) (iii) (iv)"
+   ],
+   "correctIndex": 0,
+   "explanation": "Jargon is semantic (iii), fear of authority is psychological (iv), a loud generator is physical (i), and strict hierarchy is organizational (ii).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q20",
+   "text": "Empathetic listening primarily requires the listener to",
+   "options": [
+    "feel exactly the same level of emotional distress as the speaker",
+    "understand the speaker's cognitive and emotional perspective, and reflect that understanding back without immediate judgement",
+    "offer immediate sympathy and agree with everything the speaker demands, regardless of the rules",
+    "constantly interrupt the speaker to share similar personal experiences"
+   ],
+   "correctIndex": 1,
+   "explanation": "Empathetic listening focuses on non-judgmentally understanding the speaker's thoughts and feelings and reflecting that understanding back.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q21",
+   "text": "In the fundamental process of communication, what is the primary function of 'Feedback'?",
+   "options": [
+    "To initiate the encoding process in the sender's mind",
+    "To introduce semantic noise and physical barriers into the communication channel",
+    "To allow the sender to determine if the message has been accurately received and decoded by the receiver",
+    "To permanently record the oral communication for future legal audits"
+   ],
+   "correctIndex": 2,
+   "explanation": "Feedback closes the communication loop by letting the sender verify whether the receiver understood the message as intended.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q22",
+   "text": "You are the head of a tender evaluation committee. The company that submitted the lowest, most cost-effective bid is owned by your first cousin. Which is the most ethically sound decision?",
+   "options": [
+    "Award the tender to the cousin since they are the lowest bidder; blood relations do not matter if the price is right",
+    "Reject the cousin's bid automatically to avoid any allegations of nepotism even though it costs the Government more",
+    "Officially declare your conflict of interest in writing to your superiors and recuse yourself from the evaluation committee",
+    "Tell your cousin to secretly increase their bid so they don't win, thereby avoiding suspicion"
+   ],
+   "correctIndex": 2,
+   "explanation": "Formal written disclosure of a conflict of interest and recusal preserves both impartiality and fairness to all bidders.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q23",
+   "text": "Direction (Q. Nos. 23 and 24) : Study the following informations carefully and answer the questions that follow :\nFollowing are the conditions for selecting a Marketing Manager of a company.\nThe candidate must —\nI. be a graduate in any discipline with 55% marks.\nII. have secured at least 40% marks in the interview.\nIII. have post-qualification work experience of at least five years in the Marketing division of any organisation.\nIV. have secured at least 45% marks in the selection examination.\nV. have a postgraduate degree or diploma in marketing management with at least 60% marks.\n\nIn case of any candidate who satisfies all the conditions, except\n(i) II, but has secured at least 60% marks in the selection examination, the case is to be referred to the VP, Marketing.\n(ii) III but has post-qualification work experience of at least three years as Deputy Marketing Manager, the case is to be referred to the GM, Marketing.\n\nPranita has secured 56% marks in BBA. She has been working in the marketing division of a company for the past seven years after completing her postgraduate degree in marketing management with 62% marks. She has secured 62% marks in the selection examination and 38% marks in the interview.\nHow should her case be considered?",
+   "options": [
+    "She is to be selected",
+    "She is not to be selected",
+    "Her case is to be referred to GM, Marketing",
+    "Her case is to be referred to VP, Marketing"
+   ],
+   "correctIndex": 3,
+   "explanation": "Pranita meets conditions I (56%), III (7 years), IV (62%), and V (62%), failing only II (38% interview), and since her selection exam score is ≥ 60%, exception (i) refers her to the VP, Marketing.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q24",
+   "text": "Direction (Q. Nos. 23 and 24) : Study the following informations carefully and answer the questions that follow :\nFollowing are the conditions for selecting a Marketing Manager of a company.\nThe candidate must —\nI. be a graduate in any discipline with 55% marks.\nII. have secured at least 40% marks in the interview.\nIII. have post-qualification work experience of at least five years in the Marketing division of any organisation.\nIV. have secured at least 45% marks in the selection examination.\nV. have a postgraduate degree or diploma in marketing management with at least 60% marks.\n\nIn case of any candidate who satisfies all the conditions, except\n(i) II, but has secured at least 60% marks in the selection examination, the case is to be referred to the VP, Marketing.\n(ii) III but has post-qualification work experience of at least three years as Deputy Marketing Manager, the case is to be referred to the GM, Marketing.\n\nPravat has secured 59% marks in BA. He has secured 60% marks in the interview and 40% marks in the selection examination. He has been working in the marketing division of a company for the past eight years after completing his post-graduate degree in marketing management with 65% marks.\nHow should his case be considered?",
+   "options": [
+    "He is to be selected",
+    "He is not to be selected",
+    "His case is to be referred to GM, Marketing",
+    "His case is to be referred to VP, Marketing"
+   ],
+   "correctIndex": 1,
+   "explanation": "Pravat scored only 40% in the selection examination, failing condition IV (minimum 45%), and there is no exception for condition IV, so he is not to be selected.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q25",
+   "text": "If the day before yesterday was Friday, what day will two days after the day after tomorrow be?",
+   "options": [
+    "Saturday",
+    "Thursday",
+    "Friday",
+    "Sunday"
+   ],
+   "correctIndex": 1,
+   "explanation": "Day before yesterday = Friday, so today = Sunday, the day after tomorrow = Tuesday, and two days after Tuesday = Thursday.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q26",
+   "text": "Direction (Q. Nos. 26–28) : Read the passage below and answer the questions. Your response should be based on the passage only.\n\nPassage\nThe leaders of the disability rights movement adopted many of their policy goals from other movements. Local, State and National statutes prohibiting discrimination on the basis of handicapping conditions frequently borrowed language from laws concerning racial, religious or gender discrimination. Existing anti-discrimination statutes were amended to add disability as a category. The first major attempt to protect disabled people from bias occurred in 1972 when Representative Charles Vanik and Senator Hubert Humphrey proposed to amend the Civil Rights Act of 1964 to include handicapping conditions. Their bills were defeated in the committee, partly because of opposition from supporters of black civil rights, who feared that attention and resources would be diverted from their cause.\n\nAccording to the passage, what was the primary method used to create early legal protections for people with disabilities?",
+   "options": [
+    "Writing entirely new legal theories from scratch",
+    "Adopting and amending the language used in existing anti-discrimination laws",
+    "Reverting to 18th-century statutes regarding public health",
+    "Relying solely on local community guidelines rather than national statutes"
+   ],
+   "correctIndex": 1,
+   "explanation": "The passage says statutes frequently borrowed language from laws on racial, religious, or gender discrimination and amended existing anti-discrimination statutes to add disability.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q27",
+   "text": "Direction (Q. Nos. 26–28) : Read the passage below and answer the questions. Your response should be based on the passage only.\n\nPassage\nThe leaders of the disability rights movement adopted many of their policy goals from other movements. Local, State and National statutes prohibiting discrimination on the basis of handicapping conditions frequently borrowed language from laws concerning racial, religious or gender discrimination. Existing anti-discrimination statutes were amended to add disability as a category. The first major attempt to protect disabled people from bias occurred in 1972 when Representative Charles Vanik and Senator Hubert Humphrey proposed to amend the Civil Rights Act of 1964 to include handicapping conditions. Their bills were defeated in the committee, partly because of opposition from supporters of black civil rights, who feared that attention and resources would be diverted from their cause.\n\nWhy did the 1972 proposal by Vanik and Humphrey fail to pass in the committee?",
+   "options": [
+    "The language used was considered too radical for the Civil Rights Act",
+    "There was a lack of interest from the disability rights movement leaders",
+    "Some civil rights supporters feared it would dilute resources for their own cause",
+    "The Supreme Court ruled that 'handicapping conditions' were not a valid category"
+   ],
+   "correctIndex": 2,
+   "explanation": "The passage notes the bills were defeated partly because supporters of black civil rights feared attention and resources would be diverted from their cause.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q28",
+   "text": "Direction (Q. Nos. 26–28) : Read the passage below and answer the questions. Your response should be based on the passage only.\n\nPassage\nThe leaders of the disability rights movement adopted many of their policy goals from other movements. Local, State and National statutes prohibiting discrimination on the basis of handicapping conditions frequently borrowed language from laws concerning racial, religious or gender discrimination. Existing anti-discrimination statutes were amended to add disability as a category. The first major attempt to protect disabled people from bias occurred in 1972 when Representative Charles Vanik and Senator Hubert Humphrey proposed to amend the Civil Rights Act of 1964 to include handicapping conditions. Their bills were defeated in the committee, partly because of opposition from supporters of black civil rights, who feared that attention and resources would be diverted from their cause.\n\nWhich of the following movements is not mentioned as a source of legal language for disability rights statutes?",
+   "options": [
+    "Religious discrimination movements",
+    "Gender discrimination movements",
+    "Racial discrimination movements",
+    "Age discrimination movements"
+   ],
+   "correctIndex": 3,
+   "explanation": "The passage mentions racial, religious, and gender discrimination laws, but never mentions age discrimination.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q29",
+   "text": "A bank lends a sum of ₹ 1,500 partly at 3% and partly at 5% per annum simple interest to a person. Total interest received after 3 years was ₹ 180. Find the ratio of the money lent at 3% to that lent at 5%.",
+   "options": [
+    "1 : 1",
+    "3 : 2",
+    "1 : 2",
+    "3 : 5"
+   ],
+   "correctIndex": 0,
+   "explanation": "Annual interest is 180/3 = ₹ 60, which is an average rate of 60/1500 = 4% per annum; being exactly midway between 3% and 5%, the amounts are equal (1 : 1).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q30",
+   "text": "Find the remainder when 12 divides 1! + 2! + 3! + ...... + 100!",
+   "options": [
+    "3",
+    "6",
+    "9",
+    "11"
+   ],
+   "correctIndex": 2,
+   "explanation": "For all n ≥ 4, n! is divisible by 12, so the remainder equals (1! + 2! + 3!) mod 12 = (1 + 2 + 6) mod 12 = 9.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q31",
+   "text": "The speed of a boat in still water is 11 km per hour. It can go 12 km upstream and return downstream to the original point in 2 hours and 45 minutes. Find the speed of the stream.",
+   "options": [
+    "2 kmph",
+    "3 kmph",
+    "5 kmph",
+    "6 kmph"
+   ],
+   "correctIndex": 2,
+   "explanation": "12/(11 - s) + 12/(11 + s) = 11/4 simplifies to 121 - s^2 = 96, giving s^2 = 25 and s = 5 kmph.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q32",
+   "text": "Direction (Q. Nos. 32–34) : The bar graph below shows quarterly sales (in Units) of three products A, B and C for a company during a financial year. Answer the questions based on this data.\n\nQuarterly Sales (Units)\nProduct A: Q1 = 120, Q2 = 150, Q3 = 180, Q4 = 200\nProduct B: Q1 = 90, Q2 = 110, Q3 = 130, Q4 = 160\nProduct C: Q1 = 70, Q2 = 85, Q3 = 100, Q4 = 120\n\nWhich product showed the highest percentage increase in sales from Q1 to Q4?",
+   "options": [
+    "Product A",
+    "Product B",
+    "Product C",
+    "Both B and C equally"
+   ],
+   "correctIndex": 1,
+   "explanation": "Percentage increases from Q1 to Q4 are: Product A = 80/120 (66.7%), Product B = 70/90 (77.8%), and Product C = 50/70 (71.4%), so Product B is highest.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q33",
+   "text": "Direction (Q. Nos. 32–34) : The bar graph below shows quarterly sales (in Units) of three products A, B and C for a company during a financial year. Answer the questions based on this data.\n\nQuarterly Sales (Units)\nProduct A: Q1 = 120, Q2 = 150, Q3 = 180, Q4 = 200\nProduct B: Q1 = 90, Q2 = 110, Q3 = 130, Q4 = 160\nProduct C: Q1 = 70, Q2 = 85, Q3 = 100, Q4 = 120\n\nBy what percentage did the combined sales of all three products increase from Q1 to Q4?",
+   "options": [
+    "44.8%",
+    "46.3%",
+    "48.9%",
+    "71.4%"
+   ],
+   "correctIndex": 3,
+   "explanation": "Combined sales rose from 120 + 90 + 70 = 280 in Q1 to 200 + 160 + 120 = 480 in Q4, an increase of (200/280) × 100% ≈ 71.4%.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q34",
+   "text": "Direction (Q. Nos. 32–34) : The bar graph below shows quarterly sales (in Units) of three products A, B and C for a company during a financial year. Answer the questions based on this data.\n\nQuarterly Sales (Units)\nProduct A: Q1 = 120, Q2 = 150, Q3 = 180, Q4 = 200\nProduct B: Q1 = 90, Q2 = 110, Q3 = 130, Q4 = 160\nProduct C: Q1 = 70, Q2 = 85, Q3 = 100, Q4 = 120\n\nThe total sales of all three products in Q3 is",
+   "options": [
+    "390 units",
+    "400 units",
+    "410 units",
+    "420 units"
+   ],
+   "correctIndex": 2,
+   "explanation": "Total Q3 sales = 180 + 130 + 100 = 410 units.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q35",
+   "text": "Fill in the blank in the middle of the series.\n\nBAP, CEQ, EIR, _____, KUT",
+   "options": [
+    "FOQ",
+    "HEW",
+    "JQS",
+    "GOS"
+   ],
+   "correctIndex": 3,
+   "explanation": "First letters occupy prime positions 2(B), 3(C), 5(E), 7(G), 11(K); middle letters are vowels A, E, I, O, U; third letters are consecutive P, Q, R, S, T, giving GOS.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q36",
+   "text": "In the word ‘DISTURBANCE’, the first letter is interchanged with the eleventh letter, the second letter is interchanged with tenth letter and so on. Which letter will come after the letter ‘T’ in the newly formed word?",
+   "options": [
+    "N",
+    "T",
+    "S",
+    "I"
+   ],
+   "correctIndex": 2,
+   "explanation": "The interchanges reverse the 11-letter word to ECNABRUTSID, in which S comes immediately after T.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q39",
+   "text": "Complete the series by replacing the question mark(?).\n\n10, 9, 16, 45, ?",
+   "options": [
+    "125",
+    "176",
+    "81",
+    "210"
+   ],
+   "correctIndex": 1,
+   "explanation": "The pattern is ×1 - 1, ×2 - 2, ×3 - 3, ×4 - 4: 10×1-1=9, 9×2-2=16, 16×3-3=45, and 45×4-4=176.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q41",
+   "text": "Which of the following is the most effective initial interpersonal strategy while communicating with an emotionally agitated individual?",
+   "options": [
+    "Providing immediate logical solutions to their problem",
+    "Using active listening and acknowledging their emotional state without immediate judgement",
+    "Asserting authority to quickly establish control over the conversation",
+    "Avoiding communication entirely until they have completely calmed down"
+   ],
+   "correctIndex": 1,
+   "explanation": "Active listening and non-judgmental acknowledgment help de-escalate emotions before moving to problem solving.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q42",
+   "text": "Consider the following elements of communication :\n(i) Tone of voice\n(ii) Pitch and volume\n(iii) Rate of speech\n(iv) The specific vocabulary used in an official memo\n\nWhich of the above constitute ‘Paralanguage’ (the vocal but non-verbal elements of communication)?",
+   "options": [
+    "(i) and (ii) only",
+    "(i), (ii) and (iii) only",
+    "(ii), (iii) and (iv) only",
+    "(i), (ii), (iii) and (iv)"
+   ],
+   "correctIndex": 1,
+   "explanation": "Tone, pitch/volume, and rate of speech are vocal non-verbal cues (paralanguage), whereas vocabulary in a memo is verbal.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q43",
+   "text": "Which of the following describes the ‘Sunk Cost Fallacy’ in administrative decision-making?",
+   "options": [
+    "Refusing to fund a new welfare project because the initial cost is too high",
+    "Continuing to pour public funds into a heavily failing infrastructure project simply because millions have already been spent on it",
+    "Choosing the cheapest option available regardless of its long-term quality",
+    "Making a decision based solely on the political pressure from seniors"
+   ],
+   "correctIndex": 1,
+   "explanation": "The sunk cost fallacy occurs when past irrecoverable spending drives continued investment in a failing course of action.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q44",
+   "text": "Assertion (A) : Intuitive decision-making is entirely random guessing and has no place in public administration.\n\nReason (R) : Intuition often draws upon a decision maker's subconscious processing of deep, accumulated past experiences and pattern recognition, especially useful in crisis situations.\n\nChoose the correct option :",
+   "options": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "is true but (R) is false",
+    "is false but (R) is true"
+   ],
+   "correctIndex": 3,
+   "explanation": "Intuition is not mere random guessing (so A is false); rather, it relies on subconscious pattern recognition from experience (so R is true).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q45",
+   "text": "Direction (Q. Nos. 45 and 46) : Each of the following problems has a question and two statements S1 and S2. You have to decide whether Statements S1 and S2 are sufficient or not to answer the questions. Your choices will be\nA1 : If you get the answer from S1 alone but not from S2 alone.\nA2 : If you get the answer from S2 alone but not from S1 alone.\nA3 : If you get the answer from S1 and S2 together although neither statement in itself is sufficient to answer the question.\nA4 : If S1 alone is sufficient in itself and S2 alone is sufficient in itself to get the answer.\nA5 : If you do not get the answer from S1 and S2 together and some more information is required to get the answer.\n\nIs a three-digit number divisible by 8?\nS1 : Digit in unit's place is higher than digit in ten's place.\nS2 : The number is divisible by 2 and 4.",
+   "options": [
+    "A5",
+    "A3",
+    "A2",
+    "A1"
+   ],
+   "correctIndex": 0,
+   "explanation": "Even with both statements, 112 satisfies S1 and S2 and is divisible by 8, while 116 satisfies S1 and S2 and is not divisible by 8, so more information is required (A5).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q46",
+   "text": "Direction (Q. Nos. 45 and 46) : Each of the following problems has a question and two statements S1 and S2. You have to decide whether Statements S1 and S2 are sufficient or not to answer the questions. Your choices will be\nA1 : If you get the answer from S1 alone but not from S2 alone.\nA2 : If you get the answer from S2 alone but not from S1 alone.\nA3 : If you get the answer from S1 and S2 together although neither statement in itself is sufficient to answer the question.\nA4 : If S1 alone is sufficient in itself and S2 alone is sufficient in itself to get the answer.\nA5 : If you do not get the answer from S1 and S2 together and some more information is required to get the answer.\n\nWhat is the minimum percentage to pass the examination?\nS1 : Amar obtained 25% marks in the examination and Mukund obtained 200 marks which is 40 more than Amar.\nS2 : Amar obtained 64 marks less than the minimum pass marks.",
+   "options": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ],
+   "correctIndex": 2,
+   "explanation": "S1 gives Amar = 160 = 25% of total, so total = 640; S2 then gives pass marks = 160 + 64 = 224 (35%), so both statements together are needed (A3).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q47",
+   "text": "Direction (Q. Nos. 47–49) : Read the passage below carefully and answer the questions. Your answer should be based on the passage only.\n\nPassage\nAcquiring enough fissile material for a critical mass is challenging. U-235 exists in very tiny amounts in nature. It has to be separated from a much more common isotope of uranium (U-238) and concentrated (enriched) and processed into a quantity large enough to make a nuclear weapon. Natural uranium is about 0.7 percent U-235. Uranium that contains 20 percent or more of U-235 is known as Highly Enriched Uranium (HEU) and weapons-grade uranium usually contains at least 90 percent of this isotope. Uranium enriched for use in most civil nuclear reactors is enriched between 3 and 20 percent (Low-Enriched Uranium or LEU). The amount of HEU needed to make a nuclear fission weapon depends on the enrichment level of the HEU and the sophistication of the weapon.\n\nAccording to the text, what is the standard concentration of U-235 found in uranium in its natural state?",
+   "options": [
+    "20 percent",
+    "3 percent",
+    "0.7 percent",
+    "90 percent"
+   ],
+   "correctIndex": 2,
+   "explanation": "The passage directly states that natural uranium is about 0.7 percent U-235.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q48",
+   "text": "Direction (Q. Nos. 47–49) : Read the passage below carefully and answer the questions. Your answer should be based on the passage only.\n\nPassage\nAcquiring enough fissile material for a critical mass is challenging. U-235 exists in very tiny amounts in nature. It has to be separated from a much more common isotope of uranium (U-238) and concentrated (enriched) and processed into a quantity large enough to make a nuclear weapon. Natural uranium is about 0.7 percent U-235. Uranium that contains 20 percent or more of U-235 is known as Highly Enriched Uranium (HEU) and weapons-grade uranium usually contains at least 90 percent of this isotope. Uranium enriched for use in most civil nuclear reactors is enriched between 3 and 20 percent (Low-Enriched Uranium or LEU). The amount of HEU needed to make a nuclear fission weapon depends on the enrichment level of the HEU and the sophistication of the weapon.\n\nUranium that has been enriched to a level between 3 and 20 percent for use in civil nuclear reactors is categorized as",
+   "options": [
+    "Highly Enriched Uranium (HEU)",
+    "Low-Enriched Uranium (LEU)",
+    "Weapons-grade Uranium",
+    "Natural Uranium"
+   ],
+   "correctIndex": 1,
+   "explanation": "The passage defines uranium enriched between 3 and 20 percent for civil reactors as Low-Enriched Uranium (LEU).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q49",
+   "text": "Direction (Q. Nos. 47–49) : Read the passage below carefully and answer the questions. Your answer should be based on the passage only.\n\nPassage\nAcquiring enough fissile material for a critical mass is challenging. U-235 exists in very tiny amounts in nature. It has to be separated from a much more common isotope of uranium (U-238) and concentrated (enriched) and processed into a quantity large enough to make a nuclear weapon. Natural uranium is about 0.7 percent U-235. Uranium that contains 20 percent or more of U-235 is known as Highly Enriched Uranium (HEU) and weapons-grade uranium usually contains at least 90 percent of this isotope. Uranium enriched for use in most civil nuclear reactors is enriched between 3 and 20 percent (Low-Enriched Uranium or LEU). The amount of HEU needed to make a nuclear fission weapon depends on the enrichment level of the HEU and the sophistication of the weapon.\n\nWhy is the acquisition of enough fissile material for a critical mass described as ‘challenging’?",
+   "options": [
+    "U-235 is unstable and decays before it can be processed",
+    "U-235 must be isolated from the far more prevalent U-238 isotope and concentrated",
+    "Modern nuclear weapons have moved away from using uranium entirely",
+    "U-238 is the primary fissile material but is rare in nature"
+   ],
+   "correctIndex": 1,
+   "explanation": "The passage states that U-235 exists in tiny amounts and must be separated from the much more common U-238 isotope and concentrated.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q50",
+   "text": "Sum of the present ages of Ali and Saad is 48 years. If the age of Ali is thrice the age of Saad, then find the sum of their ages four years hence.",
+   "options": [
+    "50 years",
+    "56 years",
+    "60 years",
+    "40 years"
+   ],
+   "correctIndex": 1,
+   "explanation": "Four years hence, each age increases by 4 years, so the sum becomes 48 + 4 + 4 = 56 years.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q51",
+   "text": "If boys and girls can together complete a work in 20 days. Both worked together for 15 days and then girls had to leave. After another 10 days, boys finished the remaining work. In how many days boys alone can finish the work?",
+   "options": [
+    "10",
+    "20",
+    "30",
+    "40"
+   ],
+   "correctIndex": 3,
+   "explanation": "In 15 days together they completed 15/20 = 3/4 of the work, leaving 1/4 of the work. Since boys finished 1/4 of the work in 10 days, they alone can finish the whole work in 10 × 4 = 40 days.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q52",
+   "text": "A car takes 3 hours less than a bus for a journey of 600 kms. If the speed of the bus is 10 kms per hour less than that of car, then find the speed of car.",
+   "options": [
+    "30 kmph",
+    "40 kmph",
+    "50 kmph",
+    "60 kmph"
+   ],
+   "correctIndex": 2,
+   "explanation": "Let the car's speed be x kmph, so 600/(x − 10) − 600/x = 3, which simplifies to x(x − 10) = 2000. Thus x = 50 kmph (bus takes 600/40 = 15 hours, car takes 600/50 = 12 hours).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q56",
+   "text": "In a certain code language, ‘ENGINEER’ is coded as ‘131’ and ‘INCOME’ is coded as ‘97’. How will ‘TEACHER’ be coded as in that language?",
+   "options": [
+    "136",
+    "122",
+    "125",
+    "129"
+   ],
+   "correctIndex": 1,
+   "explanation": "Each letter is valued as (26 − its alphabetical position), i.e., Z=0, Y=1, ..., A=25: ENGINEER = 8×26 − 77 = 131 and INCOME = 6×26 − 59 = 97. Therefore TEACHER = 7×26 − (20+5+1+3+8+5+18) = 182 − 60 = 122.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q57",
+   "text": "Consider the following statements regarding the ‘Grapevine’ in organizational communication :\n(i) It is a formal, top-down communication channel specifically designed by the management.\n(ii) While it often spreads rumors, it is a rapid, informal network that can accurately indicate the true level of employee anxiety or morale.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "(i) only",
+    "(ii) only",
+    "Both (i) and (ii)",
+    "Neither (i) nor (ii)"
+   ],
+   "correctIndex": 1,
+   "explanation": "The grapevine is an informal, unofficial communication network rather than a formal top-down channel designed by management, so only statement (ii) is correct.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q58",
+   "text": "Statement : A conclusion based on a non-representative sample commits the fallacy of hasty generalisation.\nExplanation : Using a biased or too-small sample to draw universal conclusion is invalid because the sample does not reflect the diversity of the whole population.\nWhich of the following options is correct?",
+   "options": [
+    "Both are correct; Explanation supports Statement",
+    "Both are correct, but the Explanation does not support the Statement",
+    "Statement is true, Explanation is false",
+    "Statement is false"
+   ],
+   "correctIndex": 0,
+   "explanation": "Both the Statement and Explanation are true, and the Explanation directly justifies why drawing a broad conclusion from a non-representative sample is a hasty generalisation.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q59",
+   "text": "Which of the following statements is incorrect about a man who walks 5 km north, 3 km east, then 5 km south?",
+   "options": [
+    "He is 3 km east of the starting point",
+    "He is at the same latitude as his starting point",
+    "He is north of his starting point",
+    "He has walked a total of 13 km"
+   ],
+   "correctIndex": 2,
+   "explanation": "Walking 5 km north and then 5 km south cancels out his north–south displacement, leaving him 3 km due east of the starting point, not north of it.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q60",
+   "text": "Statement-I : An ‘Escalation of Commitment’ occurs when an administrator changes his/her decision immediately upon receiving negative feedback.\nStatement-II : ‘Heuristics’ are mental shortcuts or rules of thumb that help administrators make quick decisions, though they can sometimes lead to biases.\nEvaluate the statements :",
+   "options": [
+    "Both Statement-I and Statement-II are correct",
+    "Both Statement-I and Statement-II are incorrect",
+    "Statement-I is correct but Statement-II is incorrect",
+    "Statement-I is incorrect but Statement-II is correct"
+   ],
+   "correctIndex": 3,
+   "explanation": "Escalation of commitment is continuing to invest in a failing course of action despite negative feedback (not changing immediately), whereas heuristics are correctly defined as mental shortcuts that can introduce biases.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q61",
+   "text": "Examine the statements about the given series :\n(i) In the series 2, 6, 12, 20, 30, 42 – the next term is 56.\n(ii) Differences between the terms of this series form an AP.\n(iii) The n^th term of this series is n(n + 1).\n(iv) All terms of this series are prime numbers.\nWhich of the following options is correct?",
+   "options": [
+    "(i), (ii) and (iii) only",
+    "(i) and (iii) only",
+    "(i), (ii), (iii) and (iv)",
+    "(ii) and (iv) only"
+   ],
+   "correctIndex": 0,
+   "explanation": "The nth term is n(n + 1), the consecutive differences 4, 6, 8, 10, 12 form an AP, and the next term is 42 + 14 = 56. Statement (iv) is false because terms like 6, 12, and 20 are composite.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q62",
+   "text": "The sum of exponents of prime factors in the prime factorization of 196 is",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "2"
+   ],
+   "correctIndex": 1,
+   "explanation": "196 = 2^2 × 7^2, so the sum of the exponents of its prime factors is 2 + 2 = 4.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q63",
+   "text": "If the meaning of α is ‘+’, β is ‘×’, γ is ‘÷’ and ∆ is ‘–’, then the value of 24γ6α5β6∆14 is",
+   "options": [
+    "20",
+    "40",
+    "34",
+    "52"
+   ],
+   "correctIndex": 0,
+   "explanation": "Replacing the symbols gives 24 ÷ 6 + 5 × 6 − 14. Following order of operations, 4 + 30 − 14 = 20.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q64",
+   "text": "A lady pointing to a man in a photograph says, “the sister of the son of this man is my mother-in-law.” How is the husband of the lady related to the man in the photograph?",
+   "options": [
+    "Son",
+    "Maternal grandson",
+    "Maternal grandfather",
+    "Nephew"
+   ],
+   "correctIndex": 1,
+   "explanation": "The sister of the man's son is the man's daughter, so the man's daughter is the lady's mother-in-law. Therefore the lady's husband is the son of the man's daughter, i.e., his maternal grandson.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q65",
+   "text": "In the following question, two statements and two conclusions are given. You have to take the given two statements to be true even if they seem to be at variance from commonly known facts. Read the conclusions and then decide which of the given conclusions logically follows from the two given statements :\nStatement-I : Some men are educated.\nStatement-II : Educated person prefers small families.\nConclusion-I : All small families are educated.\nConclusion-II : Some men prefer small families.",
+   "options": [
+    "Only Conclusion I is true",
+    "Only Conclusion II is true",
+    "Both Conclusions I and II are true",
+    "Neither Conclusion I nor II is true"
+   ],
+   "correctIndex": 1,
+   "explanation": "Because some men are educated and educated persons prefer small families, those educated men must prefer small families (Conclusion II). The converse in Conclusion I does not follow.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q67",
+   "text": "Scenario : An internal audit in your department flags potential irregularities and inflated billing in the annual procurement of office electronics. What will be your immediate and logical course of action?",
+   "options": [
+    "Fire the auditor for disrupting the office environment",
+    "Immediately halt all departmental operations indefinitely until the issue is solved",
+    "Form an impartial inquiry committee to investigate the claims thoroughly while ensuring routine work continues without disruption",
+    "Ignore the report completely unless higher authorities point it out"
+   ],
+   "correctIndex": 2,
+   "explanation": "Setting up an impartial inquiry committee ensures due process and accountability while keeping essential departmental work running normally.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q68",
+   "text": "During a performance review, a superior rates a junior clerk high in all performance categories simply because the clerk is exceptionally punctual. This cognitive bias in interpersonal perception is known as",
+   "options": [
+    "stereotyping",
+    "the halo effect",
+    "psychological projection",
+    "selective perception"
+   ],
+   "correctIndex": 1,
+   "explanation": "The halo effect occurs when a single positive trait (like punctuality) causes someone to evaluate all other unrelated traits favorably.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q69",
+   "text": "Which of the following pairs does not represent an analogous relationship?\nSun : Light : : ____ : ____",
+   "options": [
+    "Fire, Heat",
+    "River, Water",
+    "Pen, Ink",
+    "Teacher, Education"
+   ],
+   "correctIndex": 2,
+   "explanation": "Sun gives light, fire gives heat, river gives water, and a teacher gives education; a pen does not produce ink, it merely holds ink as a consumable to write with.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q70",
+   "text": "A cube is painted red on all faces and cut into 64 equal smaller cubes. How many smaller cubes have paint on exactly two faces?",
+   "options": [
+    "24",
+    "16",
+    "32",
+    "8"
+   ],
+   "correctIndex": 0,
+   "explanation": "Since 64 = 4^3, the cube has side n = 4. Cubes painted on exactly two faces lie on the 12 edges excluding corners: 12 × (4 − 2) = 24.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q71",
+   "text": "Match List–I (Decision Environments) with List–II (Characteristics) :\nList–I (Decision Environments)\n(a) Decision under Certainty\n(b) Decision under Risk\n(c) Decision under Uncertainty\nList–II (Characteristics)\n(i) The decision maker has absolutely no idea of the probabilities of alternative outcomes\n(ii) The decision maker knows the exact outcome and consequence of every alternative\n(iii) The decision maker can estimate the probabilities of various outcomes based on historical data\nSelect the correct code :\n(a) (b) (c)",
+   "options": [
+    "(iii) (ii) (i)",
+    "(i) (ii) (iii)",
+    "(ii) (i) (iii)",
+    "(ii) (iii) (i)"
+   ],
+   "correctIndex": 3,
+   "explanation": "Certainty means exact outcomes are known (ii), risk means probabilities can be estimated (iii), and uncertainty means probabilities are completely unknown (i).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q72",
+   "text": "Scenario : You have been given a fixed welfare budget. You can either fund a high-tech medical procedure that will save 5 lives, or fund a basic health awareness drive that will prevent 5000 children from getting a preventable illness. Under the utilitarian principle of public administration, what will be your decision?",
+   "options": [
+    "Fund the high-tech procedure because it makes for better news headlines",
+    "Fund the awareness drive because it provides the greatest good for the greatest number of people",
+    "Divide the money equally, leaving both health initiatives incomplete and ineffective",
+    "Return the funds to the State Treasury to avoid making a difficult moral choice"
+   ],
+   "correctIndex": 1,
+   "explanation": "Utilitarianism favors the action that maximizes overall welfare—the greatest good for the greatest number—which here is the awareness drive benefiting 5000 children.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q73",
+   "text": "Direction : In the question given below, a proposition is followed by four choices. Match the proposition with one of the choices that seems to be the most justified or applicable.\nTo pass any competitive exam, one must work hard.",
+   "options": [
+    "Getting good grades in exam needs hard work",
+    "All those who work hard, pass",
+    "The candidates who work hard overcome anxiety in the competitive exam",
+    "Without hard work, one does not pass the competitive exams"
+   ],
+   "correctIndex": 3,
+   "explanation": "The proposition states that hard work is a necessary condition for passing; its exact logical equivalent (contrapositive) is that without hard work, one does not pass.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q74",
+   "text": "Which of the following describes ‘Confirmation Bias’ in decision making?",
+   "options": [
+    "The tendency to rely too heavily on the first piece of information encountered",
+    "The tendency to search for, interpret, and favor information that confirms one’s pre-existing beliefs, while ignoring contradictory data",
+    "The tendency to judge the probability of an event based on how easily examples come to mind",
+    "The tendency to take credit for successes and blame external factors for failures"
+   ],
+   "correctIndex": 1,
+   "explanation": "Confirmation bias is specifically seeking out and favoring evidence that supports existing beliefs while discounting contrary information.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q75",
+   "text": "Assertion (A) : In a circular arrangement of 8 people, the number of distinct arrangements is 7!.\nReason (R) : In circular permutations, one position is fixed, reducing arrangements by a factor of n.\nWhich of the following options is correct?",
+   "options": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "is true but (R) is false",
+    "is false but (R) is true"
+   ],
+   "correctIndex": 0,
+   "explanation": "Fixing one person's position in a circle removes the n rotational duplicates, giving n!/n = (n − 1)!, which for n = 8 is 7!.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q76",
+   "text": "Assertion (A) : A person who always lies cannot make a true statement under any circumstance.\nReason (R) : If someone always lies, his/her statement about always lying would itself be false, creating a paradox.\nWhich of the following options is correct?",
+   "options": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "is true but (R) is false",
+    "is false but (R) is true"
+   ],
+   "correctIndex": 1,
+   "explanation": "(A) is true by definition of 'always lies', and (R) accurately describes the contradiction if such a person claims to always lie. However, (R) is a consequence/paradox of (A), not the reason why (A) holds.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q77",
+   "text": "Direction : In the question given below, there are two statements followed by four conclusions numbered as I, II, III and IV. You have to take the given statements to be true even if they seem to be at variance with commonly known facts and then decide which of the given conclusions logically follow from the given statements :\nStatements :\nSome boxes are round.\nAll rounds are spheres.\nConclusions :\nI. Some boxes are spheres.\nII. Some spheres are boxes.\nIII. Some spheres are round.\nIV. All spheres are round.",
+   "options": [
+    "I, II and IV follow",
+    "II, III and IV follow",
+    "I, III and IV follow",
+    "I, II, and III follow"
+   ],
+   "correctIndex": 3,
+   "explanation": "From 'Some boxes are round' and 'All rounds are spheres', we get 'Some boxes are spheres' (I), its converse 'Some spheres are boxes' (II), and 'Some spheres are round' (III). Conclusion IV does not follow.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q78",
+   "text": "Two pipes, A and B, can fill a tank in 12 and 18 hours respectively. Pipe C can empty it in 9 hours. If all three are opened simultaneously, how long will it take to fill the tank?",
+   "options": [
+    "18 hours",
+    "36 hours",
+    "24 hours",
+    "The tank will never fill"
+   ],
+   "correctIndex": 1,
+   "explanation": "The combined filling rate per hour is 1/12 + 1/18 − 1/9 = (3 + 2 − 4)/36 = 1/36 of the tank per hour, so it takes 36 hours to fill.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q79",
+   "text": "Statement–I : ‘Sympathy’ in communication involves understanding someone else’s cognitive perspective while maintaining professional objectivity.\nStatement–II : ‘Empathy’ involves feeling pity or sorrow for someone else’s misfortune.\nEvaluate the definitions based on interpersonal communication theory :",
+   "options": [
+    "Both Statement–I and Statement–II are perfectly correct",
+    "Both Statement–I and Statement–II are incorrect definitions",
+    "Statement–I is correct but Statement–II is incorrect",
+    "Statement–I is incorrect but Statement–II is correct"
+   ],
+   "correctIndex": 1,
+   "explanation": "The definitions are swapped: empathy means understanding another's perspective and feelings, while sympathy means feeling pity or sorrow for another's misfortune.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q80",
+   "text": "Assertion (A) : In practical administration, officers often make ‘Satisficing’ decisions rather than perfectly optimal ones.\nReason (R) : Administrators operate under ‘bounded rationality’, meaning they are restricted by limited time, incomplete information and human cognitive limits.\nChoose the correct option :",
+   "options": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "is true but (R) is false",
+    "is false but (R) is true"
+   ],
+   "correctIndex": 0,
+   "explanation": "Under Herbert Simon's concept of bounded rationality, limited time, information, and cognitive capacity directly explain why administrators opt for 'good enough' (satisficing) decisions rather than optimal ones.",
+   "difficulty": "medium"
+  }
+ ]
+}

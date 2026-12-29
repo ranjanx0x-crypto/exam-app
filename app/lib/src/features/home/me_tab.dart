@@ -9,6 +9,7 @@ import '../../core/widgets/brand.dart';
 import '../../l10n/app_localizations.dart';
 import '../auth/auth_providers.dart';
 import '../content/content_providers.dart';
+import '../study/study_providers.dart';
 import 'home_screen.dart';
 
 /// Profile: stats, language, exams, settings.
@@ -23,6 +24,7 @@ class MeTab extends ConsumerWidget {
     final profile = ref.watch(userProfileProvider).value;
     final exams = ref.watch(examsProvider).value ?? const [];
     final stats = learnerStats(ref);
+    final goal = ref.watch(activeGoalProvider);
     final parked = ref.watch(parkedExamIdsProvider);
     final name = user?.displayName ?? '';
     final photo = user?.photoUrl ?? '';
@@ -167,6 +169,21 @@ class MeTab extends ConsumerWidget {
                 Card(
                   child: Column(
                     children: [
+                      ListTile(
+                        key: const Key('me.analysis'),
+                        leading: const TintIcon(
+                          Icons.insights_rounded,
+                          tint: 3,
+                        ),
+                        title: Text(l10n.analysisTitle),
+                        subtitle: Text(l10n.analysisSub),
+                        trailing: const Icon(Icons.chevron_right_rounded),
+                        onTap: () => context.push(
+                          goal == null
+                              ? AppRoutes.goals
+                              : AppRoutes.analysis(goal),
+                        ),
+                      ),
                       ListTile(
                         key: const Key('me.exams'),
                         leading: const TintIcon(Icons.flag_rounded, tint: 1),

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.3 (2026-12-29)
+
+- Fixed: full tests now count in Tests and Accuracy. Before, only topic tests did, so both stayed empty after full tests. Accuracy is right answers out of those attempted.
+- New "My analysis" page (Me tab, and the Weak areas card, which did nothing before): section scores, weak topics from the last 5 full tests, and past tests. Tap a past test to see its analysis again.
+- Full tests save their result per topic inside `sections`; no rule change. Tests saved before 0.2.3 are worked out from the question bank.
+
 ## 0.2.2 (2026-12-27)
 
 - Broad topics are read chapter by chapter, like a book: chapter list, Next chapter, and audio through all chapters. Chapter 1 is the topic's own note and lists the others (`<topic>--c2`, `--c3` ...).

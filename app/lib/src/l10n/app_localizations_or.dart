@@ -1164,4 +1164,46 @@ class AppLocalizationsOr extends AppLocalizations {
 
   @override
   String get lessonNextPage => 'ପରବର୍ତ୍ତୀ ପୃଷ୍ଠା';
+
+  @override
+  String get analysisTitle => 'ମୋର ବିଶ୍ଳେଷଣ';
+
+  @override
+  String get analysisLoadFailed =>
+      'ଆପଣଙ୍କ ଟେଷ୍ଟ ଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ। ଇଣ୍ଟରନେଟ୍ ଯାଞ୍ଚ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।';
+
+  @override
+  String get analysisSub => 'ବିଭାଗ ଅନୁସାରେ ସ୍କୋର, ଦୁର୍ବଳ ବିଷୟ ଓ ପୂର୍ବ ଟେଷ୍ଟ';
+
+  @override
+  String get analysisEmpty =>
+      'ଏପର୍ଯ୍ୟନ୍ତ କିଛି ନାହିଁ। ଗୋଟିଏ ପୂର୍ଣ୍ଣ ଟେଷ୍ଟ ଦିଅନ୍ତୁ, ଆପଣଙ୍କ ବିଭାଗ ସ୍କୋର ଓ ଦୁର୍ବଳ ବିଷୟ ଏଠାରେ ଦେଖାଯିବ।';
+
+  @override
+  String get analysisTopics => 'ସୁଧାରିବାକୁ ଥିବା ବିଷୟ';
+
+  @override
+  String get analysisHint =>
+      '60% ରୁ କମ୍ ଠିକ୍, କିମ୍ବା ଆପଣ ଦୁର୍ବଳ ଚିହ୍ନିତ କରିଛନ୍ତି। ପଢ଼ିବାକୁ ବିଷୟ ଉପରେ ଟାପ୍ କରନ୍ତୁ।';
+
+  @override
+  String get analysisNoWeak => 'ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଦୁର୍ବଳ ବିଷୟ ମିଳିନାହିଁ।';
+
+  @override
+  String get analysisTakeTest => 'ପୂର୍ଣ୍ଣ ଟେଷ୍ଟ ଦିଅନ୍ତୁ';
+
+  @override
+  String analysisLastTests(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'ଆପଣଙ୍କ ଶେଷ $nଟି ପୂର୍ଣ୍ଣ ଟେଷ୍ଟରୁ',
+      one: 'ଆପଣଙ୍କ ଶେଷ ପୂର୍ଣ୍ଣ ଟେଷ୍ଟରୁ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get analysisTestGone =>
+      'ଏହି ଟେଷ୍ଟ ଆଉ ଆପଣଙ୍କ ସାମ୍ପ୍ରତିକ ଟେଷ୍ଟ ତାଲିକାରେ ନାହିଁ।';
 }

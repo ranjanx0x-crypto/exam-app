@@ -2122,6 +2122,66 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Next page'**
   String get lessonNextPage;
+
+  /// No description provided for @analysisTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'My analysis'**
+  String get analysisTitle;
+
+  /// No description provided for @analysisLoadFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not load your tests. Check your internet and try again.'**
+  String get analysisLoadFailed;
+
+  /// No description provided for @analysisSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Section scores, weak topics and past tests'**
+  String get analysisSub;
+
+  /// No description provided for @analysisEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing to show yet. Take a full test, and your section scores and weak topics will appear here.'**
+  String get analysisEmpty;
+
+  /// No description provided for @analysisTopics.
+  ///
+  /// In en, this message translates to:
+  /// **'Topics to improve'**
+  String get analysisTopics;
+
+  /// No description provided for @analysisHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Less than 60% right, or marked weak by you. Tap a topic to study it.'**
+  String get analysisHint;
+
+  /// No description provided for @analysisNoWeak.
+  ///
+  /// In en, this message translates to:
+  /// **'No weak topics found yet.'**
+  String get analysisNoWeak;
+
+  /// No description provided for @analysisTakeTest.
+  ///
+  /// In en, this message translates to:
+  /// **'Take a full test'**
+  String get analysisTakeTest;
+
+  /// No description provided for @analysisLastTests.
+  ///
+  /// In en, this message translates to:
+  /// **'{n, plural, =1{From your last full test} other{From your last {n} full tests}}'**
+  String analysisLastTests(int n);
+
+  /// No description provided for @analysisTestGone.
+  ///
+  /// In en, this message translates to:
+  /// **'This test is no longer in your recent tests.'**
+  String get analysisTestGone;
 }
 
 class _AppLocalizationsDelegate

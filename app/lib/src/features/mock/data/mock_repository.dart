@@ -1,9 +1,14 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:exam_core/exam_core.dart';
 
-/// A saved mock result, for the history list.
+/// One section of a saved full test. [name] is the English name.
+typedef SavedSection = ({String name, Tally tally});
+
+/// A saved mock result, for the history list and the analysis.
 class MockHistoryEntry {
   const MockHistoryEntry({
+    required this.id,
+    required this.examId,
     required this.title,
     required this.score,
     required this.maxScore,
@@ -11,7 +16,70 @@ class MockHistoryEntry {
     required this.wrong,
     required this.skipped,
     this.finishedAt,
+    this.sections = const [],
+    this.topics,
+    this.questionKeys = const [],
+    this.answers = const [],
   });
+
+  /// Reads a users/{uid}/mockAttempts document.
+  factory MockHistoryEntry.fromMap(String id, Map<String, Object?> m) {
+    int count(Map<Object?, Object?> x, String k) =>
+        (x[k] as num?)?.toInt() ?? 0;
+    Tally tally(Map<Object?, Object?> x) => Tally(
+      correct: count(x, 'correct'),
+      wrong: count(x, 'wrong'),
+      skipped: count(x, 'skipped'),
+    );
+    List<Map<Object?, Object?>> maps(Object? v) => [
+      if (v is List)
+        for (final x in v)
+          if (x is Map) x,
+    ];
+    final sections = maps(m['sections']);
+    final all = tally(m);
+    final finished = m['finishedAt'];
+    return MockHistoryEntry(
+      id: id,
+      examId: m['examId'] as String? ?? '',
+      title: m['title'] as String? ?? '',
+      score: (m['score'] as num?)?.toDouble() ?? 0,
+      maxScore: (m['maxScore'] as num?)?.toDouble() ?? 0,
+      correct: all.correct,
+      wrong: all.wrong,
+      skipped: all.skipped,
+      finishedAt: finished is Timestamp ? finished.toDate() : null,
+      sections: [
+        for (final s in sections)
+          (name: s['name'] as String? ?? '', tally: tally(s)),
+      ],
+      // Tests saved before 0.2.3 have no topics.
+      topics: sections.any((s) => s['topics'] is List)
+          ? sumTallies([
+              for (final s in sections)
+                for (final t in maps(s['topics']))
+                  {
+                    (
+                      subjectId: t['subjectId'] as String? ?? '',
+                      topicId: t['topicId'] as String? ?? '',
+                    ): tally(
+                      t,
+                    ),
+                  },
+            ])
+          : null,
+      questionKeys: [
+        for (final k in m['questionKeys'] as List? ?? const []) '$k',
+      ],
+      answers: [
+        for (final a in m['answers'] as List? ?? const [])
+          a is num ? a.toInt() : -1,
+      ],
+    );
+  }
+
+  final String id;
+  final String examId;
   final String title;
   final double score;
   final double maxScore;
@@ -19,6 +87,12 @@ class MockHistoryEntry {
   final int wrong;
   final int skipped;
   final DateTime? finishedAt;
+  final List<SavedSection> sections;
+
+  /// Results per topic; null when the test was saved without them.
+  final TopicTallies? topics;
+  final List<String> questionKeys;
+  final List<int> answers;
 }
 
 /// Mock tests of the signed-in user: users/{uid}/mockAttempts and the
@@ -35,7 +109,8 @@ abstract interface class MockRepository {
     required MockSession session,
   });
 
-  Stream<List<MockHistoryEntry>> watchRecent(String uid, String examId);
+  /// Latest full tests of every exam, newest first.
+  Stream<List<MockHistoryEntry>> watchRecent(String uid);
 }
 
 /// Must match the users/{uid}/mockAttempts rule.
@@ -46,6 +121,12 @@ Map<String, Object?> mockAttemptMap({
   required MockSession session,
 }) {
   final r = session.result!;
+  final paper = session.paper;
+  // Results leave out empty sections; keep the same order here.
+  final sectionItems = [
+    for (var s = 0; s < paper.blueprint.sections.length; s++)
+      if (paper.sectionItems(s) case final items when items.isNotEmpty) items,
+  ];
   return {
     'examId': examId,
     'title': title,
@@ -58,13 +139,26 @@ Map<String, Object?> mockAttemptMap({
     'score': r.score,
     'maxScore': r.maxScore,
     'sections': [
-      for (final s in r.sections)
+      for (final (i, s) in r.sections.indexed)
         {
           'name': s.name.resolve('en'),
           'correct': s.correct,
           'wrong': s.wrong,
           'skipped': s.skipped,
           'score': s.score,
+          'topics': [
+            for (final MapEntry(:key, value: t) in topicTallies(
+              [for (final q in sectionItems[i]) paper.items[q].source],
+              [for (final q in sectionItems[i]) r.answers[q]],
+            ).entries)
+              {
+                'subjectId': key.subjectId,
+                'topicId': key.topicId,
+                'correct': t.correct,
+                'wrong': t.wrong,
+                'skipped': t.skipped,
+              },
+          ],
         },
     ],
     'durationSeconds': session.paper.durationSeconds,
@@ -121,27 +215,16 @@ class FirestoreMockRepository implements MockRepository {
   }
 
   @override
-  Stream<List<MockHistoryEntry>> watchRecent(String uid, String examId) => _db
+  Stream<List<MockHistoryEntry>> watchRecent(String uid) => _db
       .collection('users')
       .doc(uid)
       .collection('mockAttempts')
-      // No composite index on the free plan: filter the exam on device.
       .orderBy('finishedAt', descending: true)
       .limit(30)
       .snapshots()
       .map(
         (s) => [
-          for (final d in s.docs)
-            if (d.data()['examId'] == examId)
-              MockHistoryEntry(
-                title: d.data()['title'] as String? ?? '',
-                score: (d.data()['score'] as num?)?.toDouble() ?? 0,
-                maxScore: (d.data()['maxScore'] as num?)?.toDouble() ?? 0,
-                correct: (d.data()['correct'] as num?)?.toInt() ?? 0,
-                wrong: (d.data()['wrong'] as num?)?.toInt() ?? 0,
-                skipped: (d.data()['skipped'] as num?)?.toInt() ?? 0,
-                finishedAt: (d.data()['finishedAt'] as Timestamp?)?.toDate(),
-              ),
+          for (final d in s.docs) MockHistoryEntry.fromMap(d.id, d.data()),
         ],
       );
 }
@@ -162,6 +245,6 @@ class UnavailableMockRepository implements MockRepository {
   }) async => throw StateError('Server not configured');
 
   @override
-  Stream<List<MockHistoryEntry>> watchRecent(String uid, String examId) =>
+  Stream<List<MockHistoryEntry>> watchRecent(String uid) =>
       Stream.value(const []);
 }

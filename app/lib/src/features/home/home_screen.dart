@@ -9,6 +9,7 @@ import '../../core/widgets/brand.dart';
 import '../../l10n/app_localizations.dart';
 import '../auth/auth_providers.dart';
 import '../content/content_providers.dart';
+import '../mock/mock_providers.dart';
 import '../study/study_providers.dart';
 import 'learn_tab.dart';
 import 'me_tab.dart';
@@ -195,15 +196,19 @@ class NoGoal extends StatelessWidget {
 ({int streak, int? accuracy, int tests}) learnerStats(WidgetRef ref) {
   final profile = ref.watch(userProfileProvider).value;
   final attempts = ref.watch(recentAttemptsProvider).value ?? const [];
+  final mocks = ref.watch(recentMocksProvider).value ?? const [];
   final today = dayString(ref.watch(clockProvider)());
-  final total = attempts.fold(0, (s, a) => s + a.total);
-  final correct = attempts.fold(0, (s, a) => s + a.correct);
+  // Right answers out of those attempted, as on the full test result page.
+  final all = [
+    for (final a in attempts) Tally(correct: a.correct, wrong: a.wrong),
+    for (final m in mocks) Tally(correct: m.correct, wrong: m.wrong),
+  ].fold(const Tally(), (s, t) => s + t);
   return (
     streak: profile == null
         ? 0
         : currentStreak(profile.streakDays, profile.lastStudyDate, today),
-    accuracy: total == 0 ? null : (correct * 100 / total).round(),
-    tests: attempts.length,
+    accuracy: all.attempted == 0 ? null : all.pct,
+    tests: attempts.length + mocks.length,
   );
 }
 
@@ -657,14 +662,17 @@ class _PlanTopicRow extends StatelessWidget {
 
 /// A topic scored under 60%, with its best score.
 class WeakTile extends StatelessWidget {
-  const WeakTile({super.key, required this.topic});
+  const WeakTile({super.key, required this.topic, this.tally});
+
+  /// Result in full tests; null shows the best topic-test score.
+  final Tally? tally;
   final PlanTopic topic;
 
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final lang = Localizations.localeOf(context).languageCode;
-    final pct = topic.progress?.bestPct ?? 0;
+    final pct = tally?.pct ?? topic.progress?.bestPct ?? 0;
     return Card(
       margin: const EdgeInsets.only(bottom: 8),
       child: ListTile(

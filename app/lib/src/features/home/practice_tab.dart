@@ -7,6 +7,7 @@ import '../premium/ads.dart';
 import '../../core/router/app_router.dart';
 import '../../core/theme/app_theme.dart';
 import '../../l10n/app_localizations.dart';
+import '../mock/mock_providers.dart';
 import '../study/study_providers.dart';
 import 'home_screen.dart';
 import 'tab_header.dart';
@@ -19,7 +20,9 @@ class PracticeTab extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
     final goal = ref.watch(activeGoalProvider);
-    final plan = goal == null ? null : ref.watch(dailyPlanProvider(goal)).value;
+    final weak = goal == null
+        ? const <WeakTopic>[]
+        : ref.watch(weakTopicsProvider((examId: goal, oldTests: false)));
     final stats = learnerStats(ref);
     final text = Theme.of(context).textTheme;
 
@@ -86,6 +89,14 @@ class PracticeTab extends ConsumerWidget {
               Card(
                 color: const Color(0xFFE3F4EF),
                 child: ListTile(
+                  key: const Key('practice.weak'),
+                  onTap: () => context.push(
+                    goal == null ? AppRoutes.goals : AppRoutes.analysis(goal),
+                  ),
+                  trailing: const Icon(
+                    Icons.chevron_right,
+                    color: Color(0xFF0F6B57),
+                  ),
                   leading: const Icon(
                     Icons.insights_rounded,
                     color: Color(0xFF0F6B57),
@@ -99,14 +110,15 @@ class PracticeTab extends ConsumerWidget {
                     ),
                   ),
                   subtitle: Text(
-                    (plan?.weak.isEmpty ?? true) ? l10n.weakNone : '',
+                    weak.isEmpty ? l10n.weakNone : l10n.analysisSub,
                     style: const TextStyle(color: Color(0xFF0F6B57)),
                   ),
                 ),
               ),
-              if (plan != null && plan.weak.isNotEmpty) ...[
+              if (weak.isNotEmpty) ...[
                 const SizedBox(height: 8),
-                for (final t in plan.weak.take(5)) WeakTile(topic: t),
+                for (final w in weak.take(5))
+                  WeakTile(topic: w.topic, tally: w.tally),
               ],
               const SizedBox(height: 8),
               Card(

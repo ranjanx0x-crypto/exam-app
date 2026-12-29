@@ -1165,4 +1165,45 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get lessonNextPage => 'Next page';
+
+  @override
+  String get analysisTitle => 'My analysis';
+
+  @override
+  String get analysisLoadFailed =>
+      'Could not load your tests. Check your internet and try again.';
+
+  @override
+  String get analysisSub => 'Section scores, weak topics and past tests';
+
+  @override
+  String get analysisEmpty =>
+      'Nothing to show yet. Take a full test, and your section scores and weak topics will appear here.';
+
+  @override
+  String get analysisTopics => 'Topics to improve';
+
+  @override
+  String get analysisHint =>
+      'Less than 60% right, or marked weak by you. Tap a topic to study it.';
+
+  @override
+  String get analysisNoWeak => 'No weak topics found yet.';
+
+  @override
+  String get analysisTakeTest => 'Take a full test';
+
+  @override
+  String analysisLastTests(int n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'From your last $n full tests',
+      one: 'From your last full test',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get analysisTestGone => 'This test is no longer in your recent tests.';
 }

@@ -65,12 +65,17 @@ class FakeContentRepository implements ContentRepository {
   @override
   Future<ExamGuide?> getGuide(String examId) async => guides[examId];
 
+  int bankReads = 0;
+
   @override
-  Future<List<QuestionSet>> getBank(String examId) async => [
-    for (final e in sets.entries)
-      if (e.value['examId'] == examId && !denied.contains(e.key))
-        QuestionSet.fromMap(e.key, e.value),
-  ];
+  Future<List<QuestionSet>> getBank(String examId) async {
+    bankReads++;
+    return [
+      for (final e in sets.entries)
+        if (e.value['examId'] == examId && !denied.contains(e.key))
+          QuestionSet.fromMap(e.key, e.value),
+    ];
+  }
 }
 
 class FakeAttemptRepository implements AttemptRepository {
@@ -321,7 +326,12 @@ class FakeStudyRepository implements StudyRepository {
 }
 
 class FakeMockRepository implements MockRepository {
-  FakeMockRepository({Set<String>? seen}) : seen = seen ?? {};
+  FakeMockRepository({Set<String>? seen, this.history = const []})
+    : seen = seen ?? {};
+
+  /// Newest first.
+  List<MockHistoryEntry> history;
+  final _ctrl = StreamController<List<MockHistoryEntry>>.broadcast();
   final Set<String> seen;
   final saved = <MockSession>[];
 
@@ -337,12 +347,28 @@ class FakeMockRepository implements MockRepository {
     required MockSession session,
   }) async {
     saved.add(session);
+    // Through the real document shape, as Firestore would return it.
+    history = [
+      MockHistoryEntry.fromMap(
+        'm${saved.length}',
+        mockAttemptMap(
+          examId: examId,
+          title: title,
+          language: language,
+          session: session,
+        ),
+      ),
+      ...history,
+    ];
+    _ctrl.add([...history]);
     seen.addAll([for (final i in session.paper.items) i.source.key]);
   }
 
   @override
-  Stream<List<MockHistoryEntry>> watchRecent(String uid, String examId) =>
-      Stream.value(const []);
+  Stream<List<MockHistoryEntry>> watchRecent(String uid) async* {
+    yield [...history];
+    yield* _ctrl.stream;
+  }
 }
 
 class FakeDoubtRepository implements DoubtRepository {

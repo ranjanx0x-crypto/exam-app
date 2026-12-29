@@ -11,6 +11,7 @@ import '../../features/content/exam_screen.dart';
 import '../../features/content/quiz_screen.dart';
 import '../../features/guide/exam_guide_screen.dart';
 import '../../features/guide/prep_path_screen.dart';
+import '../../features/mock/analysis_screen.dart';
 import '../../features/mock/mock_screen.dart';
 import '../../features/listen/listen_screen.dart';
 import '../../features/pyq/pyq_screen.dart';
@@ -46,6 +47,9 @@ abstract final class AppRoutes {
   static String mock(String examId, {int? pattern}) =>
       '/mock/${Uri.encodeComponent(examId)}'
       '${pattern == null ? '' : '?pattern=$pattern'}';
+  static String analysis(String examId, {String? testId}) =>
+      '/analysis/${Uri.encodeComponent(examId)}'
+      '${testId == null ? '' : '?test=${Uri.encodeQueryComponent(testId)}'}';
   static const premium = '/premium';
   static String doubts({String? topic}) => topic == null
       ? '/doubts'
@@ -171,6 +175,13 @@ final routerProvider = Provider<GoRouter>((ref) {
             final n? when n >= 1 && n <= patternTestCount => n,
             _ => null,
           },
+        ),
+      ),
+      GoRoute(
+        path: '/analysis/:examId',
+        builder: (context, state) => AnalysisScreen(
+          examId: state.pathParameters['examId']!,
+          testId: state.uri.queryParameters['test'],
         ),
       ),
       GoRoute(

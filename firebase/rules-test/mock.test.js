@@ -80,6 +80,11 @@ describe('mockAttempts', () => {
     await assertFails(getDoc(doc(bob(), 'users/alice/mockAttempts/a1')));
     await assertFails(setDoc(doc(bob(), 'users/alice/mockAttempts/a2'), attempt()));
   });
+  test('sections may carry results per topic', async () => {
+    const topics = [{ subjectId: 'maths', topicId: 'ratio', correct: 1, wrong: 1, skipped: 1 }];
+    const sections = [{ name: 'Maths', correct: 1, wrong: 1, skipped: 1, score: 1, topics }];
+    await assertSucceeds(setDoc(doc(alice(), 'users/alice/mockAttempts/a1'), attempt({ sections })));
+  });
   test('append-only', async () => {
     await assertSucceeds(setDoc(doc(alice(), 'users/alice/mockAttempts/a1'), attempt()));
     await assertFails(updateDoc(doc(alice(), 'users/alice/mockAttempts/a1'), { score: 3 }));

@@ -623,5 +623,16 @@
   "@fullTestN": {"placeholders": {"n": {"type": "int"}}},
   "lessonPageOf": "Page {n} of {total}",
   "lessonNextPage": "Next page",
-  "@lessonPageOf": {"placeholders": {"n": {"type": "int"}, "total": {"type": "int"}}}
+  "@lessonPageOf": {"placeholders": {"n": {"type": "int"}, "total": {"type": "int"}}},
+  "analysisTitle": "My analysis",
+  "analysisLoadFailed": "Could not load your tests. Check your internet and try again.",
+  "analysisSub": "Section scores, weak topics and past tests",
+  "analysisEmpty": "Nothing to show yet. Take a full test, and your section scores and weak topics will appear here.",
+  "analysisTopics": "Topics to improve",
+  "analysisHint": "Less than 60% right, or marked weak by you. Tap a topic to study it.",
+  "analysisNoWeak": "No weak topics found yet.",
+  "analysisTakeTest": "Take a full test",
+  "analysisLastTests": "{n, plural, =1{From your last full test} other{From your last {n} full tests}}",
+  "@analysisLastTests": {"placeholders": {"n": {"type": "int"}}},
+  "analysisTestGone": "This test is no longer in your recent tests."
 }

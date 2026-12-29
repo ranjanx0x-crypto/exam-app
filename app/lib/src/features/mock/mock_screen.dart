@@ -14,7 +14,7 @@ import '../../core/router/app_router.dart';
 
 import 'package:go_router/go_router.dart';
 
-String _fmtMarks(double v) =>
+String fmtMarks(double v) =>
     v == v.roundToDouble() ? v.toInt().toString() : v.toStringAsFixed(2);
 
 String _fmtTime(int seconds) {
@@ -322,10 +322,10 @@ class _MockScreenState extends ConsumerState<MockScreen> {
           ),
           key: const Key('mock.summary'),
         ),
-        Text(l10n.mockMarksEach(_fmtMarks(bp.marksPerQuestion))),
+        Text(l10n.mockMarksEach(fmtMarks(bp.marksPerQuestion))),
         Text(
           bp.negativeMark > 0
-              ? l10n.mockNegative(_fmtMarks(bp.negativeMark))
+              ? l10n.mockNegative(fmtMarks(bp.negativeMark))
               : l10n.mockNoNegative,
           style: TextStyle(
             color: bp.negativeMark > 0
@@ -389,12 +389,15 @@ class _MockScreenState extends ConsumerState<MockScreen> {
             ListTile(
               dense: true,
               contentPadding: EdgeInsets.zero,
+              key: Key('mock.past.${h.id}'),
+              onTap: () =>
+                  context.push(AppRoutes.analysis(widget.examId, testId: h.id)),
               title: Text(h.title),
               subtitle: Text(
                 l10n.resultBreakdown(h.correct, h.wrong, h.skipped),
               ),
               trailing: Text(
-                l10n.mockScore(_fmtMarks(h.score), _fmtMarks(h.maxScore)),
+                l10n.mockScore(fmtMarks(h.score), fmtMarks(h.maxScore)),
                 style: const TextStyle(fontWeight: FontWeight.w800),
               ),
             ),
@@ -618,7 +621,7 @@ class _MockScreenState extends ConsumerState<MockScreen> {
       padding: const EdgeInsets.all(16),
       children: [
         Text(
-          l10n.mockScore(_fmtMarks(r.score), _fmtMarks(r.maxScore)),
+          l10n.mockScore(fmtMarks(r.score), fmtMarks(r.maxScore)),
           key: const Key('mock.score'),
           style: text.headlineMedium?.copyWith(fontWeight: FontWeight.w800),
           textAlign: TextAlign.center,
@@ -673,7 +676,7 @@ class _MockScreenState extends ConsumerState<MockScreen> {
                 ],
               ),
               trailing: Text(
-                '${_fmtMarks(sec.score)}/${_fmtMarks(sec.maxScore)}',
+                '${fmtMarks(sec.score)}/${fmtMarks(sec.maxScore)}',
                 style: const TextStyle(fontWeight: FontWeight.w800),
               ),
             ),

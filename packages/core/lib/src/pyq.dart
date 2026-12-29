@@ -1,6 +1,6 @@
-/// Previous year papers (pyq/{examId}): links to OFFICIAL question papers and
-/// answer keys only (never copies or invented papers), plus fixed practice
-/// tests in the exam's pattern built from the app's own question bank.
+/// Previous year papers (pyq/{examId}): links to real question papers and
+/// answer keys (the board's own file, or a copy that is labelled as a copy;
+/// never invented papers), plus fixed practice tests in the exam's pattern built from the app's own question bank.
 library;
 
 import 'dart:math';
@@ -9,10 +9,12 @@ import 'guide.dart';
 import 'mock.dart';
 import 'models.dart';
 
-enum PyqStatus { official, notPublished, notFound }
+/// [copy]: the real paper, but the file is not on the board's own website.
+enum PyqStatus { official, copy, notPublished, notFound }
 
 PyqStatus _status(Object? raw) => switch (raw) {
   'official' => PyqStatus.official,
+  'copy' => PyqStatus.copy,
   'not_published' => PyqStatus.notPublished,
   _ => PyqStatus.notFound,
 };
@@ -31,6 +33,8 @@ class PyqPaper {
     this.sourceUrl,
     this.note,
     this.testSetId,
+    this.testQuestions = 0,
+    this.boardAnswers = false,
   });
 
   factory PyqPaper.fromMap(Map<String, Object?> m) {
@@ -38,8 +42,8 @@ class PyqPaper {
     final keyUrl = _url(m['keyUrl']);
     final sourceUrl = _url(m['sourceUrl']);
     var status = _status(m['status']);
-    // "Official" without any link is not shown as official.
-    if (status == PyqStatus.official &&
+    // Without any link there is no paper to show.
+    if ((status == PyqStatus.official || status == PyqStatus.copy) &&
         paperUrl == null &&
         keyUrl == null &&
         sourceUrl == null) {
@@ -57,6 +61,10 @@ class PyqPaper {
           ? m['note'] as String
           : null,
       testSetId: m['testSetId'] is String ? m['testSetId'] as String : null,
+      testQuestions: m['testQuestions'] is num
+          ? (m['testQuestions'] as num).toInt()
+          : 0,
+      boardAnswers: m['answers'] == 'board',
     );
   }
 
@@ -72,6 +80,12 @@ class PyqPaper {
 
   /// Question set made from this paper, to take it as a test in the app.
   final String? testSetId;
+
+  /// Questions in that test (0 = not known).
+  final int testQuestions;
+
+  /// The test uses the board's own correct answers, not AI answers.
+  final bool boardAnswers;
 }
 
 /// Most papers kept per exam (one exam sitting can have several papers).
@@ -82,10 +96,17 @@ class PyqIndex {
   const PyqIndex({required this.examId, required this.papers, this.checkedOn});
 
   factory PyqIndex.fromMap(String examId, Map<String, Object?> m) {
-    final papers = [
+    final listed = [
       for (final p in (m['papers'] as List? ?? const []))
         if (p is Map) PyqPaper.fromMap(p.cast<String, Object?>()),
-    ]..sort((a, b) => b.year.compareTo(a.year));
+    ];
+    // Newest first; papers of one year stay in the order they were listed.
+    final papers = [
+      for (final y in {
+        for (final p in listed) p.year,
+      }.toList()..sort((a, b) => b.compareTo(a)))
+        ...listed.where((p) => p.year == y),
+    ];
     return PyqIndex(
       examId: examId,
       papers: papers.take(maxPyqPapers).toList(),

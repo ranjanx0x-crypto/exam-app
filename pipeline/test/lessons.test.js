@@ -84,17 +84,20 @@ test('a chapter plan is checked topic by topic and becomes one job per chapter',
 
 test('chapter 1 is the topic note and lists the ready chapters; others are saved beside it', async () => {
   const saved = {};
+  const pages = [];
   const topic = { id: 't', name: { en: 'T', or: 'T' } };
   const store = {
     listExams: async () => [{ id: 'e', name: { en: 'E' } }],
     listSubjects: async () => [{ id: 's', name: { en: 'S' }, topics: [topic] }],
     saveNote: async (id, d) => { saved[id] = d; },
+    setLessonPages: async (e, s, t, n) => { pages.push([e, s, t, n]); },
   };
   const outline = [1, 2, 3].map((n) => ({ en: `C${n}`, or: `ଅ${n}`, covers: 'x' }));
   const [c1, , c3] = chapterJobs({ key: 't', topic: 'T', topicOr: 'T', targets: [{ examId: 'e', subjectId: 's', topicId: 't' }] }, outline);
   const lesson = { en: 'word '.repeat(100), or: 'ଶବ୍ଦ '.repeat(100), model: 'm' };
   await publishLesson(store, { languages: ['en', 'or'] }, c3, lesson);
-  await publishLesson(store, { languages: ['en', 'or'] }, c1, lesson, [1, 3]);
+  await publishLesson(store, { languages: ['en', 'or'] }, c1, lesson, [1, 3], 21);
+  assert.deepEqual(pages, [['e', 's', 't', 21]]); // only the topic itself, all chapters together
   assert.deepEqual(Object.keys(saved).sort(), ['e--s--t', 'e--s--t--c3']);
   assert.deepEqual(saved['e--s--t'].chapters.map((c) => [c.topicId, c.title.en]), [['t', 'C1'], ['t--c3', 'C3']]);
   assert.equal(saved['e--s--t--c3'].title.en, 'C3');

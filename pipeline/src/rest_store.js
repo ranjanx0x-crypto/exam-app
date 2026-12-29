@@ -150,6 +150,22 @@ export class RestStore {
     );
   }
 
+  /** Page count of a topic's full lesson, kept in the subject so lists can show it. */
+  async setLessonPages(examId, subjectId, topicId, pages) {
+    const subjPath = `exams/${examId}/subjects/${subjectId}`;
+    const { transaction } = await this.#call('POST', `${this.base}:beginTransaction`, {});
+    const subj = await this.#call('GET', `${this.base}/${subjPath}?transaction=${encodeURIComponent(transaction)}`);
+    const topics = decodeFields(subj.fields ?? {}).topics ?? [];
+    const topic = topics.find((t) => t.id === topicId);
+    // Still a commit when nothing changes: it ends the transaction.
+    if (!topic || (topic.lessonPages ?? 0) === pages) {
+      await this.#commit([], transaction);
+      return;
+    }
+    topic.lessonPages = pages;
+    await this.#commit([this.#write(subjPath, { topics }, { mustExist: true, mask: ['topics'] })], transaction);
+  }
+
   async listNoteIds() {
     return (await this.#list('notes', ['examId'])).map((d) => d.id);
   }

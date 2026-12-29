@@ -816,11 +816,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get pyqTitle => 'Previous papers';
 
   @override
-  String get pyqOfficialHeader => 'Official papers & answer keys';
+  String get pyqOfficialHeader => 'Real previous papers';
 
   @override
   String get pyqOfficialNote =>
-      'Papers from the exam board\'s own website. They open here inside the app.';
+      'Real papers of past exams. They open here inside the app.';
 
   @override
   String get pyqPaper => 'Question paper';
@@ -829,7 +829,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get pyqKey => 'Answer key';
 
   @override
-  String get pyqTakeTest => 'Take this paper as a test';
+  String get pyqTakeTest => 'Take test';
 
   @override
   String get pyqTestNote =>
@@ -846,7 +846,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get pyqNone =>
-      'The exam board has not put its old papers online. Take the full tests above: same pattern, time and marking.';
+      'No real paper of this exam is available yet. Take the full tests above: same pattern, time and marking.';
 
   @override
   String pyqChecked(String date) {
@@ -1156,6 +1156,41 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String fullTestN(int n) {
     return 'Test $n';
+  }
+
+  @override
+  String get pyqLoadFailed =>
+      'Could not load the previous papers. Check your internet and try again.';
+
+  @override
+  String get pyqPatternLoadFailed =>
+      'Could not load the pattern tests. Check your internet and try again.';
+
+  @override
+  String get pyqOfficial => 'From the exam board\'s website';
+
+  @override
+  String get pyqCopy =>
+      'Copy of the real paper from a free papers site, not from the board\'s website';
+
+  @override
+  String get pyqTestNoteBoard =>
+      'Real questions with the correct answers marked in the paper. Questions with pictures or unclear text are left out.';
+
+  @override
+  String get lessonContents => 'All pages of this lesson';
+
+  @override
+  String get shortNotes => 'Short notes · full lesson coming';
+
+  @override
+  String lessonNextOf(int n, int total) {
+    return 'Next: page $n of $total';
+  }
+
+  @override
+  String fullLesson(int n) {
+    return 'Full lesson · $n pages';
   }
 
   @override

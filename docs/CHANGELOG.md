@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased (2026-12-30)
+
+- Real previous papers for 7 of the 8 exams (none for IBPS PO: IBPS does not give out its papers). Papers that are not on the board's own site have status `copy`, open from a public Drive file and say so in the app.
+- 26 papers whose correct answers are marked in the paper are tests with those answers (`papers.js publish`, `answers: "board"`): OSSC CGL 6, Police SI 5, SSC CHSL 6, RRB NTPC 9. Questions with pictures or unclear text are left out. Papers without marked answers go through Gemini as before.
+- Previous papers page: a wide "Take test" button on every paper test and on the 5 pattern tests; when loading fails it says so and offers Retry (before, it said the board had no papers).
+- Learn: every topic says "Full lesson · N pages" or "Short notes · full lesson coming", full lessons first. The number is `lessonPages` on the topic, kept up to date when a lesson is published.
+- Lessons: "Page 1 of 10" opens a list of all pages, and a large Next button stays at the bottom of the screen. Mark as read and the topic test come on the last page.
+- Importing a `pyq` list keeps the papers that already have a file or a test.
+
 ## 0.2.3 (2026-12-29)
 
 - Fixed: full tests now count in Tests and Accuracy. Before, only topic tests did, so both stayed empty after full tests. Accuracy is right answers out of those attempted.

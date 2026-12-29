@@ -1,20 +1,26 @@
 // Turns an official previous paper (PDF) into a test in the app.
 //
 //   node src/papers.js <examId> [--limit N] [--wait]
+//   node src/papers.js publish <file.json>...   papers whose correct answers are marked in the paper itself
 //
 // Gemini copies the questions out of the PDF and answers them twice, separately.
-// Only questions where both answers agree are kept: the board gives no answer
-// key, and the app says so. The set id goes into the pyq entry as testSetId.
+// Only questions where both answers agree are kept: these papers have no answer
+// key, and the app says so. Papers with marked answers need no AI: their questions
+// are read from the PDF into content/papers/ and published as they are.
+// PDFs too large for Gemini can have a smaller copy: content/papers/pdf/<paperId>.pdf. The set id goes into the pyq entry as testSetId.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
+import { applyPyq } from './apply.js';
 import { Gemini, MODELS, OutOfQuota, readKey } from './lessons.js';
 import { defaultProjectId, RestStore } from './rest_store.js';
 import { validateQuestion } from './validate.js';
 
 const repo = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const outDir = join(repo, 'content', 'papers');
+/** Gemini takes 20 MB per request, and base64 adds a third. */
+const MAX_PDF = 14e6;
 
 export function parseJson(text) {
   const t = text.replace(/^```(?:json)?\s*|\s*```$/g, '');
@@ -55,10 +61,15 @@ export async function makeTest(ai, store, { pdf, examId, paperId, title }) {
   if (!existsSync(out)) {
     const file = { inlineData: { mimeType: 'application/pdf', data: pdf.toString('base64') } };
     // In two halves: a whole paper with explanations is too long for one answer.
-    const copy = async (part) => parseJson(await ai.ask(
+    const ask = async (part, extra = '') => parseJson(await ai.ask(
       'You copy exam papers exactly and answer them carefully. Output only JSON.',
-      [file, { text: `Copy ${part} of this paper in English, in order, word for word. If a question depends on a passage, table or statement list, include that whole text in "question". Use \\n between statements and list items, plain text formulas, no markdown. JSON array: [{"n": question number, "question": "", "options": ["", "", "", ""], "answer": 1-4 (position of the right option, worked out by you; 0 if none is right or you are unsure), "why": "one or two short sentences: why it is right", "needsFigure": true only if it cannot be solved without a drawing}]. If there are none, output []` }],
+      [file, { text: `Copy ${part} of this paper in English, in order, word for word. If a question depends on a passage, table or statement list, include that whole text in "question". Use \\n between statements and list items, plain text formulas, no markdown. JSON array: [{"n": question number, "question": "", "options": ["", "", "", ""], "answer": 1-4 (position of the right option, worked out by you; 0 if none is right or you are unsure), "why": "one or two short sentences: why it is right", "needsFigure": true only if it cannot be solved without a drawing}]. If there are none, output []${extra}` }],
     ));
+    // Gemini refuses to copy long published passages: then without those questions.
+    const copy = (part) => ask(part).catch((e) => {
+      if (!/RECITATION/.test(e.message)) throw e;
+      return ask(part, '. Leave out every question that belongs to a reading passage');
+    });
     const first = [...await copy('the multiple-choice questions numbered 1 to 50'), ...await copy('the multiple-choice questions numbered 51 and above')];
     const second = parseJson(await ai.ask(
       'You solve exam papers. Work out each answer carefully. Output only JSON.',
@@ -75,31 +86,76 @@ export async function makeTest(ai, store, { pdf, examId, paperId, title }) {
     examId, subjectId: 'previous-papers', topicId: paperId, language: 'en', title: { en: p.title },
     questions: p.questions, questionCount: p.questions.length, premium: false, published: true, aiGenerated: true, model: p.model, runId: 'papers',
   });
-  return id;
+  return { id, questions: p.questions.length };
 }
 
-/** Every prelims paper of the exam that has a PDF but no test yet. */
+/** Checks a paper with marked answers: { examId, paperId, title, year, paperUrl, answers: 'board', total, questions }. */
+export function boardPaper(p) {
+  if (p.answers !== 'board') throw new Error(`${p.paperId}: only for papers with marked answers`);
+  if (!/^[a-z0-9-]{3,100}$/.test(p.paperId)) throw new Error(`bad paperId ${p.paperId}`);
+  const questions = p.questions.map(validateQuestion);
+  if (questions.length < 30) throw new Error(`${p.paperId}: only ${questions.length} questions`);
+  if (new Set(questions.map((q) => q.id)).size !== questions.length) throw new Error(`${p.paperId}: question id used twice`);
+  const id = `pyq--${p.paperId}`;
+  return {
+    id,
+    set: {
+      examId: p.examId, subjectId: 'previous-papers', topicId: p.paperId, language: 'en', title: { en: p.title },
+      questions, questionCount: questions.length, premium: false, published: true, aiGenerated: false, runId: 'papers',
+    },
+    row: { year: p.year, title: p.title, status: 'copy', paperUrl: p.paperUrl, testSetId: id, testQuestions: questions.length, answers: 'board' },
+  };
+}
+
+async function publishBoardPapers(files) {
+  const store = new RestStore({ projectId: defaultProjectId(join(repo, '.firebaserc')) });
+  const papers = files.map((f) => boardPaper(JSON.parse(readFileSync(f, 'utf8'))));
+  await Promise.all(papers.map((p) => store.saveDoc('questionSets', p.id, p.set)));
+  for (const examId of new Set(papers.map((p) => p.set.examId))) {
+    const rows = papers.filter((p) => p.set.examId === examId).map((p) => p.row);
+    const meta = { aiGenerated: false, runId: 'papers' };
+    // applyPyq keeps the papers that are already listed.
+    const r = await applyPyq(store, { id: examId }, { papers: rows }, meta);
+    console.log(`LIVE ${examId}: ${rows.length} tests, ${r.total} papers listed`);
+  }
+}
+
+/** Papers of the exam that have a PDF but no test yet. Papers with written answers or only in Odia are left out. */
+const needsTest = (examId, p) => p.paperUrl && !p.testSetId && !/written answers|\(Odia\)/.test(p.title)
+  && (!examId.startsWith('odisha-civil-') || /prelim/i.test(p.title));
+
+
 async function main([examId, ...flags]) {
-  if (!examId) throw new Error('use: papers.js <examId> [--limit N] [--wait]');
+  if (!examId) throw new Error('use: papers.js <examId> [--limit N] [--wait] | publish <files>');
+  if (examId === 'publish') return publishBoardPapers(flags);
   const store = new RestStore({ projectId: defaultProjectId(join(repo, '.firebaserc')) });
   const ai = new Gemini({ key: readKey() });
   let left = flags.includes('--limit') ? Number(flags[flags.indexOf('--limit') + 1]) : 100;
   const skip = new Set();
   while (left > 0) {
     const { id: _, updatedAt: __, ...doc } = await store.getDoc('pyq', examId);
-    const p = doc.papers.find((x) => x.paperUrl && !x.testSetId && /prelim/i.test(x.title) && !skip.has(x.paperUrl));
+    const p = doc.papers.find((x) => needsTest(examId, x) && !skip.has(x.paperUrl));
     if (!p) break;
     skip.add(p.paperUrl);
     left--;
     try {
-      const res = await fetch(p.paperUrl, { headers: { 'User-Agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(240000) });
-      if (!res.ok) throw new Error(`PDF ${res.status}`);
       const paperId = p.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-      const id = await makeTest(ai, store, { pdf: Buffer.from(await res.arrayBuffer()), examId, paperId, title: p.title });
-      if (!id) continue;
-      p.testSetId = id;
+      const small = join(outDir, 'pdf', `${paperId}.pdf`);
+      let pdf;
+      if (existsSync(small)) {
+        pdf = readFileSync(small);
+      } else {
+        const res = await fetch(p.paperUrl, { headers: { 'User-Agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(240000) });
+        if (!res.ok) throw new Error(`PDF ${res.status}`);
+        pdf = Buffer.from(await res.arrayBuffer());
+      }
+      if (pdf.length > MAX_PDF) throw new Error(`PDF has ${Math.round(pdf.length / 1e6)} MB, too large for Gemini: put a smaller copy in content/papers/pdf/`);
+      const made = await makeTest(ai, store, { pdf, examId, paperId, title: p.title });
+      if (!made) continue;
+      p.testSetId = made.id;
+      p.testQuestions = made.questions;
       await store.saveDoc('pyq', examId, doc);
-      console.log(`LIVE ${id}`);
+      console.log(`LIVE ${made.id}`);
     } catch (e) {
       if (!(e instanceof OutOfQuota)) {
         console.log(`FAIL ${p.title}: ${e.message}`);

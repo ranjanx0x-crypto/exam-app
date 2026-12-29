@@ -1,0 +1,870 @@
+{
+ "paperId": "ocs-2024-prelims-paper-ii",
+ "title": "OCS 2024 Prelims · Paper-II",
+ "examId": "odisha-civil-services-examination-ocs",
+ "model": "gemini-helium",
+ "dropped": [
+  "5: answers differ",
+  "6: answers differ",
+  "16: needs a figure",
+  "29: no answer",
+  "32: no answer",
+  "37: needs a figure",
+  "40: needs a figure",
+  "41: no answer",
+  "52: no answer",
+  "64: needs a figure",
+  "65: needs a figure",
+  "66: needs a figure",
+  "67: no answer",
+  "70: needs a figure",
+  "71: no answer"
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Direction (Q. Nos. 1 and 2) : Given below a statement followed by two inferences. Choose the inference that can be inferred from the given statement by selecting the right option.\n\nStatement :\nOut of 20 students in a class, 15 passed in English and 18 passed in Mathematics.\nInferences :\nI. There are few students who passed in both the subjects.\nII. No student failed in both the subjects.",
+   "options": [
+    "Both inferences I and II follow",
+    "Only inference I follows",
+    "Only inference II follows",
+    "Neither inference I nor inference II follow"
+   ],
+   "correctIndex": 1,
+   "explanation": "At least 15 + 18 - 20 = 13 students must have passed in both subjects, so I follows. However, up to 2 students could have failed in both subjects (since 5 failed English and 2 failed Mathematics), so II does not necessarily follow.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q2",
+   "text": "Direction (Q. Nos. 1 and 2) : Given below a statement followed by two inferences. Choose the inference that can be inferred from the given statement by selecting the right option.\n\nStatement :\nDue to the rapid increase in the pandemic most of the states are locked down.\nInferences :\nI. The pandemic is dangerous\nII. The pandemic will spread rapidly",
+   "options": [
+    "Both inferences I and II follow",
+    "Neither inference I nor inference II follows",
+    "Only inference I follows",
+    "Only inference II follows"
+   ],
+   "correctIndex": 2,
+   "explanation": "Most states being locked down implies the pandemic is dangerous (I). We cannot infer that it will continue to spread rapidly after lockdown (II).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q3",
+   "text": "Direction (Q. Nos. 3 to 6) : Read the given passage and answer the questions that follow. Your answers to these questions should be based on the passage only.\n\nIn a disarmingly frank talk at the Indian Merchants Chamber in Mumbai, the Japanese Ambassador in India dwelt at length on issues that exercise the minds of Japanese investors when they consider investment proposals in India. Raising the question “What comparative advantages does India offers as an investment market?”, he said though labour in India is expensive, wage-levels are offset by productivity level to a large extent.\nAcknowledging that the vastness of the Indian market is a great inducement for investment in manufacturing industry, he wondered if it was justifiable to provide that overseas termittance of profit in foreign exchange be fully covered by exchange earnings as had been done. Significantly, on the eve of the Prime Minister’s visit to Japan, the government delinked profits repatriation from exports, meeting this demand. The Ambassador said foreign investors needed to be assured of the continuity and consistency of the liberalisation policy and the fact that new measures had been put into force by means of administrative notifications without amending government laws acted as a damper.\nThe Ambassador pleaded for speedy formulation of the exit policy and pointed to the highly restrictive control by the government on disinvestment by foreign partner in joint ventures in India. While it is all too easy to dismiss critical comment on conditions in India contemptuously, there can be little doubt that if foreign investment is to be wooed assiduously, we will have to meet exacting international standards and cater at least partially to what we may consider the idiosyncrasies of our foreign collaborators. The Japanese too have passed through a stage in the fifties when their products were derided as substandard and shoddy. That they have come out of that ordeal of fire to emerge as an economic superpower speaks a much of their doggedness to pursue goals against all odd’s acceptable standards. There is no gainsaying that the past record of Japanese investment is a poor benchmark for future expectations.\n\nThe author has appreciated the Japanese for their :",
+   "options": [
+    "quality of products manufactured in the fifties",
+    "passing through an ordeal",
+    "perseverance in raising quality of products",
+    "future expectations"
+   ],
+   "correctIndex": 2,
+   "explanation": "The passage praises Japan's \"doggedness to pursue goals against all odd's acceptable standards\" after their 1950s products were derided as substandard and shoddy.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q4",
+   "text": "Direction (Q. Nos. 3 to 6) : Read the given passage and answer the questions that follow. Your answers to these questions should be based on the passage only.\n\nIn a disarmingly frank talk at the Indian Merchants Chamber in Mumbai, the Japanese Ambassador in India dwelt at length on issues that exercise the minds of Japanese investors when they consider investment proposals in India. Raising the question “What comparative advantages does India offers as an investment market?”, he said though labour in India is expensive, wage-levels are offset by productivity level to a large extent.\nAcknowledging that the vastness of the Indian market is a great inducement for investment in manufacturing industry, he wondered if it was justifiable to provide that overseas termittance of profit in foreign exchange be fully covered by exchange earnings as had been done. Significantly, on the eve of the Prime Minister’s visit to Japan, the government delinked profits repatriation from exports, meeting this demand. The Ambassador said foreign investors needed to be assured of the continuity and consistency of the liberalisation policy and the fact that new measures had been put into force by means of administrative notifications without amending government laws acted as a damper.\nThe Ambassador pleaded for speedy formulation of the exit policy and pointed to the highly restrictive control by the government on disinvestment by foreign partner in joint ventures in India. While it is all too easy to dismiss critical comment on conditions in India contemptuously, there can be little doubt that if foreign investment is to be wooed assiduously, we will have to meet exacting international standards and cater at least partially to what we may consider the idiosyncrasies of our foreign collaborators. The Japanese too have passed through a stage in the fifties when their products were derided as substandard and shoddy. That they have come out of that ordeal of fire to emerge as an economic superpower speaks a much of their doggedness to pursue goals against all odd’s acceptable standards. There is no gainsaying that the past record of Japanese investment is a poor benchmark for future expectations.\n\nThe purpose of the author in writing this passage seems to be to :",
+   "options": [
+    "discourage foreign investment in India",
+    "critically examine Indian investment environment",
+    "paint a rosy picture of India’s trade and commerce",
+    "criticize government’s liberalization policy"
+   ],
+   "correctIndex": 1,
+   "explanation": "The author discusses both the strengths (vast market) and hurdles (restrictive policies, lack of legislative consistency, exit policy delays) affecting foreign investment in India.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q7",
+   "text": "In a row of students, Stephen is sitting 3rd to the left of Robert. If Robert is 10th from the leftmost end and 6th from the rightmost end, then what is the position of Stephen from the rightmost end?",
+   "options": [
+    "8th",
+    "9th",
+    "7th",
+    "6th"
+   ],
+   "correctIndex": 1,
+   "explanation": "Robert is 6th from the right, and Stephen is 3 places to the left of Robert, so Stephen's position from the right is 6 + 3 = 9th.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q8",
+   "text": "Direction (Q. Nos. 8 to 10) : Read the given passage and answer the questions that follow. Your answers to these questions should be based on the passage only.\n\nThe children were to be driven, as a special treat, to the sands at Jagborough. Nicholas was not to be of the party; he was in disgrace. Only that morning he had refused to eat his wholesome bread-and-milk on the seemingly frivolous ground that there was a frog in it. Older and wiser and better people (his aunt), had told him that there could not possibly be a frog in his bread-and-milk and that he was not to talk nonsense; he continued, nevertheless, to talk what seemed complete nonsense and described with much detail the coloration and markings of the alleged frog. The dramatic part of the incident was that there really was a frog in Nicholas’s basin of bread-and-milk; he had put it there himself, so he felt entitled to know something about it. The sin of taking a frog from the garden and putting it into a bowl of wholesome bread-and-milk was enlarged on at great length, but the fact that stood out clearest in the whole affair, as it presented itself to the mind of Nicholas, was that the older, wiser and better people had been proved to be profoundly in error in matters about which they had expressed the utmost assurance. “You said there couldn’t possibly be a frog in my bread-and-milk; there was a frog in my bread-and-milk,” he repeated, with the insistence of a skilled tactician who does not intend to shift from favourable ground.\n\nWhat was the aunt trying to tell Nicholas?",
+   "options": [
+    "That he should play with his cousins",
+    "That he would be punished if he misbehaved",
+    "That he should have eaten the bread and milk",
+    "That he could choose to stay back if he wished"
+   ],
+   "correctIndex": 2,
+   "explanation": "She insisted there could not possibly be a frog in his wholesome bread-and-milk and told him not to talk nonsense, urging him to eat it.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q9",
+   "text": "Direction (Q. Nos. 8 to 10) : Read the given passage and answer the questions that follow. Your answers to these questions should be based on the passage only.\n\nThe children were to be driven, as a special treat, to the sands at Jagborough. Nicholas was not to be of the party; he was in disgrace. Only that morning he had refused to eat his wholesome bread-and-milk on the seemingly frivolous ground that there was a frog in it. Older and wiser and better people (his aunt), had told him that there could not possibly be a frog in his bread-and-milk and that he was not to talk nonsense; he continued, nevertheless, to talk what seemed complete nonsense and described with much detail the coloration and markings of the alleged frog. The dramatic part of the incident was that there really was a frog in Nicholas’s basin of bread-and-milk; he had put it there himself, so he felt entitled to know something about it. The sin of taking a frog from the garden and putting it into a bowl of wholesome bread-and-milk was enlarged on at great length, but the fact that stood out clearest in the whole affair, as it presented itself to the mind of Nicholas, was that the older, wiser and better people had been proved to be profoundly in error in matters about which they had expressed the utmost assurance. “You said there couldn’t possibly be a frog in my bread-and-milk; there was a frog in my bread-and-milk,” he repeated, with the insistence of a skilled tactician who does not intend to shift from favourable ground.\n\nWhat made Nicholas so sure about what he said?",
+   "options": [
+    "He noticed it jumping in",
+    "He saw someone putting it in",
+    "His cousins had told him about it",
+    "He himself had put it in"
+   ],
+   "correctIndex": 3,
+   "explanation": "The passage explicitly states that Nicholas had put the frog into the basin himself.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q10",
+   "text": "Direction (Q. Nos. 8 to 10) : Read the given passage and answer the questions that follow. Your answers to these questions should be based on the passage only.\n\nThe children were to be driven, as a special treat, to the sands at Jagborough. Nicholas was not to be of the party; he was in disgrace. Only that morning he had refused to eat his wholesome bread-and-milk on the seemingly frivolous ground that there was a frog in it. Older and wiser and better people (his aunt), had told him that there could not possibly be a frog in his bread-and-milk and that he was not to talk nonsense; he continued, nevertheless, to talk what seemed complete nonsense and described with much detail the coloration and markings of the alleged frog. The dramatic part of the incident was that there really was a frog in Nicholas’s basin of bread-and-milk; he had put it there himself, so he felt entitled to know something about it. The sin of taking a frog from the garden and putting it into a bowl of wholesome bread-and-milk was enlarged on at great length, but the fact that stood out clearest in the whole affair, as it presented itself to the mind of Nicholas, was that the older, wiser and better people had been proved to be profoundly in error in matters about which they had expressed the utmost assurance. “You said there couldn’t possibly be a frog in my bread-and-milk; there was a frog in my bread-and-milk,” he repeated, with the insistence of a skilled tactician who does not intend to shift from favourable ground.\n\nWhy did Nicholas consider his aunt had been proved to be wrong?",
+   "options": [
+    "She was forcing him to eat the bread and milk",
+    "She had said there was no frog in the bowl",
+    "She never listened to him",
+    "She always scolded him"
+   ],
+   "correctIndex": 1,
+   "explanation": "Nicholas repeated, \"You said there couldn't possibly be a frog in my bread-and-milk; there was a frog in my bread-and-milk.\"",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q11",
+   "text": "Look at this series :\n8, 22, 8, 28, 8, ...\nWhat number should come next?",
+   "options": [
+    "9",
+    "29",
+    "32",
+    "34"
+   ],
+   "correctIndex": 3,
+   "explanation": "Every alternate term is 8, while the other terms increase by 6: 22, 28, 34.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q12",
+   "text": "Fill the blank in the middle of the series :\nSCD, TEF, UGH, ____, WKL",
+   "options": [
+    "CMN",
+    "UJI",
+    "VIJ",
+    "IJT"
+   ],
+   "correctIndex": 2,
+   "explanation": "The first letter advances by +1 (S, T, U, V, W) and the second and third letters each advance by +2 (CD, EF, GH, IJ, KL), giving VIJ.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q13",
+   "text": "Direction (Q. Nos. 13 to 15) : Study the given table carefully and answer the questions that follow :\nSemester Fees (In thousands) for five different courses in 6 different years.\nYear | B.Tech. | M.Sc. | B.Ed. | M.Phil. | Diploma\n2005 | 11.5 | 5.8 | 7.5 | 4.7 | 1.8\n2006 | 14.5 | 6.4 | 11.6 | 5.8 | 3.2\n2007 | 20 | 10.2 | 13.9 | 8.6 | 4.8\n2008 | 22.2 | 14.6 | 15.8 | 12.7 | 5.6\n2009 | 35.8 | 17.7 | 18.5 | 25.1 | 12.5\n2010 | 50.7 | 20.9 | 22.6 | 18.9 | 14.9\n\nWhat was the approximate per cent increase in the semester fees of B.Ed. course in the year 2007 as compared to the previous year?",
+   "options": [
+    "26%",
+    "30%",
+    "20%",
+    "16%"
+   ],
+   "correctIndex": 2,
+   "explanation": "Percent increase = (13.9 - 11.6) / 11.6 * 100 = 2.3 / 11.6 * 100 = 19.83%, which is approximately 20%.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q14",
+   "text": "Direction (Q. Nos. 13 to 15) : Study the given table carefully and answer the questions that follow :\nSemester Fees (In thousands) for five different courses in 6 different years.\nYear | B.Tech. | M.Sc. | B.Ed. | M.Phil. | Diploma\n2005 | 11.5 | 5.8 | 7.5 | 4.7 | 1.8\n2006 | 14.5 | 6.4 | 11.6 | 5.8 | 3.2\n2007 | 20 | 10.2 | 13.9 | 8.6 | 4.8\n2008 | 22.2 | 14.6 | 15.8 | 12.7 | 5.6\n2009 | 35.8 | 17.7 | 18.5 | 25.1 | 12.5\n2010 | 50.7 | 20.9 | 22.6 | 18.9 | 14.9\n\nWhat was the average semester fee charged for M.Sc. course over all the years together?",
+   "options": [
+    "Rs. 12,700",
+    "Rs. 12,600",
+    "Rs. 12,060",
+    "Rs. 12,070"
+   ],
+   "correctIndex": 1,
+   "explanation": "Total for M.Sc. = 5.8 + 6.4 + 10.2 + 14.6 + 17.7 + 20.9 = 75.6 thousand. Average = 75.6 / 6 = 12.6 thousand = Rs. 12,600.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q15",
+   "text": "Direction (Q. Nos. 13 to 15) : Study the given table carefully and answer the questions that follow :\nSemester Fees (In thousands) for five different courses in 6 different years.\nYear | B.Tech. | M.Sc. | B.Ed. | M.Phil. | Diploma\n2005 | 11.5 | 5.8 | 7.5 | 4.7 | 1.8\n2006 | 14.5 | 6.4 | 11.6 | 5.8 | 3.2\n2007 | 20 | 10.2 | 13.9 | 8.6 | 4.8\n2008 | 22.2 | 14.6 | 15.8 | 12.7 | 5.6\n2009 | 35.8 | 17.7 | 18.5 | 25.1 | 12.5\n2010 | 50.7 | 20.9 | 22.6 | 18.9 | 14.9\n\nThe semester fee charged for M.Phil. course in the year 2008 was approximately what percentage of the semester fee charged for M.Sc. course in the year 2009?",
+   "options": [
+    "67",
+    "84",
+    "80",
+    "72"
+   ],
+   "correctIndex": 3,
+   "explanation": "Percentage = (12.7 / 17.7) * 100 = 71.75%, which is approximately 72.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q17",
+   "text": "Directions (Q. Nos. 17 to 19): The logic problems in this set present you with three true statements: Fact 1, Fact 2 and Fact 3. Then, you are given three more statements (labeled I, II and III) and you must determine which of these, if any, is also a fact. One or two of the statements could be true; all of the statements could be true; or none of the statements could be true. Choose your answer based solely on the information given in the first three facts.\n\nFact 1 : Jessica has four children.\nFact 2 : Two of the children have blue eyes and two of the children have brown eyes.\nFact 3 : Half of the children are girls.\nIf the first three statements are facts, which of the following statements must also be a fact?\nI. Atleast one girl has blue eyes.\nII. Two of the children are boys.\nIII. The boys have brown eyes.",
+   "options": [
+    "II only",
+    "I and III only",
+    "II and III only",
+    "None of the statements is a known fact"
+   ],
+   "correctIndex": 0,
+   "explanation": "Since there are four children and half are girls, the other two must be boys (II). Eye colour cannot be definitely assigned by gender, so I and III are not guaranteed.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q18",
+   "text": "Directions (Q. Nos. 17 to 19): The logic problems in this set present you with three true statements: Fact 1, Fact 2 and Fact 3. Then, you are given three more statements (labeled I, II and III) and you must determine which of these, if any, is also a fact. One or two of the statements could be true; all of the statements could be true; or none of the statements could be true. Choose your answer based solely on the information given in the first three facts.\n\nFact 1 : All chickens are birds.\nFact 2 : Some chickens are hens.\nFact 3 : Female birds lay eggs.\nIf the first three statements are facts, which of the following statements must also be a fact?\nI. All birds lay eggs.\nII. Hens are birds.\nIII. Some chickens are not hens.",
+   "options": [
+    "II only",
+    "II and III only",
+    "I, II and III",
+    "None of the statements is a known fact"
+   ],
+   "correctIndex": 3,
+   "explanation": "Fact 3 only says female birds lay eggs (so I is false). Strictly from Fact 1 and Fact 2, we only know some hens are birds, not that all hens are birds (II), and 'some chickens are hens' does not rule out all chickens being hens (III).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q19",
+   "text": "Directions (Q. Nos. 17 to 19): The logic problems in this set present you with three true statements: Fact 1, Fact 2 and Fact 3. Then, you are given three more statements (labeled I, II and III) and you must determine which of these, if any, is also a fact. One or two of the statements could be true; all of the statements could be true; or none of the statements could be true. Choose your answer based solely on the information given in the first three facts.\n\nFact 1 : Pictures can tell a story.\nFact 2 : All storybooks have pictures.\nFact 3 : Some storybooks have words.\nIf the first three statements are facts, which of the following statements must also be a fact?\nI. Pictures can tell a story better than words can.\nII. The stories in storybooks are very simple.\nIII. Some storybooks have both words and pictures.",
+   "options": [
+    "I only",
+    "II only",
+    "III only",
+    "None of the statements is a known fact"
+   ],
+   "correctIndex": 2,
+   "explanation": "Since all storybooks have pictures and some storybooks have words, those with words must have both words and pictures (III). I and II are unsupported.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q20",
+   "text": "Which of the following is NOT characteristics of problem situation?",
+   "options": [
+    "Size of the problem",
+    "Similarity of the problem",
+    "Complexity of solution",
+    "Organization of problem situation"
+   ],
+   "correctIndex": 2,
+   "explanation": "A problem situation is characterized by the size, similarity, and organization of the problem itself, whereas complexity of solution refers to the solution rather than the problem situation.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q21",
+   "text": "Read the following passage and answer the Question No. 21 to 25 following it :\n\nThe diversity of India is tremendous; it is obvious; it lies on the surface and anybody can see it. It concerns itself with physical appearances as well as with certain mental habits and traits. There is little in common, to outward seeming, between the Pathan of the North-West and the Tamil in the far South. Their racial stocks are not the same, though there may be common strands running through them; they differ in face and figure, food and clothing and of course, language. In the North-western Frontier Province there is already the breath of Central Asia and many a custom there, as in Kashmir, reminds one of the countries on the other side of the Himalayas. Pathan popular dances are singularly like Russian Cossack dancing. Yet, with all these differences, there is no mistaking the impress of India on the Pathan, as this is obvious on the Tamil. This is not surprising, for these border lands and indeed Afghanistan also, were united with India for thousands of years. The old Turkish and other races who inhabited Afghanistan and parts of Central Asia before the advent of Islam were largely Buddhists and earlier still, during the period of the Epics, Hindus. The frontier area was one of the principal centres of old Indian culture and it abounds still with ruins of monuments and monasteries and especially, of the great university of Taxila, which was at the height of its fame two thousand years ago, attracting students from all over India as well as different parts of Asia. Changes of religion made a difference, but could not change entirely the mental backgrounds which the people of those areas had developed.\nThe Pathan and the Tamil are two extreme examples; the others lie somewhere in between. All of them have their dis-tinctive features, all of them have still more the distinguishing mark of India. It is fascinating to find how the Bengalis, the Marathas, the Gujratis, the Tamils, the Andhras, the Odias, the Assamese, the Canarese, the Malayalis, the Sindhis, the Punjabis, the Pathans, the Kashmiris, the Rajputs and the great central block comprising the Hindustani-speaking people, have retained their peculiar characteristics for hundreds of years, have still more or less the same virtues and failings of which old tradition or record tells us and yet have been throughout these ages distinctively Indian, with the same national heritage and the same set of moral and mental qualities. There was something living and dynamic about this heritage which showed itself in ways of living and a philosophical attitude to life and its problems. Ancient India, like ancient China, was a world in itself, a culture and a civilization which gave shape to all things. Foreign influences poured in and often influenced that culture and were absorbed. Disruptive tendencies gave rise immediately to an attempt to find a synthesis. Some kind of a dream of unity has occupied the mind of India since the dawn of civilization. That unity was not conceived as something imposed from out-side, a standardization of externals or even of beliefs. It was something deeper and within its fold, the widest tolerance of belief and custom was practised and every variety acknowledged and even encouraged.\n\nWhat is said about the Pathan and the Tamil in the passage?",
+   "options": [
+    "They have little in common outwardly",
+    "They are culturally identical",
+    "They both originate from Central Asia",
+    "They share a similar religion"
+   ],
+   "correctIndex": 0,
+   "explanation": "The passage states: \"There is little in common, to outward seeming, between the Pathan of the North-West and the Tamil in the far South.\"",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q22",
+   "text": "Read the following passage and answer the Question No. 21 to 25 following it :\n\nThe diversity of India is tremendous; it is obvious; it lies on the surface and anybody can see it. It concerns itself with physical appearances as well as with certain mental habits and traits. There is little in common, to outward seeming, between the Pathan of the North-West and the Tamil in the far South. Their racial stocks are not the same, though there may be common strands running through them; they differ in face and figure, food and clothing and of course, language. In the North-western Frontier Province there is already the breath of Central Asia and many a custom there, as in Kashmir, reminds one of the countries on the other side of the Himalayas. Pathan popular dances are singularly like Russian Cossack dancing. Yet, with all these differences, there is no mistaking the impress of India on the Pathan, as this is obvious on the Tamil. This is not surprising, for these border lands and indeed Afghanistan also, were united with India for thousands of years. The old Turkish and other races who inhabited Afghanistan and parts of Central Asia before the advent of Islam were largely Buddhists and earlier still, during the period of the Epics, Hindus. The frontier area was one of the principal centres of old Indian culture and it abounds still with ruins of monuments and monasteries and especially, of the great university of Taxila, which was at the height of its fame two thousand years ago, attracting students from all over India as well as different parts of Asia. Changes of religion made a difference, but could not change entirely the mental backgrounds which the people of those areas had developed.\nThe Pathan and the Tamil are two extreme examples; the others lie somewhere in between. All of them have their dis-tinctive features, all of them have still more the distinguishing mark of India. It is fascinating to find how the Bengalis, the Marathas, the Gujratis, the Tamils, the Andhras, the Odias, the Assamese, the Canarese, the Malayalis, the Sindhis, the Punjabis, the Pathans, the Kashmiris, the Rajputs and the great central block comprising the Hindustani-speaking people, have retained their peculiar characteristics for hundreds of years, have still more or less the same virtues and failings of which old tradition or record tells us and yet have been throughout these ages distinctively Indian, with the same national heritage and the same set of moral and mental qualities. There was something living and dynamic about this heritage which showed itself in ways of living and a philosophical attitude to life and its problems. Ancient India, like ancient China, was a world in itself, a culture and a civilization which gave shape to all things. Foreign influences poured in and often influenced that culture and were absorbed. Disruptive tendencies gave rise immediately to an attempt to find a synthesis. Some kind of a dream of unity has occupied the mind of India since the dawn of civilization. That unity was not conceived as something imposed from out-side, a standardization of externals or even of beliefs. It was something deeper and within its fold, the widest tolerance of belief and custom was practised and every variety acknowledged and even encouraged.\n\nWhy is it “not surprising” that India has influenced the Pathan?",
+   "options": [
+    "Because the region was historically united with India",
+    "Because they spoke Sanskrit until recently",
+    "Because they were always isolated",
+    "Because they were traders with China"
+   ],
+   "correctIndex": 0,
+   "explanation": "The passage says it is not surprising \"for these border lands and indeed Afghanistan also, were united with India for thousands of years.\"",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q23",
+   "text": "Read the following passage and answer the Question No. 21 to 25 following it :\n\nThe diversity of India is tremendous; it is obvious; it lies on the surface and anybody can see it. It concerns itself with physical appearances as well as with certain mental habits and traits. There is little in common, to outward seeming, between the Pathan of the North-West and the Tamil in the far South. Their racial stocks are not the same, though there may be common strands running through them; they differ in face and figure, food and clothing and of course, language. In the North-western Frontier Province there is already the breath of Central Asia and many a custom there, as in Kashmir, reminds one of the countries on the other side of the Himalayas. Pathan popular dances are singularly like Russian Cossack dancing. Yet, with all these differences, there is no mistaking the impress of India on the Pathan, as this is obvious on the Tamil. This is not surprising, for these border lands and indeed Afghanistan also, were united with India for thousands of years. The old Turkish and other races who inhabited Afghanistan and parts of Central Asia before the advent of Islam were largely Buddhists and earlier still, during the period of the Epics, Hindus. The frontier area was one of the principal centres of old Indian culture and it abounds still with ruins of monuments and monasteries and especially, of the great university of Taxila, which was at the height of its fame two thousand years ago, attracting students from all over India as well as different parts of Asia. Changes of religion made a difference, but could not change entirely the mental backgrounds which the people of those areas had developed.\nThe Pathan and the Tamil are two extreme examples; the others lie somewhere in between. All of them have their dis-tinctive features, all of them have still more the distinguishing mark of India. It is fascinating to find how the Bengalis, the Marathas, the Gujratis, the Tamils, the Andhras, the Odias, the Assamese, the Canarese, the Malayalis, the Sindhis, the Punjabis, the Pathans, the Kashmiris, the Rajputs and the great central block comprising the Hindustani-speaking people, have retained their peculiar characteristics for hundreds of years, have still more or less the same virtues and failings of which old tradition or record tells us and yet have been throughout these ages distinctively Indian, with the same national heritage and the same set of moral and mental qualities. There was something living and dynamic about this heritage which showed itself in ways of living and a philosophical attitude to life and its problems. Ancient India, like ancient China, was a world in itself, a culture and a civilization which gave shape to all things. Foreign influences poured in and often influenced that culture and were absorbed. Disruptive tendencies gave rise immediately to an attempt to find a synthesis. Some kind of a dream of unity has occupied the mind of India since the dawn of civilization. That unity was not conceived as something imposed from out-side, a standardization of externals or even of beliefs. It was something deeper and within its fold, the widest tolerance of belief and custom was practised and every variety acknowledged and even encouraged.\n\nWhat does the passage say about the historical religious affiliations of Afghanistan and Central Asia?",
+   "options": [
+    "They were Buddhist and earlier Hindu",
+    "They had no established religion",
+    "They were always Islamic",
+    "They followed Zoroastrianism"
+   ],
+   "correctIndex": 0,
+   "explanation": "The passage notes that before Islam, the inhabitants were \"largely Buddhists and earlier still, during the period of the Epics, Hindus.\"",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q24",
+   "text": "Read the following passage and answer the Question No. 21 to 25 following it :\n\nThe diversity of India is tremendous; it is obvious; it lies on the surface and anybody can see it. It concerns itself with physical appearances as well as with certain mental habits and traits. There is little in common, to outward seeming, between the Pathan of the North-West and the Tamil in the far South. Their racial stocks are not the same, though there may be common strands running through them; they differ in face and figure, food and clothing and of course, language. In the North-western Frontier Province there is already the breath of Central Asia and many a custom there, as in Kashmir, reminds one of the countries on the other side of the Himalayas. Pathan popular dances are singularly like Russian Cossack dancing. Yet, with all these differences, there is no mistaking the impress of India on the Pathan, as this is obvious on the Tamil. This is not surprising, for these border lands and indeed Afghanistan also, were united with India for thousands of years. The old Turkish and other races who inhabited Afghanistan and parts of Central Asia before the advent of Islam were largely Buddhists and earlier still, during the period of the Epics, Hindus. The frontier area was one of the principal centres of old Indian culture and it abounds still with ruins of monuments and monasteries and especially, of the great university of Taxila, which was at the height of its fame two thousand years ago, attracting students from all over India as well as different parts of Asia. Changes of religion made a difference, but could not change entirely the mental backgrounds which the people of those areas had developed.\nThe Pathan and the Tamil are two extreme examples; the others lie somewhere in between. All of them have their dis-tinctive features, all of them have still more the distinguishing mark of India. It is fascinating to find how the Bengalis, the Marathas, the Gujratis, the Tamils, the Andhras, the Odias, the Assamese, the Canarese, the Malayalis, the Sindhis, the Punjabis, the Pathans, the Kashmiris, the Rajputs and the great central block comprising the Hindustani-speaking people, have retained their peculiar characteristics for hundreds of years, have still more or less the same virtues and failings of which old tradition or record tells us and yet have been throughout these ages distinctively Indian, with the same national heritage and the same set of moral and mental qualities. There was something living and dynamic about this heritage which showed itself in ways of living and a philosophical attitude to life and its problems. Ancient India, like ancient China, was a world in itself, a culture and a civilization which gave shape to all things. Foreign influences poured in and often influenced that culture and were absorbed. Disruptive tendencies gave rise immediately to an attempt to find a synthesis. Some kind of a dream of unity has occupied the mind of India since the dawn of civilization. That unity was not conceived as something imposed from out-side, a standardization of externals or even of beliefs. It was something deeper and within its fold, the widest tolerance of belief and custom was practised and every variety acknowledged and even encouraged.\n\nWhat does the author suggest about the different Indian linguistic and regional groups?",
+   "options": [
+    "They have lost all traditional values",
+    "They retain distinct traits but share a national identity",
+    "They are too different to be unified",
+    "They are forced to assimilate under central rule"
+   ],
+   "correctIndex": 1,
+   "explanation": "The passage says these groups retained their peculiar characteristics yet remained \"distinctively Indian, with the same national heritage and the same set of moral and mental qualities.\"",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q25",
+   "text": "Read the following passage and answer the Question No. 21 to 25 following it :\n\nThe diversity of India is tremendous; it is obvious; it lies on the surface and anybody can see it. It concerns itself with physical appearances as well as with certain mental habits and traits. There is little in common, to outward seeming, between the Pathan of the North-West and the Tamil in the far South. Their racial stocks are not the same, though there may be common strands running through them; they differ in face and figure, food and clothing and of course, language. In the North-western Frontier Province there is already the breath of Central Asia and many a custom there, as in Kashmir, reminds one of the countries on the other side of the Himalayas. Pathan popular dances are singularly like Russian Cossack dancing. Yet, with all these differences, there is no mistaking the impress of India on the Pathan, as this is obvious on the Tamil. This is not surprising, for these border lands and indeed Afghanistan also, were united with India for thousands of years. The old Turkish and other races who inhabited Afghanistan and parts of Central Asia before the advent of Islam were largely Buddhists and earlier still, during the period of the Epics, Hindus. The frontier area was one of the principal centres of old Indian culture and it abounds still with ruins of monuments and monasteries and especially, of the great university of Taxila, which was at the height of its fame two thousand years ago, attracting students from all over India as well as different parts of Asia. Changes of religion made a difference, but could not change entirely the mental backgrounds which the people of those areas had developed.\nThe Pathan and the Tamil are two extreme examples; the others lie somewhere in between. All of them have their dis-tinctive features, all of them have still more the distinguishing mark of India. It is fascinating to find how the Bengalis, the Marathas, the Gujratis, the Tamils, the Andhras, the Odias, the Assamese, the Canarese, the Malayalis, the Sindhis, the Punjabis, the Pathans, the Kashmiris, the Rajputs and the great central block comprising the Hindustani-speaking people, have retained their peculiar characteristics for hundreds of years, have still more or less the same virtues and failings of which old tradition or record tells us and yet have been throughout these ages distinctively Indian, with the same national heritage and the same set of moral and mental qualities. There was something living and dynamic about this heritage which showed itself in ways of living and a philosophical attitude to life and its problems. Ancient India, like ancient China, was a world in itself, a culture and a civilization which gave shape to all things. Foreign influences poured in and often influenced that culture and were absorbed. Disruptive tendencies gave rise immediately to an attempt to find a synthesis. Some kind of a dream of unity has occupied the mind of India since the dawn of civilization. That unity was not conceived as something imposed from out-side, a standardization of externals or even of beliefs. It was something deeper and within its fold, the widest tolerance of belief and custom was practised and every variety acknowledged and even encouraged.\n\nWhat was India’s attitude toward foreign influences, according to the passage?",
+   "options": [
+    "It ignored them altogether",
+    "It expelled them completely",
+    "It absorbed and synthesised them",
+    "It struggled to understand them"
+   ],
+   "correctIndex": 2,
+   "explanation": "The passage notes: \"Foreign influences poured in and often influenced that culture and were absorbed. Disruptive tendencies gave rise immediately to an attempt to find a synthesis.\"",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q26",
+   "text": "Three numbers are in the ratio of 3 : 4 : 5 and their L.C.M. is 2400. Their H.C.F. is",
+   "options": [
+    "40",
+    "80",
+    "120",
+    "200"
+   ],
+   "correctIndex": 0,
+   "explanation": "Let the numbers be 3x, 4x, 5x where x is the H.C.F. Their L.C.M. is 60x = 2400, so x = 40.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q27",
+   "text": "Half of 1 percent written as a decimal is",
+   "options": [
+    "0.005",
+    "0.05",
+    "0.002",
+    "0.02"
+   ],
+   "correctIndex": 0,
+   "explanation": "Half of 1% is 0.5% = 0.5 / 100 = 0.005.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q28",
+   "text": "In a tea party there are 6 males and 4 females. A handshake is exchanged between persons of the same gender and a hug is exchanged between persons of opposite gender. How many handshakes and hugs are exchanged?",
+   "options": [
+    "45",
+    "39",
+    "30",
+    "None of these"
+   ],
+   "correctIndex": 0,
+   "explanation": "Handshakes = C(6,2) + C(4,2) = 15 + 6 = 21, and hugs = 6 * 4 = 24. Total = 21 + 24 = 45.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q30",
+   "text": "New letters are added to the set of English alphabets where the number of consonants gets increased by 57.14%. If the number of new consonants equals the number of new vowels, by what percentage should the vowels count be increased further in order to make the count of consonants and vowels equal?",
+   "options": [
+    "50%",
+    "94%",
+    "68%",
+    "None of the above"
+   ],
+   "correctIndex": 1,
+   "explanation": "Original counts are 21 consonants and 5 vowels. An increase of 57.14% (4/7) adds 12 consonants (total 33) and 12 vowels (total 17). Increasing 17 to 33 requires (16/17) * 100 = 94.12% ≈ 94%.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q31",
+   "text": "Direction : Below the question, are given some statements, followed by some. Take the given statements to be true, even if they seem at variance from commonly known facts. Read the conclusions and then decide which of the given conclusions logically follows from the given statements disregarding commonly known facts.\n\nStatements : All beauty are makeup. All makeup are product. Some fake are product.\nConclusions :\nI. Some makeup are fake.\nII. All product are beauty.\nIII. Some makeup are beauty.\nIV. Some makeup are fake is a possibility",
+   "options": [
+    "All conclusions follow",
+    "Only conclusion III follows",
+    "Only conclusion II and III follow",
+    "Only conclusion II and IV follow"
+   ],
+   "correctIndex": 1,
+   "explanation": "Since all beauty are makeup, some makeup are beauty (III). Statements I and II do not follow, eliminating all options except (B) (note: IV is also a valid possibility, though no option pairs III and IV).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q33",
+   "text": "A man is facing North-West. He turns 90° in the clock wise direction, then 180° in the anticlockwise direction and then 90° in the same direction. Which direction is he facing now?",
+   "options": [
+    "South",
+    "South-West",
+    "West",
+    "South-East"
+   ],
+   "correctIndex": 3,
+   "explanation": "The net turn is 90° clockwise - 180° anticlockwise - 90° anticlockwise = 180° anticlockwise. Opposite of North-West is South-East.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q34",
+   "text": "Pointing to a photograph of X, Y said, “The father of his sister is the husband of my wife’s mother”. How is, Y relation to, X?",
+   "options": [
+    "Brother",
+    "Brother-in-law",
+    "Uncle",
+    "None of these"
+   ],
+   "correctIndex": 1,
+   "explanation": "The husband of Y's wife's mother is Y's father-in-law. Since that man is X's father, X is Y's wife's brother, making Y X's brother-in-law.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q35",
+   "text": "Study the given graph and answer the following Questions 35 and 36 (Production are respectively 200, 400, 600, 900, 800, 1000 and 1200)\n1988-89: 200\n1989-90: 400\n1990-91: 600\n1991-92: 900\n1992-93: 800\n1993-94: 1000\n1994-95: 1200\n\nDuring which year, the percent increase in production was highest as compared to the previous year?",
+   "options": [
+    "1989-90",
+    "1990-91",
+    "1991-92",
+    "1993-94"
+   ],
+   "correctIndex": 0,
+   "explanation": "In 1989-90, production rose from 200 to 400, a 100% increase, compared to 50% in 1990-91 and 1991-92, and 25% in 1993-94.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q36",
+   "text": "Study the given graph and answer the following Questions 35 and 36 (Production are respectively 200, 400, 600, 900, 800, 1000 and 1200)\n1988-89: 200\n1989-90: 400\n1990-91: 600\n1991-92: 900\n1992-93: 800\n1993-94: 1000\n1994-95: 1200\n\nDuring which year the percent increase in production was lowest as compared to the previous year?",
+   "options": [
+    "1990-91",
+    "1991-92",
+    "1993-94",
+    "1994-95"
+   ],
+   "correctIndex": 3,
+   "explanation": "Percent increases are 50% (1990-91), 50% (1991-92), 25% (1993-94), and 20% (1994-95). Thus 1994-95 had the lowest percent increase among the options.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q38",
+   "text": "Which one of the following is NOT a way of thinking in order to solve problems?",
+   "options": [
+    "Algorithm",
+    "Trial and Error",
+    "Heuristics",
+    "Anagrams"
+   ],
+   "correctIndex": 3,
+   "explanation": "Algorithms, trial and error, and heuristics are problem-solving strategies; anagrams are word puzzles formed by rearranging letters.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q39",
+   "text": "Direction : Below the question, are given some statements, followed by some. Take the given statements to be true, even if they seem at variance from commonly known facts. Read the conclusions and then decide which of the given conclusions logically follows from the given statements disregarding commonly known facts.\n\nStatements : Some water is plastic.\nNo plastic is milk.\nSome milk is drink.\nConclusions :\nI. All milk are drink.\nII. All drink can be plastic.\nIII. Some water is not milk.",
+   "options": [
+    "All conclusions follow.",
+    "Only conclusion II and III follows.",
+    "Only conclusion III follows.",
+    "None follows."
+   ],
+   "correctIndex": 2,
+   "explanation": "The part of water that is plastic cannot be milk, so III follows. I does not follow from 'some milk is drink', and II is impossible because the part of drink that is milk cannot be plastic.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q42",
+   "text": "Select the missing number from the given responses :\nTriangle 1: top = 5, bottom-left = 13, bottom-right = 12, inside = 30.\nTriangle 2: top = 7, bottom-left = 25, bottom-right = ?, inside = 84.",
+   "options": [
+    "12",
+    "22",
+    "18",
+    "24"
+   ],
+   "correctIndex": 3,
+   "explanation": "The outer numbers form a Pythagorean triple (5, 12, 13) with area (1/2) * 5 * 12 = 30. For hypotenuse 25 and leg 7, the missing leg is sqrt(25^2 - 7^2) = 24, giving area (1/2) * 7 * 24 = 84.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q43",
+   "text": "Directions : (Q. Nos. 43 and 44) : A cube is painted blue on all faces is cut into 125 cubes of equal size.\n\nHow many cubes are not painted on any face?",
+   "options": [
+    "8",
+    "16",
+    "18",
+    "27"
+   ],
+   "correctIndex": 3,
+   "explanation": "Since 125 = 5^3, n = 5. The number of unpainted inner cubes is (n - 2)^3 = 3^3 = 27.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q44",
+   "text": "Directions : (Q. Nos. 43 and 44) : A cube is painted blue on all faces is cut into 125 cubes of equal size.\n\nHow many cubes are painted on one face only?",
+   "options": [
+    "8",
+    "16",
+    "36",
+    "54"
+   ],
+   "correctIndex": 3,
+   "explanation": "With n = 5, the number of cubes painted on exactly one face is 6 * (n - 2)^2 = 6 * 9 = 54.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q45",
+   "text": "Direction : The Table given below related to the population, literates and illiterates (in thousands) and the percentage of literacy in three states, in a year :\nState | Population | Literates | Illiterates | Literacy (%)\nA | 50000 | 6000 | - | -\nB | - | 10000 | 15000 | -\nC | 60000 | - | - | 12\n\nAfter reading the table, answer the following Questions 45 to 47.\n\nPercentage of illiteracy in state B is?",
+   "options": [
+    "50%",
+    "55%",
+    "45%",
+    "60%"
+   ],
+   "correctIndex": 3,
+   "explanation": "Total population of State B = 10000 + 15000 = 25000. Illiteracy percentage = (15000 / 25000) * 100 = 60%.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q46",
+   "text": "Direction : The Table given below related to the population, literates and illiterates (in thousands) and the percentage of literacy in three states, in a year :\nState | Population | Literates | Illiterates | Literacy (%)\nA | 50000 | 6000 | - | -\nB | - | 10000 | 15000 | -\nC | 60000 | - | - | 12\n\nAfter reading the table, answer the following Questions 45 to 47.\n\nPopulation in State A is greater than population in State B by?",
+   "options": [
+    "50%",
+    "40%",
+    "80%",
+    "100%"
+   ],
+   "correctIndex": 3,
+   "explanation": "State A has population 50000 and State B has 25000. Percent greater = (50000 - 25000) / 25000 * 100 = 100%.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q47",
+   "text": "Direction : The Table given below related to the population, literates and illiterates (in thousands) and the percentage of literacy in three states, in a year :\nState | Population | Literates | Illiterates | Literacy (%)\nA | 50000 | 6000 | - | -\nB | - | 10000 | 15000 | -\nC | 60000 | - | - | 12\n\nAfter reading the table, answer the following Questions 45 to 47.\n\nPopulation in State A is less than that of State C by?",
+   "options": [
+    "16.67%",
+    "16%",
+    "17.33%",
+    "20%"
+   ],
+   "correctIndex": 0,
+   "explanation": "Percent less = (60000 - 50000) / 60000 * 100 = 10000 / 60000 * 100 = 16.67%.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q48",
+   "text": "The process of judging some problem situation on the basis of its similarity with one encountered earlier, is known as",
+   "options": [
+    "Anchoring heuristics",
+    "Heuristics of representativeness",
+    "Adjustment heuristics",
+    "Availability"
+   ],
+   "correctIndex": 1,
+   "explanation": "The representativeness heuristic involves judging a situation or probability by how similar it is to a previously known prototype or encounter.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q49",
+   "text": "Direction (Q. Nos. 49 and 50) : Match definitions to particular situations. For each question, you are given a definition and four possible answer choices. Read each definition and all four choices carefully and find the answer that provides the best example of the given definition.\n\nPeople speculate when they consider a situation and assume something to be true based on inconclusive evidence. Which situation below is the best example of speculation?",
+   "options": [
+    "Francine decides that it would be appropriate to wear jeans to her new office on Friday after reading about “Casual Fridays” in her employee handbook",
+    "Mary spends thirty minutes sitting in traffic and wishes that she took the train instead of driving",
+    "After consulting several guidebooks and her travel agent, Jennifer feels confident that the hotel she has chosen is first-rate",
+    "When Emily opens the door in tears, Theo guesses that she had a death in her family"
+   ],
+   "correctIndex": 3,
+   "explanation": "Theo assumes a death in Emily's family based only on seeing her in tears, which is inconclusive evidence.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q50",
+   "text": "Direction (Q. Nos. 49 and 50) : Match definitions to particular situations. For each question, you are given a definition and four possible answer choices. Read each definition and all four choices carefully and find the answer that provides the best example of the given definition.\n\nEmbellishing the Truth occurs when a person adds fictitious details or exaggerates facts or true stories. Which situation below is the best example of Embellishing the Truth?",
+   "options": [
+    "Anuradha goes to the theatre, and the next day, she tells her co-workers that the play was excellent",
+    "The realtor describes the house, which is eleven blocks away from the ocean, as prime waterfront property",
+    "During the job interview, Rahul who has been teaching elementary school for ten years, describes himself as a very experienced teacher",
+    "The basketball coach says it is likely that only the most talented players will get a college scholarship"
+   ],
+   "correctIndex": 1,
+   "explanation": "Calling a house eleven blocks from the ocean \"prime waterfront property\" exaggerates and adds a false detail to the facts.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q51",
+   "text": "If 20% of x equals 30% of y, then x : y is",
+   "options": [
+    "2 : 3",
+    "3 : 2",
+    "3 : 5",
+    "5 : 3"
+   ],
+   "correctIndex": 1,
+   "explanation": "0.2x = 0.3y implies x / y = 0.3 / 0.2 = 3 / 2, so x : y = 3 : 2.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q53",
+   "text": "How many times the minute hand and hour hand of a clock form 90° per day?",
+   "options": [
+    "44",
+    "48",
+    "22",
+    "24"
+   ],
+   "correctIndex": 0,
+   "explanation": "The hands of a clock are at right angles 22 times in 12 hours, so 44 times in a 24-hour day.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q54",
+   "text": "You are the Manager of a cinema hall and receive a phone call. The caller says that he has planted a bomb in the hall, but many fake threats have been received before. What will you do?",
+   "options": [
+    "Immediately inform the Police, ask them for instructions on how to handle the situation and act accordingly",
+    "Immediately call the Police, enter the hall and announce to the audience about the bomb threat and ask them to leave the hall immediately",
+    "Enter the hall and announce that there is an emergency and ask the audience to leave the hall without panicking",
+    "Do nothing as fake threats have been received in the past"
+   ],
+   "correctIndex": 0,
+   "explanation": "Every threat must be taken seriously by immediately informing the police and following their instructions to avoid panic or mishandling.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q55",
+   "text": "A cube of each side 15 cm, has been painted with x, y and z colours on pairs of opposite faces. It is then cut into a small cube on each side of 3 cm. Then calculate the difference between the number of cubes painted on all three sides and cubes, which are painted on only two sides.",
+   "options": [
+    "36",
+    "28",
+    "16",
+    "None of the mentioned options"
+   ],
+   "correctIndex": 1,
+   "explanation": "Here n = 15 / 3 = 5. Cubes painted on 3 sides = 8 (corners) and on 2 sides = 12(n - 2) = 36, so the difference is 36 - 8 = 28.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q56",
+   "text": "How many squares are there in a chessboard of size 8 × 8?",
+   "options": [
+    "184",
+    "194",
+    "204",
+    "214"
+   ],
+   "correctIndex": 2,
+   "explanation": "The total number of squares in an 8 × 8 grid is 1^2 + 2^2 + ... + 8^2 = (8 × 9 × 17) / 6 = 204.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q57",
+   "text": "Direction : Read the following passage and answer question 57 to 60 below :\nEffective problem-solving and decision-making are crucial skills for navigating life’s challenges, both personal and professional. The process is not a linear one but rather a cycle that often begins with clearly defining the problem. A common pitfall is to rush toward a solution without fully understanding the underlying issue, which can lead to treating symptoms rather than the cause. Once the problem is defined, effective decision-makers generate multiple potential solutions, resisting the urge to settle on the first idea. They then evaluate each alternative based on a set of criteria, such as feasibility, potential impact and resource requirements. This step often requires a careful analysis of trade-offs. The final decision should be a reasoned choice, not a quick, gut reaction. Post-implementation, the process concludes with a crucial review of the results to understand the effectiveness of the chosen solution. This reflective step is vital for learning and refining one’s approach to future problems.\nAccording to the paragraph, what is the first step in effective problem-solving?",
+   "options": [
+    "Generating multiple solutions",
+    "Defining the problem",
+    "Evaluating alternatives",
+    "Implementing a decision"
+   ],
+   "correctIndex": 1,
+   "explanation": "The passage states that the problem-solving cycle often begins with clearly defining the problem.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q58",
+   "text": "Direction : Read the following passage and answer question 57 to 60 below :\nEffective problem-solving and decision-making are crucial skills for navigating life’s challenges, both personal and professional. The process is not a linear one but rather a cycle that often begins with clearly defining the problem. A common pitfall is to rush toward a solution without fully understanding the underlying issue, which can lead to treating symptoms rather than the cause. Once the problem is defined, effective decision-makers generate multiple potential solutions, resisting the urge to settle on the first idea. They then evaluate each alternative based on a set of criteria, such as feasibility, potential impact and resource requirements. This step often requires a careful analysis of trade-offs. The final decision should be a reasoned choice, not a quick, gut reaction. Post-implementation, the process concludes with a crucial review of the results to understand the effectiveness of the chosen solution. This reflective step is vital for learning and refining one’s approach to future problems.\nA “Common pitfall” mentioned in the passage is :",
+   "options": [
+    "Taking too long to make a decision",
+    "Settling on the first solution that comes to mind",
+    "Generating too many potential solutions",
+    "Failing to consult with others"
+   ],
+   "correctIndex": 1,
+   "explanation": "Among the choices, settling on the first solution reflects the pitfall of rushing to a solution and failing to resist the urge to settle on the first idea.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q59",
+   "text": "Direction : Read the following passage and answer question 57 to 60 below :\nEffective problem-solving and decision-making are crucial skills for navigating life’s challenges, both personal and professional. The process is not a linear one but rather a cycle that often begins with clearly defining the problem. A common pitfall is to rush toward a solution without fully understanding the underlying issue, which can lead to treating symptoms rather than the cause. Once the problem is defined, effective decision-makers generate multiple potential solutions, resisting the urge to settle on the first idea. They then evaluate each alternative based on a set of criteria, such as feasibility, potential impact and resource requirements. This step often requires a careful analysis of trade-offs. The final decision should be a reasoned choice, not a quick, gut reaction. Post-implementation, the process concludes with a crucial review of the results to understand the effectiveness of the chosen solution. This reflective step is vital for learning and refining one’s approach to future problems.\nWhat is the final and often overlooked, step in the problem-solving cycle?",
+   "options": [
+    "Informing others of the decision",
+    "Reviewing the results of the implemented solution",
+    "Redefining the initial problem",
+    "Delegating the next steps to others"
+   ],
+   "correctIndex": 1,
+   "explanation": "The passage notes that the process concludes post-implementation with a crucial review of the results to understand the effectiveness of the chosen solution.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q60",
+   "text": "Direction : Read the following passage and answer question 57 to 60 below :\nEffective problem-solving and decision-making are crucial skills for navigating life’s challenges, both personal and professional. The process is not a linear one but rather a cycle that often begins with clearly defining the problem. A common pitfall is to rush toward a solution without fully understanding the underlying issue, which can lead to treating symptoms rather than the cause. Once the problem is defined, effective decision-makers generate multiple potential solutions, resisting the urge to settle on the first idea. They then evaluate each alternative based on a set of criteria, such as feasibility, potential impact and resource requirements. This step often requires a careful analysis of trade-offs. The final decision should be a reasoned choice, not a quick, gut reaction. Post-implementation, the process concludes with a crucial review of the results to understand the effectiveness of the chosen solution. This reflective step is vital for learning and refining one’s approach to future problems.\nThe evaluation of potential solutions should be based on :",
+   "options": [
+    "How quickly they can be implemented",
+    "Personal feelings and biases",
+    "Criteria such as feasibility and impact",
+    "The solution’s popularity among team members"
+   ],
+   "correctIndex": 2,
+   "explanation": "The passage explicitly states that alternatives are evaluated based on criteria such as feasibility, potential impact, and resource requirements.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q61",
+   "text": "Direction : (Q. Nos. 61 and 62) : Each of the questions given below consists of a question followed by three statements. You have to study the question and the statements and decide which of the statement(s) is/are necessary to answer the question.\nWhat is the average age of 45 students studying in a class?\nI. The average age of boys is 15.4 years while the average age of girls is 14.6 years.\nII. Boys and girls are respectively in the ratio 4:5.\nIII. The number of boys is less than that of girls by 5.",
+   "options": [
+    "Only I and II",
+    "Only I and III",
+    "I and either II or III",
+    "All I, II and III"
+   ],
+   "correctIndex": 2,
+   "explanation": "Given 45 students total, either II (ratio 4:5) or III (difference 5) determines 20 boys and 25 girls, which combined with I gives the overall average age.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q62",
+   "text": "Direction : (Q. Nos. 61 and 62) : Each of the questions given below consists of a question followed by three statements. You have to study the question and the statements and decide which of the statement(s) is/are necessary to answer the question.\nWhat is the two-digit number?\nI. Digit in the ten’s place is cube of the digit in unit’s place.\nII. Digit in the ten’s place is four times the digit in the unit’s place.\nIII. The two digits are not equal.",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "I and either II or III only",
+    "Any two of the three"
+   ],
+   "correctIndex": 2,
+   "explanation": "Statement I allows 11 or 82. Combining I with II (allows 41 or 82) or with III (digits unequal) uniquely gives 82, whereas II and III together still allow both 41 and 82.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q63",
+   "text": "The present age of Mr. Sanyal is three times the age of his son. Six years hence, the ratio of their ages will be 5 : 2. What is the present age of Mr. Sanyal?",
+   "options": [
+    "48 years",
+    "50 years",
+    "54 years",
+    "60 years"
+   ],
+   "correctIndex": 2,
+   "explanation": "Let the son's age be s, so (3s + 6) / (s + 6) = 5 / 2, giving s = 18 and Mr. Sanyal's present age = 3 × 18 = 54 years.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q68",
+   "text": "A family of two generations consisting of six members P, Q, R, S, T and U has three males and three females. There are two married couples and two unmarried siblings. U is P’s daughter and Q is R’s mother-in-law. T is an unmarried male and S is a male. Which of the following is correct?",
+   "options": [
+    "R is U’s husband",
+    "R is S’s wife",
+    "S is unmarried",
+    "None of the above"
+   ],
+   "correctIndex": 1,
+   "explanation": "P (male) and Q (female) form the first-generation couple; since T and S are males and U is female, R must be female and married to S, making R S's wife.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q69",
+   "text": "The binary equivalent of decimal number 98 is?",
+   "options": [
+    "1110001",
+    "1110100",
+    "1100010",
+    "1111001"
+   ],
+   "correctIndex": 2,
+   "explanation": "98 = 64 + 32 + 2 = 2^6 + 2^5 + 2^1, which is 1100010 in binary.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q72",
+   "text": "Directions (Q. Nos. 71 and 72) : Each of the questions below consists of question and three statements numbered I, II, III given below it. You have to decide whether the data provided in the statements are sufficient to answer the question.\nAmong five friends S, T, U, V and W, in which direction is S with respect to W?\nI. S is to the West of V and to the South of U. U is to the West of W.\nII. T is to the West of U and Southeast of V, who is North of S, V is to the East of W.\nIII. W is to the South of V and North of T, who is to the West of S.",
+   "options": [
+    "Only I and II",
+    "Only I and III",
+    "Only II and III",
+    "Any one of the three"
+   ],
+   "correctIndex": 3,
+   "explanation": "Each statement alone uniquely determines S's direction relative to W: I gives South-West, II gives South-East, and III gives South-East.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q73",
+   "text": "Select the missing number from the given responses\n8 | 3 | 59\n6 | 5 | 35\n12 | 2 | ?",
+   "options": [
+    "98",
+    "88",
+    "108",
+    "None of these"
+   ],
+   "correctIndex": 3,
+   "explanation": "Each row follows a(a - 1) + b: 8×7 + 3 = 59 and 6×5 + 5 = 35, so 12×11 + 2 = 134, which is None of these.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q74",
+   "text": "Read the following passage and answer question 74 and 75 below :\nAt a weekly team meeting, the project manager, Arati asks for updates on the “Pratham” project. Rabindra, a junior team member, reports that his part of the project is facing a significant delay due to unforeseen technical complications with a new software module he is using. While Rabindra is explaining the issue, he seems flustered, avoiding eye contact with Arati and speaking in a low voice. As he finishes, his colleague, Abhilas, immediately interjects, “The problem is that Rabindra didn’t read the documentation properly. The instructions for that module are very clear.” Another team member, Sunanda, notices Rabindra’s discomfort and calmly asks Abhilas, “Did you have a chance to look at Rabindra’s specific code, or are you basing that on the general documentation?” This prompts a more constructive discussion where Sunanda offers to help Rabindra debug the issue.\nWhat did Sunanda demonstrate by asking Abhilas a clarifying question and offering to help Rabindra?",
+   "options": [
+    "Leadership, by taking charge and solving the technical problem herself.",
+    "A lack of objectivity, by siding with Rabindra against Abhilas.",
+    "Empathy and active listening, by recognizing Rabindra’s distress and steering the conversation toward collaborative problem-solving.",
+    "A systematic communication style, by focusing only on the technical facts of the issue."
+   ],
+   "correctIndex": 2,
+   "explanation": "Sunanda noticed Rabindra's discomfort, calmly clarified the assumption being made, and redirected the meeting toward helping debug the problem.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q75",
+   "text": "Read the following passage and answer question 74 and 75 below :\nAt a weekly team meeting, the project manager, Arati asks for updates on the “Pratham” project. Rabindra, a junior team member, reports that his part of the project is facing a significant delay due to unforeseen technical complications with a new software module he is using. While Rabindra is explaining the issue, he seems flustered, avoiding eye contact with Arati and speaking in a low voice. As he finishes, his colleague, Abhilas, immediately interjects, “The problem is that Rabindra didn’t read the documentation properly. The instructions for that module are very clear.” Another team member, Sunanda, notices Rabindra’s discomfort and calmly asks Abhilas, “Did you have a chance to look at Rabindra’s specific code, or are you basing that on the general documentation?” This prompts a more constructive discussion where Sunanda offers to help Rabindra debug the issue.\nWhich of the following best describes Abhilas’s communication style and its effect on the team dynamic?",
+   "options": [
+    "Assertive",
+    "Aggressive",
+    "Systematic",
+    "Passive-Aggressive"
+   ],
+   "correctIndex": 1,
+   "explanation": "Abhilas immediately interrupted and blamed Rabindra without checking his specific code, which is an aggressive communication style.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q76",
+   "text": "Read the following passage and answer question 76 and 77 below :\nA senior marketing manager, Samita, is negotiating a new contract with a long-standing client, a retail chain. The client is pushing for a 15% discount, citing budget constraints, while Samita’s team can only feasibly offer a 5% discount without sacrificing the quality of service. During the negotiation, the client’s representative, Jiban, mentions a competitor’s lower price multiple times, framing it as a non-negotiable benchmark. Samita listens patiently, acknowledging Jiban’s concerns about budget. Instead of directly debating the competitor’s price, she shifts the focus by detailing the unique, high-quality services and strategic value her company provides that the competitor cannot match. She presents a creative, tiered solution where the client can receive a 10% discount in exchange for a longer-term, two-year contract, which ensures her company’s stability and offers the client more long-term value\nBy offering a tiered solution with a longer-term contract, what did Samita Effectively do?",
+   "options": [
+    "Showed a lack of confidence by immediately offering a deeper discount",
+    "Prioritized her company’s needs over the client’s, signaling a breakdown in trust",
+    "Used a win-win approach to address the client’s desire for a larger discount while securing a more stable, long-term commitment for her own business",
+    "Made a strategic error by not having a more direct counter-offer ready for the competitor’s price."
+   ],
+   "correctIndex": 2,
+   "explanation": "Offering a 10% discount for a two-year contract gives the client greater savings and long-term value while ensuring stability for Samita's company.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q77",
+   "text": "Read the following passage and answer question 76 and 77 below :\nA senior marketing manager, Samita, is negotiating a new contract with a long-standing client, a retail chain. The client is pushing for a 15% discount, citing budget constraints, while Samita’s team can only feasibly offer a 5% discount without sacrificing the quality of service. During the negotiation, the client’s representative, Jiban, mentions a competitor’s lower price multiple times, framing it as a non-negotiable benchmark. Samita listens patiently, acknowledging Jiban’s concerns about budget. Instead of directly debating the competitor’s price, she shifts the focus by detailing the unique, high-quality services and strategic value her company provides that the competitor cannot match. She presents a creative, tiered solution where the client can receive a 10% discount in exchange for a longer-term, two-year contract, which ensures her company’s stability and offers the client more long-term value\nWhich negotiation strategy did Samita primarily use to overcome the impasse created by the competitor’s low price?",
+   "options": [
+    "Making a concession, by offering a discount close to the client’s demand",
+    "Adopting an aggressive stance by directly challenging the competitor’s value",
+    "Reframing the value proposition to shift the focus from price to unique benefits and long-term partnership",
+    "Compromising immediately by splitting the difference between the initial 5% and 15% offers"
+   ],
+   "correctIndex": 2,
+   "explanation": "Instead of debating the competitor's price, Samita shifted the focus to her company's unique, high-quality services and long-term strategic value.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q78",
+   "text": "If A × B means A is to the south of B ; A + B means A is to the north of B ; A % B means A is to the east of B ; A – B means A is to the west of B. If P + Q % R + K is given then Q is in which direction with respect to K?",
+   "options": [
+    "South-East",
+    "North-East",
+    "North",
+    "West"
+   ],
+   "correctIndex": 1,
+   "explanation": "R + K means R is north of K, and Q % R means Q is east of R, so Q is to the North-East of K.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q79",
+   "text": "Which of the following characteristics is most important for taking appropriate decisions for socially disadvantaged persons?",
+   "options": [
+    "Empathy",
+    "Extroversion",
+    "Emotional instability",
+    "Authoritarianism"
+   ],
+   "correctIndex": 0,
+   "explanation": "Empathy enables a decision-maker to understand the real needs and difficulties of socially disadvantaged persons.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q80",
+   "text": "If a boat goes 30 km downstream in 3 hours and 18 km upstream in 3 hours, find still-water speed.",
+   "options": [
+    "7 km/h",
+    "8 km/h",
+    "9 km/h",
+    "10 km/h"
+   ],
+   "correctIndex": 1,
+   "explanation": "Downstream speed = 30 / 3 = 10 km/h and upstream speed = 18 / 3 = 6 km/h, so still-water speed = (10 + 6) / 2 = 8 km/h.",
+   "difficulty": "medium"
+  }
+ ]
+}

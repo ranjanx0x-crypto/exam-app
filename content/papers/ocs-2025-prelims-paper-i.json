@@ -1,0 +1,1274 @@
+{
+ "paperId": "ocs-2025-prelims-paper-i",
+ "title": "OCS 2025 Prelims · Paper-I",
+ "examId": "odisha-civil-services-examination-ocs",
+ "model": "gemini-helium",
+ "dropped": [
+  "11: answers differ",
+  "64: answers differ",
+  "92: answers differ"
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Consider the following statements with respect to doctrine of “procedure established by law” as provided in the Constitution of India.\nI. It protects against executive action.\nII. It protects against legislative action.\nIII. Article 22 was incorporated to the Constitution as additional safeguards after debate in the Constituent Assembly.\nIV. In the Bank Nationalisation Case, the Supreme Court adopted its strict interpretation.\nHow many of the above statement(s) is/are correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "All 4"
+   ],
+   "correctIndex": 1,
+   "explanation": "Statements I and III are correct: procedure established by law protects against arbitrary executive action (not legislative action), and Article 22 was added for extra safeguards. Statement IV is wrong because the Bank Nationalisation Case (R.C. Cooper, 1970) moved away from the strict mutually exclusive interpretation.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q2",
+   "text": "Which of the following initiatives launched recently by the Government of India is NOT directly associated with carbon trading or emissions reduction mechanism?",
+   "options": [
+    "Indian Carbon Market Portal",
+    "Perform, Achieve and Trade (PAT) Scheme",
+    "Prakriti",
+    "National Carbon Registry"
+   ],
+   "correctIndex": 2,
+   "explanation": "Prakriti is an awareness initiative/mascot launched by the Ministry of Environment, Forest and Climate Change focused on plastic waste management and sustainable lifestyle rather than a direct carbon trading or emissions reduction mechanism.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q3",
+   "text": "Consider the following statements regarding desert climate and soils :\n1. Aridisols show significant leaching due to rainfall.\n2. Desert soils are often coarse-textured and well-drained.\n3. Entisols are highly developed soils with multiple horizons.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "correctIndex": 0,
+   "explanation": "Desert soils are typically coarse-textured and well-drained (statement 2). Aridisols experience minimal leaching due to scarce rainfall, and Entisols are young, weakly developed soils lacking multiple horizons.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q4",
+   "text": "Consider the following statements with respect to IPCC assessment.\nI. IPCC was established by UNEP and WMO\nII. IPCC directly enforces emission reductions\nIII. Fifth Assessment Report highlights rapid warming since 1950s\nIV. IPCC provides a scientific basis for policymaking\nHow many of the above statement(s) is/are true?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "All 4"
+   ],
+   "correctIndex": 2,
+   "explanation": "Statements I, III, and IV are true. Statement II is false because the IPCC only assesses climate science and does not enforce emission reductions.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q5",
+   "text": "Consider the following statements with respect to Prashast 2.0?\nI. A mobile App launched by the Ministry of Social Justice and Empowerment.\nII. To screen school children with respect to 20 types of disabilities under the RPwD Act, 2016.\nIII. Aims at early screening and intervention in integrating the identified children to the social, behavioural and mainstream educational environment.\nIV. Its integration with UDISE+ is pending.\nHow many of the above statement(s) is/are true?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "All 4"
+   ],
+   "correctIndex": 0,
+   "explanation": "Only statement III is true. Prashast 2.0 is developed under the Ministry of Education (NCERT/CIET), covers 21 (not 20) disabilities under the RPwD Act, 2016, and is integrated with UDISE+.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q6",
+   "text": "Consider the following match with respect to “Aapki Poonji, Aapka Adhikar” campaign to reclaim the unclaimed financial assets.\nI. Bank Deposit - UDGAM Portal\nII. Insurance Proceeds - Bima Kiran Portal\nIII. Mutual Fund Investment - MITRA Portal\nIV. Dividends and shares - SEBI Portal\nHow many of the above is/are correctly matched?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "All 4"
+   ],
+   "correctIndex": 1,
+   "explanation": "I (UDGAM for bank deposits) and III (MITRA for mutual funds) are correct. Insurance proceeds use Bima Bharosa (IRDAI), and unclaimed dividends/shares are claimed through the IEPFA portal (MCA).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q7",
+   "text": "Match the following Biosphere Reserves with their corresponding State (List-I) and year for national designation of India (List-II):\nList - I (Biosphere Reserve and State) | List - II (Year of designation)\n(a) Panna, Madhya Pradesh | 1. 1988\n(b) Nanda Devi, Uttarakhand | 2. 2011\n(c) Agasthyamalai, Tamil Nadu and Kerala | 3. 2009\n(d) Cold Desert, Himachal Pradesh | 4. 2001\nSelect the correct answer using the code given below :\n(a) (b) (c) (d)",
+   "options": [
+    "1 2 3 4",
+    "2 3 1 4",
+    "2 1 3 4",
+    "2 1 4 3"
+   ],
+   "correctIndex": 3,
+   "explanation": "Panna was designated in 2011 (2), Nanda Devi in 1988 (1), Agasthyamalai in 2001 (4), and Cold Desert in 2009 (3).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q8",
+   "text": "With reference to pipeline transportation of oil, consider the following statements:\nI. In regions such as Europe, Russia, West Asia and India, pipelines are widely used to transport crude oil from oil wells to refineries and ports.\nII. Pipeline networks are generally absent in Central Asian countries due to difficult terrain and political constraints.\nIII. Turkmenistan has developed pipeline connectivity extending to Iran and parts of China.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "correctIndex": 1,
+   "explanation": "Statements I and III are correct. Statement II is incorrect because Central Asia actually has extensive oil and gas pipeline networks connecting to Russia, China, and Iran.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q9",
+   "text": "With reference to the World Trade Organisation (WTO), consider the following statements :\nI. Its headquarters are located in Geneva, Switzerland.\nII. As of December 2024, it has 166 member countries.\nIII. India is a founding member of the organisation.\nIV. It was established in 1945 along with the United Nations system.\nWhich of the statements given above are correct?",
+   "options": [
+    "I and III only",
+    "I, II and III only",
+    "II and IV only",
+    "I, II, III and IV"
+   ],
+   "correctIndex": 1,
+   "explanation": "Statements I, II, and III are correct; the WTO is headquartered in Geneva, reached 166 members in 2024, and India is a founding member. It was established in 1995 (not 1945).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q10",
+   "text": "Consider the following major Ports of the World (List-I) and match them with their correct functional classification (List-II):\nList - I (Port) | List - II (Functional Type)\n(a) Maracaibo, Venezuela | 1. Entrepot Port\n(b) Rotterdam, Europe | 2. Oil Port\n(c) Kochi, India | 3. Ports of Call\n(d) Aden, Yemen | 4. Naval Port\nSelect the correct answer using the code given below:\n(a) (b) (c) (d)",
+   "options": [
+    "3 1 4 2",
+    "3 4 1 2",
+    "4 1 2 3",
+    "2 1 4 3"
+   ],
+   "correctIndex": 3,
+   "explanation": "Maracaibo is an oil port (2), Rotterdam is an entrepot port (1), Kochi is a naval port (4), and Aden is a port of call (3).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q12",
+   "text": "Who said “The Arab invasion of Sindh is a triumph without results”?",
+   "options": [
+    "Vinsent Smith",
+    "Stanley Lane Poole",
+    "Sir Jadunath Sarkar",
+    "Irfan Habib"
+   ],
+   "correctIndex": 1,
+   "explanation": "Historian Stanley Lane-Poole famously described the Arab conquest of Sindh as 'a triumph without results' due to its limited long-term political impact.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q13",
+   "text": "Who confessed: The defeats of many Billies and Braithwaites will not destroy them. I can ruin their resources by land, but I cannot dry up the sea?",
+   "options": [
+    "Haider",
+    "Tipu Sultan",
+    "Sher Singh",
+    "Anwar-ud-din"
+   ],
+   "correctIndex": 0,
+   "explanation": "Hyder Ali (Haider) made this confession during the Second Anglo-Mysore War, recognizing British naval supremacy despite his victories over Colonels Baillie and Braithwaite.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q14",
+   "text": "The Mahalwari system in Odisha was introduced in which district?",
+   "options": [
+    "Jajpur",
+    "Balasore",
+    "Cuttack",
+    "Sambalpur"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Mahalwari land revenue system was introduced in Sambalpur district in Odisha under British administration.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q15",
+   "text": "The opening of College in Cuttack took place in which year?",
+   "options": [
+    "1865-66 AD",
+    "1867 AD",
+    "1868 AD",
+    "1869 AD"
+   ],
+   "correctIndex": 2,
+   "explanation": "Cuttack Zilla School was upgraded into a college (the precursor to Ravenshaw College) in 1868 AD.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q16",
+   "text": "Examine the following statements.\nStatement-I : The Courts are prohibited to inquire to the advice given by the Ministers to the Governor\nStatement-II : The Ministers have no legal responsibility as per the constitutional provision.\nIn the above context, which one of the following is correct?",
+   "options": [
+    "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I.",
+    "Both Statement-I and Statement-II are correct but Statement-II is not the correct explanation for Statement-I.",
+    "Statement-I is correct but Statement-II is incorrect.",
+    "Statement-I is incorrect but Statement-II is correct."
+   ],
+   "correctIndex": 0,
+   "explanation": "Under Article 163(3), courts cannot inquire into ministerial advice to the Governor, reflecting the constitutional absence of individual legal responsibility of ministers for such advice.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q17",
+   "text": "Consider the following statements regarding aquatic organisms:\n1. Plankton are small organisms that float in water.\n2. Nekton includes organisms that actively swim in water.\n3. Benthos are organisms that live suspended in the water column.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 only",
+    "1, 2 and 3"
+   ],
+   "correctIndex": 0,
+   "explanation": "Plankton float/drift and nekton actively swim. Benthos live on or in the bottom bed of a water body, not suspended in the water column.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q18",
+   "text": "With reference to cyclones, consider:\n1. Cyclones form when sea temperature exceeds -27°C\n2. High-pressure zones initiate cyclones\n3. Wind spirals inward towards low-pressure centre\n4. Cyclones move toward regions of higher pressure\n5. Cyclones derive energy from ocean heat\nWhich of the above are true?",
+   "options": [
+    "1, 3 and 5 only",
+    "1, 2 and 4 only",
+    "2, 3 and 5 only",
+    "1, 3, 4 and 5 only"
+   ],
+   "correctIndex": 0,
+   "explanation": "Taking '-27°C' as a printing error for '27°C', statements 1, 3, and 5 are correct: tropical cyclones form over warm seas above 27°C, spiral inward toward a low-pressure centre, and draw energy from ocean heat.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q19",
+   "text": "Consider the following statements regarding outcomes of COP30:\n1. The Belém Package focuses primarily on setting new binding emission targets.\n2. The Global Mutirão Agreement prioritises implementation over ambition.\n3. The Just Transition Mechanism includes legally guaranteed financial commitments.\n4. The Global Implementation Tracker is intended to assess alignment with the 1.5°C pathway.\nWhich of the statements given above are correct?",
+   "options": [
+    "1 and 4 only",
+    "1, 2 and 3 only",
+    "2, 3 and 4 only",
+    "2 and 4 only"
+   ],
+   "correctIndex": 3,
+   "explanation": "COP30 (Belém, 2025) focused on implementation under the Global Mutirão decision and tracking progress toward the 1.5°C pathway, without adopting new binding emission targets or legally guaranteed finance commitments.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q20",
+   "text": "India integrates biodiversity finance with development planning.\nQuestion: This best reflects:",
+   "options": [
+    "Greenwashing",
+    "Sustainable development paradigm",
+    "Command economy",
+    "Fiscal federalism"
+   ],
+   "correctIndex": 1,
+   "explanation": "Embedding biodiversity financing within development planning exemplifies balancing economic growth with ecological conservation under the sustainable development paradigm.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q21",
+   "text": "Which of the two Articles of Indian Constitution override Fundamental Rights in respect of Article 14 Right to Equality and State level Economic Redistribution ______",
+   "options": [
+    "Art. 300 (a) & (d)",
+    "Art. 39 (b) and (c)",
+    "Art. 18 (2) & (4)",
+    "Art. 19(c) and(d)"
+   ],
+   "correctIndex": 1,
+   "explanation": "Article 31C provides that laws giving effect to the Directive Principles in Articles 39(b) and 39(c) cannot be invalidated for contravening Article 14 or Article 19.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q22",
+   "text": "In which Article of Indian Constitution the ‘Doctrine of Estoppel’ is found ______?",
+   "options": [
+    "Art. 115",
+    "Art. 117",
+    "Art. 123",
+    "None of the Article in the Constitution"
+   ],
+   "correctIndex": 3,
+   "explanation": "The doctrine of estoppel is a rule of evidence codified in Section 115 of the Indian Evidence Act (now Section 121 of the Bharatiya Sakshya Adhiniyam), not in any Article of the Constitution.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q23",
+   "text": "Under whose Prime Ministership the nomenclature of’ Prime Minister’s Secretariat’ was changed to ‘Prime Minister’s Office’?",
+   "options": [
+    "Atal Bihari Vajpayee",
+    "Morarji Desai",
+    "Indira Gandhi",
+    "P.V. Narasimha Rao"
+   ],
+   "correctIndex": 1,
+   "explanation": "In 1977, during Morarji Desai's tenure as Prime Minister, the Prime Minister's Secretariat was renamed the Prime Minister's Office (PMO).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q24",
+   "text": "Consider the following with respect to pygmy hog (porcula salvania).\nI. It is the rarest species of wild pig.\nII. It inhabits in the tall, dense, wet alluvial grasslands of Himalayan Southern foothills.\nIII. It is a critically endangered species as per IUCN Red List.\nIV. Their conservation was started by the trust founded by Gerald Durrell.\nHow many of the above is/are correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "All 4"
+   ],
+   "correctIndex": 2,
+   "explanation": "Statements I, II, and IV are correct. Statement III is incorrect because the pygmy hog was downlisted from Critically Endangered to Endangered on the IUCN Red List in 2019.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q25",
+   "text": "Consider the following statements about the Mpemba effect.\nI. Freezing of hotter water faster than colder water under specific conditions.\nII. JLN Advanced Scientific Research has used supercomputers to develop the first simulation of ice formation proving the Mpemba effect of water.\nIII. Named after Nigerian scientist Erasto Mpemba, who rediscovered it in 1969.\nIV. Aristotle, Robert Hooke and Descartes have noted about this experiment earlier.\nV. Relaxation of materials due to sudden temperature changes is technically called out-of-equilibrium phenomena.\nHow many of the above statements are true?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "Only 4"
+   ],
+   "correctIndex": 3,
+   "explanation": "Statements I, II, IV, and V are true. Statement III is false because Erasto Mpemba was Tanzanian, not Nigerian.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q26",
+   "text": "Presently a 9-Judges Bench of the Supreme Court is hearing the Sabarimala reference.\nConsider the following statements relevant to the 9-Judges Bench of the Supreme Court.\nI. It is as per the Article 145(3) of the Constitution.\nII. KS Puttaswamy vs. UOI case\nIII. Indra Sawhney & Ors vs. UOI & Ors case\nIV. S.R. Bommai & Ors vs. UOI & Ors case\nHow many of the above are correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "All 4"
+   ],
+   "correctIndex": 3,
+   "explanation": "Constitutional benches of five or more judges sit under Article 145(3), and K.S. Puttaswamy (2017), Indra Sawhney (1992), and S.R. Bommai (1994) were all decided by 9-judge benches.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q27",
+   "text": "Which of the following statements about the Children’s Booker Prize is NOT correct:\n1) It will be awarded annually from 2027\n2) It will be awarded annually from 2028\n3) The founding partner and principal funder of it is the AKO Foundation\n4) The founding partner and principal funder of it is the TVS Foundation\nSelect the correct answer from the codes given below:",
+   "options": [
+    "2 and 4 only",
+    "1 and 3 only",
+    "2 only",
+    "4 only"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Children's Booker Prize will be awarded annually from 2027 with the AKO Foundation as its founding partner and principal funder, making statements 2 and 4 incorrect.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q28",
+   "text": "Which one of the following processes involves a decrease in entropy?",
+   "options": [
+    "Burning of coal in air",
+    "Formation of NH3 from H2 and N2",
+    "Evaporation of water",
+    "Melting of ice"
+   ],
+   "correctIndex": 1,
+   "explanation": "In N2(g) + 3H2(g) -> 2NH3(g), 4 moles of gas combine to form 2 moles of gas, reducing disorder and resulting in a decrease in entropy.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q29",
+   "text": "With reference to the geomorphological evolution of the Peninsular Plateau of India, match the following hill ranges (List-I) with their corresponding geomorphological origin and characteristics (List-II):\nList - I (Hill Range) | List - II (Type/Characteristic)\n(a) Aravalli Range | 1. Highly denuded remnant of an ancient fold mountain system (residual mountain)\n(b) Nallamala Hills | 2. Structural hill range forming a major segment of the Eastern Ghats\n(c) Javadi Hills | 3. Dissected plateau remnant representing fragmented Eastern Ghats\n(d) Mahendragiri Hills | 4. North-eastern discontinuous extension of the Eastern Ghats near the coastal plain\nCodes:\n(a) (b) (c) (d)",
+   "options": [
+    "3 2 1 4",
+    "1 2 3 4",
+    "1 3 2 4",
+    "2 1 3 4"
+   ],
+   "correctIndex": 1,
+   "explanation": "Aravallis are ancient residual fold mountains (1), Nallamala is a structural Eastern Ghats segment (2), Javadi is a fragmented Eastern Ghats remnant (3), and Mahendragiri is the north-eastern discontinuous extension near the coast (4).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q30",
+   "text": "Consider the following statements regarding the statutory definition of “disaster” as provided under the Disaster Management Act, 2005:\n1. It covers events arising from both natural and anthropogenic causes, including those due to accidents or negligence.\n2. It necessarily entails a large-scale loss of human life for an event to be classified as a disaster.\n3. It includes damage to property, the environment and resultant human suffering.\n4. It is characterised by an occurrence of such nature or magnitude that it exceeds the coping capacity of the affected community.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "1, 3 and 4 only",
+    "2, 3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "correctIndex": 1,
+   "explanation": "Under Section 2(d) of the Disaster Management Act, 2005, an event need not involve loss of life if it causes human suffering or property/environmental damage beyond the community's coping capacity, making statement 2 incorrect.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q31",
+   "text": "With reference to oilseeds in India, consider the following statements :\nI. Oilseeds are cultivated primarily for the extraction of edible oils.\nII. Dryland regions such as Malwa Plateau, Marathwada, Gujarat and Rajasthan are important oilseed-growing areas.\nIII. Oilseeds occupy about one-third of the total cropped area in India.\nIV. Groundnut, rapeseed and mustard, soybean and sunflower are major oilseed crops in India.\nHow many of the above is/are CORRECT?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "All 4"
+   ],
+   "correctIndex": 2,
+   "explanation": "Statements I, II, and IV are correct. Statement III is wrong because oilseeds occupy around 14% of India's total cropped area, not one-third.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q32",
+   "text": "Which one of the following correctly describes the geographical behaviour of Bahuda, Vansadhara and Nagavali rivers?",
+   "options": [
+    "They originate in Chhattisgarh and flow through Odisha to Andhra Pradesh",
+    "They originate in Odisha and terminate within the state",
+    "They originate in Odisha and flow into Andhra Pradesh before joining the Bay of Bengal",
+    "They originate in Andhra Pradesh and flow into Odisha"
+   ],
+   "correctIndex": 2,
+   "explanation": "The Bahuda, Vansadhara, and Nagavali rivers all originate in Odisha and pass into Andhra Pradesh before draining into the Bay of Bengal.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q33",
+   "text": "With reference to the power sector in Odisha, the Odisha Power Generation Corporation (OPGC) plays a significant role in thermal power generation in the state.\nIn this context, OPGC was incorporated on:",
+   "options": [
+    "1st January 1985",
+    "14th November 1984",
+    "26th January 1986",
+    "15th August 1983"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Odisha Power Generation Corporation (OPGC) was incorporated on 14 November 1984.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q34",
+   "text": "Consider the following description of a demographic trend in India:\n“Between 1971 and 2021, India’s Total Fertility Rate (TFR) declined from 5.2 to 2.0. During the same period, the proportion of the population aged 60 years and above increased from 5% to over 10%. The working-age population (15-59 years) peaked around 2020 and is projected to begin declining after 2040.”\nBased on this description, which of the following statements is most accurate?",
+   "options": [
+    "India has already entered the fourth stage of demographic transition.",
+    "The demographic dividend window in India is now closed because the working-age population has already started declining.",
+    "India’s TFR is still above replacement level (2.1), so the population will continue to grow indefinitely.",
+    "The increase in elderly population means India will face ageing-related challenges even while the working-age population is still large."
+   ],
+   "correctIndex": 3,
+   "explanation": "The passage indicates that the elderly share has doubled to over 10% while the working-age share stays high until after 2040, so ageing challenges arise alongside a still-large workforce.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q35",
+   "text": "Consider the following statements about targeting and leakage in poverty alleviation programs in India and Odisha :\nI. Aadhaar-based biometric authentication for PDS in Odisha has reduced duplicate ration cards, but studies show increased exclusion errors for elderly and tribal populations.\nII. Odisha’s “One Nation One Ration Card” (ONORC) implementation allows migrant workers from Odisha to access subsidized grains in destination states.\nIII. DBT for MGNREGS wages in Odisha has reduced corruption but not significantly reduced delays, as fund release remains sequential.\nIV. SECC 2011 data, still used for targeting, has not been updated, leading to inclusion of households that have exited poverty and exclusion of new poor.\nHow many of the above statement is/are correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "All 4"
+   ],
+   "correctIndex": 3,
+   "explanation": "All four statements accurately describe documented features and challenges of welfare targeting, Aadhaar/DBT delivery, ONORC portability, and outdated SECC 2011 data in India and Odisha.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q36",
+   "text": "Population distribution between rural and urban areas is best represented using which of the following graphical methods?",
+   "options": [
+    "Hythergraph",
+    "Ergograph",
+    "Dots and spheres",
+    "Line graph"
+   ],
+   "correctIndex": 2,
+   "explanation": "The dots and spheres method uses dots to depict dispersed rural population and proportional spheres or circles to show concentrated urban population.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q37",
+   "text": "Match the correct pair for List-I and List-II\nList-I | List-II\na. Monetarism | I. R. F Kahn\nb. Employment Multiplier | II. T. Havelmo\nc. Multiplier effect of balanced budget | III. John Muth\nd. Rational expectation Hypothesis | IV. Milton Friedman\nCodes :\na b c d",
+   "options": [
+    "II IV III I",
+    "IV I II III",
+    "I III IV II",
+    "III II I IV"
+   ],
+   "correctIndex": 1,
+   "explanation": "Monetarism is associated with Milton Friedman (IV), the employment multiplier with R.F. Kahn (I), the balanced budget multiplier with Trygve Haavelmo (II), and rational expectations with John Muth (III).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q38",
+   "text": "Consider the following pairs :\nI. Mudrarakshasa : Narrates the ascent of Samudragupta to power\nII. Malavikagnimitram: Drama by Kalidasa about the Sunga ruler Agnimitra\nIII. Milindapanho: Conversation between Menander and Nagasena\nIV. Dathavamsa: A Buddhist Ceylonese Chronicle of Tooth Relic\nHow many pair(s) is/are WRONGLY matched?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "None"
+   ],
+   "correctIndex": 0,
+   "explanation": "Only pair I is wrongly matched: Mudrarakshasa by Vishakhadatta narrates the rise of Chandragupta Maurya, not Samudragupta.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q39",
+   "text": "Match the columns:\nI | II\nI. Annie Besant | First Indian woman to become Congress President in 1925\nII. Badruddin Tyabji | First Muslim President of Congress in 1887\nIII. Mahatma Gandhi | Presided over the Belgaum session of Congress in 1924\nIV. Syed Ahmed Khan | Earned the knighthood in 1888\nHow many pairs given above are correctly matched?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "All 4"
+   ],
+   "correctIndex": 2,
+   "explanation": "Pairs II, III, and IV are correct. Pair I is wrong because Sarojini Naidu (not Annie Besant) was the first Indian woman Congress President in 1925; Annie Besant presided in 1917.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q40",
+   "text": "Match List-I with List-II with respect to language of Indus Valley civilisation and select the answer using the codes given below the lists.\nList-I | List-II\ni) Mahadevan | (a) Language was Dravidian and Script relied upon homophones\nii) SR Rao | (b) Language is closer to Dravidian than to any other language.\niii) Kinnier-Wilson | (c) Accept the Dravidian hypothesis and published an impressive computer concordance\niv) Parpola | (d) Attempt to read the contents of the inscriptions in terms of analogies between Harappan and Sumerian signs.\nv) Soviet Scholars | (e) Attempt to read the script as containing a pre-Indo-Aryan language of the Indo-European family\nCodes :",
+   "options": [
+    "i-a, ii-c, iii-e, iv-d, v-b",
+    "i-d, ii-a, iii-b, iv-c, v-e",
+    "i-c, ii-e, iii-d, iv-a, v-b",
+    "i-b, ii-d, iii-a, iv-e, v-c"
+   ],
+   "correctIndex": 2,
+   "explanation": "Mahadevan published the Dravidian computer concordance (c), S.R. Rao argued for an Indo-European language (e), Kinnier-Wilson compared Harappan and Sumerian signs (d), Parpola proposed Dravidian homophones (a), and Soviet scholars concluded it is closest to Dravidian (b).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q41",
+   "text": "Consider the following statements in the speech of Canadian Prime Minister Mark Carney at the World Economic Forum at Davos.\nStatement-I : The middle powers must act together.\nStatement-II : We are neither at the table nor on the menu.",
+   "options": [
+    "Both Statement-I and Statement-II are correct and Statement-II is the correct explanation for Statement-I.",
+    "Both Statement-I and Statement-II are correct and Statement-II is not the correct explanation for Statement-I",
+    "Statement-I is correct but Statement-II is incorrect",
+    "Statement-I is incorrect but Statement-II is correct"
+   ],
+   "correctIndex": 2,
+   "explanation": "At Davos, Mark Carney stated that middle powers must act together because 'if we're not at the table, we're on the menu'—not that they are neither at the table nor on the menu.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q42",
+   "text": "Which of the following cities acted as the meeting point for trade routes from east to west and from north to south from historical perspective?",
+   "options": [
+    "Kausambi",
+    "Ujjain",
+    "Mathura",
+    "Paithan"
+   ],
+   "correctIndex": 1,
+   "explanation": "Ujjain served as a major ancient crossroads linking the east-west trade routes with the north-south Dakshinapatha route.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q43",
+   "text": "With reference to the temple architecture of Odisha, consider the following.\nI. The Vaidyanath temple near Sonepur has a lofty gateway.\nII. The Vaital temple at Bhubaneswar is designed in Khakhara style.\nIII. The Sun temple at Konark is a living temple.\nIV. The Chausath Yogini temple at Hirapur is circular in plan.\nHow many statements mentioned above are correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "Only 4"
+   ],
+   "correctIndex": 1,
+   "explanation": "Only II and IV are correct: Vaital Deula is in Khakhara style and Hirapur's Chausath Yogini temple is circular. Konark is not a living temple, and Vaidyanath temple near Sonepur is noted for its pillared mandapa rather than a lofty gateway.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q44",
+   "text": "With reference to Jayi Rajaguru, consider the following statements.\nI. His full name was Jayakrushna Rajaguru Mahapatra.\nII. He was the royal preceptor to Mukundadeva II.\nIII. He mobilized an army of Paiks and revolted against the British East India Company in 1804.\nIV. On 6 December 1806 he was executed at Midnapore.\nHow many statement(s) mentioned above is/are correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "All 4"
+   ],
+   "correctIndex": 3,
+   "explanation": "All four statements accurately describe Jayakrushna Rajaguru Mahapatra (Jayi Rajaguru), his role under Mukundadeva II, the 1804 revolt, and his execution at Midnapore on 6 December 1806.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q45",
+   "text": "Which literary source mentions Kalinga and Odra along with the sacred river Baitarani and Goddess Viraja?",
+   "options": [
+    "Vayu Purana",
+    "Manu Smriti",
+    "The Mahabharata",
+    "None of the above"
+   ],
+   "correctIndex": 2,
+   "explanation": "The Mahabharata (Vana Parva) explicitly mentions Kalinga and Odra along with the sacred river Vaitarani (Baitarani) and Goddess Viraja.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q46",
+   "text": "Which of the following statement/s is/are NOT correct in respect of the number of Ministers in the Council of Ministers ______ ?\n(1) The total number of Ministers excluding Prime Minister should not exceed 15 percent of the total strength of Lok Sabha\n(2) The 91st Constitution Amendment Act introduced a cap on the number of Ministers in the Council of Ministers\n(3) The principle of 15% of the total strength of Legislative Assemblies also applicable to States in Indian Union\n(4) The ceiling on the numerical strength of Council of Ministers is limited to 15% of the strength of both the Houses of Parliament",
+   "options": [
+    "1 and 4",
+    "2 and 3",
+    "3 and 4",
+    "2 and 4"
+   ],
+   "correctIndex": 0,
+   "explanation": "Under Article 75(1A) introduced by the 91st Amendment Act, the 15% cap includes (not excludes) the Prime Minister and applies solely to the strength of the Lok Sabha, not both Houses of Parliament.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q47",
+   "text": "Who advanced the slogan, “Ek desh mein do Vidhan, do Pradhan aur Do Nishan nahi chalenge”?",
+   "options": [
+    "Atal Bihari Vajpayee",
+    "V D Savarkar",
+    "Deen Dayal Upadhyay",
+    "Shyama Prasad Mukherjee"
+   ],
+   "correctIndex": 3,
+   "explanation": "Shyama Prasad Mukherjee raised this famous slogan opposing separate constitutional status, leadership, and flag for Jammu and Kashmir.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q48",
+   "text": "Consider the following Statement(s) and Explanation (E)\nStatement (S) : The Fundamental Rights are absolute and cannot be restricted.\nExplanation (E) : The state can impose reasonable restrictions on certain rights in the interest of sovereignty, security and public order.\nOptions:",
+   "options": [
+    "Both S and E are correct and E is the correct explanation of S",
+    "Both S and E are correct but E is not the correct explanation of S",
+    "S is correct but E is incorrect",
+    "S is incorrect but E is correct"
+   ],
+   "correctIndex": 3,
+   "explanation": "Fundamental Rights are qualified rather than absolute (so S is incorrect), and the state can impose reasonable restrictions on grounds such as sovereignty, security, and public order (so E is correct).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q49",
+   "text": "The concept of Judicial Review in India is primarily derived from the Constitution of ______ while the concept of Parliamentary Sovereignty is influenced by ______.\nOptions:",
+   "options": [
+    "USA; UK",
+    "UK; USA",
+    "Canada; Australia",
+    "Ireland; France"
+   ],
+   "correctIndex": 0,
+   "explanation": "Judicial review in India draws primarily from the US Constitution, while the concept of parliamentary sovereignty is influenced by the UK.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q50",
+   "text": "A data protection law restricts sharing of personal data, but RTI activists argue it weakens transparency.\nQuestion : This scenario highlights :",
+   "options": [
+    "Conflict between two Fundamental Rights",
+    "Conflict between statutory rights",
+    "Conflict between Directive Principle of State Policy and Fundamental Rights",
+    "Conflict between judiciary and executive"
+   ],
+   "correctIndex": 0,
+   "explanation": "This illustrates the tension between two Fundamental Rights: the Right to Privacy (Article 21) and the Right to Information/Freedom of Expression (Article 19(1)(a)).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q51",
+   "text": "Statement (S): Digital governance can enhance inclusion.\nExplanation (E): It eliminates all forms of exclusion.\nOptions:",
+   "options": [
+    "Both S and E are correct and E is the correct explanation of S",
+    "Both S and E are correct but E is not the correct explanation of S",
+    "S is correct but E is incorrect",
+    "S is incorrect but E is correct"
+   ],
+   "correctIndex": 2,
+   "explanation": "Digital governance can improve access to services and enhance inclusion, so S is correct. However, it does not eliminate all forms of exclusion because the digital divide, illiteracy, and lack of connectivity persist, so E is incorrect.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q52",
+   "text": "Consider the following statements regarding the Departmentally Related Parliamentary Standing Committee.\nI. Permanent regular panels to frame legislations.\nII. They also examine the “Demand for Grants” for various departments during the budget process and review policies and performance of departments.\nIII. There are 22 such Committees consisting 31 members each.\nIV. The Estimate Committee and Public Accounts Committee are the two most important amongst such Committees.\nHow many of the above is/are true?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "All 4"
+   ],
+   "correctIndex": 0,
+   "explanation": "Only statement II is true. DRSCs scrutinise bills rather than framing legislations, there are 24 (not 22) DRSCs of 31 members each, and the Estimates Committee and PAC are Financial Committees rather than DRSCs.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q53",
+   "text": "Consider the following statements regarding Blue Flag beaches in India:\nI. Blue Flag certification is awarded to coastal sites that meet international standards of cleanliness, water quality, safety and sustainable management.\nII. The certification is granted by the Ministry of Environment, Forest and Climate Change (MoEFCC).\nIII. In India, the Blue Flag programme is implemented under the Integrated Coastal Zone Management programme.\nIV. India has achieved Blue Flag certification for 18 beaches across 7 coastal states and 4 Union Territories as of the 2025-26\nHow many statements above is/are correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "All 4"
+   ],
+   "correctIndex": 2,
+   "explanation": "Statements I, III, and IV are correct. Statement II is incorrect because Blue Flag certification is granted by the Denmark-based Foundation for Environmental Education (FEE), not by the MoEFCC.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q54",
+   "text": "Assertion (A): Increasing atmospheric CO2 reduces carbonate ion availability in seawater.\nReason (R): Dissolved CO2 forms carbonic acid, which releases hydrogen ions that bind with carbonate ions.",
+   "options": [
+    "Both A and R are correct and R explains A",
+    "Both A and R are correct but R does not explain A",
+    "A is correct but R is incorrect",
+    "A is incorrect but R is correct"
+   ],
+   "correctIndex": 0,
+   "explanation": "Dissolved CO2 forms carbonic acid which dissociates to release H+ ions; these H+ ions react with carbonate ions (CO3 2-) to form bicarbonate, directly reducing carbonate ion availability.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q55",
+   "text": "The HPV Vaccination drive launched by the Prime Minister in February, 2026.\nI. It is aimed at combating cervical cancer, the foremost common cancer in Indian women.\nII. The target group is girls of 14 years of age.\nIII. Gardasil 9 is a HPV vaccine.\nIV. Gavi, the Vaccine Alliance provided US $250 million in funding for vaccinating children.\nHow many of the above statement(s) is/are INCORRECT ?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "None"
+   ],
+   "correctIndex": 0,
+   "explanation": "Only statement I is incorrect because breast cancer—not cervical cancer—is the most common cancer in Indian women (cervical cancer is the second most common). Statements II, III, and IV are correct.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q56",
+   "text": "Consider the following :\nI. The Hindu muhurta is of approximately 48 minutes duration .\nII. Each muhurta is divided into 30 kala.\nIII. Nakshatra is the Sun’s asterism\nIV. Karana is half of tithi.\nHow many of the above is/are true?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "All 4"
+   ],
+   "correctIndex": 2,
+   "explanation": "Statements I, II, and IV are true (a day has 30 muhurtas of 48 minutes each, divided into 30 kalas, and a karana is half a tithi). Statement III is false because a Nakshatra is the Moon's asterism, not the Sun's.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q57",
+   "text": "Consider the following statements:\nI. Originally the Constitution provided for the CJI and 7 Judges.\nII. The Supreme Court (Number of Judges) Act 1956 was enacted to increase the number of Judges to 10 excluding CJI.\nIII. The Act has been amended five times in the past to increase the strength of the Judges.\nIV. The maximum increase in strength of Judges was by the Amendment Act, 2008.\nHow many of the above statement(s) is/are correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "All 4"
+   ],
+   "correctIndex": 2,
+   "explanation": "Statements I, II, and III are correct (the 1956 Act was amended in 1960, 1977, 1986, 2008, and 2019). Statement IV is incorrect because the maximum increase (+8 judges, from 17 to 25) was made by the 1986 Amendment Act, not 2008 (+5 judges).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q58",
+   "text": "Which of the following statements about NATO is NOT correct?",
+   "options": [
+    "NATO was created by 12 countries from Europe and North America.",
+    "NATO was created on 4th April 1949.",
+    "As of March 2026, NATO has 34 member states.",
+    "Albania joined NATO in 2009."
+   ],
+   "correctIndex": 2,
+   "explanation": "NATO has 32 member states (with Finland joining in 2023 and Sweden in 2024), not 34.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q59",
+   "text": "Consider the following statements about Passive Euthanasia;\n1) The Supreme Court never allowed passive euthanasia in India.\n2) The Supreme Court of India allowed passive euthanasia under strict guidelines.\n3) Passive euthanasia was legalised in India by the Navtej Singh Johar v. Union of India case.\n4) Article 21 is associated with the right to die with dignity.\nSelect the correct answer from the codes given below;",
+   "options": [
+    "1 only",
+    "2 and 3",
+    "2 and 4 only",
+    "1 and 4 only"
+   ],
+   "correctIndex": 2,
+   "explanation": "The Supreme Court permitted passive euthanasia under strict guidelines and recognised the right to die with dignity under Article 21 in the Common Cause v. Union of India (2018) case (not Navtej Singh Johar).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q60",
+   "text": "Which of the following is an oviparous animal?",
+   "options": [
+    "Blue Whale",
+    "Kangaroo",
+    "Platypus",
+    "Fruit Bat"
+   ],
+   "correctIndex": 2,
+   "explanation": "The platypus is a monotreme, one of the few mammals that lay eggs (oviparous).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q61",
+   "text": "Consider the following statements regarding the Inter Tropical Convergence Zone (ITCZ) :\nI. It is a zone of high pressure where trade winds diverge near the equator.\nII. The convergence of trade winds and rising air currents characterise it.\nIII. During July, it shifts northwards over the Indian subcontinent.\nIV. It is associated with intense convective activity and cloud formation\nHow many statement(s) is/are correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "All 4"
+   ],
+   "correctIndex": 2,
+   "explanation": "Statements II, III, and IV are correct. Statement I is incorrect because the ITCZ is a low-pressure zone where trade winds converge, not a high-pressure zone where they diverge.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q62",
+   "text": "Consider the following statements regarding the ecological and geographical settings of lakes in Odisha:\nI. Kanjia Lake is associated with the Nandankanan Wildlife Sanctuary region near Bhubaneswar.\nII. Sara Lake lies in the coastal district of Puri and is influenced by littoral geomorphology.\nIII. Ansupa Lake is an inland freshwater lake located in the Mahanadi deltaic region.\nIV. Pata lake in a fresh water lake in Gajapati District Surrounded by Mahendragiri hill ranges.\nHow many of the above is/are correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "All 4"
+   ],
+   "correctIndex": 2,
+   "explanation": "Statements I, II, and III are correct. Statement IV is incorrect because Pata Lake is a coastal freshwater lake (in Puri/Ganjam region), not in Gajapati district surrounded by the Mahendragiri hill ranges.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q63",
+   "text": "Consider the following statements regarding demographic transitions and their economic implications for India and Odisha :\n1. Odisha has already reached replacement-level fertility (TFR below 2.1), which implies that its working-age population share will peak earlier than in states like Uttar Pradesh.\n2. The demographic dividend in Odisha is contingent on labor force participation rates (LFPR), which for women in Odisha are significantly lower than the national average.\n3. The ageing index in Odisha is projected to increase sharply by 2041, increasing the burden on social security and healthcare systems.\n4. Migration from Odisha to other states is predominantly circular and male-dominated, leading to feminization of agriculture in source districts.\nWhich of the above statements are correct?",
+   "options": [
+    "1, 2 and 3 only",
+    "1, 2 and 4 only",
+    "2, 3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "correctIndex": 3,
+   "explanation": "Statements 1, 3, and 4 accurately describe Odisha's demographic transition (TFR below 2.1, rising ageing index by 2041, and male-dominated circular migration). Among the given options (all of which include statement 2), 1, 2, 3 and 4 is the intended answer.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q65",
+   "text": "For which of the following purposes is Indian currency fully convertible?\nSelect the correct code.\ni. Repatriation of remittances\nii. Interest payment of foreign loans\niii. Direct foreign investment\niv. Indirect foreign investment\nv. Trade\nCode:",
+   "options": [
+    "i,iii and v",
+    "i, ii, iv and v",
+    "iii, iv and v",
+    "ii, iv and v"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Indian rupee is fully convertible on the current account, which covers trade (v), remittances (i), and interest payments on foreign loans (ii). Among the available choices, only option (B) includes all three current account items (i, ii, and v) while excluding FDI (iii).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q66",
+   "text": "Consider the pairs and choose the INCORRECT one.",
+   "options": [
+    "Moggaliputta Tissa : Presided over the Third Buddhist Council",
+    "Dharmaratha : The last Mauryan ruler killed by Pushyamitra Shunga",
+    "The Arthashastra : Important literary source for the Mauryan period",
+    "Rajukas and Yuktas : The administrative officers during the Mauryan period"
+   ],
+   "correctIndex": 1,
+   "explanation": "The last Mauryan ruler killed by Pushyamitra Shunga was Brihadratha, not Dharmaratha.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q67",
+   "text": "Which one of the following Vedic texts expounds the pranagnihotra, the fire oblation through breath, as a substitute for the basic rite?",
+   "options": [
+    "Kausitaki Aranyaka",
+    "Aitareya Aranyaka",
+    "Chandogya Upanishad",
+    "Brihadaranyaka - Upanishad"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Kaushitaki (Sankhayana) Aranyaka expounds the internal Agnihotra (pranagnihotra), the fire oblation through breath, as a substitute for the external rite.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q68",
+   "text": "All the information concerning the so - called “Black Hole Episode” is found in a single-sided account of it by an Englishman. What is the name of this Englishman?",
+   "options": [
+    "William Hamilton",
+    "John Surman",
+    "John Z. Holwell",
+    "Stephenson"
+   ],
+   "correctIndex": 2,
+   "explanation": "John Z. Holwell, a survivor and temporary governor of Fort William, wrote the sole famous account of the Black Hole of Calcutta incident of 1756.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q69",
+   "text": "Consider the following statements.\nI. Anantavarman Chodagangadeva shifted the capital from Kalinganagara (Mukhalingam) to Kataka (modern Cuttack).\nII. Anangabhimadeva III defeated the Kalachuris and captured a major part of western Odisha.\nIII. Narasimhadeva I defeated Tughril Tughan Khan, the Muslim governor of Bengal.\nIV. Bhanudeva II erected the Ananta-Vasudeva temple at Bhubaneswar.\nHow many of the above statements are true?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "All 4"
+   ],
+   "correctIndex": 2,
+   "explanation": "Statements I, II, and III are true. Statement IV is false because the Ananta-Vasudeva temple was built by Chandrika Devi (daughter of Anangabhimadeva III) in 1278 AD during the reign of Bhanudeva I, not Bhanudeva II.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q70",
+   "text": "Which of the following statements is NOT correct?",
+   "options": [
+    "In 1607 Jahangir declared Odisha as a separate Subah.",
+    "The Subah of Odisha was divided into seven Sarkars.",
+    "Rajamahendri was one of the Sarkars.",
+    "Hashim Khan was the first Subahdar of Odisha."
+   ],
+   "correctIndex": 1,
+   "explanation": "Jahangir made Odisha a separate Subah in 1607 with Hashim Khan as its first Subahdar. According to the Ain-i-Akbari, Odisha had 5 Sarkars (including Rajamahendri), not seven Sarkars.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q71",
+   "text": "Consider the following personalities with respect to Praja Mandal Movement.\n(I) Sarangadhar Das\n(II) Pabitra Mohan Pradhan\n(III) Rajendra Narayan Bhanja Deo\n(IV) Harekrushna Mahatab\nHow many of then was/were NOT associated with the movement.",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "All 4 associated"
+   ],
+   "correctIndex": 0,
+   "explanation": "Sarangadhar Das, Pabitra Mohan Pradhan, and Harekrushna Mahatab were prominent leaders of the Praja Mandal Movement in Odisha. Only Rajendra Narayan Bhanja Deo (the Raja of Kanika) was not associated with it.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q72",
+   "text": "What is the Pupil-Teacher Ratio (PTR) at the Primary School level as mandated by ‘Right to Education’ Act, 2009?",
+   "options": [
+    "40:1",
+    "35:1",
+    "30:1",
+    "20:1"
+   ],
+   "correctIndex": 2,
+   "explanation": "The Right of Children to Free and Compulsory Education (RTE) Act, 2009 mandates a Pupil-Teacher Ratio of 30:1 at the primary level (and 35:1 at the upper primary level).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q73",
+   "text": "Which one of the following statements is NOT correct in respect of ‘Triple Test Formula’?",
+   "options": [
+    "The ‘Triple Test Formula’ is established by Indian Parliament",
+    "It is framework for States to follow when providing OBC reservations in Local Body Elections",
+    "This Triple Test involves appointing a Commission to study backwardness",
+    "It ensures total reservation including SC, ST and OBC does not exceed 50%"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Triple Test Formula for OBC reservations in local body elections was laid down by the Supreme Court of India (in K. Krishna Murthy and Vikas Kishanrao Gawali cases), not established by Parliament.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q74",
+   "text": "With reference to then Supreme Court of India, consider the following statements :\n1. It has original jurisdiction in disputes between the Centre and the States.\n2. It can issue writs for enforcement of Fundamental Rights.\n3. It acts as a court of appeal.\n4. It can amend the Constitution.\nWhich of the above are correct?",
+   "options": [
+    "1, 2 and 3 only",
+    "1 and 4 only",
+    "2, 3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "correctIndex": 0,
+   "explanation": "Statements 1, 2, and 3 are correct (Articles 131, 32, and 132–136). Statement 4 is incorrect because only Parliament has the power to amend the Constitution under Article 368.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q75",
+   "text": "A Panchayat denies forest access to a community citing conservation laws, despite traditional usage rights.\nQuestion: Which principle is violated?",
+   "options": [
+    "Legal positivism",
+    "Procedural fairness only",
+    "Substantive justice and community rights",
+    "Parliamentary sovereignty"
+   ],
+   "correctIndex": 2,
+   "explanation": "Overriding recognised traditional forest usage rights in the name of conservation laws violates substantive justice and community rights.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q76",
+   "text": "Statement (S): Not all rights-based laws lead to equitable outcomes.\nExplanation (E): Structural inequalities affect access to these rights.\nOptions:",
+   "options": [
+    "Both S and E are correct and E is the correct explanation of S",
+    "Both S and E are correct but E is not the correct explanation of S",
+    "S is correct but E is incorrect",
+    "S is incorrect but E is correct"
+   ],
+   "correctIndex": 0,
+   "explanation": "Both statements are correct, and structural inequalities limiting access directly explain why rights-based laws do not always produce equitable outcomes.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q77",
+   "text": "The Assam State Assembly Election was held recently with newly delimited constituencies. Consider the following statement with respect to this delimitation process.\nI. The delimitation was conducted by the Election Commission of India in 2022-23 on the basis of the 2001 census figure.\nII. Prior to this, the Constituencies were constituted as per the Delimitation Order of 1976.\nIII. Section 8A of the Representation People’s Act, 1950 provides for special provision for delimitation for Assembly Constituencies of Assam, Manipur, Nagaland and Arunachal Pradesh.\nIV. SC assembly seats have increased from 8 to 9 and ST assembly seats have increased from 16 to 19.\nHow many of the above statement(s) is/are true?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "All 4"
+   ],
+   "correctIndex": 3,
+   "explanation": "All four statements are true regarding the 2023 Assam delimitation carried out by the ECI under Section 8A of the RPA 1950 using 2001 Census figures, replacing the 1976 Delimitation Order and raising SC seats from 8 to 9 and ST seats from 16 to 19.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q78",
+   "text": "With reference to fly ash management and utilisation in India, consider the following statements:\nI. Unscientific disposal of fly ash can lead to land degradation and ecological risks due to toxic elements and particulate matter.\nII. Thermal power plants in India are mandated to achieve 100% fly ash utilisation within a specified timeframe.\nIII. The majority of fly ash in India is utilised in the cement industiy.\nIV. More than 300 million tonnes of fly ash was gainfully used in 2024-25.\nHow many of the above statements is/are correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "All 4"
+   ],
+   "correctIndex": 2,
+   "explanation": "Statements I, II, and IV are correct. Statement III is strictly incorrect because although cement manufacturing is the single largest consumer of fly ash in India (around 28–30%), it does not account for a majority (over 50%) of total fly ash utilised.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q79",
+   "text": "Consider the following statements:\n1. Biodiversity includes diversity at genetic, species and ecosystem levels.\n2. The term biodiversity was popularised by Edward Wilson.\n3. Biodiversity refers only to species diversity.\nWhich of the above statements are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "correctIndex": 0,
+   "explanation": "Biodiversity encompasses genetic, species, and ecosystem diversity (not just species diversity), and the term was popularised by sociobiologist Edward O. Wilson.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q80",
+   "text": "Consider the following statement about King Rajendra Chola I.\nI. He assumed the title of Kadaram Kondan.\nII. He conquered the Khmer Empire\nIII. He promoted local self governance.\nIV. He was succeeded by son Rajendra II.\nHow many of the above is/are true?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "All 4"
+   ],
+   "correctIndex": 1,
+   "explanation": "Statements I and III are true. Statement II is false because he conquered Srivijaya, not the Khmer Empire (with which he maintained friendly relations). Statement IV is false because he was directly succeeded by his eldest son Rajadhiraja I, not Rajendra II.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q81",
+   "text": "Maiden salvo launch of Naval Anti-ship Missile-Short Range (NASM-SR) was conducted at ITR Chandipur recently. Which of the following is NOT true about the launch?\nI. Two missiles were launched in quick succession from the same fighter jet.\nII. Developed by Tata Advance System in collaboration with other DRDO laboratories.\nIII. It has a Jet-vane control system developed indigenously.",
+   "options": [
+    "I & II",
+    "I & III",
+    "II & III",
+    "All I, II & III are true"
+   ],
+   "correctIndex": 0,
+   "explanation": "NASM-SR is a helicopter-launched missile (fired from a Sea King Mk 42B helicopter, not a fighter jet), and it was developed by DRDO laboratories (with Adani Defence as the industry partner, not Tata Advanced Systems). Thus statements I and II are not true.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q82",
+   "text": "“Forum shopping” refers to",
+   "options": [
+    "Shopping only in mart or mall.",
+    "Joining various forums or associations to gain respectability.",
+    "Choosing a favourable court for litigation.",
+    "Company Executives accompanying dignitaries like Ministers in foreign trips to obtain favourable trade deals ."
+   ],
+   "correctIndex": 2,
+   "explanation": "Forum shopping refers to the practice of litigants selecting a particular court or jurisdiction expected to yield the most favourable outcome.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q83",
+   "text": "With reference to the thematic coverage of the Seven Chakras of India-AI Impact Summit 2026, consider the following statements:\n1. Human capital is one of the key themes.\n2. Social good is part of the Chakras.\n3. Inclusion, trust and resilience are central to the Chakras.\nSelect the correct answer from the codes given below:",
+   "options": [
+    "1 and 2 only",
+    "2 only",
+    "1 only",
+    "1, 2, and 3"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Seven Chakras of the India-AI Impact Summit 2026 explicitly include Human Capital, Inclusion for Social Empowerment, Safe and Trusted AI, Resilience, Innovation and Efficiency, and AI for Economic Growth and Social Good.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q84",
+   "text": "Astronomers observe that the Sun “wobbles” or moves in a complex path rather than remaining perfectly stationary in our solar system. What is the primary reason for this motion?",
+   "options": [
+    "The Sun is reacting to the pressure of solar winds pushing against the planets.",
+    "The net gravitational force from the planets is constantly changing and rarely cancels out.",
+    "The Sun is being pushed by the centrifugal force of its own rotation",
+    "Magnetic repulsion between the Sun and the Jovian planets."
+   ],
+   "correctIndex": 1,
+   "explanation": "The Sun wobbles around the solar system's barycentre because the combined gravitational pull of the orbiting planets (chiefly Jupiter and Saturn) constantly shifts and rarely cancels out.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q85",
+   "text": "PET (Polyethylene Terephthalate) bottles are widely used for carbonated drinks and water. Why are these bottles generally intended for ‘single-use’ rather than long-term refilling?",
+   "options": [
+    "The plastic is porous and can trap bacteria if not cleaned with high heat, which melts the bottle.",
+    "PET becomes brittle and releases microplastics into the liquid after just one use.",
+    "PET reacts with water to turn it into an acidic solution over time.",
+    "PET bottles are not designed to seal manually. They can be sealed only in a factory."
+   ],
+   "correctIndex": 0,
+   "explanation": "PET is somewhat porous and can harbour bacteria over repeated use, and it cannot be sterilised with high heat because it softens or melts at relatively low temperatures.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q86",
+   "text": "Consider the following statements marked as Assertion (A) and Reason (R) and select the correct option using the codes given below:\nAssertion (A): El Niño events are often associated with weaker southwest monsoon rainfall over India.\nReason (R) : El Niño leads to warming of sea surface temperatures in the eastern Pacific, which disturbs the normal Walker circulation.",
+   "options": [
+    "Both A and R are correct and R is the correct explanation of A",
+    "Both A and R are correct, but R is not the correct explanation of A",
+    "A is correct, but R is incorrect",
+    "A is incorrect, but R is correct"
+   ],
+   "correctIndex": 0,
+   "explanation": "Abnormal warming of the eastern Pacific during El Niño weakens and disrupts the Walker circulation, causing subsidence over the Indian Ocean/subcontinent and weaker southwest monsoon rainfall.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q87",
+   "text": "Consider the following statements regarding Footloose Industries :\nI. They are highly dependent on the availability of bulky raw materials at specific locations.\nII. They can be located over a wide range of regions due to minimal locational constraints.\nIII. Access to transport and communication networks influences their locational choice.\nWhich of the statements given above is/are NOT correct?",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "correctIndex": 0,
+   "explanation": "Only statement I is incorrect because footloose industries are not tied to bulky, location-specific raw materials; they can be sited flexibly where transport and communication access is good.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q88",
+   "text": "Consider the following statements marked as Assertion(A) and Reason(R) and select the correct option using the codes given below:\nAssertion (A): The Eastern Ghats region of Odisha is part of the ancient Gondwanaland landmass and represents a stable peninsular shield structure.\nReason (R) : The region is predominantly composed of Precambrian crystalline and metamorphic rocks that have undergone limited tectonic disturbance.\nWhich of the following is correct?",
+   "options": [
+    "Both A and R are correct and R is the correct explanation of A",
+    "Both A and R are correct, but R is not the correct explanation of A",
+    "A is correct, but R is incorrect",
+    "A is incorrect, but R is correct"
+   ],
+   "correctIndex": 0,
+   "explanation": "The Eastern Ghats of Odisha consist largely of ancient Precambrian crystalline and metamorphic rocks with limited recent tectonic disturbance, which explains their stability as part of the peninsular Gondwanaland shield.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q89",
+   "text": "With reference to the import profile of Odisha (2023-2024), particularly in relation to its industrial and energy requirements, match List-I with List-II:\nList-I (Import Category) | List-II (Major Source Regions/Countries)\n(a) Coking Coal | 1. West Asian countries such as UAE, Saudi Arabia and Iraq\n(b) Crude Oil and Petroleum | 2. Australia, Indonesia and South Africa\n(c) Heavy Machinery and Electronics | 3. China, Germany, Japan and the United States of America\n(d) Fertilisers | 4. China, Russia and Oman\nSelect the correct answer using the code given below:",
+   "options": [
+    "1 2 4 3",
+    "2 1 3 4",
+    "2 3 1 4",
+    "3 1 2 4"
+   ],
+   "correctIndex": 1,
+   "explanation": "Coking coal is mainly imported from Australia, Indonesia and South Africa (2); crude oil from West Asia (1); heavy machinery and electronics from China, Germany, Japan and the USA (3); and fertilisers from China, Russia and Oman (4).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q90",
+   "text": "Consider the following statements regarding the 16th Finance Commission’s (FC 16) recommendations for the period 2026-31 :\n1. FC 16 retained the vertical share of states in the divisible pool of central taxes at 41%, the same as recommended by the 15th Finance Commission.\n2. The Commission introduced a new “Contribution to GDP” criterion with a weight of 10%, replacing the “tax and fiscal efforts” criterion used by the 15th Finance Commission.\n3. FC 16 discontinued revenue deficit grants (also known as revenue need grants) under Article 275, which were recommended by previous Finance Commissions.\n4. The Commission recommended that states should reduce the fiscal deficit to 2.5% of GSDP by 2030-31, while the Centre should target 3.5% of GDP.\nWhich of the above statements are correct?",
+   "options": [
+    "1, 2 and 3 only",
+    "1, 2 and 4 only",
+    "2, 3 and 4 only",
+    "All of the above"
+   ],
+   "correctIndex": 0,
+   "explanation": "Statements 1, 2, and 3 are correct. Statement 4 is incorrect because the 16th Finance Commission recommended that states keep their fiscal deficit within 3% of GSDP (not 2.5%) while the Centre targets 3.5% of GDP by 2030-31.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q91",
+   "text": "Consider the following statements about affirmative action and reservation policies in India and Odisha:\nI. The 103rd Constitutional Amendment Act provides for 10% reservation for Economically Weaker Sections (EWS) and Odisha has implemented this with a creamy layer exclusion based on annual income (₹8 lakh).\nII. The Supreme Court’s judgement in JanhitAbhiyan v. Union of India (2022) upheld EWS reservation but held that it cannot be applied as a sub-quota within SC/ST reservations.\nIII. Odisha’s State Reservation Policy of OBCs uses the “double creamy layer” concept (income + occupation), excluding certain professional categories regardless of income.\nIV. Reservation for persons with disabilities in Odisha’s panchayat elections is calculated as a percentage of total seats, not population, leading to under-representation.\nHow many of the above statement(s) is/are correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "All 4"
+   ],
+   "correctIndex": 1,
+   "explanation": "Statements II and III are broadly correct. Statement IV is false because Odisha does not provide seat reservation for persons with disabilities in panchayat elections, and statement I inaccurately describes the EWS income ceiling as a 'creamy layer' exclusion.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q93",
+   "text": "The Mughal school of painting is characterised by\n(i) Miniature paintings\n(ii) Excellency in portrait painting and color composition\n(iii) Keen appreciation of nature\n(iv) Democratic and popular in content\n(v) Courtly and aristocratic in content\n(vi) Secular and materialistic\n(vii) Spiritual and mystic\nChoose the answer from the codes below :",
+   "options": [
+    "i, ii, iii, iv and v",
+    "i, ii, iii, v and vi",
+    "ii, iii, iv, v and vi",
+    "ii, iv and vi only"
+   ],
+   "correctIndex": 1,
+   "explanation": "Mughal painting is characterised by miniature format, excellence in portraiture and colour composition, appreciation of nature, courtly/aristocratic themes, and a largely secular and materialistic outlook—not democratic/popular or spiritual/mystic content.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q94",
+   "text": "When did Ganjam come under the British control?",
+   "options": [
+    "1753",
+    "1763",
+    "1766",
+    "1770"
+   ],
+   "correctIndex": 2,
+   "explanation": "Ganjam, as part of the Northern Circars, came under British control in 1766 following the treaty with the Nizam of Hyderabad.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q95",
+   "text": "Harishpur, the region of the first British settlement, is located in :",
+   "options": [
+    "Balasore",
+    "Pipili",
+    "Jagatsinghpur",
+    "Dhamara"
+   ],
+   "correctIndex": 2,
+   "explanation": "Harishpur (Harishpurgarh), site of the first British factory/settlement in Odisha established in 1633, is located in Jagatsinghpur district.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q96",
+   "text": "Consider the following statements with respect to privileges of members of Parliament.\nI. Privileges would not be fettered by Art. 19 (1) (a) of Indian Constitution.\nII. Privileges must be read subject to the Articles 20 - 22 and Art. 32 of the Constitution\nIII. Immunity is available in relation to both Civil and Criminal prosecution\nIV. Immunity is available in relation to Freedom of Speech even in his/her private or personal capacity\nHow many of the above statement(s) is/are true?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Only 3",
+    "All 4"
+   ],
+   "correctIndex": 1,
+   "explanation": "Statements I and II are true per Supreme Court rulings (Searchlight and Keshav Singh cases). Statement III is false because immunity from arrest applies only to civil cases, not criminal prosecution, and statement IV is false because freedom of speech immunity covers only proceedings in Parliament, not private capacity.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q97",
+   "text": "In respect of Anti-defection Law, which of the following statements are NOT correct _____?\n1. Anti-defection Law is found in the 9th Schedule of the Indian Constitution\n2. Elected Members who were not initially set up by a Party but later join one Party face disqualification\n3. Nominated members face disqualification if they join a Political Party after Six months from the date they take their seat\n4. The Supreme Court is empowered to make rules for giving effect to the Anti-defection Law.",
+   "options": [
+    "2 and 3",
+    "3 and 4",
+    "1 and 4",
+    "1 and 3"
+   ],
+   "correctIndex": 2,
+   "explanation": "The Anti-defection Law is in the 10th Schedule (not the 9th), and the Presiding Officer of the House—not the Supreme Court—is empowered to make rules to give effect to it. Thus 1 and 4 are not correct.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q98",
+   "text": "Which type of public policy is when individual self-interest and rational choice shape political decisions and policy outcomes _____",
+   "options": [
+    "Distributive Policy",
+    "Pluralistic Policy",
+    "Constituent Policy",
+    "Public Choice Model Policy"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Public Choice Model applies economic assumptions of rational self-interest to explain political decision-making and public policy outcomes.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q99",
+   "text": "Match the following (Panchayati Raj - Committees & Acts):\nColumn I | Column II\na. Balwant Rai Mehta Committee | 1. Recommended three-tier system\nb. Ashok Mehta Committee | 2. Suggested two-tier system\nc. 73rd Constitutional Amendment | 3. Constitutional status to Panchayats\nd. L.M. Singhvi Committee | 4. Recommended Gram Sabha importance\nOptions:",
+   "options": [
+    "a-1, b-2, c-3, d-4",
+    "a-2, b-1, c-3, d-4",
+    "a-1, b-3, c-2, d-4",
+    "a-1, b-2, c-4, d-3"
+   ],
+   "correctIndex": 0,
+   "explanation": "Balwant Rai Mehta Committee recommended a three-tier system (a-1), Ashok Mehta Committee a two-tier system (b-2), the 73rd Amendment granted constitutional status (c-3), and L.M. Singhvi Committee emphasised the importance of the Gram Sabha (d-4).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q100",
+   "text": "Consider the following with regard to India’s biodiversity conservation.\n1. India uses market-based instruments\n2. Biodiversity conservation is linked to livelihoods\n3. Environmental policies ignore global frameworks\n4. Climate finance involves international cooperation\nWhich of the above are correct?\nOptions:",
+   "options": [
+    "1,2 and 4",
+    "1 and 3",
+    "2, 3 and 4",
+    "All 4"
+   ],
+   "correctIndex": 0,
+   "explanation": "Statements 1, 2, and 4 are correct. Statement 3 is incorrect because India's environmental policies actively align with global frameworks such as the Convention on Biological Diversity and the Paris Agreement.",
+   "difficulty": "medium"
+  }
+ ]
+}

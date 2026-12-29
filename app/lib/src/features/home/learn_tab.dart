@@ -9,6 +9,7 @@ import '../../core/widgets/brand.dart';
 import '../../l10n/app_localizations.dart';
 import '../content/content_providers.dart';
 import '../study/study_providers.dart';
+import '../study/topic_screen.dart' show lessonLabel;
 import 'home_screen.dart';
 import 'tab_header.dart';
 
@@ -210,7 +211,11 @@ class _SubjectCard extends StatelessWidget {
             ],
           ),
           children: [
-            for (final t in subject.topics)
+            // Full lessons first; the syllabus order is kept within each group.
+            for (final t in [
+              ...subject.topics.where((t) => t.hasFullLesson),
+              ...subject.topics.where((t) => !t.hasFullLesson),
+            ])
               ListTile(
                 key: Key('learn.topic.${t.id}'),
                 contentPadding: const EdgeInsets.fromLTRB(24, 0, 16, 0),
@@ -225,6 +230,15 @@ class _SubjectCard extends StatelessWidget {
                       : fg,
                 ),
                 title: Text(t.name.resolve(lang)),
+                subtitle: Text(
+                  lessonLabel(l10n, t),
+                  style: t.hasFullLesson
+                      ? const TextStyle(
+                          color: Color(0xFF1B8A5A),
+                          fontWeight: FontWeight.w700,
+                        )
+                      : null,
+                ),
                 trailing: const Icon(Icons.chevron_right_rounded),
                 onTap: () =>
                     context.push(AppRoutes.topic(examId, subject.id, t.id)),

@@ -309,6 +309,18 @@ describe('previous year papers', () => {
     assert.equal(d.papers[1].paperUrl, undefined);
   });
 
+  test('a copy may be a Drive file, keeps its test, and stays when a new list leaves it out', async () => {
+    const store = await seeded();
+    store.getDoc ??= async (c, id) => store.docs[c].get(id) ?? null;
+    const drive = 'https://drive.google.com/uc?export=download&id=1xLmQMhp51OofT_dFkM0LXEsiZhyWYOEz';
+    const copy = { year: 2022, title: 'CGL 2021', status: 'copy', paperUrl: drive, testSetId: 'pyq--cgl-2021', testQuestions: 195, answers: 'board' };
+    await importOne(store, cfg, pyq([copy]), meta);
+    await importOne(store, cfg, pyq([{ year: 2025, title: 'CGL 2025', status: 'not_found' }]), meta);
+    assert.deepEqual(store.docs.pyq.get('ossc-cgl').papers[1], copy);
+    await assert.rejects(importOne(store, cfg, pyq([{ ...copy, status: 'official' }]), meta), /not an official/);
+    await assert.rejects(importOne(store, cfg, pyq([{ ...copy, paperUrl: 'https://drive.google.com/file/d/x/view' }]), meta), /not an official/);
+  });
+
   test('rejects unofficial or insecure links, official without link, unknown exam', async () => {
     const store = await seeded();
     const bad = [

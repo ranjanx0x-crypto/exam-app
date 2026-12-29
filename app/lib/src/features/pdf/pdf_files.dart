@@ -17,13 +17,19 @@ class NotAPdf implements Exception {
   const NotAPdf();
 }
 
-/// Only the exam boards' own sites are opened in the viewer.
+/// The exam boards' own sites.
 bool isOfficialPdfUrl(String url) {
   final u = Uri.tryParse(url);
   return u != null &&
       u.scheme == 'https' &&
       RegExp(r'(^|\.)(gov\.in|nic\.in|ac\.in)$').hasMatch(u.host);
 }
+
+/// A copy of a real paper kept as a public Google Drive file. The paper list
+/// says that such a file is not from the board's site.
+bool isPaperCopyUrl(String url) => RegExp(
+  r'^https://drive\.google\.com/uc\?export=download&id=[A-Za-z0-9_-]{20,60}$',
+).hasMatch(url);
 
 String _unescape(String s) => s
     .replaceAll('&#39;', "'")
@@ -93,7 +99,7 @@ class CachedPdfFiles implements PdfFiles {
 
   @override
   Future<String> fetch(String url, {void Function(double?)? onProgress}) async {
-    if (!isOfficialPdfUrl(url)) throw const NotAPdf();
+    if (!isOfficialPdfUrl(url) && !isPaperCopyUrl(url)) throw const NotAPdf();
     final base = await getApplicationCacheDirectory();
     final dir = Directory('${base.path}/papers');
     await dir.create(recursive: true);

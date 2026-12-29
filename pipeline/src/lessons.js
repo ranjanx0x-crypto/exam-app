@@ -22,6 +22,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
+import { countPages } from './apply.js';
 import { importOne } from './local.js';
 import { defaultProjectId, RestStore } from './rest_store.js';
 import { configFromEnv } from './run.js';
@@ -305,12 +306,13 @@ async function loadJobs(store) {
   return jobs;
 }
 
-/** [ready] (chapters only): the numbers of the finished chapters, listed on chapter 1. */
-export async function publishLesson(store, cfg, job, lesson, ready = []) {
+/** [ready] (chapters only): the numbers of the finished chapters, listed on chapter 1; [pages]: all their pages together. */
+export async function publishLesson(store, cfg, job, lesson, ready = [], pages = undefined) {
   const meta = { aiGenerated: true, model: lesson.model, runId: `lessons-${new Date().toISOString().slice(0, 10)}` };
   for (const t of job.targets) {
     const c = job.outline?.[job.chapter - 1];
     const extra = c ? { chapter: job.chapter } : {};
+    if (pages) extra.lessonPages = pages;
     if (job.chapter === 1) extra.chapters = ready.map((n) => ({ n, title_en: job.outline[n - 1].en, title_or: job.outline[n - 1].or }));
     await importOne(store, cfg, { kind: 'notes', ...t, ...extra, title_en: c?.en ?? job.topic, title_or: c?.or ?? job.topicOr, body_en: tidy(lesson.en), body_or: tidy(lesson.or) }, meta);
   }
@@ -355,7 +357,9 @@ async function main(argv) {
       if (!has(all[0], 'json')) return;
       if (job.chapter > 1) await publishLesson(store, cfg, job, saved);
       const ready = all.filter((c) => has(c, 'json') && (c.chapter === 1 || c.chapter === job.chapter || JSON.parse(readFileSync(path(c, 'json'), 'utf8')).published)).map((c) => c.chapter);
-      await publishLesson(store, cfg, all[0], JSON.parse(readFileSync(path(all[0], 'json'), 'utf8')), ready);
+      const read = (n) => JSON.parse(readFileSync(path(all[n - 1], 'json'), 'utf8'));
+      const pages = ready.reduce((sum, n) => sum + countPages(tidy(read(n).en)), 0);
+      await publishLesson(store, cfg, all[0], read(1), ready, pages);
     }
     save(job, { ...saved, published: true });
     console.log(`LIVE ${job.key} (${job.targets.length} exams)`);

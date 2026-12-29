@@ -1496,13 +1496,13 @@ abstract class AppLocalizations {
   /// No description provided for @pyqOfficialHeader.
   ///
   /// In en, this message translates to:
-  /// **'Official papers & answer keys'**
+  /// **'Real previous papers'**
   String get pyqOfficialHeader;
 
   /// No description provided for @pyqOfficialNote.
   ///
   /// In en, this message translates to:
-  /// **'Papers from the exam board\'s own website. They open here inside the app.'**
+  /// **'Real papers of past exams. They open here inside the app.'**
   String get pyqOfficialNote;
 
   /// No description provided for @pyqPaper.
@@ -1520,7 +1520,7 @@ abstract class AppLocalizations {
   /// No description provided for @pyqTakeTest.
   ///
   /// In en, this message translates to:
-  /// **'Take this paper as a test'**
+  /// **'Take test'**
   String get pyqTakeTest;
 
   /// No description provided for @pyqTestNote.
@@ -1550,7 +1550,7 @@ abstract class AppLocalizations {
   /// No description provided for @pyqNone.
   ///
   /// In en, this message translates to:
-  /// **'The exam board has not put its old papers online. Take the full tests above: same pattern, time and marking.'**
+  /// **'No real paper of this exam is available yet. Take the full tests above: same pattern, time and marking.'**
   String get pyqNone;
 
   /// No description provided for @pyqChecked.
@@ -2110,6 +2110,60 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Test {n}'**
   String fullTestN(int n);
+
+  /// No description provided for @pyqLoadFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not load the previous papers. Check your internet and try again.'**
+  String get pyqLoadFailed;
+
+  /// No description provided for @pyqPatternLoadFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not load the pattern tests. Check your internet and try again.'**
+  String get pyqPatternLoadFailed;
+
+  /// No description provided for @pyqOfficial.
+  ///
+  /// In en, this message translates to:
+  /// **'From the exam board\'s website'**
+  String get pyqOfficial;
+
+  /// No description provided for @pyqCopy.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy of the real paper from a free papers site, not from the board\'s website'**
+  String get pyqCopy;
+
+  /// No description provided for @pyqTestNoteBoard.
+  ///
+  /// In en, this message translates to:
+  /// **'Real questions with the correct answers marked in the paper. Questions with pictures or unclear text are left out.'**
+  String get pyqTestNoteBoard;
+
+  /// No description provided for @lessonContents.
+  ///
+  /// In en, this message translates to:
+  /// **'All pages of this lesson'**
+  String get lessonContents;
+
+  /// No description provided for @shortNotes.
+  ///
+  /// In en, this message translates to:
+  /// **'Short notes · full lesson coming'**
+  String get shortNotes;
+
+  /// No description provided for @lessonNextOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Next: page {n} of {total}'**
+  String lessonNextOf(int n, int total);
+
+  /// No description provided for @fullLesson.
+  ///
+  /// In en, this message translates to:
+  /// **'Full lesson · {n} pages'**
+  String fullLesson(int n);
 
   /// No description provided for @lessonPageOf.
   ///

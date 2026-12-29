@@ -78,4 +78,48 @@ void main() {
       throwsRangeError,
     );
   });
+
+  test('a copy needs a link; papers of one year keep their order', () {
+    final x = PyqIndex.fromMap('e', {
+      'papers': [
+        for (final (y, t) in [
+          (2022, 'a'),
+          (2024, 'b'),
+          (2022, 'c'),
+          (2022, 'd'),
+        ])
+          {
+            'year': y,
+            'title': t,
+            'status': 'copy',
+            'paperUrl': 'https://drive.google.com/uc?export=download&id=1',
+            'testSetId': 's',
+            'testQuestions': 95,
+            'answers': 'board',
+          },
+        {'year': 2020, 'title': 'none', 'status': 'copy'},
+      ],
+    });
+    expect(x.papers.map((p) => p.title), ['b', 'a', 'c', 'd', 'none']);
+    expect(x.papers.first.status, PyqStatus.copy);
+    expect(x.papers.first.testQuestions, 95);
+    expect(x.papers.first.boardAnswers, isTrue);
+    expect(x.papers.last.status, PyqStatus.notFound);
+  });
+
+  test('the page count of a full lesson survives editing the topic', () {
+    final t = Topic.fromMap({
+      'id': 't',
+      'name': {'en': 'T'},
+      'lessonPages': 10,
+    }, 'x');
+    expect(t.hasFullLesson, isTrue);
+    expect(t.copyWith(sets: const []).toMap()['lessonPages'], 10);
+    final short = Topic.fromMap({
+      'id': 't',
+      'name': {'en': 'T'},
+    }, 'x');
+    expect(short.hasFullLesson, isFalse);
+    expect(short.toMap().containsKey('lessonPages'), isFalse);
+  });
 }

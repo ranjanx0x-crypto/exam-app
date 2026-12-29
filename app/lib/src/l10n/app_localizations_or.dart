@@ -818,11 +818,11 @@ class AppLocalizationsOr extends AppLocalizations {
   String get pyqTitle => 'ପୂର୍ବ ପ୍ରଶ୍ନପତ୍ର';
 
   @override
-  String get pyqOfficialHeader => 'ସରକାରୀ ପ୍ରଶ୍ନପତ୍ର ଓ ଉତ୍ତର ସୂଚୀ';
+  String get pyqOfficialHeader => 'ପ୍ରକୃତ ପୂର୍ବ ପ୍ରଶ୍ନପତ୍ର';
 
   @override
   String get pyqOfficialNote =>
-      'ପରୀକ୍ଷା ବୋର୍ଡର ନିଜ ୱେବସାଇଟର ପ୍ରଶ୍ନପତ୍ର। ଏହି ଆପ୍ ଭିତରେ ଖୋଲିବ।';
+      'ପୂର୍ବ ପରୀକ୍ଷାର ପ୍ରକୃତ ପ୍ରଶ୍ନପତ୍ର। ଏହି ଆପ୍ ଭିତରେ ଖୋଲିବ।';
 
   @override
   String get pyqPaper => 'ପ୍ରଶ୍ନପତ୍ର';
@@ -831,7 +831,7 @@ class AppLocalizationsOr extends AppLocalizations {
   String get pyqKey => 'ଉତ୍ତର ସୂଚୀ';
 
   @override
-  String get pyqTakeTest => 'ଏହି ପ୍ରଶ୍ନପତ୍ରର ଟେଷ୍ଟ ଦିଅନ୍ତୁ';
+  String get pyqTakeTest => 'ଟେଷ୍ଟ ଦିଅନ୍ତୁ';
 
   @override
   String get pyqTestNote =>
@@ -848,7 +848,7 @@ class AppLocalizationsOr extends AppLocalizations {
 
   @override
   String get pyqNone =>
-      'ପରୀକ୍ଷା ବୋର୍ଡ ପୁରୁଣା ପ୍ରଶ୍ନପତ୍ର ଅନଲାଇନରେ ଦେଇନାହିଁ। ଉପରର ପୂର୍ଣ୍ଣ ଟେଷ୍ଟ ଦିଅନ୍ତୁ: ସେହି ଢାଞ୍ଚା, ସମୟ ଓ ମାର୍କିଂ।';
+      'ଏହି ପରୀକ୍ଷାର ପ୍ରକୃତ ପ୍ରଶ୍ନପତ୍ର ଏପର୍ଯ୍ୟନ୍ତ ମିଳିନାହିଁ। ଉପରର ପୂର୍ଣ୍ଣ ଟେଷ୍ଟ ଦିଅନ୍ତୁ: ସେହି ଢାଞ୍ଚା, ସମୟ ଓ ମାର୍କିଂ।';
 
   @override
   String pyqChecked(String date) {
@@ -1155,6 +1155,41 @@ class AppLocalizationsOr extends AppLocalizations {
   @override
   String fullTestN(int n) {
     return 'ଟେଷ୍ଟ $n';
+  }
+
+  @override
+  String get pyqLoadFailed =>
+      'ପୂର୍ବ ପ୍ରଶ୍ନପତ୍ର ଲୋଡ୍ ହେଲା ନାହିଁ। ଇଣ୍ଟରନେଟ୍ ଦେଖି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।';
+
+  @override
+  String get pyqPatternLoadFailed =>
+      'ଢାଞ୍ଚା ଟେଷ୍ଟ ଲୋଡ୍ ହେଲା ନାହିଁ। ଇଣ୍ଟରନେଟ୍ ଦେଖି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।';
+
+  @override
+  String get pyqOfficial => 'ପରୀକ୍ଷା ବୋର୍ଡର ୱେବସାଇଟରୁ';
+
+  @override
+  String get pyqCopy =>
+      'ପ୍ରକୃତ ପ୍ରଶ୍ନପତ୍ରର ନକଲ, ଏକ ମାଗଣା ସାଇଟରୁ; ବୋର୍ଡର ୱେବସାଇଟରୁ ନୁହେଁ';
+
+  @override
+  String get pyqTestNoteBoard =>
+      'ପ୍ରକୃତ ପ୍ରଶ୍ନ, ପ୍ରଶ୍ନପତ୍ରରେ ଚିହ୍ନିତ ଠିକ୍ ଉତ୍ତର ସହ। ଚିତ୍ର ଥିବା ବା ଅସ୍ପଷ୍ଟ ପ୍ରଶ୍ନ ବାଦ ଦିଆଯାଇଛି।';
+
+  @override
+  String get lessonContents => 'ଏହି ପାଠର ସବୁ ପୃଷ୍ଠା';
+
+  @override
+  String get shortNotes => 'ସଂକ୍ଷିପ୍ତ ନୋଟ୍ · ପୂର୍ଣ୍ଣ ପାଠ ଆସୁଛି';
+
+  @override
+  String lessonNextOf(int n, int total) {
+    return 'ପରବର୍ତ୍ତୀ: ପୃଷ୍ଠା $n / $total';
+  }
+
+  @override
+  String fullLesson(int n) {
+    return 'ପୂର୍ଣ୍ଣ ପାଠ · $n ପୃଷ୍ଠା';
   }
 
   @override

@@ -152,6 +152,8 @@ class _TopicScreenState extends ConsumerState<TopicScreen> {
     final set = freeSets(t.topic, lang).firstOrNull;
     final n = note.value;
     final minutes = shown.value?.readMinutes;
+    final pages = lessonPages(shown.value?.body.resolve(lang) ?? '');
+    final page = _page.clamp(0, pages.length - 1);
 
     return Scaffold(
       body: CustomScrollView(
@@ -232,6 +234,11 @@ class _TopicScreenState extends ConsumerState<TopicScreen> {
                         icon: Icons.schedule_rounded,
                         label: l10n.readMinutes(minutes),
                       ),
+                    if (n != null)
+                      _Pill(
+                        icon: Icons.menu_book_rounded,
+                        label: lessonLabel(l10n, t.topic),
+                      ),
                     if (n?.aiGenerated ?? false)
                       _Pill(
                         icon: Icons.auto_awesome_rounded,
@@ -293,10 +300,10 @@ class _TopicScreenState extends ConsumerState<TopicScreen> {
                   const SizedBox(height: 14),
                 ],
                 switch (shown) {
-                  AsyncData(value: final StudyNote note) => _LessonPages(
+                  AsyncData(value: StudyNote()) => _LessonPages(
                     key: const Key('topic.notes'),
-                    pages: lessonPages(note.body.resolve(lang)),
-                    page: _page,
+                    pages: pages,
+                    page: page,
                     onPage: _goPage,
                     onNextChapter: chapter < chapters.length - 1
                         ? () => _goChapter(chapter + 1)
@@ -337,7 +344,24 @@ class _TopicScreenState extends ConsumerState<TopicScreen> {
           padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
           child: Row(
             children: [
-              if (n != null) ...[
+              // While a lesson has more pages, going on is the main action;
+              // "Mark as read" and the test come on its last page.
+              if (page < pages.length - 1)
+                Expanded(
+                  child: FilledButton.icon(
+                    key: const Key('topic.pageNext'),
+                    style: FilledButton.styleFrom(
+                      minimumSize: const Size.fromHeight(56),
+                      textStyle: text.titleMedium?.copyWith(
+                        fontWeight: FontWeight.w800,
+                      ),
+                    ),
+                    onPressed: () => _goPage(page + 1),
+                    icon: const Icon(Icons.arrow_forward_rounded),
+                    label: Text(l10n.lessonNextOf(page + 2, pages.length)),
+                  ),
+                ),
+              if (page == pages.length - 1 && n != null) ...[
                 Expanded(
                   child: OutlinedButton.icon(
                     key: const Key('topic.markRead'),
@@ -350,20 +374,21 @@ class _TopicScreenState extends ConsumerState<TopicScreen> {
                 ),
                 const SizedBox(width: 10),
               ],
-              Expanded(
-                flex: 2,
-                child: FilledButton.icon(
-                  key: const Key('topic.test'),
-                  onPressed: set == null
-                      ? null
-                      : () => context.push(AppRoutes.quiz(set.id)),
-                  icon: const Icon(Icons.play_arrow_rounded),
-                  label: Text(
-                    set == null ? l10n.noTestYet : l10n.takeTopicTest,
-                    overflow: TextOverflow.ellipsis,
+              if (page == pages.length - 1)
+                Expanded(
+                  flex: 2,
+                  child: FilledButton.icon(
+                    key: const Key('topic.test'),
+                    onPressed: set == null
+                        ? null
+                        : () => context.push(AppRoutes.quiz(set.id)),
+                    icon: const Icon(Icons.play_arrow_rounded),
+                    label: Text(
+                      set == null ? l10n.noTestYet : l10n.takeTopicTest,
+                      overflow: TextOverflow.ellipsis,
+                    ),
                   ),
                 ),
-              ),
             ],
           ),
         ),
@@ -372,7 +397,12 @@ class _TopicScreenState extends ConsumerState<TopicScreen> {
   }
 }
 
-/// A lesson read page by page, with Next/Previous under each page.
+/// "Full lesson · 10 pages" or "Short notes · full lesson coming".
+String lessonLabel(AppLocalizations l10n, Topic t) =>
+    t.hasFullLesson ? l10n.fullLesson(t.lessonPages) : l10n.shortNotes;
+
+/// One page of a lesson with the list of all pages above it. The large Next
+/// button is in the bar at the bottom of the screen.
 class _LessonPages extends StatelessWidget {
   const _LessonPages({
     super.key,
@@ -396,12 +426,35 @@ class _LessonPages extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         if (pages.length > 1) ...[
-          Text(
-            l10n.lessonPageOf(i + 1, pages.length),
-            key: const Key('topic.page'),
-            style: text.bodySmall,
+          Card(
+            margin: EdgeInsets.zero,
+            clipBehavior: Clip.antiAlias,
+            child: ExpansionTile(
+              // A new key per page closes the list after a choice.
+              key: ValueKey('topic.contents.$i'),
+              leading: const Icon(Icons.list_rounded),
+              title: Text(
+                l10n.lessonPageOf(i + 1, pages.length),
+                key: const Key('topic.page'),
+                style: text.titleMedium?.copyWith(fontWeight: FontWeight.w800),
+              ),
+              subtitle: Text(l10n.lessonContents),
+              children: [
+                for (final (k, x) in pages.indexed)
+                  ListTile(
+                    key: Key('topic.goPage.$k'),
+                    dense: true,
+                    selected: k == i,
+                    leading: Text('${k + 1}'),
+                    title: Text(
+                      x.title ?? l10n.lessonPageOf(k + 1, pages.length),
+                    ),
+                    onTap: () => onPage(k),
+                  ),
+              ],
+            ),
           ),
-          const SizedBox(height: 6),
+          const SizedBox(height: 8),
           LinearProgressIndicator(value: (i + 1) / pages.length),
           const SizedBox(height: 12),
         ],
@@ -413,28 +466,13 @@ class _LessonPages extends StatelessWidget {
           const SizedBox(height: 10),
         ],
         NotesMarkdown(p.body),
-        if (pages.length > 1) ...[
+        if (i > 0) ...[
           const SizedBox(height: 12),
-          Row(
-            children: [
-              if (i > 0)
-                Expanded(
-                  child: OutlinedButton(
-                    key: const Key('topic.pagePrevious'),
-                    onPressed: () => onPage(i - 1),
-                    child: Text(l10n.previous),
-                  ),
-                ),
-              if (i > 0 && i < pages.length - 1) const SizedBox(width: 10),
-              if (i < pages.length - 1)
-                Expanded(
-                  child: FilledButton(
-                    key: const Key('topic.pageNext'),
-                    onPressed: () => onPage(i + 1),
-                    child: Text(l10n.lessonNextPage),
-                  ),
-                ),
-            ],
+          OutlinedButton.icon(
+            key: const Key('topic.pagePrevious'),
+            onPressed: () => onPage(i - 1),
+            icon: const Icon(Icons.arrow_back_rounded),
+            label: Text(l10n.previous),
           ),
         ],
         if (onNextChapter != null && i == pages.length - 1) ...[

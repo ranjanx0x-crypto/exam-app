@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
-import { mergeAnswers, parseJson } from '../src/papers.js';
+import { boardPaper, mergeAnswers, parseJson } from '../src/papers.js';
 
 test('only complete questions with the same answer twice are kept', () => {
   const q = (n, answer, x = {}) => ({ n, question: `Q${n}`, options: ['(A) a', 'b', 'c', 'd'], answer, why: 'w', ...x });
@@ -11,4 +11,16 @@ test('only complete questions with the same answer twice are kept', () => {
   );
   assert.deepEqual(kept.map((k) => [k.id, k.correctIndex, k.options[0]]), [['q1', 1, 'a']]);
   assert.equal(dropped.length, 5);
+});
+
+test('a paper with marked answers becomes a test with the board\'s answers', () => {
+  const q = (n) => ({ id: `q${n}`, text: `Question ${n}?`, options: ['a', 'b', 'c', 'd'], correctIndex: 2 });
+  const paper = { examId: 'e', paperId: 'e-2022', title: 'E 2022', year: 2022, answers: 'board', paperUrl: 'https://drive.google.com/uc?export=download&id=1xLmQMhp51OofT_dFkM0LXEsiZhyWYOEz', questions: Array.from({ length: 40 }, (_, i) => q(i)) };
+  const p = boardPaper(paper);
+  assert.equal(p.id, 'pyq--e-2022');
+  assert.equal(p.set.questionCount, 40);
+  assert.deepEqual([p.row.testSetId, p.row.testQuestions, p.row.answers, p.row.status], [p.id, 40, 'board', 'copy']);
+  assert.throws(() => boardPaper({ ...paper, questions: paper.questions.slice(0, 10) }), /only 10/);
+  assert.throws(() => boardPaper({ ...paper, answers: undefined }), /marked answers/);
+  assert.throws(() => boardPaper({ ...paper, questions: [...paper.questions, q(1)] }), /twice/);
 });

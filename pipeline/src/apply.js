@@ -222,6 +222,9 @@ export function noteId(examId, subjectId, topicId) {
   return `${examId}--${subjectId}--${topicId}`;
 }
 
+/** Pages of a full lesson ("# " lines); 0 for short notes, which have none. */
+export const countPages = (markdown) => markdown.split('\n').filter((l) => l.startsWith('# ')).length;
+
 /**
  * Validates and publishes (or replaces) the study notes for one topic.
  * Every enabled language needs a title and a markdown body.
@@ -271,6 +274,11 @@ export async function applyNotes(store, { exam, subject, topic, doc }, cfg, meta
     published: true,
     ...meta,
   });
+  // The topic list shows "Full lesson, N pages" without reading every note.
+  if (chapterNo === 1 && store.setLessonPages) {
+    const pages = Number.isInteger(doc.lessonPages) ? doc.lessonPages : countPages(body.en);
+    await store.setLessonPages(exam.id, subject.id, topic.id, pages);
+  }
   return { id, minutes };
 }
 
@@ -433,12 +441,19 @@ export function isOfficialUrl(u) {
   return url.protocol === 'https:' && /(^|\.)(gov\.in|nic\.in|ac\.in)$/.test(url.hostname);
 }
 
-const PYQ_STATUS = ['official', 'not_published', 'not_found'];
+const PYQ_STATUS = ['official', 'copy', 'not_published', 'not_found'];
+
+/** Real papers that are not on the board's site: a public Google Drive file (same rule in the app, pdf_files.dart). */
+export function isPaperCopyUrl(u) {
+  return typeof u === 'string' && /^https:\/\/drive\.google\.com\/uc\?export=download&id=[A-Za-z0-9_-]{20,60}$/.test(u);
+}
 
 /**
- * Validates and publishes pyq/{examId}: links to official previous papers and
- * answer keys. Never stores question text. Links must be on
- * official domains; "official" needs at least one link.
+ * Validates and publishes pyq/{examId}: links to real previous papers and
+ * answer keys. Never stores question text. Links must be on official domains;
+ * status "copy" (the real paper, kept elsewhere) may use a public Drive file.
+ * "official" and "copy" need at least one link. Papers that already have a
+ * link or a test stay when a new list leaves them out.
  */
 export async function applyPyq(store, exam, doc, meta) {
   if (!Array.isArray(doc.papers) || doc.papers.length === 0) throw new Error('papers must be a non-empty list');
@@ -451,14 +466,27 @@ export async function applyPyq(store, exam, doc, meta) {
     const out = { year, title: p.title.trim(), status: p.status };
     for (const k of ['paperUrl', 'keyUrl', 'sourceUrl']) {
       if (p[k] == null || p[k] === '') continue;
-      if (!isOfficialUrl(p[k])) throw new Error(`${ctx}.${k} is not an official https link: ${p[k]}`);
+      if (!isOfficialUrl(p[k]) && !(p.status === 'copy' && isPaperCopyUrl(p[k]))) throw new Error(`${ctx}.${k} is not an official https link: ${p[k]}`);
       out[k] = p[k];
     }
+    if (p.status === 'copy' && !out.paperUrl) throw new Error(`${ctx}: copy needs a paperUrl`);
     if (p.status === 'official' && !out.paperUrl && !out.keyUrl && !out.sourceUrl) throw new Error(`${ctx}: official needs a link`);
     if (typeof p.testSetId === 'string' && /^pyq--[a-z0-9-]{3,100}$/.test(p.testSetId)) out.testSetId = p.testSetId;
+    if (out.testSetId && Number.isInteger(p.testQuestions) && p.testQuestions > 0) out.testQuestions = p.testQuestions;
+    if (out.testSetId && p.answers === 'board') out.answers = 'board';
     if (typeof p.note === 'string' && p.note.trim()) out.note = p.note.trim().slice(0, 300);
     return out;
   });
+  const old = (await store.getDoc?.('pyq', exam.id))?.papers ?? [];
+  for (const p of old) {
+    const same = papers.find((x) => (p.paperUrl && x.paperUrl === p.paperUrl) || x.title === p.title);
+    if (!same && (p.paperUrl || p.testSetId)) papers.push(p);
+    else if (same && p.testSetId && !same.testSetId) {
+      for (const k of ['paperUrl', 'testSetId', 'testQuestions', 'answers']) if (p[k] != null) same[k] = p[k];
+      if (same.paperUrl === p.paperUrl) same.status = p.status;
+    }
+  }
+  if (papers.length > 60) throw new Error('at most 60 papers, with the ones kept from before');
   const checkedOn = /^\d{4}-\d{2}-\d{2}$/.test(doc.checkedOn ?? '') ? doc.checkedOn : new Date().toISOString().slice(0, 10);
   await store.saveDoc('pyq', exam.id, { examId: exam.id, papers, checkedOn, published: true, ...meta });
   return { id: exam.id, official: papers.filter((p) => p.status === 'official').length, total: papers.length };

@@ -8,6 +8,7 @@ import '../../core/theme/app_theme.dart';
 import '../../l10n/app_localizations.dart';
 import '../content/content_providers.dart';
 import '../study/study_providers.dart';
+import '../study/topic_screen.dart' show lessonLabel;
 
 /// Guided study path: one series per syllabus subject, topics in order;
 /// each topic is notes first, then practice from easy to hard.
@@ -205,7 +206,7 @@ class _TopicStep extends StatelessWidget {
                   ),
                 ),
               ),
-            chip(Icons.menu_book_outlined, l10n.pathNotes, read),
+            chip(Icons.menu_book_outlined, lessonLabel(l10n, topic), read),
             chip(
               Icons.quiz_outlined,
               best == null ? l10n.pathPractice : '${l10n.pathPractice} $best%',

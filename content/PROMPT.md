@@ -88,7 +88,7 @@ Importing notes again for the same topic replaces them.
 
 ```json
 { "kind": "pyq", "examId": "", "checkedOn": "YYYY-MM-DD",
-  "papers": [{ "year": 2024, "title": "", "status": "official|not_published|not_found",
+  "papers": [{ "year": 2024, "title": "", "status": "official|copy|not_published|not_found",
                "paperUrl": null, "keyUrl": null, "sourceUrl": null, "note": "" }] }
 ```
 ```json
@@ -108,7 +108,7 @@ At most 12 events.
 ```
 Subjects match by English name; at most 30 topics per subject. Use `--no-push` on import when only fixing typos.
 
-At most 5 rows; `official` needs at least one link. Importing again replaces the exam's list.
+`official` needs at least one link. `copy` = the real paper, but not on the board's site (public Drive file as `paperUrl`; never coaching-company files). Papers that already have a file or a test stay when you import a new list.
 
 ## Study notes quality (strict)
 

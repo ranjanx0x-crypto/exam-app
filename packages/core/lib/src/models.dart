@@ -180,7 +180,12 @@ class SetSummary {
 }
 
 class Topic {
-  const Topic({required this.id, required this.name, required this.sets});
+  const Topic({
+    required this.id,
+    required this.name,
+    required this.sets,
+    this.lessonPages = 0,
+  });
 
   factory Topic.fromMap(Map<String, Object?> m, String ctx) {
     final id = _req<String>(m, 'id', ctx);
@@ -192,6 +197,10 @@ class Topic {
         for (final s in _maps(m['sets'], '$c.sets'))
           SetSummary.fromMap(s, '$c.sets'),
       ],
+      lessonPages: switch (m['lessonPages']) {
+        final num n when n > 0 => n.toInt(),
+        _ => 0,
+      },
     );
   }
 
@@ -199,13 +208,23 @@ class Topic {
   final LocalizedText name;
   final List<SetSummary> sets;
 
-  Topic copyWith({LocalizedText? name, List<SetSummary>? sets}) =>
-      Topic(id: id, name: name ?? this.name, sets: sets ?? this.sets);
+  /// Pages of the full lesson, all finished chapters together; 0 while the
+  /// topic only has short notes. Kept up to date by pipeline/src/lessons.js.
+  final int lessonPages;
+  bool get hasFullLesson => lessonPages > 0;
+
+  Topic copyWith({LocalizedText? name, List<SetSummary>? sets}) => Topic(
+    id: id,
+    name: name ?? this.name,
+    sets: sets ?? this.sets,
+    lessonPages: lessonPages,
+  );
 
   Map<String, Object?> toMap() => {
     'id': id,
     'name': name.toMap(),
     'sets': [for (final s in sets) s.toMap()],
+    if (lessonPages > 0) 'lessonPages': lessonPages,
   };
 }
 

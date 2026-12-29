@@ -1,3 +1,7 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:exam_app/src/features/auth/data/user_profile_repository.dart';
 import 'package:exam_app/src/features/listen/speaker.dart';
 import 'package:exam_app/src/features/pdf/pdf_files.dart';
 import 'package:exam_core/exam_core.dart';
@@ -52,6 +56,11 @@ void main() {
     expect(isOfficialPdfUrl('http://www.ossc.gov.in/a.pdf'), isFalse);
     expect(isOfficialPdfUrl('https://evilgov.in/a.pdf'), isFalse);
     expect(isOfficialPdfUrl('https://gov.in.example.com/a.pdf'), isFalse);
+    const drive = 'https://drive.google.com/uc?export=download&id=';
+    const id = '1xLmQMhp51OofT_dFkM0LXEsiZhyWYOEz';
+    expect(isPaperCopyUrl('$drive$id'), isTrue);
+    expect(isPaperCopyUrl('$drive$id&x=https://a.com'), isFalse);
+    expect(isPaperCopyUrl('https://drive.google.com.a.com/uc?id=$id'), isFalse);
   });
 
   test('board notices behind a button: right button, all form fields', () {
@@ -220,5 +229,109 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Key takeaways'), findsOneWidget);
     expect(find.byKey(const Key('topic.pageNext')), findsNothing);
+  });
+
+  testWidgets('a full lesson opens with all its pages in both languages', (
+    tester,
+  ) async {
+    // The lesson that is live for OSSC CGL.
+    const examId = 'ossc-combined-graduate-level-cgl-examination';
+    final live = jsonDecode(
+      File('../content/lessons/auto/profit-and-loss.json').readAsStringSync(),
+    ) as Map<String, Object?>;
+    final en = live['en']! as String, or = live['or']! as String;
+    final pages = lessonPages(en), pagesOr = lessonPages(or);
+    expect(pagesOr, hasLength(pages.length));
+    final id = topicKey(examId, 's1', 'profit-and-loss');
+    const name = LocalizedText({'en': 'Profit and Loss', 'or': 'ଲାଭ ଓ କ୍ଷତି'});
+    Topic topic(String id, LocalizedText name, int pages) =>
+        Topic(id: id, name: name, sets: const [], lessonPages: pages);
+    await pumpApp(
+      tester,
+      signedIn: user,
+      profileRepo: FakeUserProfileRepository(
+        profile: const UserProfile(
+          birthDate: '2000-01-01',
+          ageGroup: 'adult',
+          goalExams: [examId],
+          dailyMinutes: 30,
+        ),
+      ),
+      content: FakeContentRepository(
+        exams: [
+          Exam(
+            id: examId,
+            name: exam.name,
+            description: exam.description,
+            order: 1,
+            category: ExamCategory.odishaState,
+          ),
+        ],
+        subjects: {
+          examId: [
+            Subject(
+              id: 's1',
+              name: const LocalizedText({'en': 'Arithmetic'}),
+              order: 1,
+              topics: [
+                topic('ages', const LocalizedText({'en': 'Ages'}), 0),
+                topic('profit-and-loss', name, pages.length),
+              ],
+            ),
+          ],
+        },
+      ),
+      study: FakeStudyRepository(
+        notes: {
+          id: StudyNote(
+            id: id,
+            examId: examId,
+            subjectId: 's1',
+            topicId: 'profit-and-loss',
+            title: name,
+            body: LocalizedText({'en': en, 'or': or}),
+            readMinutes: 20,
+          ),
+        },
+      ),
+    );
+    await tester.tap(find.byKey(const Key('nav.learn')));
+    await tester.pumpAndSettle();
+    // Full lessons come first and say so.
+    final full = find.byKey(const Key('learn.topic.profit-and-loss'));
+    final short = find.byKey(const Key('learn.topic.ages'));
+    expect(find.text('Full lesson · ${pages.length} pages'), findsOneWidget);
+    expect(find.text('Short notes · full lesson coming'), findsOneWidget);
+    expect(tester.getTopLeft(full).dy, lessThan(tester.getTopLeft(short).dy));
+    await tester.tap(full);
+    await tester.pumpAndSettle();
+    for (var i = 0; i < pages.length; i++) {
+      expect(find.text('Page ${i + 1} of ${pages.length}'), findsOneWidget);
+      expect(find.text(pages[i].title!), findsWidgets);
+      if (i < pages.length - 1) {
+        // Always on screen, without scrolling.
+        await tester.tap(find.byKey(const Key('topic.pageNext')));
+        await tester.pumpAndSettle();
+      }
+    }
+    expect(find.byKey(const Key('topic.pageNext')), findsNothing);
+    expect(find.byKey(const Key('topic.markRead')), findsOneWidget);
+    // Any page can be opened from the list.
+    await tester.tap(find.byKey(const Key('topic.page')));
+    await tester.pumpAndSettle();
+    await tester.ensureVisible(find.byKey(const Key('topic.goPage.2')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('topic.goPage.2')));
+    await tester.pumpAndSettle();
+    expect(find.text('Page 3 of ${pages.length}'), findsOneWidget);
+    GoRouter.of(tester.element(find.byType(Scaffold).last)).pop();
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('nav.me')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('ଓଡ଼ିଆ'));
+    await tester.pumpAndSettle();
+    await openRoute(tester, '/topic/$examId/s1/profit-and-loss');
+    expect(find.text('ପୃଷ୍ଠା 1 / ${pages.length}'), findsOneWidget);
+    expect(find.text(pagesOr.first.title!), findsWidgets);
   });
 }

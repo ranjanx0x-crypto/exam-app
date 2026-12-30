@@ -423,5 +423,1189 @@
    "or": "ହାରାହାରି",
    "covers": "meaning, total and number, missing value, assumed mean, equal changes, number patterns, combined groups, joining leaving and replacement, wrong entry, runs, average speed, solved questions"
   }
+ ],
+ "number-system": [
+  {
+   "en": "Number system and simplification",
+   "or": "ସଂଖ୍ୟା ପଦ୍ଧତି ଓ ସରଳୀକରଣ",
+   "covers": "Number system and simplification"
+  }
+ ],
+ "number-system-decimals-and-fractions": [
+  {
+   "en": "Number system and simplification",
+   "or": "ସଂଖ୍ୟା ପଦ୍ଧତି ଓ ସରଳୀକରଣ",
+   "covers": "Number system and simplification"
+  }
+ ],
+ "data-interpretation": [
+  {
+   "en": "Tables",
+   "or": "ସାରଣୀ",
+   "covers": "rows and columns, totals, percentage, percentage change, ratio, average, missing data, multi-table sets, approximation, solved sets"
+  },
+  {
+   "en": "Bar and Line Graphs",
+   "or": "ବାର୍ ଓ ଲାଇନ୍ ଗ୍ରାଫ୍",
+   "covers": "axes and scale, simple, grouped, stacked bars, line graphs, trends, growth rate, comparison, averages and ratios, mixed graphs, histogram basics, solved sets"
+  },
+  {
+   "en": "Pie Charts",
+   "or": "ପାଇ ଚାର୍ଟ",
+   "covers": "degrees and percentage, converting between degree percentage and value, comparing sectors, two pie charts, pie chart with table, missing sector, solved sets"
+  }
+ ],
+ "geography-of-odisha": [
+  {
+   "en": "Geography of Odisha: land, rivers, climate and forests",
+   "or": "ଓଡ଼ିଶାର ଭୂଗୋଳ: ଭୂମି, ନଦୀ, ଜଳବାୟୁ ଓ ଜଙ୍ଗଲ",
+   "covers": "location, districts, physical regions, mountains, rivers, dams, lakes, waterfalls, coast, climate, cyclones, soils, forests, sanctuaries"
+  },
+  {
+   "en": "Odisha: crops, minerals, industry, ports and people",
+   "or": "ଓଡ଼ିଶା: ଫସଲ, ଖଣିଜ, ଶିଳ୍ପ, ବନ୍ଦର ଓ ଲୋକ",
+   "covers": "crops, irrigation, mineral districts, industries, power stations, transport, ports, tribes, census 2011 facts, important places"
+  }
+ ],
+ "indian-geography": [
+  {
+   "en": "India: location, mountains, plains, plateaus and coasts",
+   "or": "ଭାରତ: ଅବସ୍ଥିତି, ପର୍ବତ, ସମତଳ, ମାଳଭୂମି ଓ ଉପକୂଳ",
+   "covers": "size, latitudes, neighbours, Himalaya ranges and passes, northern plains, peninsular plateau, Ghats, desert, coasts, islands, peaks"
+  },
+  {
+   "en": "Rivers, climate, soils and vegetation of India",
+   "or": "ଭାରତର ନଦୀ, ଜଳବାୟୁ, ମୃତ୍ତିକା ଓ ଉଦ୍ଭିଦ",
+   "covers": "Himalayan and peninsular rivers with tributaries, lakes, waterfalls, dams, monsoon, seasons, rainfall, soils, forests, national parks"
+  },
+  {
+   "en": "Agriculture, minerals, industry, transport and people of India",
+   "or": "ଭାରତର କୃଷି, ଖଣିଜ, ଶିଳ୍ପ, ପରିବହନ ଓ ଜନସଂଖ୍ୟା",
+   "covers": "crops and conditions, irrigation, minerals and states, energy, industries, roads, railways, ports, waterways, census 2011 facts"
+  }
+ ],
+ "geography-of-india": [
+  {
+   "en": "India: location, mountains, plains, plateaus and coasts",
+   "or": "ଭାରତ: ଅବସ୍ଥିତି, ପର୍ବତ, ସମତଳ, ମାଳଭୂମି ଓ ଉପକୂଳ",
+   "covers": "size, latitudes, neighbours, Himalaya ranges and passes, northern plains, peninsular plateau, Ghats, desert, coasts, islands, peaks"
+  },
+  {
+   "en": "Rivers, climate, soils and vegetation of India",
+   "or": "ଭାରତର ନଦୀ, ଜଳବାୟୁ, ମୃତ୍ତିକା ଓ ଉଦ୍ଭିଦ",
+   "covers": "Himalayan and peninsular rivers with tributaries, lakes, waterfalls, dams, monsoon, seasons, rainfall, soils, forests, national parks"
+  },
+  {
+   "en": "Agriculture, minerals, industry, transport and people of India",
+   "or": "ଭାରତର କୃଷି, ଖଣିଜ, ଶିଳ୍ପ, ପରିବହନ ଓ ଜନସଂଖ୍ୟା",
+   "covers": "crops and conditions, irrigation, minerals and states, energy, industries, roads, railways, ports, waterways, census 2011 facts"
+  }
+ ],
+ "geography": [
+  {
+   "en": "India: location, mountains, plains, plateaus and coasts",
+   "or": "ଭାରତ: ଅବସ୍ଥିତି, ପର୍ବତ, ସମତଳ, ମାଳଭୂମି ଓ ଉପକୂଳ",
+   "covers": "size, latitudes, neighbours, Himalaya ranges and passes, northern plains, peninsular plateau, Ghats, desert, coasts, islands, peaks"
+  },
+  {
+   "en": "Rivers, climate, soils and vegetation of India",
+   "or": "ଭାରତର ନଦୀ, ଜଳବାୟୁ, ମୃତ୍ତିକା ଓ ଉଦ୍ଭିଦ",
+   "covers": "Himalayan and peninsular rivers with tributaries, lakes, waterfalls, dams, monsoon, seasons, rainfall, soils, forests, national parks"
+  },
+  {
+   "en": "Agriculture, minerals, industry, transport and people of India",
+   "or": "ଭାରତର କୃଷି, ଖଣିଜ, ଶିଳ୍ପ, ପରିବହନ ଓ ଜନସଂଖ୍ୟା",
+   "covers": "crops and conditions, irrigation, minerals and states, energy, industries, roads, railways, ports, waterways, census 2011 facts"
+  },
+  {
+   "en": "The universe, solar system and the moving Earth",
+   "or": "ବିଶ୍ୱବ୍ରହ୍ମାଣ୍ଡ, ସୌରଜଗତ ଓ ଗତିଶୀଳ ପୃଥିବୀ",
+   "covers": "stars, galaxies, planets, moon, rotation, revolution, seasons, latitude, longitude, time zones, date line, eclipses, tides, maps"
+  },
+  {
+   "en": "Inside the Earth: rocks, plates, earthquakes and landforms",
+   "or": "ପୃଥିବୀର ଭିତର: ଶିଳା, ପ୍ଲେଟ୍, ଭୂମିକମ୍ପ ଓ ଭୂରୂପ",
+   "covers": "layers, rocks, continental drift, plate tectonics, earthquakes, volcanoes, mountains, plateaus, plains, weathering, landforms by river, glacier, wind, sea and underground water"
+  },
+  {
+   "en": "Atmosphere, winds, climate and world biomes",
+   "or": "ବାୟୁମଣ୍ଡଳ, ପବନ, ଜଳବାୟୁ ଓ ବିଶ୍ୱର ଜୈବ ଅଞ୍ଚଳ",
+   "covers": "layers and composition of atmosphere, heat balance, pressure belts, winds, local winds, cyclones, humidity, clouds, rainfall types, climate regions, forests and grasslands"
+  },
+  {
+   "en": "Oceans, continents, countries and resources",
+   "or": "ମହାସାଗର, ମହାଦେଶ, ଦେଶ ଓ ସମ୍ପଦ",
+   "covers": "ocean floor, salinity, currents, coral reefs, each continent with main rivers mountains lakes and deserts, straits and canals, boundary lines, population, agriculture, minerals, industrial regions"
+  }
+ ],
+ "geography-of-india-and-the-world": [
+  {
+   "en": "India: location, mountains, plains, plateaus and coasts",
+   "or": "ଭାରତ: ଅବସ୍ଥିତି, ପର୍ବତ, ସମତଳ, ମାଳଭୂମି ଓ ଉପକୂଳ",
+   "covers": "size, latitudes, neighbours, Himalaya ranges and passes, northern plains, peninsular plateau, Ghats, desert, coasts, islands, peaks"
+  },
+  {
+   "en": "Rivers, climate, soils and vegetation of India",
+   "or": "ଭାରତର ନଦୀ, ଜଳବାୟୁ, ମୃତ୍ତିକା ଓ ଉଦ୍ଭିଦ",
+   "covers": "Himalayan and peninsular rivers with tributaries, lakes, waterfalls, dams, monsoon, seasons, rainfall, soils, forests, national parks"
+  },
+  {
+   "en": "Agriculture, minerals, industry, transport and people of India",
+   "or": "ଭାରତର କୃଷି, ଖଣିଜ, ଶିଳ୍ପ, ପରିବହନ ଓ ଜନସଂଖ୍ୟା",
+   "covers": "crops and conditions, irrigation, minerals and states, energy, industries, roads, railways, ports, waterways, census 2011 facts"
+  },
+  {
+   "en": "The universe, solar system and the moving Earth",
+   "or": "ବିଶ୍ୱବ୍ରହ୍ମାଣ୍ଡ, ସୌରଜଗତ ଓ ଗତିଶୀଳ ପୃଥିବୀ",
+   "covers": "stars, galaxies, planets, moon, rotation, revolution, seasons, latitude, longitude, time zones, date line, eclipses, tides, maps"
+  },
+  {
+   "en": "Inside the Earth: rocks, plates, earthquakes and landforms",
+   "or": "ପୃଥିବୀର ଭିତର: ଶିଳା, ପ୍ଲେଟ୍, ଭୂମିକମ୍ପ ଓ ଭୂରୂପ",
+   "covers": "layers, rocks, continental drift, plate tectonics, earthquakes, volcanoes, mountains, plateaus, plains, weathering, landforms by river, glacier, wind, sea and underground water"
+  },
+  {
+   "en": "Atmosphere, winds, climate and world biomes",
+   "or": "ବାୟୁମଣ୍ଡଳ, ପବନ, ଜଳବାୟୁ ଓ ବିଶ୍ୱର ଜୈବ ଅଞ୍ଚଳ",
+   "covers": "layers and composition of atmosphere, heat balance, pressure belts, winds, local winds, cyclones, humidity, clouds, rainfall types, climate regions, forests and grasslands"
+  },
+  {
+   "en": "Oceans, continents, countries and resources",
+   "or": "ମହାସାଗର, ମହାଦେଶ, ଦେଶ ଓ ସମ୍ପଦ",
+   "covers": "ocean floor, salinity, currents, coral reefs, each continent with main rivers mountains lakes and deserts, straits and canals, boundary lines, population, agriculture, minerals, industrial regions"
+  }
+ ],
+ "indian-polity": [
+  {
+   "en": "Making of the Constitution, Preamble and citizenship",
+   "or": "ସମ୍ବିଧାନ ପ୍ରଣୟନ, ପ୍ରସ୍ତାବନା ଓ ନାଗରିକତା",
+   "covers": "constitutional history Acts, Constituent Assembly, sources, features, Schedules, Parts, Preamble, Union and territory, citizenship"
+  },
+  {
+   "en": "Fundamental Rights, Directive Principles and Duties",
+   "or": "ମୌଳିକ ଅଧିକାର, ନିର୍ଦ୍ଦେଶାତ୍ମକ ନୀତି ଓ ମୌଳିକ କର୍ତ୍ତବ୍ୟ",
+   "covers": "Articles 12 to 35, writs, restrictions, Articles 36 to 51, Article 51A, conflict of rights and principles, important cases, amendment and basic structure"
+  },
+  {
+   "en": "President, Prime Minister and Parliament",
+   "or": "ରାଷ୍ଟ୍ରପତି, ପ୍ରଧାନମନ୍ତ୍ରୀ ଓ ସଂସଦ",
+   "covers": "election, powers, Vice-President, council of ministers, Attorney General, CAG, Lok Sabha, Rajya Sabha, Speaker, bills, budget in Parliament, motions, committees"
+  },
+  {
+   "en": "State government, courts and Centre-State relations",
+   "or": "ରାଜ୍ୟ ସରକାର, ନ୍ୟାୟାଳୟ ଓ କେନ୍ଦ୍ର-ରାଜ୍ୟ ସମ୍ପର୍କ",
+   "covers": "Governor, Chief Minister, legislature, Supreme Court, High Courts, subordinate courts, PIL, judicial review, three lists, financial relations, emergency provisions, inter-state bodies"
+  },
+  {
+   "en": "Panchayats, municipalities and constitutional bodies",
+   "or": "ପଞ୍ଚାୟତ, ପୌରସଂସ୍ଥା ଓ ସାମ୍ବିଧାନିକ ସଂସ୍ଥା",
+   "covers": "73rd and 74th Amendments, Panchayati Raj committees, PESA, Odisha panchayats, Election Commission, UPSC, State PSC, Finance Commission, SC and ST commissions, NHRC, CIC, Lokpal, elections, anti-defection, major amendments, RTI"
+  }
+ ],
+ "indian-constitution": [
+  {
+   "en": "Making of the Constitution, Preamble and citizenship",
+   "or": "ସମ୍ବିଧାନ ପ୍ରଣୟନ, ପ୍ରସ୍ତାବନା ଓ ନାଗରିକତା",
+   "covers": "constitutional history Acts, Constituent Assembly, sources, features, Schedules, Parts, Preamble, Union and territory, citizenship"
+  },
+  {
+   "en": "Fundamental Rights, Directive Principles and Duties",
+   "or": "ମୌଳିକ ଅଧିକାର, ନିର୍ଦ୍ଦେଶାତ୍ମକ ନୀତି ଓ ମୌଳିକ କର୍ତ୍ତବ୍ୟ",
+   "covers": "Articles 12 to 35, writs, restrictions, Articles 36 to 51, Article 51A, conflict of rights and principles, important cases, amendment and basic structure"
+  },
+  {
+   "en": "President, Prime Minister and Parliament",
+   "or": "ରାଷ୍ଟ୍ରପତି, ପ୍ରଧାନମନ୍ତ୍ରୀ ଓ ସଂସଦ",
+   "covers": "election, powers, Vice-President, council of ministers, Attorney General, CAG, Lok Sabha, Rajya Sabha, Speaker, bills, budget in Parliament, motions, committees"
+  },
+  {
+   "en": "State government, courts and Centre-State relations",
+   "or": "ରାଜ୍ୟ ସରକାର, ନ୍ୟାୟାଳୟ ଓ କେନ୍ଦ୍ର-ରାଜ୍ୟ ସମ୍ପର୍କ",
+   "covers": "Governor, Chief Minister, legislature, Supreme Court, High Courts, subordinate courts, PIL, judicial review, three lists, financial relations, emergency provisions, inter-state bodies"
+  },
+  {
+   "en": "Panchayats, municipalities and constitutional bodies",
+   "or": "ପଞ୍ଚାୟତ, ପୌରସଂସ୍ଥା ଓ ସାମ୍ବିଧାନିକ ସଂସ୍ଥା",
+   "covers": "73rd and 74th Amendments, Panchayati Raj committees, PESA, Odisha panchayats, Election Commission, UPSC, State PSC, Finance Commission, SC and ST commissions, NHRC, CIC, Lokpal, elections, anti-defection, major amendments, RTI"
+  }
+ ],
+ "indian-polity-and-governance": [
+  {
+   "en": "Making of the Constitution, Preamble and citizenship",
+   "or": "ସମ୍ବିଧାନ ପ୍ରଣୟନ, ପ୍ରସ୍ତାବନା ଓ ନାଗରିକତା",
+   "covers": "constitutional history Acts, Constituent Assembly, sources, features, Schedules, Parts, Preamble, Union and territory, citizenship"
+  },
+  {
+   "en": "Fundamental Rights, Directive Principles and Duties",
+   "or": "ମୌଳିକ ଅଧିକାର, ନିର୍ଦ୍ଦେଶାତ୍ମକ ନୀତି ଓ ମୌଳିକ କର୍ତ୍ତବ୍ୟ",
+   "covers": "Articles 12 to 35, writs, restrictions, Articles 36 to 51, Article 51A, conflict of rights and principles, important cases, amendment and basic structure"
+  },
+  {
+   "en": "President, Prime Minister and Parliament",
+   "or": "ରାଷ୍ଟ୍ରପତି, ପ୍ରଧାନମନ୍ତ୍ରୀ ଓ ସଂସଦ",
+   "covers": "election, powers, Vice-President, council of ministers, Attorney General, CAG, Lok Sabha, Rajya Sabha, Speaker, bills, budget in Parliament, motions, committees"
+  },
+  {
+   "en": "State government, courts and Centre-State relations",
+   "or": "ରାଜ୍ୟ ସରକାର, ନ୍ୟାୟାଳୟ ଓ କେନ୍ଦ୍ର-ରାଜ୍ୟ ସମ୍ପର୍କ",
+   "covers": "Governor, Chief Minister, legislature, Supreme Court, High Courts, subordinate courts, PIL, judicial review, three lists, financial relations, emergency provisions, inter-state bodies"
+  },
+  {
+   "en": "Panchayats, municipalities and constitutional bodies",
+   "or": "ପଞ୍ଚାୟତ, ପୌରସଂସ୍ଥା ଓ ସାମ୍ବିଧାନିକ ସଂସ୍ଥା",
+   "covers": "73rd and 74th Amendments, Panchayati Raj committees, PESA, Odisha panchayats, Election Commission, UPSC, State PSC, Finance Commission, SC and ST commissions, NHRC, CIC, Lokpal, elections, anti-defection, major amendments, RTI"
+  }
+ ],
+ "constitution-of-india": [
+  {
+   "en": "Making of the Constitution, Preamble and citizenship",
+   "or": "ସମ୍ବିଧାନ ପ୍ରଣୟନ, ପ୍ରସ୍ତାବନା ଓ ନାଗରିକତା",
+   "covers": "constitutional history Acts, Constituent Assembly, sources, features, Schedules, Parts, Preamble, Union and territory, citizenship"
+  }
+ ],
+ "fundamental-rights-and-duties": [
+  {
+   "en": "Fundamental Rights, Directive Principles and Duties",
+   "or": "ମୌଳିକ ଅଧିକାର, ନିର୍ଦ୍ଦେଶାତ୍ମକ ନୀତି ଓ ମୌଳିକ କର୍ତ୍ତବ୍ୟ",
+   "covers": "Articles 12 to 35, writs, restrictions, Articles 36 to 51, Article 51A, conflict of rights and principles, important cases, amendment and basic structure"
+  }
+ ],
+ "history-of-odisha": [
+  {
+   "en": "Ancient Odisha: Kalinga, Ashoka and Kharavela",
+   "or": "ପ୍ରାଚୀନ ଓଡ଼ିଶା: କଳିଙ୍ଗ, ଅଶୋକ ଓ ଖାରବେଳ",
+   "covers": "old names Kalinga, Utkala, Odra, Kosala, Tosali, Sisupalgarh, Nanda rule, Kalinga War, Ashoka's edicts at Dhauli and Jaugada, Kharavela, Hathigumpha inscription, Udayagiri and Khandagiri"
+  },
+  {
+   "en": "Early dynasties: Matharas to Bhauma-Karas and Somavamsis",
+   "or": "ପ୍ରାରମ୍ଭିକ ରାଜବଂଶ: ମାଠରରୁ ଭୌମକର ଓ ସୋମବଂଶୀ",
+   "covers": "Satavahana and Gupta contact, Matharas, Sailodbhavas, Bhauma-Karas and their queens, Somavamsis, Bhanjas, administration and society, Buddhism at Ratnagiri, Udayagiri and Lalitgiri"
+  },
+  {
+   "en": "The Eastern Gangas and the Gajapati kings",
+   "or": "ପୂର୍ବ ଗଙ୍ଗବଂଶ ଓ ଗଜପତି ରାଜା",
+   "covers": "Anantavarman Chodaganga, Anangabhima III, Narasimha I, Suryavamsi Gajapatis Kapilendra, Purushottama and Prataparudra, wars, administration, Bhoi and Chalukya rule, Mukundadeva and 1568"
+  },
+  {
+   "en": "Afghan, Mughal and Maratha rule",
+   "or": "ଆଫଗାନ, ମୋଗଲ ଓ ମରାଠା ଶାସନ",
+   "covers": "Afghan rule after 1568, Mughal conquest and administration, Ramachandradeva of Khurda, European traders, Maratha rule, land revenue, effects on people and trade"
+  },
+  {
+   "en": "British rule, revolts and the making of Odisha province",
+   "or": "ବ୍ରିଟିଶ ଶାସନ, ବିଦ୍ରୋହ ଓ ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ଗଠନ",
+   "covers": "conquest of 1803, Paika Rebellion 1817, Kandha and Sambalpur risings, Surendra Sai, famine of 1866, language movement, Utkal Sammilani, province of 1 April 1936"
+  },
+  {
+   "en": "Freedom struggle and merger of the princely states",
+   "or": "ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ ଓ ଗଡ଼ଜାତ ମିଶ୍ରଣ",
+   "covers": "Non-cooperation, Satyabadi school, Gopabandhu Das, Inchudi salt satyagraha, Quit India in Odisha, Prajamandal movement, Baji Rout, Laxman Naik, merger of princely states, main leaders"
+  }
+ ],
+ "culture-of-odisha": [
+  {
+   "en": "Temples, sculpture and crafts of Odisha",
+   "or": "ଓଡ଼ିଶାର ମନ୍ଦିର, ଭାସ୍କର୍ଯ୍ୟ ଓ ହସ୍ତଶିଳ୍ପ",
+   "covers": "Kalinga temple styles rekha, pidha and khakhara, Lingaraj, Mukteswar, Rajarani, Jagannath, Konark, Pattachitra, filigree, applique, handloom, stone and metal crafts"
+  },
+  {
+   "en": "Jagannath culture, festivals, dance, music and literature",
+   "or": "ଜଗନ୍ନାଥ ସଂସ୍କୃତି, ପର୍ବ, ନୃତ୍ୟ, ସଙ୍ଗୀତ ଓ ସାହିତ୍ୟ",
+   "covers": "Jagannath tradition and Rath Yatra, main festivals, Odissi, Chhau, Gotipua and folk dances, music, tribal culture, Sarala Das, Panchasakha, Upendra Bhanja, Fakir Mohan Senapati, modern writers"
+  }
+ ],
+ "odisha-history-and-culture": [
+  {
+   "en": "Ancient Odisha: Kalinga, Ashoka and Kharavela",
+   "or": "ପ୍ରାଚୀନ ଓଡ଼ିଶା: କଳିଙ୍ଗ, ଅଶୋକ ଓ ଖାରବେଳ",
+   "covers": "old names Kalinga, Utkala, Odra, Kosala, Tosali, Sisupalgarh, Nanda rule, Kalinga War, Ashoka's edicts at Dhauli and Jaugada, Kharavela, Hathigumpha inscription, Udayagiri and Khandagiri"
+  },
+  {
+   "en": "Early dynasties: Matharas to Bhauma-Karas and Somavamsis",
+   "or": "ପ୍ରାରମ୍ଭିକ ରାଜବଂଶ: ମାଠରରୁ ଭୌମକର ଓ ସୋମବଂଶୀ",
+   "covers": "Satavahana and Gupta contact, Matharas, Sailodbhavas, Bhauma-Karas and their queens, Somavamsis, Bhanjas, administration and society, Buddhism at Ratnagiri, Udayagiri and Lalitgiri"
+  },
+  {
+   "en": "The Eastern Gangas and the Gajapati kings",
+   "or": "ପୂର୍ବ ଗଙ୍ଗବଂଶ ଓ ଗଜପତି ରାଜା",
+   "covers": "Anantavarman Chodaganga, Anangabhima III, Narasimha I, Suryavamsi Gajapatis Kapilendra, Purushottama and Prataparudra, wars, administration, Bhoi and Chalukya rule, Mukundadeva and 1568"
+  },
+  {
+   "en": "Afghan, Mughal and Maratha rule",
+   "or": "ଆଫଗାନ, ମୋଗଲ ଓ ମରାଠା ଶାସନ",
+   "covers": "Afghan rule after 1568, Mughal conquest and administration, Ramachandradeva of Khurda, European traders, Maratha rule, land revenue, effects on people and trade"
+  },
+  {
+   "en": "British rule, revolts and the making of Odisha province",
+   "or": "ବ୍ରିଟିଶ ଶାସନ, ବିଦ୍ରୋହ ଓ ସ୍ୱତନ୍ତ୍ର ଓଡ଼ିଶା ଗଠନ",
+   "covers": "conquest of 1803, Paika Rebellion 1817, Kandha and Sambalpur risings, Surendra Sai, famine of 1866, language movement, Utkal Sammilani, province of 1 April 1936"
+  },
+  {
+   "en": "Freedom struggle and merger of the princely states",
+   "or": "ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ ଓ ଗଡ଼ଜାତ ମିଶ୍ରଣ",
+   "covers": "Non-cooperation, Satyabadi school, Gopabandhu Das, Inchudi salt satyagraha, Quit India in Odisha, Prajamandal movement, Baji Rout, Laxman Naik, merger of princely states, main leaders"
+  },
+  {
+   "en": "Temples, sculpture and crafts of Odisha",
+   "or": "ଓଡ଼ିଶାର ମନ୍ଦିର, ଭାସ୍କର୍ଯ୍ୟ ଓ ହସ୍ତଶିଳ୍ପ",
+   "covers": "Kalinga temple styles rekha, pidha and khakhara, Lingaraj, Mukteswar, Rajarani, Jagannath, Konark, Pattachitra, filigree, applique, handloom, stone and metal crafts"
+  },
+  {
+   "en": "Jagannath culture, festivals, dance, music and literature",
+   "or": "ଜଗନ୍ନାଥ ସଂସ୍କୃତି, ପର୍ବ, ନୃତ୍ୟ, ସଙ୍ଗୀତ ଓ ସାହିତ୍ୟ",
+   "covers": "Jagannath tradition and Rath Yatra, main festivals, Odissi, Chhau, Gotipua and folk dances, music, tribal culture, Sarala Das, Panchasakha, Upendra Bhanja, Fakir Mohan Senapati, modern writers"
+  }
+ ],
+ "history-and-culture": [
+  {
+   "en": "Stone Age to the Indus Valley Civilisation",
+   "or": "ପ୍ରସ୍ତର ଯୁଗରୁ ସିନ୍ଧୁ ସଭ୍ୟତା",
+   "covers": "sources of history, Palaeolithic, Mesolithic, Neolithic, Chalcolithic, Harappan sites, town planning, trade, religion, script, decline"
+  },
+  {
+   "en": "Vedic age, Buddhism, Jainism and the Mahajanapadas",
+   "or": "ବୈଦିକ ଯୁଗ, ବୌଦ୍ଧ ଓ ଜୈନ ଧର୍ମ ଏବଂ ମହାଜନପଦ",
+   "covers": "early and later Vedic life, Vedas and literature, Buddha, councils, Mahavira, teachings, sixteen Mahajanapadas, rise of Magadha, Persian and Greek invasions"
+  },
+  {
+   "en": "Mauryas to the Guptas and Harsha",
+   "or": "ମୌର୍ଯ୍ୟରୁ ଗୁପ୍ତ ଓ ହର୍ଷବର୍ଦ୍ଧନ",
+   "covers": "Chandragupta, Ashoka and edicts, administration, Sungas, Satavahanas, Indo-Greeks, Kushanas, Sangam age, Guptas, science and literature, Harsha, foreign travellers"
+  },
+  {
+   "en": "Early medieval kingdoms and the Delhi Sultanate",
+   "or": "ପ୍ରାକ୍ ମଧ୍ୟଯୁଗୀୟ ରାଜ୍ୟ ଓ ଦିଲ୍ଲୀ ସୁଲତାନତ",
+   "covers": "Pallavas, Chalukyas, Rashtrakutas, Palas, Pratiharas, Cholas, Rajputs, Ghazni and Ghori, five Sultanate dynasties, administration, economy, architecture"
+  },
+  {
+   "en": "Vijayanagara, Bhakti and Sufi movements, Mughals and Marathas",
+   "or": "ବିଜୟନଗର, ଭକ୍ତି ଓ ସୁଫି ଆନ୍ଦୋଳନ, ମୋଗଲ ଓ ମରାଠା",
+   "covers": "Vijayanagara and Bahmani, Bhakti saints, Sufi orders, Sikh Gurus, Babur to Aurangzeb, Sher Shah, Mughal administration and art, Shivaji, Peshwas, Mughal decline"
+  },
+  {
+   "en": "Coming of the Europeans and British expansion",
+   "or": "ୟୁରୋପୀୟଙ୍କ ଆଗମନ ଓ ବ୍ରିଟିଶ ବିସ୍ତାର",
+   "covers": "Portuguese, Dutch, English, French, Carnatic wars, Plassey, Buxar, Mysore, Maratha and Sikh wars, Subsidiary Alliance, Doctrine of Lapse, land revenue systems, economic effects, Acts and Governors-General"
+  },
+  {
+   "en": "Revolt of 1857, reform movements and early nationalism",
+   "or": "1857 ବିଦ୍ରୋହ, ସଂସ୍କାର ଆନ୍ଦୋଳନ ଓ ପ୍ରାରମ୍ଭିକ ଜାତୀୟତାବାଦ",
+   "covers": "tribal and peasant revolts, 1857 causes, leaders and results, social and religious reformers, education and press, Congress 1885, moderates, extremists, partition of Bengal, Swadeshi, Surat split, Muslim League, revolutionaries, Home Rule"
+  },
+  {
+   "en": "Gandhian era, freedom and partition",
+   "or": "ଗାନ୍ଧୀ ଯୁଗ, ସ୍ୱାଧୀନତା ଓ ଦେଶ ବିଭାଜନ",
+   "covers": "Champaran, Kheda, Ahmedabad, Rowlatt, Jallianwala Bagh, Khilafat, Non-Cooperation, Swarajists, Simon Commission, Civil Disobedience, Round Table, Poona Pact, 1935 Act, Quit India, INA, Cabinet Mission, Mountbatten Plan, integration of states"
+  },
+  {
+   "en": "Architecture, sculpture and painting of India",
+   "or": "ଭାରତର ସ୍ଥାପତ୍ୟ, ଭାସ୍କର୍ଯ୍ୟ ଓ ଚିତ୍ରକଳା",
+   "covers": "Harappan art, Mauryan pillars, stupas, rock-cut caves, Gandhara, Mathura and Amaravati schools, Nagara, Dravida and Vesara temples, Indo-Islamic and colonial buildings, murals, miniatures, folk paintings, World Heritage examples"
+  },
+  {
+   "en": "Dance, music, theatre, literature, religion and festivals of India",
+   "or": "ଭାରତର ନୃତ୍ୟ, ସଙ୍ଗୀତ, ନାଟକ, ସାହିତ୍ୟ, ଧର୍ମ ଓ ପର୍ବ",
+   "covers": "classical dances, folk dances, Hindustani and Carnatic music, instruments, theatre and puppets, classical and regional literature, six schools of philosophy, religions, festivals, fairs, martial arts, handicrafts, cultural institutions"
+  }
+ ],
+ "indian-history": [
+  {
+   "en": "Stone Age to the Indus Valley Civilisation",
+   "or": "ପ୍ରସ୍ତର ଯୁଗରୁ ସିନ୍ଧୁ ସଭ୍ୟତା",
+   "covers": "sources of history, Palaeolithic, Mesolithic, Neolithic, Chalcolithic, Harappan sites, town planning, trade, religion, script, decline"
+  },
+  {
+   "en": "Vedic age, Buddhism, Jainism and the Mahajanapadas",
+   "or": "ବୈଦିକ ଯୁଗ, ବୌଦ୍ଧ ଓ ଜୈନ ଧର୍ମ ଏବଂ ମହାଜନପଦ",
+   "covers": "early and later Vedic life, Vedas and literature, Buddha, councils, Mahavira, teachings, sixteen Mahajanapadas, rise of Magadha, Persian and Greek invasions"
+  },
+  {
+   "en": "Mauryas to the Guptas and Harsha",
+   "or": "ମୌର୍ଯ୍ୟରୁ ଗୁପ୍ତ ଓ ହର୍ଷବର୍ଦ୍ଧନ",
+   "covers": "Chandragupta, Ashoka and edicts, administration, Sungas, Satavahanas, Indo-Greeks, Kushanas, Sangam age, Guptas, science and literature, Harsha, foreign travellers"
+  },
+  {
+   "en": "Early medieval kingdoms and the Delhi Sultanate",
+   "or": "ପ୍ରାକ୍ ମଧ୍ୟଯୁଗୀୟ ରାଜ୍ୟ ଓ ଦିଲ୍ଲୀ ସୁଲତାନତ",
+   "covers": "Pallavas, Chalukyas, Rashtrakutas, Palas, Pratiharas, Cholas, Rajputs, Ghazni and Ghori, five Sultanate dynasties, administration, economy, architecture"
+  },
+  {
+   "en": "Vijayanagara, Bhakti and Sufi movements, Mughals and Marathas",
+   "or": "ବିଜୟନଗର, ଭକ୍ତି ଓ ସୁଫି ଆନ୍ଦୋଳନ, ମୋଗଲ ଓ ମରାଠା",
+   "covers": "Vijayanagara and Bahmani, Bhakti saints, Sufi orders, Sikh Gurus, Babur to Aurangzeb, Sher Shah, Mughal administration and art, Shivaji, Peshwas, Mughal decline"
+  },
+  {
+   "en": "Coming of the Europeans and British expansion",
+   "or": "ୟୁରୋପୀୟଙ୍କ ଆଗମନ ଓ ବ୍ରିଟିଶ ବିସ୍ତାର",
+   "covers": "Portuguese, Dutch, English, French, Carnatic wars, Plassey, Buxar, Mysore, Maratha and Sikh wars, Subsidiary Alliance, Doctrine of Lapse, land revenue systems, economic effects, Acts and Governors-General"
+  },
+  {
+   "en": "Revolt of 1857, reform movements and early nationalism",
+   "or": "1857 ବିଦ୍ରୋହ, ସଂସ୍କାର ଆନ୍ଦୋଳନ ଓ ପ୍ରାରମ୍ଭିକ ଜାତୀୟତାବାଦ",
+   "covers": "tribal and peasant revolts, 1857 causes, leaders and results, social and religious reformers, education and press, Congress 1885, moderates, extremists, partition of Bengal, Swadeshi, Surat split, Muslim League, revolutionaries, Home Rule"
+  },
+  {
+   "en": "Gandhian era, freedom and partition",
+   "or": "ଗାନ୍ଧୀ ଯୁଗ, ସ୍ୱାଧୀନତା ଓ ଦେଶ ବିଭାଜନ",
+   "covers": "Champaran, Kheda, Ahmedabad, Rowlatt, Jallianwala Bagh, Khilafat, Non-Cooperation, Swarajists, Simon Commission, Civil Disobedience, Round Table, Poona Pact, 1935 Act, Quit India, INA, Cabinet Mission, Mountbatten Plan, integration of states"
+  }
+ ],
+ "indian-history-and-freedom-struggle": [
+  {
+   "en": "Stone Age to the Indus Valley Civilisation",
+   "or": "ପ୍ରସ୍ତର ଯୁଗରୁ ସିନ୍ଧୁ ସଭ୍ୟତା",
+   "covers": "sources of history, Palaeolithic, Mesolithic, Neolithic, Chalcolithic, Harappan sites, town planning, trade, religion, script, decline"
+  },
+  {
+   "en": "Vedic age, Buddhism, Jainism and the Mahajanapadas",
+   "or": "ବୈଦିକ ଯୁଗ, ବୌଦ୍ଧ ଓ ଜୈନ ଧର୍ମ ଏବଂ ମହାଜନପଦ",
+   "covers": "early and later Vedic life, Vedas and literature, Buddha, councils, Mahavira, teachings, sixteen Mahajanapadas, rise of Magadha, Persian and Greek invasions"
+  },
+  {
+   "en": "Mauryas to the Guptas and Harsha",
+   "or": "ମୌର୍ଯ୍ୟରୁ ଗୁପ୍ତ ଓ ହର୍ଷବର୍ଦ୍ଧନ",
+   "covers": "Chandragupta, Ashoka and edicts, administration, Sungas, Satavahanas, Indo-Greeks, Kushanas, Sangam age, Guptas, science and literature, Harsha, foreign travellers"
+  },
+  {
+   "en": "Early medieval kingdoms and the Delhi Sultanate",
+   "or": "ପ୍ରାକ୍ ମଧ୍ୟଯୁଗୀୟ ରାଜ୍ୟ ଓ ଦିଲ୍ଲୀ ସୁଲତାନତ",
+   "covers": "Pallavas, Chalukyas, Rashtrakutas, Palas, Pratiharas, Cholas, Rajputs, Ghazni and Ghori, five Sultanate dynasties, administration, economy, architecture"
+  },
+  {
+   "en": "Vijayanagara, Bhakti and Sufi movements, Mughals and Marathas",
+   "or": "ବିଜୟନଗର, ଭକ୍ତି ଓ ସୁଫି ଆନ୍ଦୋଳନ, ମୋଗଲ ଓ ମରାଠା",
+   "covers": "Vijayanagara and Bahmani, Bhakti saints, Sufi orders, Sikh Gurus, Babur to Aurangzeb, Sher Shah, Mughal administration and art, Shivaji, Peshwas, Mughal decline"
+  },
+  {
+   "en": "Coming of the Europeans and British expansion",
+   "or": "ୟୁରୋପୀୟଙ୍କ ଆଗମନ ଓ ବ୍ରିଟିଶ ବିସ୍ତାର",
+   "covers": "Portuguese, Dutch, English, French, Carnatic wars, Plassey, Buxar, Mysore, Maratha and Sikh wars, Subsidiary Alliance, Doctrine of Lapse, land revenue systems, economic effects, Acts and Governors-General"
+  },
+  {
+   "en": "Revolt of 1857, reform movements and early nationalism",
+   "or": "1857 ବିଦ୍ରୋହ, ସଂସ୍କାର ଆନ୍ଦୋଳନ ଓ ପ୍ରାରମ୍ଭିକ ଜାତୀୟତାବାଦ",
+   "covers": "tribal and peasant revolts, 1857 causes, leaders and results, social and religious reformers, education and press, Congress 1885, moderates, extremists, partition of Bengal, Swadeshi, Surat split, Muslim League, revolutionaries, Home Rule"
+  },
+  {
+   "en": "Gandhian era, freedom and partition",
+   "or": "ଗାନ୍ଧୀ ଯୁଗ, ସ୍ୱାଧୀନତା ଓ ଦେଶ ବିଭାଜନ",
+   "covers": "Champaran, Kheda, Ahmedabad, Rowlatt, Jallianwala Bagh, Khilafat, Non-Cooperation, Swarajists, Simon Commission, Civil Disobedience, Round Table, Poona Pact, 1935 Act, Quit India, INA, Cabinet Mission, Mountbatten Plan, integration of states"
+  }
+ ],
+ "history-of-india-and-freedom-struggle": [
+  {
+   "en": "Stone Age to the Indus Valley Civilisation",
+   "or": "ପ୍ରସ୍ତର ଯୁଗରୁ ସିନ୍ଧୁ ସଭ୍ୟତା",
+   "covers": "sources of history, Palaeolithic, Mesolithic, Neolithic, Chalcolithic, Harappan sites, town planning, trade, religion, script, decline"
+  },
+  {
+   "en": "Vedic age, Buddhism, Jainism and the Mahajanapadas",
+   "or": "ବୈଦିକ ଯୁଗ, ବୌଦ୍ଧ ଓ ଜୈନ ଧର୍ମ ଏବଂ ମହାଜନପଦ",
+   "covers": "early and later Vedic life, Vedas and literature, Buddha, councils, Mahavira, teachings, sixteen Mahajanapadas, rise of Magadha, Persian and Greek invasions"
+  },
+  {
+   "en": "Mauryas to the Guptas and Harsha",
+   "or": "ମୌର୍ଯ୍ୟରୁ ଗୁପ୍ତ ଓ ହର୍ଷବର୍ଦ୍ଧନ",
+   "covers": "Chandragupta, Ashoka and edicts, administration, Sungas, Satavahanas, Indo-Greeks, Kushanas, Sangam age, Guptas, science and literature, Harsha, foreign travellers"
+  },
+  {
+   "en": "Early medieval kingdoms and the Delhi Sultanate",
+   "or": "ପ୍ରାକ୍ ମଧ୍ୟଯୁଗୀୟ ରାଜ୍ୟ ଓ ଦିଲ୍ଲୀ ସୁଲତାନତ",
+   "covers": "Pallavas, Chalukyas, Rashtrakutas, Palas, Pratiharas, Cholas, Rajputs, Ghazni and Ghori, five Sultanate dynasties, administration, economy, architecture"
+  },
+  {
+   "en": "Vijayanagara, Bhakti and Sufi movements, Mughals and Marathas",
+   "or": "ବିଜୟନଗର, ଭକ୍ତି ଓ ସୁଫି ଆନ୍ଦୋଳନ, ମୋଗଲ ଓ ମରାଠା",
+   "covers": "Vijayanagara and Bahmani, Bhakti saints, Sufi orders, Sikh Gurus, Babur to Aurangzeb, Sher Shah, Mughal administration and art, Shivaji, Peshwas, Mughal decline"
+  },
+  {
+   "en": "Coming of the Europeans and British expansion",
+   "or": "ୟୁରୋପୀୟଙ୍କ ଆଗମନ ଓ ବ୍ରିଟିଶ ବିସ୍ତାର",
+   "covers": "Portuguese, Dutch, English, French, Carnatic wars, Plassey, Buxar, Mysore, Maratha and Sikh wars, Subsidiary Alliance, Doctrine of Lapse, land revenue systems, economic effects, Acts and Governors-General"
+  },
+  {
+   "en": "Revolt of 1857, reform movements and early nationalism",
+   "or": "1857 ବିଦ୍ରୋହ, ସଂସ୍କାର ଆନ୍ଦୋଳନ ଓ ପ୍ରାରମ୍ଭିକ ଜାତୀୟତାବାଦ",
+   "covers": "tribal and peasant revolts, 1857 causes, leaders and results, social and religious reformers, education and press, Congress 1885, moderates, extremists, partition of Bengal, Swadeshi, Surat split, Muslim League, revolutionaries, Home Rule"
+  },
+  {
+   "en": "Gandhian era, freedom and partition",
+   "or": "ଗାନ୍ଧୀ ଯୁଗ, ସ୍ୱାଧୀନତା ଓ ଦେଶ ବିଭାଜନ",
+   "covers": "Champaran, Kheda, Ahmedabad, Rowlatt, Jallianwala Bagh, Khilafat, Non-Cooperation, Swarajists, Simon Commission, Civil Disobedience, Round Table, Poona Pact, 1935 Act, Quit India, INA, Cabinet Mission, Mountbatten Plan, integration of states"
+  }
+ ],
+ "ancient-india": [
+  {
+   "en": "Stone Age to the Indus Valley Civilisation",
+   "or": "ପ୍ରସ୍ତର ଯୁଗରୁ ସିନ୍ଧୁ ସଭ୍ୟତା",
+   "covers": "sources of history, Palaeolithic, Mesolithic, Neolithic, Chalcolithic, Harappan sites, town planning, trade, religion, script, decline"
+  },
+  {
+   "en": "Vedic age, Buddhism, Jainism and the Mahajanapadas",
+   "or": "ବୈଦିକ ଯୁଗ, ବୌଦ୍ଧ ଓ ଜୈନ ଧର୍ମ ଏବଂ ମହାଜନପଦ",
+   "covers": "early and later Vedic life, Vedas and literature, Buddha, councils, Mahavira, teachings, sixteen Mahajanapadas, rise of Magadha, Persian and Greek invasions"
+  },
+  {
+   "en": "Mauryas to the Guptas and Harsha",
+   "or": "ମୌର୍ଯ୍ୟରୁ ଗୁପ୍ତ ଓ ହର୍ଷବର୍ଦ୍ଧନ",
+   "covers": "Chandragupta, Ashoka and edicts, administration, Sungas, Satavahanas, Indo-Greeks, Kushanas, Sangam age, Guptas, science and literature, Harsha, foreign travellers"
+  }
+ ],
+ "medieval-india": [
+  {
+   "en": "Early medieval kingdoms and the Delhi Sultanate",
+   "or": "ପ୍ରାକ୍ ମଧ୍ୟଯୁଗୀୟ ରାଜ୍ୟ ଓ ଦିଲ୍ଲୀ ସୁଲତାନତ",
+   "covers": "Pallavas, Chalukyas, Rashtrakutas, Palas, Pratiharas, Cholas, Rajputs, Ghazni and Ghori, five Sultanate dynasties, administration, economy, architecture"
+  },
+  {
+   "en": "Vijayanagara, Bhakti and Sufi movements, Mughals and Marathas",
+   "or": "ବିଜୟନଗର, ଭକ୍ତି ଓ ସୁଫି ଆନ୍ଦୋଳନ, ମୋଗଲ ଓ ମରାଠା",
+   "covers": "Vijayanagara and Bahmani, Bhakti saints, Sufi orders, Sikh Gurus, Babur to Aurangzeb, Sher Shah, Mughal administration and art, Shivaji, Peshwas, Mughal decline"
+  }
+ ],
+ "modern-india-and-freedom-struggle": [
+  {
+   "en": "Coming of the Europeans and British expansion",
+   "or": "ୟୁରୋପୀୟଙ୍କ ଆଗମନ ଓ ବ୍ରିଟିଶ ବିସ୍ତାର",
+   "covers": "Portuguese, Dutch, English, French, Carnatic wars, Plassey, Buxar, Mysore, Maratha and Sikh wars, Subsidiary Alliance, Doctrine of Lapse, land revenue systems, economic effects, Acts and Governors-General"
+  },
+  {
+   "en": "Revolt of 1857, reform movements and early nationalism",
+   "or": "1857 ବିଦ୍ରୋହ, ସଂସ୍କାର ଆନ୍ଦୋଳନ ଓ ପ୍ରାରମ୍ଭିକ ଜାତୀୟତାବାଦ",
+   "covers": "tribal and peasant revolts, 1857 causes, leaders and results, social and religious reformers, education and press, Congress 1885, moderates, extremists, partition of Bengal, Swadeshi, Surat split, Muslim League, revolutionaries, Home Rule"
+  },
+  {
+   "en": "Gandhian era, freedom and partition",
+   "or": "ଗାନ୍ଧୀ ଯୁଗ, ସ୍ୱାଧୀନତା ଓ ଦେଶ ବିଭାଜନ",
+   "covers": "Champaran, Kheda, Ahmedabad, Rowlatt, Jallianwala Bagh, Khilafat, Non-Cooperation, Swarajists, Simon Commission, Civil Disobedience, Round Table, Poona Pact, 1935 Act, Quit India, INA, Cabinet Mission, Mountbatten Plan, integration of states"
+  }
+ ],
+ "indian-art-and-culture": [
+  {
+   "en": "Architecture, sculpture and painting of India",
+   "or": "ଭାରତର ସ୍ଥାପତ୍ୟ, ଭାସ୍କର୍ଯ୍ୟ ଓ ଚିତ୍ରକଳା",
+   "covers": "Harappan art, Mauryan pillars, stupas, rock-cut caves, Gandhara, Mathura and Amaravati schools, Nagara, Dravida and Vesara temples, Indo-Islamic and colonial buildings, murals, miniatures, folk paintings, World Heritage examples"
+  },
+  {
+   "en": "Dance, music, theatre, literature, religion and festivals of India",
+   "or": "ଭାରତର ନୃତ୍ୟ, ସଙ୍ଗୀତ, ନାଟକ, ସାହିତ୍ୟ, ଧର୍ମ ଓ ପର୍ବ",
+   "covers": "classical dances, folk dances, Hindustani and Carnatic music, instruments, theatre and puppets, classical and regional literature, six schools of philosophy, religions, festivals, fairs, martial arts, handicrafts, cultural institutions"
+  }
+ ],
+ "art-culture-literature-and-monuments-of-india": [
+  {
+   "en": "Architecture, sculpture and painting of India",
+   "or": "ଭାରତର ସ୍ଥାପତ୍ୟ, ଭାସ୍କର୍ଯ୍ୟ ଓ ଚିତ୍ରକଳା",
+   "covers": "Harappan art, Mauryan pillars, stupas, rock-cut caves, Gandhara, Mathura and Amaravati schools, Nagara, Dravida and Vesara temples, Indo-Islamic and colonial buildings, murals, miniatures, folk paintings, World Heritage examples"
+  },
+  {
+   "en": "Dance, music, theatre, literature, religion and festivals of India",
+   "or": "ଭାରତର ନୃତ୍ୟ, ସଙ୍ଗୀତ, ନାଟକ, ସାହିତ୍ୟ, ଧର୍ମ ଓ ପର୍ବ",
+   "covers": "classical dances, folk dances, Hindustani and Carnatic music, instruments, theatre and puppets, classical and regional literature, six schools of philosophy, religions, festivals, fairs, martial arts, handicrafts, cultural institutions"
+  }
+ ],
+ "environment": [
+  {
+   "en": "Ecosystems, food chains and biodiversity",
+   "or": "ପରିସଂସ୍ଥା, ଖାଦ୍ୟ ଶୃଙ୍ଖଳ ଓ ଜୈବ ବିବିଧତା",
+   "covers": "environment, ecosystem parts, food chain and web, pyramids, nutrient cycles, succession, biodiversity levels, hotspots, threatened species, in-situ and ex-situ conservation, protected areas, wetlands, Odisha examples"
+  },
+  {
+   "en": "Pollution, waste and environmental laws",
+   "or": "ପ୍ରଦୂଷଣ, ବର୍ଜ୍ୟବସ୍ତୁ ଓ ପରିବେଶ ଆଇନ",
+   "covers": "air, water, soil, noise and radioactive pollution, acid rain, smog, eutrophication, bioaccumulation, solid waste, plastic, e-waste, treatment, Indian Acts, NGT, CPCB, EIA, movements such as Chipko"
+  },
+  {
+   "en": "Climate change, global agreements and disaster management",
+   "or": "ଜଳବାୟୁ ପରିବର୍ତ୍ତନ, ବିଶ୍ୱ ଚୁକ୍ତି ଓ ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା",
+   "covers": "greenhouse effect, gases, impacts, ozone layer, UNFCCC, Kyoto, Paris, Montreal Protocol, IPCC, carbon credits, India's action plan, renewable energy, sustainable development, disasters and Odisha's cyclone preparedness"
+  }
+ ],
+ "environment-and-ecology": [
+  {
+   "en": "Ecosystems, food chains and biodiversity",
+   "or": "ପରିସଂସ୍ଥା, ଖାଦ୍ୟ ଶୃଙ୍ଖଳ ଓ ଜୈବ ବିବିଧତା",
+   "covers": "environment, ecosystem parts, food chain and web, pyramids, nutrient cycles, succession, biodiversity levels, hotspots, threatened species, in-situ and ex-situ conservation, protected areas, wetlands, Odisha examples"
+  },
+  {
+   "en": "Pollution, waste and environmental laws",
+   "or": "ପ୍ରଦୂଷଣ, ବର୍ଜ୍ୟବସ୍ତୁ ଓ ପରିବେଶ ଆଇନ",
+   "covers": "air, water, soil, noise and radioactive pollution, acid rain, smog, eutrophication, bioaccumulation, solid waste, plastic, e-waste, treatment, Indian Acts, NGT, CPCB, EIA, movements such as Chipko"
+  },
+  {
+   "en": "Climate change, global agreements and disaster management",
+   "or": "ଜଳବାୟୁ ପରିବର୍ତ୍ତନ, ବିଶ୍ୱ ଚୁକ୍ତି ଓ ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା",
+   "covers": "greenhouse effect, gases, impacts, ozone layer, UNFCCC, Kyoto, Paris, Montreal Protocol, IPCC, carbon credits, India's action plan, renewable energy, sustainable development, disasters and Odisha's cyclone preparedness"
+  }
+ ],
+ "ecology-and-biodiversity": [
+  {
+   "en": "Ecosystems, food chains and biodiversity",
+   "or": "ପରିସଂସ୍ଥା, ଖାଦ୍ୟ ଶୃଙ୍ଖଳ ଓ ଜୈବ ବିବିଧତା",
+   "covers": "environment, ecosystem parts, food chain and web, pyramids, nutrient cycles, succession, biodiversity levels, hotspots, threatened species, in-situ and ex-situ conservation, protected areas, wetlands, Odisha examples"
+  }
+ ],
+ "climate-change": [
+  {
+   "en": "Climate change, global agreements and disaster management",
+   "or": "ଜଳବାୟୁ ପରିବର୍ତ୍ତନ, ବିଶ୍ୱ ଚୁକ୍ତି ଓ ବିପର୍ଯ୍ୟୟ ପରିଚାଳନା",
+   "covers": "greenhouse effect, gases, impacts, ozone layer, UNFCCC, Kyoto, Paris, Montreal Protocol, IPCC, carbon credits, India's action plan, renewable energy, sustainable development, disasters and Odisha's cyclone preparedness"
+  }
+ ],
+ "basics-of-indian-economy": [
+  {
+   "en": "Basic ideas of economics and national income",
+   "or": "ଅର୍ଥନୀତିର ମୂଳ କଥା ଓ ଜାତୀୟ ଆୟ",
+   "covers": "goods and services, sectors of economy, types of economic system, demand and supply, GDP, GNP, NDP, NNP, per capita income, real and nominal, GDP deflator, growth and development, HDI"
+  }
+ ],
+ "planning-and-economic-development": [
+  {
+   "en": "Planning, NITI Aayog and economic reforms",
+   "or": "ଯୋଜନା, ନୀତି ଆୟୋଗ ଓ ଆର୍ଥିକ ସଂସ୍କାର",
+   "covers": "economy at independence, Planning Commission, Five Year Plans and their aims, NITI Aayog, industrial policies, nationalisation, 1991 crisis, liberalisation, privatisation, globalisation"
+  }
+ ],
+ "money-banking-and-inflation": [
+  {
+   "en": "Money, banking and the Reserve Bank",
+   "or": "ମୁଦ୍ରା, ବ୍ୟାଙ୍କିଙ୍ଗ ଓ ରିଜର୍ଭ ବ୍ୟାଙ୍କ",
+   "covers": "functions of money, money supply, RBI functions, repo, reverse repo, CRR, SLR, bank rate, open market operations, types of banks, priority sector, NPA, inflation types, measures and control, digital payments, NABARD, SEBI"
+  }
+ ],
+ "budget-and-fiscal-policy": [
+  {
+   "en": "Budget, taxes and public finance",
+   "or": "ବଜେଟ୍, କର ଓ ସରକାରୀ ଅର୍ଥ",
+   "covers": "budget process, revenue and capital accounts, deficits, FRBM, public debt, direct and indirect tax, GST and GST Council, Finance Commission, fiscal policy, subsidies"
+  }
+ ],
+ "agriculture-and-industry": [
+  {
+   "en": "Agriculture, industry, trade and services",
+   "or": "କୃଷି, ଶିଳ୍ପ, ବାଣିଜ୍ୟ ଓ ସେବା",
+   "covers": "land reforms, Green Revolution, White Revolution, MSP, procurement and PDS, crop seasons, industries, MSME, infrastructure, balance of payments, exchange rate, FDI and FPI, WTO, IMF, World Bank"
+  }
+ ],
+ "poverty-inclusion-and-social-sector": [
+  {
+   "en": "Poverty, unemployment and social schemes",
+   "or": "ଦାରିଦ୍ର୍ୟ, ବେକାରୀ ଓ ସାମାଜିକ ଯୋଜନା",
+   "covers": "poverty line and committees, types of unemployment, measures of inequality, population and demographic dividend, MGNREGA, food security, financial inclusion, self-help groups, main welfare schemes, sustainable development goals"
+  }
+ ],
+ "indian-economy-basics": [
+  {
+   "en": "Basic ideas of economics and national income",
+   "or": "ଅର୍ଥନୀତିର ମୂଳ କଥା ଓ ଜାତୀୟ ଆୟ",
+   "covers": "goods and services, sectors of economy, types of economic system, demand and supply, GDP, GNP, NDP, NNP, per capita income, real and nominal, GDP deflator, growth and development, HDI"
+  },
+  {
+   "en": "Planning, NITI Aayog and economic reforms",
+   "or": "ଯୋଜନା, ନୀତି ଆୟୋଗ ଓ ଆର୍ଥିକ ସଂସ୍କାର",
+   "covers": "economy at independence, Planning Commission, Five Year Plans and their aims, NITI Aayog, industrial policies, nationalisation, 1991 crisis, liberalisation, privatisation, globalisation"
+  },
+  {
+   "en": "Money, banking and the Reserve Bank",
+   "or": "ମୁଦ୍ରା, ବ୍ୟାଙ୍କିଙ୍ଗ ଓ ରିଜର୍ଭ ବ୍ୟାଙ୍କ",
+   "covers": "functions of money, money supply, RBI functions, repo, reverse repo, CRR, SLR, bank rate, open market operations, types of banks, priority sector, NPA, inflation types, measures and control, digital payments, NABARD, SEBI"
+  },
+  {
+   "en": "Budget, taxes and public finance",
+   "or": "ବଜେଟ୍, କର ଓ ସରକାରୀ ଅର୍ଥ",
+   "covers": "budget process, revenue and capital accounts, deficits, FRBM, public debt, direct and indirect tax, GST and GST Council, Finance Commission, fiscal policy, subsidies"
+  },
+  {
+   "en": "Agriculture, industry, trade and services",
+   "or": "କୃଷି, ଶିଳ୍ପ, ବାଣିଜ୍ୟ ଓ ସେବା",
+   "covers": "land reforms, Green Revolution, White Revolution, MSP, procurement and PDS, crop seasons, industries, MSME, infrastructure, balance of payments, exchange rate, FDI and FPI, WTO, IMF, World Bank"
+  },
+  {
+   "en": "Poverty, unemployment and social schemes",
+   "or": "ଦାରିଦ୍ର୍ୟ, ବେକାରୀ ଓ ସାମାଜିକ ଯୋଜନା",
+   "covers": "poverty line and committees, types of unemployment, measures of inequality, population and demographic dividend, MGNREGA, food security, financial inclusion, self-help groups, main welfare schemes, sustainable development goals"
+  }
+ ],
+ "indian-economy-and-government-programmes": [
+  {
+   "en": "Basic ideas of economics and national income",
+   "or": "ଅର୍ଥନୀତିର ମୂଳ କଥା ଓ ଜାତୀୟ ଆୟ",
+   "covers": "goods and services, sectors of economy, types of economic system, demand and supply, GDP, GNP, NDP, NNP, per capita income, real and nominal, GDP deflator, growth and development, HDI"
+  },
+  {
+   "en": "Planning, NITI Aayog and economic reforms",
+   "or": "ଯୋଜନା, ନୀତି ଆୟୋଗ ଓ ଆର୍ଥିକ ସଂସ୍କାର",
+   "covers": "economy at independence, Planning Commission, Five Year Plans and their aims, NITI Aayog, industrial policies, nationalisation, 1991 crisis, liberalisation, privatisation, globalisation"
+  },
+  {
+   "en": "Money, banking and the Reserve Bank",
+   "or": "ମୁଦ୍ରା, ବ୍ୟାଙ୍କିଙ୍ଗ ଓ ରିଜର୍ଭ ବ୍ୟାଙ୍କ",
+   "covers": "functions of money, money supply, RBI functions, repo, reverse repo, CRR, SLR, bank rate, open market operations, types of banks, priority sector, NPA, inflation types, measures and control, digital payments, NABARD, SEBI"
+  },
+  {
+   "en": "Budget, taxes and public finance",
+   "or": "ବଜେଟ୍, କର ଓ ସରକାରୀ ଅର୍ଥ",
+   "covers": "budget process, revenue and capital accounts, deficits, FRBM, public debt, direct and indirect tax, GST and GST Council, Finance Commission, fiscal policy, subsidies"
+  },
+  {
+   "en": "Agriculture, industry, trade and services",
+   "or": "କୃଷି, ଶିଳ୍ପ, ବାଣିଜ୍ୟ ଓ ସେବା",
+   "covers": "land reforms, Green Revolution, White Revolution, MSP, procurement and PDS, crop seasons, industries, MSME, infrastructure, balance of payments, exchange rate, FDI and FPI, WTO, IMF, World Bank"
+  },
+  {
+   "en": "Poverty, unemployment and social schemes",
+   "or": "ଦାରିଦ୍ର୍ୟ, ବେକାରୀ ଓ ସାମାଜିକ ଯୋଜନା",
+   "covers": "poverty line and committees, types of unemployment, measures of inequality, population and demographic dividend, MGNREGA, food security, financial inclusion, self-help groups, main welfare schemes, sustainable development goals"
+  }
+ ],
+ "everyday-science": [
+  {
+   "en": "Measurement, motion, force and gravitation",
+   "or": "ମାପ, ଗତି, ବଳ ଓ ମହାକର୍ଷଣ",
+   "covers": "SI units, scalar and vector, speed, velocity, acceleration, equations of motion, Newton's laws, momentum, friction, gravitation, mass and weight, satellites, circular motion"
+  },
+  {
+   "en": "Work, energy, pressure, heat and sound",
+   "or": "କାର୍ଯ୍ୟ, ଶକ୍ତି, ଚାପ, ତାପ ଓ ଶବ୍ଦ",
+   "covers": "work, power, kinetic and potential energy, conservation, simple machines, pressure, Archimedes, Pascal, density, surface tension, capillarity, viscosity, heat, temperature scales, heat transfer, latent heat, sound waves, echo, ultrasound"
+  },
+  {
+   "en": "Light, electricity, magnetism and modern physics",
+   "or": "ଆଲୋକ, ବିଦ୍ୟୁତ୍, ଚୁମ୍ବକତ୍ୱ ଓ ଆଧୁନିକ ପଦାର୍ଥ ବିଜ୍ଞାନ",
+   "covers": "reflection, mirrors, refraction, lenses, total internal reflection, dispersion, scattering, eye defects, current, voltage, Ohm's law, power, household wiring, magnetism, motor, generator, transformer, electromagnetic spectrum, radioactivity, fission, fusion, semiconductors, inventions and instruments"
+  },
+  {
+   "en": "Matter, atoms and chemical reactions",
+   "or": "ପଦାର୍ଥ, ପରମାଣୁ ଓ ରାସାୟନିକ ପ୍ରତିକ୍ରିୟା",
+   "covers": "states of matter, elements, compounds, mixtures, separation, atomic structure, isotopes, periodic table, bonding, valency, chemical equations, types of reaction, oxidation and reduction, acids, bases, salts, pH, gas laws"
+  },
+  {
+   "en": "Metals, carbon compounds and everyday chemistry",
+   "or": "ଧାତୁ, କାର୍ବନ ଯୌଗିକ ଓ ଦୈନନ୍ଦିନ ରସାୟନ",
+   "covers": "metals and non-metals, ores, extraction, alloys, corrosion, carbon forms, hydrocarbons, fuels, alcohol, polymers, soaps and detergents, cement, glass, fertilisers, medicines, common chemical names, water hardness, gases in daily use"
+  },
+  {
+   "en": "Cells, tissues, plants and the living world",
+   "or": "କୋଷ, ତନ୍ତୁ, ଉଦ୍ଭିଦ ଓ ଜୀବ ଜଗତ",
+   "covers": "cell and organelles, cell division, tissues, classification of living things, plant parts, photosynthesis, transpiration, plant hormones, reproduction in plants, animal groups, genetics, DNA, evolution"
+  },
+  {
+   "en": "The human body and its systems",
+   "or": "ମାନବ ଶରୀର ଓ ଏହାର ତନ୍ତ୍ର",
+   "covers": "digestion, respiration, blood and circulation, blood groups, excretion, skeleton and muscles, nervous system, sense organs, hormones and glands, reproduction"
+  },
+  {
+   "en": "Food, health, diseases and biotechnology",
+   "or": "ଖାଦ୍ୟ, ସ୍ୱାସ୍ଥ୍ୟ, ରୋଗ ଓ ଜୈବ ପ୍ରଯୁକ୍ତି",
+   "covers": "nutrients, vitamins and minerals, deficiency diseases, bacteria, virus, fungi, protozoa, communicable and non-communicable diseases, vaccines and immunity, antibiotics, useful microbes, genetic engineering, basic agriculture and animal husbandry science"
+  }
+ ],
+ "general-science-and-life-science-up-to-class-10": [
+  {
+   "en": "Measurement, motion, force and gravitation",
+   "or": "ମାପ, ଗତି, ବଳ ଓ ମହାକର୍ଷଣ",
+   "covers": "SI units, scalar and vector, speed, velocity, acceleration, equations of motion, Newton's laws, momentum, friction, gravitation, mass and weight, satellites, circular motion"
+  },
+  {
+   "en": "Work, energy, pressure, heat and sound",
+   "or": "କାର୍ଯ୍ୟ, ଶକ୍ତି, ଚାପ, ତାପ ଓ ଶବ୍ଦ",
+   "covers": "work, power, kinetic and potential energy, conservation, simple machines, pressure, Archimedes, Pascal, density, surface tension, capillarity, viscosity, heat, temperature scales, heat transfer, latent heat, sound waves, echo, ultrasound"
+  },
+  {
+   "en": "Light, electricity, magnetism and modern physics",
+   "or": "ଆଲୋକ, ବିଦ୍ୟୁତ୍, ଚୁମ୍ବକତ୍ୱ ଓ ଆଧୁନିକ ପଦାର୍ଥ ବିଜ୍ଞାନ",
+   "covers": "reflection, mirrors, refraction, lenses, total internal reflection, dispersion, scattering, eye defects, current, voltage, Ohm's law, power, household wiring, magnetism, motor, generator, transformer, electromagnetic spectrum, radioactivity, fission, fusion, semiconductors, inventions and instruments"
+  },
+  {
+   "en": "Matter, atoms and chemical reactions",
+   "or": "ପଦାର୍ଥ, ପରମାଣୁ ଓ ରାସାୟନିକ ପ୍ରତିକ୍ରିୟା",
+   "covers": "states of matter, elements, compounds, mixtures, separation, atomic structure, isotopes, periodic table, bonding, valency, chemical equations, types of reaction, oxidation and reduction, acids, bases, salts, pH, gas laws"
+  },
+  {
+   "en": "Metals, carbon compounds and everyday chemistry",
+   "or": "ଧାତୁ, କାର୍ବନ ଯୌଗିକ ଓ ଦୈନନ୍ଦିନ ରସାୟନ",
+   "covers": "metals and non-metals, ores, extraction, alloys, corrosion, carbon forms, hydrocarbons, fuels, alcohol, polymers, soaps and detergents, cement, glass, fertilisers, medicines, common chemical names, water hardness, gases in daily use"
+  },
+  {
+   "en": "Cells, tissues, plants and the living world",
+   "or": "କୋଷ, ତନ୍ତୁ, ଉଦ୍ଭିଦ ଓ ଜୀବ ଜଗତ",
+   "covers": "cell and organelles, cell division, tissues, classification of living things, plant parts, photosynthesis, transpiration, plant hormones, reproduction in plants, animal groups, genetics, DNA, evolution"
+  },
+  {
+   "en": "The human body and its systems",
+   "or": "ମାନବ ଶରୀର ଓ ଏହାର ତନ୍ତ୍ର",
+   "covers": "digestion, respiration, blood and circulation, blood groups, excretion, skeleton and muscles, nervous system, sense organs, hormones and glands, reproduction"
+  },
+  {
+   "en": "Food, health, diseases and biotechnology",
+   "or": "ଖାଦ୍ୟ, ସ୍ୱାସ୍ଥ୍ୟ, ରୋଗ ଓ ଜୈବ ପ୍ରଯୁକ୍ତି",
+   "covers": "nutrients, vitamins and minerals, deficiency diseases, bacteria, virus, fungi, protozoa, communicable and non-communicable diseases, vaccines and immunity, antibiotics, useful microbes, genetic engineering, basic agriculture and animal husbandry science"
+  }
+ ],
+ "biology-and-health": [
+  {
+   "en": "Cells, tissues, plants and the living world",
+   "or": "କୋଷ, ତନ୍ତୁ, ଉଦ୍ଭିଦ ଓ ଜୀବ ଜଗତ",
+   "covers": "cell and organelles, cell division, tissues, classification of living things, plant parts, photosynthesis, transpiration, plant hormones, reproduction in plants, animal groups, genetics, DNA, evolution"
+  },
+  {
+   "en": "The human body and its systems",
+   "or": "ମାନବ ଶରୀର ଓ ଏହାର ତନ୍ତ୍ର",
+   "covers": "digestion, respiration, blood and circulation, blood groups, excretion, skeleton and muscles, nervous system, sense organs, hormones and glands, reproduction"
+  },
+  {
+   "en": "Food, health, diseases and biotechnology",
+   "or": "ଖାଦ୍ୟ, ସ୍ୱାସ୍ଥ୍ୟ, ରୋଗ ଓ ଜୈବ ପ୍ରଯୁକ୍ତି",
+   "covers": "nutrients, vitamins and minerals, deficiency diseases, bacteria, virus, fungi, protozoa, communicable and non-communicable diseases, vaccines and immunity, antibiotics, useful microbes, genetic engineering, basic agriculture and animal husbandry science"
+  }
+ ],
+ "physical-geography": [
+  {
+   "en": "The universe, solar system and the moving Earth",
+   "or": "ବିଶ୍ୱବ୍ରହ୍ମାଣ୍ଡ, ସୌରଜଗତ ଓ ଗତିଶୀଳ ପୃଥିବୀ",
+   "covers": "stars, galaxies, planets, moon, rotation, revolution, seasons, latitude, longitude, time zones, date line, eclipses, tides, maps"
+  },
+  {
+   "en": "Inside the Earth: rocks, plates, earthquakes and landforms",
+   "or": "ପୃଥିବୀର ଭିତର: ଶିଳା, ପ୍ଲେଟ୍, ଭୂମିକମ୍ପ ଓ ଭୂରୂପ",
+   "covers": "layers, rocks, continental drift, plate tectonics, earthquakes, volcanoes, mountains, plateaus, plains, weathering, landforms by river, glacier, wind, sea and underground water"
+  },
+  {
+   "en": "Atmosphere, winds, climate and world biomes",
+   "or": "ବାୟୁମଣ୍ଡଳ, ପବନ, ଜଳବାୟୁ ଓ ବିଶ୍ୱର ଜୈବ ଅଞ୍ଚଳ",
+   "covers": "layers and composition of atmosphere, heat balance, pressure belts, winds, local winds, cyclones, humidity, clouds, rainfall types, climate regions, forests and grasslands"
+  }
+ ],
+ "computer-basics": [
+  {
+   "en": "Computer fundamentals",
+   "or": "କମ୍ପ୍ୟୁଟର ମୂଳ କଥା",
+   "covers": "Computer fundamentals"
+  }
+ ],
+ "computer-basics-and-memory": [
+  {
+   "en": "Computer fundamentals",
+   "or": "କମ୍ପ୍ୟୁଟର ମୂଳ କଥା",
+   "covers": "Computer fundamentals"
+  }
+ ],
+ "ms-office-and-internet": [
+  {
+   "en": "MS Office: Word, Excel and PowerPoint",
+   "or": "ଏମଏସ ଅଫିସ୍: ୱାର୍ଡ, ଏକ୍ସେଲ ଓ ପାୱାରପଏଣ୍ଟ",
+   "covers": "MS Office: Word, Excel and PowerPoint"
+  },
+  {
+   "en": "Internet, email and networking",
+   "or": "ଇଣ୍ଟରନେଟ୍, ଇମେଲ୍ ଓ ନେଟୱାର୍କିଂ",
+   "covers": "Internet, email and networking"
+  }
+ ],
+ "internet-and-cyber-security": [
+  {
+   "en": "Internet, email and networking",
+   "or": "ଇଣ୍ଟରନେଟ୍, ଇମେଲ୍ ଓ ନେଟୱାର୍କିଂ",
+   "covers": "Internet, email and networking"
+  },
+  {
+   "en": "Cyber security basics",
+   "or": "ସାଇବର ସୁରକ୍ଷା",
+   "covers": "Cyber security basics"
+  }
+ ],
+ "networking-and-cyber-security": [
+  {
+   "en": "Internet, email and networking",
+   "or": "ଇଣ୍ଟରନେଟ୍, ଇମେଲ୍ ଓ ନେଟୱାର୍କିଂ",
+   "covers": "Internet, email and networking"
+  },
+  {
+   "en": "Cyber security basics",
+   "or": "ସାଇବର ସୁରକ୍ଷା",
+   "covers": "Cyber security basics"
+  }
+ ],
+ "series-and-analogy": [
+  {
+   "en": "Number and letter series",
+   "or": "ସଂଖ୍ୟା ଓ ଅକ୍ଷର ଶ୍ରେଣୀ",
+   "covers": "Number and letter series"
+  },
+  {
+   "en": "Analogy and classification",
+   "or": "ସାଦୃଶ୍ୟ ଓ ବର୍ଗୀକରଣ",
+   "covers": "Analogy and classification"
+  }
+ ],
+ "number-and-alphabetical-series": [
+  {
+   "en": "Number and letter series",
+   "or": "ସଂଖ୍ୟା ଓ ଅକ୍ଷର ଶ୍ରେଣୀ",
+   "covers": "Number and letter series"
+  }
+ ],
+ "analogies-similarities-and-differences": [
+  {
+   "en": "Analogy and classification",
+   "or": "ସାଦୃଶ୍ୟ ଓ ବର୍ଗୀକରଣ",
+   "covers": "Analogy and classification"
+  }
+ ],
+ "number-and-figural-series": [
+  {
+   "en": "Number and letter series",
+   "or": "ସଂଖ୍ୟା ଓ ଅକ୍ଷର ଶ୍ରେଣୀ",
+   "covers": "Number and letter series"
+  },
+  {
+   "en": "Figure series, analogy and classification",
+   "or": "ଚିତ୍ର ଶ୍ରେଣୀ, ସାଦୃଶ୍ୟ ଓ ବର୍ଗୀକରଣ",
+   "covers": "rotation, reflection, movement of parts, adding and removing lines, figure series, figure analogy, odd figure, figure matrix, grouping of identical figures, described in words"
+  }
+ ],
+ "blood-relations-and-directions": [
+  {
+   "en": "Blood relations",
+   "or": "ରକ୍ତ ସମ୍ପର୍କ",
+   "covers": "Blood relations"
+  },
+  {
+   "en": "Direction sense",
+   "or": "ଦିଗ ଜ୍ଞାନ",
+   "covers": "Direction sense"
+  }
+ ],
+ "relationships": [
+  {
+   "en": "Blood relations",
+   "or": "ରକ୍ତ ସମ୍ପର୍କ",
+   "covers": "Blood relations"
+  }
+ ],
+ "grammar-and-usage": [
+  {
+   "en": "Parts of speech, nouns, pronouns and articles",
+   "or": "Parts of Speech, ବିଶେଷ୍ୟ, ସର୍ବନାମ ଓ Article",
+   "covers": "eight parts of speech, countable and uncountable nouns, number, possessive, pronoun case, relative and reflexive pronouns, a, an, the, zero article, determiners"
+  },
+  {
+   "en": "Verbs, tenses and subject-verb agreement",
+   "or": "କ୍ରିୟା, କାଳ (Tense) ଓ କର୍ତ୍ତା-କ୍ରିୟା ମେଳ",
+   "covers": "main and helping verbs, twelve tenses, modals, subject-verb agreement rules, conditionals, infinitive, gerund, participle, question tags"
+  },
+  {
+   "en": "Adjectives, adverbs, prepositions and conjunctions",
+   "or": "ବିଶେଷଣ, କ୍ରିୟା ବିଶେଷଣ, Preposition ଓ Conjunction",
+   "covers": "degrees of comparison, order of adjectives, adverb position, few and little, much and many, prepositions of time place and movement, fixed prepositions, conjunction pairs, parallelism"
+  },
+  {
+   "en": "Active and passive voice, direct and indirect speech",
+   "or": "Active ଓ Passive Voice, Direct ଓ Indirect Speech",
+   "covers": "voice change in all tenses, modals, questions, commands, two objects, reported statements, questions, commands and exclamations, tense and time word changes"
+  },
+  {
+   "en": "Error spotting, sentence improvement and rearrangement",
+   "or": "ଭୁଲ ଚିହ୍ନଟ, ବାକ୍ୟ ସୁଧାର ଓ ବାକ୍ୟ ସଜାଇବା",
+   "covers": "method for finding errors, common error types, sentence improvement, fill in the blanks, sentence types and transformation, jumbled parts and jumbled sentences"
+  }
+ ],
+ "vocabulary": [
+  {
+   "en": "Synonyms, antonyms and word building",
+   "or": "ସମାର୍ଥକ ଓ ବିପରୀତ ଶବ୍ଦ ଏବଂ ଶବ୍ଦ ଗଠନ",
+   "covers": "how to learn words, roots, prefixes, suffixes, synonym groups, antonym pairs, shades of meaning, context use, guessing method"
+  },
+  {
+   "en": "Idioms, phrasal verbs, one word and spelling",
+   "or": "Idiom, Phrasal Verb, ଏକପଦ ଶବ୍ଦ ଓ ବନାନ",
+   "covers": "idioms and phrases, phrasal verbs, one word substitution, spelling rules and commonly misspelt words, homophones, confusing pairs, foreign phrases"
+  }
+ ],
+ "synonyms-antonyms-and-spellings": [
+  {
+   "en": "Synonyms, antonyms and word building",
+   "or": "ସମାର୍ଥକ ଓ ବିପରୀତ ଶବ୍ଦ ଏବଂ ଶବ୍ଦ ଗଠନ",
+   "covers": "how to learn words, roots, prefixes, suffixes, synonym groups, antonym pairs, shades of meaning, context use, guessing method"
+  },
+  {
+   "en": "Idioms, phrasal verbs, one word and spelling",
+   "or": "Idiom, Phrasal Verb, ଏକପଦ ଶବ୍ଦ ଓ ବନାନ",
+   "covers": "idioms and phrases, phrasal verbs, one word substitution, spelling rules and commonly misspelt words, homophones, confusing pairs, foreign phrases"
+  }
+ ],
+ "idioms-phrases-and-one-word-substitution": [
+  {
+   "en": "Idioms, phrasal verbs, one word and spelling",
+   "or": "Idiom, Phrasal Verb, ଏକପଦ ଶବ୍ଦ ଓ ବନାନ",
+   "covers": "idioms and phrases, phrasal verbs, one word substitution, spelling rules and commonly misspelt words, homophones, confusing pairs, foreign phrases"
+  }
+ ],
+ "active-passive-voice-and-narration": [
+  {
+   "en": "Active and passive voice, direct and indirect speech",
+   "or": "Active ଓ Passive Voice, Direct ଓ Indirect Speech",
+   "covers": "voice change in all tenses, modals, questions, commands, two objects, reported statements, questions, commands and exclamations, tense and time word changes"
+  }
+ ],
+ "spot-the-error-and-sentence-improvement": [
+  {
+   "en": "Parts of speech, nouns, pronouns and articles",
+   "or": "Parts of Speech, ବିଶେଷ୍ୟ, ସର୍ବନାମ ଓ Article",
+   "covers": "eight parts of speech, countable and uncountable nouns, number, possessive, pronoun case, relative and reflexive pronouns, a, an, the, zero article, determiners"
+  },
+  {
+   "en": "Verbs, tenses and subject-verb agreement",
+   "or": "କ୍ରିୟା, କାଳ (Tense) ଓ କର୍ତ୍ତା-କ୍ରିୟା ମେଳ",
+   "covers": "main and helping verbs, twelve tenses, modals, subject-verb agreement rules, conditionals, infinitive, gerund, participle, question tags"
+  },
+  {
+   "en": "Adjectives, adverbs, prepositions and conjunctions",
+   "or": "ବିଶେଷଣ, କ୍ରିୟା ବିଶେଷଣ, Preposition ଓ Conjunction",
+   "covers": "degrees of comparison, order of adjectives, adverb position, few and little, much and many, prepositions of time place and movement, fixed prepositions, conjunction pairs, parallelism"
+  },
+  {
+   "en": "Error spotting, sentence improvement and rearrangement",
+   "or": "ଭୁଲ ଚିହ୍ନଟ, ବାକ୍ୟ ସୁଧାର ଓ ବାକ୍ୟ ସଜାଇବା",
+   "covers": "method for finding errors, common error types, sentence improvement, fill in the blanks, sentence types and transformation, jumbled parts and jumbled sentences"
+  }
+ ],
+ "error-detection": [
+  {
+   "en": "Parts of speech, nouns, pronouns and articles",
+   "or": "Parts of Speech, ବିଶେଷ୍ୟ, ସର୍ବନାମ ଓ Article",
+   "covers": "eight parts of speech, countable and uncountable nouns, number, possessive, pronoun case, relative and reflexive pronouns, a, an, the, zero article, determiners"
+  },
+  {
+   "en": "Verbs, tenses and subject-verb agreement",
+   "or": "କ୍ରିୟା, କାଳ (Tense) ଓ କର୍ତ୍ତା-କ୍ରିୟା ମେଳ",
+   "covers": "main and helping verbs, twelve tenses, modals, subject-verb agreement rules, conditionals, infinitive, gerund, participle, question tags"
+  },
+  {
+   "en": "Adjectives, adverbs, prepositions and conjunctions",
+   "or": "ବିଶେଷଣ, କ୍ରିୟା ବିଶେଷଣ, Preposition ଓ Conjunction",
+   "covers": "degrees of comparison, order of adjectives, adverb position, few and little, much and many, prepositions of time place and movement, fixed prepositions, conjunction pairs, parallelism"
+  },
+  {
+   "en": "Error spotting, sentence improvement and rearrangement",
+   "or": "ଭୁଲ ଚିହ୍ନଟ, ବାକ୍ୟ ସୁଧାର ଓ ବାକ୍ୟ ସଜାଇବା",
+   "covers": "method for finding errors, common error types, sentence improvement, fill in the blanks, sentence types and transformation, jumbled parts and jumbled sentences"
+  }
+ ],
+ "comprehension": [
+  {
+   "en": "Reading a passage: main idea, facts and inference",
+   "or": "ଅନୁଚ୍ଛେଦ ପଢ଼ିବା: ମୂଳ ଭାବ, ତଥ୍ୟ ଓ ଅନୁମାନ",
+   "covers": "what a passage is, how to read actively, skimming and scanning, paragraph structure and topic sentence, main idea and title questions, direct fact questions, inference, true and false statements, except and not questions, solved short passages"
+  },
+  {
+   "en": "Words, tone and hard passages in comprehension",
+   "or": "ଅନୁଚ୍ଛେଦରେ ଶବ୍ଦାର୍ଥ, ଲେଖକଙ୍କ ସ୍ୱର ଓ କଠିନ ପ୍ରଶ୍ନ",
+   "covers": "meaning from context, synonyms and antonyms in a passage, phrases and pronoun reference, tone and attitude of the writer, purpose, assumption, strengthen and weaken, cloze passages, long economy and social passages, time plan and wrong option traps, solved passages"
+  }
+ ],
+ "averages": [
+  {
+   "en": "Average",
+   "or": "ହାରାହାରି",
+   "covers": "meaning, total and number, missing value, assumed mean, equal changes, number patterns, combined groups, joining leaving and replacement, wrong entry, runs, average speed, solved questions"
+  }
+ ],
+ "time-and-distance": [
+  {
+   "en": "Time, speed and distance",
+   "or": "ସମୟ, ବେଗ ଓ ଦୂରତା",
+   "covers": "Time, speed and distance"
+  }
+ ],
+ "speed-time-and-distance": [
+  {
+   "en": "Time, speed and distance",
+   "or": "ସମୟ, ବେଗ ଓ ଦୂରତା",
+   "covers": "Time, speed and distance"
+  }
+ ],
+ "profit-loss-and-discount": [
+  {
+   "en": "Profit, loss and discount",
+   "or": "ଲାଭ, କ୍ଷତି ଓ ରିହାତି",
+   "covers": "Profit, loss and discount"
+  }
+ ],
+ "percentage-profit-and-loss": [
+  {
+   "en": "Percentage",
+   "or": "ଶତକଡ଼ା",
+   "covers": "Percentage"
+  },
+  {
+   "en": "Profit, loss and discount",
+   "or": "ଲାଭ, କ୍ଷତି ଓ ରିହାତି",
+   "covers": "Profit, loss and discount"
+  }
+ ],
+ "time-work-speed-and-distance": [
+  {
+   "en": "Time and work",
+   "or": "ସମୟ ଓ କାମ",
+   "covers": "Time and work"
+  },
+  {
+   "en": "Time, speed and distance",
+   "or": "ସମୟ, ବେଗ ଓ ଦୂରତା",
+   "covers": "Time, speed and distance"
+  }
+ ],
+ "simple-and-compound-interest-profit-and-loss": [
+  {
+   "en": "Simple and compound interest",
+   "or": "ସରଳ ଓ ଚକ୍ରବୃଦ୍ଧି ସୁଧ",
+   "covers": "Simple and compound interest"
+  },
+  {
+   "en": "Profit, loss and discount",
+   "or": "ଲାଭ, କ୍ଷତି ଓ ରିହାତି",
+   "covers": "Profit, loss and discount"
+  }
+ ],
+ "elementary-algebra-geometry-and-trigonometry": [
+  {
+   "en": "Algebra basics",
+   "or": "ବୀଜଗଣିତ ମୂଳ କଥା",
+   "covers": "Algebra basics"
+  },
+  {
+   "en": "Geometry and trigonometry basics",
+   "or": "ଜ୍ୟାମିତି ଓ ତ୍ରିକୋଣମିତି ମୂଳ କଥା",
+   "covers": "Geometry and trigonometry basics"
+  }
+ ],
+ "table-data-interpretation": [
+  {
+   "en": "Tables",
+   "or": "ସାରଣୀ",
+   "covers": "rows and columns, totals, percentage, percentage change, ratio, average, missing data, multi-table sets, approximation, solved sets"
+  }
+ ],
+ "bar-and-line-graph": [
+  {
+   "en": "Bar and Line Graphs",
+   "or": "ବାର୍ ଓ ଲାଇନ୍ ଗ୍ରାଫ୍",
+   "covers": "axes and scale, simple, grouped, stacked bars, line graphs, trends, growth rate, comparison, averages and ratios, mixed graphs, histogram basics, solved sets"
+  }
+ ],
+ "pie-chart": [
+  {
+   "en": "Pie Charts",
+   "or": "ପାଇ ଚାର୍ଟ",
+   "covers": "degrees and percentage, converting between degree percentage and value, comparing sectors, two pie charts, pie chart with table, missing sector, solved sets"
+  }
+ ],
+ "odia-literature": [
+  {
+   "en": "Odia Literature",
+   "or": "ଓଡ଼ିଆ ସାହିତ୍ୟ",
+   "covers": "Charyapada, folk literature, Sarala Das, Panchasakha, Riti poets, devotional poets, Fakir Mohan, Radhanath, Madhusudan, Gangadhar, drama, Satyabadi, Sabuja, Pragati, modern novel and poetry, awards, literary forms"
+  }
  ]
 }

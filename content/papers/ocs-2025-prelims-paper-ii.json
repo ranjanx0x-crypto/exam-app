@@ -190,8 +190,8 @@
    "options": [
     "Both (A) and (R) are true and (R) is the correct explanation of (A)",
     "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
-    "is true but (R) is false",
-    "is false but (R) is true"
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
    ],
    "correctIndex": 0,
    "explanation": "Speed comparison is transitive (X > Y and Y > Z implies X > Z), which directly explains why X finishes before Z.",
@@ -515,8 +515,8 @@
    "options": [
     "Both (A) and (R) are true and (R) is the correct explanation of (A)",
     "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
-    "is true but (R) is false",
-    "is false but (R) is true"
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
    ],
    "correctIndex": 3,
    "explanation": "Intuition is not mere random guessing (so A is false); rather, it relies on subconscious pattern recognition from experience (so R is true).",
@@ -866,8 +866,8 @@
    "options": [
     "Both (A) and (R) are true and (R) is the correct explanation of (A)",
     "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
-    "is true but (R) is false",
-    "is false but (R) is true"
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
    ],
    "correctIndex": 0,
    "explanation": "Fixing one person's position in a circle removes the n rotational duplicates, giving n!/n = (n − 1)!, which for n = 8 is 7!.",
@@ -879,8 +879,8 @@
    "options": [
     "Both (A) and (R) are true and (R) is the correct explanation of (A)",
     "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
-    "is true but (R) is false",
-    "is false but (R) is true"
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
    ],
    "correctIndex": 1,
    "explanation": "(A) is true by definition of 'always lies', and (R) accurately describes the contradiction if such a person claims to always lie. However, (R) is a consequence/paradox of (A), not the reason why (A) holds.",
@@ -931,8 +931,8 @@
    "options": [
     "Both (A) and (R) are true and (R) is the correct explanation of (A)",
     "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
-    "is true but (R) is false",
-    "is false but (R) is true"
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
    ],
    "correctIndex": 0,
    "explanation": "Under Herbert Simon's concept of bounded rationality, limited time, information, and cognitive capacity directly explain why administrators opt for 'good enough' (satisficing) decisions rather than optimal ones.",

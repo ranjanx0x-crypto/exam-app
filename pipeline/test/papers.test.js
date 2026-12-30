@@ -1,10 +1,10 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
-import { boardPaper, mergeAnswers, parseJson } from '../src/papers.js';
+import { boardPaper, mergeAnswers, parseJson, stripLabels } from '../src/papers.js';
 
 test('only complete questions with the same answer twice are kept', () => {
-  const q = (n, answer, x = {}) => ({ n, question: `Q${n}`, options: ['(A) a', 'b', 'c', 'd'], answer, why: 'w', ...x });
+  const q = (n, answer, x = {}) => ({ n, question: `Q${n}`, options: ['(A) a', '(B) b', '(C) c', '(D) d'], answer, why: 'w', ...x });
   const { kept, dropped } = mergeAnswers(
     parseJson('```json\n' + JSON.stringify([q(1, 2), q(2, 3), q(3, 0), q(4, 1, { needsFigure: true }), q(5, 1, { options: ['a', 'b'] }), q(1, 2)]) + '\n```'),
     [1, 2, 3, 4, 5].map((n) => ({ n, answer: n === 1 ? 2 : n === 3 ? 0 : 1 })),
@@ -23,4 +23,14 @@ test('a paper with marked answers becomes a test with the board\'s answers', () 
   assert.throws(() => boardPaper({ ...paper, questions: paper.questions.slice(0, 10) }), /only 10/);
   assert.throws(() => boardPaper({ ...paper, answers: undefined }), /marked answers/);
   assert.throws(() => boardPaper({ ...paper, questions: [...paper.questions, q(1)] }), /twice/);
+});
+
+test('option labels go, answers that only look like labels stay', () => {
+  assert.deepEqual(stripLabels(['(A) Both', '(B) x', '(C) (A) is true', '(D) (3) and (4)']), ['Both', 'x', '(A) is true', '(3) and (4)']);
+  const plain = ['Both (A) and (R)', 'x', '(A) is true but (R) is false', '(A) is false but (R) is true'];
+  assert.deepEqual(stripLabels(plain), plain);
+});
+
+test('several JSON arrays in one answer are joined', () => {
+  assert.deepEqual(parseJson('[{"n":1}]\n[{"n":2}]'), [{ n: 1 }, { n: 2 }]);
 });

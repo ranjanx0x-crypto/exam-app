@@ -705,7 +705,7 @@
    "options": [
     "(1), (2) and (4)",
     "(2), (3) and (4)",
-    "and (4)",
+    "(3) and (4)",
     "(1), (2), (3) and (4)"
    ],
    "correctIndex": 3,
@@ -797,7 +797,7 @@
     "People who are unemployed and unable to access welfare benefits from the state",
     "People who live on less than $ 5 a day.",
     "People who claim to be living in poverty",
-    "People who live on less than $ /.25 a day"
+    "People who live on less than $ 1.25 a day"
    ],
    "correctIndex": 3,
    "explanation": "The intended figure in option (D) is $1.25 a day (printed with a typo as '$ /.25 a day'), which was the UN's original international extreme poverty benchmark for SDG 1 (later updated to $1.90 and $2.15 a day).",

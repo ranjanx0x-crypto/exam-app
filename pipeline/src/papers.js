@@ -24,7 +24,21 @@ const MAX_PDF = 14e6;
 
 export function parseJson(text) {
   const t = text.replace(/^```(?:json)?\s*|\s*```$/g, '');
-  return JSON.parse(t.slice(t.indexOf('['), t.lastIndexOf(']') + 1));
+  const json = t.slice(t.indexOf('['), t.lastIndexOf(']') + 1);
+  try {
+    return JSON.parse(json);
+  } catch {
+    // Gemini sometimes writes several arrays one after the other.
+    return JSON.parse(json.replace(/\]\s*(?:```\s*(?:json)?\s*)?\[(?=\s*\{)/g, ','));
+  }
+}
+
+/** Removes (A) to (D) or 1. to 4. only when all options carry their own label:
+ * "(A) is true but (R) is false" and "(3) and (4)" are answers, not labels. */
+export function stripLabels(options) {
+  const label = /^\s*\(?([A-Da-d1-4])[).]\s+/;
+  const own = options.every((o, i) => ['abcd'[i], String(i + 1)].includes(label.exec(o)?.[1].toLowerCase()));
+  return own ? options.map((o) => o.replace(label, '')) : options;
 }
 
 /** Keeps questions that are complete and got the same answer both times. */
@@ -43,7 +57,7 @@ export function mergeAnswers(first, second) {
       kept.push(validateQuestion({
         id: `q${q.n}`,
         text: q.question,
-        options: q.options.map((o) => String(o).replace(/^\s*\(?[A-Da-d1-4][).]\s+/, '')),
+        options: stripLabels(q.options.map(String)),
         correctIndex: q.answer - 1,
         explanation: q.why,
       }));

@@ -69,6 +69,22 @@ export function mergeAnswers(first, second) {
   return { kept, dropped };
 }
 
+/** Copies questions from..to. A refused or cut-off answer is asked again in smaller
+ * parts; a small part that is still refused is copied without its reading passages. */
+export async function copyRange(ask, from, to) {
+  try {
+    return await ask(to === Infinity ? `the multiple-choice questions numbered ${from} and above` : `the multiple-choice questions numbered ${from} to ${to}`);
+  } catch (e) {
+    if (!/RECITATION|MAX_TOKENS/.test(e.message)) throw e;
+    if (to - from >= 20 && from <= 100) {
+      const mid = to === Infinity ? from + 49 : from + Math.floor((to - from) / 2);
+      return [...await copyRange(ask, from, mid), ...await copyRange(ask, mid + 1, to)];
+    }
+    if (!/RECITATION/.test(e.message)) throw e;
+    return ask(`the multiple-choice questions numbered ${from} ${to === Infinity ? 'and above' : `to ${to}`}`, '. Leave out every question that belongs to a reading passage');
+  }
+}
+
 export async function makeTest(ai, store, { pdf, examId, paperId, title }) {
   mkdirSync(outDir, { recursive: true });
   const out = join(outDir, `${paperId}.json`);
@@ -79,12 +95,7 @@ export async function makeTest(ai, store, { pdf, examId, paperId, title }) {
       'You copy exam papers exactly and answer them carefully. Output only JSON.',
       [file, { text: `Copy ${part} of this paper in English, in order, word for word. If a question depends on a passage, table or statement list, include that whole text in "question". Use \\n between statements and list items, plain text formulas, no markdown. JSON array: [{"n": question number, "question": "", "options": ["", "", "", ""], "answer": 1-4 (position of the right option, worked out by you; 0 if none is right or you are unsure), "why": "one or two short sentences: why it is right", "needsFigure": true only if it cannot be solved without a drawing}]. If there are none, output []${extra}` }],
     ));
-    // Gemini refuses to copy long published passages: then without those questions.
-    const copy = (part) => ask(part).catch((e) => {
-      if (!/RECITATION/.test(e.message)) throw e;
-      return ask(part, '. Leave out every question that belongs to a reading passage');
-    });
-    const first = [...await copy('the multiple-choice questions numbered 1 to 50'), ...await copy('the multiple-choice questions numbered 51 and above')];
+    const first = [...await copyRange(ask, 1, 50), ...await copyRange(ask, 51, Infinity)];
     const second = parseJson(await ai.ask(
       'You solve exam papers. Work out each answer carefully. Output only JSON.',
       [file, { text: 'Solve every multiple-choice question of this paper. JSON array: [{"n": question number, "answer": 1-4 (position of the right option; 0 if none is right or you are unsure)}]' }],

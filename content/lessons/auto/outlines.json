@@ -2268,5 +2268,34 @@
    "or": "ବାକ୍ୟ ଓ ଅନୁଚ୍ଛେଦ ସଜାଇବା (ପାରା ଜମ୍ବଲ୍)",
    "covers": "Para Jumbles and Sentence Rearrangement"
   }
+ ],
+ "elementary-statistics": [
+  {
+   "en": "Mean, Median, Mode and Standard Deviation",
+   "or": "ହାରାହାରି, ମଧ୍ୟମା, ବହୁଳକ ଓ ମାନକ ବିଚ୍ୟୁତି",
+   "covers": "Mean, Median, Mode and Standard Deviation"
+  }
+ ],
+ "data-interpretation-and-statistics": [
+  {
+   "en": "Tables",
+   "or": "ସାରଣୀ",
+   "covers": "rows and columns, totals, percentage, percentage change, ratio, average, missing data, multi-table sets, approximation, solved sets"
+  },
+  {
+   "en": "Bar and Line Graphs",
+   "or": "ବାର୍ ଓ ଲାଇନ୍ ଗ୍ରାଫ୍",
+   "covers": "axes and scale, simple, grouped, stacked bars, line graphs, trends, growth rate, comparison, averages and ratios, mixed graphs, histogram basics, solved sets"
+  },
+  {
+   "en": "Pie Charts",
+   "or": "ପାଇ ଚାର୍ଟ",
+   "covers": "degrees and percentage, converting between degree percentage and value, comparing sectors, two pie charts, pie chart with table, missing sector, solved sets"
+  },
+  {
+   "en": "Mean, Median, Mode and Standard Deviation",
+   "or": "ହାରାହାରି, ମଧ୍ୟମା, ବହୁଳକ ଓ ମାନକ ବିଚ୍ୟୁତି",
+   "covers": "Mean, Median, Mode and Standard Deviation"
+  }
  ]
 }

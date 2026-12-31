@@ -2424,5 +2424,153 @@
    "or": "MS ଅଫିସ୍",
    "covers": "MS Office"
   }
+ ],
+ "india-and-neighbouring-countries": [
+  {
+   "en": "India's Borders and the Neighbourhood at a Glance",
+   "or": "ଭାରତର ସୀମା ଓ ପଡ଼ୋଶୀ ଦେଶ: ଏକ ପରିଚୟ",
+   "covers": "location and size of India, seven land neighbours, maritime neighbours, border lengths in order, border states of each neighbour, names of boundary lines (Radcliffe, McMahon, Durand), LoC and LAC, Palk Strait and Gulf of Mannar, guarding forces, capitals and currencies"
+  },
+  {
+   "en": "Pakistan and Afghanistan",
+   "or": "ପାକିସ୍ତାନ ଓ ଆଫଗାନିସ୍ତାନ",
+   "covers": "geography, rivers, provinces, cities, history, Partition, wars of 1947-48, 1965, 1971 and 1999, Tashkent and Simla agreements, Indus Waters Treaty, culture, economy, Afghanistan geography, passes, ethnic groups, Salma Dam and Indian projects"
+  },
+  {
+   "en": "China and Tibet",
+   "or": "ଚୀନ ଓ ତିବ୍ବତ",
+   "covers": "geography, rivers, history from dynasties to 1949, Panchsheel 1954, war of 1962, border sectors, passes such as Nathu La, Shipki La and Lipulekh, culture, ancient travellers, economy, border agreements"
+  },
+  {
+   "en": "Nepal and Bhutan",
+   "or": "ନେପାଳ ଓ ଭୁଟାନ",
+   "covers": "geography, peaks, rivers, history, monarchy and republic, constitution, treaties of 1949 and 1950, open border, religion, festivals, hydropower projects, economy, Gross National Happiness"
+  },
+  {
+   "en": "Bangladesh and Myanmar",
+   "or": "ବାଂଲାଦେଶ ଓ ମିଆଁମାର",
+   "covers": "geography, river names, delta and Sundarbans, Liberation War 1971, Ganga Water Treaty 1996, Land Boundary Agreement 2015, Tin Bigha, culture, economy, Myanmar geography, Irrawaddy, history, Kaladan project, trilateral highway"
+  },
+  {
+   "en": "Sri Lanka, Maldives and the Indian Ocean",
+   "or": "ଶ୍ରୀଲଙ୍କା, ମାଳଦ୍ୱୀପ ଓ ଭାରତ ମହାସାଗର",
+   "covers": "geography, history, ethnic groups, civil war, 1987 accord, Kachchatheevu, Adam's Bridge, Maldives atolls, Operation Cactus, channels between islands, Buddhism, economy, Indian Ocean neighbours"
+  },
+  {
+   "en": "Regional Groups, Policies and Shared Culture",
+   "or": "ଆଞ୍ଚଳିକ ସଂଗଠନ, ନୀତି ଓ ସାଂସ୍କୃତିକ ସମ୍ପର୍କ",
+   "covers": "SAARC, BIMSTEC, SAFTA, BBIN, IORA, SCO, Panchsheel, Gujral Doctrine, Neighbourhood First, Act East, shared rivers, heritage, religions, festivals, scientific cooperation, trade links, mixed revision"
+  }
+ ],
+ "emotional-and-social-intelligence": [
+  {
+   "en": "Emotional and Social Intelligence",
+   "or": "ଆବେଗିକ ଓ ସାମାଜିକ ବୁଦ୍ଧିମତା",
+   "covers": "meaning of emotion and intelligence, emotional intelligence, Salovey and Mayer, Goleman's five components, IQ and EQ, social intelligence, Thorndike, empathy and sympathy, self-regulation, motivation, social skills, listening, conflict handling, stress, situation-based questions and how to choose the best response"
+  }
+ ],
+ "measures-of-central-tendency-and-dispersion": [
+  {
+   "en": "Arithmetic Mean, Weighted Mean, GM and HM",
+   "or": "ସମାନ୍ତର ମାଧ୍ୟ, ଭାରିତ ମାଧ୍ୟ, GM ଓ HM",
+   "covers": "meaning of central tendency, qualities of a good average, arithmetic mean for raw, discrete and grouped data, short-cut and step deviation methods, properties, combined mean, corrected mean, weighted mean, geometric mean, harmonic mean, relation AM GM HM"
+  },
+  {
+   "en": "Median, Mode and Partition Values",
+   "or": "ମଧ୍ୟମା, ବହୁଳକ ଓ ବିଭାଜନ ମୂଲ୍ୟ",
+   "covers": "median for raw, discrete and grouped data, mode, grouping, modal class formula, quartiles, deciles, percentiles, ogives, empirical relation, choosing an average, open-end classes, merits and limits"
+  },
+  {
+   "en": "Measures of Dispersion",
+   "or": "ବିସ୍ତାରର ମାପ",
+   "covers": "meaning of dispersion, absolute and relative measures, range, quartile deviation, mean deviation, variance, standard deviation, all calculation methods, effect of change of origin and scale, combined standard deviation, corrected standard deviation, coefficients, coefficient of variation, relations among measures"
+  }
+ ],
+ "moments-skewness-and-kurtosis": [
+  {
+   "en": "Moments, Skewness and Kurtosis",
+   "or": "ଆଘୂର୍ଣ୍ଣ, ବିଷମତା ଓ କକୁଦତା",
+   "covers": "raw moments, moments about any point, central moments, relations between them, effect of origin and scale, Sheppard's corrections, beta and gamma coefficients, meaning and types of skewness, Karl Pearson, Bowley, Kelly and moment measures, kurtosis, leptokurtic, mesokurtic, platykurtic, solved examples"
+  }
+ ],
+ "correlation-and-regression": [
+  {
+   "en": "Correlation, Rank Correlation and Association of Attributes",
+   "or": "ସହସମ୍ବନ୍ଧ, କ୍ରମ ସହସମ୍ବନ୍ଧ ଓ ଗୁଣର ସାହଚର୍ଯ୍ୟ",
+   "covers": "scatter diagram, types of correlation, covariance, Karl Pearson coefficient, properties, probable error, coefficient of determination, Spearman rank correlation with and without ties, correlation and causation, attributes, contingency table, consistency, Yule's coefficient of association and colligation"
+  },
+  {
+   "en": "Simple Regression Lines",
+   "or": "ସରଳ ସମାଶ୍ରୟଣ ରେଖା",
+   "covers": "meaning of regression, least squares, line of y on x and x on y, regression coefficients and properties, point of intersection, angle between lines, finding means and r from two lines, standard error of estimate, explained variation, prediction"
+  },
+  {
+   "en": "Multiple Regression, Multiple and Partial Correlation",
+   "or": "ବହୁ ସମାଶ୍ରୟଣ, ବହୁ ଓ ଆଂଶିକ ସହସମ୍ବନ୍ଧ",
+   "covers": "three variables only, notation, plane of regression, partial regression coefficients, multiple correlation coefficient, partial correlation coefficient, formulas, limits, properties, relations, solved examples"
+  }
+ ],
+ "probability-and-probability-distributions": [
+  {
+   "en": "Probability, Conditional Probability and Bayes' Theorem",
+   "or": "ସମ୍ଭାବ୍ୟତା, ସର୍ତ୍ତମୂଳକ ସମ୍ଭାବ୍ୟତା ଓ ବେଜ୍ ଉପପାଦ୍ୟ",
+   "covers": "experiments, sample space, events, counting, classical, relative frequency and axiomatic definitions, addition theorem, conditional probability, multiplication theorem, compound events, pairwise and mutual independence, total probability, Bayes' theorem"
+  },
+  {
+   "en": "Random Variables, Expectation and Joint Distributions",
+   "or": "ଯାଦୃଚ୍ଛିକ ଚଳ, ପ୍ରତ୍ୟାଶା ଓ ଯୁଗ୍ମ ବଣ୍ଟନ",
+   "covers": "discrete and continuous random variables, probability mass function, density function, distribution function, expectation, variance, higher moments, moment generating function, joint distribution of two discrete variables, marginal and conditional distributions, independence, covariance"
+  },
+  {
+   "en": "Binomial and Poisson Distributions",
+   "or": "ଦ୍ୱିପଦ ଓ ପଏସନ୍ ବଣ୍ଟନ",
+   "covers": "Bernoulli trials, binomial formula, mean, variance, mode, moments, additive property, fitting, Poisson conditions and formula, mean, variance, mode, additive property, Poisson as limit of binomial, fitting, solved examples"
+  },
+  {
+   "en": "Normal and Exponential Distributions",
+   "or": "ପ୍ରସାମାନ୍ୟ ଓ ଘାତାଙ୍କୀ ବଣ୍ଟନ",
+   "covers": "normal curve and properties, standard normal variable, area rules and use of tables, quartile and mean deviation, additive property, normal approximation, exponential density, distribution function, mean, variance, median, lack of memory, solved examples"
+  }
+ ],
+ "sampling-and-statistical-inference": [
+  {
+   "en": "Sampling Methods, Errors and Sample Size",
+   "or": "ନମୁନା ଚୟନ ପଦ୍ଧତି, ତ୍ରୁଟି ଓ ନମୁନାର ଆକାର",
+   "covers": "population and sample, census and sample survey, parameter and statistic, sampling and non-sampling errors, simple random with and without replacement, stratified and allocation, systematic, cluster, multistage, multiphase, purposive, convenience, quota sampling, sample size decisions"
+  },
+  {
+   "en": "Sampling Distributions and Standard Error",
+   "or": "ନମୁନା ବଣ୍ଟନ ଓ ମାନକ ତ୍ରୁଟି",
+   "covers": "meaning of sampling distribution, standard error of mean, proportion and differences, finite population correction, central limit theorem, chi-square, t and F distributions, degrees of freedom, properties and relations"
+  },
+  {
+   "en": "Estimation and Confidence Intervals",
+   "or": "ଆକଳନ ଓ ବିଶ୍ୱାସ ଅନ୍ତରାଳ",
+   "covers": "estimator and estimate, unbiasedness, consistency, efficiency, sufficiency, method of moments, maximum likelihood, least squares, point and interval estimation, confidence intervals for mean, proportion, variance and differences, sample size from margin of error"
+  },
+  {
+   "en": "Testing of Hypothesis: z, t, Chi-square and F Tests",
+   "or": "ପରିକଳ୍ପନା ପରୀକ୍ଷଣ: z, t, କାଇ-ବର୍ଗ ଓ F ପରୀକ୍ଷଣ",
+   "covers": "null and alternative hypothesis, type I and II errors, level of significance, power, p-value, one and two tailed tests, z tests, t tests including paired, chi-square tests of variance, goodness of fit and independence, Yates correction, F test, choosing the test"
+  }
+ ],
+ "analysis-of-variance": [
+  {
+   "en": "Analysis of Variance: One-way and Two-way",
+   "or": "ପ୍ରସରଣ ବିଶ୍ଳେଷଣ: ଏକମୁଖୀ ଓ ଦ୍ୱିମୁଖୀ",
+   "covers": "why ANOVA is needed, assumptions, hypotheses, partition of variation, one-way classified data, sums of squares, degrees of freedom, mean squares, F ratio, ANOVA summary, coding, two-way classified data with one observation per cell, relation with t test, solved examples"
+  }
+ ],
+ "time-series-and-index-numbers": [
+  {
+   "en": "Time Series Analysis",
+   "or": "କାଳ ଶ୍ରେଣୀ ବିଶ୍ଳେଷଣ",
+   "covers": "meaning, trend, seasonal, cyclical and irregular components, additive and multiplicative models, freehand curve, semi-averages, moving averages, least squares linear and other trends, shifting origin, seasonal indices by simple average, ratio to trend, ratio to moving average and link relatives, deseasonalising"
+  },
+  {
+   "en": "Index Numbers",
+   "or": "ସୂଚକାଙ୍କ",
+   "covers": "meaning, uses, problems in construction, price, quantity and value indices, simple aggregative and price relatives, Laspeyres, Paasche, Fisher, Marshall-Edgeworth, Dorbish-Bowley, time and factor reversal and circular tests, chain base, base shifting, splicing, deflating, cost of living index, limitations"
+  }
  ]
 }

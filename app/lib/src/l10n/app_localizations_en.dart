@@ -1241,4 +1241,55 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get analysisTestGone => 'This test is no longer in your recent tests.';
+
+  @override
+  String get gkTitle => 'GK & Current Affairs';
+
+  @override
+  String get gkSubtitle => 'New every day, plus the Odisha GK book';
+
+  @override
+  String get gkNews => 'Current affairs';
+
+  @override
+  String get gkDaily => 'Daily GK';
+
+  @override
+  String get gkOdisha => 'Odisha GK';
+
+  @override
+  String get gkQuiz => 'Take this day\'s quiz';
+
+  @override
+  String get gkEmpty => 'Nothing here yet. Pull down to refresh.';
+
+  @override
+  String get gkOdishaIntro =>
+      'Learn Odisha chapter by chapter, from the beginning.';
+
+  @override
+  String get areaOdisha => 'Odisha';
+
+  @override
+  String get areaIndia => 'India';
+
+  @override
+  String get areaWorld => 'World';
+
+  @override
+  String get areaEconomy => 'Economy';
+
+  @override
+  String get areaScience => 'Science';
+
+  @override
+  String get areaSports => 'Sports';
+
+  @override
+  String get areaAwards => 'Awards & people';
+
+  @override
+  String gkSource(String source) {
+    return 'Source: $source';
+  }
 }

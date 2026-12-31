@@ -300,7 +300,7 @@ class _TopicScreenState extends ConsumerState<TopicScreen> {
                   const SizedBox(height: 14),
                 ],
                 switch (shown) {
-                  AsyncData(value: StudyNote()) => _LessonPages(
+                  AsyncData(value: StudyNote()) => LessonPagesView(
                     key: const Key('topic.notes'),
                     pages: pages,
                     page: page,
@@ -403,8 +403,8 @@ String lessonLabel(AppLocalizations l10n, Topic t) =>
 
 /// One page of a lesson with the list of all pages above it. The large Next
 /// button is in the bar at the bottom of the screen.
-class _LessonPages extends StatelessWidget {
-  const _LessonPages({
+class LessonPagesView extends StatelessWidget {
+  const LessonPagesView({
     super.key,
     required this.pages,
     required this.page,

@@ -19,7 +19,18 @@ class FakeContentRepository implements ContentRepository {
     this.guides = const {},
     this.pyq = const {},
     this.calendar = const {},
+    this.gkDays = const [],
+    this.odishaGk = const [],
   });
+
+  final List<GkDay> gkDays;
+  final List<GkChapter> odishaGk;
+
+  @override
+  Future<List<GkDay>> getGkDays({int limit = 60}) async => gkDays;
+
+  @override
+  Future<List<GkChapter>> getOdishaGk() async => odishaGk;
 
   final Map<String, List<ExamEvent>> calendar;
 

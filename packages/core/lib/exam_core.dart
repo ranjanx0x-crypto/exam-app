@@ -9,5 +9,6 @@ export 'src/mock.dart';
 export 'src/analysis.dart';
 export 'src/pyq.dart';
 export 'src/calendar.dart';
+export 'src/gk.dart';
 export 'src/doubt.dart';
 export 'src/speech.dart';

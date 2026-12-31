@@ -1241,4 +1241,55 @@ class AppLocalizationsOr extends AppLocalizations {
   @override
   String get analysisTestGone =>
       'ଏହି ଟେଷ୍ଟ ଆଉ ଆପଣଙ୍କ ସାମ୍ପ୍ରତିକ ଟେଷ୍ଟ ତାଲିକାରେ ନାହିଁ।';
+
+  @override
+  String get gkTitle => 'ଜିକେ ଓ ସାମ୍ପ୍ରତିକ ଘଟଣା';
+
+  @override
+  String get gkSubtitle => 'ପ୍ରତିଦିନ ନୂଆ, ସହ ଓଡ଼ିଶା ଜିକେ ବହି';
+
+  @override
+  String get gkNews => 'ସାମ୍ପ୍ରତିକ ଘଟଣା';
+
+  @override
+  String get gkDaily => 'ଦୈନିକ ଜିକେ';
+
+  @override
+  String get gkOdisha => 'ଓଡ଼ିଶା ଜିକେ';
+
+  @override
+  String get gkQuiz => 'ଏହି ଦିନର କୁଇଜ୍ ଦିଅନ୍ତୁ';
+
+  @override
+  String get gkEmpty => 'ଏଠାରେ ଏପର୍ଯ୍ୟନ୍ତ କିଛି ନାହିଁ। ତଳକୁ ଟାଣି ପୁଣି ଦେଖନ୍ତୁ।';
+
+  @override
+  String get gkOdishaIntro =>
+      'ଓଡ଼ିଶା ବିଷୟରେ ଆରମ୍ଭରୁ, ଅଧ୍ୟାୟ ଅଧ୍ୟାୟ କରି ପଢ଼ନ୍ତୁ।';
+
+  @override
+  String get areaOdisha => 'ଓଡ଼ିଶା';
+
+  @override
+  String get areaIndia => 'ଭାରତ';
+
+  @override
+  String get areaWorld => 'ବିଶ୍ୱ';
+
+  @override
+  String get areaEconomy => 'ଅର୍ଥନୀତି';
+
+  @override
+  String get areaScience => 'ବିଜ୍ଞାନ';
+
+  @override
+  String get areaSports => 'କ୍ରୀଡ଼ା';
+
+  @override
+  String get areaAwards => 'ପୁରସ୍କାର ଓ ବ୍ୟକ୍ତି';
+
+  @override
+  String gkSource(String source) {
+    return 'ଉତ୍ସ: $source';
+  }
 }

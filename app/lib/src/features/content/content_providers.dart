@@ -80,3 +80,11 @@ final calendarProvider = FutureProvider<List<ExamEvent>>((ref) async {
   );
   return calendarView(lists.expand((l) => l), ref.read(clockProvider)());
 });
+
+final gkDaysProvider = FutureProvider<List<GkDay>>(
+  (ref) => ref.watch(contentRepositoryProvider).getGkDays(),
+);
+
+final odishaGkProvider = FutureProvider<List<GkChapter>>(
+  (ref) => ref.watch(contentRepositoryProvider).getOdishaGk(),
+);

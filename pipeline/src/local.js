@@ -11,6 +11,7 @@ import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { applyExamList, applyGuide, applyCalendar, applyNotes, applyPyq, pushMessages, applyQuestionSet, applySyllabus, applyTopics, guideStatus, nextWork, notesNeeded } from './apply.js';
+import { applyGkChapter, applyGkDaily } from './gk.js';
 import { defaultProjectId, RestStore } from './rest_store.js';
 import { configFromEnv } from './run.js';
 
@@ -123,6 +124,14 @@ export async function importOne(store, cfg, doc, meta, { push = true, today: day
         }
       }
       return `calendar ${r.id}: ${r.events.length} events, ${r.added.length} new, ${sent} pushes`;
+    }
+    case 'gkDaily': {
+      const r = await applyGkDaily(store, doc, meta, { today: day });
+      return `gkDaily ${r.id}: ${r.news} news, ${r.facts} facts, ${r.questions} questions`;
+    }
+    case 'gkChapter': {
+      const r = await applyGkChapter(store, doc, meta);
+      return `gkChapter ${r.id}: ${r.pages} pages`;
     }
     case 'doubtAnswers': {
       if (!Array.isArray(doc.answers) || doc.answers.length === 0 || doc.answers.length > 20) throw new Error('answers: 1-20 items');

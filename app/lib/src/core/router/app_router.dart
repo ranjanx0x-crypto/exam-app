@@ -9,6 +9,7 @@ import '../../features/auth/data/user_profile_repository.dart';
 import '../../features/auth/sign_in_screen.dart';
 import '../../features/content/exam_screen.dart';
 import '../../features/content/quiz_screen.dart';
+import '../../features/gk/gk_screen.dart';
 import '../../features/guide/exam_guide_screen.dart';
 import '../../features/guide/prep_path_screen.dart';
 import '../../features/mock/analysis_screen.dart';
@@ -51,6 +52,7 @@ abstract final class AppRoutes {
       '/analysis/${Uri.encodeComponent(examId)}'
       '${testId == null ? '' : '?test=${Uri.encodeQueryComponent(testId)}'}';
   static const premium = '/premium';
+  static const gk = '/gk';
   static String doubts({String? topic}) => topic == null
       ? '/doubts'
       : '/doubts?topic=${Uri.encodeQueryComponent(topic)}';
@@ -154,6 +156,10 @@ final routerProvider = Provider<GoRouter>((ref) {
         path: '/quiz/:setId',
         builder: (context, state) =>
             QuizScreen(setId: state.pathParameters['setId']!),
+      ),
+      GoRoute(
+        path: AppRoutes.gk,
+        builder: (context, state) => const GkScreen(),
       ),
       GoRoute(
         path: '/guide/:examId',

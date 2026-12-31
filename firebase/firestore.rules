@@ -73,6 +73,16 @@ service cloud.firestore {
       allow write: if isAdmin();
     }
 
+    // ---- GK: one doc per day (gkDaily/{date}) and the Odisha GK book.
+    match /gkDaily/{day} {
+      allow read: if isAdmin() || (signedIn() && resource.data.published == true);
+      allow write: if isAdmin();
+    }
+    match /gkLibrary/{chapterId} {
+      allow read: if isAdmin() || (signedIn() && resource.data.published == true);
+      allow write: if isAdmin();
+    }
+
     // ---- Parental consent for minors (DPDP Act). Client may only record a
     // self-declaration; verification is done server-side (Cloud Function, later).
     match /consents/{uid} {

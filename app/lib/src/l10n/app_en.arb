@@ -645,5 +645,22 @@
   "analysisTakeTest": "Take a full test",
   "analysisLastTests": "{n, plural, =1{From your last full test} other{From your last {n} full tests}}",
   "@analysisLastTests": {"placeholders": {"n": {"type": "int"}}},
-  "analysisTestGone": "This test is no longer in your recent tests."
+  "analysisTestGone": "This test is no longer in your recent tests.",
+  "gkTitle": "GK & Current Affairs",
+  "gkSubtitle": "New every day, plus the Odisha GK book",
+  "gkNews": "Current affairs",
+  "gkDaily": "Daily GK",
+  "gkOdisha": "Odisha GK",
+  "gkQuiz": "Take this day's quiz",
+  "gkEmpty": "Nothing here yet. Pull down to refresh.",
+  "gkOdishaIntro": "Learn Odisha chapter by chapter, from the beginning.",
+  "areaOdisha": "Odisha",
+  "areaIndia": "India",
+  "areaWorld": "World",
+  "areaEconomy": "Economy",
+  "areaScience": "Science",
+  "areaSports": "Sports",
+  "areaAwards": "Awards & people",
+  "gkSource": "Source: {source}",
+  "@gkSource": { "placeholders": { "source": { "type": "String" } } }
 }

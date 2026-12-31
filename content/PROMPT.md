@@ -110,6 +110,25 @@ Subjects match by English name; at most 30 topics per subject. Use `--no-push` o
 
 `official` needs at least one link. `copy` = the real paper, but not on the board's site (public Drive file as `paperUrl`; never coaching-company files). Papers that already have a file or a test stay when you import a new list.
 
+### GK & Current Affairs
+
+```json
+{ "kind": "gkDaily", "date": "YYYY-MM-DD",
+  "news": [{ "area": "odisha|india|world|economy|science|sports|awards", "title": "", "title_or": "", "text": "", "text_or": "",
+             "source": "PIB", "sourceUrl": "https://..." }],
+  "facts": [{ "title": "", "title_or": "", "text": "", "text_or": "" }],
+  "quiz": [{ "text": "", "text_or": "", "options": ["", "", "", ""], "options_or": ["", "", "", ""], "correctIndex": 0,
+             "explanation": "", "explanation_or": "" }] }
+```
+One file a day; importing the same date again replaces that day. 5-15 news (at least one `odisha`), 3-10 facts, 10-15 quiz
+questions, all in English and Odia. Every news item is checked on its `sourceUrl` that day, in your own words.
+Daily GK facts are static facts; the quiz asks only about that day's news and facts.
+
+```json
+{ "kind": "gkChapter", "id": "odisha-districts", "order": 1, "title": "", "title_or": "", "body": "# Page...", "body_or": "# ..." }
+```
+Chapters of the Odisha GK book; same quality rules as study notes.
+
 ## Study notes quality (strict)
 
 - Teach the WHOLE topic to a student who knows nothing about it. Not a summary, not bullet facts.

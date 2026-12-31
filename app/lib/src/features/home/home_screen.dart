@@ -273,7 +273,9 @@ class HomeTab extends ConsumerWidget {
                 if (goal != null) ...[
                   const SizedBox(height: 16),
                   _HomeGrid(examId: goal, onOpenTab: onOpenTab),
-                  const SizedBox(height: 12),
+                  const SizedBox(height: 10),
+                  const _GkCard(),
+                  const SizedBox(height: 10),
                   switch (plan!) {
                     AsyncData(:final value) => _TodayPlanCard(plan: value),
                     AsyncError() => Text(l10n.loadFailed),
@@ -541,6 +543,31 @@ class _HomeGrid extends StatelessWidget {
           ],
         );
       },
+    );
+  }
+}
+
+/// Opens daily current affairs, daily GK and the Odisha GK book.
+class _GkCard extends StatelessWidget {
+  const _GkCard();
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    return Card(
+      margin: EdgeInsets.zero,
+      clipBehavior: Clip.antiAlias,
+      child: ListTile(
+        key: const Key('home.gk'),
+        leading: const TintIcon(Icons.newspaper_rounded, tint: 2, size: 44),
+        title: Text(
+          l10n.gkTitle,
+          style: const TextStyle(fontWeight: FontWeight.w800),
+        ),
+        subtitle: Text(l10n.gkSubtitle),
+        trailing: const Icon(Icons.chevron_right_rounded),
+        onTap: () => context.push(AppRoutes.gk),
+      ),
     );
   }
 }

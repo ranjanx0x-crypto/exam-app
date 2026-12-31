@@ -40,6 +40,19 @@ describe('pyq', () => {
   });
 });
 
+describe('gk', () => {
+  for (const c of ['gkDaily', 'gkLibrary']) {
+    test(`${c}: signed-in users read published only; admin writes`, async () => {
+      await assertSucceeds(setDoc(doc(admin(), `${c}/a`), { published: true, date: '2026-12-31' }));
+      await assertSucceeds(setDoc(doc(admin(), `${c}/b`), { published: false, date: '2026-12-30' }));
+      await assertSucceeds(getDoc(doc(alice(), `${c}/a`)));
+      await assertFails(getDoc(doc(alice(), `${c}/b`)));
+      await assertFails(getDoc(doc(anon(), `${c}/a`)));
+      await assertFails(setDoc(doc(alice(), `${c}/a`), { published: true }));
+    });
+  }
+});
+
 describe('examCalendar', () => {
   test('signed-in read; admin-only write', async () => {
     await assertSucceeds(getDoc(doc(alice(), 'examCalendar/e')));

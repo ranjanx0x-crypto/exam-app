@@ -28,6 +28,12 @@ abstract interface class ContentRepository {
 
   /// Official key dates of an exam (empty if none yet).
   Future<List<ExamEvent>> getCalendar(String examId);
+
+  /// Newest days of current affairs and daily GK, newest first.
+  Future<List<GkDay>> getGkDays({int limit = 60});
+
+  /// Chapters of the Odisha GK book, in order.
+  Future<List<GkChapter>> getOdishaGk();
 }
 
 class ContentNotFound implements Exception {
@@ -145,6 +151,27 @@ class FirestoreContentRepository implements ContentRepository {
     }
   }
 
+  @override
+  Future<List<GkDay>> getGkDays({int limit = 60}) async {
+    final s = await _db
+        .collection('gkDaily')
+        .where('published', isEqualTo: true)
+        .orderBy('date', descending: true)
+        .limit(limit)
+        .get();
+    return [for (final d in s.docs) ?GkDay.tryParse(d.data())];
+  }
+
+  @override
+  Future<List<GkChapter>> getOdishaGk() async {
+    final s = await _db
+        .collection('gkLibrary')
+        .where('published', isEqualTo: true)
+        .get();
+    return [for (final d in s.docs) ?GkChapter.tryParse(d.id, d.data())]
+      ..sort((a, b) => a.order.compareTo(b.order));
+  }
+
   static QuestionSet? _tryParse(String id, Map<String, Object?> m) {
     try {
       return QuestionSet.fromMap(id, m);
@@ -182,4 +209,10 @@ class UnavailableContentRepository implements ContentRepository {
 
   @override
   Future<List<ExamEvent>> getCalendar(String examId) async => const [];
+
+  @override
+  Future<List<GkDay>> getGkDays({int limit = 60}) async => const [];
+
+  @override
+  Future<List<GkChapter>> getOdishaGk() async => const [];
 }

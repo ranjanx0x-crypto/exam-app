@@ -2236,6 +2236,102 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'This test is no longer in your recent tests.'**
   String get analysisTestGone;
+
+  /// No description provided for @gkTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'GK & Current Affairs'**
+  String get gkTitle;
+
+  /// No description provided for @gkSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'New every day, plus the Odisha GK book'**
+  String get gkSubtitle;
+
+  /// No description provided for @gkNews.
+  ///
+  /// In en, this message translates to:
+  /// **'Current affairs'**
+  String get gkNews;
+
+  /// No description provided for @gkDaily.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily GK'**
+  String get gkDaily;
+
+  /// No description provided for @gkOdisha.
+  ///
+  /// In en, this message translates to:
+  /// **'Odisha GK'**
+  String get gkOdisha;
+
+  /// No description provided for @gkQuiz.
+  ///
+  /// In en, this message translates to:
+  /// **'Take this day\'s quiz'**
+  String get gkQuiz;
+
+  /// No description provided for @gkEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing here yet. Pull down to refresh.'**
+  String get gkEmpty;
+
+  /// No description provided for @gkOdishaIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Learn Odisha chapter by chapter, from the beginning.'**
+  String get gkOdishaIntro;
+
+  /// No description provided for @areaOdisha.
+  ///
+  /// In en, this message translates to:
+  /// **'Odisha'**
+  String get areaOdisha;
+
+  /// No description provided for @areaIndia.
+  ///
+  /// In en, this message translates to:
+  /// **'India'**
+  String get areaIndia;
+
+  /// No description provided for @areaWorld.
+  ///
+  /// In en, this message translates to:
+  /// **'World'**
+  String get areaWorld;
+
+  /// No description provided for @areaEconomy.
+  ///
+  /// In en, this message translates to:
+  /// **'Economy'**
+  String get areaEconomy;
+
+  /// No description provided for @areaScience.
+  ///
+  /// In en, this message translates to:
+  /// **'Science'**
+  String get areaScience;
+
+  /// No description provided for @areaSports.
+  ///
+  /// In en, this message translates to:
+  /// **'Sports'**
+  String get areaSports;
+
+  /// No description provided for @areaAwards.
+  ///
+  /// In en, this message translates to:
+  /// **'Awards & people'**
+  String get areaAwards;
+
+  /// No description provided for @gkSource.
+  ///
+  /// In en, this message translates to:
+  /// **'Source: {source}'**
+  String gkSource(String source);
 }
 
 class _AppLocalizationsDelegate

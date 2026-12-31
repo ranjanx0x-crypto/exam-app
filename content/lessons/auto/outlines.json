@@ -2579,5 +2579,176 @@
    "or": "ଲ.ସା.ଗୁ. ଓ ଗ.ସା.ଗୁ.",
    "covers": "LCM and HCF"
   }
+ ],
+ "caselet-data-interpretation": [
+  {
+   "en": "Caselet Data Interpretation",
+   "or": "କେସଲେଟ୍ ତଥ୍ୟ ବିଶ୍ଳେଷଣ",
+   "covers": "what a caselet is, turning a paragraph into a table, percentages, ratios and fractions in words, two-group and three-group caselets, Venn diagram caselets, income and expenditure, profit and loss, time and work caselets, arithmetic with unknowns, checking totals, speed tips, solved sets"
+  }
+ ],
+ "missing-and-mixed-data-interpretation": [
+  {
+   "en": "Missing and Mixed Data Interpretation",
+   "or": "ଲୁପ୍ତ ଓ ମିଶ୍ରିତ ତଥ୍ୟ ବିଶ୍ଳେଷଣ",
+   "covers": "tables with missing values, finding a missing value from total, average, ratio and percentage, which questions cannot be answered, table with pie chart, bar with line, pie with table, radar and funnel charts, arithmetic-based sets, order of work, solved sets"
+  }
+ ],
+ "banking-system-and-rbi": [
+  {
+   "en": "How Banking Began and the Types of Banks",
+   "or": "ବ୍ୟାଙ୍କିଂର ଆରମ୍ଭ ଓ ବ୍ୟାଙ୍କର ପ୍ରକାର",
+   "covers": "what a bank does, early banks, Presidency banks, Imperial Bank and SBI, nationalisation 1969 and 1980, mergers, public, private, foreign, regional rural, cooperative, small finance, payments and local area banks, scheduled and non-scheduled, committees, NBFC and bank difference"
+  },
+  {
+   "en": "The Reserve Bank of India and Its Work",
+   "or": "ଭାରତୀୟ ରିଜର୍ଭ ବ୍ୟାଙ୍କ ଓ ତାହାର କାମ",
+   "covers": "RBI Act 1934, Hilton Young Commission, nationalisation, central board, offices, issue of notes, banker to government, bankers' bank, lender of last resort, foreign exchange, regulation and supervision, Banking Regulation Act 1949, subsidiaries, DICGC, currency chests, ombudsman, publications"
+  },
+  {
+   "en": "Deposits, Loans, Priority Sector and Financial Inclusion",
+   "or": "ଜମା, ଋଣ, ପ୍ରାଥମିକତା କ୍ଷେତ୍ର ଓ ଆର୍ଥିକ ଅନ୍ତର୍ଭୁକ୍ତି",
+   "covers": "types of accounts, KYC, nomination, cheques and crossing, negotiable instruments, types of loans, collateral, MCLR and external benchmark, priority sector targets, business correspondents, Jan Dhan accounts, self help groups, microfinance, NABARD, SIDBI, MUDRA"
+  },
+  {
+   "en": "Bad Loans, Recovery and Safety of Banks",
+   "or": "ମନ୍ଦ ଋଣ, ଆଦାୟ ଓ ବ୍ୟାଙ୍କର ସୁରକ୍ଷା",
+   "covers": "NPA and its classes, provisioning, SARFAESI, DRT, Lok Adalat, IBC, ARC, NARCL, Basel norms, capital adequacy, tier 1 and tier 2, CRR and SLR as safety, prompt corrective action, systemically important banks, credit rating and CIBIL, risks in banking, money laundering, balance sheet of a bank"
+  }
+ ],
+ "financial-markets-and-institutions": [
+  {
+   "en": "Money Market and Its Instruments",
+   "or": "ମୁଦ୍ରା ବଜାର ଓ ତାହାର ଉପକରଣ",
+   "covers": "what a financial market is, money and capital market, call money, treasury bills, cash management bills, commercial paper, certificates of deposit, repo, TREPS, bill discounting, yield arithmetic, government securities, regulators"
+  },
+  {
+   "en": "Capital Market, Shares, Bonds and Mutual Funds",
+   "or": "ପୁଞ୍ଜି ବଜାର, ସେୟାର, ବଣ୍ଡ ଓ ମ୍ୟୁଚୁଆଲ ଫଣ୍ଡ",
+   "covers": "primary and secondary market, IPO, FPO, rights and bonus, shares and debentures, bonds, stock exchanges and indices, SEBI, demat and depositories, brokers, bulls and bears, mutual funds, NAV, SIP, derivatives, FDI and FPI, ADR and GDR, commodity market, credit rating agencies"
+  },
+  {
+   "en": "Financial Institutions of India and the World",
+   "or": "ଭାରତ ଓ ବିଶ୍ୱର ଆର୍ଥିକ ସଂସ୍ଥା",
+   "covers": "NABARD, SIDBI, EXIM Bank, NHB, NaBFID, LIC, GIC, IRDAI, PFRDA, NPCI, NBFCs, IFSCA and GIFT City, IMF, World Bank group, ADB, AIIB, NDB, BIS, FATF, headquarters and roles"
+  }
+ ],
+ "financial-awareness-and-banking-terms": [
+  {
+   "en": "Banking Terms Explained",
+   "or": "ବ୍ୟାଙ୍କିଂ ଶବ୍ଦାବଳୀ",
+   "covers": "accounts, interest, collateral, mortgage, hypothecation, pledge, lien, overdraft, cash credit, letter of credit, bank guarantee, bancassurance, base rate, amortisation, moratorium, teaser loan, cheque terms, money laundering terms, common full forms"
+  },
+  {
+   "en": "Finance, Budget, Tax and Insurance Terms",
+   "or": "ଅର୍ଥ, ବଜେଟ, କର ଓ ବୀମା ଶବ୍ଦାବଳୀ",
+   "covers": "assets, liabilities, liquidity, deficits, taxes, GST, cess, subsidy, disinvestment, GDP terms, balance of payments, exchange rate terms, insurance terms, pension, stock terms, business terms, common full forms"
+  }
+ ],
+ "government-schemes": [
+  {
+   "en": "Schemes for Banking, Insurance, Pension and Business",
+   "or": "ବ୍ୟାଙ୍କିଂ, ବୀମା, ପେନସନ ଓ ବ୍ୟବସାୟ ଯୋଜନା",
+   "covers": "PMJDY, PMJJBY, PMSBY, Atal Pension Yojana, MUDRA, Stand-Up India, Startup India, PM SVANidhi, PMEGP, PM Vishwakarma, credit guarantee, Sukanya Samriddhi, small savings, launch dates, eligibility and benefits"
+  },
+  {
+   "en": "Schemes for Farmers, Villages and Food",
+   "or": "କୃଷକ, ଗ୍ରାମ ଓ ଖାଦ୍ୟ ଯୋଜନା",
+   "covers": "PM-KISAN, PM Fasal Bima, Kisan Credit Card, soil health card, eNAM, PMKSY, PM-KUSUM, agriculture infrastructure fund, rural employment, PMAY Gramin, PMGSY, Jal Jeevan, Swachh Bharat, food security and PMGKAY, one nation one ration card, DAY-NRLM, Lakhpati Didi"
+  },
+  {
+   "en": "Schemes for Health, Education, Women, Cities and Industry",
+   "or": "ସ୍ୱାସ୍ଥ୍ୟ, ଶିକ୍ଷା, ମହିଳା, ସହର ଓ ଶିଳ୍ପ ଯୋଜନା",
+   "covers": "Ayushman Bharat, POSHAN, PMMVY, Beti Bachao Beti Padhao, Ujjwala, Samagra Shiksha, PM POSHAN, skill schemes, PMAY Urban, AMRUT, Smart Cities, Make in India, PLI, Digital India, PM Gati Shakti, energy schemes, how to study schemes"
+  }
+ ],
+ "simplification-and-approximation": [
+  {
+   "en": "Simplification and Approximation",
+   "or": "ସରଳୀକରଣ ଓ ଆସନ୍ନମାନ",
+   "covers": "BODMAS, brackets, fractions, decimals, percentages, squares, cubes and roots, indices, fast multiplication and division, digit sum check, finding the missing number, rounding, when approximation is safe, approximating percentages, roots and products, solved examples"
+  }
+ ],
+ "quadratic-equations": [
+  {
+   "en": "Quadratic Equations and Comparing x and y",
+   "or": "ଦ୍ୱିଘାତ ସମୀକରଣ ଓ x-y ତୁଳନା",
+   "covers": "what a quadratic equation is, factorisation, middle term splitting, formula, discriminant, sum and product of roots, sign rule, equations with roots and squares, linear pairs, comparing x and y, when no relation holds, traps, forming equations, solved examples"
+  }
+ ],
+ "seating-arrangement": [
+  {
+   "en": "Linear Seating: Rows Facing One or Two Ways",
+   "or": "ରେଖୀୟ ବସିବା ବ୍ୟବସ୍ଥା: ଧାଡ଼ି",
+   "covers": "left and right by direction faced, single row north, south and mixed facing, two parallel rows facing each other, fixed and floating clues, negative clues, cases, unknown number of persons, solved sets"
+  },
+  {
+   "en": "Circular, Square and Rectangular Seating",
+   "or": "ବୃତ୍ତାକାର, ବର୍ଗାକାର ଓ ଆୟତାକାର ବସିବା ବ୍ୟବସ୍ଥା",
+   "covers": "clockwise and anticlockwise, facing centre and outside, mixed facing, square and rectangular tables, corners and middles, triangle and hexagon, adding a second variable, cases, unknown number in a circle, solved sets"
+  }
+ ],
+ "inequality": [
+  {
+   "en": "Inequality: Direct and Coded",
+   "or": "ଅସମତା: ସିଧା ଓ କୋଡେଡ୍",
+   "covers": "signs and their meaning, joining statements, common sign and priority rule, definite conclusions, either-or cases, complementary pairs, coded symbols, filling missing signs, solved examples"
+  }
+ ],
+ "order-and-ranking": [
+  {
+   "en": "Order and Ranking",
+   "or": "କ୍ରମ ଓ ସ୍ଥାନ ନିର୍ଣ୍ଣୟ",
+   "covers": "rank from top and bottom, left and right, total formula, persons between, overlap cases, interchange of positions, minimum number, comparing heights and weights, order puzzles with clues, data sufficiency in ranking, solved examples"
+  }
+ ],
+ "input-output": [
+  {
+   "en": "Machine Input-Output",
+   "or": "ମେସିନ୍ ଇନପୁଟ-ଆଉଟପୁଟ",
+   "covers": "what a machine does, one-element and two-element arrangement, words and numbers, shifting and interchanging, sorting from both ends, number operations at each step, letters and vowels patterns, finding step number, reverse questions, box-type machines, solved sets"
+  }
+ ],
+ "computers-abbreviations-organisations-and-transport-syst": [
+  {
+   "en": "Computer Basics: Parts, Memory and Number Systems",
+   "or": "କମ୍ପ୍ୟୁଟର ପରିଚୟ: ଅଂଶ, ସ୍ମୃତି ଓ ସଂଖ୍ୟା ପଦ୍ଧତି",
+   "covers": "what a computer is, history, generations, types, input and output devices, CPU, ALU, control unit, primary and secondary memory, units of memory, binary, octal and hexadecimal, ports, common short forms"
+  },
+  {
+   "en": "Software, Office Work, Internet and Cyber Safety",
+   "or": "ସଫ୍ଟୱେର, ଅଫିସ କାମ, ଇଣ୍ଟରନେଟ ଓ ସାଇବର ସୁରକ୍ଷା",
+   "covers": "system and application software, operating systems, computer languages, file extensions, MS Word, Excel and PowerPoint, keyboard shortcuts, networks LAN MAN WAN, network devices, internet, web browser, search engine, e-mail, protocols, malware, firewall, passwords, phishing"
+  },
+  {
+   "en": "Common Abbreviations and Full Forms",
+   "or": "ସାଧାରଣ ସଂକ୍ଷିପ୍ତ ଶବ୍ଦ ଓ ପୂର୍ଣ୍ଣ ରୂପ",
+   "covers": "how abbreviations work, computer and internet, banking and finance, government and law, defence and police, science, space and medicine, education, railways and transport, trade and business, world bodies, sports, how to memorise"
+  },
+  {
+   "en": "The United Nations and Its Agencies",
+   "or": "ଜାତିସଂଘ ଓ ତାହାର ସଂସ୍ଥା",
+   "covers": "League of Nations, origin of the UN, Charter, six main organs, Security Council and veto, Secretaries-General, specialised agencies and headquarters, World Bank group, IMF, UNESCO, WHO, ILO, UNICEF, peacekeeping, India and the UN, UN days"
+  },
+  {
+   "en": "Other Important World Organisations",
+   "or": "ଅନ୍ୟାନ୍ୟ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ବିଶ୍ୱ ସଂଗଠନ",
+   "covers": "WTO, European Union, NATO, Commonwealth, NAM, G7, G20, BRICS, ASEAN, SAARC, BIMSTEC, SCO, OPEC, OECD, ADB, AIIB, NDB, African Union, Arab League, Quad, Interpol, Red Cross, Amnesty, WWF, IUCN, ISA, headquarters and India's membership"
+  },
+  {
+   "en": "Government and Public Sector Organisations of India",
+   "or": "ଭାରତର ସରକାରୀ ଓ ସାର୍ବଜନୀନ କ୍ଷେତ୍ର ସଂଗଠନ",
+   "covers": "ministries, departments, attached offices, constitutional, statutory and executive bodies in brief, regulators SEBI TRAI IRDAI RBI, public sector undertakings, Maharatna Navratna Miniratna, steel plants, oil, coal and power companies, research bodies ISRO DRDO BARC CSIR ICAR ICMR, headquarters"
+  },
+  {
+   "en": "Indian Railways",
+   "or": "ଭାରତୀୟ ରେଳବାଇ",
+   "covers": "history from 1853, gauges, zones and headquarters, divisions, Railway Board, production units, electrification, types of trains, Vande Bharat, metro, Konkan railway, mountain railways, tunnels and bridges, dedicated freight corridors, bullet train, Kavach, railway companies, training institutes, railway budget merger"
+  },
+  {
+   "en": "Roads, Waterways, Ports, Airways and Pipelines",
+   "or": "ସଡ଼କ, ଜଳପଥ, ବନ୍ଦର, ବିମାନପଥ ଓ ପାଇପଲାଇନ୍",
+   "covers": "types of roads, national highways and numbering, Golden Quadrilateral, corridors, expressways, NHAI, BRO, Bharatmala, PMGSY, inland waterways, major ports, Sagarmala, airports, DGCA and AAI, UDAN, metro and city transport, pipelines, comparing transport modes"
+  }
  ]
 }

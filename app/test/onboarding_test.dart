@@ -263,6 +263,42 @@ void main() {
     expect(profiles.goalsSaved['u1']!.$1, ['neet', 'ssc']);
   });
 
+  testWidgets('home groups exams by board', (tester) async {
+    Exam exam(String id, int order, ExamCategory category) => Exam(
+      id: id,
+      name: LocalizedText({'en': id}),
+      description: const LocalizedText({'en': 'd'}),
+      order: order,
+      category: category,
+    );
+    final profiles = FakeUserProfileRepository(
+      profile: UserProfile(
+        birthDate: '1999-01-01',
+        ageGroup: 'adult',
+        goalExams: const ['ossc-x'],
+      ),
+    );
+    await pumpApp(
+      tester,
+      signedIn: const AuthUser(uid: 'u1', displayName: 'Asha'),
+      profileRepo: profiles,
+      content: FakeContentRepository(
+        exams: [
+          exam('ossc-x', 1, ExamCategory.centralGovt),
+          exam('osssc-y', 2, ExamCategory.centralGovt),
+          exam('ssc-z', 3, ExamCategory.centralGovt),
+        ],
+      ),
+    );
+    // Opens on the board of the chosen exam.
+    expect(find.byKey(const Key('home.exam.ossc-x')), findsOneWidget);
+    expect(find.byKey(const Key('home.exam.osssc-y')), findsNothing);
+    await tester.tap(find.byKey(const Key('home.board.osssc')));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('home.exam.osssc-y')), findsOneWidget);
+    expect(find.byKey(const Key('home.exam.ossc-x')), findsNothing);
+  });
+
   testWidgets('first launch: Odia picked before sign-in', (tester) async {
     await pumpApp(tester, languageChosen: false);
     expect(find.byKey(const Key('lang.or')), findsOneWidget);

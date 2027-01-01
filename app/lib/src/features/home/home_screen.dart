@@ -324,10 +324,43 @@ IconData _examIcon(String examId) => switch (examId) {
   _ => Icons.temple_hindu_rounded,
 };
 
-/// All job exams, four in a row; one tap selects.
-class _ExamChooser extends ConsumerWidget {
+/// Who runs the exam: the groups of the exam chooser, in this order.
+const _boards = [
+  ('opsc', 'OPSC', ''),
+  ('ossc', 'OSSC', ''),
+  ('osssc', 'OSSSC', ''),
+  ('police', 'Odisha Police', 'ଓଡ଼ିଶା ପୋଲିସ'),
+  ('ssc', 'SSC', ''),
+  ('railway', 'Railway', 'ରେଳବାଇ'),
+  ('bank', 'Bank', 'ବ୍ୟାଙ୍କ'),
+  ('other', 'Other exams', 'ଅନ୍ୟ ପରୀକ୍ଷା'),
+];
+
+/// Group id of an exam (see [_boards]).
+String examBoard(String examId) => switch (examId) {
+  _ when examId.startsWith('opsc') => 'opsc',
+  _ when examId.startsWith('odisha-civil') => 'opsc',
+  _ when examId.startsWith('osssc') => 'osssc',
+  _ when examId.startsWith('ossc') => 'ossc',
+  _ when examId.startsWith('odisha-police') => 'police',
+  _ when examId.startsWith('ssc') => 'ssc',
+  _ when examId.startsWith('rrb') => 'railway',
+  _ when examId.startsWith('ibps') => 'bank',
+  _ => 'other',
+};
+
+/// Group buttons (OPSC, OSSC, OSSSC ...), then the exams of the open group.
+/// Opens on the group of the chosen exam.
+class _ExamChooser extends ConsumerStatefulWidget {
   const _ExamChooser({required this.active});
   final String? active;
+
+  @override
+  ConsumerState<_ExamChooser> createState() => _ExamChooserState();
+}
+
+class _ExamChooserState extends ConsumerState<_ExamChooser> {
+  String? _board;
 
   Future<void> _select(BuildContext context, WidgetRef ref, String id) async {
     final profile = ref.read(userProfileProvider).value;
@@ -352,7 +385,8 @@ class _ExamChooser extends ConsumerWidget {
   }
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  Widget build(BuildContext context) {
+    final active = widget.active;
     final l10n = AppLocalizations.of(context);
     final lang = Localizations.localeOf(context).languageCode;
     final all = ref.watch(examsProvider);
@@ -367,8 +401,15 @@ class _ExamChooser extends ConsumerWidget {
           ? const Center(child: CircularProgressIndicator())
           : Text(all.hasError ? l10n.loadFailed : l10n.goalsNoExams);
     }
-    return LayoutBuilder(
-      key: const Key('home.goalCard'),
+    final groups = [
+      for (final b in _boards)
+        if (exams.any((e) => examBoard(e.id) == b.$1)) b,
+    ];
+    final wanted =
+        _board ??
+        (exams.any((e) => e.id == active) ? examBoard(active!) : null);
+    final open = groups.any((g) => g.$1 == wanted) ? wanted : groups.first.$1;
+    final tiles = LayoutBuilder(
       builder: (context, box) {
         const gap = 8.0;
         final width = (box.maxWidth - 3 * gap) / 4;
@@ -376,7 +417,7 @@ class _ExamChooser extends ConsumerWidget {
           spacing: gap,
           runSpacing: gap,
           children: [
-            for (final e in exams)
+            for (final e in exams.where((e) => examBoard(e.id) == open))
               SizedBox(
                 width: width,
                 height: 84,
@@ -391,6 +432,30 @@ class _ExamChooser extends ConsumerWidget {
           ],
         );
       },
+    );
+    return Column(
+      key: const Key('home.goalCard'),
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        if (groups.length > 1) ...[
+          Wrap(
+            spacing: 8,
+            runSpacing: 4,
+            children: [
+              for (final (id, en, or) in groups)
+                ChoiceChip(
+                  key: Key('home.board.$id'),
+                  label: Text(lang == 'or' && or.isNotEmpty ? or : en),
+                  selected: id == open,
+                  showCheckmark: false,
+                  onSelected: (_) => setState(() => _board = id),
+                ),
+            ],
+          ),
+          const SizedBox(height: 10),
+        ],
+        tiles,
+      ],
     );
   }
 }

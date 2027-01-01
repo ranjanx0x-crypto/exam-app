@@ -1,0 +1,84 @@
+{
+ "kind": "pyq",
+ "examId": "osssc-revenue-inspector-ri-examination",
+ "checkedOn": "2027-01-02",
+ "papers": [
+  {
+   "year": 2021,
+   "paperUrl": "https://drive.google.com/uc?export=download&id=107fCWJGQ87jgDcn9xhHoMHYC0z34A7E3",
+   "testSetId": "pyq--osssc-revenue-inspector-2021-paper-1",
+   "title": "OSSSC Revenue Inspector 2021 · Paper 1",
+   "testQuestions": 99,
+   "status": "copy"
+  },
+  {
+   "status": "copy",
+   "year": 2021,
+   "paperUrl": "https://drive.google.com/uc?export=download&id=105iyo2Wwn7d5QzABhgZksAUmYTeiUG-0",
+   "testQuestions": 73,
+   "title": "OSSSC Revenue Inspector 2021 · Paper 2",
+   "testSetId": "pyq--osssc-revenue-inspector-2021-paper-2"
+  },
+  {
+   "title": "OSSSC ICDS Supervisor 2016 · Paper 1",
+   "year": 2016,
+   "testQuestions": 116,
+   "status": "copy",
+   "note": "The booklet does not print the name of the exam; the exam and year are as given by the site that shares it.",
+   "paperUrl": "https://drive.google.com/uc?export=download&id=1dIjJw-Odi2Y0YPEkCDyQW6j47yzMrexn",
+   "testSetId": "pyq--osssc-icds-supervisor-2016-paper-1"
+  },
+  {
+   "status": "copy",
+   "paperUrl": "https://drive.google.com/uc?export=download&id=1dNWGt_QRK-FJVeQLNnylRPUHmaYh9TEA",
+   "title": "OSSSC ICDS Supervisor 2016 · Paper 2",
+   "year": 2016,
+   "testSetId": "pyq--osssc-icds-supervisor-2016-paper-2",
+   "note": "The booklet does not print the name of the exam; the exam and year are as given by the site that shares it.",
+   "testQuestions": 80
+  },
+  {
+   "paperUrl": "https://drive.google.com/uc?export=download&id=1g9Rxf6XOMe5_6uViOL8czL1ms-twO-Hw",
+   "title": "OSSSC Statistical Field Surveyor 2016",
+   "note": "The booklet does not print the name of the exam; the exam and year are as given by the site that shares it.",
+   "year": 2016,
+   "status": "copy",
+   "testQuestions": 70,
+   "testSetId": "pyq--osssc-statistical-field-surveyor-2016"
+  },
+  {
+   "year": 2015,
+   "status": "copy",
+   "testQuestions": 94,
+   "note": "The booklet does not print the name of the exam; the exam and year are as given by the site that shares it.",
+   "paperUrl": "https://drive.google.com/uc?export=download&id=1SBSq3xJFG1FoMqYBY1xcTZ1-LSAeOKZK",
+   "testSetId": "pyq--osssc-ri-ari-and-amin-2015-paper-1",
+   "title": "OSSSC RI, ARI and Amin 2015 · Paper 1"
+  },
+  {
+   "testSetId": "pyq--osssc-ri-ari-and-amin-2015-paper-2-mathematics",
+   "note": "The booklet does not print the name of the exam; the exam and year are as given by the site that shares it.",
+   "title": "OSSSC RI, ARI and Amin 2015 · Paper 2 (Mathematics)",
+   "status": "copy",
+   "testQuestions": 93,
+   "paperUrl": "https://drive.google.com/uc?export=download&id=1S4BWmNpkbD8VwFlLN53AiBGniq1Dufz4",
+   "year": 2015
+  },
+  {
+   "year": 2015,
+   "title": "OSSSC RI, ARI and Amin 2015 · Paper 3 (Computer)",
+   "status": "copy",
+   "testSetId": "pyq--osssc-ri-ari-and-amin-2015-paper-3-computer",
+   "testQuestions": 41,
+   "paperUrl": "https://drive.google.com/uc?export=download&id=1RwhJYSqBoT7djvZUjcAd9n1MK86r17_C",
+   "note": "The booklet does not print the name of the exam; the exam and year are as given by the site that shares it."
+  },
+  {
+   "title": "OSSSC RI, ARI and Amin 2015 · Paper 4 (Odia)",
+   "note": "The booklet does not print the name of the exam; the exam and year are as given by the site that shares it.",
+   "status": "copy",
+   "paperUrl": "https://drive.google.com/uc?export=download&id=1SKSbiZDFpLau555mOrA1ZD8QfswLgtZF",
+   "year": 2015
+  }
+ ]
+}

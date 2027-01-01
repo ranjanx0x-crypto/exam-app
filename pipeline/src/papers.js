@@ -146,7 +146,7 @@ async function publishBoardPapers(files) {
 }
 
 /** Papers of the exam that have a PDF but no test yet. Papers with written answers or only in Odia are left out. */
-const needsTest = (examId, p) => p.paperUrl && !p.testSetId && !/written answers|\(Odia\)/.test(p.title)
+const needsTest = (examId, p) => p.paperUrl && !p.testSetId && !/written answers|\(Odia\)|and Odia|all papers/.test(p.title)
   && (!examId.startsWith('odisha-civil-') || /prelim/i.test(p.title));
 
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.5 (2027-01-02)
+
+- Two new exams: OPSC ASO (Assistant Section Officer) and OSSSC RI (Revenue Inspector, with ARI, Amin, Statistical Field Surveyor and ICDS Supervisor), with topics, lessons, practice sets, full test, previous papers and, for ASO, the 17 January 2027 exam date.
+- ASO syllabus and papers are from opsc.gov.in. The RI pattern comes from exam-guide websites and says so in the app.
+
 ## Unreleased (2026-12-30)
 
 - Real previous papers for 7 of the 8 exams (none for IBPS PO: IBPS does not give out its papers). Papers that are not on the board's own site have status `copy`, open from a public Drive file and say so in the app.

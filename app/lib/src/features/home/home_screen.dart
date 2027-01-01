@@ -297,6 +297,8 @@ class HomeTab extends ConsumerWidget {
 /// Short name on the exam tiles; null for exams without one.
 String? shortExamName(String examId) {
   for (final (part, name) in const [
+    ('opsc-assistant-section', 'OPSC ASO'),
+    ('osssc-revenue', 'OSSSC RI'),
     ('osssc-', 'OSSSC CRE'),
     ('ossc-', 'OSSC CGL'),
     ('odisha-police-', 'Police SI'),
@@ -314,6 +316,8 @@ String? shortExamName(String examId) {
 IconData _examIcon(String examId) => switch (examId) {
   _ when examId.startsWith('odisha-police') => Icons.local_police_rounded,
   _ when examId.startsWith('odisha-civil') => Icons.account_balance_rounded,
+  _ when examId.startsWith('opsc-') => Icons.apartment_rounded,
+  _ when examId.startsWith('osssc-revenue') => Icons.landscape_rounded,
   _ when examId.startsWith('rrb-') => Icons.train_rounded,
   _ when examId.startsWith('ibps-') => Icons.savings_rounded,
   _ when examId.startsWith('ssc-') => Icons.public_rounded,

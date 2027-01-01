@@ -1,0 +1,165 @@
+{
+ "kind": "guide",
+ "examId": "osssc-revenue-inspector-ri-examination",
+ "officialSourceFound": false,
+ "sources": [
+  "https://www.osssc.gov.in/"
+ ],
+ "overview_en": "One OSSSC exam for Revenue Inspector (RI), Assistant Revenue Inspector (ARI), Amin, Statistical Field Surveyor and ICDS Supervisor. The pattern below comes from exam-guide websites; confirm it in the official notice.",
+ "overview_or": "ରାଜସ୍ୱ ନିରୀକ୍ଷକ (RI), ସହକାରୀ ରାଜସ୍ୱ ନିରୀକ୍ଷକ (ARI), ଅମିନ, ପରିସଂଖ୍ୟାନ କ୍ଷେତ୍ର ସର୍ଭେୟର ଓ ICDS ସୁପରଭାଇଜର ପାଇଁ ଓଏସଏସଏସସିର ଗୋଟିଏ ପରୀକ୍ଷା। ତଳର ପରୀକ୍ଷା ଢାଞ୍ଚା ଅନ୍ୟ ୱେବସାଇଟରୁ ନିଆଯାଇଛି; ସରକାରୀ ବିଜ୍ଞପ୍ତିରେ ମିଳାଇ ଦେଖନ୍ତୁ।",
+ "eligibility": [
+  {
+   "label_en": "Qualification and age",
+   "label_or": "ଯୋଗ୍ୟତା ଓ ବୟସ",
+   "value_en": "Different for each post. Check the latest official notice before you apply.",
+   "value_or": "ପ୍ରତି ପଦ ପାଇଁ ଅଲଗା। ଆବେଦନ ପୂର୍ବରୁ ନୂଆ ସରକାରୀ ବିଜ୍ଞପ୍ତି ଦେଖନ୍ତୁ।"
+  }
+ ],
+ "stages": [
+  {
+   "name_en": "Preliminary exam",
+   "name_or": "ପ୍ରାରମ୍ଭିକ ପରୀକ୍ଷା",
+   "detail_en": "100 multiple-choice questions in 90 minutes. It decides who writes the main exam.",
+   "detail_or": "୯୦ ମିନିଟରେ ୧୦୦ଟି ବହୁବିକଳ୍ପ ପ୍ରଶ୍ନ। କିଏ ମୁଖ୍ୟ ପରୀକ୍ଷା ଦେବେ ତାହା ଏଥିରୁ ସ୍ଥିର ହୁଏ।"
+  },
+  {
+   "name_en": "Main exam",
+   "name_or": "ମୁଖ୍ୟ ପରୀକ୍ଷା",
+   "detail_en": "Same subjects. The final list is made from these marks. See the notice for marks and time.",
+   "detail_or": "ସେହି ବିଷୟଗୁଡ଼ିକ। ଏହି ନମ୍ବରରୁ ଶେଷ ତାଲିକା ହୁଏ। ନମ୍ବର ଓ ସମୟ ପାଇଁ ବିଜ୍ଞପ୍ତି ଦେଖନ୍ତୁ।"
+  },
+  {
+   "name_en": "Computer skill test and documents",
+   "name_or": "କମ୍ପ୍ୟୁଟର ଦକ୍ଷତା ପରୀକ୍ଷା ଓ କାଗଜପତ୍ର",
+   "detail_en": "A qualifying practical test of 50 marks, then checking of certificates.",
+   "detail_or": "୫୦ ନମ୍ବରର ଏକ ପ୍ରାୟୋଗିକ ପରୀକ୍ଷା, ଯେଉଁଥିରେ କେବଳ ପାସ୍ କରିବା ଦରକାର; ତା ପରେ ପ୍ରମାଣପତ୍ର ଯାଞ୍ଚ।"
+  }
+ ],
+ "papers": [
+  {
+   "name_en": "Preliminary exam",
+   "name_or": "ପ୍ରାରମ୍ଭିକ ପରୀକ୍ଷା",
+   "duration_minutes": 90,
+   "total_marks": 100,
+   "negative_en": "0.25 mark per wrong answer (check the notice)",
+   "negative_or": "ପ୍ରତି ଭୁଲ ଉତ୍ତରକୁ ୦.୨୫ ନମ୍ବର (ବିଜ୍ଞପ୍ତି ଦେଖନ୍ତୁ)",
+   "sections": [
+    {
+     "name_en": "General Awareness",
+     "name_or": "ସାଧାରଣ ସଚେତନତା",
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "name_en": "Aptitude",
+     "name_or": "ଗଣିତ ଦକ୍ଷତା",
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "name_en": "English",
+     "name_or": "ଇଂରାଜୀ",
+     "questions": 20,
+     "marks": 20
+    },
+    {
+     "name_en": "Basic Computer",
+     "name_or": "ମୌଳିକ କମ୍ପ୍ୟୁଟର",
+     "questions": 15,
+     "marks": 15
+    },
+    {
+     "name_en": "Odia Language",
+     "name_or": "ଓଡ଼ିଆ ଭାଷା",
+     "questions": 15,
+     "marks": 15
+    },
+    {
+     "name_en": "Reasoning",
+     "name_or": "ତର୍କ",
+     "questions": 10,
+     "marks": 10
+    }
+   ]
+  }
+ ],
+ "focus": [
+  {
+   "subjectId": "general-awareness",
+   "note_en": "Odisha history, rivers and places, awards, sports, books and days.",
+   "note_or": "ଓଡ଼ିଶା ଇତିହାସ, ନଦୀ ଓ ସ୍ଥାନ, ପୁରସ୍କାର, କ୍ରୀଡ଼ା, ପୁସ୍ତକ ଓ ଦିବସ।"
+  },
+  {
+   "subjectId": "aptitude",
+   "note_en": "Percentage, ratio, average and time-work help in most other sums.",
+   "note_or": "ଶତକଡ଼ା, ଅନୁପାତ, ହାରାହାରି ଓ ସମୟ-କାମ ଅନ୍ୟ ଅନେକ ଅଙ୍କରେ ଲାଗେ।"
+  },
+  {
+   "subjectId": "basic-computer",
+   "note_en": "MS Office, shortcut keys, full forms and internet.",
+   "note_or": "ଏମଏସ ଅଫିସ୍, ସର୍ଟକଟ୍ କି, ପୂର୍ଣ୍ଣ ରୂପ ଓ ଇଣ୍ଟରନେଟ୍।"
+  }
+ ],
+ "mock": {
+  "name_en": "RI prelims full mock",
+  "name_or": "RI ପ୍ରାରମ୍ଭିକ ପୂର୍ଣ୍ଣ ମକ",
+  "duration_minutes": 90,
+  "marks_per_question": 1,
+  "negative_mark": 0.25,
+  "difficulty": {
+   "easy": 30,
+   "medium": 50,
+   "hard": 20
+  },
+  "sections": [
+   {
+    "name_en": "General Awareness",
+    "name_or": "ସାଧାରଣ ସଚେତନତା",
+    "questions": 20,
+    "subjectIds": [
+     "general-awareness"
+    ]
+   },
+   {
+    "name_en": "Aptitude",
+    "name_or": "ଗଣିତ ଦକ୍ଷତା",
+    "questions": 20,
+    "subjectIds": [
+     "aptitude"
+    ]
+   },
+   {
+    "name_en": "English",
+    "name_or": "ଇଂରାଜୀ",
+    "questions": 20,
+    "subjectIds": [
+     "english"
+    ]
+   },
+   {
+    "name_en": "Basic Computer",
+    "name_or": "ମୌଳିକ କମ୍ପ୍ୟୁଟର",
+    "questions": 15,
+    "subjectIds": [
+     "basic-computer"
+    ]
+   },
+   {
+    "name_en": "Odia Language",
+    "name_or": "ଓଡ଼ିଆ ଭାଷା",
+    "questions": 15,
+    "subjectIds": [
+     "odia-language"
+    ]
+   },
+   {
+    "name_en": "Reasoning",
+    "name_or": "ତର୍କ",
+    "questions": 10,
+    "subjectIds": [
+     "reasoning"
+    ]
+   }
+  ]
+ }
+}

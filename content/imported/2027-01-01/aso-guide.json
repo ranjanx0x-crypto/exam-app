@@ -1,0 +1,188 @@
+{
+ "kind": "guide",
+ "examId": "opsc-assistant-section-officer-aso-examination",
+ "officialSourceFound": true,
+ "sources": [
+  "https://opsc.gov.in/wp-content/uploads/2026/06/022526_scheme_syllabus_.pdf",
+  "https://opsc.gov.in/wp-content/uploads/2026/12/152627_ASO_Programme_Notice.pdf"
+ ],
+ "overview_en": "OPSC selects Assistant Section Officers (Group B) for the Odisha Secretariat through three objective papers and a computer skill test. The written exam of Advt. No. 15 of 2026-27 is on 17 January 2027.",
+ "overview_or": "ଓପିଏସସି ତିନୋଟି ବସ୍ତୁନିଷ୍ଠ ପେପର ଓ ଏକ କମ୍ପ୍ୟୁଟର ଦକ୍ଷତା ପରୀକ୍ଷା ମାଧ୍ୟମରେ ଓଡ଼ିଶା ସଚିବାଳୟ ପାଇଁ ସହକାରୀ ସେକ୍ସନ ଅଫିସର (ଗ୍ରୁପ ବି) ବାଛେ। ବିଜ୍ଞାପନ ନଂ ୧୫/୨୦୨୬-୨୭ର ଲିଖିତ ପରୀକ୍ଷା ୨୦୨୭ ଜାନୁଆରୀ ୧୭ରେ ହେବ।",
+ "eligibility": [
+  {
+   "label_en": "Qualification",
+   "label_or": "ଯୋଗ୍ୟତା",
+   "value_en": "Bachelor's degree from a recognised university",
+   "value_or": "ସ୍ୱୀକୃତିପ୍ରାପ୍ତ ବିଶ୍ୱବିଦ୍ୟାଳୟରୁ ସ୍ନାତକ ଡିଗ୍ରୀ"
+  },
+  {
+   "label_en": "Language",
+   "label_or": "ଭାଷା",
+   "value_en": "Must read, write and speak Odia",
+   "value_or": "ଓଡ଼ିଆ ପଢ଼ିବା, ଲେଖିବା ଓ କହିବା ଜାଣିଥିବା ଆବଶ୍ୟକ"
+  },
+  {
+   "label_en": "Age and other conditions",
+   "label_or": "ବୟସ ଓ ଅନ୍ୟ ସର୍ତ୍ତ",
+   "value_en": "Check the latest official notice before you apply.",
+   "value_or": "ଆବେଦନ ପୂର୍ବରୁ ନୂଆ ସରକାରୀ ବିଜ୍ଞପ୍ତି ଦେଖନ୍ତୁ।"
+  }
+ ],
+ "stages": [
+  {
+   "name_en": "Written exam",
+   "name_or": "ଲିଖିତ ପରୀକ୍ଷା",
+   "detail_en": "Three multiple-choice papers on one day, 400 marks. One wrong answer costs 0.25 mark.",
+   "detail_or": "ଗୋଟିଏ ଦିନରେ ତିନୋଟି ବହୁବିକଳ୍ପ ପେପର, ମୋଟ ୪୦୦ ନମ୍ବର। ଗୋଟିଏ ଭୁଲ ଉତ୍ତରରେ ୦.୨୫ ନମ୍ବର କଟେ।"
+  },
+  {
+   "name_en": "Computer skill test",
+   "name_or": "କମ୍ପ୍ୟୁଟର ଦକ୍ଷତା ପରୀକ୍ଷା",
+   "detail_en": "Practical, 50 marks, 1 hour, for shortlisted candidates only. It is qualifying.",
+   "detail_or": "ପ୍ରାୟୋଗିକ, ୫୦ ନମ୍ବର, ୧ ଘଣ୍ଟା, କେବଳ ବଛାଯାଇଥିବା ପ୍ରାର୍ଥୀଙ୍କ ପାଇଁ। ଏଥିରେ କେବଳ ପାସ୍ କରିବା ଦରକାର।"
+  }
+ ],
+ "papers": [
+  {
+   "name_en": "Paper I: General Awareness",
+   "name_or": "ପେପର I: ସାଧାରଣ ସଚେତନତା",
+   "duration_minutes": 90,
+   "total_marks": 100,
+   "negative_en": "0.25 mark per wrong answer",
+   "negative_or": "ପ୍ରତି ଭୁଲ ଉତ୍ତରକୁ ୦.୨୫ ନମ୍ବର",
+   "sections": [
+    {
+     "name_en": "General Awareness",
+     "name_or": "ସାଧାରଣ ସଚେତନତା",
+     "questions": 100,
+     "marks": 100
+    }
+   ]
+  },
+  {
+   "name_en": "Paper II: Reasoning and Mathematics",
+   "name_or": "ପେପର II: ତର୍କ ଓ ଗଣିତ",
+   "duration_minutes": 90,
+   "total_marks": 100,
+   "negative_en": "0.25 mark per wrong answer",
+   "negative_or": "ପ୍ରତି ଭୁଲ ଉତ୍ତରକୁ ୦.୨୫ ନମ୍ବର",
+   "sections": [
+    {
+     "name_en": "Reasoning and Mental Ability",
+     "name_or": "ତର୍କ ଓ ମାନସିକ ଦକ୍ଷତା",
+     "questions": 50,
+     "marks": 50
+    },
+    {
+     "name_en": "Mathematics (Class 10 level)",
+     "name_or": "ଗଣିତ (ଦଶମ ଶ୍ରେଣୀ ସ୍ତର)",
+     "questions": 50,
+     "marks": 50
+    }
+   ]
+  },
+  {
+   "name_en": "Paper III: Language",
+   "name_or": "ପେପର III: ଭାଷା",
+   "duration_minutes": 120,
+   "total_marks": 200,
+   "negative_en": "0.25 mark per wrong answer",
+   "negative_or": "ପ୍ରତି ଭୁଲ ଉତ୍ତରକୁ ୦.୨୫ ନମ୍ବର",
+   "sections": [
+    {
+     "name_en": "English",
+     "name_or": "ଇଂରାଜୀ",
+     "questions": 100,
+     "marks": 100
+    },
+    {
+     "name_en": "Odia",
+     "name_or": "ଓଡ଼ିଆ",
+     "questions": 100,
+     "marks": 100
+    }
+   ]
+  }
+ ],
+ "focus": [
+  {
+   "subjectId": "english",
+   "note_en": "100 marks. Grammar, vocabulary, comprehension and sentence rearrangement.",
+   "note_or": "୧୦୦ ନମ୍ବର। ବ୍ୟାକରଣ, ଶବ୍ଦ ଜ୍ଞାନ, ପଠନ ବୋଧ ଓ ବାକ୍ୟ ସଜାଇବା।"
+  },
+  {
+   "subjectId": "odia",
+   "note_en": "100 marks. Verbs, tense, error correction, synonyms, antonyms, passage and rearrangement.",
+   "note_or": "୧୦୦ ନମ୍ବର। କ୍ରିୟା, କାଳ, ଭ୍ରମ ସଂଶୋଧନ, ପ୍ରତିଶବ୍ଦ, ବିପରୀତ ଶବ୍ଦ, ଅନୁଚ୍ଛେଦ ଓ ବାକ୍ୟ ପୁନର୍ବିନ୍ୟାସ।"
+  },
+  {
+   "subjectId": "general-awareness",
+   "note_en": "Current events come from the daily GK section. Also read freedom struggle, Constitution, governance and defence.",
+   "note_or": "ସାମ୍ପ୍ରତିକ ଘଟଣା ପାଇଁ ଦୈନିକ ଜିକେ ବିଭାଗ ପଢ଼ନ୍ତୁ। ସ୍ୱାଧୀନତା ସଂଗ୍ରାମ, ସମ୍ବିଧାନ, ଶାସନ ଓ ପ୍ରତିରକ୍ଷା ମଧ୍ୟ ପଢ଼ନ୍ତୁ।"
+  },
+  {
+   "subjectId": "mathematics",
+   "note_en": "Class 10 level: arithmetic, algebra, mensuration, statistics and probability.",
+   "note_or": "ଦଶମ ଶ୍ରେଣୀ ସ୍ତର: ପାଟିଗଣିତ, ବୀଜଗଣିତ, କ୍ଷେତ୍ରମିତି, ପରିସଂଖ୍ୟାନ ଓ ସମ୍ଭାବନା।"
+  },
+  {
+   "subjectId": "reasoning-and-mental-ability",
+   "note_en": "Verbal and non-verbal: series, coding, ranking, age, mirror images, cubes and dice.",
+   "note_or": "ଶାବ୍ଦିକ ଓ ଅଶାବ୍ଦିକ: ଶ୍ରେଣୀ, କୋଡିଂ, କ୍ରମ, ବୟସ, ଦର୍ପଣ ପ୍ରତିବିମ୍ବ, ଘନକ ଓ ପାଶା।"
+  }
+ ],
+ "mock": {
+  "name_en": "ASO half-length test: all three papers together",
+  "name_or": "ASO ଅଧା ଦୈର୍ଘ୍ୟ ପରୀକ୍ଷା: ତିନୋଟି ପେପର ଏକାଠି",
+  "duration_minutes": 150,
+  "marks_per_question": 1,
+  "negative_mark": 0.25,
+  "difficulty": {
+   "easy": 25,
+   "medium": 45,
+   "hard": 30
+  },
+  "sections": [
+   {
+    "name_en": "General Awareness",
+    "name_or": "ସାଧାରଣ ସଚେତନତା",
+    "questions": 50,
+    "subjectIds": [
+     "general-awareness"
+    ]
+   },
+   {
+    "name_en": "Reasoning",
+    "name_or": "ତର୍କ",
+    "questions": 25,
+    "subjectIds": [
+     "reasoning-and-mental-ability"
+    ]
+   },
+   {
+    "name_en": "Mathematics",
+    "name_or": "ଗଣିତ",
+    "questions": 25,
+    "subjectIds": [
+     "mathematics"
+    ]
+   },
+   {
+    "name_en": "English",
+    "name_or": "ଇଂରାଜୀ",
+    "questions": 50,
+    "subjectIds": [
+     "english"
+    ]
+   },
+   {
+    "name_en": "Odia",
+    "name_or": "ଓଡ଼ିଆ",
+    "questions": 50,
+    "subjectIds": [
+     "odia"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,2658 @@
+{
+ "examId": "osssc-revenue-inspector-ri-examination",
+ "paperId": "osssc-ri-1",
+ "title": {
+  "en": "PrepOdisha Practice Paper 1",
+  "or": "PrepOdisha ଅଭ୍ୟାସ ପ୍ରଶ୍ନପତ୍ର 1"
+ },
+ "sections": [
+  {
+   "name": {
+    "en": "General Awareness",
+    "or": "ସାଧାରଣ ସଚେତନତା"
+   },
+   "questions": 20
+  },
+  {
+   "name": {
+    "en": "Aptitude",
+    "or": "ପାଟୀଗଣିତ"
+   },
+   "questions": 20
+  },
+  {
+   "name": {
+    "en": "English",
+    "or": "ଇଂରାଜୀ"
+   },
+   "questions": 20
+  },
+  {
+   "name": {
+    "en": "Basic Computer",
+    "or": "କମ୍ପ୍ୟୁଟର"
+   },
+   "questions": 15
+  },
+  {
+   "name": {
+    "en": "Odia Language",
+    "or": "ଓଡ଼ିଆ ଭାଷା"
+   },
+   "questions": 15
+  },
+  {
+   "name": {
+    "en": "Reasoning",
+    "or": "ରିଜନିଂ"
+   },
+   "questions": 10
+  }
+ ],
+ "sets": {
+  "en": [
+   {
+    "id": "q1",
+    "text": "Consider these statements:\n1. The Mahanadi rises in Chhattisgarh.\n2. The Brahmani is formed at Vedavyasa near Rourkela.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Mahanadi rises near Sihawa. The Sankh and the South Koel meet at Vedavyasa to form the Brahmani.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q2",
+    "text": "Which pair of dam and river is NOT correctly matched?",
+    "options": [
+     "Upper Kolab – Kolab",
+     "Balimela – Sileru",
+     "Rengali – Mahanadi",
+     "Salandi dam (Hadgarh) – Salandi"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Rengali dam is on the Brahmani.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q3",
+    "text": "Arrange these leaders of uprisings in Odisha by time, earliest first:\nP. Bakshi Jagabandhu\nQ. Dharanidhar Naik\nR. Laxman Naik",
+    "options": [
+     "R, Q, P",
+     "P, Q, R",
+     "Q, P, R",
+     "P, R, Q"
+    ],
+    "correctIndex": 1,
+    "explanation": "Paika Rebellion 1817, Keonjhar Bhuyan rising 1891, Mathili (Quit India) 1942.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q4",
+    "text": "Consider these statements:\n1. Inchudi in Balasore district was a centre of the Salt Satyagraha.\n2. Gopabandhu Das founded the newspaper The Samaja.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Salt was made at Inchudi in April 1930; The Samaja began in 1919.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q5",
+    "text": "Which pair of Odisha district and its headquarters is NOT correct?",
+    "options": [
+     "Kalahandi – Bhawanipatna",
+     "Kandhamal – Phulbani",
+     "Mayurbhanj – Baripada",
+     "Gajapati – Chhatrapur"
+    ],
+    "correctIndex": 3,
+    "explanation": "The headquarters of Gajapati is Paralakhemundi; Chhatrapur is the headquarters of Ganjam.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q6",
+    "text": "Which pair of mineral and its main area in Odisha is NOT correct?",
+    "options": [
+     "Chromite – Talcher",
+     "Iron ore – Joda-Barbil",
+     "Coal – Ib valley",
+     "Bauxite – Panchpatmali"
+    ],
+    "correctIndex": 0,
+    "explanation": "Talcher has coal. Chromite is mined at Sukinda in Jajpur.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q7",
+    "text": "Consider these statements:\n1. Raja festival in Odisha is linked with Mother Earth and the coming of the rains.\n2. Bali Yatra of Cuttack recalls the old sea trade with islands of South-East Asia.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Raja is in mid-June. Bali Yatra begins on Kartika Purnima, when sailors (sadhabas) used to set out.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q8",
+    "text": "Consider these statements:\n1. Gahirmatha is known for the mass nesting of Olive Ridley turtles.\n2. Bhitarkanika is known for its mangrove forest and saltwater crocodiles.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Both places are in Kendrapara district.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q9",
+    "text": "In revenue work in Odisha, what does the \"Record of Rights\" (patta) of a plot show?",
+    "options": [
+     "The list of voters living on it",
+     "The bank loans of the whole village",
+     "The market price of the crops grown on it",
+     "Who holds the land, its area and its kind"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Record of Rights names the tenant and gives the plot number, area, kind of land and rent.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q10",
+    "text": "Land in Odisha is measured in acres and decimals. How many decimals make one acre?",
+    "options": [
+     "100",
+     "40",
+     "144",
+     "60"
+    ],
+    "correctIndex": 0,
+    "explanation": "One decimal is one-hundredth of an acre.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q11",
+    "text": "Which pair of book and author is NOT correct?",
+    "options": [
+     "Anandamath – Bankim Chandra Chatterjee",
+     "Discovery of India – Mahatma Gandhi",
+     "Wings of Fire – A. P. J. Abdul Kalam",
+     "Gitanjali – Rabindranath Tagore"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Discovery of India was written by Jawaharlal Nehru in Ahmednagar Fort jail.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q12",
+    "text": "Which pair of trophy and sport is NOT correct?",
+    "options": [
+     "Ranji Trophy – Cricket",
+     "Santosh Trophy – Football",
+     "Durand Cup – Hockey",
+     "Thomas Cup – Badminton"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Durand Cup is one of the oldest football tournaments.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q13",
+    "text": "Arrange the days in order within a year, starting from January:\nP. World Environment Day\nQ. World Health Day\nR. Human Rights Day\nS. International Women's Day",
+    "options": [
+     "S, Q, R, P",
+     "S, Q, P, R",
+     "Q, S, P, R",
+     "S, P, Q, R"
+    ],
+    "correctIndex": 1,
+    "explanation": "8 March, 7 April, 5 June and 10 December.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q14",
+    "text": "Which of these is a Directive Principle and not a Fundamental Right?",
+    "options": [
+     "Equality before law",
+     "Freedom of speech",
+     "Protection from forced labour",
+     "Organising village panchayats"
+    ],
+    "correctIndex": 3,
+    "explanation": "Article 40 (Directive Principles) asks the State to organise village panchayats.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q15",
+    "text": "Consider these statements:\n1. In Odisha the three-tier panchayat system has the Gram Panchayat, Panchayat Samiti and Zilla Parishad.\n2. The Gram Sabha is made up only of the elected ward members.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "All registered voters of the village area belong to the Gram Sabha.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q16",
+    "text": "A farmer finds that his soil is too acidic for most crops. What is usually spread to correct it?",
+    "options": [
+     "Urea",
+     "Common salt",
+     "Lime",
+     "Sulphur"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lime is basic and neutralises the acid in soil.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q17",
+    "text": "Why does a pressure cooker cook food faster?",
+    "options": [
+     "Water inside boils at a higher temperature",
+     "Steam makes the food lighter",
+     "Water inside boils at a lower temperature",
+     "Air inside is removed fully"
+    ],
+    "correctIndex": 0,
+    "explanation": "Higher pressure raises the boiling point of water to about 120°C.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q18",
+    "text": "Which pair of vitamin and the disease caused by its lack is NOT correct?",
+    "options": [
+     "Vitamin D – Night blindness",
+     "Vitamin B1 – Beriberi",
+     "Vitamin K – Poor blood clotting",
+     "Vitamin C – Scurvy"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lack of vitamin A causes night blindness; lack of vitamin D causes rickets.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q19",
+    "text": "A village market day in Odisha falls every 7 days. It was held on 27 February 2025. Which of these dates is also a market day?",
+    "options": [
+     "8 March",
+     "5 March",
+     "6 March",
+     "7 March"
+    ],
+    "correctIndex": 2,
+    "explanation": "2025 is not a leap year, so February has 28 days. 27 February + 7 days = 6 March.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q20",
+    "text": "Consider these statements:\n1. The Reserve Bank of India was set up in 1935.\n2. The one-rupee note is signed by the Governor of the Reserve Bank.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "The one-rupee note is issued by the Government of India and signed by the Finance Secretary.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q21",
+    "text": "A rectangular field is 150 m long and 84 m wide. What is its area in hectares?",
+    "options": [
+     "12.6",
+     "1.26",
+     "2.34",
+     "1.5"
+    ],
+    "correctIndex": 1,
+    "explanation": "150 × 84 = 12,600 m². 1 hectare = 10,000 m², so 1.26 hectares.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q22",
+    "text": "A plot of 2.4 acres is divided between two sisters in the ratio 5 : 7. How many acres does the larger share have?",
+    "options": [
+     "1",
+     "1.68",
+     "1.2",
+     "1.4"
+    ],
+    "correctIndex": 3,
+    "explanation": "2.4 × 7/12 = 1.4 acres.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q23",
+    "text": "Land rent of ₹640 is paid late with a 12.5% fine. How much is paid in all?",
+    "options": [
+     "₹725",
+     "₹680",
+     "₹700",
+     "₹720"
+    ],
+    "correctIndex": 3,
+    "explanation": "12.5% = 1/8. Fine = 80. Total = ₹720.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q24",
+    "text": "A square tank is fenced with 260 m of wire. How long is one side (in metres)?",
+    "options": [
+     "65",
+     "60",
+     "130",
+     "52"
+    ],
+    "correctIndex": 0,
+    "explanation": "260 ÷ 4 = 65 m.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q25",
+    "text": "The ratio of paddy land to garden land in a village is 9 : 4. There are 65 hectares more paddy land. How many hectares is the garden land?",
+    "options": [
+     "65",
+     "45",
+     "52",
+     "117"
+    ],
+    "correctIndex": 2,
+    "explanation": "5 parts = 65, so 1 part = 13 and 4 parts = 52.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q26",
+    "text": "The mean of five numbers is 46. Four of them are 38, 51, 44 and 47. What is the fifth?",
+    "options": [
+     "46",
+     "50",
+     "48",
+     "52"
+    ],
+    "correctIndex": 1,
+    "explanation": "230 − 180 = 50.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q27",
+    "text": "A shop sells a saree for ₹1,920 at a loss of 4%. At what price would it make a 10% profit?",
+    "options": [
+     "₹2,160",
+     "₹2,112",
+     "₹2,200",
+     "₹2,100"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cost = 1920 ÷ 0.96 = ₹2,000. At 10% profit: ₹2,200.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q28",
+    "text": "What is the simple interest on ₹14,600 for 73 days at 10% a year (365 days in the year)?",
+    "options": [
+     "₹730",
+     "₹146",
+     "₹365",
+     "₹292"
+    ],
+    "correctIndex": 3,
+    "explanation": "73 days = 1/5 year. 14,600 × 10% ÷ 5 = ₹292.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q29",
+    "text": "The difference between compound and simple interest on a sum for 2 years at 5% is ₹45. What is the sum?",
+    "options": [
+     "₹18,000",
+     "₹16,000",
+     "₹9,000",
+     "₹22,500"
+    ],
+    "correctIndex": 0,
+    "explanation": "Difference = P × (5/100)² = P/400 = 45, so P = ₹18,000.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q30",
+    "text": "12 workers dig a pond in 20 days. How many days will 15 workers take at the same rate?",
+    "options": [
+     "15",
+     "16",
+     "18",
+     "25"
+    ],
+    "correctIndex": 1,
+    "explanation": "240 worker-days ÷ 15 = 16 days.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q31",
+    "text": "Two pipes can fill a tank in 12 and 18 minutes. Both run for 6 minutes and then the first is shut. In how many more minutes will the second fill the rest?",
+    "options": [
+     "6",
+     "4",
+     "3",
+     "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "In 6 minutes: 1/2 + 1/3 = 5/6. The remaining 1/6 takes 18 ÷ 6 = 3 minutes.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q32",
+    "text": "A bus covers 210 km in 3 hours 30 minutes. At the same speed, how many km does it cover in 2 hours 15 minutes?",
+    "options": [
+     "135",
+     "140",
+     "126",
+     "129"
+    ],
+    "correctIndex": 0,
+    "explanation": "Speed = 60 km/h. 60 × 2.25 = 135 km.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q33",
+    "text": "What is the value of 3/4 + 5/6 − 7/12?",
+    "options": [
+     "7/6",
+     "5/12",
+     "1",
+     "11/12"
+    ],
+    "correctIndex": 2,
+    "explanation": "9/12 + 10/12 − 7/12 = 12/12 = 1.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q34",
+    "text": "The HCF of two numbers is 14 and their LCM is 420. One number is 84. What is the other?",
+    "options": [
+     "60",
+     "70",
+     "56",
+     "105"
+    ],
+    "correctIndex": 1,
+    "explanation": "14 × 420 ÷ 84 = 70.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q35",
+    "text": "A map has the scale 1 : 50,000. Two villages are 7.4 cm apart on it. How far apart are they really, in km?",
+    "options": [
+     "7.4",
+     "3.7",
+     "1.48",
+     "37"
+    ],
+    "correctIndex": 1,
+    "explanation": "1 cm = 0.5 km, so 7.4 cm = 3.7 km.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q36",
+    "text": "A triangular plot has sides 13 m, 14 m and 15 m. What is its area in square metres?",
+    "options": [
+     "91",
+     "78",
+     "105",
+     "84"
+    ],
+    "correctIndex": 3,
+    "explanation": "s = 21. Area = √(21 × 8 × 7 × 6) = 84 m².",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q37",
+    "text": "The population of a village rose from 4,000 to 4,410 in two years at the same yearly rate. What is that rate?",
+    "options": [
+     "5.5%",
+     "10.25%",
+     "4%",
+     "5%"
+    ],
+    "correctIndex": 3,
+    "explanation": "4410/4000 = 1.1025 = 1.05², so 5% a year.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q38",
+    "text": "Three numbers are in the ratio 2 : 3 : 5 and their sum is 160. What is the difference between the largest and the smallest?",
+    "options": [
+     "48",
+     "64",
+     "16",
+     "32"
+    ],
+    "correctIndex": 0,
+    "explanation": "10 parts = 160, 1 part = 16. Difference = 3 parts = 48.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q39",
+    "text": "A well is 7 m across and 10 m deep. How many cubic metres of earth were dug out? (π = 22/7)",
+    "options": [
+     "1540",
+     "385",
+     "220",
+     "770"
+    ],
+    "correctIndex": 1,
+    "explanation": "Radius 3.5 m. 22/7 × 3.5 × 3.5 × 10 = 385 m³.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q40",
+    "text": "40% of a number is 18 more than 25% of it. What is the number?",
+    "options": [
+     "120",
+     "90",
+     "150",
+     "108"
+    ],
+    "correctIndex": 0,
+    "explanation": "15% of the number = 18, so the number = 120.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q41",
+    "text": "Fill in the blank: \"Hardly had the officer sat down ____ the phone rang.\"",
+    "options": [
+     "but",
+     "than",
+     "then",
+     "when"
+    ],
+    "correctIndex": 3,
+    "explanation": "\"Hardly ... when\" is the correct pair. \"No sooner\" goes with \"than\".",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q42",
+    "text": "Fill in the blank: \"The land record was sent ____ the Tahasildar for his signature.\"",
+    "options": [
+     "on",
+     "at",
+     "to",
+     "over"
+    ],
+    "correctIndex": 2,
+    "explanation": "We send something to a person.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q43",
+    "text": "Fill in the blank: \"____ honest clerk returned the lost purse.\"",
+    "options": [
+     "Any of",
+     "An",
+     "The more",
+     "A"
+    ],
+    "correctIndex": 1,
+    "explanation": "\"Honest\" starts with a vowel sound because the h is silent.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q44",
+    "text": "Choose the part with an error:\n\"One of my cousin (A) / works in the revenue office (B) / at Koraput. (C) / No error (D)\"",
+    "options": [
+     "D",
+     "C",
+     "A",
+     "B"
+    ],
+    "correctIndex": 2,
+    "explanation": "\"One of\" takes a plural noun: \"one of my cousins\".",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q45",
+    "text": "Choose the part with an error:\n\"He did not knew (A) / that the office (B) / was closed on Monday. (C) / No error (D)\"",
+    "options": [
+     "B",
+     "D",
+     "C",
+     "A"
+    ],
+    "correctIndex": 3,
+    "explanation": "After \"did not\" use the base verb: \"did not know\".",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q46",
+    "text": "Choose the indirect form: Rina said, \"I am writing a letter.\"",
+    "options": [
+     "Rina said that she was writing a letter.",
+     "Rina said that she is writing a letter.",
+     "Rina said that I was writing a letter.",
+     "Rina said that she had written a letter."
+    ],
+    "correctIndex": 0,
+    "explanation": "The present continuous changes to the past continuous, and \"I\" becomes \"she\".",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q47",
+    "text": "Choose the indirect form: The teacher said to the boys, \"Do not run in the corridor.\"",
+    "options": [
+     "The teacher asked the boys if they run in the corridor.",
+     "The teacher told the boys do not run in the corridor.",
+     "The teacher said the boys to not running in the corridor.",
+     "The teacher told the boys not to run in the corridor."
+    ],
+    "correctIndex": 3,
+    "explanation": "A negative order becomes \"told ... not to + verb\".",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q48",
+    "text": "Choose the passive form: \"Somebody has stolen my umbrella.\"",
+    "options": [
+     "My umbrella is stolen by me.",
+     "My umbrella has been stolen.",
+     "My umbrella had stolen.",
+     "My umbrella was being stolen."
+    ],
+    "correctIndex": 1,
+    "explanation": "\"Has stolen\" becomes \"has been stolen\". The unknown doer is left out.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q49",
+    "text": "Choose the word nearest in meaning to BARREN (land).",
+    "options": [
+     "Fertile",
+     "Crowded",
+     "Flooded",
+     "Unproductive"
+    ],
+    "correctIndex": 3,
+    "explanation": "Barren land cannot grow crops.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q50",
+    "text": "Choose the word nearest in meaning to PRUDENT.",
+    "options": [
+     "Rude",
+     "Proud",
+     "Wise and careful",
+     "Poor"
+    ],
+    "correctIndex": 2,
+    "explanation": "A prudent person thinks carefully before acting.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q51",
+    "text": "Choose the word opposite in meaning to SCARCE.",
+    "options": [
+     "Costly",
+     "Rare",
+     "Plentiful",
+     "Tiny"
+    ],
+    "correctIndex": 2,
+    "explanation": "Scarce means hard to find; plentiful means in large amounts.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q52",
+    "text": "Choose the word opposite in meaning to TEMPORARY.",
+    "options": [
+     "Brief",
+     "Permanent",
+     "Modern",
+     "Uncertain"
+    ],
+    "correctIndex": 1,
+    "explanation": "Temporary things last for a short time; permanent things last.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q53",
+    "text": "One word for: \"land surrounded by water on three sides\"",
+    "options": [
+     "Peninsula",
+     "Lagoon",
+     "Isthmus",
+     "Island"
+    ],
+    "correctIndex": 0,
+    "explanation": "An island has water on all sides; an isthmus is a narrow strip joining two lands.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q54",
+    "text": "One word for: \"a person who settles a dispute between two parties\"",
+    "options": [
+     "Arbitrator",
+     "Applicant",
+     "Advocate of one side",
+     "Witness"
+    ],
+    "correctIndex": 0,
+    "explanation": "An arbitrator is chosen by both sides to decide the matter.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q55",
+    "text": "What does the idiom \"to cut corners\" mean?",
+    "options": [
+     "To trim the edges of paper",
+     "To do work cheaply or carelessly to save effort",
+     "To walk by a shorter road only",
+     "To share land equally"
+    ],
+    "correctIndex": 1,
+    "explanation": "It means to leave out steps to save time or money.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q56",
+    "text": "What does the idiom \"to keep one's word\" mean?",
+    "options": [
+     "To speak very little",
+     "To write down everything",
+     "To remember a difficult word",
+     "To do what one has promised"
+    ],
+    "correctIndex": 3,
+    "explanation": "A person who keeps their word does not break a promise.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q57",
+    "text": "Which word is spelt correctly?",
+    "options": [
+     "Maintainance",
+     "Mantenance",
+     "Maintenance",
+     "Maintenence"
+    ],
+    "correctIndex": 2,
+    "explanation": "The verb is \"maintain\", but the noun is \"maintenance\".",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q58",
+    "text": "Which word is spelt correctly?",
+    "options": [
+     "Receit",
+     "Recept",
+     "Reciept",
+     "Receipt"
+    ],
+    "correctIndex": 3,
+    "explanation": "After c, the usual order is \"ei\": receipt.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q59",
+    "text": "Read: \"The old road to Patrapur was washed away in the flood. For two months, people crossed the stream by boat. When the new bridge opened, the boatman lost his work, but the village gave him a shop beside the bridge.\"\nWhy did the boatman lose his work?",
+    "options": [
+     "People could cross by the new bridge",
+     "He opened a shop",
+     "His boat was washed away",
+     "The stream became dry"
+    ],
+    "correctIndex": 0,
+    "explanation": "Once the bridge opened, nobody needed the boat.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q60",
+    "text": "Read: \"The old road to Patrapur was washed away in the flood. For two months, people crossed the stream by boat. When the new bridge opened, the boatman lost his work, but the village gave him a shop beside the bridge.\"\nWhich word best describes the village?",
+    "options": [
+     "Greedy",
+     "Careless",
+     "Caring",
+     "Selfish"
+    ],
+    "correctIndex": 2,
+    "explanation": "The village helped the boatman to earn his living in a new way.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q61",
+    "text": "You typed the same wrong village name 60 times in a Word file. What is the quickest way to correct all of them?",
+    "options": [
+     "Ctrl + G (Go To)",
+     "Ctrl + H (Replace All)",
+     "Ctrl + K (Insert Link)",
+     "Ctrl + F (Find)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Replace All changes every copy of a word at once.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q62",
+    "text": "Cells B1, B2 and B3 in Excel hold 12, 0 and 18. What does =AVERAGE(B1:B3) show?",
+    "options": [
+     "10",
+     "30",
+     "15",
+     "6"
+    ],
+    "correctIndex": 0,
+    "explanation": "Zero is counted as a number: 30 ÷ 3 = 10.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q63",
+    "text": "In Excel, which formula shows \"Pass\" when the mark in C2 is 33 or more and \"Fail\" otherwise?",
+    "options": [
+     "=IF(C2>=33,\"Pass\",\"Fail\")",
+     "=SUM(C2,\"Pass\",\"Fail\")",
+     "=IF(C2>33,\"Fail\",\"Pass\")",
+     "=COUNT(C2>=33,\"Pass\")"
+    ],
+    "correctIndex": 0,
+    "explanation": "IF takes a test, the value when true, and the value when false.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q64",
+    "text": "You delete row 5 of an Excel sheet, but a formula elsewhere used a cell in that row. What does the formula now show?",
+    "options": [
+     "#DIV/0!",
+     "#NAME?",
+     "#REF!",
+     "#N/A"
+    ],
+    "correctIndex": 2,
+    "explanation": "#REF! means that the formula points to a cell that no longer exists.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q65",
+    "text": "Consider these statements:\n1. RAM loses its contents when the power goes off.\n2. A pen drive is a volatile memory.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "A pen drive uses flash memory, which keeps data without power.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q66",
+    "text": "Which pair of device and type is NOT correct?",
+    "options": [
+     "Plotter – Input device",
+     "Projector – Output device",
+     "Microphone – Input device",
+     "Scanner – Input device"
+    ],
+    "correctIndex": 0,
+    "explanation": "A plotter draws maps and plans on paper, so it is an output device.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q67",
+    "text": "A scanned land map is 6 MB. How many such maps fit in 1.5 GB of free space (1 GB = 1024 MB)?",
+    "options": [
+     "512",
+     "256",
+     "170",
+     "250"
+    ],
+    "correctIndex": 1,
+    "explanation": "1.5 × 1024 = 1,536 MB. 1,536 ÷ 6 = 256.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q68",
+    "text": "Which of these is a strong password?",
+    "options": [
+     "password123",
+     "qwertyuiop",
+     "ramesh1998",
+     "T9#mango!Rk42"
+    ],
+    "correctIndex": 3,
+    "explanation": "It is long and mixes capital and small letters, numbers and signs, and it is not a name or date.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q69",
+    "text": "You send an email to three offices. The other receivers must not see that one copy went to your senior. Where do you write the senior's address?",
+    "options": [
+     "To",
+     "Subject",
+     "Cc",
+     "Bcc"
+    ],
+    "correctIndex": 3,
+    "explanation": "Addresses in Bcc (blind carbon copy) are hidden from the other receivers.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q70",
+    "text": "Which key combination brings back the text you have just removed by mistake?",
+    "options": [
+     "Ctrl + Y",
+     "Ctrl + X",
+     "Ctrl + Z",
+     "Ctrl + W"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ctrl + Z undoes the last action. Ctrl + Y does it again.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q71",
+    "text": "Which pair of file extension and program is NOT correct?",
+    "options": [
+     ".pdf – Adobe Reader",
+     ".xlsx – MS Word",
+     ".pptx – MS PowerPoint",
+     ".accdb – MS Access"
+    ],
+    "correctIndex": 1,
+    "explanation": ".xlsx is an Excel workbook; Word files end in .docx.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q72",
+    "text": "To print only pages 3, 5 and 6 to 9 of a Word file, what do you type in the page box?",
+    "options": [
+     "3-5-6-9",
+     "3;5;6:9",
+     "3+5+6+9",
+     "3,5,6-9"
+    ],
+    "correctIndex": 3,
+    "explanation": "Commas separate single pages and a hyphen gives a range.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q73",
+    "text": "A printer on your desk prints blank pages although the print command works. What should you check first?",
+    "options": [
+     "Ink or toner in the cartridge",
+     "The space in the Recycle Bin",
+     "The speed of the internet",
+     "The size of the monitor"
+    ],
+    "correctIndex": 0,
+    "explanation": "The paper moves but nothing is printed, so the ink or toner is the likely cause.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q74",
+    "text": "What does the recycle bin of Windows NOT keep?",
+    "options": [
+     "Files deleted directly from a pen drive",
+     "A Word file deleted from the desktop",
+     "A folder deleted from drive C",
+     "A photo deleted from the Pictures folder"
+    ],
+    "correctIndex": 0,
+    "explanation": "Files deleted from a removable pen drive are removed at once and do not go to the bin.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q75",
+    "text": "A web address starts with \"https\" and the browser shows a lock. What does this tell you?",
+    "options": [
+     "The website works without the internet",
+     "Data between you and the site is encrypted",
+     "The website has no wrong information",
+     "The website is run by the government"
+    ],
+    "correctIndex": 1,
+    "explanation": "The lock shows a secure connection. It does not prove that the site itself is honest.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q76",
+    "text": "\"ସୂର୍ଯ୍ୟୋଦୟ\" ର ସନ୍ଧି ବିଚ୍ଛେଦ କେଉଁଟି?",
+    "options": [
+     "ସୂର୍ଯ୍ୟା + ଉଦୟ",
+     "ସୂର୍ଯ୍ୟ + ଓଦୟ",
+     "ସୂର୍ଯ୍ୟ + ଉଦୟ",
+     "ସୂର୍ଯ୍ୟୋ + ଦୟ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଅ + ଉ = ଓ (ଗୁଣ ସନ୍ଧି)।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q77",
+    "text": "\"ଜଗତ୍ + ନାଥ\" ସନ୍ଧି କଲେ କଣ ହୁଏ?",
+    "options": [
+     "ଜଗାନାଥ",
+     "ଜଗତନାଥ",
+     "ଜଗନ୍ନାଥ",
+     "ଜଗଦ୍‌ନାଥ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ତ୍ ପରେ ନ ଥିଲେ ତ୍ ସ୍ଥାନରେ ନ୍ ହୁଏ (ବ୍ୟଞ୍ଜନ ସନ୍ଧି)।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q78",
+    "text": "\"ପିତାମାତା\" କେଉଁ ସମାସ?",
+    "options": [
+     "ତତ୍ପୁରୁଷ",
+     "ଦ୍ୱିଗୁ",
+     "ବହୁବ୍ରୀହି",
+     "ଦ୍ୱନ୍ଦ୍ୱ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ପିତା ଓ ମାତା: ଦୁଇ ପଦର ସମାନ ପ୍ରାଧାନ୍ୟ, ତେଣୁ ଦ୍ୱନ୍ଦ୍ୱ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q79",
+    "text": "\"ତ୍ରିଭୁବନ\" କେଉଁ ସମାସ?",
+    "options": [
+     "ଅବ୍ୟୟୀଭାବ",
+     "ଦ୍ୱିଗୁ",
+     "ଦ୍ୱନ୍ଦ୍ୱ",
+     "ବହୁବ୍ରୀହି"
+    ],
+    "correctIndex": 1,
+    "explanation": "ତିନି ଭୁବନର ସମାହାର: ପୂର୍ବପଦ ସଂଖ୍ୟାବାଚକ, ତେଣୁ ଦ୍ୱିଗୁ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q80",
+    "text": "ଶୁଦ୍ଧ ବନାନଟି ବାଛନ୍ତୁ।",
+    "options": [
+     "ଆଶୀର୍ବାଦ",
+     "ଆର୍ଶୀବାଦ",
+     "ଆଶିର୍ବାଦ",
+     "ଆଶୀବାର୍ଦ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଶ ରେ ଦୀର୍ଘ ଈକାର ଓ ବ ଉପରେ ରେଫ: ଆଶୀର୍ବାଦ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q81",
+    "text": "ଶୁଦ୍ଧ ବନାନଟି ବାଛନ୍ତୁ।",
+    "options": [
+     "ମୁମୁର୍ଷୁ",
+     "ମୁମୂର୍ଷୂ",
+     "ମୁମୂର୍ଷୁ",
+     "ମୂମୁର୍ଷୁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ପ୍ରଥମ ମ ରେ ହ୍ରସ୍ୱ, ଦ୍ୱିତୀୟ ମ ରେ ଦୀର୍ଘ ଊକାର: ମୁମୂର୍ଷୁ (ମରଣାପନ୍ନ)।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q82",
+    "text": "\"ଯାହାର ଆରମ୍ଭ ନାହିଁ\" କୁ ଏକ ପଦରେ କଣ କୁହାଯାଏ?",
+    "options": [
+     "ଅନାଦି",
+     "ଅସୀମ",
+     "ଅନନ୍ତ",
+     "ଅମର"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଅନନ୍ତ ଅର୍ଥ ଯାହାର ଶେଷ ନାହିଁ; ଅନାଦି ଅର୍ଥ ଯାହାର ଆଦି ବା ଆରମ୍ଭ ନାହିଁ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q83",
+    "text": "\"ସ୍ଥାବର\" ଶବ୍ଦର ବିପରୀତ ଶବ୍ଦ କେଉଁଟି?",
+    "options": [
+     "ସ୍ଥିର",
+     "ଭୂମି",
+     "ଅଚଳ",
+     "ଜଙ୍ଗମ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ସ୍ଥାବର = ଯାହା ଚଳେ ନାହିଁ; ଜଙ୍ଗମ = ଯାହା ଚଳେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q84",
+    "text": "ନିମ୍ନରୁ କେଉଁଟି \"ପୃଥିବୀ\" ର ପ୍ରତିଶବ୍ଦ ନୁହେଁ?",
+    "options": [
+     "ଧରିତ୍ରୀ",
+     "ଗଗନ",
+     "ମେଦିନୀ",
+     "ବସୁଧା"
+    ],
+    "correctIndex": 1,
+    "explanation": "ଗଗନ ଅର୍ଥ ଆକାଶ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q85",
+    "text": "\"ଅଣ୍ଟା ଭିଡ଼ିବା\" ରୂଢ଼ିର ଅର୍ଥ କଣ?",
+    "options": [
+     "ପେଟ ପୂରା ଖାଇବା",
+     "ଭୟରେ ଲୁଚିବା",
+     "ନାଚିବା",
+     "କାମ ପାଇଁ ପ୍ରସ୍ତୁତ ହେବା"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଦୃଢ଼ ସଂକଳ୍ପ ସହ କାମରେ ଲାଗିବା ପାଇଁ ପ୍ରସ୍ତୁତ ହେବା।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q86",
+    "text": "\"ସେ କାଲି ଗାଁକୁ ଯାଇଥିଲା।\" ଏହି ବାକ୍ୟର କ୍ରିୟା କେଉଁ କାଳର?",
+    "options": [
+     "ନିତ୍ୟ ବର୍ତ୍ତମାନ",
+     "ଅତୀତ କାଳ",
+     "ବର୍ତ୍ତମାନ କାଳ",
+     "ଭବିଷ୍ୟତ କାଳ"
+    ],
+    "correctIndex": 1,
+    "explanation": "\"ଯାଇଥିଲା\" ଶେଷ ହୋଇସାରିଥିବା କାମ ବୁଝାଏ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q87",
+    "text": "\"ପିଲାଟି ଧୀରେ ଧୀରେ ଚାଲୁଛି।\" ଏଠାରେ \"ଧୀରେ ଧୀରେ\" କେଉଁ ପଦ?",
+    "options": [
+     "ବିଶେଷ୍ୟ",
+     "ସର୍ବନାମ",
+     "କ୍ରିୟା ବିଶେଷଣ",
+     "ସଂଯୋଜକ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଏହା କ୍ରିୟା (ଚାଲୁଛି) କିପରି ହେଉଛି ତାହା ଜଣାଏ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q88",
+    "text": "\"ଗଛରୁ ପତ୍ର ଝଡ଼ୁଛି।\" ଏଠାରେ \"ଗଛରୁ\" କେଉଁ କାରକ?",
+    "options": [
+     "କର୍ମ",
+     "କରଣ",
+     "ଅଧିକରଣ",
+     "ଅପାଦାନ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଯେଉଁଠାରୁ ବିଚ୍ଛେଦ ହୁଏ, ତାହା ଅପାଦାନ କାରକ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q89",
+    "text": "\"ସୌନ୍ଦର୍ଯ୍ୟ\" କେଉଁ ବିଶେଷଣ ପଦରୁ ସୃଷ୍ଟି?",
+    "options": [
+     "ସୁନ୍ଦରୀ",
+     "ସୁନ୍ଦର",
+     "ସୁନ୍ଦରତା",
+     "ସୌନ୍ଦ"
+    ],
+    "correctIndex": 1,
+    "explanation": "ସୁନ୍ଦର (ବିଶେଷଣ) + ଯ = ସୌନ୍ଦର୍ଯ୍ୟ (ବିଶେଷ୍ୟ)।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q90",
+    "text": "\"ଅତି ଲୋଭରୁ ତନ୍ତି ନଷ୍ଟ\" ଢଗର ଶିକ୍ଷା କଣ?",
+    "options": [
+     "ଲୁଗା ବୁଣିବା ଲାଭଜନକ ନୁହେଁ",
+     "ଅଧିକ ଲୋଭ କଲେ ଯାହା ଅଛି ତାହା ମଧ୍ୟ ଯାଏ",
+     "ତନ୍ତୀମାନେ ସବୁବେଳେ ଲୋଭୀ",
+     "ଧନ ସଞ୍ଚୟ କରିବା ଖରାପ"
+    ],
+    "correctIndex": 1,
+    "explanation": "ଅତ୍ୟଧିକ ଲୋଭ କ୍ଷତିର କାରଣ ହୁଏ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q91",
+    "text": "Find the next number: 3, 4, 8, 17, 33, ?",
+    "options": [
+     "58",
+     "49",
+     "66",
+     "54"
+    ],
+    "correctIndex": 0,
+    "explanation": "The gaps are 1, 4, 9, 16, 25 (squares). 33 + 25 = 58.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q92",
+    "text": "In a code, RIVER is written as SJWFS. What does GJFME stand for?",
+    "options": [
+     "FJEME",
+     "GIELD",
+     "FIELD",
+     "FIELE"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each letter moves 1 place ahead, so move back 1: GJFME = FIELD.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q93",
+    "text": "A surveyor walks 30 m east, then 40 m south, then 30 m west. In which direction and how far is he from the start?",
+    "options": [
+     "40 m north",
+     "70 m south",
+     "40 m south",
+     "50 m south-east"
+    ],
+    "correctIndex": 2,
+    "explanation": "The 30 m east and 30 m west cancel, leaving 40 m south.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q94",
+    "text": "Gopal is the brother of Sarita. Sarita is the mother of Kunal. Kunal is the brother of Nisha. How is Gopal related to Nisha?",
+    "options": [
+     "Paternal uncle",
+     "Cousin",
+     "Father",
+     "Maternal uncle"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sarita is also Nisha's mother, and Gopal is her mother's brother.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q95",
+    "text": "Choose the odd pair.",
+    "options": [
+     "Doctor : Patient",
+     "Blacksmith : Iron",
+     "Potter : Clay",
+     "Carpenter : Wood"
+    ],
+    "correctIndex": 0,
+    "explanation": "The others name a worker and the material used. A patient is a person, not a material.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q96",
+    "text": "Five villages are compared by size. Khalpada is larger than Nuagaon. Patna is larger than Khalpada but smaller than Sahada. Dhanpur is the smallest. Which village is the second largest?",
+    "options": [
+     "Patna",
+     "Khalpada",
+     "Nuagaon",
+     "Sahada"
+    ],
+    "correctIndex": 0,
+    "explanation": "Order: Sahada > Patna > Khalpada > Nuagaon > Dhanpur.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q97",
+    "text": "Small cubes are glued into a solid block 5 cubes long, 4 wide and 3 high. The whole outside is painted. How many small cubes have no paint at all?",
+    "options": [
+     "24",
+     "6",
+     "8",
+     "12"
+    ],
+    "correctIndex": 1,
+    "explanation": "Take away the outer layer: (5 − 2) × (4 − 2) × (3 − 2) = 6.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q98",
+    "text": "Statements: All tahasils are offices. No office is a shop.\nConclusions: I. No tahasil is a shop. II. Some offices are tahasils.",
+    "options": [
+     "Only I follows",
+     "Neither I nor II follows",
+     "Both I and II follow",
+     "Only II follows"
+    ],
+    "correctIndex": 2,
+    "explanation": "Every tahasil is an office and offices are never shops, so I follows. \"All tahasils are offices\" also gives II.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q99",
+    "text": "A clock that is right at 8 am loses 5 minutes every hour. What is the true gap, in minutes, between it and the right time at 2 pm the same day?",
+    "options": [
+     "40",
+     "35",
+     "25",
+     "30"
+    ],
+    "correctIndex": 3,
+    "explanation": "8 am to 2 pm is 6 hours: 6 × 5 = 30 minutes.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q100",
+    "text": "Ten clerks meet and each shakes hands once with every other clerk, except that Ravi and Hari do not shake hands with each other. How many handshakes are there?",
+    "options": [
+     "43",
+     "89",
+     "44",
+     "45"
+    ],
+    "correctIndex": 2,
+    "explanation": "All pairs: 10 × 9 ÷ 2 = 45. Take away one pair: 44.",
+    "difficulty": "medium"
+   }
+  ],
+  "or": [
+   {
+    "id": "q1",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ମହାନଦୀର ଉତ୍ପତ୍ତି ଛତିଶଗଡ଼ରେ।\n2. ବ୍ରାହ୍ମଣୀ ରାଉରକେଲା ନିକଟ ବେଦବ୍ୟାସଠାରେ ସୃଷ୍ଟି ହୁଏ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ମହାନଦୀ ସିହାୱା ନିକଟରୁ ବାହାରେ। ଶଙ୍ଖ ଓ ଦକ୍ଷିଣ କୋଏଲ ବେଦବ୍ୟାସରେ ମିଶି ବ୍ରାହ୍ମଣୀ ହୁଏ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q2",
+    "text": "କେଉଁ ଯୋଡ଼ିଟି (ବନ୍ଧ – ନଦୀ) ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "ଅପର କୋଲାବ – କୋଲାବ",
+     "ବାଲିମେଳା – ସିଲେରୁ",
+     "ରେଙ୍ଗାଲି – ମହାନଦୀ",
+     "ସାଳନ୍ଦୀ ବନ୍ଧ (ହଦଗଡ଼) – ସାଳନ୍ଦୀ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ରେଙ୍ଗାଲି ବନ୍ଧ ବ୍ରାହ୍ମଣୀ ନଦୀରେ ଅଛି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q3",
+    "text": "ଓଡ଼ିଶାର ବିଦ୍ରୋହ ନେତାମାନଙ୍କୁ ସମୟ କ୍ରମରେ ସଜାନ୍ତୁ (ପ୍ରଥମେ ସବୁଠାରୁ ପୁରୁଣା):\nP. ବକ୍ସି ଜଗବନ୍ଧୁ\nQ. ଧରଣୀଧର ନାୟକ\nR. ଲକ୍ଷ୍ମଣ ନାୟକ",
+    "options": [
+     "R, Q, P",
+     "P, Q, R",
+     "Q, P, R",
+     "P, R, Q"
+    ],
+    "correctIndex": 1,
+    "explanation": "ପାଇକ ବିଦ୍ରୋହ 1817, କେନ୍ଦୁଝର ଭୂୟାଁ ମେଳି 1891, ମାଥିଲି (ଭାରତ ଛାଡ଼) 1942।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q4",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ବାଲେଶ୍ୱର ଜିଲ୍ଲାର ଇଞ୍ଚୁଡ଼ି ଲବଣ ସତ୍ୟାଗ୍ରହର ଏକ କେନ୍ଦ୍ର ଥିଲା।\n2. ଗୋପବନ୍ଧୁ ଦାସ \"ସମାଜ\" ଖବରକାଗଜ ପ୍ରତିଷ୍ଠା କରିଥିଲେ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "1930 ଏପ୍ରିଲରେ ଇଞ୍ଚୁଡ଼ିରେ ଲୁଣ ତିଆରି ହେଲା; \"ସମାଜ\" 1919ରେ ଆରମ୍ଭ ହେଲା।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q5",
+    "text": "ଓଡ଼ିଶାର ଜିଲ୍ଲା ଓ ସଦର ମହକୁମାର କେଉଁ ଯୋଡ଼ି ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "କଳାହାଣ୍ଡି – ଭବାନୀପାଟଣା",
+     "କନ୍ଧମାଳ – ଫୁଲବାଣୀ",
+     "ମୟୂରଭଞ୍ଜ – ବାରିପଦା",
+     "ଗଜପତି – ଛତ୍ରପୁର"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଗଜପତିର ସଦର ମହକୁମା ପାରଳାଖେମୁଣ୍ଡି; ଛତ୍ରପୁର ଗଞ୍ଜାମର।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q6",
+    "text": "ଓଡ଼ିଶାର ଖଣିଜ ଓ ଅଞ୍ଚଳର କେଉଁ ଯୋଡ଼ି ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "କ୍ରୋମାଇଟ – ତାଳଚେର",
+     "ଲୁହାପଥର – ଯୋଡ଼ା-ବଡ଼ବିଲ",
+     "କୋଇଲା – ଇବ୍ ଉପତ୍ୟକା",
+     "ବକ୍ସାଇଟ – ପଞ୍ଚପାଟମାଳି"
+    ],
+    "correctIndex": 0,
+    "explanation": "ତାଳଚେରରେ କୋଇଲା ମିଳେ। କ୍ରୋମାଇଟ ଯାଜପୁରର ସୁକିନ୍ଦାରୁ ମିଳେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q7",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ଓଡ଼ିଶାର ରଜ ପର୍ବ ଧରିତ୍ରୀ ମାତା ଓ ବର୍ଷାର ଆଗମନ ସହ ଜଡ଼ିତ।\n2. କଟକର ବାଲିଯାତ୍ରା ଦକ୍ଷିଣ-ପୂର୍ବ ଏସିଆର ଦ୍ୱୀପ ସହ ପୁରୁଣା ସାମୁଦ୍ରିକ ବାଣିଜ୍ୟକୁ ମନେ ପକାଏ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ରଜ ଜୁନ୍ ମଧ୍ୟଭାଗରେ ପଡ଼େ। ବାଲିଯାତ୍ରା କାର୍ତ୍ତିକ ପୂର୍ଣ୍ଣିମାରେ ଆରମ୍ଭ ହୁଏ; ସେଦିନ ସାଧବମାନେ ଯାତ୍ରା ବାହାରୁଥିଲେ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q8",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ଗହୀରମଥା ଅଲିଭ୍ ରିଡ୍‌ଲେ କଇଁଛଙ୍କ ଗଣ ଅଣ୍ଡାଦାନ ପାଇଁ ପ୍ରସିଦ୍ଧ।\n2. ଭିତରକନିକା ହେନ୍ତାଳ ବଣ ଓ ବଉଳା କୁମ୍ଭୀର ପାଇଁ ପ୍ରସିଦ୍ଧ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଉଭୟ ସ୍ଥାନ କେନ୍ଦ୍ରାପଡ଼ା ଜିଲ୍ଲାରେ ଅଛି।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q9",
+    "text": "ଓଡ଼ିଶାର ରାଜସ୍ୱ କାମରେ ଜମିର \"ସ୍ୱତ୍ୱଲିପି\" (ପଟ୍ଟା) କଣ ଦର୍ଶାଏ?",
+    "options": [
+     "ସେଠାରେ ରହୁଥିବା ଭୋଟର ତାଲିକା",
+     "ସାରା ଗାଁର ବ୍ୟାଙ୍କ ଋଣ",
+     "ଜମିର ଫସଲର ବଜାର ଦର",
+     "ଜମିର ମାଲିକ, କ୍ଷେତ୍ରଫଳ ଓ କିସମ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ସ୍ୱତ୍ୱଲିପିରେ ରୟତଙ୍କ ନାମ, ପ୍ଲଟ୍ ନମ୍ବର, କ୍ଷେତ୍ରଫଳ, କିସମ ଓ ଖଜଣା ଲେଖାଥାଏ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q10",
+    "text": "ଓଡ଼ିଶାରେ ଜମି ଏକର ଓ ଡେସିମିଲରେ ମପାଯାଏ। ଏକ ଏକର = କେତେ ଡେସିମିଲ?",
+    "options": [
+     "100",
+     "40",
+     "144",
+     "60"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଏକ ଡେସିମିଲ ହେଉଛି ଏକରର ଶହେ ଭାଗରୁ ଏକ ଭାଗ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q11",
+    "text": "କେଉଁ ଯୋଡ଼ିଟି (ପୁସ୍ତକ – ଲେଖକ) ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "ଆନନ୍ଦମଠ – ବଙ୍କିମ ଚନ୍ଦ୍ର ଚାଟାର୍ଜୀ",
+     "ଡିସ୍କଭରି ଅଫ୍ ଇଣ୍ଡିଆ – ମହାତ୍ମା ଗାନ୍ଧୀ",
+     "ୱିଙ୍ଗସ୍ ଅଫ୍ ଫାୟାର – ଏ.ପି.ଜେ. ଅବଦୁଲ କଲାମ",
+     "ଗୀତାଞ୍ଜଳି – ରବୀନ୍ଦ୍ରନାଥ ଠାକୁର"
+    ],
+    "correctIndex": 1,
+    "explanation": "ଡିସ୍କଭରି ଅଫ୍ ଇଣ୍ଡିଆ ଜବାହରଲାଲ ନେହେରୁ ଅହମଦନଗର ଦୁର୍ଗ ଜେଲରେ ଲେଖିଥିଲେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q12",
+    "text": "କେଉଁ ଯୋଡ଼ିଟି (ଟ୍ରଫି – ଖେଳ) ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "ରଣଜୀ ଟ୍ରଫି – କ୍ରିକେଟ",
+     "ସନ୍ତୋଷ ଟ୍ରଫି – ଫୁଟବଲ",
+     "ଡୁରାଣ୍ଡ କପ୍ – ହକି",
+     "ଥମାସ କପ୍ – ବ୍ୟାଡମିଣ୍ଟନ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଡୁରାଣ୍ଡ କପ୍ ସବୁଠାରୁ ପୁରୁଣା ଫୁଟବଲ ପ୍ରତିଯୋଗିତା ମଧ୍ୟରୁ ଗୋଟିଏ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q13",
+    "text": "ଜାନୁଆରୀରୁ ଆରମ୍ଭ କରି ବର୍ଷର କ୍ରମରେ ସଜାନ୍ତୁ:\nP. ବିଶ୍ୱ ପରିବେଶ ଦିବସ\nQ. ବିଶ୍ୱ ସ୍ୱାସ୍ଥ୍ୟ ଦିବସ\nR. ମାନବାଧିକାର ଦିବସ\nS. ଅନ୍ତର୍ଜାତୀୟ ମହିଳା ଦିବସ",
+    "options": [
+     "S, Q, R, P",
+     "S, Q, P, R",
+     "Q, S, P, R",
+     "S, P, Q, R"
+    ],
+    "correctIndex": 1,
+    "explanation": "8 ମାର୍ଚ୍ଚ, 7 ଏପ୍ରିଲ, 5 ଜୁନ୍ ଓ 10 ଡିସେମ୍ବର।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q14",
+    "text": "ଏଥିରୁ କେଉଁଟି ନିର୍ଦ୍ଦେଶାତ୍ମକ ତତ୍ତ୍ୱ, ମୌଳିକ ଅଧିକାର ନୁହେଁ?",
+    "options": [
+     "ଆଇନ ଆଗରେ ସମାନତା",
+     "ବାକ୍ ସ୍ୱାଧୀନତା",
+     "ବାଧ୍ୟତାମୂଳକ ଶ୍ରମରୁ ସୁରକ୍ଷା",
+     "ଗ୍ରାମ ପଞ୍ଚାୟତ ଗଠନ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଧାରା 40 (ନିର୍ଦ୍ଦେଶାତ୍ମକ ତତ୍ତ୍ୱ) ରାଜ୍ୟକୁ ଗ୍ରାମ ପଞ୍ଚାୟତ ଗଠନ କରିବାକୁ କହେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q15",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ଓଡ଼ିଶାର ତ୍ରିସ୍ତରୀୟ ପଞ୍ଚାୟତ ବ୍ୟବସ୍ଥାରେ ଗ୍ରାମ ପଞ୍ଚାୟତ, ପଞ୍ଚାୟତ ସମିତି ଓ ଜିଲ୍ଲା ପରିଷଦ ଅଛି।\n2. ଗ୍ରାମସଭାରେ କେବଳ ନିର୍ବାଚିତ ୱାର୍ଡ ସଭ୍ୟ ଥାଆନ୍ତି।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଗ୍ରାମ ଅଞ୍ଚଳର ସମସ୍ତ ପଞ୍ଜୀକୃତ ଭୋଟର ଗ୍ରାମସଭାର ସଭ୍ୟ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q16",
+    "text": "ଜଣେ ଚାଷୀଙ୍କ ମାଟି ଅତ୍ୟଧିକ ଅମ୍ଳୀୟ। ଏହାକୁ ଠିକ୍ କରିବାକୁ ସାଧାରଣତଃ କଣ ପକାଯାଏ?",
+    "options": [
+     "ୟୁରିଆ",
+     "ଖାଇବା ଲୁଣ",
+     "ଚୂନ",
+     "ଗନ୍ଧକ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଚୂନ କ୍ଷାରୀୟ, ତେଣୁ ମାଟିର ଅମ୍ଳକୁ ପ୍ରଶମିତ କରେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q17",
+    "text": "ପ୍ରେସର କୁକରରେ ଖାଦ୍ୟ କାହିଁକି ଶୀଘ୍ର ସିଝେ?",
+    "options": [
+     "ଭିତରର ପାଣି ଅଧିକ ତାପମାତ୍ରାରେ ଫୁଟେ",
+     "ବାଷ୍ପ ଖାଦ୍ୟକୁ ହାଲୁକା କରେ",
+     "ଭିତରର ପାଣି କମ୍ ତାପମାତ୍ରାରେ ଫୁଟେ",
+     "ଭିତରର ବାୟୁ ସମ୍ପୂର୍ଣ୍ଣ ବାହାରିଯାଏ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଅଧିକ ଚାପ ପାଣିର ସ୍ଫୁଟନାଙ୍କକୁ ପ୍ରାୟ 120°C କୁ ବଢ଼ାଇଦିଏ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q18",
+    "text": "ଭିଟାମିନ ଓ ତାର ଅଭାବଜନିତ ରୋଗର କେଉଁ ଯୋଡ଼ି ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "ଭିଟାମିନ D – ଅନ୍ଧାରକଣା",
+     "ଭିଟାମିନ B1 – ବେରିବେରି",
+     "ଭିଟାମିନ K – ରକ୍ତ ଜମାଟ ନବାନ୍ଧିବା",
+     "ଭିଟାମିନ C – ସ୍କର୍ଭି"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଭିଟାମିନ A ଅଭାବରୁ ଅନ୍ଧାରକଣା ଓ D ଅଭାବରୁ ରିକେଟ୍ସ ହୁଏ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q19",
+    "text": "ଓଡ଼ିଶାର ଗୋଟିଏ ଗାଁରେ ପ୍ରତି 7 ଦିନରେ ହାଟ ବସେ। 27 ଫେବୃଆରୀ 2025 ରେ ହାଟ ବସିଥିଲା। ଏଥିରୁ କେଉଁ ଦିନ ମଧ୍ୟ ହାଟ?",
+    "options": [
+     "8 ମାର୍ଚ୍ଚ",
+     "5 ମାର୍ଚ୍ଚ",
+     "6 ମାର୍ଚ୍ଚ",
+     "7 ମାର୍ଚ୍ଚ"
+    ],
+    "correctIndex": 2,
+    "explanation": "2025 ଅଧିବର୍ଷ ନୁହେଁ, ତେଣୁ ଫେବୃଆରୀ 28 ଦିନ। 27 ଫେବୃଆରୀ + 7 ଦିନ = 6 ମାର୍ଚ୍ଚ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q20",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ଭାରତୀୟ ରିଜର୍ଭ ବ୍ୟାଙ୍କ 1935ରେ ସ୍ଥାପିତ ହୋଇଥିଲା।\n2. ଏକ ଟଙ୍କିଆ ନୋଟରେ ରିଜର୍ଭ ବ୍ୟାଙ୍କ ଗଭର୍ଣ୍ଣରଙ୍କ ଦସ୍ତଖତ ଥାଏ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଏକ ଟଙ୍କିଆ ନୋଟ ଭାରତ ସରକାର ଜାରି କରନ୍ତି ଓ ଅର୍ଥ ସଚିବ ଦସ୍ତଖତ କରନ୍ତି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q21",
+    "text": "ଗୋଟିଏ ଆୟତାକାର ଜମି 150 ମି ଲମ୍ବ ଓ 84 ମି ଓସାର। ଏହାର କ୍ଷେତ୍ରଫଳ କେତେ ହେକ୍ଟର?",
+    "options": [
+     "12.6",
+     "1.26",
+     "2.34",
+     "1.5"
+    ],
+    "correctIndex": 1,
+    "explanation": "150 × 84 = 12,600 ବର୍ଗମି। 1 ହେକ୍ଟର = 10,000 ବର୍ଗମି, ତେଣୁ 1.26 ହେକ୍ଟର।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q22",
+    "text": "2.4 ଏକର ଜମି ଦୁଇ ଭଉଣୀଙ୍କ ମଧ୍ୟରେ 5 : 7 ଅନୁପାତରେ ବଣ୍ଟାଗଲା। ବଡ଼ ଭାଗରେ କେତେ ଏକର?",
+    "options": [
+     "1",
+     "1.68",
+     "1.2",
+     "1.4"
+    ],
+    "correctIndex": 3,
+    "explanation": "2.4 × 7/12 = 1.4 ଏକର।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q23",
+    "text": "₹640 ଜମି ଖଜଣା ବିଳମ୍ବରେ 12.5% ଜରିମାନା ସହ ଦିଆଗଲା। ମୋଟ କେତେ ଦିଆଗଲା?",
+    "options": [
+     "₹725",
+     "₹680",
+     "₹700",
+     "₹720"
+    ],
+    "correctIndex": 3,
+    "explanation": "12.5% = 1/8। ଜରିମାନା = 80। ମୋଟ = ₹720।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q24",
+    "text": "ଗୋଟିଏ ବର୍ଗାକାର ପୋଖରୀ ଚାରିପଟେ 260 ମି ତାର ଲାଗିଲା। ଗୋଟିଏ ପାର୍ଶ୍ୱ କେତେ ମିଟର?",
+    "options": [
+     "65",
+     "60",
+     "130",
+     "52"
+    ],
+    "correctIndex": 0,
+    "explanation": "260 ÷ 4 = 65 ମି।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q25",
+    "text": "ଗାଁରେ ଧାନ ଜମି ଓ ବଗିଚା ଜମିର ଅନୁପାତ 9 : 4। ଧାନ ଜମି 65 ହେକ୍ଟର ଅଧିକ। ବଗିଚା ଜମି କେତେ ହେକ୍ଟର?",
+    "options": [
+     "65",
+     "45",
+     "52",
+     "117"
+    ],
+    "correctIndex": 2,
+    "explanation": "5 ଭାଗ = 65, 1 ଭାଗ = 13, 4 ଭାଗ = 52।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q26",
+    "text": "ପାଞ୍ଚଟି ସଂଖ୍ୟାର ହାରାହାରି 46। ଚାରିଟି ହେଉଛି 38, 51, 44 ଓ 47। ପଞ୍ଚମଟି କେତେ?",
+    "options": [
+     "46",
+     "50",
+     "48",
+     "52"
+    ],
+    "correctIndex": 1,
+    "explanation": "230 − 180 = 50।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q27",
+    "text": "ଗୋଟିଏ ଦୋକାନ 4% କ୍ଷତିରେ ଶାଢ଼ୀ ₹1,920 ରେ ବିକେ। କେତେରେ ବିକିଲେ 10% ଲାଭ ହେବ?",
+    "options": [
+     "₹2,160",
+     "₹2,112",
+     "₹2,200",
+     "₹2,100"
+    ],
+    "correctIndex": 2,
+    "explanation": "କ୍ରୟମୂଲ୍ୟ = 1920 ÷ 0.96 = ₹2,000। 10% ଲାଭରେ: ₹2,200।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q28",
+    "text": "₹14,600 ଉପରେ ବାର୍ଷିକ 10% ହାରରେ 73 ଦିନର ସରଳ ସୁଧ କେତେ (ବର୍ଷ = 365 ଦିନ)?",
+    "options": [
+     "₹730",
+     "₹146",
+     "₹365",
+     "₹292"
+    ],
+    "correctIndex": 3,
+    "explanation": "73 ଦିନ = 1/5 ବର୍ଷ। 14,600 × 10% ÷ 5 = ₹292।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q29",
+    "text": "ଗୋଟିଏ ମୂଳଧନର 5% ହାରରେ 2 ବର୍ଷର ଚକ୍ରବୃଦ୍ଧି ଓ ସରଳ ସୁଧର ପାର୍ଥକ୍ୟ ₹45। ମୂଳଧନ କେତେ?",
+    "options": [
+     "₹18,000",
+     "₹16,000",
+     "₹9,000",
+     "₹22,500"
+    ],
+    "correctIndex": 0,
+    "explanation": "ପାର୍ଥକ୍ୟ = P × (5/100)² = P/400 = 45, ତେଣୁ P = ₹18,000।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q30",
+    "text": "12 ଜଣ ଶ୍ରମିକ 20 ଦିନରେ ପୋଖରୀ ଖୋଳନ୍ତି। ସେହି ହାରରେ 15 ଜଣ କେତେ ଦିନ ନେବେ?",
+    "options": [
+     "15",
+     "16",
+     "18",
+     "25"
+    ],
+    "correctIndex": 1,
+    "explanation": "240 ଶ୍ରମିକ-ଦିନ ÷ 15 = 16 ଦିନ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q31",
+    "text": "ଦୁଇଟି ନଳ 12 ଓ 18 ମିନିଟରେ ଟାଙ୍କି ପୂରାଇପାରେ। ଦୁଇଟି 6 ମିନିଟ୍ ଚାଲିଲା ପରେ ପ୍ରଥମଟି ବନ୍ଦ ହେଲା। ଦ୍ୱିତୀୟଟି ବାକି ଅଂଶ ଆଉ କେତେ ମିନିଟରେ ପୂରାଇବ?",
+    "options": [
+     "6",
+     "4",
+     "3",
+     "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "6 ମିନିଟରେ: 1/2 + 1/3 = 5/6। ବାକି 1/6 ପାଇଁ 18 ÷ 6 = 3 ମିନିଟ୍।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q32",
+    "text": "ଗୋଟିଏ ବସ୍ 3 ଘଣ୍ଟା 30 ମିନିଟରେ 210 କିମି ଯାଏ। ସେହି ବେଗରେ 2 ଘଣ୍ଟା 15 ମିନିଟରେ କେତେ କିମି ଯିବ?",
+    "options": [
+     "135",
+     "140",
+     "126",
+     "129"
+    ],
+    "correctIndex": 0,
+    "explanation": "ବେଗ = 60 କିମି/ଘଣ୍ଟା। 60 × 2.25 = 135 କିମି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q33",
+    "text": "3/4 + 5/6 − 7/12 ର ମୂଲ୍ୟ କେତେ?",
+    "options": [
+     "7/6",
+     "5/12",
+     "1",
+     "11/12"
+    ],
+    "correctIndex": 2,
+    "explanation": "9/12 + 10/12 − 7/12 = 12/12 = 1।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q34",
+    "text": "ଦୁଇଟି ସଂଖ୍ୟାର ଗ.ସା.ଗୁ 14 ଓ ଲ.ସା.ଗୁ 420। ଗୋଟିଏ ସଂଖ୍ୟା 84। ଅନ୍ୟଟି କେତେ?",
+    "options": [
+     "60",
+     "70",
+     "56",
+     "105"
+    ],
+    "correctIndex": 1,
+    "explanation": "14 × 420 ÷ 84 = 70।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q35",
+    "text": "ମାନଚିତ୍ରର ସ୍କେଲ୍ 1 : 50,000। ଏଥିରେ ଦୁଇ ଗାଁ 7.4 ସେମି ଦୂରରେ। ପ୍ରକୃତ ଦୂରତା କେତେ କିମି?",
+    "options": [
+     "7.4",
+     "3.7",
+     "1.48",
+     "37"
+    ],
+    "correctIndex": 1,
+    "explanation": "1 ସେମି = 0.5 କିମି, ତେଣୁ 7.4 ସେମି = 3.7 କିମି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q36",
+    "text": "ତ୍ରିଭୁଜାକାର ଜମିର ପାର୍ଶ୍ୱ 13 ମି, 14 ମି ଓ 15 ମି। କ୍ଷେତ୍ରଫଳ କେତେ ବର୍ଗମିଟର?",
+    "options": [
+     "91",
+     "78",
+     "105",
+     "84"
+    ],
+    "correctIndex": 3,
+    "explanation": "s = 21। କ୍ଷେତ୍ରଫଳ = √(21 × 8 × 7 × 6) = 84 ବର୍ଗମି।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q37",
+    "text": "ଗାଁର ଲୋକସଂଖ୍ୟା ସମାନ ବାର୍ଷିକ ହାରରେ ଦୁଇ ବର୍ଷରେ 4,000 ରୁ 4,410 ହେଲା। ହାର କେତେ?",
+    "options": [
+     "5.5%",
+     "10.25%",
+     "4%",
+     "5%"
+    ],
+    "correctIndex": 3,
+    "explanation": "4410/4000 = 1.1025 = 1.05², ତେଣୁ ବାର୍ଷିକ 5%।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q38",
+    "text": "ତିନିଟି ସଂଖ୍ୟାର ଅନୁପାତ 2 : 3 : 5 ଓ ଯୋଗଫଳ 160। ସବୁଠାରୁ ବଡ଼ ଓ ସାନର ପାର୍ଥକ୍ୟ କେତେ?",
+    "options": [
+     "48",
+     "64",
+     "16",
+     "32"
+    ],
+    "correctIndex": 0,
+    "explanation": "10 ଭାଗ = 160, 1 ଭାଗ = 16। ପାର୍ଥକ୍ୟ = 3 ଭାଗ = 48।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q39",
+    "text": "ଗୋଟିଏ କୂଅର ବ୍ୟାସ 7 ମି ଓ ଗଭୀରତା 10 ମି। କେତେ ଘନମିଟର ମାଟି ଖୋଳାଗଲା? (π = 22/7)",
+    "options": [
+     "1540",
+     "385",
+     "220",
+     "770"
+    ],
+    "correctIndex": 1,
+    "explanation": "ବ୍ୟାସାର୍ଦ୍ଧ 3.5 ମି। 22/7 × 3.5 × 3.5 × 10 = 385 ଘନମି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q40",
+    "text": "ଗୋଟିଏ ସଂଖ୍ୟାର 40%, ତାର 25% ଠାରୁ 18 ଅଧିକ। ସଂଖ୍ୟାଟି କେତେ?",
+    "options": [
+     "120",
+     "90",
+     "150",
+     "108"
+    ],
+    "correctIndex": 0,
+    "explanation": "ସଂଖ୍ୟାର 15% = 18, ତେଣୁ ସଂଖ୍ୟା = 120।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q41",
+    "text": "Fill in the blank: \"Hardly had the officer sat down ____ the phone rang.\"",
+    "options": [
+     "but",
+     "than",
+     "then",
+     "when"
+    ],
+    "correctIndex": 3,
+    "explanation": "\"Hardly ... when\" is the correct pair. \"No sooner\" goes with \"than\".",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q42",
+    "text": "Fill in the blank: \"The land record was sent ____ the Tahasildar for his signature.\"",
+    "options": [
+     "on",
+     "at",
+     "to",
+     "over"
+    ],
+    "correctIndex": 2,
+    "explanation": "We send something to a person.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q43",
+    "text": "Fill in the blank: \"____ honest clerk returned the lost purse.\"",
+    "options": [
+     "Any of",
+     "An",
+     "The more",
+     "A"
+    ],
+    "correctIndex": 1,
+    "explanation": "\"Honest\" starts with a vowel sound because the h is silent.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q44",
+    "text": "Choose the part with an error:\n\"One of my cousin (A) / works in the revenue office (B) / at Koraput. (C) / No error (D)\"",
+    "options": [
+     "D",
+     "C",
+     "A",
+     "B"
+    ],
+    "correctIndex": 2,
+    "explanation": "\"One of\" takes a plural noun: \"one of my cousins\".",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q45",
+    "text": "Choose the part with an error:\n\"He did not knew (A) / that the office (B) / was closed on Monday. (C) / No error (D)\"",
+    "options": [
+     "B",
+     "D",
+     "C",
+     "A"
+    ],
+    "correctIndex": 3,
+    "explanation": "After \"did not\" use the base verb: \"did not know\".",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q46",
+    "text": "Choose the indirect form: Rina said, \"I am writing a letter.\"",
+    "options": [
+     "Rina said that she was writing a letter.",
+     "Rina said that she is writing a letter.",
+     "Rina said that I was writing a letter.",
+     "Rina said that she had written a letter."
+    ],
+    "correctIndex": 0,
+    "explanation": "The present continuous changes to the past continuous, and \"I\" becomes \"she\".",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q47",
+    "text": "Choose the indirect form: The teacher said to the boys, \"Do not run in the corridor.\"",
+    "options": [
+     "The teacher asked the boys if they run in the corridor.",
+     "The teacher told the boys do not run in the corridor.",
+     "The teacher said the boys to not running in the corridor.",
+     "The teacher told the boys not to run in the corridor."
+    ],
+    "correctIndex": 3,
+    "explanation": "A negative order becomes \"told ... not to + verb\".",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q48",
+    "text": "Choose the passive form: \"Somebody has stolen my umbrella.\"",
+    "options": [
+     "My umbrella is stolen by me.",
+     "My umbrella has been stolen.",
+     "My umbrella had stolen.",
+     "My umbrella was being stolen."
+    ],
+    "correctIndex": 1,
+    "explanation": "\"Has stolen\" becomes \"has been stolen\". The unknown doer is left out.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q49",
+    "text": "Choose the word nearest in meaning to BARREN (land).",
+    "options": [
+     "Fertile",
+     "Crowded",
+     "Flooded",
+     "Unproductive"
+    ],
+    "correctIndex": 3,
+    "explanation": "Barren land cannot grow crops.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q50",
+    "text": "Choose the word nearest in meaning to PRUDENT.",
+    "options": [
+     "Rude",
+     "Proud",
+     "Wise and careful",
+     "Poor"
+    ],
+    "correctIndex": 2,
+    "explanation": "A prudent person thinks carefully before acting.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q51",
+    "text": "Choose the word opposite in meaning to SCARCE.",
+    "options": [
+     "Costly",
+     "Rare",
+     "Plentiful",
+     "Tiny"
+    ],
+    "correctIndex": 2,
+    "explanation": "Scarce means hard to find; plentiful means in large amounts.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q52",
+    "text": "Choose the word opposite in meaning to TEMPORARY.",
+    "options": [
+     "Brief",
+     "Permanent",
+     "Modern",
+     "Uncertain"
+    ],
+    "correctIndex": 1,
+    "explanation": "Temporary things last for a short time; permanent things last.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q53",
+    "text": "One word for: \"land surrounded by water on three sides\"",
+    "options": [
+     "Peninsula",
+     "Lagoon",
+     "Isthmus",
+     "Island"
+    ],
+    "correctIndex": 0,
+    "explanation": "An island has water on all sides; an isthmus is a narrow strip joining two lands.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q54",
+    "text": "One word for: \"a person who settles a dispute between two parties\"",
+    "options": [
+     "Arbitrator",
+     "Applicant",
+     "Advocate of one side",
+     "Witness"
+    ],
+    "correctIndex": 0,
+    "explanation": "An arbitrator is chosen by both sides to decide the matter.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q55",
+    "text": "What does the idiom \"to cut corners\" mean?",
+    "options": [
+     "To trim the edges of paper",
+     "To do work cheaply or carelessly to save effort",
+     "To walk by a shorter road only",
+     "To share land equally"
+    ],
+    "correctIndex": 1,
+    "explanation": "It means to leave out steps to save time or money.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q56",
+    "text": "What does the idiom \"to keep one's word\" mean?",
+    "options": [
+     "To speak very little",
+     "To write down everything",
+     "To remember a difficult word",
+     "To do what one has promised"
+    ],
+    "correctIndex": 3,
+    "explanation": "A person who keeps their word does not break a promise.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q57",
+    "text": "Which word is spelt correctly?",
+    "options": [
+     "Maintainance",
+     "Mantenance",
+     "Maintenance",
+     "Maintenence"
+    ],
+    "correctIndex": 2,
+    "explanation": "The verb is \"maintain\", but the noun is \"maintenance\".",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q58",
+    "text": "Which word is spelt correctly?",
+    "options": [
+     "Receit",
+     "Recept",
+     "Reciept",
+     "Receipt"
+    ],
+    "correctIndex": 3,
+    "explanation": "After c, the usual order is \"ei\": receipt.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q59",
+    "text": "Read: \"The old road to Patrapur was washed away in the flood. For two months, people crossed the stream by boat. When the new bridge opened, the boatman lost his work, but the village gave him a shop beside the bridge.\"\nWhy did the boatman lose his work?",
+    "options": [
+     "People could cross by the new bridge",
+     "He opened a shop",
+     "His boat was washed away",
+     "The stream became dry"
+    ],
+    "correctIndex": 0,
+    "explanation": "Once the bridge opened, nobody needed the boat.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q60",
+    "text": "Read: \"The old road to Patrapur was washed away in the flood. For two months, people crossed the stream by boat. When the new bridge opened, the boatman lost his work, but the village gave him a shop beside the bridge.\"\nWhich word best describes the village?",
+    "options": [
+     "Greedy",
+     "Careless",
+     "Caring",
+     "Selfish"
+    ],
+    "correctIndex": 2,
+    "explanation": "The village helped the boatman to earn his living in a new way.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q61",
+    "text": "Word ଫାଇଲରେ ଗୋଟିଏ ଗାଁର ନାମ 60 ଥର ଭୁଲ୍ ଲେଖିଛନ୍ତି। ସବୁକୁ ଠିକ୍ କରିବାର ସବୁଠାରୁ ଶୀଘ୍ର ଉପାୟ କଣ?",
+    "options": [
+     "Ctrl + G (Go To)",
+     "Ctrl + H (Replace All)",
+     "Ctrl + K (Insert Link)",
+     "Ctrl + F (Find)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Replace All ଗୋଟିଏ ଶବ୍ଦର ସବୁ ନକଲକୁ ଏକାଥରେ ବଦଳାଏ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q62",
+    "text": "Excel ର B1, B2 ଓ B3 ରେ 12, 0 ଓ 18 ଅଛି। =AVERAGE(B1:B3) କେତେ ଦେଖାଇବ?",
+    "options": [
+     "10",
+     "30",
+     "15",
+     "6"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଶୂନ ମଧ୍ୟ ଗୋଟିଏ ସଂଖ୍ୟା: 30 ÷ 3 = 10।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q63",
+    "text": "Excel ରେ C2 ର ନମ୍ବର 33 ବା ଅଧିକ ହେଲେ \"Pass\", ନହେଲେ \"Fail\" ଦେଖାଇବା ଫର୍ମୁଲା କେଉଁଟି?",
+    "options": [
+     "=IF(C2>=33,\"Pass\",\"Fail\")",
+     "=SUM(C2,\"Pass\",\"Fail\")",
+     "=IF(C2>33,\"Fail\",\"Pass\")",
+     "=COUNT(C2>=33,\"Pass\")"
+    ],
+    "correctIndex": 0,
+    "explanation": "IF ରେ କ୍ରମରେ ପରୀକ୍ଷା, ସତ ହେଲେ ମୂଲ୍ୟ ଓ ମିଛ ହେଲେ ମୂଲ୍ୟ ଦିଆଯାଏ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q64",
+    "text": "ଆପଣ Excel ସିଟର 5ମ ଧାଡ଼ି ଡିଲିଟ୍ କଲେ, କିନ୍ତୁ ଅନ୍ୟତ୍ର ଏକ ଫର୍ମୁଲା ସେହି ଧାଡ଼ିର ସେଲ୍ ବ୍ୟବହାର କରୁଥିଲା। ଫର୍ମୁଲା ଏବେ କଣ ଦେଖାଇବ?",
+    "options": [
+     "#DIV/0!",
+     "#NAME?",
+     "#REF!",
+     "#N/A"
+    ],
+    "correctIndex": 2,
+    "explanation": "#REF! ଅର୍ଥ ଫର୍ମୁଲା ଯେଉଁ ସେଲ୍‌କୁ ଦେଖାଉଛି ତାହା ଆଉ ନାହିଁ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q65",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ବିଦ୍ୟୁତ ଗଲେ RAM ର ତଥ୍ୟ ଲିଭିଯାଏ।\n2. ପେନ୍ ଡ୍ରାଇଭ୍ ଏକ ଅସ୍ଥାୟୀ (volatile) ମେମୋରି।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ପେନ୍ ଡ୍ରାଇଭ୍‌ରେ ଫ୍ଲାସ୍ ମେମୋରି ଥାଏ, ଯାହା ବିଦ୍ୟୁତ ବିନା ତଥ୍ୟ ରଖେ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q66",
+    "text": "କେଉଁ ଯୋଡ଼ିଟି (ଉପକରଣ – ପ୍ରକାର) ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "ପ୍ଲଟର – ଇନପୁଟ୍ ଉପକରଣ",
+     "ପ୍ରୋଜେକ୍ଟର – ଆଉଟପୁଟ୍ ଉପକରଣ",
+     "ମାଇକ୍ରୋଫୋନ – ଇନପୁଟ୍ ଉପକରଣ",
+     "ସ୍କାନର – ଇନପୁଟ୍ ଉପକରଣ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ପ୍ଲଟର କାଗଜରେ ମାନଚିତ୍ର ଓ ନକ୍ସା ଆଙ୍କେ, ତେଣୁ ଏହା ଆଉଟପୁଟ୍ ଉପକରଣ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q67",
+    "text": "ଗୋଟିଏ ସ୍କାନ୍ ହୋଇଥିବା ଜମି ନକ୍ସା 6 MB। 1.5 GB ଖାଲି ସ୍ଥାନରେ ଏପରି କେତୋଟି ନକ୍ସା ରହିବ (1 GB = 1024 MB)?",
+    "options": [
+     "512",
+     "256",
+     "170",
+     "250"
+    ],
+    "correctIndex": 1,
+    "explanation": "1.5 × 1024 = 1,536 MB। 1,536 ÷ 6 = 256।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q68",
+    "text": "ଏଥିରୁ କେଉଁଟି ଶକ୍ତିଶାଳୀ ପାସୱାର୍ଡ?",
+    "options": [
+     "password123",
+     "qwertyuiop",
+     "ramesh1998",
+     "T9#mango!Rk42"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଏହା ଲମ୍ବା ଓ ଏଥିରେ ବଡ଼-ସାନ ଅକ୍ଷର, ସଂଖ୍ୟା ଓ ଚିହ୍ନ ମିଶିଛି; ଏହା ନାମ ବା ତାରିଖ ନୁହେଁ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q69",
+    "text": "ତିନି ଅଫିସକୁ ଇମେଲ ପଠାଉଛନ୍ତି। ଆପଣଙ୍କ ବରିଷ୍ଠଙ୍କୁ ମଧ୍ୟ କପି ଯାଇଛି ବୋଲି ଅନ୍ୟମାନେ ଜାଣିବା ଉଚିତ ନୁହେଁ। ତାଙ୍କ ଠିକଣା କେଉଁଠି ଲେଖିବେ?",
+    "options": [
+     "To",
+     "Subject",
+     "Cc",
+     "Bcc"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bcc ରେ ଥିବା ଠିକଣା ଅନ୍ୟ ପ୍ରାପକଙ୍କୁ ଦେଖାଯାଏ ନାହିଁ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q70",
+    "text": "ଭୁଲରେ ଲିଭାଇଥିବା ଲେଖାକୁ ଫେରାଇ ଆଣିବା କି କେଉଁଟି?",
+    "options": [
+     "Ctrl + Y",
+     "Ctrl + X",
+     "Ctrl + Z",
+     "Ctrl + W"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ctrl + Z ଶେଷ କାମକୁ ପଛକୁ ନିଏ। Ctrl + Y ତାକୁ ପୁଣି କରେ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q71",
+    "text": "ଫାଇଲ୍ ଏକ୍ସଟେନସନ୍ ଓ ପ୍ରୋଗ୍ରାମର କେଉଁ ଯୋଡ଼ି ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     ".pdf – Adobe Reader",
+     ".xlsx – MS Word",
+     ".pptx – MS PowerPoint",
+     ".accdb – MS Access"
+    ],
+    "correctIndex": 1,
+    "explanation": ".xlsx ହେଉଛି Excel ଫାଇଲ୍; Word ଫାଇଲ୍‌ର ଶେଷରେ .docx ଥାଏ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q72",
+    "text": "Word ଫାଇଲର କେବଳ 3, 5 ଓ 6ରୁ 9 ପୃଷ୍ଠା ପ୍ରିଣ୍ଟ କରିବାକୁ ପୃଷ୍ଠା ବାକ୍ସରେ କଣ ଲେଖିବେ?",
+    "options": [
+     "3-5-6-9",
+     "3;5;6:9",
+     "3+5+6+9",
+     "3,5,6-9"
+    ],
+    "correctIndex": 3,
+    "explanation": "କମା ଅଲଗା ପୃଷ୍ଠା ଓ ହାଇଫେନ୍ କ୍ରମାଗତ ପୃଷ୍ଠା ବୁଝାଏ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q73",
+    "text": "ପ୍ରିଣ୍ଟ କମାଣ୍ଡ କାମ କରୁଛି, କିନ୍ତୁ ପ୍ରିଣ୍ଟରରୁ ଖାଲି କାଗଜ ବାହାରୁଛି। ପ୍ରଥମେ କଣ ଯାଞ୍ଚ କରିବେ?",
+    "options": [
+     "କାର୍ଟ୍ରିଜର କାଳି ବା ଟୋନର",
+     "ରିସାଇକଲ୍ ବିନ୍‌ର ସ୍ଥାନ",
+     "ଇଣ୍ଟରନେଟର ବେଗ",
+     "ମନିଟରର ଆକାର"
+    ],
+    "correctIndex": 0,
+    "explanation": "କାଗଜ ଯାଉଛି କିନ୍ତୁ ଛାପା ନାହିଁ, ତେଣୁ କାଳି ବା ଟୋନର ସମ୍ଭାବ୍ୟ କାରଣ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q74",
+    "text": "Windows ର ରିସାଇକଲ୍ ବିନ୍ କେଉଁଟିକୁ ରଖେ ନାହିଁ?",
+    "options": [
+     "ପେନ୍ ଡ୍ରାଇଭ୍‌ରୁ ସିଧା ଡିଲିଟ୍ ହୋଇଥିବା ଫାଇଲ୍",
+     "ଡେସ୍କଟପରୁ ଡିଲିଟ୍ ହୋଇଥିବା Word ଫାଇଲ୍",
+     "C ଡ୍ରାଇଭ୍‌ରୁ ଡିଲିଟ୍ ହୋଇଥିବା ଫୋଲ୍ଡର",
+     "Pictures ଫୋଲ୍ଡରରୁ ଡିଲିଟ୍ ହୋଇଥିବା ଫଟୋ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ପେନ୍ ଡ୍ରାଇଭ୍‌ରୁ ଡିଲିଟ୍ ଫାଇଲ୍ ତୁରନ୍ତ ଲିଭିଯାଏ, ବିନ୍‌କୁ ଯାଏ ନାହିଁ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q75",
+    "text": "ୱେବ୍ ଠିକଣା \"https\" ରୁ ଆରମ୍ଭ ଓ ବ୍ରାଉଜରରେ ତାଲା ଚିହ୍ନ ଅଛି। ଏହାର ଅର୍ଥ କଣ?",
+    "options": [
+     "ୱେବସାଇଟ୍ ଇଣ୍ଟରନେଟ ବିନା ଚାଲେ",
+     "ଆପଣଙ୍କ ଓ ସାଇଟ୍ ମଧ୍ୟରେ ତଥ୍ୟ ଏନକ୍ରିପ୍ଟ ହୋଇଯାଏ",
+     "ୱେବସାଇଟରେ କିଛି ଭୁଲ୍ ତଥ୍ୟ ନାହିଁ",
+     "ୱେବସାଇଟ୍ ସରକାର ଚଳାନ୍ତି"
+    ],
+    "correctIndex": 1,
+    "explanation": "ତାଲା ସୁରକ୍ଷିତ ସଂଯୋଗ ଦେଖାଏ; ସାଇଟ୍‌ଟି ସଚ୍ଚୋଟ ବୋଲି ପ୍ରମାଣ କରେ ନାହିଁ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q76",
+    "text": "\"ସୂର୍ଯ୍ୟୋଦୟ\" ର ସନ୍ଧି ବିଚ୍ଛେଦ କେଉଁଟି?",
+    "options": [
+     "ସୂର୍ଯ୍ୟା + ଉଦୟ",
+     "ସୂର୍ଯ୍ୟ + ଓଦୟ",
+     "ସୂର୍ଯ୍ୟ + ଉଦୟ",
+     "ସୂର୍ଯ୍ୟୋ + ଦୟ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଅ + ଉ = ଓ (ଗୁଣ ସନ୍ଧି)।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q77",
+    "text": "\"ଜଗତ୍ + ନାଥ\" ସନ୍ଧି କଲେ କଣ ହୁଏ?",
+    "options": [
+     "ଜଗାନାଥ",
+     "ଜଗତନାଥ",
+     "ଜଗନ୍ନାଥ",
+     "ଜଗଦ୍‌ନାଥ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ତ୍ ପରେ ନ ଥିଲେ ତ୍ ସ୍ଥାନରେ ନ୍ ହୁଏ (ବ୍ୟଞ୍ଜନ ସନ୍ଧି)।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q78",
+    "text": "\"ପିତାମାତା\" କେଉଁ ସମାସ?",
+    "options": [
+     "ତତ୍ପୁରୁଷ",
+     "ଦ୍ୱିଗୁ",
+     "ବହୁବ୍ରୀହି",
+     "ଦ୍ୱନ୍ଦ୍ୱ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ପିତା ଓ ମାତା: ଦୁଇ ପଦର ସମାନ ପ୍ରାଧାନ୍ୟ, ତେଣୁ ଦ୍ୱନ୍ଦ୍ୱ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q79",
+    "text": "\"ତ୍ରିଭୁବନ\" କେଉଁ ସମାସ?",
+    "options": [
+     "ଅବ୍ୟୟୀଭାବ",
+     "ଦ୍ୱିଗୁ",
+     "ଦ୍ୱନ୍ଦ୍ୱ",
+     "ବହୁବ୍ରୀହି"
+    ],
+    "correctIndex": 1,
+    "explanation": "ତିନି ଭୁବନର ସମାହାର: ପୂର୍ବପଦ ସଂଖ୍ୟାବାଚକ, ତେଣୁ ଦ୍ୱିଗୁ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q80",
+    "text": "ଶୁଦ୍ଧ ବନାନଟି ବାଛନ୍ତୁ।",
+    "options": [
+     "ଆଶୀର୍ବାଦ",
+     "ଆର୍ଶୀବାଦ",
+     "ଆଶିର୍ବାଦ",
+     "ଆଶୀବାର୍ଦ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଶ ରେ ଦୀର୍ଘ ଈକାର ଓ ବ ଉପରେ ରେଫ: ଆଶୀର୍ବାଦ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q81",
+    "text": "ଶୁଦ୍ଧ ବନାନଟି ବାଛନ୍ତୁ।",
+    "options": [
+     "ମୁମୁର୍ଷୁ",
+     "ମୁମୂର୍ଷୂ",
+     "ମୁମୂର୍ଷୁ",
+     "ମୂମୁର୍ଷୁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ପ୍ରଥମ ମ ରେ ହ୍ରସ୍ୱ, ଦ୍ୱିତୀୟ ମ ରେ ଦୀର୍ଘ ଊକାର: ମୁମୂର୍ଷୁ (ମରଣାପନ୍ନ)।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q82",
+    "text": "\"ଯାହାର ଆରମ୍ଭ ନାହିଁ\" କୁ ଏକ ପଦରେ କଣ କୁହାଯାଏ?",
+    "options": [
+     "ଅନାଦି",
+     "ଅସୀମ",
+     "ଅନନ୍ତ",
+     "ଅମର"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଅନନ୍ତ ଅର୍ଥ ଯାହାର ଶେଷ ନାହିଁ; ଅନାଦି ଅର୍ଥ ଯାହାର ଆଦି ବା ଆରମ୍ଭ ନାହିଁ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q83",
+    "text": "\"ସ୍ଥାବର\" ଶବ୍ଦର ବିପରୀତ ଶବ୍ଦ କେଉଁଟି?",
+    "options": [
+     "ସ୍ଥିର",
+     "ଭୂମି",
+     "ଅଚଳ",
+     "ଜଙ୍ଗମ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ସ୍ଥାବର = ଯାହା ଚଳେ ନାହିଁ; ଜଙ୍ଗମ = ଯାହା ଚଳେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q84",
+    "text": "ନିମ୍ନରୁ କେଉଁଟି \"ପୃଥିବୀ\" ର ପ୍ରତିଶବ୍ଦ ନୁହେଁ?",
+    "options": [
+     "ଧରିତ୍ରୀ",
+     "ଗଗନ",
+     "ମେଦିନୀ",
+     "ବସୁଧା"
+    ],
+    "correctIndex": 1,
+    "explanation": "ଗଗନ ଅର୍ଥ ଆକାଶ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q85",
+    "text": "\"ଅଣ୍ଟା ଭିଡ଼ିବା\" ରୂଢ଼ିର ଅର୍ଥ କଣ?",
+    "options": [
+     "ପେଟ ପୂରା ଖାଇବା",
+     "ଭୟରେ ଲୁଚିବା",
+     "ନାଚିବା",
+     "କାମ ପାଇଁ ପ୍ରସ୍ତୁତ ହେବା"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଦୃଢ଼ ସଂକଳ୍ପ ସହ କାମରେ ଲାଗିବା ପାଇଁ ପ୍ରସ୍ତୁତ ହେବା।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q86",
+    "text": "\"ସେ କାଲି ଗାଁକୁ ଯାଇଥିଲା।\" ଏହି ବାକ୍ୟର କ୍ରିୟା କେଉଁ କାଳର?",
+    "options": [
+     "ନିତ୍ୟ ବର୍ତ୍ତମାନ",
+     "ଅତୀତ କାଳ",
+     "ବର୍ତ୍ତମାନ କାଳ",
+     "ଭବିଷ୍ୟତ କାଳ"
+    ],
+    "correctIndex": 1,
+    "explanation": "\"ଯାଇଥିଲା\" ଶେଷ ହୋଇସାରିଥିବା କାମ ବୁଝାଏ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q87",
+    "text": "\"ପିଲାଟି ଧୀରେ ଧୀରେ ଚାଲୁଛି।\" ଏଠାରେ \"ଧୀରେ ଧୀରେ\" କେଉଁ ପଦ?",
+    "options": [
+     "ବିଶେଷ୍ୟ",
+     "ସର୍ବନାମ",
+     "କ୍ରିୟା ବିଶେଷଣ",
+     "ସଂଯୋଜକ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଏହା କ୍ରିୟା (ଚାଲୁଛି) କିପରି ହେଉଛି ତାହା ଜଣାଏ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q88",
+    "text": "\"ଗଛରୁ ପତ୍ର ଝଡ଼ୁଛି।\" ଏଠାରେ \"ଗଛରୁ\" କେଉଁ କାରକ?",
+    "options": [
+     "କର୍ମ",
+     "କରଣ",
+     "ଅଧିକରଣ",
+     "ଅପାଦାନ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଯେଉଁଠାରୁ ବିଚ୍ଛେଦ ହୁଏ, ତାହା ଅପାଦାନ କାରକ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q89",
+    "text": "\"ସୌନ୍ଦର୍ଯ୍ୟ\" କେଉଁ ବିଶେଷଣ ପଦରୁ ସୃଷ୍ଟି?",
+    "options": [
+     "ସୁନ୍ଦରୀ",
+     "ସୁନ୍ଦର",
+     "ସୁନ୍ଦରତା",
+     "ସୌନ୍ଦ"
+    ],
+    "correctIndex": 1,
+    "explanation": "ସୁନ୍ଦର (ବିଶେଷଣ) + ଯ = ସୌନ୍ଦର୍ଯ୍ୟ (ବିଶେଷ୍ୟ)।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q90",
+    "text": "\"ଅତି ଲୋଭରୁ ତନ୍ତି ନଷ୍ଟ\" ଢଗର ଶିକ୍ଷା କଣ?",
+    "options": [
+     "ଲୁଗା ବୁଣିବା ଲାଭଜନକ ନୁହେଁ",
+     "ଅଧିକ ଲୋଭ କଲେ ଯାହା ଅଛି ତାହା ମଧ୍ୟ ଯାଏ",
+     "ତନ୍ତୀମାନେ ସବୁବେଳେ ଲୋଭୀ",
+     "ଧନ ସଞ୍ଚୟ କରିବା ଖରାପ"
+    ],
+    "correctIndex": 1,
+    "explanation": "ଅତ୍ୟଧିକ ଲୋଭ କ୍ଷତିର କାରଣ ହୁଏ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q91",
+    "text": "ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା କେତେ: 3, 4, 8, 17, 33, ?",
+    "options": [
+     "58",
+     "49",
+     "66",
+     "54"
+    ],
+    "correctIndex": 0,
+    "explanation": "ବ୍ୟବଧାନ 1, 4, 9, 16, 25 (ବର୍ଗ)। 33 + 25 = 58।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q92",
+    "text": "ସଂକେତରେ RIVER କୁ SJWFS ଲେଖାଯାଏ। GJFME କାହାକୁ ବୁଝାଏ?",
+    "options": [
+     "FJEME",
+     "GIELD",
+     "FIELD",
+     "FIELE"
+    ],
+    "correctIndex": 2,
+    "explanation": "ପ୍ରତି ଅକ୍ଷର 1 ସ୍ଥାନ ଆଗକୁ ଯାଏ, ତେଣୁ 1 ସ୍ଥାନ ପଛକୁ ନେଲେ: FIELD।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q93",
+    "text": "ଜଣେ ସର୍ଭେୟର 30 ମି ପୂର୍ବ, 40 ମି ଦକ୍ଷିଣ, ପରେ 30 ମି ପଶ୍ଚିମକୁ ଗଲେ। ସେ ଆରମ୍ଭ ସ୍ଥାନରୁ କେଉଁ ଦିଗରେ କେତେ ଦୂରରେ?",
+    "options": [
+     "40 ମି ଉତ୍ତର",
+     "70 ମି ଦକ୍ଷିଣ",
+     "40 ମି ଦକ୍ଷିଣ",
+     "50 ମି ଦକ୍ଷିଣ-ପୂର୍ବ"
+    ],
+    "correctIndex": 2,
+    "explanation": "30 ମି ପୂର୍ବ ଓ 30 ମି ପଶ୍ଚିମ କଟିଯାଏ, 40 ମି ଦକ୍ଷିଣ ରହେ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q94",
+    "text": "ଗୋପାଳ ସରିତାଙ୍କ ଭାଇ। ସରିତା କୁଣାଳର ମାଆ। କୁଣାଳ ନିଶାର ଭାଇ। ଗୋପାଳ ନିଶାର କିଏ?",
+    "options": [
+     "କକା",
+     "ସମ୍ପର୍କୀୟ ଭାଇ",
+     "ବାପା",
+     "ମାମୁଁ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ସରିତା ନିଶାର ମଧ୍ୟ ମାଆ; ମାଆଙ୍କ ଭାଇ ମାମୁଁ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q95",
+    "text": "ଅଲଗା ଯୋଡ଼ିଟି ବାଛନ୍ତୁ।",
+    "options": [
+     "ଡାକ୍ତର : ରୋଗୀ",
+     "କମାର : ଲୁହା",
+     "କୁମ୍ଭାର : ମାଟି",
+     "ବଢ଼େଇ : କାଠ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଅନ୍ୟଗୁଡ଼ିକ କାରିଗର ଓ ସାମଗ୍ରୀ; ରୋଗୀ ସାମଗ୍ରୀ ନୁହେଁ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q96",
+    "text": "ପାଞ୍ଚ ଗାଁର ଆକାର ତୁଳନା କରାଗଲା। ଖଳପଡ଼ା ନୂଆଗାଁଠାରୁ ବଡ଼। ପାଟଣା ଖଳପଡ଼ାଠାରୁ ବଡ଼ କିନ୍ତୁ ସହଡ଼ାଠାରୁ ସାନ। ଧନପୁର ସବୁଠାରୁ ସାନ। ଦ୍ୱିତୀୟ ବଡ଼ ଗାଁ କେଉଁଟି?",
+    "options": [
+     "ପାଟଣା",
+     "ଖଳପଡ଼ା",
+     "ନୂଆଗାଁ",
+     "ସହଡ଼ା"
+    ],
+    "correctIndex": 0,
+    "explanation": "କ୍ରମ: ସହଡ଼ା > ପାଟଣା > ଖଳପଡ଼ା > ନୂଆଗାଁ > ଧନପୁର।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q97",
+    "text": "ଛୋଟ ଘନ ଯୋଡ଼ି 5 ଲମ୍ବ, 4 ଓସାର ଓ 3 ଉଚ୍ଚର ଏକ ବ୍ଲକ୍ ତିଆରି ହେଲା ଓ ବାହାର ପଟେ ରଙ୍ଗ ଦିଆଗଲା। କେତୋଟି ଛୋଟ ଘନରେ ଆଦୌ ରଙ୍ଗ ନାହିଁ?",
+    "options": [
+     "24",
+     "6",
+     "8",
+     "12"
+    ],
+    "correctIndex": 1,
+    "explanation": "ବାହାର ସ୍ତର ବାଦ ଦେଲେ: (5 − 2) × (4 − 2) × (3 − 2) = 6।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q98",
+    "text": "ଉକ୍ତି: ସବୁ ତହସିଲ ଅଫିସ। କୌଣସି ଅଫିସ ଦୋକାନ ନୁହେଁ।\nନିଷ୍କର୍ଷ: I. କୌଣସି ତହସିଲ ଦୋକାନ ନୁହେଁ। II. କିଛି ଅଫିସ ତହସିଲ।",
+    "options": [
+     "କେବଳ I ଠିକ୍",
+     "I କି II କୌଣସିଟି ଠିକ୍ ନୁହେଁ",
+     "ଉଭୟ I ଓ II ଠିକ୍",
+     "କେବଳ II ଠିକ୍"
+    ],
+    "correctIndex": 2,
+    "explanation": "ପ୍ରତି ତହସିଲ ଅଫିସ ଓ ଅଫିସ କେବେ ଦୋକାନ ନୁହେଁ, ତେଣୁ I ଠିକ୍। \"ସବୁ ତହସିଲ ଅଫିସ\" ରୁ II ମଧ୍ୟ ମିଳେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q99",
+    "text": "ସକାଳ 8ଟାରେ ଠିକ୍ ଥିବା ଘଣ୍ଟା ପ୍ରତି ଘଣ୍ଟାରେ 5 ମିନିଟ୍ ପଛେଇଯାଏ। ସେହି ଦିନ ଅପରାହ୍ନ 2ଟାରେ ଏହା ଠିକ୍ ସମୟଠାରୁ କେତେ ମିନିଟ୍ ପଛରେ ଥିବ?",
+    "options": [
+     "40",
+     "35",
+     "25",
+     "30"
+    ],
+    "correctIndex": 3,
+    "explanation": "ସକାଳ 8ରୁ ଅପରାହ୍ନ 2 = 6 ଘଣ୍ଟା: 6 × 5 = 30 ମିନିଟ୍।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q100",
+    "text": "ଦଶ ଜଣ କିରାଣୀ ପରସ୍ପର ସହ ଥରେ ଲେଖାଏଁ ହାତ ମିଳାଇଲେ, କେବଳ ରବି ଓ ହରି ପରସ୍ପର ସହ ମିଳାଇଲେ ନାହିଁ। ମୋଟ କେତେ ଥର ହାତ ମିଳା ହେଲା?",
+    "options": [
+     "43",
+     "89",
+     "44",
+     "45"
+    ],
+    "correctIndex": 2,
+    "explanation": "ସବୁ ଯୋଡ଼ି: 10 × 9 ÷ 2 = 45। ଗୋଟିଏ ବାଦ୍: 44।",
+    "difficulty": "medium"
+   }
+  ]
+ }
+}

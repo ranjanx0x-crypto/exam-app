@@ -1,0 +1,3958 @@
+{
+ "examId": "odisha-police-sub-inspector-si-examination",
+ "paperId": "police-si-1",
+ "title": {
+  "en": "PrepOdisha Practice Paper 1",
+  "or": "PrepOdisha ଅଭ୍ୟାସ ପ୍ରଶ୍ନପତ୍ର 1"
+ },
+ "sections": [
+  {
+   "name": {
+    "en": "General Awareness",
+    "or": "ସାଧାରଣ ସଚେତନତା"
+   },
+   "questions": 45
+  },
+  {
+   "name": {
+    "en": "Quantitative Aptitude",
+    "or": "ପାଟୀଗଣିତ"
+   },
+   "questions": 30
+  },
+  {
+   "name": {
+    "en": "Reasoning",
+    "or": "ରିଜନିଂ"
+   },
+   "questions": 30
+  },
+  {
+   "name": {
+    "en": "Odia and English",
+    "or": "ଓଡ଼ିଆ ଓ ଇଂରାଜୀ"
+   },
+   "questions": 20
+  },
+  {
+   "name": {
+    "en": "Law and Policing",
+    "or": "ଆଇନ ଓ ପୁଲିସ କାମ"
+   },
+   "questions": 15
+  },
+  {
+   "name": {
+    "en": "Computer",
+    "or": "କମ୍ପ୍ୟୁଟର"
+   },
+   "questions": 10
+  }
+ ],
+ "sets": {
+  "en": [
+   {
+    "id": "q1",
+    "text": "Which pair of Buddhist site and district in Odisha is NOT correct?",
+    "options": [
+     "Ratnagiri – Koraput",
+     "Lalitgiri – Cuttack",
+     "Udayagiri (Buddhist) – Jajpur",
+     "Dhauli – Khordha"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ratnagiri is in Jajpur; with Udayagiri and Lalitgiri it forms the Diamond Triangle.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q2",
+    "text": "Consider these statements:\n1. Kapilendra Deva founded the Suryavamsi Gajapati rule in Odisha.\n2. Mukunda Deva was the last independent Hindu king of medieval Odisha.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kapilendra became king in about 1435; Mukunda Deva was killed in 1568, after which Bengal's Afghans took Odisha.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q3",
+    "text": "Parbati Giri and Rama Devi are remembered in Odisha as",
+    "options": [
+     "Painters of Pattachitra",
+     "Classical singers",
+     "Mountaineers",
+     "Freedom fighters and social workers"
+    ],
+    "correctIndex": 3,
+    "explanation": "Parbati Giri of Bargarh is called the Mother Teresa of Western Odisha; Rama Devi worked with Gandhiji's movements.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q4",
+    "text": "Consider these statements:\n1. The Rajarani temple is in Bhubaneswar.\n2. The Samaleswari temple is in Sambalpur.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rajarani is an 11th-century temple; Samaleswari stands on the bank of the Mahanadi.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q5",
+    "text": "Consider these statements:\n1. The Hirakud dam was formally opened by Prime Minister Jawaharlal Nehru.\n2. Hirakud is built across the Brahmani.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "It was opened in January 1957 and is on the Mahanadi near Sambalpur.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q6",
+    "text": "Which pair of Odisha wildlife area and district is NOT correct?",
+    "options": [
+     "Sunabeda sanctuary – Nuapada",
+     "Karlapat – Kalahandi",
+     "Debrigarh – Gajapati",
+     "Simlipal – Mayurbhanj"
+    ],
+    "correctIndex": 2,
+    "explanation": "Debrigarh sanctuary is in Bargarh, beside the Hirakud reservoir.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q7",
+    "text": "Which pair of Odisha folk form and its main feature is NOT correct?",
+    "options": [
+     "Danda Nata – A hard penance in the month of Chaitra",
+     "Pala – A singer with a chamara tells Puranic stories",
+     "Daskathia – Played with a large drum and no singer",
+     "Ravana Chhaya – Shadow puppet play"
+    ],
+    "correctIndex": 2,
+    "explanation": "Daskathia is sung by two men who beat time with a pair of wooden pieces.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q8",
+    "text": "Consider these statements:\n1. The headquarters of the Odisha High Court is at Cuttack.\n2. The Odisha Police headquarters is at Cuttack.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "The State capital moved to Bhubaneswar, but the High Court and the Police headquarters (Buxi Bazar) stayed in Cuttack.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q9",
+    "text": "Which pair of Odisha police unit and its work is NOT correct?",
+    "options": [
+     "Crime Branch – Investigation of serious cases",
+     "OSWAS – Bomb disposal",
+     "SOG – Anti-Maoist operations",
+     "ODRAF – Disaster rescue"
+    ],
+    "correctIndex": 1,
+    "explanation": "OSWAS is the office file system of the State government, not a police unit.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q10",
+    "text": "The Rig Veda mentions a battle of ten kings on the bank of the Parushni. What is the present name of this river?",
+    "options": [
+     "Beas",
+     "Jhelum",
+     "Chenab",
+     "Ravi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Parushni is the Ravi. The Chenab was Asikni, the Jhelum Vitasta and the Beas Vipasha.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q11",
+    "text": "Consider these statements:\n1. The Tripitaka is the holy text of the Buddhists.\n2. Mahavira was the first Tirthankara of the Jains.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rishabhanatha was the first Tirthankara; Mahavira was the 24th.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q12",
+    "text": "Arrange the Delhi Sultanate dynasties in order of time:\nP. Lodi\nQ. Khalji\nR. Slave (Mamluk)\nS. Tughlaq\nT. Sayyid",
+    "options": [
+     "R, Q, S, T, P",
+     "R, S, Q, T, P",
+     "R, Q, S, P, T",
+     "Q, R, S, T, P"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slave 1206, Khalji 1290, Tughlaq 1320, Sayyid 1414, Lodi 1451.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q13",
+    "text": "Which pair of Governor-General and event is NOT correct?",
+    "options": [
+     "Lord William Bentinck – Ban on Sati",
+     "Lord Canning – Permanent Settlement",
+     "Lord Curzon – Partition of Bengal",
+     "Lord Dalhousie – Doctrine of Lapse"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Permanent Settlement (1793) was made by Lord Cornwallis.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q14",
+    "text": "Consider these statements:\n1. The Jallianwala Bagh massacre happened on Baisakhi day in 1919.\n2. Rabindranath Tagore gave up his knighthood in protest.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "The firing at Amritsar was on 13 April 1919; Tagore gave up the title that May.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q15",
+    "text": "The Azad Hind Fauj trial of 1945–46, of Shah Nawaz Khan, P. K. Sahgal and G. S. Dhillon, was held at",
+    "options": [
+     "Red Fort, Delhi",
+     "Aga Khan Palace, Poona",
+     "Fort William, Calcutta",
+     "Cellular Jail, Port Blair"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bhulabhai Desai led their defence at the Red Fort.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q16",
+    "text": "Which subject is in the Concurrent List, so that both Parliament and the State can make laws on it?",
+    "options": [
+     "Betting and gambling",
+     "Criminal procedure",
+     "Railways",
+     "Defence of India"
+    ],
+    "correctIndex": 1,
+    "explanation": "Defence and railways are Union subjects; betting and gambling is a State subject.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q17",
+    "text": "Consider these statements:\n1. Article 21 protects life and personal liberty.\n2. Article 21 can be suspended during a National Emergency.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Since the 44th Amendment, the enforcement of Articles 20 and 21 cannot be suspended.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q18",
+    "text": "The 1973 case that said Parliament cannot change the \"basic structure\" of the Constitution is",
+    "options": [
+     "Kesavananda Bharati case",
+     "Minerva Mills case",
+     "Maneka Gandhi case",
+     "Golaknath case"
+    ],
+    "correctIndex": 0,
+    "explanation": "A bench of 13 judges decided it on 24 April 1973.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q19",
+    "text": "A State's Council of Ministers can normally have at most what part of the strength of its Legislative Assembly?",
+    "options": [
+     "25%",
+     "15%",
+     "10%",
+     "20%"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 91st Amendment (2003) set this limit, with a minimum of 12 ministers in a State.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q20",
+    "text": "The Odisha Legislative Assembly has 147 seats. If all members are present and vote, how many votes give a simple majority?",
+    "options": [
+     "98",
+     "75",
+     "73",
+     "74"
+    ],
+    "correctIndex": 3,
+    "explanation": "More than half of 147 is 74.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q21",
+    "text": "The Lokayukta looks into",
+    "options": [
+     "Appeals against income tax",
+     "The accounts of banks",
+     "Complaints of corruption against public servants",
+     "Disputes over water between States"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lokayuktas work in the States; the Lokpal works at the Centre.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q22",
+    "text": "The central bank sells government bonds to banks. What is the direct effect?",
+    "options": [
+     "Income tax rises",
+     "Exports stop",
+     "Money with the banks falls",
+     "Money with the banks rises"
+    ],
+    "correctIndex": 2,
+    "explanation": "Banks pay for the bonds, so they have less money to lend. This is an open market operation.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q23",
+    "text": "Consider these statements:\n1. SEBI regulates the share market in India.\n2. IRDAI regulates insurance companies.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Banks are regulated by the Reserve Bank of India.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q24",
+    "text": "Minimum Support Price is announced mainly to",
+    "options": [
+     "Lower the price of fertiliser",
+     "Limit the area under a crop",
+     "Fix the salary of farm workers",
+     "Protect farmers from a sharp fall in crop prices"
+    ],
+    "correctIndex": 3,
+    "explanation": "The government buys the crop at this price if the market price falls below it.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q25",
+    "text": "Which pair of island group and sea is NOT correct?",
+    "options": [
+     "Lakshadweep – Bay of Bengal",
+     "Andaman and Nicobar – Bay of Bengal",
+     "Sri Lanka – Indian Ocean",
+     "Maldives – Indian Ocean"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lakshadweep lies in the Arabian Sea.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q26",
+    "text": "Going from west to east, which order of these Himalayan peaks is correct?",
+    "options": [
+     "Dhaulagiri, Nanda Devi, Everest, Kanchenjunga",
+     "Nanda Devi, Dhaulagiri, Everest, Kanchenjunga",
+     "Nanda Devi, Everest, Dhaulagiri, Kanchenjunga",
+     "Kanchenjunga, Everest, Dhaulagiri, Nanda Devi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nanda Devi is in Uttarakhand, Dhaulagiri in west-central Nepal, Everest in east Nepal, Kanchenjunga on the Sikkim border.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q27",
+    "text": "Consider these statements:\n1. A cyclone in the northern hemisphere turns anticlockwise.\n2. The eye of a cyclone is its calm centre.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "The strongest winds are in the wall of cloud around the eye.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q28",
+    "text": "The time difference between Indian Standard Time and Greenwich Mean Time comes from the meridian of",
+    "options": [
+     "80° E",
+     "90° E",
+     "82½° E",
+     "75½° E"
+    ],
+    "correctIndex": 2,
+    "explanation": "82.5 × 4 minutes = 330 minutes = 5 hours 30 minutes ahead.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q29",
+    "text": "Mica, a good insulator of electricity, is found in large amounts in Nellore. In which State is Nellore?",
+    "options": [
+     "Tamil Nadu",
+     "Karnataka",
+     "Kerala",
+     "Andhra Pradesh"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Nellore belt of Andhra Pradesh is one of the main mica areas of India.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q30",
+    "text": "Luminol spray makes old blood stains glow in the dark at a crime scene. Which part of blood does it react with?",
+    "options": [
+     "White blood cells",
+     "Iron in haemoglobin",
+     "Water of plasma",
+     "Glucose"
+    ],
+    "correctIndex": 1,
+    "explanation": "The iron in haemoglobin speeds up the light-giving reaction of luminol.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q31",
+    "text": "Consider these statements:\n1. The fingerprints of identical twins are not the same.\n2. The DNA of identical twins is almost the same.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ridges of the finger are also shaped by conditions in the womb, so they differ even in identical twins.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q32",
+    "text": "Which blood group can be given to a patient of any ABO and Rh group in an emergency?",
+    "options": [
+     "AB positive",
+     "A positive",
+     "O negative",
+     "B negative"
+    ],
+    "correctIndex": 2,
+    "explanation": "O negative red cells carry no A, B or Rh D antigen. AB positive can receive from all.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q33",
+    "text": "An alcohol breath test shows 40 mg per 100 ml of blood for a driver. What is the legal limit for driving a motor vehicle in India?",
+    "options": [
+     "30 mg per 100 ml",
+     "50 mg per 100 ml",
+     "100 mg per 100 ml",
+     "80 mg per 100 ml"
+    ],
+    "correctIndex": 0,
+    "explanation": "Section 185 of the Motor Vehicles Act sets 30 mg per 100 ml of blood, so this driver is over the limit.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q34",
+    "text": "Tear gas used to control crowds mainly affects the",
+    "options": [
+     "Liver and kidneys",
+     "Hair and nails",
+     "Bones and joints",
+     "Eyes and breathing passages"
+    ],
+    "correctIndex": 3,
+    "explanation": "It irritates the eyes, nose and throat and causes tears and coughing for a short time.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q35",
+    "text": "Consider these statements:\n1. A bulletproof jacket can be made of Kevlar fibre.\n2. Kevlar is a kind of glass.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kevlar is a very strong synthetic fibre (a polymer).",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q36",
+    "text": "A speed gun of the traffic police finds the speed of a car by using which effect?",
+    "options": [
+     "Photoelectric effect",
+     "Greenhouse effect",
+     "Doppler effect",
+     "Magnetic effect"
+    ],
+    "correctIndex": 2,
+    "explanation": "Waves sent back by a moving car change in frequency, and the change gives the speed.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q37",
+    "text": "Which pair of metal and ore is NOT correct?",
+    "options": [
+     "Copper – Galena",
+     "Mercury – Cinnabar",
+     "Aluminium – Bauxite",
+     "Iron – Haematite"
+    ],
+    "correctIndex": 0,
+    "explanation": "Galena is the ore of lead. Copper comes from chalcopyrite.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q38",
+    "text": "A person bitten by a stray dog must first do what?",
+    "options": [
+     "Put chilli powder on the wound",
+     "Wash the wound with soap and running water, then see a doctor",
+     "Do nothing if the bleeding stops",
+     "Tie a tight cloth and wait for a week"
+    ],
+    "correctIndex": 1,
+    "explanation": "Washing for about 15 minutes removes much of the rabies virus; the vaccine must then be taken.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q39",
+    "text": "The Ashoka Chakra is India's highest award for",
+    "options": [
+     "Bravery in war",
+     "Success in sport",
+     "Service to literature",
+     "Bravery away from the battlefield"
+    ],
+    "correctIndex": 3,
+    "explanation": "Param Vir Chakra is the highest wartime award; Ashoka Chakra is for peacetime gallantry.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q40",
+    "text": "Which pair of force and main duty is NOT correct?",
+    "options": [
+     "ITBP – Guarding the border with China",
+     "CISF – Guarding the border with Pakistan",
+     "NDRF – Disaster rescue",
+     "RPF – Security of railway property"
+    ],
+    "correctIndex": 1,
+    "explanation": "The BSF guards the Pakistan border. The CISF protects airports, plants and other units.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q41",
+    "text": "Police Commemoration Day, 21 October, remembers ten policemen killed in 1959 at",
+    "options": [
+     "Longewala, Rajasthan",
+     "Nathu La, Sikkim",
+     "Kargil town, Ladakh",
+     "Hot Springs, Ladakh"
+    ],
+    "correctIndex": 3,
+    "explanation": "The BSF guards the Pakistan border. The CISF protects airports, plants and other units.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q42",
+    "text": "Hima Das, Dutee Chand and P. T. Usha are all known for which sport?",
+    "options": [
+     "Athletics (running)",
+     "Weightlifting",
+     "Boxing",
+     "Archery"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dutee Chand, a sprinter, comes from Jajpur district of Odisha.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q43",
+    "text": "Which pair of Indian agency and its full form is NOT correct?",
+    "options": [
+     "CBI – Central Bureau of Investigation",
+     "NCB – Narcotics Control Bureau",
+     "NIA – National Income Agency",
+     "NCRB – National Crime Records Bureau"
+    ],
+    "correctIndex": 2,
+    "explanation": "NIA is the National Investigation Agency, set up after the 2008 Mumbai attack.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q44",
+    "text": "The bravery medal Param Vir Chakra shows the Vajra, the weapon of which Vedic god?",
+    "options": [
+     "Vayu",
+     "Varuna",
+     "Indra",
+     "Agni"
+    ],
+    "correctIndex": 2,
+    "explanation": "The medal was designed by Savitri Khanolkar with four copies of Indra's Vajra.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q45",
+    "text": "A ship sends the distress call \"SOS\". In Morse code, how is SOS written?",
+    "options": [
+     "--- ... ---",
+     "... --- ...",
+     ".- .- .-",
+     "... ... ---"
+    ],
+    "correctIndex": 1,
+    "explanation": "S is three dots and O is three dashes.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q46",
+    "text": "A police team has 20% women. When 15 more women join, women become 32% of the team. How many people were there at first?",
+    "options": [
+     "90",
+     "85",
+     "75",
+     "100"
+    ],
+    "correctIndex": 1,
+    "explanation": "0.2n + 15 = 0.32(n + 15) gives 0.12n = 10.2, n = 85.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q47",
+    "text": "The price of a helmet fell by 20%, so a station could buy 6 more for ₹24,000. What was the old price of one helmet?",
+    "options": [
+     "₹1,000",
+     "₹960",
+     "₹1,200",
+     "₹800"
+    ],
+    "correctIndex": 0,
+    "explanation": "20% of 24,000 = 4,800 buys the 6 extra, so the new price is 800 and the old one 800 ÷ 0.8 = ₹1,000.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q48",
+    "text": "A man sells two radios for ₹1,980 each. On one he gains 10% and on the other he loses 10%. What is his total loss?",
+    "options": [
+     "₹20",
+     "₹0",
+     "₹40",
+     "₹80"
+    ],
+    "correctIndex": 2,
+    "explanation": "Costs are 1,800 and 2,200, in all 4,000. He gets 3,960, a loss of ₹40.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q49",
+    "text": "A trader uses a weight of 900 g in place of 1 kg and sells at cost price. What is his gain percent (nearest hundredth)?",
+    "options": [
+     "12.5%",
+     "9.09%",
+     "10%",
+     "11.11%"
+    ],
+    "correctIndex": 3,
+    "explanation": "Gain 100 g on 900 g = 11.11%.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q50",
+    "text": "A sum becomes ₹13,310 in 3 years at 10% compound interest. What is the sum?",
+    "options": [
+     "₹12,100",
+     "₹11,000",
+     "₹10,310",
+     "₹10,000"
+    ],
+    "correctIndex": 3,
+    "explanation": "13,310 ÷ 1.1³ = ₹10,000.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q51",
+    "text": "₹15,000 is lent in two parts, one at 8% and the other at 11% simple interest. The yearly interest is ₹1,380. How much is lent at 11%?",
+    "options": [
+     "₹6,000",
+     "₹9,000",
+     "₹7,500",
+     "₹5,000"
+    ],
+    "correctIndex": 0,
+    "explanation": "All at 8% gives 1,200. The extra 180 is 3% of the second part: ₹6,000.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q52",
+    "text": "The ratio of constables to SIs in a district is 15 : 2. If 30 SIs are added, it becomes 10 : 2 with the same constables. How many constables are there?",
+    "options": [
+     "600",
+     "225",
+     "450",
+     "300"
+    ],
+    "correctIndex": 2,
+    "explanation": "SIs go from 2C/15 to C/5. C/5 − 2C/15 = C/15 = 30, so C = 450.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q53",
+    "text": "The average of 11 numbers is 50. The average of the first six is 49 and of the last six is 52. What is the sixth number?",
+    "options": [
+     "56",
+     "58",
+     "50",
+     "51"
+    ],
+    "correctIndex": 0,
+    "explanation": "294 + 312 − 550 = 56.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q54",
+    "text": "The average weight of 8 recruits rises by 1.5 kg when one of 65 kg is replaced by a new man. What is the new man's weight (in kg)?",
+    "options": [
+     "80",
+     "73",
+     "76.5",
+     "77"
+    ],
+    "correctIndex": 3,
+    "explanation": "65 + 8 × 1.5 = 77 kg.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q55",
+    "text": "A is twice as good a workman as B. Together they finish a job in 14 days. In how many days can A do it alone?",
+    "options": [
+     "28",
+     "42",
+     "21",
+     "18"
+    ],
+    "correctIndex": 2,
+    "explanation": "A does 2 of every 3 parts, so 14 × 3/2 = 21 days.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q56",
+    "text": "A camp has food for 120 men for 30 days. After 10 days, 40 more men come. For how many more days will the food last?",
+    "options": [
+     "12",
+     "15",
+     "20",
+     "18"
+    ],
+    "correctIndex": 1,
+    "explanation": "Food left = 120 × 20 = 2,400 man-days. 2,400 ÷ 160 = 15 days.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q57",
+    "text": "A thief runs at 8 km/h. A constable starts 200 m behind and runs at 10 km/h. In how many minutes is the thief caught?",
+    "options": [
+     "6",
+     "10",
+     "5",
+     "12"
+    ],
+    "correctIndex": 0,
+    "explanation": "The gap closes at 2 km/h. 0.2 km ÷ 2 = 0.1 hour = 6 minutes.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q58",
+    "text": "A patrol van covers the first half of a 120 km route at 40 km/h and the second half at 60 km/h. How long does it take in all (in hours)?",
+    "options": [
+     "2.4",
+     "2.5",
+     "2",
+     "3"
+    ],
+    "correctIndex": 1,
+    "explanation": "1.5 + 1 = 2.5 hours.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q59",
+    "text": "A train passes a man on the platform in 9 seconds and the 150 m long platform in 15 seconds. How long is the train (in metres)?",
+    "options": [
+     "250",
+     "180",
+     "200",
+     "225"
+    ],
+    "correctIndex": 3,
+    "explanation": "150 m takes 15 − 9 = 6 s, so the speed is 25 m/s and the length 25 × 9 = 225 m.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q60",
+    "text": "A man rows 24 km upstream in 6 hours. The stream flows at 2 km/h. How many hours does he take to come back?",
+    "options": [
+     "4",
+     "3",
+     "2.5",
+     "3.5"
+    ],
+    "correctIndex": 1,
+    "explanation": "Upstream speed 4, still water 6, downstream 8. 24 ÷ 8 = 3 hours.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q61",
+    "text": "The sum of the digits of a two-digit number is 11. If the digits are changed round, the number becomes 27 more. What is the number?",
+    "options": [
+     "47",
+     "74",
+     "38",
+     "56"
+    ],
+    "correctIndex": 0,
+    "explanation": "Digits differ by 27 ÷ 9 = 3 and add to 11: 4 and 7, so 47.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q62",
+    "text": "What is the remainder when 7¹⁰³ is divided by 5?",
+    "options": [
+     "2",
+     "1",
+     "4",
+     "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "Last digits of powers of 7 go 7, 9, 3, 1. 103 leaves 3 on division by 4, so the last digit is 3.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q63",
+    "text": "What is the greatest number that divides 148, 246 and 623 leaving remainders 4, 6 and 11?",
+    "options": [
+     "8",
+     "24",
+     "16",
+     "12"
+    ],
+    "correctIndex": 3,
+    "explanation": "HCF of 144, 240 and 612 = 12.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q64",
+    "text": "If x − 1/x = 3, what is x² + 1/x²?",
+    "options": [
+     "9",
+     "11",
+     "7",
+     "13"
+    ],
+    "correctIndex": 1,
+    "explanation": "(x − 1/x)² = x² − 2 + 1/x², so 9 + 2 = 11.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q65",
+    "text": "A ladder 13 m long leans on a wall with its foot 5 m from the wall. How high does it reach (in metres)?",
+    "options": [
+     "8",
+     "11",
+     "12",
+     "10"
+    ],
+    "correctIndex": 2,
+    "explanation": "√(169 − 25) = √144 = 12 m.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q66",
+    "text": "A circular parade ground has a circumference of 440 m. What is its area (in m², π = 22/7)?",
+    "options": [
+     "15400",
+     "7700",
+     "30800",
+     "13860"
+    ],
+    "correctIndex": 0,
+    "explanation": "r = 440 × 7 ÷ 44 = 70 m. Area = 22/7 × 70² = 15,400 m².",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q67",
+    "text": "A solid metal ball of radius 6 cm is melted into small balls of radius 2 cm. How many small balls are made?",
+    "options": [
+     "18",
+     "9",
+     "27",
+     "36"
+    ],
+    "correctIndex": 2,
+    "explanation": "Volumes go as the cube of the radius: (6 ÷ 2)³ = 27.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q68",
+    "text": "Two angles of a triangle are 48° and 67°. What is the outside (exterior) angle at the third corner?",
+    "options": [
+     "115°",
+     "125°",
+     "105°",
+     "65°"
+    ],
+    "correctIndex": 0,
+    "explanation": "The exterior angle equals the sum of the two opposite inside angles: 115°.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q69",
+    "text": "From a point 30 m from the foot of a watch tower, the angle to its top is 45°. How high is the tower (in metres)?",
+    "options": [
+     "30",
+     "15",
+     "52",
+     "45"
+    ],
+    "correctIndex": 0,
+    "explanation": "tan 45° = 1, so the height equals the distance: 30 m.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q70",
+    "text": "Two dice are thrown together. What is the probability that the total is 9 or more?",
+    "options": [
+     "1/3",
+     "5/18",
+     "1/4",
+     "1/6"
+    ],
+    "correctIndex": 1,
+    "explanation": "Totals 9, 10, 11, 12 come in 4 + 3 + 2 + 1 = 10 ways of 36: 5/18.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q71",
+    "text": "Cases registered and solved at four police stations in a year:\nP: registered 120, solved 90\nQ: registered 90, solved 72\nR: registered 150, solved 105\nS: registered 60, solved 48\nWhat percent of all registered cases was solved?",
+    "options": [
+     "72%",
+     "80%",
+     "75%",
+     "78%"
+    ],
+    "correctIndex": 2,
+    "explanation": "315 of 420 = 75%.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q72",
+    "text": "Cases registered and solved at four police stations in a year:\nP: registered 120, solved 90\nQ: registered 90, solved 72\nR: registered 150, solved 105\nS: registered 60, solved 48\nWhich two stations have the same rate of solving cases?",
+    "options": [
+     "P and R",
+     "P and Q",
+     "R and S",
+     "Q and S"
+    ],
+    "correctIndex": 3,
+    "explanation": "Q: 72/90 = 80%; S: 48/60 = 80%. P is 75% and R is 70%.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q73",
+    "text": "Cases registered and solved at four police stations in a year:\nP: registered 120, solved 90\nQ: registered 90, solved 72\nR: registered 150, solved 105\nS: registered 60, solved 48\nHow many cases are unsolved at the four stations together?",
+    "options": [
+     "120",
+     "95",
+     "105",
+     "115"
+    ],
+    "correctIndex": 2,
+    "explanation": "420 − 315 = 105.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q74",
+    "text": "Cases registered and solved at four police stations in a year:\nP: registered 120, solved 90\nQ: registered 90, solved 72\nR: registered 150, solved 105\nS: registered 60, solved 48\nWhat is the ratio of unsolved cases at P to those at R?",
+    "options": [
+     "6 : 7",
+     "3 : 2",
+     "4 : 5",
+     "2 : 3"
+    ],
+    "correctIndex": 3,
+    "explanation": "P: 30, R: 45. 30 : 45 = 2 : 3.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q75",
+    "text": "Cases registered and solved at four police stations in a year:\nP: registered 120, solved 90\nQ: registered 90, solved 72\nR: registered 150, solved 105\nS: registered 60, solved 48\nHow many more cases must R solve to reach a solving rate of 80%?",
+    "options": [
+     "20",
+     "15",
+     "12",
+     "10"
+    ],
+    "correctIndex": 1,
+    "explanation": "80% of 150 = 120. 120 − 105 = 15.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q76",
+    "text": "Find the next number: 1, 2, 6, 21, 88, ?",
+    "options": [
+     "445",
+     "352",
+     "440",
+     "530"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rule: ×1+1, ×2+2, ×3+3, ×4+4, ×5+5. 88 × 5 + 5 = 445.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q77",
+    "text": "Find the missing number: 8, 9, 17, 26, 43, ?",
+    "options": [
+     "86",
+     "60",
+     "65",
+     "69"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each number is the sum of the two before it: 26 + 43 = 69.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q78",
+    "text": "In each group the third number follows from the first two: (6, 8, 50), (5, 7, 37), (9, 4, ?). Find the missing number.",
+    "options": [
+     "36",
+     "38",
+     "97",
+     "40"
+    ],
+    "correctIndex": 1,
+    "explanation": "Multiply and add 2: 9 × 4 + 2 = 38.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q79",
+    "text": "In a code, GUARD is written as DRAUG and POLICE as ECILOP. How is PATROL written?",
+    "options": [
+     "LOTRAP",
+     "LORTAP",
+     "LORATP",
+     "PALROT"
+    ],
+    "correctIndex": 1,
+    "explanation": "The word is written backwards.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q80",
+    "text": "In a code, CAT is 24 and DOG is 26 (A = 1, B = 2 and so on). What is the code of LION?",
+    "options": [
+     "46",
+     "52",
+     "50",
+     "48"
+    ],
+    "correctIndex": 2,
+    "explanation": "L 12 + I 9 + O 15 + N 14 = 50.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q81",
+    "text": "In a code language \"pa di ka\" means \"catch the thief\", \"di mo ra\" means \"thief runs fast\" and \"ka lu\" means \"the road\". What is the code for \"catch\"?",
+    "options": [
+     "pa",
+     "di",
+     "mo",
+     "ka"
+    ],
+    "correctIndex": 0,
+    "explanation": "\"thief\" = di (common to the first two) and \"the\" = ka, so \"catch\" = pa.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q82",
+    "text": "Meera is married to Arun. Arun's father Gopal has only two children, Arun and Leela. Leela's son is Tapan. How is Meera related to Tapan?",
+    "options": [
+     "His father's sister",
+     "His grandmother",
+     "Wife of his mother's brother",
+     "His mother's sister"
+    ],
+    "correctIndex": 2,
+    "explanation": "Leela is Tapan's mother and Arun is her brother. Meera is Arun's wife.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q83",
+    "text": "\"P + Q\" means P is the father of Q, \"P − Q\" means P is the wife of Q and \"P × Q\" means P is the brother of Q. What does \"K − L + M\" mean for K?",
+    "options": [
+     "K is the father of M",
+     "K is the sister of M",
+     "K is the aunt of M",
+     "K is the mother of M"
+    ],
+    "correctIndex": 3,
+    "explanation": "K is the wife of L, and L is the father of M. From the choices, K is M's mother.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q84",
+    "text": "A patrol goes 6 km east, 8 km north, 6 km east and 8 km north. How far is it from the start (in km)?",
+    "options": [
+     "20",
+     "24",
+     "14",
+     "28"
+    ],
+    "correctIndex": 0,
+    "explanation": "12 km east and 16 km north: √(144 + 256) = 20 km.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q85",
+    "text": "A constable faces north-west. He turns 90° clockwise and then 135° anticlockwise. Which direction does he face?",
+    "options": [
+     "East",
+     "South-west",
+     "North",
+     "West"
+    ],
+    "correctIndex": 3,
+    "explanation": "North-west + 90° = north-east; then 135° back gives west.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q86",
+    "text": "Statements: Some guards are drivers. All drivers are clerks. No clerk is a cook.\nConclusions: I. Some guards are clerks. II. No driver is a cook.",
+    "options": [
+     "Only I follows",
+     "Both I and II follow",
+     "Only II follows",
+     "Neither I nor II follows"
+    ],
+    "correctIndex": 1,
+    "explanation": "Guards who are drivers are clerks (I). Drivers are clerks, and clerks are never cooks (II).",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q87",
+    "text": "Statements: All whistles are loud things. Some loud things are bells.\nConclusions: I. Some whistles are bells. II. All bells are loud things.",
+    "options": [
+     "Both I and II follow",
+     "Only I follows",
+     "Neither I nor II follows",
+     "Only II follows"
+    ],
+    "correctIndex": 2,
+    "explanation": "The loud things that are bells need not be whistles, and some bells may not be loud things.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q88",
+    "text": "Statement: Many bikes were stolen near the market this month.\nActions: I. The police should patrol the market more often. II. The market should be closed for ever.",
+    "options": [
+     "Only II is sensible",
+     "Neither is sensible",
+     "Only I is sensible",
+     "Both are sensible"
+    ],
+    "correctIndex": 2,
+    "explanation": "More patrols deal with the problem. Closing the market for ever is far too extreme.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q89",
+    "text": "Statement: \"Wear a seat belt. It can save your life,\" says a traffic board.\nAssumptions: I. People may read the board and act on it. II. Seat belts reduce injury in an accident.",
+    "options": [
+     "Both are implicit",
+     "Only I is implicit",
+     "Only II is implicit",
+     "Neither is implicit"
+    ],
+    "correctIndex": 0,
+    "explanation": "The board is useful only if people read it and if belts really protect.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q90",
+    "text": "Five officers P, Q, R, S and T sit in a row. R is in the middle. P is at one end. Q sits between P and R. T is not next to R. Who sits at the other end?",
+    "options": [
+     "S",
+     "Q",
+     "R",
+     "T"
+    ],
+    "correctIndex": 3,
+    "explanation": "The order is P, Q, R, S, T (or the reverse), so T is at the other end.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q91",
+    "text": "Four SIs A, B, C and D are on duty on four days, Monday to Thursday, one each. A is on duty just after C. D is not on Monday or Thursday. B is on Thursday. On which day is C?",
+    "options": [
+     "Tuesday",
+     "Monday",
+     "Wednesday",
+     "Thursday"
+    ],
+    "correctIndex": 1,
+    "explanation": "B has Thursday. C and A must be side by side before that, and D cannot take Monday, so C is on Monday, A on Tuesday and D on Wednesday.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q92",
+    "text": "Of four suspects only one stole the phone, and only one of these statements is true.\nAnil: \"Bijay stole it.\"\nBijay: \"Dinesh stole it.\"\nChandan: \"I did not steal it.\"\nDinesh: \"Bijay is lying about me.\"\nWho stole the phone?",
+    "options": [
+     "Chandan",
+     "Dinesh",
+     "Anil",
+     "Bijay"
+    ],
+    "correctIndex": 0,
+    "explanation": "If Chandan did it, Anil, Bijay and Chandan lie and only Dinesh is truthful. Any other thief makes two or more statements true.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q93",
+    "text": "In a row of recruits, Hari is 14th from the left. After he moves 5 places to the right, he is 20th from the right. How many recruits are in the row?",
+    "options": [
+     "37",
+     "39",
+     "34",
+     "38"
+    ],
+    "correctIndex": 3,
+    "explanation": "He is now 19th from the left: 19 + 20 − 1 = 38.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q94",
+    "text": "At what time between 3 and 4 o'clock are the two hands of a clock exactly opposite? Give the minutes past 3 (to the nearest hundredth).",
+    "options": [
+     "45",
+     "49.09",
+     "16.36",
+     "32.73"
+    ],
+    "correctIndex": 1,
+    "explanation": "The minute hand must gain 90° + 180° = 270° at 5.5° a minute: 49.09 minutes.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q95",
+    "text": "26 January 2025 was a Sunday. What day is 26 January 2026?",
+    "options": [
+     "Saturday",
+     "Sunday",
+     "Tuesday",
+     "Monday"
+    ],
+    "correctIndex": 3,
+    "explanation": "2025 has 365 days = 52 weeks and 1 day, so the day moves by one.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q96",
+    "text": "Lock : Key :: Code : ?",
+    "options": [
+     "Door",
+     "Paper",
+     "Cipher key",
+     "Ink"
+    ],
+    "correctIndex": 2,
+    "explanation": "A key opens a lock, and a cipher key opens a coded message.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q97",
+    "text": "Choose the odd one out.",
+    "options": [
+     "Witness",
+     "Dagger",
+     "Pistol",
+     "Rifle"
+    ],
+    "correctIndex": 0,
+    "explanation": "A witness is a person; the others are weapons.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q98",
+    "text": "Choose the group that does not follow the pattern of the others.",
+    "options": [
+     "KNQ",
+     "BEH",
+     "DGK",
+     "PSV"
+    ],
+    "correctIndex": 2,
+    "explanation": "In the others each letter is 3 ahead of the last; in DGK the steps are 3 and 4.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q99",
+    "text": "Of 90 applicants, 54 can drive, 47 can swim and 21 can do both. How many can do exactly one of the two?",
+    "options": [
+     "80",
+     "59",
+     "48",
+     "69"
+    ],
+    "correctIndex": 1,
+    "explanation": "(54 − 21) + (47 − 21) = 33 + 26 = 59.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q100",
+    "text": "Which letters complete the pattern: a b b a _ b b a a _ b a",
+    "options": [
+     "a, a",
+     "a, b",
+     "b, a",
+     "b, b"
+    ],
+    "correctIndex": 1,
+    "explanation": "The block \"abba\" repeats: abba abba abba.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q101",
+    "text": "A wall clock strikes once at 1 o'clock, twice at 2 o'clock and so on up to 12. How many times does it strike in a full day of 24 hours?",
+    "options": [
+     "144",
+     "156",
+     "78",
+     "300"
+    ],
+    "correctIndex": 1,
+    "explanation": "1 + 2 + ... + 12 = 78, and this happens twice a day: 156.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q102",
+    "text": "Two faces of the same dice are seen: in the first, 1 is on top with 2 and 3 on the sides; in the second, 1 is on top with 4 and 5 on the sides. Which number is opposite 1?",
+    "options": [
+     "2",
+     "3",
+     "6",
+     "4"
+    ],
+    "correctIndex": 2,
+    "explanation": "2, 3, 4 and 5 are all next to 1, so only 6 can be opposite.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q103",
+    "text": "If ÷ means +, − means ×, + means − and × means ÷, find: 24 × 6 − 3 ÷ 9 + 5",
+    "options": [
+     "8",
+     "12",
+     "26",
+     "16"
+    ],
+    "correctIndex": 3,
+    "explanation": "24 ÷ 6 × 3 + 9 − 5 = 12 + 9 − 5 = 16.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q104",
+    "text": "A word is seen in a mirror standing upright beside it. Which of these words looks the same?",
+    "options": [
+     "NOON",
+     "MAXIM",
+     "MAAM",
+     "TOWN"
+    ],
+    "correctIndex": 2,
+    "explanation": "M and A look the same in a mirror, and MAAM is also the same read backwards. N and the order of letters change in the others.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q105",
+    "text": "A file number follows a rule: 12 → 2, 24 → 8, 37 → 21. What does 46 give?",
+    "options": [
+     "24",
+     "10",
+     "46",
+     "20"
+    ],
+    "correctIndex": 0,
+    "explanation": "Multiply the two digits: 4 × 6 = 24.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q106",
+    "text": "\"ସ୍ୱାଗତ\" ର ସନ୍ଧି ବିଚ୍ଛେଦ କେଉଁଟି?",
+    "options": [
+     "ସୁ + ଆଗତ",
+     "ସ୍ୱା + ଗତ",
+     "ସ୍ୱ + ଗତ",
+     "ସୁ + ଗତ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଉ + ଆ = ୱା (ଯଣ୍ ସନ୍ଧି)।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q107",
+    "text": "\"ଆରକ୍ଷୀ\" ଶବ୍ଦର ଅର୍ଥ କଣ?",
+    "options": [
+     "ଅପରାଧୀ",
+     "ସାକ୍ଷୀ",
+     "ବିଚାରପତି",
+     "ପୁଲିସ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଯିଏ ରକ୍ଷା କରେ: ପୁଲିସ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q108",
+    "text": "\"ଆଜୀବନ\" (ଜୀବନ ଯାଏଁ) କେଉଁ ସମାସ?",
+    "options": [
+     "କର୍ମଧାରୟ",
+     "ଅବ୍ୟୟୀଭାବ",
+     "ଦ୍ୱିଗୁ",
+     "ଦ୍ୱନ୍ଦ୍ୱ"
+    ],
+    "correctIndex": 1,
+    "explanation": "ପୂର୍ବପଦ \"ଆ\" ଅବ୍ୟୟ ଓ ତାର ଅର୍ଥ ପ୍ରଧାନ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q109",
+    "text": "ଶୁଦ୍ଧ ବନାନଟି ବାଛନ୍ତୁ।",
+    "options": [
+     "ପ୍ରତିଦନ୍ଦି",
+     "ପ୍ରତୀଦ୍ୱନ୍ଦୀ",
+     "ପ୍ରତିଦ୍ୱନ୍ଦି",
+     "ପ୍ରତିଦ୍ୱନ୍ଦ୍ୱୀ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ପ୍ରତି + ଦ୍ୱନ୍ଦ୍ୱ + ଈ = ପ୍ରତିଦ୍ୱନ୍ଦ୍ୱୀ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q110",
+    "text": "\"ଯିଏ ନିଜ ଆଖିରେ ଘଟଣା ଦେଖିଛି\" ତାକୁ ଏକ ପଦରେ କଣ କୁହାଯାଏ?",
+    "options": [
+     "ପ୍ରତ୍ୟକ୍ଷଦର୍ଶୀ",
+     "ଅଦୂରଦର୍ଶୀ",
+     "ପାରଦର୍ଶୀ",
+     "ଦୂରଦର୍ଶୀ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ପ୍ରତ୍ୟକ୍ଷ = ଆଖି ଆଗରେ; ଦର୍ଶୀ = ଦେଖିଥିବା ଲୋକ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q111",
+    "text": "\"ଦୋଷୀ\" ର ବିପରୀତ ଶବ୍ଦ କେଉଁଟି?",
+    "options": [
+     "ଅପରାଧୀ",
+     "ଆସାମୀ",
+     "ଦଣ୍ଡିତ",
+     "ନିର୍ଦ୍ଦୋଷ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ନିର୍ଦ୍ଦୋଷ = ଯାହାର ଦୋଷ ନାହିଁ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q112",
+    "text": "\"ମୁଣ୍ଡରେ ହାତ ଦେଇ ବସିବା\" ରୂଢ଼ିର ଅର୍ଥ କଣ?",
+    "options": [
+     "ମୁଣ୍ଡ ବିନ୍ଧିବା",
+     "ଆଶୀର୍ବାଦ ନେବା",
+     "ହତାଶ ହେବା",
+     "ଶପଥ କରିବା"
+    ],
+    "correctIndex": 2,
+    "explanation": "ବଡ଼ କ୍ଷତି ହେଲେ ଲୋକ ହତାଶ ହୋଇ ଏପରି ବସେ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q113",
+    "text": "\"ଚୋରଟି ପୁଲିସ ଦ୍ୱାରା ଧରାଗଲା।\" ଏହା କେଉଁ ବାଚ୍ୟ?",
+    "options": [
+     "ବାଚ୍ୟ ନୁହେଁ",
+     "କର୍ମବାଚ୍ୟ",
+     "କର୍ତ୍ତୃବାଚ୍ୟ",
+     "ଭାବବାଚ୍ୟ"
+    ],
+    "correctIndex": 1,
+    "explanation": "କର୍ମ \"ଚୋରଟି\" ପ୍ରଧାନ ହୋଇଛି, ତେଣୁ କର୍ମବାଚ୍ୟ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q114",
+    "text": "ନିମ୍ନରୁ କେଉଁଟି \"ରାତି\" ର ପ୍ରତିଶବ୍ଦ ନୁହେଁ?",
+    "options": [
+     "ଦିବା",
+     "ରଜନୀ",
+     "ଯାମିନୀ",
+     "ନିଶା"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଦିବା ଅର୍ଥ ଦିନ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q115",
+    "text": "ପଢ଼ନ୍ତୁ: \"ରମେଶ ରାସ୍ତାରେ ଏକ ବ୍ୟାଗ୍ ପାଇଲା। ଭିତରେ ଟଙ୍କା ଓ ଏକ ଚିଠା ଥିଲା। ସେ ଥାନାକୁ ଯାଇ ବ୍ୟାଗ୍ ଜମା ଦେଲା। ଚିଠାର ନମ୍ବରରୁ ପୁଲିସ ମାଲିକଙ୍କୁ ଖୋଜି ପାଇଲା।\"\nପୁଲିସ ମାଲିକଙ୍କୁ କିପରି ପାଇଲା?",
+    "options": [
+     "ରମେଶର ବନ୍ଧୁଙ୍କଠାରୁ",
+     "ଖବରକାଗଜରୁ",
+     "ଚିଠାର ନମ୍ବରରୁ",
+     "ଟଙ୍କାର ନମ୍ବରରୁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଲେଖାରେ କୁହାଯାଇଛି ଯେ ଚିଠାର ନମ୍ବରରୁ ମାଲିକ ମିଳିଲେ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q116",
+    "text": "Choose the part with an error:\n\"The police has (A) / arrested two men (B) / for the robbery. (C) / No error (D)\"",
+    "options": [
+     "C",
+     "D",
+     "A",
+     "B"
+    ],
+    "correctIndex": 2,
+    "explanation": "\"Police\" takes a plural verb: \"The police have arrested\".",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q117",
+    "text": "Choose the part with an error:\n\"No sooner did the thief (A) / see the constable (B) / when he ran away. (C) / No error (D)\"",
+    "options": [
+     "B",
+     "D",
+     "A",
+     "C"
+    ],
+    "correctIndex": 3,
+    "explanation": "\"No sooner\" is followed by \"than\".",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q118",
+    "text": "Fill in the blank: \"The accused was charged ____ theft.\"",
+    "options": [
+     "by",
+     "for",
+     "with",
+     "of"
+    ],
+    "correctIndex": 2,
+    "explanation": "A person is charged with a crime, but accused of it.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q119",
+    "text": "Fill in the blank: \"The witness ____ the truth if he had not been afraid.\"",
+    "options": [
+     "would tell",
+     "would have told",
+     "will tell",
+     "had told"
+    ],
+    "correctIndex": 1,
+    "explanation": "\"If ... had not been\" takes \"would have + past participle\".",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q120",
+    "text": "Choose the passive form: \"The officer will question the driver.\"",
+    "options": [
+     "The driver would be questioned by the officer.",
+     "The driver will be questioned by the officer.",
+     "The driver is questioned by the officer.",
+     "The driver will question the officer."
+    ],
+    "correctIndex": 1,
+    "explanation": "\"Will question\" becomes \"will be questioned\".",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q121",
+    "text": "Choose the word nearest in meaning to CULPRIT.",
+    "options": [
+     "Judge",
+     "Victim",
+     "Captain",
+     "Offender"
+    ],
+    "correctIndex": 3,
+    "explanation": "A culprit is the person who did the wrong.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q122",
+    "text": "Choose the word opposite in meaning to CONCEAL.",
+    "options": [
+     "Reveal",
+     "Cover",
+     "Hide",
+     "Cancel"
+    ],
+    "correctIndex": 0,
+    "explanation": "To conceal is to hide; to reveal is to show.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q123",
+    "text": "One word for: \"a person who sees a crime take place and tells the court\"",
+    "options": [
+     "Eyewitness",
+     "Accomplice",
+     "Juror",
+     "Hostage"
+    ],
+    "correctIndex": 0,
+    "explanation": "An accomplice helps the criminal.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q124",
+    "text": "What does the idiom \"to take the law into one's own hands\" mean?",
+    "options": [
+     "To become a lawyer",
+     "To carry a law book",
+     "To punish someone oneself instead of going to the police",
+     "To obey every rule strictly"
+    ],
+    "correctIndex": 2,
+    "explanation": "It means acting as police and judge oneself, which is wrong.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q125",
+    "text": "Put the parts in order: P. who had seen the accident / Q. gave his statement / R. the shopkeeper / S. to the police",
+    "options": [
+     "R P Q S",
+     "P R Q S",
+     "R Q P S",
+     "Q S R P"
+    ],
+    "correctIndex": 0,
+    "explanation": "The shopkeeper who had seen the accident gave his statement to the police.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q126",
+    "text": "Which three laws came into force on 1 July 2024 in place of the IPC, the CrPC and the Evidence Act?",
+    "options": [
+     "BSA, RTI and BNS",
+     "BNSS, NDPS and UAPA",
+     "BNS, POCSO and BSA",
+     "BNS, BNSS and BSA"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bharatiya Nyaya Sanhita, Bharatiya Nagarik Suraksha Sanhita and Bharatiya Sakshya Adhiniyam, in that order.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q127",
+    "text": "Consider these statements:\n1. A Zero FIR can be registered at any police station, whatever the place of the offence.\n2. Information of a cognizable offence sent electronically must be signed by the giver within three days.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Both are in Section 173 of the BNSS.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q128",
+    "text": "An arrested person must be produced before a Magistrate within 24 hours. Which time is left out of the count?",
+    "options": [
+     "Night hours",
+     "Travel time to the court",
+     "Time taken to write the report",
+     "Sundays and holidays"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 22(2) and Section 58 of the BNSS leave out only the time needed for the journey.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q129",
+    "text": "Consider these statements:\n1. Under the BNSS, a search and seizure by the police should be recorded on audio-video.\n2. Under the BNSS, no list of seized things needs to be made.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Section 105 covers the recording, which also includes the making of the list of seized things and its signing by witnesses.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q130",
+    "text": "Which new kind of punishment for small offences was added by the BNS?",
+    "options": [
+     "Community service",
+     "Loss of citizenship",
+     "Exile to an island",
+     "Whipping"
+    ],
+    "correctIndex": 0,
+    "explanation": "Section 4 of the BNS lists community service, for example for petty theft in some cases.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q131",
+    "text": "Consider these statements:\n1. Under the BNS, nothing done by a child below seven years is an offence.\n2. A mistake of law is a good defence under the BNS.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Section 20 protects a child under seven. Only a mistake of fact, not of law, can excuse a person.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q132",
+    "text": "A man pulls a gold chain from a woman's neck and runs away. Which offence, now named separately in the BNS, is this?",
+    "options": [
+     "Criminal breach of trust",
+     "Snatching",
+     "Cheating",
+     "Mischief"
+    ],
+    "correctIndex": 1,
+    "explanation": "Section 304 of the BNS defines snatching as sudden, quick or forcible seizing of movable property.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q133",
+    "text": "Hari hits Gopal with a stick only because Gopal is about to stab him with a knife. What is Hari's best defence under the BNS?",
+    "options": [
+     "Mistake of fact",
+     "Being drunk",
+     "Right of private defence",
+     "Consent of Gopal"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sections 34 to 44 of the BNS let a person use needed force to protect the body or property.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q134",
+    "text": "A dying man tells a doctor who stabbed him, and then dies. What is this statement called in the law of evidence?",
+    "options": [
+     "Plea bargaining",
+     "Alibi",
+     "Hostile statement",
+     "Dying declaration"
+    ],
+    "correctIndex": 3,
+    "explanation": "It can be used as evidence under Section 26 of the BSA, although the maker cannot come to court.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q135",
+    "text": "Consider these statements:\n1. In a bailable offence, bail is a right of the accused.\n2. In a non-bailable offence, a court can never give bail.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "In a non-bailable offence, bail is for the court to decide.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q136",
+    "text": "Who may be searched only by a woman, with strict regard to decency?",
+    "options": [
+     "A woman",
+     "A lawyer",
+     "A foreigner",
+     "A person above 60"
+    ],
+    "correctIndex": 0,
+    "explanation": "The BNSS keeps this rule for every search of a woman.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q137",
+    "text": "Under the POCSO Act, 2012, a \"child\" is a person below what age?",
+    "options": [
+     "16 years",
+     "21 years",
+     "14 years",
+     "18 years"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Act protects every person under 18, boy or girl, from sexual offences.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q138",
+    "text": "In the D. K. Basu case (1997), the Supreme Court gave rules about",
+    "options": [
+     "Reservation in jobs",
+     "Arrest and detention by the police",
+     "Sharing of river water",
+     "Use of loudspeakers"
+    ],
+    "correctIndex": 1,
+    "explanation": "Among them: clear name tags, a memo of arrest with a witness, and informing a relative.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q139",
+    "text": "Who heads the team that looks into a case and sends the charge sheet (police report) to the court?",
+    "options": [
+     "The defence lawyer",
+     "The jail superintendent",
+     "The investigating officer",
+     "The public prosecutor"
+    ],
+    "correctIndex": 2,
+    "explanation": "The prosecutor argues the case in court; the investigating officer collects the evidence.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q140",
+    "text": "Consider these statements:\n1. In a cognizable offence, the police can arrest without a warrant.\n2. Murder is a non-cognizable offence.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Murder is cognizable and non-bailable.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q141",
+    "text": "A seized hard disk must be proved unchanged in court. What does the expert record at the time of seizure?",
+    "options": [
+     "Its hash value",
+     "Its price",
+     "Its weight",
+     "Its colour"
+    ],
+    "correctIndex": 0,
+    "explanation": "A hash value is a digital fingerprint; if even one bit changes, the value changes.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q142",
+    "text": "Consider these statements:\n1. An IP address can help to trace the connection from which a message was sent.\n2. Deleting a file from the Recycle Bin always makes it impossible to recover.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "The data often stays on the disk until it is written over, so experts can recover it.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q143",
+    "text": "Money has just been lost in an online fraud. Which national helpline should be called at once?",
+    "options": [
+     "108",
+     "1098",
+     "139",
+     "1930"
+    ],
+    "correctIndex": 3,
+    "explanation": "1930 is the cyber fraud helpline. 1098 is Childline, 139 railway enquiry and 108 ambulance.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q144",
+    "text": "A witness statement must be kept so that it opens on any computer but is not changed by accident. Which file format suits best?",
+    "options": [
+     "PPTX",
+     "XLSX",
+     "PDF",
+     "TXT"
+    ],
+    "correctIndex": 2,
+    "explanation": "A PDF looks the same everywhere and is not edited in normal use.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q145",
+    "text": "A CCTV camera stores 1.5 GB of video every hour. How many full days of recording fit on a 1,800 GB disk?",
+    "options": [
+     "60",
+     "50",
+     "75",
+     "36"
+    ],
+    "correctIndex": 1,
+    "explanation": "1.5 × 24 = 36 GB a day. 1,800 ÷ 36 = 50 days.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q146",
+    "text": "What is the hexadecimal number 2F in the decimal system?",
+    "options": [
+     "47",
+     "37",
+     "32",
+     "45"
+    ],
+    "correctIndex": 0,
+    "explanation": "2 × 16 + 15 = 47.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q147",
+    "text": "In Excel, which formula counts how many cells in A1:A50 hold the word \"Theft\"?",
+    "options": [
+     "=SUM(A1:A50,\"Theft\")",
+     "=COUNT(\"Theft\")",
+     "=COUNTIF(A1:A50,\"Theft\")",
+     "=MAX(A1:A50,\"Theft\")"
+    ],
+    "correctIndex": 2,
+    "explanation": "COUNTIF counts the cells of a range that meet a condition.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q148",
+    "text": "A website is flooded with millions of false requests so that real users cannot open it. What is this attack called?",
+    "options": [
+     "Encryption",
+     "Denial of service",
+     "Screen saver",
+     "Data backup"
+    ],
+    "correctIndex": 1,
+    "explanation": "The server is kept so busy that it cannot answer real visitors.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q149",
+    "text": "Which is the safest way to log in to an important account?",
+    "options": [
+     "No password on a public computer",
+     "The same short password everywhere",
+     "A password shared with a friend",
+     "A password and a code from your phone"
+    ],
+    "correctIndex": 3,
+    "explanation": "This is two-factor authentication: a thief with the password still cannot enter.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q150",
+    "text": "In Word, you want to see every change that another officer makes in your draft report. Which tool do you turn on?",
+    "options": [
+     "Watermark",
+     "Track Changes",
+     "Drop Cap",
+     "Word Count"
+    ],
+    "correctIndex": 1,
+    "explanation": "Track Changes marks each addition and deletion, and you can accept or reject it.",
+    "difficulty": "medium"
+   }
+  ],
+  "or": [
+   {
+    "id": "q1",
+    "text": "ଓଡ଼ିଶାର ବୌଦ୍ଧ ସ୍ଥଳ ଓ ଜିଲ୍ଲାର କେଉଁ ଯୋଡ଼ି ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "ରତ୍ନଗିରି – କୋରାପୁଟ",
+     "ଲଳିତଗିରି – କଟକ",
+     "ଉଦୟଗିରି (ବୌଦ୍ଧ) – ଯାଜପୁର",
+     "ଧଉଳି – ଖୋର୍ଦ୍ଧା"
+    ],
+    "correctIndex": 0,
+    "explanation": "ରତ୍ନଗିରି ଯାଜପୁରରେ; ଉଦୟଗିରି ଓ ଲଳିତଗିରି ସହ ଏହା ଡାଇମଣ୍ଡ ଟ୍ରାଙ୍ଗଲ ଗଠନ କରେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q2",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. କପିଳେନ୍ଦ୍ର ଦେବ ଓଡ଼ିଶାରେ ସୂର୍ଯ୍ୟବଂଶୀ ଗଜପତି ଶାସନ ଆରମ୍ଭ କରିଥିଲେ।\n2. ମୁକୁନ୍ଦ ଦେବ ମଧ୍ୟଯୁଗୀୟ ଓଡ଼ିଶାର ଶେଷ ସ୍ୱାଧୀନ ହିନ୍ଦୁ ରାଜା ଥିଲେ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "କପିଳେନ୍ଦ୍ର ପ୍ରାୟ 1435ରେ ରାଜା ହେଲେ; 1568ରେ ମୁକୁନ୍ଦ ଦେବଙ୍କ ମୃତ୍ୟୁ ପରେ ବଙ୍ଗଳାର ଆଫଗାନମାନେ ଓଡ଼ିଶା ଦଖଲ କଲେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q3",
+    "text": "ପାର୍ବତୀ ଗିରି ଓ ରମା ଦେବୀଙ୍କୁ ଓଡ଼ିଶା କେଉଁ ରୂପରେ ମନେ ରଖେ?",
+    "options": [
+     "ପଟ୍ଟଚିତ୍ର ଶିଳ୍ପୀ",
+     "ଶାସ୍ତ୍ରୀୟ ଗାୟିକା",
+     "ପର୍ବତାରୋହୀ",
+     "ସ୍ୱାଧୀନତା ସଂଗ୍ରାମୀ ଓ ସମାଜସେବୀ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ବରଗଡ଼ର ପାର୍ବତୀ ଗିରିଙ୍କୁ ପଶ୍ଚିମ ଓଡ଼ିଶାର ମଦର ଟେରେସା କୁହାଯାଏ; ରମା ଦେବୀ ଗାନ୍ଧିଜୀଙ୍କ ଆନ୍ଦୋଳନରେ କାମ କରିଥିଲେ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q4",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ରାଜାରାଣୀ ମନ୍ଦିର ଭୁବନେଶ୍ୱରରେ ଅଛି।\n2. ସମଲେଶ୍ୱରୀ ମନ୍ଦିର ସମ୍ବଲପୁରରେ ଅଛି।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ରାଜାରାଣୀ 11ଶ ଶତାବ୍ଦୀର ମନ୍ଦିର; ସମଲେଶ୍ୱରୀ ମହାନଦୀ କୂଳରେ ଅଛି।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q5",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ହୀରାକୁଦ ବନ୍ଧକୁ ପ୍ରଧାନମନ୍ତ୍ରୀ ଜବାହରଲାଲ ନେହେରୁ ଉଦଘାଟନ କରିଥିଲେ।\n2. ହୀରାକୁଦ ବ୍ରାହ୍ମଣୀ ନଦୀରେ ନିର୍ମିତ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଏହା ଜାନୁଆରୀ 1957ରେ ଉଦଘାଟିତ ଓ ସମ୍ବଲପୁର ନିକଟ ମହାନଦୀରେ ଅଛି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q6",
+    "text": "ଓଡ଼ିଶାର ବନ୍ୟଜନ୍ତୁ ଅଞ୍ଚଳ ଓ ଜିଲ୍ଲାର କେଉଁ ଯୋଡ଼ି ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "ସୁନାବେଡ଼ା ଅଭୟାରଣ୍ୟ – ନୂଆପଡ଼ା",
+     "କର୍ଲାପାଟ – କଳାହାଣ୍ଡି",
+     "ଡେବ୍ରିଗଡ଼ – ଗଜପତି",
+     "ଶିମିଳିପାଳ – ମୟୂରଭଞ୍ଜ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଡେବ୍ରିଗଡ଼ ବରଗଡ଼ରେ, ହୀରାକୁଦ ଜଳଭଣ୍ଡାର ପାଖରେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q7",
+    "text": "ଓଡ଼ିଶାର ଲୋକକଳା ଓ ବୈଶିଷ୍ଟ୍ୟର କେଉଁ ଯୋଡ଼ି ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "ଦଣ୍ଡନାଟ – ଚୈତ୍ର ମାସର କଠୋର ବ୍ରତ",
+     "ପାଲା – ଚାମର ଧରି ଗାୟକ ପୁରାଣ କଥା କହନ୍ତି",
+     "ଦାସକାଠିଆ – ଗାୟକ ବିନା ବଡ଼ ଢୋଲ ବାଦନ",
+     "ରାବଣଛାୟା – ଛାୟା ପୁତଳି ନାଟ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଦାସକାଠିଆରେ ଦୁଇ ଜଣ ଦୁଇ ଖଣ୍ଡ କାଠ ବଜାଇ ଗାଆନ୍ତି।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q8",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ଓଡ଼ିଶା ହାଇକୋର୍ଟର ମୁଖ୍ୟାଳୟ କଟକରେ।\n2. ଓଡ଼ିଶା ପୁଲିସର ମୁଖ୍ୟାଳୟ କଟକରେ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ରାଜଧାନୀ ଭୁବନେଶ୍ୱରକୁ ଗଲା, କିନ୍ତୁ ହାଇକୋର୍ଟ ଓ ପୁଲିସ ମୁଖ୍ୟାଳୟ (ବକ୍ସି ବଜାର) କଟକରେ ରହିଲା।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q9",
+    "text": "ଓଡ଼ିଶାର ପୁଲିସ ୟୁନିଟ୍ ଓ କାମର କେଉଁ ଯୋଡ଼ି ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "କ୍ରାଇମ ବ୍ରାଞ୍ଚ – ଗୁରୁତର ମାମଲାର ତଦନ୍ତ",
+     "OSWAS – ବୋମା ନିଷ୍କ୍ରିୟ",
+     "SOG – ମାଓବାଦୀ ବିରୋଧୀ ଅଭିଯାନ",
+     "ODRAF – ବିପର୍ଯ୍ୟୟ ଉଦ୍ଧାର"
+    ],
+    "correctIndex": 1,
+    "explanation": "OSWAS ରାଜ୍ୟ ସରକାରଙ୍କ ଅଫିସ୍ ଫାଇଲ୍ ବ୍ୟବସ୍ଥା, ପୁଲିସ ୟୁନିଟ୍ ନୁହେଁ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q10",
+    "text": "ଋଗବେଦରେ ପରୁଷ୍ଣୀ ନଦୀ କୂଳରେ ଦଶ ରାଜାଙ୍କ ଯୁଦ୍ଧର ଉଲ୍ଲେଖ ଅଛି। ଏହି ନଦୀର ବର୍ତ୍ତମାନ ନାମ କଣ?",
+    "options": [
+     "ବିଆସ",
+     "ଝେଲମ",
+     "ଚେନାବ",
+     "ରାବୀ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ପରୁଷ୍ଣୀ = ରାବୀ, ଅସିକ୍ନୀ = ଚେନାବ, ବିତସ୍ତା = ଝେଲମ, ବିପାଶା = ବିଆସ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q11",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ତ୍ରିପିଟକ ବୌଦ୍ଧମାନଙ୍କ ପବିତ୍ର ଗ୍ରନ୍ଥ।\n2. ମହାବୀର ଜୈନଙ୍କ ପ୍ରଥମ ତୀର୍ଥଙ୍କର ଥିଲେ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଋଷଭନାଥ ପ୍ରଥମ ତୀର୍ଥଙ୍କର; ମହାବୀର 24ତମ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q12",
+    "text": "ଦିଲ୍ଲୀ ସୁଲତାନତର ବଂଶକୁ ସମୟ କ୍ରମରେ ସଜାନ୍ତୁ:\nP. ଲୋଦି\nQ. ଖିଲଜି\nR. ଦାସ (ମାମଲୁକ)\nS. ତୁଘଲକ\nT. ସୟଦ",
+    "options": [
+     "R, Q, S, T, P",
+     "R, S, Q, T, P",
+     "R, Q, S, P, T",
+     "Q, R, S, T, P"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଦାସ 1206, ଖିଲଜି 1290, ତୁଘଲକ 1320, ସୟଦ 1414, ଲୋଦି 1451।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q13",
+    "text": "ଗଭର୍ଣ୍ଣର-ଜେନେରାଲ ଓ ଘଟଣାର କେଉଁ ଯୋଡ଼ି ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "ଲର୍ଡ ୱିଲିୟମ ବେଣ୍ଟିଙ୍କ – ସତୀ ପ୍ରଥା ନିଷେଧ",
+     "ଲର୍ଡ କ୍ୟାନିଂ – ଚିରସ୍ଥାୟୀ ବନ୍ଦୋବସ୍ତ",
+     "ଲର୍ଡ କର୍ଜନ – ବଙ୍ଗଭଙ୍ଗ",
+     "ଲର୍ଡ ଡାଲହୌସୀ – ସ୍ୱତ୍ୱବିଲୋପ ନୀତି"
+    ],
+    "correctIndex": 1,
+    "explanation": "ଚିରସ୍ଥାୟୀ ବନ୍ଦୋବସ୍ତ (1793) ଲର୍ଡ କର୍ଣ୍ଣୱାଲିସ୍ କରିଥିଲେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q14",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ଜାଲିଆନାୱାଲାବାଗ ହତ୍ୟାକାଣ୍ଡ 1919 ବୈଶାଖୀ ଦିନ ହୋଇଥିଲା।\n2. ପ୍ରତିବାଦରେ ରବୀନ୍ଦ୍ରନାଥ ଠାକୁର ନାଇଟ୍ ଉପାଧି ଛାଡ଼ିଥିଲେ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଅମୃତସରରେ 13 ଏପ୍ରିଲ 1919ରେ ଗୁଳି ଚାଲିଥିଲା; ଠାକୁର ମେ ମାସରେ ଉପାଧି ଛାଡ଼ିଲେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q15",
+    "text": "1945–46ରେ ଶାହ ନୱାଜ ଖାନ, ପି.କେ. ସହଗଲ ଓ ଜି.ଏସ. ଢିଲ୍ଲନଙ୍କ ଆଜାଦ ହିନ୍ଦ ଫୌଜ ବିଚାର କେଉଁଠି ହୋଇଥିଲା?",
+    "options": [
+     "ଲାଲକିଲ୍ଲା, ଦିଲ୍ଲୀ",
+     "ଆଗା ଖାନ ପ୍ୟାଲେସ, ପୁନା",
+     "ଫୋର୍ଟ ୱିଲିୟମ, କଲିକତା",
+     "ସେଲୁଲାର ଜେଲ, ପୋର୍ଟ ବ୍ଲେୟାର"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଲାଲକିଲ୍ଲାରେ ଭୁଲାଭାଇ ଦେଶାଇ ସେମାନଙ୍କ ପକ୍ଷରୁ ଲଢ଼ିଥିଲେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q16",
+    "text": "କେଉଁ ବିଷୟ ସମବର୍ତ୍ତୀ ତାଲିକାରେ ଅଛି, ଯେଉଁଥିରେ ସଂସଦ ଓ ରାଜ୍ୟ ଉଭୟ ଆଇନ କରିପାରନ୍ତି?",
+    "options": [
+     "ବାଜି ଓ ଜୁଆ",
+     "ଫୌଜଦାରୀ କାର୍ଯ୍ୟବିଧି",
+     "ରେଳବାଇ",
+     "ଭାରତର ପ୍ରତିରକ୍ଷା"
+    ],
+    "correctIndex": 1,
+    "explanation": "ପ୍ରତିରକ୍ଷା ଓ ରେଳବାଇ କେନ୍ଦ୍ର ବିଷୟ; ବାଜି ଓ ଜୁଆ ରାଜ୍ୟ ବିଷୟ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q17",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ଧାରା 21 ଜୀବନ ଓ ବ୍ୟକ୍ତିଗତ ସ୍ୱାଧୀନତାର ସୁରକ୍ଷା ଦିଏ।\n2. ଜାତୀୟ ଜରୁରୀକାଳୀନ ପରିସ୍ଥିତିରେ ଧାରା 21 ସ୍ଥଗିତ ହୋଇପାରେ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 0,
+    "explanation": "44ତମ ସଂଶୋଧନ ପରେ ଧାରା 20 ଓ 21 ର କାର୍ଯ୍ୟକାରିତା ସ୍ଥଗିତ ହୋଇପାରିବ ନାହିଁ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q18",
+    "text": "1973ର କେଉଁ ମାମଲା କହିଲା ଯେ ସଂସଦ ସମ୍ବିଧାନର \"ମୌଳିକ ଢାଞ୍ଚା\" ବଦଳାଇପାରିବ ନାହିଁ?",
+    "options": [
+     "କେଶବାନନ୍ଦ ଭାରତୀ ମାମଲା",
+     "ମିନର୍ଭା ମିଲ୍ସ ମାମଲା",
+     "ମେନକା ଗାନ୍ଧୀ ମାମଲା",
+     "ଗୋଲକନାଥ ମାମଲା"
+    ],
+    "correctIndex": 0,
+    "explanation": "13 ଜଣ ବିଚାରପତିଙ୍କ ବେଞ୍ଚ 24 ଏପ୍ରିଲ 1973ରେ ଏହି ରାୟ ଦେଇଥିଲେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q19",
+    "text": "ରାଜ୍ୟର ମନ୍ତ୍ରୀ ପରିଷଦ ସାଧାରଣତଃ ବିଧାନସଭାର ମୋଟ ସଭ୍ୟସଂଖ୍ୟାର ସର୍ବାଧିକ କେତେ ହୋଇପାରେ?",
+    "options": [
+     "25%",
+     "15%",
+     "10%",
+     "20%"
+    ],
+    "correctIndex": 1,
+    "explanation": "91ତମ ସଂଶୋଧନ (2003) ଏହି ସୀମା ଧାର୍ଯ୍ୟ କଲା; ରାଜ୍ୟରେ ସର୍ବନିମ୍ନ 12 ମନ୍ତ୍ରୀ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q20",
+    "text": "ଓଡ଼ିଶା ବିଧାନସଭାରେ 147 ଆସନ ଅଛି। ସବୁ ସଭ୍ୟ ଉପସ୍ଥିତ ଥାଇ ଭୋଟ ଦେଲେ ସାଧାରଣ ସଂଖ୍ୟାଗରିଷ୍ଠତା ପାଇଁ କେତେ ଭୋଟ ଦରକାର?",
+    "options": [
+     "98",
+     "75",
+     "73",
+     "74"
+    ],
+    "correctIndex": 3,
+    "explanation": "147 ର ଅଧାରୁ ଅଧିକ = 74।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q21",
+    "text": "ଲୋକାୟୁକ୍ତ କଣ ଯାଞ୍ଚ କରନ୍ତି?",
+    "options": [
+     "ଆୟକର ଅପିଲ",
+     "ବ୍ୟାଙ୍କର ହିସାବ",
+     "ସରକାରୀ କର୍ମଚାରୀଙ୍କ ବିରୁଦ୍ଧରେ ଦୁର୍ନୀତି ଅଭିଯୋଗ",
+     "ରାଜ୍ୟ ମଧ୍ୟରେ ଜଳ ବିବାଦ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଲୋକାୟୁକ୍ତ ରାଜ୍ୟରେ ଓ ଲୋକପାଳ କେନ୍ଦ୍ରରେ କାମ କରନ୍ତି।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q22",
+    "text": "କେନ୍ଦ୍ରୀୟ ବ୍ୟାଙ୍କ ସରକାରୀ ବଣ୍ଡ ବ୍ୟାଙ୍କମାନଙ୍କୁ ବିକିଲା। ସିଧାସଳଖ ପ୍ରଭାବ କଣ?",
+    "options": [
+     "ଆୟକର ବଢ଼େ",
+     "ରପ୍ତାନି ବନ୍ଦ ହୁଏ",
+     "ବ୍ୟାଙ୍କ ପାଖରେ ଟଙ୍କା କମେ",
+     "ବ୍ୟାଙ୍କ ପାଖରେ ଟଙ୍କା ବଢ଼େ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ବ୍ୟାଙ୍କ ବଣ୍ଡ ପାଇଁ ଟଙ୍କା ଦିଏ, ତେଣୁ ଋଣ ଦେବା ପାଇଁ କମ୍ ଟଙ୍କା ରହେ (ମୁକ୍ତ ବଜାର କାରବାର)।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q23",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. SEBI ଭାରତର ସେୟାର ବଜାର ନିୟନ୍ତ୍ରଣ କରେ।\n2. IRDAI ବୀମା କମ୍ପାନୀ ନିୟନ୍ତ୍ରଣ କରେ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ବ୍ୟାଙ୍କଗୁଡ଼ିକୁ ରିଜର୍ଭ ବ୍ୟାଙ୍କ ନିୟନ୍ତ୍ରଣ କରେ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q24",
+    "text": "ସର୍ବନିମ୍ନ ସହାୟକ ମୂଲ୍ୟ (MSP) ମୁଖ୍ୟତଃ କାହିଁକି ଘୋଷଣା କରାଯାଏ?",
+    "options": [
+     "ସାରର ଦର କମାଇବାକୁ",
+     "ଫସଲର ଜମି ସୀମିତ କରିବାକୁ",
+     "କୃଷି ଶ୍ରମିକଙ୍କ ଦରମା ସ୍ଥିର କରିବାକୁ",
+     "ଫସଲ ଦର ହଠାତ୍ କମିଲେ ଚାଷୀଙ୍କୁ ରକ୍ଷା କରିବାକୁ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ବଜାର ଦର ଏହାଠାରୁ ତଳକୁ ଗଲେ ସରକାର ଏହି ଦରରେ ଫସଲ କିଣନ୍ତି।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q25",
+    "text": "ଦ୍ୱୀପପୁଞ୍ଜ ଓ ସାଗରର କେଉଁ ଯୋଡ଼ି ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "ଲାକ୍ଷାଦ୍ୱୀପ – ବଙ୍ଗୋପସାଗର",
+     "ଆଣ୍ଡାମାନ-ନିକୋବର – ବଙ୍ଗୋପସାଗର",
+     "ଶ୍ରୀଲଙ୍କା – ଭାରତ ମହାସାଗର",
+     "ମାଳଦ୍ୱୀପ – ଭାରତ ମହାସାଗର"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଲାକ୍ଷାଦ୍ୱୀପ ଆରବ ସାଗରରେ ଅଛି।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q26",
+    "text": "ପଶ୍ଚିମରୁ ପୂର୍ବକୁ ଗଲେ ହିମାଳୟ ଶୃଙ୍ଗର କେଉଁ କ୍ରମ ଠିକ୍?",
+    "options": [
+     "ଧୌଳାଗିରି, ନନ୍ଦା ଦେବୀ, ଏଭରେଷ୍ଟ, କାଞ୍ଚନଜଙ୍ଘା",
+     "ନନ୍ଦା ଦେବୀ, ଧୌଳାଗିରି, ଏଭରେଷ୍ଟ, କାଞ୍ଚନଜଙ୍ଘା",
+     "ନନ୍ଦା ଦେବୀ, ଏଭରେଷ୍ଟ, ଧୌଳାଗିରି, କାଞ୍ଚନଜଙ୍ଘା",
+     "କାଞ୍ଚନଜଙ୍ଘା, ଏଭରେଷ୍ଟ, ଧୌଳାଗିରି, ନନ୍ଦା ଦେବୀ"
+    ],
+    "correctIndex": 1,
+    "explanation": "ନନ୍ଦା ଦେବୀ ଉତ୍ତରାଖଣ୍ଡରେ, ଧୌଳାଗିରି ପଶ୍ଚିମ-ମଧ୍ୟ ନେପାଳରେ, ଏଭରେଷ୍ଟ ପୂର୍ବ ନେପାଳରେ, କାଞ୍ଚନଜଙ୍ଘା ସିକିମ ସୀମାରେ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q27",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ଉତ୍ତର ଗୋଲାର୍ଦ୍ଧରେ ବାତ୍ୟା ଘଣ୍ଟାର ବିପରୀତ ଦିଗରେ ଘୂରେ।\n2. ବାତ୍ୟାର \"ଆଖି\" ହେଉଛି ତାର ଶାନ୍ତ କେନ୍ଦ୍ର।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଆଖିର ଚାରିପଟେ ଥିବା ମେଘ କାନ୍ଥରେ ସବୁଠାରୁ ପ୍ରବଳ ପବନ ଥାଏ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q28",
+    "text": "ଭାରତୀୟ ମାନକ ସମୟ ଓ ଗ୍ରୀନୱିଚ୍ ସମୟର ପାର୍ଥକ୍ୟ କେଉଁ ଦ୍ରାଘିମାରୁ ଆସେ?",
+    "options": [
+     "80° ପୂର୍ବ",
+     "90° ପୂର୍ବ",
+     "82½° ପୂର୍ବ",
+     "75½° ପୂର୍ବ"
+    ],
+    "correctIndex": 2,
+    "explanation": "82.5 × 4 ମିନିଟ୍ = 330 ମିନିଟ୍ = 5 ଘଣ୍ଟା 30 ମିନିଟ୍ ଆଗରେ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q29",
+    "text": "ବିଦ୍ୟୁତ ଅପରିବାହୀ ଅଭ୍ର (ମାଇକା) ନେଲ୍ଲୋରରେ ବହୁତ ମିଳେ। ନେଲ୍ଲୋର କେଉଁ ରାଜ୍ୟରେ?",
+    "options": [
+     "ତାମିଲନାଡ଼ୁ",
+     "କର୍ଣ୍ଣାଟକ",
+     "କେରଳ",
+     "ଆନ୍ଧ୍ରପ୍ରଦେଶ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଆନ୍ଧ୍ରପ୍ରଦେଶର ନେଲ୍ଲୋର ଭାରତର ମୁଖ୍ୟ ଅଭ୍ର ଅଞ୍ଚଳ ମଧ୍ୟରୁ ଗୋଟିଏ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q30",
+    "text": "ଅପରାଧ ସ୍ଥଳରେ ଲୁମିନଲ୍ ପକାଇଲେ ପୁରୁଣା ରକ୍ତ ଦାଗ ଅନ୍ଧାରରେ ଝଲସେ। ଏହା ରକ୍ତର କେଉଁ ଅଂଶ ସହ ପ୍ରତିକ୍ରିୟା କରେ?",
+    "options": [
+     "ଶ୍ୱେତ ରକ୍ତ କଣିକା",
+     "ହିମୋଗ୍ଲୋବିନର ଲୌହ",
+     "ପ୍ଲାଜ୍ମାର ପାଣି",
+     "ଗ୍ଲୁକୋଜ"
+    ],
+    "correctIndex": 1,
+    "explanation": "ହିମୋଗ୍ଲୋବିନର ଲୌହ ଲୁମିନଲର ଆଲୋକ ଦେବା ପ୍ରତିକ୍ରିୟାକୁ ଦ୍ରୁତ କରେ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q31",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ଅଭିନ୍ନ ଯାଆଁଳାଙ୍କ ଆଙ୍ଗୁଠି ଛାପ ସମାନ ନୁହେଁ।\n2. ଅଭିନ୍ନ ଯାଆଁଳାଙ୍କ DNA ପ୍ରାୟ ସମାନ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଆଙ୍ଗୁଠିର ରେଖା ଗର୍ଭର ପରିବେଶ ଦ୍ୱାରା ମଧ୍ୟ ଗଢ଼େ, ତେଣୁ ଯାଆଁଳାଙ୍କ ମଧ୍ୟ ଅଲଗା।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q32",
+    "text": "ଜରୁରୀ ସମୟରେ ଯେକୌଣସି ABO ଓ Rh ବର୍ଗର ରୋଗୀଙ୍କୁ କେଉଁ ରକ୍ତ ଦିଆଯାଇପାରେ?",
+    "options": [
+     "AB ପଜିଟିଭ୍",
+     "A ପଜିଟିଭ୍",
+     "O ନେଗେଟିଭ୍",
+     "B ନେଗେଟିଭ୍"
+    ],
+    "correctIndex": 2,
+    "explanation": "O ନେଗେଟିଭ୍‌ରେ A, B ବା Rh D ଆଣ୍ଟିଜେନ୍ ନଥାଏ। AB ପଜିଟିଭ୍ ସବୁଠାରୁ ନେଇପାରେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q33",
+    "text": "ଜଣେ ଚାଳକଙ୍କ ରକ୍ତରେ ପ୍ରତି 100 ମିଲିରେ 40 ମିଗ୍ରା ମଦ ମିଳିଲା। ଭାରତରେ ଗାଡ଼ି ଚଳାଇବା ପାଇଁ ଆଇନଗତ ସୀମା କେତେ?",
+    "options": [
+     "ପ୍ରତି 100 ମିଲିରେ 30 ମିଗ୍ରା",
+     "ପ୍ରତି 100 ମିଲିରେ 50 ମିଗ୍ରା",
+     "ପ୍ରତି 100 ମିଲିରେ 100 ମିଗ୍ରା",
+     "ପ୍ରତି 100 ମିଲିରେ 80 ମିଗ୍ରା"
+    ],
+    "correctIndex": 0,
+    "explanation": "ମୋଟର ଯାନ ଆଇନର ଧାରା 185 ଅନୁସାରେ 30 ମିଗ୍ରା, ତେଣୁ ଏହି ଚାଳକ ସୀମା ପାର କରିଛନ୍ତି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q34",
+    "text": "ଭିଡ଼ ନିୟନ୍ତ୍ରଣ ପାଇଁ ବ୍ୟବହୃତ ଲୁହ ଗ୍ୟାସ ମୁଖ୍ୟତଃ କାହା ଉପରେ ପ୍ରଭାବ ପକାଏ?",
+    "options": [
+     "ଯକୃତ ଓ ବୃକ୍‌କ",
+     "କେଶ ଓ ନଖ",
+     "ହାଡ଼ ଓ ଗଣ୍ଠି",
+     "ଆଖି ଓ ଶ୍ୱାସନଳୀ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଏହା ଆଖି, ନାକ ଓ ଗଳାକୁ ଉତ୍ତେଜିତ କରି କିଛି ସମୟ ଲୁହ ଓ କାଶ କରାଏ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q35",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ବୁଲେଟପ୍ରୁଫ୍ ଜ୍ୟାକେଟ୍ କେଭଲାର ତନ୍ତୁରେ ତିଆରି ହୋଇପାରେ।\n2. କେଭଲାର ଏକ ପ୍ରକାର କାଚ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 0,
+    "explanation": "କେଭଲାର ଏକ ଅତ୍ୟନ୍ତ ଶକ୍ତ କୃତ୍ରିମ ତନ୍ତୁ (ପଲିମର)।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q36",
+    "text": "ଟ୍ରାଫିକ୍ ପୁଲିସର ସ୍ପିଡ୍ ଗନ୍ କେଉଁ ପ୍ରଭାବ ଦ୍ୱାରା କାରର ବେଗ ଜାଣେ?",
+    "options": [
+     "ଆଲୋକ-ବିଦ୍ୟୁତ ପ୍ରଭାବ",
+     "ସବୁଜଗୃହ ପ୍ରଭାବ",
+     "ଡପଲର ପ୍ରଭାବ",
+     "ଚୁମ୍ବକୀୟ ପ୍ରଭାବ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଗତିଶୀଳ କାରରୁ ଫେରୁଥିବା ତରଙ୍ଗର ଆବୃତ୍ତି ବଦଳେ; ସେଥିରୁ ବେଗ ମିଳେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q37",
+    "text": "ଧାତୁ ଓ ଖଣିଜ ପଥରର କେଉଁ ଯୋଡ଼ି ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "ତମ୍ବା – ଗାଲେନା",
+     "ପାରଦ – ସିନାବାର",
+     "ଆଲୁମିନିୟମ – ବକ୍ସାଇଟ",
+     "ଲୁହା – ହେମାଟାଇଟ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଗାଲେନା ସୀସାର ପଥର। ତମ୍ବା ଚାଲକୋପାଇରାଇଟରୁ ମିଳେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q38",
+    "text": "ବୁଲା କୁକୁର କାମୁଡ଼ିଲେ ପ୍ରଥମେ କଣ କରିବା ଉଚିତ?",
+    "options": [
+     "କ୍ଷତରେ ଲଙ୍କାଗୁଣ୍ଡ ଦେବା",
+     "ସାବୁନ ଓ ବହୁଥିବା ପାଣିରେ ଧୋଇ ଡାକ୍ତରଙ୍କ ପାଖକୁ ଯିବା",
+     "ରକ୍ତ ବନ୍ଦ ହେଲେ କିଛି ନକରିବା",
+     "କପଡ଼ା ବାନ୍ଧି ସପ୍ତାହେ ଅପେକ୍ଷା କରିବା"
+    ],
+    "correctIndex": 1,
+    "explanation": "ପ୍ରାୟ 15 ମିନିଟ୍ ଧୋଇଲେ ଅନେକ ଜଳାତଙ୍କ ଭୂତାଣୁ ବାହାରିଯାଏ; ପରେ ଟିକା ନେବା ଜରୁରୀ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q39",
+    "text": "ଅଶୋକ ଚକ୍ର କେଉଁଥିପାଇଁ ଭାରତର ସର୍ବୋଚ୍ଚ ପୁରସ୍କାର?",
+    "options": [
+     "ଯୁଦ୍ଧରେ ବୀରତ୍ୱ",
+     "କ୍ରୀଡ଼ାରେ ସଫଳତା",
+     "ସାହିତ୍ୟ ସେବା",
+     "ଯୁଦ୍ଧକ୍ଷେତ୍ର ବାହାରେ ବୀରତ୍ୱ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ପରମବୀର ଚକ୍ର ଯୁଦ୍ଧକାଳୀନ ସର୍ବୋଚ୍ଚ; ଅଶୋକ ଚକ୍ର ଶାନ୍ତିକାଳୀନ ବୀରତ୍ୱ ପାଇଁ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q40",
+    "text": "ବାହିନୀ ଓ ମୁଖ୍ୟ କାମର କେଉଁ ଯୋଡ଼ି ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "ITBP – ଚୀନ ସୀମା ସୁରକ୍ଷା",
+     "CISF – ପାକିସ୍ତାନ ସୀମା ସୁରକ୍ଷା",
+     "NDRF – ବିପର୍ଯ୍ୟୟ ଉଦ୍ଧାର",
+     "RPF – ରେଳ ସମ୍ପତ୍ତି ସୁରକ୍ଷା"
+    ],
+    "correctIndex": 1,
+    "explanation": "ପାକିସ୍ତାନ ସୀମା BSF ଜଗେ। CISF ବିମାନବନ୍ଦର ଓ କାରଖାନା ସୁରକ୍ଷା କରେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q41",
+    "text": "ବାହିନୀ ଓ ମୁଖ୍ୟ କାମର କେଉଁ ଯୋଡ଼ି ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "ଲୋଙ୍ଗେୱାଲା, ରାଜସ୍ଥାନ",
+     "ନାଥୁ ଲା, ସିକିମ",
+     "କାର୍ଗିଲ ସହର, ଲଦାଖ",
+     "ହଟ୍ ସ୍ପ୍ରିଙ୍ଗସ୍, ଲଦାଖ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ପାକିସ୍ତାନ ସୀମା BSF ଜଗେ। CISF ବିମାନବନ୍ଦର ଓ କାରଖାନା ସୁରକ୍ଷା କରେ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q42",
+    "text": "ହିମା ଦାସ, ଦୁତୀ ଚାନ୍ଦ ଓ ପି.ଟି. ଉଷା କେଉଁ ଖେଳ ପାଇଁ ଜଣାଶୁଣା?",
+    "options": [
+     "ଆଥଲେଟିକ୍ସ (ଦୌଡ଼)",
+     "ଭାରୋତ୍ତୋଳନ",
+     "ବକ୍ସିଂ",
+     "ତୀରନ୍ଦାଜୀ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଦୁତୀ ଚାନ୍ଦ ଓଡ଼ିଶାର ଯାଜପୁର ଜିଲ୍ଲାର ଦୌଡ଼ାଳି।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q43",
+    "text": "ଭାରତୀୟ ସଂସ୍ଥା ଓ ପୂର୍ଣ୍ଣ ନାମର କେଉଁ ଯୋଡ଼ି ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "CBI – Central Bureau of Investigation",
+     "NCB – Narcotics Control Bureau",
+     "NIA – National Income Agency",
+     "NCRB – National Crime Records Bureau"
+    ],
+    "correctIndex": 2,
+    "explanation": "NIA = National Investigation Agency; 2008 ମୁମ୍ବାଇ ଆକ୍ରମଣ ପରେ ଗଠିତ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q44",
+    "text": "ପରମବୀର ଚକ୍ର ପଦକରେ ଥିବା ବଜ୍ର କେଉଁ ବୈଦିକ ଦେବତାଙ୍କ ଅସ୍ତ୍ର?",
+    "options": [
+     "ବାୟୁ",
+     "ବରୁଣ",
+     "ଇନ୍ଦ୍ର",
+     "ଅଗ୍ନି"
+    ],
+    "correctIndex": 2,
+    "explanation": "ସାବିତ୍ରୀ ଖାନୋଲକର ଏହି ପଦକର ନକ୍ସା କରିଥିଲେ; ଏଥିରେ ଇନ୍ଦ୍ରଙ୍କ ବଜ୍ରର ଚାରି ଚିତ୍ର ଅଛି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q45",
+    "text": "ଜାହାଜ ବିପଦରେ \"SOS\" ପଠାଏ। ମୋର୍ସ କୋଡରେ SOS କିପରି ଲେଖାଯାଏ?",
+    "options": [
+     "--- ... ---",
+     "... --- ...",
+     ".- .- .-",
+     "... ... ---"
+    ],
+    "correctIndex": 1,
+    "explanation": "S = ତିନି ବିନ୍ଦୁ, O = ତିନି ଡାସ୍।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q46",
+    "text": "ପୁଲିସ ଦଳରେ 20% ମହିଳା। ଆଉ 15 ମହିଳା ଯୋଗ ଦେଲେ ମହିଳା 32% ହୁଅନ୍ତି। ପ୍ରଥମେ କେତେ ଜଣ ଥିଲେ?",
+    "options": [
+     "90",
+     "85",
+     "75",
+     "100"
+    ],
+    "correctIndex": 1,
+    "explanation": "0.2n + 15 = 0.32(n + 15) ରୁ 0.12n = 10.2, n = 85।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q47",
+    "text": "ହେଲମେଟର ଦର 20% କମିବାରୁ ଥାନା ₹24,000 ରେ 6ଟି ଅଧିକ କିଣିପାରିଲା। ପୁରୁଣା ଦର କେତେ ଥିଲା?",
+    "options": [
+     "₹1,000",
+     "₹960",
+     "₹1,200",
+     "₹800"
+    ],
+    "correctIndex": 0,
+    "explanation": "24,000 ର 20% = 4,800 ରେ 6ଟି ଅଧିକ, ତେଣୁ ନୂଆ ଦର 800 ଓ ପୁରୁଣା 800 ÷ 0.8 = ₹1,000।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q48",
+    "text": "ଜଣେ ବ୍ୟକ୍ତି ଦୁଇଟି ରେଡିଓ ପ୍ରତିଟି ₹1,980 ରେ ବିକିଲେ। ଗୋଟିଏରେ 10% ଲାଭ ଓ ଅନ୍ୟରେ 10% କ୍ଷତି। ମୋଟ କ୍ଷତି କେତେ?",
+    "options": [
+     "₹20",
+     "₹0",
+     "₹40",
+     "₹80"
+    ],
+    "correctIndex": 2,
+    "explanation": "କ୍ରୟ 1,800 ଓ 2,200, ମୋଟ 4,000। ପାଇଲେ 3,960, କ୍ଷତି ₹40।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q49",
+    "text": "ବ୍ୟବସାୟୀ 1 କିଗ୍ରା ବଦଳରେ 900 ଗ୍ରାମ ଓଜନ ବ୍ୟବହାର କରି କ୍ରୟମୂଲ୍ୟରେ ବିକନ୍ତି। ଲାଭ ପ୍ରତିଶତ କେତେ?",
+    "options": [
+     "12.5%",
+     "9.09%",
+     "10%",
+     "11.11%"
+    ],
+    "correctIndex": 3,
+    "explanation": "900 ଗ୍ରାମ ଉପରେ 100 ଗ୍ରାମ ଲାଭ = 11.11%।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q50",
+    "text": "10% ଚକ୍ରବୃଦ୍ଧି ସୁଧରେ 3 ବର୍ଷରେ ଗୋଟିଏ ମୂଳଧନ ₹13,310 ହୁଏ। ମୂଳଧନ କେତେ?",
+    "options": [
+     "₹12,100",
+     "₹11,000",
+     "₹10,310",
+     "₹10,000"
+    ],
+    "correctIndex": 3,
+    "explanation": "13,310 ÷ 1.1³ = ₹10,000।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q51",
+    "text": "₹15,000 ଦୁଇ ଭାଗରେ 8% ଓ 11% ସରଳ ସୁଧରେ ଦିଆଗଲା। ବାର୍ଷିକ ସୁଧ ₹1,380। 11% ରେ କେତେ ଦିଆଗଲା?",
+    "options": [
+     "₹6,000",
+     "₹9,000",
+     "₹7,500",
+     "₹5,000"
+    ],
+    "correctIndex": 0,
+    "explanation": "ସବୁ 8% ରେ 1,200। ଅଧିକ 180 ହେଉଛି ଦ୍ୱିତୀୟ ଭାଗର 3%: ₹6,000।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q52",
+    "text": "ଜିଲ୍ଲାରେ କନଷ୍ଟେବଲ ଓ SI ଙ୍କ ଅନୁପାତ 15 : 2। 30 SI ଯୋଗ ହେଲେ 10 : 2 ହୁଏ। କେତେ କନଷ୍ଟେବଲ ଅଛନ୍ତି?",
+    "options": [
+     "600",
+     "225",
+     "450",
+     "300"
+    ],
+    "correctIndex": 2,
+    "explanation": "SI 2C/15 ରୁ C/5 ହୁଅନ୍ତି। C/15 = 30, ତେଣୁ C = 450।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q53",
+    "text": "11 ସଂଖ୍ୟାର ହାରାହାରି 50। ପ୍ରଥମ ଛଅଟିର 49 ଓ ଶେଷ ଛଅଟିର 52। ଷଷ୍ଠ ସଂଖ୍ୟା କେତେ?",
+    "options": [
+     "56",
+     "58",
+     "50",
+     "51"
+    ],
+    "correctIndex": 0,
+    "explanation": "294 + 312 − 550 = 56।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q54",
+    "text": "8 ଜଣ ରିକ୍ରୁଟଙ୍କ ମଧ୍ୟରୁ 65 କିଗ୍ରାର ଜଣଙ୍କ ବଦଳରେ ନୂଆ ଜଣେ ଆସିବାରୁ ହାରାହାରି ଓଜନ 1.5 କିଗ୍ରା ବଢ଼ିଲା। ନୂଆ ଜଣଙ୍କ ଓଜନ କେତେ (କିଗ୍ରା)?",
+    "options": [
+     "80",
+     "73",
+     "76.5",
+     "77"
+    ],
+    "correctIndex": 3,
+    "explanation": "65 + 8 × 1.5 = 77 କିଗ୍ରା।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q55",
+    "text": "A, B ଠାରୁ ଦୁଇଗୁଣ ଦକ୍ଷ। ମିଶି 14 ଦିନରେ କାମ ସାରନ୍ତି। A ଏକା କେତେ ଦିନରେ ସାରିବେ?",
+    "options": [
+     "28",
+     "42",
+     "21",
+     "18"
+    ],
+    "correctIndex": 2,
+    "explanation": "A ପ୍ରତି 3 ଭାଗରୁ 2 ଭାଗ କରନ୍ତି: 14 × 3/2 = 21 ଦିନ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q56",
+    "text": "ଶିବିରରେ 120 ଜଣଙ୍କ ପାଇଁ 30 ଦିନର ଖାଦ୍ୟ ଅଛି। 10 ଦିନ ପରେ ଆଉ 40 ଜଣ ଆସିଲେ। ଖାଦ୍ୟ ଆଉ କେତେ ଦିନ ଚାଲିବ?",
+    "options": [
+     "12",
+     "15",
+     "20",
+     "18"
+    ],
+    "correctIndex": 1,
+    "explanation": "ବାକି ଖାଦ୍ୟ = 120 × 20 = 2,400 ଜଣ-ଦିନ। 2,400 ÷ 160 = 15 ଦିନ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q57",
+    "text": "ଚୋର 8 କିମି/ଘଣ୍ଟାରେ ଦୌଡ଼େ। କନଷ୍ଟେବଲ 200 ମି ପଛରୁ 10 କିମି/ଘଣ୍ଟାରେ ଗୋଡ଼ାନ୍ତି। କେତେ ମିନିଟରେ ଧରିବେ?",
+    "options": [
+     "6",
+     "10",
+     "5",
+     "12"
+    ],
+    "correctIndex": 0,
+    "explanation": "ବ୍ୟବଧାନ 2 କିମି/ଘଣ୍ଟାରେ କମେ। 0.2 ÷ 2 = 0.1 ଘଣ୍ଟା = 6 ମିନିଟ୍।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q58",
+    "text": "ପାଟ୍ରୋଲ ଭ୍ୟାନ୍ 120 କିମିର ପ୍ରଥମ ଅଧା 40 ଓ ଦ୍ୱିତୀୟ ଅଧା 60 କିମି/ଘଣ୍ଟାରେ ଯାଏ। ମୋଟ କେତେ ଘଣ୍ଟା ଲାଗିବ?",
+    "options": [
+     "2.4",
+     "2.5",
+     "2",
+     "3"
+    ],
+    "correctIndex": 1,
+    "explanation": "1.5 + 1 = 2.5 ଘଣ୍ଟା।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q59",
+    "text": "ଟ୍ରେନ୍ ପ୍ଲାଟଫର୍ମରେ ଠିଆ ହୋଇଥିବା ଜଣଙ୍କୁ 9 ସେକେଣ୍ଡରେ ଓ 150 ମି ପ୍ଲାଟଫର୍ମକୁ 15 ସେକେଣ୍ଡରେ ପାର ହୁଏ। ଟ୍ରେନ୍ କେତେ ମିଟର ଲମ୍ବ?",
+    "options": [
+     "250",
+     "180",
+     "200",
+     "225"
+    ],
+    "correctIndex": 3,
+    "explanation": "150 ମି ପାଇଁ 6 ସେକେଣ୍ଡ, ବେଗ 25 ମି/ସେ, ଲମ୍ବ 25 × 9 = 225 ମି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q60",
+    "text": "ଜଣେ ସ୍ରୋତ ପ୍ରତିକୂଳରେ 24 କିମି 6 ଘଣ୍ଟାରେ ଯାଆନ୍ତି। ସ୍ରୋତର ବେଗ 2 କିମି/ଘଣ୍ଟା। ଫେରିବାକୁ କେତେ ଘଣ୍ଟା?",
+    "options": [
+     "4",
+     "3",
+     "2.5",
+     "3.5"
+    ],
+    "correctIndex": 1,
+    "explanation": "ପ୍ରତିକୂଳ 4, ସ୍ଥିର ଜଳ 6, ଅନୁକୂଳ 8। 24 ÷ 8 = 3 ଘଣ୍ଟା।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q61",
+    "text": "ଦୁଇ ଅଙ୍କ ବିଶିଷ୍ଟ ସଂଖ୍ୟାର ଅଙ୍କର ଯୋଗଫଳ 11। ଅଙ୍କ ଓଲଟାଇଲେ 27 ବଢ଼େ। ସଂଖ୍ୟାଟି କେତେ?",
+    "options": [
+     "47",
+     "74",
+     "38",
+     "56"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଅଙ୍କର ପାର୍ଥକ୍ୟ 27 ÷ 9 = 3, ଯୋଗ 11: 4 ଓ 7, ତେଣୁ 47।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q62",
+    "text": "7¹⁰³ କୁ 5 ଦ୍ୱାରା ଭାଗ କଲେ କେତେ ବଳିବ?",
+    "options": [
+     "2",
+     "1",
+     "4",
+     "3"
+    ],
+    "correctIndex": 3,
+    "explanation": "7 ର ଘାତର ଶେଷ ଅଙ୍କ 7, 9, 3, 1। 103 ÷ 4 ରେ 3 ବଳେ, ତେଣୁ ଶେଷ ଅଙ୍କ 3।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q63",
+    "text": "କେଉଁ ବୃହତ୍ତମ ସଂଖ୍ୟା 148, 246 ଓ 623 କୁ ଭାଗ କଲେ ଯଥାକ୍ରମେ 4, 6 ଓ 11 ବଳେ?",
+    "options": [
+     "8",
+     "24",
+     "16",
+     "12"
+    ],
+    "correctIndex": 3,
+    "explanation": "144, 240 ଓ 612 ର ଗ.ସା.ଗୁ = 12।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q64",
+    "text": "ଯଦି x − 1/x = 3, ତେବେ x² + 1/x² = ?",
+    "options": [
+     "9",
+     "11",
+     "7",
+     "13"
+    ],
+    "correctIndex": 1,
+    "explanation": "(x − 1/x)² = x² − 2 + 1/x², ତେଣୁ 9 + 2 = 11।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q65",
+    "text": "13 ମି ଲମ୍ବ ସିଡ଼ିର ପାଦ କାନ୍ଥରୁ 5 ମି ଦୂରରେ। ଏହା କେତେ ମିଟର ଉପରକୁ ପହଞ୍ଚେ?",
+    "options": [
+     "8",
+     "11",
+     "12",
+     "10"
+    ],
+    "correctIndex": 2,
+    "explanation": "√(169 − 25) = √144 = 12 ମି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q66",
+    "text": "ବୃତ୍ତାକାର ପରେଡ୍ ପଡ଼ିଆର ପରିଧି 440 ମି। କ୍ଷେତ୍ରଫଳ କେତେ (ବର୍ଗମି, π = 22/7)?",
+    "options": [
+     "15400",
+     "7700",
+     "30800",
+     "13860"
+    ],
+    "correctIndex": 0,
+    "explanation": "r = 440 × 7 ÷ 44 = 70 ମି। କ୍ଷେତ୍ରଫଳ = 22/7 × 70² = 15,400।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q67",
+    "text": "6 ସେମି ବ୍ୟାସାର୍ଦ୍ଧର ଧାତୁ ଗୋଲକକୁ ତରଳାଇ 2 ସେମି ବ୍ୟାସାର୍ଦ୍ଧର ଗୋଲକ କରାଗଲା। କେତୋଟି ହେବ?",
+    "options": [
+     "18",
+     "9",
+     "27",
+     "36"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଆୟତନ ବ୍ୟାସାର୍ଦ୍ଧର ଘନ ଅନୁପାତରେ: (6 ÷ 2)³ = 27।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q68",
+    "text": "ତ୍ରିଭୁଜର ଦୁଇ କୋଣ 48° ଓ 67°। ତୃତୀୟ ଶୀର୍ଷର ବହିଃକୋଣ କେତେ?",
+    "options": [
+     "115°",
+     "125°",
+     "105°",
+     "65°"
+    ],
+    "correctIndex": 0,
+    "explanation": "ବହିଃକୋଣ = ଦୁଇ ବିପରୀତ ଅନ୍ତଃକୋଣର ଯୋଗଫଳ: 115°।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q69",
+    "text": "ଏକ ୱାଚ୍ ଟାୱାରର ପାଦରୁ 30 ମି ଦୂରରୁ ଶୀର୍ଷର ଉନ୍ନତି କୋଣ 45°। ଟାୱାର କେତେ ମିଟର ଉଚ୍ଚ?",
+    "options": [
+     "30",
+     "15",
+     "52",
+     "45"
+    ],
+    "correctIndex": 0,
+    "explanation": "tan 45° = 1, ତେଣୁ ଉଚ୍ଚତା = ଦୂରତା = 30 ମି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q70",
+    "text": "ଦୁଇଟି ଲୁଡୁ ଗୋଟି ଏକାଠି ପକାଗଲା। ଯୋଗଫଳ 9 ବା ଅଧିକ ହେବାର ସମ୍ଭାବନା କେତେ?",
+    "options": [
+     "1/3",
+     "5/18",
+     "1/4",
+     "1/6"
+    ],
+    "correctIndex": 1,
+    "explanation": "9, 10, 11, 12 ପାଇଁ 4 + 3 + 2 + 1 = 10 ଉପାୟ, ମୋଟ 36: 5/18।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q71",
+    "text": "ଚାରି ଥାନାରେ ବର୍ଷକର ମାମଲା (ରୁଜୁ ଓ ସମାଧାନ):\nP: ରୁଜୁ 120, ସମାଧାନ 90\nQ: ରୁଜୁ 90, ସମାଧାନ 72\nR: ରୁଜୁ 150, ସମାଧାନ 105\nS: ରୁଜୁ 60, ସମାଧାନ 48\nମୋଟ ରୁଜୁ ମାମଲାର କେତେ ପ୍ରତିଶତ ସମାଧାନ ହେଲା?",
+    "options": [
+     "72%",
+     "80%",
+     "75%",
+     "78%"
+    ],
+    "correctIndex": 2,
+    "explanation": "420 ରୁ 315 = 75%।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q72",
+    "text": "ଚାରି ଥାନାରେ ବର୍ଷକର ମାମଲା (ରୁଜୁ ଓ ସମାଧାନ):\nP: ରୁଜୁ 120, ସମାଧାନ 90\nQ: ରୁଜୁ 90, ସମାଧାନ 72\nR: ରୁଜୁ 150, ସମାଧାନ 105\nS: ରୁଜୁ 60, ସମାଧାନ 48\nକେଉଁ ଦୁଇ ଥାନାର ସମାଧାନ ହାର ସମାନ?",
+    "options": [
+     "P ଓ R",
+     "P ଓ Q",
+     "R ଓ S",
+     "Q ଓ S"
+    ],
+    "correctIndex": 3,
+    "explanation": "Q: 72/90 = 80%; S: 48/60 = 80%। P 75% ଓ R 70%।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q73",
+    "text": "ଚାରି ଥାନାରେ ବର୍ଷକର ମାମଲା (ରୁଜୁ ଓ ସମାଧାନ):\nP: ରୁଜୁ 120, ସମାଧାନ 90\nQ: ରୁଜୁ 90, ସମାଧାନ 72\nR: ରୁଜୁ 150, ସମାଧାନ 105\nS: ରୁଜୁ 60, ସମାଧାନ 48\nଚାରି ଥାନାରେ ମୋଟ କେତେ ମାମଲା ଅସମାହିତ?",
+    "options": [
+     "120",
+     "95",
+     "105",
+     "115"
+    ],
+    "correctIndex": 2,
+    "explanation": "420 − 315 = 105।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q74",
+    "text": "ଚାରି ଥାନାରେ ବର୍ଷକର ମାମଲା (ରୁଜୁ ଓ ସମାଧାନ):\nP: ରୁଜୁ 120, ସମାଧାନ 90\nQ: ରୁଜୁ 90, ସମାଧାନ 72\nR: ରୁଜୁ 150, ସମାଧାନ 105\nS: ରୁଜୁ 60, ସମାଧାନ 48\nP ଓ R ରେ ଅସମାହିତ ମାମଲାର ଅନୁପାତ କେତେ?",
+    "options": [
+     "6 : 7",
+     "3 : 2",
+     "4 : 5",
+     "2 : 3"
+    ],
+    "correctIndex": 3,
+    "explanation": "P: 30, R: 45। 30 : 45 = 2 : 3।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q75",
+    "text": "ଚାରି ଥାନାରେ ବର୍ଷକର ମାମଲା (ରୁଜୁ ଓ ସମାଧାନ):\nP: ରୁଜୁ 120, ସମାଧାନ 90\nQ: ରୁଜୁ 90, ସମାଧାନ 72\nR: ରୁଜୁ 150, ସମାଧାନ 105\nS: ରୁଜୁ 60, ସମାଧାନ 48\n80% ସମାଧାନ ହାର ପାଇଁ R କୁ ଆଉ କେତେ ମାମଲା ସମାଧାନ କରିବାକୁ ହେବ?",
+    "options": [
+     "20",
+     "15",
+     "12",
+     "10"
+    ],
+    "correctIndex": 1,
+    "explanation": "150 ର 80% = 120। 120 − 105 = 15।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q76",
+    "text": "ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା କେତେ: 1, 2, 6, 21, 88, ?",
+    "options": [
+     "445",
+     "352",
+     "440",
+     "530"
+    ],
+    "correctIndex": 0,
+    "explanation": "ନିୟମ: ×1+1, ×2+2, ×3+3, ×4+4, ×5+5। 88 × 5 + 5 = 445।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q77",
+    "text": "ଲୁପ୍ତ ସଂଖ୍ୟା କେତେ: 8, 9, 17, 26, 43, ?",
+    "options": [
+     "86",
+     "60",
+     "65",
+     "69"
+    ],
+    "correctIndex": 3,
+    "explanation": "ପ୍ରତି ସଂଖ୍ୟା ପୂର୍ବ ଦୁଇଟିର ଯୋଗଫଳ: 26 + 43 = 69।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q78",
+    "text": "ପ୍ରତି ଗୋଷ୍ଠୀରେ ତୃତୀୟ ସଂଖ୍ୟା ପ୍ରଥମ ଦୁଇଟିରୁ ଆସେ: (6, 8, 50), (5, 7, 37), (9, 4, ?)। ଲୁପ୍ତ ସଂଖ୍ୟା କେତେ?",
+    "options": [
+     "36",
+     "38",
+     "97",
+     "40"
+    ],
+    "correctIndex": 1,
+    "explanation": "ଗୁଣି 2 ମିଶାନ୍ତୁ: 9 × 4 + 2 = 38।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q79",
+    "text": "ସଂକେତରେ GUARD = DRAUG ଓ POLICE = ECILOP। PATROL କିପରି ଲେଖାଯିବ?",
+    "options": [
+     "LOTRAP",
+     "LORTAP",
+     "LORATP",
+     "PALROT"
+    ],
+    "correctIndex": 1,
+    "explanation": "ଶବ୍ଦକୁ ଓଲଟା ଲେଖାଯାଏ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q80",
+    "text": "ସଂକେତରେ CAT = 24 ଓ DOG = 26 (A = 1, B = 2 ...)। LION = ?",
+    "options": [
+     "46",
+     "52",
+     "50",
+     "48"
+    ],
+    "correctIndex": 2,
+    "explanation": "L 12 + I 9 + O 15 + N 14 = 50।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q81",
+    "text": "ସଂକେତ ଭାଷାରେ \"pa di ka\" = \"catch the thief\", \"di mo ra\" = \"thief runs fast\", \"ka lu\" = \"the road\"। \"catch\" ର ସଂକେତ କଣ?",
+    "options": [
+     "pa",
+     "di",
+     "mo",
+     "ka"
+    ],
+    "correctIndex": 0,
+    "explanation": "thief = di, the = ka, ତେଣୁ catch = pa।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q82",
+    "text": "ମୀରା ଅରୁଣଙ୍କୁ ବିବାହ କରିଛନ୍ତି। ଅରୁଣଙ୍କ ବାପା ଗୋପାଳଙ୍କ ମାତ୍ର ଦୁଇ ସନ୍ତାନ, ଅରୁଣ ଓ ଲୀଳା। ଲୀଳାଙ୍କ ପୁଅ ତପନ। ମୀରା ତପନର କିଏ?",
+    "options": [
+     "ପିଉସୀ",
+     "ଆଈ",
+     "ମାଇଁ",
+     "ମାଉସୀ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଲୀଳା ତପନର ମାଆ ଓ ଅରୁଣ ତାଙ୍କ ଭାଇ (ମାମୁଁ)। ମୀରା ଅରୁଣଙ୍କ ସ୍ତ୍ରୀ, ତେଣୁ ମାଇଁ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q83",
+    "text": "\"P + Q\" = P, Q ର ବାପା; \"P − Q\" = P, Q ର ସ୍ତ୍ରୀ; \"P × Q\" = P, Q ର ଭାଇ। \"K − L + M\" ରେ K କିଏ?",
+    "options": [
+     "K, M ର ବାପା",
+     "K, M ର ଭଉଣୀ",
+     "K, M ର ମାଉସୀ",
+     "K, M ର ମାଆ"
+    ],
+    "correctIndex": 3,
+    "explanation": "K, L ର ସ୍ତ୍ରୀ ଓ L, M ର ବାପା। ବିକଳ୍ପ ମଧ୍ୟରୁ K, M ର ମାଆ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q84",
+    "text": "ପାଟ୍ରୋଲ ଦଳ 6 କିମି ପୂର୍ବ, 8 କିମି ଉତ୍ତର, 6 କିମି ପୂର୍ବ ଓ 8 କିମି ଉତ୍ତରକୁ ଗଲା। ଆରମ୍ଭ ସ୍ଥାନରୁ କେତେ ଦୂର (କିମି)?",
+    "options": [
+     "20",
+     "24",
+     "14",
+     "28"
+    ],
+    "correctIndex": 0,
+    "explanation": "12 କିମି ପୂର୍ବ ଓ 16 କିମି ଉତ୍ତର: √(144 + 256) = 20 କିମି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q85",
+    "text": "କନଷ୍ଟେବଲ ଉତ୍ତର-ପଶ୍ଚିମକୁ ମୁହଁ କରିଛନ୍ତି। ସେ 90° ଘଣ୍ଟା ଦିଗରେ ଓ ପରେ 135° ବିପରୀତ ଦିଗରେ ବୁଲିଲେ। ଏବେ କେଉଁ ଦିଗ?",
+    "options": [
+     "ପୂର୍ବ",
+     "ଦକ୍ଷିଣ-ପଶ୍ଚିମ",
+     "ଉତ୍ତର",
+     "ପଶ୍ଚିମ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଉତ୍ତର-ପଶ୍ଚିମ + 90° = ଉତ୍ତର-ପୂର୍ବ; ସେଠାରୁ 135° ପଛକୁ = ପଶ୍ଚିମ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q86",
+    "text": "ଉକ୍ତି: କିଛି ଗାର୍ଡ ଡ୍ରାଇଭର। ସବୁ ଡ୍ରାଇଭର କିରାଣୀ। କୌଣସି କିରାଣୀ ରୋଷେୟା ନୁହେଁ।\nନିଷ୍କର୍ଷ: I. କିଛି ଗାର୍ଡ କିରାଣୀ। II. କୌଣସି ଡ୍ରାଇଭର ରୋଷେୟା ନୁହେଁ।",
+    "options": [
+     "କେବଳ I ଠିକ୍",
+     "ଉଭୟ I ଓ II ଠିକ୍",
+     "କେବଳ II ଠିକ୍",
+     "I କି II କୌଣସିଟି ଠିକ୍ ନୁହେଁ"
+    ],
+    "correctIndex": 1,
+    "explanation": "ଡ୍ରାଇଭର ହୋଇଥିବା ଗାର୍ଡ କିରାଣୀ (I)। ଡ୍ରାଇଭର କିରାଣୀ, କିରାଣୀ ରୋଷେୟା ନୁହେଁ (II)।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q87",
+    "text": "ଉକ୍ତି: ସବୁ ହ୍ୱିସିଲ୍ ଉଚ୍ଚ ଶବ୍ଦର ଜିନିଷ। କିଛି ଉଚ୍ଚ ଶବ୍ଦର ଜିନିଷ ଘଣ୍ଟି।\nନିଷ୍କର୍ଷ: I. କିଛି ହ୍ୱିସିଲ୍ ଘଣ୍ଟି। II. ସବୁ ଘଣ୍ଟି ଉଚ୍ଚ ଶବ୍ଦର ଜିନିଷ।",
+    "options": [
+     "ଉଭୟ I ଓ II ଠିକ୍",
+     "କେବଳ I ଠିକ୍",
+     "I କି II କୌଣସିଟି ଠିକ୍ ନୁହେଁ",
+     "କେବଳ II ଠିକ୍"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଘଣ୍ଟି ହୋଇଥିବା ଜିନିଷ ହ୍ୱିସିଲ୍ ନହୋଇପାରେ; କିଛି ଘଣ୍ଟି ଉଚ୍ଚ ଶବ୍ଦର ନହୋଇପାରେ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q88",
+    "text": "ଉକ୍ତି: ଏହି ମାସରେ ବଜାର ପାଖରୁ ଅନେକ ବାଇକ୍ ଚୋରି ହେଲା।\nପଦକ୍ଷେପ: I. ପୁଲିସ ବଜାରରେ ଅଧିକ ପାଟ୍ରୋଲିଂ କରିବା ଉଚିତ। II. ବଜାରକୁ ସବୁଦିନ ପାଇଁ ବନ୍ଦ କରିବା ଉଚିତ।",
+    "options": [
+     "କେବଳ II ଯୁକ୍ତିଯୁକ୍ତ",
+     "କୌଣସିଟି ନୁହେଁ",
+     "କେବଳ I ଯୁକ୍ତିଯୁକ୍ତ",
+     "ଉଭୟ ଯୁକ୍ତିଯୁକ୍ତ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ପାଟ୍ରୋଲିଂ ସମସ୍ୟାର ସମାଧାନ କରେ। ବଜାର ସବୁଦିନ ବନ୍ଦ ଅତି କଠୋର।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q89",
+    "text": "ଉକ୍ତି: ଟ୍ରାଫିକ୍ ବୋର୍ଡ କହେ \"ସିଟ୍ ବେଲ୍ଟ ବାନ୍ଧନ୍ତୁ। ଏହା ଜୀବନ ବଞ୍ଚାଇପାରେ।\"\nଅନୁମାନ: I. ଲୋକେ ବୋର୍ଡ ପଢ଼ି ମାନିପାରନ୍ତି। II. ସିଟ୍ ବେଲ୍ଟ ଦୁର୍ଘଟଣାରେ ଆଘାତ କମାଏ।",
+    "options": [
+     "ଉଭୟ ନିହିତ",
+     "କେବଳ I ନିହିତ",
+     "କେବଳ II ନିହିତ",
+     "କୌଣସିଟି ନିହିତ ନୁହେଁ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଲୋକେ ପଢ଼ିଲେ ଓ ବେଲ୍ଟ ସୁରକ୍ଷା ଦେଲେ ହିଁ ବୋର୍ଡର ଅର୍ଥ ଅଛି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q90",
+    "text": "ପାଞ୍ଚ ଅଫିସର P, Q, R, S, T ଧାଡ଼ିରେ ବସିଛନ୍ତି। R ମଝିରେ। P ଗୋଟିଏ ମୁଣ୍ଡରେ। Q, P ଓ R ମଧ୍ୟରେ। T, R ପାଖରେ ନାହାନ୍ତି। ଅନ୍ୟ ମୁଣ୍ଡରେ କିଏ?",
+    "options": [
+     "S",
+     "Q",
+     "R",
+     "T"
+    ],
+    "correctIndex": 3,
+    "explanation": "କ୍ରମ P, Q, R, S, T (ବା ଓଲଟା), ତେଣୁ T।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q91",
+    "text": "ଚାରି SI A, B, C, D ସୋମବାରରୁ ଗୁରୁବାର ମଧ୍ୟରେ ଜଣେ ଲେଖାଏଁ ଡ୍ୟୁଟି କରନ୍ତି। A, C ର ଠିକ୍ ପରଦିନ। D ସୋମବାର ବା ଗୁରୁବାର ନୁହେଁ। B ଗୁରୁବାର। C କେଉଁ ଦିନ?",
+    "options": [
+     "ମଙ୍ଗଳବାର",
+     "ସୋମବାର",
+     "ବୁଧବାର",
+     "ଗୁରୁବାର"
+    ],
+    "correctIndex": 1,
+    "explanation": "B ଗୁରୁବାର। D ସୋମବାର ନୁହେଁ ଓ C-A ପାଖାପାଖି, ତେଣୁ C ସୋମବାର, A ମଙ୍ଗଳବାର, D ବୁଧବାର।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q92",
+    "text": "ଚାରି ସନ୍ଦିଗ୍ଧଙ୍କ ମଧ୍ୟରୁ ଜଣେ ଫୋନ ଚୋରି କରିଛି ଓ କେବଳ ଗୋଟିଏ ଉକ୍ତି ସତ।\nଅନିଲ: \"ବିଜୟ ଚୋରି କରିଛି।\"\nବିଜୟ: \"ଦିନେଶ ଚୋରି କରିଛି।\"\nଚନ୍ଦନ: \"ମୁଁ ଚୋରି କରିନାହିଁ।\"\nଦିନେଶ: \"ବିଜୟ ମୋ ବିଷୟରେ ମିଛ କହୁଛି।\"\nକିଏ ଚୋରି କରିଛି?",
+    "options": [
+     "ଚନ୍ଦନ",
+     "ଦିନେଶ",
+     "ଅନିଲ",
+     "ବିଜୟ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଚନ୍ଦନ ଚୋର ହେଲେ କେବଳ ଦିନେଶଙ୍କ ଉକ୍ତି ସତ। ଅନ୍ୟ କେହି ହେଲେ ଦୁଇ ବା ଅଧିକ ଉକ୍ତି ସତ ହୁଏ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q93",
+    "text": "ରିକ୍ରୁଟ ଧାଡ଼ିରେ ହରି ବାମରୁ 14ଶ। ସେ ଡାହାଣକୁ 5 ସ୍ଥାନ ଘୁଞ୍ଚିଲେ ଡାହାଣରୁ 20ତମ ହୁଅନ୍ତି। ଧାଡ଼ିରେ କେତେ ଜଣ?",
+    "options": [
+     "37",
+     "39",
+     "34",
+     "38"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଏବେ ବାମରୁ 19ଶ: 19 + 20 − 1 = 38।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q94",
+    "text": "3ଟା ଓ 4ଟା ମଧ୍ୟରେ କେତେବେଳେ ଘଣ୍ଟାର ଦୁଇ କଣ୍ଟା ଠିକ୍ ବିପରୀତ ଦିଗରେ ଥାଆନ୍ତି? 3ଟା ପରେ କେତେ ମିନିଟ୍?",
+    "options": [
+     "45",
+     "49.09",
+     "16.36",
+     "32.73"
+    ],
+    "correctIndex": 1,
+    "explanation": "ମିନିଟ୍ କଣ୍ଟା 90° + 180° = 270° ଆଗେଇବା ଦରକାର, ମିନିଟକୁ 5.5°: 49.09 ମିନିଟ୍।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q95",
+    "text": "26 ଜାନୁଆରୀ 2025 ରବିବାର ଥିଲା। 26 ଜାନୁଆରୀ 2026 କେଉଁ ବାର?",
+    "options": [
+     "ଶନିବାର",
+     "ରବିବାର",
+     "ମଙ୍ଗଳବାର",
+     "ସୋମବାର"
+    ],
+    "correctIndex": 3,
+    "explanation": "2025 ରେ 365 ଦିନ = 52 ସପ୍ତାହ 1 ଦିନ, ତେଣୁ ଏକ ଦିନ ଆଗେଇଲା।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q96",
+    "text": "ତାଲା : ଚାବି :: ସଂକେତ ଲେଖା : ?",
+    "options": [
+     "କବାଟ",
+     "କାଗଜ",
+     "ସଂକେତ ସୂତ୍ର (cipher key)",
+     "କାଳି"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଚାବି ତାଲା ଖୋଲେ; ସଂକେତ ସୂତ୍ର ସଂକେତ ଲେଖାକୁ ଖୋଲେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q97",
+    "text": "ଅଲଗାଟିକୁ ବାଛନ୍ତୁ।",
+    "options": [
+     "ସାକ୍ଷୀ",
+     "ଛୁରା",
+     "ପିସ୍ତଲ",
+     "ରାଇଫଲ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ସାକ୍ଷୀ ଜଣେ ବ୍ୟକ୍ତି; ଅନ୍ୟଗୁଡ଼ିକ ଅସ୍ତ୍ର।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q98",
+    "text": "ଯେଉଁ ଗୋଷ୍ଠୀ ଅନ୍ୟମାନଙ୍କ ନିୟମ ମାନେ ନାହିଁ ତାହା ବାଛନ୍ତୁ।",
+    "options": [
+     "KNQ",
+     "BEH",
+     "DGK",
+     "PSV"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଅନ୍ୟଗୁଡ଼ିକରେ ପ୍ରତି ଅକ୍ଷର 3 ଆଗରେ; DGK ରେ 3 ଓ 4।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q99",
+    "text": "90 ଆବେଦନକାରୀଙ୍କ ମଧ୍ୟରୁ 54 ଗାଡ଼ି ଚଳାଇପାରନ୍ତି, 47 ପହଁରିପାରନ୍ତି ଓ 21 ଉଭୟ ପାରନ୍ତି। ଠିକ୍ ଗୋଟିଏ କେତେ ଜଣ ପାରନ୍ତି?",
+    "options": [
+     "80",
+     "59",
+     "48",
+     "69"
+    ],
+    "correctIndex": 1,
+    "explanation": "(54 − 21) + (47 − 21) = 33 + 26 = 59।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q100",
+    "text": "ନମୁନା ପୂରଣ କରନ୍ତୁ: a b b a _ b b a a _ b a",
+    "options": [
+     "a, a",
+     "a, b",
+     "b, a",
+     "b, b"
+    ],
+    "correctIndex": 1,
+    "explanation": "\"abba\" ବାରମ୍ବାର ଆସେ: abba abba abba।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q101",
+    "text": "କାନ୍ଥ ଘଣ୍ଟା 1ଟାରେ ଥରେ, 2ଟାରେ ଦୁଇ ଥର ... 12ଟାରେ 12 ଥର ବାଜେ। 24 ଘଣ୍ଟାରେ ମୋଟ କେତେ ଥର ବାଜିବ?",
+    "options": [
+     "144",
+     "156",
+     "78",
+     "300"
+    ],
+    "correctIndex": 1,
+    "explanation": "1 + 2 + ... + 12 = 78; ଦିନରେ ଦୁଇ ଥର: 156।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q102",
+    "text": "ଗୋଟିଏ ଲୁଡୁ ଗୋଟିକୁ ଦୁଇ ଥର ଦେଖାଗଲା: ପ୍ରଥମରେ ଉପରେ 1, ପାଖରେ 2 ଓ 3; ଦ୍ୱିତୀୟରେ ଉପରେ 1, ପାଖରେ 4 ଓ 5। 1 ର ବିପରୀତରେ କେଉଁ ସଂଖ୍ୟା?",
+    "options": [
+     "2",
+     "3",
+     "6",
+     "4"
+    ],
+    "correctIndex": 2,
+    "explanation": "2, 3, 4, 5 ସବୁ 1 ର ପାଖରେ, ତେଣୁ ବିପରୀତରେ କେବଳ 6।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q103",
+    "text": "ଯଦି ÷ = +, − = ×, + = − ଓ × = ÷, ତେବେ ମୂଲ୍ୟ କେତେ: 24 × 6 − 3 ÷ 9 + 5",
+    "options": [
+     "8",
+     "12",
+     "26",
+     "16"
+    ],
+    "correctIndex": 3,
+    "explanation": "24 ÷ 6 × 3 + 9 − 5 = 12 + 9 − 5 = 16।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q104",
+    "text": "ପାଖରେ ସିଧା ରଖିଥିବା ଦର୍ପଣରେ କେଉଁ ଶବ୍ଦ ଠିକ୍ ସମାନ ଦେଖାଯିବ?",
+    "options": [
+     "NOON",
+     "MAXIM",
+     "MAAM",
+     "TOWN"
+    ],
+    "correctIndex": 2,
+    "explanation": "M ଓ A ଦର୍ପଣରେ ସମାନ ଓ MAAM ଓଲଟା ପଢ଼ିଲେ ମଧ୍ୟ ସମାନ। ଅନ୍ୟରେ N ବା ଅକ୍ଷର କ୍ରମ ବଦଳେ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q105",
+    "text": "ଫାଇଲ୍ ନମ୍ବରର ନିୟମ: 12 → 2, 24 → 8, 37 → 21। 46 → ?",
+    "options": [
+     "24",
+     "10",
+     "46",
+     "20"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଦୁଇ ଅଙ୍କକୁ ଗୁଣନ୍ତୁ: 4 × 6 = 24।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q106",
+    "text": "\"ସ୍ୱାଗତ\" ର ସନ୍ଧି ବିଚ୍ଛେଦ କେଉଁଟି?",
+    "options": [
+     "ସୁ + ଆଗତ",
+     "ସ୍ୱା + ଗତ",
+     "ସ୍ୱ + ଗତ",
+     "ସୁ + ଗତ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଉ + ଆ = ୱା (ଯଣ୍ ସନ୍ଧି)।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q107",
+    "text": "\"ଆରକ୍ଷୀ\" ଶବ୍ଦର ଅର୍ଥ କଣ?",
+    "options": [
+     "ଅପରାଧୀ",
+     "ସାକ୍ଷୀ",
+     "ବିଚାରପତି",
+     "ପୁଲିସ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଯିଏ ରକ୍ଷା କରେ: ପୁଲିସ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q108",
+    "text": "\"ଆଜୀବନ\" (ଜୀବନ ଯାଏଁ) କେଉଁ ସମାସ?",
+    "options": [
+     "କର୍ମଧାରୟ",
+     "ଅବ୍ୟୟୀଭାବ",
+     "ଦ୍ୱିଗୁ",
+     "ଦ୍ୱନ୍ଦ୍ୱ"
+    ],
+    "correctIndex": 1,
+    "explanation": "ପୂର୍ବପଦ \"ଆ\" ଅବ୍ୟୟ ଓ ତାର ଅର୍ଥ ପ୍ରଧାନ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q109",
+    "text": "ଶୁଦ୍ଧ ବନାନଟି ବାଛନ୍ତୁ।",
+    "options": [
+     "ପ୍ରତିଦନ୍ଦି",
+     "ପ୍ରତୀଦ୍ୱନ୍ଦୀ",
+     "ପ୍ରତିଦ୍ୱନ୍ଦି",
+     "ପ୍ରତିଦ୍ୱନ୍ଦ୍ୱୀ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ପ୍ରତି + ଦ୍ୱନ୍ଦ୍ୱ + ଈ = ପ୍ରତିଦ୍ୱନ୍ଦ୍ୱୀ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q110",
+    "text": "\"ଯିଏ ନିଜ ଆଖିରେ ଘଟଣା ଦେଖିଛି\" ତାକୁ ଏକ ପଦରେ କଣ କୁହାଯାଏ?",
+    "options": [
+     "ପ୍ରତ୍ୟକ୍ଷଦର୍ଶୀ",
+     "ଅଦୂରଦର୍ଶୀ",
+     "ପାରଦର୍ଶୀ",
+     "ଦୂରଦର୍ଶୀ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ପ୍ରତ୍ୟକ୍ଷ = ଆଖି ଆଗରେ; ଦର୍ଶୀ = ଦେଖିଥିବା ଲୋକ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q111",
+    "text": "\"ଦୋଷୀ\" ର ବିପରୀତ ଶବ୍ଦ କେଉଁଟି?",
+    "options": [
+     "ଅପରାଧୀ",
+     "ଆସାମୀ",
+     "ଦଣ୍ଡିତ",
+     "ନିର୍ଦ୍ଦୋଷ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ନିର୍ଦ୍ଦୋଷ = ଯାହାର ଦୋଷ ନାହିଁ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q112",
+    "text": "\"ମୁଣ୍ଡରେ ହାତ ଦେଇ ବସିବା\" ରୂଢ଼ିର ଅର୍ଥ କଣ?",
+    "options": [
+     "ମୁଣ୍ଡ ବିନ୍ଧିବା",
+     "ଆଶୀର୍ବାଦ ନେବା",
+     "ହତାଶ ହେବା",
+     "ଶପଥ କରିବା"
+    ],
+    "correctIndex": 2,
+    "explanation": "ବଡ଼ କ୍ଷତି ହେଲେ ଲୋକ ହତାଶ ହୋଇ ଏପରି ବସେ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q113",
+    "text": "\"ଚୋରଟି ପୁଲିସ ଦ୍ୱାରା ଧରାଗଲା।\" ଏହା କେଉଁ ବାଚ୍ୟ?",
+    "options": [
+     "ବାଚ୍ୟ ନୁହେଁ",
+     "କର୍ମବାଚ୍ୟ",
+     "କର୍ତ୍ତୃବାଚ୍ୟ",
+     "ଭାବବାଚ୍ୟ"
+    ],
+    "correctIndex": 1,
+    "explanation": "କର୍ମ \"ଚୋରଟି\" ପ୍ରଧାନ ହୋଇଛି, ତେଣୁ କର୍ମବାଚ୍ୟ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q114",
+    "text": "ନିମ୍ନରୁ କେଉଁଟି \"ରାତି\" ର ପ୍ରତିଶବ୍ଦ ନୁହେଁ?",
+    "options": [
+     "ଦିବା",
+     "ରଜନୀ",
+     "ଯାମିନୀ",
+     "ନିଶା"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଦିବା ଅର୍ଥ ଦିନ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q115",
+    "text": "ପଢ଼ନ୍ତୁ: \"ରମେଶ ରାସ୍ତାରେ ଏକ ବ୍ୟାଗ୍ ପାଇଲା। ଭିତରେ ଟଙ୍କା ଓ ଏକ ଚିଠା ଥିଲା। ସେ ଥାନାକୁ ଯାଇ ବ୍ୟାଗ୍ ଜମା ଦେଲା। ଚିଠାର ନମ୍ବରରୁ ପୁଲିସ ମାଲିକଙ୍କୁ ଖୋଜି ପାଇଲା।\"\nପୁଲିସ ମାଲିକଙ୍କୁ କିପରି ପାଇଲା?",
+    "options": [
+     "ରମେଶର ବନ୍ଧୁଙ୍କଠାରୁ",
+     "ଖବରକାଗଜରୁ",
+     "ଚିଠାର ନମ୍ବରରୁ",
+     "ଟଙ୍କାର ନମ୍ବରରୁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଲେଖାରେ କୁହାଯାଇଛି ଯେ ଚିଠାର ନମ୍ବରରୁ ମାଲିକ ମିଳିଲେ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q116",
+    "text": "Choose the part with an error:\n\"The police has (A) / arrested two men (B) / for the robbery. (C) / No error (D)\"",
+    "options": [
+     "C",
+     "D",
+     "A",
+     "B"
+    ],
+    "correctIndex": 2,
+    "explanation": "\"Police\" takes a plural verb: \"The police have arrested\".",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q117",
+    "text": "Choose the part with an error:\n\"No sooner did the thief (A) / see the constable (B) / when he ran away. (C) / No error (D)\"",
+    "options": [
+     "B",
+     "D",
+     "A",
+     "C"
+    ],
+    "correctIndex": 3,
+    "explanation": "\"No sooner\" is followed by \"than\".",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q118",
+    "text": "Fill in the blank: \"The accused was charged ____ theft.\"",
+    "options": [
+     "by",
+     "for",
+     "with",
+     "of"
+    ],
+    "correctIndex": 2,
+    "explanation": "A person is charged with a crime, but accused of it.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q119",
+    "text": "Fill in the blank: \"The witness ____ the truth if he had not been afraid.\"",
+    "options": [
+     "would tell",
+     "would have told",
+     "will tell",
+     "had told"
+    ],
+    "correctIndex": 1,
+    "explanation": "\"If ... had not been\" takes \"would have + past participle\".",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q120",
+    "text": "Choose the passive form: \"The officer will question the driver.\"",
+    "options": [
+     "The driver would be questioned by the officer.",
+     "The driver will be questioned by the officer.",
+     "The driver is questioned by the officer.",
+     "The driver will question the officer."
+    ],
+    "correctIndex": 1,
+    "explanation": "\"Will question\" becomes \"will be questioned\".",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q121",
+    "text": "Choose the word nearest in meaning to CULPRIT.",
+    "options": [
+     "Judge",
+     "Victim",
+     "Captain",
+     "Offender"
+    ],
+    "correctIndex": 3,
+    "explanation": "A culprit is the person who did the wrong.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q122",
+    "text": "Choose the word opposite in meaning to CONCEAL.",
+    "options": [
+     "Reveal",
+     "Cover",
+     "Hide",
+     "Cancel"
+    ],
+    "correctIndex": 0,
+    "explanation": "To conceal is to hide; to reveal is to show.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q123",
+    "text": "One word for: \"a person who sees a crime take place and tells the court\"",
+    "options": [
+     "Eyewitness",
+     "Accomplice",
+     "Juror",
+     "Hostage"
+    ],
+    "correctIndex": 0,
+    "explanation": "An accomplice helps the criminal.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q124",
+    "text": "What does the idiom \"to take the law into one's own hands\" mean?",
+    "options": [
+     "To become a lawyer",
+     "To carry a law book",
+     "To punish someone oneself instead of going to the police",
+     "To obey every rule strictly"
+    ],
+    "correctIndex": 2,
+    "explanation": "It means acting as police and judge oneself, which is wrong.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q125",
+    "text": "Put the parts in order: P. who had seen the accident / Q. gave his statement / R. the shopkeeper / S. to the police",
+    "options": [
+     "R P Q S",
+     "P R Q S",
+     "R Q P S",
+     "Q S R P"
+    ],
+    "correctIndex": 0,
+    "explanation": "The shopkeeper who had seen the accident gave his statement to the police.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q126",
+    "text": "1 ଜୁଲାଇ 2024ରୁ IPC, CrPC ଓ Evidence Act ବଦଳରେ କେଉଁ ତିନି ଆଇନ ଲାଗୁ ହେଲା?",
+    "options": [
+     "BSA, RTI ଓ BNS",
+     "BNSS, NDPS ଓ UAPA",
+     "BNS, POCSO ଓ BSA",
+     "BNS, BNSS ଓ BSA"
+    ],
+    "correctIndex": 3,
+    "explanation": "କ୍ରମରେ ଭାରତୀୟ ନ୍ୟାୟ ସଂହିତା, ଭାରତୀୟ ନାଗରିକ ସୁରକ୍ଷା ସଂହିତା ଓ ଭାରତୀୟ ସାକ୍ଷ୍ୟ ଅଧିନିୟମ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q127",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ଅପରାଧ ଯେଉଁଠି ହେଉ, ଜିରୋ FIR ଯେକୌଣସି ଥାନାରେ ରୁଜୁ ହୋଇପାରେ।\n2. ଇଲେକ୍ଟ୍ରୋନିକ୍ ଉପାୟରେ ଦିଆଯାଇଥିବା ସଂଜ୍ଞେୟ ଅପରାଧର ସୂଚନାରେ ତିନି ଦିନ ଭିତରେ ଦସ୍ତଖତ କରିବାକୁ ହୁଏ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଉଭୟ BNSS ଧାରା 173 ରେ ଅଛି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q128",
+    "text": "ଗିରଫ ବ୍ୟକ୍ତିଙ୍କୁ 24 ଘଣ୍ଟା ଭିତରେ ମାଜିଷ୍ଟ୍ରେଟଙ୍କ ପାଖରେ ହାଜର କରିବାକୁ ହୁଏ। କେଉଁ ସମୟ ଏଥିରେ ଗଣାଯାଏ ନାହିଁ?",
+    "options": [
+     "ରାତି ସମୟ",
+     "କୋର୍ଟକୁ ଯିବା ସମୟ",
+     "ରିପୋର୍ଟ ଲେଖିବା ସମୟ",
+     "ରବିବାର ଓ ଛୁଟି"
+    ],
+    "correctIndex": 1,
+    "explanation": "ଧାରା 22(2) ଓ BNSS ଧାରା 58 କେବଳ ଯାତ୍ରା ସମୟକୁ ବାଦ ଦିଏ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q129",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. BNSS ଅନୁସାରେ ପୁଲିସର ତଲାସ ଓ ଜବତ ଅଡିଓ-ଭିଡିଓରେ ରେକର୍ଡ ହେବା ଉଚିତ।\n2. BNSS ଅନୁସାରେ ଜବତ ଜିନିଷର ତାଲିକା କରିବା ଦରକାର ନାହିଁ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଧାରା 105 ରେକର୍ଡିଂ ବିଷୟରେ; ଏଥିରେ ଜବତ ତାଲିକା ତିଆରି ଓ ସାକ୍ଷୀଙ୍କ ଦସ୍ତଖତ ମଧ୍ୟ ଅଛି।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q130",
+    "text": "ଛୋଟ ଅପରାଧ ପାଇଁ BNS କେଉଁ ନୂଆ ଦଣ୍ଡ ଯୋଡ଼ିଲା?",
+    "options": [
+     "ସାମୁଦାୟିକ ସେବା",
+     "ନାଗରିକତା ହରାଇବା",
+     "ଦ୍ୱୀପକୁ ନିର୍ବାସନ",
+     "ବେତ୍ରାଘାତ"
+    ],
+    "correctIndex": 0,
+    "explanation": "BNS ଧାରା 4 ରେ ସାମୁଦାୟିକ ସେବା ଅଛି, ଯେପରି କିଛି କ୍ଷୁଦ୍ର ଚୋରି ପାଇଁ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q131",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. BNS ଅନୁସାରେ ସାତ ବର୍ଷରୁ କମ୍ ଶିଶୁର କୌଣସି କାମ ଅପରାଧ ନୁହେଁ।\n2. BNS ଅନୁସାରେ ଆଇନ ନଜାଣିବା ଏକ ଠିକ୍ ବଚାବ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଧାରା 20 ସାତ ବର୍ଷରୁ କମ୍ ଶିଶୁକୁ ସୁରକ୍ଷା ଦିଏ। ତଥ୍ୟର ଭୁଲ୍ କ୍ଷମଣୀୟ, ଆଇନର ଭୁଲ୍ ନୁହେଁ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q132",
+    "text": "ଜଣେ ଲୋକ ମହିଳାଙ୍କ ବେକରୁ ସୁନା ଚେନ୍ ଛଡ଼ାଇ ପଳାଇଲା। BNS ରେ ଅଲଗା ନାମ ପାଇଥିବା ଏହା କେଉଁ ଅପରାଧ?",
+    "options": [
+     "ବିଶ୍ୱାସଘାତ (Criminal breach of trust)",
+     "ଛିନତାଇ (Snatching)",
+     "ଠକେଇ (Cheating)",
+     "ଅନିଷ୍ଟ (Mischief)"
+    ],
+    "correctIndex": 1,
+    "explanation": "BNS ଧାରା 304: ହଠାତ୍ ବା ବଳପୂର୍ବକ ଅସ୍ଥାବର ସମ୍ପତ୍ତି ଛଡ଼ାଇ ନେବା।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q133",
+    "text": "ଗୋପାଳ ଛୁରା ମାରିବାକୁ ଯାଉଥିବାରୁ ହରି ତାଙ୍କୁ ବାଡ଼ି ମାରିଲେ। BNS ଅନୁସାରେ ହରିଙ୍କ ସବୁଠାରୁ ଭଲ ବଚାବ କଣ?",
+    "options": [
+     "ତଥ୍ୟର ଭୁଲ୍",
+     "ମଦ୍ୟପାନ",
+     "ଆତ୍ମରକ୍ଷାର ଅଧିକାର",
+     "ଗୋପାଳଙ୍କ ସମ୍ମତି"
+    ],
+    "correctIndex": 2,
+    "explanation": "BNS ଧାରା 34ରୁ 44 ଶରୀର ବା ସମ୍ପତ୍ତି ରକ୍ଷା ପାଇଁ ଆବଶ୍ୟକ ବଳ ବ୍ୟବହାର କରିବାକୁ ଦିଏ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q134",
+    "text": "ମରଣାପନ୍ନ ଲୋକ ଡାକ୍ତରଙ୍କୁ କହିଲେ କିଏ ତାଙ୍କୁ ଛୁରା ମାରିଲା ଓ ପରେ ମରିଗଲେ। ସାକ୍ଷ୍ୟ ଆଇନରେ ଏହାକୁ କଣ କୁହାଯାଏ?",
+    "options": [
+     "ପ୍ଲି ବାର୍ଗେନିଂ (Plea bargaining)",
+     "ଆଲିବି (Alibi)",
+     "ବିରୋଧୀ ବୟାନ (Hostile statement)",
+     "ମୃତ୍ୟୁକାଳୀନ ଘୋଷଣା (Dying declaration)"
+    ],
+    "correctIndex": 3,
+    "explanation": "BSA ଧାରା 26 ଅନୁସାରେ ଏହା ସାକ୍ଷ୍ୟ ହୋଇପାରେ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q135",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ଜାମିନଯୋଗ୍ୟ ଅପରାଧରେ ଜାମିନ ଅଭିଯୁକ୍ତଙ୍କ ଅଧିକାର।\n2. ଅଜାମିନଯୋଗ୍ୟ ଅପରାଧରେ କୋର୍ଟ କେବେ ଜାମିନ ଦେଇପାରିବେ ନାହିଁ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଅଜାମିନଯୋଗ୍ୟ ଅପରାଧରେ ଜାମିନ କୋର୍ଟଙ୍କ ବିବେଚନା ଉପରେ ନିର୍ଭର କରେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q136",
+    "text": "ଶାଳୀନତା ରକ୍ଷା କରି କେବଳ ଜଣେ ମହିଳା କାହାର ଶରୀର ତଲାସ କରିପାରିବେ?",
+    "options": [
+     "ମହିଳାଙ୍କର",
+     "ଓକିଲଙ୍କର",
+     "ବିଦେଶୀଙ୍କର",
+     "60 ବର୍ଷରୁ ଅଧିକଙ୍କର"
+    ],
+    "correctIndex": 0,
+    "explanation": "BNSS ପ୍ରତି ମହିଳା ତଲାସ ପାଇଁ ଏହି ନିୟମ ରଖିଛି।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q137",
+    "text": "POCSO ଆଇନ, 2012 ଅନୁସାରେ କେତେ ବର୍ଷରୁ କମ୍ ବ୍ୟକ୍ତି \"ଶିଶୁ\"?",
+    "options": [
+     "16 ବର୍ଷ",
+     "21 ବର୍ଷ",
+     "14 ବର୍ଷ",
+     "18 ବର୍ଷ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଆଇନ 18 ବର୍ଷରୁ କମ୍ ପ୍ରତ୍ୟେକ ପୁଅ-ଝିଅଙ୍କୁ ଯୌନ ଅପରାଧରୁ ସୁରକ୍ଷା ଦିଏ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q138",
+    "text": "ଡି.କେ. ବସୁ ମାମଲା (1997) ରେ ସୁପ୍ରିମକୋର୍ଟ କେଉଁ ବିଷୟରେ ନିୟମ ଦେଇଥିଲେ?",
+    "options": [
+     "ଚାକିରିରେ ସଂରକ୍ଷଣ",
+     "ପୁଲିସ ଦ୍ୱାରା ଗିରଫ ଓ ଅଟକ",
+     "ନଦୀ ଜଳ ବଣ୍ଟନ",
+     "ଲାଉଡସ୍ପିକର ବ୍ୟବହାର"
+    ],
+    "correctIndex": 1,
+    "explanation": "ନାମ ଫଳକ, ସାକ୍ଷୀ ସହ ଗିରଫ ମେମୋ ଓ ସମ୍ପର୍କୀୟଙ୍କୁ ଖବର ଦେବା ଏଥିରେ ଅଛି।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q139",
+    "text": "ମାମଲାର ତଦନ୍ତ କରି କୋର୍ଟକୁ ଚାର୍ଜସିଟ୍ (ପୁଲିସ ରିପୋର୍ଟ) କିଏ ପଠାନ୍ତି?",
+    "options": [
+     "ବଚାବ ପକ୍ଷ ଓକିଲ",
+     "ଜେଲ ଅଧୀକ୍ଷକ",
+     "ତଦନ୍ତକାରୀ ଅଫିସର",
+     "ସରକାରୀ ଓକିଲ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ସରକାରୀ ଓକିଲ କୋର୍ଟରେ ଯୁକ୍ତି କରନ୍ତି; ତଦନ୍ତକାରୀ ଅଫିସର ପ୍ରମାଣ ସଂଗ୍ରହ କରନ୍ତି।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q140",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ସଂଜ୍ଞେୟ ଅପରାଧରେ ପୁଲିସ ୱାରେଣ୍ଟ ବିନା ଗିରଫ କରିପାରେ।\n2. ହତ୍ୟା ଏକ ଅସଂଜ୍ଞେୟ ଅପରାଧ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ହତ୍ୟା ସଂଜ୍ଞେୟ ଓ ଅଜାମିନଯୋଗ୍ୟ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q141",
+    "text": "ଜବତ ହାର୍ଡ ଡିସ୍କ ବଦଳିନାହିଁ ବୋଲି କୋର୍ଟରେ ପ୍ରମାଣ କରିବାକୁ ଜବତ ବେଳେ କଣ ଲେଖାଯାଏ?",
+    "options": [
+     "ହାସ୍ ଭାଲ୍ୟୁ (hash value)",
+     "ଦାମ",
+     "ଓଜନ",
+     "ରଙ୍ଗ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ହାସ୍ ଭାଲ୍ୟୁ ଏକ ଡିଜିଟାଲ ଆଙ୍ଗୁଠି ଛାପ; ଗୋଟିଏ ବିଟ୍ ବଦଳିଲେ ମୂଲ୍ୟ ବଦଳେ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q142",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. IP ଠିକଣା ଦ୍ୱାରା ବାର୍ତ୍ତା କେଉଁ ସଂଯୋଗରୁ ଆସିଛି ତାହା ଖୋଜିହେବ।\n2. ରିସାଇକଲ୍ ବିନ୍‌ରୁ ଡିଲିଟ୍ ଫାଇଲ୍ ସବୁବେଳେ ଫେରାଇବା ଅସମ୍ଭବ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଉପରେ ନୂଆ ତଥ୍ୟ ଲେଖା ନହେବା ଯାଏଁ ପୁରୁଣା ତଥ୍ୟ ଡିସ୍କରେ ରହେ, ତେଣୁ ଫେରାଇହୁଏ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q143",
+    "text": "ଅନଲାଇନ୍ ଠକେଇରେ ଟଙ୍କା ଚାଲିଗଲା। ତୁରନ୍ତ କେଉଁ ଜାତୀୟ ହେଲ୍ପଲାଇନ୍‌କୁ ଫୋନ କରିବେ?",
+    "options": [
+     "108",
+     "1098",
+     "139",
+     "1930"
+    ],
+    "correctIndex": 3,
+    "explanation": "1930 ସାଇବର ଠକେଇ ପାଇଁ। 1098 ଚାଇଲ୍ଡଲାଇନ୍, 139 ରେଳ ଓ 108 ଆମ୍ବୁଲାନ୍ସ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q144",
+    "text": "ସାକ୍ଷୀଙ୍କ ବୟାନ ସବୁ କମ୍ପ୍ୟୁଟରରେ ଖୋଲିବା ଦରକାର, କିନ୍ତୁ ଭୁଲରେ ବଦଳିବା ଉଚିତ ନୁହେଁ। କେଉଁ ଫାଇଲ୍ ଫର୍ମାଟ୍ ସବୁଠାରୁ ଉପଯୁକ୍ତ?",
+    "options": [
+     "PPTX",
+     "XLSX",
+     "PDF",
+     "TXT"
+    ],
+    "correctIndex": 2,
+    "explanation": "PDF ସବୁଠି ସମାନ ଦେଖାଯାଏ ଓ ସାଧାରଣ ବ୍ୟବହାରରେ ବଦଳେ ନାହିଁ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q145",
+    "text": "CCTV କ୍ୟାମେରା ଘଣ୍ଟାକୁ 1.5 GB ଭିଡିଓ ରଖେ। 1,800 GB ଡିସ୍କରେ କେତେ ପୂରା ଦିନର ରେକର୍ଡିଂ ରହିବ?",
+    "options": [
+     "60",
+     "50",
+     "75",
+     "36"
+    ],
+    "correctIndex": 1,
+    "explanation": "ଦିନକୁ 1.5 × 24 = 36 GB। 1,800 ÷ 36 = 50 ଦିନ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q146",
+    "text": "ହେକ୍ସାଡେସିମାଲ 2F ର ଦଶମିକ ମୂଲ୍ୟ କେତେ?",
+    "options": [
+     "47",
+     "37",
+     "32",
+     "45"
+    ],
+    "correctIndex": 0,
+    "explanation": "2 × 16 + 15 = 47।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q147",
+    "text": "Excel ରେ A1:A50 ରେ \"Theft\" ଶବ୍ଦ କେତେ ଥର ଅଛି ଗଣିବା ଫର୍ମୁଲା କେଉଁଟି?",
+    "options": [
+     "=SUM(A1:A50,\"Theft\")",
+     "=COUNT(\"Theft\")",
+     "=COUNTIF(A1:A50,\"Theft\")",
+     "=MAX(A1:A50,\"Theft\")"
+    ],
+    "correctIndex": 2,
+    "explanation": "COUNTIF ସର୍ତ୍ତ ପୂରଣ କରୁଥିବା ସେଲ୍ ଗଣେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q148",
+    "text": "ଏକ ୱେବସାଇଟ୍‌କୁ ଲକ୍ଷ ଲକ୍ଷ ମିଛ ଅନୁରୋଧ ପଠାଇବାରୁ ପ୍ରକୃତ ବ୍ୟବହାରକାରୀ ଖୋଲିପାରନ୍ତି ନାହିଁ। ଏହି ଆକ୍ରମଣକୁ କଣ କୁହାଯାଏ?",
+    "options": [
+     "ଏନକ୍ରିପସନ୍",
+     "ଡିନାଏଲ୍ ଅଫ୍ ସର୍ଭିସ୍",
+     "ସ୍କ୍ରିନ୍ ସେଭର",
+     "ଡାଟା ବ୍ୟାକଅପ୍"
+    ],
+    "correctIndex": 1,
+    "explanation": "ସର୍ଭର ଏତେ ବ୍ୟସ୍ତ ରହେ ଯେ ପ୍ରକୃତ ଦର୍ଶକଙ୍କୁ ଉତ୍ତର ଦେଇପାରେ ନାହିଁ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q149",
+    "text": "ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଆକାଉଣ୍ଟରେ ଲଗଇନ୍ ପାଇଁ ସବୁଠାରୁ ସୁରକ୍ଷିତ ଉପାୟ କେଉଁଟି?",
+    "options": [
+     "ସାର୍ବଜନୀନ କମ୍ପ୍ୟୁଟରରେ ପାସୱାର୍ଡ ବିନା",
+     "ସବୁଠି ସମାନ ଛୋଟ ପାସୱାର୍ଡ",
+     "ବନ୍ଧୁଙ୍କ ସହ ବାଣ୍ଟିଥିବା ପାସୱାର୍ଡ",
+     "ପାସୱାର୍ଡ ଓ ଫୋନକୁ ଆସୁଥିବା କୋଡ୍"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଏହା ଟୁ-ଫ୍ୟାକ୍ଟର ସୁରକ୍ଷା: ପାସୱାର୍ଡ ଚୋରି ହେଲେ ମଧ୍ୟ ଚୋର ପଶିପାରେ ନାହିଁ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q150",
+    "text": "Word ରେ ଆପଣଙ୍କ ରିପୋର୍ଟରେ ଅନ୍ୟ ଅଫିସର କରୁଥିବା ପ୍ରତି ପରିବର୍ତ୍ତନ ଦେଖିବାକୁ କେଉଁ ଟୁଲ୍ ଚାଲୁ କରିବେ?",
+    "options": [
+     "Watermark",
+     "Track Changes",
+     "Drop Cap",
+     "Word Count"
+    ],
+    "correctIndex": 1,
+    "explanation": "Track Changes ପ୍ରତି ଯୋଗ ଓ ଲିଭାଇବାକୁ ଚିହ୍ନିତ କରେ; ଆପଣ ଗ୍ରହଣ ବା ମନା କରିପାରନ୍ତି।",
+    "difficulty": "medium"
+   }
+  ]
+ }
+}

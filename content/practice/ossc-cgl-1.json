@@ -1,0 +1,2651 @@
+{
+ "examId": "ossc-combined-graduate-level-cgl-examination",
+ "paperId": "ossc-cgl-1",
+ "title": {
+  "en": "PrepOdisha Practice Paper 1",
+  "or": "PrepOdisha ଅଭ୍ୟାସ ପ୍ରଶ୍ନପତ୍ର 1"
+ },
+ "sections": [
+  {
+   "name": {
+    "en": "General Knowledge",
+    "or": "ସାଧାରଣ ଜ୍ଞାନ"
+   },
+   "questions": 45
+  },
+  {
+   "name": {
+    "en": "Arithmetic and DI",
+    "or": "ପାଟୀଗଣିତ ଓ ତଥ୍ୟ ବିଶ୍ଳେଷଣ"
+   },
+   "questions": 20
+  },
+  {
+   "name": {
+    "en": "Reasoning",
+    "or": "ରିଜନିଂ"
+   },
+   "questions": 15
+  },
+  {
+   "name": {
+    "en": "Computer",
+    "or": "କମ୍ପ୍ୟୁଟର"
+   },
+   "questions": 10
+  },
+  {
+   "name": {
+    "en": "Language",
+    "or": "ଭାଷା"
+   },
+   "questions": 10
+  }
+ ],
+ "sets": {
+  "en": [
+   {
+    "id": "q1",
+    "text": "Consider these statements:\n1. The Hathigumpha inscription is in the Prakrit language and the Brahmi script.\n2. It is carved on Dhauli hill.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "It is on Udayagiri hill near Bhubaneswar. Dhauli has the edicts of Ashoka.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q2",
+    "text": "Arrange in order of time, earliest first:\nP. Merger of Mayurbhanj with Odisha\nQ. Paika Rebellion\nR. Odisha becomes a separate province\nS. First session of the Utkal Sammilani",
+    "options": [
+     "Q, S, R, P",
+     "Q, R, S, P",
+     "Q, S, P, R",
+     "S, Q, R, P"
+    ],
+    "correctIndex": 0,
+    "explanation": "Paika Rebellion 1817, Utkal Sammilani 1903, separate province 1936, Mayurbhanj merger 1949.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q3",
+    "text": "Which pair of monument and builder is NOT correctly matched?",
+    "options": [
+     "Lingaraj Temple – Somavamsi kings",
+     "Jagannath Temple, Puri – Anantavarman Chodaganga",
+     "Barabati Fort – Kharavela",
+     "Konark Sun Temple – Narasimhadeva I"
+    ],
+    "correctIndex": 2,
+    "explanation": "Barabati Fort in Cuttack is a medieval fort, more than a thousand years later than Kharavela.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q4",
+    "text": "Consider these statements:\n1. The Ib river flows into the Hirakud reservoir.\n2. The Tel river joins the Mahanadi near Sonepur.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ib comes from the north into the reservoir; Tel joins from the south at Sonepur.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q5",
+    "text": "Consider these statements:\n1. Nalabana in Chilika is a bird sanctuary.\n2. Kalijai temple stands on an island in Chilika.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nalabana island is the core area for winter birds; Kalijai is a temple island visited by boat.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q6",
+    "text": "Consider these statements:\n1. Deomali, the highest peak of Odisha, is in Koraput district.\n2. Mahendragiri hill is in Kandhamal district.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mahendragiri is in Gajapati district.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q7",
+    "text": "Which pair of dance and region is NOT correctly matched?",
+    "options": [
+     "Ghumura – Balasore",
+     "Chhau – Mayurbhanj",
+     "Gotipua – Puri",
+     "Dalkhai – Sambalpur"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ghumura is the drum dance of Kalahandi.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q8",
+    "text": "Which pair of Odia book and author is NOT correctly matched?",
+    "options": [
+     "Paraja – Gopinath Mohanty",
+     "Tapaswini – Gangadhar Meher",
+     "Matira Manisha – Kalindi Charan Panigrahi",
+     "Chilika – Gangadhar Meher"
+    ],
+    "correctIndex": 3,
+    "explanation": "The poem Chilika is by Radhanath Ray.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q9",
+    "text": "Consider these statements:\n1. Sarala Das wrote the Odia Mahabharata during the rule of Kapilendra Deva.\n2. Jagannath Das wrote the Odia Bhagabata.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sarala Das lived in the 15th century; Jagannath Das was one of the Panchasakha of the 16th century.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q10",
+    "text": "Consider these statements:\n1. The gharial project at Tikarpada lies in the Satkosia gorge area.\n2. Nandankanan Zoological Park is in Puri district.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nandankanan is near Bhubaneswar in Khordha district.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q11",
+    "text": "Arrange in order of time, earliest first:\nP. Lucknow Pact\nQ. Boycott of the Simon Commission\nR. Surat split of the Congress\nS. Rowlatt Act",
+    "options": [
+     "R, P, Q, S",
+     "R, P, S, Q",
+     "P, R, S, Q",
+     "R, S, P, Q"
+    ],
+    "correctIndex": 1,
+    "explanation": "Surat split 1907, Lucknow Pact 1916, Rowlatt Act 1919, Simon boycott 1928.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q12",
+    "text": "Which Harappan site and river pair is NOT correct?",
+    "options": [
+     "Kalibangan – Ghaggar",
+     "Harappa – Ravi",
+     "Lothal – Bhogavo",
+     "Mohenjodaro – Sutlej"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mohenjodaro stood on the Indus.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q13",
+    "text": "Consider these statements:\n1. Ashoka describes the Kalinga war in his 13th Major Rock Edict.\n2. At Dhauli and Jaugada this edict is left out and special Kalinga edicts are added.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "In Kalinga, edicts 11 to 13 were replaced by two separate edicts on just rule.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q14",
+    "text": "The Dahsala system of Akbar fixed land revenue on what basis?",
+    "options": [
+     "The number of ploughs owned by a village",
+     "A fixed sum bid by the highest bidder",
+     "Average produce and prices of the last ten years",
+     "One-half of each harvest shared on the field"
+    ],
+    "correctIndex": 2,
+    "explanation": "Todar Mal worked out ten-year averages of yield and price and took a share of it in cash.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q15",
+    "text": "Gandhiji presided over only one annual session of the Indian National Congress. Where and when was it?",
+    "options": [
+     "Lahore, 1929",
+     "Belgaum, 1924",
+     "Calcutta, 1920",
+     "Karachi, 1931"
+    ],
+    "correctIndex": 1,
+    "explanation": "Belgaum (1924) was the only session with Gandhiji as president.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q16",
+    "text": "Consider these statements:\n1. A Money Bill can be introduced only in the Lok Sabha.\n2. The Rajya Sabha can reject a Money Bill.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Rajya Sabha can only suggest changes and must return the bill within 14 days.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q17",
+    "text": "Which schedule and amendment brought the anti-defection law into the Constitution?",
+    "options": [
+     "Tenth Schedule, 52nd Amendment",
+     "Twelfth Schedule, 74th Amendment",
+     "Eleventh Schedule, 73rd Amendment",
+     "Ninth Schedule, 1st Amendment"
+    ],
+    "correctIndex": 0,
+    "explanation": "The 52nd Amendment (1985) added the Tenth Schedule.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q18",
+    "text": "Consider these statements:\n1. A High Court can issue writs to protect Fundamental Rights and also for other legal rights.\n2. The Supreme Court issues writs under Article 226.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Article 226 is for High Courts. The Supreme Court uses Article 32, only for Fundamental Rights.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q19",
+    "text": "Which Article reserves seats for women, Scheduled Castes and Scheduled Tribes in Panchayats?",
+    "options": [
+     "Article 243A",
+     "Article 243G",
+     "Article 243D",
+     "Article 243K"
+    ],
+    "correctIndex": 2,
+    "explanation": "243A is the Gram Sabha, 243G powers and 243K elections.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q20",
+    "text": "Who administers the oath of office to the Governor of a State?",
+    "options": [
+     "Chief Minister of the State",
+     "Chief Justice of the High Court of that State",
+     "Speaker of the Legislative Assembly",
+     "President of India"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 159: the Chief Justice of the High Court, or the senior-most judge available.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q21",
+    "text": "Consider these statements:\n1. The 42nd Amendment added ten Fundamental Duties.\n2. The duty of parents to give their child a chance for education was added by the 86th Amendment.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ten duties came in 1976 and the eleventh in 2002.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q22",
+    "text": "If the RBI raises the repo rate, what usually follows?",
+    "options": [
+     "Income tax collection falls at once",
+     "Bank loans become cheaper and demand rises",
+     "The rupee stops being exchanged for dollars",
+     "Bank loans become costlier and demand slows"
+    ],
+    "correctIndex": 3,
+    "explanation": "Banks pay more to borrow from the RBI and pass the cost on to borrowers.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q23",
+    "text": "The Goods and Services Tax Council is set up under which Article?",
+    "options": [
+     "Article 279A",
+     "Article 148",
+     "Article 280",
+     "Article 324"
+    ],
+    "correctIndex": 0,
+    "explanation": "279A came with the 101st Amendment. 280 is the Finance Commission, 148 the CAG, 324 the Election Commission.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q24",
+    "text": "A government spends ₹50 lakh crore in a year. Its revenue receipts are ₹32 lakh crore and its non-debt capital receipts are ₹2 lakh crore. What is its fiscal deficit (in lakh crore rupees)?",
+    "options": [
+     "18",
+     "20",
+     "14",
+     "16"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fiscal deficit = total spending − receipts that are not borrowings = 50 − 34 = 16.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q25",
+    "text": "Which of these is counted in this year's GDP of India?",
+    "options": [
+     "Pocket money given by a father",
+     "Sale of a five-year-old car by its owner",
+     "Fee paid to a doctor for treatment",
+     "Purchase of shares from another investor"
+    ],
+    "correctIndex": 2,
+    "explanation": "GDP counts new goods and services. Old goods, gifts and share transfers add no production.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q26",
+    "text": "The black soil of the Deccan was formed mainly by the breaking down of which rock?",
+    "options": [
+     "Sandstone",
+     "Basalt",
+     "Marble",
+     "Limestone"
+    ],
+    "correctIndex": 1,
+    "explanation": "Old lava flows cooled into basalt, which weathered into the black, moisture-holding soil.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q27",
+    "text": "Going from north to south along the east coast of India, which order of these deltas is correct?",
+    "options": [
+     "Mahanadi, Godavari, Krishna, Kaveri",
+     "Mahanadi, Krishna, Godavari, Kaveri",
+     "Godavari, Mahanadi, Krishna, Kaveri",
+     "Mahanadi, Godavari, Kaveri, Krishna"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mahanadi is in Odisha, Godavari and Krishna in Andhra Pradesh, Kaveri in Tamil Nadu.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q28",
+    "text": "Which of these rivers does NOT flow into the Arabian Sea?",
+    "options": [
+     "Sabarmati",
+     "Subarnarekha",
+     "Mahi",
+     "Tapi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Subarnarekha flows east into the Bay of Bengal.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q29",
+    "text": "It is 12 noon at Greenwich (0°). What is the local time at a place at 75° East?",
+    "options": [
+     "4 pm",
+     "5 pm",
+     "7 am",
+     "7 pm"
+    ],
+    "correctIndex": 1,
+    "explanation": "15° of longitude = 1 hour, so 75° = 5 hours. East is ahead: 5 pm.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q30",
+    "text": "Consider these statements:\n1. El Nino is an unusual warming of the surface water of the eastern Pacific.\n2. El Nino years usually bring a stronger than normal monsoon to India.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "El Nino usually weakens the Indian monsoon; La Nina usually helps it.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q31",
+    "text": "A newborn baby is given an injection to prevent bleeding. Which vitamin is it?",
+    "options": [
+     "Vitamin C",
+     "Vitamin A",
+     "Vitamin D",
+     "Vitamin K"
+    ],
+    "correctIndex": 3,
+    "explanation": "Vitamin K is needed to make the proteins that clot blood.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q32",
+    "text": "A dentist holds a small mirror close to a tooth to see it enlarged. Which mirror is it?",
+    "options": [
+     "Concave mirror",
+     "Plane mirror",
+     "Any mirror of blue glass",
+     "Convex mirror"
+    ],
+    "correctIndex": 0,
+    "explanation": "An object nearer than the focus of a concave mirror gives an upright, enlarged image.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q33",
+    "text": "Why is toothpaste made slightly basic?",
+    "options": [
+     "To make saliva more acidic",
+     "To kill the nerves of the teeth",
+     "To neutralise acids made by bacteria in the mouth",
+     "To dissolve the enamel a little"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bacteria turn sugar into acid that harms enamel; a mild base cancels the acid.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q34",
+    "text": "You see lightning and hear its thunder 6 seconds later. If sound travels at 340 m/s, how far away was the lightning?",
+    "options": [
+     "5.6 km",
+     "3.4 km",
+     "1.2 km",
+     "2.04 km"
+    ],
+    "correctIndex": 3,
+    "explanation": "Light arrives almost at once, so distance = 340 × 6 = 2,040 m.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q35",
+    "text": "Consider these statements:\n1. Most of the ozone that protects us from ultraviolet rays is in the stratosphere.\n2. Ozone near the ground is harmful to our lungs.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "High ozone is a shield; ground-level ozone is a pollutant in smog.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q36",
+    "text": "In photosynthesis, the oxygen given out comes from which substance?",
+    "options": [
+     "Chlorophyll",
+     "Glucose",
+     "Water",
+     "Carbon dioxide"
+    ],
+    "correctIndex": 2,
+    "explanation": "Light splits water molecules, and their oxygen is released.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q37",
+    "text": "Which pair of disease and cause is NOT correct?",
+    "options": [
+     "Ringworm – Fungus",
+     "Malaria – Protozoan",
+     "Tuberculosis – Bacterium",
+     "Cholera – Virus"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cholera is caused by the bacterium Vibrio cholerae.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q38",
+    "text": "Consider these statements:\n1. A fuse wire should have a high melting point.\n2. A fuse is connected in series with the live wire.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 1,
+    "explanation": "A fuse must melt easily when the current is too large, so its melting point is low.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q39",
+    "text": "Dry ice placed in a warm room becomes smaller but leaves no liquid. This change is called",
+    "options": [
+     "Evaporation",
+     "Sublimation",
+     "Condensation",
+     "Fusion"
+    ],
+    "correctIndex": 1,
+    "explanation": "Solid carbon dioxide turns directly into gas.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q40",
+    "text": "Which principal organ of the United Nations has its seat outside New York?",
+    "options": [
+     "International Court of Justice",
+     "General Assembly",
+     "Economic and Social Council",
+     "Security Council"
+    ],
+    "correctIndex": 0,
+    "explanation": "The International Court of Justice sits at the Peace Palace in The Hague, Netherlands.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q41",
+    "text": "Dr. A. P. J. Abdul Kalam Island, used for missile tests, was earlier called",
+    "options": [
+     "Havelock Island",
+     "Elephanta Island",
+     "Wheeler Island",
+     "Ross Island"
+    ],
+    "correctIndex": 2,
+    "explanation": "Wheeler Island off the Odisha coast was renamed in 2015.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q42",
+    "text": "The Birsa Munda Hockey Stadium, one of the venues of the 2023 Men's Hockey World Cup, is in which city?",
+    "options": [
+     "Sambalpur",
+     "Rourkela",
+     "Ranchi",
+     "Bhubaneswar"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 2023 World Cup was played at Rourkela and at Kalinga Stadium, Bhubaneswar.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q43",
+    "text": "The Saraswati Samman and the Vyas Samman are both given for work in",
+    "options": [
+     "Classical music",
+     "Social service",
+     "Science",
+     "Literature"
+    ],
+    "correctIndex": 3,
+    "explanation": "Both are given by the K. K. Birla Foundation; the Vyas Samman is only for Hindi books.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q44",
+    "text": "Which pair of day and date is NOT correct?",
+    "options": [
+     "National Panchayati Raj Day – 5 September",
+     "National Voters' Day – 25 January",
+     "Constitution Day – 26 November",
+     "National Science Day – 28 February"
+    ],
+    "correctIndex": 0,
+    "explanation": "National Panchayati Raj Day is 24 April. 5 September is Teachers' Day.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q45",
+    "text": "Consider these statements:\n1. In the Ratha Yatra of Puri, the chariot of Lord Jagannath is called Nandighosha.\n2. Taladhwaja is the chariot of Devi Subhadra.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Taladhwaja is the chariot of Balabhadra; that of Subhadra is Darpadalana.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q46",
+    "text": "The price of cooking oil goes up by 25%. By what percent must a family cut its use so that the spending stays the same?",
+    "options": [
+     "18%",
+     "25%",
+     "20%",
+     "15%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cut = 25/125 × 100 = 20%.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q47",
+    "text": "A trader marks a fan 40% above cost and gives a 15% discount. What is the profit percent?",
+    "options": [
+     "25%",
+     "15%",
+     "21%",
+     "19%"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cost 100, marked 140, sold at 140 × 0.85 = 119. Profit 19%.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q48",
+    "text": "₹8,750 is shared among P, Q and R so that P : Q = 2 : 3 and Q : R = 4 : 5. How much does R get?",
+    "options": [
+     "₹3,750",
+     "₹3,000",
+     "₹4,375",
+     "₹2,000"
+    ],
+    "correctIndex": 0,
+    "explanation": "P : Q : R = 8 : 12 : 15. R = 8,750 × 15/35 = ₹3,750.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q49",
+    "text": "The average age of 12 players is 24 years. When the coach is added, the average becomes 26. How old is the coach?",
+    "options": [
+     "52",
+     "48",
+     "50",
+     "46"
+    ],
+    "correctIndex": 2,
+    "explanation": "13 × 26 − 12 × 24 = 338 − 288 = 50.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q50",
+    "text": "A sum grows from ₹9,000 to ₹11,160 in 3 years at simple interest. What is the yearly rate?",
+    "options": [
+     "8%",
+     "9%",
+     "7.5%",
+     "6%"
+    ],
+    "correctIndex": 0,
+    "explanation": "Interest 2,160. Rate = 2160 × 100 ÷ (9000 × 3) = 8%.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q51",
+    "text": "What is the compound interest on ₹12,500 for 2 years at 8% a year, compounded yearly?",
+    "options": [
+     "₹2,160",
+     "₹2,000",
+     "₹2,080",
+     "₹2,040"
+    ],
+    "correctIndex": 2,
+    "explanation": "12500 × 1.08² = 14,580. Interest = ₹2,080.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q52",
+    "text": "Sita can finish a piece of work in 15 days and Gita in 10 days. They work together for 4 days and then Gita leaves. In how many more days will Sita finish the rest?",
+    "options": [
+     "4",
+     "6",
+     "3",
+     "5"
+    ],
+    "correctIndex": 3,
+    "explanation": "In 4 days they do 4 × 1/6 = 2/3. The remaining 1/3 takes Sita 5 days.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q53",
+    "text": "A 180 m long train crosses a 270 m long bridge in 25 seconds. What is its speed in km/h?",
+    "options": [
+     "72",
+     "64.8",
+     "60",
+     "54"
+    ],
+    "correctIndex": 1,
+    "explanation": "Distance 450 m. Speed = 18 m/s = 64.8 km/h.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q54",
+    "text": "A boat goes 36 km downstream in 3 hours and comes back in 4.5 hours. What is the speed of the stream in km/h?",
+    "options": [
+     "4",
+     "2",
+     "3",
+     "2.5"
+    ],
+    "correctIndex": 1,
+    "explanation": "Downstream 12, upstream 8. Stream = (12 − 8) ÷ 2 = 2 km/h.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q55",
+    "text": "Three bells ring at gaps of 18, 24 and 32 minutes. They ring together at 6:00 am. After how many minutes will they next ring together?",
+    "options": [
+     "288",
+     "576",
+     "192",
+     "144"
+    ],
+    "correctIndex": 0,
+    "explanation": "LCM of 18, 24 and 32 = 2⁵ × 3² = 288 minutes.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q56",
+    "text": "A room is 8 m long, 6 m wide and 4 m high. What does it cost to paint its four walls at ₹35 per square metre?",
+    "options": [
+     "₹3,360",
+     "₹3,920",
+     "₹4,480",
+     "₹6,720"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wall area = 2 × (8 + 6) × 4 = 112 m². Cost = 112 × 35 = ₹3,920.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q57",
+    "text": "A 40-litre mixture has milk and water in the ratio 3 : 1. How many litres of water must be added to make the ratio 2 : 1?",
+    "options": [
+     "10",
+     "4",
+     "5",
+     "6"
+    ],
+    "correctIndex": 2,
+    "explanation": "Milk 30, water 10. For 2 : 1 water must be 15, so add 5 litres.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q58",
+    "text": "If 3x + 2y = 31 and x − y = 2, what is the value of xy?",
+    "options": [
+     "24",
+     "48",
+     "30",
+     "35"
+    ],
+    "correctIndex": 3,
+    "explanation": "Put y = x − 2: 5x = 35, x = 7, y = 5. xy = 35.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q59",
+    "text": "In a college vote, 10% of the votes were invalid. The winner got 60% of the valid votes and the other person got 1,890. How many votes were cast in all?",
+    "options": [
+     "4,725",
+     "5,250",
+     "5,040",
+     "5,500"
+    ],
+    "correctIndex": 1,
+    "explanation": "1,890 is 40% of the valid votes, so valid = 4,725 = 90% of all. Total = 5,250.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q60",
+    "text": "A man walks at 5 km/h and reaches office 6 minutes late. At 6 km/h he is 4 minutes early. How far is the office (in km)?",
+    "options": [
+     "4.5",
+     "6",
+     "5.5",
+     "5"
+    ],
+    "correctIndex": 3,
+    "explanation": "d/5 − d/6 = 10/60, so d/30 = 1/6 and d = 5 km.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q61",
+    "text": "Visitors to three museums:\nMuseum A: 2021 – 240, 2022 – 300, 2023 – 360\nMuseum B: 2021 – 180, 2022 – 270, 2023 – 225\nMuseum C: 2021 – 320, 2022 – 280, 2023 – 400\nWhat was the total number of visitors to all three museums in 2022?",
+    "options": [
+     "985",
+     "740",
+     "850",
+     "830"
+    ],
+    "correctIndex": 2,
+    "explanation": "300 + 270 + 280 = 850.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q62",
+    "text": "Visitors to three museums:\nMuseum A: 2021 – 240, 2022 – 300, 2023 – 360\nMuseum B: 2021 – 180, 2022 – 270, 2023 – 225\nMuseum C: 2021 – 320, 2022 – 280, 2023 – 400\nBy what percent did the visitors of Museum B rise from 2021 to 2022?",
+    "options": [
+     "50%",
+     "33%",
+     "45%",
+     "90%"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rise 90 on 180 = 50%.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q63",
+    "text": "Visitors to three museums:\nMuseum A: 2021 – 240, 2022 – 300, 2023 – 360\nMuseum B: 2021 – 180, 2022 – 270, 2023 – 225\nMuseum C: 2021 – 320, 2022 – 280, 2023 – 400\nWhat is the average yearly number of visitors of Museum A?",
+    "options": [
+     "320",
+     "300",
+     "290",
+     "310"
+    ],
+    "correctIndex": 1,
+    "explanation": "(240 + 300 + 360) ÷ 3 = 300.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q64",
+    "text": "Visitors to three museums:\nMuseum A: 2021 – 240, 2022 – 300, 2023 – 360\nMuseum B: 2021 – 180, 2022 – 270, 2023 – 225\nMuseum C: 2021 – 320, 2022 – 280, 2023 – 400\nWhat is the ratio of the total visitors of Museum B to those of Museum C over the three years?",
+    "options": [
+     "27 : 40",
+     "3 : 4",
+     "25 : 36",
+     "9 : 16"
+    ],
+    "correctIndex": 0,
+    "explanation": "B: 675, C: 1,000. 675 : 1000 = 27 : 40.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q65",
+    "text": "Visitors to three museums:\nMuseum A: 2021 – 240, 2022 – 300, 2023 – 360\nMuseum B: 2021 – 180, 2022 – 270, 2023 – 225\nMuseum C: 2021 – 320, 2022 – 280, 2023 – 400\nIf each ticket in 2023 cost ₹20, how much more did Museum C earn than Museum A in 2023?",
+    "options": [
+     "₹1,000",
+     "₹800",
+     "₹600",
+     "₹1,600"
+    ],
+    "correctIndex": 1,
+    "explanation": "(400 − 360) × 20 = ₹800.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q66",
+    "text": "Find the next number: 7, 10, 16, 28, 52, ?",
+    "options": [
+     "100",
+     "76",
+     "104",
+     "96"
+    ],
+    "correctIndex": 0,
+    "explanation": "The gaps double: 3, 6, 12, 24, 48. So 52 + 48 = 100.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q67",
+    "text": "Find the missing number: 4, 18, 48, 100, ?, 294",
+    "options": [
+     "196",
+     "210",
+     "180",
+     "172"
+    ],
+    "correctIndex": 2,
+    "explanation": "The pattern is n³ − n² for n = 2, 3, 4 ...: 216 − 36 = 180.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q68",
+    "text": "In a code, PLANET is written as RNCPGV. How is COMETS written?",
+    "options": [
+     "EQOGUV",
+     "ERPGVU",
+     "DPNFUT",
+     "EQOGVU"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each letter moves 2 places ahead.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q69",
+    "text": "Pointing to a photo, Ravi says, \"She is the only daughter of my father's father-in-law.\" If Ravi's father married once, who is she to Ravi?",
+    "options": [
+     "Grandmother",
+     "Aunt",
+     "Sister",
+     "Mother"
+    ],
+    "correctIndex": 3,
+    "explanation": "His father's father-in-law is his mother's father. That man's only daughter is Ravi's mother.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q70",
+    "text": "Mina walks 12 m north, turns right and walks 9 m, turns right again and walks 24 m. How far is she from the start (in metres)?",
+    "options": [
+     "12",
+     "18",
+     "15",
+     "21"
+    ],
+    "correctIndex": 2,
+    "explanation": "She is 9 m east and 12 m south of the start: √(81 + 144) = 15 m.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q71",
+    "text": "Statements: No lamp is a clock. All clocks are machines.\nConclusions: I. Some machines are not lamps. II. No machine is a lamp.",
+    "options": [
+     "Only I follows",
+     "Both I and II follow",
+     "Neither I nor II follows",
+     "Only II follows"
+    ],
+    "correctIndex": 0,
+    "explanation": "The machines that are clocks are not lamps, so I follows. Other machines may be lamps, so II does not.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q72",
+    "text": "In a row of 45 students, Amit is 17th from the left and Bina is 12th from the right. How many students stand between them?",
+    "options": [
+     "17",
+     "16",
+     "18",
+     "15"
+    ],
+    "correctIndex": 1,
+    "explanation": "45 − (17 + 12) = 16.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q73",
+    "text": "Choose the odd one out.",
+    "options": [
+     "Skull",
+     "Femur",
+     "Lungs",
+     "Ribs"
+    ],
+    "correctIndex": 2,
+    "explanation": "The others are bones; lungs are soft organs.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q74",
+    "text": "Seismograph : Earthquake :: Anemometer : ?",
+    "options": [
+     "Heart beat",
+     "Rainfall",
+     "Wind speed",
+     "Sea depth"
+    ],
+    "correctIndex": 2,
+    "explanation": "A seismograph records earthquakes; an anemometer measures wind speed.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q75",
+    "text": "If 15 August of a year is a Tuesday, what day is 2 October of the same year?",
+    "options": [
+     "Tuesday",
+     "Wednesday",
+     "Sunday",
+     "Monday"
+    ],
+    "correctIndex": 3,
+    "explanation": "From 15 August to 2 October is 16 + 30 + 2 = 48 days = 6 weeks and 6 days. Tuesday + 6 = Monday.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q76",
+    "text": "What is the smaller angle between the hands of a clock at 4:20?",
+    "options": [
+     "10°",
+     "15°",
+     "20°",
+     "0°"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hour hand: 4 × 30 + 10 = 130°. Minute hand: 120°. Gap = 10°.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q77",
+    "text": "If 6 @ 4 = 52, 7 @ 3 = 58 and 9 @ 5 = 106, what is 8 @ 6?",
+    "options": [
+     "110",
+     "96",
+     "48",
+     "100"
+    ],
+    "correctIndex": 3,
+    "explanation": "a @ b = a² + b²: 64 + 36 = 100.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q78",
+    "text": "Five friends sit in a row facing north. Tina is at the right end. Uma sits exactly in the middle. Raju is just to the left of Uma. Sonu is next to Tina. Where does Payal sit?",
+    "options": [
+     "In the middle",
+     "At the left end",
+     "Second from the right",
+     "Second from the left"
+    ],
+    "correctIndex": 1,
+    "explanation": "Places 1 to 5 from the left: Payal, Raju, Uma, Sonu, Tina.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q79",
+    "text": "Find the next group of letters: BDF, CFI, DHL, ?",
+    "options": [
+     "EJO",
+     "EJN",
+     "FJO",
+     "EIO"
+    ],
+    "correctIndex": 0,
+    "explanation": "The letters move by +1, +2 and +3 each time: D→E, H→J, L→O.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q80",
+    "text": "In a class of 60, 35 like tea, 30 like coffee and 12 like both. How many like neither?",
+    "options": [
+     "13",
+     "5",
+     "7",
+     "12"
+    ],
+    "correctIndex": 2,
+    "explanation": "At least one: 35 + 30 − 12 = 53. Neither: 60 − 53 = 7.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q81",
+    "text": "In MS Excel, cells A1 to A4 hold 4, 6, 8 and 10. What does =SUM(A1:A3)*2-A4 give?",
+    "options": [
+     "28",
+     "26",
+     "46",
+     "18"
+    ],
+    "correctIndex": 1,
+    "explanation": "SUM(A1:A3) = 18. 18 × 2 − 10 = 26.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q82",
+    "text": "You want to send one letter to 200 people, with each person's own name and address in it. Which feature of MS Word helps?",
+    "options": [
+     "Word Art",
+     "Mail Merge",
+     "Format Painter",
+     "Track Changes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mail Merge joins one letter with a list of names and addresses.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q83",
+    "text": "How many megabytes (MB) are there in 2.5 gigabytes, taking 1 GB = 1024 MB?",
+    "options": [
+     "2048",
+     "2500",
+     "2650",
+     "2560"
+    ],
+    "correctIndex": 3,
+    "explanation": "2.5 × 1024 = 2,560 MB.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q84",
+    "text": "What is the binary number 110101 in the decimal system?",
+    "options": [
+     "53",
+     "57",
+     "51",
+     "45"
+    ],
+    "correctIndex": 0,
+    "explanation": "32 + 16 + 4 + 1 = 53.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q85",
+    "text": "An email says \"your account will close today\" and asks you to open a link and enter your password. What is this trick called?",
+    "options": [
+     "Defragmenting",
+     "Booting",
+     "Phishing",
+     "Spooling"
+    ],
+    "correctIndex": 2,
+    "explanation": "Phishing uses false messages to steal passwords and bank details.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q86",
+    "text": "Consider these statements:\n1. An IPv4 address has 32 bits.\n2. An IPv6 address has 64 bits.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "IPv6 uses 128 bits, which gives far more addresses.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q87",
+    "text": "Consider these statements:\n1. In MS Excel, $B$2 is an absolute cell reference.\n2. When a formula with $B$2 is copied down, it changes to $B$3.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "The $ signs fix the column and the row, so the reference stays $B$2.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q88",
+    "text": "Which one is system software and not application software?",
+    "options": [
+     "Google Chrome",
+     "Adobe Photoshop",
+     "MS PowerPoint",
+     "Linux"
+    ],
+    "correctIndex": 3,
+    "explanation": "Linux is an operating system; the others are applications that run on one.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q89",
+    "text": "In MS PowerPoint, where do you write points that only the speaker needs while presenting?",
+    "options": [
+     "Status bar",
+     "Notes pane",
+     "Slide Sorter",
+     "Title bar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Notes stay with the slide but do not show on the screen seen by the audience.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q90",
+    "text": "DigiLocker, a Digital India service, is used to",
+    "options": [
+     "Pay electricity bills only",
+     "Book railway tickets",
+     "Store and share digital copies of documents",
+     "File income tax returns"
+    ],
+    "correctIndex": 2,
+    "explanation": "Certificates and licences issued there are accepted like the originals.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q91",
+    "text": "\"ବିଦ୍ୟାଳୟ\" ଶବ୍ଦର ସନ୍ଧି ବିଚ୍ଛେଦ କେଉଁଟି ଠିକ୍?",
+    "options": [
+     "ବିଦ୍ୟ + ଆଳୟ",
+     "ବିଦ୍ୟା + ଳୟ",
+     "ବିଦ୍ୟା + ଆଳୟ",
+     "ବିଦ୍ + ଯାଳୟ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଆ + ଆ = ଆ (ସ୍ୱର ସନ୍ଧି): ବିଦ୍ୟା + ଆଳୟ = ବିଦ୍ୟାଳୟ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q92",
+    "text": "\"ଚନ୍ଦ୍ରମୁଖୀ\" (ଚନ୍ଦ୍ର ପରି ମୁଖ ଯାହାର) କେଉଁ ସମାସ?",
+    "options": [
+     "ବହୁବ୍ରୀହି",
+     "ଦ୍ୱନ୍ଦ୍ୱ",
+     "ଦ୍ୱିଗୁ",
+     "ଅବ୍ୟୟୀଭାବ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ସମସ୍ତ ପଦ ଅନ୍ୟ କାହାକୁ (ଯାହାର ମୁଖ ଚନ୍ଦ୍ର ପରି) ବୁଝାଏ, ତେଣୁ ବହୁବ୍ରୀହି।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q93",
+    "text": "ନିମ୍ନରୁ କେଉଁଟି \"ଜଳ\" ର ପ୍ରତିଶବ୍ଦ ନୁହେଁ?",
+    "options": [
+     "ବାରି",
+     "ନୀର",
+     "ସଲିଳ",
+     "ଅନଳ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଅନଳ ଅର୍ଥ ନିଆଁ। ଅନ୍ୟ ତିନିଟିର ଅର୍ଥ ଜଳ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q94",
+    "text": "\"ଆକାଶ କୁସୁମ\" ରୂଢ଼ିର ଅର୍ଥ କଣ?",
+    "options": [
+     "ସୁନ୍ଦର ଫୁଲ",
+     "ଉଚ୍ଚ ପଦ",
+     "ବର୍ଷାର ଲକ୍ଷଣ",
+     "ଅସମ୍ଭବ କଳ୍ପନା"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଆକାଶରେ ଫୁଲ ଫୁଟେ ନାହିଁ, ତେଣୁ ଏହାର ଅର୍ଥ ଅସମ୍ଭବ କଳ୍ପନା।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q95",
+    "text": "\"ଉପକାର\" ଶବ୍ଦର ବିପରୀତ ଶବ୍ଦ କେଉଁଟି?",
+    "options": [
+     "ଅଧିକାର",
+     "ଅପକାର",
+     "ପ୍ରକାର",
+     "ପ୍ରତିକାର"
+    ],
+    "correctIndex": 1,
+    "explanation": "ଉପକାର = ଭଲ କରିବା; ଅପକାର = କ୍ଷତି କରିବା।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q96",
+    "text": "Choose the part with an error:\n\"The quality of these mangoes (A) / are better than (B) / those we bought last week. (C) / No error (D)\"",
+    "options": [
+     "B",
+     "C",
+     "D",
+     "A"
+    ],
+    "correctIndex": 0,
+    "explanation": "The subject is \"quality\" (singular), so the verb must be \"is better than\".",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q97",
+    "text": "Fill in the blank: \"He succeeded ____ solving the puzzle without any help.\"",
+    "options": [
+     "at",
+     "to",
+     "for",
+     "in"
+    ],
+    "correctIndex": 3,
+    "explanation": "We say \"succeed in\" doing something.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q98",
+    "text": "Choose the passive form: \"The committee will announce the results tomorrow.\"",
+    "options": [
+     "The results will announced by the committee tomorrow.",
+     "The results will be announced by the committee tomorrow.",
+     "The results would be announced by the committee tomorrow.",
+     "The results are announced by the committee tomorrow."
+    ],
+    "correctIndex": 1,
+    "explanation": "Will + verb becomes will be + past participle.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q99",
+    "text": "Choose the word nearest in meaning to RELUCTANT.",
+    "options": [
+     "Unwilling",
+     "Eager",
+     "Relaxed",
+     "Careless"
+    ],
+    "correctIndex": 0,
+    "explanation": "A reluctant person does not want to do something.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q100",
+    "text": "What does the idiom \"to be in the same boat\" mean?",
+    "options": [
+     "To own things jointly",
+     "To win a race together",
+     "To face the same difficulty as others",
+     "To travel together by water"
+    ],
+    "correctIndex": 2,
+    "explanation": "People in the same boat share the same problem.",
+    "difficulty": "medium"
+   }
+  ],
+  "or": [
+   {
+    "id": "q1",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ହାତୀଗୁମ୍ଫା ଶିଳାଲେଖ ପ୍ରାକୃତ ଭାଷା ଓ ବ୍ରାହ୍ମୀ ଲିପିରେ ଲେଖା।\n2. ଏହା ଧଉଳି ପାହାଡ଼ରେ ଖୋଦିତ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଏହା ଭୁବନେଶ୍ୱର ନିକଟ ଉଦୟଗିରି ପାହାଡ଼ରେ ଅଛି। ଧଉଳିରେ ଅଶୋକଙ୍କ ଶିଳାଲେଖ ଅଛି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q2",
+    "text": "ସମୟ କ୍ରମରେ ସଜାନ୍ତୁ (ପ୍ରଥମେ ସବୁଠାରୁ ପୁରୁଣା):\nP. ଓଡ଼ିଶା ସହ ମୟୂରଭଞ୍ଜର ମିଶ୍ରଣ\nQ. ପାଇକ ବିଦ୍ରୋହ\nR. ଓଡ଼ିଶା ସ୍ୱତନ୍ତ୍ର ପ୍ରଦେଶ ହେବା\nS. ଉତ୍କଳ ସମ୍ମିଳନୀର ପ୍ରଥମ ଅଧିବେଶନ",
+    "options": [
+     "Q, S, R, P",
+     "Q, R, S, P",
+     "Q, S, P, R",
+     "S, Q, R, P"
+    ],
+    "correctIndex": 0,
+    "explanation": "ପାଇକ ବିଦ୍ରୋହ 1817, ଉତ୍କଳ ସମ୍ମିଳନୀ 1903, ସ୍ୱତନ୍ତ୍ର ପ୍ରଦେଶ 1936, ମୟୂରଭଞ୍ଜ ମିଶ୍ରଣ 1949।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q3",
+    "text": "କେଉଁ ଯୋଡ଼ିଟି (କୀର୍ତ୍ତି – ନିର୍ମାତା) ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "ଲିଙ୍ଗରାଜ ମନ୍ଦିର – ସୋମବଂଶୀ ରାଜା",
+     "ଜଗନ୍ନାଥ ମନ୍ଦିର, ପୁରୀ – ଅନନ୍ତବର୍ମନ ଚୋଡ଼ଗଙ୍ଗ",
+     "ବାରବାଟୀ ଦୁର୍ଗ – ଖାରବେଳ",
+     "କୋଣାର୍କ ସୂର୍ଯ୍ୟ ମନ୍ଦିର – ପ୍ରଥମ ନରସିଂହଦେବ"
+    ],
+    "correctIndex": 2,
+    "explanation": "କଟକର ବାରବାଟୀ ଏକ ମଧ୍ୟଯୁଗୀୟ ଦୁର୍ଗ; ଏହା ଖାରବେଳଙ୍କ ହଜାରେ ବର୍ଷରୁ ଅଧିକ ପରର।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q4",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ଇବ୍ ନଦୀ ହୀରାକୁଦ ଜଳଭଣ୍ଡାରରେ ମିଶେ।\n2. ତେଲ ନଦୀ ସୋନପୁର ନିକଟରେ ମହାନଦୀରେ ମିଶେ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଇବ୍ ଉତ୍ତରରୁ ଆସି ଜଳଭଣ୍ଡାରରେ ମିଶେ; ତେଲ ଦକ୍ଷିଣରୁ ଆସି ସୋନପୁରରେ ମିଶେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q5",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ଚିଲିକାର ନଳବଣ ଏକ ପକ୍ଷୀ ଅଭୟାରଣ୍ୟ।\n2. କାଳିଜାଈ ମନ୍ଦିର ଚିଲିକାର ଏକ ଦ୍ୱୀପରେ ଅଛି।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ନଳବଣ ଦ୍ୱୀପ ଶୀତକାଳୀନ ପକ୍ଷୀଙ୍କ ମୁଖ୍ୟ ସ୍ଥାନ; କାଳିଜାଈ ଦ୍ୱୀପକୁ ଡଙ୍ଗାରେ ଯାଆନ୍ତି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q6",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ଓଡ଼ିଶାର ସର୍ବୋଚ୍ଚ ଶୃଙ୍ଗ ଦେଓମାଳୀ କୋରାପୁଟ ଜିଲ୍ଲାରେ ଅଛି।\n2. ମହେନ୍ଦ୍ରଗିରି ପାହାଡ଼ କନ୍ଧମାଳ ଜିଲ୍ଲାରେ ଅଛି।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ମହେନ୍ଦ୍ରଗିରି ଗଜପତି ଜିଲ୍ଲାରେ ଅଛି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q7",
+    "text": "କେଉଁ ଯୋଡ଼ିଟି (ନୃତ୍ୟ – ଅଞ୍ଚଳ) ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "ଘୁମୁରା – ବାଲେଶ୍ୱର",
+     "ଛଉ – ମୟୂରଭଞ୍ଜ",
+     "ଗୋଟିପୁଅ – ପୁରୀ",
+     "ଡାଲଖାଇ – ସମ୍ବଲପୁର"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଘୁମୁରା କଳାହାଣ୍ଡିର ବାଦ୍ୟ ନୃତ୍ୟ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q8",
+    "text": "କେଉଁ ଯୋଡ଼ିଟି (ଓଡ଼ିଆ ପୁସ୍ତକ – ଲେଖକ) ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "ପରଜା – ଗୋପୀନାଥ ମହାନ୍ତି",
+     "ତପସ୍ୱିନୀ – ଗଙ୍ଗାଧର ମେହେର",
+     "ମାଟିର ମଣିଷ – କାଳିନ୍ଦୀ ଚରଣ ପାଣିଗ୍ରାହୀ",
+     "ଚିଲିକା – ଗଙ୍ଗାଧର ମେହେର"
+    ],
+    "correctIndex": 3,
+    "explanation": "\"ଚିଲିକା\" କାବ୍ୟ ରାଧାନାଥ ରାୟଙ୍କ ରଚନା।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q9",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ସାରଳା ଦାସ କପିଳେନ୍ଦ୍ର ଦେବଙ୍କ ରାଜତ୍ୱରେ ଓଡ଼ିଆ ମହାଭାରତ ଲେଖିଥିଲେ।\n2. ଜଗନ୍ନାଥ ଦାସ ଓଡ଼ିଆ ଭାଗବତ ଲେଖିଥିଲେ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ସାରଳା ଦାସ 15ଶ ଶତାବ୍ଦୀର; ଜଗନ୍ନାଥ ଦାସ 16ଶ ଶତାବ୍ଦୀର ପଞ୍ଚସଖାଙ୍କ ମଧ୍ୟରୁ ଜଣେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q10",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ଟିକରପଡ଼ାର ଘଡ଼ିଆଳ ପ୍ରକଳ୍ପ ସାତକୋଶିଆ ଗଣ୍ଡ ଅଞ୍ଚଳରେ ଅଛି।\n2. ନନ୍ଦନକାନନ ପ୍ରାଣୀ ଉଦ୍ୟାନ ପୁରୀ ଜିଲ୍ଲାରେ ଅଛି।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ନନ୍ଦନକାନନ ଖୋର୍ଦ୍ଧା ଜିଲ୍ଲାରେ ଭୁବନେଶ୍ୱର ନିକଟରେ ଅଛି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q11",
+    "text": "ସମୟ କ୍ରମରେ ସଜାନ୍ତୁ (ପ୍ରଥମେ ସବୁଠାରୁ ପୁରୁଣା):\nP. ଲକ୍ଷ୍ନୌ ଚୁକ୍ତି\nQ. ସାଇମନ କମିଶନ ବର୍ଜନ\nR. ସୁରଟରେ କଂଗ୍ରେସ ବିଭାଜନ\nS. ରାଉଲାଟ୍ ଆଇନ",
+    "options": [
+     "R, P, Q, S",
+     "R, P, S, Q",
+     "P, R, S, Q",
+     "R, S, P, Q"
+    ],
+    "correctIndex": 1,
+    "explanation": "ସୁରଟ ବିଭାଜନ 1907, ଲକ୍ଷ୍ନୌ ଚୁକ୍ତି 1916, ରାଉଲାଟ୍ ଆଇନ 1919, ସାଇମନ ବର୍ଜନ 1928।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q12",
+    "text": "କେଉଁ ହରପ୍ପା ସ୍ଥଳ ଓ ନଦୀର ଯୋଡ଼ି ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "କାଲିବଙ୍ଗାନ – ଘଗ୍ଗର",
+     "ହରପ୍ପା – ରାବୀ",
+     "ଲୋଥାଲ – ଭୋଗାଭୋ",
+     "ମହେଞ୍ଜୋଦାରୋ – ସତଲଜ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ମହେଞ୍ଜୋଦାରୋ ସିନ୍ଧୁ ନଦୀ କୂଳରେ ଥିଲା।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q13",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ଅଶୋକ ନିଜର 13ଶ ମୁଖ୍ୟ ଶିଳାଲେଖରେ କଳିଙ୍ଗ ଯୁଦ୍ଧର ବର୍ଣ୍ଣନା କରିଛନ୍ତି।\n2. ଧଉଳି ଓ ଜଉଗଡ଼ରେ ଏହି ଲେଖ ନାହିଁ; ତା ବଦଳରେ ସ୍ୱତନ୍ତ୍ର କଳିଙ୍ଗ ଲେଖ ଅଛି।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "କଳିଙ୍ଗରେ 11ରୁ 13 ନମ୍ବର ଲେଖ ବଦଳରେ ସୁଶାସନ ବିଷୟରେ ଦୁଇଟି ସ୍ୱତନ୍ତ୍ର ଲେଖ ଅଛି।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q14",
+    "text": "ଆକବରଙ୍କ ଦହସାଲା ବ୍ୟବସ୍ଥାରେ ଭୂରାଜସ୍ୱ କେଉଁ ଆଧାରରେ ସ୍ଥିର ହେଉଥିଲା?",
+    "options": [
+     "ଗାଁର ଲଙ୍ଗଳ ସଂଖ୍ୟା",
+     "ସର୍ବାଧିକ ଡାକ ଦେଉଥିବା ଲୋକର ସ୍ଥିର ରାଶି",
+     "ଗତ ଦଶ ବର୍ଷର ହାରାହାରି ଉତ୍ପାଦନ ଓ ଦର",
+     "କ୍ଷେତରେ ପ୍ରତି ଫସଲର ଅଧା ଭାଗ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଟୋଡରମଲ ଦଶ ବର୍ଷର ହାରାହାରି ଅମଳ ଓ ଦର ହିସାବ କରି ନଗଦ ରାଜସ୍ୱ ସ୍ଥିର କରିଥିଲେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q15",
+    "text": "ଗାନ୍ଧିଜୀ ଭାରତୀୟ ଜାତୀୟ କଂଗ୍ରେସର ଗୋଟିଏ ମାତ୍ର ବାର୍ଷିକ ଅଧିବେଶନରେ ସଭାପତି ଥିଲେ। ଏହା କେଉଁଠି ଓ କେବେ?",
+    "options": [
+     "ଲାହୋର, 1929",
+     "ବେଲଗାମ, 1924",
+     "କଲିକତା, 1920",
+     "କରାଚୀ, 1931"
+    ],
+    "correctIndex": 1,
+    "explanation": "1924 ବେଲଗାମ ଅଧିବେଶନରେ ହିଁ ଗାନ୍ଧିଜୀ ସଭାପତି ଥିଲେ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q16",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ଅର୍ଥ ବିଲ୍ କେବଳ ଲୋକସଭାରେ ଆଗତ ହୋଇପାରିବ।\n2. ରାଜ୍ୟସଭା ଅର୍ଥ ବିଲ୍‌କୁ ନାକଚ କରିପାରିବ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ରାଜ୍ୟସଭା କେବଳ ପରାମର୍ଶ ଦେଇପାରିବ ଏବଂ 14 ଦିନ ଭିତରେ ବିଲ୍ ଫେରାଇବ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q17",
+    "text": "କେଉଁ ଅନୁସୂଚୀ ଓ ସଂଶୋଧନ ଦଳବଦଳ ବିରୋଧୀ ଆଇନକୁ ସମ୍ବିଧାନରେ ଆଣିଲା?",
+    "options": [
+     "ଦଶମ ଅନୁସୂଚୀ, 52ତମ ସଂଶୋଧନ",
+     "ଦ୍ୱାଦଶ ଅନୁସୂଚୀ, 74ତମ ସଂଶୋଧନ",
+     "ଏକାଦଶ ଅନୁସୂଚୀ, 73ତମ ସଂଶୋଧନ",
+     "ନବମ ଅନୁସୂଚୀ, 1ମ ସଂଶୋଧନ"
+    ],
+    "correctIndex": 0,
+    "explanation": "52ତମ ସଂଶୋଧନ (1985) ଦଶମ ଅନୁସୂଚୀ ଯୋଡ଼ିଥିଲା।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q18",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ହାଇକୋର୍ଟ ମୌଳିକ ଅଧିକାର ସହ ଅନ୍ୟ ଆଇନଗତ ଅଧିକାର ପାଇଁ ମଧ୍ୟ ରିଟ୍ ଜାରି କରିପାରନ୍ତି।\n2. ସୁପ୍ରିମକୋର୍ଟ ଧାରା 226 ଅନୁସାରେ ରିଟ୍ ଜାରି କରନ୍ତି।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଧାରା 226 ହାଇକୋର୍ଟ ପାଇଁ। ସୁପ୍ରିମକୋର୍ଟ କେବଳ ମୌଳିକ ଅଧିକାର ପାଇଁ ଧାରା 32 ବ୍ୟବହାର କରନ୍ତି।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q19",
+    "text": "କେଉଁ ଧାରା ପଞ୍ଚାୟତରେ ମହିଳା, ଅନୁସୂଚିତ ଜାତି ଓ ଜନଜାତି ପାଇଁ ଆସନ ସଂରକ୍ଷଣ କରେ?",
+    "options": [
+     "ଧାରା 243A",
+     "ଧାରା 243G",
+     "ଧାରା 243D",
+     "ଧାରା 243K"
+    ],
+    "correctIndex": 2,
+    "explanation": "243A ଗ୍ରାମସଭା, 243G କ୍ଷମତା ଓ 243K ନିର୍ବାଚନ ବିଷୟରେ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q20",
+    "text": "ରାଜ୍ୟର ରାଜ୍ୟପାଳଙ୍କୁ ପଦର ଶପଥ କିଏ ପାଠ କରାନ୍ତି?",
+    "options": [
+     "ରାଜ୍ୟର ମୁଖ୍ୟମନ୍ତ୍ରୀ",
+     "ସେହି ରାଜ୍ୟର ହାଇକୋର୍ଟର ମୁଖ୍ୟ ବିଚାରପତି",
+     "ବିଧାନସଭାର ବାଚସ୍ପତି",
+     "ଭାରତର ରାଷ୍ଟ୍ରପତି"
+    ],
+    "correctIndex": 1,
+    "explanation": "ଧାରା 159: ହାଇକୋର୍ଟର ମୁଖ୍ୟ ବିଚାରପତି, ନଚେତ୍ ଉପଲବ୍ଧ ବରିଷ୍ଠତମ ବିଚାରପତି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q21",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. 42ତମ ସଂଶୋଧନ ଦଶଟି ମୌଳିକ କର୍ତ୍ତବ୍ୟ ଯୋଡ଼ିଥିଲା।\n2. ସନ୍ତାନକୁ ଶିକ୍ଷାର ସୁଯୋଗ ଦେବା ପିତାମାତାଙ୍କ କର୍ତ୍ତବ୍ୟ, ଏହା 86ତମ ସଂଶୋଧନରେ ଯୋଡ଼ାଗଲା।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "1976ରେ ଦଶଟି ଓ 2002ରେ ଏକାଦଶ କର୍ତ୍ତବ୍ୟ ଯୋଡ଼ା ହେଲା।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q22",
+    "text": "RBI ରେପୋ ହାର ବଢ଼ାଇଲେ ସାଧାରଣତଃ କଣ ହୁଏ?",
+    "options": [
+     "ଆୟକର ସଂଗ୍ରହ ତୁରନ୍ତ କମେ",
+     "ବ୍ୟାଙ୍କ ଋଣ ଶସ୍ତା ହୁଏ ଓ ଚାହିଦା ବଢ଼େ",
+     "ଟଙ୍କା ବଦଳରେ ଡଲାର ମିଳିବା ବନ୍ଦ ହୁଏ",
+     "ବ୍ୟାଙ୍କ ଋଣ ମହଙ୍ଗା ହୁଏ ଓ ଚାହିଦା କମେ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ବ୍ୟାଙ୍କମାନେ RBIରୁ ଅଧିକ ସୁଧରେ ଋଣ ନିଅନ୍ତି ଓ ଗ୍ରାହକଙ୍କଠାରୁ ତାହା ଆଦାୟ କରନ୍ତି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q23",
+    "text": "ଜିଏସଟି ପରିଷଦ କେଉଁ ଧାରା ଅନୁସାରେ ଗଠିତ?",
+    "options": [
+     "ଧାରା 279A",
+     "ଧାରା 148",
+     "ଧାରା 280",
+     "ଧାରା 324"
+    ],
+    "correctIndex": 0,
+    "explanation": "101ତମ ସଂଶୋଧନ 279A ଯୋଡ଼ିଥିଲା। 280 ଅର୍ଥ କମିଶନ, 148 CAG, 324 ନିର୍ବାଚନ କମିଶନ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q24",
+    "text": "ଜଣେ ସରକାରଙ୍କ ବାର୍ଷିକ ଖର୍ଚ୍ଚ ₹50 ଲକ୍ଷ କୋଟି। ରାଜସ୍ୱ ଆୟ ₹32 ଲକ୍ଷ କୋଟି ଓ ଋଣ ବ୍ୟତୀତ ପୁଞ୍ଜି ଆୟ ₹2 ଲକ୍ଷ କୋଟି। ରାଜକୋଷୀୟ ନିଅଣ୍ଟ କେତେ (ଲକ୍ଷ କୋଟି ଟଙ୍କାରେ)?",
+    "options": [
+     "18",
+     "20",
+     "14",
+     "16"
+    ],
+    "correctIndex": 3,
+    "explanation": "ରାଜକୋଷୀୟ ନିଅଣ୍ଟ = ମୋଟ ଖର୍ଚ୍ଚ − ଋଣ ବ୍ୟତୀତ ସବୁ ଆୟ = 50 − 34 = 16।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q25",
+    "text": "ଏଥିରୁ କେଉଁଟି ଭାରତର ଏହି ବର୍ଷର ଜିଡିପିରେ ଗଣାଯାଏ?",
+    "options": [
+     "ବାପାଙ୍କ ଦ୍ୱାରା ପକେଟ ଖର୍ଚ୍ଚ",
+     "ମାଲିକଙ୍କ ପାଞ୍ଚ ବର୍ଷ ପୁରୁଣା କାର ବିକ୍ରି",
+     "ଚିକିତ୍ସା ପାଇଁ ଡାକ୍ତରଙ୍କୁ ଦିଆଯାଇଥିବା ଫି",
+     "ଅନ୍ୟ ନିବେଶକଙ୍କଠାରୁ ସେୟାର କିଣିବା"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଜିଡିପି ନୂଆ ଦ୍ରବ୍ୟ ଓ ସେବା ଗଣେ। ପୁରୁଣା ଜିନିଷ, ଉପହାର ଓ ସେୟାର ହସ୍ତାନ୍ତର ଉତ୍ପାଦନ ନୁହେଁ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q26",
+    "text": "ଦାକ୍ଷିଣାତ୍ୟର କଳା ମାଟି ମୁଖ୍ୟତଃ କେଉଁ ଶିଳା ଭାଙ୍ଗି ସୃଷ୍ଟି ହୋଇଛି?",
+    "options": [
+     "ବାଲୁକା ପଥର",
+     "ବାସାଲ୍ଟ",
+     "ମାର୍ବଲ",
+     "ଚୂନ ପଥର"
+    ],
+    "correctIndex": 1,
+    "explanation": "ପୁରୁଣା ଲାଭା ଥଣ୍ଡା ହୋଇ ବାସାଲ୍ଟ ହେଲା; ତାହା କ୍ଷୟ ହୋଇ ଜଳ ଧରି ରଖୁଥିବା କଳା ମାଟି ହେଲା।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q27",
+    "text": "ଭାରତର ପୂର୍ବ ଉପକୂଳରେ ଉତ୍ତରରୁ ଦକ୍ଷିଣକୁ ଗଲେ ତ୍ରିକୋଣଭୂମିଗୁଡ଼ିକର କେଉଁ କ୍ରମ ଠିକ୍?",
+    "options": [
+     "ମହାନଦୀ, ଗୋଦାବରୀ, କୃଷ୍ଣା, କାବେରୀ",
+     "ମହାନଦୀ, କୃଷ୍ଣା, ଗୋଦାବରୀ, କାବେରୀ",
+     "ଗୋଦାବରୀ, ମହାନଦୀ, କୃଷ୍ଣା, କାବେରୀ",
+     "ମହାନଦୀ, ଗୋଦାବରୀ, କାବେରୀ, କୃଷ୍ଣା"
+    ],
+    "correctIndex": 0,
+    "explanation": "ମହାନଦୀ ଓଡ଼ିଶାରେ, ଗୋଦାବରୀ ଓ କୃଷ୍ଣା ଆନ୍ଧ୍ରପ୍ରଦେଶରେ, କାବେରୀ ତାମିଲନାଡ଼ୁରେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q28",
+    "text": "ଏଥିରୁ କେଉଁ ନଦୀ ଆରବ ସାଗରରେ ମିଶେ ନାହିଁ?",
+    "options": [
+     "ସାବରମତୀ",
+     "ସୁବର୍ଣ୍ଣରେଖା",
+     "ମାହୀ",
+     "ତାପ୍ତୀ"
+    ],
+    "correctIndex": 1,
+    "explanation": "ସୁବର୍ଣ୍ଣରେଖା ପୂର୍ବକୁ ବହି ବଙ୍ଗୋପସାଗରରେ ମିଶେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q29",
+    "text": "ଗ୍ରୀନୱିଚ୍ (0°) ରେ ଦିନ 12ଟା। 75° ପୂର୍ବ ଦ୍ରାଘିମାରେ ସ୍ଥାନୀୟ ସମୟ କେତେ?",
+    "options": [
+     "ଅପରାହ୍ନ 4ଟା",
+     "ଅପରାହ୍ନ 5ଟା",
+     "ସକାଳ 7ଟା",
+     "ସନ୍ଧ୍ୟା 7ଟା"
+    ],
+    "correctIndex": 1,
+    "explanation": "15° = 1 ଘଣ୍ଟା, ତେଣୁ 75° = 5 ଘଣ୍ଟା। ପୂର୍ବ ଆଗରେ ଥାଏ: ଅପରାହ୍ନ 5ଟା।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q30",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ଏଲ୍ ନିନୋ ହେଉଛି ପୂର୍ବ ପ୍ରଶାନ୍ତ ମହାସାଗରର ଉପର ଜଳର ଅସାଧାରଣ ଉଷ୍ମତା।\n2. ଏଲ୍ ନିନୋ ବର୍ଷରେ ସାଧାରଣତଃ ଭାରତରେ ମୌସୁମୀ ଅଧିକ ପ୍ରବଳ ହୁଏ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଏଲ୍ ନିନୋ ସାଧାରଣତଃ ଭାରତୀୟ ମୌସୁମୀକୁ ଦୁର୍ବଳ କରେ; ଲା ନିନା ସହାୟକ ହୁଏ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q31",
+    "text": "ରକ୍ତସ୍ରାବ ରୋକିବା ପାଇଁ ନବଜାତ ଶିଶୁକୁ କେଉଁ ଭିଟାମିନ ଇଞ୍ଜେକ୍ସନ ଦିଆଯାଏ?",
+    "options": [
+     "ଭିଟାମିନ C",
+     "ଭିଟାମିନ A",
+     "ଭିଟାମିନ D",
+     "ଭିଟାମିନ K"
+    ],
+    "correctIndex": 3,
+    "explanation": "ରକ୍ତ ଜମାଟ ବାନ୍ଧିବା ପ୍ରୋଟିନ ତିଆରି ପାଇଁ ଭିଟାମିନ K ଦରକାର।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q32",
+    "text": "ଦାନ୍ତକୁ ବଡ଼ କରି ଦେଖିବା ପାଇଁ ଡାକ୍ତର ଦାନ୍ତ ପାଖରେ ଏକ ଛୋଟ ଦର୍ପଣ ଧରନ୍ତି। ଏହା କେଉଁ ଦର୍ପଣ?",
+    "options": [
+     "ଅବତଳ ଦର୍ପଣ",
+     "ସମତଳ ଦର୍ପଣ",
+     "ନୀଳ କାଚର ଯେକୌଣସି ଦର୍ପଣ",
+     "ଉତ୍ତଳ ଦର୍ପଣ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ବସ୍ତୁ ଅବତଳ ଦର୍ପଣର ଫୋକସ୍ ଭିତରେ ଥିଲେ ସିଧା ଓ ବଡ଼ ପ୍ରତିବିମ୍ବ ମିଳେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q33",
+    "text": "ଟୁଥପେଷ୍ଟକୁ କାହିଁକି ସାମାନ୍ୟ କ୍ଷାରୀୟ କରାଯାଏ?",
+    "options": [
+     "ଲାଳକୁ ଅଧିକ ଅମ୍ଳୀୟ କରିବାକୁ",
+     "ଦାନ୍ତର ସ୍ନାୟୁ ନଷ୍ଟ କରିବାକୁ",
+     "ପାଟିର ଜୀବାଣୁ ତିଆରି କରୁଥିବା ଅମ୍ଳକୁ ପ୍ରଶମିତ କରିବାକୁ",
+     "ଏନାମେଲକୁ ଟିକିଏ ଗଳାଇବାକୁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଜୀବାଣୁ ଚିନିକୁ ଅମ୍ଳରେ ପରିଣତ କରନ୍ତି, ଯାହା ଏନାମେଲ ନଷ୍ଟ କରେ; ମୃଦୁ କ୍ଷାର ତାହାକୁ ପ୍ରଶମିତ କରେ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q34",
+    "text": "ବିଜୁଳି ଦେଖିବାର 6 ସେକେଣ୍ଡ ପରେ ଘଡ଼ଘଡ଼ି ଶୁଣାଗଲା। ଶବ୍ଦର ବେଗ 340 ମି/ସେ ହେଲେ ବିଜୁଳି କେତେ ଦୂରରେ ଥିଲା?",
+    "options": [
+     "5.6 କିମି",
+     "3.4 କିମି",
+     "1.2 କିମି",
+     "2.04 କିମି"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଆଲୋକ ପ୍ରାୟ ତୁରନ୍ତ ପହଞ୍ଚେ, ତେଣୁ ଦୂରତା = 340 × 6 = 2,040 ମି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q35",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ଅତିବାଇଗଣୀ ରଶ୍ମିରୁ ରକ୍ଷା କରୁଥିବା ଅଧିକାଂଶ ଓଜୋନ ସମତାପମଣ୍ଡଳ (ଷ୍ଟ୍ରାଟୋସ୍ଫିୟର) ରେ ଅଛି।\n2. ଭୂମି ନିକଟର ଓଜୋନ ଆମ ଫୁସଫୁସ ପାଇଁ କ୍ଷତିକାରକ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଉପର ଓଜୋନ ଢାଲ ପରି କାମ କରେ; ତଳର ଓଜୋନ ଧୂଆଁଶିଆ ପ୍ରଦୂଷକ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q36",
+    "text": "ଆଲୋକ ସଂଶ୍ଳେଷଣରେ ବାହାରୁଥିବା ଅମ୍ଳଜାନ କେଉଁ ପଦାର୍ଥରୁ ଆସେ?",
+    "options": [
+     "କ୍ଲୋରୋଫିଲ",
+     "ଗ୍ଲୁକୋଜ",
+     "ଜଳ",
+     "ଅଙ୍ଗାରକାମ୍ଳ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଆଲୋକ ଜଳ ଅଣୁକୁ ଭାଙ୍ଗେ ଓ ତାର ଅମ୍ଳଜାନ ବାହାରିଯାଏ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q37",
+    "text": "କେଉଁ ଯୋଡ଼ିଟି (ରୋଗ – କାରଣ) ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "ଯାଦୁ – ଫିମ୍ପି",
+     "ମ୍ୟାଲେରିଆ – ପ୍ରୋଟୋଜୋଆ",
+     "ଯକ୍ଷ୍ମା – ଜୀବାଣୁ",
+     "ହଇଜା – ଭୂତାଣୁ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ହଇଜା ଭିବ୍ରିଓ କଲେରି ନାମକ ଜୀବାଣୁ ଦ୍ୱାରା ହୁଏ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q38",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ଫ୍ୟୁଜ ତାରର ଗଳନାଙ୍କ ଅଧିକ ହେବା ଉଚିତ।\n2. ଫ୍ୟୁଜ ଲାଇଭ୍ ତାର ସହ ଶ୍ରେଣୀ ସଂଯୋଗରେ ଯୋଡ଼ାଯାଏ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 1,
+    "explanation": "ଅଧିକ ବିଦ୍ୟୁତ ପ୍ରବାହ ହେଲେ ଫ୍ୟୁଜ ସହଜରେ ଗଳିବା ଦରକାର, ତେଣୁ ଗଳନାଙ୍କ କମ୍।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q39",
+    "text": "ଉଷ୍ମ କୋଠରୀରେ ଶୁଷ୍କ ବରଫ ଛୋଟ ହୋଇଯାଏ କିନ୍ତୁ ତରଳ ଛାଡ଼େ ନାହିଁ। ଏହି ପରିବର୍ତ୍ତନକୁ କଣ କୁହାଯାଏ?",
+    "options": [
+     "ବାଷ୍ପୀଭବନ",
+     "ଊର୍ଦ୍ଧ୍ୱପାତନ",
+     "ଘନୀଭବନ",
+     "ଗଳନ"
+    ],
+    "correctIndex": 1,
+    "explanation": "କଠିନ ଅଙ୍ଗାରକାମ୍ଳ ସିଧାସଳଖ ଗ୍ୟାସ ହୋଇଯାଏ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q40",
+    "text": "ମିଳିତ ଜାତିସଂଘର କେଉଁ ମୁଖ୍ୟ ଅଙ୍ଗର କାର୍ଯ୍ୟାଳୟ ନ୍ୟୁୟର୍କ ବାହାରେ ଅଛି?",
+    "options": [
+     "ଅନ୍ତର୍ଜାତୀୟ ନ୍ୟାୟାଳୟ",
+     "ସାଧାରଣ ସଭା",
+     "ଅର୍ଥନୈତିକ ଓ ସାମାଜିକ ପରିଷଦ",
+     "ସୁରକ୍ଷା ପରିଷଦ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଅନ୍ତର୍ଜାତୀୟ ନ୍ୟାୟାଳୟ ନେଦରଲ୍ୟାଣ୍ଡର ହେଗ୍ ସହରରେ ଅଛି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q41",
+    "text": "କ୍ଷେପଣାସ୍ତ୍ର ପରୀକ୍ଷା ହେଉଥିବା ଡକ୍ଟର ଏ.ପି.ଜେ. ଅବଦୁଲ କଲାମ ଦ୍ୱୀପର ପୂର୍ବ ନାମ କଣ ଥିଲା?",
+    "options": [
+     "ହାଭେଲକ ଦ୍ୱୀପ",
+     "ଏଲିଫାଣ୍ଟା ଦ୍ୱୀପ",
+     "ହୁଇଲର ଦ୍ୱୀପ",
+     "ରସ୍ ଦ୍ୱୀପ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଓଡ଼ିଶା ଉପକୂଳର ହୁଇଲର ଦ୍ୱୀପର ନାମ 2015ରେ ବଦଳିଲା।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q42",
+    "text": "2023 ପୁରୁଷ ହକି ବିଶ୍ୱକପ ହୋଇଥିବା ବିର୍ସା ମୁଣ୍ଡା ହକି ଷ୍ଟାଡିୟମ କେଉଁ ସହରରେ ଅଛି?",
+    "options": [
+     "ସମ୍ବଲପୁର",
+     "ରାଉରକେଲା",
+     "ରାଞ୍ଚି",
+     "ଭୁବନେଶ୍ୱର"
+    ],
+    "correctIndex": 1,
+    "explanation": "2023 ବିଶ୍ୱକପ ରାଉରକେଲା ଓ ଭୁବନେଶ୍ୱରର କଳିଙ୍ଗ ଷ୍ଟାଡିୟମରେ ଖେଳାଯାଇଥିଲା।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q43",
+    "text": "ସରସ୍ୱତୀ ସମ୍ମାନ ଓ ବ୍ୟାସ ସମ୍ମାନ ଉଭୟ କେଉଁ କ୍ଷେତ୍ର ପାଇଁ ଦିଆଯାଏ?",
+    "options": [
+     "ଶାସ୍ତ୍ରୀୟ ସଙ୍ଗୀତ",
+     "ସମାଜ ସେବା",
+     "ବିଜ୍ଞାନ",
+     "ସାହିତ୍ୟ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଉଭୟ କେ.କେ. ବିର୍ଲା ଫାଉଣ୍ଡେସନ ଦିଏ; ବ୍ୟାସ ସମ୍ମାନ କେବଳ ହିନ୍ଦୀ ପୁସ୍ତକ ପାଇଁ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q44",
+    "text": "କେଉଁ ଯୋଡ଼ିଟି (ଦିବସ – ତାରିଖ) ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "ଜାତୀୟ ପଞ୍ଚାୟତିରାଜ ଦିବସ – 5 ସେପ୍ଟେମ୍ବର",
+     "ଜାତୀୟ ଭୋଟର ଦିବସ – 25 ଜାନୁଆରୀ",
+     "ସମ୍ବିଧାନ ଦିବସ – 26 ନଭେମ୍ବର",
+     "ଜାତୀୟ ବିଜ୍ଞାନ ଦିବସ – 28 ଫେବୃଆରୀ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଜାତୀୟ ପଞ୍ଚାୟତିରାଜ ଦିବସ 24 ଏପ୍ରିଲ। 5 ସେପ୍ଟେମ୍ବର ଶିକ୍ଷକ ଦିବସ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q45",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ପୁରୀ ରଥଯାତ୍ରାରେ ଜଗନ୍ନାଥଙ୍କ ରଥର ନାମ ନନ୍ଦିଘୋଷ।\n2. ତାଳଧ୍ୱଜ ଦେବୀ ସୁଭଦ୍ରାଙ୍କ ରଥ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ତାଳଧ୍ୱଜ ବଳଭଦ୍ରଙ୍କ ରଥ; ସୁଭଦ୍ରାଙ୍କ ରଥ ଦର୍ପଦଳନ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q46",
+    "text": "ରନ୍ଧନ ତେଲର ଦର 25% ବଢ଼ିଲା। ଖର୍ଚ୍ଚ ସମାନ ରଖିବାକୁ ପରିବାର ବ୍ୟବହାର କେତେ ପ୍ରତିଶତ କମାଇବ?",
+    "options": [
+     "18%",
+     "25%",
+     "20%",
+     "15%"
+    ],
+    "correctIndex": 2,
+    "explanation": "ହ୍ରାସ = 25/125 × 100 = 20%।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q47",
+    "text": "ଜଣେ ବ୍ୟବସାୟୀ ଫ୍ୟାନ୍‌ର ମୂଲ୍ୟ କ୍ରୟମୂଲ୍ୟଠାରୁ 40% ଅଧିକ ଲେଖି 15% ରିହାତି ଦିଅନ୍ତି। ଲାଭ ପ୍ରତିଶତ କେତେ?",
+    "options": [
+     "25%",
+     "15%",
+     "21%",
+     "19%"
+    ],
+    "correctIndex": 3,
+    "explanation": "କ୍ରୟ 100, ଲିଖିତ 140, ବିକ୍ରୟ 140 × 0.85 = 119। ଲାଭ 19%।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q48",
+    "text": "₹8,750 କୁ P, Q ଓ R ମଧ୍ୟରେ ବାଣ୍ଟାଗଲା, ଯେପରି P : Q = 2 : 3 ଓ Q : R = 4 : 5। R କେତେ ପାଇବେ?",
+    "options": [
+     "₹3,750",
+     "₹3,000",
+     "₹4,375",
+     "₹2,000"
+    ],
+    "correctIndex": 0,
+    "explanation": "P : Q : R = 8 : 12 : 15। R = 8,750 × 15/35 = ₹3,750।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q49",
+    "text": "12 ଜଣ ଖେଳାଳିଙ୍କ ହାରାହାରି ବୟସ 24 ବର୍ଷ। କୋଚଙ୍କୁ ମିଶାଇଲେ ହାରାହାରି 26 ହୁଏ। କୋଚଙ୍କ ବୟସ କେତେ?",
+    "options": [
+     "52",
+     "48",
+     "50",
+     "46"
+    ],
+    "correctIndex": 2,
+    "explanation": "13 × 26 − 12 × 24 = 338 − 288 = 50।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q50",
+    "text": "ସରଳ ସୁଧରେ ₹9,000, 3 ବର୍ଷରେ ₹11,160 ହୁଏ। ବାର୍ଷିକ ସୁଧ ହାର କେତେ?",
+    "options": [
+     "8%",
+     "9%",
+     "7.5%",
+     "6%"
+    ],
+    "correctIndex": 0,
+    "explanation": "ସୁଧ 2,160। ହାର = 2160 × 100 ÷ (9000 × 3) = 8%।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q51",
+    "text": "₹12,500 ଉପରେ ବାର୍ଷିକ 8% ହାରରେ 2 ବର୍ଷର ଚକ୍ରବୃଦ୍ଧି ସୁଧ କେତେ?",
+    "options": [
+     "₹2,160",
+     "₹2,000",
+     "₹2,080",
+     "₹2,040"
+    ],
+    "correctIndex": 2,
+    "explanation": "12500 × 1.08² = 14,580। ସୁଧ = ₹2,080।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q52",
+    "text": "ସୀତା ଗୋଟିଏ କାମ 15 ଦିନରେ ଓ ଗୀତା 10 ଦିନରେ କରିପାରନ୍ତି। ଦୁହେଁ 4 ଦିନ ମିଶି କାମ କଲା ପରେ ଗୀତା ଚାଲିଗଲେ। ବାକି କାମ ସୀତା ଆଉ କେତେ ଦିନରେ ସାରିବେ?",
+    "options": [
+     "4",
+     "6",
+     "3",
+     "5"
+    ],
+    "correctIndex": 3,
+    "explanation": "4 ଦିନରେ 4 × 1/6 = 2/3 କାମ ହୁଏ। ବାକି 1/3 ପାଇଁ ସୀତାଙ୍କୁ 5 ଦିନ ଲାଗେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q53",
+    "text": "180 ମିଟର ଲମ୍ବା ଟ୍ରେନ୍ 270 ମିଟର ଲମ୍ବା ପୋଲକୁ 25 ସେକେଣ୍ଡରେ ପାର ହୁଏ। ଏହାର ବେଗ କେତେ (କିମି/ଘଣ୍ଟା)?",
+    "options": [
+     "72",
+     "64.8",
+     "60",
+     "54"
+    ],
+    "correctIndex": 1,
+    "explanation": "ଦୂରତା 450 ମି। ବେଗ = 18 ମି/ସେ = 64.8 କିମି/ଘଣ୍ଟା।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q54",
+    "text": "ଗୋଟିଏ ଡଙ୍ଗା ସ୍ରୋତ ଅନୁକୂଳରେ 36 କିମି 3 ଘଣ୍ଟାରେ ଯାଏ ଓ 4.5 ଘଣ୍ଟାରେ ଫେରେ। ସ୍ରୋତର ବେଗ କେତେ (କିମି/ଘଣ୍ଟା)?",
+    "options": [
+     "4",
+     "2",
+     "3",
+     "2.5"
+    ],
+    "correctIndex": 1,
+    "explanation": "ଅନୁକୂଳ 12, ପ୍ରତିକୂଳ 8। ସ୍ରୋତ = (12 − 8) ÷ 2 = 2 କିମି/ଘଣ୍ଟା।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q55",
+    "text": "ତିନିଟି ଘଣ୍ଟି 18, 24 ଓ 32 ମିନିଟ୍ ବ୍ୟବଧାନରେ ବାଜେ। ସକାଳ 6ଟାରେ ଏକାଠି ବାଜିଲା। ପୁଣି କେତେ ମିନିଟ୍ ପରେ ଏକାଠି ବାଜିବ?",
+    "options": [
+     "288",
+     "576",
+     "192",
+     "144"
+    ],
+    "correctIndex": 0,
+    "explanation": "18, 24 ଓ 32 ର ଲ.ସା.ଗୁ = 2⁵ × 3² = 288 ମିନିଟ୍।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q56",
+    "text": "ଗୋଟିଏ କୋଠରୀ 8 ମି ଲମ୍ବ, 6 ମି ଓସାର ଓ 4 ମି ଉଚ୍ଚ। ପ୍ରତି ବର୍ଗମିଟର ₹35 ଦରରେ ଚାରି କାନ୍ଥ ରଙ୍ଗ କରିବାକୁ କେତେ ଖର୍ଚ୍ଚ?",
+    "options": [
+     "₹3,360",
+     "₹3,920",
+     "₹4,480",
+     "₹6,720"
+    ],
+    "correctIndex": 1,
+    "explanation": "କାନ୍ଥର କ୍ଷେତ୍ରଫଳ = 2 × (8 + 6) × 4 = 112 ବର୍ଗମି। ଖର୍ଚ୍ଚ = 112 × 35 = ₹3,920।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q57",
+    "text": "40 ଲିଟର ମିଶ୍ରଣରେ କ୍ଷୀର ଓ ପାଣିର ଅନୁପାତ 3 : 1। ଅନୁପାତ 2 : 1 କରିବାକୁ କେତେ ଲିଟର ପାଣି ମିଶାଇବାକୁ ହେବ?",
+    "options": [
+     "10",
+     "4",
+     "5",
+     "6"
+    ],
+    "correctIndex": 2,
+    "explanation": "କ୍ଷୀର 30, ପାଣି 10। 2 : 1 ପାଇଁ ପାଣି 15 ଦରକାର, ତେଣୁ 5 ଲିଟର ମିଶାଇବେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q58",
+    "text": "ଯଦି 3x + 2y = 31 ଓ x − y = 2, ତେବେ xy ର ମୂଲ୍ୟ କେତେ?",
+    "options": [
+     "24",
+     "48",
+     "30",
+     "35"
+    ],
+    "correctIndex": 3,
+    "explanation": "y = x − 2 ରଖନ୍ତୁ: 5x = 35, x = 7, y = 5। xy = 35।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q59",
+    "text": "କଲେଜ ନିର୍ବାଚନରେ 10% ଭୋଟ ଅବୈଧ ହେଲା। ବିଜୟୀ ବୈଧ ଭୋଟର 60% ପାଇଲେ ଓ ଅନ୍ୟ ପ୍ରାର୍ଥୀ 1,890 ଭୋଟ ପାଇଲେ। ମୋଟ କେତେ ଭୋଟ ପଡ଼ିଥିଲା?",
+    "options": [
+     "4,725",
+     "5,250",
+     "5,040",
+     "5,500"
+    ],
+    "correctIndex": 1,
+    "explanation": "1,890 ହେଉଛି ବୈଧ ଭୋଟର 40%, ତେଣୁ ବୈଧ = 4,725 = ମୋଟର 90%। ମୋଟ = 5,250।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q60",
+    "text": "ଜଣେ ବ୍ୟକ୍ତି 5 କିମି/ଘଣ୍ଟା ବେଗରେ ଚାଲିଲେ ଅଫିସରେ 6 ମିନିଟ୍ ବିଳମ୍ବ ହୁଏ। 6 କିମି/ଘଣ୍ଟା ବେଗରେ 4 ମିନିଟ୍ ଆଗରୁ ପହଞ୍ଚନ୍ତି। ଅଫିସ କେତେ ଦୂର (କିମି)?",
+    "options": [
+     "4.5",
+     "6",
+     "5.5",
+     "5"
+    ],
+    "correctIndex": 3,
+    "explanation": "d/5 − d/6 = 10/60, ତେଣୁ d/30 = 1/6 ଓ d = 5 କିମି।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q61",
+    "text": "ତିନିଟି ସଂଗ୍ରହାଳୟର ଦର୍ଶକ ସଂଖ୍ୟା:\nସଂଗ୍ରହାଳୟ A: 2021 – 240, 2022 – 300, 2023 – 360\nସଂଗ୍ରହାଳୟ B: 2021 – 180, 2022 – 270, 2023 – 225\nସଂଗ୍ରହାଳୟ C: 2021 – 320, 2022 – 280, 2023 – 400\n2022 ରେ ତିନି ସଂଗ୍ରହାଳୟର ମୋଟ ଦର୍ଶକ କେତେ?",
+    "options": [
+     "985",
+     "740",
+     "850",
+     "830"
+    ],
+    "correctIndex": 2,
+    "explanation": "300 + 270 + 280 = 850।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q62",
+    "text": "ତିନିଟି ସଂଗ୍ରହାଳୟର ଦର୍ଶକ ସଂଖ୍ୟା:\nସଂଗ୍ରହାଳୟ A: 2021 – 240, 2022 – 300, 2023 – 360\nସଂଗ୍ରହାଳୟ B: 2021 – 180, 2022 – 270, 2023 – 225\nସଂଗ୍ରହାଳୟ C: 2021 – 320, 2022 – 280, 2023 – 400\n2021 ରୁ 2022 କୁ ସଂଗ୍ରହାଳୟ B ର ଦର୍ଶକ କେତେ ପ୍ରତିଶତ ବଢ଼ିଲେ?",
+    "options": [
+     "50%",
+     "33%",
+     "45%",
+     "90%"
+    ],
+    "correctIndex": 0,
+    "explanation": "180 ଉପରେ 90 ବୃଦ୍ଧି = 50%।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q63",
+    "text": "ତିନିଟି ସଂଗ୍ରହାଳୟର ଦର୍ଶକ ସଂଖ୍ୟା:\nସଂଗ୍ରହାଳୟ A: 2021 – 240, 2022 – 300, 2023 – 360\nସଂଗ୍ରହାଳୟ B: 2021 – 180, 2022 – 270, 2023 – 225\nସଂଗ୍ରହାଳୟ C: 2021 – 320, 2022 – 280, 2023 – 400\nସଂଗ୍ରହାଳୟ A ର ବାର୍ଷିକ ହାରାହାରି ଦର୍ଶକ କେତେ?",
+    "options": [
+     "320",
+     "300",
+     "290",
+     "310"
+    ],
+    "correctIndex": 1,
+    "explanation": "(240 + 300 + 360) ÷ 3 = 300।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q64",
+    "text": "ତିନିଟି ସଂଗ୍ରହାଳୟର ଦର୍ଶକ ସଂଖ୍ୟା:\nସଂଗ୍ରହାଳୟ A: 2021 – 240, 2022 – 300, 2023 – 360\nସଂଗ୍ରହାଳୟ B: 2021 – 180, 2022 – 270, 2023 – 225\nସଂଗ୍ରହାଳୟ C: 2021 – 320, 2022 – 280, 2023 – 400\nତିନି ବର୍ଷରେ ସଂଗ୍ରହାଳୟ B ଓ C ର ମୋଟ ଦର୍ଶକର ଅନୁପାତ କେତେ?",
+    "options": [
+     "27 : 40",
+     "3 : 4",
+     "25 : 36",
+     "9 : 16"
+    ],
+    "correctIndex": 0,
+    "explanation": "B: 675, C: 1,000। 675 : 1000 = 27 : 40।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q65",
+    "text": "ତିନିଟି ସଂଗ୍ରହାଳୟର ଦର୍ଶକ ସଂଖ୍ୟା:\nସଂଗ୍ରହାଳୟ A: 2021 – 240, 2022 – 300, 2023 – 360\nସଂଗ୍ରହାଳୟ B: 2021 – 180, 2022 – 270, 2023 – 225\nସଂଗ୍ରହାଳୟ C: 2021 – 320, 2022 – 280, 2023 – 400\n2023 ରେ ପ୍ରତି ଟିକେଟ ₹20 ଥିଲେ, ସଂଗ୍ରହାଳୟ C, A ଠାରୁ କେତେ ଅଧିକ ଆୟ କଲା?",
+    "options": [
+     "₹1,000",
+     "₹800",
+     "₹600",
+     "₹1,600"
+    ],
+    "correctIndex": 1,
+    "explanation": "(400 − 360) × 20 = ₹800।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q66",
+    "text": "ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା କେତେ: 7, 10, 16, 28, 52, ?",
+    "options": [
+     "100",
+     "76",
+     "104",
+     "96"
+    ],
+    "correctIndex": 0,
+    "explanation": "ବ୍ୟବଧାନ ଦୁଇଗୁଣ ହୁଏ: 3, 6, 12, 24, 48। ତେଣୁ 52 + 48 = 100।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q67",
+    "text": "ଲୁପ୍ତ ସଂଖ୍ୟା କେତେ: 4, 18, 48, 100, ?, 294",
+    "options": [
+     "196",
+     "210",
+     "180",
+     "172"
+    ],
+    "correctIndex": 2,
+    "explanation": "ନିୟମ: n³ − n² (n = 2, 3, 4 ...): 216 − 36 = 180।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q68",
+    "text": "ଗୋଟିଏ ସଂକେତରେ PLANET କୁ RNCPGV ଲେଖାଯାଏ। COMETS କୁ କିପରି ଲେଖାଯିବ?",
+    "options": [
+     "EQOGUV",
+     "ERPGVU",
+     "DPNFUT",
+     "EQOGVU"
+    ],
+    "correctIndex": 3,
+    "explanation": "ପ୍ରତି ଅକ୍ଷର 2 ସ୍ଥାନ ଆଗକୁ ଯାଏ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q69",
+    "text": "ଗୋଟିଏ ଫଟୋ ଦେଖାଇ ରବି କହିଲେ, \"ସେ ମୋ ବାପାଙ୍କ ଶ୍ୱଶୁରଙ୍କ ଏକମାତ୍ର ଝିଅ।\" ରବିଙ୍କ ବାପା ଥରେ ବିବାହ କରିଥିଲେ, ସେ ରବିଙ୍କର କିଏ?",
+    "options": [
+     "ଆଈ",
+     "ମାଉସୀ",
+     "ଭଉଣୀ",
+     "ମାଆ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ବାପାଙ୍କ ଶ୍ୱଶୁର ହେଉଛନ୍ତି ମାଆଙ୍କ ବାପା। ତାଙ୍କ ଏକମାତ୍ର ଝିଅ ରବିଙ୍କ ମାଆ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q70",
+    "text": "ମୀନା 12 ମି ଉତ୍ତରକୁ ଯାଇ, ଡାହାଣକୁ ବୁଲି 9 ମି, ପୁଣି ଡାହାଣକୁ ବୁଲି 24 ମି ଗଲେ। ସେ ଆରମ୍ଭ ସ୍ଥାନରୁ କେତେ ଦୂରରେ (ମିଟର)?",
+    "options": [
+     "12",
+     "18",
+     "15",
+     "21"
+    ],
+    "correctIndex": 2,
+    "explanation": "ସେ 9 ମି ପୂର୍ବ ଓ 12 ମି ଦକ୍ଷିଣରେ: √(81 + 144) = 15 ମି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q71",
+    "text": "ଉକ୍ତି: କୌଣସି ଲ୍ୟାମ୍ପ ଘଣ୍ଟା ନୁହେଁ। ସବୁ ଘଣ୍ଟା ଯନ୍ତ୍ର।\nନିଷ୍କର୍ଷ: I. କିଛି ଯନ୍ତ୍ର ଲ୍ୟାମ୍ପ ନୁହେଁ। II. କୌଣସି ଯନ୍ତ୍ର ଲ୍ୟାମ୍ପ ନୁହେଁ।",
+    "options": [
+     "କେବଳ I ଠିକ୍",
+     "ଉଭୟ I ଓ II ଠିକ୍",
+     "I କି II କୌଣସିଟି ଠିକ୍ ନୁହେଁ",
+     "କେବଳ II ଠିକ୍"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଘଣ୍ଟା ହୋଇଥିବା ଯନ୍ତ୍ର ଲ୍ୟାମ୍ପ ନୁହେଁ, ତେଣୁ I ଠିକ୍। ଅନ୍ୟ ଯନ୍ତ୍ର ଲ୍ୟାମ୍ପ ହୋଇପାରେ, ତେଣୁ II ନୁହେଁ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q72",
+    "text": "45 ଜଣ ଛାତ୍ରଙ୍କ ଧାଡ଼ିରେ ଅମିତ ବାମରୁ 17ଶ ଓ ବୀଣା ଡାହାଣରୁ 12ଶ। ସେମାନଙ୍କ ମଧ୍ୟରେ କେତେ ଜଣ ଅଛନ୍ତି?",
+    "options": [
+     "17",
+     "16",
+     "18",
+     "15"
+    ],
+    "correctIndex": 1,
+    "explanation": "45 − (17 + 12) = 16।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q73",
+    "text": "ଅଲଗାଟିକୁ ବାଛନ୍ତୁ।",
+    "options": [
+     "ଖପୁରୀ",
+     "ଫିମର (ଜଙ୍ଘ ହାଡ଼)",
+     "ଫୁସଫୁସ",
+     "ପଞ୍ଜରା ହାଡ଼"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଅନ୍ୟ ତିନିଟି ହାଡ଼; ଫୁସଫୁସ ଏକ ନରମ ଅଙ୍ଗ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q74",
+    "text": "ସିସମୋଗ୍ରାଫ : ଭୂମିକମ୍ପ :: ଏନିମୋମିଟର : ?",
+    "options": [
+     "ହୃଦସ୍ପନ୍ଦନ",
+     "ବର୍ଷା",
+     "ପବନର ବେଗ",
+     "ସମୁଦ୍ରର ଗଭୀରତା"
+    ],
+    "correctIndex": 2,
+    "explanation": "ସିସମୋଗ୍ରାଫ ଭୂମିକମ୍ପ ଲେଖେ; ଏନିମୋମିଟର ପବନର ବେଗ ମାପେ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q75",
+    "text": "କୌଣସି ବର୍ଷର 15 ଅଗଷ୍ଟ ମଙ୍ଗଳବାର ହେଲେ, ସେହି ବର୍ଷର 2 ଅକ୍ଟୋବର କେଉଁ ବାର?",
+    "options": [
+     "ମଙ୍ଗଳବାର",
+     "ବୁଧବାର",
+     "ରବିବାର",
+     "ସୋମବାର"
+    ],
+    "correctIndex": 3,
+    "explanation": "15 ଅଗଷ୍ଟରୁ 2 ଅକ୍ଟୋବର = 16 + 30 + 2 = 48 ଦିନ = 6 ସପ୍ତାହ 6 ଦିନ। ମଙ୍ଗଳବାର + 6 = ସୋମବାର।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q76",
+    "text": "4:20 ରେ ଘଣ୍ଟାର ଦୁଇ କଣ୍ଟା ମଧ୍ୟରେ ସାନ କୋଣ କେତେ?",
+    "options": [
+     "10°",
+     "15°",
+     "20°",
+     "0°"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଘଣ୍ଟା କଣ୍ଟା: 4 × 30 + 10 = 130°। ମିନିଟ୍ କଣ୍ଟା: 120°। ବ୍ୟବଧାନ = 10°।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q77",
+    "text": "ଯଦି 6 @ 4 = 52, 7 @ 3 = 58 ଓ 9 @ 5 = 106, ତେବେ 8 @ 6 = ?",
+    "options": [
+     "110",
+     "96",
+     "48",
+     "100"
+    ],
+    "correctIndex": 3,
+    "explanation": "a @ b = a² + b²: 64 + 36 = 100।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q78",
+    "text": "ପାଞ୍ଚ ବନ୍ଧୁ ଉତ୍ତରକୁ ମୁହଁ କରି ଧାଡ଼ିରେ ବସିଛନ୍ତି। ଟିନା ଡାହାଣ ମୁଣ୍ଡରେ। ଉମା ଠିକ୍ ମଝିରେ। ରାଜୁ ଉମାଙ୍କ ଠିକ୍ ବାମରେ। ସୋନୁ ଟିନାଙ୍କ ପାଖରେ। ପାୟଲ କେଉଁଠି ବସିଛନ୍ତି?",
+    "options": [
+     "ମଝିରେ",
+     "ବାମ ମୁଣ୍ଡରେ",
+     "ଡାହାଣରୁ ଦ୍ୱିତୀୟ",
+     "ବାମରୁ ଦ୍ୱିତୀୟ"
+    ],
+    "correctIndex": 1,
+    "explanation": "ବାମରୁ 1–5: ପାୟଲ, ରାଜୁ, ଉମା, ସୋନୁ, ଟିନା।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q79",
+    "text": "ପରବର୍ତ୍ତୀ ଅକ୍ଷର ଗୋଷ୍ଠୀ କଣ: BDF, CFI, DHL, ?",
+    "options": [
+     "EJO",
+     "EJN",
+     "FJO",
+     "EIO"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଅକ୍ଷରଗୁଡ଼ିକ ପ୍ରତିଥର +1, +2 ଓ +3 ଯାଆନ୍ତି: D→E, H→J, L→O।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q80",
+    "text": "60 ଜଣଙ୍କ ଶ୍ରେଣୀରେ 35 ଜଣ ଚା, 30 ଜଣ କଫି ଓ 12 ଜଣ ଉଭୟ ପସନ୍ଦ କରନ୍ତି। କେତେ ଜଣ କୌଣସିଟି ପସନ୍ଦ କରନ୍ତି ନାହିଁ?",
+    "options": [
+     "13",
+     "5",
+     "7",
+     "12"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଅନ୍ତତଃ ଗୋଟିଏ: 35 + 30 − 12 = 53। କୌଣସିଟି ନୁହେଁ: 60 − 53 = 7।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q81",
+    "text": "MS Excel ରେ A1 ରୁ A4 ରେ 4, 6, 8 ଓ 10 ଅଛି। =SUM(A1:A3)*2-A4 ର ଫଳ କେତେ?",
+    "options": [
+     "28",
+     "26",
+     "46",
+     "18"
+    ],
+    "correctIndex": 1,
+    "explanation": "SUM(A1:A3) = 18। 18 × 2 − 10 = 26।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q82",
+    "text": "200 ଜଣଙ୍କୁ ସେମାନଙ୍କ ନାମ ଓ ଠିକଣା ସହ ଗୋଟିଏ ଚିଠି ପଠାଇବାକୁ ଅଛି। MS Word ର କେଉଁ ସୁବିଧା ଦରକାର?",
+    "options": [
+     "ୱାର୍ଡ ଆର୍ଟ (Word Art)",
+     "ମେଲ୍ ମର୍ଜ (Mail Merge)",
+     "ଫର୍ମାଟ୍ ପେଣ୍ଟର (Format Painter)",
+     "ଟ୍ରାକ୍ ଚେଞ୍ଜେସ (Track Changes)"
+    ],
+    "correctIndex": 1,
+    "explanation": "ମେଲ୍ ମର୍ଜ ଗୋଟିଏ ଚିଠିକୁ ନାମ-ଠିକଣା ତାଲିକା ସହ ଯୋଡ଼େ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q83",
+    "text": "1 GB = 1024 MB ହେଲେ 2.5 GB ରେ କେତେ MB?",
+    "options": [
+     "2048",
+     "2500",
+     "2650",
+     "2560"
+    ],
+    "correctIndex": 3,
+    "explanation": "2.5 × 1024 = 2,560 MB।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q84",
+    "text": "ବାଇନାରୀ ସଂଖ୍ୟା 110101 ର ଦଶମିକ ମୂଲ୍ୟ କେତେ?",
+    "options": [
+     "53",
+     "57",
+     "51",
+     "45"
+    ],
+    "correctIndex": 0,
+    "explanation": "32 + 16 + 4 + 1 = 53।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q85",
+    "text": "ଗୋଟିଏ ଇମେଲ କହେ \"ଆଜି ଆପଣଙ୍କ ଆକାଉଣ୍ଟ ବନ୍ଦ ହେବ\" ଓ ଲିଙ୍କ ଖୋଲି ପାସୱାର୍ଡ ଦେବାକୁ କହେ। ଏହି ଠକେଇକୁ କଣ କୁହାଯାଏ?",
+    "options": [
+     "ଡିଫ୍ରାଗମେଣ୍ଟିଂ",
+     "ବୁଟିଂ",
+     "ଫିସିଂ",
+     "ସ୍ପୁଲିଂ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଫିସିଂ ମିଥ୍ୟା ବାର୍ତ୍ତା ଦ୍ୱାରା ପାସୱାର୍ଡ ଓ ବ୍ୟାଙ୍କ ତଥ୍ୟ ଚୋରି କରେ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q86",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. IPv4 ଠିକଣାରେ 32 ବିଟ୍ ଥାଏ।\n2. IPv6 ଠିକଣାରେ 64 ବିଟ୍ ଥାଏ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 0,
+    "explanation": "IPv6 ରେ 128 ବିଟ୍ ଥାଏ, ତେଣୁ ବହୁତ ଅଧିକ ଠିକଣା ମିଳେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q87",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. MS Excel ରେ $B$2 ଏକ ସ୍ଥିର (absolute) ସେଲ୍ ରେଫରେନ୍ସ।\n2. $B$2 ଥିବା ଫର୍ମୁଲାକୁ ତଳକୁ କପି କଲେ ତାହା $B$3 ହୋଇଯାଏ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 0,
+    "explanation": "$ ଚିହ୍ନ ସ୍ତମ୍ଭ ଓ ଧାଡ଼ିକୁ ସ୍ଥିର ରଖେ, ତେଣୁ $B$2 ବଦଳେ ନାହିଁ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q88",
+    "text": "କେଉଁଟି ସିଷ୍ଟମ ସଫ୍ଟୱେର, ଆପ୍ଲିକେସନ ସଫ୍ଟୱେର ନୁହେଁ?",
+    "options": [
+     "Google Chrome",
+     "Adobe Photoshop",
+     "MS PowerPoint",
+     "Linux"
+    ],
+    "correctIndex": 3,
+    "explanation": "Linux ଏକ ଅପରେଟିଂ ସିଷ୍ଟମ; ଅନ୍ୟଗୁଡ଼ିକ ତା ଉପରେ ଚାଲୁଥିବା ଆପ୍ଲିକେସନ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q89",
+    "text": "MS PowerPoint ରେ କେବଳ ବକ୍ତାଙ୍କ ପାଇଁ ଦରକାରୀ କଥା କେଉଁଠି ଲେଖାଯାଏ?",
+    "options": [
+     "ଷ୍ଟାଟସ୍ ବାର୍ (Status bar)",
+     "ନୋଟ୍ସ ପେନ୍ (Notes pane)",
+     "ସ୍ଲାଇଡ୍ ସର୍ଟର (Slide Sorter)",
+     "ଟାଇଟଲ୍ ବାର୍ (Title bar)"
+    ],
+    "correctIndex": 1,
+    "explanation": "ନୋଟ୍ସ ସ୍ଲାଇଡ୍ ସହ ରହେ, କିନ୍ତୁ ଦର୍ଶକଙ୍କୁ ଦେଖାଯାଏ ନାହିଁ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q90",
+    "text": "ଡିଜିଟାଲ ଇଣ୍ଡିଆର ଡିଜିଲକର ସେବାର ବ୍ୟବହାର କଣ?",
+    "options": [
+     "କେବଳ ବିଦ୍ୟୁତ ବିଲ୍ ଦେବା",
+     "ରେଳ ଟିକେଟ ବୁକ୍ କରିବା",
+     "ଦଲିଲର ଡିଜିଟାଲ ନକଲ ରଖିବା ଓ ବାଣ୍ଟିବା",
+     "ଆୟକର ରିଟର୍ଣ୍ଣ ଦାଖଲ କରିବା"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଏଥିରେ ଜାରି ପ୍ରମାଣପତ୍ର ଓ ଲାଇସେନ୍ସ ମୂଳ ପରି ଗ୍ରହଣୀୟ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q91",
+    "text": "\"ବିଦ୍ୟାଳୟ\" ଶବ୍ଦର ସନ୍ଧି ବିଚ୍ଛେଦ କେଉଁଟି ଠିକ୍?",
+    "options": [
+     "ବିଦ୍ୟ + ଆଳୟ",
+     "ବିଦ୍ୟା + ଳୟ",
+     "ବିଦ୍ୟା + ଆଳୟ",
+     "ବିଦ୍ + ଯାଳୟ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଆ + ଆ = ଆ (ସ୍ୱର ସନ୍ଧି): ବିଦ୍ୟା + ଆଳୟ = ବିଦ୍ୟାଳୟ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q92",
+    "text": "\"ଚନ୍ଦ୍ରମୁଖୀ\" (ଚନ୍ଦ୍ର ପରି ମୁଖ ଯାହାର) କେଉଁ ସମାସ?",
+    "options": [
+     "ବହୁବ୍ରୀହି",
+     "ଦ୍ୱନ୍ଦ୍ୱ",
+     "ଦ୍ୱିଗୁ",
+     "ଅବ୍ୟୟୀଭାବ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ସମସ୍ତ ପଦ ଅନ୍ୟ କାହାକୁ (ଯାହାର ମୁଖ ଚନ୍ଦ୍ର ପରି) ବୁଝାଏ, ତେଣୁ ବହୁବ୍ରୀହି।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q93",
+    "text": "ନିମ୍ନରୁ କେଉଁଟି \"ଜଳ\" ର ପ୍ରତିଶବ୍ଦ ନୁହେଁ?",
+    "options": [
+     "ବାରି",
+     "ନୀର",
+     "ସଲିଳ",
+     "ଅନଳ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଅନଳ ଅର୍ଥ ନିଆଁ। ଅନ୍ୟ ତିନିଟିର ଅର୍ଥ ଜଳ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q94",
+    "text": "\"ଆକାଶ କୁସୁମ\" ରୂଢ଼ିର ଅର୍ଥ କଣ?",
+    "options": [
+     "ସୁନ୍ଦର ଫୁଲ",
+     "ଉଚ୍ଚ ପଦ",
+     "ବର୍ଷାର ଲକ୍ଷଣ",
+     "ଅସମ୍ଭବ କଳ୍ପନା"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଆକାଶରେ ଫୁଲ ଫୁଟେ ନାହିଁ, ତେଣୁ ଏହାର ଅର୍ଥ ଅସମ୍ଭବ କଳ୍ପନା।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q95",
+    "text": "\"ଉପକାର\" ଶବ୍ଦର ବିପରୀତ ଶବ୍ଦ କେଉଁଟି?",
+    "options": [
+     "ଅଧିକାର",
+     "ଅପକାର",
+     "ପ୍ରକାର",
+     "ପ୍ରତିକାର"
+    ],
+    "correctIndex": 1,
+    "explanation": "ଉପକାର = ଭଲ କରିବା; ଅପକାର = କ୍ଷତି କରିବା।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q96",
+    "text": "Choose the part with an error:\n\"The quality of these mangoes (A) / are better than (B) / those we bought last week. (C) / No error (D)\"",
+    "options": [
+     "B",
+     "C",
+     "D",
+     "A"
+    ],
+    "correctIndex": 0,
+    "explanation": "The subject is \"quality\" (singular), so the verb must be \"is better than\".",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q97",
+    "text": "Fill in the blank: \"He succeeded ____ solving the puzzle without any help.\"",
+    "options": [
+     "at",
+     "to",
+     "for",
+     "in"
+    ],
+    "correctIndex": 3,
+    "explanation": "We say \"succeed in\" doing something.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q98",
+    "text": "Choose the passive form: \"The committee will announce the results tomorrow.\"",
+    "options": [
+     "The results will announced by the committee tomorrow.",
+     "The results will be announced by the committee tomorrow.",
+     "The results would be announced by the committee tomorrow.",
+     "The results are announced by the committee tomorrow."
+    ],
+    "correctIndex": 1,
+    "explanation": "Will + verb becomes will be + past participle.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q99",
+    "text": "Choose the word nearest in meaning to RELUCTANT.",
+    "options": [
+     "Unwilling",
+     "Eager",
+     "Relaxed",
+     "Careless"
+    ],
+    "correctIndex": 0,
+    "explanation": "A reluctant person does not want to do something.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q100",
+    "text": "What does the idiom \"to be in the same boat\" mean?",
+    "options": [
+     "To own things jointly",
+     "To win a race together",
+     "To face the same difficulty as others",
+     "To travel together by water"
+    ],
+    "correctIndex": 2,
+    "explanation": "People in the same boat share the same problem.",
+    "difficulty": "medium"
+   }
+  ]
+ }
+}

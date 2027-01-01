@@ -1,0 +1,2644 @@
+{
+ "examId": "ssc-combined-higher-secondary-level-chsl-examination",
+ "paperId": "ssc-chsl-1",
+ "title": {
+  "en": "PrepOdisha Practice Paper 1",
+  "or": "PrepOdisha ଅଭ୍ୟାସ ପ୍ରଶ୍ନପତ୍ର 1"
+ },
+ "sections": [
+  {
+   "name": {
+    "en": "General Intelligence and Reasoning",
+    "or": "ସାଧାରଣ ବୁଦ୍ଧି ଓ ରିଜନିଂ"
+   },
+   "questions": 25
+  },
+  {
+   "name": {
+    "en": "General Awareness",
+    "or": "ସାଧାରଣ ସଚେତନତା"
+   },
+   "questions": 25
+  },
+  {
+   "name": {
+    "en": "Quantitative Aptitude",
+    "or": "ପାଟୀଗଣିତ"
+   },
+   "questions": 25
+  },
+  {
+   "name": {
+    "en": "English Language",
+    "or": "ଇଂରାଜୀ"
+   },
+   "questions": 25
+  }
+ ],
+ "sets": {
+  "en": [
+   {
+    "id": "q1",
+    "text": "Find the next number: 11, 13, 17, 25, 41, ?",
+    "options": [
+     "73",
+     "71",
+     "57",
+     "82"
+    ],
+    "correctIndex": 0,
+    "explanation": "The gaps double: 2, 4, 8, 16, 32. 41 + 32 = 73.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q2",
+    "text": "Find the missing number: 240, 120, 40, 10, ?",
+    "options": [
+     "4",
+     "5",
+     "2",
+     "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "Divide by 2, 3, 4 and then 5: 10 ÷ 5 = 2.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q3",
+    "text": "Find the next term: ZA, XC, UF, QJ, ?",
+    "options": [
+     "KP",
+     "LN",
+     "MO",
+     "LO"
+    ],
+    "correctIndex": 3,
+    "explanation": "First letter −2, −3, −4, −5; second letter +2, +3, +4, +5: L and O.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q4",
+    "text": "If each letter is replaced by the letter in the same place from the other end (A ↔ Z, B ↔ Y), how is TIGER written?",
+    "options": [
+     "GRTUI",
+     "GRTVI",
+     "GSTVI",
+     "HRTVI"
+    ],
+    "correctIndex": 1,
+    "explanation": "T→G, I→R, G→T, E→V, R→I.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q5",
+    "text": "In a code, MANGO is written as NCQKT. How is GRAPE written?",
+    "options": [
+     "HSBQF",
+     "HTDTI",
+     "HTDTJ",
+     "ITDTJ"
+    ],
+    "correctIndex": 2,
+    "explanation": "Move the letters ahead by 1, 2, 3, 4 and 5 places.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q6",
+    "text": "Leaf : Tree :: Petal : ?",
+    "options": [
+     "Root",
+     "Flower",
+     "Honey",
+     "Garden"
+    ],
+    "correctIndex": 1,
+    "explanation": "A leaf is a part of a tree and a petal is a part of a flower.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q7",
+    "text": "4 : 20 :: 9 : ?",
+    "options": [
+     "90",
+     "45",
+     "81",
+     "99"
+    ],
+    "correctIndex": 0,
+    "explanation": "4² + 4 = 20 and 9² + 9 = 90.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q8",
+    "text": "Choose the odd number pair.",
+    "options": [
+     "6 – 216",
+     "3 – 27",
+     "5 – 125",
+     "4 – 68"
+    ],
+    "correctIndex": 3,
+    "explanation": "The second number is the cube of the first. 4³ is 64, not 68.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q9",
+    "text": "Choose the odd one out.",
+    "options": [
+     "Kathak",
+     "Tabla",
+     "Mridangam",
+     "Dholak"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kathak is a dance; the others are drums.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q10",
+    "text": "Which order is right from first to last: 1. Plant 2. Fruit 3. Seed 4. Flower 5. Juice",
+    "options": [
+     "3, 4, 1, 2, 5",
+     "3, 1, 2, 4, 5",
+     "3, 1, 4, 2, 5",
+     "1, 3, 4, 2, 5"
+    ],
+    "correctIndex": 2,
+    "explanation": "A seed grows into a plant, which flowers, gives fruit, and the fruit gives juice.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q11",
+    "text": "Which word comes third in dictionary order?",
+    "options": [
+     "Margin",
+     "Marine",
+     "Marble",
+     "Market"
+    ],
+    "correctIndex": 1,
+    "explanation": "Marble, Margin, Marine, Market.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q12",
+    "text": "Neha tells a man, \"Your only brother's daughter is my mother.\" How is the man related to Neha's mother?",
+    "options": [
+     "Uncle",
+     "Brother",
+     "Father",
+     "Grandfather"
+    ],
+    "correctIndex": 0,
+    "explanation": "Neha's mother is the daughter of his brother, so he is her uncle.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q13",
+    "text": "Ali walks 15 m south, turns left and walks 20 m, then turns left and walks 15 m. How many metres is he from the start?",
+    "options": [
+     "35",
+     "25",
+     "20",
+     "50"
+    ],
+    "correctIndex": 2,
+    "explanation": "South and north cancel. He is 20 m east.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q14",
+    "text": "Statements: All clerks are typists. No typist is a driver.\nConclusions: I. No clerk is a driver. II. Some drivers are clerks.",
+    "options": [
+     "Both I and II follow",
+     "Neither I nor II follows",
+     "Only II follows",
+     "Only I follows"
+    ],
+    "correctIndex": 3,
+    "explanation": "Clerks lie fully inside typists, and typists are fully apart from drivers, so clerks and drivers never meet.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q15",
+    "text": "Statements: All rings are bangles. All bangles are gold items.\nConclusions: I. All rings are gold items. II. All gold items are rings.",
+    "options": [
+     "Neither I nor II follows",
+     "Only I follows",
+     "Only II follows",
+     "Both I and II follow"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rings are inside bangles and bangles inside gold items. The reverse need not be true.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q16",
+    "text": "Which picture of circles best shows Doctors, Women and Mothers?",
+    "options": [
+     "Doctors inside Mothers inside Women",
+     "Three separate circles",
+     "Women inside Doctors, and Mothers separate",
+     "Mothers inside Women, and Doctors cutting across both"
+    ],
+    "correctIndex": 3,
+    "explanation": "All mothers are women. Some doctors are women, some of them mothers, and some doctors are men.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q17",
+    "text": "Find the number for \"?\": 5 (39) 7, 6 (28) 4, 8 (?) 9. The middle number comes from the two outside numbers in the same way.",
+    "options": [
+     "68",
+     "76",
+     "72",
+     "81"
+    ],
+    "correctIndex": 1,
+    "explanation": "Multiply and add 4: 8 × 9 + 4 = 76.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q18",
+    "text": "Which two numbers must change places to make this true? 9 + 8 × 4 − 20 = 24",
+    "options": [
+     "4 and 9",
+     "8 and 20",
+     "9 and 20",
+     "9 and 8"
+    ],
+    "correctIndex": 3,
+    "explanation": "8 + 9 × 4 − 20 = 8 + 36 − 20 = 24.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q19",
+    "text": "A strip of paper is folded in half three times, always across its length, and then cut once straight across the middle of the folded piece. Into how many pieces does the strip fall?",
+    "options": [
+     "6",
+     "9",
+     "8",
+     "16"
+    ],
+    "correctIndex": 1,
+    "explanation": "Three folds make 8 layers, so there are 8 cuts along the strip, which give 9 pieces.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q20",
+    "text": "Six books are in a pile. Maths is just above Physics. Hindi is at the bottom. Art is just below English. Physics is just above Hindi. History is at the top. Which book is third from the top?",
+    "options": [
+     "English",
+     "Physics",
+     "Maths",
+     "Art"
+    ],
+    "correctIndex": 3,
+    "explanation": "From the top: History, English, Art, Maths, Physics, Hindi.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q21",
+    "text": "Mohan is 7 years older than Sita. Five years ago his age was twice hers. How old is Mohan now?",
+    "options": [
+     "19",
+     "21",
+     "17",
+     "14"
+    ],
+    "correctIndex": 0,
+    "explanation": "m − 5 = 2(m − 12), so m = 19.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q22",
+    "text": "If 1 March of a leap year is a Friday, what day was 1 February of that year?",
+    "options": [
+     "Thursday",
+     "Wednesday",
+     "Saturday",
+     "Friday"
+    ],
+    "correctIndex": 0,
+    "explanation": "February has 29 days in a leap year, one more than 4 weeks. Friday − 1 = Thursday.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q23",
+    "text": "What is the sum of all the numbers from 1 to 50 that are divisible by both 4 and 6?",
+    "options": [
+     "156",
+     "72",
+     "120",
+     "108"
+    ],
+    "correctIndex": 2,
+    "explanation": "They are the multiples of 12: 12 + 24 + 36 + 48 = 120.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q24",
+    "text": "All faces of a cube are numbered 1 to 6. 1 is opposite 4, and 2 is opposite 6. If 3 is at the bottom, what is at the top?",
+    "options": [
+     "2",
+     "6",
+     "5",
+     "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "The only numbers left for the third pair are 3 and 5.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q25",
+    "text": "Some letters are missing: p _ q p r _ p r q _ r q. Which letters, in order, fill the blanks to repeat the block \"prq\"?",
+    "options": [
+     "r, q, p",
+     "q, r, p",
+     "r, p, q",
+     "p, q, r"
+    ],
+    "correctIndex": 0,
+    "explanation": "prq prq prq prq.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q26",
+    "text": "Consider these statements:\n1. The Great Bath was found at Mohenjodaro.\n2. The people of the Harappan cities used iron tools.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "It was a Bronze Age culture; iron came later in India.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q27",
+    "text": "Which pair of king and court scholar is NOT correct?",
+    "options": [
+     "Chandragupta Vikramaditya – Kalidasa",
+     "Akbar – Kalhana",
+     "Harsha – Banabhatta",
+     "Krishnadevaraya – Tenali Raman"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kalhana wrote the Rajatarangini in 12th-century Kashmir. Abul Fazl was at Akbar's court.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q28",
+    "text": "Which pair of newspaper and the leader who ran it is NOT correct?",
+    "options": [
+     "New India – Annie Besant",
+     "Al-Hilal – Maulana Azad",
+     "Kesari – Mahatma Gandhi",
+     "Bengalee – Surendranath Banerjee"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tilak ran Kesari, in Marathi. Gandhi ran Young India and Harijan.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q29",
+    "text": "Arrange by time, earliest first: P. Poona Pact Q. Chauri Chaura incident R. Cripps Mission S. Cabinet Mission",
+    "options": [
+     "Q, P, S, R",
+     "Q, R, P, S",
+     "P, Q, R, S",
+     "Q, P, R, S"
+    ],
+    "correctIndex": 3,
+    "explanation": "1922, 1932, 1942 and 1946.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q30",
+    "text": "Which pair of classical dance and State is NOT correct?",
+    "options": [
+     "Mohiniyattam – Assam",
+     "Bharatanatyam – Tamil Nadu",
+     "Kuchipudi – Andhra Pradesh",
+     "Kathakali – Kerala"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mohiniyattam is also from Kerala. Sattriya is the classical dance of Assam.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q31",
+    "text": "Consider these statements:\n1. The President of India is elected by an electoral college.\n2. Nominated members of Parliament vote in the election of the President.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Only elected MPs and elected MLAs (with those of Delhi and Puducherry) vote.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q32",
+    "text": "Which Fundamental Right did Dr. B. R. Ambedkar call the \"heart and soul\" of the Constitution?",
+    "options": [
+     "Right to Equality",
+     "Right to Freedom of Religion",
+     "Right to Constitutional Remedies",
+     "Right against Exploitation"
+    ],
+    "correctIndex": 2,
+    "explanation": "Article 32 lets a citizen go straight to the Supreme Court when a right is broken.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q33",
+    "text": "A Bill is passed by the Lok Sabha but rejected by the Rajya Sabha. If it is an ordinary Bill, how can the deadlock be ended?",
+    "options": [
+     "An order of the Supreme Court",
+     "A joint sitting of both Houses",
+     "The Speaker signs it alone",
+     "A vote by the State Assemblies"
+    ],
+    "correctIndex": 1,
+    "explanation": "Article 108 lets the President call a joint sitting. It is not used for Money Bills or amendment Bills.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q34",
+    "text": "In which sector does a bank clerk work?",
+    "options": [
+     "Primary sector",
+     "Secondary sector",
+     "Mining sector",
+     "Tertiary sector"
+    ],
+    "correctIndex": 3,
+    "explanation": "The tertiary sector gives services, such as banking, transport and teaching.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q35",
+    "text": "If the rupee falls from ₹80 to ₹85 for one US dollar, who gains directly?",
+    "options": [
+     "A company importing oil",
+     "An Indian exporter paid in dollars",
+     "A student paying fees in the USA",
+     "An Indian buying a phone from the USA"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each dollar earned now brings more rupees; those who pay in dollars lose.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q36",
+    "text": "Which pair of hydropower or dam project and river is NOT correct?",
+    "options": [
+     "Sardar Sarovar – Narmada",
+     "Nagarjuna Sagar – Krishna",
+     "Tehri – Yamuna",
+     "Bhakra – Sutlej"
+    ],
+    "correctIndex": 2,
+    "explanation": "The Tehri dam is on the Bhagirathi in Uttarakhand.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q37",
+    "text": "Consider these statements:\n1. Laterite soil forms in areas of heavy rain and high heat.\n2. Alluvial soil is brought down and laid by rivers.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Heavy rain washes out the minerals and leaves laterite; rivers leave fertile alluvium in the plains.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q38",
+    "text": "A traveller crosses the International Date Line from west to east (Asia towards America). What happens to the date?",
+    "options": [
+     "It goes ahead by two days",
+     "It goes ahead by one day",
+     "It goes back by one day",
+     "It stays the same"
+    ],
+    "correctIndex": 2,
+    "explanation": "Going east across the line, one day is repeated.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q39",
+    "text": "Which layer of the atmosphere has most of our weather?",
+    "options": [
+     "Troposphere",
+     "Thermosphere",
+     "Stratosphere",
+     "Mesosphere"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nearly all water vapour, clouds and storms are in this lowest layer.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q40",
+    "text": "A ball is thrown straight up. At its highest point, which statement is correct?",
+    "options": [
+     "Its acceleration is upward",
+     "Its velocity is zero but its acceleration is not",
+     "Both velocity and acceleration are zero",
+     "Its velocity is greatest"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gravity (about 9.8 m/s² downward) acts all the time, even when the ball stops for a moment.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q41",
+    "text": "An electric heater of 1,500 W runs for 4 hours a day. How many units (kWh) does it use in 10 days?",
+    "options": [
+     "6",
+     "600",
+     "45",
+     "60"
+    ],
+    "correctIndex": 3,
+    "explanation": "1.5 kW × 4 h × 10 = 60 units.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q42",
+    "text": "Which pair of acid and where it is found is NOT correct?",
+    "options": [
+     "Lactic acid – Tamarind",
+     "Citric acid – Lemon",
+     "Acetic acid – Vinegar",
+     "Formic acid – Ant sting"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tamarind has tartaric acid; lactic acid is in curd.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q43",
+    "text": "Consider these statements:\n1. Graphite conducts electricity.\n2. Diamond and graphite are both forms of carbon.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Graphite has free electrons between its layers; diamond does not conduct.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q44",
+    "text": "Consider these statements:\n1. Arteries have thicker walls than veins.\n2. Veins have valves that stop blood from flowing back.\nWhich of them is/are correct?",
+    "options": [
+     "Only 1",
+     "Only 2",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Arteries take blood at high pressure from the heart; in veins the pressure is low, so valves are needed.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q45",
+    "text": "Insulin, which controls sugar in the blood, is made by the",
+    "options": [
+     "Thyroid",
+     "Pituitary gland",
+     "Kidney",
+     "Pancreas"
+    ],
+    "correctIndex": 3,
+    "explanation": "Too little insulin leads to diabetes.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q46",
+    "text": "Raisins kept in plain water for some hours swell up. Why?",
+    "options": [
+     "Sugar turns into gas",
+     "Their cells divide quickly",
+     "Salt enters them from the water",
+     "Water enters them by osmosis"
+    ],
+    "correctIndex": 3,
+    "explanation": "Water passes through the skin from the weak solution outside to the strong sugar solution inside.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q47",
+    "text": "Which pair of sports term and sport is NOT correct?",
+    "options": [
+     "Penalty corner – Hockey",
+     "Free throw – Basketball",
+     "Smash – Kho-kho",
+     "LBW – Cricket"
+    ],
+    "correctIndex": 2,
+    "explanation": "Smash is used in badminton, tennis and volleyball.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q48",
+    "text": "The Ramon Magsaysay Award is named after a former President of which country?",
+    "options": [
+     "Indonesia",
+     "Thailand",
+     "Malaysia",
+     "The Philippines"
+    ],
+    "correctIndex": 3,
+    "explanation": "It was started in 1957 and honours service to the people of Asia.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q49",
+    "text": "Bihu, the spring festival with lively dance, belongs mainly to",
+    "options": [
+     "Goa",
+     "Assam",
+     "Rajasthan",
+     "Punjab"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rongali Bihu in April marks the Assamese new year.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q50",
+    "text": "The Kyoto Protocol and the Paris Agreement both deal with",
+    "options": [
+     "Cutting greenhouse gases",
+     "Free trade in Asia",
+     "Banning landmines",
+     "Rules for space travel"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kyoto (1997) set targets for rich countries; Paris (2015) asks every country to make a plan.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q51",
+    "text": "What is the value of 15% of 480 + 25% of 360?",
+    "options": [
+     "162",
+     "210",
+     "152",
+     "172"
+    ],
+    "correctIndex": 0,
+    "explanation": "72 + 90 = 162.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q52",
+    "text": "Ravi's income is 25% more than Mohan's. By what percent is Mohan's income less than Ravi's?",
+    "options": [
+     "15%",
+     "20%",
+     "22.5%",
+     "25%"
+    ],
+    "correctIndex": 1,
+    "explanation": "25 out of 125 = 20%.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q53",
+    "text": "A cycle bought for ₹4,500 is repaired for ₹300 and sold for ₹5,520. What is the profit percent?",
+    "options": [
+     "12%",
+     "16%",
+     "15%",
+     "22.67%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Total cost 4,800. Profit 720 = 15%.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q54",
+    "text": "A bookseller gives one book free with every four bought. What discount percent is this?",
+    "options": [
+     "25%",
+     "16.67%",
+     "20%",
+     "24%"
+    ],
+    "correctIndex": 2,
+    "explanation": "1 of 5 books is free: 20%.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q55",
+    "text": "If A : B = 3 : 5 and B : C = 7 : 4, what is A : C?",
+    "options": [
+     "12 : 35",
+     "21 : 20",
+     "20 : 21",
+     "3 : 4"
+    ],
+    "correctIndex": 1,
+    "explanation": "3/5 × 7/4 = 21/20.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q56",
+    "text": "₹2,700 has equal numbers of ₹10, ₹20 and ₹60 tickets. How many tickets are there in all?",
+    "options": [
+     "90",
+     "30",
+     "60",
+     "120"
+    ],
+    "correctIndex": 0,
+    "explanation": "One set costs ₹90. 2,700 ÷ 90 = 30 sets = 90 tickets.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q57",
+    "text": "The average of 20 numbers is 35. Later it is seen that 62 was read as 26. What is the right average?",
+    "options": [
+     "33.2",
+     "36.2",
+     "37",
+     "36.8"
+    ],
+    "correctIndex": 3,
+    "explanation": "The sum rises by 36, so the average rises by 1.8 to 36.8.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q58",
+    "text": "What sum gives ₹1,260 as simple interest in 3 years 6 months at 9% a year?",
+    "options": [
+     "₹4,000",
+     "₹4,200",
+     "₹4,500",
+     "₹3,600"
+    ],
+    "correctIndex": 0,
+    "explanation": "1,260 × 100 ÷ (9 × 3.5) = ₹4,000.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q59",
+    "text": "A tap fills a tank in 8 hours, but because of a leak it takes 10 hours. In how many hours can the leak empty the full tank?",
+    "options": [
+     "18",
+     "20",
+     "40",
+     "80"
+    ],
+    "correctIndex": 2,
+    "explanation": "1/8 − 1/10 = 1/40, so 40 hours.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q60",
+    "text": "A car covers 180 km at 60 km/h and the next 180 km at 90 km/h. What is its average speed (in km/h)?",
+    "options": [
+     "70",
+     "80",
+     "75",
+     "72"
+    ],
+    "correctIndex": 3,
+    "explanation": "Time = 3 + 2 = 5 hours. 360 ÷ 5 = 72 km/h.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q61",
+    "text": "In a 200 m race A beats B by 20 m. In how long a race (in metres) would A beat B by 50 m at the same speeds?",
+    "options": [
+     "450",
+     "500",
+     "400",
+     "550"
+    ],
+    "correctIndex": 1,
+    "explanation": "A gains 20 m in 200 m, so 50 m in 500 m.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q62",
+    "text": "What is the smallest number by which 504 must be multiplied to make a perfect square?",
+    "options": [
+     "2",
+     "21",
+     "14",
+     "7"
+    ],
+    "correctIndex": 2,
+    "explanation": "504 = 2³ × 3² × 7. One more 2 and one more 7 are needed: 14.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q63",
+    "text": "What digit must replace * so that 57*84 is divisible by 9?",
+    "options": [
+     "3",
+     "6",
+     "9",
+     "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "5 + 7 + 8 + 4 = 24. The next multiple of 9 is 27, so 3.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q64",
+    "text": "If a + b = 12 and ab = 27, what is a² + b²?",
+    "options": [
+     "144",
+     "90",
+     "198",
+     "117"
+    ],
+    "correctIndex": 1,
+    "explanation": "(a + b)² − 2ab = 144 − 54 = 90.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q65",
+    "text": "If 2x − 3 = 11 − 5x, what is the value of 7x?",
+    "options": [
+     "8",
+     "2",
+     "7",
+     "14"
+    ],
+    "correctIndex": 3,
+    "explanation": "2x + 5x = 11 + 3, so 7x = 14.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q66",
+    "text": "From a point 30 m from the foot of a tower, the angle of elevation of the top is 45°. How tall is the tower (in metres)? The eye is at ground level.",
+    "options": [
+     "45",
+     "15",
+     "30",
+     "60"
+    ],
+    "correctIndex": 2,
+    "explanation": "tan 45° = 1, so height = distance = 30 m.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q67",
+    "text": "If tan A = 5/12 and A is an acute angle, what is 13 × sin A?",
+    "options": [
+     "5",
+     "12",
+     "13",
+     "2.5"
+    ],
+    "correctIndex": 0,
+    "explanation": "The sides are 5, 12 and 13, so sin A = 5/13.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q68",
+    "text": "Each inside angle of a regular polygon is 150°. How many sides does it have?",
+    "options": [
+     "15",
+     "8",
+     "10",
+     "12"
+    ],
+    "correctIndex": 3,
+    "explanation": "Outside angle = 30°. 360 ÷ 30 = 12.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q69",
+    "text": "From a point 26 cm from the centre of a circle of radius 10 cm, a tangent is drawn. How long is it (in cm)?",
+    "options": [
+     "20",
+     "24",
+     "16",
+     "36"
+    ],
+    "correctIndex": 1,
+    "explanation": "√(26² − 10²) = √576 = 24.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q70",
+    "text": "The parallel sides of a trapezium are 14 cm and 22 cm and its area is 270 cm². What is the distance between them (in cm)?",
+    "options": [
+     "15",
+     "12",
+     "7.5",
+     "18"
+    ],
+    "correctIndex": 0,
+    "explanation": "270 × 2 ÷ 36 = 15.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q71",
+    "text": "How many bricks of 20 cm × 10 cm × 7.5 cm are needed for a wall 6 m long, 3 m high and 20 cm thick?",
+    "options": [
+     "2,000",
+     "1,200",
+     "2,400",
+     "3,600"
+    ],
+    "correctIndex": 2,
+    "explanation": "3,600,000 cm³ ÷ 1,500 cm³ = 2,400.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q72",
+    "text": "Marks of five students in Maths and English (out of 100):\nAsha: 72, 64\nBimal: 55, 81\nChitra: 90, 70\nDeepak: 63, 57\nEkta: 80, 78\nWho has the highest total?",
+    "options": [
+     "Bimal",
+     "Ekta",
+     "Asha",
+     "Chitra"
+    ],
+    "correctIndex": 3,
+    "explanation": "Chitra: 90 + 70 = 160. Ekta has 158.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q73",
+    "text": "Marks of five students in Maths and English (out of 100):\nAsha: 72, 64\nBimal: 55, 81\nChitra: 90, 70\nDeepak: 63, 57\nEkta: 80, 78\nWhat is the difference between the average marks in Maths and English?",
+    "options": [
+     "4",
+     "1.5",
+     "10",
+     "2"
+    ],
+    "correctIndex": 3,
+    "explanation": "Maths 360 ÷ 5 = 72, English 350 ÷ 5 = 70. Difference 2.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q74",
+    "text": "Marks of five students in Maths and English (out of 100):\nAsha: 72, 64\nBimal: 55, 81\nChitra: 90, 70\nDeepak: 63, 57\nEkta: 80, 78\nHow many students scored more in English than in Maths?",
+    "options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "correctIndex": 1,
+    "explanation": "Only Bimal: 81 against 55.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q75",
+    "text": "Marks of five students in Maths and English (out of 100):\nAsha: 72, 64\nBimal: 55, 81\nChitra: 90, 70\nDeepak: 63, 57\nEkta: 80, 78\nWhat percent of the total Maths marks of all five did Chitra get?",
+    "options": [
+     "20%",
+     "25%",
+     "30%",
+     "22.5%"
+    ],
+    "correctIndex": 1,
+    "explanation": "90 ÷ 360 = 25%.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q76",
+    "text": "Choose the part with an error:\n\"Each of the players (A) / were given (B) / a new pair of shoes. (C) / No error (D)\"",
+    "options": [
+     "B",
+     "C",
+     "A",
+     "D"
+    ],
+    "correctIndex": 0,
+    "explanation": "\"Each\" is singular: \"was given\".",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q77",
+    "text": "Choose the part with an error:\n\"My sister is more taller (A) / than all her friends (B) / in the class. (C) / No error (D)\"",
+    "options": [
+     "C",
+     "B",
+     "A",
+     "D"
+    ],
+    "correctIndex": 2,
+    "explanation": "Use only one comparative: \"taller\".",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q78",
+    "text": "Choose the part with an error:\n\"He asked me (A) / that why I was (B) / late for work. (C) / No error (D)\"",
+    "options": [
+     "A",
+     "D",
+     "C",
+     "B"
+    ],
+    "correctIndex": 3,
+    "explanation": "A reported question with \"why\" does not take \"that\".",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q79",
+    "text": "Improve the words in brackets: \"If I [will see] him tomorrow, I shall give him your letter.\"",
+    "options": [
+     "No improvement",
+     "see",
+     "saw",
+     "would see"
+    ],
+    "correctIndex": 1,
+    "explanation": "After \"if\", a future condition takes the simple present: \"If I see him\".",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q80",
+    "text": "Improve the words in brackets: \"I look forward [to meet] you soon.\"",
+    "options": [
+     "No improvement",
+     "for meeting",
+     "to have met",
+     "to meeting"
+    ],
+    "correctIndex": 3,
+    "explanation": "\"Look forward to\" takes the -ing form.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q81",
+    "text": "Fill in the blank: \"The doctor advised him to abstain ____ smoking.\"",
+    "options": [
+     "with",
+     "of",
+     "from",
+     "to"
+    ],
+    "correctIndex": 2,
+    "explanation": "We say \"abstain from\" something.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q82",
+    "text": "Fill in the blank: \"Scarcely had we reached the gate ____ it began to rain.\"",
+    "options": [
+     "than",
+     "then",
+     "when",
+     "so"
+    ],
+    "correctIndex": 2,
+    "explanation": "\"Scarcely ... when\" is the correct pair.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q83",
+    "text": "Fill in the blank: \"There is ____ milk left in the jug, so we cannot make tea for all.\"",
+    "options": [
+     "many",
+     "little",
+     "few",
+     "a few"
+    ],
+    "correctIndex": 1,
+    "explanation": "Milk is uncountable, and \"little\" means almost none.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q84",
+    "text": "Choose the passive form: \"Do not touch the wet paint.\"",
+    "options": [
+     "Let the wet paint not be touched.",
+     "Let not touch the wet paint.",
+     "The wet paint is not touched.",
+     "The wet paint did not be touched."
+    ],
+    "correctIndex": 0,
+    "explanation": "A negative order becomes \"Let ... not be + past participle\".",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q85",
+    "text": "Choose the indirect form: She said, \"I can solve this puzzle.\"",
+    "options": [
+     "She said that she could solve that puzzle.",
+     "She said that she can solve that puzzle.",
+     "She said that I could solve this puzzle.",
+     "She told that she could solve this puzzle."
+    ],
+    "correctIndex": 0,
+    "explanation": "\"Can\" becomes \"could\", and \"this\" becomes \"that\".",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q86",
+    "text": "Choose the word nearest in meaning to PLACID.",
+    "options": [
+     "Crowded",
+     "Pleased",
+     "Noisy",
+     "Calm"
+    ],
+    "correctIndex": 3,
+    "explanation": "The placid lake had no waves: it was calm.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q87",
+    "text": "Choose the word nearest in meaning to FEEBLE.",
+    "options": [
+     "Brave",
+     "Funny",
+     "Heavy",
+     "Weak"
+    ],
+    "correctIndex": 3,
+    "explanation": "A feeble voice is hard to hear because it is weak.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q88",
+    "text": "Choose the word opposite in meaning to TRANSPARENT.",
+    "options": [
+     "Shiny",
+     "Thin",
+     "Opaque",
+     "Clear"
+    ],
+    "correctIndex": 2,
+    "explanation": "Light cannot pass through an opaque thing.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q89",
+    "text": "Choose the word opposite in meaning to GENEROUS.",
+    "options": [
+     "Kind",
+     "Wealthy",
+     "Miserly",
+     "General"
+    ],
+    "correctIndex": 2,
+    "explanation": "A miserly person hates to give or spend.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q90",
+    "text": "Which word is spelt correctly?",
+    "options": [
+     "Embarrass",
+     "Embaras",
+     "Emberrass",
+     "Embarass"
+    ],
+    "correctIndex": 0,
+    "explanation": "It has double r and double s.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q91",
+    "text": "Which word is spelt correctly?",
+    "options": [
+     "Occurence",
+     "Occurrence",
+     "Occurrance",
+     "Ocurrence"
+    ],
+    "correctIndex": 1,
+    "explanation": "It has double c and double r, and ends in -ence.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q92",
+    "text": "One word for: \"a person who walks on the street and is not in a vehicle\"",
+    "options": [
+     "Passenger",
+     "Pedestrian",
+     "Porter",
+     "Cyclist"
+    ],
+    "correctIndex": 1,
+    "explanation": "Footpaths are made for pedestrians.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q93",
+    "text": "What does the idiom \"to throw in the towel\" mean?",
+    "options": [
+     "To give up",
+     "To start a fight",
+     "To share the work",
+     "To wash one's hands"
+    ],
+    "correctIndex": 0,
+    "explanation": "It comes from boxing, where a towel thrown into the ring ended the fight.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q94",
+    "text": "What does the idiom \"a storm in a teacup\" mean?",
+    "options": [
+     "A strong cup of tea",
+     "Much excitement about a small matter",
+     "A danger that nobody noticed",
+     "Very bad weather at sea"
+    ],
+    "correctIndex": 1,
+    "explanation": "A small problem is treated as a very big one.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q95",
+    "text": "Passage: \"Trees keep our towns cool. Their leaves give ____ (1) from the sun, and their roots hold the soil ____ (2). When a tree is cut, birds ____ (3) their homes. We should plant ____ (4) trees than we cut.\"\nWhich word fits blank (1)?",
+    "options": [
+     "shade",
+     "light",
+     "shadowy",
+     "heat"
+    ],
+    "correctIndex": 0,
+    "explanation": "\"Shade\" is the noun for cover from the sun.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q96",
+    "text": "Passage: \"Trees keep our towns cool. Their leaves give ____ (1) from the sun, and their roots hold the soil ____ (2). When a tree is cut, birds ____ (3) their homes. We should plant ____ (4) trees than we cut.\"\nWhich word fits blank (2)?",
+    "options": [
+     "away",
+     "apart",
+     "together",
+     "alone"
+    ],
+    "correctIndex": 2,
+    "explanation": "Roots stop the soil from being washed away.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q97",
+    "text": "Passage: \"Trees keep our towns cool. Their leaves give ____ (1) from the sun, and their roots hold the soil ____ (2). When a tree is cut, birds ____ (3) their homes. We should plant ____ (4) trees than we cut.\"\nWhich word fits blank (3)?",
+    "options": [
+     "lost",
+     "lose",
+     "loose",
+     "losing"
+    ],
+    "correctIndex": 1,
+    "explanation": "The plural subject \"birds\" takes the present verb \"lose\". \"Loose\" means not tight.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q98",
+    "text": "Passage: \"Trees keep our towns cool. Their leaves give ____ (1) from the sun, and their roots hold the soil ____ (2). When a tree is cut, birds ____ (3) their homes. We should plant ____ (4) trees than we cut.\"\nWhich word fits blank (4)?",
+    "options": [
+     "much",
+     "many",
+     "more",
+     "most"
+    ],
+    "correctIndex": 2,
+    "explanation": "\"Than\" needs the comparative \"more\".",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q99",
+    "text": "Read: \"Kamala sold vegetables beside the bus stand. One evening a tired traveller left his bag near her basket. She ran after the bus but could not stop it. Next day she waited with the bag until he came back. He offered her money, but she asked only that he buy his vegetables from her.\"\nWhy did Kamala wait the next day?",
+    "options": [
+     "To return the bag to the traveller",
+     "To meet the bus driver",
+     "To sell the bag",
+     "To catch a bus to another town"
+    ],
+    "correctIndex": 0,
+    "explanation": "She kept the bag safely and waited for its owner.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q100",
+    "text": "Read: \"Kamala sold vegetables beside the bus stand. One evening a tired traveller left his bag near her basket. She ran after the bus but could not stop it. Next day she waited with the bag until he came back. He offered her money, but she asked only that he buy his vegetables from her.\"\nWhat does her reply to the offer of money show?",
+    "options": [
+     "She wanted more money",
+     "She did not like the traveller",
+     "She was afraid of the police",
+     "She was honest and proud of her own work"
+    ],
+    "correctIndex": 3,
+    "explanation": "She refused a reward and asked only for fair trade.",
+    "difficulty": "medium"
+   }
+  ],
+  "or": [
+   {
+    "id": "q1",
+    "text": "ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା କେତେ: 11, 13, 17, 25, 41, ?",
+    "options": [
+     "73",
+     "71",
+     "57",
+     "82"
+    ],
+    "correctIndex": 0,
+    "explanation": "ବ୍ୟବଧାନ ଦୁଇଗୁଣ ହୁଏ: 2, 4, 8, 16, 32। 41 + 32 = 73।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q2",
+    "text": "ଲୁପ୍ତ ସଂଖ୍ୟା କେତେ: 240, 120, 40, 10, ?",
+    "options": [
+     "4",
+     "5",
+     "2",
+     "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "2, 3, 4 ଓ ପରେ 5 ଦ୍ୱାରା ଭାଗ: 10 ÷ 5 = 2।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q3",
+    "text": "ପରବର୍ତ୍ତୀ ପଦ କଣ: ZA, XC, UF, QJ, ?",
+    "options": [
+     "KP",
+     "LN",
+     "MO",
+     "LO"
+    ],
+    "correctIndex": 3,
+    "explanation": "ପ୍ରଥମ ଅକ୍ଷର −2, −3, −4, −5; ଦ୍ୱିତୀୟ +2, +3, +4, +5: L ଓ O।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q4",
+    "text": "ପ୍ରତି ଅକ୍ଷର ବଦଳରେ ଶେଷ ଆଡ଼ୁ ସମାନ ସ୍ଥାନର ଅକ୍ଷର (A ↔ Z, B ↔ Y) ଲେଖିଲେ TIGER କିପରି ହେବ?",
+    "options": [
+     "GRTUI",
+     "GRTVI",
+     "GSTVI",
+     "HRTVI"
+    ],
+    "correctIndex": 1,
+    "explanation": "T→G, I→R, G→T, E→V, R→I।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q5",
+    "text": "ସଂକେତରେ MANGO କୁ NCQKT ଲେଖାଯାଏ। GRAPE କିପରି ଲେଖାଯିବ?",
+    "options": [
+     "HSBQF",
+     "HTDTI",
+     "HTDTJ",
+     "ITDTJ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଅକ୍ଷରକୁ କ୍ରମରେ 1, 2, 3, 4 ଓ 5 ସ୍ଥାନ ଆଗକୁ ନିଅନ୍ତୁ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q6",
+    "text": "ପତ୍ର : ଗଛ :: ପାଖୁଡ଼ା : ?",
+    "options": [
+     "ଚେର",
+     "ଫୁଲ",
+     "ମହୁ",
+     "ବଗିଚା"
+    ],
+    "correctIndex": 1,
+    "explanation": "ପତ୍ର ଗଛର ଓ ପାଖୁଡ଼ା ଫୁଲର ଅଂଶ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q7",
+    "text": "4 : 20 :: 9 : ?",
+    "options": [
+     "90",
+     "45",
+     "81",
+     "99"
+    ],
+    "correctIndex": 0,
+    "explanation": "4² + 4 = 20, 9² + 9 = 90।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q8",
+    "text": "ଅଲଗା ସଂଖ୍ୟା ଯୋଡ଼ିଟି ବାଛନ୍ତୁ।",
+    "options": [
+     "6 – 216",
+     "3 – 27",
+     "5 – 125",
+     "4 – 68"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଦ୍ୱିତୀୟ ସଂଖ୍ୟା ପ୍ରଥମର ଘନ। 4³ = 64, 68 ନୁହେଁ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q9",
+    "text": "ଅଲଗାଟିକୁ ବାଛନ୍ତୁ।",
+    "options": [
+     "କଥକ",
+     "ତବଲା",
+     "ମୃଦଙ୍ଗ",
+     "ଢୋଲକ"
+    ],
+    "correctIndex": 0,
+    "explanation": "କଥକ ଏକ ନୃତ୍ୟ; ଅନ୍ୟଗୁଡ଼ିକ ବାଦ୍ୟ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q10",
+    "text": "ପ୍ରଥମରୁ ଶେଷ କେଉଁ କ୍ରମ ଠିକ୍: 1. ଗଛ 2. ଫଳ 3. ମଞ୍ଜି 4. ଫୁଲ 5. ରସ",
+    "options": [
+     "3, 4, 1, 2, 5",
+     "3, 1, 2, 4, 5",
+     "3, 1, 4, 2, 5",
+     "1, 3, 4, 2, 5"
+    ],
+    "correctIndex": 2,
+    "explanation": "ମଞ୍ଜିରୁ ଗଛ, ଗଛରୁ ଫୁଲ, ଫୁଲରୁ ଫଳ, ଫଳରୁ ରସ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q11",
+    "text": "ଇଂରାଜୀ ଅଭିଧାନ କ୍ରମରେ କେଉଁ ଶବ୍ଦ ତୃତୀୟ?",
+    "options": [
+     "Margin",
+     "Marine",
+     "Marble",
+     "Market"
+    ],
+    "correctIndex": 1,
+    "explanation": "Marble, Margin, Marine, Market।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q12",
+    "text": "ନେହା ଜଣେ ବ୍ୟକ୍ତିଙ୍କୁ କହିଲେ, \"ଆପଣଙ୍କ ଏକମାତ୍ର ଭାଇଙ୍କ ଝିଅ ମୋ ମାଆ।\" ସେ ବ୍ୟକ୍ତି ନେହାଙ୍କ ମାଆଙ୍କର କିଏ?",
+    "options": [
+     "କକା/ଜେଠା",
+     "ଭାଇ",
+     "ବାପା",
+     "ଜେଜେ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ନେହାଙ୍କ ମାଆ ତାଙ୍କ ଭାଇଙ୍କ ଝିଅ, ତେଣୁ ସେ କକା ବା ଜେଠା।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q13",
+    "text": "ଅଲି 15 ମି ଦକ୍ଷିଣ, ବାମକୁ ବୁଲି 20 ମି, ପୁଣି ବାମକୁ ବୁଲି 15 ମି ଗଲେ। ଆରମ୍ଭ ସ୍ଥାନରୁ କେତେ ମିଟର?",
+    "options": [
+     "35",
+     "25",
+     "20",
+     "50"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଦକ୍ଷିଣ ଓ ଉତ୍ତର କଟିଯାଏ। ସେ 20 ମି ପୂର୍ବରେ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q14",
+    "text": "ଉକ୍ତି: ସବୁ କିରାଣୀ ଟାଇପିଷ୍ଟ। କୌଣସି ଟାଇପିଷ୍ଟ ଡ୍ରାଇଭର ନୁହେଁ।\nନିଷ୍କର୍ଷ: I. କୌଣସି କିରାଣୀ ଡ୍ରାଇଭର ନୁହେଁ। II. କିଛି ଡ୍ରାଇଭର କିରାଣୀ।",
+    "options": [
+     "ଉଭୟ I ଓ II ଠିକ୍",
+     "I କି II କୌଣସିଟି ଠିକ୍ ନୁହେଁ",
+     "କେବଳ II ଠିକ୍",
+     "କେବଳ I ଠିକ୍"
+    ],
+    "correctIndex": 3,
+    "explanation": "କିରାଣୀ ପୂରା ଟାଇପିଷ୍ଟ ଭିତରେ, ଓ ଟାଇପିଷ୍ଟ ଡ୍ରାଇଭରଠାରୁ ପୂରା ଅଲଗା; ତେଣୁ କିରାଣୀ ଓ ଡ୍ରାଇଭର ମିଶନ୍ତି ନାହିଁ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q15",
+    "text": "ଉକ୍ତି: ସବୁ ମୁଦି ଚୁଡ଼ି। ସବୁ ଚୁଡ଼ି ସୁନା ଜିନିଷ।\nନିଷ୍କର୍ଷ: I. ସବୁ ମୁଦି ସୁନା ଜିନିଷ। II. ସବୁ ସୁନା ଜିନିଷ ମୁଦି।",
+    "options": [
+     "I କି II କୌଣସିଟି ଠିକ୍ ନୁହେଁ",
+     "କେବଳ I ଠିକ୍",
+     "କେବଳ II ଠିକ୍",
+     "ଉଭୟ I ଓ II ଠିକ୍"
+    ],
+    "correctIndex": 1,
+    "explanation": "ମୁଦି ଚୁଡ଼ି ଭିତରେ ଓ ଚୁଡ଼ି ସୁନା ଜିନିଷ ଭିତରେ। ଓଲଟା ସତ ନହୋଇପାରେ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q16",
+    "text": "ଡାକ୍ତର, ମହିଳା ଓ ମାଆଙ୍କୁ କେଉଁ ବୃତ୍ତ ଚିତ୍ର ଠିକ୍ ଦର୍ଶାଏ?",
+    "options": [
+     "ମହିଳା ଭିତରେ ମାଆ, ମାଆ ଭିତରେ ଡାକ୍ତର",
+     "ତିନିଟି ଅଲଗା ବୃତ୍ତ",
+     "ଡାକ୍ତର ଭିତରେ ମହିଳା, ମାଆ ଅଲଗା",
+     "ମହିଳା ଭିତରେ ମାଆ, ଓ ଡାକ୍ତର ଉଭୟକୁ କାଟିଥିବା"
+    ],
+    "correctIndex": 3,
+    "explanation": "ସବୁ ମାଆ ମହିଳା। କିଛି ଡାକ୍ତର ମହିଳା, କିଛି ମାଆ ଓ କିଛି ପୁରୁଷ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q17",
+    "text": "\"?\" ର ମୂଲ୍ୟ କେତେ: 5 (39) 7, 6 (28) 4, 8 (?) 9। ମଝି ସଂଖ୍ୟା ଦୁଇ ପାଖର ସଂଖ୍ୟାରୁ ସମାନ ନିୟମରେ ଆସେ।",
+    "options": [
+     "68",
+     "76",
+     "72",
+     "81"
+    ],
+    "correctIndex": 1,
+    "explanation": "ଗୁଣି 4 ମିଶାନ୍ତୁ: 8 × 9 + 4 = 76।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q18",
+    "text": "କେଉଁ ଦୁଇ ସଂଖ୍ୟା ସ୍ଥାନ ବଦଳାଇଲେ ସମୀକରଣ ଠିକ୍ ହେବ? 9 + 8 × 4 − 20 = 24",
+    "options": [
+     "4 ଓ 9",
+     "8 ଓ 20",
+     "9 ଓ 20",
+     "9 ଓ 8"
+    ],
+    "correctIndex": 3,
+    "explanation": "8 + 9 × 4 − 20 = 8 + 36 − 20 = 24।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q19",
+    "text": "କାଗଜ ପଟିକୁ ଲମ୍ବ ଦିଗରେ ତିନିଥର ଅଧା ଭାଙ୍ଗି, ଭଙ୍ଗା ଖଣ୍ଡର ଠିକ୍ ମଝିରେ ସିଧା ଥରେ କଟାଗଲା। ପଟିଟି କେତେ ଖଣ୍ଡ ହେବ?",
+    "options": [
+     "6",
+     "9",
+     "8",
+     "16"
+    ],
+    "correctIndex": 1,
+    "explanation": "ତିନି ଭାଙ୍ଗରେ 8 ସ୍ତର, ତେଣୁ ପଟିରେ 8ଟି କଟା, ଯାହା 9 ଖଣ୍ଡ କରେ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q20",
+    "text": "ଛଅଟି ବହିର ଗଦାରେ ଗଣିତ ପଦାର୍ଥ ବିଜ୍ଞାନର ଠିକ୍ ଉପରେ। ହିନ୍ଦୀ ସବା ତଳେ। କଳା ଇଂରାଜୀର ଠିକ୍ ତଳେ। ପଦାର୍ଥ ବିଜ୍ଞାନ ହିନ୍ଦୀର ଠିକ୍ ଉପରେ। ଇତିହାସ ସବା ଉପରେ। ଉପରୁ ତୃତୀୟ କେଉଁଟି?",
+    "options": [
+     "ଇଂରାଜୀ",
+     "ପଦାର୍ଥ ବିଜ୍ଞାନ",
+     "ଗଣିତ",
+     "କଳା"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଉପରୁ: ଇତିହାସ, ଇଂରାଜୀ, କଳା, ଗଣିତ, ପଦାର୍ଥ ବିଜ୍ଞାନ, ହିନ୍ଦୀ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q21",
+    "text": "ମୋହନ ସୀତାଠାରୁ 7 ବର୍ଷ ବଡ଼। ପାଞ୍ଚ ବର୍ଷ ତଳେ ତାଙ୍କ ବୟସ ସୀତାର ଦୁଇଗୁଣ ଥିଲା। ମୋହନଙ୍କ ବୟସ ଏବେ କେତେ?",
+    "options": [
+     "19",
+     "21",
+     "17",
+     "14"
+    ],
+    "correctIndex": 0,
+    "explanation": "m − 5 = 2(m − 12), ତେଣୁ m = 19।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q22",
+    "text": "ଅଧିବର୍ଷର 1 ମାର୍ଚ୍ଚ ଶୁକ୍ରବାର ହେଲେ ସେହି ବର୍ଷର 1 ଫେବୃଆରୀ କେଉଁ ବାର ଥିଲା?",
+    "options": [
+     "ଗୁରୁବାର",
+     "ବୁଧବାର",
+     "ଶନିବାର",
+     "ଶୁକ୍ରବାର"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଅଧିବର୍ଷରେ ଫେବୃଆରୀ 29 ଦିନ, 4 ସପ୍ତାହରୁ 1 ଅଧିକ। ଶୁକ୍ରବାର − 1 = ଗୁରୁବାର।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q23",
+    "text": "1 ରୁ 50 ମଧ୍ୟରେ 4 ଓ 6 ଉଭୟ ଦ୍ୱାରା ବିଭାଜ୍ୟ ସବୁ ସଂଖ୍ୟାର ଯୋଗଫଳ କେତେ?",
+    "options": [
+     "156",
+     "72",
+     "120",
+     "108"
+    ],
+    "correctIndex": 2,
+    "explanation": "12 ର ଗୁଣିତକ: 12 + 24 + 36 + 48 = 120।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q24",
+    "text": "ଘନର ଛଅ ପାର୍ଶ୍ୱରେ 1ରୁ 6 ଲେଖା। 1 ର ବିପରୀତରେ 4, 2 ର ବିପରୀତରେ 6। ତଳେ 3 ଥିଲେ ଉପରେ କଣ?",
+    "options": [
+     "2",
+     "6",
+     "5",
+     "1"
+    ],
+    "correctIndex": 2,
+    "explanation": "ତୃତୀୟ ଯୋଡ଼ି ପାଇଁ କେବଳ 3 ଓ 5 ବଳେ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q25",
+    "text": "ଲୁପ୍ତ ଅକ୍ଷର: p _ q p r _ p r q _ r q। \"prq\" ବାରମ୍ବାର ଆସିବା ପାଇଁ କ୍ରମରେ କେଉଁ ଅକ୍ଷର ବସିବ?",
+    "options": [
+     "r, q, p",
+     "q, r, p",
+     "r, p, q",
+     "p, q, r"
+    ],
+    "correctIndex": 0,
+    "explanation": "prq prq prq prq।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q26",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ମହାସ୍ନାନାଗାର ମହେଞ୍ଜୋଦାରୋରୁ ମିଳିଥିଲା।\n2. ହରପ୍ପା ସହରର ଲୋକେ ଲୁହା ଉପକରଣ ବ୍ୟବହାର କରୁଥିଲେ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଏହା ବ୍ରୋଞ୍ଜ ଯୁଗର ସଭ୍ୟତା; ଲୁହା ପରେ ଆସିଲା।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q27",
+    "text": "ରାଜା ଓ ସଭାକବି/ପଣ୍ଡିତଙ୍କ କେଉଁ ଯୋଡ଼ି ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "ଚନ୍ଦ୍ରଗୁପ୍ତ ବିକ୍ରମାଦିତ୍ୟ – କାଳିଦାସ",
+     "ଆକବର – କଲ୍ହଣ",
+     "ହର୍ଷ – ବାଣଭଟ୍ଟ",
+     "କୃଷ୍ଣଦେବରାୟ – ତେନାଲି ରମଣ"
+    ],
+    "correctIndex": 1,
+    "explanation": "କଲ୍ହଣ 12ଶ ଶତାବ୍ଦୀ କାଶ୍ମୀରରେ ରାଜତରଙ୍ଗିଣୀ ଲେଖିଥିଲେ। ଆକବରଙ୍କ ସଭାରେ ଆବୁଲ ଫଜଲ ଥିଲେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q28",
+    "text": "ଖବରକାଗଜ ଓ ତାକୁ ଚଳାଇଥିବା ନେତାଙ୍କ କେଉଁ ଯୋଡ଼ି ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "ନ୍ୟୁ ଇଣ୍ଡିଆ – ଆନି ବେସାନ୍ତ",
+     "ଅଲ୍-ହିଲାଲ – ମୌଲାନା ଆଜାଦ",
+     "କେଶରୀ – ମହାତ୍ମା ଗାନ୍ଧୀ",
+     "ବେଙ୍ଗଲୀ – ସୁରେନ୍ଦ୍ରନାଥ ବାନାର୍ଜୀ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ତିଳକ ମରାଠୀରେ କେଶରୀ ଚଳାଉଥିଲେ। ଗାନ୍ଧୀ ୟଙ୍ଗ ଇଣ୍ଡିଆ ଓ ହରିଜନ ଚଳାଉଥିଲେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q29",
+    "text": "ସମୟ କ୍ରମରେ ସଜାନ୍ତୁ: P. ପୁନା ଚୁକ୍ତି Q. ଚୌରିଚୌରା ଘଟଣା R. କ୍ରିପ୍ସ ମିଶନ S. କ୍ୟାବିନେଟ ମିଶନ",
+    "options": [
+     "Q, P, S, R",
+     "Q, R, P, S",
+     "P, Q, R, S",
+     "Q, P, R, S"
+    ],
+    "correctIndex": 3,
+    "explanation": "1922, 1932, 1942 ଓ 1946।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q30",
+    "text": "ଶାସ୍ତ୍ରୀୟ ନୃତ୍ୟ ଓ ରାଜ୍ୟର କେଉଁ ଯୋଡ଼ି ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "ମୋହିନୀଆଟ୍ଟମ – ଆସାମ",
+     "ଭରତନାଟ୍ୟମ – ତାମିଲନାଡ଼ୁ",
+     "କୁଚିପୁଡ଼ି – ଆନ୍ଧ୍ରପ୍ରଦେଶ",
+     "କଥାକଳି – କେରଳ"
+    ],
+    "correctIndex": 0,
+    "explanation": "ମୋହିନୀଆଟ୍ଟମ ମଧ୍ୟ କେରଳର। ସତ୍ରିୟା ଆସାମର ଶାସ୍ତ୍ରୀୟ ନୃତ୍ୟ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q31",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ଭାରତର ରାଷ୍ଟ୍ରପତି ଏକ ନିର୍ବାଚକ ମଣ୍ଡଳୀ ଦ୍ୱାରା ନିର୍ବାଚିତ ହୁଅନ୍ତି।\n2. ସଂସଦର ମନୋନୀତ ସଭ୍ୟ ରାଷ୍ଟ୍ରପତି ନିର୍ବାଚନରେ ଭୋଟ ଦିଅନ୍ତି।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 0,
+    "explanation": "କେବଳ ନିର୍ବାଚିତ ସାଂସଦ ଓ ନିର୍ବାଚିତ ବିଧାୟକ (ଦିଲ୍ଲୀ ଓ ପୁଡୁଚେରୀ ସହ) ଭୋଟ ଦିଅନ୍ତି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q32",
+    "text": "ଡ. ବି.ଆର. ଆମ୍ବେଦକର କେଉଁ ମୌଳିକ ଅଧିକାରକୁ ସମ୍ବିଧାନର \"ହୃଦୟ ଓ ଆତ୍ମା\" କହିଥିଲେ?",
+    "options": [
+     "ସମାନତା ଅଧିକାର",
+     "ଧର୍ମ ସ୍ୱାଧୀନତା ଅଧିକାର",
+     "ସାମ୍ବିଧାନିକ ପ୍ରତିକାର ଅଧିକାର",
+     "ଶୋଷଣ ବିରୁଦ୍ଧରେ ଅଧିକାର"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଧାରା 32 ଦ୍ୱାରା ନାଗରିକ ସିଧା ସୁପ୍ରିମକୋର୍ଟ ଯାଇପାରନ୍ତି।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q33",
+    "text": "ଲୋକସଭା ପାସ୍ କରିଥିବା ସାଧାରଣ ବିଲ୍‌କୁ ରାଜ୍ୟସଭା ନାକଚ କଲା। ଅଚଳାବସ୍ଥା କିପରି ଦୂର ହେବ?",
+    "options": [
+     "ସୁପ୍ରିମକୋର୍ଟଙ୍କ ଆଦେଶ",
+     "ଉଭୟ ସଦନର ମିଳିତ ଅଧିବେଶନ",
+     "କେବଳ ବାଚସ୍ପତିଙ୍କ ଦସ୍ତଖତ",
+     "ରାଜ୍ୟ ବିଧାନସଭାର ଭୋଟ"
+    ],
+    "correctIndex": 1,
+    "explanation": "ଧାରା 108 ଅନୁସାରେ ରାଷ୍ଟ୍ରପତି ମିଳିତ ଅଧିବେଶନ ଡାକିପାରନ୍ତି। ଅର୍ଥ ବିଲ୍ ଓ ସଂଶୋଧନ ବିଲ୍ ପାଇଁ ନୁହେଁ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q34",
+    "text": "ବ୍ୟାଙ୍କ କିରାଣୀ କେଉଁ କ୍ଷେତ୍ରରେ କାମ କରନ୍ତି?",
+    "options": [
+     "ପ୍ରାଥମିକ କ୍ଷେତ୍ର",
+     "ଦ୍ୱିତୀୟକ କ୍ଷେତ୍ର",
+     "ଖଣି କ୍ଷେତ୍ର",
+     "ତୃତୀୟକ କ୍ଷେତ୍ର"
+    ],
+    "correctIndex": 3,
+    "explanation": "ତୃତୀୟକ କ୍ଷେତ୍ର ସେବା ଦିଏ: ବ୍ୟାଙ୍କିଂ, ପରିବହନ, ଶିକ୍ଷା।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q35",
+    "text": "ଏକ ଡଲାରର ଦର ₹80 ରୁ ₹85 ହେଲେ ସିଧାସଳଖ କାହାର ଲାଭ?",
+    "options": [
+     "ତୈଳ ଆମଦାନି କରୁଥିବା କମ୍ପାନୀ",
+     "ଡଲାରରେ ଆୟ କରୁଥିବା ଭାରତୀୟ ରପ୍ତାନିକାରୀ",
+     "ଆମେରିକାରେ ଫି ଦେଉଥିବା ଛାତ୍ର",
+     "ଆମେରିକାରୁ ଫୋନ କିଣୁଥିବା ଭାରତୀୟ"
+    ],
+    "correctIndex": 1,
+    "explanation": "ପ୍ରତି ଡଲାରରୁ ଅଧିକ ଟଙ୍କା ମିଳେ; ଡଲାରରେ ଦେଉଥିବା ଲୋକଙ୍କ କ୍ଷତି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q36",
+    "text": "ବନ୍ଧ ଓ ନଦୀର କେଉଁ ଯୋଡ଼ି ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "ସର୍ଦ୍ଦାର ସରୋବର – ନର୍ମଦା",
+     "ନାଗାର୍ଜୁନ ସାଗର – କୃଷ୍ଣା",
+     "ଟିହରୀ – ଯମୁନା",
+     "ଭାକ୍ରା – ସତଲଜ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଟିହରୀ ବନ୍ଧ ଉତ୍ତରାଖଣ୍ଡର ଭାଗୀରଥୀ ନଦୀରେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q37",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ଅଧିକ ବର୍ଷା ଓ ଅଧିକ ତାପ ଥିବା ଅଞ୍ଚଳରେ ଲାଟେରାଇଟ ମାଟି ହୁଏ।\n2. ପଟୁ ମାଟି ନଦୀ ଦ୍ୱାରା ଆସି ଜମା ହୁଏ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ପ୍ରବଳ ବର୍ଷା ଖଣିଜ ଧୋଇନେଇ ଲାଟେରାଇଟ ଛାଡ଼େ; ନଦୀ ସମତଳରେ ଉର୍ବର ପଟୁ ମାଟି ଛାଡ଼େ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q38",
+    "text": "ଜଣେ ଯାତ୍ରୀ ଆନ୍ତର୍ଜାତୀୟ ତାରିଖ ରେଖାକୁ ପଶ୍ଚିମରୁ ପୂର୍ବ (ଏସିଆରୁ ଆମେରିକା) ପାର ହେଲେ। ତାରିଖ କଣ ହେବ?",
+    "options": [
+     "ଦୁଇ ଦିନ ଆଗେଇଯିବ",
+     "ଏକ ଦିନ ଆଗେଇଯିବ",
+     "ଏକ ଦିନ ପଛେଇଯିବ",
+     "ସମାନ ରହିବ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ପୂର୍ବକୁ ପାର ହେଲେ ଗୋଟିଏ ଦିନ ଦୁଇଥର ଆସେ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q39",
+    "text": "ବାୟୁମଣ୍ଡଳର କେଉଁ ସ୍ତରରେ ଅଧିକାଂଶ ପାଣିପାଗ ଘଟେ?",
+    "options": [
+     "ଟ୍ରୋପୋସ୍ଫିୟର",
+     "ଥର୍ମୋସ୍ଫିୟର",
+     "ଷ୍ଟ୍ରାଟୋସ୍ଫିୟର",
+     "ମେସୋସ୍ଫିୟର"
+    ],
+    "correctIndex": 0,
+    "explanation": "ପ୍ରାୟ ସବୁ ଜଳୀୟ ବାଷ୍ପ, ମେଘ ଓ ଝଡ଼ ଏହି ସବୁଠାରୁ ତଳ ସ୍ତରରେ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q40",
+    "text": "ଗୋଟିଏ ବଲ୍ ସିଧା ଉପରକୁ ଫିଙ୍ଗାଗଲା। ସର୍ବୋଚ୍ଚ ସ୍ଥାନରେ କେଉଁଟି ଠିକ୍?",
+    "options": [
+     "ତ୍ୱରଣ ଉପର ଆଡ଼କୁ",
+     "ବେଗ ଶୂନ୍ୟ, କିନ୍ତୁ ତ୍ୱରଣ ଶୂନ୍ୟ ନୁହେଁ",
+     "ବେଗ ଓ ତ୍ୱରଣ ଉଭୟ ଶୂନ୍ୟ",
+     "ବେଗ ସର୍ବାଧିକ"
+    ],
+    "correctIndex": 1,
+    "explanation": "ମାଧ୍ୟାକର୍ଷଣ (ପ୍ରାୟ 9.8 ମି/ସେ² ତଳକୁ) ସବୁବେଳେ କାମ କରେ।",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q41",
+    "text": "1,500 W ର ହିଟର ଦିନକୁ 4 ଘଣ୍ଟା ଚାଲେ। 10 ଦିନରେ କେତେ ୟୁନିଟ୍ (kWh) ଖର୍ଚ୍ଚ?",
+    "options": [
+     "6",
+     "600",
+     "45",
+     "60"
+    ],
+    "correctIndex": 3,
+    "explanation": "1.5 kW × 4 ଘଣ୍ଟା × 10 = 60 ୟୁନିଟ୍।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q42",
+    "text": "ଅମ୍ଳ ଓ ତାର ଉତ୍ସର କେଉଁ ଯୋଡ଼ି ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "ଲାକ୍ଟିକ ଅମ୍ଳ – ତେନ୍ତୁଳି",
+     "ସାଇଟ୍ରିକ ଅମ୍ଳ – ଲେମ୍ବୁ",
+     "ଏସିଟିକ ଅମ୍ଳ – ଭିନେଗାର",
+     "ଫର୍ମିକ ଅମ୍ଳ – ପିମ୍ପୁଡ଼ି କାମୁଡ଼ା"
+    ],
+    "correctIndex": 0,
+    "explanation": "ତେନ୍ତୁଳିରେ ଟାର୍ଟାରିକ ଅମ୍ଳ; ଲାକ୍ଟିକ ଅମ୍ଳ ଦହିରେ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q43",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ଗ୍ରାଫାଇଟ ବିଦ୍ୟୁତ ପରିବହନ କରେ।\n2. ହୀରା ଓ ଗ୍ରାଫାଇଟ ଉଭୟ କାର୍ବନର ରୂପ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଗ୍ରାଫାଇଟର ସ୍ତର ମଧ୍ୟରେ ମୁକ୍ତ ଇଲେକ୍ଟ୍ରନ ଅଛି; ହୀରା ପରିବହନ କରେ ନାହିଁ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q44",
+    "text": "ଏହି ଉକ୍ତିଗୁଡ଼ିକୁ ଦେଖନ୍ତୁ:\n1. ଧମନୀର କାନ୍ଥ ଶିରାଠାରୁ ମୋଟା।\n2. ଶିରାରେ ଥିବା କପାଟିକା ରକ୍ତକୁ ପଛକୁ ଫେରିବାକୁ ଦିଏ ନାହିଁ।\nକେଉଁଟି/କେଉଁଗୁଡ଼ିକ ଠିକ୍?",
+    "options": [
+     "କେବଳ 1",
+     "କେବଳ 2",
+     "ଉଭୟ 1 ଓ 2",
+     "1 କି 2 କୌଣସିଟି ନୁହେଁ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ଧମନୀ ହୃଦୟରୁ ଅଧିକ ଚାପରେ ରକ୍ତ ନିଏ; ଶିରାରେ ଚାପ କମ୍, ତେଣୁ କପାଟିକା ଦରକାର।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q45",
+    "text": "ରକ୍ତରେ ଶର୍କରା ନିୟନ୍ତ୍ରଣ କରୁଥିବା ଇନସୁଲିନ କେଉଁଠି ତିଆରି ହୁଏ?",
+    "options": [
+     "ଥାଇରଏଡ୍",
+     "ପିଟୁଇଟାରୀ ଗ୍ରନ୍ଥି",
+     "ବୃକ୍‌କ",
+     "ଅଗ୍ନାଶୟ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଇନସୁଲିନ କମିଲେ ମଧୁମେହ ହୁଏ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q46",
+    "text": "କିସମିସ୍‌କୁ କିଛି ଘଣ୍ଟା ସାଦା ପାଣିରେ ରଖିଲେ ଫୁଲିଯାଏ। କାହିଁକି?",
+    "options": [
+     "ଚିନି ଗ୍ୟାସରେ ପରିଣତ ହୁଏ",
+     "କୋଷ ଶୀଘ୍ର ବିଭାଜିତ ହୁଏ",
+     "ପାଣିରୁ ଲୁଣ ଭିତରକୁ ଯାଏ",
+     "ଅଭିସରଣ ଦ୍ୱାରା ପାଣି ଭିତରକୁ ଯାଏ"
+    ],
+    "correctIndex": 3,
+    "explanation": "ବାହାରର ପତଳା ଦ୍ରବଣରୁ ଭିତରର ଗାଢ଼ ଚିନି ଦ୍ରବଣକୁ ଚୋପା ଦେଇ ପାଣି ଯାଏ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q47",
+    "text": "ଖେଳ ଶବ୍ଦ ଓ ଖେଳର କେଉଁ ଯୋଡ଼ି ଠିକ୍ ନୁହେଁ?",
+    "options": [
+     "ପେନାଲ୍ଟି କର୍ଣ୍ଣର – ହକି",
+     "ଫ୍ରି ଥ୍ରୋ – ବାସ୍କେଟବଲ",
+     "ସ୍ମାସ୍ – ଖୋ-ଖୋ",
+     "LBW – କ୍ରିକେଟ"
+    ],
+    "correctIndex": 2,
+    "explanation": "ସ୍ମାସ୍ ବ୍ୟାଡମିଣ୍ଟନ, ଟେନିସ ଓ ଭଲିବଲରେ ହୁଏ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q48",
+    "text": "ରାମନ ମ୍ୟାଗସେସେ ପୁରସ୍କାର କେଉଁ ଦେଶର ପୂର୍ବତନ ରାଷ୍ଟ୍ରପତିଙ୍କ ନାମରେ?",
+    "options": [
+     "ଇଣ୍ଡୋନେସିଆ",
+     "ଥାଇଲ୍ୟାଣ୍ଡ",
+     "ମାଲେସିଆ",
+     "ଫିଲିପାଇନ୍ସ"
+    ],
+    "correctIndex": 3,
+    "explanation": "1957ରେ ଆରମ୍ଭ; ଏସିଆର ଲୋକଙ୍କ ସେବା ପାଇଁ ଦିଆଯାଏ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q49",
+    "text": "ପ୍ରାଣବନ୍ତ ନୃତ୍ୟ ସହ ବସନ୍ତ ପର୍ବ ବିହୁ ମୁଖ୍ୟତଃ କେଉଁ ରାଜ୍ୟର?",
+    "options": [
+     "ଗୋଆ",
+     "ଆସାମ",
+     "ରାଜସ୍ଥାନ",
+     "ପଞ୍ଜାବ"
+    ],
+    "correctIndex": 1,
+    "explanation": "ଏପ୍ରିଲର ରଙ୍ଗାଲୀ ବିହୁ ଅସମୀୟା ନବବର୍ଷ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q50",
+    "text": "କିଓଟୋ ପ୍ରୋଟୋକଲ ଓ ପ୍ୟାରିସ ଚୁକ୍ତି ଉଭୟ କେଉଁ ବିଷୟରେ?",
+    "options": [
+     "ସବୁଜଗୃହ ଗ୍ୟାସ କମାଇବା",
+     "ଏସିଆରେ ମୁକ୍ତ ବାଣିଜ୍ୟ",
+     "ଲ୍ୟାଣ୍ଡମାଇନ୍ ନିଷେଧ",
+     "ମହାକାଶ ଯାତ୍ରାର ନିୟମ"
+    ],
+    "correctIndex": 0,
+    "explanation": "କିଓଟୋ (1997) ଧନୀ ଦେଶଙ୍କ ପାଇଁ ଲକ୍ଷ୍ୟ ରଖିଲା; ପ୍ୟାରିସ (2015) ପ୍ରତି ଦେଶକୁ ଯୋଜନା କରିବାକୁ କହେ।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q51",
+    "text": "480 ର 15% + 360 ର 25% କେତେ?",
+    "options": [
+     "162",
+     "210",
+     "152",
+     "172"
+    ],
+    "correctIndex": 0,
+    "explanation": "72 + 90 = 162।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q52",
+    "text": "ରବିଙ୍କ ଆୟ ମୋହନଙ୍କଠାରୁ 25% ଅଧିକ। ମୋହନଙ୍କ ଆୟ ରବିଙ୍କଠାରୁ କେତେ ପ୍ରତିଶତ କମ୍?",
+    "options": [
+     "15%",
+     "20%",
+     "22.5%",
+     "25%"
+    ],
+    "correctIndex": 1,
+    "explanation": "125 ରୁ 25 = 20%।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q53",
+    "text": "₹4,500 ର ସାଇକେଲକୁ ₹300 ରେ ମରାମତି କରି ₹5,520 ରେ ବିକାଗଲା। ଲାଭ ପ୍ରତିଶତ କେତେ?",
+    "options": [
+     "12%",
+     "16%",
+     "15%",
+     "22.67%"
+    ],
+    "correctIndex": 2,
+    "explanation": "ମୋଟ କ୍ରୟ 4,800। ଲାଭ 720 = 15%।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q54",
+    "text": "ପୁସ୍ତକ ବିକ୍ରେତା ଚାରିଟି ବହି କିଣିଲେ ଗୋଟିଏ ମାଗଣା ଦିଅନ୍ତି। ଏହା କେତେ ପ୍ରତିଶତ ରିହାତି?",
+    "options": [
+     "25%",
+     "16.67%",
+     "20%",
+     "24%"
+    ],
+    "correctIndex": 2,
+    "explanation": "5ଟି ବହିରୁ 1ଟି ମାଗଣା: 20%।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q55",
+    "text": "ଯଦି A : B = 3 : 5 ଓ B : C = 7 : 4, ତେବେ A : C = ?",
+    "options": [
+     "12 : 35",
+     "21 : 20",
+     "20 : 21",
+     "3 : 4"
+    ],
+    "correctIndex": 1,
+    "explanation": "3/5 × 7/4 = 21/20।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q56",
+    "text": "₹2,700 ମୂଲ୍ୟର ₹10, ₹20 ଓ ₹60 ଟିକେଟ ସମାନ ସଂଖ୍ୟାରେ ଅଛି। ମୋଟ କେତୋଟି ଟିକେଟ?",
+    "options": [
+     "90",
+     "30",
+     "60",
+     "120"
+    ],
+    "correctIndex": 0,
+    "explanation": "ଗୋଟିଏ ସେଟ୍ ₹90। 2,700 ÷ 90 = 30 ସେଟ୍ = 90 ଟିକେଟ।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q57",
+    "text": "20ଟି ସଂଖ୍ୟାର ହାରାହାରି 35। ପରେ ଜଣାଗଲା 62 କୁ 26 ପଢ଼ାଯାଇଥିଲା। ଠିକ୍ ହାରାହାରି କେତେ?",
+    "options": [
+     "33.2",
+     "36.2",
+     "37",
+     "36.8"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଯୋଗଫଳ 36 ବଢ଼ିବ, ହାରାହାରି 1.8 ବଢ଼ି 36.8।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q58",
+    "text": "ବାର୍ଷିକ 9% ହାରରେ 3 ବର୍ଷ 6 ମାସରେ ₹1,260 ସରଳ ସୁଧ ଦେଉଥିବା ମୂଳଧନ କେତେ?",
+    "options": [
+     "₹4,000",
+     "₹4,200",
+     "₹4,500",
+     "₹3,600"
+    ],
+    "correctIndex": 0,
+    "explanation": "1,260 × 100 ÷ (9 × 3.5) = ₹4,000।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q59",
+    "text": "ଗୋଟିଏ ଟ୍ୟାପ୍ 8 ଘଣ୍ଟାରେ ଟାଙ୍କି ପୂରାଏ, କିନ୍ତୁ ଛିଦ୍ର ଯୋଗୁଁ 10 ଘଣ୍ଟା ଲାଗେ। ଛିଦ୍ର ପୂରା ଟାଙ୍କି କେତେ ଘଣ୍ଟାରେ ଖାଲି କରିବ?",
+    "options": [
+     "18",
+     "20",
+     "40",
+     "80"
+    ],
+    "correctIndex": 2,
+    "explanation": "1/8 − 1/10 = 1/40, ତେଣୁ 40 ଘଣ୍ଟା।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q60",
+    "text": "କାର୍ 180 କିମି 60 ଓ ପରବର୍ତ୍ତୀ 180 କିମି 90 କିମି/ଘଣ୍ଟାରେ ଯାଏ। ହାରାହାରି ବେଗ କେତେ?",
+    "options": [
+     "70",
+     "80",
+     "75",
+     "72"
+    ],
+    "correctIndex": 3,
+    "explanation": "ସମୟ = 3 + 2 = 5 ଘଣ୍ଟା। 360 ÷ 5 = 72 କିମି/ଘଣ୍ଟା।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q61",
+    "text": "200 ମି ଦୌଡ଼ରେ A, B କୁ 20 ମିରେ ହରାଏ। ସେହି ବେଗରେ କେତେ ମିଟର ଦୌଡ଼ରେ 50 ମିରେ ହରାଇବ?",
+    "options": [
+     "450",
+     "500",
+     "400",
+     "550"
+    ],
+    "correctIndex": 1,
+    "explanation": "200 ମିରେ 20 ମି ଆଗୁଆ, ତେଣୁ 50 ମି ପାଇଁ 500 ମି।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q62",
+    "text": "504 କୁ କେଉଁ କ୍ଷୁଦ୍ରତମ ସଂଖ୍ୟାରେ ଗୁଣିଲେ ପୂର୍ଣ୍ଣବର୍ଗ ହେବ?",
+    "options": [
+     "2",
+     "21",
+     "14",
+     "7"
+    ],
+    "correctIndex": 2,
+    "explanation": "504 = 2³ × 3² × 7। ଆଉ ଗୋଟିଏ 2 ଓ ଗୋଟିଏ 7 ଦରକାର: 14।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q63",
+    "text": "57*84 କୁ 9 ଦ୍ୱାରା ବିଭାଜ୍ୟ କରିବାକୁ * ସ୍ଥାନରେ କେଉଁ ଅଙ୍କ?",
+    "options": [
+     "3",
+     "6",
+     "9",
+     "1"
+    ],
+    "correctIndex": 0,
+    "explanation": "5 + 7 + 8 + 4 = 24। ପରବର୍ତ୍ତୀ 9 ର ଗୁଣିତକ 27, ତେଣୁ 3।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q64",
+    "text": "ଯଦି a + b = 12 ଓ ab = 27, ତେବେ a² + b² = ?",
+    "options": [
+     "144",
+     "90",
+     "198",
+     "117"
+    ],
+    "correctIndex": 1,
+    "explanation": "(a + b)² − 2ab = 144 − 54 = 90।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q65",
+    "text": "ଯଦି 2x − 3 = 11 − 5x, ତେବେ 7x ର ମୂଲ୍ୟ କେତେ?",
+    "options": [
+     "8",
+     "2",
+     "7",
+     "14"
+    ],
+    "correctIndex": 3,
+    "explanation": "2x + 5x = 11 + 3, ତେଣୁ 7x = 14।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q66",
+    "text": "ସ୍ତମ୍ଭର ମୂଳରୁ 30 ମି ଦୂର ଭୂମିରୁ ଶୀର୍ଷର ଉନ୍ନତି କୋଣ 45°। ସ୍ତମ୍ଭ କେତେ ଉଚ୍ଚ (ମି)?",
+    "options": [
+     "45",
+     "15",
+     "30",
+     "60"
+    ],
+    "correctIndex": 2,
+    "explanation": "tan 45° = 1, ତେଣୁ ଉଚ୍ଚତା = ଦୂରତା = 30 ମି।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q67",
+    "text": "ଯଦି tan A = 5/12 ଓ A ସୂକ୍ଷ୍ମକୋଣ, ତେବେ 13 × sin A = ?",
+    "options": [
+     "5",
+     "12",
+     "13",
+     "2.5"
+    ],
+    "correctIndex": 0,
+    "explanation": "ପାର୍ଶ୍ୱ 5, 12 ଓ 13, ତେଣୁ sin A = 5/13।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q68",
+    "text": "ସମବହୁଭୁଜର ପ୍ରତି ଅନ୍ତଃକୋଣ 150°। ଏହାର କେତୋଟି ପାର୍ଶ୍ୱ?",
+    "options": [
+     "15",
+     "8",
+     "10",
+     "12"
+    ],
+    "correctIndex": 3,
+    "explanation": "ବହିଃକୋଣ = 30°। 360 ÷ 30 = 12।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q69",
+    "text": "10 ସେମି ବ୍ୟାସାର୍ଦ୍ଧ ବୃତ୍ତର କେନ୍ଦ୍ରରୁ 26 ସେମି ଦୂର ବିନ୍ଦୁରୁ ସ୍ପର୍ଶକ ଟଣାଗଲା। ଏହାର ଲମ୍ବ କେତେ (ସେମି)?",
+    "options": [
+     "20",
+     "24",
+     "16",
+     "36"
+    ],
+    "correctIndex": 1,
+    "explanation": "√(26² − 10²) = √576 = 24।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q70",
+    "text": "ଟ୍ରାପିଜିୟମର ସମାନ୍ତର ପାର୍ଶ୍ୱ 14 ଓ 22 ସେମି, କ୍ଷେତ୍ରଫଳ 270 ବର୍ଗସେମି। ଦୁହିଁଙ୍କ ଦୂରତା କେତେ (ସେମି)?",
+    "options": [
+     "15",
+     "12",
+     "7.5",
+     "18"
+    ],
+    "correctIndex": 0,
+    "explanation": "270 × 2 ÷ 36 = 15।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q71",
+    "text": "6 ମି ଲମ୍ବ, 3 ମି ଉଚ୍ଚ ଓ 20 ସେମି ମୋଟା କାନ୍ଥ ପାଇଁ 20 × 10 × 7.5 ସେମିର କେତୋଟି ଇଟା ଦରକାର?",
+    "options": [
+     "2,000",
+     "1,200",
+     "2,400",
+     "3,600"
+    ],
+    "correctIndex": 2,
+    "explanation": "3,600,000 ଘନସେମି ÷ 1,500 = 2,400।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q72",
+    "text": "ପାଞ୍ଚ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ଗଣିତ ଓ ଇଂରାଜୀ ନମ୍ବର (100 ରୁ):\nଆଶା: 72, 64\nବିମଳ: 55, 81\nଚିତ୍ରା: 90, 70\nଦୀପକ: 63, 57\nଏକତା: 80, 78\nକାହାର ମୋଟ ନମ୍ବର ସର୍ବାଧିକ?",
+    "options": [
+     "ବିମଳ",
+     "ଏକତା",
+     "ଆଶା",
+     "ଚିତ୍ରା"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଚିତ୍ରା: 90 + 70 = 160। ଏକତା 158।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q73",
+    "text": "ପାଞ୍ଚ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ଗଣିତ ଓ ଇଂରାଜୀ ନମ୍ବର (100 ରୁ):\nଆଶା: 72, 64\nବିମଳ: 55, 81\nଚିତ୍ରା: 90, 70\nଦୀପକ: 63, 57\nଏକତା: 80, 78\nଗଣିତ ଓ ଇଂରାଜୀର ହାରାହାରି ନମ୍ବରର ପାର୍ଥକ୍ୟ କେତେ?",
+    "options": [
+     "4",
+     "1.5",
+     "10",
+     "2"
+    ],
+    "correctIndex": 3,
+    "explanation": "ଗଣିତ 360 ÷ 5 = 72, ଇଂରାଜୀ 350 ÷ 5 = 70। ପାର୍ଥକ୍ୟ 2।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q74",
+    "text": "ପାଞ୍ଚ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ଗଣିତ ଓ ଇଂରାଜୀ ନମ୍ବର (100 ରୁ):\nଆଶା: 72, 64\nବିମଳ: 55, 81\nଚିତ୍ରା: 90, 70\nଦୀପକ: 63, 57\nଏକତା: 80, 78\nକେତେ ଜଣ ଗଣିତଠାରୁ ଇଂରାଜୀରେ ଅଧିକ ନମ୍ବର ପାଇଲେ?",
+    "options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "correctIndex": 1,
+    "explanation": "କେବଳ ବିମଳ: 55 ବଦଳରେ 81।",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q75",
+    "text": "ପାଞ୍ଚ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ଗଣିତ ଓ ଇଂରାଜୀ ନମ୍ବର (100 ରୁ):\nଆଶା: 72, 64\nବିମଳ: 55, 81\nଚିତ୍ରା: 90, 70\nଦୀପକ: 63, 57\nଏକତା: 80, 78\nପାଞ୍ଚ ଜଣଙ୍କ ମୋଟ ଗଣିତ ନମ୍ବରର କେତେ ପ୍ରତିଶତ ଚିତ୍ରା ପାଇଲେ?",
+    "options": [
+     "20%",
+     "25%",
+     "30%",
+     "22.5%"
+    ],
+    "correctIndex": 1,
+    "explanation": "90 ÷ 360 = 25%।",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q76",
+    "text": "Choose the part with an error:\n\"Each of the players (A) / were given (B) / a new pair of shoes. (C) / No error (D)\"",
+    "options": [
+     "B",
+     "C",
+     "A",
+     "D"
+    ],
+    "correctIndex": 0,
+    "explanation": "\"Each\" is singular: \"was given\".",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q77",
+    "text": "Choose the part with an error:\n\"My sister is more taller (A) / than all her friends (B) / in the class. (C) / No error (D)\"",
+    "options": [
+     "C",
+     "B",
+     "A",
+     "D"
+    ],
+    "correctIndex": 2,
+    "explanation": "Use only one comparative: \"taller\".",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q78",
+    "text": "Choose the part with an error:\n\"He asked me (A) / that why I was (B) / late for work. (C) / No error (D)\"",
+    "options": [
+     "A",
+     "D",
+     "C",
+     "B"
+    ],
+    "correctIndex": 3,
+    "explanation": "A reported question with \"why\" does not take \"that\".",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q79",
+    "text": "Improve the words in brackets: \"If I [will see] him tomorrow, I shall give him your letter.\"",
+    "options": [
+     "No improvement",
+     "see",
+     "saw",
+     "would see"
+    ],
+    "correctIndex": 1,
+    "explanation": "After \"if\", a future condition takes the simple present: \"If I see him\".",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q80",
+    "text": "Improve the words in brackets: \"I look forward [to meet] you soon.\"",
+    "options": [
+     "No improvement",
+     "for meeting",
+     "to have met",
+     "to meeting"
+    ],
+    "correctIndex": 3,
+    "explanation": "\"Look forward to\" takes the -ing form.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q81",
+    "text": "Fill in the blank: \"The doctor advised him to abstain ____ smoking.\"",
+    "options": [
+     "with",
+     "of",
+     "from",
+     "to"
+    ],
+    "correctIndex": 2,
+    "explanation": "We say \"abstain from\" something.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q82",
+    "text": "Fill in the blank: \"Scarcely had we reached the gate ____ it began to rain.\"",
+    "options": [
+     "than",
+     "then",
+     "when",
+     "so"
+    ],
+    "correctIndex": 2,
+    "explanation": "\"Scarcely ... when\" is the correct pair.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q83",
+    "text": "Fill in the blank: \"There is ____ milk left in the jug, so we cannot make tea for all.\"",
+    "options": [
+     "many",
+     "little",
+     "few",
+     "a few"
+    ],
+    "correctIndex": 1,
+    "explanation": "Milk is uncountable, and \"little\" means almost none.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q84",
+    "text": "Choose the passive form: \"Do not touch the wet paint.\"",
+    "options": [
+     "Let the wet paint not be touched.",
+     "Let not touch the wet paint.",
+     "The wet paint is not touched.",
+     "The wet paint did not be touched."
+    ],
+    "correctIndex": 0,
+    "explanation": "A negative order becomes \"Let ... not be + past participle\".",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q85",
+    "text": "Choose the indirect form: She said, \"I can solve this puzzle.\"",
+    "options": [
+     "She said that she could solve that puzzle.",
+     "She said that she can solve that puzzle.",
+     "She said that I could solve this puzzle.",
+     "She told that she could solve this puzzle."
+    ],
+    "correctIndex": 0,
+    "explanation": "\"Can\" becomes \"could\", and \"this\" becomes \"that\".",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q86",
+    "text": "Choose the word nearest in meaning to PLACID.",
+    "options": [
+     "Crowded",
+     "Pleased",
+     "Noisy",
+     "Calm"
+    ],
+    "correctIndex": 3,
+    "explanation": "The placid lake had no waves: it was calm.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q87",
+    "text": "Choose the word nearest in meaning to FEEBLE.",
+    "options": [
+     "Brave",
+     "Funny",
+     "Heavy",
+     "Weak"
+    ],
+    "correctIndex": 3,
+    "explanation": "A feeble voice is hard to hear because it is weak.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q88",
+    "text": "Choose the word opposite in meaning to TRANSPARENT.",
+    "options": [
+     "Shiny",
+     "Thin",
+     "Opaque",
+     "Clear"
+    ],
+    "correctIndex": 2,
+    "explanation": "Light cannot pass through an opaque thing.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q89",
+    "text": "Choose the word opposite in meaning to GENEROUS.",
+    "options": [
+     "Kind",
+     "Wealthy",
+     "Miserly",
+     "General"
+    ],
+    "correctIndex": 2,
+    "explanation": "A miserly person hates to give or spend.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q90",
+    "text": "Which word is spelt correctly?",
+    "options": [
+     "Embarrass",
+     "Embaras",
+     "Emberrass",
+     "Embarass"
+    ],
+    "correctIndex": 0,
+    "explanation": "It has double r and double s.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q91",
+    "text": "Which word is spelt correctly?",
+    "options": [
+     "Occurence",
+     "Occurrence",
+     "Occurrance",
+     "Ocurrence"
+    ],
+    "correctIndex": 1,
+    "explanation": "It has double c and double r, and ends in -ence.",
+    "difficulty": "hard"
+   },
+   {
+    "id": "q92",
+    "text": "One word for: \"a person who walks on the street and is not in a vehicle\"",
+    "options": [
+     "Passenger",
+     "Pedestrian",
+     "Porter",
+     "Cyclist"
+    ],
+    "correctIndex": 1,
+    "explanation": "Footpaths are made for pedestrians.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q93",
+    "text": "What does the idiom \"to throw in the towel\" mean?",
+    "options": [
+     "To give up",
+     "To start a fight",
+     "To share the work",
+     "To wash one's hands"
+    ],
+    "correctIndex": 0,
+    "explanation": "It comes from boxing, where a towel thrown into the ring ended the fight.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q94",
+    "text": "What does the idiom \"a storm in a teacup\" mean?",
+    "options": [
+     "A strong cup of tea",
+     "Much excitement about a small matter",
+     "A danger that nobody noticed",
+     "Very bad weather at sea"
+    ],
+    "correctIndex": 1,
+    "explanation": "A small problem is treated as a very big one.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q95",
+    "text": "Passage: \"Trees keep our towns cool. Their leaves give ____ (1) from the sun, and their roots hold the soil ____ (2). When a tree is cut, birds ____ (3) their homes. We should plant ____ (4) trees than we cut.\"\nWhich word fits blank (1)?",
+    "options": [
+     "shade",
+     "light",
+     "shadowy",
+     "heat"
+    ],
+    "correctIndex": 0,
+    "explanation": "\"Shade\" is the noun for cover from the sun.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q96",
+    "text": "Passage: \"Trees keep our towns cool. Their leaves give ____ (1) from the sun, and their roots hold the soil ____ (2). When a tree is cut, birds ____ (3) their homes. We should plant ____ (4) trees than we cut.\"\nWhich word fits blank (2)?",
+    "options": [
+     "away",
+     "apart",
+     "together",
+     "alone"
+    ],
+    "correctIndex": 2,
+    "explanation": "Roots stop the soil from being washed away.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q97",
+    "text": "Passage: \"Trees keep our towns cool. Their leaves give ____ (1) from the sun, and their roots hold the soil ____ (2). When a tree is cut, birds ____ (3) their homes. We should plant ____ (4) trees than we cut.\"\nWhich word fits blank (3)?",
+    "options": [
+     "lost",
+     "lose",
+     "loose",
+     "losing"
+    ],
+    "correctIndex": 1,
+    "explanation": "The plural subject \"birds\" takes the present verb \"lose\". \"Loose\" means not tight.",
+    "difficulty": "medium"
+   },
+   {
+    "id": "q98",
+    "text": "Passage: \"Trees keep our towns cool. Their leaves give ____ (1) from the sun, and their roots hold the soil ____ (2). When a tree is cut, birds ____ (3) their homes. We should plant ____ (4) trees than we cut.\"\nWhich word fits blank (4)?",
+    "options": [
+     "much",
+     "many",
+     "more",
+     "most"
+    ],
+    "correctIndex": 2,
+    "explanation": "\"Than\" needs the comparative \"more\".",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q99",
+    "text": "Read: \"Kamala sold vegetables beside the bus stand. One evening a tired traveller left his bag near her basket. She ran after the bus but could not stop it. Next day she waited with the bag until he came back. He offered her money, but she asked only that he buy his vegetables from her.\"\nWhy did Kamala wait the next day?",
+    "options": [
+     "To return the bag to the traveller",
+     "To meet the bus driver",
+     "To sell the bag",
+     "To catch a bus to another town"
+    ],
+    "correctIndex": 0,
+    "explanation": "She kept the bag safely and waited for its owner.",
+    "difficulty": "easy"
+   },
+   {
+    "id": "q100",
+    "text": "Read: \"Kamala sold vegetables beside the bus stand. One evening a tired traveller left his bag near her basket. She ran after the bus but could not stop it. Next day she waited with the bag until he came back. He offered her money, but she asked only that he buy his vegetables from her.\"\nWhat does her reply to the offer of money show?",
+    "options": [
+     "She wanted more money",
+     "She did not like the traveller",
+     "She was afraid of the police",
+     "She was honest and proud of her own work"
+    ],
+    "correctIndex": 3,
+    "explanation": "She refused a reward and asked only for fair trade.",
+    "difficulty": "medium"
+   }
+  ]
+ }
+}

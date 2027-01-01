@@ -477,7 +477,8 @@ export async function applyPyq(store, exam, doc, meta) {
     if (typeof p.note === 'string' && p.note.trim()) out.note = p.note.trim().slice(0, 300);
     return out;
   });
-  const old = (await store.getDoc?.('pyq', exam.id))?.papers ?? [];
+  const before = await store.getDoc?.('pyq', exam.id);
+  const old = before?.papers ?? [];
   for (const p of old) {
     const same = papers.find((x) => (p.paperUrl && x.paperUrl === p.paperUrl) || x.title === p.title);
     if (!same && (p.paperUrl || p.testSetId)) papers.push(p);
@@ -488,8 +489,42 @@ export async function applyPyq(store, exam, doc, meta) {
   }
   if (papers.length > 60) throw new Error('at most 60 papers, with the ones kept from before');
   const checkedOn = /^\d{4}-\d{2}-\d{2}$/.test(doc.checkedOn ?? '') ? doc.checkedOn : new Date().toISOString().slice(0, 10);
-  await store.saveDoc('pyq', exam.id, { examId: exam.id, papers, checkedOn, published: true, ...meta });
+  await store.saveDoc('pyq', exam.id, { examId: exam.id, papers, ...(before?.practice ? { practice: before.practice } : {}), checkedOn, published: true, ...meta });
   return { id: exam.id, official: papers.filter((p) => p.status === 'official').length, total: papers.length };
+}
+
+/**
+ * Publishes one practice paper written by PrepOdisha: a question set per
+ * language, listed in pyq/{examId}.practice. It is kept apart from `papers`
+ * (real previous papers) so that no app version can show it as a real one.
+ * doc: { examId, paperId, title, sections: [{ name, questions }], sets: { en: [question], or: [...] } }
+ */
+export async function applyPractice(store, doc, meta) {
+  if (!/^[a-z0-9-]{3,90}$/.test(doc.paperId ?? '')) throw new Error(`bad paperId ${doc.paperId}`);
+  const title = localized(doc.title?.en, doc.title?.or);
+  const sections = doc.sections.map((s) => ({ name: localized(s.name?.en, s.name?.or), questions: int(s.questions, 'section.questions', 1, 200) }));
+  const total = sections.reduce((n, s) => n + s.questions, 0);
+  const languages = Object.keys(doc.sets ?? {});
+  if (!languages.includes('en') || languages.some((l) => !['en', 'or'].includes(l))) throw new Error('sets need en, and only en/or');
+  const pyq = await store.getDoc('pyq', doc.examId);
+  if (!pyq) throw new Error(`no pyq document for ${doc.examId}`);
+  const sets = {};
+  const write = languages.map((language) => {
+    const questions = doc.sets[language].map(validateQuestion);
+    if (questions.length !== total) throw new Error(`${language}: ${questions.length} questions, sections add up to ${total}`);
+    if (new Set(questions.map((q) => q.id)).size !== total) throw new Error(`${language}: question id used twice`);
+    sets[language] = `practice--${doc.paperId}--${language}`;
+    return [sets[language], {
+      examId: doc.examId, subjectId: 'practice-papers', topicId: doc.paperId, language, title,
+      questions, questionCount: total, premium: false, published: true, ...meta,
+    }];
+  });
+  for (const [id, set] of write) await store.saveDoc('questionSets', id, set);
+  const { id: _, updatedAt: __, ...rest } = pyq;
+  const entry = { paperId: doc.paperId, title, questions: total, sections, sets };
+  const practice = [...(pyq.practice ?? []).filter((p) => p.paperId !== doc.paperId), entry];
+  await store.saveDoc('pyq', doc.examId, { ...rest, practice });
+  return { sets, questions: total };
 }
 
 export const EVENT_TYPES = ['notification', 'lastDate', 'exam', 'admitCard', 'result'];

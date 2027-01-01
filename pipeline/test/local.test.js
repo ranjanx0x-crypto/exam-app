@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { describe, test } from 'node:test';
 
+import { applyPractice } from '../src/apply.js';
 import { importOne, localMeta, processDeletions, remind, status } from '../src/local.js';
 import { decode, decodeFields, encode, RestStore } from '../src/rest_store.js';
 import { MemoryStore } from '../src/store.js';
@@ -319,6 +320,25 @@ describe('previous year papers', () => {
     assert.deepEqual(store.docs.pyq.get('ossc-cgl').papers[1], copy);
     await assert.rejects(importOne(store, cfg, pyq([{ ...copy, status: 'official' }]), meta), /not an official/);
     await assert.rejects(importOne(store, cfg, pyq([{ ...copy, paperUrl: 'https://drive.google.com/file/d/x/view' }]), meta), /not an official/);
+  });
+
+  test('a PrepOdisha practice paper is listed apart from real papers and survives a new list', async () => {
+    const store = await seeded();
+    store.getDoc ??= async (c, id) => store.docs[c].get(id) ?? null;
+    await importOne(store, cfg, pyq([{ year: 2025, title: 'CGL 2025', status: 'not_found' }]), meta);
+    const q = (id) => ({ id, text: `t ${id}`, options: ['a', 'b', 'c', 'd'], correctIndex: 1, explanation: 'e' });
+    const doc = {
+      examId: 'ossc-cgl', paperId: 'ossc-cgl-1', title: { en: 'PrepOdisha Practice Paper 1' },
+      sections: [{ name: { en: 'GK' }, questions: 2 }], sets: { en: [q('q1'), q('q2')], or: [q('q1'), q('q2')] },
+    };
+    await applyPractice(store, doc, meta);
+    await applyPractice(store, doc, meta);
+    await importOne(store, cfg, pyq([{ year: 2024, title: 'CGL 2024', status: 'not_found' }]), meta);
+    const d = store.docs.pyq.get('ossc-cgl');
+    assert.equal(d.practice.length, 1);
+    assert.ok(!JSON.stringify(d.papers).includes('Practice'));
+    assert.equal(store.docs.questionSets.get(d.practice[0].sets.or).questions.length, 2);
+    await assert.rejects(applyPractice(store, { ...doc, sets: { en: [q('q1')] } }, meta), /add up to 2/);
   });
 
   test('rejects unofficial or insecure links, official without link, unknown exam', async () => {

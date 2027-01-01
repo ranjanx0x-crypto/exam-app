@@ -1559,6 +1559,18 @@ abstract class AppLocalizations {
   /// **'Checked on {date}'**
   String pyqChecked(String date);
 
+  /// No description provided for @practicePaperHeader.
+  ///
+  /// In en, this message translates to:
+  /// **'Practice papers by PrepOdisha'**
+  String get practicePaperHeader;
+
+  /// No description provided for @practicePaperNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Full-length papers in the exam\'s pattern, written by PrepOdisha. They are not real previous papers.'**
+  String get practicePaperNote;
+
   /// No description provided for @pyqPatternHeader.
   ///
   /// In en, this message translates to:

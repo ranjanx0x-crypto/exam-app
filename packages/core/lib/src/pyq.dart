@@ -88,12 +88,70 @@ class PyqPaper {
   final bool boardAnswers;
 }
 
+/// A full-length practice paper written by PrepOdisha (pyq/{examId}.practice).
+/// Never a real previous paper, and never listed among them.
+class PracticePaper {
+  const PracticePaper({
+    required this.title,
+    required this.questions,
+    required this.sections,
+    required this.sets,
+  });
+
+  /// Null when the entry cannot be taken as a test.
+  static PracticePaper? tryParse(Object? raw) {
+    if (raw is! Map) return null;
+    final ids = raw['sets'];
+    final sets = {
+      if (ids is Map)
+        for (final lang in const ['en', 'or'])
+          if (ids[lang] case final String id when id.isNotEmpty) lang: id,
+    };
+    if (sets.isEmpty) return null;
+    try {
+      return PracticePaper(
+        title: LocalizedText.parse(raw['title'], 'practice.title'),
+        questions: switch (raw['questions']) {
+          final num n => n.toInt(),
+          _ => 0,
+        },
+        sections: [
+          if (raw['sections'] case final List<Object?> list)
+            for (final s in list)
+              if (s is Map && s['questions'] is num)
+                (
+                  LocalizedText.parse(s['name'], 'practice.section'),
+                  (s['questions'] as num).toInt(),
+                ),
+        ],
+        sets: sets,
+      );
+    } on FormatException {
+      return null;
+    }
+  }
+
+  final LocalizedText title;
+  final int questions;
+
+  /// Section names and how many questions each has, in paper order.
+  final List<(LocalizedText, int)> sections;
+
+  /// Language code ('en', 'or') to question set id.
+  final Map<String, String> sets;
+}
+
 /// Most papers kept per exam (one exam sitting can have several papers).
 const maxPyqPapers = 60;
 
 /// pyq/{examId}: official papers, newest first.
 class PyqIndex {
-  const PyqIndex({required this.examId, required this.papers, this.checkedOn});
+  const PyqIndex({
+    required this.examId,
+    required this.papers,
+    this.practice = const [],
+    this.checkedOn,
+  });
 
   factory PyqIndex.fromMap(String examId, Map<String, Object?> m) {
     final listed = [
@@ -110,12 +168,19 @@ class PyqIndex {
     return PyqIndex(
       examId: examId,
       papers: papers.take(maxPyqPapers).toList(),
+      practice: [
+        for (final p in (m['practice'] as List? ?? const []))
+          if (PracticePaper.tryParse(p) case final PracticePaper paper) paper,
+      ],
       checkedOn: m['checkedOn'] is String ? m['checkedOn'] as String : null,
     );
   }
 
   final String examId;
   final List<PyqPaper> papers;
+
+  /// Papers written by PrepOdisha.
+  final List<PracticePaper> practice;
   final String? checkedOn;
 }
 

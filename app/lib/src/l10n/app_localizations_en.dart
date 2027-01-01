@@ -854,6 +854,13 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String get practicePaperHeader => 'Practice papers by PrepOdisha';
+
+  @override
+  String get practicePaperNote =>
+      'Full-length papers in the exam\'s pattern, written by PrepOdisha. They are not real previous papers.';
+
+  @override
   String get pyqPatternHeader => 'Practice in the previous-year pattern';
 
   @override

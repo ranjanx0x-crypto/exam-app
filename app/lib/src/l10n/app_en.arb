@@ -525,6 +525,8 @@
   "pyqNone": "No real paper of this exam is available yet. Take the full tests above: same pattern, time and marking.",
   "pyqChecked": "Checked on {date}",
   "@pyqChecked": {"placeholders": {"date": {"type": "String"}}},
+  "practicePaperHeader": "Practice papers by PrepOdisha",
+  "practicePaperNote": "Full-length papers in the exam's pattern, written by PrepOdisha. They are not real previous papers.",
   "pyqPatternHeader": "Practice in the previous-year pattern",
   "pyqPatternNote": "Full tests in the official pattern, timing and marking. Questions are new (written for PrepOdisha), not real past papers.",
   "pyqPatternTest": "Pattern test {n}",

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.6 (2027-01-02)
+
+- Previous papers page: a new part, "Practice papers by PrepOdisha", with full-length papers in the exam's pattern, in English and Odia. They are written by PrepOdisha and marked as not real previous papers.
+- They are stored in `practice` of `pyq/{examId}`, apart from `papers`, so app 0.2.5 and older do not show them (they would have called them real). Publisher: `node src/practice.js ../content/practice/<file>.json`, from `pipeline/`.
+
 ## 0.2.5 (2027-01-02)
 
 - Two new exams: OPSC ASO (Assistant Section Officer) and OSSSC RI (Revenue Inspector, with ARI, Amin, Statistical Field Surveyor and ICDS Supervisor), with topics, lessons, practice sets, full test, previous papers and, for ASO, the 17 January 2027 exam date.

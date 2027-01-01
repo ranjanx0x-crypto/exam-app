@@ -37,6 +37,35 @@ void main() {
     },
   );
 
+  test('practice papers stay apart from real papers; bad ones are skipped', () {
+    final idx = PyqIndex.fromMap('e', {
+      'papers': <Object?>[],
+      'practice': [
+        {
+          'title': {'en': 'Practice Paper 1', 'or': 'ଅଭ୍ୟାସ ୧'},
+          'questions': 100,
+          'sections': [
+            {
+              'name': {'en': 'Reasoning'},
+              'questions': 25,
+            },
+          ],
+          'sets': {'en': 's--en', 'or': 's--or', 'fr': 'x'},
+        },
+        {'title': 'No sets'},
+        {
+          'sets': {'en': 'no-title'},
+        },
+        'junk',
+      ],
+    });
+    expect(idx.papers, isEmpty);
+    expect(idx.practice, hasLength(1));
+    expect(idx.practice.single.sets, {'en': 's--en', 'or': 's--or'});
+    expect(idx.practice.single.sections.single.$2, 25);
+    expect(PyqIndex.fromMap('e', const {}).practice, isEmpty);
+  });
+
   test('pattern tests are fixed, distinct and full when the bank allows', () {
     final bp = ExamGuide.fromMap('e', guideMap()).mock!;
     final bank = bankFrom([

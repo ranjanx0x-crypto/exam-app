@@ -856,6 +856,13 @@ class AppLocalizationsOr extends AppLocalizations {
   }
 
   @override
+  String get practicePaperHeader => 'PrepOdisha ର ଅଭ୍ୟାସ ପ୍ରଶ୍ନପତ୍ର';
+
+  @override
+  String get practicePaperNote =>
+      'ପରୀକ୍ଷାର ଢାଞ୍ଚାରେ PrepOdisha ଲେଖିଥିବା ପୂର୍ଣ୍ଣ ପ୍ରଶ୍ନପତ୍ର। ଏଗୁଡ଼ିକ ପ୍ରକୃତ ପୂର୍ବ ପ୍ରଶ୍ନପତ୍ର ନୁହେଁ।';
+
+  @override
   String get pyqPatternHeader => 'ପୂର୍ବ ବର୍ଷର ଢାଞ୍ଚାରେ ଅଭ୍ୟାସ';
 
   @override

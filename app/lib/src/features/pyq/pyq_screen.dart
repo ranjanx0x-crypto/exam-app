@@ -9,7 +9,7 @@ import '../content/content_providers.dart';
 import '../pdf/pdf_screen.dart';
 
 /// Previous papers: real papers and answer keys opened in the app or taken as
-/// a test, and five fixed practice tests in the exam's pattern, clearly labelled as new
+/// a test, full practice papers written by PrepOdisha, and five fixed practice tests in the exam's pattern, clearly labelled as new
 /// questions.
 class PyqScreen extends ConsumerWidget {
   const PyqScreen({super.key, required this.examId});
@@ -19,6 +19,7 @@ class PyqScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
     final text = Theme.of(context).textTheme;
+    final lang = Localizations.localeOf(context).languageCode;
     final pyq = ref.watch(pyqProvider(examId));
     final guide = ref.watch(guideProvider(examId));
     final hasPattern = guide.value?.mock != null;
@@ -113,6 +114,61 @@ class PyqScreen extends ConsumerWidget {
       if (pyq.value?.checkedOn case final d?)
         Text(l10n.pyqChecked(d), style: text.bodySmall),
     ];
+    final practice = <Widget>[
+      if (pyq.value?.practice case final list? when list.isNotEmpty) ...[
+        Text(
+          l10n.practicePaperHeader,
+          style: text.titleMedium?.copyWith(fontWeight: FontWeight.w800),
+        ),
+        const SizedBox(height: 4),
+        Text(l10n.practicePaperNote, style: text.bodySmall),
+        const SizedBox(height: 8),
+        for (final p in list)
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(12),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    p.title.resolve(lang),
+                    style: const TextStyle(fontWeight: FontWeight.w700),
+                  ),
+                  Text(
+                    '${l10n.pyqPatternLabel} · '
+                    '${l10n.questionCount(p.questions)}',
+                    style: text.bodySmall,
+                  ),
+                  if (p.sections.isNotEmpty)
+                    Text(
+                      [
+                        for (final (name, n) in p.sections)
+                          '${name.resolve(lang)} $n',
+                      ].join(' · '),
+                      style: text.bodySmall,
+                    ),
+                  // Both languages, the app's own language first.
+                  for (final l in [
+                    lang,
+                    ...p.sets.keys.where((l) => l != lang),
+                  ])
+                    if (p.sets[l] case final id?) ...[
+                      const SizedBox(height: 10),
+                      _TakeTest(
+                        key: Key('pyq.practice.$id'),
+                        label:
+                            '${l10n.pyqTakeTest} · '
+                            '${l == 'or' ? 'ଓଡ଼ିଆ' : 'English'}',
+                        onPressed: () => context.push(AppRoutes.quiz(id)),
+                      ),
+                    ],
+                ],
+              ),
+            ),
+          ),
+        gap,
+      ],
+    ];
     final pattern = <Widget>[
       Text(
         l10n.pyqPatternHeader,
@@ -163,8 +219,10 @@ class PyqScreen extends ConsumerWidget {
           if (papers.isNotEmpty) ...[
             ...official,
             gap,
+            ...practice,
             ...pattern,
           ] else ...[
+            ...practice,
             ...pattern,
             gap,
             ...official,

@@ -126,6 +126,41 @@ void main() {
     expect(find.byKey(const Key('pyq.noPattern')), findsOneWidget);
   });
 
+  testWidgets('pyq: a PrepOdisha paper is not called real, both languages', (
+    tester,
+  ) async {
+    await pumpApp(
+      tester,
+      signedIn: user,
+      content: FakeContentRepository(
+        exams: [exam],
+        subjects: {
+          'e1': [subject],
+        },
+        sets: {'set1': set1},
+        pyq: {
+          'e1': PyqIndex.fromMap('e1', {
+            'practice': [
+              {
+                'title': {'en': 'PrepOdisha Practice Paper 1'},
+                'questions': 100,
+                'sets': {'en': 'set1', 'or': 'set1-or'},
+              },
+            ],
+          }),
+        },
+      ),
+    );
+    await openPyq(tester);
+    expect(find.text('PrepOdisha Practice Paper 1'), findsOneWidget);
+    expect(find.text('Not a real past paper · 100 questions'), findsOneWidget);
+    expect(find.text('Take test · ଓଡ଼ିଆ'), findsOneWidget);
+    expect(find.textContaining('Real questions'), findsNothing);
+    await tester.tap(find.byKey(const Key('pyq.practice.set1')));
+    await tester.pumpAndSettle();
+    expect(find.byType(QuizScreen), findsOneWidget);
+  });
+
   testWidgets('pyq: without internet it says so and Retry loads the papers', (
     tester,
   ) async {

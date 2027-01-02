@@ -1,0 +1,1184 @@
+{
+ "paperId": "aso-2012-13-english",
+ "title": "ASO 2012-13 · English",
+ "examId": "opsc-assistant-section-officer-aso-examination",
+ "year": 2012,
+ "paperUrl": "https://opsc.gov.in/wp-content/uploads/2026/09/081213_ASO_Eng.pdf",
+ "total": 100,
+ "leftOut": {
+  "9,22,23,34,41,55,70,90": "more than one option can be right",
+  "35,66": "misprint in the paper"
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "text": "The train from New Delhi is late by 2 hours. What question would you make in order to get this answer ?",
+   "options": [
+    "Is the train from New Delhi late ?",
+    "How late is the train from New Delhi ?",
+    "When will the train from New Delhi arrive ?",
+    "Where will the late train arrive from ?"
+   ],
+   "correctIndex": 1,
+   "explanation": "\"By 2 hours\" answers \"How late\".",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q2",
+   "text": "Sam hasn't won this election, ________ ? (Fill in the blank choosing the correct words)",
+   "options": [
+    "has he",
+    "hasn't he",
+    "was he",
+    "can he"
+   ],
+   "correctIndex": 0,
+   "explanation": "A negative statement takes a positive tag.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q3",
+   "text": "Choose the correct antonym of 'optimist' :",
+   "options": [
+    "Cynical",
+    "Pessimist",
+    "Realist",
+    "Pragmatist"
+   ],
+   "correctIndex": 1,
+   "explanation": "An optimist expects good things and a pessimist expects bad things.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q4",
+   "text": "Raju is quite smart and intelligent. His brother, however, is rather ________ and ________ . (Fill in the blanks choosing the correct words)",
+   "options": [
+    "short, unintelligent",
+    "unsmart, stupid",
+    "slow and dull",
+    "brisk and witty"
+   ],
+   "correctIndex": 2,
+   "explanation": "\"However\" calls for the opposite of smart and intelligent.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q5",
+   "text": "Fill in the blank with the appropriate preposition :\nThe document has to be certified by an officer not ________ the rank of a Tehsildar.",
+   "options": [
+    "under",
+    "above",
+    "below",
+    "over"
+   ],
+   "correctIndex": 2,
+   "explanation": "\"Not below the rank of\" is the set phrase.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q6",
+   "text": "\"Will you attend the meeting ?\" he said. In reported speech this will be :",
+   "options": [
+    "He asked us whether we would attend the meeting.",
+    "We asked us whether he would attend the meeting.",
+    "He asked that if we will attend the meeting.",
+    "We asked if he will attend the meeting."
+   ],
+   "correctIndex": 0,
+   "explanation": "Will becomes would, and a yes/no question takes \"whether\".",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q7",
+   "text": "The following word refers to a country seeking public vote in respect of a matter of national policy or political significance :",
+   "options": [
+    "Referendum",
+    "Referral",
+    "Reference",
+    "Referenda"
+   ],
+   "correctIndex": 0,
+   "explanation": "Referenda is the plural form.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q8",
+   "text": "All members of the staff leave office at 6 P. M. In the past tense this will read :",
+   "options": [
+    "All members of staff left the office at 6 P. M.",
+    "All members of the staff left office at 6 P. M.",
+    "All the members of the staff left office at 6 P. M.",
+    "All members of the staff were leaving office at 6 P. M."
+   ],
+   "correctIndex": 1,
+   "explanation": "Only the verb changes: leave becomes left.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q10",
+   "text": "I finished typing the pages. I left office. (Rewrite using the phrase 'as soon as')",
+   "options": [
+    "I finished typing the pages as soon as I left office.",
+    "I finished as soon as I typed the pages to leave office.",
+    "As soon as I finished typing the pages I left office.",
+    "As soon as I finished the typing of pages I left the office."
+   ],
+   "correctIndex": 2,
+   "explanation": "\"As soon as\" goes with the action that came first.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q11",
+   "text": "Identify the wrongly spelt word in the following :",
+   "options": [
+    "Symbolic",
+    "Synergy",
+    "Systematic",
+    "Synthasis"
+   ],
+   "correctIndex": 3,
+   "explanation": "The correct spelling is synthesis.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q12",
+   "text": "Identify the word with correct spelling :",
+   "options": [
+    "Liquidate",
+    "Leagality",
+    "Lisentious",
+    "Liesure"
+   ],
+   "correctIndex": 0,
+   "explanation": "The others should be legality, licentious and leisure.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q13",
+   "text": "No pain, ________ is an old proverb. (Choose the right phrase below and complete the proverb)",
+   "options": [
+    "no slain",
+    "no plain",
+    "no grain",
+    "no gain"
+   ],
+   "correctIndex": 3,
+   "explanation": "It means that nothing is won without effort.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q14",
+   "text": "In the old saying, Honesty is the best policy, 'Policy' means :",
+   "options": [
+    "Insurance",
+    "Bet",
+    "Principle",
+    "Contact"
+   ],
+   "correctIndex": 2,
+   "explanation": "Here policy is a rule to live by.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q15",
+   "text": "________ you run, you will not catch up with your sister who left some time ago. (Fill in the blank with right word / words)",
+   "options": [
+    "If not",
+    "If",
+    "Until",
+    "Unless"
+   ],
+   "correctIndex": 3,
+   "explanation": "Unless means \"if ... not\".",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q16",
+   "text": "What would be the correct response to the following ?\nHave you finished correcting this draft ?",
+   "options": [
+    "I have been correcting this draft since morning.",
+    "No, I haven't.",
+    "No, I won't.",
+    "I will finish correcting this draft soon."
+   ],
+   "correctIndex": 1,
+   "explanation": "\"Have you\" is answered with \"I have\" or \"I haven't\".",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q17",
+   "text": "It was quite ________ of you to have ________ the letter wrongly delivered to you. (Choose the right words to fill in the blanks)",
+   "options": [
+    "thinking, returned",
+    "thoughtful, returning",
+    "thoughtful, returned",
+    "thinking, return"
+   ],
+   "correctIndex": 2,
+   "explanation": "\"To have\" takes the past participle \"returned\".",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q18",
+   "text": "Corruption cannot be called a pan-Indian phenomenon. What does 'Pan' mean ?",
+   "options": [
+    "Only",
+    "Within",
+    "Across",
+    "All of the above"
+   ],
+   "correctIndex": 2,
+   "explanation": "Pan-Indian means across the whole of India.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q19",
+   "text": "If you think you have offended someone unawares, you must show the courtesy to ________ . (Choose the right words to complete the sentence)",
+   "options": [
+    "explain the offence",
+    "take back the offence",
+    "say 'thank you'",
+    "say 'sorry'"
+   ],
+   "correctIndex": 3,
+   "explanation": "One says sorry for hurting someone.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q20",
+   "text": "Rabibabu has been living in Balasore for the last twenty years. What this means is that ________ .",
+   "options": [
+    "Rabibabu has left Balasore for good",
+    "Rabibabu's leaving Balasore was not good",
+    "Rabibabu is still living in Balasore",
+    "Rabibabu will live in Balasore forever"
+   ],
+   "correctIndex": 2,
+   "explanation": "The present perfect continuous shows that the action is still going on.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q21",
+   "text": "Which of the following is a correct sentence ?",
+   "options": [
+    "I had checked my pockets and discovered that I forgotten the keys elsewhere.",
+    "I checked my pockets and discovered that I had forgotten the keys elsewhere.",
+    "I checked my pockets and discovered that I forgot the keys elsewhere.",
+    "I check my pockets and discover that I had forgotten the keys elsewhere."
+   ],
+   "correctIndex": 1,
+   "explanation": "The forgetting came first, so it takes the past perfect.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q24",
+   "text": "Identify the sentence that uses articles correctly :",
+   "options": [
+    "Office of the Collector is located at a distance of 2 kilometers.",
+    "The Office of Collector is located at the distance of 2 kilometers.",
+    "The Office of the Collector is located at a distance of 2 kilometers.",
+    "An Office of the Collector is located at the distance of 2 kilometers."
+   ],
+   "correctIndex": 2,
+   "explanation": "The Office, the Collector, a distance.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q25",
+   "text": "The Prime Minister together with his personal staff ________ coming. (Fill in the blank)",
+   "options": [
+    "are",
+    "is",
+    "can",
+    "have"
+   ],
+   "correctIndex": 1,
+   "explanation": "The verb agrees with \"The Prime Minister\".",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q26",
+   "text": "This is my book. Where is ________ ? (Fill in the blank)",
+   "options": [
+    "mine",
+    "yours",
+    "others",
+    "that"
+   ],
+   "correctIndex": 1,
+   "explanation": "Yours means your book.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q27",
+   "text": "I am angry ________ the boys ________ disturbed my sleep. (Fill in the blanks)",
+   "options": [
+    "at, that",
+    "with, who",
+    "for, who",
+    "with, they"
+   ],
+   "correctIndex": 1,
+   "explanation": "Angry with a person. \"Who\" stands for people.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q28",
+   "text": "I haven't brought the receipt. I shall give it to you tomorrow. (Begin with \"Would you mind\" ... and rewrite the sentence)",
+   "options": [
+    "Would you mind my bringing the receipt tomorrow ?",
+    "Would you mind it giving you the receipt tomorrow ?",
+    "Would you mind if given the receipt to you tomorrow ?",
+    "Would you mind if I give you the receipt tomorrow ?"
+   ],
+   "correctIndex": 3,
+   "explanation": "This keeps the meaning of giving the receipt tomorrow.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q29",
+   "text": "If you are asking for information, you use very polite language. Which of the following is the most appropriate question in this context ?",
+   "options": [
+    "Is there a train to Katihar from here ?",
+    "May I know the train to Katihar from here ?",
+    "Could you tell me whether there is a train to Katihar from here ?",
+    "Can you tell me the train from here to Katihar ?"
+   ],
+   "correctIndex": 2,
+   "explanation": "\"Could you tell me whether\" is polite and correct.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q30",
+   "text": "\"May I use your telephone ?\" is more ________ than \"I want to use your telephone.\" (Fill in the blank)",
+   "options": [
+    "suggestive",
+    "authoritarian",
+    "polite",
+    "discourteous"
+   ],
+   "correctIndex": 2,
+   "explanation": "\"May I\" asks for permission.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q31",
+   "text": "It does not seem to suggest that the offenders who barged into the ATM counter were young people.\nWhich phrase here tells you that the speaker is not quite sure about the offenders ?",
+   "options": [
+    "Seem to suggest",
+    "Barged into",
+    "It does not",
+    "That the offenders"
+   ],
+   "correctIndex": 0,
+   "explanation": "\"Seem\" shows doubt.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q32",
+   "text": "Immediate steps are being taken to return all unused funds to the Establishment Section. (Change the voice)",
+   "options": [
+    "The establishment section takes immediate steps to return.",
+    "The establishment section is taking immediate steps to return.",
+    "The establishment section are taking immediate steps to return.",
+    "The establishment section will take immediate steps to return."
+   ],
+   "correctIndex": 1,
+   "explanation": "\"Are being taken\" becomes \"is taking\".",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q33",
+   "text": "Choose the past tense of the verb 'bend' :",
+   "options": [
+    "bent",
+    "bended",
+    "binded",
+    "bond"
+   ],
+   "correctIndex": 0,
+   "explanation": "Bend, bent, bent.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q36",
+   "text": "\"The chair's leg is broken\" can be better written as :",
+   "options": [
+    "The chairs leg is broken",
+    "The leg of the chair is broken",
+    "The leg of chairs is broken",
+    "The chairs' leg is broken"
+   ],
+   "correctIndex": 1,
+   "explanation": "For things, \"of\" is preferred to the apostrophe.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q37",
+   "text": "The police station is only a stone's throw from the site of burglary. What does \"a stone's throw\" indicate ?",
+   "options": [
+    "A heap of stones",
+    "Circumstances of burglary",
+    "Visibility",
+    "Distance"
+   ],
+   "correctIndex": 3,
+   "explanation": "It means a very short distance.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q38",
+   "text": "Since I had ________ things to buy I had withdrawn ________ money from the ATM. (Fill in blanks with right words)",
+   "options": [
+    "a few, a little",
+    "a few, some",
+    "some, a few",
+    "few, some"
+   ],
+   "correctIndex": 1,
+   "explanation": "A few things (countable) and some money (uncountable).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q39",
+   "text": "In order to indicate a sequence, we use such words as :",
+   "options": [
+    "Moreover, further, again",
+    "First, second, third",
+    "Next, after, ultimately",
+    "And, but, yet"
+   ],
+   "correctIndex": 1,
+   "explanation": "A sequence is an order of things.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q40",
+   "text": "Drunken driving, smoking pot, shoplifting and kidnapping are ________ . (Fill in the blank)",
+   "options": [
+    "offending",
+    "criminals",
+    "offence",
+    "crimes"
+   ],
+   "correctIndex": 3,
+   "explanation": "A plural noun for acts is needed.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q42",
+   "text": "Complete the series : kind – kinder – kindest ; fat – fatter – fattest ; heavy – ________ – ________ . (Fill in the blanks with right forms)",
+   "options": [
+    "haevier – heaviest",
+    "heavier – heaviest",
+    "havier – haviest",
+    "heavyer – heavyest"
+   ],
+   "correctIndex": 1,
+   "explanation": "The y changes to i before -er and -est.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q43",
+   "text": "One who smuggles is a smuggler, one who blackmails is a blackmailer ; one who murders is a murderer ; one who commits burglary is a :",
+   "options": [
+    "Burglar",
+    "Burgler",
+    "Barglar",
+    "Burgle"
+   ],
+   "correctIndex": 0,
+   "explanation": "Burglar ends in -ar.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q44",
+   "text": "His brother ________ cancer. (Fill in the blank)",
+   "options": [
+    "cured of",
+    "healed of",
+    "died of",
+    "succumbed of"
+   ],
+   "correctIndex": 2,
+   "explanation": "One dies of a disease and succumbs to it.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q45",
+   "text": "John's mother died last night. Another way of saying this would be :",
+   "options": [
+    "John's mother has gone last night.",
+    "John's mother passed by last night.",
+    "John's mother passed away last night.",
+    "John's mother ended her life last night."
+   ],
+   "correctIndex": 2,
+   "explanation": "To pass away is a gentle way to say to die.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q46",
+   "text": "How long has she been waiting for the bus ? I am not sure. (Combine this pair into one sentence)",
+   "options": [
+    "I am not sure how long she has been waiting for the bus.",
+    "I am not sure how long has she been waiting for the bus ?",
+    "I am not sure that how long she has been waiting for the bus.",
+    "I am not sure for how long she has been waiting for the bus."
+   ],
+   "correctIndex": 0,
+   "explanation": "In an indirect question the subject comes before the verb.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q47",
+   "text": "The whole area is awfully polluted. ________ is a major environmental hazard. (Fill in the blank)",
+   "options": [
+    "Pollution",
+    "Polluting",
+    "Pollutant",
+    "Pollutedness"
+   ],
+   "correctIndex": 0,
+   "explanation": "Pollution is the noun for the problem.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q48",
+   "text": "Put the following words in an order to make a meaningful sentence :\nfrom / with / has not / he / an accident / last February / which / recovered / met / Amulya.",
+   "options": [
+    "Last February Amulya met with an accident from which he has not recovered.",
+    "Amulya met with an accident last February from which he has not recovered.",
+    "Amulya met with an accident from which he has not recovered last February.",
+    "Amulya has not recovered from last February an accident which he met with."
+   ],
+   "correctIndex": 0,
+   "explanation": "\"From which\" must stand right next to \"an accident\".",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q49",
+   "text": "Make a complete sentence from the following phrases :\nIn a bad temper – we must – in the morning – Mr. Mishra – usually – bear in mind.",
+   "options": [
+    "Usually we must bear in mind that Mr. Mishra in the morning is in a bad temper.",
+    "Mr. Mishra bear in mind that we usually must in a bad temper in the morning.",
+    "We must bear in mind that Mr. Mishra is usually in a bad temper in the morning.",
+    "Usually we must bear in mind that Mr. Mishra is in a bad temper in the morning."
+   ],
+   "correctIndex": 2,
+   "explanation": "\"Usually\" tells about his temper, not about our duty.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q50",
+   "text": "What do these expressions suggest to you ?\nMay I know who's calling ? Who's calling, please ? Who's on the line ?",
+   "options": [
+    "Response to an outgoing phone-call",
+    "Queries regarding a former telephonic conversation",
+    "Queries regarding a current telephonic conversation",
+    "Response to an incoming phone-call"
+   ],
+   "correctIndex": 3,
+   "explanation": "The person who picks up the phone asks this.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q51",
+   "text": "Many young people lost their jobs ________ the great meltdown of American economy. (Fill in the blank)",
+   "options": [
+    "from",
+    "since",
+    "with",
+    "during"
+   ],
+   "correctIndex": 3,
+   "explanation": "During means in the time of.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q52",
+   "text": "Which of the following modifies 'observe' most suitably ?",
+   "options": [
+    "Carefully",
+    "Remotely",
+    "Simply",
+    "Silly"
+   ],
+   "correctIndex": 0,
+   "explanation": "To observe is to watch with care.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q53",
+   "text": "It takes exactly one hour and twenty minutes to reach the railway station by car. Which of the following questions elicits the answer ?",
+   "options": [
+    "Can I reach the railway station by hiring a car ?",
+    "How far is the railway station from here ?",
+    "How long does it take to reach the railway station by car ?",
+    "Would you suggest that I hire a car to the railway station ?"
+   ],
+   "correctIndex": 2,
+   "explanation": "\"How long\" asks about time.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q54",
+   "text": "After an official meeting we usually take a vote, reach an agreement, make a recommendation, agree on a course of action, or ________ . (Fill in the blank)",
+   "options": [
+    "get started",
+    "disperse",
+    "get going",
+    "adopt resolution"
+   ],
+   "correctIndex": 3,
+   "explanation": "Like the others, it is a decision made by a meeting.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q56",
+   "text": "I'm not a very domestic sort of person. What this means is that the speaker :",
+   "options": [
+    "prefers to have a domestic help.",
+    "does not like home life very much.",
+    "is a stay-at-home sort of person.",
+    "does not like to leave home for work."
+   ],
+   "correctIndex": 1,
+   "explanation": "A domestic person enjoys home life.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q57",
+   "text": "The poor man has to look after a large family of his own and his brother's, not to mention his old parents who live in the village.\nThe phrase \"not to mention\" is used ________ .",
+   "options": [
+    "to introduce extra information",
+    "to mention something unpleasant",
+    "to introduce an irrelevant fact",
+    "not to mention but to inform"
+   ],
+   "correctIndex": 0,
+   "explanation": "It adds one more point to what was said.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q58",
+   "text": "Conjugal rights apply to ________ .",
+   "options": [
+    "rights that affect a person's life",
+    "a judicial activist's rights",
+    "marital relations",
+    "official information"
+   ],
+   "correctIndex": 2,
+   "explanation": "Conjugal means of marriage.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q59",
+   "text": "Identify the question below that does not quite require yes / no answer :",
+   "options": [
+    "Are you going home tonight ?",
+    "How dare you ask me such a silly question ?",
+    "Could you show me the way to your gymnasium ?",
+    "Is there room for one more person in your office ?"
+   ],
+   "correctIndex": 1,
+   "explanation": "It shows anger and does not ask for an answer.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q60",
+   "text": "You'd better take your final test sooner than ________ . (Fill in the blank)",
+   "options": [
+    "better",
+    "later",
+    "latter",
+    "earlier"
+   ],
+   "correctIndex": 1,
+   "explanation": "\"Sooner rather than later\" is the common phrase.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q61",
+   "text": "While the immediate dispute appears to have been resolved, many issues remain. It is yet unknown what motivated one party to back off.",
+   "options": [
+    "The two statements are unrelated.",
+    "They are related in the sense that the second statement is one of the issues that remains.",
+    "They are not related ; the second statement is not an issue that remains.",
+    "None of the above"
+   ],
+   "correctIndex": 1,
+   "explanation": "The unknown motive is one of the issues still open.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q62",
+   "text": "No one can hope to get away with such a big crime, \"Get away with\" means :",
+   "options": [
+    "Proceed with",
+    "Go along with",
+    "Tolerate",
+    "Escape punishment"
+   ],
+   "correctIndex": 3,
+   "explanation": "To get away with something is to do wrong and not be punished.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q63",
+   "text": "The officer told me in no uncertain terms that she cannot put up with such nonsense. \"Put up with\" means :",
+   "options": [
+    "Tolerate",
+    "Suffer",
+    "Encourage",
+    "Oppose"
+   ],
+   "correctIndex": 0,
+   "explanation": "To put up with is to bear or tolerate.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q64",
+   "text": "The carpenter made this box and delivered it to the suppliers. Rewrite the sentence beginning with : This box ________ .",
+   "options": [
+    "This box was made and delivered it to the suppliers by the carpenter.",
+    "This box was made by the carpenter and delivered it to the suppliers.",
+    "This box was made by the carpenter and delivered to the suppliers.",
+    "This box was made by the carpenter, it was delivered to the suppliers."
+   ],
+   "correctIndex": 2,
+   "explanation": "In the passive \"it\" is no longer needed.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q65",
+   "text": "I love my children. I cannot give them all the comforts they want. (Combine into one sentence)",
+   "options": [
+    "Although I cannot give all comforts they want I love my children.",
+    "I love my children eventhough I cannot give all they want.",
+    "I love my children although I cannot give them all the comforts they want.",
+    "I love my children though I cannot give them all comforts they want."
+   ],
+   "correctIndex": 2,
+   "explanation": "Only this one keeps every word of both sentences and joins them correctly.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q67",
+   "text": "\"I shall never forget the help I got from my parents. They have been so generous all through my days in school and college.\" Report this as told by a male person.",
+   "options": [
+    "He said that he shall never forget the help he got from his parents. He has been so generous all through their days in school and college.",
+    "He said that he would never forget the help he had got from his parents. He added that they had been so generous all through his days in school and college.",
+    "They said that he would never forget the help he had got from his parents. They added that he had been so generous all through their days in school and college.",
+    "She said that she would never forget the help she had got from her parents. She added that they had been so generous all through her days in school and college."
+   ],
+   "correctIndex": 1,
+   "explanation": "Shall becomes would, got becomes had got, and have been becomes had been.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q68",
+   "text": "When a letter begins with \"Dear Sir / Madam\" we call it a ________ letter. (Fill in the blank)",
+   "options": [
+    "formal",
+    "official",
+    "informal",
+    "unofficial"
+   ],
+   "correctIndex": 0,
+   "explanation": "This greeting is used when we write formally.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q69",
+   "text": "The notice or announcement of a person's death in a newspaper or periodical is ________ .",
+   "options": [
+    "an advertisement",
+    "a column",
+    "a feature",
+    "an obituary"
+   ],
+   "correctIndex": 3,
+   "explanation": "An obituary often tells about the person's life too.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q71",
+   "text": "Across the world, there are barriers to higher education. In developed countries, they may be economic or geographical. In developing countries like India, the obstacles are not only economic or geographical in nature but also bureaucratic — the biggest obstacle of all is simply a lack of supply. That is why, far from the popular impression of online education being viable only in the developed world, it is actually in countries like India where it can fulfil its potential. Internet penetration is growing at a steady pace in India — and unlike conventional education where physical infrastructure is a huge limiting factor, internet connectivity alone can enable millions of youth to access quality higher education online. And we have concrete proof that Indians are hungry for such opportunities. They form the second largest group of people, by nationality, accessing two of the largest online education efforts — Coursera and edX. It is not surprising after all that an Indian would be interested in the quality courses these initiatives offer, or access Ivy League lectures online, or download podcasts by professors from the top global universities, all of which are freely available. With the abysmal situation of India's higher education, online education will free our youth to search for knowledge and power elsewhere.\n\nThe focus of this passage is on ________ .",
+   "options": [
+    "higher education in India",
+    "online education for Indian students",
+    "coursera and edX",
+    "poor accessibility of higher education"
+   ],
+   "correctIndex": 1,
+   "explanation": "The passage argues that online education can do most in countries like India.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q72",
+   "text": "Across the world, there are barriers to higher education. In developed countries, they may be economic or geographical. In developing countries like India, the obstacles are not only economic or geographical in nature but also bureaucratic — the biggest obstacle of all is simply a lack of supply. That is why, far from the popular impression of online education being viable only in the developed world, it is actually in countries like India where it can fulfil its potential. Internet penetration is growing at a steady pace in India — and unlike conventional education where physical infrastructure is a huge limiting factor, internet connectivity alone can enable millions of youth to access quality higher education online. And we have concrete proof that Indians are hungry for such opportunities. They form the second largest group of people, by nationality, accessing two of the largest online education efforts — Coursera and edX. It is not surprising after all that an Indian would be interested in the quality courses these initiatives offer, or access Ivy League lectures online, or download podcasts by professors from the top global universities, all of which are freely available. With the abysmal situation of India's higher education, online education will free our youth to search for knowledge and power elsewhere.\n\nThe author of this passage is ________ Indian higher education. (Fill in the blank)",
+   "options": [
+    "critical of",
+    "appreciative of",
+    "indifferent towards",
+    "ignorant of"
+   ],
+   "correctIndex": 0,
+   "explanation": "The author calls its situation \"abysmal\".",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q73",
+   "text": "Across the world, there are barriers to higher education. In developed countries, they may be economic or geographical. In developing countries like India, the obstacles are not only economic or geographical in nature but also bureaucratic — the biggest obstacle of all is simply a lack of supply. That is why, far from the popular impression of online education being viable only in the developed world, it is actually in countries like India where it can fulfil its potential. Internet penetration is growing at a steady pace in India — and unlike conventional education where physical infrastructure is a huge limiting factor, internet connectivity alone can enable millions of youth to access quality higher education online. And we have concrete proof that Indians are hungry for such opportunities. They form the second largest group of people, by nationality, accessing two of the largest online education efforts — Coursera and edX. It is not surprising after all that an Indian would be interested in the quality courses these initiatives offer, or access Ivy League lectures online, or download podcasts by professors from the top global universities, all of which are freely available. With the abysmal situation of India's higher education, online education will free our youth to search for knowledge and power elsewhere.\n\nWhich of the statement below is true, according to the author ?",
+   "options": [
+    "There are barriers to higher education everywhere in the world.",
+    "There are barriers to higher education only in India.",
+    "There are barriers to higher education only among the Indian youth.",
+    "India offers better opportunities to our youth among the developing nations."
+   ],
+   "correctIndex": 0,
+   "explanation": "The first line says \"Across the world, there are barriers\".",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q74",
+   "text": "Across the world, there are barriers to higher education. In developed countries, they may be economic or geographical. In developing countries like India, the obstacles are not only economic or geographical in nature but also bureaucratic — the biggest obstacle of all is simply a lack of supply. That is why, far from the popular impression of online education being viable only in the developed world, it is actually in countries like India where it can fulfil its potential. Internet penetration is growing at a steady pace in India — and unlike conventional education where physical infrastructure is a huge limiting factor, internet connectivity alone can enable millions of youth to access quality higher education online. And we have concrete proof that Indians are hungry for such opportunities. They form the second largest group of people, by nationality, accessing two of the largest online education efforts — Coursera and edX. It is not surprising after all that an Indian would be interested in the quality courses these initiatives offer, or access Ivy League lectures online, or download podcasts by professors from the top global universities, all of which are freely available. With the abysmal situation of India's higher education, online education will free our youth to search for knowledge and power elsewhere.\n\nWhat, according to the author, is the popular impression ?",
+   "options": [
+    "That online education is inaccessible to all",
+    "That online education is inaccessible to some",
+    "That online education works only in the developed world",
+    "That online education works only in the developing world"
+   ],
+   "correctIndex": 2,
+   "explanation": "The passage speaks of the impression of it \"being viable only in the developed world\".",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q75",
+   "text": "Across the world, there are barriers to higher education. In developed countries, they may be economic or geographical. In developing countries like India, the obstacles are not only economic or geographical in nature but also bureaucratic — the biggest obstacle of all is simply a lack of supply. That is why, far from the popular impression of online education being viable only in the developed world, it is actually in countries like India where it can fulfil its potential. Internet penetration is growing at a steady pace in India — and unlike conventional education where physical infrastructure is a huge limiting factor, internet connectivity alone can enable millions of youth to access quality higher education online. And we have concrete proof that Indians are hungry for such opportunities. They form the second largest group of people, by nationality, accessing two of the largest online education efforts — Coursera and edX. It is not surprising after all that an Indian would be interested in the quality courses these initiatives offer, or access Ivy League lectures online, or download podcasts by professors from the top global universities, all of which are freely available. With the abysmal situation of India's higher education, online education will free our youth to search for knowledge and power elsewhere.\n\nWhat is a limiting factor in higher education in India ?",
+   "options": [
+    "Good teachers",
+    "Physical infrastructure",
+    "Distance between places",
+    "Huge population"
+   ],
+   "correctIndex": 1,
+   "explanation": "The passage says \"physical infrastructure is a huge limiting factor\".",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q76",
+   "text": "Across the world, there are barriers to higher education. In developed countries, they may be economic or geographical. In developing countries like India, the obstacles are not only economic or geographical in nature but also bureaucratic — the biggest obstacle of all is simply a lack of supply. That is why, far from the popular impression of online education being viable only in the developed world, it is actually in countries like India where it can fulfil its potential. Internet penetration is growing at a steady pace in India — and unlike conventional education where physical infrastructure is a huge limiting factor, internet connectivity alone can enable millions of youth to access quality higher education online. And we have concrete proof that Indians are hungry for such opportunities. They form the second largest group of people, by nationality, accessing two of the largest online education efforts — Coursera and edX. It is not surprising after all that an Indian would be interested in the quality courses these initiatives offer, or access Ivy League lectures online, or download podcasts by professors from the top global universities, all of which are freely available. With the abysmal situation of India's higher education, online education will free our youth to search for knowledge and power elsewhere.\n\nWhat lectures are freely available online ?",
+   "options": [
+    "Coursera and edX",
+    "University courses",
+    "Ivy League",
+    "Podcasts by professors"
+   ],
+   "correctIndex": 2,
+   "explanation": "The passage says \"Ivy League lectures online\".",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q77",
+   "text": "Across the world, there are barriers to higher education. In developed countries, they may be economic or geographical. In developing countries like India, the obstacles are not only economic or geographical in nature but also bureaucratic — the biggest obstacle of all is simply a lack of supply. That is why, far from the popular impression of online education being viable only in the developed world, it is actually in countries like India where it can fulfil its potential. Internet penetration is growing at a steady pace in India — and unlike conventional education where physical infrastructure is a huge limiting factor, internet connectivity alone can enable millions of youth to access quality higher education online. And we have concrete proof that Indians are hungry for such opportunities. They form the second largest group of people, by nationality, accessing two of the largest online education efforts — Coursera and edX. It is not surprising after all that an Indian would be interested in the quality courses these initiatives offer, or access Ivy League lectures online, or download podcasts by professors from the top global universities, all of which are freely available. With the abysmal situation of India's higher education, online education will free our youth to search for knowledge and power elsewhere.\n\nHow does the author describe India's higher education ?",
+   "options": [
+    "As depressing",
+    "As below-par",
+    "As abysmal",
+    "As unimpressive"
+   ],
+   "correctIndex": 2,
+   "explanation": "The last sentence uses this word.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q78",
+   "text": "You take a lot of time to read books. It would be advisable to begin planning your essay early. Begin with \"Considering,\" and combine the two sentences :",
+   "options": [
+    "Considering the planning of your essay early you take a lot of time to read books.",
+    "Considering that you take a lot of time to read books, it would be advisable to plan your essay early.",
+    "Considering that it would be advisable to plan your essay early, you take a lot of time to read books.",
+    "Considering that you take a lot of time to read books early, it would be advisable to plan your essay."
+   ],
+   "correctIndex": 1,
+   "explanation": "The reason comes after \"Considering that\" and the advice follows.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q79",
+   "text": "\"I have finished this task. No, I am going home.\" What would be the appropriate questions for the responses here ?",
+   "options": [
+    "Are you going home after finishing the task ?",
+    "Are you finishing the task ? Or going home ?",
+    "Are you done ? Are you staying ?",
+    "When will you finish and go home ?"
+   ],
+   "correctIndex": 2,
+   "explanation": "There are two answers, so there are two questions. \"No\" answers \"Are you staying ?\"",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q80",
+   "text": "The car sped away. It hit only me. In other words, ________ .",
+   "options": [
+    "the car is still speeding. It hit only me.",
+    "the car sped away after hitting me and no one else.",
+    "the car sped away only after hitting me.",
+    "the car only sped away while hitting me."
+   ],
+   "correctIndex": 1,
+   "explanation": "\"Only me\" means me and no one else.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q81",
+   "text": "When your office requires the services of a person who can fit and repair water pipes, you contact a ________ .",
+   "options": [
+    "plumber",
+    "plover",
+    "carpenter",
+    "turner"
+   ],
+   "correctIndex": 0,
+   "explanation": "A plover is a bird.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q82",
+   "text": "Which of the following is the correct word-formation ?",
+   "options": [
+    "Detest + ible = detestible",
+    "Ditest + able = ditestable",
+    "Ditest + eable = ditesteable",
+    "Detest + able = detestable"
+   ],
+   "correctIndex": 3,
+   "explanation": "The correct spelling is detestable.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q83",
+   "text": "Choose the correct word having the same, or nearly the same meaning of the word 'Splendid' :",
+   "options": [
+    "Beautiful",
+    "Glamorous",
+    "Ordinary",
+    "Magnificent"
+   ],
+   "correctIndex": 3,
+   "explanation": "Both mean very grand.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q84",
+   "text": "Raju is brave, but his brother Ramu is ________ .",
+   "options": [
+    "shy",
+    "timid",
+    "bored",
+    "tiny"
+   ],
+   "correctIndex": 1,
+   "explanation": "Timid means lacking courage.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q85",
+   "text": "The report implies that there is severe scarcity of water and food.\nPick out the word that suggests that the news is not quite explicit or direct :",
+   "options": [
+    "Implies",
+    "Severe",
+    "Scarcity",
+    "Report"
+   ],
+   "correctIndex": 0,
+   "explanation": "To imply is to hint without saying directly.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q86",
+   "text": "It's pretty cold today. \"It's\" here ________ .",
+   "options": [
+    "is a mistake. The correct word is \"Its.\"",
+    "is a mistake. The correct words are \"It is.\"",
+    "stands for \"It is.\"",
+    "stands for \"It was.\""
+   ],
+   "correctIndex": 2,
+   "explanation": "The apostrophe marks the missing letter.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q87",
+   "text": "'I've been running.' What would be the next logical and correct sentence ?",
+   "options": [
+    "That's why I am gasping.",
+    "That's why I am late.",
+    "That's why I am not gasping.",
+    "That's why I was late."
+   ],
+   "correctIndex": 0,
+   "explanation": "Running leaves a person short of breath.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q88",
+   "text": "I wish I ________ the answer to this question. (Fill in the blank)",
+   "options": [
+    "have known",
+    "know",
+    "can know",
+    "knew"
+   ],
+   "correctIndex": 3,
+   "explanation": "A wish about the present takes the past form.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q89",
+   "text": "I am very tired. I'd rather ________ . (Fill in the blank)",
+   "options": [
+    "work more",
+    "not to work more",
+    "work anymore",
+    "not work anymore"
+   ],
+   "correctIndex": 3,
+   "explanation": "\"Would rather\" takes the verb without \"to\".",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q91",
+   "text": "The rights of women can be rewritten as :",
+   "options": [
+    "Women's rights",
+    "The women's rights",
+    "The woman's rights",
+    "Woman's rights"
+   ],
+   "correctIndex": 0,
+   "explanation": "Women is plural and takes 's.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q92",
+   "text": "Silver Jubilee is the ________ .",
+   "options": [
+    "special celebration of an event on its twenty-first anniversary",
+    "special celebration of an event on its twenty-fifth anniversary",
+    "special celebration of an event on its fiftieth anniversary",
+    "special celebration of an event on its fifty-first anniversary"
+   ],
+   "correctIndex": 1,
+   "explanation": "The fiftieth is the Golden Jubilee.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q93",
+   "text": "Amit wasn't there. Amish wasn't there. When you combine these sentences as one, which of the following words would you use ?",
+   "options": [
+    "But",
+    "If",
+    "Either",
+    "Neither"
+   ],
+   "correctIndex": 3,
+   "explanation": "Neither Amit nor Amish was there.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q94",
+   "text": "________ enquiry the official maintained that nothing illegal had been done. (Fill in the blank)",
+   "options": [
+    "In",
+    "Upon",
+    "At",
+    "Since"
+   ],
+   "correctIndex": 1,
+   "explanation": "\"Upon enquiry\" means when asked.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q95",
+   "text": "Has anyone told you what to do this week ? If you begin the sentence with 'Have you', how will you complete the question ?",
+   "options": [
+    "Told what to do this week by someone ?",
+    "Been told by someone what to do this week ?",
+    "Told someone what has been done this week ?",
+    "Been told someone what to do this week ?"
+   ],
+   "correctIndex": 1,
+   "explanation": "The passive is \"Have you been told\".",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q96",
+   "text": "Rather than saying that little boys and little girls, from the very start, learn two different ways of speaking, I think that the process is more complicated. Since the mother and other women are dominant influences in the lives of most children under the age of 5, probably both boys and girls first learn 'women's language' as their first language. As they grow older, boys especially go through a stage of rough talk ; this is probably discouraged in little girls more strongly than in little boys, in whom parents may often find it more amusing than shocking. By the time children are 10 or so, and split up into same-sex peer groups, the two languages are already present, according to my recollections and observations. But it seems that what has happened is that the boys have unlearned their original form of expression and adopted new forms of expression, while the girls retain their old ways of speech. The ultimate result is the same, of course, whatever the interpretation.\nSo a girl is damned if she does, damned if she doesn't. If she refuses to talk like a lady, she is ridiculed and subjected to criticism as unfeminine ; if she does learn, she is ridiculed as unable to think clearly, unable to take part in a serious discussion : in some sense, as less than fully human. These two choices which a woman has — to be less than a woman or less than a person — are highly painful.\n\n\"By the time children are 10 or so ........\" What does this phrase suggest ?",
+   "options": [
+    "Approximately",
+    "Appropriately",
+    "Or above",
+    "Or below"
+   ],
+   "correctIndex": 0,
+   "explanation": "\"Or so\" means about.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q97",
+   "text": "Rather than saying that little boys and little girls, from the very start, learn two different ways of speaking, I think that the process is more complicated. Since the mother and other women are dominant influences in the lives of most children under the age of 5, probably both boys and girls first learn 'women's language' as their first language. As they grow older, boys especially go through a stage of rough talk ; this is probably discouraged in little girls more strongly than in little boys, in whom parents may often find it more amusing than shocking. By the time children are 10 or so, and split up into same-sex peer groups, the two languages are already present, according to my recollections and observations. But it seems that what has happened is that the boys have unlearned their original form of expression and adopted new forms of expression, while the girls retain their old ways of speech. The ultimate result is the same, of course, whatever the interpretation.\nSo a girl is damned if she does, damned if she doesn't. If she refuses to talk like a lady, she is ridiculed and subjected to criticism as unfeminine ; if she does learn, she is ridiculed as unable to think clearly, unable to take part in a serious discussion : in some sense, as less than fully human. These two choices which a woman has — to be less than a woman or less than a person — are highly painful.\n\n\"............. in whom parents may often find it more amusing than shocking.\" Who does the author mean here ?",
+   "options": [
+    "Little boys",
+    "Little girls",
+    "Their parents",
+    "Older girls"
+   ],
+   "correctIndex": 0,
+   "explanation": "\"In whom\" refers to \"little boys\" just before it.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q98",
+   "text": "Rather than saying that little boys and little girls, from the very start, learn two different ways of speaking, I think that the process is more complicated. Since the mother and other women are dominant influences in the lives of most children under the age of 5, probably both boys and girls first learn 'women's language' as their first language. As they grow older, boys especially go through a stage of rough talk ; this is probably discouraged in little girls more strongly than in little boys, in whom parents may often find it more amusing than shocking. By the time children are 10 or so, and split up into same-sex peer groups, the two languages are already present, according to my recollections and observations. But it seems that what has happened is that the boys have unlearned their original form of expression and adopted new forms of expression, while the girls retain their old ways of speech. The ultimate result is the same, of course, whatever the interpretation.\nSo a girl is damned if she does, damned if she doesn't. If she refuses to talk like a lady, she is ridiculed and subjected to criticism as unfeminine ; if she does learn, she is ridiculed as unable to think clearly, unable to take part in a serious discussion : in some sense, as less than fully human. These two choices which a woman has — to be less than a woman or less than a person — are highly painful.\n\n\"[A] girl is damned if she does, damned if she doesn't.\" How do we understand what the author means by this statement ?",
+   "options": [
+    "By reading the whole paragraph",
+    "By reading the previous paragraph",
+    "By reading the line following this statement",
+    "By reading between the lines"
+   ],
+   "correctIndex": 2,
+   "explanation": "The very next sentence explains both cases.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q99",
+   "text": "Rather than saying that little boys and little girls, from the very start, learn two different ways of speaking, I think that the process is more complicated. Since the mother and other women are dominant influences in the lives of most children under the age of 5, probably both boys and girls first learn 'women's language' as their first language. As they grow older, boys especially go through a stage of rough talk ; this is probably discouraged in little girls more strongly than in little boys, in whom parents may often find it more amusing than shocking. By the time children are 10 or so, and split up into same-sex peer groups, the two languages are already present, according to my recollections and observations. But it seems that what has happened is that the boys have unlearned their original form of expression and adopted new forms of expression, while the girls retain their old ways of speech. The ultimate result is the same, of course, whatever the interpretation.\nSo a girl is damned if she does, damned if she doesn't. If she refuses to talk like a lady, she is ridiculed and subjected to criticism as unfeminine ; if she does learn, she is ridiculed as unable to think clearly, unable to take part in a serious discussion : in some sense, as less than fully human. These two choices which a woman has — to be less than a woman or less than a person — are highly painful.\n\nAre the \"two choices\" mentioned in the last line real choices for women ? Explain.",
+   "options": [
+    "Yes. They have the freedom to exercise the less painful choice.",
+    "Yes. They have the freedom to exercise the more beneficial choice.",
+    "No. They have no real choice either way.",
+    "No. They must feel painful always."
+   ],
+   "correctIndex": 2,
+   "explanation": "She is ridiculed whichever way she speaks.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q100",
+   "text": "Rather than saying that little boys and little girls, from the very start, learn two different ways of speaking, I think that the process is more complicated. Since the mother and other women are dominant influences in the lives of most children under the age of 5, probably both boys and girls first learn 'women's language' as their first language. As they grow older, boys especially go through a stage of rough talk ; this is probably discouraged in little girls more strongly than in little boys, in whom parents may often find it more amusing than shocking. By the time children are 10 or so, and split up into same-sex peer groups, the two languages are already present, according to my recollections and observations. But it seems that what has happened is that the boys have unlearned their original form of expression and adopted new forms of expression, while the girls retain their old ways of speech. The ultimate result is the same, of course, whatever the interpretation.\nSo a girl is damned if she does, damned if she doesn't. If she refuses to talk like a lady, she is ridiculed and subjected to criticism as unfeminine ; if she does learn, she is ridiculed as unable to think clearly, unable to take part in a serious discussion : in some sense, as less than fully human. These two choices which a woman has — to be less than a woman or less than a person — are highly painful.\n\nWhat we learn from this passage, is that ......",
+   "options": [
+    "Boys and girls learn to speak different languages because of norms widely accepted by a society.",
+    "Boys and girls learn to speak different languages because they are so conditioned biologically.",
+    "Boys and girls are not able to understand one another because they speak different languages.",
+    "Boys and girls do understand one another despite the different languages they speak."
+   ],
+   "correctIndex": 0,
+   "explanation": "Rough talk is discouraged more in girls, which is a rule of society.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,534 @@
+{
+ "paperId": "aso-2012-13-computer-application",
+ "title": "ASO 2012-13 · Computer Application",
+ "examId": "opsc-assistant-section-officer-aso-examination",
+ "year": 2012,
+ "paperUrl": "https://opsc.gov.in/wp-content/uploads/2026/09/081213_ASO_Comp_Appl.pdf",
+ "total": 50,
+ "leftOut": {
+  "13,16,41": "more than one option can be right",
+  "5,6,8,12,14,46,48": "no sure answer"
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Which of the following is a first generation computer ?",
+   "options": [
+    "EDSAC",
+    "IBM-1401",
+    "CDC-1604",
+    "ICL-2900"
+   ],
+   "correctIndex": 0,
+   "explanation": "EDSAC (1949) used vacuum tubes.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q2",
+   "text": "EEPROM stands for :",
+   "options": [
+    "Electrically Erasable Programmable Read Only Memory",
+    "Easily Erasable Programmable Read Only Memory",
+    "Electronic Erasable Programmable Read Only Memory",
+    "None of the above"
+   ],
+   "correctIndex": 0,
+   "explanation": "It is erased by an electric signal.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q3",
+   "text": "The output quality of a printer is measured by :",
+   "options": [
+    "Dot per inch",
+    "Dot per sq. inch",
+    "Dots printed per unit time",
+    "All of the above"
+   ],
+   "correctIndex": 0,
+   "explanation": "More dots per inch (DPI) means a sharper print.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q4",
+   "text": "A computer program that translates one program instruction at a time into machine language is called a/an :",
+   "options": [
+    "Interpreter",
+    "CPU",
+    "Compiler",
+    "Simulator"
+   ],
+   "correctIndex": 0,
+   "explanation": "A compiler translates the whole program at once.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q7",
+   "text": "A single application that combines features of several kinds of applications is known as :",
+   "options": [
+    "Integrated software",
+    "A combo pack",
+    "A suit of software",
+    "A group of softwares"
+   ],
+   "correctIndex": 0,
+   "explanation": "It is one program with, say, writing, table and database parts.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q9",
+   "text": "Software means :",
+   "options": [
+    "Program",
+    "Operating System",
+    "Applications Program",
+    "Both (B) and (C)"
+   ],
+   "correctIndex": 3,
+   "explanation": "Software is of two kinds: system software and application software.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q10",
+   "text": "The viruses that change their appearance to avoid detection are :",
+   "options": [
+    "MBR viruses",
+    "DBR viruses",
+    "Parasitic viruses",
+    "Polymorphic viruses"
+   ],
+   "correctIndex": 3,
+   "explanation": "Polymorphic means having many forms.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q11",
+   "text": "Speed of computer system is measured in terms of :",
+   "options": [
+    "Bits",
+    "Bytes",
+    "Seconds",
+    "MIPS"
+   ],
+   "correctIndex": 3,
+   "explanation": "MIPS is millions of instructions per second.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q15",
+   "text": "What is it called when someone changes the FROM section of an email so that the message you receive appears to come from a person other than the one who sent it ?",
+   "options": [
+    "Spoofing",
+    "DoS",
+    "Spam",
+    "Trapper"
+   ],
+   "correctIndex": 0,
+   "explanation": "Email spoofing hides the real sender.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q17",
+   "text": "Servers are computers that provide resources to other computers connected to it as :",
+   "options": [
+    "Network",
+    "Mainframe",
+    "Supercomputer",
+    "Client"
+   ],
+   "correctIndex": 0,
+   "explanation": "Servers share files, printers and data over a network.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q18",
+   "text": "The difference between people with access to computers and the Internet and those without this access is known as the :",
+   "options": [
+    "Digital divide",
+    "Internet divide",
+    "Web divide",
+    "Broadband divide"
+   ],
+   "correctIndex": 0,
+   "explanation": "It is the gap between those with and without digital tools.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q19",
+   "text": "The function of protective relay in a circuit breaker is :",
+   "options": [
+    "To avoid any stray voltages",
+    "To close the contacts when the actuating quantity reaches a certain predetermined value",
+    "To limit arcing current during the operation of circuit breaker",
+    "To provide additional safety in the operation of circuit breaker"
+   ],
+   "correctIndex": 1,
+   "explanation": "When the fault current crosses the set value, the relay closes its contacts and trips the breaker.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q20",
+   "text": "While selecting a gas for circuit breaker, the property of gas that should be considered is :",
+   "options": [
+    "High dielectric strength",
+    "Non-inflammability",
+    "Non-toxicity",
+    "All of the above"
+   ],
+   "correctIndex": 3,
+   "explanation": "SF6 gas is used because it has these properties.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q21",
+   "text": "Where do you find user.dat in MS-Windows ?",
+   "options": [
+    "C:\\windows",
+    "C:\\windows\\system 32",
+    "C:\\windows\\system",
+    "C:\\"
+   ],
+   "correctIndex": 0,
+   "explanation": "In old versions such as Windows 95 and 98 this registry file was in the Windows folder.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q22",
+   "text": "Where do you place gadgets in Windows 7 ?",
+   "options": [
+    "Sidebar",
+    "Notification area",
+    "Taskbar",
+    "Desktop"
+   ],
+   "correctIndex": 3,
+   "explanation": "Windows Vista had a sidebar. Windows 7 puts gadgets on the desktop.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q23",
+   "text": "Which of the following is not a library that is included with Windows 7 ?",
+   "options": [
+    "Music",
+    "Documents",
+    "Movies",
+    "Pictures"
+   ],
+   "correctIndex": 2,
+   "explanation": "The four libraries are Documents, Music, Pictures and Videos.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q24",
+   "text": "You need to upgrade Windows XP Professional to Windows 7 Professional while keeping user and application settings. How should you proceed ?",
+   "options": [
+    "In-place upgrade",
+    "Anytime upgrade",
+    "Custom upgrade",
+    "Upgrade to Windows Vista followed by upgrading to Windows 7"
+   ],
+   "correctIndex": 3,
+   "explanation": "There is no direct upgrade from XP to Windows 7 that keeps settings.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q25",
+   "text": "According to Microsoft, what does the 'XP' in Windows XP stand for ?",
+   "options": [
+    "eXPensive",
+    "eXtra Profits",
+    "eXPerience",
+    "eXtremely Persnickety"
+   ],
+   "correctIndex": 2,
+   "explanation": "XP is short for eXPerience.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q26",
+   "text": "Which of the following is not valid version of MS Office ?",
+   "options": [
+    "Office XP",
+    "Office Vista",
+    "Office 2007",
+    "None of the above"
+   ],
+   "correctIndex": 1,
+   "explanation": "Vista was a version of Windows, not of Office.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q27",
+   "text": "A feature of MS Word that saves the document automatically after certain interval is available on :",
+   "options": [
+    "Save tab on Options dialog box",
+    "Save As dialog box",
+    "Both of the above",
+    "None of the above"
+   ],
+   "correctIndex": 0,
+   "explanation": "The AutoRecover time is set there.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q28",
+   "text": "Which of the following symbol sets would be most likely to contain a mathematical symbol such as a degree sign, greater than or equal to, or a Greek letter in MS-Word ?",
+   "options": [
+    "Wingdings",
+    "Wingdings 3",
+    "Webdings",
+    "Symbol"
+   ],
+   "correctIndex": 3,
+   "explanation": "The Symbol font has Greek letters and mathematical signs.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q29",
+   "text": "Which of the following is not one of the three 'Mail Merge Helper' steps ?",
+   "options": [
+    "Merge the two files",
+    "Create the main document",
+    "Set the mailing list parameters",
+    "Create the data source"
+   ],
+   "correctIndex": 2,
+   "explanation": "The steps are main document, data source and merge.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q30",
+   "text": "The default header for a worksheet in MS-Excel is :",
+   "options": [
+    "Your name",
+    "The date and time",
+    "None",
+    "The sheet tab name"
+   ],
+   "correctIndex": 2,
+   "explanation": "A new worksheet has no header.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q31",
+   "text": "Which of these is a quick way to copy formatting from a selected cell to two other cells on the same worksheet ?",
+   "options": [
+    "Use Ctrl to select all three cells, and then click the Paste button on the standard toolbar",
+    "Copy the selected cell, then select the other two cells, click style on the Format menu, then click Modify",
+    "Click format painter on the Formatting toolbar twice, then click in each cell you want to copy the formatting to",
+    "All of the above"
+   ],
+   "correctIndex": 2,
+   "explanation": "A double click keeps Format Painter on for many cells.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q32",
+   "text": "To edit data in an embedded Excel worksheet object in a Word document :",
+   "options": [
+    "Use the Excel menu bar and toolbars inside the word application",
+    "Edit the hyperlink",
+    "Edit the data in an Excel source application",
+    "Use the Word menu bar and toolbars"
+   ],
+   "correctIndex": 0,
+   "explanation": "Double-clicking the object brings the Excel tools into Word.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q33",
+   "text": "Getting data from a cell located in a different sheet is called :",
+   "options": [
+    "Accessing",
+    "Referencing",
+    "Updating",
+    "Functioning"
+   ],
+   "correctIndex": 1,
+   "explanation": "Example: =Sheet2!A1.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q34",
+   "text": "Which option can be used to set custom timings for slides in a presentation ?",
+   "options": [
+    "Slider Timings",
+    "Slider Timer",
+    "Rehearsal",
+    "Slide Show Setup"
+   ],
+   "correctIndex": 2,
+   "explanation": "Rehearse Timings records how long you stay on each slide.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q35",
+   "text": "Power Point can display data from which of the following add-on software of MS Office ?",
+   "options": [
+    "Equation Editor",
+    "Organization Chart",
+    "Photo Album",
+    "All of the above"
+   ],
+   "correctIndex": 3,
+   "explanation": "All three can be put into a slide.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q36",
+   "text": "When presenting a chart in a Power Point presentation, it is useful to mention which of the following ?",
+   "options": [
+    "Explain what the chart is about",
+    "Explain what values and units are used on both the X and Y-axes",
+    "Explain what each color in the legend represents",
+    "All of the above"
+   ],
+   "correctIndex": 3,
+   "explanation": "All three help people read the chart.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q37",
+   "text": "Which of the following options has to be chosen to change the background color in MS-PowerPoint after choosing a predefined template ?",
+   "options": [
+    "Design Template",
+    "Color Scheme",
+    "Animation Scheme",
+    "Color Effects"
+   ],
+   "correctIndex": 1,
+   "explanation": "The Color Scheme changes the colours and keeps the design.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q38",
+   "text": "Which tool do you use to create a query object in MS-Access ?",
+   "options": [
+    "Database wizard",
+    "Simple filter wizard",
+    "Simple query wizard",
+    "Table query wizard"
+   ],
+   "correctIndex": 2,
+   "explanation": "It builds a select query step by step.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q39",
+   "text": "Which is the valid data type in Access ?",
+   "options": [
+    "Number",
+    "Text",
+    "Currency",
+    "All of the above"
+   ],
+   "correctIndex": 3,
+   "explanation": "Access has all three data types.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q40",
+   "text": "Which is the Spreadsheet application ?",
+   "options": [
+    "Excel",
+    "Lotus 123",
+    "Quattro Pro",
+    "All of the above"
+   ],
+   "correctIndex": 3,
+   "explanation": "All three are spreadsheet programs.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q42",
+   "text": "What is commonly known as unsolicited commercial email ?",
+   "options": [
+    "Junk",
+    "Hoaxes",
+    "Spam",
+    "Hypertext"
+   ],
+   "correctIndex": 2,
+   "explanation": "Spam is bulk mail that nobody asked for.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q43",
+   "text": "Which of the following tools may be used to search FTP archives for a file ?",
+   "options": [
+    "Gopher",
+    "Jughead",
+    "Archie",
+    "Jalopy"
+   ],
+   "correctIndex": 2,
+   "explanation": "Archie was the first tool to index FTP sites.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q44",
+   "text": "What is needed for the first part of a complete URL to access the web resource ?",
+   "options": [
+    "Address",
+    "Name",
+    "Location",
+    "Protocol"
+   ],
+   "correctIndex": 3,
+   "explanation": "Example: http or https.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q45",
+   "text": "The registered part of a web address is called its :",
+   "options": [
+    "Domain",
+    "Identity",
+    "Host",
+    "Link"
+   ],
+   "correctIndex": 0,
+   "explanation": "Domain names are registered, such as example.com.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q47",
+   "text": "UTP (in terms of transmission media) stands for :",
+   "options": [
+    "Untrusted pair",
+    "Unshielded twisted pair",
+    "Untouched twisted pair",
+    "All of the above"
+   ],
+   "correctIndex": 1,
+   "explanation": "It is the common network cable.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q49",
+   "text": "In the working of a modem, the analog signals are converted to digital signals by which of the following devices ?",
+   "options": [
+    "Modulator",
+    "Demodulator",
+    "Both (A) and (B)",
+    "Transformer"
+   ],
+   "correctIndex": 1,
+   "explanation": "The modulator changes digital to analog. The demodulator does the reverse.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q50",
+   "text": "A central computer surrounded by one or more satellite computers is called a :",
+   "options": [
+    "Bus network",
+    "Ring network",
+    "Star network",
+    "All of the above"
+   ],
+   "correctIndex": 2,
+   "explanation": "All computers link to one centre, like the points of a star.",
+   "difficulty": "medium"
+  }
+ ]
+}

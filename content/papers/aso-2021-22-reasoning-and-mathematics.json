@@ -1,0 +1,1070 @@
+{
+ "paperId": "aso-2021-22-reasoning-and-mathematics",
+ "title": "ASO 2021-22 · Reasoning and Mathematics",
+ "examId": "opsc-assistant-section-officer-aso-examination",
+ "year": 2022,
+ "paperUrl": "https://opsc.gov.in/wp-content/uploads/2026/09/ReasoningMental-Ability.pdf",
+ "answers": "board",
+ "note": "Test answers follow OPSC's official answer key.",
+ "total": 100,
+ "leftOut": {
+  "8,42-44,61,69,77,88": "not valued in the official key",
+  "9,26-27,39-40,46-49": "needs a figure",
+  "17,41": "the official answer does not fit the printed question"
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Select the correct option that indicates the arrangement of the given words in the order in which they appear in a telephone directory :\n(I) Krishanmurty\n(II) Krishnamurthy\n(III) Krishnmurthi\n(IV) Krishanmurthy\n(V) Krishnamurti",
+   "options": [
+    "(IV), (I), (II), (V), (III)",
+    "(IV), (I), (II), (III), (V)",
+    "(IV), (V), (II), (III), (I)",
+    "(IV), (III), (V), (III), (II)"
+   ],
+   "correctIndex": 0,
+   "explanation": "Krishan- comes before Krishna-, and Krishna- before Krishnm-. Within a pair, '-murth' comes before '-murti' and '-murty'.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q2",
+   "text": "In a certain code language, 'VIRTUE' is coded as '201' and 'TRAGEDY' is coded as '218'. How will 'PROFANE' be coded in that language ?",
+   "options": [
+    "570",
+    "342",
+    "432",
+    "456"
+   ],
+   "correctIndex": 1,
+   "explanation": "Add the letter positions counted from Z (Z = 1) and multiply by the number of vowels. VIRTUE: 67 × 3 = 201; TRAGEDY: 109 × 2 = 218; PROFANE: 114 × 3 = 342.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q3",
+   "text": "One hundred and twenty five cubes of the same size are arranged in the form of a cube on a table. Then a column of five cubes is removed from each of the four corners. All the exposed faces of the rest of the solid (except the face touching the table) are coloured red. Now, answer the question based on the above statement :\n\nHow many small cubes are there in the solid after the removal of the columns ?",
+   "options": [
+    "120",
+    "110",
+    "105",
+    "100"
+   ],
+   "correctIndex": 2,
+   "explanation": "125 − 4 × 5 = 105.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q4",
+   "text": "One hundred and twenty five cubes of the same size are arranged in the form of a cube on a table. Then a column of five cubes is removed from each of the four corners. All the exposed faces of the rest of the solid (except the face touching the table) are coloured red. Now, answer the question based on the above statement :\n\nHow many cubes do not have any coloured face ?",
+   "options": [
+    "12",
+    "24",
+    "36",
+    "48"
+   ],
+   "correctIndex": 2,
+   "explanation": "Only the inner 3 × 3 columns are hidden, and their top cubes are coloured: 9 × 4 = 36.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q5",
+   "text": "One hundred and twenty five cubes of the same size are arranged in the form of a cube on a table. Then a column of five cubes is removed from each of the four corners. All the exposed faces of the rest of the solid (except the face touching the table) are coloured red. Now, answer the question based on the above statement :\n\nHow many cubes have only one red face ?",
+   "options": [
+    "40",
+    "25",
+    "20",
+    "15"
+   ],
+   "correctIndex": 1,
+   "explanation": "9 inner cubes on the top, and 4 in the middle column of each of the 4 sides: 9 + 16 = 25.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q6",
+   "text": "David gets on the elevator at the 11th floor of a building and rides up at the rate of 57 floors per minute. At the same time, Albert gets on an elevator at the 51st floor of the same building and rides down at the rate of 63 floors per minute. If they continue travelling at these rates, then at which floor will their paths cross ?",
+   "options": [
+    "19",
+    "28",
+    "30",
+    "37"
+   ],
+   "correctIndex": 2,
+   "explanation": "They are 40 floors apart and close in at 120 floors a minute, so they meet in 1/3 minute. David climbs 19 floors: 11 + 19 = 30.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q7",
+   "text": "An egg vendor calls on his first customer and sells half his eggs and half an egg. To the second customer, he sells half of what he has left with and half an egg, and to the third customer, he sells half of what he was then left with and half an egg. However, he did not break any egg. If in the end, the vendor was left with three eggs. How many eggs did he have initially ?",
+   "options": [
+    "26",
+    "31",
+    "39",
+    "None of these"
+   ],
+   "correctIndex": 1,
+   "explanation": "Work backwards: (3 + 1/2) × 2 = 7, (7 + 1/2) × 2 = 15, (15 + 1/2) × 2 = 31.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q10",
+   "text": "Select the option in which the numbers are related in the same way as are the numbers of the following set, (24, 10, 392) :",
+   "options": [
+    "(29, 18, 242)",
+    "(27, 15, 480)",
+    "(26, 12, 369)",
+    "(21, 18, 234)"
+   ],
+   "correctIndex": 0,
+   "explanation": "The third number is twice the square of the difference: 2 × 14² = 392 and 2 × 11² = 242.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q11",
+   "text": "There are deer and peacocks in a zoo. By counting heads they are 80. The number of their legs is 200. How many peacocks are there ?",
+   "options": [
+    "20",
+    "30",
+    "50",
+    "60"
+   ],
+   "correctIndex": 3,
+   "explanation": "If all were deer there would be 320 legs. The 120 missing legs mean 120 ÷ 2 = 60 peacocks.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q12",
+   "text": "What day of the week was 31st January, 2007 ?",
+   "options": [
+    "Tuesday",
+    "Monday",
+    "Thursday",
+    "Wednesday"
+   ],
+   "correctIndex": 3,
+   "explanation": "1 January 2007 was a Monday, so 29 January was also a Monday and 31 January a Wednesday.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q13",
+   "text": "Arrange the following words in the order in which they appear in an English dictionary :\n(I) Meticulous\n(II) Metric\n(III) Method\n(IV) Mettle\n(V) Meter",
+   "options": [
+    "(V), (III), (I), (IV), (II)",
+    "(V), (III), (I), (II), (IV)",
+    "(III), (IV), (V), (I), (II)",
+    "(V), (I), (III), (II), (IV)"
+   ],
+   "correctIndex": 1,
+   "explanation": "Order: Meter, Method, Meticulous, Metric, Mettle.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q14",
+   "text": "Rasik walked 20m towards north. Then he turned right and walks 30m. Then he turns right and walks 35m. Then he turns left and walks 15m. Finally he turns left and walks 15m. In which direction and how many metres is he from the starting position ?",
+   "options": [
+    "15m West",
+    "30m East",
+    "30m West",
+    "45m East"
+   ],
+   "correctIndex": 3,
+   "explanation": "North and south cancel (20 − 35 + 15 = 0). East: 30 + 15 = 45 m.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q15",
+   "text": "How is 'sure' written in a code language ?\nI. 'he is sure' written as 'ja ha main in that code language\nII. 'is she sure' written as 'Ka ja main in that code language",
+   "options": [
+    "Ja",
+    "Ja or ma",
+    "Ma",
+    "Ha"
+   ],
+   "correctIndex": 1,
+   "explanation": "'is' and 'sure' are in both sentences, and two code words are common. So 'sure' can be either of the two.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q16",
+   "text": "Pointing to a woman, Nirmal said, \"She is the daughter of my wife's grandmother's only child\". How is the woman related to Nirmal if she is not the wife of Nirmal ?",
+   "options": [
+    "Wife",
+    "Sister-in-law",
+    "Sister",
+    "None of these"
+   ],
+   "correctIndex": 1,
+   "explanation": "The grandmother's only child is the wife's parent, so the woman is the wife's sister.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q18",
+   "text": "Read the information given below to answer the question :\nRani and Shreshtha are a married couple having two daughters, Medha and Deepti. Deepti is married to Anurag who is the son of Garima and Tarun. Nidhi is the daughter of Anurag. Komal, who is Anurag's sister, is married to Harshit and has two sons, Aman and Prem. Prem is the grandson of Garima and Tarun.\n\nWhat is the relationship between Aman and Nidhi ?",
+   "options": [
+    "Cousins",
+    "Husband-Wife",
+    "Father-Daughter",
+    "Uncle-Niece"
+   ],
+   "correctIndex": 0,
+   "explanation": "Aman is the son of Komal and Nidhi is the daughter of Komal's brother Anurag.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q19",
+   "text": "Read the information given below to answer the question :\nRani and Shreshtha are a married couple having two daughters, Medha and Deepti. Deepti is married to Anurag who is the son of Garima and Tarun. Nidhi is the daughter of Anurag. Komal, who is Anurag's sister, is married to Harshit and has two sons, Aman and Prem. Prem is the grandson of Garima and Tarun.\n\nHow is Komal related to Deepti ?",
+   "options": [
+    "Aunt",
+    "Sister-in-law",
+    "Sister",
+    "None of these"
+   ],
+   "correctIndex": 1,
+   "explanation": "Komal is the sister of Deepti's husband Anurag.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q20",
+   "text": "Read the information given below to answer the question :\nRani and Shreshtha are a married couple having two daughters, Medha and Deepti. Deepti is married to Anurag who is the son of Garima and Tarun. Nidhi is the daughter of Anurag. Komal, who is Anurag's sister, is married to Harshit and has two sons, Aman and Prem. Prem is the grandson of Garima and Tarun.\n\nWhich of the following is true ?",
+   "options": [
+    "Tarun is Deepti's maternal uncle",
+    "Aman is the son of Medha",
+    "Garima is Harshit's mother-in-law",
+    "Nidhi is cousin of Komal"
+   ],
+   "correctIndex": 2,
+   "explanation": "Harshit is married to Komal, the daughter of Garima.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q21",
+   "text": "In a cetain code, MOTHER is written as ONHURF. How will ANSWER be written in that code ?",
+   "options": [
+    "NBXSSE",
+    "NBWRRF",
+    "MAVSPE",
+    "NBWTRF"
+   ],
+   "correctIndex": 3,
+   "explanation": "In each pair the letters change places and the first letter moves one step ahead: AN → NB, SW → WT, ER → RF.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q22",
+   "text": "Find the odd one out :",
+   "options": [
+    "Platform",
+    "Dock",
+    "Bus-stand",
+    "Park"
+   ],
+   "correctIndex": 3,
+   "explanation": "The others are places where trains, ships or buses stop.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q23",
+   "text": "Find the odd one out :",
+   "options": [
+    "Lion",
+    "Tiger",
+    "Fox",
+    "Deer"
+   ],
+   "correctIndex": 3,
+   "explanation": "The deer eats plants; the others eat meat.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q24",
+   "text": "A doctor said to his compounder \"I go to see the patients at their residence after every 3 hours 30 minutes. I have already gone to the patient 1 hour 20 minutes ago and next time I shall go at 1 : 40 P.M.\" At what time this information was given to the compounder by the doctor ?",
+   "options": [
+    "11 : 30 A. M.",
+    "11 : 20 A. M.",
+    "10 : 10 A. M.",
+    "None of these"
+   ],
+   "correctIndex": 0,
+   "explanation": "The last visit was 1:40 P.M. − 3 h 30 min = 10:10 A.M. Add 1 h 20 min: 11:30 A.M.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q25",
+   "text": "If in the word SEPTUAGENARIAN first three and then next three letters are written in reverse order and the rest of the letters are written as they appear in English alphabet, the positions of how many letters get changed in the new arrangement ?",
+   "options": [
+    "Nil",
+    "2",
+    "10",
+    "12"
+   ],
+   "correctIndex": 3,
+   "explanation": "New order: PES AUT AAEGINNR. Only E and U keep their places, so 14 − 2 = 12 letters change.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q28",
+   "text": "Seven years from now, Anamika will be as old as Malini was 4 years ago. Srinidhi was born 2 years ago. The average age of Anamika, Malini and Srinidhi 10 years from now will be 33 years. What is the present age of Anamika ?",
+   "options": [
+    "30 years",
+    "31 years",
+    "29 years",
+    "28 years"
+   ],
+   "correctIndex": 3,
+   "explanation": "Malini = Anamika + 11. The present total is 99 − 30 = 69, so 2A + 11 + 2 = 69 and A = 28.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q29",
+   "text": "Nurture : Neglect :: Denigrate : ?",
+   "options": [
+    "Reveal",
+    "Extol",
+    "Recognise",
+    "Calumlnate"
+   ],
+   "correctIndex": 1,
+   "explanation": "The words are opposites. Denigrate means to speak badly of; extol means to praise highly.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q30",
+   "text": "In the following question, one term in the number series is wrong. Find out the wrong term.\n1, 3, 12, 25, 48 :",
+   "options": [
+    "3",
+    "12",
+    "25",
+    "48"
+   ],
+   "correctIndex": 2,
+   "explanation": "25 does not fit between 12 and 48: 12 × 2 = 24 and 24 × 2 = 48.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q31",
+   "text": "In the following question, one term in the number series is wrong. Find out the wrong term.\n105, 85, 60, 30, 0, – 45, – 90 :",
+   "options": [
+    "105",
+    "60",
+    "0",
+    "– 45"
+   ],
+   "correctIndex": 2,
+   "explanation": "The differences are 20, 25, 30, 35, 40, 45, so the fifth term should be −5.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q32",
+   "text": "In the following question, one term in the number series is wrong. Find out the wrong term.\n325, 259, 204, 160, 127, 105, 96 :",
+   "options": [
+    "325",
+    "127",
+    "105",
+    "96"
+   ],
+   "correctIndex": 3,
+   "explanation": "The differences are 66, 55, 44, 33, 22, 11, so the last term should be 94.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q33",
+   "text": "Latex is related to Rubber as Flax is to ______.",
+   "options": [
+    "Linen",
+    "Wool",
+    "Jute",
+    "Cotton"
+   ],
+   "correctIndex": 0,
+   "explanation": "Rubber is made from latex, and linen from flax.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q34",
+   "text": "In a certain code language, \"GOAT\" is written as \"45\" and \"COAT\" is written as \"41\". How is \"BOAT\" written in that code language ?",
+   "options": [
+    "40",
+    "41",
+    "42",
+    "43"
+   ],
+   "correctIndex": 0,
+   "explanation": "Sum of the letter positions plus 2. BOAT: 2 + 15 + 1 + 20 + 2 = 40.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q35",
+   "text": "In a certain code language, TUTORIAL is written as DODNGLCF and DANCE is written as YCJMZ, how is EDUCATION written in that code ?",
+   "options": [
+    "ZYMODCLNJ",
+    "ZYOMCDLNJ",
+    "ZYOMDCLNJ",
+    "ZYOTNLCMD"
+   ],
+   "correctIndex": 1,
+   "explanation": "Take each letter's code from the two words: E = Z, D = Y, U = O, C = M, A = C, T = D, I = L, O = N, N = J.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q36",
+   "text": "The door of Aditya's house faces the East. From the back side of his house, he walks straight 50 meters, then turns to the right and walks 50 meters again. Finally, he turns towards left and stops after walking 25 meters. Now, Aditya is in which direction from the starting point ?",
+   "options": [
+    "South-East",
+    "North-East",
+    "South-West",
+    "North-West"
+   ],
+   "correctIndex": 3,
+   "explanation": "The back faces west. He goes west, then north, then west again: North-West.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q37",
+   "text": "A man is facing towards West and turns through 45° clock-wise, again 180° clock-wise and then turns through 270° anti clock-wise. In which direction is he facing now ?",
+   "options": [
+    "West",
+    "North-West",
+    "North",
+    "South-West"
+   ],
+   "correctIndex": 3,
+   "explanation": "Total turn: 45 + 180 − 270 = −45, that is 45° anti clock-wise from West: South-West.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q38",
+   "text": "In a row of thirty boys, R is 4th from right end and W is 10th from the left end. How many boys are there between R and W ?",
+   "options": [
+    "15",
+    "16",
+    "17",
+    "Cannot be determined"
+   ],
+   "correctIndex": 1,
+   "explanation": "30 − 4 − 10 = 16.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q45",
+   "text": "Nandini is the only daughter of Madan's sister Sangita's brother. How is Nandini related to Madan ?",
+   "options": [
+    "Daughter",
+    "Niece",
+    "Cousin",
+    "Niece or Daughter"
+   ],
+   "correctIndex": 3,
+   "explanation": "Sangita's brother can be Madan himself or another brother, so Nandini is his daughter or his niece.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q50",
+   "text": "A clock seen through a mirror show quarter past three. What is the correct time shown by the clock ?",
+   "options": [
+    "9 : 45",
+    "9 : 15",
+    "8 : 45",
+    "3 : 15"
+   ],
+   "correctIndex": 2,
+   "explanation": "Real time = 11:60 − 3:15 = 8:45.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q51",
+   "text": "1/(1.3) + 1/(3.5) + 1/(5.7) + 1/(7.9) = ? (here 1.3 means 1 × 3, and so on)",
+   "options": [
+    "5/11",
+    "6/11",
+    "9/4",
+    "4/9"
+   ],
+   "correctIndex": 3,
+   "explanation": "Each term is half of a difference, so the sum is 1/2 × (1 − 1/9) = 4/9.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q52",
+   "text": "Determine the smallest 3-digit number which is exactly divisible by 6 and 12 ?",
+   "options": [
+    "96",
+    "84",
+    "108",
+    "120"
+   ],
+   "correctIndex": 2,
+   "explanation": "It must be a multiple of 12. The first 3-digit one is 12 × 9 = 108.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q53",
+   "text": "What is the HCF of 1/5, 2/7 and 3/11 ?",
+   "options": [
+    "1/385",
+    "6",
+    "1/35",
+    "5/77"
+   ],
+   "correctIndex": 0,
+   "explanation": "HCF of numerators ÷ LCM of denominators = 1/(5 × 7 × 11) = 1/385.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q54",
+   "text": "0.03 × 0.0165 is equal to :",
+   "options": [
+    "4.95 × 10⁻³",
+    "4.95 × 10⁻⁴",
+    "4.95 × 10⁻⁵",
+    "4.95 × 10⁻⁶"
+   ],
+   "correctIndex": 1,
+   "explanation": "0.03 × 0.0165 = 0.000495.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q55",
+   "text": "[(799 + 267)² − (799 − 267)²] / (799 × 267) = ?",
+   "options": [
+    "532",
+    "1066",
+    "2",
+    "4"
+   ],
+   "correctIndex": 3,
+   "explanation": "(a + b)² − (a − b)² = 4ab, so the answer is 4.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q56",
+   "text": "0.68 + 0.73 = ? (both numbers have a bar over the digits: 0.686868... + 0.737373...)",
+   "options": [
+    "1.41 with a bar over the digits",
+    "1.42 with a bar over the digits",
+    "0.141 with a bar over the digits",
+    "None of these"
+   ],
+   "correctIndex": 1,
+   "explanation": "68/99 + 73/99 = 141/99 = 1.424242...",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q57",
+   "text": "Two numbers are 20% and 40% more than the third number respectively. The ratio of first and second number is :",
+   "options": [
+    "7 : 6",
+    "7 : 5",
+    "6 : 7",
+    "5 : 7"
+   ],
+   "correctIndex": 2,
+   "explanation": "120 : 140 = 6 : 7.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q58",
+   "text": "A fruit seller had some oranges. He sells 30% oranges and still has 140 oranges. Originally he had :",
+   "options": [
+    "140 oranges",
+    "420 oranges",
+    "200 oranges",
+    "60 oranges"
+   ],
+   "correctIndex": 2,
+   "explanation": "70% = 140, so 100% = 200.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q59",
+   "text": "11 oranges are bought for Rs. 10 and 10 oranges for Rs. 11. What is the gain in percentage ?",
+   "options": [
+    "11%",
+    "21%",
+    "25%",
+    "28%"
+   ],
+   "correctIndex": 1,
+   "explanation": "Bought at 11 for Rs. 10 and sold at 10 for Rs. 11: (11/10) ÷ (10/11) = 1.21, a gain of 21%.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q60",
+   "text": "The difference between Compound Interest and Simple Interest for 2 years at 5% per annum is Rs. 2.50. Find the sum :",
+   "options": [
+    "500",
+    "1500",
+    "1000",
+    "None of these"
+   ],
+   "correctIndex": 2,
+   "explanation": "P × (5/100)² = 2.50 gives P = 1000.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q62",
+   "text": "The ratio between the speeds of two trains is 7 : 8. If the second train runs 400 kms in 4 hours, then the speed of first train is :",
+   "options": [
+    "70 km / h",
+    "75 km / h",
+    "84 km / h",
+    "87.5 km / h"
+   ],
+   "correctIndex": 3,
+   "explanation": "Second train: 100 km/h. First: 100 × 7/8 = 87.5 km/h.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q63",
+   "text": "√1.5625 = ?",
+   "options": [
+    "1.05",
+    "1.25",
+    "1.45",
+    "1.55"
+   ],
+   "correctIndex": 1,
+   "explanation": "1.25 × 1.25 = 1.5625.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q64",
+   "text": "If α and β are the roots of quardatic equation such that α + β = 12 and α − β = 4, then the equation is :",
+   "options": [
+    "x² − 12x + 32 = 0",
+    "x² − 12x − 32 = 0",
+    "x² + 12x + 32 = 0",
+    "x² + 12x − 32 = 0"
+   ],
+   "correctIndex": 0,
+   "explanation": "α = 8 and β = 4. Sum 12 and product 32 give x² − 12x + 32 = 0.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q65",
+   "text": "If for p ≠ 1, p^(5x+3) = 1 then x = ?",
+   "options": [
+    "– 2/5",
+    "3/5",
+    "– 3/5",
+    "2/5"
+   ],
+   "correctIndex": 2,
+   "explanation": "The power must be 0: 5x + 3 = 0.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q66",
+   "text": "If n is a natural number, then (6n² + 6n) is always divisible by :",
+   "options": [
+    "6 only",
+    "6 and 12 only",
+    "12 only",
+    "18 only"
+   ],
+   "correctIndex": 1,
+   "explanation": "6n(n + 1): one of n and n + 1 is even, so it is divisible by 12 and also by 6.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q67",
+   "text": "If x/5 = y/9 then (x + 5) : (y + 9) = ?",
+   "options": [
+    "3 : 5",
+    "13 : 8",
+    "5 : 9",
+    "9 : 5"
+   ],
+   "correctIndex": 2,
+   "explanation": "x = 5k and y = 9k, so 5(k + 1) : 9(k + 1) = 5 : 9.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q68",
+   "text": "The fourth proportional to 5, 8, 15 is :",
+   "options": [
+    "18",
+    "21",
+    "19",
+    "24"
+   ],
+   "correctIndex": 3,
+   "explanation": "8 × 15 ÷ 5 = 24.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q70",
+   "text": "M has the rows (– 1, 0) and (2, 3). N has the rows (0, – 2) and (– 2, 3). Then 2M + N is :",
+   "options": [
+    "rows (– 2, – 2) and (2, 6)",
+    "rows (– 2, – 2) and (– 2, 9)",
+    "rows (– 2, 2) and (2, 9)",
+    "rows (– 2, – 2) and (2, 9)"
+   ],
+   "correctIndex": 3,
+   "explanation": "2M has the rows (−2, 0) and (4, 6). Adding N gives (−2, −2) and (2, 9).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q71",
+   "text": "For what value of α does the equations αx + y = 3, 2x – 3y = 5 has no solution ?",
+   "options": [
+    "– 2/3",
+    "3/4",
+    "1/5",
+    "3/5"
+   ],
+   "correctIndex": 0,
+   "explanation": "For parallel lines α/2 = 1/(−3), so α = −2/3.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q72",
+   "text": "The discriminant of the quadratic equation 3x² – 5x + 3 = 0 is :",
+   "options": [
+    "– 5",
+    "3",
+    "– 11",
+    "– 1"
+   ],
+   "correctIndex": 2,
+   "explanation": "b² − 4ac = 25 − 36 = −11.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q73",
+   "text": "If a pair of linear equations is given by a₁x + b₁y + c₁ = 0 and a₂x + b₂y + c₂ = 0 where a₁/a₂ = b₁/b₂ ≠ c₁/c₂ then :",
+   "options": [
+    "The pair of linear equation is consistent",
+    "The pair of linear equation is inconsistent",
+    "The pair of linear equation is independent",
+    "The pair of linear equation is dependent"
+   ],
+   "correctIndex": 1,
+   "explanation": "The lines are parallel and never meet, so there is no solution.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q74",
+   "text": "If the 7th and 13th terms of an A. P. be 34 and 64 respectively, then its 18th term is :",
+   "options": [
+    "87",
+    "88",
+    "89",
+    "100"
+   ],
+   "correctIndex": 2,
+   "explanation": "Common difference = 30/6 = 5, and 64 + 5 × 5 = 89.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q75",
+   "text": "If the sum of n terms of an A. P. is 3n² + 5n then which of its terms is 164 ?",
+   "options": [
+    "26th",
+    "27th",
+    "30th",
+    "None of these"
+   ],
+   "correctIndex": 1,
+   "explanation": "The nth term is 6n + 2. 6n + 2 = 164 gives n = 27.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q76",
+   "text": "If the sum of n terms of an A. P. be 3n² + n and the common difference is 6, then its 1st term is :",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "4"
+   ],
+   "correctIndex": 3,
+   "explanation": "Put n = 1: 3 + 1 = 4.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q78",
+   "text": "In a group of 500 students, there are 475 students who can speak Hindi and 200 can speak English. What is the number of students who can speak Hindi only ?",
+   "options": [
+    "475",
+    "300",
+    "175",
+    "500"
+   ],
+   "correctIndex": 1,
+   "explanation": "Both languages: 475 + 200 − 500 = 175. Hindi only: 475 − 175 = 300.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q79",
+   "text": "In a cricket match, a batsman hits a boundary 15 times out of 60 balls he plays. Find the probability that he didn't hit a boundary in next ball :",
+   "options": [
+    "0.75",
+    "0.15",
+    "0.60",
+    "0.18"
+   ],
+   "correctIndex": 0,
+   "explanation": "45/60 = 0.75.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q80",
+   "text": "Find the probability that a non-leap year has 53 Sundays :",
+   "options": [
+    "2/7",
+    "5/7",
+    "1/7",
+    "6/7"
+   ],
+   "correctIndex": 2,
+   "explanation": "365 days are 52 weeks and 1 extra day. That day is a Sunday with probability 1/7.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q81",
+   "text": "If a number is selected from numbers 1 to 25, then find the probability that it is a prime number :",
+   "options": [
+    "3/5",
+    "1/5",
+    "7/25",
+    "9/25"
+   ],
+   "correctIndex": 3,
+   "explanation": "There are 9 primes: 2, 3, 5, 7, 11, 13, 17, 19, 23.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q82",
+   "text": "How many natural numbers are there between 23 and 100 which are exactly divisible by 6 ?",
+   "options": [
+    "8",
+    "11",
+    "13",
+    "12"
+   ],
+   "correctIndex": 2,
+   "explanation": "From 24 to 96: (96 − 24)/6 + 1 = 13.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q83",
+   "text": "If a set has 5 elements, then the power set of that set has ______ elements.",
+   "options": [
+    "25",
+    "32",
+    "10",
+    "None of these"
+   ],
+   "correctIndex": 1,
+   "explanation": "2⁵ = 32.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q84",
+   "text": "A bag contains 3 green, 4 blue and 2 orange marbles. If a marble is picked at random then find the probability of not getting an orange marble :",
+   "options": [
+    "4/9",
+    "7/9",
+    "1/4",
+    "1/3"
+   ],
+   "correctIndex": 1,
+   "explanation": "7 of the 9 marbles are not orange.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q85",
+   "text": "If x is any number chosen from 1, 2, 3 and y is selected from the numbers 1, 4, 9, then P(xy < 9) = ?",
+   "options": [
+    "2/3",
+    "5/9",
+    "7/9",
+    "1/3"
+   ],
+   "correctIndex": 1,
+   "explanation": "The pairs are (1,1), (1,4), (2,1), (2,4) and (3,1): 5 of 9.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q86",
+   "text": "If the angle of elevation of the top of tower from a point 20m away from the foot is 45°, then find height of the tower :",
+   "options": [
+    "40m",
+    "20m",
+    "30m",
+    "25m"
+   ],
+   "correctIndex": 1,
+   "explanation": "tan 45° = 1, so the height equals the distance: 20 m.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q87",
+   "text": "If a circle and a semi-circle have the same radius as 14 cm, then the ratio of their perimeters is ______.",
+   "options": [
+    "5 : 1",
+    "6 : 7",
+    "11 : 9",
+    "12 : 9"
+   ],
+   "correctIndex": 2,
+   "explanation": "Circle: 88 cm. Semi-circle: 44 + 28 = 72 cm. 88 : 72 = 11 : 9.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q89",
+   "text": "A single letter is drawn at random from the word \"ASPIRATION\" the probability that it is a vowel is :",
+   "options": [
+    "1/2",
+    "1/3",
+    "1/4",
+    "0"
+   ],
+   "correctIndex": 0,
+   "explanation": "The vowels A, I, A, I, O are 5 of the 10 letters.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q90",
+   "text": "If 4 coins are tossed once then what is the probability of getting exactly 2 heads ?",
+   "options": [
+    "7/8",
+    "5/8",
+    "1/2",
+    "3/8"
+   ],
+   "correctIndex": 3,
+   "explanation": "⁴C₂/2⁴ = 6/16 = 3/8.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q91",
+   "text": "A and B are two independent events such that P(A ∪ B′) = 0.8, and P(A) = 0.3, then P(B) = ?",
+   "options": [
+    "2/7",
+    "2/3",
+    "3/8",
+    "1/8"
+   ],
+   "correctIndex": 0,
+   "explanation": "0.3 + 0.7 × P(B′) = 0.8 gives P(B′) = 5/7, so P(B) = 2/7.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q92",
+   "text": "Find the probability of getting a number greater than 3 in rolling of a dice once :",
+   "options": [
+    "1/2",
+    "1/3",
+    "1/4",
+    "1/5"
+   ],
+   "correctIndex": 0,
+   "explanation": "4, 5 and 6 are 3 of the 6 numbers.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q93",
+   "text": "What is the sum of two consecutive even numbers, the difference of whose squares is 84 ?",
+   "options": [
+    "34",
+    "38",
+    "42",
+    "46"
+   ],
+   "correctIndex": 2,
+   "explanation": "Difference of squares = sum × 2, so the sum is 42.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q94",
+   "text": "What is the geometric mean of 4 and 16 ?",
+   "options": [
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "correctIndex": 3,
+   "explanation": "√(4 × 16) = 8.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q95",
+   "text": "The average of 30 numbers is 12. The average of the first 20 of them is 11 and that of the next 9 is 10. The last number is :",
+   "options": [
+    "60",
+    "45",
+    "50",
+    "40"
+   ],
+   "correctIndex": 2,
+   "explanation": "360 − 220 − 90 = 50.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q96",
+   "text": "The average of two numbers A and B is 20, that of B and C is 19 and of C and A is 21. What is the value of A ?",
+   "options": [
+    "20",
+    "24",
+    "22",
+    "18"
+   ],
+   "correctIndex": 2,
+   "explanation": "A + B + C = 20 + 19 + 21 = 60 and B + C = 38, so A = 22.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q97",
+   "text": "Find the sum of deviations of the variate values 3, 4, 6, 7, 8 and 14 from their mean ?",
+   "options": [
+    "0",
+    "3",
+    "4",
+    "6"
+   ],
+   "correctIndex": 0,
+   "explanation": "The sum of deviations from the mean is always 0.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q98",
+   "text": "What is the mean of 1st 5 multiple of 7 ?",
+   "options": [
+    "28",
+    "35",
+    "14",
+    "21"
+   ],
+   "correctIndex": 3,
+   "explanation": "(7 + 14 + 21 + 28 + 35)/5 = 21.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q99",
+   "text": "Find out the algebraic sum of deviation of a set of P values from their mean :",
+   "options": [
+    "P – 1",
+    "0",
+    "P",
+    "P + 1"
+   ],
+   "correctIndex": 1,
+   "explanation": "The sum of deviations from the mean is always 0.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q100",
+   "text": "The median of the following data :\nClass interval: Frequency\n0 – 10: 8\n10 – 20: 16\n20 – 30: 36\n30 – 40: 34\n40 – 50: 6",
+   "options": [
+    "27.22",
+    "24",
+    "50",
+    "36"
+   ],
+   "correctIndex": 0,
+   "explanation": "Total 100. Median = 20 + (50 − 24)/36 × 10 = 27.22.",
+   "difficulty": "medium"
+  }
+ ]
+}

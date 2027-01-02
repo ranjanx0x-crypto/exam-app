@@ -1,0 +1,1082 @@
+{
+ "paperId": "aso-2025-paper-2-reasoning-and-mathematics",
+ "title": "ASO 2025 · Paper 2 Reasoning and Mathematics",
+ "examId": "opsc-assistant-section-officer-aso-examination",
+ "year": 2025,
+ "paperUrl": "https://opsc.gov.in/wp-content/uploads/2026/09/022526_paper_2.pdf",
+ "answers": "board",
+ "note": "For ASO posts in the office of the Advocate General, Odisha (Advt. No. 02 of 2025-26). Test answers follow OPSC's official final answer key.",
+ "total": 100,
+ "leftOut": {
+  "7,49": "not valued in the official key",
+  "6,8-13,20,22-23,34-37,39,46": "needs a figure"
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Choose the most appropriate option to complete the following series.\nV, R, N, __, F, B",
+   "options": [
+    "K",
+    "H",
+    "J",
+    "P"
+   ],
+   "correctIndex": 2,
+   "explanation": "Each letter is 4 places before the last one: N − 4 = J.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q2",
+   "text": "In a certain code language, STRAIGHT is written as TSARGITH. How will THURSDAY be written as in that language?",
+   "options": [
+    "AYSDURTH",
+    "HTRUDSYA",
+    "UHTDRSYA",
+    "HTRUDSAY"
+   ],
+   "correctIndex": 1,
+   "explanation": "Each pair of letters is swapped: TH-UR-SD-AY becomes HT-RU-DS-YA.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q3",
+   "text": "A class of boys is standing in only one row. A boy is at thirty third position from both the ends in this sequence. How many boys are there in the class?",
+   "options": [
+    "64",
+    "65",
+    "69",
+    "66"
+   ],
+   "correctIndex": 1,
+   "explanation": "33 + 33 − 1 = 65.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q4",
+   "text": "Suraj drove his bicycle towards the north. Then he turned to the right and covered a distance of 2 km. Then, he turned to the right and covered a distance of 4 km. He found himself 2 km east of his starting point. How far did he go by bicycle in the north direction?",
+   "options": [
+    "2 km",
+    "4 km",
+    "6 km",
+    "8 km"
+   ],
+   "correctIndex": 1,
+   "explanation": "He ended exactly east of the start, so the 4 km south cancels the distance he went north: 4 km.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q5",
+   "text": "At present, A is younger than B by 8 years. If 4 years ago, their ages were in the ratio 1 : 2, then what is the present age of B (in years)?",
+   "options": [
+    "12",
+    "20",
+    "11",
+    "18"
+   ],
+   "correctIndex": 1,
+   "explanation": "Four years ago the gap of 8 years was one part, so B was 16. Now B is 20.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q14",
+   "text": "The calendar for the year 2007 will be the same for the year",
+   "options": [
+    "2014",
+    "2016",
+    "2017",
+    "2018"
+   ],
+   "correctIndex": 3,
+   "explanation": "From 2007 to 2018 there are 11 years with 3 leap years (2008, 2012, 2016): 11 + 3 = 14 odd days, which is two full weeks. Both are ordinary years.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q15",
+   "text": "Choose the appropriate number to complete the series :\n1, 4, 27, 16, ? , 36, 343",
+   "options": [
+    "125",
+    "25",
+    "87",
+    "120"
+   ],
+   "correctIndex": 0,
+   "explanation": "The terms are 1³, 2², 3³, 4², 5³, 6², 7³. So 5³ = 125.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q16",
+   "text": "Arrange the following words in the order in which they appear in an English Dictionary :\n(I) Radical\n(II) Radiate\n(III) Racket\n(IV) Radius\n(V) Radar",
+   "options": [
+    "(III), (V), (II), (I), (IV)",
+    "(III), (V), (II), (IV), (I)",
+    "(III), (V), (IV), (I), (II)",
+    "(III), (IV), (II), (I), (V)"
+   ],
+   "correctIndex": 0,
+   "explanation": "Order: Racket, Radar, Radiate, Radical, Radius.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q17",
+   "text": "Patro walks 10 km towards North. From there he walks 6 km towards South. Then, he walks 3 km towards East. How far and in which direction is he with reference to his starting point?",
+   "options": [
+    "5 km West",
+    "7 km West",
+    "7 km East",
+    "5 km North-east"
+   ],
+   "correctIndex": 3,
+   "explanation": "He is 4 km north and 3 km east of the start: √(16 + 9) = 5 km, North-east.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q18",
+   "text": "In a certain code language, 'cool drinks available here' is written as 'bhu man juk lop', 'available lost objects here' is written as 'gan bhu nut juk', 'be cool search objects' is written as 'vax der man nut', and 'available drinks desert search' is written as 'but juk der lop'. How will 'lost drinks' be written in that language?",
+   "options": [
+    "gan lop",
+    "nut gan",
+    "lop bhu",
+    "juk gan"
+   ],
+   "correctIndex": 0,
+   "explanation": "Comparing the sentences, objects = nut, so lost = gan. Drinks is common to the first and fourth sentences along with available (juk), so drinks = lop.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q19",
+   "text": "There are seven persons A, B, C, D, E, F, and G. Each of them has different heights. C is shorter than only G. The number of persons taller than B is equal to the number of persons shorter than D. Neither A nor E is shortest. Who among the following is shortest?",
+   "options": [
+    "G",
+    "D",
+    "B",
+    "F"
+   ],
+   "correctIndex": 3,
+   "explanation": "G and C are the two tallest. If B were shortest, D would have to be tallest; if D were shortest, B would have to be tallest. Both are impossible, and A and E are not shortest, so F is.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q21",
+   "text": "A cube of side 18 cm is painted yellow on all the faces and then cut into smaller cubes of sides 3 cm each. Find the number of smaller cubes that have only two faces painted.",
+   "options": [
+    "48",
+    "20",
+    "64",
+    "36"
+   ],
+   "correctIndex": 0,
+   "explanation": "There are 6 small cubes along each edge. Two faces painted: 12 × (6 − 2) = 48.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q24",
+   "text": "In the following question, select the related word pair from the given alternatives :\nTuberculosis : Lungs : Typhoid : ?",
+   "options": [
+    "Intestine",
+    "Liver",
+    "Lungs",
+    "Brain"
+   ],
+   "correctIndex": 0,
+   "explanation": "Tuberculosis mainly affects the lungs, and typhoid affects the intestine.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q25",
+   "text": "Select the option in which the numbers are related in the same way as the numbers of the following set, (18, 6, 216):",
+   "options": [
+    "(20, 4, 160)",
+    "(21, 7, 343)",
+    "(27, 3, 243)",
+    "(30, 5, 180)"
+   ],
+   "correctIndex": 1,
+   "explanation": "18 = 3 × 6 and 216 = 6³. In the same way 21 = 3 × 7 and 343 = 7³.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q26",
+   "text": "Arrange the following words in the order in which they appear in an English Dictionary:\n(I) Unimportant\n(II) Understand\n(III) Unnecessary\n(IV) Uncertain\n(V) Unethical",
+   "options": [
+    "(IV), (V), (II), (I), (III)",
+    "(IV), (II), (V), (I), (III)",
+    "(IV), (II), (V), (III), (I)",
+    "(IV), (III), (II), (I), (V)"
+   ],
+   "correctIndex": 1,
+   "explanation": "Order: Uncertain, Understand, Unethical, Unimportant, Unnecessary.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q27",
+   "text": "This question is based on five words given below :\nLAP BUT CAR SON HID\nIf the second alphabet in each of the word is changed to the next alphabet in the English alphabetic order, how many words having no vowels will be formed?",
+   "options": [
+    "Three",
+    "Five",
+    "Four",
+    "Two"
+   ],
+   "correctIndex": 1,
+   "explanation": "The words become LBP, BVT, CBR, SPN and HJD. None of the five has a vowel.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q28",
+   "text": "This question is based on five words given below :\nLAP BUT CAR SON HID\nIf the given words are arranged in the order as they would appear in the English dictionary from left to right, which of the following will be the fourth from the right?",
+   "options": [
+    "LAP",
+    "SON",
+    "BUT",
+    "CAR"
+   ],
+   "correctIndex": 3,
+   "explanation": "Order: BUT, CAR, HID, LAP, SON. The fourth from the right is CAR.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q29",
+   "text": "A man is facing towards west and turns through 45° clockwise, again 180° clockwise and then turns through 270° anti clockwise. Which direction is he facing now?",
+   "options": [
+    "West",
+    "North-west",
+    "South",
+    "South-west"
+   ],
+   "correctIndex": 3,
+   "explanation": "Total turn: 45 + 180 − 270 = −45, that is 45° anticlockwise from west, which is South-west.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q30",
+   "text": "In a certain code language, 'first of all' is written as 'kan dan san', 'who is first' is written as 'zan kan ven', and 'this is pale' is written as 'ven gen len'. How will 'who' be written in that language?",
+   "options": [
+    "kan",
+    "gen",
+    "zan",
+    "ven"
+   ],
+   "correctIndex": 2,
+   "explanation": "first = kan and is = ven, so who = zan.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q31",
+   "text": "In a row, Aman is at the 20th position from the left and Gita is at the 14th position from the right. If they interchange their positions, Aman becomes 30th from the left. Now, what is the position of Gita from the right?",
+   "options": [
+    "24th",
+    "22nd",
+    "25th",
+    "20th"
+   ],
+   "correctIndex": 0,
+   "explanation": "Gita's old place is 30th from the left and 14th from the right, so there are 43 people. Gita is now 20th from the left: 43 − 20 + 1 = 24th from the right.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q32",
+   "text": "In a row of 26 persons facing North, Person A is 13th from the right side. After shifting him third to the left from the existing position, what is his position from the left side now?",
+   "options": [
+    "10",
+    "14",
+    "11",
+    "12"
+   ],
+   "correctIndex": 2,
+   "explanation": "13th from the right is 26 − 13 + 1 = 14th from the left. Three places to the left is 11th.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q33",
+   "text": "The average of the ages of three persons A, B and C is 45 years and the average age of A, C and D is 51 years. If the age of D is 56 years, what is the age of B?",
+   "options": [
+    "35 years",
+    "38 years",
+    "36 years",
+    "36.5 years"
+   ],
+   "correctIndex": 1,
+   "explanation": "A + C = 153 − 56 = 97, so B = 135 − 97 = 38.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q38",
+   "text": "The minimum number of colours required to paint all the sides of a cube so that no two adjacent faces may have the same colours is:",
+   "options": [
+    "3",
+    "6",
+    "4",
+    "2"
+   ],
+   "correctIndex": 0,
+   "explanation": "Opposite faces can share a colour. There are 3 pairs of opposite faces, so 3 colours are enough.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q40",
+   "text": "Find the odd one out",
+   "options": [
+    "Parrot",
+    "Bat",
+    "Crow",
+    "Sparrow"
+   ],
+   "correctIndex": 1,
+   "explanation": "The bat is a mammal; the others are birds.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q41",
+   "text": "Ram moved a distance of 75 metres towards the north. He then turned to the left and walking for about 25 metres, turned left again and walked 80 metres. Finally, she turned to the right at an angle of 45°. In which direction was she moving finally?",
+   "options": [
+    "South-west",
+    "North-east",
+    "North-west",
+    "South-east"
+   ],
+   "correctIndex": 0,
+   "explanation": "North, then left is west, then left is south. A right turn of 45° from south gives South-west.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q42",
+   "text": "In a certain code language, 'MOST' is written as '134' and 'FUR' is written as '90'. How will 'SUCCESS' be written in that language?",
+   "options": [
+    "89",
+    "175",
+    "215",
+    "178"
+   ],
+   "correctIndex": 3,
+   "explanation": "The code is twice the sum of the letter positions. SUCCESS: 19 + 21 + 3 + 3 + 5 + 19 + 19 = 89, and 89 × 2 = 178.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q43",
+   "text": "If N = 28 and ORE = 76, then how will you code PALE?",
+   "options": [
+    "68",
+    "72",
+    "76",
+    "19"
+   ],
+   "correctIndex": 0,
+   "explanation": "The code is twice the sum of the letter positions. PALE: 16 + 1 + 12 + 5 = 34, and 34 × 2 = 68.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q44",
+   "text": "In a row of boys, Bhavuk is at 7th position from left end. Bhavan is at 16th position from right end. If there are 6 boys between them, how many boys are there in the row?",
+   "options": [
+    "26",
+    "27",
+    "29",
+    "20"
+   ],
+   "correctIndex": 2,
+   "explanation": "7 + 6 + 16 = 29.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q45",
+   "text": "A cube of side 125 cm is painted red on all the faces and then cut into smaller cubes of sides 25 cm each. Find the number of smaller cubes having atleast two faces painted.",
+   "options": [
+    "48",
+    "36",
+    "44",
+    "52"
+   ],
+   "correctIndex": 2,
+   "explanation": "There are 5 small cubes along each edge. Two faces: 12 × 3 = 36; three faces: 8. Total 44.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q47",
+   "text": "The ratio between the present ages of A and B is 3 : 5. If the ratio of their ages five years after becomes 13 : 20, then the present age of B is:",
+   "options": [
+    "40 years",
+    "35 years",
+    "30 years",
+    "32 years"
+   ],
+   "correctIndex": 1,
+   "explanation": "(3x + 5)/(5x + 5) = 13/20 gives x = 7, so B is 5 × 7 = 35.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q48",
+   "text": "In the following question, one term in the number series is wrong. Find out the wrong term.\n125, 126, 124, 127, 123, 129",
+   "options": [
+    "126",
+    "124",
+    "123",
+    "129"
+   ],
+   "correctIndex": 3,
+   "explanation": "The changes are +1, −2, +3, −4, +5. So the last term should be 128, not 129.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q50",
+   "text": "In the following question, one term in the number series is wrong. Find out the wrong term.\n2, 5, 10, 50, 500, 5000",
+   "options": [
+    "5",
+    "10",
+    "50",
+    "5000"
+   ],
+   "correctIndex": 3,
+   "explanation": "Each term is the product of the two before it: 50 × 500 = 25000, not 5000.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q51",
+   "text": "A boy read 3/8 th of a book on one day and 4/5 th of the remainder on another day. If there were 30 pages unread, how many pages did the book contain?",
+   "options": [
+    "240",
+    "300",
+    "600",
+    "412"
+   ],
+   "correctIndex": 0,
+   "explanation": "Unread part = 5/8 × 1/5 = 1/8 of the book = 30 pages, so the book has 240 pages.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q52",
+   "text": "One year ago, Promila was four times as old as her daughter Sakshi. Six years hence, Promila's age will exceed her daughter's age by 9 years. The ratio of the present ages of Promila and her daughter is",
+   "options": [
+    "9 : 2",
+    "11 : 3",
+    "12 : 5",
+    "13 : 4"
+   ],
+   "correctIndex": 3,
+   "explanation": "The age gap is always 9. One year ago 3 times Sakshi's age was 9, so she was 3. Now they are 13 and 4.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q53",
+   "text": "A contract is to be completed in 46 days and 117 men were set to work, each working 8 hours a day. After 33 days, 4/7 of the work is completed. How many additional men may be employed so that the work may be completed in time, each man now working 9 hours a day?",
+   "options": [
+    "85",
+    "90",
+    "81",
+    "80"
+   ],
+   "correctIndex": 2,
+   "explanation": "Men needed = (117 × 8 × 33 × 3/4) ÷ (13 × 9) = 198. Extra men = 198 − 117 = 81.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q54",
+   "text": "Robert is travelling on his cycle and has calculated to reach point A at 2 P.M. if he travels at 10 kmph; he will reach there at 12 noon if he travels at 15 kmph. At what speed must he travel to reach A at 1 P.M.?",
+   "options": [
+    "8 kmph",
+    "11 kmph",
+    "12 kmph",
+    "14 kmph"
+   ],
+   "correctIndex": 2,
+   "explanation": "d/10 − d/15 = 2 gives d = 60 km. The times are 6 h and 4 h, so 5 h are needed: 60/5 = 12 kmph.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q55",
+   "text": "A clock is set right at 5 a.m. The clock loses 16 minutes in 24 hours. What will be the true time when the clock indicates 10 p.m. on 4th day?",
+   "options": [
+    "9 p.m.",
+    "15 p.m.",
+    "11 p.m.",
+    "13 p.m."
+   ],
+   "correctIndex": 2,
+   "explanation": "The clock shows 89 hours. 23 h 44 min of this clock are 24 true hours, so the true time passed is 89 × 360/356 = 90 hours, which is 11 p.m.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q56",
+   "text": "What least number must be subtracted from 1672 to obtain a number which is completely divisible by 17?",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "4"
+   ],
+   "correctIndex": 0,
+   "explanation": "17 × 98 = 1666 and 1672 − 1666 = 6.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q57",
+   "text": "If 15% of 40 is greater than 25% of a number by 2, then the number is",
+   "options": [
+    "12",
+    "16",
+    "24",
+    "32"
+   ],
+   "correctIndex": 1,
+   "explanation": "15% of 40 = 6, so 25% of the number = 4 and the number is 16.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q58",
+   "text": "The sum of two numbers is 2490. If 6.5% of one number is equal to 8.5% of the other, then the numbers are",
+   "options": [
+    "989, 1501",
+    "1011, 1479",
+    "1401, 1089",
+    "1411, 1079"
+   ],
+   "correctIndex": 3,
+   "explanation": "The ratio is 85 : 65 = 17 : 13. 2490 ÷ 30 = 83, so the numbers are 1411 and 1079.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q59",
+   "text": "A train 100 metres long takes 6 seconds to cross a man walking at 5 kmph in a direction opposite to that of the train. Find the speed of the train.",
+   "options": [
+    "55 kmph",
+    "60 kmph",
+    "50 kmph",
+    "65 kmph"
+   ],
+   "correctIndex": 0,
+   "explanation": "Relative speed = 100/6 m/s = 60 kmph, so the train runs at 60 − 5 = 55 kmph.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q60",
+   "text": "In a km race, A beats B by 28 metres in 7 seconds. Find A's time over the course.",
+   "options": [
+    "6 min 3 sec.",
+    "4 min 3 sec.",
+    "8 min 2 sec.",
+    "5 min 6 sec."
+   ],
+   "correctIndex": 1,
+   "explanation": "B runs 28 m in 7 s, which is 4 m/s, so B needs 250 s. A needs 250 − 7 = 243 s = 4 min 3 sec.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q61",
+   "text": "Four different electronic devices make a beep after every 30 minutes, 1 hour, 1 1/2 hour and 1 hour 45 minutes respectively. All the devices beeped together at 12 noon. They will again beep together at:",
+   "options": [
+    "12 mid night",
+    "3 a.m.",
+    "6 a.m.",
+    "9 a.m."
+   ],
+   "correctIndex": 3,
+   "explanation": "LCM of 30, 60, 90 and 105 minutes is 1260 minutes = 21 hours. 12 noon + 21 hours = 9 a.m.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q62",
+   "text": "50 is divided into two parts such that the sum of their reciprocals is 1/12. Then the two parts, are:",
+   "options": [
+    "30, 35",
+    "30, 20",
+    "30, 25",
+    "30, 28"
+   ],
+   "correctIndex": 1,
+   "explanation": "50/(product) = 1/12 gives the product 600, so the parts are 30 and 20.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q63",
+   "text": "Four milkmen rented a pasture. A grazed 24 cows for 3 months; B 10 cows for 5 months; C 35 cows for 4 months and D 21 cows for 3 months. If A's share of rent is Rs. 720, find the total rent of the field.",
+   "options": [
+    "3245",
+    "3260",
+    "3360",
+    "3250"
+   ],
+   "correctIndex": 3,
+   "explanation": "Cow-months: 72 + 50 + 140 + 63 = 325. A's 72 cost Rs. 720, so each is Rs. 10 and the total is Rs. 3250.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q64",
+   "text": "A car covers a distance of 715 km at a constant speed. If the speed of the car would have been 10 km/hr more, then it would have taken 2 hours less to cover the same distance. What is the original speed of the car?",
+   "options": [
+    "45 km/hr",
+    "50 km/hr",
+    "55 km/hr",
+    "65 km/hr"
+   ],
+   "correctIndex": 2,
+   "explanation": "715/55 = 13 hours and 715/65 = 11 hours, a difference of 2 hours.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q65",
+   "text": "In a 100 m race, A runs at 8 km per hour. If A gives B a start of 4 m and still beats him by 15 seconds, what is the speed of B?",
+   "options": [
+    "5.76 km/hr",
+    "6.25 km/hr",
+    "4.25 km/hr",
+    "7.28 km/hr"
+   ],
+   "correctIndex": 0,
+   "explanation": "A takes 45 s. B runs 96 m in 60 s = 1.6 m/s = 5.76 km/hr.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q66",
+   "text": "If each side of a square is increased by 25%, find the percentage change in its area.",
+   "options": [
+    "55.28%",
+    "56.25%",
+    "57.25%",
+    "58.36%"
+   ],
+   "correctIndex": 1,
+   "explanation": "1.25 × 1.25 = 1.5625, an increase of 56.25%.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q67",
+   "text": "If x = yᵃ, y = zᵇ and z = xᶜ, then the value of abc, is",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "correctIndex": 1,
+   "explanation": "x = yᵃ = zᵃᵇ = xᵃᵇᶜ, so abc = 1.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q68",
+   "text": "The average weight of 16 boys in a class is 50.25 kgs and that of the remaining 8 boys is 45.15 kgs. Then the average weight of all the boys in the class:",
+   "options": [
+    "47.55 kgs",
+    "48 kgs",
+    "48.55 kgs",
+    "49.25 kgs"
+   ],
+   "correctIndex": 2,
+   "explanation": "(16 × 50.25 + 8 × 45.15) ÷ 24 = 1165.2 ÷ 24 = 48.55.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q69",
+   "text": "A watch which gains uniformly is 2 minutes low at noon on Monday and is 4 min. 48 sec fast at 2 p.m. on the following Monday. When was it correct?",
+   "options": [
+    "2 p.m. on Tuesday",
+    "2 p.m. on Wednesday",
+    "3 p.m. on Thursday",
+    "1 p.m. on Friday"
+   ],
+   "correctIndex": 1,
+   "explanation": "It gains 6.8 minutes in 170 hours, so it gains 2 minutes in 50 hours. 50 hours after Monday noon is Wednesday 2 p.m.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q70",
+   "text": "A number was divided successively in order by 4, 5 and 6. The remainders were respectively 2, 3 and 4. The number is",
+   "options": [
+    "214",
+    "476",
+    "954",
+    "1908"
+   ],
+   "correctIndex": 0,
+   "explanation": "214 ÷ 4 = 53 remainder 2; 53 ÷ 5 = 10 remainder 3; 10 ÷ 6 = 1 remainder 4.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q71",
+   "text": "What is the sum of two consecutive even numbers, the difference of whose squares is 84?",
+   "options": [
+    "34",
+    "38",
+    "42",
+    "46"
+   ],
+   "correctIndex": 2,
+   "explanation": "Difference of squares = sum × 2, so the sum is 84 ÷ 2 = 42.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q72",
+   "text": "A man bought toffees at 3 for a rupee. How many for a rupee must he sell to gain 50%?",
+   "options": [
+    "4",
+    "2",
+    "5",
+    "3"
+   ],
+   "correctIndex": 1,
+   "explanation": "3 toffees must sell for Rs. 1.50, so 2 toffees sell for Re. 1.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q73",
+   "text": "If x men, working x hours per day, can do x units of work in x days, then y men, working y hours per day would be able to complete how many units of work in y days:",
+   "options": [
+    "x²/y³",
+    "x³/y²",
+    "y²/x³",
+    "y³/x²"
+   ],
+   "correctIndex": 3,
+   "explanation": "One man-hour does x/x³ = 1/x² unit. y men for y hours on y days give y³ man-hours, so y³/x² units.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q74",
+   "text": "An electric pump can fill a tank in 3 hours. Because of a leak in the tank, it took 3 1/2 hours to fill the tank. If the tank is full, how much time will the leak take to empty it?",
+   "options": [
+    "21 hours",
+    "23 hours",
+    "19 hours",
+    "24 hours"
+   ],
+   "correctIndex": 0,
+   "explanation": "Leak per hour = 1/3 − 2/7 = 1/21 of the tank, so 21 hours.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q75",
+   "text": "In a caravan, in addition to 50 hens there are 45 goats and 8 camels with some keepers. If the total number of feet be 224 more than the number of heads, find the number of keepers.",
+   "options": [
+    "20",
+    "16",
+    "15",
+    "18"
+   ],
+   "correctIndex": 2,
+   "explanation": "Feet: 100 + 180 + 32 + 2k = 312 + 2k. Heads: 103 + k. 312 + 2k − 103 − k = 224 gives k = 15.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q76",
+   "text": "If (1/5)^(3y) = 0.008, then the value of (0.25)^y is",
+   "options": [
+    "0.26",
+    "0.24",
+    "0.27",
+    "0.25"
+   ],
+   "correctIndex": 3,
+   "explanation": "0.008 = (1/5)³, so y = 1 and (0.25)¹ = 0.25.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q77",
+   "text": "If 15 men, working 9 hours a day, can reap a field in 16 days, in how many days will 18 men reap the field, working 8 hours a day?",
+   "options": [
+    "18",
+    "15",
+    "20",
+    "16"
+   ],
+   "correctIndex": 1,
+   "explanation": "15 × 9 × 16 ÷ (18 × 8) = 15 days.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q78",
+   "text": "A sum of Rs. 800 amounts to Rs. 920 in 3 years at simple interest. If the interest rate is increased by 3%, it would amount to how much?",
+   "options": [
+    "Rs. 995",
+    "Rs. 992",
+    "Rs. 980",
+    "Rs. 1050"
+   ],
+   "correctIndex": 1,
+   "explanation": "Extra interest = 800 × 3% × 3 = Rs. 72, and 920 + 72 = 992.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q79",
+   "text": "Two numbers are in the ratio of 15 : 11. If their H.C.F. is 13, then the numbers are",
+   "options": [
+    "198, 143",
+    "195, 143",
+    "195, 141",
+    "198, 141"
+   ],
+   "correctIndex": 1,
+   "explanation": "15 × 13 = 195 and 11 × 13 = 143.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q80",
+   "text": "If 2^x × 8^(1/5) = 2^(1/5), then x is equal to",
+   "options": [
+    "1/5",
+    "−1/5",
+    "2/5",
+    "−2/5"
+   ],
+   "correctIndex": 3,
+   "explanation": "8^(1/5) = 2^(3/5), so x = 1/5 − 3/5 = −2/5.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q81",
+   "text": "A starts business with Rs. 3500 and after 5 months, B joins with A as his partner. After a year, the profit is divided in the ratio 2 : 3. What is B's contribution in the capital?",
+   "options": [
+    "Rs. 7,500",
+    "Rs. 8,000",
+    "Rs. 8,500",
+    "Rs. 9,000"
+   ],
+   "correctIndex": 3,
+   "explanation": "(3500 × 12)/(7 × B) = 2/3 gives B = 9000.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q82",
+   "text": "A train 220 m long is running with a speed of 59 kmph. In what time will it pass a man who is running at 7 kmph in the direction opposite to that in which the train is going?",
+   "options": [
+    "15 sec.",
+    "12 sec.",
+    "18 sec.",
+    "14 sec."
+   ],
+   "correctIndex": 1,
+   "explanation": "Relative speed = 66 kmph = 55/3 m/s. 220 ÷ 55/3 = 12 seconds.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q83",
+   "text": "If 3 men or 6 boys can do a piece of work in 10 days, working 7 hours a day; how many days will it take to complete a piece of work twice as large with 6 men and 2 boys working together for 8 hours a day",
+   "options": [
+    "6",
+    "7 1/2",
+    "8 1/2",
+    "9"
+   ],
+   "correctIndex": 1,
+   "explanation": "6 men and 2 boys equal 7 men. Days = (3 × 10 × 7 × 2) ÷ (7 × 8) = 7 1/2.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q84",
+   "text": "Three different containers contain 496 litres, 403 litres and 713 litres of mixtures of milk and water respectively. What biggest measure can measure all the different quantities exactly?",
+   "options": [
+    "1 litre",
+    "7 litres",
+    "31 litres",
+    "41 litres"
+   ],
+   "correctIndex": 2,
+   "explanation": "496 = 31 × 16, 403 = 31 × 13 and 713 = 31 × 23, so the HCF is 31.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q85",
+   "text": "The sum of the ages of 5 children born at the intervals of 3 years each is 50 years. Then the age of the youngest child is",
+   "options": [
+    "4 years",
+    "8 years",
+    "10 years",
+    "None of these"
+   ],
+   "correctIndex": 0,
+   "explanation": "5x + 30 = 50 gives x = 4.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q86",
+   "text": "If √(1 + 55/729) = 1 + x/27, then the value of x is",
+   "options": [
+    "1",
+    "3",
+    "5",
+    "7"
+   ],
+   "correctIndex": 0,
+   "explanation": "√(784/729) = 28/27 = 1 + 1/27, so x = 1.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q87",
+   "text": "A crate of mangoes contains one bruised mango for every 30 mangoes in the crate. If 3 out of every 4 bruised mangoes are considered unsalable, and there are 12 unsalable mangoes in the crate, then how many mangoes are there in the crate?",
+   "options": [
+    "460",
+    "430",
+    "480",
+    "450"
+   ],
+   "correctIndex": 2,
+   "explanation": "Bruised = 12 × 4/3 = 16, and 16 × 30 = 480.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q88",
+   "text": "In how many ways can a cricket, eleven be chosen out of a batch of 15 players?",
+   "options": [
+    "1365",
+    "1400",
+    "1465",
+    "1395"
+   ],
+   "correctIndex": 0,
+   "explanation": "¹⁵C₁₁ = ¹⁵C₄ = (15 × 14 × 13 × 12)/24 = 1365.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q89",
+   "text": "A man bought a horse and a carriage for Rs. 3000. He sold the horse at a gain of 20% and the carriage at a loss of 10%, thereby gaining 2% on the whole. Find the cost of the horse.",
+   "options": [
+    "1400",
+    "1200",
+    "1500",
+    "1300"
+   ],
+   "correctIndex": 1,
+   "explanation": "Gain 2% = Rs. 60. 0.2h − 0.1(3000 − h) = 60 gives h = 1200.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q90",
+   "text": "A sum was put at simple interest at a certain rate for 3 years. Had it been put at 2% higher rate, it would have fetched Rs. 360 more. Find the sum.",
+   "options": [
+    "Rs. 7,500",
+    "Rs. 6,500",
+    "Rs. 8,200",
+    "Rs. 6,000"
+   ],
+   "correctIndex": 3,
+   "explanation": "2% for 3 years is 6% of the sum = 360, so the sum is Rs. 6,000.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q91",
+   "text": "Two pipes A and B can fill a tank in 36 hours and 45 hours respectively. If both the pipes are opened simultaneously, how much time will be taken to fill the tank?",
+   "options": [
+    "30 hours",
+    "25 hours",
+    "35 hours",
+    "20 hours"
+   ],
+   "correctIndex": 3,
+   "explanation": "(36 × 45)/(36 + 45) = 1620/81 = 20 hours.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q92",
+   "text": "The number of girls in a class is 5 times the number of boys. Which of the following cannot be the total number of children in the class?",
+   "options": [
+    "24",
+    "30",
+    "35",
+    "42"
+   ],
+   "correctIndex": 2,
+   "explanation": "The total is 6 times the number of boys, so it must be a multiple of 6. 35 is not.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q93",
+   "text": "If (5 + 2√3)/(7 + 4√3) = a + b√3, then",
+   "options": [
+    "a = −11, b = −6",
+    "a = −11, b = 6",
+    "a = 11, b = −6",
+    "a = 6, b = 11"
+   ],
+   "correctIndex": 2,
+   "explanation": "Multiply by (7 − 4√3): 35 − 24 + (14 − 20)√3 = 11 − 6√3.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q94",
+   "text": "Due to a reduction of 6 1/4 % in the price of sugar, a man is able to buy 1 kg more for Rs. 120. The original rate of sugar is:",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "12"
+   ],
+   "correctIndex": 0,
+   "explanation": "6 1/4 % of Rs. 120 = Rs. 7.50, the new price of 1 kg. Original price = 7.50 × 16/15 = Rs. 8.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q95",
+   "text": "A fort had provision of food for 150 men for 45 days. After 10 days, 25 men left the fort. The number of days for which the remaining food will last, is:",
+   "options": [
+    "29 1/5",
+    "37 1/4",
+    "42",
+    "54"
+   ],
+   "correctIndex": 2,
+   "explanation": "Food for 150 men for 35 days lasts 125 men for 150 × 35 ÷ 125 = 42 days.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q96",
+   "text": "Two students appeared at an examination. One of them secured 9 marks more than the other and his marks was 56% of the sum of their marks. The marks obtained by them are:",
+   "options": [
+    "39, 30",
+    "41, 32",
+    "42, 33",
+    "43, 34"
+   ],
+   "correctIndex": 2,
+   "explanation": "56% − 44% = 12% of the sum = 9, so the sum is 75: 42 and 33.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q97",
+   "text": "Two pipes A and B can fill a tank in 24 min. and 32 min. respectively. If both the pipes are opened simultaneously, after how much time B should be closed so that the tank is full in 18 minutes?",
+   "options": [
+    "9 minutes",
+    "12 minutes",
+    "8 minutes",
+    "15 minutes"
+   ],
+   "correctIndex": 2,
+   "explanation": "A fills 18/24 = 3/4 of the tank. B must fill 1/4, which takes 32/4 = 8 minutes.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q98",
+   "text": "Find a number such that when 15 is subtracted from 7 times the number, the result is 10 more than twice the number:",
+   "options": [
+    "5",
+    "7",
+    "8",
+    "6"
+   ],
+   "correctIndex": 0,
+   "explanation": "7x − 15 = 2x + 10 gives x = 5.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q99",
+   "text": "The smallest number, that must be added to 1780 to make it a perfect square is",
+   "options": [
+    "70",
+    "68",
+    "69",
+    "65"
+   ],
+   "correctIndex": 2,
+   "explanation": "43² = 1849 and 1849 − 1780 = 69.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q100",
+   "text": "If the number 653 xy is divisible by 90, then (x + y) = ?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "correctIndex": 2,
+   "explanation": "y must be 0. 6 + 5 + 3 + x = 14 + x must be divisible by 9, so x = 4 and x + y = 4.",
+   "difficulty": "medium"
+  }
+ ]
+}

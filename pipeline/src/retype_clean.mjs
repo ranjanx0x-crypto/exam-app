@@ -27,6 +27,10 @@ for (const f of readdirSync(IN).filter((x) => /^(ossc-|osssc-|police-si-).*\.jso
   const p = JSON.parse(readFileSync(new URL(f, IN), 'utf8'));
   const codes = CODES[p.paperId.replace('ossc-cgl-2021-held-', '')] ?? {};
   const fix = fixes[p.paperId] ?? {};
+  // Papers with marked answers: kept only where Gemini, asked separately, finds the same answer.
+  const whyFile = new URL(`why/${f}`, OUT);
+  const why = existsSync(whyFile) ? JSON.parse(readFileSync(whyFile, 'utf8')) : {};
+  const differ = [];
   const worked = [];
   const questions = [];
   for (const q0 of p.questions) {
@@ -47,6 +51,10 @@ for (const f of readdirSync(IN).filter((x) => /^(ossc-|osssc-|police-si-).*\.jso
       if (text) q.text = text;
       if (options) q.options = options;
     }
+    if (!q.explanation && why[q.id]) {
+      if (why[q.id].a !== q.correctIndex + 1 || !why[q.id].why) { differ.push(n); continue; }
+      q.explanation = why[q.id].why;
+    }
     if (q.options.length !== 4) throw new Error(`${f} q${n}: ${q.options.length} options`);
     questions.push(validateQuestion(q));
   }
@@ -55,5 +63,5 @@ for (const f of readdirSync(IN).filter((x) => /^(ossc-|osssc-|police-si-).*\.jso
   const missing = Array.from({ length: total }, (_, i) => i + 1).filter((n) => !have.has(n));
   const out = { paperId: p.paperId, title: p.title, examId: p.examId, year: p.year, marked: p.answers === 'board', worked, total, missing, questions };
   writeFileSync(new URL(f, OUT), JSON.stringify(out, null, 1));
-  console.log(f, questions.length, 'of', total, 'no why', questions.filter((q) => !q.explanation).length);
+  console.log(f, questions.length, 'of', total, 'no why', questions.filter((q) => !q.explanation).length, 'answers differ', differ.length);
 }

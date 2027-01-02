@@ -21,6 +21,7 @@
 | 2026-12-14 | **Free only**: generate content with Claude Code on the owner's PC (Claude Pro plan), not the paid API | `content/PROMPT.md` + `pipeline/src/local.js` (Firebase CLI login, no keys). Daily scheduled task on the PC; PC must be on; uses Pro usage limits. The paid API workflow stays available but manual-only (no schedule). Supersedes the two "Claude API" / "GitHub Actions" rows above for daily use. |
 | 2027-01-03 | First Play release is **18+ only** (replaces under-18 use of 2026-12-14 for now) | Parent consent cannot be verified without Cloud Functions (Blaze). Every exam in the app is a job exam. |
 | 2027-01-03 | Free: all lessons, first test per topic, pattern test 1, previous papers with tests, GK, dates, doubts. Premium: unlimited mocks, pattern tests 2–5, extra topic tests, no ads | Board papers are never sold. Locks start only once `prepodisha_premium` is on sale in Play. |
+| 2027-01-03 | Name **Chakiri Sathi** (ଚାକିରି ସାଥୀ), app ID `in.chakirisathi.app`, subscription `chakiri_sathi_premium`, new icon | Another app called "Prep Odisha" is on Play. No app with the new name was found on Play. |
 
 ## Still open
 - Play Console account type (personal vs organisation).

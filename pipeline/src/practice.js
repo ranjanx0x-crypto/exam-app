@@ -1,4 +1,4 @@
-// Publishes practice papers written by PrepOdisha (not real previous papers).
+// Publishes practice papers written by Chakiri Sathi (not real previous papers).
 // Usage, from pipeline/: node src/practice.js ../content/practice/<file>.json [more files]
 import { readFileSync } from 'node:fs';
 import { applyPractice } from './apply.js';

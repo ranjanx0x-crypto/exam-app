@@ -1,4 +1,4 @@
-# PrepOdisha (exam-prep app, formerly Pariksha Sathi) — start here
+# Chakiri Sathi (exam-prep app; renamed from PrepOdisha on 2027-01-03, before that Pariksha Sathi) — start here
 
 Owner prefers short answers and low token use. Don't retry the same thing many ways; give manual steps instead.
 Owner does: sign-ins, OTPs/codes, payments, accepting terms, pasting secrets. Never type API keys into forms.
@@ -9,12 +9,12 @@ Owner does: sign-ins, OTPs/codes, payments, accepting terms, pasting secrets. Ne
 - Rules + tests: `firebase/firestore.rules`, `firebase/rules-test/` · content tools: `pipeline/`, `content/PROMPT.md`
 
 ## Accounts / infra (dev)
-- GitHub: ranjanx0x-crypto/exam-app (PUBLIC since 2026-12-17 for free CI minutes; owner wants it private again before Play publish). CI builds release split APKs (artifact `PrepOdisha-arm64-apk`).
+- GitHub: ranjanx0x-crypto/exam-app (PUBLIC since 2026-12-17 for free CI minutes; owner wants it private again before Play publish). CI builds release split APKs (artifact `ChakiriSathi-arm64-apk`).
 - Collections: exams/subjects/topics/sets, `notes`, `users/{uid}` (goal/streak), `users/{uid}/topicProgress`.
 - Launcher icon: `python app/tool/make_icon.py <res dir> <preview dir>` (no deps).
 - Firebase: project `exam-app-dev-7c0de`, Firestore asia-south1, Google sign-in, admin site https://exam-app-dev-7c0de.web.app
 - Owner uid 8hhYBO03u7ZJEGhzflkkK9ZoJDZ2 has admin claim. Plan: Spark (Blaze later).
-- App ID is `in.prepodisha.app` (permanent, owner decision 2026-12-26). The Kotlin namespace stays `com.examprep.exam_app`.
+- App ID is `in.chakirisathi.app` (owner decision 2027-01-03; permanent once on Play). The Kotlin namespace stays `com.examprep.exam_app`.
 
 ## Commands (PowerShell)
 - Flutter: `$env:Path="C:\Users\Sasmi\dev\flutter\bin;C:\Program Files\Git\cmd;$env:Path"`; format with

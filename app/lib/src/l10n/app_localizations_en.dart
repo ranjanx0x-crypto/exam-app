@@ -10,7 +10,7 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appTitle => 'PrepOdisha';
+  String get appTitle => 'Chakiri Sathi';
 
   @override
   String get homeTitle => 'Home';
@@ -815,18 +815,18 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get practicePaperHeader => 'Practice papers by PrepOdisha';
+  String get practicePaperHeader => 'Practice papers by Chakiri Sathi';
 
   @override
   String get practicePaperNote =>
-      'Full-length papers in the exam\'s pattern, written by PrepOdisha. They are not real previous papers.';
+      'Full-length papers in the exam\'s pattern, written by Chakiri Sathi. They are not real previous papers.';
 
   @override
   String get pyqPatternHeader => 'Practice in the previous-year pattern';
 
   @override
   String get pyqPatternNote =>
-      'Full tests in the official pattern, timing and marking. Questions are new (written for PrepOdisha), not real past papers.';
+      'Full tests in the official pattern, timing and marking. Questions are new (written for Chakiri Sathi), not real past papers.';
 
   @override
   String pyqPatternTest(int n) {
@@ -935,7 +935,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'Don\'t include your name, phone number or other personal details.';
 
   @override
-  String get premiumTitle => 'PrepOdisha Premium';
+  String get premiumTitle => 'Chakiri Sathi Premium';
 
   @override
   String get premiumHeadline =>
@@ -1117,7 +1117,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get notOfficial =>
-      'PrepOdisha is a private study app. It is not a government app and is not linked to OSSC, OSSSC, OPSC, SSC or any other board. Always check dates on the official website.';
+      'Chakiri Sathi is a private study app. It is not a government app and is not linked to OSSC, OSSSC, OPSC, SSC or any other board. Always check dates on the official website.';
 
   @override
   String fullTestN(int n) {
@@ -1274,5 +1274,5 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get adultsOnlyBody =>
-      'PrepOdisha is only for students aged 18 or older right now. You can delete your account in Settings.';
+      'Chakiri Sathi is only for students aged 18 or older right now. You can delete your account in Settings.';
 }

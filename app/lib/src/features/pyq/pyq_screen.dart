@@ -10,7 +10,7 @@ import '../pdf/pdf_screen.dart';
 import '../premium/ads.dart';
 
 /// Previous papers: real papers and answer keys opened in the app or taken as
-/// a test, full practice papers written by PrepOdisha, and five fixed practice tests in the exam's pattern, clearly labelled as new
+/// a test, full practice papers written by Chakiri Sathi, and five fixed practice tests in the exam's pattern, clearly labelled as new
 /// questions.
 class PyqScreen extends ConsumerWidget {
   const PyqScreen({super.key, required this.examId});

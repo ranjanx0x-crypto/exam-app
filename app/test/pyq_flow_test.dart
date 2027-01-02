@@ -129,7 +129,7 @@ void main() {
     expect(find.byKey(const Key('pyq.noPattern')), findsOneWidget);
   });
 
-  testWidgets('pyq: a PrepOdisha paper is not called real, both languages', (
+  testWidgets('pyq: a Chakiri Sathi paper is not called real, both languages', (
     tester,
   ) async {
     await pumpApp(
@@ -145,7 +145,7 @@ void main() {
           'e1': PyqIndex.fromMap('e1', {
             'practice': [
               {
-                'title': {'en': 'PrepOdisha Practice Paper 1'},
+                'title': {'en': 'Chakiri Sathi Practice Paper 1'},
                 'questions': 100,
                 'sets': {'en': 'set1', 'or': 'set1-or'},
               },
@@ -155,7 +155,7 @@ void main() {
       ),
     );
     await openPyq(tester);
-    expect(find.text('PrepOdisha Practice Paper 1'), findsOneWidget);
+    expect(find.text('Chakiri Sathi Practice Paper 1'), findsOneWidget);
     expect(find.text('Not a real past paper · 100 questions'), findsOneWidget);
     expect(find.text('Take test · ଓଡ଼ିଆ'), findsOneWidget);
     expect(find.textContaining('Real questions'), findsNothing);

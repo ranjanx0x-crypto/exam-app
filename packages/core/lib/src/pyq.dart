@@ -88,7 +88,7 @@ class PyqPaper {
   final bool boardAnswers;
 }
 
-/// A full-length practice paper written by PrepOdisha (pyq/{examId}.practice).
+/// A full-length practice paper written by Chakiri Sathi (pyq/{examId}.practice).
 /// Never a real previous paper, and never listed among them.
 class PracticePaper {
   const PracticePaper({
@@ -179,7 +179,7 @@ class PyqIndex {
   final String examId;
   final List<PyqPaper> papers;
 
-  /// Papers written by PrepOdisha.
+  /// Papers written by Chakiri Sathi.
   final List<PracticePaper> practice;
   final String? checkedOn;
 }

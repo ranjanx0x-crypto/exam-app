@@ -10,7 +10,7 @@ class AppLocalizationsOr extends AppLocalizations {
   AppLocalizationsOr([String locale = 'or']) : super(locale);
 
   @override
-  String get appTitle => 'PrepOdisha';
+  String get appTitle => 'ଚାକିରି ସାଥୀ';
 
   @override
   String get homeTitle => 'ମୂଳପୃଷ୍ଠା';
@@ -817,18 +817,18 @@ class AppLocalizationsOr extends AppLocalizations {
   }
 
   @override
-  String get practicePaperHeader => 'PrepOdisha ର ଅଭ୍ୟାସ ପ୍ରଶ୍ନପତ୍ର';
+  String get practicePaperHeader => 'ଚାକିରି ସାଥୀର ଅଭ୍ୟାସ ପ୍ରଶ୍ନପତ୍ର';
 
   @override
   String get practicePaperNote =>
-      'ପରୀକ୍ଷାର ଢାଞ୍ଚାରେ PrepOdisha ଲେଖିଥିବା ପୂର୍ଣ୍ଣ ପ୍ରଶ୍ନପତ୍ର। ଏଗୁଡ଼ିକ ପ୍ରକୃତ ପୂର୍ବ ପ୍ରଶ୍ନପତ୍ର ନୁହେଁ।';
+      'ପରୀକ୍ଷାର ଢାଞ୍ଚାରେ ଚାକିରି ସାଥୀ ଲେଖିଥିବା ପୂର୍ଣ୍ଣ ପ୍ରଶ୍ନପତ୍ର। ଏଗୁଡ଼ିକ ପ୍ରକୃତ ପୂର୍ବ ପ୍ରଶ୍ନପତ୍ର ନୁହେଁ।';
 
   @override
   String get pyqPatternHeader => 'ପୂର୍ବ ବର୍ଷର ଢାଞ୍ଚାରେ ଅଭ୍ୟାସ';
 
   @override
   String get pyqPatternNote =>
-      'ସରକାରୀ ଢାଞ୍ଚା, ସମୟ ଓ ମାର୍କିଂରେ ପୂର୍ଣ୍ଣ ଟେଷ୍ଟ। ପ୍ରଶ୍ନଗୁଡ଼ିକ ନୂଆ (PrepOdisha ପାଇଁ ଲେଖା), ପ୍ରକୃତ ପୂର୍ବ ପ୍ରଶ୍ନପତ୍ର ନୁହେଁ।';
+      'ସରକାରୀ ଢାଞ୍ଚା, ସମୟ ଓ ମାର୍କିଂରେ ପୂର୍ଣ୍ଣ ଟେଷ୍ଟ। ପ୍ରଶ୍ନଗୁଡ଼ିକ ନୂଆ (ଚାକିରି ସାଥୀ ପାଇଁ ଲେଖା), ପ୍ରକୃତ ପୂର୍ବ ପ୍ରଶ୍ନପତ୍ର ନୁହେଁ।';
 
   @override
   String pyqPatternTest(int n) {
@@ -935,7 +935,7 @@ class AppLocalizationsOr extends AppLocalizations {
       'ନିଜ ନାମ, ଫୋନ ନମ୍ବର କିମ୍ବା ବ୍ୟକ୍ତିଗତ ତଥ୍ୟ ଲେଖନ୍ତୁ ନାହିଁ।';
 
   @override
-  String get premiumTitle => 'PrepOdisha ପ୍ରିମିୟମ୍';
+  String get premiumTitle => 'ଚାକିରି ସାଥୀ ପ୍ରିମିୟମ୍';
 
   @override
   String get premiumHeadline =>
@@ -1116,7 +1116,7 @@ class AppLocalizationsOr extends AppLocalizations {
 
   @override
   String get notOfficial =>
-      'PrepOdisha ଏକ ଘରୋଇ ପଢ଼ା ଆପ୍। ଏହା ସରକାରୀ ଆପ୍ ନୁହେଁ ଏବଂ OSSC, OSSSC, OPSC, SSC କିମ୍ବା ଅନ୍ୟ କୌଣସି ବୋର୍ଡ ସହ ଜଡ଼ିତ ନୁହେଁ। ତାରିଖ ସରକାରୀ ୱେବସାଇଟରେ ଯାଞ୍ଚ କରନ୍ତୁ।';
+      'ଚାକିରି ସାଥୀ ଏକ ଘରୋଇ ପଢ଼ା ଆପ୍। ଏହା ସରକାରୀ ଆପ୍ ନୁହେଁ ଏବଂ OSSC, OSSSC, OPSC, SSC କିମ୍ବା ଅନ୍ୟ କୌଣସି ବୋର୍ଡ ସହ ଜଡ଼ିତ ନୁହେଁ। ତାରିଖ ସରକାରୀ ୱେବସାଇଟରେ ଯାଞ୍ଚ କରନ୍ତୁ।';
 
   @override
   String fullTestN(int n) {
@@ -1274,5 +1274,5 @@ class AppLocalizationsOr extends AppLocalizations {
 
   @override
   String get adultsOnlyBody =>
-      'ବର୍ତ୍ତମାନ PrepOdisha କେବଳ 18 ବର୍ଷ ବା ଅଧିକ ବୟସର ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ। ସେଟିଂସରେ ଆପଣ ନିଜ ଆକାଉଣ୍ଟ ବିଲୋପ କରିପାରିବେ।';
+      'ବର୍ତ୍ତମାନ ଚାକିରି ସାଥୀ କେବଳ 18 ବର୍ଷ ବା ଅଧିକ ବୟସର ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ। ସେଟିଂସରେ ଆପଣ ନିଜ ଆକାଉଣ୍ଟ ବିଲୋପ କରିପାରିବେ।';
 }

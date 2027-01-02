@@ -1,12 +1,12 @@
 # Play listing — Odia (or)
 
-**App name** (≤30): PrepOdisha: ଓଡ଼ିଶା ପରୀକ୍ଷା ପ୍ରସ୍ତୁତି
+**App name** (≤30): ଚାକିରି ସାଥୀ: ଓଡ଼ିଶା ପରୀକ୍ଷା
 
 **Short description** (≤80): ଓଡ଼ିଆ ଓ ଇଂରାଜୀରେ OSSC, OSSSC, OPSC ପ୍ରସ୍ତୁତି: ନୋଟ୍, ଟେଷ୍ଟ, ମକ୍ ଓ ପରୀକ୍ଷା ତାରିଖ
 
 **Full description**:
 
-PrepOdisha ଆପଣଙ୍କୁ ଓଡ଼ିଶା ସରକାରୀ ଚାକିରି, SSC, ରେଳବାଇ ଓ ବ୍ୟାଙ୍କ ପରୀକ୍ଷା ପାଇଁ ଓଡ଼ିଆ ଓ ଇଂରାଜୀରେ ପ୍ରସ୍ତୁତ କରେ।
+ଚାକିରି ସାଥୀ ଆପଣଙ୍କୁ ଓଡ଼ିଶା ସରକାରୀ ଚାକିରି, SSC, ରେଳବାଇ ଓ ବ୍ୟାଙ୍କ ପରୀକ୍ଷା ପାଇଁ ଓଡ଼ିଆ ଓ ଇଂରାଜୀରେ ପ୍ରସ୍ତୁତ କରେ।
 
 ଆପଣଙ୍କ ପରୀକ୍ଷା ବାଛନ୍ତୁ — OSSC CGL, OSSSC CRE, OPSC OCS, ଓଡ଼ିଶା ପୋଲିସ SI, କନଷ୍ଟେବଳ, SSC CGL, RRB NTPC, IBPS PO, SBI PO ଆଦି — ଓ ଆପଣଙ୍କ ପାଇଁ ଦୈନିକ ପାଠ ଯୋଜନା ପାଆନ୍ତୁ।
 
@@ -23,8 +23,8 @@ PrepOdisha ଆପଣଙ୍କୁ ଓଡ଼ିଶା ସରକାରୀ ଚାକ
 ଆପ୍ ମାଗଣା। ଏଥିରେ ବିଜ୍ଞାପନ ଅଛି। ଏହା 18 ବର୍ଷ ବା ଅଧିକ ବୟସର ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ।
 
 ଜାଣିରଖନ୍ତୁ
-• ପ୍ରଶ୍ନ ଓ ନୋଟ୍ AI ସାହାଯ୍ୟରେ PrepOdisha ପାଇଁ ଲେଖାଯାଇଛି। ଏଥିରେ ଭୁଲ୍ ଥାଇପାରେ।
-• PrepOdisha କୌଣସି ସରକାରୀ ସଂସ୍ଥା ସହ ଜଡ଼ିତ ନୁହେଁ। ସର୍ବଦା ସରକାରୀ ବିଜ୍ଞପ୍ତି ଦେଖନ୍ତୁ।
+• ପ୍ରଶ୍ନ ଓ ନୋଟ୍ AI ସାହାଯ୍ୟରେ ଚାକିରି ସାଥୀ ପାଇଁ ଲେଖାଯାଇଛି। ଏଥିରେ ଭୁଲ୍ ଥାଇପାରେ।
+• ଚାକିରି ସାଥୀ କୌଣସି ସରକାରୀ ସଂସ୍ଥା ସହ ଜଡ଼ିତ ନୁହେଁ। ସର୍ବଦା ସରକାରୀ ବିଜ୍ଞପ୍ତି ଦେଖନ୍ତୁ।
 • ସରକାରୀ ସୂଚନାର ଉତ୍ସ: https://opsc.gov.in , https://ossc.gov.in , https://osssc.gov.in , https://odishapolice.gov.in , https://ssc.gov.in , https://indianrailways.gov.in , https://www.ibps.in , https://sbi.bank.in , https://www.rbi.org.in
 
 (Native Odia speaker should review before publishing.)

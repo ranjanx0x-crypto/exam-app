@@ -2,49 +2,54 @@ import 'package:material_ui/material_ui.dart';
 
 import '../theme/app_theme.dart';
 
-/// "Prep" + "Odisha" wordmark with the graduation-cap badge.
+/// "Chakiri" + "Sathi" wordmark with the book badge.
 class BrandLogo extends StatelessWidget {
   const BrandLogo({super.key, this.size = 32, this.onDark = true});
 
   final double size;
 
-  /// White "Prep" on blue backgrounds; blue on light ones.
+  /// White "Chakiri" on blue backgrounds; blue on light ones.
   final bool onDark;
 
   @override
   Widget build(BuildContext context) {
-    return Row(
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        BrandBadge(size: size * 1.3),
-        SizedBox(width: size * .3),
-        Text.rich(
-          TextSpan(
-            children: [
-              TextSpan(
-                text: 'Prep',
-                style: TextStyle(color: onDark ? Colors.white : Brand.blue),
-              ),
-              const TextSpan(
-                text: 'Odisha',
-                style: TextStyle(color: Brand.gold),
-              ),
-            ],
+    // Scales down where the full name does not fit the width.
+    return FittedBox(
+      fit: BoxFit.scaleDown,
+      alignment: Alignment.centerLeft,
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          BrandBadge(size: size * 1.3),
+          SizedBox(width: size * .3),
+          Text.rich(
+            TextSpan(
+              children: [
+                TextSpan(
+                  text: 'Chakiri ',
+                  style: TextStyle(color: onDark ? Colors.white : Brand.blue),
+                ),
+                const TextSpan(
+                  text: 'Sathi',
+                  style: TextStyle(color: Brand.gold),
+                ),
+              ],
+            ),
+            style: TextStyle(
+              fontSize: size,
+              fontWeight: FontWeight.w900,
+              fontStyle: FontStyle.italic,
+              letterSpacing: -.5,
+              height: 1,
+            ),
           ),
-          style: TextStyle(
-            fontSize: size,
-            fontWeight: FontWeight.w900,
-            fontStyle: FontStyle.italic,
-            letterSpacing: -.5,
-            height: 1,
-          ),
-        ),
-      ],
+        ],
+      ),
     );
   }
 }
 
-/// Gold rounded square with a graduation cap (app icon look).
+/// Gold rounded square with an open book (app icon look).
 class BrandBadge extends StatelessWidget {
   const BrandBadge({super.key, this.size = 44});
   final double size;
@@ -57,7 +62,11 @@ class BrandBadge extends StatelessWidget {
       color: Brand.gold,
       borderRadius: BorderRadius.circular(size * .28),
     ),
-    child: Icon(Icons.school_rounded, color: Brand.blueDeep, size: size * .62),
+    child: Icon(
+      Icons.menu_book_rounded,
+      color: Brand.blueDeep,
+      size: size * .62,
+    ),
   );
 }
 

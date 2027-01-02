@@ -322,13 +322,13 @@ describe('previous year papers', () => {
     await assert.rejects(importOne(store, cfg, pyq([{ ...copy, paperUrl: 'https://drive.google.com/file/d/x/view' }]), meta), /not an official/);
   });
 
-  test('a PrepOdisha practice paper is listed apart from real papers and survives a new list', async () => {
+  test('a Chakiri Sathi practice paper is listed apart from real papers and survives a new list', async () => {
     const store = await seeded();
     store.getDoc ??= async (c, id) => store.docs[c].get(id) ?? null;
     await importOne(store, cfg, pyq([{ year: 2025, title: 'CGL 2025', status: 'not_found' }]), meta);
     const q = (id) => ({ id, text: `t ${id}`, options: ['a', 'b', 'c', 'd'], correctIndex: 1, explanation: 'e' });
     const doc = {
-      examId: 'ossc-cgl', paperId: 'ossc-cgl-1', title: { en: 'PrepOdisha Practice Paper 1' },
+      examId: 'ossc-cgl', paperId: 'ossc-cgl-1', title: { en: 'Chakiri Sathi Practice Paper 1' },
       sections: [{ name: { en: 'GK' }, questions: 2 }], sets: { en: [q('q1'), q('q2')], or: [q('q1'), q('q2')] },
     };
     await applyPractice(store, doc, meta);

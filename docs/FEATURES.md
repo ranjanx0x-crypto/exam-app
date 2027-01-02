@@ -31,7 +31,7 @@ Legend: ✅ done and tested · 🟡 partial · ⏳ pending · ⛔ blocked on use
 ✅ Firebase config from build defines, no hard-coded or fake keys; honest "not configured" / "failed" states
 ✅ Central error reporter (Crashlytics hook point)
 ✅ Unit + widget tests, `flutter analyze` clean
-✅ CI: format, analyze, test, release split APK (artifact `PrepOdisha-arm64-apk`, 10.5 MB zipped)
+✅ CI: format, analyze, test, release split APK (artifact `ChakiriSathi-arm64-apk`, 10.5 MB zipped)
 ✅ Codespaces dev container
 ✅ Firestore rules locked (deny-all) until milestone 5
 
@@ -42,9 +42,9 @@ Legend: ✅ done and tested · 🟡 partial · ⏳ pending · ⛔ blocked on use
 🟡 Age step (set once, server-checked) + parent/guardian declaration for under-18. ⛔ RELEASE BLOCKER: parent email verification (Cloud Function, Blaze)
 ✅ Ads: non-personalised for minors (M12)
 
-## PrepOdisha v2 (docs/PRODUCT_SPEC.md)
+## Chakiri Sathi v2 (docs/PRODUCT_SPEC.md)
 
-✅ Brand PrepOdisha (blue #0B3A8C + gold #F6B91A), launcher icon (`app/tool/make_icon.py`)
+✅ Brand Chakiri Sathi (blue #0B3A8C + gold #F6B91A), launcher icon (`app/tool/make_icon.py`)
 ✅ First launch: language (Odia first) → sign-in → age/consent → goals (goalExams, dailyMinutes)
 ✅ 5 tabs: Home (goal, today's plan, stats, weak topics) · Learn (subjects → topic notes + mark read + topic test) · Practice (topic-wise; others coming soon) · Updates (coming soon) · Profile
 ✅ Collections: `notes`, `users/{uid}/topicProgress`; users goal/streak fields. Rules deployed to dev

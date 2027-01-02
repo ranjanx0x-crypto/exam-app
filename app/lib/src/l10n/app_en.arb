@@ -1,6 +1,6 @@
 {
   "@@locale": "en",
-  "appTitle": "PrepOdisha",
+  "appTitle": "Chakiri Sathi",
   "@appTitle": {
     "description": "App name (owner decision 2026-12-14)."
   },
@@ -528,10 +528,10 @@
       }
     }
   },
-  "practicePaperHeader": "Practice papers by PrepOdisha",
-  "practicePaperNote": "Full-length papers in the exam's pattern, written by PrepOdisha. They are not real previous papers.",
+  "practicePaperHeader": "Practice papers by Chakiri Sathi",
+  "practicePaperNote": "Full-length papers in the exam's pattern, written by Chakiri Sathi. They are not real previous papers.",
   "pyqPatternHeader": "Practice in the previous-year pattern",
-  "pyqPatternNote": "Full tests in the official pattern, timing and marking. Questions are new (written for PrepOdisha), not real past papers.",
+  "pyqPatternNote": "Full tests in the official pattern, timing and marking. Questions are new (written for Chakiri Sathi), not real past papers.",
   "pyqPatternTest": "Pattern test {n}",
   "@pyqPatternTest": {
     "placeholders": {
@@ -584,7 +584,7 @@
   "doubtExpertSoon": "Coming soon: teachers will answer doubts here.",
   "doubtDelete": "Delete",
   "doubtPrivacy": "Don't include your name, phone number or other personal details.",
-  "premiumTitle": "PrepOdisha Premium",
+  "premiumTitle": "Chakiri Sathi Premium",
   "premiumHeadline": "Unlimited full tests, more topic tests and no ads",
   "premiumF1": "Unlimited full mock tests in the exam pattern",
   "premiumF2": "All 5 pattern tests of each exam, and the extra tests of each topic",
@@ -640,7 +640,7 @@
   "listenNoVoice": "This phone has no voice for this language. In phone Settings, search for “Text-to-speech” and install the voice, or use the app in English.",
   "listenNothing": "Nothing to read aloud in this topic yet.",
   "listenDone": "You have reached the end.",
-  "notOfficial": "PrepOdisha is a private study app. It is not a government app and is not linked to OSSC, OSSSC, OPSC, SSC or any other board. Always check dates on the official website.",
+  "notOfficial": "Chakiri Sathi is a private study app. It is not a government app and is not linked to OSSC, OSSSC, OPSC, SSC or any other board. Always check dates on the official website.",
   "fullTestN": "Test {n}",
   "@fullTestN": {
     "placeholders": {
@@ -730,7 +730,7 @@
   "premiumMonthly": "1 month · {price}",
   "premiumYearly": "1 year · {price}",
   "adultsOnlyTitle": "For students aged 18 or older",
-  "adultsOnlyBody": "PrepOdisha is only for students aged 18 or older right now. You can delete your account in Settings.",
+  "adultsOnlyBody": "Chakiri Sathi is only for students aged 18 or older right now. You can delete your account in Settings.",
   "@premiumMonthly": {
     "placeholders": {
       "price": {

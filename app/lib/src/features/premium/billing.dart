@@ -12,7 +12,7 @@ import '../../core/settings/settings_repository.dart';
 
 /// Play subscription product (Play Console → Monetize → Subscriptions) with
 /// base plans `monthly` (Rs 49) and `yearly` (Rs 399). docs/RELEASE.md.
-const premiumProductId = 'prepodisha_premium';
+const premiumProductId = 'chakiri_sathi_premium';
 
 enum PlanPeriod { monthly, yearly, other }
 

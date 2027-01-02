@@ -31,7 +31,7 @@ bool isPaperCopyUrl(String url) => RegExp(
   r'^https://drive\.google\.com/uc\?export=download&id=[A-Za-z0-9_-]{20,60}$',
 ).hasMatch(url);
 
-/// A previous paper retyped by PrepOdisha, kept in the app's own repository.
+/// A previous paper retyped by Chakiri Sathi, kept in the app's own repository.
 bool isRetypedPaperUrl(String url) => RegExp(
   r'^https://raw\.githubusercontent\.com/ranjanx0x-crypto/exam-app/main/content/papers-pdf/[a-z0-9-]{3,100}\.pdf$',
 ).hasMatch(url);
@@ -69,7 +69,7 @@ class CachedPdfFiles implements PdfFiles {
   /// Some boards (OSSSC, OUSSSC, OSSC) have no address for a notice: a page
   /// button sends the file. Such links are written `page#pdf=<notice text>`.
   static Future<http.Request> _request(http.Client client, Uri url) async {
-    const agent = {'User-Agent': 'Mozilla/5.0 (Linux; Android) PrepOdisha'};
+    const agent = {'User-Agent': 'Mozilla/5.0 (Linux; Android) ChakiriSathi'};
     if (!url.fragment.startsWith('pdf=')) {
       return http.Request('GET', url)..headers.addAll(agent);
     }

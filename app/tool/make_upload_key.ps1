@@ -3,10 +3,10 @@
 # file and the password safe (password manager + a backup copy of the file).
 # Losing them means asking Google to reset the upload key.
 $jdk = "C:\Program Files\Java\jdk-23\bin\keytool.exe"
-$store = Join-Path $env:USERPROFILE "prepodisha-upload.jks"
+$store = Join-Path $env:USERPROFILE "chakirisathi-upload.jks"
 if (Test-Path $store) { Write-Host "Already exists: $store"; exit 1 }
 & $jdk -genkeypair -v -keystore $store -alias upload -keyalg RSA -keysize 2048 -validity 10000 `
-  -dname "CN=PrepOdisha, O=PrepOdisha, C=IN"
+  -dname "CN=Chakiri Sathi, O=Chakiri Sathi, C=IN"
 if ($LASTEXITCODE -ne 0) { exit 1 }
 $props = Join-Path $PSScriptRoot "..\android\key.properties"
 # Passwords are NOT written here; release builds read them from env vars:

@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-/// PrepOdisha brand: royal blue + gold (owner's logo, 2026-12-14).
+/// Chakiri Sathi brand: royal blue + gold (owner's logo, 2026-12-14).
 abstract final class Brand {
   static const blue = Color(0xFF0B3A8C);
   static const blueDeep = Color(0xFF07275F);

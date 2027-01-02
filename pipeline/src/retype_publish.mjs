@@ -1,4 +1,4 @@
-// Retyped previous papers: PrepOdisha's own PDF and a Take test.
+// Retyped previous papers: Chakiri Sathi's own PDF and a Take test.
 //   node src/retype_publish.mjs pdf <paperId part>...    content/retyped/*.json -> content/papers-pdf/<paperId>.pdf
 //   node src/retype_publish.mjs live <paperId part>...   test + list entry (push the PDFs to GitHub first)
 //   node src/retype_publish.mjs hide <paperId part|all>...   takes them out of the app again
@@ -56,13 +56,13 @@ export function html(p) {
   const font = (family, file, weight) => `@font-face{font-family:"${family}";font-weight:${weight};src:url("${pathToFileURL(join(IN, 'fonts', file))}")}`;
   return `<!doctype html><html lang="en"><meta charset="utf-8"><title>${esc(titleOf(p))}</title><style>
 ${font('PO', 'NotoSans-1.ttf', 400)}${font('PO', 'NotoSans-2.ttf', 700)}${font('POr', 'NotoSansOriya-1.ttf', 400)}${font('POr', 'NotoSansOriya-2.ttf', 700)}${font('PM', 'NotoSansMath-1.ttf', 400)}
-@page{size:148mm 210mm;margin:12mm 10mm 14mm;@bottom-center{content:"PrepOdisha · retyped, not the board’s file · " counter(page) " / " counter(pages);font:7.5pt PO;color:#666}}
+@page{size:148mm 210mm;margin:12mm 10mm 14mm;@bottom-center{content:"Chakiri Sathi · retyped, not the board’s file · " counter(page) " / " counter(pages);font:7.5pt PO;color:#666}}
 body{font:10.5pt/1.5 PO,POr,PM;margin:0;color:#111}h1{font-size:16pt;line-height:1.25;margin:0 0 2mm}
 .brand{color:#0b5d4b;font-weight:700;margin-bottom:1mm}.note{border:1px solid #0b5d4b;border-radius:2mm;padding:2mm 3mm;font-size:9pt;margin:3mm 0 5mm}.note ul{margin:0;padding-left:4mm}
 .q{break-inside:avoid;margin:0 0 4mm;display:flex;gap:2mm}.long{break-inside:auto}.n{font-weight:700;min-width:8mm}.t{flex:1}.o{margin-top:1mm}.o div{padding-left:6mm;text-indent:-6mm}
 h2{font-size:13pt;break-before:page;margin:0 0 3mm}.k{columns:5;font-size:9.5pt}sup{line-height:0}</style>
-<div class="brand">PrepOdisha</div><h1>${esc(titleOf(p))}</h1>
-<div class="note"><ul><li>Retyped by PrepOdisha. This is not the board’s own file.</li>${left}<li>${answersNote(p)}</li>${UNNAMED.test(p.paperId) ? '<li>The booklet we had does not print the name of the exam.</li>' : ''}</ul></div>
+<div class="brand">Chakiri Sathi</div><h1>${esc(titleOf(p))}</h1>
+<div class="note"><ul><li>Retyped by Chakiri Sathi. This is not the board’s own file.</li>${left}<li>${answersNote(p)}</li>${UNNAMED.test(p.paperId) ? '<li>The booklet we had does not print the name of the exam.</li>' : ''}</ul></div>
 ${shorten(p.questions).map((q) => `<div class="q${q.text.length > 900 ? ' long' : ''}"><div class="n">${q.id.slice(1)}.</div><div class="t">${maths(q.text)}<div class="o">${q.options.map((o, i) => `<div>(${'ABCD'[i]}) ${maths(o)}</div>`).join('')}</div></div></div>`).join('\n')}
 <h2>Answers</h2><div class="note">${answersNote(p)}</div><div class="k">${p.questions.map((q) => `<div><b>${q.id.slice(1)}</b> ${'ABCD'[q.correctIndex]}</div>`).join('')}</div></html>`;
 }
@@ -98,7 +98,7 @@ async function live(store, list) {
       examId: p.examId, subjectId: 'previous-papers', topicId: p.paperId, language: 'en', title: { en: title },
       questions: p.questions, questionCount: p.questions.length, premium: false, published: true, aiGenerated: !p.marked, runId: 'retyped',
     });
-    const note = `Retyped by PrepOdisha, not the board's own file. ${p.missing.length ? `${p.missing.length} of ${p.total} questions are left out (listed in the PDF).` : `All ${p.total} questions.`} ${answersNote(p)}${UNNAMED.test(p.paperId) ? ' The booklet we had does not print the exam name.' : ''}`;
+    const note = `Retyped by Chakiri Sathi, not the board's own file. ${p.missing.length ? `${p.missing.length} of ${p.total} questions are left out (listed in the PDF).` : `All ${p.total} questions.`} ${answersNote(p)}${UNNAMED.test(p.paperId) ? ' The booklet we had does not print the exam name.' : ''}`;
     if (note.length > 300) throw new Error(`note too long: ${note.length}`);
     // "not_published" is the only status whose words are true for a retyped paper in app 0.2.7.
     const row = { year: yearOf(p), title, status: 'not_published', paperUrl, testSetId: id, testQuestions: p.questions.length, note };

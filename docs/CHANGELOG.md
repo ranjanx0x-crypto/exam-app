@@ -1,5 +1,11 @@
 # Changelog
 
+## App 0.3.0 — 2027-01-03 — New name: Chakiri Sathi
+
+- New name, icon, banner and app ID (docs/DECISIONS.md). The new ID installs next to the old app; progress is kept in the Google account.
+- Name changed in 42 live documents and the 21 retyped PDFs.
+- Includes everything of 0.2.9, which was not released.
+
 ## App 0.2.9 — 2027-01-03 — Ready for Play
 
 - Free and Premium split (docs/DECISIONS.md). Banners at the end of Practice, Updates, the exam's topic list and Previous papers; none in lessons or tests.

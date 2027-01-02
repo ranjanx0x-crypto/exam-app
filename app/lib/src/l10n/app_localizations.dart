@@ -98,7 +98,7 @@ abstract class AppLocalizations {
   /// App name (owner decision 2026-12-14).
   ///
   /// In en, this message translates to:
-  /// **'PrepOdisha'**
+  /// **'Chakiri Sathi'**
   String get appTitle;
 
   /// No description provided for @homeTitle.
@@ -1490,13 +1490,13 @@ abstract class AppLocalizations {
   /// No description provided for @practicePaperHeader.
   ///
   /// In en, this message translates to:
-  /// **'Practice papers by PrepOdisha'**
+  /// **'Practice papers by Chakiri Sathi'**
   String get practicePaperHeader;
 
   /// No description provided for @practicePaperNote.
   ///
   /// In en, this message translates to:
-  /// **'Full-length papers in the exam\'s pattern, written by PrepOdisha. They are not real previous papers.'**
+  /// **'Full-length papers in the exam\'s pattern, written by Chakiri Sathi. They are not real previous papers.'**
   String get practicePaperNote;
 
   /// No description provided for @pyqPatternHeader.
@@ -1508,7 +1508,7 @@ abstract class AppLocalizations {
   /// No description provided for @pyqPatternNote.
   ///
   /// In en, this message translates to:
-  /// **'Full tests in the official pattern, timing and marking. Questions are new (written for PrepOdisha), not real past papers.'**
+  /// **'Full tests in the official pattern, timing and marking. Questions are new (written for Chakiri Sathi), not real past papers.'**
   String get pyqPatternNote;
 
   /// No description provided for @pyqPatternTest.
@@ -1700,7 +1700,7 @@ abstract class AppLocalizations {
   /// No description provided for @premiumTitle.
   ///
   /// In en, this message translates to:
-  /// **'PrepOdisha Premium'**
+  /// **'Chakiri Sathi Premium'**
   String get premiumTitle;
 
   /// No description provided for @premiumHeadline.
@@ -2036,7 +2036,7 @@ abstract class AppLocalizations {
   /// No description provided for @notOfficial.
   ///
   /// In en, this message translates to:
-  /// **'PrepOdisha is a private study app. It is not a government app and is not linked to OSSC, OSSSC, OPSC, SSC or any other board. Always check dates on the official website.'**
+  /// **'Chakiri Sathi is a private study app. It is not a government app and is not linked to OSSC, OSSSC, OPSC, SSC or any other board. Always check dates on the official website.'**
   String get notOfficial;
 
   /// No description provided for @fullTestN.
@@ -2288,7 +2288,7 @@ abstract class AppLocalizations {
   /// No description provided for @adultsOnlyBody.
   ///
   /// In en, this message translates to:
-  /// **'PrepOdisha is only for students aged 18 or older right now. You can delete your account in Settings.'**
+  /// **'Chakiri Sathi is only for students aged 18 or older right now. You can delete your account in Settings.'**
   String get adultsOnlyBody;
 }
 

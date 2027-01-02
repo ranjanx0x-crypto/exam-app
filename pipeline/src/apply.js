@@ -494,7 +494,7 @@ export async function applyPyq(store, exam, doc, meta) {
 }
 
 /**
- * Publishes one practice paper written by PrepOdisha: a question set per
+ * Publishes one practice paper written by Chakiri Sathi: a question set per
  * language, listed in pyq/{examId}.practice. It is kept apart from `papers`
  * (real previous papers) so that no app version can show it as a real one.
  * doc: { examId, paperId, title, sections: [{ name, questions }], sets: { en: [question], or: [...] } }

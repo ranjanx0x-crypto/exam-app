@@ -1,0 +1,372 @@
+{
+ "en": "# Start here: how fuel moves a wheel\n\nPress the lid of a pressure cooker and you feel the push of hot steam. An engine uses the same idea. It burns a little fuel inside a closed metal pot. The hot gas pushes a piston, and that push finally turns the wheels.\n\nBecause the fuel burns **inside** the engine, it is called an **internal combustion (IC) engine**. Cars, buses, trucks and fire engines use it.\n\n# The fixed parts\n\n- **Cylinder block**: the big metal body. The round holes in it are the **cylinders**, where pistons move.\n- **Cylinder head**: the cover on top. It holds the valves and the spark plug or injector.\n- **Head gasket**: a thin sheet between block and head. It stops gas, water and oil from leaking.\n- **Crankcase**: the lower housing of the crankshaft.\n- **Oil sump (oil pan)**: the tray at the bottom that stores engine oil.\n\n# The moving parts\n\n- **Piston**: moves up and down in the cylinder.\n- **Piston rings**: fit around the piston. **Compression rings** keep the gas in. The **oil ring** scrapes extra oil off the wall.\n- **Gudgeon pin (piston pin)**: joins the piston to the connecting rod.\n- **Connecting rod**: joins the piston to the crankshaft.\n- **Crankshaft**: changes the up-and-down motion into **rotary** (round) motion.\n- **Flywheel**: a heavy wheel at the end of the crankshaft. It stores energy and keeps the engine running smoothly.\n- **Camshaft**: opens the valves at the right time. In a four-stroke engine it turns at **half** the speed of the crankshaft.\n- **Valves**: the inlet valve lets air (or air and fuel) in; the exhaust valve lets burnt gas out.\n\nThink of a bicycle: your leg goes up and down like a piston, and the pedal crank makes it go round.\n\n# The four strokes\n\nOne **stroke** is the piston's journey from the top (Top Dead Centre, TDC) to the bottom (Bottom Dead Centre, BDC), or back.\n\n- **Suction**: piston goes down, inlet valve open.\n- **Compression**: piston goes up, both valves closed.\n- **Power**: fuel burns, piston is pushed down, both valves closed.\n- **Exhaust**: piston goes up, exhaust valve open.\n\nFour strokes need **two turns** of the crankshaft and give **one** power stroke. A two-stroke engine gives one power stroke in every single turn.\n\n# Petrol engine and diesel engine\n\n- **Petrol (SI, spark ignition)**: a **spark plug** lights the air and petrol mixture.\n- **Diesel (CI, compression ignition)**: only air is pressed very hard. It becomes so hot that diesel sprayed by an **injector** burns by itself. There is no spark plug.\n- Compression ratio: petrol about 8 to 12, diesel about 14 to 22. So diesel engines are stronger and heavier, and pull heavy loads well.\n\n## Engine size (cc)\n\nThe space swept by the pistons is the engine's capacity, given in **cc** (cubic centimetres). Four cylinders of 300 cc each make 4 x 300 = **1,200 cc**, or 1.2 litres.\n\n# The cooling system\n\nBurning makes great heat. Without cooling, the piston would stick (seize).\n\n- **Radiator**: hot water loses heat to the air here.\n- **Water pump**: moves the water round.\n- **Fan**: pulls air through the radiator.\n- **Thermostat**: keeps water away from the radiator until the engine is warm.\n- **Coolant**: water mixed with **antifreeze** (ethylene glycol). It boils later, does not freeze easily and stops rust.\n\n**Never open the radiator cap when the engine is hot.** Hot water can jump out and burn you. Small motorcycles are often **air cooled** by metal fins.\n\n# Key takeaways\n\n- Piston, connecting rod, crankshaft: up-and-down motion becomes round motion.\n- Flywheel stores energy; camshaft works the valves at half the crankshaft speed.\n- Order: suction, compression, power, exhaust; two turns, one power stroke.\n- Petrol uses a spark plug; diesel burns by the heat of compression.\n- Thermostat controls engine temperature; never open a hot radiator cap.",
+ "or": "# ଏଠାରୁ ଆରମ୍ଭ: ଇନ୍ଧନ ଚକ କିପରି ଘୂରାଏ\n\nପ୍ରେସର କୁକରର ଢାଙ୍କୁଣୀରେ ଗରମ ବାଷ୍ପର ଠେଲା ଆପଣ ଜାଣନ୍ତି। ଇଞ୍ଜିନ ସେହି କଥା ହିଁ କରେ। ଏହା ବନ୍ଦ ଧାତୁ ପାତ୍ର ଭିତରେ ଟିକିଏ ଇନ୍ଧନ ଜଳାଏ। ଗରମ ଗ୍ୟାସ ପିଷ୍ଟନକୁ ଠେଲେ, ଆଉ ସେହି ଠେଲା ଶେଷରେ ଚକ ଘୂରାଏ।\n\nଇନ୍ଧନ ଇଞ୍ଜିନ **ଭିତରେ** ଜଳେ, ତେଣୁ ଏହାକୁ **ଅନ୍ତର୍ଦହନ ଇଞ୍ଜିନ (IC engine)** କୁହାଯାଏ। କାର, ବସ୍, ଟ୍ରକ ଓ ଦମକଳ ଗାଡ଼ିରେ ଏହା ଥାଏ।\n\n# ସ୍ଥିର ଅଂଶ\n\n- **ସିଲିଣ୍ଡର ବ୍ଲକ**: ବଡ଼ ଧାତୁ ଶରୀର। ଏଥିରେ ଥିବା ଗୋଲ ଗାତ ହେଉଛି **ସିଲିଣ୍ଡର**, ଯେଉଁଠି ପିଷ୍ଟନ ଚାଲେ।\n- **ସିଲିଣ୍ଡର ହେଡ୍**: ଉପର ଢାଙ୍କୁଣୀ। ଏଥିରେ ଭଲ୍ଭ ଓ ସ୍ପାର୍କ ପ୍ଲଗ ବା ଇଞ୍ଜେକ୍ଟର ଥାଏ।\n- **ହେଡ୍ ଗାସ୍କେଟ**: ବ୍ଲକ ଓ ହେଡ୍ ମଝିରେ ପତଳା ଚାଦର। ଏହା ଗ୍ୟାସ, ପାଣି ଓ ତେଲ ଲିକ୍ ରୋକେ।\n- **କ୍ରାଙ୍କକେସ**: କ୍ରାଙ୍କସାଫ୍ଟର ତଳ ଖୋଳ।\n- **ଅଏଲ ସମ୍ପ (ଅଏଲ ପ୍ୟାନ)**: ତଳେ ଥିବା ପାତ୍ର, ଯେଉଁଠି ଇଞ୍ଜିନ ଅଏଲ ରହେ।\n\n# ଚଳନଶୀଳ ଅଂଶ\n\n- **ପିଷ୍ଟନ**: ସିଲିଣ୍ଡରରେ ତଳ ଉପର ହୁଏ।\n- **ପିଷ୍ଟନ ରିଙ୍ଗ**: ପିଷ୍ଟନ ଚାରିପାଖରେ ଥାଏ। **କମ୍ପ୍ରେସନ ରିଙ୍ଗ** ଗ୍ୟାସ ଅଟକାଏ। **ଅଏଲ ରିଙ୍ଗ** କାନ୍ଥରୁ ଅଧିକ ତେଲ ପୋଛେ।\n- **ଗଜନ ପିନ୍ (ପିଷ୍ଟନ ପିନ୍)**: ପିଷ୍ଟନକୁ କନେକ୍ଟିଂ ରଡ୍ ସହ ଯୋଡ଼େ।\n- **କନେକ୍ଟିଂ ରଡ୍**: ପିଷ୍ଟନକୁ କ୍ରାଙ୍କସାଫ୍ଟ ସହ ଯୋଡ଼େ।\n- **କ୍ରାଙ୍କସାଫ୍ଟ**: ତଳ-ଉପର ଗତିକୁ **ଘୂର୍ଣ୍ଣନ** (ଗୋଲ) ଗତିରେ ବଦଳାଏ।\n- **ଫ୍ଲାଏହ୍ୱିଲ**: କ୍ରାଙ୍କସାଫ୍ଟ ଶେଷରେ ଥିବା ଓଜନିଆ ଚକ। ଏହା ଶକ୍ତି ସଞ୍ଚୟ କରେ ଓ ଇଞ୍ଜିନକୁ ସମାନ ଭାବେ ଚଲାଏ।\n- **କ୍ୟାମସାଫ୍ଟ**: ଠିକ୍ ସମୟରେ ଭଲ୍ଭ ଖୋଲେ। ଚାରି-ଷ୍ଟ୍ରୋକ ଇଞ୍ଜିନରେ ଏହା କ୍ରାଙ୍କସାଫ୍ଟର **ଅଧା** ବେଗରେ ଘୂରେ।\n- **ଭଲ୍ଭ**: ଇନଲେଟ ଭଲ୍ଭ ବାୟୁ (ବା ବାୟୁ ଓ ଇନ୍ଧନ) ଛାଡ଼େ; ଏକ୍ସଷ୍ଟ ଭଲ୍ଭ ପୋଡ଼ା ଗ୍ୟାସ ବାହାର କରେ।\n\nସାଇକେଲ କଥା ଭାବନ୍ତୁ: ଆପଣଙ୍କ ଗୋଡ଼ ପିଷ୍ଟନ ଭଳି ତଳ ଉପର ହୁଏ, ପେଡାଲ ତାକୁ ଗୋଲ ଘୂରାଏ।\n\n# ଚାରୋଟି ଷ୍ଟ୍ରୋକ\n\nପିଷ୍ଟନ ଉପରୁ (Top Dead Centre, TDC) ତଳକୁ (Bottom Dead Centre, BDC), କିମ୍ବା ତଳୁ ଉପରକୁ ଥରେ ଗଲେ ଗୋଟିଏ **ଷ୍ଟ୍ରୋକ**।\n\n- **ସକ୍ସନ (ଟାଣିବା)**: ପିଷ୍ଟନ ତଳକୁ, ଇନଲେଟ ଭଲ୍ଭ ଖୋଲା।\n- **କମ୍ପ୍ରେସନ (ଚାପିବା)**: ପିଷ୍ଟନ ଉପରକୁ, ଦୁଇ ଭଲ୍ଭ ବନ୍ଦ।\n- **ପାୱାର (ଶକ୍ତି)**: ଇନ୍ଧନ ଜଳେ, ପିଷ୍ଟନ ତଳକୁ ଠେଲି ହୁଏ, ଦୁଇ ଭଲ୍ଭ ବନ୍ଦ।\n- **ଏକ୍ସଷ୍ଟ (ବାହାର)**: ପିଷ୍ଟନ ଉପରକୁ, ଏକ୍ସଷ୍ଟ ଭଲ୍ଭ ଖୋଲା।\n\nଚାରି ଷ୍ଟ୍ରୋକ ପାଇଁ କ୍ରାଙ୍କସାଫ୍ଟ **ଦୁଇ ଘେରା** ଘୂରେ ଓ **ଗୋଟିଏ** ପାୱାର ଷ୍ଟ୍ରୋକ ମିଳେ। ଦୁଇ-ଷ୍ଟ୍ରୋକ ଇଞ୍ଜିନରେ ପ୍ରତି ଘେରାରେ ଗୋଟିଏ ପାୱାର ଷ୍ଟ୍ରୋକ ମିଳେ।\n\n# ପେଟ୍ରୋଲ ଇଞ୍ଜିନ ଓ ଡିଜେଲ ଇଞ୍ଜିନ\n\n- **ପେଟ୍ରୋଲ (SI, ସ୍ପାର୍କ ଇଗ୍ନିସନ)**: **ସ୍ପାର୍କ ପ୍ଲଗ** ବାୟୁ ଓ ପେଟ୍ରୋଲ ମିଶ୍ରଣକୁ ଜଳାଏ।\n- **ଡିଜେଲ (CI, କମ୍ପ୍ରେସନ ଇଗ୍ନିସନ)**: କେବଳ ବାୟୁକୁ ବହୁତ ଜୋରରେ ଚାପି ଦିଆଯାଏ। ତାହା ଏତେ ଗରମ ହୁଏ ଯେ **ଇଞ୍ଜେକ୍ଟର** ଛାଡ଼ିଥିବା ଡିଜେଲ ଆପେ ଜଳିଉଠେ। ଏଥିରେ ସ୍ପାର୍କ ପ୍ଲଗ ନାହିଁ।\n- କମ୍ପ୍ରେସନ ଅନୁପାତ: ପେଟ୍ରୋଲ ପ୍ରାୟ 8ରୁ 12, ଡିଜେଲ ପ୍ରାୟ 14ରୁ 22। ତେଣୁ ଡିଜେଲ ଇଞ୍ଜିନ ଅଧିକ ମଜବୁତ, ଓଜନିଆ ଓ ଭାରି ବୋଝ ଭଲ ଟାଣେ।\n\n## ଇଞ୍ଜିନର ଆକାର (cc)\n\nପିଷ୍ଟନମାନେ ଯେତିକି ସ୍ଥାନ ଦେଇ ଯାଆନ୍ତି, ତାହା ଇଞ୍ଜିନର କ୍ଷମତା। ଏହା **cc** (ଘନ ସେଣ୍ଟିମିଟର)ରେ ଲେଖାଯାଏ। 300 cc ର ଚାରି ସିଲିଣ୍ଡର = 4 x 300 = **1,200 cc**, ଅର୍ଥାତ୍ 1.2 ଲିଟର।\n\n# କୁଲିଂ (ଥଣ୍ଡା କରିବା) ବ୍ୟବସ୍ଥା\n\nଇନ୍ଧନ ଜଳିଲେ ବହୁତ ତାପ ହୁଏ। ଥଣ୍ଡା ନ କଲେ ପିଷ୍ଟନ ଜାମ୍ (ସିଜ୍) ହୋଇଯିବ।\n\n- **ରେଡିଏଟର**: ଏଠାରେ ଗରମ ପାଣି ବାୟୁକୁ ତାପ ଛାଡ଼େ।\n- **ୱାଟର ପମ୍ପ**: ପାଣିକୁ ଘୂରାଏ।\n- **ଫ୍ୟାନ**: ରେଡିଏଟର ଦେଇ ବାୟୁ ଟାଣେ।\n- **ଥର୍ମୋଷ୍ଟାଟ**: ଇଞ୍ଜିନ ଗରମ ନ ହେବା ପର୍ଯ୍ୟନ୍ତ ପାଣିକୁ ରେଡିଏଟରକୁ ଛାଡ଼େ ନାହିଁ।\n- **କୁଲାଣ୍ଟ**: ପାଣି ଓ **ଆଣ୍ଟିଫ୍ରିଜ୍** (ଇଥିଲିନ ଗ୍ଲାଇକଲ)ର ମିଶ୍ରଣ। ଏହା ଡେରିରେ ଫୁଟେ, ସହଜରେ ବରଫ ହୁଏ ନାହିଁ ଓ କଳଙ୍କି ରୋକେ।\n\n**ଇଞ୍ଜିନ ଗରମ ଥିବାବେଳେ ରେଡିଏଟର କ୍ୟାପ୍ କେବେ ଖୋଲନ୍ତୁ ନାହିଁ।** ଗରମ ପାଣି ଛିଟିକି ଦେହ ପୋଡ଼ିପାରେ। ଛୋଟ ମୋଟରସାଇକେଲ ଅନେକ ସମୟରେ ଧାତୁ ଫିନ୍ ଦ୍ୱାରା **ବାୟୁରେ ଥଣ୍ଡା** ହୁଏ।\n\n# ମୁଖ୍ୟ କଥା\n\n- ପିଷ୍ଟନ, କନେକ୍ଟିଂ ରଡ୍, କ୍ରାଙ୍କସାଫ୍ଟ: ତଳ-ଉପର ଗତି ଗୋଲ ଗତି ହୁଏ।\n- ଫ୍ଲାଏହ୍ୱିଲ ଶକ୍ତି ସଞ୍ଚୟ କରେ; କ୍ୟାମସାଫ୍ଟ କ୍ରାଙ୍କସାଫ୍ଟର ଅଧା ବେଗରେ ଭଲ୍ଭ ଚଲାଏ।\n- କ୍ରମ: ସକ୍ସନ, କମ୍ପ୍ରେସନ, ପାୱାର, ଏକ୍ସଷ୍ଟ; ଦୁଇ ଘେରା, ଗୋଟିଏ ପାୱାର ଷ୍ଟ୍ରୋକ।\n- ପେଟ୍ରୋଲରେ ସ୍ପାର୍କ ପ୍ଲଗ; ଡିଜେଲ ଚାପର ତାପରେ ଜଳେ।\n- ଥର୍ମୋଷ୍ଟାଟ ତାପ ନିୟନ୍ତ୍ରଣ କରେ; ଗରମ ରେଡିଏଟର କ୍ୟାପ୍ ଖୋଲନ୍ତୁ ନାହିଁ।",
+ "questions": {
+  "en": [
+   {
+    "text": "Which part changes the up-and-down motion of the piston into rotary motion?",
+    "options": [
+     "Camshaft",
+     "Cylinder head",
+     "Radiator",
+     "Crankshaft"
+    ],
+    "correct_index": 3,
+    "explanation": "The connecting rod turns the crankshaft, which gives round motion.",
+    "difficulty": "easy"
+   },
+   {
+    "text": "What is the main work of the flywheel?",
+    "options": [
+     "To open and close the valves",
+     "To spray fuel into the cylinder",
+     "To store energy and keep the engine running smoothly",
+     "To cool the engine water"
+    ],
+    "correct_index": 2,
+    "explanation": "Its heavy weight carries the engine through the strokes that give no power.",
+    "difficulty": "medium"
+   },
+   {
+    "text": "What is the correct order of strokes in a four-stroke engine?",
+    "options": [
+     "Suction, power, compression, exhaust",
+     "Suction, compression, power, exhaust",
+     "Compression, suction, exhaust, power",
+     "Power, suction, compression, exhaust"
+    ],
+    "correct_index": 1,
+    "explanation": "The charge is drawn in, pressed, burnt and then pushed out.",
+    "difficulty": "easy"
+   },
+   {
+    "text": "How many turns of the crankshaft complete one cycle of a four-stroke engine?",
+    "options": [
+     "Two",
+     "One",
+     "Three",
+     "Four"
+    ],
+    "correct_index": 0,
+    "explanation": "Each turn covers two strokes, so four strokes need two turns.",
+    "difficulty": "medium"
+   },
+   {
+    "text": "In a diesel engine, how is the fuel set on fire?",
+    "options": [
+     "By the heat of highly compressed air",
+     "By a spark plug",
+     "By a glow of the head lamp",
+     "By hot water in the jacket"
+    ],
+    "correct_index": 0,
+    "explanation": "Diesel engines are compression ignition engines with no spark plug.",
+    "difficulty": "hard"
+   },
+   {
+    "text": "Which pin joins the piston to the connecting rod?",
+    "options": [
+     "King pin",
+     "Cotter pin",
+     "Shackle pin",
+     "Gudgeon pin"
+    ],
+    "correct_index": 3,
+    "explanation": "The gudgeon pin is also called the piston pin.",
+    "difficulty": "medium"
+   },
+   {
+    "text": "An engine has four cylinders of 400 cc each. What is its capacity?",
+    "options": [
+     "800 cc",
+     "1,200 cc",
+     "1,600 cc",
+     "400 cc"
+    ],
+    "correct_index": 2,
+    "explanation": "4 x 400 = 1,600 cc.",
+    "difficulty": "easy"
+   },
+   {
+    "text": "Which part keeps water away from the radiator until the engine is warm?",
+    "options": [
+     "Water pump",
+     "Thermostat",
+     "Fan belt",
+     "Head gasket"
+    ],
+    "correct_index": 1,
+    "explanation": "The thermostat is a valve that opens with heat.",
+    "difficulty": "medium"
+   },
+   {
+    "text": "During the power stroke, what is the position of the valves?",
+    "options": [
+     "Both valves are open",
+     "Both valves are closed",
+     "Only the inlet valve is open",
+     "Only the exhaust valve is open"
+    ],
+    "correct_index": 1,
+    "explanation": "Closed valves keep the hot gas in, so it pushes the piston.",
+    "difficulty": "easy"
+   },
+   {
+    "text": "In a four-stroke engine, the crankshaft runs at 3,000 rpm. What is the speed of the camshaft?",
+    "options": [
+     "1,500 rpm",
+     "3,000 rpm",
+     "6,000 rpm",
+     "750 rpm"
+    ],
+    "correct_index": 0,
+    "explanation": "The camshaft turns at half the crankshaft speed.",
+    "difficulty": "hard"
+   },
+   {
+    "text": "Why should the radiator cap not be opened when the engine is hot?",
+    "options": [
+     "The battery will lose its charge",
+     "The engine oil will become thin",
+     "The tyres will lose air",
+     "Hot water under pressure can jump out and burn you"
+    ],
+    "correct_index": 3,
+    "explanation": "Hot coolant is under pressure; wait until the engine is cool.",
+    "difficulty": "easy"
+   },
+   {
+    "text": "Which ring scrapes extra oil from the cylinder wall?",
+    "options": [
+     "Compression ring",
+     "Ring gear",
+     "Oil ring",
+     "Slip ring"
+    ],
+    "correct_index": 2,
+    "explanation": "The oil ring stops oil from entering the burning space.",
+    "difficulty": "medium"
+   },
+   {
+    "text": "What is fitted between the cylinder block and the cylinder head to stop leaks?",
+    "options": [
+     "Flywheel",
+     "Clutch plate",
+     "Gasket",
+     "Oil filter"
+    ],
+    "correct_index": 2,
+    "explanation": "The head gasket seals gas, water and oil.",
+    "difficulty": "easy"
+   },
+   {
+    "text": "TDC and BDC are words used for the position of which part?",
+    "options": [
+     "Gear lever",
+     "Piston",
+     "Brake pedal",
+     "Steering wheel"
+    ],
+    "correct_index": 1,
+    "explanation": "Top and Bottom Dead Centre are the two ends of the piston's travel.",
+    "difficulty": "medium"
+   },
+   {
+    "text": "Which chemical is commonly mixed with water to make engine coolant?",
+    "options": [
+     "Ethylene glycol",
+     "Sulphuric acid",
+     "Kerosene",
+     "Brake fluid"
+    ],
+    "correct_index": 0,
+    "explanation": "Ethylene glycol raises the boiling point and lowers the freezing point.",
+    "difficulty": "hard"
+   }
+  ],
+  "or": [
+   {
+    "text": "କେଉଁ ଅଂଶ ପିଷ୍ଟନର ତଳ-ଉପର ଗତିକୁ ଘୂର୍ଣ୍ଣନ ଗତିରେ ବଦଳାଏ?",
+    "options": [
+     "କ୍ୟାମସାଫ୍ଟ",
+     "ସିଲିଣ୍ଡର ହେଡ୍",
+     "ରେଡିଏଟର",
+     "କ୍ରାଙ୍କସାଫ୍ଟ"
+    ],
+    "correct_index": 3,
+    "explanation": "କନେକ୍ଟିଂ ରଡ୍ କ୍ରାଙ୍କସାଫ୍ଟକୁ ଘୂରାଏ, ତାହା ଗୋଲ ଗତି ଦିଏ।",
+    "difficulty": "easy"
+   },
+   {
+    "text": "ଫ୍ଲାଏହ୍ୱିଲର ମୁଖ୍ୟ କାମ କ'ଣ?",
+    "options": [
+     "ଭଲ୍ଭ ଖୋଲିବା ଓ ବନ୍ଦ କରିବା",
+     "ସିଲିଣ୍ଡରରେ ଇନ୍ଧନ ଛାଡ଼ିବା",
+     "ଶକ୍ତି ସଞ୍ଚୟ କରି ଇଞ୍ଜିନକୁ ସମାନ ଭାବେ ଚଲାଇବା",
+     "ଇଞ୍ଜିନ ପାଣି ଥଣ୍ଡା କରିବା"
+    ],
+    "correct_index": 2,
+    "explanation": "ଏହାର ଓଜନ ଶକ୍ତି ନ ମିଳୁଥିବା ଷ୍ଟ୍ରୋକରେ ମଧ୍ୟ ଇଞ୍ଜିନକୁ ଘୂରାଇ ରଖେ।",
+    "difficulty": "medium"
+   },
+   {
+    "text": "ଚାରି-ଷ୍ଟ୍ରୋକ ଇଞ୍ଜିନରେ ଷ୍ଟ୍ରୋକର ଠିକ୍ କ୍ରମ କେଉଁଟି?",
+    "options": [
+     "ସକ୍ସନ, ପାୱାର, କମ୍ପ୍ରେସନ, ଏକ୍ସଷ୍ଟ",
+     "ସକ୍ସନ, କମ୍ପ୍ରେସନ, ପାୱାର, ଏକ୍ସଷ୍ଟ",
+     "କମ୍ପ୍ରେସନ, ସକ୍ସନ, ଏକ୍ସଷ୍ଟ, ପାୱାର",
+     "ପାୱାର, ସକ୍ସନ, କମ୍ପ୍ରେସନ, ଏକ୍ସଷ୍ଟ"
+    ],
+    "correct_index": 1,
+    "explanation": "ପ୍ରଥମେ ଟାଣେ, ପରେ ଚାପେ, ଜଳାଏ ଓ ଶେଷରେ ବାହାର କରେ।",
+    "difficulty": "easy"
+   },
+   {
+    "text": "ଚାରି-ଷ୍ଟ୍ରୋକ ଇଞ୍ଜିନର ଗୋଟିଏ ଚକ୍ର ପାଇଁ କ୍ରାଙ୍କସାଫ୍ଟ କେତେ ଘେରା ଘୂରେ?",
+    "options": [
+     "ଦୁଇ",
+     "ଏକ",
+     "ତିନି",
+     "ଚାରି"
+    ],
+    "correct_index": 0,
+    "explanation": "ଗୋଟିଏ ଘେରାରେ ଦୁଇ ଷ୍ଟ୍ରୋକ, ତେଣୁ ଚାରି ଷ୍ଟ୍ରୋକ ପାଇଁ ଦୁଇ ଘେରା।",
+    "difficulty": "medium"
+   },
+   {
+    "text": "ଡିଜେଲ ଇଞ୍ଜିନରେ ଇନ୍ଧନ କିପରି ଜଳେ?",
+    "options": [
+     "ବହୁତ ଚପାଯାଇଥିବା ବାୟୁର ତାପରେ",
+     "ସ୍ପାର୍କ ପ୍ଲଗ ଦ୍ୱାରା",
+     "ହେଡ୍ ଲାଇଟର ତାପରେ",
+     "ଜ୍ୟାକେଟର ଗରମ ପାଣିରେ"
+    ],
+    "correct_index": 0,
+    "explanation": "ଡିଜେଲ ଇଞ୍ଜିନ କମ୍ପ୍ରେସନ ଇଗ୍ନିସନ ଇଞ୍ଜିନ; ଏଥିରେ ସ୍ପାର୍କ ପ୍ଲଗ ନାହିଁ।",
+    "difficulty": "hard"
+   },
+   {
+    "text": "କେଉଁ ପିନ୍ ପିଷ୍ଟନକୁ କନେକ୍ଟିଂ ରଡ୍ ସହ ଯୋଡ଼େ?",
+    "options": [
+     "କିଙ୍ଗ ପିନ୍",
+     "କଟର ପିନ୍",
+     "ସ୍ୟାକଲ ପିନ୍",
+     "ଗଜନ ପିନ୍"
+    ],
+    "correct_index": 3,
+    "explanation": "ଗଜନ ପିନକୁ ପିଷ୍ଟନ ପିନ୍ ମଧ୍ୟ କୁହାଯାଏ।",
+    "difficulty": "medium"
+   },
+   {
+    "text": "ଗୋଟିଏ ଇଞ୍ଜିନରେ 400 cc ର ଚାରି ସିଲିଣ୍ଡର ଅଛି। ତାହାର କ୍ଷମତା କେତେ?",
+    "options": [
+     "800 cc",
+     "1,200 cc",
+     "1,600 cc",
+     "400 cc"
+    ],
+    "correct_index": 2,
+    "explanation": "4 x 400 = 1,600 cc।",
+    "difficulty": "easy"
+   },
+   {
+    "text": "ଇଞ୍ଜିନ ଗରମ ନ ହେବା ପର୍ଯ୍ୟନ୍ତ କେଉଁ ଅଂଶ ପାଣିକୁ ରେଡିଏଟରକୁ ଛାଡ଼େ ନାହିଁ?",
+    "options": [
+     "ୱାଟର ପମ୍ପ",
+     "ଥର୍ମୋଷ୍ଟାଟ",
+     "ଫ୍ୟାନ ବେଲ୍ଟ",
+     "ହେଡ୍ ଗାସ୍କେଟ"
+    ],
+    "correct_index": 1,
+    "explanation": "ଥର୍ମୋଷ୍ଟାଟ ତାପରେ ଖୋଲୁଥିବା ଏକ ଭଲ୍ଭ।",
+    "difficulty": "medium"
+   },
+   {
+    "text": "ପାୱାର ଷ୍ଟ୍ରୋକ ସମୟରେ ଭଲ୍ଭ କିପରି ଥାଏ?",
+    "options": [
+     "ଦୁଇଟି ଯାକ ଖୋଲା",
+     "ଦୁଇଟି ଯାକ ବନ୍ଦ",
+     "କେବଳ ଇନଲେଟ ଖୋଲା",
+     "କେବଳ ଏକ୍ସଷ୍ଟ ଖୋଲା"
+    ],
+    "correct_index": 1,
+    "explanation": "ଭଲ୍ଭ ବନ୍ଦ ଥିଲେ ଗରମ ଗ୍ୟାସ ପିଷ୍ଟନକୁ ଠେଲେ।",
+    "difficulty": "easy"
+   },
+   {
+    "text": "ଚାରି-ଷ୍ଟ୍ରୋକ ଇଞ୍ଜିନରେ କ୍ରାଙ୍କସାଫ୍ଟ 3,000 rpm ରେ ଘୂରେ। କ୍ୟାମସାଫ୍ଟର ବେଗ କେତେ?",
+    "options": [
+     "1,500 rpm",
+     "3,000 rpm",
+     "6,000 rpm",
+     "750 rpm"
+    ],
+    "correct_index": 0,
+    "explanation": "କ୍ୟାମସାଫ୍ଟ କ୍ରାଙ୍କସାଫ୍ଟର ଅଧା ବେଗରେ ଘୂରେ।",
+    "difficulty": "hard"
+   },
+   {
+    "text": "ଇଞ୍ଜିନ ଗରମ ଥିଲେ ରେଡିଏଟର କ୍ୟାପ୍ କାହିଁକି ଖୋଲିବା ଅନୁଚିତ?",
+    "options": [
+     "ବ୍ୟାଟେରୀର ଚାର୍ଜ ଚାଲିଯିବ",
+     "ଇଞ୍ଜିନ ଅଏଲ ପତଳା ହୋଇଯିବ",
+     "ଟାୟାରରୁ ପବନ ବାହାରିଯିବ",
+     "ଚାପରେ ଥିବା ଗରମ ପାଣି ଛିଟିକି ପୋଡ଼ିପାରେ"
+    ],
+    "correct_index": 3,
+    "explanation": "ଗରମ କୁଲାଣ୍ଟ ଚାପରେ ଥାଏ; ଇଞ୍ଜିନ ଥଣ୍ଡା ହେବା ଯାଏ ଅପେକ୍ଷା କରନ୍ତୁ।",
+    "difficulty": "easy"
+   },
+   {
+    "text": "କେଉଁ ରିଙ୍ଗ ସିଲିଣ୍ଡର କାନ୍ଥରୁ ଅଧିକ ତେଲ ପୋଛେ?",
+    "options": [
+     "କମ୍ପ୍ରେସନ ରିଙ୍ଗ",
+     "ରିଙ୍ଗ ଗିଅର",
+     "ଅଏଲ ରିଙ୍ଗ",
+     "ସ୍ଲିପ୍ ରିଙ୍ଗ"
+    ],
+    "correct_index": 2,
+    "explanation": "ଅଏଲ ରିଙ୍ଗ ଜଳିବା ସ୍ଥାନକୁ ତେଲ ଯିବା ରୋକେ।",
+    "difficulty": "medium"
+   },
+   {
+    "text": "ଲିକ୍ ରୋକିବା ପାଇଁ ସିଲିଣ୍ଡର ବ୍ଲକ ଓ ହେଡ୍ ମଝିରେ କ'ଣ ଲାଗେ?",
+    "options": [
+     "ଫ୍ଲାଏହ୍ୱିଲ",
+     "କ୍ଲଚ୍ ପ୍ଲେଟ",
+     "ଗାସ୍କେଟ",
+     "ଅଏଲ ଫିଲ୍ଟର"
+    ],
+    "correct_index": 2,
+    "explanation": "ହେଡ୍ ଗାସ୍କେଟ ଗ୍ୟାସ, ପାଣି ଓ ତେଲ ଅଟକାଏ।",
+    "difficulty": "easy"
+   },
+   {
+    "text": "TDC ଓ BDC କେଉଁ ଅଂଶର ସ୍ଥିତି ପାଇଁ କୁହାଯାଏ?",
+    "options": [
+     "ଗିଅର ଲିଭର",
+     "ପିଷ୍ଟନ",
+     "ବ୍ରେକ ପେଡାଲ",
+     "ଷ୍ଟିଅରିଂ"
+    ],
+    "correct_index": 1,
+    "explanation": "ଏହା ପିଷ୍ଟନ ଯାତ୍ରାର ଉପର ଓ ତଳ ସୀମା।",
+    "difficulty": "medium"
+   },
+   {
+    "text": "ଇଞ୍ଜିନ କୁଲାଣ୍ଟ ପାଇଁ ପାଣିରେ ସାଧାରଣତଃ କ'ଣ ମିଶାଯାଏ?",
+    "options": [
+     "ଇଥିଲିନ ଗ୍ଲାଇକଲ",
+     "ସଲଫ୍ୟୁରିକ ଏସିଡ୍",
+     "କିରୋସିନ",
+     "ବ୍ରେକ ଫ୍ଲୁଇଡ୍"
+    ],
+    "correct_index": 0,
+    "explanation": "ଏହା ପାଣିର ସ୍ଫୁଟନାଙ୍କ ବଢ଼ାଏ ଓ ହିମାଙ୍କ କମାଏ।",
+    "difficulty": "hard"
+   }
+  ]
+ },
+ "model": "claude",
+ "published": true
+}

@@ -1,0 +1,372 @@
+{
+ "en": "# Start here: the vehicle's own power house\n\nA vehicle makes, stores and uses its own electricity. The **battery** stores it, the **alternator** makes it while the engine runs, and the starter, lamps, horn and wipers use it. The **dashboard** is the face that tells you if something is wrong inside.\n\n# The battery\n\n- Most vehicles use a **lead-acid battery**: lead plates in dilute **sulphuric acid**.\n- One cell gives about 2 volts. Six cells in a row make **12 volts** (cars, jeeps). Heavy vehicles usually use **24 volts**: two 12 V batteries joined in **series**.\n- Capacity is given in **ampere-hour (Ah)**. A 60 Ah battery can give 5 A for about 60 / 5 = **12 hours**.\n\nCare:\n\n- If the battery has filling caps, keep the liquid above the plates. Add only **distilled water**, never tap water or acid.\n- White powder on the terminals is corrosion. Clean with warm water and baking soda, then put petroleum jelly.\n- Charging makes **hydrogen**, which can explode. No flame or cigarette near a battery.\n- When removing, take off the **negative (-)** cable first. When fitting, connect it last. This stops sparks.\n\n# Starting and charging\n\n- **Ignition switch (key)**: turns the circuits on.\n- **Starter motor**: a strong electric motor that turns the flywheel to start the engine. Do not run it for more than about 10 seconds at a time; wait, then try again.\n- **Alternator**: driven by a belt from the engine. It gives AC, and diodes inside change it to DC. It runs the lamps and charges the battery.\n- **Voltage regulator**: stops overcharging. Charging voltage of a 12 V system is about 13.8 to 14.5 V.\n- **Ignition coil** (petrol engines): raises 12 V to many thousand volts for the spark plug.\n- **Glow plug** (some diesel engines): warms the cylinder for a cold start.\n\n# Fuse, relay and lamps\n\n- **Fuse**: a thin wire that melts when too much current flows. It saves the wiring from fire. Replace it with the **same ampere rating**. Never use thick wire or foil.\n- **Relay**: a switch in which a small current controls a big one, as for horn and head lamps.\n\nThe lamps:\n\n- **High beam**: far light, for empty dark roads. **Low (dipped) beam**: when a vehicle comes from the front, when you follow another, and in town.\n- **Parking, tail and number plate lamps**; **brake lamps** are red; **reverse lamps** are white; **indicators** are amber.\n- **Fog lamps**: fitted low, for fog.\n- **Hazard lights**: all indicators flash together. Use them when your vehicle is stopped and is a danger to others, not for going straight at a junction.\n\n# Meters on the dashboard\n\n- **Speedometer**: speed in km/h.\n- **Odometer**: total distance run. The **trip meter** can be set to zero.\n- **Tachometer (RPM meter)**: how fast the engine turns.\n- **Fuel gauge** and **temperature gauge** (C is cold, H is hot).\n\n# Warning lamps\n\n**Red: stop safely. Amber (yellow): check soon. Green or blue: a system is on.**\n\n- **Oil can (red)**: low oil pressure. Stop and switch off the engine **at once**.\n- **Battery (red)**: the battery is not charging. Check the belt and alternator.\n- **Thermometer (red)**: engine too hot.\n- **Circle with \"!\" (red)**: hand brake is on, or brake fluid is low.\n- **Engine shape (amber)**: engine fault; get it checked.\n- **ABS (amber)**: ABS is not working; normal brakes still work.\n- **Coil (amber)** in diesels: wait until it goes off, then start.\n- **Head lamp (blue)**: high beam is on.\n\nWhen you turn the key, these lamps light for a moment as a test. They should go off after the engine starts.\n\n# Key takeaways\n\n- Lead-acid battery: 2 V a cell; cars 12 V, heavy vehicles usually 24 V.\n- The starter starts the engine; the alternator charges the battery.\n- A blown fuse is replaced only with one of the same rating.\n- Red lamp: stop. Amber: check. Blue: high beam.\n- A red oil lamp means switch off at once.",
+ "or": "# ଏଠାରୁ ଆରମ୍ଭ: ଗାଡ଼ିର ନିଜ ବିଦ୍ୟୁତ୍ କେନ୍ଦ୍ର\n\nଗାଡ଼ି ନିଜେ ବିଦ୍ୟୁତ୍ ତିଆରି କରେ, ରଖେ ଓ ବ୍ୟବହାର କରେ। **ବ୍ୟାଟେରୀ** ଏହାକୁ ରଖେ, ଇଞ୍ଜିନ ଚାଲିଲେ **ଅଲ୍ଟରନେଟର** ତିଆରି କରେ, ଆଉ ଷ୍ଟାର୍ଟର, ଲାଇଟ, ହର୍ଣ୍ଣ ଓ ୱାଇପର ବ୍ୟବହାର କରନ୍ତି। ଭିତରେ କିଛି ଖରାପ ହେଲେ **ଡ୍ୟାସବୋର୍ଡ** ଜଣାଏ।\n\n# ବ୍ୟାଟେରୀ\n\n- ଅଧିକାଂଶ ଗାଡ଼ିରେ **ଲେଡ୍-ଏସିଡ୍ ବ୍ୟାଟେରୀ** ଥାଏ: ପତଳା **ସଲଫ୍ୟୁରିକ ଏସିଡ୍**ରେ ସୀସା ପ୍ଲେଟ।\n- ଗୋଟିଏ ସେଲ୍ ପ୍ରାୟ 2 ଭୋଲ୍ଟ ଦିଏ। ଛଅଟି ସେଲ୍ ମିଶି **12 ଭୋଲ୍ଟ** (କାର, ଜିପ୍)। ଭାରି ଗାଡ଼ିରେ ସାଧାରଣତଃ **24 ଭୋଲ୍ଟ**: **ସିରିଜ୍**ରେ ଯୋଡ଼ା ଦୁଇଟି 12 V ବ୍ୟାଟେରୀ।\n- କ୍ଷମତା **ଆମ୍ପିଅର-ଘଣ୍ଟା (Ah)**ରେ ଲେଖାଯାଏ। 60 Ah ବ୍ୟାଟେରୀ 5 A ପ୍ରାୟ 60 / 5 = **12 ଘଣ୍ଟା** ଦେଇପାରେ।\n\nଯତ୍ନ:\n\n- ବ୍ୟାଟେରୀରେ ଭରିବା କ୍ୟାପ୍ ଥିଲେ ତରଳକୁ ପ୍ଲେଟ ଉପରେ ରଖନ୍ତୁ। କେବଳ **ଡିଷ୍ଟିଲ୍ଡ ପାଣି** ପକାନ୍ତୁ, ଟ୍ୟାପ୍ ପାଣି ବା ଏସିଡ୍ ନୁହେଁ।\n- ଟର୍ମିନାଲରେ ଧଳା ଗୁଣ୍ଡ ହେଉଛି କ୍ଷୟ। ଉଷୁମ ପାଣି ଓ ଖାଇବା ସୋଡାରେ ସଫା କରି ପେଟ୍ରୋଲିଅମ ଜେଲି ଲଗାନ୍ତୁ।\n- ଚାର୍ଜ ବେଳେ **ହାଇଡ୍ରୋଜେନ** ବାହାରେ, ଯାହା ଫାଟିପାରେ। ବ୍ୟାଟେରୀ ପାଖରେ ନିଆଁ ବା ସିଗାରେଟ ନୁହେଁ।\n- କାଢ଼ିବାବେଳେ ପ୍ରଥମେ **ନେଗେଟିଭ (-)** ତାର କାଢ଼ନ୍ତୁ। ଲଗାଇବାବେଳେ ତାକୁ ଶେଷରେ ଲଗାନ୍ତୁ। ଏଥିରେ ସ୍ପାର୍କ ହୁଏ ନାହିଁ।\n\n# ଷ୍ଟାର୍ଟ ଓ ଚାର୍ଜ\n\n- **ଇଗ୍ନିସନ ସୁଇଚ୍ (ଚାବି)**: ସର୍କିଟ ଚାଲୁ କରେ।\n- **ଷ୍ଟାର୍ଟର ମୋଟର**: ଶକ୍ତିଶାଳୀ ମୋଟର, ଫ୍ଲାଏହ୍ୱିଲ ଘୂରାଇ ଇଞ୍ଜିନ ଷ୍ଟାର୍ଟ କରେ। ଥରକେ ପ୍ରାୟ 10 ସେକେଣ୍ଡରୁ ଅଧିକ ଚଲାନ୍ତୁ ନାହିଁ; ଅପେକ୍ଷା କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।\n- **ଅଲ୍ଟରନେଟର**: ଇଞ୍ଜିନର ବେଲ୍ଟ ଏହାକୁ ଘୂରାଏ। ଏହା AC ଦିଏ, ଭିତରର ଡାୟୋଡ୍ ତାକୁ DC କରେ। ଏହା ଲାଇଟ ଚଲାଏ ଓ ବ୍ୟାଟେରୀ ଚାର୍ଜ କରେ।\n- **ଭୋଲ୍ଟେଜ୍ ରେଗୁଲେଟର**: ଅଧିକ ଚାର୍ଜ ରୋକେ। 12 V ବ୍ୟବସ୍ଥାର ଚାର୍ଜିଂ ଭୋଲ୍ଟେଜ୍ ପ୍ରାୟ 13.8ରୁ 14.5 V।\n- **ଇଗ୍ନିସନ କଏଲ** (ପେଟ୍ରୋଲ ଇଞ୍ଜିନ): ସ୍ପାର୍କ ପ୍ଲଗ ପାଇଁ 12 V କୁ ଅନେକ ହଜାର ଭୋଲ୍ଟ କରେ।\n- **ଗ୍ଲୋ ପ୍ଲଗ** (କେତେକ ଡିଜେଲ ଇଞ୍ଜିନ): ଥଣ୍ଡାରେ ଷ୍ଟାର୍ଟ ପାଇଁ ସିଲିଣ୍ଡର ଗରମ କରେ।\n\n# ଫ୍ୟୁଜ, ରିଲେ ଓ ଲାଇଟ\n\n- **ଫ୍ୟୁଜ**: ସରୁ ତାର, ଅଧିକ କରେଣ୍ଟ ଗଲେ ତରଳିଯାଏ। ତାରକୁ ନିଆଁରୁ ବଞ୍ଚାଏ। **ସମାନ ଆମ୍ପିଅର**ର ଫ୍ୟୁଜ ହିଁ ଲଗାନ୍ତୁ। ମୋଟା ତାର ବା ଫଏଲ କେବେ ନୁହେଁ।\n- **ରିଲେ**: ଛୋଟ କରେଣ୍ଟରେ ବଡ଼ କରେଣ୍ଟ ନିୟନ୍ତ୍ରଣ କରୁଥିବା ସୁଇଚ୍, ଯେପରି ହର୍ଣ୍ଣ ଓ ହେଡ୍ ଲାଇଟ ପାଇଁ।\n\nଲାଇଟ:\n\n- **ହାଇ ବିମ୍**: ଦୂର ଆଲୋକ, ଖାଲି ଅନ୍ଧାର ରାସ୍ତା ପାଇଁ। **ଲୋ (ଡିପ୍) ବିମ୍**: ଆଗରୁ ଗାଡ଼ି ଆସିଲେ, ଅନ୍ୟ ଗାଡ଼ି ପଛରେ ଗଲେ ଓ ସହରରେ।\n- **ପାର୍କିଂ, ଟେଲ୍ ଓ ନମ୍ବର ପ୍ଲେଟ ଲାଇଟ**; **ବ୍ରେକ ଲାଇଟ** ନାଲି; **ରିଭର୍ସ ଲାଇଟ** ଧଳା; **ଇଣ୍ଡିକେଟର** ଆମ୍ବର (ହଳଦିଆ-କମଳା)।\n- **ଫଗ୍ ଲାଇଟ**: ତଳେ ଲାଗେ, କୁହୁଡ଼ି ପାଇଁ।\n- **ହାଜାର୍ଡ ଲାଇଟ**: ସବୁ ଇଣ୍ଡିକେଟର ଏକାଠି ଜଳେ। ଆପଣଙ୍କ ଅଟକିଥିବା ଗାଡ଼ି ଅନ୍ୟଙ୍କ ପାଇଁ ବିପଦ ହେଲେ ଦିଅନ୍ତୁ, ଛକରେ ସିଧା ଯିବା ପାଇଁ ନୁହେଁ।\n\n# ଡ୍ୟାସବୋର୍ଡର ମିଟର\n\n- **ସ୍ପିଡୋମିଟର**: ଘଣ୍ଟାକୁ କି.ମି. ବେଗ।\n- **ଓଡୋମିଟର**: ଗାଡ଼ି ଯାଇଥିବା ମୋଟ ଦୂରତା। **ଟ୍ରିପ୍ ମିଟର**କୁ ଶୂନ କରିହୁଏ।\n- **ଟାକୋମିଟର (RPM ମିଟର)**: ଇଞ୍ଜିନ କେତେ ଜୋରରେ ଘୂରୁଛି।\n- **ଫୁଏଲ ଗେଜ୍** ଓ **ତାପମାତ୍ରା ଗେଜ୍** (C ଥଣ୍ଡା, H ଗରମ)।\n\n# ସତର୍କ ଲାଇଟ\n\n**ନାଲି: ନିରାପଦରେ ରୁହନ୍ତୁ। ଆମ୍ବର (ହଳଦିଆ): ଶୀଘ୍ର ଯାଞ୍ଚ କରନ୍ତୁ। ସବୁଜ ବା ନୀଳ: କୌଣସି ବ୍ୟବସ୍ଥା ଚାଲୁ ଅଛି।**\n\n- **ତେଲ ଡବା (ନାଲି)**: ଅଏଲ ଚାପ କମ୍। ରହି **ସଙ୍ଗେ ସଙ୍ଗେ** ଇଞ୍ଜିନ ବନ୍ଦ କରନ୍ତୁ।\n- **ବ୍ୟାଟେରୀ (ନାଲି)**: ବ୍ୟାଟେରୀ ଚାର୍ଜ ହେଉନାହିଁ। ବେଲ୍ଟ ଓ ଅଲ୍ଟରନେଟର ଦେଖନ୍ତୁ।\n- **ଥର୍ମୋମିଟର (ନାଲି)**: ଇଞ୍ଜିନ ଅଧିକ ଗରମ।\n- **\"!\" ଥିବା ବୃତ୍ତ (ନାଲି)**: ହାଣ୍ଡ ବ୍ରେକ ଲାଗିଛି, ବା ବ୍ରେକ ଫ୍ଲୁଇଡ୍ କମ୍।\n- **ଇଞ୍ଜିନ ଆକୃତି (ଆମ୍ବର)**: ଇଞ୍ଜିନ ଦୋଷ; ଯାଞ୍ଚ କରାନ୍ତୁ।\n- **ABS (ଆମ୍ବର)**: ABS କାମ କରୁନାହିଁ; ସାଧାରଣ ବ୍ରେକ କାମ କରେ।\n- ଡିଜେଲରେ **କଏଲ (ଆମ୍ବର)**: ଲିଭିବା ଯାଏ ଅପେକ୍ଷା କରି ଷ୍ଟାର୍ଟ କରନ୍ତୁ।\n- **ହେଡ୍ ଲାଇଟ (ନୀଳ)**: ହାଇ ବିମ୍ ଚାଲୁ ଅଛି।\n\nଚାବି ଘୂରାଇଲେ ପରୀକ୍ଷା ପାଇଁ ଏହି ଲାଇଟ ଟିକିଏ ଜଳେ। ଇଞ୍ଜିନ ଷ୍ଟାର୍ଟ ପରେ ଲିଭିଯିବା ଉଚିତ।\n\n# ମୁଖ୍ୟ କଥା\n\n- ଲେଡ୍-ଏସିଡ୍ ବ୍ୟାଟେରୀ: ସେଲ୍ ପ୍ରତି 2 V; କାର 12 V, ଭାରି ଗାଡ଼ି ସାଧାରଣତଃ 24 V।\n- ଷ୍ଟାର୍ଟର ଇଞ୍ଜିନ ଷ୍ଟାର୍ଟ କରେ; ଅଲ୍ଟରନେଟର ବ୍ୟାଟେରୀ ଚାର୍ଜ କରେ।\n- ପୋଡ଼ା ଫ୍ୟୁଜ ବଦଳରେ ସମାନ ଆମ୍ପିଅରର ଫ୍ୟୁଜ।\n- ନାଲି: ରୁହନ୍ତୁ। ଆମ୍ବର: ଯାଞ୍ଚ। ନୀଳ: ହାଇ ବିମ୍।\n- ନାଲି ତେଲ ଲାଇଟ ମାନେ ସଙ୍ଗେ ସଙ୍ଗେ ଇଞ୍ଜିନ ବନ୍ଦ।",
+ "questions": {
+  "en": [
+   {
+    "text": "Which part charges the battery while the engine is running?",
+    "options": [
+     "Starter motor",
+     "Ignition coil",
+     "Horn relay",
+     "Alternator"
+    ],
+    "correct_index": 3,
+    "explanation": "The alternator is driven by a belt from the engine.",
+    "difficulty": "easy"
+   },
+   {
+    "text": "Which acid is used in a lead-acid battery?",
+    "options": [
+     "Nitric acid",
+     "Citric acid",
+     "Sulphuric acid",
+     "Hydrochloric acid"
+    ],
+    "correct_index": 2,
+    "explanation": "Dilute sulphuric acid is the electrolyte.",
+    "difficulty": "medium"
+   },
+   {
+    "text": "The red oil can lamp comes on while driving. What should the driver do?",
+    "options": [
+     "Drive faster to reach home",
+     "Stop and switch off the engine at once",
+     "Switch on the fog lamps",
+     "Add water to the radiator and go on"
+    ],
+    "correct_index": 1,
+    "explanation": "Without oil pressure the engine can seize in minutes.",
+    "difficulty": "easy"
+   },
+   {
+    "text": "What does the odometer show?",
+    "options": [
+     "Total distance run by the vehicle",
+     "Speed of the vehicle",
+     "Speed of the engine",
+     "Fuel left in the tank"
+    ],
+    "correct_index": 0,
+    "explanation": "The speedometer shows speed and the tachometer shows rpm.",
+    "difficulty": "medium"
+   },
+   {
+    "text": "A 10 ampere fuse has blown. Which one should be fitted?",
+    "options": [
+     "A new 10 ampere fuse",
+     "A 30 ampere fuse",
+     "A piece of thick copper wire",
+     "A piece of silver foil"
+    ],
+    "correct_index": 0,
+    "explanation": "A bigger fuse or wire can let the wiring burn.",
+    "difficulty": "hard"
+   },
+   {
+    "text": "How do two 12 V batteries give 24 V in a truck?",
+    "options": [
+     "They are joined in parallel",
+     "They are filled with more acid",
+     "They are charged for two days",
+     "They are joined in series"
+    ],
+    "correct_index": 3,
+    "explanation": "In series the voltages add: 12 + 12 = 24.",
+    "difficulty": "medium"
+   },
+   {
+    "text": "What should be added when the battery liquid is low?",
+    "options": [
+     "Tap water",
+     "Salt water",
+     "Distilled water",
+     "Engine oil"
+    ],
+    "correct_index": 2,
+    "explanation": "Tap water has salts that harm the plates.",
+    "difficulty": "easy"
+   },
+   {
+    "text": "A blue lamp on the dashboard usually means what?",
+    "options": [
+     "The engine is too hot",
+     "The high beam is on",
+     "The hand brake is on",
+     "The door is open"
+    ],
+    "correct_index": 1,
+    "explanation": "Change to low beam when a vehicle comes from the front.",
+    "difficulty": "medium"
+   },
+   {
+    "text": "Which cable should be removed first from a battery?",
+    "options": [
+     "Positive cable",
+     "Negative cable",
+     "Both together",
+     "Any one, it does not matter"
+    ],
+    "correct_index": 1,
+    "explanation": "This avoids a short circuit if the spanner touches the body.",
+    "difficulty": "easy"
+   },
+   {
+    "text": "What is the work of the starter motor?",
+    "options": [
+     "To turn the engine so that it starts",
+     "To run the wipers in the rain",
+     "To cool the battery",
+     "To measure the speed"
+    ],
+    "correct_index": 0,
+    "explanation": "It takes a large current and turns the flywheel.",
+    "difficulty": "hard"
+   },
+   {
+    "text": "A 12 V lead-acid battery has how many cells?",
+    "options": [
+     "12",
+     "4",
+     "2",
+     "6"
+    ],
+    "correct_index": 3,
+    "explanation": "Each cell gives about 2 V, and 6 x 2 = 12.",
+    "difficulty": "easy"
+   },
+   {
+    "text": "The ABS lamp stays on, but the brake lamp is off. What is true?",
+    "options": [
+     "No brake will work at all",
+     "The engine will stop soon",
+     "Normal brakes work but without ABS",
+     "The battery is fully dead"
+    ],
+    "correct_index": 2,
+    "explanation": "Drive carefully and get the ABS checked.",
+    "difficulty": "medium"
+   },
+   {
+    "text": "Why is smoking not allowed near a battery being charged?",
+    "options": [
+     "The acid can freeze",
+     "The plates can melt",
+     "Hydrogen gas can explode",
+     "The voltage can fall to zero"
+    ],
+    "correct_index": 2,
+    "explanation": "Charging gives off hydrogen, which burns with a blast.",
+    "difficulty": "easy"
+   },
+   {
+    "text": "For how long can a 48 Ah battery give 4 A, in simple calculation?",
+    "options": [
+     "8 hours",
+     "12 hours",
+     "44 hours",
+     "16 hours"
+    ],
+    "correct_index": 1,
+    "explanation": "48 / 4 = 12 hours.",
+    "difficulty": "medium"
+   },
+   {
+    "text": "When should hazard warning lights be used?",
+    "options": [
+     "When the vehicle has stopped and is a danger to others",
+     "When going straight at a junction",
+     "When overtaking a bus",
+     "When driving in heavy rain at full speed"
+    ],
+    "correct_index": 0,
+    "explanation": "All the indicators flash together to warn others.",
+    "difficulty": "hard"
+   }
+  ],
+  "or": [
+   {
+    "text": "ଇଞ୍ଜିନ ଚାଲୁଥିବାବେଳେ ବ୍ୟାଟେରୀକୁ କିଏ ଚାର୍ଜ କରେ?",
+    "options": [
+     "ଷ୍ଟାର୍ଟର ମୋଟର",
+     "ଇଗ୍ନିସନ କଏଲ",
+     "ହର୍ଣ୍ଣ ରିଲେ",
+     "ଅଲ୍ଟରନେଟର"
+    ],
+    "correct_index": 3,
+    "explanation": "ଇଞ୍ଜିନର ବେଲ୍ଟ ଅଲ୍ଟରନେଟରକୁ ଘୂରାଏ।",
+    "difficulty": "easy"
+   },
+   {
+    "text": "ଲେଡ୍-ଏସିଡ୍ ବ୍ୟାଟେରୀରେ କେଉଁ ଏସିଡ୍ ଥାଏ?",
+    "options": [
+     "ନାଇଟ୍ରିକ ଏସିଡ୍",
+     "ସାଇଟ୍ରିକ ଏସିଡ୍",
+     "ସଲଫ୍ୟୁରିକ ଏସିଡ୍",
+     "ହାଇଡ୍ରୋକ୍ଲୋରିକ ଏସିଡ୍"
+    ],
+    "correct_index": 2,
+    "explanation": "ପତଳା ସଲଫ୍ୟୁରିକ ଏସିଡ୍ ହେଉଛି ଇଲେକ୍ଟ୍ରୋଲାଇଟ।",
+    "difficulty": "medium"
+   },
+   {
+    "text": "ଗାଡ଼ି ଚାଲୁଥିବାବେଳେ ନାଲି ତେଲ ଡବା ଲାଇଟ ଜଳିଲା। ଡ୍ରାଇଭର କ'ଣ କରିବେ?",
+    "options": [
+     "ଘରକୁ ଯିବାକୁ ଜୋରରେ ଚଲାଇବେ",
+     "ରହି ସଙ୍ଗେ ସଙ୍ଗେ ଇଞ୍ଜିନ ବନ୍ଦ କରିବେ",
+     "ଫଗ୍ ଲାଇଟ ଜଳାଇବେ",
+     "ରେଡିଏଟରରେ ପାଣି ପକାଇ ଯିବେ"
+    ],
+    "correct_index": 1,
+    "explanation": "ଅଏଲ ଚାପ ନ ଥିଲେ ଇଞ୍ଜିନ ଅଳ୍ପ ସମୟରେ ଜାମ୍ ହୋଇପାରେ।",
+    "difficulty": "easy"
+   },
+   {
+    "text": "ଓଡୋମିଟର କ'ଣ ଦେଖାଏ?",
+    "options": [
+     "ଗାଡ଼ି ଯାଇଥିବା ମୋଟ ଦୂରତା",
+     "ଗାଡ଼ିର ବେଗ",
+     "ଇଞ୍ଜିନର ବେଗ",
+     "ଟାଙ୍କିରେ ଥିବା ଇନ୍ଧନ"
+    ],
+    "correct_index": 0,
+    "explanation": "ସ୍ପିଡୋମିଟର ବେଗ ଓ ଟାକୋମିଟର rpm ଦେଖାଏ।",
+    "difficulty": "medium"
+   },
+   {
+    "text": "10 ଆମ୍ପିଅରର ଫ୍ୟୁଜ ପୋଡ଼ିଗଲା। କେଉଁଟି ଲଗାଯିବ?",
+    "options": [
+     "ନୂଆ 10 ଆମ୍ପିଅର ଫ୍ୟୁଜ",
+     "30 ଆମ୍ପିଅର ଫ୍ୟୁଜ",
+     "ମୋଟା ତମ୍ବା ତାର",
+     "ରୂପା ଫଏଲ"
+    ],
+    "correct_index": 0,
+    "explanation": "ବଡ଼ ଫ୍ୟୁଜ ବା ତାର ଲଗାଇଲେ ଓ୍ୱାରିଂ ପୋଡ଼ିପାରେ।",
+    "difficulty": "hard"
+   },
+   {
+    "text": "ଟ୍ରକରେ ଦୁଇଟି 12 V ବ୍ୟାଟେରୀ କିପରି 24 V ଦିଏ?",
+    "options": [
+     "ସମାନ୍ତରାଳରେ ଯୋଡ଼ାଯାଏ",
+     "ଅଧିକ ଏସିଡ୍ ଭରାଯାଏ",
+     "ଦୁଇ ଦିନ ଚାର୍ଜ କରାଯାଏ",
+     "ସିରିଜରେ ଯୋଡ଼ାଯାଏ"
+    ],
+    "correct_index": 3,
+    "explanation": "ସିରିଜରେ ଭୋଲ୍ଟେଜ୍ ମିଶେ: 12 + 12 = 24।",
+    "difficulty": "medium"
+   },
+   {
+    "text": "ବ୍ୟାଟେରୀର ତରଳ କମ୍ ହେଲେ କ'ଣ ପକାଯାଏ?",
+    "options": [
+     "ଟ୍ୟାପ୍ ପାଣି",
+     "ଲୁଣ ପାଣି",
+     "ଡିଷ୍ଟିଲ୍ଡ ପାଣି",
+     "ଇଞ୍ଜିନ ଅଏଲ"
+    ],
+    "correct_index": 2,
+    "explanation": "ଟ୍ୟାପ୍ ପାଣିର ଲବଣ ପ୍ଲେଟକୁ ନଷ୍ଟ କରେ।",
+    "difficulty": "easy"
+   },
+   {
+    "text": "ଡ୍ୟାସବୋର୍ଡରେ ନୀଳ ଲାଇଟ ସାଧାରଣତଃ କ'ଣ ସୂଚାଏ?",
+    "options": [
+     "ଇଞ୍ଜିନ ଅଧିକ ଗରମ",
+     "ହାଇ ବିମ୍ ଚାଲୁ ଅଛି",
+     "ହାଣ୍ଡ ବ୍ରେକ ଲାଗିଛି",
+     "ଦ୍ୱାର ଖୋଲା ଅଛି"
+    ],
+    "correct_index": 1,
+    "explanation": "ଆଗରୁ ଗାଡ଼ି ଆସିଲେ ଲୋ ବିମ୍ କରନ୍ତୁ।",
+    "difficulty": "medium"
+   },
+   {
+    "text": "ବ୍ୟାଟେରୀରୁ ପ୍ରଥମେ କେଉଁ ତାର କଢ଼ାଯାଏ?",
+    "options": [
+     "ପଜିଟିଭ ତାର",
+     "ନେଗେଟିଭ ତାର",
+     "ଦୁଇଟି ଏକାଠି",
+     "ଯେକୌଣସିଟି"
+    ],
+    "correct_index": 1,
+    "explanation": "ସ୍ପାନର ଗାଡ଼ି ଦେହରେ ଲାଗିଲେ ସର୍ଟ ସର୍କିଟ ହୁଏ ନାହିଁ।",
+    "difficulty": "easy"
+   },
+   {
+    "text": "ଷ୍ଟାର୍ଟର ମୋଟରର କାମ କ'ଣ?",
+    "options": [
+     "ଇଞ୍ଜିନକୁ ଘୂରାଇ ଷ୍ଟାର୍ଟ କରିବା",
+     "ବର୍ଷାରେ ୱାଇପର ଚଲାଇବା",
+     "ବ୍ୟାଟେରୀ ଥଣ୍ଡା କରିବା",
+     "ବେଗ ମାପିବା"
+    ],
+    "correct_index": 0,
+    "explanation": "ଏହା ବହୁତ କରେଣ୍ଟ ନେଇ ଫ୍ଲାଏହ୍ୱିଲ ଘୂରାଏ।",
+    "difficulty": "hard"
+   },
+   {
+    "text": "12 V ଲେଡ୍-ଏସିଡ୍ ବ୍ୟାଟେରୀରେ କେତୋଟି ସେଲ୍ ଥାଏ?",
+    "options": [
+     "12",
+     "4",
+     "2",
+     "6"
+    ],
+    "correct_index": 3,
+    "explanation": "ପ୍ରତି ସେଲ୍ ପ୍ରାୟ 2 V, 6 x 2 = 12।",
+    "difficulty": "easy"
+   },
+   {
+    "text": "ABS ଲାଇଟ ଜଳି ରହିଛି, କିନ୍ତୁ ବ୍ରେକ ଲାଇଟ ନାହିଁ। କେଉଁଟି ଠିକ୍?",
+    "options": [
+     "କୌଣସି ବ୍ରେକ କାମ କରିବ ନାହିଁ",
+     "ଇଞ୍ଜିନ ଶୀଘ୍ର ବନ୍ଦ ହେବ",
+     "ସାଧାରଣ ବ୍ରେକ କାମ କରେ, ABS ନୁହେଁ",
+     "ବ୍ୟାଟେରୀ ପୂରା ଖାଲି"
+    ],
+    "correct_index": 2,
+    "explanation": "ସାବଧାନରେ ଚଲାଇ ABS ଯାଞ୍ଚ କରାନ୍ତୁ।",
+    "difficulty": "medium"
+   },
+   {
+    "text": "ଚାର୍ଜ ହେଉଥିବା ବ୍ୟାଟେରୀ ପାଖରେ ଧୂମପାନ କାହିଁକି ମନା?",
+    "options": [
+     "ଏସିଡ୍ ବରଫ ହୋଇପାରେ",
+     "ପ୍ଲେଟ ତରଳିପାରେ",
+     "ହାଇଡ୍ରୋଜେନ ଗ୍ୟାସ ଫାଟିପାରେ",
+     "ଭୋଲ୍ଟେଜ୍ ଶୂନ ହୋଇପାରେ"
+    ],
+    "correct_index": 2,
+    "explanation": "ଚାର୍ଜ ବେଳେ ହାଇଡ୍ରୋଜେନ ବାହାରେ, ଯାହା ଧମାକାରେ ଜଳେ।",
+    "difficulty": "easy"
+   },
+   {
+    "text": "ସରଳ ହିସାବରେ 48 Ah ବ୍ୟାଟେରୀ 4 A କେତେ ସମୟ ଦେଇପାରେ?",
+    "options": [
+     "8 ଘଣ୍ଟା",
+     "12 ଘଣ୍ଟା",
+     "44 ଘଣ୍ଟା",
+     "16 ଘଣ୍ଟା"
+    ],
+    "correct_index": 1,
+    "explanation": "48 / 4 = 12 ଘଣ୍ଟା।",
+    "difficulty": "medium"
+   },
+   {
+    "text": "ହାଜାର୍ଡ ଲାଇଟ କେତେବେଳେ ଦିଆଯାଏ?",
+    "options": [
+     "ଅଟକିଥିବା ଗାଡ଼ି ଅନ୍ୟଙ୍କ ପାଇଁ ବିପଦ ହେଲେ",
+     "ଛକରେ ସିଧା ଯିବାବେଳେ",
+     "ବସକୁ ଓଭରଟେକ୍ କରିବାବେଳେ",
+     "ବର୍ଷାରେ ପୂରା ବେଗରେ ଗଲେ"
+    ],
+    "correct_index": 0,
+    "explanation": "ଅନ୍ୟଙ୍କୁ ସତର୍କ କରିବାକୁ ସବୁ ଇଣ୍ଡିକେଟର ଏକାଠି ଜଳେ।",
+    "difficulty": "hard"
+   }
+  ]
+ },
+ "model": "claude",
+ "published": true
+}

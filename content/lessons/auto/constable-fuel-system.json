@@ -1,0 +1,372 @@
+{
+ "en": "# Start here: from the tank to the flame\n\nA kitchen stove needs gas and air, in the right amounts. An engine is the same. The **fuel system** stores the fuel, cleans it, and sends the right amount to the engine with air. Too little fuel: the engine is weak. Too much fuel: black smoke and waste.\n\n# The path of the fuel\n\n- **Fuel tank**: stores the fuel. Its cap has a small vent, so air can enter as fuel goes out.\n- **Fuel gauge**: shows on the dashboard how much is left. A float in the tank works it.\n- **Fuel pump (feed pump)**: pulls fuel from the tank and pushes it forward.\n- **Fuel filter**: catches dust and dirt.\n- **Carburettor or injector**: gives the fuel to the engine.\n\nThe **air filter** cleans the air before it enters the engine. A choked air filter causes more fuel use, less pull and black smoke.\n\n# Petrol system\n\nPetrol needs air to burn. The best mixture is about **14.7 parts of air to 1 part of petrol, by weight**.\n\n- **Rich mixture**: more petrol than needed. It helps a cold engine to start.\n- **Lean mixture**: less petrol than needed.\n\nTwo ways to mix:\n\n- **Carburettor**: older petrol vehicles. Air rushing through a narrow throat (venturi) pulls petrol out as a fine spray. Its **choke** reduces air, to give a rich mixture for a cold start.\n- **Electronic fuel injection (EFI/MPFI)**: modern vehicles. Sensors tell a small computer, the **ECU**, how much petrol to spray. It saves fuel and makes less smoke. MPFI means Multi Point Fuel Injection.\n\nThe **accelerator pedal** opens the throttle valve and lets in more air, so the engine makes more power.\n\n# Diesel system\n\nDiesel is sprayed into hot, pressed air at very high pressure.\n\n- **Feed pump** brings diesel from the tank.\n- **Water separator and filters** remove water and dirt. Water harms the fine parts.\n- **Fuel injection pump (FIP)** raises the pressure and measures the amount.\n- **Injector** sprays it into the cylinder as a fine mist.\n- **CRDI** (Common Rail Direct Injection): one common pipe keeps diesel at high pressure for all injectors, and the ECU opens them. It gives better mileage and less noise.\n\n## Air lock\n\nIf a diesel tank runs empty, air enters the pipes. Air gets squeezed instead of pushing the fuel, so the engine will not start. This is an **air lock**. Removing the air through the bleeding screw is called **bleeding**.\n\n# Exhaust, smoke and pollution\n\nBurnt gas leaves through the **exhaust manifold**, the **catalytic converter** (makes harmful gases less harmful) and the **silencer** (cuts the noise).\n\nThe smoke tells a story:\n\n- **Black smoke**: too much fuel or a choked air filter.\n- **Blue smoke**: engine oil is burning, often because piston rings are worn.\n- **White thick smoke** that does not stop: water or coolant is entering the cylinder, or diesel is not burning fully.\n\n**AdBlue (DEF)** is a urea liquid used in many BS-VI diesel vehicles. It has its own tank; never pour it into the diesel tank. India moved to **BS-VI** rules on **1 April 2020**.\n\n# Saving fuel, staying safe\n\n- Keep the right tyre pressure; drive at a steady speed in the right gear.\n- Switch off the engine at long stops.\n- At the pump: engine off, no smoking, no phone at the nozzle.\n- Put only the right fuel in. If petrol goes into a diesel vehicle, **do not start it**; get the tank drained.\n- A petrol fire is fought with **foam or dry powder**, not water, because petrol floats on water.\n\n## Worked example\n\nA jeep runs 144 km on 12 litres. Mileage = 144 / 12 = **12 km per litre**. For 300 km it needs 300 / 12 = **25 litres**.\n\n# Key takeaways\n\n- Path: tank, pump, filter, carburettor or injector, engine.\n- Petrol burns best at about 14.7 : 1 air to fuel by weight; the choke gives a rich mixture.\n- MPFI is for petrol, CRDI for diesel; the ECU controls both.\n- Air in a diesel line is an air lock; remove it by bleeding.\n- Black smoke: extra fuel. Blue smoke: burning oil.",
+ "or": "# ଏଠାରୁ ଆରମ୍ଭ: ଟାଙ୍କିରୁ ନିଆଁ ପର୍ଯ୍ୟନ୍ତ\n\nରୋଷେଇ ଚୁଲାକୁ ଠିକ୍ ପରିମାଣର ଗ୍ୟାସ ଓ ବାୟୁ ଦରକାର। ଇଞ୍ଜିନ ମଧ୍ୟ ସେହିପରି। **ଇନ୍ଧନ ବ୍ୟବସ୍ଥା** ଇନ୍ଧନ ରଖେ, ସଫା କରେ ଓ ବାୟୁ ସହ ଠିକ୍ ପରିମାଣରେ ଇଞ୍ଜିନକୁ ପଠାଏ। ଇନ୍ଧନ କମ୍ ହେଲେ ଇଞ୍ଜିନ ଦୁର୍ବଳ। ଅଧିକ ହେଲେ କଳା ଧୂଆଁ ଓ ଅପଚୟ।\n\n# ଇନ୍ଧନର ବାଟ\n\n- **ଫୁଏଲ ଟାଙ୍କି**: ଇନ୍ଧନ ରଖେ। ଏହାର କ୍ୟାପରେ ଛୋଟ ଛିଦ୍ର ଥାଏ, ଯାହା ଦେଇ ଇନ୍ଧନ କମିଲେ ବାୟୁ ପଶେ।\n- **ଫୁଏଲ ଗେଜ୍**: କେତେ ଇନ୍ଧନ ଅଛି, ଡ୍ୟାସବୋର୍ଡରେ ଦେଖାଏ। ଟାଙ୍କି ଭିତରର ଫ୍ଲୋଟ୍ ଏହାକୁ ଚଲାଏ।\n- **ଫୁଏଲ ପମ୍ପ (ଫିଡ୍ ପମ୍ପ)**: ଟାଙ୍କିରୁ ଇନ୍ଧନ ଟାଣି ଆଗକୁ ଠେଲେ।\n- **ଫୁଏଲ ଫିଲ୍ଟର**: ଧୂଳି ଓ ମଇଳା ଅଟକାଏ।\n- **କାର୍ବୁରେଟର ବା ଇଞ୍ଜେକ୍ଟର**: ଇଞ୍ଜିନକୁ ଇନ୍ଧନ ଦିଏ।\n\n**ଏୟାର ଫିଲ୍ଟର** ଇଞ୍ଜିନକୁ ଯାଉଥିବା ବାୟୁକୁ ସଫା କରେ। ଏହା ବନ୍ଦ ହେଲେ ଅଧିକ ଇନ୍ଧନ ଖର୍ଚ୍ଚ, କମ୍ ଟାଣ ଓ କଳା ଧୂଆଁ ହୁଏ।\n\n# ପେଟ୍ରୋଲ ବ୍ୟବସ୍ଥା\n\nପେଟ୍ରୋଲ ଜଳିବାକୁ ବାୟୁ ଦରକାର। ସବୁଠୁ ଭଲ ମିଶ୍ରଣ ହେଉଛି **ଓଜନରେ ପ୍ରାୟ 14.7 ଭାଗ ବାୟୁ ଓ 1 ଭାଗ ପେଟ୍ରୋଲ**।\n\n- **ରିଚ୍ (ଗାଢ଼) ମିଶ୍ରଣ**: ଦରକାରଠାରୁ ଅଧିକ ପେଟ୍ରୋଲ। ଥଣ୍ଡା ଇଞ୍ଜିନ ଷ୍ଟାର୍ଟ କରିବାରେ ସାହାଯ୍ୟ କରେ।\n- **ଲିନ୍ (ପତଳା) ମିଶ୍ରଣ**: ଦରକାରଠାରୁ କମ୍ ପେଟ୍ରୋଲ।\n\nମିଶାଇବାର ଦୁଇ ଉପାୟ:\n\n- **କାର୍ବୁରେଟର**: ପୁରୁଣା ପେଟ୍ରୋଲ ଗାଡ଼ିରେ। ସରୁ ବାଟ (ଭେଞ୍ଚୁରି) ଦେଇ ଜୋରରେ ଯାଉଥିବା ବାୟୁ ପେଟ୍ରୋଲକୁ ସୂକ୍ଷ୍ମ କଣା କରି ଟାଣିନିଏ। ଏହାର **ଚୋକ୍** ବାୟୁ କମାଇ ଥଣ୍ଡା ଷ୍ଟାର୍ଟ ପାଇଁ ରିଚ୍ ମିଶ୍ରଣ ଦିଏ।\n- **ଇଲେକ୍ଟ୍ରୋନିକ ଫୁଏଲ ଇଞ୍ଜେକ୍ସନ (EFI/MPFI)**: ଆଧୁନିକ ଗାଡ଼ିରେ। ସେନ୍ସର ଛୋଟ କମ୍ପ୍ୟୁଟର **ECU** କୁ କେତେ ପେଟ୍ରୋଲ ଛାଡ଼ିବ ଜଣାଏ। ଏଥିରେ ଇନ୍ଧନ ବଞ୍ଚେ ଓ ଧୂଆଁ କମେ। MPFI ମାନେ Multi Point Fuel Injection।\n\n**ଆକ୍ସିଲେରେଟର ପେଡାଲ** ଥ୍ରଟଲ ଭଲ୍ଭ ଖୋଲି ଅଧିକ ବାୟୁ ଛାଡ଼େ, ତେଣୁ ଇଞ୍ଜିନ ଅଧିକ ଶକ୍ତି ଦିଏ।\n\n# ଡିଜେଲ ବ୍ୟବସ୍ଥା\n\nଗରମ ଚପା ବାୟୁରେ ଡିଜେଲ ବହୁତ ଉଚ୍ଚ ଚାପରେ ଛିଞ୍ଚାଯାଏ।\n\n- **ଫିଡ୍ ପମ୍ପ** ଟାଙ୍କିରୁ ଡିଜେଲ ଆଣେ।\n- **ୱାଟର ସେପାରେଟର ଓ ଫିଲ୍ଟର** ପାଣି ଓ ମଇଳା କାଢ଼େ। ପାଣି ସୂକ୍ଷ୍ମ ଅଂଶକୁ ନଷ୍ଟ କରେ।\n- **ଫୁଏଲ ଇଞ୍ଜେକ୍ସନ ପମ୍ପ (FIP)** ଚାପ ବଢ଼ାଏ ଓ ପରିମାଣ ମାପେ।\n- **ଇଞ୍ଜେକ୍ଟର** ସିଲିଣ୍ଡରରେ କୁହୁଡ଼ି ଭଳି ଛିଞ୍ଚେ।\n- **CRDI** (Common Rail Direct Injection): ଗୋଟିଏ ସାଧାରଣ ପାଇପ୍ ସବୁ ଇଞ୍ଜେକ୍ଟର ପାଇଁ ଡିଜେଲକୁ ଉଚ୍ଚ ଚାପରେ ରଖେ, ECU ସେଗୁଡ଼ିକୁ ଖୋଲେ। ଏଥିରେ ମାଇଲେଜ୍ ଭଲ ଓ ଶବ୍ଦ କମ୍।\n\n## ଏୟାର ଲକ୍\n\nଡିଜେଲ ଟାଙ୍କି ଖାଲି ହୋଇଗଲେ ପାଇପରେ ବାୟୁ ପଶେ। ବାୟୁ ଇନ୍ଧନକୁ ଠେଲିବା ବଦଳରେ ନିଜେ ଚାପି ହୋଇଯାଏ, ତେଣୁ ଇଞ୍ଜିନ ଷ୍ଟାର୍ଟ ହୁଏ ନାହିଁ। ଏହା **ଏୟାର ଲକ୍**। ବ୍ଲିଡିଂ ସ୍କ୍ରୁ ଖୋଲି ବାୟୁ କାଢ଼ିବାକୁ **ବ୍ଲିଡିଂ** କୁହାଯାଏ।\n\n# ଏକ୍ସଷ୍ଟ, ଧୂଆଁ ଓ ପ୍ରଦୂଷଣ\n\nପୋଡ଼ା ଗ୍ୟାସ **ଏକ୍ସଷ୍ଟ ମାନିଫୋଲ୍ଡ**, **କାଟାଲିଟିକ କନଭର୍ଟର** (କ୍ଷତିକାରକ ଗ୍ୟାସର କ୍ଷତି କମାଏ) ଓ **ସାଇଲେନ୍ସର** (ଶବ୍ଦ କମାଏ) ଦେଇ ବାହାରେ।\n\nଧୂଆଁର ରଙ୍ଗ ଦୋଷ କହିଦିଏ:\n\n- **କଳା ଧୂଆଁ**: ଅଧିକ ଇନ୍ଧନ ବା ବନ୍ଦ ଏୟାର ଫିଲ୍ଟର।\n- **ନୀଳ ଧୂଆଁ**: ଇଞ୍ଜିନ ଅଏଲ ଜଳୁଛି, ଅନେକ ସମୟରେ ପିଷ୍ଟନ ରିଙ୍ଗ କ୍ଷୟ ହେତୁ।\n- ବନ୍ଦ ନ ହେଉଥିବା **ଗାଢ଼ ଧଳା ଧୂଆଁ**: ସିଲିଣ୍ଡରରେ ପାଣି ବା କୁଲାଣ୍ଟ ପଶୁଛି, କିମ୍ବା ଡିଜେଲ ପୂରା ଜଳୁନାହିଁ।\n\n**AdBlue (DEF)** ହେଉଛି ୟୁରିଆ ତରଳ, ଯାହା ଅନେକ BS-VI ଡିଜେଲ ଗାଡ଼ିରେ ଲାଗେ। ଏହାର ଅଲଗା ଟାଙ୍କି ଅଛି; ଡିଜେଲ ଟାଙ୍କିରେ କେବେ ଢାଳନ୍ତୁ ନାହିଁ। ଭାରତରେ **BS-VI** ନିୟମ **1 ଏପ୍ରିଲ 2020**ରୁ ଲାଗୁ ହେଲା।\n\n# ଇନ୍ଧନ ସଞ୍ଚୟ ଓ ସୁରକ୍ଷା\n\n- ଟାୟାରରେ ଠିକ୍ ପବନ ରଖନ୍ତୁ; ଠିକ୍ ଗିଅରରେ ସମାନ ବେଗରେ ଚଲାନ୍ତୁ।\n- ଅଧିକ ସମୟ ରହିଲେ ଇଞ୍ଜିନ ବନ୍ଦ କରନ୍ତୁ।\n- ପେଟ୍ରୋଲ ପମ୍ପରେ: ଇଞ୍ଜିନ ବନ୍ଦ, ଧୂମପାନ ମନା, ନଜଲ୍ ପାଖରେ ଫୋନ ନୁହେଁ।\n- କେବଳ ଠିକ୍ ଇନ୍ଧନ ପକାନ୍ତୁ। ଡିଜେଲ ଗାଡ଼ିରେ ପେଟ୍ରୋଲ ପଡ଼ିଗଲେ **ଷ୍ଟାର୍ଟ କରନ୍ତୁ ନାହିଁ**; ଟାଙ୍କି ଖାଲି କରାନ୍ତୁ।\n- ପେଟ୍ରୋଲ ନିଆଁକୁ **ଫୋମ୍ ବା ଶୁଖିଲା ପାଉଡର**ରେ ଲିଭାନ୍ତି, ପାଣିରେ ନୁହେଁ, କାରଣ ପେଟ୍ରୋଲ ପାଣି ଉପରେ ଭାସେ।\n\n## ଉଦାହରଣ\n\nଗୋଟିଏ ଜିପ୍ 12 ଲିଟରରେ 144 କି.ମି. ଯାଏ। ମାଇଲେଜ୍ = 144 / 12 = **ଲିଟର ପ୍ରତି 12 କି.ମି.**। 300 କି.ମି. ପାଇଁ ଦରକାର 300 / 12 = **25 ଲିଟର**।\n\n# ମୁଖ୍ୟ କଥା\n\n- ବାଟ: ଟାଙ୍କି, ପମ୍ପ, ଫିଲ୍ଟର, କାର୍ବୁରେଟର ବା ଇଞ୍ଜେକ୍ଟର, ଇଞ୍ଜିନ।\n- ପେଟ୍ରୋଲ ପାଇଁ ଓଜନରେ ପ୍ରାୟ 14.7 : 1 ବାୟୁ-ଇନ୍ଧନ ମିଶ୍ରଣ ଭଲ; ଚୋକ୍ ରିଚ୍ ମିଶ୍ରଣ ଦିଏ।\n- MPFI ପେଟ୍ରୋଲ ପାଇଁ, CRDI ଡିଜେଲ ପାଇଁ; ଦୁଇଟିକୁ ECU ନିୟନ୍ତ୍ରଣ କରେ।\n- ଡିଜେଲ ପାଇପରେ ବାୟୁ ମାନେ ଏୟାର ଲକ୍; ବ୍ଲିଡିଂ କରି କାଢ଼ନ୍ତୁ।\n- କଳା ଧୂଆଁ: ଅଧିକ ଇନ୍ଧନ। ନୀଳ ଧୂଆଁ: ଅଏଲ ଜଳୁଛି।",
+ "questions": {
+  "en": [
+   {
+    "text": "Which part cleans the air before it enters the engine?",
+    "options": [
+     "Oil filter",
+     "Silencer",
+     "Radiator",
+     "Air filter"
+    ],
+    "correct_index": 3,
+    "explanation": "The air filter stops dust from reaching the cylinder.",
+    "difficulty": "easy"
+   },
+   {
+    "text": "What is the work of a carburettor?",
+    "options": [
+     "To mix oil with water",
+     "To charge the battery",
+     "To mix petrol with air",
+     "To cool the engine"
+    ],
+    "correct_index": 2,
+    "explanation": "It gives the mixture of air and petrol in older petrol engines.",
+    "difficulty": "medium"
+   },
+   {
+    "text": "Blue smoke from the exhaust is a sign of what?",
+    "options": [
+     "The tyre pressure is low",
+     "Engine oil is burning",
+     "The battery is weak",
+     "The clutch is slipping"
+    ],
+    "correct_index": 1,
+    "explanation": "Worn piston rings often let oil into the cylinder.",
+    "difficulty": "easy"
+   },
+   {
+    "text": "What does CRDI stand for?",
+    "options": [
+     "Common Rail Direct Injection",
+     "Central Road Diesel Injection",
+     "Common Radiator Direct Inlet",
+     "Compressed Rail Diesel Ignition"
+    ],
+    "correct_index": 0,
+    "explanation": "CRDI is a diesel system with one common high pressure pipe.",
+    "difficulty": "medium"
+   },
+   {
+    "text": "A diesel vehicle ran out of fuel. After filling, it does not start. What is the likely reason?",
+    "options": [
+     "Air has entered the fuel line",
+     "The silencer has become cold",
+     "The horn fuse has blown",
+     "The brake fluid is low"
+    ],
+    "correct_index": 0,
+    "explanation": "This air lock is removed by bleeding the system.",
+    "difficulty": "hard"
+   },
+   {
+    "text": "What is the work of the choke in a carburettor engine?",
+    "options": [
+     "To stop the engine from overheating",
+     "To raise the tyre pressure",
+     "To reduce the exhaust noise",
+     "To give a rich mixture for a cold start"
+    ],
+    "correct_index": 3,
+    "explanation": "The choke cuts air, so the mixture has more petrol.",
+    "difficulty": "medium"
+   },
+   {
+    "text": "A bus runs 180 km on 40 litres of diesel. What is its mileage?",
+    "options": [
+     "5.5 km per litre",
+     "4 km per litre",
+     "4.5 km per litre",
+     "7.2 km per litre"
+    ],
+    "correct_index": 2,
+    "explanation": "180 / 40 = 4.5 km per litre.",
+    "difficulty": "easy"
+   },
+   {
+    "text": "Which part sprays diesel into the cylinder as a fine mist?",
+    "options": [
+     "Spark plug",
+     "Injector",
+     "Distributor",
+     "Alternator"
+    ],
+    "correct_index": 1,
+    "explanation": "The injection pump gives pressure and the injector sprays.",
+    "difficulty": "medium"
+   },
+   {
+    "text": "Thick black smoke from the exhaust most often means what?",
+    "options": [
+     "Too much air in the tyres",
+     "Too much fuel or a choked air filter",
+     "Too much water in the battery",
+     "A loose fan belt"
+    ],
+    "correct_index": 1,
+    "explanation": "Without enough air, fuel burns badly and makes soot.",
+    "difficulty": "easy"
+   },
+   {
+    "text": "In a modern engine, which unit decides how much fuel is sprayed?",
+    "options": [
+     "ECU",
+     "Flywheel",
+     "Thermostat",
+     "Horn relay"
+    ],
+    "correct_index": 0,
+    "explanation": "The Electronic Control Unit reads the sensors and controls the injectors.",
+    "difficulty": "hard"
+   },
+   {
+    "text": "What is the work of the silencer?",
+    "options": [
+     "To increase the engine speed",
+     "To clean the engine oil",
+     "To store extra fuel",
+     "To reduce the noise of the exhaust"
+    ],
+    "correct_index": 3,
+    "explanation": "The silencer, or muffler, makes the burnt gas leave quietly.",
+    "difficulty": "easy"
+   },
+   {
+    "text": "Why should water not be thrown on a petrol fire?",
+    "options": [
+     "Water turns into petrol",
+     "Water makes the petrol heavier",
+     "Petrol floats on water and the fire spreads",
+     "Water is too costly"
+    ],
+    "correct_index": 2,
+    "explanation": "Use foam or dry powder instead.",
+    "difficulty": "medium"
+   },
+   {
+    "text": "From which date did India move to BS-VI emission rules for new vehicles?",
+    "options": [
+     "1 April 2017",
+     "1 January 2010",
+     "1 April 2020",
+     "15 August 2022"
+    ],
+    "correct_index": 2,
+    "explanation": "India went straight from BS-IV to BS-VI on 1 April 2020.",
+    "difficulty": "easy"
+   },
+   {
+    "text": "Petrol is filled in a diesel jeep by mistake. What should the driver do first?",
+    "options": [
+     "Drive fast to burn the petrol",
+     "Not start the engine and get the tank drained",
+     "Add engine oil to the tank",
+     "Fill water to balance it"
+    ],
+    "correct_index": 1,
+    "explanation": "Starting it would send the wrong fuel to the pump and injectors.",
+    "difficulty": "medium"
+   },
+   {
+    "text": "What is AdBlue (DEF), used in many BS-VI diesel vehicles?",
+    "options": [
+     "A urea liquid kept in its own tank",
+     "A kind of engine oil",
+     "A cleaner for the windscreen",
+     "A gas for the air conditioner"
+    ],
+    "correct_index": 0,
+    "explanation": "It is used in the exhaust to cut harmful nitrogen oxides.",
+    "difficulty": "hard"
+   }
+  ],
+  "or": [
+   {
+    "text": "ଇଞ୍ଜିନକୁ ଯିବା ପୂର୍ବରୁ ବାୟୁକୁ କିଏ ସଫା କରେ?",
+    "options": [
+     "ଅଏଲ ଫିଲ୍ଟର",
+     "ସାଇଲେନ୍ସର",
+     "ରେଡିଏଟର",
+     "ଏୟାର ଫିଲ୍ଟର"
+    ],
+    "correct_index": 3,
+    "explanation": "ଏୟାର ଫିଲ୍ଟର ଧୂଳିକୁ ସିଲିଣ୍ଡରକୁ ଯିବାକୁ ଦିଏ ନାହିଁ।",
+    "difficulty": "easy"
+   },
+   {
+    "text": "କାର୍ବୁରେଟରର କାମ କ'ଣ?",
+    "options": [
+     "ତେଲ ଓ ପାଣି ମିଶାଇବା",
+     "ବ୍ୟାଟେରୀ ଚାର୍ଜ କରିବା",
+     "ପେଟ୍ରୋଲ ଓ ବାୟୁ ମିଶାଇବା",
+     "ଇଞ୍ଜିନ ଥଣ୍ଡା କରିବା"
+    ],
+    "correct_index": 2,
+    "explanation": "ପୁରୁଣା ପେଟ୍ରୋଲ ଇଞ୍ଜିନରେ ଏହା ବାୟୁ-ପେଟ୍ରୋଲ ମିଶ୍ରଣ ଦିଏ।",
+    "difficulty": "medium"
+   },
+   {
+    "text": "ଏକ୍ସଷ୍ଟରୁ ନୀଳ ଧୂଆଁ କ'ଣ ସୂଚାଏ?",
+    "options": [
+     "ଟାୟାରରେ ପବନ କମ୍",
+     "ଇଞ୍ଜିନ ଅଏଲ ଜଳୁଛି",
+     "ବ୍ୟାଟେରୀ ଦୁର୍ବଳ",
+     "କ୍ଲଚ୍ ସ୍ଲିପ୍ କରୁଛି"
+    ],
+    "correct_index": 1,
+    "explanation": "କ୍ଷୟ ପିଷ୍ଟନ ରିଙ୍ଗ ଅନେକ ସମୟରେ ତେଲକୁ ସିଲିଣ୍ଡରକୁ ଛାଡ଼େ।",
+    "difficulty": "easy"
+   },
+   {
+    "text": "CRDI ର ପୂରା ନାମ କ'ଣ?",
+    "options": [
+     "Common Rail Direct Injection",
+     "Central Road Diesel Injection",
+     "Common Radiator Direct Inlet",
+     "Compressed Rail Diesel Ignition"
+    ],
+    "correct_index": 0,
+    "explanation": "CRDI ହେଉଛି ଗୋଟିଏ ସାଧାରଣ ଉଚ୍ଚ ଚାପ ପାଇପ୍ ଥିବା ଡିଜେଲ ବ୍ୟବସ୍ଥା।",
+    "difficulty": "medium"
+   },
+   {
+    "text": "ଡିଜେଲ ଗାଡ଼ିର ଇନ୍ଧନ ସରିଗଲା। ଭରିବା ପରେ ମଧ୍ୟ ଷ୍ଟାର୍ଟ ହେଉନାହିଁ। ସମ୍ଭାବ୍ୟ କାରଣ କ'ଣ?",
+    "options": [
+     "ଇନ୍ଧନ ପାଇପରେ ବାୟୁ ପଶିଛି",
+     "ସାଇଲେନ୍ସର ଥଣ୍ଡା ହୋଇଛି",
+     "ହର୍ଣ୍ଣ ଫ୍ୟୁଜ ପୋଡ଼ିଛି",
+     "ବ୍ରେକ ଫ୍ଲୁଇଡ୍ କମ୍ ଅଛି"
+    ],
+    "correct_index": 0,
+    "explanation": "ଏହି ଏୟାର ଲକ୍ ବ୍ଲିଡିଂ କରି କଢ଼ାଯାଏ।",
+    "difficulty": "hard"
+   },
+   {
+    "text": "କାର୍ବୁରେଟର ଇଞ୍ଜିନରେ ଚୋକର କାମ କ'ଣ?",
+    "options": [
+     "ଇଞ୍ଜିନ ଅଧିକ ଗରମ ହେବା ରୋକିବା",
+     "ଟାୟାରର ଚାପ ବଢ଼ାଇବା",
+     "ଏକ୍ସଷ୍ଟ ଶବ୍ଦ କମାଇବା",
+     "ଥଣ୍ଡା ଷ୍ଟାର୍ଟ ପାଇଁ ରିଚ୍ ମିଶ୍ରଣ ଦେବା"
+    ],
+    "correct_index": 3,
+    "explanation": "ଚୋକ୍ ବାୟୁ କମାଏ, ତେଣୁ ମିଶ୍ରଣରେ ପେଟ୍ରୋଲ ବଢ଼େ।",
+    "difficulty": "medium"
+   },
+   {
+    "text": "ଗୋଟିଏ ବସ୍ 40 ଲିଟର ଡିଜେଲରେ 180 କି.ମି. ଯାଏ। ମାଇଲେଜ୍ କେତେ?",
+    "options": [
+     "ଲିଟର ପ୍ରତି 5.5 କି.ମି.",
+     "ଲିଟର ପ୍ରତି 4 କି.ମି.",
+     "ଲିଟର ପ୍ରତି 4.5 କି.ମି.",
+     "ଲିଟର ପ୍ରତି 7.2 କି.ମି."
+    ],
+    "correct_index": 2,
+    "explanation": "180 / 40 = ଲିଟର ପ୍ରତି 4.5 କି.ମି.।",
+    "difficulty": "easy"
+   },
+   {
+    "text": "କେଉଁ ଅଂଶ ଡିଜେଲକୁ କୁହୁଡ଼ି ଭଳି ସିଲିଣ୍ଡରରେ ଛିଞ୍ଚେ?",
+    "options": [
+     "ସ୍ପାର୍କ ପ୍ଲଗ",
+     "ଇଞ୍ଜେକ୍ଟର",
+     "ଡିଷ୍ଟ୍ରିବ୍ୟୁଟର",
+     "ଅଲ୍ଟରନେଟର"
+    ],
+    "correct_index": 1,
+    "explanation": "ଇଞ୍ଜେକ୍ସନ ପମ୍ପ ଚାପ ଦିଏ, ଇଞ୍ଜେକ୍ଟର ଛିଞ୍ଚେ।",
+    "difficulty": "medium"
+   },
+   {
+    "text": "ଏକ୍ସଷ୍ଟରୁ ଗାଢ଼ କଳା ଧୂଆଁର ସାଧାରଣ କାରଣ କ'ଣ?",
+    "options": [
+     "ଟାୟାରରେ ଅଧିକ ପବନ",
+     "ଅଧିକ ଇନ୍ଧନ ବା ବନ୍ଦ ଏୟାର ଫିଲ୍ଟର",
+     "ବ୍ୟାଟେରୀରେ ଅଧିକ ପାଣି",
+     "ଢିଲା ଫ୍ୟାନ ବେଲ୍ଟ"
+    ],
+    "correct_index": 1,
+    "explanation": "ବାୟୁ କମ୍ ହେଲେ ଇନ୍ଧନ ଠିକ୍ ଜଳେ ନାହିଁ ଓ କଳା କଣା ହୁଏ।",
+    "difficulty": "easy"
+   },
+   {
+    "text": "ଆଧୁନିକ ଇଞ୍ଜିନରେ କେତେ ଇନ୍ଧନ ଛିଞ୍ଚାଯିବ, କିଏ ସ୍ଥିର କରେ?",
+    "options": [
+     "ECU",
+     "ଫ୍ଲାଏହ୍ୱିଲ",
+     "ଥର୍ମୋଷ୍ଟାଟ",
+     "ହର୍ଣ୍ଣ ରିଲେ"
+    ],
+    "correct_index": 0,
+    "explanation": "Electronic Control Unit ସେନ୍ସର ଦେଖି ଇଞ୍ଜେକ୍ଟର ଚଲାଏ।",
+    "difficulty": "hard"
+   },
+   {
+    "text": "ସାଇଲେନ୍ସରର କାମ କ'ଣ?",
+    "options": [
+     "ଇଞ୍ଜିନର ବେଗ ବଢ଼ାଇବା",
+     "ଇଞ୍ଜିନ ଅଏଲ ସଫା କରିବା",
+     "ଅଧିକ ଇନ୍ଧନ ରଖିବା",
+     "ଏକ୍ସଷ୍ଟର ଶବ୍ଦ କମାଇବା"
+    ],
+    "correct_index": 3,
+    "explanation": "ସାଇଲେନ୍ସର ବା ମଫଲର ପୋଡ଼ା ଗ୍ୟାସକୁ କମ୍ ଶବ୍ଦରେ ଛାଡ଼େ।",
+    "difficulty": "easy"
+   },
+   {
+    "text": "ପେଟ୍ରୋଲ ନିଆଁରେ ପାଣି କାହିଁକି ପକାଯାଏ ନାହିଁ?",
+    "options": [
+     "ପାଣି ପେଟ୍ରୋଲ ହୋଇଯାଏ",
+     "ପାଣି ପେଟ୍ରୋଲକୁ ଓଜନିଆ କରେ",
+     "ପେଟ୍ରୋଲ ପାଣି ଉପରେ ଭାସି ନିଆଁ ବ୍ୟାପେ",
+     "ପାଣି ବହୁତ ମହଙ୍ଗା"
+    ],
+    "correct_index": 2,
+    "explanation": "ତା ବଦଳରେ ଫୋମ୍ ବା ଶୁଖିଲା ପାଉଡର ବ୍ୟବହାର କରନ୍ତୁ।",
+    "difficulty": "medium"
+   },
+   {
+    "text": "ଭାରତରେ ନୂଆ ଗାଡ଼ି ପାଇଁ BS-VI ନିୟମ କେବେଠାରୁ ଲାଗୁ ହେଲା?",
+    "options": [
+     "1 ଏପ୍ରିଲ 2017",
+     "1 ଜାନୁଆରୀ 2010",
+     "1 ଏପ୍ରିଲ 2020",
+     "15 ଅଗଷ୍ଟ 2022"
+    ],
+    "correct_index": 2,
+    "explanation": "ଭାରତ BS-IV ରୁ ସିଧା BS-VI କୁ 1 ଏପ୍ରିଲ 2020ରେ ଗଲା।",
+    "difficulty": "easy"
+   },
+   {
+    "text": "ଭୁଲରେ ଡିଜେଲ ଜିପରେ ପେଟ୍ରୋଲ ପଡ଼ିଗଲା। ଡ୍ରାଇଭର ପ୍ରଥମେ କ'ଣ କରିବେ?",
+    "options": [
+     "ପେଟ୍ରୋଲ ସାରିବାକୁ ଜୋରରେ ଚଲାଇବେ",
+     "ଇଞ୍ଜିନ ଷ୍ଟାର୍ଟ ନ କରି ଟାଙ୍କି ଖାଲି କରାଇବେ",
+     "ଟାଙ୍କିରେ ଇଞ୍ଜିନ ଅଏଲ ପକାଇବେ",
+     "ସମାନ କରିବାକୁ ପାଣି ପକାଇବେ"
+    ],
+    "correct_index": 1,
+    "explanation": "ଷ୍ଟାର୍ଟ କଲେ ଭୁଲ ଇନ୍ଧନ ପମ୍ପ ଓ ଇଞ୍ଜେକ୍ଟରକୁ ଯିବ।",
+    "difficulty": "medium"
+   },
+   {
+    "text": "ଅନେକ BS-VI ଡିଜେଲ ଗାଡ଼ିରେ ଲାଗୁଥିବା AdBlue (DEF) କ'ଣ?",
+    "options": [
+     "ଅଲଗା ଟାଙ୍କିରେ ରହୁଥିବା ୟୁରିଆ ତରଳ",
+     "ଏକ ପ୍ରକାର ଇଞ୍ଜିନ ଅଏଲ",
+     "ଆଗ କାଚ ସଫା କରିବା ତରଳ",
+     "ଏୟାର କଣ୍ଡିସନରର ଗ୍ୟାସ"
+    ],
+    "correct_index": 0,
+    "explanation": "ଏହା ଏକ୍ସଷ୍ଟରେ କ୍ଷତିକାରକ ନାଇଟ୍ରୋଜେନ ଅକ୍ସାଇଡ୍ କମାଏ।",
+    "difficulty": "hard"
+   }
+  ]
+ },
+ "model": "claude",
+ "published": true
+}

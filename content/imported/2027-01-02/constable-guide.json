@@ -5,8 +5,8 @@
  "sources": [
   "https://ousssc.odisha.gov.in/"
  ],
- "overview_en": "One exam for Constable (Civil, Communication, OISF, Traffic), Firefighter and Driver posts, held by the Odisha Uniformed Services Staff Selection Commission (Advt. No. 01-CRE-2026). This app prepares you for the common written exam of all posts. The extra papers for Constable (Communication) and drivers are not covered yet.",
- "overview_or": "କନଷ୍ଟେବଳ (ସିଭିଲ, କମ୍ୟୁନିକେସନ, OISF, ଟ୍ରାଫିକ), ଫାୟାରଫାଇଟର ଓ ଡ୍ରାଇଭର ପଦ ପାଇଁ ଗୋଟିଏ ପରୀକ୍ଷା। ଓଡ଼ିଶା ୟୁନିଫର୍ମଡ୍ ସର୍ଭିସେସ୍ ଷ୍ଟାଫ୍ ସିଲେକ୍ସନ କମିଶନ ଏହା କରନ୍ତି (ବିଜ୍ଞାପନ ନଂ 01-CRE-2026)। ଏହି ଆପ୍ ସବୁ ପଦର ସାଧାରଣ ଲିଖିତ ପରୀକ୍ଷା ପାଇଁ। କମ୍ୟୁନିକେସନ ଓ ଡ୍ରାଇଭରଙ୍କ ଅଲଗା ପେପର ଏପର୍ଯ୍ୟନ୍ତ ନାହିଁ।",
+ "overview_en": "One exam for Constable (Civil, Communication, OISF, Traffic), Firefighter and Driver posts, held by the Odisha Uniformed Services Staff Selection Commission (Advt. No. 01-CRE-2026). This app prepares you for the common written exam of all posts. It also covers the extra paper for Driver PMT and Firefighting Driver, in the two subjects marked \"Driver Posts Only\"; skip them if you are not applying for a driver post. The extra paper for Constable (Communication) is not covered yet.",
+ "overview_or": "କନଷ୍ଟେବଳ (ସିଭିଲ, କମ୍ୟୁନିକେସନ, OISF, ଟ୍ରାଫିକ), ଫାୟାରଫାଇଟର ଓ ଡ୍ରାଇଭର ପଦ ପାଇଁ ଗୋଟିଏ ପରୀକ୍ଷା। ଓଡ଼ିଶା ୟୁନିଫର୍ମଡ୍ ସର୍ଭିସେସ୍ ଷ୍ଟାଫ୍ ସିଲେକ୍ସନ କମିଶନ ଏହା କରନ୍ତି (ବିଜ୍ଞାପନ ନଂ 01-CRE-2026)। ଏହି ଆପ୍ ସବୁ ପଦର ସାଧାରଣ ଲିଖିତ ପରୀକ୍ଷା ପାଇଁ। ଡ୍ରାଇଭର PMT ଓ ଫାୟାରଫାଇଟିଂ ଡ୍ରାଇଭରଙ୍କ ଅଲଗା ପେପର ମଧ୍ୟ ଅଛି, \"କେବଳ ଡ୍ରାଇଭର ପଦ\" ଲେଖାଥିବା ଦୁଇଟି ବିଷୟରେ; ଆପଣ ଡ୍ରାଇଭର ପଦ ପାଇଁ ଆବେଦନ କରୁ ନ ଥିଲେ ଏହା ଛାଡ଼ନ୍ତୁ। କମ୍ୟୁନିକେସନର ଅଲଗା ପେପର ଏପର୍ଯ୍ୟନ୍ତ ନାହିଁ।",
  "eligibility": [
   {
    "label_en": "Qualification",
@@ -105,6 +105,24 @@
      "name_or": "କମ୍ପ୍ୟୁଟର",
      "questions": 20,
      "marks": 20
+    }
+   ]
+  },
+  {
+   "name_en": "Special paper for driver posts",
+   "name_or": "ଡ୍ରାଇଭର ପଦର ଅଲଗା ପେପର",
+   "total_marks": 50,
+   "duration_minutes": 60,
+   "negative_en": "0.25 mark per wrong answer",
+   "negative_or": "ପ୍ରତି ଭୁଲ ଉତ୍ତରକୁ 0.25 ନମ୍ବର",
+   "note_en": "Only for Driver (PMT) and Firefighting Driver. It is not part of the full mock.",
+   "note_or": "କେବଳ ଡ୍ରାଇଭର (PMT) ଓ ଫାୟାରଫାଇଟିଂ ଡ୍ରାଇଭର ପାଇଁ। ପୂର୍ଣ୍ଣ ମକରେ ଏହା ନାହିଁ।",
+   "sections": [
+    {
+     "name_en": "Vehicle, maintenance, traffic signals, road safety and rules",
+     "name_or": "ଗାଡ଼ି, ରକ୍ଷଣାବେକ୍ଷଣ, ଟ୍ରାଫିକ ସିଗନାଲ, ସଡ଼କ ସୁରକ୍ଷା ଓ ନିୟମ",
+     "questions": 50,
+     "marks": 50
     }
    ]
   }

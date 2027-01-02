@@ -301,6 +301,7 @@ String? shortExamName(String examId) {
     ('osssc-revenue', 'OSSSC RI'),
     ('osssc-', 'OSSSC CRE'),
     ('ossc-', 'OSSC CGL'),
+    ('odisha-police-constable', 'Constable'),
     ('odisha-police-', 'Police SI'),
     ('odisha-civil-', 'OPSC OCS'),
     ('ssc-combined-graduate', 'SSC CGL'),

@@ -1,0 +1,2651 @@
+{
+ "examId": "odisha-police-constable-examination",
+ "paperId": "odisha-constable-1",
+ "title": {
+  "en": "PrepOdisha Practice Paper 1",
+  "or": "PrepOdisha ଅଭ୍ୟାସ ପ୍ରଶ୍ନପତ୍ର 1"
+ },
+ "sections": [
+  {
+   "name": {
+    "en": "ଓଡ଼ିଆ ଭାଷା",
+    "or": "ଓଡ଼ିଆ ଭାଷା"
+   },
+   "questions": 20
+  },
+  {
+   "name": {
+    "en": "English",
+    "or": "ଇଂରାଜୀ"
+   },
+   "questions": 20
+  },
+  {
+   "name": {
+    "en": "General Knowledge",
+    "or": "ସାଧାରଣ ଜ୍ଞାନ"
+   },
+   "questions": 20
+  },
+  {
+   "name": {
+    "en": "Quantitative Aptitude and Reasoning",
+    "or": "ଗଣିତ ଓ ତର୍କ"
+   },
+   "questions": 20
+  },
+  {
+   "name": {
+    "en": "Computer Awareness",
+    "or": "କମ୍ପ୍ୟୁଟର ସଚେତନତା"
+   },
+   "questions": 20
+  }
+ ],
+ "sets": {
+  "en": [
+   {
+    "id": "q1",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "'ବିଦ୍ୟାର୍ଥୀ' ଶବ୍ଦର ସନ୍ଧି ବିଚ୍ଛେଦ କେଉଁଟି?",
+    "options": [
+     "ବିଦ୍ୟ + ଆର୍ଥୀ",
+     "ବିଦ୍ୟା + ର୍ଥୀ",
+     "ବିଦ୍ୟା + ଅର୍ଥୀ",
+     "ବିଦ୍ + ଯାର୍ଥୀ"
+    ],
+    "explanation": "ଆ + ଅ = ଆ, ଦୀର୍ଘ ସନ୍ଧି।"
+   },
+   {
+    "id": "q2",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "'ମହେନ୍ଦ୍ର' ଶବ୍ଦରେ କେଉଁ ସନ୍ଧି ହୋଇଛି?",
+    "options": [
+     "ଗୁଣ ସନ୍ଧି",
+     "ଦୀର୍ଘ ସନ୍ଧି",
+     "ବୃଦ୍ଧି ସନ୍ଧି",
+     "ଯଣ୍ ସନ୍ଧି"
+    ],
+    "explanation": "ମହା + ଇନ୍ଦ୍ର: ଆ + ଇ = ଏ।"
+   },
+   {
+    "id": "q3",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "'ରାଜକନ୍ୟା' (ରାଜାଙ୍କ କନ୍ୟା) କେଉଁ ସମାସ?",
+    "options": [
+     "ଦ୍ୱନ୍ଦ୍ୱ",
+     "ଦ୍ୱିଗୁ",
+     "ବହୁବ୍ରୀହି",
+     "ଷଷ୍ଠୀ ତତ୍ପୁରୁଷ"
+    ],
+    "explanation": "ରାଜାଙ୍କ: ସମ୍ବନ୍ଧ, ଷଷ୍ଠୀ ବିଭକ୍ତି।"
+   },
+   {
+    "id": "q4",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "'ଭାଇଭଉଣୀ' କେଉଁ ସମାସ?",
+    "options": [
+     "କର୍ମଧାରୟ",
+     "ଦ୍ୱନ୍ଦ୍ୱ",
+     "ଅବ୍ୟୟୀଭାବ",
+     "ଦ୍ୱିଗୁ"
+    ],
+    "explanation": "ଭାଇ ଓ ଭଉଣୀ: ଦୁଇ ପଦ ସମାନ।"
+   },
+   {
+    "id": "q5",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "'ସେ କୁରାଢ଼ିରେ କାଠ କାଟିଲା'। 'କୁରାଢ଼ିରେ' କେଉଁ କାରକ?",
+    "options": [
+     "ଅଧିକରଣ",
+     "କରଣ",
+     "ଅପାଦାନ",
+     "କର୍ମ"
+    ],
+    "explanation": "କୁରାଢ଼ି କାଟିବାର ସାଧନ।"
+   },
+   {
+    "id": "q6",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "'ପିଲାଟି ଛାତରୁ ପଡ଼ିଲା'। 'ଛାତରୁ' କେଉଁ କାରକ?",
+    "options": [
+     "କରଣ",
+     "ସମ୍ପ୍ରଦାନ",
+     "ଅଧିକରଣ",
+     "ଅପାଦାନ"
+    ],
+    "explanation": "ଯେଉଁଠୁ ଅଲଗା ହୁଏ ତାହା ଅପାଦାନ।"
+   },
+   {
+    "id": "q7",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "'ପବନ' ର ପ୍ରତିଶବ୍ଦ କେଉଁଟି?",
+    "options": [
+     "ସମୀର",
+     "ସଲିଳ",
+     "ଅନଳ",
+     "ଧରଣୀ"
+    ],
+    "explanation": "ସମୀର, ବାୟୁ, ଅନିଳ ମାନେ ପବନ; ଅନଳ ମାନେ ନିଆଁ।"
+   },
+   {
+    "id": "q8",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "'ଉନ୍ନତି' ର ବିପରୀତ ଶବ୍ଦ କେଉଁଟି?",
+    "options": [
+     "ପ୍ରଗତି",
+     "ବିକାଶ",
+     "ଅବନତି",
+     "ଉତ୍ଥାନ"
+    ],
+    "explanation": "ଉନ୍ନତି ଉପରକୁ, ଅବନତି ତଳକୁ।"
+   },
+   {
+    "id": "q9",
+    "correctIndex": 2,
+    "difficulty": "easy",
+    "text": "'ନୀଡ଼' ଶବ୍ଦର ଅର୍ଥ କ'ଣ?",
+    "options": [
+     "ଜଳ",
+     "ନଦୀ",
+     "ପକ୍ଷୀର ବସା",
+     "ନିଦ"
+    ],
+    "explanation": "ନୀଡ଼ ବସା, ନୀର ଜଳ।"
+   },
+   {
+    "id": "q10",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "'ଶୁକ୍ଳ ପକ୍ଷ' ରେ 'ପକ୍ଷ' ଶବ୍ଦର ଅର୍ଥ କ'ଣ?",
+    "options": [
+     "ପନ୍ଦର ଦିନ",
+     "ଡେଣା",
+     "ଦଳ",
+     "ପାର୍ଶ୍ୱ"
+    ],
+    "explanation": "ମାସର ଅଧା, ପ୍ରାୟ ପନ୍ଦର ଦିନ।"
+   },
+   {
+    "id": "q11",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "'ଉପକାର' ଶବ୍ଦରେ ଉପସର୍ଗ କେଉଁଟି?",
+    "options": [
+     "ଉ",
+     "କାର",
+     "ପକା",
+     "ଉପ"
+    ],
+    "explanation": "ଉପ + କାର।"
+   },
+   {
+    "id": "q12",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "'ବର୍ଷ' ଶବ୍ଦର ବିଶେଷଣ ରୂପ କେଉଁଟି?",
+    "options": [
+     "ବର୍ଷିକ",
+     "ବାର୍ଷିକ",
+     "ବର୍ଷା",
+     "ବର୍ଷତା"
+    ],
+    "explanation": "ଇକ ଲାଗିଲେ ପ୍ରଥମ ସ୍ୱର ବଢ଼େ।"
+   },
+   {
+    "id": "q13",
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "text": "'ଲେଖକ' (ଲେଖ୍ ଧାତୁରୁ) କି ପ୍ରକାର ଶବ୍ଦ?",
+    "options": [
+     "ତଦ୍ଧିତାନ୍ତ",
+     "କୃଦନ୍ତ",
+     "ସମାସ",
+     "ବୈଦେଶିକ"
+    ],
+    "explanation": "ଧାତୁ ପରେ ପ୍ରତ୍ୟୟ ଲାଗିଲେ କୃଦନ୍ତ।"
+   },
+   {
+    "id": "q14",
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "text": "'ତୁମେ କାଲି ଆସିବ' ବାକ୍ୟରେ ସର୍ବନାମ କେଉଁଟି?",
+    "options": [
+     "କାଲି",
+     "ଆସିବ",
+     "କୌଣସିଟି ନୁହେଁ",
+     "ତୁମେ"
+    ],
+    "explanation": "ତୁମେ ନାମ ବଦଳରେ ବସିଛି।"
+   },
+   {
+    "id": "q15",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "ମିନା କହିଲା, \"ମୁଁ ଗୀତ ଗାଇବି।\" ପରୋକ୍ଷୋକ୍ତି କେଉଁଟି?",
+    "options": [
+     "ମିନା କହିଲା ଯେ ସେ ଗୀତ ଗାଇବ",
+     "ମିନା କହିଲା ଯେ ମୁଁ ଗୀତ ଗାଇଲି",
+     "ମିନା କହିଲା ଯେ ତୁମେ ଗୀତ ଗାଇବ",
+     "ମିନା କହିଲା ଯେ ସେ ଗୀତ ଗାଇଲା"
+    ],
+    "explanation": "ମୁଁ ହୁଏ ସେ, ଗାଇବି ହୁଏ ଗାଇବ।"
+   },
+   {
+    "id": "q16",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "'ଆଖିର ତାରା' ରୂଢ଼ିର ଅର୍ଥ କ'ଣ?",
+    "options": [
+     "ଆଖି ରୋଗ",
+     "ରାତିର ତାରା",
+     "ଅତି ପ୍ରିୟ",
+     "ଅତି ଚତୁର"
+    ],
+    "explanation": "ଖୁବ୍ ଭଲ ପାଉଥିବା ଲୋକକୁ ଆଖିର ତାରା କୁହାଯାଏ।"
+   },
+   {
+    "id": "q17",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "'ଟୋପା ଟୋପା ପାଣିରେ ପୋଖରୀ ପୂରେ' ଲୋକବାଣୀର ଅର୍ଥ କ'ଣ?",
+    "options": [
+     "ବର୍ଷାରେ ପୋଖରୀ ଭାଙ୍ଗେ",
+     "ପାଣି ନଷ୍ଟ କରିବା ଭୁଲ",
+     "ଛୋଟ ଛୋଟ ସଞ୍ଚୟ ବଡ଼ ହୁଏ",
+     "ପୋଖରୀ ଖୋଳିବା କଷ୍ଟ"
+    ],
+    "explanation": "ଅଳ୍ପ ଅଳ୍ପ କରି ବଡ଼ ଫଳ ମିଳେ।"
+   },
+   {
+    "id": "q18",
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "text": "'ଖରାପ ଅବସ୍ଥା' ଅର୍ଥରେ ଶୁଦ୍ଧ ଶବ୍ଦ କେଉଁଟି?",
+    "options": [
+     "ଦୁରବସ୍ଥା",
+     "ଦୁରାବସ୍ଥା",
+     "ଦୁରବସ୍ତା",
+     "ଦୂରାବସ୍ଥା"
+    ],
+    "explanation": "ଦୁଃ + ଅବସ୍ଥା = ଦୁରବସ୍ଥା।"
+   },
+   {
+    "id": "q19",
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "text": "ପରିଚ୍ଛେଦ: ଗାଁର ପୋଖରୀଟି ପୁରୁଣା। ଲୋକେ ସେଥିରେ ଆବର୍ଜନା ପକାଉଥିଲେ। ଦିନେ ପିଲାମାନେ ମିଶି ପୋଖରୀ ସଫା କଲେ ଓ ହୁଡ଼ାରେ ଗଛ ଲଗାଇଲେ। ଏବେ ସେଠାରେ ପକ୍ଷୀ ଆସୁଛନ୍ତି।\n\nପୋଖରୀ କିଏ ସଫା କଲେ?",
+    "options": [
+     "ସରକାର",
+     "ପକ୍ଷୀମାନେ",
+     "ସରପଞ୍ଚ",
+     "ପିଲାମାନେ"
+    ],
+    "explanation": "ପରିଚ୍ଛେଦରେ ଅଛି: ପିଲାମାନେ ମିଶି ପୋଖରୀ ସଫା କଲେ।"
+   },
+   {
+    "id": "q20",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "ପରିଚ୍ଛେଦ: ଗାଁର ପୋଖରୀଟି ପୁରୁଣା। ଲୋକେ ସେଥିରେ ଆବର୍ଜନା ପକାଉଥିଲେ। ଦିନେ ପିଲାମାନେ ମିଶି ପୋଖରୀ ସଫା କଲେ ଓ ହୁଡ଼ାରେ ଗଛ ଲଗାଇଲେ। ଏବେ ସେଠାରେ ପକ୍ଷୀ ଆସୁଛନ୍ତି।\n\nପରିଚ୍ଛେଦର ମୁଖ୍ୟ କଥା କ'ଣ?",
+    "options": [
+     "ପକ୍ଷୀ ଧରିବା ଭଲ",
+     "ମିଶି କାମ କଲେ ପରିବେଶ ସୁଧୁରେ",
+     "ପୁରୁଣା ପୋଖରୀ ପୋତିଦେବା ଉଚିତ",
+     "ଗଛ କାଟିବା ଦରକାର"
+    ],
+    "explanation": "ସଫା ଓ ଗଛ ଲଗାଇବା ପରେ ପକ୍ଷୀ ଆସିଲେ।"
+   },
+   {
+    "id": "q21",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "Choose the word closest in meaning to BRAVE.",
+    "options": [
+     "Timid",
+     "Courageous",
+     "Lazy",
+     "Angry"
+    ],
+    "explanation": "Brave and courageous both mean without fear."
+   },
+   {
+    "id": "q22",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "Choose the opposite of ANCIENT.",
+    "options": [
+     "Old",
+     "Historic",
+     "Broken",
+     "Modern"
+    ],
+    "explanation": "Ancient means very old; modern means of the present time."
+   },
+   {
+    "id": "q23",
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "text": "Choose the one word for: a person who cannot read or write.",
+    "options": [
+     "Illiterate",
+     "Illegible",
+     "Ignored",
+     "Invisible"
+    ],
+    "explanation": "Illegible describes writing that cannot be read."
+   },
+   {
+    "id": "q24",
+    "correctIndex": 2,
+    "difficulty": "easy",
+    "text": "What does the idiom 'a piece of cake' mean?",
+    "options": [
+     "Something sweet",
+     "A small share",
+     "Something very easy",
+     "A costly gift"
+    ],
+    "explanation": "The test was a piece of cake = the test was very easy."
+   },
+   {
+    "id": "q25",
+    "correctIndex": 2,
+    "difficulty": "easy",
+    "text": "Fill in the blank: He is ___ honest man.",
+    "options": [
+     "a",
+     "the",
+     "an",
+     "no article"
+    ],
+    "explanation": "Honest starts with a vowel sound because h is silent."
+   },
+   {
+    "id": "q26",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "Fill in the blank: She is good ___ mathematics.",
+    "options": [
+     "at",
+     "in",
+     "on",
+     "for"
+    ],
+    "explanation": "The fixed phrase is good at."
+   },
+   {
+    "id": "q27",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "Fill in the blank: He ___ in Cuttack since 2020.",
+    "options": [
+     "lives",
+     "is living",
+     "lived",
+     "has lived"
+    ],
+    "explanation": "Since with a starting point needs the present perfect."
+   },
+   {
+    "id": "q28",
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "text": "Fill in the blank: Each of the boys ___ a pen.",
+    "options": [
+     "have",
+     "has",
+     "are having",
+     "were having"
+    ],
+    "explanation": "Each takes a singular verb."
+   },
+   {
+    "id": "q29",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "Change to passive voice: He wrote a letter.",
+    "options": [
+     "A letter is written by him.",
+     "A letter was written by him.",
+     "A letter has been written by him.",
+     "A letter was being written by him."
+    ],
+    "explanation": "Simple past active becomes was/were + third form."
+   },
+   {
+    "id": "q30",
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "text": "Change to indirect speech: He said, \"I am tired.\"",
+    "options": [
+     "He said that I was tired.",
+     "He said that he is being tired.",
+     "He said that he has tired.",
+     "He said that he was tired."
+    ],
+    "explanation": "I becomes he and am becomes was."
+   },
+   {
+    "id": "q31",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "Which spelling is correct?",
+    "options": [
+     "Receive",
+     "Recieve",
+     "Receeve",
+     "Receve"
+    ],
+    "explanation": "After c, write e before i: receive."
+   },
+   {
+    "id": "q32",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "Find the part with the error: He do not (A) / like to drink (B) / cold tea (C) / No error (D)",
+    "options": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "explanation": "He takes does: He does not."
+   },
+   {
+    "id": "q33",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "Improve the words in brackets: I prefer tea [than coffee].",
+    "options": [
+     "from coffee",
+     "over than coffee",
+     "to coffee",
+     "No improvement"
+    ],
+    "explanation": "Prefer is followed by to."
+   },
+   {
+    "id": "q34",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "Arrange in order: P. He bought a ticket. Q. Ravi reached the station early. R. Then he got on it. S. Soon the train came.",
+    "options": [
+     "QPSR",
+     "PQRS",
+     "QSRP",
+     "SPQR"
+    ],
+    "explanation": "He arrives, buys a ticket, the train comes, and he gets on it."
+   },
+   {
+    "id": "q35",
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "text": "Passage: Mina's village had no library. She kept fifty old books in her verandah and let children read them free of charge. In one year, more than a hundred children came. The panchayat then gave her a room.\n\nWhere did Mina keep the books at first?",
+    "options": [
+     "In a school",
+     "In the panchayat office",
+     "In a shop",
+     "In her verandah"
+    ],
+    "explanation": "The passage says she kept them in her verandah."
+   },
+   {
+    "id": "q36",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "Passage: Mina's village had no library. She kept fifty old books in her verandah and let children read them free of charge. In one year, more than a hundred children came. The panchayat then gave her a room.\n\nHow much did the children pay to read?",
+    "options": [
+     "One rupee",
+     "Nothing",
+     "Fifty rupees",
+     "A yearly fee"
+    ],
+    "explanation": "Free of charge means they paid nothing."
+   },
+   {
+    "id": "q37",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "Passage: Mina's village had no library. She kept fifty old books in her verandah and let children read them free of charge. In one year, more than a hundred children came. The panchayat then gave her a room.\n\nWhat did the panchayat give Mina?",
+    "options": [
+     "Fifty books",
+     "A room",
+     "Money",
+     "A prize cup"
+    ],
+    "explanation": "The last sentence says it gave her a room."
+   },
+   {
+    "id": "q38",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "Fill in the blank: How ___ water do you drink in a day?",
+    "options": [
+     "many",
+     "few",
+     "a few",
+     "much"
+    ],
+    "explanation": "Water cannot be counted, so use much."
+   },
+   {
+    "id": "q39",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "What does 'call off' mean in: They called off the match?",
+    "options": [
+     "Cancelled",
+     "Started",
+     "Won",
+     "Watched"
+    ],
+    "explanation": "To call off is to cancel."
+   },
+   {
+    "id": "q40",
+    "correctIndex": 2,
+    "difficulty": "easy",
+    "text": "Choose the opposite of GENEROUS.",
+    "options": [
+     "Kind",
+     "Wealthy",
+     "Selfish",
+     "Gentle"
+    ],
+    "explanation": "A generous person gives freely; a selfish person does not."
+   },
+   {
+    "id": "q41",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "On which date is Utkal Divas celebrated?",
+    "options": [
+     "15 August",
+     "1 November",
+     "1 April",
+     "26 January"
+    ],
+    "explanation": "Odisha became a separate province on 1 April 1936."
+   },
+   {
+    "id": "q42",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "Which is the largest lagoon in Odisha?",
+    "options": [
+     "Chilika",
+     "Ansupa",
+     "Pulicat",
+     "Vembanad"
+    ],
+    "explanation": "Chilika is a brackish water lagoon on the east coast."
+   },
+   {
+    "id": "q43",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "The Hirakud Dam is built on which river?",
+    "options": [
+     "Brahmani",
+     "Baitarani",
+     "Rushikulya",
+     "Mahanadi"
+    ],
+    "explanation": "Hirakud is near Sambalpur on the Mahanadi."
+   },
+   {
+    "id": "q44",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "Which is the highest peak in Odisha?",
+    "options": [
+     "Mahendragiri",
+     "Deomali",
+     "Meghasani",
+     "Gandhamardan"
+    ],
+    "explanation": "Deomali is in Koraput district."
+   },
+   {
+    "id": "q45",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "Who built the Sun Temple at Konark?",
+    "options": [
+     "Anantavarman Chodaganga",
+     "Narasimhadeva I",
+     "Kapilendradeva",
+     "Kharavela"
+    ],
+    "explanation": "It was built in the 13th century by the Ganga king Narasimhadeva I."
+   },
+   {
+    "id": "q46",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "Who led the Paika Rebellion of 1817?",
+    "options": [
+     "Surendra Sai",
+     "Laxman Naik",
+     "Chakara Bisoyi",
+     "Buxi Jagabandhu"
+    ],
+    "explanation": "Buxi Jagabandhu of Khurda led the Paikas."
+   },
+   {
+    "id": "q47",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "Which Mauryan king fought the Kalinga War?",
+    "options": [
+     "Ashoka",
+     "Chandragupta",
+     "Bindusara",
+     "Brihadratha"
+    ],
+    "explanation": "After the war Ashoka turned to peace and Buddhism."
+   },
+   {
+    "id": "q48",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "Who founded the Mughal Empire in India?",
+    "options": [
+     "Akbar",
+     "Humayun",
+     "Babur",
+     "Sher Shah"
+    ],
+    "explanation": "Babur won the First Battle of Panipat in 1526."
+   },
+   {
+    "id": "q49",
+    "correctIndex": 2,
+    "difficulty": "easy",
+    "text": "In which year did the Quit India Movement begin?",
+    "options": [
+     "1930",
+     "1920",
+     "1942",
+     "1947"
+    ],
+    "explanation": "Gandhiji gave the call 'Do or Die' in August 1942."
+   },
+   {
+    "id": "q50",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "Who was the chairman of the Drafting Committee of the Constitution?",
+    "options": [
+     "B. R. Ambedkar",
+     "Rajendra Prasad",
+     "Jawaharlal Nehru",
+     "B. N. Rau"
+    ],
+    "explanation": "Rajendra Prasad was president of the whole Constituent Assembly."
+   },
+   {
+    "id": "q51",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "Fundamental Duties were added by which Constitutional Amendment?",
+    "options": [
+     "44th",
+     "73rd",
+     "86th",
+     "42nd"
+    ],
+    "explanation": "The 42nd Amendment of 1976 added them in Article 51A."
+   },
+   {
+    "id": "q52",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "The Directive Principles of State Policy are in which Part of the Constitution?",
+    "options": [
+     "Part III",
+     "Part IV",
+     "Part II",
+     "Part IX"
+    ],
+    "explanation": "Part III has the Fundamental Rights and Part IV the Directive Principles."
+   },
+   {
+    "id": "q53",
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "text": "Who is the head of a Gram Panchayat?",
+    "options": [
+     "Collector",
+     "Sarpanch",
+     "Tahasildar",
+     "MLA"
+    ],
+    "explanation": "The Sarpanch is elected by the people of the panchayat."
+   },
+   {
+    "id": "q54",
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "text": "Which is the longest river of peninsular India?",
+    "options": [
+     "Krishna",
+     "Kaveri",
+     "Mahanadi",
+     "Godavari"
+    ],
+    "explanation": "The Godavari is about 1,465 km long."
+   },
+   {
+    "id": "q55",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "Black soil is best suited to which crop?",
+    "options": [
+     "Cotton",
+     "Tea",
+     "Jute",
+     "Coffee"
+    ],
+    "explanation": "Black soil holds water well and is also called cotton soil."
+   },
+   {
+    "id": "q56",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "In which year was the Reserve Bank of India set up?",
+    "options": [
+     "1947",
+     "1949",
+     "1935",
+     "1969"
+    ],
+    "explanation": "RBI began on 1 April 1935 and was nationalised in 1949."
+   },
+   {
+    "id": "q57",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "Lack of which vitamin causes scurvy?",
+    "options": [
+     "Vitamin A",
+     "Vitamin D",
+     "Vitamin C",
+     "Vitamin K"
+    ],
+    "explanation": "Scurvy makes the gums bleed; citrus fruits prevent it."
+   },
+   {
+    "id": "q58",
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "text": "Which gas do plants take in for photosynthesis?",
+    "options": [
+     "Carbon dioxide",
+     "Oxygen",
+     "Nitrogen",
+     "Hydrogen"
+    ],
+    "explanation": "Plants use carbon dioxide, water and sunlight to make food."
+   },
+   {
+    "id": "q59",
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "text": "What is the SI unit of force?",
+    "options": [
+     "Joule",
+     "Watt",
+     "Pascal",
+     "Newton"
+    ],
+    "explanation": "Joule is for work, watt for power and pascal for pressure."
+   },
+   {
+    "id": "q60",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "When is World Environment Day observed?",
+    "options": [
+     "22 April",
+     "5 June",
+     "16 September",
+     "1 December"
+    ],
+    "explanation": "22 April is Earth Day and 16 September is Ozone Day."
+   },
+   {
+    "id": "q61",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "Find the LCM of 12, 15 and 20.",
+    "options": [
+     "120",
+     "60",
+     "30",
+     "180"
+    ],
+    "explanation": "12 = 2×2×3, 15 = 3×5, 20 = 2×2×5. LCM = 2×2×3×5 = 60."
+   },
+   {
+    "id": "q62",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "What is 15% of 240?",
+    "options": [
+     "24",
+     "32",
+     "40",
+     "36"
+    ],
+    "explanation": "240 × 15/100 = 36."
+   },
+   {
+    "id": "q63",
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "text": "Two numbers are in the ratio 3:5 and their sum is 64. What is the larger number?",
+    "options": [
+     "40",
+     "24",
+     "32",
+     "45"
+    ],
+    "explanation": "8 parts = 64, so 1 part = 8 and 5 parts = 40."
+   },
+   {
+    "id": "q64",
+    "correctIndex": 2,
+    "difficulty": "easy",
+    "text": "The average of 5 numbers is 18. One number is removed and the average becomes 16. Which number was removed?",
+    "options": [
+     "24",
+     "20",
+     "26",
+     "28"
+    ],
+    "explanation": "5×18 = 90 and 4×16 = 64. 90 − 64 = 26."
+   },
+   {
+    "id": "q65",
+    "correctIndex": 2,
+    "difficulty": "easy",
+    "text": "An article bought for Rs 400 is sold for Rs 460. What is the profit per cent?",
+    "options": [
+     "12%",
+     "13%",
+     "15%",
+     "60%"
+    ],
+    "explanation": "Profit = 60. 60/400 × 100 = 15%."
+   },
+   {
+    "id": "q66",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "Find the simple interest on Rs 5,000 at 8% a year for 3 years.",
+    "options": [
+     "Rs 1,200",
+     "Rs 1,000",
+     "Rs 1,500",
+     "Rs 800"
+    ],
+    "explanation": "5000 × 8 × 3 / 100 = 1,200."
+   },
+   {
+    "id": "q67",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "A rectangular field is 20 m long and 15 m wide. How long is a fence around it?",
+    "options": [
+     "35 m",
+     "300 m",
+     "60 m",
+     "70 m"
+    ],
+    "explanation": "Perimeter = 2 × (20 + 15) = 70 m."
+   },
+   {
+    "id": "q68",
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "text": "A can finish a work in 12 days and B in 6 days. In how many days will they finish it together?",
+    "options": [
+     "9",
+     "4",
+     "6",
+     "3"
+    ],
+    "explanation": "1/12 + 1/6 = 3/12 = 1/4, so 4 days."
+   },
+   {
+    "id": "q69",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "A train 180 m long runs at 54 km/h. How long does it take to cross a pole?",
+    "options": [
+     "10 seconds",
+     "12 seconds",
+     "15 seconds",
+     "18 seconds"
+    ],
+    "explanation": "54 × 5/18 = 15 m/s. 180/15 = 12 seconds."
+   },
+   {
+    "id": "q70",
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "text": "Find the value of 3/4 + 0.5 − 1/4.",
+    "options": [
+     "1.25",
+     "0.75",
+     "1.5",
+     "1"
+    ],
+    "explanation": "0.75 + 0.5 − 0.25 = 1."
+   },
+   {
+    "id": "q71",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "Find the next number: 2, 6, 12, 20, 30, ?",
+    "options": [
+     "42",
+     "40",
+     "36",
+     "44"
+    ],
+    "explanation": "The gaps are 4, 6, 8, 10, 12. 30 + 12 = 42."
+   },
+   {
+    "id": "q72",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "If CAT is written as DBU, how is DOG written?",
+    "options": [
+     "EOH",
+     "DPH",
+     "EPH",
+     "EPG"
+    ],
+    "explanation": "Each letter moves one step forward."
+   },
+   {
+    "id": "q73",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "Find the odd one out.",
+    "options": [
+     "Apple",
+     "Mango",
+     "Potato",
+     "Banana"
+    ],
+    "explanation": "Potato is a vegetable; the others are fruits."
+   },
+   {
+    "id": "q74",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "Doctor : Hospital :: Teacher : ?",
+    "options": [
+     "School",
+     "Book",
+     "Student",
+     "Chalk"
+    ],
+    "explanation": "A doctor works in a hospital, a teacher in a school."
+   },
+   {
+    "id": "q75",
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "text": "Ram walks 3 km north, then turns right and walks 4 km. How far is he from the start?",
+    "options": [
+     "7 km",
+     "1 km",
+     "6 km",
+     "5 km"
+    ],
+    "explanation": "The path makes a right angle: 3² + 4² = 25, so 5 km."
+   },
+   {
+    "id": "q76",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "Pointing to a boy, Sita says, \"He is the son of my father's only daughter.\" How is Sita related to the boy?",
+    "options": [
+     "Sister",
+     "Mother",
+     "Aunt",
+     "Grandmother"
+    ],
+    "explanation": "Her father's only daughter is Sita herself."
+   },
+   {
+    "id": "q77",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "In a row of 30 students, Ravi is 12th from the left. What is his place from the right?",
+    "options": [
+     "18th",
+     "19th",
+     "20th",
+     "17th"
+    ],
+    "explanation": "30 − 12 + 1 = 19."
+   },
+   {
+    "id": "q78",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "A is taller than B. B is taller than C. D is taller than A. Who is the tallest?",
+    "options": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "explanation": "The order is D, A, B, C."
+   },
+   {
+    "id": "q79",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "A clock shows 3:00. What time does its mirror image show?",
+    "options": [
+     "9:00",
+     "6:00",
+     "3:00",
+     "12:00"
+    ],
+    "explanation": "Mirror time = 12:00 − 3:00 = 9:00."
+   },
+   {
+    "id": "q80",
+    "correctIndex": 2,
+    "difficulty": "easy",
+    "text": "Find the next letter: A, D, G, J, ?",
+    "options": [
+     "L",
+     "N",
+     "M",
+     "K"
+    ],
+    "explanation": "Each letter moves three steps forward."
+   },
+   {
+    "id": "q81",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "Which part is called the brain of the computer?",
+    "options": [
+     "Monitor",
+     "Printer",
+     "CPU",
+     "Mouse"
+    ],
+    "explanation": "The CPU processes all instructions."
+   },
+   {
+    "id": "q82",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "Which of these is an input device?",
+    "options": [
+     "Keyboard",
+     "Printer",
+     "Monitor",
+     "Speaker"
+    ],
+    "explanation": "A keyboard sends data into the computer."
+   },
+   {
+    "id": "q83",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "Which of these is an output device?",
+    "options": [
+     "Scanner",
+     "Mouse",
+     "Microphone",
+     "Printer"
+    ],
+    "explanation": "A printer gives the result on paper."
+   },
+   {
+    "id": "q84",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "Which memory loses its data when power is switched off?",
+    "options": [
+     "ROM",
+     "RAM",
+     "Hard disk",
+     "Pen drive"
+    ],
+    "explanation": "RAM is volatile memory."
+   },
+   {
+    "id": "q85",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "How many bits make one byte?",
+    "options": [
+     "4",
+     "8",
+     "16",
+     "10"
+    ],
+    "explanation": "1 byte = 8 bits."
+   },
+   {
+    "id": "q86",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "Which is the largest unit?",
+    "options": [
+     "Gigabyte",
+     "Megabyte",
+     "Kilobyte",
+     "Terabyte"
+    ],
+    "explanation": "The order is KB, MB, GB, TB."
+   },
+   {
+    "id": "q87",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "Which shortcut copies the selected text?",
+    "options": [
+     "Ctrl + C",
+     "Ctrl + V",
+     "Ctrl + X",
+     "Ctrl + P"
+    ],
+    "explanation": "Ctrl + V pastes, Ctrl + X cuts and Ctrl + P prints."
+   },
+   {
+    "id": "q88",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "What does Ctrl + Z do?",
+    "options": [
+     "Save the file",
+     "Close the window",
+     "Undo the last action",
+     "Select all"
+    ],
+    "explanation": "Ctrl + Z goes one step back."
+   },
+   {
+    "id": "q89",
+    "correctIndex": 2,
+    "difficulty": "easy",
+    "text": "Which of these is an operating system?",
+    "options": [
+     "MS Word",
+     "Google Chrome",
+     "Windows",
+     "Tally"
+    ],
+    "explanation": "The other three are application programs."
+   },
+   {
+    "id": "q90",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "What is the usual file ending of an MS Excel workbook?",
+    "options": [
+     ".xlsx",
+     ".docx",
+     ".pptx",
+     ".txt"
+    ],
+    "explanation": ".docx is Word and .pptx is PowerPoint."
+   },
+   {
+    "id": "q91",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "MS PowerPoint is used to make what?",
+    "options": [
+     "Databases",
+     "Spreadsheets",
+     "Operating systems",
+     "Presentations"
+    ],
+    "explanation": "A PowerPoint file is made of slides."
+   },
+   {
+    "id": "q92",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "With which sign does a formula in Excel begin?",
+    "options": [
+     "#",
+     "=",
+     "$",
+     "%"
+    ],
+    "explanation": "For example =A1+B1."
+   },
+   {
+    "id": "q93",
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "text": "What is the full form of WWW?",
+    "options": [
+     "World Web Window",
+     "World Wide Web",
+     "Wide World Work",
+     "Web Wide World"
+    ],
+    "explanation": "The web is the set of linked pages on the internet."
+   },
+   {
+    "id": "q94",
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "text": "What is a URL?",
+    "options": [
+     "A type of virus",
+     "A computer part",
+     "An e-mail folder",
+     "The address of a web page"
+    ],
+    "explanation": "URL means Uniform Resource Locator."
+   },
+   {
+    "id": "q95",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "In an e-mail, which field hides the addresses from other receivers?",
+    "options": [
+     "BCC",
+     "CC",
+     "To",
+     "Subject"
+    ],
+    "explanation": "BCC means blind carbon copy."
+   },
+   {
+    "id": "q96",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "Which program protects a computer from viruses?",
+    "options": [
+     "Browser",
+     "Compiler",
+     "Antivirus",
+     "Word processor"
+    ],
+    "explanation": "It finds and removes harmful programs."
+   },
+   {
+    "id": "q97",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "When do you enter your UPI PIN?",
+    "options": [
+     "To receive money",
+     "To share your number",
+     "To send money",
+     "To open a message"
+    ],
+    "explanation": "A PIN is never needed to receive money."
+   },
+   {
+    "id": "q98",
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "text": "Which of these is the strongest password?",
+    "options": [
+     "T7#mango!Rv2",
+     "12345678",
+     "password",
+     "ravi1990"
+    ],
+    "explanation": "It is long and mixes letters, numbers and signs."
+   },
+   {
+    "id": "q99",
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "text": "What does the 's' in https stand for?",
+    "options": [
+     "System",
+     "Server",
+     "Speed",
+     "Secure"
+    ],
+    "explanation": "https encrypts the data between you and the website."
+   },
+   {
+    "id": "q100",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "Which app brings many central and state government services together?",
+    "options": [
+     "Paint",
+     "UMANG",
+     "Skype",
+     "Notepad"
+    ],
+    "explanation": "UMANG gives one place for many services."
+   }
+  ],
+  "or": [
+   {
+    "id": "q1",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "'ବିଦ୍ୟାର୍ଥୀ' ଶବ୍ଦର ସନ୍ଧି ବିଚ୍ଛେଦ କେଉଁଟି?",
+    "options": [
+     "ବିଦ୍ୟ + ଆର୍ଥୀ",
+     "ବିଦ୍ୟା + ର୍ଥୀ",
+     "ବିଦ୍ୟା + ଅର୍ଥୀ",
+     "ବିଦ୍ + ଯାର୍ଥୀ"
+    ],
+    "explanation": "ଆ + ଅ = ଆ, ଦୀର୍ଘ ସନ୍ଧି।"
+   },
+   {
+    "id": "q2",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "'ମହେନ୍ଦ୍ର' ଶବ୍ଦରେ କେଉଁ ସନ୍ଧି ହୋଇଛି?",
+    "options": [
+     "ଗୁଣ ସନ୍ଧି",
+     "ଦୀର୍ଘ ସନ୍ଧି",
+     "ବୃଦ୍ଧି ସନ୍ଧି",
+     "ଯଣ୍ ସନ୍ଧି"
+    ],
+    "explanation": "ମହା + ଇନ୍ଦ୍ର: ଆ + ଇ = ଏ।"
+   },
+   {
+    "id": "q3",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "'ରାଜକନ୍ୟା' (ରାଜାଙ୍କ କନ୍ୟା) କେଉଁ ସମାସ?",
+    "options": [
+     "ଦ୍ୱନ୍ଦ୍ୱ",
+     "ଦ୍ୱିଗୁ",
+     "ବହୁବ୍ରୀହି",
+     "ଷଷ୍ଠୀ ତତ୍ପୁରୁଷ"
+    ],
+    "explanation": "ରାଜାଙ୍କ: ସମ୍ବନ୍ଧ, ଷଷ୍ଠୀ ବିଭକ୍ତି।"
+   },
+   {
+    "id": "q4",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "'ଭାଇଭଉଣୀ' କେଉଁ ସମାସ?",
+    "options": [
+     "କର୍ମଧାରୟ",
+     "ଦ୍ୱନ୍ଦ୍ୱ",
+     "ଅବ୍ୟୟୀଭାବ",
+     "ଦ୍ୱିଗୁ"
+    ],
+    "explanation": "ଭାଇ ଓ ଭଉଣୀ: ଦୁଇ ପଦ ସମାନ।"
+   },
+   {
+    "id": "q5",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "'ସେ କୁରାଢ଼ିରେ କାଠ କାଟିଲା'। 'କୁରାଢ଼ିରେ' କେଉଁ କାରକ?",
+    "options": [
+     "ଅଧିକରଣ",
+     "କରଣ",
+     "ଅପାଦାନ",
+     "କର୍ମ"
+    ],
+    "explanation": "କୁରାଢ଼ି କାଟିବାର ସାଧନ।"
+   },
+   {
+    "id": "q6",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "'ପିଲାଟି ଛାତରୁ ପଡ଼ିଲା'। 'ଛାତରୁ' କେଉଁ କାରକ?",
+    "options": [
+     "କରଣ",
+     "ସମ୍ପ୍ରଦାନ",
+     "ଅଧିକରଣ",
+     "ଅପାଦାନ"
+    ],
+    "explanation": "ଯେଉଁଠୁ ଅଲଗା ହୁଏ ତାହା ଅପାଦାନ।"
+   },
+   {
+    "id": "q7",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "'ପବନ' ର ପ୍ରତିଶବ୍ଦ କେଉଁଟି?",
+    "options": [
+     "ସମୀର",
+     "ସଲିଳ",
+     "ଅନଳ",
+     "ଧରଣୀ"
+    ],
+    "explanation": "ସମୀର, ବାୟୁ, ଅନିଳ ମାନେ ପବନ; ଅନଳ ମାନେ ନିଆଁ।"
+   },
+   {
+    "id": "q8",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "'ଉନ୍ନତି' ର ବିପରୀତ ଶବ୍ଦ କେଉଁଟି?",
+    "options": [
+     "ପ୍ରଗତି",
+     "ବିକାଶ",
+     "ଅବନତି",
+     "ଉତ୍ଥାନ"
+    ],
+    "explanation": "ଉନ୍ନତି ଉପରକୁ, ଅବନତି ତଳକୁ।"
+   },
+   {
+    "id": "q9",
+    "correctIndex": 2,
+    "difficulty": "easy",
+    "text": "'ନୀଡ଼' ଶବ୍ଦର ଅର୍ଥ କ'ଣ?",
+    "options": [
+     "ଜଳ",
+     "ନଦୀ",
+     "ପକ୍ଷୀର ବସା",
+     "ନିଦ"
+    ],
+    "explanation": "ନୀଡ଼ ବସା, ନୀର ଜଳ।"
+   },
+   {
+    "id": "q10",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "'ଶୁକ୍ଳ ପକ୍ଷ' ରେ 'ପକ୍ଷ' ଶବ୍ଦର ଅର୍ଥ କ'ଣ?",
+    "options": [
+     "ପନ୍ଦର ଦିନ",
+     "ଡେଣା",
+     "ଦଳ",
+     "ପାର୍ଶ୍ୱ"
+    ],
+    "explanation": "ମାସର ଅଧା, ପ୍ରାୟ ପନ୍ଦର ଦିନ।"
+   },
+   {
+    "id": "q11",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "'ଉପକାର' ଶବ୍ଦରେ ଉପସର୍ଗ କେଉଁଟି?",
+    "options": [
+     "ଉ",
+     "କାର",
+     "ପକା",
+     "ଉପ"
+    ],
+    "explanation": "ଉପ + କାର।"
+   },
+   {
+    "id": "q12",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "'ବର୍ଷ' ଶବ୍ଦର ବିଶେଷଣ ରୂପ କେଉଁଟି?",
+    "options": [
+     "ବର୍ଷିକ",
+     "ବାର୍ଷିକ",
+     "ବର୍ଷା",
+     "ବର୍ଷତା"
+    ],
+    "explanation": "ଇକ ଲାଗିଲେ ପ୍ରଥମ ସ୍ୱର ବଢ଼େ।"
+   },
+   {
+    "id": "q13",
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "text": "'ଲେଖକ' (ଲେଖ୍ ଧାତୁରୁ) କି ପ୍ରକାର ଶବ୍ଦ?",
+    "options": [
+     "ତଦ୍ଧିତାନ୍ତ",
+     "କୃଦନ୍ତ",
+     "ସମାସ",
+     "ବୈଦେଶିକ"
+    ],
+    "explanation": "ଧାତୁ ପରେ ପ୍ରତ୍ୟୟ ଲାଗିଲେ କୃଦନ୍ତ।"
+   },
+   {
+    "id": "q14",
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "text": "'ତୁମେ କାଲି ଆସିବ' ବାକ୍ୟରେ ସର୍ବନାମ କେଉଁଟି?",
+    "options": [
+     "କାଲି",
+     "ଆସିବ",
+     "କୌଣସିଟି ନୁହେଁ",
+     "ତୁମେ"
+    ],
+    "explanation": "ତୁମେ ନାମ ବଦଳରେ ବସିଛି।"
+   },
+   {
+    "id": "q15",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "ମିନା କହିଲା, \"ମୁଁ ଗୀତ ଗାଇବି।\" ପରୋକ୍ଷୋକ୍ତି କେଉଁଟି?",
+    "options": [
+     "ମିନା କହିଲା ଯେ ସେ ଗୀତ ଗାଇବ",
+     "ମିନା କହିଲା ଯେ ମୁଁ ଗୀତ ଗାଇଲି",
+     "ମିନା କହିଲା ଯେ ତୁମେ ଗୀତ ଗାଇବ",
+     "ମିନା କହିଲା ଯେ ସେ ଗୀତ ଗାଇଲା"
+    ],
+    "explanation": "ମୁଁ ହୁଏ ସେ, ଗାଇବି ହୁଏ ଗାଇବ।"
+   },
+   {
+    "id": "q16",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "'ଆଖିର ତାରା' ରୂଢ଼ିର ଅର୍ଥ କ'ଣ?",
+    "options": [
+     "ଆଖି ରୋଗ",
+     "ରାତିର ତାରା",
+     "ଅତି ପ୍ରିୟ",
+     "ଅତି ଚତୁର"
+    ],
+    "explanation": "ଖୁବ୍ ଭଲ ପାଉଥିବା ଲୋକକୁ ଆଖିର ତାରା କୁହାଯାଏ।"
+   },
+   {
+    "id": "q17",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "'ଟୋପା ଟୋପା ପାଣିରେ ପୋଖରୀ ପୂରେ' ଲୋକବାଣୀର ଅର୍ଥ କ'ଣ?",
+    "options": [
+     "ବର୍ଷାରେ ପୋଖରୀ ଭାଙ୍ଗେ",
+     "ପାଣି ନଷ୍ଟ କରିବା ଭୁଲ",
+     "ଛୋଟ ଛୋଟ ସଞ୍ଚୟ ବଡ଼ ହୁଏ",
+     "ପୋଖରୀ ଖୋଳିବା କଷ୍ଟ"
+    ],
+    "explanation": "ଅଳ୍ପ ଅଳ୍ପ କରି ବଡ଼ ଫଳ ମିଳେ।"
+   },
+   {
+    "id": "q18",
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "text": "'ଖରାପ ଅବସ୍ଥା' ଅର୍ଥରେ ଶୁଦ୍ଧ ଶବ୍ଦ କେଉଁଟି?",
+    "options": [
+     "ଦୁରବସ୍ଥା",
+     "ଦୁରାବସ୍ଥା",
+     "ଦୁରବସ୍ତା",
+     "ଦୂରାବସ୍ଥା"
+    ],
+    "explanation": "ଦୁଃ + ଅବସ୍ଥା = ଦୁରବସ୍ଥା।"
+   },
+   {
+    "id": "q19",
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "text": "ପରିଚ୍ଛେଦ: ଗାଁର ପୋଖରୀଟି ପୁରୁଣା। ଲୋକେ ସେଥିରେ ଆବର୍ଜନା ପକାଉଥିଲେ। ଦିନେ ପିଲାମାନେ ମିଶି ପୋଖରୀ ସଫା କଲେ ଓ ହୁଡ଼ାରେ ଗଛ ଲଗାଇଲେ। ଏବେ ସେଠାରେ ପକ୍ଷୀ ଆସୁଛନ୍ତି।\n\nପୋଖରୀ କିଏ ସଫା କଲେ?",
+    "options": [
+     "ସରକାର",
+     "ପକ୍ଷୀମାନେ",
+     "ସରପଞ୍ଚ",
+     "ପିଲାମାନେ"
+    ],
+    "explanation": "ପରିଚ୍ଛେଦରେ ଅଛି: ପିଲାମାନେ ମିଶି ପୋଖରୀ ସଫା କଲେ।"
+   },
+   {
+    "id": "q20",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "ପରିଚ୍ଛେଦ: ଗାଁର ପୋଖରୀଟି ପୁରୁଣା। ଲୋକେ ସେଥିରେ ଆବର୍ଜନା ପକାଉଥିଲେ। ଦିନେ ପିଲାମାନେ ମିଶି ପୋଖରୀ ସଫା କଲେ ଓ ହୁଡ଼ାରେ ଗଛ ଲଗାଇଲେ। ଏବେ ସେଠାରେ ପକ୍ଷୀ ଆସୁଛନ୍ତି।\n\nପରିଚ୍ଛେଦର ମୁଖ୍ୟ କଥା କ'ଣ?",
+    "options": [
+     "ପକ୍ଷୀ ଧରିବା ଭଲ",
+     "ମିଶି କାମ କଲେ ପରିବେଶ ସୁଧୁରେ",
+     "ପୁରୁଣା ପୋଖରୀ ପୋତିଦେବା ଉଚିତ",
+     "ଗଛ କାଟିବା ଦରକାର"
+    ],
+    "explanation": "ସଫା ଓ ଗଛ ଲଗାଇବା ପରେ ପକ୍ଷୀ ଆସିଲେ।"
+   },
+   {
+    "id": "q21",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "Choose the word closest in meaning to BRAVE.",
+    "options": [
+     "Timid",
+     "Courageous",
+     "Lazy",
+     "Angry"
+    ],
+    "explanation": "Brave and courageous both mean without fear."
+   },
+   {
+    "id": "q22",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "Choose the opposite of ANCIENT.",
+    "options": [
+     "Old",
+     "Historic",
+     "Broken",
+     "Modern"
+    ],
+    "explanation": "Ancient means very old; modern means of the present time."
+   },
+   {
+    "id": "q23",
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "text": "Choose the one word for: a person who cannot read or write.",
+    "options": [
+     "Illiterate",
+     "Illegible",
+     "Ignored",
+     "Invisible"
+    ],
+    "explanation": "Illegible describes writing that cannot be read."
+   },
+   {
+    "id": "q24",
+    "correctIndex": 2,
+    "difficulty": "easy",
+    "text": "What does the idiom 'a piece of cake' mean?",
+    "options": [
+     "Something sweet",
+     "A small share",
+     "Something very easy",
+     "A costly gift"
+    ],
+    "explanation": "The test was a piece of cake = the test was very easy."
+   },
+   {
+    "id": "q25",
+    "correctIndex": 2,
+    "difficulty": "easy",
+    "text": "Fill in the blank: He is ___ honest man.",
+    "options": [
+     "a",
+     "the",
+     "an",
+     "no article"
+    ],
+    "explanation": "Honest starts with a vowel sound because h is silent."
+   },
+   {
+    "id": "q26",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "Fill in the blank: She is good ___ mathematics.",
+    "options": [
+     "at",
+     "in",
+     "on",
+     "for"
+    ],
+    "explanation": "The fixed phrase is good at."
+   },
+   {
+    "id": "q27",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "Fill in the blank: He ___ in Cuttack since 2020.",
+    "options": [
+     "lives",
+     "is living",
+     "lived",
+     "has lived"
+    ],
+    "explanation": "Since with a starting point needs the present perfect."
+   },
+   {
+    "id": "q28",
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "text": "Fill in the blank: Each of the boys ___ a pen.",
+    "options": [
+     "have",
+     "has",
+     "are having",
+     "were having"
+    ],
+    "explanation": "Each takes a singular verb."
+   },
+   {
+    "id": "q29",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "Change to passive voice: He wrote a letter.",
+    "options": [
+     "A letter is written by him.",
+     "A letter was written by him.",
+     "A letter has been written by him.",
+     "A letter was being written by him."
+    ],
+    "explanation": "Simple past active becomes was/were + third form."
+   },
+   {
+    "id": "q30",
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "text": "Change to indirect speech: He said, \"I am tired.\"",
+    "options": [
+     "He said that I was tired.",
+     "He said that he is being tired.",
+     "He said that he has tired.",
+     "He said that he was tired."
+    ],
+    "explanation": "I becomes he and am becomes was."
+   },
+   {
+    "id": "q31",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "Which spelling is correct?",
+    "options": [
+     "Receive",
+     "Recieve",
+     "Receeve",
+     "Receve"
+    ],
+    "explanation": "After c, write e before i: receive."
+   },
+   {
+    "id": "q32",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "Find the part with the error: He do not (A) / like to drink (B) / cold tea (C) / No error (D)",
+    "options": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "explanation": "He takes does: He does not."
+   },
+   {
+    "id": "q33",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "Improve the words in brackets: I prefer tea [than coffee].",
+    "options": [
+     "from coffee",
+     "over than coffee",
+     "to coffee",
+     "No improvement"
+    ],
+    "explanation": "Prefer is followed by to."
+   },
+   {
+    "id": "q34",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "Arrange in order: P. He bought a ticket. Q. Ravi reached the station early. R. Then he got on it. S. Soon the train came.",
+    "options": [
+     "QPSR",
+     "PQRS",
+     "QSRP",
+     "SPQR"
+    ],
+    "explanation": "He arrives, buys a ticket, the train comes, and he gets on it."
+   },
+   {
+    "id": "q35",
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "text": "Passage: Mina's village had no library. She kept fifty old books in her verandah and let children read them free of charge. In one year, more than a hundred children came. The panchayat then gave her a room.\n\nWhere did Mina keep the books at first?",
+    "options": [
+     "In a school",
+     "In the panchayat office",
+     "In a shop",
+     "In her verandah"
+    ],
+    "explanation": "The passage says she kept them in her verandah."
+   },
+   {
+    "id": "q36",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "Passage: Mina's village had no library. She kept fifty old books in her verandah and let children read them free of charge. In one year, more than a hundred children came. The panchayat then gave her a room.\n\nHow much did the children pay to read?",
+    "options": [
+     "One rupee",
+     "Nothing",
+     "Fifty rupees",
+     "A yearly fee"
+    ],
+    "explanation": "Free of charge means they paid nothing."
+   },
+   {
+    "id": "q37",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "Passage: Mina's village had no library. She kept fifty old books in her verandah and let children read them free of charge. In one year, more than a hundred children came. The panchayat then gave her a room.\n\nWhat did the panchayat give Mina?",
+    "options": [
+     "Fifty books",
+     "A room",
+     "Money",
+     "A prize cup"
+    ],
+    "explanation": "The last sentence says it gave her a room."
+   },
+   {
+    "id": "q38",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "Fill in the blank: How ___ water do you drink in a day?",
+    "options": [
+     "many",
+     "few",
+     "a few",
+     "much"
+    ],
+    "explanation": "Water cannot be counted, so use much."
+   },
+   {
+    "id": "q39",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "What does 'call off' mean in: They called off the match?",
+    "options": [
+     "Cancelled",
+     "Started",
+     "Won",
+     "Watched"
+    ],
+    "explanation": "To call off is to cancel."
+   },
+   {
+    "id": "q40",
+    "correctIndex": 2,
+    "difficulty": "easy",
+    "text": "Choose the opposite of GENEROUS.",
+    "options": [
+     "Kind",
+     "Wealthy",
+     "Selfish",
+     "Gentle"
+    ],
+    "explanation": "A generous person gives freely; a selfish person does not."
+   },
+   {
+    "id": "q41",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "ଉତ୍କଳ ଦିବସ କେଉଁ ତାରିଖରେ ପାଳନ ହୁଏ?",
+    "options": [
+     "15 ଅଗଷ୍ଟ",
+     "1 ନଭେମ୍ବର",
+     "1 ଏପ୍ରିଲ",
+     "26 ଜାନୁଆରୀ"
+    ],
+    "explanation": "1 ଏପ୍ରିଲ 1936ରେ ଓଡ଼ିଶା ସ୍ୱତନ୍ତ୍ର ପ୍ରଦେଶ ହେଲା।"
+   },
+   {
+    "id": "q42",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "ଓଡ଼ିଶାର ସବୁଠାରୁ ବଡ଼ ଉପହ୍ରଦ କେଉଁଟି?",
+    "options": [
+     "ଚିଲିକା",
+     "ଅଂଶୁପା",
+     "ପୁଲିକଟ୍",
+     "ଭେମ୍ବାନାଦ"
+    ],
+    "explanation": "ଚିଲିକା ପୂର୍ବ ଉପକୂଳର ଲୁଣିଆ ପାଣିର ହ୍ରଦ।"
+   },
+   {
+    "id": "q43",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "ହୀରାକୁଦ ବନ୍ଧ କେଉଁ ନଦୀ ଉପରେ ନିର୍ମିତ?",
+    "options": [
+     "ବ୍ରାହ୍ମଣୀ",
+     "ବୈତରଣୀ",
+     "ଋଷିକୁଲ୍ୟା",
+     "ମହାନଦୀ"
+    ],
+    "explanation": "ହୀରାକୁଦ ସମ୍ବଲପୁର ପାଖରେ ମହାନଦୀ ଉପରେ ଅଛି।"
+   },
+   {
+    "id": "q44",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "ଓଡ଼ିଶାର ସର୍ବୋଚ୍ଚ ଶିଖର କେଉଁଟି?",
+    "options": [
+     "ମହେନ୍ଦ୍ରଗିରି",
+     "ଦେଓମାଳି",
+     "ମେଘାସନୀ",
+     "ଗନ୍ଧମାର୍ଦ୍ଦନ"
+    ],
+    "explanation": "ଦେଓମାଳି କୋରାପୁଟ ଜିଲ୍ଲାରେ ଅଛି।"
+   },
+   {
+    "id": "q45",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "କୋଣାର୍କ ସୂର୍ଯ୍ୟ ମନ୍ଦିର କିଏ ତୋଳାଇଥିଲେ?",
+    "options": [
+     "ଅନନ୍ତବର୍ମନ୍ ଚୋଡ଼ଗଙ୍ଗ",
+     "ପ୍ରଥମ ନରସିଂହଦେବ",
+     "କପିଳେନ୍ଦ୍ରଦେବ",
+     "ଖାରବେଳ"
+    ],
+    "explanation": "ଗଙ୍ଗବଂଶର ରାଜା ପ୍ରଥମ ନରସିଂହଦେବ ତ୍ରୟୋଦଶ ଶତାବ୍ଦୀରେ ଏହା ତୋଳାଇଥିଲେ।"
+   },
+   {
+    "id": "q46",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "1817ର ପାଇକ ବିଦ୍ରୋହର ନେତୃତ୍ୱ କିଏ ନେଇଥିଲେ?",
+    "options": [
+     "ସୁରେନ୍ଦ୍ର ସାଏ",
+     "ଲକ୍ଷ୍ମଣ ନାୟକ",
+     "ଚକରା ବିଶୋୟୀ",
+     "ବକ୍ସି ଜଗବନ୍ଧୁ"
+    ],
+    "explanation": "ଖୋର୍ଦ୍ଧାର ବକ୍ସି ଜଗବନ୍ଧୁ ପାଇକମାନଙ୍କ ନେତା ଥିଲେ।"
+   },
+   {
+    "id": "q47",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "କେଉଁ ମୌର୍ଯ୍ୟ ରାଜା କଳିଙ୍ଗ ଯୁଦ୍ଧ କରିଥିଲେ?",
+    "options": [
+     "ଅଶୋକ",
+     "ଚନ୍ଦ୍ରଗୁପ୍ତ",
+     "ବିନ୍ଦୁସାର",
+     "ବୃହଦ୍ରଥ"
+    ],
+    "explanation": "ଯୁଦ୍ଧ ପରେ ଅଶୋକ ଶାନ୍ତି ଓ ବୌଦ୍ଧ ଧର୍ମ ଆଡ଼କୁ ଗଲେ।"
+   },
+   {
+    "id": "q48",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "ଭାରତରେ ମୋଗଲ ସାମ୍ରାଜ୍ୟର ପ୍ରତିଷ୍ଠାତା କିଏ?",
+    "options": [
+     "ଆକବର",
+     "ହୁମାୟୁନ",
+     "ବାବର",
+     "ଶେରଶାହ"
+    ],
+    "explanation": "ବାବର 1526ରେ ପାନିପଥର ପ୍ରଥମ ଯୁଦ୍ଧ ଜିତିଥିଲେ।"
+   },
+   {
+    "id": "q49",
+    "correctIndex": 2,
+    "difficulty": "easy",
+    "text": "ଭାରତ ଛାଡ଼ ଆନ୍ଦୋଳନ କେଉଁ ବର୍ଷ ଆରମ୍ଭ ହେଲା?",
+    "options": [
+     "1930",
+     "1920",
+     "1942",
+     "1947"
+    ],
+    "explanation": "ଗାନ୍ଧିଜୀ ଅଗଷ୍ଟ 1942ରେ 'କର ବା ମର' ଡାକରା ଦେଇଥିଲେ।"
+   },
+   {
+    "id": "q50",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "ସମ୍ବିଧାନର ଚିଠା କମିଟିର ଅଧ୍ୟକ୍ଷ କିଏ ଥିଲେ?",
+    "options": [
+     "ବି. ଆର୍. ଆମ୍ବେଦକର",
+     "ରାଜେନ୍ଦ୍ର ପ୍ରସାଦ",
+     "ଜବାହରଲାଲ ନେହେରୁ",
+     "ବି. ଏନ୍. ରାଓ"
+    ],
+    "explanation": "ରାଜେନ୍ଦ୍ର ପ୍ରସାଦ ସମଗ୍ର ସମ୍ବିଧାନ ସଭାର ସଭାପତି ଥିଲେ।"
+   },
+   {
+    "id": "q51",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "ମୌଳିକ କର୍ତ୍ତବ୍ୟ କେଉଁ ସମ୍ବିଧାନ ସଂଶୋଧନ ଦ୍ୱାରା ଯୋଡ଼ାଗଲା?",
+    "options": [
+     "44ତମ",
+     "73ତମ",
+     "86ତମ",
+     "42ତମ"
+    ],
+    "explanation": "1976ର 42ତମ ସଂଶୋଧନ ଧାରା 51Aରେ ଏହା ଯୋଡ଼ିଲା।"
+   },
+   {
+    "id": "q52",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "ରାଷ୍ଟ୍ର ନୀତିର ନିର୍ଦ୍ଦେଶାତ୍ମକ ତତ୍ତ୍ୱ ସମ୍ବିଧାନର କେଉଁ ଭାଗରେ ଅଛି?",
+    "options": [
+     "ଭାଗ III",
+     "ଭାଗ IV",
+     "ଭାଗ II",
+     "ଭାଗ IX"
+    ],
+    "explanation": "ଭାଗ IIIରେ ମୌଳିକ ଅଧିକାର, ଭାଗ IVରେ ନିର୍ଦ୍ଦେଶାତ୍ମକ ତତ୍ତ୍ୱ।"
+   },
+   {
+    "id": "q53",
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "text": "ଗ୍ରାମ ପଞ୍ଚାୟତର ମୁଖ୍ୟ କିଏ?",
+    "options": [
+     "ଜିଲ୍ଲାପାଳ",
+     "ସରପଞ୍ଚ",
+     "ତହସିଲଦାର",
+     "ବିଧାୟକ"
+    ],
+    "explanation": "ପଞ୍ଚାୟତର ଲୋକେ ସରପଞ୍ଚଙ୍କୁ ବାଛନ୍ତି।"
+   },
+   {
+    "id": "q54",
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "text": "ଉପଦ୍ୱୀପୀୟ ଭାରତର ସବୁଠାରୁ ଲମ୍ବା ନଦୀ କେଉଁଟି?",
+    "options": [
+     "କୃଷ୍ଣା",
+     "କାବେରୀ",
+     "ମହାନଦୀ",
+     "ଗୋଦାବରୀ"
+    ],
+    "explanation": "ଗୋଦାବରୀ ପ୍ରାୟ 1,465 କି.ମି. ଲମ୍ବା।"
+   },
+   {
+    "id": "q55",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "କଳା ମାଟି କେଉଁ ଫସଲ ପାଇଁ ସବୁଠାରୁ ଉପଯୁକ୍ତ?",
+    "options": [
+     "କପା",
+     "ଚା",
+     "ଝୋଟ",
+     "କଫି"
+    ],
+    "explanation": "କଳା ମାଟି ପାଣି ଧରି ରଖେ; ଏହାକୁ କପା ମାଟି ବି କୁହାଯାଏ।"
+   },
+   {
+    "id": "q56",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "ଭାରତୀୟ ରିଜର୍ଭ ବ୍ୟାଙ୍କ କେଉଁ ବର୍ଷ ସ୍ଥାପିତ ହେଲା?",
+    "options": [
+     "1947",
+     "1949",
+     "1935",
+     "1969"
+    ],
+    "explanation": "RBI 1 ଏପ୍ରିଲ 1935ରେ ଆରମ୍ଭ ହେଲା, 1949ରେ ଜାତୀୟକରଣ ହେଲା।"
+   },
+   {
+    "id": "q57",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "କେଉଁ ଭିଟାମିନ ଅଭାବରୁ ସ୍କର୍ଭି ରୋଗ ହୁଏ?",
+    "options": [
+     "ଭିଟାମିନ A",
+     "ଭିଟାମିନ D",
+     "ଭିଟାମିନ C",
+     "ଭିଟାମିନ K"
+    ],
+    "explanation": "ସ୍କର୍ଭିରେ ମାଢ଼ିରୁ ରକ୍ତ ବାହାରେ; ଲେମ୍ବୁ ଜାତୀୟ ଫଳ ଏହାକୁ ରୋକେ।"
+   },
+   {
+    "id": "q58",
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "text": "ଆଲୋକ ସଂଶ୍ଳେଷଣ ପାଇଁ ଗଛ କେଉଁ ଗ୍ୟାସ ନିଏ?",
+    "options": [
+     "ଅଙ୍ଗାରକାମ୍ଳ",
+     "ଅମ୍ଳଜାନ",
+     "ଯବକ୍ଷାରଜାନ",
+     "ଉଦଜାନ"
+    ],
+    "explanation": "ଗଛ ଅଙ୍ଗାରକାମ୍ଳ, ଜଳ ଓ ସୂର୍ଯ୍ୟକିରଣରୁ ଖାଦ୍ୟ ତିଆରି କରେ।"
+   },
+   {
+    "id": "q59",
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "text": "ବଳର SI ଏକକ କ'ଣ?",
+    "options": [
+     "ଜୁଲ",
+     "ୱାଟ",
+     "ପାସ୍କାଲ",
+     "ନ୍ୟୁଟନ"
+    ],
+    "explanation": "ଜୁଲ କାର୍ଯ୍ୟର, ୱାଟ ଶକ୍ତିହାରର, ପାସ୍କାଲ ଚାପର ଏକକ।"
+   },
+   {
+    "id": "q60",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "ବିଶ୍ୱ ପରିବେଶ ଦିବସ କେବେ ପାଳନ ହୁଏ?",
+    "options": [
+     "22 ଏପ୍ରିଲ",
+     "5 ଜୁନ",
+     "16 ସେପ୍ଟେମ୍ବର",
+     "1 ଡିସେମ୍ବର"
+    ],
+    "explanation": "22 ଏପ୍ରିଲ ପୃଥିବୀ ଦିବସ, 16 ସେପ୍ଟେମ୍ବର ଓଜୋନ ଦିବସ।"
+   },
+   {
+    "id": "q61",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "12, 15 ଓ 20 ର ଲ.ସା.ଗୁ. କେତେ?",
+    "options": [
+     "120",
+     "60",
+     "30",
+     "180"
+    ],
+    "explanation": "12 = 2×2×3, 15 = 3×5, 20 = 2×2×5। ଲ.ସା.ଗୁ. = 2×2×3×5 = 60।"
+   },
+   {
+    "id": "q62",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "240 ର 15% କେତେ?",
+    "options": [
+     "24",
+     "32",
+     "40",
+     "36"
+    ],
+    "explanation": "240 × 15/100 = 36।"
+   },
+   {
+    "id": "q63",
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "text": "ଦୁଇଟି ସଂଖ୍ୟାର ଅନୁପାତ 3:5 ଓ ଯୋଗଫଳ 64। ବଡ଼ ସଂଖ୍ୟାଟି କେତେ?",
+    "options": [
+     "40",
+     "24",
+     "32",
+     "45"
+    ],
+    "explanation": "8 ଭାଗ = 64, 1 ଭାଗ = 8, 5 ଭାଗ = 40।"
+   },
+   {
+    "id": "q64",
+    "correctIndex": 2,
+    "difficulty": "easy",
+    "text": "5ଟି ସଂଖ୍ୟାର ହାରାହାରି 18। ଗୋଟିଏ ସଂଖ୍ୟା ବାହାର କଲେ ହାରାହାରି 16 ହୁଏ। କେଉଁ ସଂଖ୍ୟା ବାହାର କରାଗଲା?",
+    "options": [
+     "24",
+     "20",
+     "26",
+     "28"
+    ],
+    "explanation": "5×18 = 90, 4×16 = 64। 90 − 64 = 26।"
+   },
+   {
+    "id": "q65",
+    "correctIndex": 2,
+    "difficulty": "easy",
+    "text": "Rs 400 ରେ କିଣା ଜିନିଷ Rs 460 ରେ ବିକ୍ରି ହେଲା। ଲାଭ ଶତକଡ଼ା କେତେ?",
+    "options": [
+     "12%",
+     "13%",
+     "15%",
+     "60%"
+    ],
+    "explanation": "ଲାଭ = 60। 60/400 × 100 = 15%।"
+   },
+   {
+    "id": "q66",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "Rs 5,000 ଉପରେ ବାର୍ଷିକ 8% ହାରରେ 3 ବର୍ଷର ସରଳ ସୁଧ କେତେ?",
+    "options": [
+     "Rs 1,200",
+     "Rs 1,000",
+     "Rs 1,500",
+     "Rs 800"
+    ],
+    "explanation": "5000 × 8 × 3 / 100 = 1,200।"
+   },
+   {
+    "id": "q67",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "ଗୋଟିଏ ଆୟତାକାର ପଡ଼ିଆ 20 ମି. ଲମ୍ବା ଓ 15 ମି. ଚଉଡ଼ା। ଚାରିପାଖ ବାଡ଼ର ଲମ୍ବ କେତେ?",
+    "options": [
+     "35 ମି.",
+     "300 ମି.",
+     "60 ମି.",
+     "70 ମି."
+    ],
+    "explanation": "ପରିସୀମା = 2 × (20 + 15) = 70 ମି.।"
+   },
+   {
+    "id": "q68",
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "text": "A ଗୋଟିଏ କାମ 12 ଦିନରେ ଓ B 6 ଦିନରେ ସାରେ। ଦୁହେଁ ମିଶି କେତେ ଦିନରେ ସାରିବେ?",
+    "options": [
+     "9",
+     "4",
+     "6",
+     "3"
+    ],
+    "explanation": "1/12 + 1/6 = 3/12 = 1/4, ତେଣୁ 4 ଦିନ।"
+   },
+   {
+    "id": "q69",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "180 ମି. ଲମ୍ବର ଟ୍ରେନ ଘଣ୍ଟାକୁ 54 କି.ମି. ବେଗରେ ଯାଏ। ଗୋଟିଏ ଖୁଣ୍ଟ ପାର ହେବାକୁ କେତେ ସମୟ ଲାଗିବ?",
+    "options": [
+     "10 ସେକେଣ୍ଡ",
+     "12 ସେକେଣ୍ଡ",
+     "15 ସେକେଣ୍ଡ",
+     "18 ସେକେଣ୍ଡ"
+    ],
+    "explanation": "54 × 5/18 = 15 ମି./ସେ.। 180/15 = 12 ସେକେଣ୍ଡ।"
+   },
+   {
+    "id": "q70",
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "text": "3/4 + 0.5 − 1/4 ର ମୂଲ୍ୟ କେତେ?",
+    "options": [
+     "1.25",
+     "0.75",
+     "1.5",
+     "1"
+    ],
+    "explanation": "0.75 + 0.5 − 0.25 = 1।"
+   },
+   {
+    "id": "q71",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "ପରବର୍ତ୍ତୀ ସଂଖ୍ୟା କେତେ: 2, 6, 12, 20, 30, ?",
+    "options": [
+     "42",
+     "40",
+     "36",
+     "44"
+    ],
+    "explanation": "ପାର୍ଥକ୍ୟ 4, 6, 8, 10, 12। 30 + 12 = 42।"
+   },
+   {
+    "id": "q72",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "CAT କୁ DBU ଲେଖିଲେ DOG କୁ କିପରି ଲେଖିବେ?",
+    "options": [
+     "EOH",
+     "DPH",
+     "EPH",
+     "EPG"
+    ],
+    "explanation": "ପ୍ରତି ଅକ୍ଷର ଗୋଟିଏ ପାହାଚ ଆଗକୁ ଯାଏ।"
+   },
+   {
+    "id": "q73",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "ଅଲଗାଟି ବାଛନ୍ତୁ।",
+    "options": [
+     "ସେଓ",
+     "ଆମ୍ବ",
+     "ଆଳୁ",
+     "କଦଳୀ"
+    ],
+    "explanation": "ଆଳୁ ପରିବା, ଅନ୍ୟ ତିନୋଟି ଫଳ।"
+   },
+   {
+    "id": "q74",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "ଡାକ୍ତର : ଡାକ୍ତରଖାନା :: ଶିକ୍ଷକ : ?",
+    "options": [
+     "ବିଦ୍ୟାଳୟ",
+     "ବହି",
+     "ଛାତ୍ର",
+     "ଚକ୍"
+    ],
+    "explanation": "ଡାକ୍ତର ଡାକ୍ତରଖାନାରେ, ଶିକ୍ଷକ ବିଦ୍ୟାଳୟରେ କାମ କରନ୍ତି।"
+   },
+   {
+    "id": "q75",
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "text": "ରାମ 3 କି.ମି. ଉତ୍ତରକୁ ଯାଇ ଡାହାଣକୁ ବୁଲି 4 କି.ମି. ଚାଲିଲା। ଆରମ୍ଭ ସ୍ଥାନରୁ ସେ କେତେ ଦୂରରେ?",
+    "options": [
+     "7 କି.ମି.",
+     "1 କି.ମି.",
+     "6 କି.ମି.",
+     "5 କି.ମି."
+    ],
+    "explanation": "ବାଟ ସମକୋଣ କରେ: 3² + 4² = 25, ତେଣୁ 5 କି.ମି.।"
+   },
+   {
+    "id": "q76",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "ଗୋଟିଏ ପୁଅକୁ ଦେଖାଇ ସୀତା କହିଲା, \"ସେ ମୋ ବାପାଙ୍କ ଏକମାତ୍ର ଝିଅର ପୁଅ।\" ସୀତା ପୁଅଟିର କ'ଣ?",
+    "options": [
+     "ଭଉଣୀ",
+     "ମାଆ",
+     "ମାଉସୀ",
+     "ଜେଜେମା"
+    ],
+    "explanation": "ବାପାଙ୍କ ଏକମାତ୍ର ଝିଅ ସୀତା ନିଜେ।"
+   },
+   {
+    "id": "q77",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "30 ଜଣଙ୍କ ଧାଡ଼ିରେ ରବି ବାମରୁ 12ତମ। ଡାହାଣରୁ ତା'ର ସ୍ଥାନ କେତେ?",
+    "options": [
+     "18ତମ",
+     "19ତମ",
+     "20ତମ",
+     "17ତମ"
+    ],
+    "explanation": "30 − 12 + 1 = 19।"
+   },
+   {
+    "id": "q78",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "A, B ଠାରୁ ଡେଙ୍ଗା। B, C ଠାରୁ ଡେଙ୍ଗା। D, A ଠାରୁ ଡେଙ୍ଗା। ସବୁଠାରୁ ଡେଙ୍ଗା କିଏ?",
+    "options": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "explanation": "କ୍ରମ: D, A, B, C।"
+   },
+   {
+    "id": "q79",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "ଘଣ୍ଟାରେ 3:00 ବାଜିଛି। ଦର୍ପଣରେ କେତେ ଦେଖାଯିବ?",
+    "options": [
+     "9:00",
+     "6:00",
+     "3:00",
+     "12:00"
+    ],
+    "explanation": "ଦର୍ପଣ ସମୟ = 12:00 − 3:00 = 9:00।"
+   },
+   {
+    "id": "q80",
+    "correctIndex": 2,
+    "difficulty": "easy",
+    "text": "ପରବର୍ତ୍ତୀ ଅକ୍ଷର କେଉଁଟି: A, D, G, J, ?",
+    "options": [
+     "L",
+     "N",
+     "M",
+     "K"
+    ],
+    "explanation": "ପ୍ରତି ଅକ୍ଷର ତିନି ପାହାଚ ଆଗକୁ ଯାଏ।"
+   },
+   {
+    "id": "q81",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "କମ୍ପ୍ୟୁଟରର ମସ୍ତିଷ୍କ କାହାକୁ କୁହାଯାଏ?",
+    "options": [
+     "Monitor",
+     "Printer",
+     "CPU",
+     "Mouse"
+    ],
+    "explanation": "CPU ସବୁ ନିର୍ଦ୍ଦେଶ ପାଳନ କରେ।"
+   },
+   {
+    "id": "q82",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "ଏଥିରୁ କେଉଁଟି ଇନପୁଟ୍ ଡିଭାଇସ୍?",
+    "options": [
+     "କିବୋର୍ଡ",
+     "ପ୍ରିଣ୍ଟର",
+     "ମନିଟର",
+     "ସ୍ପିକର"
+    ],
+    "explanation": "କିବୋର୍ଡ କମ୍ପ୍ୟୁଟରକୁ ତଥ୍ୟ ପଠାଏ।"
+   },
+   {
+    "id": "q83",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "ଏଥିରୁ କେଉଁଟି ଆଉଟପୁଟ୍ ଡିଭାଇସ୍?",
+    "options": [
+     "ସ୍କାନର",
+     "ମାଉସ୍",
+     "ମାଇକ୍ରୋଫୋନ୍",
+     "ପ୍ରିଣ୍ଟର"
+    ],
+    "explanation": "ପ୍ରିଣ୍ଟର କାଗଜରେ ଫଳ ଦିଏ।"
+   },
+   {
+    "id": "q84",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "ବିଦ୍ୟୁତ୍ ବନ୍ଦ ହେଲେ କେଉଁ ମେମୋରୀର ତଥ୍ୟ ଲିଭିଯାଏ?",
+    "options": [
+     "ROM",
+     "RAM",
+     "ହାର୍ଡ ଡିସ୍କ",
+     "ପେନ୍ ଡ୍ରାଇଭ୍"
+    ],
+    "explanation": "RAM ଅସ୍ଥାୟୀ ମେମୋରୀ।"
+   },
+   {
+    "id": "q85",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "ଗୋଟିଏ ବାଇଟରେ କେତୋଟି ବିଟ୍ ଥାଏ?",
+    "options": [
+     "4",
+     "8",
+     "16",
+     "10"
+    ],
+    "explanation": "1 ବାଇଟ = 8 ବିଟ୍।"
+   },
+   {
+    "id": "q86",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "ସବୁଠାରୁ ବଡ଼ ଏକକ କେଉଁଟି?",
+    "options": [
+     "ଗିଗାବାଇଟ",
+     "ମେଗାବାଇଟ",
+     "କିଲୋବାଇଟ",
+     "ଟେରାବାଇଟ"
+    ],
+    "explanation": "କ୍ରମ: KB, MB, GB, TB।"
+   },
+   {
+    "id": "q87",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "ବାଛିଥିବା ଲେଖାକୁ କପି କରିବାର ସର୍ଟକଟ୍ କେଉଁଟି?",
+    "options": [
+     "Ctrl + C",
+     "Ctrl + V",
+     "Ctrl + X",
+     "Ctrl + P"
+    ],
+    "explanation": "Ctrl + V ପେଷ୍ଟ, Ctrl + X କଟ୍, Ctrl + P ପ୍ରିଣ୍ଟ।"
+   },
+   {
+    "id": "q88",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "Ctrl + Z କ'ଣ କରେ?",
+    "options": [
+     "ଫାଇଲ ସେଭ୍ କରେ",
+     "ୱିଣ୍ଡୋ ବନ୍ଦ କରେ",
+     "ଶେଷ କାମକୁ ଫେରାଇନିଏ",
+     "ସବୁ ବାଛେ"
+    ],
+    "explanation": "Ctrl + Z ଗୋଟିଏ ପାହାଚ ପଛକୁ ନିଏ।"
+   },
+   {
+    "id": "q89",
+    "correctIndex": 2,
+    "difficulty": "easy",
+    "text": "ଏଥିରୁ କେଉଁଟି ଅପରେଟିଂ ସିଷ୍ଟମ?",
+    "options": [
+     "MS Word",
+     "Google Chrome",
+     "Windows",
+     "Tally"
+    ],
+    "explanation": "ଅନ୍ୟ ତିନୋଟି ଆପ୍ଲିକେସନ ପ୍ରୋଗ୍ରାମ।"
+   },
+   {
+    "id": "q90",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "MS Excel ଫାଇଲର ସାଧାରଣ ଶେଷ ଅଂଶ କେଉଁଟି?",
+    "options": [
+     ".xlsx",
+     ".docx",
+     ".pptx",
+     ".txt"
+    ],
+    "explanation": ".docx Word ର, .pptx PowerPoint ର।"
+   },
+   {
+    "id": "q91",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "MS PowerPoint କେଉଁଥିପାଇଁ ବ୍ୟବହାର ହୁଏ?",
+    "options": [
+     "ଡାଟାବେସ୍",
+     "ସ୍ପ୍ରେଡସିଟ୍",
+     "ଅପରେଟିଂ ସିଷ୍ଟମ",
+     "ପ୍ରେଜେଣ୍ଟେସନ"
+    ],
+    "explanation": "PowerPoint ଫାଇଲ ସ୍ଲାଇଡରେ ଗଢ଼ା।"
+   },
+   {
+    "id": "q92",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "Excel ରେ ଫର୍ମୁଲା କେଉଁ ଚିହ୍ନରୁ ଆରମ୍ଭ ହୁଏ?",
+    "options": [
+     "#",
+     "=",
+     "$",
+     "%"
+    ],
+    "explanation": "ଯେପରି =A1+B1।"
+   },
+   {
+    "id": "q93",
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "text": "WWW ର ପୂର୍ଣ୍ଣ ରୂପ କ'ଣ?",
+    "options": [
+     "World Web Window",
+     "World Wide Web",
+     "Wide World Work",
+     "Web Wide World"
+    ],
+    "explanation": "ଇଣ୍ଟରନେଟରେ ପରସ୍ପର ଯୋଡ଼ା ପୃଷ୍ଠାଗୁଡ଼ିକୁ ୱେବ କୁହାଯାଏ।"
+   },
+   {
+    "id": "q94",
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "text": "URL କ'ଣ?",
+    "options": [
+     "ଏକ ପ୍ରକାର ଭାଇରସ୍",
+     "କମ୍ପ୍ୟୁଟରର ଅଂଶ",
+     "ଇ-ମେଲ୍ ଫୋଲ୍ଡର",
+     "ୱେବ ପୃଷ୍ଠାର ଠିକଣା"
+    ],
+    "explanation": "URL ମାନେ Uniform Resource Locator।"
+   },
+   {
+    "id": "q95",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "ଇ-ମେଲରେ କେଉଁ ଘର ଅନ୍ୟ ପ୍ରାପକଙ୍କଠାରୁ ଠିକଣା ଲୁଚାଏ?",
+    "options": [
+     "BCC",
+     "CC",
+     "To",
+     "Subject"
+    ],
+    "explanation": "BCC ମାନେ blind carbon copy।"
+   },
+   {
+    "id": "q96",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "କମ୍ପ୍ୟୁଟରକୁ ଭାଇରସରୁ କେଉଁ ପ୍ରୋଗ୍ରାମ ରକ୍ଷା କରେ?",
+    "options": [
+     "ବ୍ରାଉଜର",
+     "କମ୍ପାଇଲର",
+     "ଆଣ୍ଟିଭାଇରସ୍",
+     "ୱାର୍ଡ ପ୍ରୋସେସର"
+    ],
+    "explanation": "ଏହା କ୍ଷତିକାରକ ପ୍ରୋଗ୍ରାମ ଖୋଜି ବାହାର କରେ।"
+   },
+   {
+    "id": "q97",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "UPI PIN କେବେ ଦେବାକୁ ହୁଏ?",
+    "options": [
+     "ଟଙ୍କା ପାଇବାକୁ",
+     "ନମ୍ବର ଦେବାକୁ",
+     "ଟଙ୍କା ପଠାଇବାକୁ",
+     "ବାର୍ତ୍ତା ଖୋଲିବାକୁ"
+    ],
+    "explanation": "ଟଙ୍କା ପାଇବାକୁ କେବେ PIN ଦରକାର ନାହିଁ।"
+   },
+   {
+    "id": "q98",
+    "correctIndex": 0,
+    "difficulty": "hard",
+    "text": "ଏଥିରୁ ସବୁଠାରୁ ଶକ୍ତ ପାସୱାର୍ଡ କେଉଁଟି?",
+    "options": [
+     "T7#mango!Rv2",
+     "12345678",
+     "password",
+     "ravi1990"
+    ],
+    "explanation": "ଏହା ଲମ୍ବା, ଅକ୍ଷର, ଅଙ୍କ ଓ ଚିହ୍ନ ମିଶିଛି।"
+   },
+   {
+    "id": "q99",
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "text": "https ରେ 's' ର ଅର୍ଥ କ'ଣ?",
+    "options": [
+     "System",
+     "Server",
+     "Speed",
+     "Secure"
+    ],
+    "explanation": "https ଆପଣ ଓ ୱେବସାଇଟ ମଧ୍ୟରେ ତଥ୍ୟକୁ ଗୁପ୍ତ ରଖେ।"
+   },
+   {
+    "id": "q100",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "କେନ୍ଦ୍ର ଓ ରାଜ୍ୟର ଅନେକ ସରକାରୀ ସେବାକୁ ଏକାଠି କରୁଥିବା ଆପ୍ କେଉଁଟି?",
+    "options": [
+     "Paint",
+     "UMANG",
+     "Skype",
+     "Notepad"
+    ],
+    "explanation": "UMANG ଅନେକ ସେବା ପାଇଁ ଗୋଟିଏ ସ୍ଥାନ।"
+   }
+  ]
+ }
+}

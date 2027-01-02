@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.8 (2027-01-02)
+
+- Two new exams: SBI PO (59 topics) and SBI Clerk / Junior Associate (60 topics), in the Bank group, with lessons, tests, guide, full test and one practice paper each. Patterns are from SBI's own 2026-27 notices.
+- New lessons: email, situation analysis, report and précis writing, and the history and role of SBI.
+
 ## 0.2.6 (2027-01-02)
 
 - Previous papers page: a new part, "Practice papers by PrepOdisha", with full-length papers in the exam's pattern, in English and Odia. They are written by PrepOdisha and marked as not real previous papers.

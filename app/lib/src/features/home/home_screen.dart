@@ -308,6 +308,8 @@ String? shortExamName(String examId) {
     ('ssc-combined-higher', 'SSC CHSL'),
     ('rrb-', 'RRB NTPC'),
     ('ibps-', 'IBPS PO'),
+    ('sbi-junior-associate', 'SBI Clerk'),
+    ('sbi-', 'SBI PO'),
   ]) {
     if (examId.startsWith(part)) return name;
   }
@@ -321,6 +323,7 @@ IconData _examIcon(String examId) => switch (examId) {
   _ when examId.startsWith('osssc-revenue') => Icons.landscape_rounded,
   _ when examId.startsWith('rrb-') => Icons.train_rounded,
   _ when examId.startsWith('ibps-') => Icons.savings_rounded,
+  _ when examId.startsWith('sbi-') => Icons.savings_rounded,
   _ when examId.startsWith('ssc-') => Icons.public_rounded,
   _ => Icons.temple_hindu_rounded,
 };
@@ -347,6 +350,7 @@ String examBoard(String examId) => switch (examId) {
   _ when examId.startsWith('ssc') => 'ssc',
   _ when examId.startsWith('rrb') => 'railway',
   _ when examId.startsWith('ibps') => 'bank',
+  _ when examId.startsWith('sbi-') => 'bank',
   _ => 'other',
 };
 

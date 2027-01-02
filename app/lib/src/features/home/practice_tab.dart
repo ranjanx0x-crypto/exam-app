@@ -124,9 +124,9 @@ class PracticeTab extends ConsumerWidget {
               Card(
                 child: ListTile(
                   key: const Key('practice.doubt'),
-                  leading: const Icon(
+                  leading: Icon(
                     Icons.live_help_rounded,
-                    color: Brand.blue,
+                    color: Theme.of(context).colorScheme.primary,
                     size: 30,
                   ),
                   title: Text(

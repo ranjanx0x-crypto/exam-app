@@ -18,6 +18,13 @@ abstract final class Brand {
     (Color(0xFFE3F4EF), Color(0xFF0F6B57)), // teal
     (Color(0xFFEAF3DE), Color(0xFF3B6D11)), // green
   ];
+
+  /// Tile colour for text and lines on a card: the pale shade in dark mode,
+  /// where the strong one can hardly be read.
+  static Color tileInk(BuildContext context, int tint) {
+    final (pale, strong) = tiles[tint % tiles.length];
+    return Theme.of(context).brightness == Brightness.dark ? pale : strong;
+  }
 }
 
 abstract final class AppTheme {

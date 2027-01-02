@@ -36,9 +36,9 @@ class PremiumScreen extends ConsumerWidget {
           for (final f in [l10n.premiumF1, l10n.premiumF2, l10n.premiumF3])
             ListTile(
               dense: true,
-              leading: const Icon(
+              leading: Icon(
                 Icons.check_circle_rounded,
-                color: Brand.blue,
+                color: Theme.of(context).colorScheme.primary,
               ),
               title: Text(f),
             ),
@@ -49,6 +49,8 @@ class PremiumScreen extends ConsumerWidget {
               key: const Key('premium.active'),
               color: Brand.goldSoft,
               child: ListTile(
+                textColor: Brand.onGold,
+                iconColor: Brand.onGold,
                 leading: const Icon(Icons.verified_rounded),
                 title: Text(l10n.premiumActive),
               ),

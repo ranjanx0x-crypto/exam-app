@@ -53,6 +53,7 @@ class PyqScreen extends ConsumerWidget {
         for (final p in papers)
           Card(
             key: Key('pyq.paper.${p.year}.${papers.indexOf(p)}'),
+            margin: const EdgeInsets.only(bottom: 10),
             child: Padding(
               padding: const EdgeInsets.all(12),
               child: Column(
@@ -86,8 +87,10 @@ class PyqScreen extends ConsumerWidget {
                     ),
                     const SizedBox(height: 4),
                   ],
+                  const SizedBox(height: 8),
                   Wrap(
                     spacing: 8,
+                    runSpacing: 8,
                     children: [
                       for (final (label, url) in [
                         (l10n.pyqPaper, p.paperUrl),
@@ -126,6 +129,7 @@ class PyqScreen extends ConsumerWidget {
         const SizedBox(height: 8),
         for (final p in list)
           Card(
+            margin: const EdgeInsets.only(bottom: 10),
             child: Padding(
               padding: const EdgeInsets.all(12),
               child: Column(
@@ -191,6 +195,7 @@ class PyqScreen extends ConsumerWidget {
       else
         for (var n = 1; n <= patternTestCount; n++)
           Card(
+            margin: const EdgeInsets.only(bottom: 10),
             child: Padding(
               padding: const EdgeInsets.fromLTRB(12, 4, 12, 12),
               child: Column(

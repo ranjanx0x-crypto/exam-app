@@ -109,7 +109,7 @@ class MeTab extends ConsumerWidget {
                         ),
                         stat(
                           Icons.fact_check_rounded,
-                          Brand.blue,
+                          Theme.of(context).colorScheme.primary,
                           '${stats.tests}',
                           l10n.statTests,
                         ),

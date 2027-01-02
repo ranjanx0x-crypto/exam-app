@@ -163,8 +163,8 @@ class _NewsTabState extends ConsumerState<_NewsTab> {
                     children: [
                       Text(
                         areaLabel(l10n, n.area),
-                        style: const TextStyle(
-                          color: Brand.blue,
+                        style: TextStyle(
+                          color: Theme.of(context).colorScheme.primary,
                           fontWeight: FontWeight.w700,
                         ),
                       ),

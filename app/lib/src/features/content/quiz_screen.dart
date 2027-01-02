@@ -234,6 +234,7 @@ class _QuizRunnerState extends ConsumerState<_QuizRunner> {
               const SizedBox(height: 16),
               for (var o = 0; o < q.options.length; o++)
                 Card(
+                  margin: const EdgeInsets.only(bottom: 10),
                   color: tint(o),
                   child: ListTile(
                     key: Key('quiz.option.$o'),

@@ -109,6 +109,7 @@ class ExamGuideScreen extends ConsumerWidget {
                 heading(l10n.guideSyllabus),
                 for (final s in subjects.value ?? const <Subject>[])
                   Card(
+                    margin: const EdgeInsets.only(bottom: 10),
                     child: ExpansionTile(
                       key: Key('guide.subject.${s.id}'),
                       title: Text(
@@ -190,6 +191,7 @@ class _PaperCard extends StatelessWidget {
     final l10n = AppLocalizations.of(context);
     final text = Theme.of(context).textTheme;
     return Card(
+      margin: const EdgeInsets.only(bottom: 10),
       child: Padding(
         padding: const EdgeInsets.all(14),
         child: Column(

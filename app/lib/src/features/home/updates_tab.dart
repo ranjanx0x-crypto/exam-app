@@ -166,11 +166,15 @@ class _DateBadge extends StatelessWidget {
         children: [
           Text(
             '${date.day}',
-            style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 18),
+            style: const TextStyle(
+              fontWeight: FontWeight.w800,
+              fontSize: 18,
+              color: Brand.onGold,
+            ),
           ),
           Text(
             '${_months[date.month - 1]} ${date.year % 100}',
-            style: const TextStyle(fontSize: 11),
+            style: const TextStyle(fontSize: 11, color: Brand.onGold),
           ),
         ],
       ),

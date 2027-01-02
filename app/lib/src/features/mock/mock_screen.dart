@@ -246,9 +246,12 @@ class _MockScreenState extends ConsumerState<MockScreen> {
                     ),
                     child: Text(
                       _fmtTime(_remaining.clamp(0, 1 << 30)),
-                      style: const TextStyle(
+                      style: TextStyle(
+                        color: _remaining < 300
+                            ? Theme.of(context).colorScheme.onErrorContainer
+                            : Brand.onGold,
                         fontWeight: FontWeight.w800,
-                        fontFeatures: [FontFeature.tabularFigures()],
+                        fontFeatures: const [FontFeature.tabularFigures()],
                       ),
                     ),
                   ),
@@ -448,10 +451,17 @@ class _MockScreenState extends ConsumerState<MockScreen> {
               const SizedBox(height: 12),
               for (var o = 0; o < q.options.length; o++)
                 Card(
-                  color: chosen == o ? Brand.blueSoft : null,
+                  margin: const EdgeInsets.only(bottom: 10),
+                  color: chosen == o
+                      ? Theme.of(context).colorScheme.primary
+                            .withValues(alpha: .14)
+                      : null,
                   shape: chosen == o
                       ? RoundedRectangleBorder(
-                          side: const BorderSide(color: Brand.blue, width: 1.5),
+                          side: BorderSide(
+                            color: Theme.of(context).colorScheme.primary,
+                            width: 1.5,
+                          ),
                           borderRadius: BorderRadius.circular(12),
                         )
                       : null,
@@ -590,7 +600,12 @@ class _MockScreenState extends ConsumerState<MockScreen> {
                                   ? BoxShape.circle
                                   : BoxShape.rectangle,
                               border: i == s.index
-                                  ? Border.all(color: Brand.blue, width: 2)
+                                  ? Border.all(
+                                      color: Theme.of(context)
+                                          .colorScheme
+                                          .primary,
+                                      width: 2,
+                                    )
                                   : null,
                             ),
                             child: Text(
@@ -658,6 +673,7 @@ class _MockScreenState extends ConsumerState<MockScreen> {
         Text(l10n.mockAnalysis, style: text.titleMedium),
         for (final sec in r.sections)
           Card(
+            margin: const EdgeInsets.only(top: 10),
             child: ListTile(
               title: Text(sec.name.resolve(lang)),
               subtitle: Column(

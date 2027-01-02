@@ -147,9 +147,9 @@ class _DoubtsScreenState extends ConsumerState<DoubtsScreen> {
                       else ...[
                         Text(
                           l10n.doubtAnswered,
-                          style: const TextStyle(
+                          style: TextStyle(
                             fontWeight: FontWeight.w800,
-                            color: Brand.blue,
+                            color: Theme.of(context).colorScheme.primary,
                           ),
                         ),
                         SelectableText(
@@ -168,6 +168,8 @@ class _DoubtsScreenState extends ConsumerState<DoubtsScreen> {
             color: Brand.goldSoft,
             child: ListTile(
               key: const Key('doubt.expert'),
+              textColor: Brand.onGold,
+              iconColor: Brand.onGold,
               leading: const Icon(Icons.school_rounded),
               title: Text(l10n.doubtExpertTitle),
               subtitle: Text(l10n.doubtExpertSoon),

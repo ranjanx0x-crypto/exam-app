@@ -253,7 +253,9 @@ class _MinutesCard extends StatelessWidget {
           children: [
             Icon(
               Icons.timer_outlined,
-              color: selected ? Brand.onGold : Brand.blue,
+              color: selected
+                  ? Brand.onGold
+                  : Theme.of(context).colorScheme.primary,
             ),
             const SizedBox(height: 4),
             Text(

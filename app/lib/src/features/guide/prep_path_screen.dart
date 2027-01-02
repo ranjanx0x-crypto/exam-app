@@ -178,6 +178,7 @@ class _TopicStep extends StatelessWidget {
       ),
     );
     return Card(
+      margin: const EdgeInsets.only(bottom: 10),
       shape: isNext
           ? RoundedRectangleBorder(
               side: const BorderSide(color: Brand.gold, width: 2),

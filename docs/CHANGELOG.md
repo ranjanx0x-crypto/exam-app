@@ -1,5 +1,10 @@
 # Changelog
 
+## App 0.3.1 — 2027-01-03 — Easier to read
+
+- Space between answer boxes, paper cards and PDF buttons.
+- Dark mode: dark blue icons, lesson headings, the exam timer, dates on Updates and the chosen answer of a full test are readable.
+
 ## App 0.3.0 — 2027-01-03 — New name: Chakiri Sathi
 
 - New name, icon, banner and app ID (docs/DECISIONS.md). The new ID installs next to the old app; progress is kept in the Google account.

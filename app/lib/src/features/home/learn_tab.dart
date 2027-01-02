@@ -178,7 +178,7 @@ class _SubjectCard extends StatelessWidget {
     final total = subject.topics.length;
     final done = subject.topics.where((t) => of(t)?.completed ?? false).length;
     final pct = total == 0 ? 0 : (done * 100 / total).round();
-    final (_, fg) = Brand.tiles[tint % Brand.tiles.length];
+    final fg = Brand.tileInk(context, tint);
     return Card(
       margin: const EdgeInsets.only(bottom: 12),
       clipBehavior: Clip.antiAlias,

@@ -77,7 +77,8 @@ class _Section extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final (_, fg) = Brand.tiles[tint % Brand.tiles.length];
+    final (_, strong) = Brand.tiles[tint % Brand.tiles.length];
+    final fg = Brand.tileInk(context, tint);
     final blocks = <Widget>[];
     final para = <String>[];
     void flush() {
@@ -123,7 +124,7 @@ class _Section extends StatelessWidget {
           _Bullet(
             marker: CircleAvatar(
               radius: 10,
-              backgroundColor: fg,
+              backgroundColor: strong,
               child: Text(
                 num.group(1)!,
                 style: const TextStyle(

@@ -504,7 +504,13 @@ class _ExamTile extends StatelessWidget {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              Icon(icon, color: selected ? Brand.gold : Brand.blue, size: 26),
+              Icon(
+                icon,
+                color: selected
+                    ? Brand.gold
+                    : Theme.of(context).colorScheme.primary,
+                size: 26,
+              ),
               const SizedBox(height: 6),
               Flexible(
                 child: Text(
@@ -688,8 +694,8 @@ class _TodayPlanCard extends StatelessWidget {
                 if (n > 0)
                   Text(
                     l10n.topicsOf(plan.todayDone, n),
-                    style: const TextStyle(
-                      color: Brand.blue,
+                    style: TextStyle(
+                      color: Theme.of(context).colorScheme.primary,
                       fontWeight: FontWeight.w700,
                     ),
                   ),

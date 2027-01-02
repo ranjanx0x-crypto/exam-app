@@ -1,0 +1,2270 @@
+{
+ "examId": "ibps-rrb-officer-scale-i-examination",
+ "paperId": "ibps-rrb-officer-1",
+ "title": {
+  "en": "PrepOdisha Practice Paper 1",
+  "or": "PrepOdisha ଅଭ୍ୟାସ ପ୍ରଶ୍ନପତ୍ର 1"
+ },
+ "sections": [
+  {
+   "name": {
+    "en": "Reasoning",
+    "or": "ତର୍କ ଦକ୍ଷତା"
+   },
+   "questions": 40
+  },
+  {
+   "name": {
+    "en": "Quantitative Aptitude",
+    "or": "ପରିମାଣାତ୍ମକ ଦକ୍ଷତା"
+   },
+   "questions": 40
+  }
+ ],
+ "sets": {
+  "en": [
+   {
+    "id": "q1",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "Eight persons P, Q, R, S, T, U, V and W sit around a round table, facing the centre. W sits opposite S. U is third to the right of S. P is second to the left of S. Q sits opposite R. R is next to T.\n\nWho sits immediately to the left of S?",
+    "options": [
+     "W",
+     "T",
+     "U",
+     "V",
+     "Q"
+    ],
+    "explanation": "Clockwise: P, Q, W, U, T, R, S, V. Facing the centre, left is clockwise."
+   },
+   {
+    "id": "q2",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "Eight persons P, Q, R, S, T, U, V and W sit around a round table, facing the centre. W sits opposite S. U is third to the right of S. P is second to the left of S. Q sits opposite R. R is next to T.\n\nWho is second to the right of T?",
+    "options": [
+     "W",
+     "P",
+     "R",
+     "S",
+     "Q"
+    ],
+    "explanation": "Clockwise: P, Q, W, U, T, R, S, V. Facing the centre, left is clockwise."
+   },
+   {
+    "id": "q3",
+    "correctIndex": 4,
+    "difficulty": "hard",
+    "text": "Eight persons P, Q, R, S, T, U, V and W sit around a round table, facing the centre. W sits opposite S. U is third to the right of S. P is second to the left of S. Q sits opposite R. R is next to T.\n\nWho is third to the left of W?",
+    "options": [
+     "P",
+     "S",
+     "T",
+     "V",
+     "R"
+    ],
+    "explanation": "Clockwise: P, Q, W, U, T, R, S, V. Facing the centre, left is clockwise."
+   },
+   {
+    "id": "q4",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "Eight persons P, Q, R, S, T, U, V and W sit around a round table, facing the centre. W sits opposite S. U is third to the right of S. P is second to the left of S. Q sits opposite R. R is next to T.\n\nWho sits opposite R?",
+    "options": [
+     "T",
+     "Q",
+     "V",
+     "W",
+     "S"
+    ],
+    "explanation": "Clockwise: P, Q, W, U, T, R, S, V. Facing the centre, left is clockwise."
+   },
+   {
+    "id": "q5",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "Eight persons P, Q, R, S, T, U, V and W sit around a round table, facing the centre. W sits opposite S. U is third to the right of S. P is second to the left of S. Q sits opposite R. R is next to T.\n\nWho sits immediately to the right of U?",
+    "options": [
+     "P",
+     "T",
+     "W",
+     "R",
+     "Q"
+    ],
+    "explanation": "Clockwise: P, Q, W, U, T, R, S, V. Facing the centre, left is clockwise."
+   },
+   {
+    "id": "q6",
+    "correctIndex": 2,
+    "difficulty": "easy",
+    "text": "Statements: Some plates are notes. Some notes are spoons.\nConclusions: I. No plates are spoons. II. Some plates are spoons.",
+    "options": [
+     "Only I follows",
+     "Only II follows",
+     "Either I or II follows",
+     "Neither I nor II follows",
+     "Both I and II follow"
+    ],
+    "explanation": "Neither is sure alone, but one of the two must be true."
+   },
+   {
+    "id": "q7",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "Statements: All books are bridges. No bridges are chairs.\nConclusions: I. Some bridges are books. II. No books are chairs.",
+    "options": [
+     "Only I follows",
+     "Only II follows",
+     "Either I or II follows",
+     "Neither I nor II follows",
+     "Both I and II follow"
+    ],
+    "explanation": "All books are bridges, and no bridges are chairs. So the books stay away from chairs, and some bridges are books."
+   },
+   {
+    "id": "q8",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "Statements: Some cups are planes. No planes are kites.\nConclusions: I. Some cups are not kites. II. No cups are kites.",
+    "options": [
+     "Only I follows",
+     "Only II follows",
+     "Either I or II follows",
+     "Neither I nor II follows",
+     "Both I and II follow"
+    ],
+    "explanation": "The cups that are planes cannot be kites. The other cups may be kites."
+   },
+   {
+    "id": "q9",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "Statements: All roads are lakes. Some lakes are coins.\nConclusions: I. All lakes are roads. II. Some roads are coins.",
+    "options": [
+     "Only I follows",
+     "Only II follows",
+     "Either I or II follows",
+     "Neither I nor II follows",
+     "Both I and II follow"
+    ],
+    "explanation": "The lakes that are coins may not be roads. The reverse of \"all\" is not certain."
+   },
+   {
+    "id": "q10",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "Statements: Some leaves are gates. All gates are clocks.\nConclusions: I. Some leaves are clocks. II. All leaves are clocks.",
+    "options": [
+     "Only I follows",
+     "Only II follows",
+     "Either I or II follows",
+     "Neither I nor II follows",
+     "Both I and II follow"
+    ],
+    "explanation": "The leaves that are gates are also clocks. Nothing is known about the other leaves."
+   },
+   {
+    "id": "q11",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "Seven persons A, B, C, D, E, F and G live on the 7 floors of a building, one on each floor. The lowest floor is number 1. D lives above E. Two persons live between G and B. One person lives between A and F. F lives just above G. C lives above D. One person lives between G and D. B lives on floor 1.\n\nWho lives on the top floor?",
+    "options": [
+     "F",
+     "B",
+     "E",
+     "C",
+     "G"
+    ],
+    "explanation": "From floor 1 up: B, E, A, G, F, D, C."
+   },
+   {
+    "id": "q12",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "Seven persons A, B, C, D, E, F and G live on the 7 floors of a building, one on each floor. The lowest floor is number 1. D lives above E. Two persons live between G and B. One person lives between A and F. F lives just above G. C lives above D. One person lives between G and D. B lives on floor 1.\n\nWho lives on floor 3?",
+    "options": [
+     "A",
+     "F",
+     "B",
+     "C",
+     "G"
+    ],
+    "explanation": "From floor 1 up: B, E, A, G, F, D, C."
+   },
+   {
+    "id": "q13",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "Seven persons A, B, C, D, E, F and G live on the 7 floors of a building, one on each floor. The lowest floor is number 1. D lives above E. Two persons live between G and B. One person lives between A and F. F lives just above G. C lives above D. One person lives between G and D. B lives on floor 1.\n\nHow many persons live between F and A?",
+    "options": [
+     "2",
+     "3",
+     "4",
+     "0",
+     "1"
+    ],
+    "explanation": "From floor 1 up: B, E, A, G, F, D, C."
+   },
+   {
+    "id": "q14",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "Seven persons A, B, C, D, E, F and G live on the 7 floors of a building, one on each floor. The lowest floor is number 1. D lives above E. Two persons live between G and B. One person lives between A and F. F lives just above G. C lives above D. One person lives between G and D. B lives on floor 1.\n\nOn which floor does F live?",
+    "options": [
+     "4",
+     "5",
+     "1",
+     "3",
+     "6"
+    ],
+    "explanation": "From floor 1 up: B, E, A, G, F, D, C."
+   },
+   {
+    "id": "q15",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "Seven persons A, B, C, D, E, F and G live on the 7 floors of a building, one on each floor. The lowest floor is number 1. D lives above E. Two persons live between G and B. One person lives between A and F. F lives just above G. C lives above D. One person lives between G and D. B lives on floor 1.\n\nWho lives just below G?",
+    "options": [
+     "B",
+     "E",
+     "A",
+     "F",
+     "C"
+    ],
+    "explanation": "From floor 1 up: B, E, A, G, F, D, C."
+   },
+   {
+    "id": "q16",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "Statement: L ≥ M < R = Z ≤ J\nConclusions: I. J > R  II. Z > M",
+    "options": [
+     "Only I follows",
+     "Only II follows",
+     "Either I or II follows",
+     "Neither I nor II follows",
+     "Both I and II follow"
+    ],
+    "explanation": "From the statement: R ≤ J; M < Z."
+   },
+   {
+    "id": "q17",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "Statement: N = Z ≥ B ≥ Q > K\nConclusions: I. K < N  II. Z ≥ Q",
+    "options": [
+     "Only I follows",
+     "Only II follows",
+     "Either I or II follows",
+     "Neither I nor II follows",
+     "Both I and II follow"
+    ],
+    "explanation": "From the statement: N > K; Z ≥ Q."
+   },
+   {
+    "id": "q18",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "Statement: M ≤ Q ≥ R > P ≥ T\nConclusions: I. R > T  II. P = M",
+    "options": [
+     "Only I follows",
+     "Only II follows",
+     "Either I or II follows",
+     "Neither I nor II follows",
+     "Both I and II follow"
+    ],
+    "explanation": "From the statement: R > T; M and P cannot be compared."
+   },
+   {
+    "id": "q19",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "Statement: W > S ≥ N ≥ P ≥ E\nConclusions: I. P < S  II. S = P",
+    "options": [
+     "Only I follows",
+     "Only II follows",
+     "Either I or II follows",
+     "Neither I nor II follows",
+     "Both I and II follow"
+    ],
+    "explanation": "From the statement: S ≥ P, so one of the two must be true."
+   },
+   {
+    "id": "q20",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "Statement: F ≥ X > B > T ≥ P\nConclusions: I. P > B  II. P > X",
+    "options": [
+     "Only I follows",
+     "Only II follows",
+     "Either I or II follows",
+     "Neither I nor II follows",
+     "Both I and II follow"
+    ],
+    "explanation": "From the statement: B > P; X > P."
+   },
+   {
+    "id": "q21",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "Eight persons G, H, I, J, K, L, M and N sit in a row facing north. Two persons sit between I and G. Two persons sit between J and L. K sits at the right end. L sits somewhere to the right of M. L is not next to M. Five persons sit between N and M. G is immediately to the right of L.\n\nWho sits at the right end?",
+    "options": [
+     "L",
+     "M",
+     "J",
+     "K",
+     "G"
+    ],
+    "explanation": "Left to right: M, J, I, H, L, G, N, K."
+   },
+   {
+    "id": "q22",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "Eight persons G, H, I, J, K, L, M and N sit in a row facing north. Two persons sit between I and G. Two persons sit between J and L. K sits at the right end. L sits somewhere to the right of M. L is not next to M. Five persons sit between N and M. G is immediately to the right of L.\n\nWho is third from the left end?",
+    "options": [
+     "I",
+     "H",
+     "L",
+     "M",
+     "N"
+    ],
+    "explanation": "Left to right: M, J, I, H, L, G, N, K."
+   },
+   {
+    "id": "q23",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "Eight persons G, H, I, J, K, L, M and N sit in a row facing north. Two persons sit between I and G. Two persons sit between J and L. K sits at the right end. L sits somewhere to the right of M. L is not next to M. Five persons sit between N and M. G is immediately to the right of L.\n\nHow many persons sit between I and J?",
+    "options": [
+     "3",
+     "2",
+     "4",
+     "1",
+     "0"
+    ],
+    "explanation": "Left to right: M, J, I, H, L, G, N, K."
+   },
+   {
+    "id": "q24",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "Eight persons G, H, I, J, K, L, M and N sit in a row facing north. Two persons sit between I and G. Two persons sit between J and L. K sits at the right end. L sits somewhere to the right of M. L is not next to M. Five persons sit between N and M. G is immediately to the right of L.\n\nWho is second to the right of I?",
+    "options": [
+     "M",
+     "L",
+     "J",
+     "H",
+     "K"
+    ],
+    "explanation": "Left to right: M, J, I, H, L, G, N, K."
+   },
+   {
+    "id": "q25",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "Eight persons G, H, I, J, K, L, M and N sit in a row facing north. Two persons sit between I and G. Two persons sit between J and L. K sits at the right end. L sits somewhere to the right of M. L is not next to M. Five persons sit between N and M. G is immediately to the right of L.\n\nWho is immediately to the left of H?",
+    "options": [
+     "J",
+     "K",
+     "I",
+     "M",
+     "G"
+    ],
+    "explanation": "Left to right: M, J, I, H, L, G, N, K."
+   },
+   {
+    "id": "q26",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "In a code, GRAIN is written as IQCHP. How is CROPS written in that code?",
+    "options": [
+     "EQQOU",
+     "FRRPV",
+     "ASMQQ",
+     "EQQOV",
+     "GQQOU"
+    ],
+    "explanation": "The letters move 2 forward and 1 back in turn."
+   },
+   {
+    "id": "q27",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "In a code language, \"mo ki da\" means \"farmers need loans\", \"ki ra pe\" means \"loans help villages\", \"da pe zu\" means \"need help now\". What is the code for \"farmers\"?",
+    "options": [
+     "ki",
+     "da",
+     "mo",
+     "ra",
+     "pe"
+    ],
+    "explanation": "\"ki\" = loans and \"da\" = need, so \"mo\" = farmers."
+   },
+   {
+    "id": "q28",
+    "correctIndex": 4,
+    "difficulty": "easy",
+    "text": "Pointing to a boy, Sita says, \"He is the only son of my brother.\" How is the boy related to Sita?",
+    "options": [
+     "Son",
+     "Brother",
+     "Cousin",
+     "Grandson",
+     "Nephew"
+    ],
+    "explanation": "The son of a brother is a nephew."
+   },
+   {
+    "id": "q29",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "D is the wife of E. F is the son of E. G is the daughter of F. How is D related to G, if D is the mother of F?",
+    "options": [
+     "Mother",
+     "Aunt",
+     "Sister",
+     "Grandmother",
+     "Daughter"
+    ],
+    "explanation": "D is the mother of G's father."
+   },
+   {
+    "id": "q30",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "Kabir walks 20 m east, then 12 m north and finally 4 m west. How far is the starting point now (m)?",
+    "options": [
+     "22",
+     "20",
+     "24",
+     "19",
+     "27"
+    ],
+    "explanation": "Net 16 m along east-west and 12 m along north-south: √(256 + 144) = 20."
+   },
+   {
+    "id": "q31",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "A girl faces east. She turns left, then left, then right, then left. Which direction does she face now?",
+    "options": [
+     "North",
+     "East",
+     "South",
+     "West",
+     "South-east"
+    ],
+    "explanation": "Each turn is a quarter circle; she ends facing west."
+   },
+   {
+    "id": "q32",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "Seven persons A, B, C, D, E, F and G sit around a round table, facing the centre. C is second to the left of F. F is third to the left of B. C is third to the right of G. F is third to the right of E. D is next to G.\n\nWho sits immediately to the left of A?",
+    "options": [
+     "C",
+     "B",
+     "F",
+     "G",
+     "D"
+    ],
+    "explanation": "Clockwise: A, C, E, B, G, D, F. Facing the centre, left is clockwise."
+   },
+   {
+    "id": "q33",
+    "correctIndex": 4,
+    "difficulty": "hard",
+    "text": "Seven persons A, B, C, D, E, F and G sit around a round table, facing the centre. C is second to the left of F. F is third to the left of B. C is third to the right of G. F is third to the right of E. D is next to G.\n\nWho is second to the right of C?",
+    "options": [
+     "G",
+     "D",
+     "E",
+     "B",
+     "F"
+    ],
+    "explanation": "Clockwise: A, C, E, B, G, D, F. Facing the centre, left is clockwise."
+   },
+   {
+    "id": "q34",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "Seven persons A, B, C, D, E, F and G sit around a round table, facing the centre. C is second to the left of F. F is third to the left of B. C is third to the right of G. F is third to the right of E. D is next to G.\n\nWho is third to the left of B?",
+    "options": [
+     "A",
+     "F",
+     "G",
+     "E",
+     "C"
+    ],
+    "explanation": "Clockwise: A, C, E, B, G, D, F. Facing the centre, left is clockwise."
+   },
+   {
+    "id": "q35",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "Seven persons A, B, C, D, E, F and G sit around a round table, facing the centre. C is second to the left of F. F is third to the left of B. C is third to the right of G. F is third to the right of E. D is next to G.\n\nWho is third to the right of E?",
+    "options": [
+     "D",
+     "C",
+     "F",
+     "A",
+     "G"
+    ],
+    "explanation": "Clockwise: A, C, E, B, G, D, F. Facing the centre, left is clockwise."
+   },
+   {
+    "id": "q36",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "Seven persons A, B, C, D, E, F and G sit around a round table, facing the centre. C is second to the left of F. F is third to the left of B. C is third to the right of G. F is third to the right of E. D is next to G.\n\nWho sits immediately to the right of G?",
+    "options": [
+     "B",
+     "D",
+     "C",
+     "E",
+     "A"
+    ],
+    "explanation": "Clockwise: A, C, E, B, G, D, F. Facing the centre, left is clockwise."
+   },
+   {
+    "id": "q37",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "Study this series:\nM 7 @ X $ & G J T D # N 4 9 R W Z 8 E 6 * 2\n\nHow many symbols have a number just before them and a letter just after them?",
+    "options": [
+     "2",
+     "3",
+     "1",
+     "4",
+     "0"
+    ],
+    "explanation": "7 @ X."
+   },
+   {
+    "id": "q38",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "Study this series:\nM 7 @ X $ & G J T D # N 4 9 R W Z 8 E 6 * 2\n\nWhich element is ninth from the right end?",
+    "options": [
+     "J",
+     "2",
+     "Z",
+     "4",
+     "9"
+    ],
+    "explanation": "Count back from 2: the ninth is 9."
+   },
+   {
+    "id": "q39",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "Study this series:\nM 7 @ X $ & G J T D # N 4 9 R W Z 8 E 6 * 2\n\nHow many letters have a letter just after them?",
+    "options": [
+     "6",
+     "7",
+     "8",
+     "5",
+     "4"
+    ],
+    "explanation": "G J, J T, T D, R W, W Z."
+   },
+   {
+    "id": "q40",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "In a row of students, Anil is 17th from the left end and 26th from the right end. How many students are in the row?",
+    "options": [
+     "43",
+     "42",
+     "44",
+     "41",
+     "40"
+    ],
+    "explanation": "17 + 26 − 1 = 42. Anil is counted twice, so take away 1."
+   },
+   {
+    "id": "q41",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "What approximate value should come in place of the question mark?\n39.97% of 249.8 + 12.02 × 15.01 = ?",
+    "options": [
+     "300",
+     "260",
+     "320",
+     "280",
+     "240"
+    ],
+    "explanation": "40% of 250 = 100; 12 × 15 = 180; total 280."
+   },
+   {
+    "id": "q42",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "What approximate value should come in place of the question mark?\n√899.5 × 7.98 − 59.6 = ?",
+    "options": [
+     "180",
+     "195",
+     "165",
+     "210",
+     "150"
+    ],
+    "explanation": "30 × 8 − 60 = 180."
+   },
+   {
+    "id": "q43",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "What approximate value should come in place of the question mark?\n1199.7 ÷ 23.99 + 18.02 × 4.99 = ?",
+    "options": [
+     "155",
+     "125",
+     "170",
+     "110",
+     "140"
+    ],
+    "explanation": "1200 ÷ 24 = 50; 18 × 5 = 90; total 140."
+   },
+   {
+    "id": "q44",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "What approximate value should come in place of the question mark?\n74.98% of 320.2 − ? = 99.9",
+    "options": [
+     "155",
+     "140",
+     "125",
+     "170",
+     "110"
+    ],
+    "explanation": "75% of 320 = 240; 240 − 100 = 140."
+   },
+   {
+    "id": "q45",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "What approximate value should come in place of the question mark?\n(15.02)² + 24.97 × 7.03 = ?",
+    "options": [
+     "425",
+     "375",
+     "400",
+     "450",
+     "350"
+    ],
+    "explanation": "225 + 175 = 400."
+   },
+   {
+    "id": "q46",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "What comes in place of the question mark?\n8, 9, 20, 63, 256, ?",
+    "options": [
+     "1285",
+     "1280",
+     "1290",
+     "1024",
+     "1545"
+    ],
+    "explanation": "Multiply and add 1, 2, 3, 4, 5: × 1 + 1, × 2 + 2, and so on."
+   },
+   {
+    "id": "q47",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "What comes in place of the question mark?\n16, 8, 12, 30, 105, ?",
+    "options": [
+     "450",
+     "420",
+     "472.5",
+     "525",
+     "367.5"
+    ],
+    "explanation": "Multiply by 0.5, 1.5, 2.5, 3.5, 4.5."
+   },
+   {
+    "id": "q48",
+    "correctIndex": 4,
+    "difficulty": "easy",
+    "text": "What comes in place of the question mark?\n11, 12, 20, 47, 111, ?",
+    "options": [
+     "230",
+     "242",
+     "221",
+     "216",
+     "236"
+    ],
+    "explanation": "Add 1, 8, 27, 64, 125."
+   },
+   {
+    "id": "q49",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "What comes in place of the question mark?\n360, 180, 60, 15, 3, ?",
+    "options": [
+     "1",
+     "2",
+     "1.5",
+     "0.5",
+     "3"
+    ],
+    "explanation": "Divide by 2, 3, 4, 5, 6."
+   },
+   {
+    "id": "q50",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "What comes in place of the question mark?\n13, 29, 61, 125, 253, ?",
+    "options": [
+     "507",
+     "509",
+     "515",
+     "506",
+     "483"
+    ],
+    "explanation": "Each term is 2 × the last + 3."
+   },
+   {
+    "id": "q51",
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "text": "Solve both equations and compare x and y:\nI. x² − 20x + 99 = 0\nII. y² − 15y + 54 = 0",
+    "options": [
+     "x > y",
+     "x ≥ y",
+     "x < y",
+     "x ≤ y",
+     "x = y, or no fixed relation"
+    ],
+    "explanation": "x = 11 or 9; y = 9 or 6."
+   },
+   {
+    "id": "q52",
+    "correctIndex": 4,
+    "difficulty": "easy",
+    "text": "Solve both equations and compare x and y:\nI. x² + x − 30 = 0\nII. y² − 5y − 14 = 0",
+    "options": [
+     "x > y",
+     "x ≥ y",
+     "x < y",
+     "x ≤ y",
+     "x = y, or no fixed relation"
+    ],
+    "explanation": "x = 5 or −6; y = 7 or −2."
+   },
+   {
+    "id": "q53",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "Solve both equations and compare x and y:\nI. x² + 7x + 10 = 0\nII. y² + 13y + 40 = 0",
+    "options": [
+     "x > y",
+     "x ≥ y",
+     "x < y",
+     "x ≤ y",
+     "x = y, or no fixed relation"
+    ],
+    "explanation": "x = −2 or −5; y = −5 or −8."
+   },
+   {
+    "id": "q54",
+    "correctIndex": 2,
+    "difficulty": "easy",
+    "text": "Solve both equations and compare x and y:\nI. x² − 16 = 0\nII. y² − 11y + 30 = 0",
+    "options": [
+     "x > y",
+     "x ≥ y",
+     "x < y",
+     "x ≤ y",
+     "x = y, or no fixed relation"
+    ],
+    "explanation": "x = 4 or −4; y = 6 or 5."
+   },
+   {
+    "id": "q55",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "Solve both equations and compare x and y:\nI. x² − 13x + 30 = 0\nII. y² − 12y + 32 = 0",
+    "options": [
+     "x > y",
+     "x ≥ y",
+     "x < y",
+     "x ≤ y",
+     "x = y, or no fixed relation"
+    ],
+    "explanation": "x = 10 or 3; y = 8 or 4."
+   },
+   {
+    "id": "q56",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "Farmers who got loans from five village branches (number)\nBranch | Paddy | Vegetables | Cattle\nP | 160 | 60 | 60\nQ | 80 | 40 | 40\nR | 120 | 180 | 100\nS | 150 | 210 | 90\nT | 240 | 180 | 50\n\nWhat is the total number of farmers for S?",
+    "options": [
+     "450",
+     "480",
+     "420",
+     "510",
+     "390"
+    ],
+    "explanation": "150 + 210 + 90 = 450."
+   },
+   {
+    "id": "q57",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "Farmers who got loans from five village branches (number)\nBranch | Paddy | Vegetables | Cattle\nP | 160 | 60 | 60\nQ | 80 | 40 | 40\nR | 120 | 180 | 100\nS | 150 | 210 | 90\nT | 240 | 180 | 50\n\nWhat is the average of the five numbers under \"Paddy\"?",
+    "options": [
+     "160",
+     "140",
+     "150",
+     "170",
+     "130"
+    ],
+    "explanation": "750 ÷ 5 = 150."
+   },
+   {
+    "id": "q58",
+    "correctIndex": 4,
+    "difficulty": "easy",
+    "text": "Farmers who got loans from five village branches (number)\nBranch | Paddy | Vegetables | Cattle\nP | 160 | 60 | 60\nQ | 80 | 40 | 40\nR | 120 | 180 | 100\nS | 150 | 210 | 90\nT | 240 | 180 | 50\n\n\"Vegetables\" is what percent of the total for R?",
+    "options": [
+     "50",
+     "40",
+     "55",
+     "35",
+     "45"
+    ],
+    "explanation": "180 ÷ 400 × 100 = 45."
+   },
+   {
+    "id": "q59",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "Farmers who got loans from five village branches (number)\nBranch | Paddy | Vegetables | Cattle\nP | 160 | 60 | 60\nQ | 80 | 40 | 40\nR | 120 | 180 | 100\nS | 150 | 210 | 90\nT | 240 | 180 | 50\n\nWhat is the ratio of \"Cattle\" of P and R together to \"Vegetables\" of Q and T together?",
+    "options": [
+     "11 : 8",
+     "9 : 11",
+     "2 : 3",
+     "8 : 11",
+     "5 : 6"
+    ],
+    "explanation": "(60 + 100) : (40 + 180) = 160 : 220 = 8 : 11."
+   },
+   {
+    "id": "q60",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "Farmers who got loans from five village branches (number)\nBranch | Paddy | Vegetables | Cattle\nP | 160 | 60 | 60\nQ | 80 | 40 | 40\nR | 120 | 180 | 100\nS | 150 | 210 | 90\nT | 240 | 180 | 50\n\nFor Q, \"Paddy\" is what percent more than \"Vegetables\"?",
+    "options": [
+     "110",
+     "100",
+     "90",
+     "120",
+     "80"
+    ],
+    "explanation": "(80 − 40) ÷ 40 × 100 = 100."
+   },
+   {
+    "id": "q61",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "Trees planted by five schools (number)\nSchool | Mango | Neem | Teak\nF | 50 | 110 | 60\nG | 240 | 120 | 140\nH | 160 | 120 | 120\nI | 120 | 100 | 180\nJ | 230 | 180 | 220\n\nWhat is the total number of trees for I?",
+    "options": [
+     "430",
+     "370",
+     "460",
+     "400",
+     "340"
+    ],
+    "explanation": "120 + 100 + 180 = 400."
+   },
+   {
+    "id": "q62",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "Trees planted by five schools (number)\nSchool | Mango | Neem | Teak\nF | 50 | 110 | 60\nG | 240 | 120 | 140\nH | 160 | 120 | 120\nI | 120 | 100 | 180\nJ | 230 | 180 | 220\n\nWhat is the average of the five numbers under \"Mango\"?",
+    "options": [
+     "160",
+     "170",
+     "150",
+     "180",
+     "140"
+    ],
+    "explanation": "800 ÷ 5 = 160."
+   },
+   {
+    "id": "q63",
+    "correctIndex": 4,
+    "difficulty": "hard",
+    "text": "Trees planted by five schools (number)\nSchool | Mango | Neem | Teak\nF | 50 | 110 | 60\nG | 240 | 120 | 140\nH | 160 | 120 | 120\nI | 120 | 100 | 180\nJ | 230 | 180 | 220\n\n\"Neem\" is what percent of the total for H?",
+    "options": [
+     "35",
+     "25",
+     "40",
+     "20",
+     "30"
+    ],
+    "explanation": "120 ÷ 400 × 100 = 30."
+   },
+   {
+    "id": "q64",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "Trees planted by five schools (number)\nSchool | Mango | Neem | Teak\nF | 50 | 110 | 60\nG | 240 | 120 | 140\nH | 160 | 120 | 120\nI | 120 | 100 | 180\nJ | 230 | 180 | 220\n\nWhat is the ratio of \"Teak\" of F and H together to \"Neem\" of G and J together?",
+    "options": [
+     "5 : 3",
+     "3 : 5",
+     "4 : 5",
+     "1 : 2",
+     "5 : 6"
+    ],
+    "explanation": "(60 + 120) : (120 + 180) = 180 : 300 = 3 : 5."
+   },
+   {
+    "id": "q65",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "Trees planted by five schools (number)\nSchool | Mango | Neem | Teak\nF | 50 | 110 | 60\nG | 240 | 120 | 140\nH | 160 | 120 | 120\nI | 120 | 100 | 180\nJ | 230 | 180 | 220\n\nFor G, \"Mango\" is what percent more than \"Neem\"?",
+    "options": [
+     "110",
+     "90",
+     "100",
+     "120",
+     "80"
+    ],
+    "explanation": "(240 − 120) ÷ 120 × 100 = 100."
+   },
+   {
+    "id": "q66",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "Goods are marked 60% above the cost price and sold at a discount of 25%. What is the profit percent?",
+    "options": [
+     "20",
+     "24",
+     "16",
+     "28",
+     "12"
+    ],
+    "explanation": "Take cost 100: marked 160, sold at 160 × 75 ÷ 100 = 120."
+   },
+   {
+    "id": "q67",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "What is the compound interest on ₹8000 for 2 years at 15% a year, added yearly (₹)?",
+    "options": [
+     "2400",
+     "2630",
+     "2580",
+     "2680",
+     "2520"
+    ],
+    "explanation": "First year 1200; second year 15% of 9200 = 1380; total 2580."
+   },
+   {
+    "id": "q68",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "A puts ₹36000 in a business for 12 months and B puts ₹48000 for 6 months. The profit is ₹22500. What is A's share (₹)?",
+    "options": [
+     "14300",
+     "12700",
+     "15100",
+     "11900",
+     "13500"
+    ],
+    "explanation": "36000 × 12 : 48000 × 6 = 3 : 2; A gets 13500."
+   },
+   {
+    "id": "q69",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "A tap fills a tank in 10 hours. A leak can empty the full tank in 15 hours. With both open, in how many hours will the empty tank be full?",
+    "options": [
+     "32",
+     "28",
+     "34",
+     "30",
+     "26"
+    ],
+    "explanation": "In one hour 1/10 − 1/15 = 1/30 of the tank is filled."
+   },
+   {
+    "id": "q70",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "A bus goes to a town at 30 km/h and comes back by the same road at 45 km/h. What is its average speed (km/h)?",
+    "options": [
+     "37.5",
+     "36",
+     "32",
+     "41",
+     "30"
+    ],
+    "explanation": "2 × 30 × 45 ÷ (30 + 45) = 36."
+   },
+   {
+    "id": "q71",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "In what ratio must rice at ₹32 a kg be mixed with rice at ₹50 a kg so that the mixture costs ₹38 a kg?",
+    "options": [
+     "1 : 2",
+     "3 : 1",
+     "1 : 1",
+     "2 : 1",
+     "3 : 4"
+    ],
+    "explanation": "(50 − 38) : (38 − 32) = 12 : 6 = 2 : 1."
+   },
+   {
+    "id": "q72",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "A bag has 4 red and 6 black balls. Two balls are drawn together at random. What is the probability that both are red?",
+    "options": [
+     "2/15",
+     "1/3",
+     "8/15",
+     "2/5",
+     "1/100"
+    ],
+    "explanation": "4/10 × 3/9 = 2/15."
+   },
+   {
+    "id": "q73",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "Two persons stood in an election and 7500 valid votes were cast. The winner got 58% of them. By how many votes did the winner win?",
+    "options": [
+     "1320",
+     "1080",
+     "1440",
+     "960",
+     "1200"
+    ],
+    "explanation": "The loser got 42%. 58% − 42% = 16% of 7500 = 1200."
+   },
+   {
+    "id": "q74",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "The present ages of a father and his son are in the ratio 5 : 2. After 8 years the ratio will be 2 : 1. What is the father's present age (years)?",
+    "options": [
+     "45",
+     "40",
+     "35",
+     "49",
+     "32"
+    ],
+    "explanation": "Take ages 40 and 16: ratio 5 : 2. After 8 years 48 : 24 = 2 : 1."
+   },
+   {
+    "id": "q75",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "A boat goes at 16 km/h in still water. The stream flows at 5 km/h. How far can the boat go upstream in 4 hours (km)?",
+    "options": [
+     "84",
+     "64",
+     "44",
+     "47",
+     "40"
+    ],
+    "explanation": "Upstream speed 16 − 5 = 11; 11 × 4 = 44."
+   },
+   {
+    "id": "q76",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "In how many different ways can the letters of the word RIVER be arranged?",
+    "options": [
+     "60",
+     "120",
+     "30",
+     "80",
+     "180"
+    ],
+    "explanation": "One letter comes twice: 5! ÷ 2! = 60."
+   },
+   {
+    "id": "q77",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "A garden is 25 m long and 16 m wide. A path 2 m wide runs all around it on the outside. What is the area of the path (sq m)?",
+    "options": [
+     "196",
+     "164",
+     "180",
+     "212",
+     "148"
+    ],
+    "explanation": "29 × 20 − 25 × 16 = 580 − 400 = 180."
+   },
+   {
+    "id": "q78",
+    "correctIndex": 4,
+    "difficulty": "easy",
+    "text": "A train running at 90 km/h crosses a pole in 12 seconds. How long is the train (m)?",
+    "options": [
+     "320",
+     "280",
+     "340",
+     "260",
+     "300"
+    ],
+    "explanation": "90 km/h = 25 m/s; 25 × 12 = 300."
+   },
+   {
+    "id": "q79",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "What is the volume of a cylinder of radius 14 cm and height 5 cm, in cubic cm? (π = 22/7)",
+    "options": [
+     "1540",
+     "3190",
+     "2992",
+     "3080",
+     "440"
+    ],
+    "explanation": "22/7 × 14 × 14 × 5 = 3080."
+   },
+   {
+    "id": "q80",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "The average weight of 12 persons is 35 kg. When one more person joins, the average becomes 36 kg. What is the weight of the new person (kg)?",
+    "options": [
+     "51",
+     "48",
+     "45",
+     "54",
+     "42"
+    ],
+    "explanation": "13 × 36 − 12 × 35 = 468 − 420 = 48."
+   }
+  ],
+  "or": [
+   {
+    "id": "q1",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "P, Q, R, S, T, U, V ଓ W ଆଠଜଣ ଗୋଲ ଟେବୁଲ ଚାରିପଟେ କେନ୍ଦ୍ରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। W, S ର ସାମନାରେ। U, S ର ଡାହାଣରେ ତୃତୀୟ। P, S ର ବାମରେ ଦ୍ୱିତୀୟ। Q, R ର ସାମନାରେ। R, T ପାଖରେ।\n\nS ର ଠିକ୍ ବାମରେ କିଏ?",
+    "options": [
+     "W",
+     "T",
+     "U",
+     "V",
+     "Q"
+    ],
+    "explanation": "ଘଣ୍ଟା କଣ୍ଟା ଦିଗରେ: P, Q, W, U, T, R, S, V। କେନ୍ଦ୍ରକୁ ମୁହଁ କଲେ ବାମ ହେଉଛି ଘଣ୍ଟା କଣ୍ଟା ଦିଗ।"
+   },
+   {
+    "id": "q2",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "P, Q, R, S, T, U, V ଓ W ଆଠଜଣ ଗୋଲ ଟେବୁଲ ଚାରିପଟେ କେନ୍ଦ୍ରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। W, S ର ସାମନାରେ। U, S ର ଡାହାଣରେ ତୃତୀୟ। P, S ର ବାମରେ ଦ୍ୱିତୀୟ। Q, R ର ସାମନାରେ। R, T ପାଖରେ।\n\nT ର ଡାହାଣରେ ଦ୍ୱିତୀୟ କିଏ?",
+    "options": [
+     "W",
+     "P",
+     "R",
+     "S",
+     "Q"
+    ],
+    "explanation": "ଘଣ୍ଟା କଣ୍ଟା ଦିଗରେ: P, Q, W, U, T, R, S, V। କେନ୍ଦ୍ରକୁ ମୁହଁ କଲେ ବାମ ହେଉଛି ଘଣ୍ଟା କଣ୍ଟା ଦିଗ।"
+   },
+   {
+    "id": "q3",
+    "correctIndex": 4,
+    "difficulty": "hard",
+    "text": "P, Q, R, S, T, U, V ଓ W ଆଠଜଣ ଗୋଲ ଟେବୁଲ ଚାରିପଟେ କେନ୍ଦ୍ରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। W, S ର ସାମନାରେ। U, S ର ଡାହାଣରେ ତୃତୀୟ। P, S ର ବାମରେ ଦ୍ୱିତୀୟ। Q, R ର ସାମନାରେ। R, T ପାଖରେ।\n\nW ର ବାମରେ ତୃତୀୟ କିଏ?",
+    "options": [
+     "P",
+     "S",
+     "T",
+     "V",
+     "R"
+    ],
+    "explanation": "ଘଣ୍ଟା କଣ୍ଟା ଦିଗରେ: P, Q, W, U, T, R, S, V। କେନ୍ଦ୍ରକୁ ମୁହଁ କଲେ ବାମ ହେଉଛି ଘଣ୍ଟା କଣ୍ଟା ଦିଗ।"
+   },
+   {
+    "id": "q4",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "P, Q, R, S, T, U, V ଓ W ଆଠଜଣ ଗୋଲ ଟେବୁଲ ଚାରିପଟେ କେନ୍ଦ୍ରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। W, S ର ସାମନାରେ। U, S ର ଡାହାଣରେ ତୃତୀୟ। P, S ର ବାମରେ ଦ୍ୱିତୀୟ। Q, R ର ସାମନାରେ। R, T ପାଖରେ।\n\nR ର ସାମନାରେ କିଏ?",
+    "options": [
+     "T",
+     "Q",
+     "V",
+     "W",
+     "S"
+    ],
+    "explanation": "ଘଣ୍ଟା କଣ୍ଟା ଦିଗରେ: P, Q, W, U, T, R, S, V। କେନ୍ଦ୍ରକୁ ମୁହଁ କଲେ ବାମ ହେଉଛି ଘଣ୍ଟା କଣ୍ଟା ଦିଗ।"
+   },
+   {
+    "id": "q5",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "P, Q, R, S, T, U, V ଓ W ଆଠଜଣ ଗୋଲ ଟେବୁଲ ଚାରିପଟେ କେନ୍ଦ୍ରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। W, S ର ସାମନାରେ। U, S ର ଡାହାଣରେ ତୃତୀୟ। P, S ର ବାମରେ ଦ୍ୱିତୀୟ। Q, R ର ସାମନାରେ। R, T ପାଖରେ।\n\nU ର ଠିକ୍ ଡାହାଣରେ କିଏ?",
+    "options": [
+     "P",
+     "T",
+     "W",
+     "R",
+     "Q"
+    ],
+    "explanation": "ଘଣ୍ଟା କଣ୍ଟା ଦିଗରେ: P, Q, W, U, T, R, S, V। କେନ୍ଦ୍ରକୁ ମୁହଁ କଲେ ବାମ ହେଉଛି ଘଣ୍ଟା କଣ୍ଟା ଦିଗ।"
+   },
+   {
+    "id": "q6",
+    "correctIndex": 2,
+    "difficulty": "easy",
+    "text": "ଉକ୍ତି: କିଛି ପ୍ଲେଟ୍ ନୋଟ୍ ଅଟେ। କିଛି ନୋଟ୍ ଚାମଚ ଅଟେ।\nସିଦ୍ଧାନ୍ତ: I. କୌଣସି ପ୍ଲେଟ୍ ଚାମଚ ନୁହେଁ। II. କିଛି ପ୍ଲେଟ୍ ଚାମଚ ଅଟେ।",
+    "options": [
+     "କେବଳ I ଠିକ୍",
+     "କେବଳ II ଠିକ୍",
+     "I କିମ୍ବା II ଠିକ୍",
+     "I ବା II କେହି ଠିକ୍ ନୁହେଁ",
+     "I ଓ II ଉଭୟ ଠିକ୍"
+    ],
+    "explanation": "ଏକାକୀ କୌଣସିଟି ନିଶ୍ଚିତ ନୁହେଁ, କିନ୍ତୁ ଦୁଇଟିରୁ ଗୋଟିଏ ନିଶ୍ଚୟ ସତ।"
+   },
+   {
+    "id": "q7",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "ଉକ୍ତି: ସମସ୍ତ ବହି ପୋଲ ଅଟେ। କୌଣସି ପୋଲ ଚୌକି ନୁହେଁ।\nସିଦ୍ଧାନ୍ତ: I. କିଛି ପୋଲ ବହି ଅଟେ। II. କୌଣସି ବହି ଚୌକି ନୁହେଁ।",
+    "options": [
+     "କେବଳ I ଠିକ୍",
+     "କେବଳ II ଠିକ୍",
+     "I କିମ୍ବା II ଠିକ୍",
+     "I ବା II କେହି ଠିକ୍ ନୁହେଁ",
+     "I ଓ II ଉଭୟ ଠିକ୍"
+    ],
+    "explanation": "ସମସ୍ତ ବହି ପୋଲ ଅଟେ, ଓ ପୋଲ କେବେ ଚୌକି ନୁହେଁ। ତେଣୁ ଦୁଇଟିଯାକ ଠିକ୍।"
+   },
+   {
+    "id": "q8",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "ଉକ୍ତି: କିଛି କପ୍ ବିମାନ ଅଟେ। କୌଣସି ବିମାନ ଗୁଡ଼ି ନୁହେଁ।\nସିଦ୍ଧାନ୍ତ: I. କିଛି କପ୍ ଗୁଡ଼ି ନୁହେଁ। II. କୌଣସି କପ୍ ଗୁଡ଼ି ନୁହେଁ।",
+    "options": [
+     "କେବଳ I ଠିକ୍",
+     "କେବଳ II ଠିକ୍",
+     "I କିମ୍ବା II ଠିକ୍",
+     "I ବା II କେହି ଠିକ୍ ନୁହେଁ",
+     "I ଓ II ଉଭୟ ଠିକ୍"
+    ],
+    "explanation": "ଯେଉଁ କପ୍ ବିମାନ ଅଟେ, ସେଗୁଡ଼ିକ ଗୁଡ଼ି ହୋଇପାରିବ ନାହିଁ। ବାକି କପ୍ ହୋଇପାରେ।"
+   },
+   {
+    "id": "q9",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "ଉକ୍ତି: ସମସ୍ତ ରାସ୍ତା ହ୍ରଦ ଅଟେ। କିଛି ହ୍ରଦ ମୁଦ୍ରା ଅଟେ।\nସିଦ୍ଧାନ୍ତ: I. ସମସ୍ତ ହ୍ରଦ ରାସ୍ତା ଅଟେ। II. କିଛି ରାସ୍ତା ମୁଦ୍ରା ଅଟେ।",
+    "options": [
+     "କେବଳ I ଠିକ୍",
+     "କେବଳ II ଠିକ୍",
+     "I କିମ୍ବା II ଠିକ୍",
+     "I ବା II କେହି ଠିକ୍ ନୁହେଁ",
+     "I ଓ II ଉଭୟ ଠିକ୍"
+    ],
+    "explanation": "ଯେଉଁ ହ୍ରଦ ମୁଦ୍ରା ଅଟେ, ସେଗୁଡ଼ିକ ରାସ୍ତା ହୋଇନପାରେ। \"ସମସ୍ତ\" ର ଓଲଟା ନିଶ୍ଚିତ ନୁହେଁ।"
+   },
+   {
+    "id": "q10",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "ଉକ୍ତି: କିଛି ପତ୍ର ଗେଟ୍ ଅଟେ। ସମସ୍ତ ଗେଟ୍ ଘଣ୍ଟା ଅଟେ।\nସିଦ୍ଧାନ୍ତ: I. କିଛି ପତ୍ର ଘଣ୍ଟା ଅଟେ। II. ସମସ୍ତ ପତ୍ର ଘଣ୍ଟା ଅଟେ।",
+    "options": [
+     "କେବଳ I ଠିକ୍",
+     "କେବଳ II ଠିକ୍",
+     "I କିମ୍ବା II ଠିକ୍",
+     "I ବା II କେହି ଠିକ୍ ନୁହେଁ",
+     "I ଓ II ଉଭୟ ଠିକ୍"
+    ],
+    "explanation": "ଯେଉଁ ପତ୍ର ଗେଟ୍ ଅଟେ, ସେଗୁଡ଼ିକ ଘଣ୍ଟା ମଧ୍ୟ। ବାକି ପତ୍ର ବିଷୟରେ ଜଣାନାହିଁ।"
+   },
+   {
+    "id": "q11",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "A, B, C, D, E, F ଓ G ସାତଜଣ ଗୋଟିଏ କୋଠାର 7ଟି ମହଲାରେ ରହନ୍ତି, ପ୍ରତି ମହଲାରେ ଜଣେ। ସବୁଠାରୁ ତଳ ମହଲା ନମ୍ବର 1। D, E ର ଉପରେ ରହନ୍ତି। G ଓ B ମଝିରେ ଦୁଇଜଣ ରହନ୍ତି। A ଓ F ମଝିରେ ଜଣେ ରହନ୍ତି। F, G ର ଠିକ୍ ଉପରେ ରହନ୍ତି। C, D ର ଉପରେ ରହନ୍ତି। G ଓ D ମଝିରେ ଜଣେ ରହନ୍ତି। B ମହଲା 1 ରେ ରହନ୍ତି।\n\nସବୁଠାରୁ ଉପର ମହଲାରେ କିଏ ରହନ୍ତି?",
+    "options": [
+     "F",
+     "B",
+     "E",
+     "C",
+     "G"
+    ],
+    "explanation": "ମହଲା 1 ରୁ ଉପରକୁ: B, E, A, G, F, D, C।"
+   },
+   {
+    "id": "q12",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "A, B, C, D, E, F ଓ G ସାତଜଣ ଗୋଟିଏ କୋଠାର 7ଟି ମହଲାରେ ରହନ୍ତି, ପ୍ରତି ମହଲାରେ ଜଣେ। ସବୁଠାରୁ ତଳ ମହଲା ନମ୍ବର 1। D, E ର ଉପରେ ରହନ୍ତି। G ଓ B ମଝିରେ ଦୁଇଜଣ ରହନ୍ତି। A ଓ F ମଝିରେ ଜଣେ ରହନ୍ତି। F, G ର ଠିକ୍ ଉପରେ ରହନ୍ତି। C, D ର ଉପରେ ରହନ୍ତି। G ଓ D ମଝିରେ ଜଣେ ରହନ୍ତି। B ମହଲା 1 ରେ ରହନ୍ତି।\n\nମହଲା 3 ରେ କିଏ ରହନ୍ତି?",
+    "options": [
+     "A",
+     "F",
+     "B",
+     "C",
+     "G"
+    ],
+    "explanation": "ମହଲା 1 ରୁ ଉପରକୁ: B, E, A, G, F, D, C।"
+   },
+   {
+    "id": "q13",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "A, B, C, D, E, F ଓ G ସାତଜଣ ଗୋଟିଏ କୋଠାର 7ଟି ମହଲାରେ ରହନ୍ତି, ପ୍ରତି ମହଲାରେ ଜଣେ। ସବୁଠାରୁ ତଳ ମହଲା ନମ୍ବର 1। D, E ର ଉପରେ ରହନ୍ତି। G ଓ B ମଝିରେ ଦୁଇଜଣ ରହନ୍ତି। A ଓ F ମଝିରେ ଜଣେ ରହନ୍ତି। F, G ର ଠିକ୍ ଉପରେ ରହନ୍ତି। C, D ର ଉପରେ ରହନ୍ତି। G ଓ D ମଝିରେ ଜଣେ ରହନ୍ତି। B ମହଲା 1 ରେ ରହନ୍ତି।\n\nF ଓ A ମଝିରେ କେତେଜଣ ରହନ୍ତି?",
+    "options": [
+     "2",
+     "3",
+     "4",
+     "0",
+     "1"
+    ],
+    "explanation": "ମହଲା 1 ରୁ ଉପରକୁ: B, E, A, G, F, D, C।"
+   },
+   {
+    "id": "q14",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "A, B, C, D, E, F ଓ G ସାତଜଣ ଗୋଟିଏ କୋଠାର 7ଟି ମହଲାରେ ରହନ୍ତି, ପ୍ରତି ମହଲାରେ ଜଣେ। ସବୁଠାରୁ ତଳ ମହଲା ନମ୍ବର 1। D, E ର ଉପରେ ରହନ୍ତି। G ଓ B ମଝିରେ ଦୁଇଜଣ ରହନ୍ତି। A ଓ F ମଝିରେ ଜଣେ ରହନ୍ତି। F, G ର ଠିକ୍ ଉପରେ ରହନ୍ତି। C, D ର ଉପରେ ରହନ୍ତି। G ଓ D ମଝିରେ ଜଣେ ରହନ୍ତି। B ମହଲା 1 ରେ ରହନ୍ତି।\n\nF କେଉଁ ମହଲାରେ ରହନ୍ତି?",
+    "options": [
+     "4",
+     "5",
+     "1",
+     "3",
+     "6"
+    ],
+    "explanation": "ମହଲା 1 ରୁ ଉପରକୁ: B, E, A, G, F, D, C।"
+   },
+   {
+    "id": "q15",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "A, B, C, D, E, F ଓ G ସାତଜଣ ଗୋଟିଏ କୋଠାର 7ଟି ମହଲାରେ ରହନ୍ତି, ପ୍ରତି ମହଲାରେ ଜଣେ। ସବୁଠାରୁ ତଳ ମହଲା ନମ୍ବର 1। D, E ର ଉପରେ ରହନ୍ତି। G ଓ B ମଝିରେ ଦୁଇଜଣ ରହନ୍ତି। A ଓ F ମଝିରେ ଜଣେ ରହନ୍ତି। F, G ର ଠିକ୍ ଉପରେ ରହନ୍ତି। C, D ର ଉପରେ ରହନ୍ତି। G ଓ D ମଝିରେ ଜଣେ ରହନ୍ତି। B ମହଲା 1 ରେ ରହନ୍ତି।\n\nG ର ଠିକ୍ ତଳେ କିଏ ରହନ୍ତି?",
+    "options": [
+     "B",
+     "E",
+     "A",
+     "F",
+     "C"
+    ],
+    "explanation": "ମହଲା 1 ରୁ ଉପରକୁ: B, E, A, G, F, D, C।"
+   },
+   {
+    "id": "q16",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "ଉକ୍ତି: L ≥ M < R = Z ≤ J\nସିଦ୍ଧାନ୍ତ: I. J > R  II. Z > M",
+    "options": [
+     "କେବଳ I ଠିକ୍",
+     "କେବଳ II ଠିକ୍",
+     "I କିମ୍ବା II ଠିକ୍",
+     "I ବା II କେହି ଠିକ୍ ନୁହେଁ",
+     "I ଓ II ଉଭୟ ଠିକ୍"
+    ],
+    "explanation": "ଉକ୍ତିରୁ: R ≤ J; M < Z।"
+   },
+   {
+    "id": "q17",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "ଉକ୍ତି: N = Z ≥ B ≥ Q > K\nସିଦ୍ଧାନ୍ତ: I. K < N  II. Z ≥ Q",
+    "options": [
+     "କେବଳ I ଠିକ୍",
+     "କେବଳ II ଠିକ୍",
+     "I କିମ୍ବା II ଠିକ୍",
+     "I ବା II କେହି ଠିକ୍ ନୁହେଁ",
+     "I ଓ II ଉଭୟ ଠିକ୍"
+    ],
+    "explanation": "ଉକ୍ତିରୁ: N > K; Z ≥ Q।"
+   },
+   {
+    "id": "q18",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "ଉକ୍ତି: M ≤ Q ≥ R > P ≥ T\nସିଦ୍ଧାନ୍ତ: I. R > T  II. P = M",
+    "options": [
+     "କେବଳ I ଠିକ୍",
+     "କେବଳ II ଠିକ୍",
+     "I କିମ୍ବା II ଠିକ୍",
+     "I ବା II କେହି ଠିକ୍ ନୁହେଁ",
+     "I ଓ II ଉଭୟ ଠିକ୍"
+    ],
+    "explanation": "ଉକ୍ତିରୁ: R > T; M ଓ P ର ତୁଳନା ହେବ ନାହିଁ।"
+   },
+   {
+    "id": "q19",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "ଉକ୍ତି: W > S ≥ N ≥ P ≥ E\nସିଦ୍ଧାନ୍ତ: I. P < S  II. S = P",
+    "options": [
+     "କେବଳ I ଠିକ୍",
+     "କେବଳ II ଠିକ୍",
+     "I କିମ୍ବା II ଠିକ୍",
+     "I ବା II କେହି ଠିକ୍ ନୁହେଁ",
+     "I ଓ II ଉଭୟ ଠିକ୍"
+    ],
+    "explanation": "ଉକ୍ତିରୁ: S ≥ P, ତେଣୁ ଦୁଇଟିରୁ ଗୋଟିଏ ସତ।"
+   },
+   {
+    "id": "q20",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "ଉକ୍ତି: F ≥ X > B > T ≥ P\nସିଦ୍ଧାନ୍ତ: I. P > B  II. P > X",
+    "options": [
+     "କେବଳ I ଠିକ୍",
+     "କେବଳ II ଠିକ୍",
+     "I କିମ୍ବା II ଠିକ୍",
+     "I ବା II କେହି ଠିକ୍ ନୁହେଁ",
+     "I ଓ II ଉଭୟ ଠିକ୍"
+    ],
+    "explanation": "ଉକ୍ତିରୁ: B > P; X > P।"
+   },
+   {
+    "id": "q21",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "G, H, I, J, K, L, M ଓ N ଆଠଜଣ ଗୋଟିଏ ଧାଡ଼ିରେ ଉତ୍ତରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। I ଓ G ମଝିରେ ଦୁଇଜଣ ବସିଛନ୍ତି। J ଓ L ମଝିରେ ଦୁଇଜଣ ବସିଛନ୍ତି। K ଡାହାଣ ମୁଣ୍ଡରେ। L, M ର ଡାହାଣ ପଟେ କେଉଁଠି। L, M ପାଖରେ ନୁହେଁ। N ଓ M ମଝିରେ ପାଞ୍ଚଜଣ ବସିଛନ୍ତି। G, L ର ଠିକ୍ ଡାହାଣରେ।\n\nଡାହାଣ ମୁଣ୍ଡରେ କିଏ?",
+    "options": [
+     "L",
+     "M",
+     "J",
+     "K",
+     "G"
+    ],
+    "explanation": "ବାମରୁ ଡାହାଣ: M, J, I, H, L, G, N, K।"
+   },
+   {
+    "id": "q22",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "G, H, I, J, K, L, M ଓ N ଆଠଜଣ ଗୋଟିଏ ଧାଡ଼ିରେ ଉତ୍ତରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। I ଓ G ମଝିରେ ଦୁଇଜଣ ବସିଛନ୍ତି। J ଓ L ମଝିରେ ଦୁଇଜଣ ବସିଛନ୍ତି। K ଡାହାଣ ମୁଣ୍ଡରେ। L, M ର ଡାହାଣ ପଟେ କେଉଁଠି। L, M ପାଖରେ ନୁହେଁ। N ଓ M ମଝିରେ ପାଞ୍ଚଜଣ ବସିଛନ୍ତି। G, L ର ଠିକ୍ ଡାହାଣରେ।\n\nବାମ ମୁଣ୍ଡରୁ ତୃତୀୟ କିଏ?",
+    "options": [
+     "I",
+     "H",
+     "L",
+     "M",
+     "N"
+    ],
+    "explanation": "ବାମରୁ ଡାହାଣ: M, J, I, H, L, G, N, K।"
+   },
+   {
+    "id": "q23",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "G, H, I, J, K, L, M ଓ N ଆଠଜଣ ଗୋଟିଏ ଧାଡ଼ିରେ ଉତ୍ତରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। I ଓ G ମଝିରେ ଦୁଇଜଣ ବସିଛନ୍ତି। J ଓ L ମଝିରେ ଦୁଇଜଣ ବସିଛନ୍ତି। K ଡାହାଣ ମୁଣ୍ଡରେ। L, M ର ଡାହାଣ ପଟେ କେଉଁଠି। L, M ପାଖରେ ନୁହେଁ। N ଓ M ମଝିରେ ପାଞ୍ଚଜଣ ବସିଛନ୍ତି। G, L ର ଠିକ୍ ଡାହାଣରେ।\n\nI ଓ J ମଝିରେ କେତେଜଣ ଅଛନ୍ତି?",
+    "options": [
+     "3",
+     "2",
+     "4",
+     "1",
+     "0"
+    ],
+    "explanation": "ବାମରୁ ଡାହାଣ: M, J, I, H, L, G, N, K।"
+   },
+   {
+    "id": "q24",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "G, H, I, J, K, L, M ଓ N ଆଠଜଣ ଗୋଟିଏ ଧାଡ଼ିରେ ଉତ୍ତରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। I ଓ G ମଝିରେ ଦୁଇଜଣ ବସିଛନ୍ତି। J ଓ L ମଝିରେ ଦୁଇଜଣ ବସିଛନ୍ତି। K ଡାହାଣ ମୁଣ୍ଡରେ। L, M ର ଡାହାଣ ପଟେ କେଉଁଠି। L, M ପାଖରେ ନୁହେଁ। N ଓ M ମଝିରେ ପାଞ୍ଚଜଣ ବସିଛନ୍ତି। G, L ର ଠିକ୍ ଡାହାଣରେ।\n\nI ର ଡାହାଣରେ ଦ୍ୱିତୀୟ କିଏ?",
+    "options": [
+     "M",
+     "L",
+     "J",
+     "H",
+     "K"
+    ],
+    "explanation": "ବାମରୁ ଡାହାଣ: M, J, I, H, L, G, N, K।"
+   },
+   {
+    "id": "q25",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "G, H, I, J, K, L, M ଓ N ଆଠଜଣ ଗୋଟିଏ ଧାଡ଼ିରେ ଉତ୍ତରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। I ଓ G ମଝିରେ ଦୁଇଜଣ ବସିଛନ୍ତି। J ଓ L ମଝିରେ ଦୁଇଜଣ ବସିଛନ୍ତି। K ଡାହାଣ ମୁଣ୍ଡରେ। L, M ର ଡାହାଣ ପଟେ କେଉଁଠି। L, M ପାଖରେ ନୁହେଁ। N ଓ M ମଝିରେ ପାଞ୍ଚଜଣ ବସିଛନ୍ତି। G, L ର ଠିକ୍ ଡାହାଣରେ।\n\nH ର ଠିକ୍ ବାମରେ କିଏ?",
+    "options": [
+     "J",
+     "K",
+     "I",
+     "M",
+     "G"
+    ],
+    "explanation": "ବାମରୁ ଡାହାଣ: M, J, I, H, L, G, N, K।"
+   },
+   {
+    "id": "q26",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "ଗୋଟିଏ ସଙ୍କେତରେ GRAIN କୁ IQCHP ଲେଖାଯାଏ। ସେହି ସଙ୍କେତରେ CROPS କିପରି ଲେଖାଯିବ?",
+    "options": [
+     "EQQOU",
+     "FRRPV",
+     "ASMQQ",
+     "EQQOV",
+     "GQQOU"
+    ],
+    "explanation": "ଅକ୍ଷରଗୁଡ଼ିକ ପାଳି କରି 2 ଘର ଆଗକୁ ଓ 1 ଘର ପଛକୁ ଯାଏ।"
+   },
+   {
+    "id": "q27",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "ଗୋଟିଏ ସଙ୍କେତ ଭାଷାରେ \"mo ki da\" ର ଅର୍ଥ \"farmers need loans\", \"ki ra pe\" ର ଅର୍ଥ \"loans help villages\", \"da pe zu\" ର ଅର୍ଥ \"need help now\"। \"farmers\" ର ସଙ୍କେତ କ'ଣ?",
+    "options": [
+     "ki",
+     "da",
+     "mo",
+     "ra",
+     "pe"
+    ],
+    "explanation": "\"ki\" = loans ଓ \"da\" = need, ତେଣୁ \"mo\" = farmers।"
+   },
+   {
+    "id": "q28",
+    "correctIndex": 4,
+    "difficulty": "easy",
+    "text": "ଗୋଟିଏ ପୁଅକୁ ଦେଖାଇ ସୀତା କହିଲେ, \"ସେ ମୋ ଭାଇଙ୍କ ଏକମାତ୍ର ପୁଅ।\" ପୁଅଟି ସୀତାଙ୍କ କିଏ?",
+    "options": [
+     "ପୁଅ",
+     "ଭାଇ",
+     "ସମ୍ପର୍କୀୟ ଭାଇ/ଭଉଣୀ",
+     "ନାତି",
+     "ପୁତୁରା ବା ଭଣଜା"
+    ],
+    "explanation": "ଭାଇଙ୍କ ପୁଅ ପୁତୁରା।"
+   },
+   {
+    "id": "q29",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "D, E ଙ୍କ ସ୍ତ୍ରୀ। F, E ଙ୍କ ପୁଅ। G, F ଙ୍କ ଝିଅ। D ଯଦି F ଙ୍କ ମା', ତେବେ D, G ଙ୍କ କିଏ?",
+    "options": [
+     "ମା'",
+     "ମାଉସୀ ବା ପିଉସୀ",
+     "ଭଉଣୀ",
+     "ଜେଜେମା' ବା ଆଈ",
+     "ଝିଅ"
+    ],
+    "explanation": "D ହେଉଛନ୍ତି G ଙ୍କ ବାପାଙ୍କ ମା'।"
+   },
+   {
+    "id": "q30",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "କବୀର 20 ମି. ପୂର୍ବ, ତା'ପରେ 12 ମି. ଉତ୍ତର ଓ ଶେଷରେ 4 ମି. ପଶ୍ଚିମକୁ ଚାଲିଲେ। ଆରମ୍ଭ ସ୍ଥାନ ଏବେ କେତେ ଦୂର (ମି.)?",
+    "options": [
+     "22",
+     "20",
+     "24",
+     "19",
+     "27"
+    ],
+    "explanation": "ମୋଟରେ ପୂର୍ବ-ପଶ୍ଚିମ 16 ମି. ଓ ଉତ୍ତର-ଦକ୍ଷିଣ 12 ମି.: √(256 + 144) = 20।"
+   },
+   {
+    "id": "q31",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "ଝିଅଟିଏ ପୂର୍ବକୁ ମୁହଁ କରିଛି। ସେ ବାମ, ତା'ପରେ ବାମ, ତା'ପରେ ଡାହାଣ, ତା'ପରେ ବାମକୁ ବୁଲିଲା। ଏବେ ସେ କେଉଁ ଦିଗକୁ ମୁହଁ କରିଛି?",
+    "options": [
+     "ଉତ୍ତର",
+     "ପୂର୍ବ",
+     "ଦକ୍ଷିଣ",
+     "ପଶ୍ଚିମ",
+     "ଦକ୍ଷିଣ-ପୂର୍ବ"
+    ],
+    "explanation": "ପ୍ରତି ବୁଲାଣି ଏକ ଚତୁର୍ଥାଂଶ; ଶେଷରେ ପଶ୍ଚିମକୁ ମୁହଁ।"
+   },
+   {
+    "id": "q32",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "A, B, C, D, E, F ଓ G ସାତଜଣ ଗୋଲ ଟେବୁଲ ଚାରିପଟେ କେନ୍ଦ୍ରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। C, F ର ବାମରେ ଦ୍ୱିତୀୟ। F, B ର ବାମରେ ତୃତୀୟ। C, G ର ଡାହାଣରେ ତୃତୀୟ। F, E ର ଡାହାଣରେ ତୃତୀୟ। D, G ପାଖରେ।\n\nA ର ଠିକ୍ ବାମରେ କିଏ?",
+    "options": [
+     "C",
+     "B",
+     "F",
+     "G",
+     "D"
+    ],
+    "explanation": "ଘଣ୍ଟା କଣ୍ଟା ଦିଗରେ: A, C, E, B, G, D, F। କେନ୍ଦ୍ରକୁ ମୁହଁ କଲେ ବାମ ହେଉଛି ଘଣ୍ଟା କଣ୍ଟା ଦିଗ।"
+   },
+   {
+    "id": "q33",
+    "correctIndex": 4,
+    "difficulty": "hard",
+    "text": "A, B, C, D, E, F ଓ G ସାତଜଣ ଗୋଲ ଟେବୁଲ ଚାରିପଟେ କେନ୍ଦ୍ରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। C, F ର ବାମରେ ଦ୍ୱିତୀୟ। F, B ର ବାମରେ ତୃତୀୟ। C, G ର ଡାହାଣରେ ତୃତୀୟ। F, E ର ଡାହାଣରେ ତୃତୀୟ। D, G ପାଖରେ।\n\nC ର ଡାହାଣରେ ଦ୍ୱିତୀୟ କିଏ?",
+    "options": [
+     "G",
+     "D",
+     "E",
+     "B",
+     "F"
+    ],
+    "explanation": "ଘଣ୍ଟା କଣ୍ଟା ଦିଗରେ: A, C, E, B, G, D, F। କେନ୍ଦ୍ରକୁ ମୁହଁ କଲେ ବାମ ହେଉଛି ଘଣ୍ଟା କଣ୍ଟା ଦିଗ।"
+   },
+   {
+    "id": "q34",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "A, B, C, D, E, F ଓ G ସାତଜଣ ଗୋଲ ଟେବୁଲ ଚାରିପଟେ କେନ୍ଦ୍ରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। C, F ର ବାମରେ ଦ୍ୱିତୀୟ। F, B ର ବାମରେ ତୃତୀୟ। C, G ର ଡାହାଣରେ ତୃତୀୟ। F, E ର ଡାହାଣରେ ତୃତୀୟ। D, G ପାଖରେ।\n\nB ର ବାମରେ ତୃତୀୟ କିଏ?",
+    "options": [
+     "A",
+     "F",
+     "G",
+     "E",
+     "C"
+    ],
+    "explanation": "ଘଣ୍ଟା କଣ୍ଟା ଦିଗରେ: A, C, E, B, G, D, F। କେନ୍ଦ୍ରକୁ ମୁହଁ କଲେ ବାମ ହେଉଛି ଘଣ୍ଟା କଣ୍ଟା ଦିଗ।"
+   },
+   {
+    "id": "q35",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "A, B, C, D, E, F ଓ G ସାତଜଣ ଗୋଲ ଟେବୁଲ ଚାରିପଟେ କେନ୍ଦ୍ରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। C, F ର ବାମରେ ଦ୍ୱିତୀୟ। F, B ର ବାମରେ ତୃତୀୟ। C, G ର ଡାହାଣରେ ତୃତୀୟ। F, E ର ଡାହାଣରେ ତୃତୀୟ। D, G ପାଖରେ।\n\nE ର ଡାହାଣରେ ତୃତୀୟ କିଏ?",
+    "options": [
+     "D",
+     "C",
+     "F",
+     "A",
+     "G"
+    ],
+    "explanation": "ଘଣ୍ଟା କଣ୍ଟା ଦିଗରେ: A, C, E, B, G, D, F। କେନ୍ଦ୍ରକୁ ମୁହଁ କଲେ ବାମ ହେଉଛି ଘଣ୍ଟା କଣ୍ଟା ଦିଗ।"
+   },
+   {
+    "id": "q36",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "A, B, C, D, E, F ଓ G ସାତଜଣ ଗୋଲ ଟେବୁଲ ଚାରିପଟେ କେନ୍ଦ୍ରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। C, F ର ବାମରେ ଦ୍ୱିତୀୟ। F, B ର ବାମରେ ତୃତୀୟ। C, G ର ଡାହାଣରେ ତୃତୀୟ। F, E ର ଡାହାଣରେ ତୃତୀୟ। D, G ପାଖରେ।\n\nG ର ଠିକ୍ ଡାହାଣରେ କିଏ?",
+    "options": [
+     "B",
+     "D",
+     "C",
+     "E",
+     "A"
+    ],
+    "explanation": "ଘଣ୍ଟା କଣ୍ଟା ଦିଗରେ: A, C, E, B, G, D, F। କେନ୍ଦ୍ରକୁ ମୁହଁ କଲେ ବାମ ହେଉଛି ଘଣ୍ଟା କଣ୍ଟା ଦିଗ।"
+   },
+   {
+    "id": "q37",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "ଏହି ଶ୍ରେଣୀ ଦେଖନ୍ତୁ:\nM 7 @ X $ & G J T D # N 4 9 R W Z 8 E 6 * 2\n\nକେତୋଟି ଚିହ୍ନର ଠିକ୍ ପୂର୍ବରୁ ସଂଖ୍ୟା ଓ ଠିକ୍ ପରେ ଅକ୍ଷର ଅଛି?",
+    "options": [
+     "2",
+     "3",
+     "1",
+     "4",
+     "0"
+    ],
+    "explanation": "7 @ X।"
+   },
+   {
+    "id": "q38",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "ଏହି ଶ୍ରେଣୀ ଦେଖନ୍ତୁ:\nM 7 @ X $ & G J T D # N 4 9 R W Z 8 E 6 * 2\n\nଡାହାଣ ମୁଣ୍ଡରୁ ନବମ କେଉଁଟି?",
+    "options": [
+     "J",
+     "2",
+     "Z",
+     "4",
+     "9"
+    ],
+    "explanation": "2 ରୁ ପଛକୁ ଗଣନ୍ତୁ: ନବମ ହେଉଛି 9।"
+   },
+   {
+    "id": "q39",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "ଏହି ଶ୍ରେଣୀ ଦେଖନ୍ତୁ:\nM 7 @ X $ & G J T D # N 4 9 R W Z 8 E 6 * 2\n\nକେତୋଟି ଅକ୍ଷରର ଠିକ୍ ପରେ ଅକ୍ଷର ଅଛି?",
+    "options": [
+     "6",
+     "7",
+     "8",
+     "5",
+     "4"
+    ],
+    "explanation": "G J, J T, T D, R W, W Z।"
+   },
+   {
+    "id": "q40",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "ଛାତ୍ରଙ୍କ ଧାଡ଼ିରେ ଅନିଲ ବାମ ମୁଣ୍ଡରୁ 17 ନମ୍ବର ଓ ଡାହାଣ ମୁଣ୍ଡରୁ 26 ନମ୍ବରରେ ଅଛି। ଧାଡ଼ିରେ କେତେଜଣ ଛାତ୍ର ଅଛନ୍ତି?",
+    "options": [
+     "43",
+     "42",
+     "44",
+     "41",
+     "40"
+    ],
+    "explanation": "17 + 26 − 1 = 42। ଅନିଲ ଦୁଇଥର ଗଣାହୁଏ, ତେଣୁ 1 କମାନ୍ତୁ।"
+   },
+   {
+    "id": "q41",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "ପ୍ରଶ୍ନ ଚିହ୍ନ ସ୍ଥାନରେ ପାଖାପାଖି କେତେ ଆସିବ?\n39.97% of 249.8 + 12.02 × 15.01 = ?",
+    "options": [
+     "300",
+     "260",
+     "320",
+     "280",
+     "240"
+    ],
+    "explanation": "40% of 250 = 100; 12 × 15 = 180; total 280।"
+   },
+   {
+    "id": "q42",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "ପ୍ରଶ୍ନ ଚିହ୍ନ ସ୍ଥାନରେ ପାଖାପାଖି କେତେ ଆସିବ?\n√899.5 × 7.98 − 59.6 = ?",
+    "options": [
+     "180",
+     "195",
+     "165",
+     "210",
+     "150"
+    ],
+    "explanation": "30 × 8 − 60 = 180।"
+   },
+   {
+    "id": "q43",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "ପ୍ରଶ୍ନ ଚିହ୍ନ ସ୍ଥାନରେ ପାଖାପାଖି କେତେ ଆସିବ?\n1199.7 ÷ 23.99 + 18.02 × 4.99 = ?",
+    "options": [
+     "155",
+     "125",
+     "170",
+     "110",
+     "140"
+    ],
+    "explanation": "1200 ÷ 24 = 50; 18 × 5 = 90; total 140।"
+   },
+   {
+    "id": "q44",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "ପ୍ରଶ୍ନ ଚିହ୍ନ ସ୍ଥାନରେ ପାଖାପାଖି କେତେ ଆସିବ?\n74.98% of 320.2 − ? = 99.9",
+    "options": [
+     "155",
+     "140",
+     "125",
+     "170",
+     "110"
+    ],
+    "explanation": "75% of 320 = 240; 240 − 100 = 140।"
+   },
+   {
+    "id": "q45",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "ପ୍ରଶ୍ନ ଚିହ୍ନ ସ୍ଥାନରେ ପାଖାପାଖି କେତେ ଆସିବ?\n(15.02)² + 24.97 × 7.03 = ?",
+    "options": [
+     "425",
+     "375",
+     "400",
+     "450",
+     "350"
+    ],
+    "explanation": "225 + 175 = 400।"
+   },
+   {
+    "id": "q46",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "ପ୍ରଶ୍ନ ଚିହ୍ନ ସ୍ଥାନରେ କ'ଣ ଆସିବ?\n8, 9, 20, 63, 256, ?",
+    "options": [
+     "1285",
+     "1280",
+     "1290",
+     "1024",
+     "1545"
+    ],
+    "explanation": "× 1 + 1, × 2 + 2, × 3 + 3, × 4 + 4, × 5 + 5।"
+   },
+   {
+    "id": "q47",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "ପ୍ରଶ୍ନ ଚିହ୍ନ ସ୍ଥାନରେ କ'ଣ ଆସିବ?\n16, 8, 12, 30, 105, ?",
+    "options": [
+     "450",
+     "420",
+     "472.5",
+     "525",
+     "367.5"
+    ],
+    "explanation": "0.5, 1.5, 2.5, 3.5, 4.5 ଗୁଣ।"
+   },
+   {
+    "id": "q48",
+    "correctIndex": 4,
+    "difficulty": "easy",
+    "text": "ପ୍ରଶ୍ନ ଚିହ୍ନ ସ୍ଥାନରେ କ'ଣ ଆସିବ?\n11, 12, 20, 47, 111, ?",
+    "options": [
+     "230",
+     "242",
+     "221",
+     "216",
+     "236"
+    ],
+    "explanation": "1, 8, 27, 64, 125 ଯୋଗ।"
+   },
+   {
+    "id": "q49",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "ପ୍ରଶ୍ନ ଚିହ୍ନ ସ୍ଥାନରେ କ'ଣ ଆସିବ?\n360, 180, 60, 15, 3, ?",
+    "options": [
+     "1",
+     "2",
+     "1.5",
+     "0.5",
+     "3"
+    ],
+    "explanation": "2, 3, 4, 5, 6 ଦ୍ୱାରା ଭାଗ।"
+   },
+   {
+    "id": "q50",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "ପ୍ରଶ୍ନ ଚିହ୍ନ ସ୍ଥାନରେ କ'ଣ ଆସିବ?\n13, 29, 61, 125, 253, ?",
+    "options": [
+     "507",
+     "509",
+     "515",
+     "506",
+     "483"
+    ],
+    "explanation": "ପ୍ରତି ପଦ = 2 × ଆଗ ପଦ + 3।"
+   },
+   {
+    "id": "q51",
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "text": "ଦୁଇଟି ସମୀକରଣ ସମାଧାନ କରି x ଓ y ର ତୁଳନା କରନ୍ତୁ:\nI. x² − 20x + 99 = 0\nII. y² − 15y + 54 = 0",
+    "options": [
+     "x > y",
+     "x ≥ y",
+     "x < y",
+     "x ≤ y",
+     "x = y, ବା କୌଣସି ନିର୍ଦ୍ଦିଷ୍ଟ ସମ୍ପର୍କ ନାହିଁ"
+    ],
+    "explanation": "x = 11 ବା 9; y = 9 ବା 6।"
+   },
+   {
+    "id": "q52",
+    "correctIndex": 4,
+    "difficulty": "easy",
+    "text": "ଦୁଇଟି ସମୀକରଣ ସମାଧାନ କରି x ଓ y ର ତୁଳନା କରନ୍ତୁ:\nI. x² + x − 30 = 0\nII. y² − 5y − 14 = 0",
+    "options": [
+     "x > y",
+     "x ≥ y",
+     "x < y",
+     "x ≤ y",
+     "x = y, ବା କୌଣସି ନିର୍ଦ୍ଦିଷ୍ଟ ସମ୍ପର୍କ ନାହିଁ"
+    ],
+    "explanation": "x = 5 ବା −6; y = 7 ବା −2।"
+   },
+   {
+    "id": "q53",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "ଦୁଇଟି ସମୀକରଣ ସମାଧାନ କରି x ଓ y ର ତୁଳନା କରନ୍ତୁ:\nI. x² + 7x + 10 = 0\nII. y² + 13y + 40 = 0",
+    "options": [
+     "x > y",
+     "x ≥ y",
+     "x < y",
+     "x ≤ y",
+     "x = y, ବା କୌଣସି ନିର୍ଦ୍ଦିଷ୍ଟ ସମ୍ପର୍କ ନାହିଁ"
+    ],
+    "explanation": "x = −2 ବା −5; y = −5 ବା −8।"
+   },
+   {
+    "id": "q54",
+    "correctIndex": 2,
+    "difficulty": "easy",
+    "text": "ଦୁଇଟି ସମୀକରଣ ସମାଧାନ କରି x ଓ y ର ତୁଳନା କରନ୍ତୁ:\nI. x² − 16 = 0\nII. y² − 11y + 30 = 0",
+    "options": [
+     "x > y",
+     "x ≥ y",
+     "x < y",
+     "x ≤ y",
+     "x = y, ବା କୌଣସି ନିର୍ଦ୍ଦିଷ୍ଟ ସମ୍ପର୍କ ନାହିଁ"
+    ],
+    "explanation": "x = 4 ବା −4; y = 6 ବା 5।"
+   },
+   {
+    "id": "q55",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "ଦୁଇଟି ସମୀକରଣ ସମାଧାନ କରି x ଓ y ର ତୁଳନା କରନ୍ତୁ:\nI. x² − 13x + 30 = 0\nII. y² − 12y + 32 = 0",
+    "options": [
+     "x > y",
+     "x ≥ y",
+     "x < y",
+     "x ≤ y",
+     "x = y, ବା କୌଣସି ନିର୍ଦ୍ଦିଷ୍ଟ ସମ୍ପର୍କ ନାହିଁ"
+    ],
+    "explanation": "x = 10 ବା 3; y = 8 ବା 4।"
+   },
+   {
+    "id": "q56",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "ପାଞ୍ଚଟି ଗ୍ରାମ୍ୟ ଶାଖାରୁ ଋଣ ପାଇଥିବା ଚାଷୀ (ସଂଖ୍ୟା)\nଶାଖା | ଧାନ | ପନିପରିବା | ଗାଈଗୋରୁ\nP | 160 | 60 | 60\nQ | 80 | 40 | 40\nR | 120 | 180 | 100\nS | 150 | 210 | 90\nT | 240 | 180 | 50\n\nS ର ମୋଟ ଚାଷୀ ସଂଖ୍ୟା କେତେ?",
+    "options": [
+     "450",
+     "480",
+     "420",
+     "510",
+     "390"
+    ],
+    "explanation": "150 + 210 + 90 = 450।"
+   },
+   {
+    "id": "q57",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "ପାଞ୍ଚଟି ଗ୍ରାମ୍ୟ ଶାଖାରୁ ଋଣ ପାଇଥିବା ଚାଷୀ (ସଂଖ୍ୟା)\nଶାଖା | ଧାନ | ପନିପରିବା | ଗାଈଗୋରୁ\nP | 160 | 60 | 60\nQ | 80 | 40 | 40\nR | 120 | 180 | 100\nS | 150 | 210 | 90\nT | 240 | 180 | 50\n\n\"ଧାନ\" ସ୍ତମ୍ଭର ପାଞ୍ଚଟି ସଂଖ୍ୟାର ହାରାହାରି କେତେ?",
+    "options": [
+     "160",
+     "140",
+     "150",
+     "170",
+     "130"
+    ],
+    "explanation": "750 ÷ 5 = 150।"
+   },
+   {
+    "id": "q58",
+    "correctIndex": 4,
+    "difficulty": "easy",
+    "text": "ପାଞ୍ଚଟି ଗ୍ରାମ୍ୟ ଶାଖାରୁ ଋଣ ପାଇଥିବା ଚାଷୀ (ସଂଖ୍ୟା)\nଶାଖା | ଧାନ | ପନିପରିବା | ଗାଈଗୋରୁ\nP | 160 | 60 | 60\nQ | 80 | 40 | 40\nR | 120 | 180 | 100\nS | 150 | 210 | 90\nT | 240 | 180 | 50\n\nR ର ମୋଟର କେତେ ପ୍ରତିଶତ \"ପନିପରିବା\"?",
+    "options": [
+     "50",
+     "40",
+     "55",
+     "35",
+     "45"
+    ],
+    "explanation": "180 ÷ 400 × 100 = 45।"
+   },
+   {
+    "id": "q59",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "ପାଞ୍ଚଟି ଗ୍ରାମ୍ୟ ଶାଖାରୁ ଋଣ ପାଇଥିବା ଚାଷୀ (ସଂଖ୍ୟା)\nଶାଖା | ଧାନ | ପନିପରିବା | ଗାଈଗୋରୁ\nP | 160 | 60 | 60\nQ | 80 | 40 | 40\nR | 120 | 180 | 100\nS | 150 | 210 | 90\nT | 240 | 180 | 50\n\nP ଓ R ର ମିଶା \"ଗାଈଗୋରୁ\" ଏବଂ Q ଓ T ର ମିଶା \"ପନିପରିବା\" ର ଅନୁପାତ କେତେ?",
+    "options": [
+     "11 : 8",
+     "9 : 11",
+     "2 : 3",
+     "8 : 11",
+     "5 : 6"
+    ],
+    "explanation": "(60 + 100) : (40 + 180) = 160 : 220 = 8 : 11।"
+   },
+   {
+    "id": "q60",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "ପାଞ୍ଚଟି ଗ୍ରାମ୍ୟ ଶାଖାରୁ ଋଣ ପାଇଥିବା ଚାଷୀ (ସଂଖ୍ୟା)\nଶାଖା | ଧାନ | ପନିପରିବା | ଗାଈଗୋରୁ\nP | 160 | 60 | 60\nQ | 80 | 40 | 40\nR | 120 | 180 | 100\nS | 150 | 210 | 90\nT | 240 | 180 | 50\n\nQ ରେ \"ଧାନ\", \"ପନିପରିବା\" ଠାରୁ କେତେ ପ୍ରତିଶତ ଅଧିକ?",
+    "options": [
+     "110",
+     "100",
+     "90",
+     "120",
+     "80"
+    ],
+    "explanation": "(80 − 40) ÷ 40 × 100 = 100।"
+   },
+   {
+    "id": "q61",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "ପାଞ୍ଚଟି ସ୍କୁଲ୍ ଲଗାଇଥିବା ଗଛ (ସଂଖ୍ୟା)\nସ୍କୁଲ୍ | ଆମ୍ବ | ନିମ୍ବ | ଶାଗୁଆନ\nF | 50 | 110 | 60\nG | 240 | 120 | 140\nH | 160 | 120 | 120\nI | 120 | 100 | 180\nJ | 230 | 180 | 220\n\nI ର ମୋଟ ଗଛ ସଂଖ୍ୟା କେତେ?",
+    "options": [
+     "430",
+     "370",
+     "460",
+     "400",
+     "340"
+    ],
+    "explanation": "120 + 100 + 180 = 400।"
+   },
+   {
+    "id": "q62",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "ପାଞ୍ଚଟି ସ୍କୁଲ୍ ଲଗାଇଥିବା ଗଛ (ସଂଖ୍ୟା)\nସ୍କୁଲ୍ | ଆମ୍ବ | ନିମ୍ବ | ଶାଗୁଆନ\nF | 50 | 110 | 60\nG | 240 | 120 | 140\nH | 160 | 120 | 120\nI | 120 | 100 | 180\nJ | 230 | 180 | 220\n\n\"ଆମ୍ବ\" ସ୍ତମ୍ଭର ପାଞ୍ଚଟି ସଂଖ୍ୟାର ହାରାହାରି କେତେ?",
+    "options": [
+     "160",
+     "170",
+     "150",
+     "180",
+     "140"
+    ],
+    "explanation": "800 ÷ 5 = 160।"
+   },
+   {
+    "id": "q63",
+    "correctIndex": 4,
+    "difficulty": "hard",
+    "text": "ପାଞ୍ଚଟି ସ୍କୁଲ୍ ଲଗାଇଥିବା ଗଛ (ସଂଖ୍ୟା)\nସ୍କୁଲ୍ | ଆମ୍ବ | ନିମ୍ବ | ଶାଗୁଆନ\nF | 50 | 110 | 60\nG | 240 | 120 | 140\nH | 160 | 120 | 120\nI | 120 | 100 | 180\nJ | 230 | 180 | 220\n\nH ର ମୋଟର କେତେ ପ୍ରତିଶତ \"ନିମ୍ବ\"?",
+    "options": [
+     "35",
+     "25",
+     "40",
+     "20",
+     "30"
+    ],
+    "explanation": "120 ÷ 400 × 100 = 30।"
+   },
+   {
+    "id": "q64",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "ପାଞ୍ଚଟି ସ୍କୁଲ୍ ଲଗାଇଥିବା ଗଛ (ସଂଖ୍ୟା)\nସ୍କୁଲ୍ | ଆମ୍ବ | ନିମ୍ବ | ଶାଗୁଆନ\nF | 50 | 110 | 60\nG | 240 | 120 | 140\nH | 160 | 120 | 120\nI | 120 | 100 | 180\nJ | 230 | 180 | 220\n\nF ଓ H ର ମିଶା \"ଶାଗୁଆନ\" ଏବଂ G ଓ J ର ମିଶା \"ନିମ୍ବ\" ର ଅନୁପାତ କେତେ?",
+    "options": [
+     "5 : 3",
+     "3 : 5",
+     "4 : 5",
+     "1 : 2",
+     "5 : 6"
+    ],
+    "explanation": "(60 + 120) : (120 + 180) = 180 : 300 = 3 : 5।"
+   },
+   {
+    "id": "q65",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "ପାଞ୍ଚଟି ସ୍କୁଲ୍ ଲଗାଇଥିବା ଗଛ (ସଂଖ୍ୟା)\nସ୍କୁଲ୍ | ଆମ୍ବ | ନିମ୍ବ | ଶାଗୁଆନ\nF | 50 | 110 | 60\nG | 240 | 120 | 140\nH | 160 | 120 | 120\nI | 120 | 100 | 180\nJ | 230 | 180 | 220\n\nG ରେ \"ଆମ୍ବ\", \"ନିମ୍ବ\" ଠାରୁ କେତେ ପ୍ରତିଶତ ଅଧିକ?",
+    "options": [
+     "110",
+     "90",
+     "100",
+     "120",
+     "80"
+    ],
+    "explanation": "(240 − 120) ÷ 120 × 100 = 100।"
+   },
+   {
+    "id": "q66",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "ଜିନିଷର ଲେଖା ମୂଲ୍ୟ କ୍ରୟ ମୂଲ୍ୟଠାରୁ 60% ଅଧିକ। 25% ରିହାତିରେ ବିକିଲେ ଲାଭ ପ୍ରତିଶତ କେତେ?",
+    "options": [
+     "20",
+     "24",
+     "16",
+     "28",
+     "12"
+    ],
+    "explanation": "କ୍ରୟ 100 ଧରନ୍ତୁ: ଲେଖା ମୂଲ୍ୟ 160, ବିକ୍ରୟ 160 × 75 ÷ 100 = 120।"
+   },
+   {
+    "id": "q67",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "₹8000 ଉପରେ ବାର୍ଷିକ 15% ହାରରେ 2 ବର୍ଷର ଚକ୍ରବୃଦ୍ଧି ସୁଧ କେତେ (₹)?",
+    "options": [
+     "2400",
+     "2630",
+     "2580",
+     "2680",
+     "2520"
+    ],
+    "explanation": "ପ୍ରଥମ ବର୍ଷ 1200; ଦ୍ୱିତୀୟ ବର୍ଷ 9200 ର 15% = 1380; ମୋଟ 2580।"
+   },
+   {
+    "id": "q68",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "A ₹36000 12 ମାସ ପାଇଁ ଓ B ₹48000 6 ମାସ ପାଇଁ ବ୍ୟବସାୟରେ ଲଗାଇଲେ। ଲାଭ ₹22500। A ଙ୍କ ଅଂଶ କେତେ (₹)?",
+    "options": [
+     "14300",
+     "12700",
+     "15100",
+     "11900",
+     "13500"
+    ],
+    "explanation": "36000 × 12 : 48000 × 6 = 3 : 2; A ପାଇବେ 13500।"
+   },
+   {
+    "id": "q69",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "ଗୋଟିଏ ଟ୍ୟାପ୍ 10 ଘଣ୍ଟାରେ ଟାଙ୍କି ଭରେ। ଏକ ଛିଦ୍ର ଭର୍ତ୍ତି ଟାଙ୍କିକୁ 15 ଘଣ୍ଟାରେ ଖାଲି କରେ। ଦୁଇଟିଯାକ ଖୋଲା ଥିଲେ ଖାଲି ଟାଙ୍କି କେତେ ଘଣ୍ଟାରେ ଭରିବ?",
+    "options": [
+     "32",
+     "28",
+     "34",
+     "30",
+     "26"
+    ],
+    "explanation": "ଘଣ୍ଟାକୁ 1/10 − 1/15 = 1/30 ଅଂଶ ଭରେ।"
+   },
+   {
+    "id": "q70",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "ବସ୍ ଗୋଟିଏ ସହରକୁ 30 କି.ମି./ଘଣ୍ଟାରେ ଯାଇ ସେହି ରାସ୍ତାରେ 45 କି.ମି./ଘଣ୍ଟାରେ ଫେରେ। ହାରାହାରି ବେଗ କେତେ (କି.ମି./ଘଣ୍ଟା)?",
+    "options": [
+     "37.5",
+     "36",
+     "32",
+     "41",
+     "30"
+    ],
+    "explanation": "2 × 30 × 45 ÷ (30 + 45) = 36।"
+   },
+   {
+    "id": "q71",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "₹32 କିଲୋ ଚାଉଳ ସହ ₹50 କିଲୋ ଚାଉଳ କେଉଁ ଅନୁପାତରେ ମିଶାଇଲେ ମିଶ୍ରଣର ଦାମ କିଲୋ ₹38 ହେବ?",
+    "options": [
+     "1 : 2",
+     "3 : 1",
+     "1 : 1",
+     "2 : 1",
+     "3 : 4"
+    ],
+    "explanation": "(50 − 38) : (38 − 32) = 12 : 6 = 2 : 1।"
+   },
+   {
+    "id": "q72",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "ଗୋଟିଏ ବ୍ୟାଗ୍‌ରେ 4ଟି ଲାଲ ଓ 6ଟି କଳା ବଲ୍ ଅଛି। ଦୁଇଟି ବଲ୍ ଏକାଠି ନିଆଗଲା। ଦୁଇଟିଯାକ ଲାଲ ହେବାର ସମ୍ଭାବନା କେତେ?",
+    "options": [
+     "2/15",
+     "1/3",
+     "8/15",
+     "2/5",
+     "1/100"
+    ],
+    "explanation": "4/10 × 3/9 = 2/15।"
+   },
+   {
+    "id": "q73",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "ନିର୍ବାଚନରେ ଦୁଇଜଣ ଠିଆ ହେଲେ ଓ 7500ଟି ବୈଧ ଭୋଟ୍ ପଡ଼ିଲା। ବିଜେତା 58% ପାଇଲେ। ସେ କେତେ ଭୋଟ୍‌ରେ ଜିତିଲେ?",
+    "options": [
+     "1320",
+     "1080",
+     "1440",
+     "960",
+     "1200"
+    ],
+    "explanation": "ପରାଜିତ 42% ପାଇଲେ। 7500 ର 58% − 42% = 16% = 1200।"
+   },
+   {
+    "id": "q74",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "ବାପା ଓ ପୁଅଙ୍କ ବର୍ତ୍ତମାନ ବୟସର ଅନୁପାତ 5 : 2। 8 ବର୍ଷ ପରେ ଅନୁପାତ 2 : 1 ହେବ। ବାପାଙ୍କ ବର୍ତ୍ତମାନ ବୟସ କେତେ (ବର୍ଷ)?",
+    "options": [
+     "45",
+     "40",
+     "35",
+     "49",
+     "32"
+    ],
+    "explanation": "ବୟସ 40 ଓ 16: ଅନୁପାତ 5 : 2। 8 ବର୍ଷ ପରେ 48 : 24 = 2 : 1।"
+   },
+   {
+    "id": "q75",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "ସ୍ଥିର ପାଣିରେ ଡଙ୍ଗାର ବେଗ 16 କି.ମି./ଘଣ୍ଟା, ସ୍ରୋତର ବେଗ 5 କି.ମି./ଘଣ୍ଟା। ସ୍ରୋତ ବିପରୀତରେ 4 ଘଣ୍ଟାରେ କେତେ କି.ମି. ଯିବ?",
+    "options": [
+     "84",
+     "64",
+     "44",
+     "47",
+     "40"
+    ],
+    "explanation": "ବିପରୀତ ବେଗ 16 − 5 = 11; 11 × 4 = 44।"
+   },
+   {
+    "id": "q76",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "RIVER ଶବ୍ଦର ଅକ୍ଷରଗୁଡ଼ିକୁ କେତେ ଭିନ୍ନ ଉପାୟରେ ସଜାଯାଇପାରିବ?",
+    "options": [
+     "60",
+     "120",
+     "30",
+     "80",
+     "180"
+    ],
+    "explanation": "ଗୋଟିଏ ଅକ୍ଷର ଦୁଇଥର: 5! ÷ 2! = 60।"
+   },
+   {
+    "id": "q77",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "ଗୋଟିଏ ବଗିଚା 25 ମି. ଲମ୍ବା ଓ 16 ମି. ଚଉଡ଼ା। ବାହାର ପଟେ ଚାରିଆଡ଼େ 2 ମି. ଚଉଡ଼ା ରାସ୍ତା ଅଛି। ରାସ୍ତାର କ୍ଷେତ୍ରଫଳ କେତେ (ବର୍ଗ ମି.)?",
+    "options": [
+     "196",
+     "164",
+     "180",
+     "212",
+     "148"
+    ],
+    "explanation": "29 × 20 − 25 × 16 = 580 − 400 = 180।"
+   },
+   {
+    "id": "q78",
+    "correctIndex": 4,
+    "difficulty": "easy",
+    "text": "90 କି.ମି./ଘଣ୍ଟା ବେଗର ଟ୍ରେନ୍ ଗୋଟିଏ ଖୁଣ୍ଟକୁ 12 ସେକେଣ୍ଡରେ ପାର ହୁଏ। ଟ୍ରେନ୍‌ର ଲମ୍ବ କେତେ (ମି.)?",
+    "options": [
+     "320",
+     "280",
+     "340",
+     "260",
+     "300"
+    ],
+    "explanation": "90 କି.ମି./ଘଣ୍ଟା = 25 ମି./ସେକେଣ୍ଡ; 25 × 12 = 300।"
+   },
+   {
+    "id": "q79",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "14 ସେ.ମି. ବ୍ୟାସାର୍ଦ୍ଧ ଓ 5 ସେ.ମି. ଉଚ୍ଚତାର ସିଲିଣ୍ଡରର ଆୟତନ କେତେ ଘନ ସେ.ମି.? (π = 22/7)",
+    "options": [
+     "1540",
+     "3190",
+     "2992",
+     "3080",
+     "440"
+    ],
+    "explanation": "22/7 × 14 × 14 × 5 = 3080।"
+   },
+   {
+    "id": "q80",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "12 ଜଣଙ୍କ ହାରାହାରି ଓଜନ 35 କି.ଗ୍ରା.। ଆଉ ଜଣେ ଯୋଗ ଦେଲେ ହାରାହାରି 36 କି.ଗ୍ରା. ହୁଏ। ନୂଆ ଲୋକଙ୍କ ଓଜନ କେତେ (କି.ଗ୍ରା.)?",
+    "options": [
+     "51",
+     "48",
+     "45",
+     "54",
+     "42"
+    ],
+    "explanation": "13 × 36 − 12 × 35 = 468 − 420 = 48।"
+   }
+  ]
+ }
+}

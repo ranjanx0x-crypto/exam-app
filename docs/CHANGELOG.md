@@ -4,6 +4,7 @@
 
 - Two new exams: SBI PO (59 topics) and SBI Clerk / Junior Associate (60 topics), in the Bank group, with lessons, tests, guide, full test and one practice paper each. Patterns are from SBI's own 2026-27 notices.
 - New lessons: email, situation analysis, report and précis writing, and the history and role of SBI.
+- Four more Bank exams on the server: IBPS Clerk (60 topics), IBPS RRB Officer Scale I (61), IBPS RRB Office Assistant (61) and RBI Assistant (60), each with guide, full test and one practice paper. Patterns are from the 2026 IBPS and RBI notices. New lesson: Regional Rural Banks and NABARD.
 
 ## 0.2.6 (2027-01-02)
 

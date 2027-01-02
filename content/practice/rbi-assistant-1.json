@@ -1,0 +1,2837 @@
+{
+ "examId": "rbi-assistant-examination",
+ "paperId": "rbi-assistant-1",
+ "title": {
+  "en": "PrepOdisha Practice Paper 1",
+  "or": "PrepOdisha ଅଭ୍ୟାସ ପ୍ରଶ୍ନପତ୍ର 1"
+ },
+ "sections": [
+  {
+   "name": {
+    "en": "English Language",
+    "or": "ଇଂରାଜୀ ଭାଷା"
+   },
+   "questions": 30
+  },
+  {
+   "name": {
+    "en": "Numerical Ability",
+    "or": "ସଂଖ୍ୟାତ୍ମକ ଦକ୍ଷତା"
+   },
+   "questions": 35
+  },
+  {
+   "name": {
+    "en": "Reasoning Ability",
+    "or": "ତର୍କ ଦକ୍ଷତା"
+   },
+   "questions": 35
+  }
+ ],
+ "sets": {
+  "en": [
+   {
+    "id": "q1",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "Read the passage:\n\"In most offices the word 'meeting' is heard with a sigh. People sit for an hour, two of them speak, and the rest look at the clock. A small firm in Pune tried an odd cure. It took the chairs out of its meeting room.\nAt first the workers thought it was a joke. Standing, however, changed the way they talked. Nobody gave long speeches, for the speaker's own legs grew tired. The usual hour shrank to eighteen minutes. The manager had expected that quick meetings would lead to poor decisions, so for three months she kept a record of every decision and of whether it later had to be changed. The record showed no increase in mistakes.\nShe did learn that the cure did not suit everyone. One worker had a bad knee and another was expecting a child. For them a high stool was placed in the room, and no one thought less of them for using it. Nor did standing help when the subject was a difficult one: plans for the coming year were still made around a table, with tea. The firm's rule today is simple. Stand when you must share news, and sit when you must think.\"\n\nWhat was the \"odd cure\" that the firm tried?",
+    "options": [
+     "It stopped all meetings",
+     "It gave tea to every speaker",
+     "It put a clock on every desk",
+     "It removed the chairs from the meeting room",
+     "It hired a new manager"
+    ],
+    "explanation": "\"It took the chairs out of its meeting room.\""
+   },
+   {
+    "id": "q2",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "Read the passage:\n\"In most offices the word 'meeting' is heard with a sigh. People sit for an hour, two of them speak, and the rest look at the clock. A small firm in Pune tried an odd cure. It took the chairs out of its meeting room.\nAt first the workers thought it was a joke. Standing, however, changed the way they talked. Nobody gave long speeches, for the speaker's own legs grew tired. The usual hour shrank to eighteen minutes. The manager had expected that quick meetings would lead to poor decisions, so for three months she kept a record of every decision and of whether it later had to be changed. The record showed no increase in mistakes.\nShe did learn that the cure did not suit everyone. One worker had a bad knee and another was expecting a child. For them a high stool was placed in the room, and no one thought less of them for using it. Nor did standing help when the subject was a difficult one: plans for the coming year were still made around a table, with tea. The firm's rule today is simple. Stand when you must share news, and sit when you must think.\"\n\nWhy did people stop giving long speeches?",
+    "options": [
+     "Their legs grew tired",
+     "They were fined",
+     "The room was too hot",
+     "The clock had stopped",
+     "They had no news"
+    ],
+    "explanation": "The speaker's own legs grew tired."
+   },
+   {
+    "id": "q3",
+    "correctIndex": 4,
+    "difficulty": "hard",
+    "text": "Read the passage:\n\"In most offices the word 'meeting' is heard with a sigh. People sit for an hour, two of them speak, and the rest look at the clock. A small firm in Pune tried an odd cure. It took the chairs out of its meeting room.\nAt first the workers thought it was a joke. Standing, however, changed the way they talked. Nobody gave long speeches, for the speaker's own legs grew tired. The usual hour shrank to eighteen minutes. The manager had expected that quick meetings would lead to poor decisions, so for three months she kept a record of every decision and of whether it later had to be changed. The record showed no increase in mistakes.\nShe did learn that the cure did not suit everyone. One worker had a bad knee and another was expecting a child. For them a high stool was placed in the room, and no one thought less of them for using it. Nor did standing help when the subject was a difficult one: plans for the coming year were still made around a table, with tea. The firm's rule today is simple. Stand when you must share news, and sit when you must think.\"\n\nHow long did a meeting last after the change?",
+    "options": [
+     "One hour",
+     "Three months",
+     "Thirty minutes",
+     "Two hours",
+     "Eighteen minutes"
+    ],
+    "explanation": "\"The usual hour shrank to eighteen minutes.\""
+   },
+   {
+    "id": "q4",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "Read the passage:\n\"In most offices the word 'meeting' is heard with a sigh. People sit for an hour, two of them speak, and the rest look at the clock. A small firm in Pune tried an odd cure. It took the chairs out of its meeting room.\nAt first the workers thought it was a joke. Standing, however, changed the way they talked. Nobody gave long speeches, for the speaker's own legs grew tired. The usual hour shrank to eighteen minutes. The manager had expected that quick meetings would lead to poor decisions, so for three months she kept a record of every decision and of whether it later had to be changed. The record showed no increase in mistakes.\nShe did learn that the cure did not suit everyone. One worker had a bad knee and another was expecting a child. For them a high stool was placed in the room, and no one thought less of them for using it. Nor did standing help when the subject was a difficult one: plans for the coming year were still made around a table, with tea. The firm's rule today is simple. Stand when you must share news, and sit when you must think.\"\n\nWhy did the manager keep a record for three months?",
+    "options": [
+     "To count the number of chairs",
+     "To see if quick meetings led to poor decisions",
+     "To find out who came late",
+     "To choose a new office",
+     "To write a joke book"
+    ],
+    "explanation": "She feared that quick meetings would lead to poor decisions."
+   },
+   {
+    "id": "q5",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "Read the passage:\n\"In most offices the word 'meeting' is heard with a sigh. People sit for an hour, two of them speak, and the rest look at the clock. A small firm in Pune tried an odd cure. It took the chairs out of its meeting room.\nAt first the workers thought it was a joke. Standing, however, changed the way they talked. Nobody gave long speeches, for the speaker's own legs grew tired. The usual hour shrank to eighteen minutes. The manager had expected that quick meetings would lead to poor decisions, so for three months she kept a record of every decision and of whether it later had to be changed. The record showed no increase in mistakes.\nShe did learn that the cure did not suit everyone. One worker had a bad knee and another was expecting a child. For them a high stool was placed in the room, and no one thought less of them for using it. Nor did standing help when the subject was a difficult one: plans for the coming year were still made around a table, with tea. The firm's rule today is simple. Stand when you must share news, and sit when you must think.\"\n\nFor whom was a high stool placed in the room?",
+    "options": [
+     "Those who came late",
+     "The manager alone",
+     "Those who could not stand easily",
+     "Visitors from Pune",
+     "Those who spoke for an hour"
+    ],
+    "explanation": "It was for a worker with a bad knee and one who was expecting a child."
+   },
+   {
+    "id": "q6",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "Read the passage:\n\"In most offices the word 'meeting' is heard with a sigh. People sit for an hour, two of them speak, and the rest look at the clock. A small firm in Pune tried an odd cure. It took the chairs out of its meeting room.\nAt first the workers thought it was a joke. Standing, however, changed the way they talked. Nobody gave long speeches, for the speaker's own legs grew tired. The usual hour shrank to eighteen minutes. The manager had expected that quick meetings would lead to poor decisions, so for three months she kept a record of every decision and of whether it later had to be changed. The record showed no increase in mistakes.\nShe did learn that the cure did not suit everyone. One worker had a bad knee and another was expecting a child. For them a high stool was placed in the room, and no one thought less of them for using it. Nor did standing help when the subject was a difficult one: plans for the coming year were still made around a table, with tea. The firm's rule today is simple. Stand when you must share news, and sit when you must think.\"\n\nWhen do the workers still sit around a table?",
+    "options": [
+     "When they plan for the coming year",
+     "When they share news",
+     "When the manager is away",
+     "When a speech is short",
+     "When the stool is broken"
+    ],
+    "explanation": "Plans for the coming year were still made around a table, with tea."
+   },
+   {
+    "id": "q7",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "Read the passage:\n\"In most offices the word 'meeting' is heard with a sigh. People sit for an hour, two of them speak, and the rest look at the clock. A small firm in Pune tried an odd cure. It took the chairs out of its meeting room.\nAt first the workers thought it was a joke. Standing, however, changed the way they talked. Nobody gave long speeches, for the speaker's own legs grew tired. The usual hour shrank to eighteen minutes. The manager had expected that quick meetings would lead to poor decisions, so for three months she kept a record of every decision and of whether it later had to be changed. The record showed no increase in mistakes.\nShe did learn that the cure did not suit everyone. One worker had a bad knee and another was expecting a child. For them a high stool was placed in the room, and no one thought less of them for using it. Nor did standing help when the subject was a difficult one: plans for the coming year were still made around a table, with tea. The firm's rule today is simple. Stand when you must share news, and sit when you must think.\"\n\nWhich word is most nearly OPPOSITE in meaning to \"shrank\" as used in the passage?",
+    "options": [
+     "Fell",
+     "Shortened",
+     "Grew",
+     "Slept",
+     "Broke"
+    ],
+    "explanation": "To shrink is to become smaller; to grow is to become larger."
+   },
+   {
+    "id": "q8",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "Read the passage:\n\"In most offices the word 'meeting' is heard with a sigh. People sit for an hour, two of them speak, and the rest look at the clock. A small firm in Pune tried an odd cure. It took the chairs out of its meeting room.\nAt first the workers thought it was a joke. Standing, however, changed the way they talked. Nobody gave long speeches, for the speaker's own legs grew tired. The usual hour shrank to eighteen minutes. The manager had expected that quick meetings would lead to poor decisions, so for three months she kept a record of every decision and of whether it later had to be changed. The record showed no increase in mistakes.\nShe did learn that the cure did not suit everyone. One worker had a bad knee and another was expecting a child. For them a high stool was placed in the room, and no one thought less of them for using it. Nor did standing help when the subject was a difficult one: plans for the coming year were still made around a table, with tea. The firm's rule today is simple. Stand when you must share news, and sit when you must think.\"\n\nWhich is the best title for the passage?",
+    "options": [
+     "How to Repair a Chair",
+     "The Best Tea in Pune",
+     "Why Records Are Useless",
+     "A Day at the Clinic",
+     "Short Meetings on Your Feet"
+    ],
+    "explanation": "The passage is about meetings held standing, which became short."
+   },
+   {
+    "id": "q9",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "The sentence below has a blank, and comes from a passage on old coins:\n\"Before banks were common, people often _____ their coins in the ground.\"",
+    "options": [
+     "cooked",
+     "printed",
+     "planted out",
+     "buried",
+     "married"
+    ],
+    "explanation": "To bury is to hide under the ground."
+   },
+   {
+    "id": "q10",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "The sentence below has a blank, and comes from a passage on old coins:\n\"Many such pots were forgotten _____ their owners died suddenly.\"",
+    "options": [
+     "unless",
+     "when",
+     "so that",
+     "than",
+     "lest"
+    ],
+    "explanation": "\"When\" joins the two events in time."
+   },
+   {
+    "id": "q11",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "The sentence below has a blank, and comes from a passage on old coins:\n\"A farmer who finds one today must _____ it over to the government.\"",
+    "options": [
+     "head",
+     "eye",
+     "foot",
+     "hand",
+     "arm"
+    ],
+    "explanation": "\"Hand over\" means to give."
+   },
+   {
+    "id": "q12",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "The sentence below has a blank, and comes from a passage on old coins:\n\"The coins are then _____ by experts, who can tell their age from the marks.\"",
+    "options": [
+     "studied",
+     "studying",
+     "study",
+     "studies",
+     "to study"
+    ],
+    "explanation": "After \"are\" the passive needs the third form: \"studied\"."
+   },
+   {
+    "id": "q13",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "The sentence below has a blank, and comes from a passage on old coins:\n\"Even a worn coin is _____, because it tells us which king ruled the area.\"",
+    "options": [
+     "worthless",
+     "edible",
+     "noisy",
+     "careless",
+     "valuable"
+    ],
+    "explanation": "It gives useful facts, so it has value."
+   },
+   {
+    "id": "q14",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "Which part of the sentence has an error?\nThe news (A) / about the merger (B) / were announced (C) / last evening. (D)",
+    "options": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "No error"
+    ],
+    "explanation": "\"News\" is singular: \"was announced\"."
+   },
+   {
+    "id": "q15",
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "text": "Which part of the sentence has an error?\nShe prefers (A) / coffee than tea (B) / when she works (C) / at night. (D)",
+    "options": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "No error"
+    ],
+    "explanation": "\"Prefer\" is followed by \"to\": \"coffee to tea\"."
+   },
+   {
+    "id": "q16",
+    "correctIndex": 4,
+    "difficulty": "easy",
+    "text": "Which part of the sentence has an error?\nThe committee has (A) / decided to open (B) / two new branches (C) / next year. (D)",
+    "options": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "No error"
+    ],
+    "explanation": "The sentence is correct."
+   },
+   {
+    "id": "q17",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "Which part of the sentence has an error?\nI am looking forward (A) / to meet you (B) / at the annual (C) / function. (D)",
+    "options": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "No error"
+    ],
+    "explanation": "\"Look forward to\" takes the -ing form: \"to meeting you\"."
+   },
+   {
+    "id": "q18",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "Which part of the sentence has an error?\nOne of my friend (A) / works in (B) / the Reserve Bank (C) / at Bhubaneswar. (D)",
+    "options": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "No error"
+    ],
+    "explanation": "\"One of\" needs a plural noun: \"one of my friends\"."
+   },
+   {
+    "id": "q19",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "Fill in the blank: The rule is not _____ to workers who joined before 2010.",
+    "options": [
+     "applicant",
+     "application",
+     "applied for",
+     "applicable",
+     "appliance"
+    ],
+    "explanation": "An adjective is needed: the rule does not apply to them."
+   },
+   {
+    "id": "q20",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "Fill in the blank: The two friends divided the cost equally _____ themselves.",
+    "options": [
+     "among of",
+     "between",
+     "into",
+     "through",
+     "beside"
+    ],
+    "explanation": "\"Between\" is used for two persons."
+   },
+   {
+    "id": "q21",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "Fill in the blank: No sooner did the bell ring _____ the children ran out.",
+    "options": [
+     "when",
+     "then",
+     "that",
+     "than",
+     "as"
+    ],
+    "explanation": "\"No sooner ... than\" go together."
+   },
+   {
+    "id": "q22",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "Fill in the blank: The witness was asked to _____ her statement in writing.",
+    "options": [
+     "confirm",
+     "conform",
+     "confine",
+     "confuse",
+     "confront"
+    ],
+    "explanation": "To confirm is to say that something is true."
+   },
+   {
+    "id": "q23",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "Fill in the blank: The company could not _____ the loss and had to close two shops.",
+    "options": [
+     "bare",
+     "beer",
+     "bar",
+     "bore into",
+     "bear"
+    ],
+    "explanation": "To bear a loss is to stand it. \"Bare\" means uncovered."
+   },
+   {
+    "id": "q24",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "Arrange these sentences into a paragraph:\nP. The doctor examined it and found that only the battery was dead.\nQ. An old man came to the clinic one morning, saying that he had become completely deaf.\nR. He laughed, paid nothing, and walked home listening to the birds.\nS. Before testing his ears, the doctor asked to see the hearing aid that he wore.\nT. She put in a new one, and the man at once heard the clock on the wall.\n\nWhich sentence comes first?",
+    "options": [
+     "P",
+     "Q",
+     "R",
+     "S",
+     "T"
+    ],
+    "explanation": "The right order is Q-S-P-T-R."
+   },
+   {
+    "id": "q25",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "Arrange these sentences into a paragraph:\nP. The doctor examined it and found that only the battery was dead.\nQ. An old man came to the clinic one morning, saying that he had become completely deaf.\nR. He laughed, paid nothing, and walked home listening to the birds.\nS. Before testing his ears, the doctor asked to see the hearing aid that he wore.\nT. She put in a new one, and the man at once heard the clock on the wall.\n\nWhich sentence comes second?",
+    "options": [
+     "P",
+     "Q",
+     "R",
+     "S",
+     "T"
+    ],
+    "explanation": "The right order is Q-S-P-T-R."
+   },
+   {
+    "id": "q26",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "Arrange these sentences into a paragraph:\nP. The doctor examined it and found that only the battery was dead.\nQ. An old man came to the clinic one morning, saying that he had become completely deaf.\nR. He laughed, paid nothing, and walked home listening to the birds.\nS. Before testing his ears, the doctor asked to see the hearing aid that he wore.\nT. She put in a new one, and the man at once heard the clock on the wall.\n\nWhich sentence comes third?",
+    "options": [
+     "P",
+     "Q",
+     "R",
+     "S",
+     "T"
+    ],
+    "explanation": "The right order is Q-S-P-T-R."
+   },
+   {
+    "id": "q27",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "Arrange these sentences into a paragraph:\nP. The doctor examined it and found that only the battery was dead.\nQ. An old man came to the clinic one morning, saying that he had become completely deaf.\nR. He laughed, paid nothing, and walked home listening to the birds.\nS. Before testing his ears, the doctor asked to see the hearing aid that he wore.\nT. She put in a new one, and the man at once heard the clock on the wall.\n\nWhich sentence comes last?",
+    "options": [
+     "P",
+     "Q",
+     "R",
+     "S",
+     "T"
+    ],
+    "explanation": "The right order is Q-S-P-T-R."
+   },
+   {
+    "id": "q28",
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "text": "Choose the best replacement for the part in quotation marks:\nHe asked me \"where did I live\".",
+    "options": [
+     "where I did live",
+     "where do I live",
+     "that where I lived",
+     "where I lived",
+     "No improvement needed"
+    ],
+    "explanation": "In an indirect question the subject comes before the verb."
+   },
+   {
+    "id": "q29",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "Choose the best replacement for the part in quotation marks:\nIf it \"rains tomorrow\", the match will be put off.",
+    "options": [
+     "will rain tomorrow",
+     "rained tomorrow",
+     "would rain tomorrow",
+     "raining tomorrow",
+     "No improvement needed"
+    ],
+    "explanation": "After \"if\" use the simple present for the future."
+   },
+   {
+    "id": "q30",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "Choose the word closest in meaning to ABANDON.",
+    "options": [
+     "Collect",
+     "Leave",
+     "Protect",
+     "Repeat",
+     "Admire"
+    ],
+    "explanation": "To abandon is to leave something for ever."
+   },
+   {
+    "id": "q31",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "What should come in place of the question mark?\n55% of 620 − 17 × 13 = ?",
+    "options": [
+     "132",
+     "108",
+     "144",
+     "120",
+     "96"
+    ],
+    "explanation": "341 − 221 = 120."
+   },
+   {
+    "id": "q32",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "What should come in place of the question mark?\n1344 ÷ 21 + 15² = ?",
+    "options": [
+     "289",
+     "305",
+     "273",
+     "321",
+     "257"
+    ],
+    "explanation": "64 + 225 = 289."
+   },
+   {
+    "id": "q33",
+    "correctIndex": 4,
+    "difficulty": "hard",
+    "text": "What should come in place of the question mark?\n√2025 + 12² − 89 = ?",
+    "options": [
+     "108",
+     "92",
+     "116",
+     "84",
+     "100"
+    ],
+    "explanation": "45 + 144 − 89 = 100."
+   },
+   {
+    "id": "q34",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "What should come in place of the question mark?\n2/5 of 785 + 3/4 of 248 = ?",
+    "options": [
+     "525",
+     "500",
+     "475",
+     "550",
+     "450"
+    ],
+    "explanation": "314 + 186 = 500."
+   },
+   {
+    "id": "q35",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "What should come in place of the question mark?\n?% of 1250 = 450",
+    "options": [
+     "40",
+     "32",
+     "36",
+     "44",
+     "28"
+    ],
+    "explanation": "450 ÷ 1250 × 100 = 36."
+   },
+   {
+    "id": "q36",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "What should come in place of the question mark?\n48.6 + 73.9 − 22.5 = ?",
+    "options": [
+     "100",
+     "107",
+     "93",
+     "114",
+     "86"
+    ],
+    "explanation": "122.5 − 22.5 = 100."
+   },
+   {
+    "id": "q37",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "What should come in place of the question mark?\n(729 ÷ 27) × 14 − 128 = ?",
+    "options": [
+     "265",
+     "235",
+     "250",
+     "280",
+     "220"
+    ],
+    "explanation": "27 × 14 = 378; 378 − 128 = 250."
+   },
+   {
+    "id": "q38",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "What should come in place of the question mark?\n? × 36 = 2000 − 344",
+    "options": [
+     "49",
+     "43",
+     "52",
+     "40",
+     "46"
+    ],
+    "explanation": "1656 ÷ 36 = 46."
+   },
+   {
+    "id": "q39",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "What should come in place of the question mark?\n37.5% of 640 + 15% of 400 = ?",
+    "options": [
+     "320",
+     "280",
+     "340",
+     "300",
+     "260"
+    ],
+    "explanation": "240 + 60 = 300."
+   },
+   {
+    "id": "q40",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "What should come in place of the question mark?\n8³ − 16 × 17 = ?",
+    "options": [
+     "256",
+     "240",
+     "224",
+     "272",
+     "208"
+    ],
+    "explanation": "512 − 272 = 240."
+   },
+   {
+    "id": "q41",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "What comes in place of the question mark?\n21, 28, 42, 63, 91, ?",
+    "options": [
+     "119",
+     "133",
+     "112",
+     "126",
+     "128"
+    ],
+    "explanation": "Add 7, 14, 21, 28, 35."
+   },
+   {
+    "id": "q42",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "What comes in place of the question mark?\n5, 11, 29, 83, 245, ?",
+    "options": [
+     "731",
+     "729",
+     "725",
+     "743",
+     "718"
+    ],
+    "explanation": "Each term is 3 × the last − 4."
+   },
+   {
+    "id": "q43",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "What comes in place of the question mark?\n640, 960, 1440, 2160, 3240, ?",
+    "options": [
+     "4800",
+     "4320",
+     "4680",
+     "5400",
+     "4860"
+    ],
+    "explanation": "Multiply by 1.5."
+   },
+   {
+    "id": "q44",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "What comes in place of the question mark?\n150, 148, 142, 130, 110, ?",
+    "options": [
+     "88",
+     "80",
+     "90",
+     "70",
+     "74"
+    ],
+    "explanation": "Subtract 2, 6, 12, 20, 30."
+   },
+   {
+    "id": "q45",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "What comes in place of the question mark?\n10, 19, 15, 24, 20, ?",
+    "options": [
+     "32",
+     "28",
+     "29",
+     "25",
+     "37"
+    ],
+    "explanation": "Add 9 and subtract 4 in turn."
+   },
+   {
+    "id": "q46",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "Solve both equations and compare x and y:\nI. x² − 19x + 84 = 0\nII. y² − 9y + 18 = 0",
+    "options": [
+     "x > y",
+     "x ≥ y",
+     "x < y",
+     "x ≤ y",
+     "x = y, or no fixed relation"
+    ],
+    "explanation": "x = 12 or 7; y = 6 or 3."
+   },
+   {
+    "id": "q47",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "Solve both equations and compare x and y:\nI. x² − 5x + 4 = 0\nII. y² − 14y + 45 = 0",
+    "options": [
+     "x > y",
+     "x ≥ y",
+     "x < y",
+     "x ≤ y",
+     "x = y, or no fixed relation"
+    ],
+    "explanation": "x = 4 or 1; y = 9 or 5."
+   },
+   {
+    "id": "q48",
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "text": "Solve both equations and compare x and y:\nI. x² + 15x + 54 = 0\nII. y² + 8y + 12 = 0",
+    "options": [
+     "x > y",
+     "x ≥ y",
+     "x < y",
+     "x ≤ y",
+     "x = y, or no fixed relation"
+    ],
+    "explanation": "x = −6 or −9; y = −6 or −2."
+   },
+   {
+    "id": "q49",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "Solve both equations and compare x and y:\nI. x² − 10x + 21 = 0\nII. y² − 8y + 12 = 0",
+    "options": [
+     "x > y",
+     "x ≥ y",
+     "x < y",
+     "x ≤ y",
+     "x = y, or no fixed relation"
+    ],
+    "explanation": "x = 7 or 3; y = 6 or 2."
+   },
+   {
+    "id": "q50",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "Solve both equations and compare x and y:\nI. x² − 13x + 36 = 0\nII. y² − 5y + 4 = 0",
+    "options": [
+     "x > y",
+     "x ≥ y",
+     "x < y",
+     "x ≤ y",
+     "x = y, or no fixed relation"
+    ],
+    "explanation": "x = 9 or 4; y = 4 or 1."
+   },
+   {
+    "id": "q51",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "Books sold by five shops in a month (number)\nShop | Story | School | Exam\nV | 200 | 60 | 160\nW | 240 | 200 | 140\nX | 80 | 200 | 120\nY | 170 | 60 | 190\nZ | 210 | 150 | 110\n\nWhat is the total number of books for Y?",
+    "options": [
+     "450",
+     "390",
+     "480",
+     "420",
+     "360"
+    ],
+    "explanation": "170 + 60 + 190 = 420."
+   },
+   {
+    "id": "q52",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "Books sold by five shops in a month (number)\nShop | Story | School | Exam\nV | 200 | 60 | 160\nW | 240 | 200 | 140\nX | 80 | 200 | 120\nY | 170 | 60 | 190\nZ | 210 | 150 | 110\n\nWhat is the average of the five numbers under \"Story\"?",
+    "options": [
+     "180",
+     "190",
+     "170",
+     "200",
+     "160"
+    ],
+    "explanation": "900 ÷ 5 = 180."
+   },
+   {
+    "id": "q53",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "Books sold by five shops in a month (number)\nShop | Story | School | Exam\nV | 200 | 60 | 160\nW | 240 | 200 | 140\nX | 80 | 200 | 120\nY | 170 | 60 | 190\nZ | 210 | 150 | 110\n\n\"School\" is what percent of the total for X?",
+    "options": [
+     "55",
+     "45",
+     "60",
+     "40",
+     "50"
+    ],
+    "explanation": "200 ÷ 400 × 100 = 50."
+   },
+   {
+    "id": "q54",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "Books sold by five shops in a month (number)\nShop | Story | School | Exam\nV | 200 | 60 | 160\nW | 240 | 200 | 140\nX | 80 | 200 | 120\nY | 170 | 60 | 190\nZ | 210 | 150 | 110\n\nWhat is the ratio of \"Exam\" of V and X together to \"School\" of W and Z together?",
+    "options": [
+     "5 : 4",
+     "4 : 5",
+     "1 : 1",
+     "2 : 3",
+     "5 : 8"
+    ],
+    "explanation": "(160 + 120) : (200 + 150) = 280 : 350 = 4 : 5."
+   },
+   {
+    "id": "q55",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "Books sold by five shops in a month (number)\nShop | Story | School | Exam\nV | 200 | 60 | 160\nW | 240 | 200 | 140\nX | 80 | 200 | 120\nY | 170 | 60 | 190\nZ | 210 | 150 | 110\n\nFor W, \"Story\" is what percent more than \"School\"?",
+    "options": [
+     "23",
+     "17",
+     "20",
+     "26",
+     "14"
+    ],
+    "explanation": "(240 − 200) ÷ 200 × 100 = 20."
+   },
+   {
+    "id": "q56",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "Goods are marked 30% above the cost price and sold at a discount of 10%. What is the profit percent?",
+    "options": [
+     "17",
+     "21",
+     "13",
+     "25",
+     "9"
+    ],
+    "explanation": "Take cost 100: marked 130, sold at 130 × 90 ÷ 100 = 117."
+   },
+   {
+    "id": "q57",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "What is the compound interest on ₹6000 for 2 years at 20% a year, added yearly (₹)?",
+    "options": [
+     "2400",
+     "2690",
+     "2640",
+     "2740",
+     "2580"
+    ],
+    "explanation": "First year 1200; second year 20% of 7200 = 1440; total 2640."
+   },
+   {
+    "id": "q58",
+    "correctIndex": 4,
+    "difficulty": "easy",
+    "text": "A tap fills a tank in 8 hours. A leak can empty the full tank in 24 hours. With both open, in how many hours will the empty tank be full?",
+    "options": [
+     "14",
+     "10",
+     "16",
+     "8",
+     "12"
+    ],
+    "explanation": "In one hour 1/8 − 1/24 = 1/12 of the tank is filled."
+   },
+   {
+    "id": "q59",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "A bus goes to a town at 60 km/h and comes back by the same road at 90 km/h. What is its average speed (km/h)?",
+    "options": [
+     "75",
+     "68",
+     "77",
+     "72",
+     "66"
+    ],
+    "explanation": "2 × 60 × 90 ÷ (60 + 90) = 72."
+   },
+   {
+    "id": "q60",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "The present ages of a father and his son are in the ratio 8 : 3. After 10 years the ratio will be 2 : 1. What is the father's present age (years)?",
+    "options": [
+     "45",
+     "40",
+     "35",
+     "49",
+     "32"
+    ],
+    "explanation": "Take ages 40 and 15: ratio 8 : 3. After 10 years 50 : 25 = 2 : 1."
+   },
+   {
+    "id": "q61",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "Two persons stood in an election and 4500 valid votes were cast. The winner got 62% of them. By how many votes did the winner win?",
+    "options": [
+     "1200",
+     "960",
+     "1320",
+     "1080",
+     "840"
+    ],
+    "explanation": "The loser got 38%. 62% − 38% = 24% of 4500 = 1080."
+   },
+   {
+    "id": "q62",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "In what ratio must rice at ₹55 a kg be mixed with rice at ₹75 a kg so that the mixture costs ₹63 a kg?",
+    "options": [
+     "3 : 2",
+     "2 : 3",
+     "2 : 1",
+     "1 : 1",
+     "5 : 3"
+    ],
+    "explanation": "(75 − 63) : (63 − 55) = 12 : 8 = 3 : 2."
+   },
+   {
+    "id": "q63",
+    "correctIndex": 4,
+    "difficulty": "hard",
+    "text": "A bag has 6 red and 3 black balls. Two balls are drawn together at random. What is the probability that both are red?",
+    "options": [
+     "1/12",
+     "1/2",
+     "2/3",
+     "1/81",
+     "5/12"
+    ],
+    "explanation": "6/9 × 5/8 = 5/12."
+   },
+   {
+    "id": "q64",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "A person's income and spending are in the ratio 7 : 5. The income is ₹56000 a month. How much is saved each month (₹)?",
+    "options": [
+     "16750",
+     "16000",
+     "15250",
+     "17500",
+     "14500"
+    ],
+    "explanation": "One part = 56000 ÷ 7 = 8000; saved 2 parts = 16000."
+   },
+   {
+    "id": "q65",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "A garden is 24 m long and 15 m wide. A path 2 m wide runs all around it on the outside. What is the area of the path (sq m)?",
+    "options": [
+     "188",
+     "156",
+     "172",
+     "204",
+     "140"
+    ],
+    "explanation": "28 × 19 − 24 × 15 = 532 − 360 = 172."
+   },
+   {
+    "id": "q66",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "Eight persons P, Q, R, S, T, U, V and W sit in a row facing north. R is immediately to the right of U. S sits somewhere to the right of W. Five persons sit between V and U. Three persons sit between P and R. One person sits between W and T. U is second from the left end.\n\nWho sits at the right end?",
+    "options": [
+     "V",
+     "S",
+     "P",
+     "R",
+     "Q"
+    ],
+    "explanation": "Left to right: Q, U, R, W, S, T, P, V."
+   },
+   {
+    "id": "q67",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "Eight persons P, Q, R, S, T, U, V and W sit in a row facing north. R is immediately to the right of U. S sits somewhere to the right of W. Five persons sit between V and U. Three persons sit between P and R. One person sits between W and T. U is second from the left end.\n\nWho is third from the left end?",
+    "options": [
+     "U",
+     "Q",
+     "R",
+     "P",
+     "S"
+    ],
+    "explanation": "Left to right: Q, U, R, W, S, T, P, V."
+   },
+   {
+    "id": "q68",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "Eight persons P, Q, R, S, T, U, V and W sit in a row facing north. R is immediately to the right of U. S sits somewhere to the right of W. Five persons sit between V and U. Three persons sit between P and R. One person sits between W and T. U is second from the left end.\n\nHow many persons sit between R and W?",
+    "options": [
+     "1",
+     "3",
+     "4",
+     "5",
+     "0"
+    ],
+    "explanation": "Left to right: Q, U, R, W, S, T, P, V."
+   },
+   {
+    "id": "q69",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "Eight persons P, Q, R, S, T, U, V and W sit in a row facing north. R is immediately to the right of U. S sits somewhere to the right of W. Five persons sit between V and U. Three persons sit between P and R. One person sits between W and T. U is second from the left end.\n\nWho is second to the right of W?",
+    "options": [
+     "P",
+     "U",
+     "V",
+     "T",
+     "S"
+    ],
+    "explanation": "Left to right: Q, U, R, W, S, T, P, V."
+   },
+   {
+    "id": "q70",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "Eight persons P, Q, R, S, T, U, V and W sit in a row facing north. R is immediately to the right of U. S sits somewhere to the right of W. Five persons sit between V and U. Three persons sit between P and R. One person sits between W and T. U is second from the left end.\n\nWho is immediately to the left of S?",
+    "options": [
+     "V",
+     "W",
+     "P",
+     "Q",
+     "U"
+    ],
+    "explanation": "Left to right: Q, U, R, W, S, T, P, V."
+   },
+   {
+    "id": "q71",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "Seven persons A, B, C, D, E, F and G sit around a round table, facing the centre. F is third to the left of B. G is third to the right of D. D is second to the left of B. C is not next to A. F is second to the right of A.\n\nWho sits immediately to the left of G?",
+    "options": [
+     "C",
+     "E",
+     "A",
+     "B",
+     "F"
+    ],
+    "explanation": "Clockwise: A, G, B, C, D, F, E. Facing the centre, left is clockwise."
+   },
+   {
+    "id": "q72",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "Seven persons A, B, C, D, E, F and G sit around a round table, facing the centre. F is third to the left of B. G is third to the right of D. D is second to the left of B. C is not next to A. F is second to the right of A.\n\nWho is second to the right of F?",
+    "options": [
+     "C",
+     "D",
+     "B",
+     "E",
+     "G"
+    ],
+    "explanation": "Clockwise: A, G, B, C, D, F, E. Facing the centre, left is clockwise."
+   },
+   {
+    "id": "q73",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "Seven persons A, B, C, D, E, F and G sit around a round table, facing the centre. F is third to the left of B. G is third to the right of D. D is second to the left of B. C is not next to A. F is second to the right of A.\n\nWho is third to the left of A?",
+    "options": [
+     "B",
+     "D",
+     "G",
+     "E",
+     "C"
+    ],
+    "explanation": "Clockwise: A, G, B, C, D, F, E. Facing the centre, left is clockwise."
+   },
+   {
+    "id": "q74",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "Seven persons A, B, C, D, E, F and G sit around a round table, facing the centre. F is third to the left of B. G is third to the right of D. D is second to the left of B. C is not next to A. F is second to the right of A.\n\nWho is third to the right of E?",
+    "options": [
+     "A",
+     "C",
+     "G",
+     "D",
+     "B"
+    ],
+    "explanation": "Clockwise: A, G, B, C, D, F, E. Facing the centre, left is clockwise."
+   },
+   {
+    "id": "q75",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "Seven persons A, B, C, D, E, F and G sit around a round table, facing the centre. F is third to the left of B. G is third to the right of D. D is second to the left of B. C is not next to A. F is second to the right of A.\n\nWho sits immediately to the right of D?",
+    "options": [
+     "E",
+     "G",
+     "C",
+     "F",
+     "A"
+    ],
+    "explanation": "Clockwise: A, G, B, C, D, F, E. Facing the centre, left is clockwise."
+   },
+   {
+    "id": "q76",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "Statements: No fruits are coins. All doors are coins.\nConclusions: I. Some doors are fruits. II. No fruits are doors.",
+    "options": [
+     "Only I follows",
+     "Only II follows",
+     "Either I or II follows",
+     "Neither I nor II follows",
+     "Both I and II follow"
+    ],
+    "explanation": "All doors are coins, and no fruits are coins. So no fruits can be doors."
+   },
+   {
+    "id": "q77",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "Statements: Some bags are pens. Some pens are tables.\nConclusions: I. No bags are tables. II. Some bags are tables.",
+    "options": [
+     "Only I follows",
+     "Only II follows",
+     "Either I or II follows",
+     "Neither I nor II follows",
+     "Both I and II follow"
+    ],
+    "explanation": "Neither is sure alone, but one of the two must be true."
+   },
+   {
+    "id": "q78",
+    "correctIndex": 4,
+    "difficulty": "easy",
+    "text": "Statements: All plates are trees. All trees are planes.\nConclusions: I. Some planes are plates. II. All plates are planes.",
+    "options": [
+     "Only I follows",
+     "Only II follows",
+     "Either I or II follows",
+     "Neither I nor II follows",
+     "Both I and II follow"
+    ],
+    "explanation": "Plates are inside trees, and trees are inside planes."
+   },
+   {
+    "id": "q79",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "Statements: Some spoons are rivers. No rivers are roads.\nConclusions: I. No spoons are roads. II. Some spoons are not roads.",
+    "options": [
+     "Only I follows",
+     "Only II follows",
+     "Either I or II follows",
+     "Neither I nor II follows",
+     "Both I and II follow"
+    ],
+    "explanation": "The spoons that are rivers cannot be roads. The other spoons may be roads."
+   },
+   {
+    "id": "q80",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "Statement: P > Z = Y ≥ Q ≥ W\nConclusions: I. Y > W  II. P ≥ Q",
+    "options": [
+     "Only I follows",
+     "Only II follows",
+     "Either I or II follows",
+     "Neither I nor II follows",
+     "Both I and II follow"
+    ],
+    "explanation": "From the statement: Y ≥ W; P > Q."
+   },
+   {
+    "id": "q81",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "Statement: Q = K ≤ X > V ≥ A\nConclusions: I. Q < X  II. Q = X",
+    "options": [
+     "Only I follows",
+     "Only II follows",
+     "Either I or II follows",
+     "Neither I nor II follows",
+     "Both I and II follow"
+    ],
+    "explanation": "From the statement: Q ≤ X, so one of the two must be true."
+   },
+   {
+    "id": "q82",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "Statement: K < P ≤ A = J ≥ G\nConclusions: I. K < A  II. J < K",
+    "options": [
+     "Only I follows",
+     "Only II follows",
+     "Either I or II follows",
+     "Neither I nor II follows",
+     "Both I and II follow"
+    ],
+    "explanation": "From the statement: K < A; K < J."
+   },
+   {
+    "id": "q83",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "Statement: N > T > V > X ≥ Y\nConclusions: I. X < N  II. Y ≤ N",
+    "options": [
+     "Only I follows",
+     "Only II follows",
+     "Either I or II follows",
+     "Neither I nor II follows",
+     "Both I and II follow"
+    ],
+    "explanation": "From the statement: N > X; N > Y."
+   },
+   {
+    "id": "q84",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "In a code, CLERK is written as BJBNF. How is BANKS written in that code?",
+    "options": [
+     "BZLHO",
+     "AYKGN",
+     "CCQOX",
+     "AYKGO",
+     "CYKGN"
+    ],
+    "explanation": "The letters move back by 1, 2, 3, 4 and 5."
+   },
+   {
+    "id": "q85",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "In a code language, \"se no ka\" means \"new notes printed\", \"no vi ru\" means \"old notes returned\", \"ka du vi\" means \"new old coins\". What is the code for \"printed\"?",
+    "options": [
+     "no",
+     "ka",
+     "se",
+     "vi",
+     "ru"
+    ],
+    "explanation": "\"no\" = notes and \"ka\" = new, so \"se\" = printed."
+   },
+   {
+    "id": "q86",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "X is the father of Y. Z is the mother of Y. C is the brother of Z. How is C related to Y?",
+    "options": [
+     "Uncle",
+     "Father",
+     "Brother",
+     "Grandfather",
+     "Nephew"
+    ],
+    "explanation": "The brother of a mother is an uncle."
+   },
+   {
+    "id": "q87",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "S has one son, R, and one daughter, Q. R has a son, P. How is Q related to P?",
+    "options": [
+     "Sister",
+     "Mother",
+     "Aunt",
+     "Grandmother",
+     "Cousin"
+    ],
+    "explanation": "Q is the sister of P's father."
+   },
+   {
+    "id": "q88",
+    "correctIndex": 4,
+    "difficulty": "easy",
+    "text": "Farida walks 10 m south, then 24 m west and finally 17 m north. How far is the starting point now (m)?",
+    "options": [
+     "27",
+     "29",
+     "24",
+     "32",
+     "25"
+    ],
+    "explanation": "Net 24 m along east-west and 7 m along north-south: √(576 + 49) = 25."
+   },
+   {
+    "id": "q89",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "A girl faces west. She turns left, then left, then left. Which direction does she face now?",
+    "options": [
+     "East",
+     "South",
+     "West",
+     "North",
+     "North-east"
+    ],
+    "explanation": "Each turn is a quarter circle; she ends facing north."
+   },
+   {
+    "id": "q90",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "Seven persons G, H, I, J, K, L and M live on the 7 floors of a building, one on each floor. The lowest floor is number 1. H lives just above M. L lives on floor 2. I lives above J. Five persons live between J and G. H and G do not live on floors next to each other. H and I do not live on floors next to each other. M and L do not live on floors next to each other.\n\nWho lives on the top floor?",
+    "options": [
+     "L",
+     "G",
+     "M",
+     "I",
+     "H"
+    ],
+    "explanation": "From floor 1 up: J, L, I, M, H, K, G."
+   },
+   {
+    "id": "q91",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "Seven persons G, H, I, J, K, L and M live on the 7 floors of a building, one on each floor. The lowest floor is number 1. H lives just above M. L lives on floor 2. I lives above J. Five persons live between J and G. H and G do not live on floors next to each other. H and I do not live on floors next to each other. M and L do not live on floors next to each other.\n\nWho lives on floor 3?",
+    "options": [
+     "H",
+     "G",
+     "J",
+     "I",
+     "L"
+    ],
+    "explanation": "From floor 1 up: J, L, I, M, H, K, G."
+   },
+   {
+    "id": "q92",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "Seven persons G, H, I, J, K, L and M live on the 7 floors of a building, one on each floor. The lowest floor is number 1. H lives just above M. L lives on floor 2. I lives above J. Five persons live between J and G. H and G do not live on floors next to each other. H and I do not live on floors next to each other. M and L do not live on floors next to each other.\n\nHow many persons live between I and L?",
+    "options": [
+     "0",
+     "5",
+     "4",
+     "2",
+     "3"
+    ],
+    "explanation": "From floor 1 up: J, L, I, M, H, K, G."
+   },
+   {
+    "id": "q93",
+    "correctIndex": 4,
+    "difficulty": "hard",
+    "text": "Seven persons G, H, I, J, K, L and M live on the 7 floors of a building, one on each floor. The lowest floor is number 1. H lives just above M. L lives on floor 2. I lives above J. Five persons live between J and G. H and G do not live on floors next to each other. H and I do not live on floors next to each other. M and L do not live on floors next to each other.\n\nOn which floor does L live?",
+    "options": [
+     "1",
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "explanation": "From floor 1 up: J, L, I, M, H, K, G."
+   },
+   {
+    "id": "q94",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "Seven persons G, H, I, J, K, L and M live on the 7 floors of a building, one on each floor. The lowest floor is number 1. H lives just above M. L lives on floor 2. I lives above J. Five persons live between J and G. H and G do not live on floors next to each other. H and I do not live on floors next to each other. M and L do not live on floors next to each other.\n\nWho lives just below I?",
+    "options": [
+     "M",
+     "L",
+     "H",
+     "K",
+     "G"
+    ],
+    "explanation": "From floor 1 up: J, L, I, M, H, K, G."
+   },
+   {
+    "id": "q95",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "Study this series:\n7 4 W 8 * C M N & L $ A E 5 X P # % 6 S D 9\n\nHow many symbols have a number just before them and a letter just after them?",
+    "options": [
+     "2",
+     "3",
+     "1",
+     "4",
+     "0"
+    ],
+    "explanation": "8 * C."
+   },
+   {
+    "id": "q96",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "Study this series:\n7 4 W 8 * C M N & L $ A E 5 X P # % 6 S D 9\n\nWhich element is ninth from the right end?",
+    "options": [
+     "5",
+     "D",
+     "M",
+     "A",
+     "W"
+    ],
+    "explanation": "Count back from 9: the ninth is 5."
+   },
+   {
+    "id": "q97",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "Study this series:\n7 4 W 8 * C M N & L $ A E 5 X P # % 6 S D 9\n\nWhich element is fourth to the right of the eighth element from the left end?",
+    "options": [
+     "L",
+     "D",
+     "A",
+     "S",
+     "$"
+    ],
+    "explanation": "The eighth from the left is N; four places to its right is A."
+   },
+   {
+    "id": "q98",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "Study this series:\n7 4 W 8 * C M N & L $ A E 5 X P # % 6 S D 9\n\nHow many letters have a letter just after them?",
+    "options": [
+     "6",
+     "7",
+     "8",
+     "4",
+     "5"
+    ],
+    "explanation": "C M, M N, A E, X P, S D."
+   },
+   {
+    "id": "q99",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "Study this series:\n7 4 W 8 * C M N & L $ A E 5 X P # % 6 S D 9\n\nIf all numbers are removed, which element will be tenth from the left end?",
+    "options": [
+     "L",
+     "X",
+     "D",
+     "E",
+     "C"
+    ],
+    "explanation": "Without numbers: W * C M N & L $ A E X P # % S D."
+   },
+   {
+    "id": "q100",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "In a class of 52 students, Mita is 21st from the top. What is her rank from the bottom?",
+    "options": [
+     "31",
+     "32",
+     "33",
+     "30",
+     "34"
+    ],
+    "explanation": "52 − 21 + 1 = 32."
+   }
+  ],
+  "or": [
+   {
+    "id": "q1",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "Read the passage:\n\"In most offices the word 'meeting' is heard with a sigh. People sit for an hour, two of them speak, and the rest look at the clock. A small firm in Pune tried an odd cure. It took the chairs out of its meeting room.\nAt first the workers thought it was a joke. Standing, however, changed the way they talked. Nobody gave long speeches, for the speaker's own legs grew tired. The usual hour shrank to eighteen minutes. The manager had expected that quick meetings would lead to poor decisions, so for three months she kept a record of every decision and of whether it later had to be changed. The record showed no increase in mistakes.\nShe did learn that the cure did not suit everyone. One worker had a bad knee and another was expecting a child. For them a high stool was placed in the room, and no one thought less of them for using it. Nor did standing help when the subject was a difficult one: plans for the coming year were still made around a table, with tea. The firm's rule today is simple. Stand when you must share news, and sit when you must think.\"\n\nWhat was the \"odd cure\" that the firm tried?",
+    "options": [
+     "It stopped all meetings",
+     "It gave tea to every speaker",
+     "It put a clock on every desk",
+     "It removed the chairs from the meeting room",
+     "It hired a new manager"
+    ],
+    "explanation": "\"It took the chairs out of its meeting room.\""
+   },
+   {
+    "id": "q2",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "Read the passage:\n\"In most offices the word 'meeting' is heard with a sigh. People sit for an hour, two of them speak, and the rest look at the clock. A small firm in Pune tried an odd cure. It took the chairs out of its meeting room.\nAt first the workers thought it was a joke. Standing, however, changed the way they talked. Nobody gave long speeches, for the speaker's own legs grew tired. The usual hour shrank to eighteen minutes. The manager had expected that quick meetings would lead to poor decisions, so for three months she kept a record of every decision and of whether it later had to be changed. The record showed no increase in mistakes.\nShe did learn that the cure did not suit everyone. One worker had a bad knee and another was expecting a child. For them a high stool was placed in the room, and no one thought less of them for using it. Nor did standing help when the subject was a difficult one: plans for the coming year were still made around a table, with tea. The firm's rule today is simple. Stand when you must share news, and sit when you must think.\"\n\nWhy did people stop giving long speeches?",
+    "options": [
+     "Their legs grew tired",
+     "They were fined",
+     "The room was too hot",
+     "The clock had stopped",
+     "They had no news"
+    ],
+    "explanation": "The speaker's own legs grew tired."
+   },
+   {
+    "id": "q3",
+    "correctIndex": 4,
+    "difficulty": "hard",
+    "text": "Read the passage:\n\"In most offices the word 'meeting' is heard with a sigh. People sit for an hour, two of them speak, and the rest look at the clock. A small firm in Pune tried an odd cure. It took the chairs out of its meeting room.\nAt first the workers thought it was a joke. Standing, however, changed the way they talked. Nobody gave long speeches, for the speaker's own legs grew tired. The usual hour shrank to eighteen minutes. The manager had expected that quick meetings would lead to poor decisions, so for three months she kept a record of every decision and of whether it later had to be changed. The record showed no increase in mistakes.\nShe did learn that the cure did not suit everyone. One worker had a bad knee and another was expecting a child. For them a high stool was placed in the room, and no one thought less of them for using it. Nor did standing help when the subject was a difficult one: plans for the coming year were still made around a table, with tea. The firm's rule today is simple. Stand when you must share news, and sit when you must think.\"\n\nHow long did a meeting last after the change?",
+    "options": [
+     "One hour",
+     "Three months",
+     "Thirty minutes",
+     "Two hours",
+     "Eighteen minutes"
+    ],
+    "explanation": "\"The usual hour shrank to eighteen minutes.\""
+   },
+   {
+    "id": "q4",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "Read the passage:\n\"In most offices the word 'meeting' is heard with a sigh. People sit for an hour, two of them speak, and the rest look at the clock. A small firm in Pune tried an odd cure. It took the chairs out of its meeting room.\nAt first the workers thought it was a joke. Standing, however, changed the way they talked. Nobody gave long speeches, for the speaker's own legs grew tired. The usual hour shrank to eighteen minutes. The manager had expected that quick meetings would lead to poor decisions, so for three months she kept a record of every decision and of whether it later had to be changed. The record showed no increase in mistakes.\nShe did learn that the cure did not suit everyone. One worker had a bad knee and another was expecting a child. For them a high stool was placed in the room, and no one thought less of them for using it. Nor did standing help when the subject was a difficult one: plans for the coming year were still made around a table, with tea. The firm's rule today is simple. Stand when you must share news, and sit when you must think.\"\n\nWhy did the manager keep a record for three months?",
+    "options": [
+     "To count the number of chairs",
+     "To see if quick meetings led to poor decisions",
+     "To find out who came late",
+     "To choose a new office",
+     "To write a joke book"
+    ],
+    "explanation": "She feared that quick meetings would lead to poor decisions."
+   },
+   {
+    "id": "q5",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "Read the passage:\n\"In most offices the word 'meeting' is heard with a sigh. People sit for an hour, two of them speak, and the rest look at the clock. A small firm in Pune tried an odd cure. It took the chairs out of its meeting room.\nAt first the workers thought it was a joke. Standing, however, changed the way they talked. Nobody gave long speeches, for the speaker's own legs grew tired. The usual hour shrank to eighteen minutes. The manager had expected that quick meetings would lead to poor decisions, so for three months she kept a record of every decision and of whether it later had to be changed. The record showed no increase in mistakes.\nShe did learn that the cure did not suit everyone. One worker had a bad knee and another was expecting a child. For them a high stool was placed in the room, and no one thought less of them for using it. Nor did standing help when the subject was a difficult one: plans for the coming year were still made around a table, with tea. The firm's rule today is simple. Stand when you must share news, and sit when you must think.\"\n\nFor whom was a high stool placed in the room?",
+    "options": [
+     "Those who came late",
+     "The manager alone",
+     "Those who could not stand easily",
+     "Visitors from Pune",
+     "Those who spoke for an hour"
+    ],
+    "explanation": "It was for a worker with a bad knee and one who was expecting a child."
+   },
+   {
+    "id": "q6",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "Read the passage:\n\"In most offices the word 'meeting' is heard with a sigh. People sit for an hour, two of them speak, and the rest look at the clock. A small firm in Pune tried an odd cure. It took the chairs out of its meeting room.\nAt first the workers thought it was a joke. Standing, however, changed the way they talked. Nobody gave long speeches, for the speaker's own legs grew tired. The usual hour shrank to eighteen minutes. The manager had expected that quick meetings would lead to poor decisions, so for three months she kept a record of every decision and of whether it later had to be changed. The record showed no increase in mistakes.\nShe did learn that the cure did not suit everyone. One worker had a bad knee and another was expecting a child. For them a high stool was placed in the room, and no one thought less of them for using it. Nor did standing help when the subject was a difficult one: plans for the coming year were still made around a table, with tea. The firm's rule today is simple. Stand when you must share news, and sit when you must think.\"\n\nWhen do the workers still sit around a table?",
+    "options": [
+     "When they plan for the coming year",
+     "When they share news",
+     "When the manager is away",
+     "When a speech is short",
+     "When the stool is broken"
+    ],
+    "explanation": "Plans for the coming year were still made around a table, with tea."
+   },
+   {
+    "id": "q7",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "Read the passage:\n\"In most offices the word 'meeting' is heard with a sigh. People sit for an hour, two of them speak, and the rest look at the clock. A small firm in Pune tried an odd cure. It took the chairs out of its meeting room.\nAt first the workers thought it was a joke. Standing, however, changed the way they talked. Nobody gave long speeches, for the speaker's own legs grew tired. The usual hour shrank to eighteen minutes. The manager had expected that quick meetings would lead to poor decisions, so for three months she kept a record of every decision and of whether it later had to be changed. The record showed no increase in mistakes.\nShe did learn that the cure did not suit everyone. One worker had a bad knee and another was expecting a child. For them a high stool was placed in the room, and no one thought less of them for using it. Nor did standing help when the subject was a difficult one: plans for the coming year were still made around a table, with tea. The firm's rule today is simple. Stand when you must share news, and sit when you must think.\"\n\nWhich word is most nearly OPPOSITE in meaning to \"shrank\" as used in the passage?",
+    "options": [
+     "Fell",
+     "Shortened",
+     "Grew",
+     "Slept",
+     "Broke"
+    ],
+    "explanation": "To shrink is to become smaller; to grow is to become larger."
+   },
+   {
+    "id": "q8",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "Read the passage:\n\"In most offices the word 'meeting' is heard with a sigh. People sit for an hour, two of them speak, and the rest look at the clock. A small firm in Pune tried an odd cure. It took the chairs out of its meeting room.\nAt first the workers thought it was a joke. Standing, however, changed the way they talked. Nobody gave long speeches, for the speaker's own legs grew tired. The usual hour shrank to eighteen minutes. The manager had expected that quick meetings would lead to poor decisions, so for three months she kept a record of every decision and of whether it later had to be changed. The record showed no increase in mistakes.\nShe did learn that the cure did not suit everyone. One worker had a bad knee and another was expecting a child. For them a high stool was placed in the room, and no one thought less of them for using it. Nor did standing help when the subject was a difficult one: plans for the coming year were still made around a table, with tea. The firm's rule today is simple. Stand when you must share news, and sit when you must think.\"\n\nWhich is the best title for the passage?",
+    "options": [
+     "How to Repair a Chair",
+     "The Best Tea in Pune",
+     "Why Records Are Useless",
+     "A Day at the Clinic",
+     "Short Meetings on Your Feet"
+    ],
+    "explanation": "The passage is about meetings held standing, which became short."
+   },
+   {
+    "id": "q9",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "The sentence below has a blank, and comes from a passage on old coins:\n\"Before banks were common, people often _____ their coins in the ground.\"",
+    "options": [
+     "cooked",
+     "printed",
+     "planted out",
+     "buried",
+     "married"
+    ],
+    "explanation": "To bury is to hide under the ground."
+   },
+   {
+    "id": "q10",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "The sentence below has a blank, and comes from a passage on old coins:\n\"Many such pots were forgotten _____ their owners died suddenly.\"",
+    "options": [
+     "unless",
+     "when",
+     "so that",
+     "than",
+     "lest"
+    ],
+    "explanation": "\"When\" joins the two events in time."
+   },
+   {
+    "id": "q11",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "The sentence below has a blank, and comes from a passage on old coins:\n\"A farmer who finds one today must _____ it over to the government.\"",
+    "options": [
+     "head",
+     "eye",
+     "foot",
+     "hand",
+     "arm"
+    ],
+    "explanation": "\"Hand over\" means to give."
+   },
+   {
+    "id": "q12",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "The sentence below has a blank, and comes from a passage on old coins:\n\"The coins are then _____ by experts, who can tell their age from the marks.\"",
+    "options": [
+     "studied",
+     "studying",
+     "study",
+     "studies",
+     "to study"
+    ],
+    "explanation": "After \"are\" the passive needs the third form: \"studied\"."
+   },
+   {
+    "id": "q13",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "The sentence below has a blank, and comes from a passage on old coins:\n\"Even a worn coin is _____, because it tells us which king ruled the area.\"",
+    "options": [
+     "worthless",
+     "edible",
+     "noisy",
+     "careless",
+     "valuable"
+    ],
+    "explanation": "It gives useful facts, so it has value."
+   },
+   {
+    "id": "q14",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "Which part of the sentence has an error?\nThe news (A) / about the merger (B) / were announced (C) / last evening. (D)",
+    "options": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "No error"
+    ],
+    "explanation": "\"News\" is singular: \"was announced\"."
+   },
+   {
+    "id": "q15",
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "text": "Which part of the sentence has an error?\nShe prefers (A) / coffee than tea (B) / when she works (C) / at night. (D)",
+    "options": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "No error"
+    ],
+    "explanation": "\"Prefer\" is followed by \"to\": \"coffee to tea\"."
+   },
+   {
+    "id": "q16",
+    "correctIndex": 4,
+    "difficulty": "easy",
+    "text": "Which part of the sentence has an error?\nThe committee has (A) / decided to open (B) / two new branches (C) / next year. (D)",
+    "options": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "No error"
+    ],
+    "explanation": "The sentence is correct."
+   },
+   {
+    "id": "q17",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "Which part of the sentence has an error?\nI am looking forward (A) / to meet you (B) / at the annual (C) / function. (D)",
+    "options": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "No error"
+    ],
+    "explanation": "\"Look forward to\" takes the -ing form: \"to meeting you\"."
+   },
+   {
+    "id": "q18",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "Which part of the sentence has an error?\nOne of my friend (A) / works in (B) / the Reserve Bank (C) / at Bhubaneswar. (D)",
+    "options": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "No error"
+    ],
+    "explanation": "\"One of\" needs a plural noun: \"one of my friends\"."
+   },
+   {
+    "id": "q19",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "Fill in the blank: The rule is not _____ to workers who joined before 2010.",
+    "options": [
+     "applicant",
+     "application",
+     "applied for",
+     "applicable",
+     "appliance"
+    ],
+    "explanation": "An adjective is needed: the rule does not apply to them."
+   },
+   {
+    "id": "q20",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "Fill in the blank: The two friends divided the cost equally _____ themselves.",
+    "options": [
+     "among of",
+     "between",
+     "into",
+     "through",
+     "beside"
+    ],
+    "explanation": "\"Between\" is used for two persons."
+   },
+   {
+    "id": "q21",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "Fill in the blank: No sooner did the bell ring _____ the children ran out.",
+    "options": [
+     "when",
+     "then",
+     "that",
+     "than",
+     "as"
+    ],
+    "explanation": "\"No sooner ... than\" go together."
+   },
+   {
+    "id": "q22",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "Fill in the blank: The witness was asked to _____ her statement in writing.",
+    "options": [
+     "confirm",
+     "conform",
+     "confine",
+     "confuse",
+     "confront"
+    ],
+    "explanation": "To confirm is to say that something is true."
+   },
+   {
+    "id": "q23",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "Fill in the blank: The company could not _____ the loss and had to close two shops.",
+    "options": [
+     "bare",
+     "beer",
+     "bar",
+     "bore into",
+     "bear"
+    ],
+    "explanation": "To bear a loss is to stand it. \"Bare\" means uncovered."
+   },
+   {
+    "id": "q24",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "Arrange these sentences into a paragraph:\nP. The doctor examined it and found that only the battery was dead.\nQ. An old man came to the clinic one morning, saying that he had become completely deaf.\nR. He laughed, paid nothing, and walked home listening to the birds.\nS. Before testing his ears, the doctor asked to see the hearing aid that he wore.\nT. She put in a new one, and the man at once heard the clock on the wall.\n\nWhich sentence comes first?",
+    "options": [
+     "P",
+     "Q",
+     "R",
+     "S",
+     "T"
+    ],
+    "explanation": "The right order is Q-S-P-T-R."
+   },
+   {
+    "id": "q25",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "Arrange these sentences into a paragraph:\nP. The doctor examined it and found that only the battery was dead.\nQ. An old man came to the clinic one morning, saying that he had become completely deaf.\nR. He laughed, paid nothing, and walked home listening to the birds.\nS. Before testing his ears, the doctor asked to see the hearing aid that he wore.\nT. She put in a new one, and the man at once heard the clock on the wall.\n\nWhich sentence comes second?",
+    "options": [
+     "P",
+     "Q",
+     "R",
+     "S",
+     "T"
+    ],
+    "explanation": "The right order is Q-S-P-T-R."
+   },
+   {
+    "id": "q26",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "Arrange these sentences into a paragraph:\nP. The doctor examined it and found that only the battery was dead.\nQ. An old man came to the clinic one morning, saying that he had become completely deaf.\nR. He laughed, paid nothing, and walked home listening to the birds.\nS. Before testing his ears, the doctor asked to see the hearing aid that he wore.\nT. She put in a new one, and the man at once heard the clock on the wall.\n\nWhich sentence comes third?",
+    "options": [
+     "P",
+     "Q",
+     "R",
+     "S",
+     "T"
+    ],
+    "explanation": "The right order is Q-S-P-T-R."
+   },
+   {
+    "id": "q27",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "Arrange these sentences into a paragraph:\nP. The doctor examined it and found that only the battery was dead.\nQ. An old man came to the clinic one morning, saying that he had become completely deaf.\nR. He laughed, paid nothing, and walked home listening to the birds.\nS. Before testing his ears, the doctor asked to see the hearing aid that he wore.\nT. She put in a new one, and the man at once heard the clock on the wall.\n\nWhich sentence comes last?",
+    "options": [
+     "P",
+     "Q",
+     "R",
+     "S",
+     "T"
+    ],
+    "explanation": "The right order is Q-S-P-T-R."
+   },
+   {
+    "id": "q28",
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "text": "Choose the best replacement for the part in quotation marks:\nHe asked me \"where did I live\".",
+    "options": [
+     "where I did live",
+     "where do I live",
+     "that where I lived",
+     "where I lived",
+     "No improvement needed"
+    ],
+    "explanation": "In an indirect question the subject comes before the verb."
+   },
+   {
+    "id": "q29",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "Choose the best replacement for the part in quotation marks:\nIf it \"rains tomorrow\", the match will be put off.",
+    "options": [
+     "will rain tomorrow",
+     "rained tomorrow",
+     "would rain tomorrow",
+     "raining tomorrow",
+     "No improvement needed"
+    ],
+    "explanation": "After \"if\" use the simple present for the future."
+   },
+   {
+    "id": "q30",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "Choose the word closest in meaning to ABANDON.",
+    "options": [
+     "Collect",
+     "Leave",
+     "Protect",
+     "Repeat",
+     "Admire"
+    ],
+    "explanation": "To abandon is to leave something for ever."
+   },
+   {
+    "id": "q31",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "ପ୍ରଶ୍ନ ଚିହ୍ନ ସ୍ଥାନରେ କ'ଣ ଆସିବ?\n55% of 620 − 17 × 13 = ?",
+    "options": [
+     "132",
+     "108",
+     "144",
+     "120",
+     "96"
+    ],
+    "explanation": "341 − 221 = 120।"
+   },
+   {
+    "id": "q32",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "ପ୍ରଶ୍ନ ଚିହ୍ନ ସ୍ଥାନରେ କ'ଣ ଆସିବ?\n1344 ÷ 21 + 15² = ?",
+    "options": [
+     "289",
+     "305",
+     "273",
+     "321",
+     "257"
+    ],
+    "explanation": "64 + 225 = 289।"
+   },
+   {
+    "id": "q33",
+    "correctIndex": 4,
+    "difficulty": "hard",
+    "text": "ପ୍ରଶ୍ନ ଚିହ୍ନ ସ୍ଥାନରେ କ'ଣ ଆସିବ?\n√2025 + 12² − 89 = ?",
+    "options": [
+     "108",
+     "92",
+     "116",
+     "84",
+     "100"
+    ],
+    "explanation": "45 + 144 − 89 = 100।"
+   },
+   {
+    "id": "q34",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "ପ୍ରଶ୍ନ ଚିହ୍ନ ସ୍ଥାନରେ କ'ଣ ଆସିବ?\n2/5 of 785 + 3/4 of 248 = ?",
+    "options": [
+     "525",
+     "500",
+     "475",
+     "550",
+     "450"
+    ],
+    "explanation": "314 + 186 = 500।"
+   },
+   {
+    "id": "q35",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "ପ୍ରଶ୍ନ ଚିହ୍ନ ସ୍ଥାନରେ କ'ଣ ଆସିବ?\n?% of 1250 = 450",
+    "options": [
+     "40",
+     "32",
+     "36",
+     "44",
+     "28"
+    ],
+    "explanation": "450 ÷ 1250 × 100 = 36।"
+   },
+   {
+    "id": "q36",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "ପ୍ରଶ୍ନ ଚିହ୍ନ ସ୍ଥାନରେ କ'ଣ ଆସିବ?\n48.6 + 73.9 − 22.5 = ?",
+    "options": [
+     "100",
+     "107",
+     "93",
+     "114",
+     "86"
+    ],
+    "explanation": "122.5 − 22.5 = 100।"
+   },
+   {
+    "id": "q37",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "ପ୍ରଶ୍ନ ଚିହ୍ନ ସ୍ଥାନରେ କ'ଣ ଆସିବ?\n(729 ÷ 27) × 14 − 128 = ?",
+    "options": [
+     "265",
+     "235",
+     "250",
+     "280",
+     "220"
+    ],
+    "explanation": "27 × 14 = 378; 378 − 128 = 250।"
+   },
+   {
+    "id": "q38",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "ପ୍ରଶ୍ନ ଚିହ୍ନ ସ୍ଥାନରେ କ'ଣ ଆସିବ?\n? × 36 = 2000 − 344",
+    "options": [
+     "49",
+     "43",
+     "52",
+     "40",
+     "46"
+    ],
+    "explanation": "1656 ÷ 36 = 46।"
+   },
+   {
+    "id": "q39",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "ପ୍ରଶ୍ନ ଚିହ୍ନ ସ୍ଥାନରେ କ'ଣ ଆସିବ?\n37.5% of 640 + 15% of 400 = ?",
+    "options": [
+     "320",
+     "280",
+     "340",
+     "300",
+     "260"
+    ],
+    "explanation": "240 + 60 = 300।"
+   },
+   {
+    "id": "q40",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "ପ୍ରଶ୍ନ ଚିହ୍ନ ସ୍ଥାନରେ କ'ଣ ଆସିବ?\n8³ − 16 × 17 = ?",
+    "options": [
+     "256",
+     "240",
+     "224",
+     "272",
+     "208"
+    ],
+    "explanation": "512 − 272 = 240।"
+   },
+   {
+    "id": "q41",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "ପ୍ରଶ୍ନ ଚିହ୍ନ ସ୍ଥାନରେ କ'ଣ ଆସିବ?\n21, 28, 42, 63, 91, ?",
+    "options": [
+     "119",
+     "133",
+     "112",
+     "126",
+     "128"
+    ],
+    "explanation": "7, 14, 21, 28, 35 ଯୋଗ।"
+   },
+   {
+    "id": "q42",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "ପ୍ରଶ୍ନ ଚିହ୍ନ ସ୍ଥାନରେ କ'ଣ ଆସିବ?\n5, 11, 29, 83, 245, ?",
+    "options": [
+     "731",
+     "729",
+     "725",
+     "743",
+     "718"
+    ],
+    "explanation": "ପ୍ରତି ପଦ = 3 × ଆଗ ପଦ − 4।"
+   },
+   {
+    "id": "q43",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "ପ୍ରଶ୍ନ ଚିହ୍ନ ସ୍ଥାନରେ କ'ଣ ଆସିବ?\n640, 960, 1440, 2160, 3240, ?",
+    "options": [
+     "4800",
+     "4320",
+     "4680",
+     "5400",
+     "4860"
+    ],
+    "explanation": "1.5 ଗୁଣ।"
+   },
+   {
+    "id": "q44",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "ପ୍ରଶ୍ନ ଚିହ୍ନ ସ୍ଥାନରେ କ'ଣ ଆସିବ?\n150, 148, 142, 130, 110, ?",
+    "options": [
+     "88",
+     "80",
+     "90",
+     "70",
+     "74"
+    ],
+    "explanation": "2, 6, 12, 20, 30 କମୁଛି।"
+   },
+   {
+    "id": "q45",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "ପ୍ରଶ୍ନ ଚିହ୍ନ ସ୍ଥାନରେ କ'ଣ ଆସିବ?\n10, 19, 15, 24, 20, ?",
+    "options": [
+     "32",
+     "28",
+     "29",
+     "25",
+     "37"
+    ],
+    "explanation": "ପାଳି କରି 9 ଯୋଗ ଓ 4 କମ୍।"
+   },
+   {
+    "id": "q46",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "ଦୁଇଟି ସମୀକରଣ ସମାଧାନ କରି x ଓ y ର ତୁଳନା କରନ୍ତୁ:\nI. x² − 19x + 84 = 0\nII. y² − 9y + 18 = 0",
+    "options": [
+     "x > y",
+     "x ≥ y",
+     "x < y",
+     "x ≤ y",
+     "x = y, ବା କୌଣସି ନିର୍ଦ୍ଦିଷ୍ଟ ସମ୍ପର୍କ ନାହିଁ"
+    ],
+    "explanation": "x = 12 ବା 7; y = 6 ବା 3।"
+   },
+   {
+    "id": "q47",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "ଦୁଇଟି ସମୀକରଣ ସମାଧାନ କରି x ଓ y ର ତୁଳନା କରନ୍ତୁ:\nI. x² − 5x + 4 = 0\nII. y² − 14y + 45 = 0",
+    "options": [
+     "x > y",
+     "x ≥ y",
+     "x < y",
+     "x ≤ y",
+     "x = y, ବା କୌଣସି ନିର୍ଦ୍ଦିଷ୍ଟ ସମ୍ପର୍କ ନାହିଁ"
+    ],
+    "explanation": "x = 4 ବା 1; y = 9 ବା 5।"
+   },
+   {
+    "id": "q48",
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "text": "ଦୁଇଟି ସମୀକରଣ ସମାଧାନ କରି x ଓ y ର ତୁଳନା କରନ୍ତୁ:\nI. x² + 15x + 54 = 0\nII. y² + 8y + 12 = 0",
+    "options": [
+     "x > y",
+     "x ≥ y",
+     "x < y",
+     "x ≤ y",
+     "x = y, ବା କୌଣସି ନିର୍ଦ୍ଦିଷ୍ଟ ସମ୍ପର୍କ ନାହିଁ"
+    ],
+    "explanation": "x = −6 ବା −9; y = −6 ବା −2।"
+   },
+   {
+    "id": "q49",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "ଦୁଇଟି ସମୀକରଣ ସମାଧାନ କରି x ଓ y ର ତୁଳନା କରନ୍ତୁ:\nI. x² − 10x + 21 = 0\nII. y² − 8y + 12 = 0",
+    "options": [
+     "x > y",
+     "x ≥ y",
+     "x < y",
+     "x ≤ y",
+     "x = y, ବା କୌଣସି ନିର୍ଦ୍ଦିଷ୍ଟ ସମ୍ପର୍କ ନାହିଁ"
+    ],
+    "explanation": "x = 7 ବା 3; y = 6 ବା 2।"
+   },
+   {
+    "id": "q50",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "ଦୁଇଟି ସମୀକରଣ ସମାଧାନ କରି x ଓ y ର ତୁଳନା କରନ୍ତୁ:\nI. x² − 13x + 36 = 0\nII. y² − 5y + 4 = 0",
+    "options": [
+     "x > y",
+     "x ≥ y",
+     "x < y",
+     "x ≤ y",
+     "x = y, ବା କୌଣସି ନିର୍ଦ୍ଦିଷ୍ଟ ସମ୍ପର୍କ ନାହିଁ"
+    ],
+    "explanation": "x = 9 ବା 4; y = 4 ବା 1।"
+   },
+   {
+    "id": "q51",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "ଗୋଟିଏ ମାସରେ ପାଞ୍ଚଟି ଦୋକାନର ବହି ବିକ୍ରି (ସଂଖ୍ୟା)\nଦୋକାନ | ଗଳ୍ପ | ସ୍କୁଲ୍ | ପରୀକ୍ଷା\nV | 200 | 60 | 160\nW | 240 | 200 | 140\nX | 80 | 200 | 120\nY | 170 | 60 | 190\nZ | 210 | 150 | 110\n\nY ର ମୋଟ ବହି ସଂଖ୍ୟା କେତେ?",
+    "options": [
+     "450",
+     "390",
+     "480",
+     "420",
+     "360"
+    ],
+    "explanation": "170 + 60 + 190 = 420।"
+   },
+   {
+    "id": "q52",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "ଗୋଟିଏ ମାସରେ ପାଞ୍ଚଟି ଦୋକାନର ବହି ବିକ୍ରି (ସଂଖ୍ୟା)\nଦୋକାନ | ଗଳ୍ପ | ସ୍କୁଲ୍ | ପରୀକ୍ଷା\nV | 200 | 60 | 160\nW | 240 | 200 | 140\nX | 80 | 200 | 120\nY | 170 | 60 | 190\nZ | 210 | 150 | 110\n\n\"ଗଳ୍ପ\" ସ୍ତମ୍ଭର ପାଞ୍ଚଟି ସଂଖ୍ୟାର ହାରାହାରି କେତେ?",
+    "options": [
+     "180",
+     "190",
+     "170",
+     "200",
+     "160"
+    ],
+    "explanation": "900 ÷ 5 = 180।"
+   },
+   {
+    "id": "q53",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "ଗୋଟିଏ ମାସରେ ପାଞ୍ଚଟି ଦୋକାନର ବହି ବିକ୍ରି (ସଂଖ୍ୟା)\nଦୋକାନ | ଗଳ୍ପ | ସ୍କୁଲ୍ | ପରୀକ୍ଷା\nV | 200 | 60 | 160\nW | 240 | 200 | 140\nX | 80 | 200 | 120\nY | 170 | 60 | 190\nZ | 210 | 150 | 110\n\nX ର ମୋଟର କେତେ ପ୍ରତିଶତ \"ସ୍କୁଲ୍\"?",
+    "options": [
+     "55",
+     "45",
+     "60",
+     "40",
+     "50"
+    ],
+    "explanation": "200 ÷ 400 × 100 = 50।"
+   },
+   {
+    "id": "q54",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "ଗୋଟିଏ ମାସରେ ପାଞ୍ଚଟି ଦୋକାନର ବହି ବିକ୍ରି (ସଂଖ୍ୟା)\nଦୋକାନ | ଗଳ୍ପ | ସ୍କୁଲ୍ | ପରୀକ୍ଷା\nV | 200 | 60 | 160\nW | 240 | 200 | 140\nX | 80 | 200 | 120\nY | 170 | 60 | 190\nZ | 210 | 150 | 110\n\nV ଓ X ର ମିଶା \"ପରୀକ୍ଷା\" ଏବଂ W ଓ Z ର ମିଶା \"ସ୍କୁଲ୍\" ର ଅନୁପାତ କେତେ?",
+    "options": [
+     "5 : 4",
+     "4 : 5",
+     "1 : 1",
+     "2 : 3",
+     "5 : 8"
+    ],
+    "explanation": "(160 + 120) : (200 + 150) = 280 : 350 = 4 : 5।"
+   },
+   {
+    "id": "q55",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "ଗୋଟିଏ ମାସରେ ପାଞ୍ଚଟି ଦୋକାନର ବହି ବିକ୍ରି (ସଂଖ୍ୟା)\nଦୋକାନ | ଗଳ୍ପ | ସ୍କୁଲ୍ | ପରୀକ୍ଷା\nV | 200 | 60 | 160\nW | 240 | 200 | 140\nX | 80 | 200 | 120\nY | 170 | 60 | 190\nZ | 210 | 150 | 110\n\nW ରେ \"ଗଳ୍ପ\", \"ସ୍କୁଲ୍\" ଠାରୁ କେତେ ପ୍ରତିଶତ ଅଧିକ?",
+    "options": [
+     "23",
+     "17",
+     "20",
+     "26",
+     "14"
+    ],
+    "explanation": "(240 − 200) ÷ 200 × 100 = 20।"
+   },
+   {
+    "id": "q56",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "ଜିନିଷର ଲେଖା ମୂଲ୍ୟ କ୍ରୟ ମୂଲ୍ୟଠାରୁ 30% ଅଧିକ। 10% ରିହାତିରେ ବିକିଲେ ଲାଭ ପ୍ରତିଶତ କେତେ?",
+    "options": [
+     "17",
+     "21",
+     "13",
+     "25",
+     "9"
+    ],
+    "explanation": "କ୍ରୟ 100 ଧରନ୍ତୁ: ଲେଖା ମୂଲ୍ୟ 130, ବିକ୍ରୟ 130 × 90 ÷ 100 = 117।"
+   },
+   {
+    "id": "q57",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "₹6000 ଉପରେ ବାର୍ଷିକ 20% ହାରରେ 2 ବର୍ଷର ଚକ୍ରବୃଦ୍ଧି ସୁଧ କେତେ (₹)?",
+    "options": [
+     "2400",
+     "2690",
+     "2640",
+     "2740",
+     "2580"
+    ],
+    "explanation": "ପ୍ରଥମ ବର୍ଷ 1200; ଦ୍ୱିତୀୟ ବର୍ଷ 7200 ର 20% = 1440; ମୋଟ 2640।"
+   },
+   {
+    "id": "q58",
+    "correctIndex": 4,
+    "difficulty": "easy",
+    "text": "ଗୋଟିଏ ଟ୍ୟାପ୍ 8 ଘଣ୍ଟାରେ ଟାଙ୍କି ଭରେ। ଏକ ଛିଦ୍ର ଭର୍ତ୍ତି ଟାଙ୍କିକୁ 24 ଘଣ୍ଟାରେ ଖାଲି କରେ। ଦୁଇଟିଯାକ ଖୋଲା ଥିଲେ ଖାଲି ଟାଙ୍କି କେତେ ଘଣ୍ଟାରେ ଭରିବ?",
+    "options": [
+     "14",
+     "10",
+     "16",
+     "8",
+     "12"
+    ],
+    "explanation": "ଘଣ୍ଟାକୁ 1/8 − 1/24 = 1/12 ଅଂଶ ଭରେ।"
+   },
+   {
+    "id": "q59",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "ବସ୍ ଗୋଟିଏ ସହରକୁ 60 କି.ମି./ଘଣ୍ଟାରେ ଯାଇ ସେହି ରାସ୍ତାରେ 90 କି.ମି./ଘଣ୍ଟାରେ ଫେରେ। ହାରାହାରି ବେଗ କେତେ (କି.ମି./ଘଣ୍ଟା)?",
+    "options": [
+     "75",
+     "68",
+     "77",
+     "72",
+     "66"
+    ],
+    "explanation": "2 × 60 × 90 ÷ (60 + 90) = 72।"
+   },
+   {
+    "id": "q60",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "ବାପା ଓ ପୁଅଙ୍କ ବର୍ତ୍ତମାନ ବୟସର ଅନୁପାତ 8 : 3। 10 ବର୍ଷ ପରେ ଅନୁପାତ 2 : 1 ହେବ। ବାପାଙ୍କ ବର୍ତ୍ତମାନ ବୟସ କେତେ (ବର୍ଷ)?",
+    "options": [
+     "45",
+     "40",
+     "35",
+     "49",
+     "32"
+    ],
+    "explanation": "ବୟସ 40 ଓ 15: ଅନୁପାତ 8 : 3। 10 ବର୍ଷ ପରେ 50 : 25 = 2 : 1।"
+   },
+   {
+    "id": "q61",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "ନିର୍ବାଚନରେ ଦୁଇଜଣ ଠିଆ ହେଲେ ଓ 4500ଟି ବୈଧ ଭୋଟ୍ ପଡ଼ିଲା। ବିଜେତା 62% ପାଇଲେ। ସେ କେତେ ଭୋଟ୍‌ରେ ଜିତିଲେ?",
+    "options": [
+     "1200",
+     "960",
+     "1320",
+     "1080",
+     "840"
+    ],
+    "explanation": "ପରାଜିତ 38% ପାଇଲେ। 4500 ର 62% − 38% = 24% = 1080।"
+   },
+   {
+    "id": "q62",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "₹55 କିଲୋ ଚାଉଳ ସହ ₹75 କିଲୋ ଚାଉଳ କେଉଁ ଅନୁପାତରେ ମିଶାଇଲେ ମିଶ୍ରଣର ଦାମ କିଲୋ ₹63 ହେବ?",
+    "options": [
+     "3 : 2",
+     "2 : 3",
+     "2 : 1",
+     "1 : 1",
+     "5 : 3"
+    ],
+    "explanation": "(75 − 63) : (63 − 55) = 12 : 8 = 3 : 2।"
+   },
+   {
+    "id": "q63",
+    "correctIndex": 4,
+    "difficulty": "hard",
+    "text": "ଗୋଟିଏ ବ୍ୟାଗ୍‌ରେ 6ଟି ଲାଲ ଓ 3ଟି କଳା ବଲ୍ ଅଛି। ଦୁଇଟି ବଲ୍ ଏକାଠି ନିଆଗଲା। ଦୁଇଟିଯାକ ଲାଲ ହେବାର ସମ୍ଭାବନା କେତେ?",
+    "options": [
+     "1/12",
+     "1/2",
+     "2/3",
+     "1/81",
+     "5/12"
+    ],
+    "explanation": "6/9 × 5/8 = 5/12।"
+   },
+   {
+    "id": "q64",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "ଜଣଙ୍କ ଆୟ ଓ ଖର୍ଚ୍ଚର ଅନୁପାତ 7 : 5। ମାସିକ ଆୟ ₹56000। ପ୍ରତି ମାସରେ କେତେ ସଞ୍ଚୟ ହୁଏ (₹)?",
+    "options": [
+     "16750",
+     "16000",
+     "15250",
+     "17500",
+     "14500"
+    ],
+    "explanation": "ଏକ ଭାଗ = 56000 ÷ 7 = 8000; ସଞ୍ଚୟ 2 ଭାଗ = 16000।"
+   },
+   {
+    "id": "q65",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "ଗୋଟିଏ ବଗିଚା 24 ମି. ଲମ୍ବା ଓ 15 ମି. ଚଉଡ଼ା। ବାହାର ପଟେ ଚାରିଆଡ଼େ 2 ମି. ଚଉଡ଼ା ରାସ୍ତା ଅଛି। ରାସ୍ତାର କ୍ଷେତ୍ରଫଳ କେତେ (ବର୍ଗ ମି.)?",
+    "options": [
+     "188",
+     "156",
+     "172",
+     "204",
+     "140"
+    ],
+    "explanation": "28 × 19 − 24 × 15 = 532 − 360 = 172।"
+   },
+   {
+    "id": "q66",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "P, Q, R, S, T, U, V ଓ W ଆଠଜଣ ଗୋଟିଏ ଧାଡ଼ିରେ ଉତ୍ତରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। R, U ର ଠିକ୍ ଡାହାଣରେ। S, W ର ଡାହାଣ ପଟେ କେଉଁଠି। V ଓ U ମଝିରେ ପାଞ୍ଚଜଣ ବସିଛନ୍ତି। P ଓ R ମଝିରେ ତିନିଜଣ ବସିଛନ୍ତି। W ଓ T ମଝିରେ ଜଣେ ବସିଛନ୍ତି। U ବାମ ମୁଣ୍ଡରୁ ଦ୍ୱିତୀୟ।\n\nଡାହାଣ ମୁଣ୍ଡରେ କିଏ?",
+    "options": [
+     "V",
+     "S",
+     "P",
+     "R",
+     "Q"
+    ],
+    "explanation": "ବାମରୁ ଡାହାଣ: Q, U, R, W, S, T, P, V।"
+   },
+   {
+    "id": "q67",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "P, Q, R, S, T, U, V ଓ W ଆଠଜଣ ଗୋଟିଏ ଧାଡ଼ିରେ ଉତ୍ତରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। R, U ର ଠିକ୍ ଡାହାଣରେ। S, W ର ଡାହାଣ ପଟେ କେଉଁଠି। V ଓ U ମଝିରେ ପାଞ୍ଚଜଣ ବସିଛନ୍ତି। P ଓ R ମଝିରେ ତିନିଜଣ ବସିଛନ୍ତି। W ଓ T ମଝିରେ ଜଣେ ବସିଛନ୍ତି। U ବାମ ମୁଣ୍ଡରୁ ଦ୍ୱିତୀୟ।\n\nବାମ ମୁଣ୍ଡରୁ ତୃତୀୟ କିଏ?",
+    "options": [
+     "U",
+     "Q",
+     "R",
+     "P",
+     "S"
+    ],
+    "explanation": "ବାମରୁ ଡାହାଣ: Q, U, R, W, S, T, P, V।"
+   },
+   {
+    "id": "q68",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "P, Q, R, S, T, U, V ଓ W ଆଠଜଣ ଗୋଟିଏ ଧାଡ଼ିରେ ଉତ୍ତରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। R, U ର ଠିକ୍ ଡାହାଣରେ। S, W ର ଡାହାଣ ପଟେ କେଉଁଠି। V ଓ U ମଝିରେ ପାଞ୍ଚଜଣ ବସିଛନ୍ତି। P ଓ R ମଝିରେ ତିନିଜଣ ବସିଛନ୍ତି। W ଓ T ମଝିରେ ଜଣେ ବସିଛନ୍ତି। U ବାମ ମୁଣ୍ଡରୁ ଦ୍ୱିତୀୟ।\n\nR ଓ W ମଝିରେ କେତେଜଣ ଅଛନ୍ତି?",
+    "options": [
+     "1",
+     "3",
+     "4",
+     "5",
+     "0"
+    ],
+    "explanation": "ବାମରୁ ଡାହାଣ: Q, U, R, W, S, T, P, V।"
+   },
+   {
+    "id": "q69",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "P, Q, R, S, T, U, V ଓ W ଆଠଜଣ ଗୋଟିଏ ଧାଡ଼ିରେ ଉତ୍ତରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। R, U ର ଠିକ୍ ଡାହାଣରେ। S, W ର ଡାହାଣ ପଟେ କେଉଁଠି। V ଓ U ମଝିରେ ପାଞ୍ଚଜଣ ବସିଛନ୍ତି। P ଓ R ମଝିରେ ତିନିଜଣ ବସିଛନ୍ତି। W ଓ T ମଝିରେ ଜଣେ ବସିଛନ୍ତି। U ବାମ ମୁଣ୍ଡରୁ ଦ୍ୱିତୀୟ।\n\nW ର ଡାହାଣରେ ଦ୍ୱିତୀୟ କିଏ?",
+    "options": [
+     "P",
+     "U",
+     "V",
+     "T",
+     "S"
+    ],
+    "explanation": "ବାମରୁ ଡାହାଣ: Q, U, R, W, S, T, P, V।"
+   },
+   {
+    "id": "q70",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "P, Q, R, S, T, U, V ଓ W ଆଠଜଣ ଗୋଟିଏ ଧାଡ଼ିରେ ଉତ୍ତରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। R, U ର ଠିକ୍ ଡାହାଣରେ। S, W ର ଡାହାଣ ପଟେ କେଉଁଠି। V ଓ U ମଝିରେ ପାଞ୍ଚଜଣ ବସିଛନ୍ତି। P ଓ R ମଝିରେ ତିନିଜଣ ବସିଛନ୍ତି। W ଓ T ମଝିରେ ଜଣେ ବସିଛନ୍ତି। U ବାମ ମୁଣ୍ଡରୁ ଦ୍ୱିତୀୟ।\n\nS ର ଠିକ୍ ବାମରେ କିଏ?",
+    "options": [
+     "V",
+     "W",
+     "P",
+     "Q",
+     "U"
+    ],
+    "explanation": "ବାମରୁ ଡାହାଣ: Q, U, R, W, S, T, P, V।"
+   },
+   {
+    "id": "q71",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "A, B, C, D, E, F ଓ G ସାତଜଣ ଗୋଲ ଟେବୁଲ ଚାରିପଟେ କେନ୍ଦ୍ରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। F, B ର ବାମରେ ତୃତୀୟ। G, D ର ଡାହାଣରେ ତୃତୀୟ। D, B ର ବାମରେ ଦ୍ୱିତୀୟ। C, A ପାଖରେ ନୁହେଁ। F, A ର ଡାହାଣରେ ଦ୍ୱିତୀୟ।\n\nG ର ଠିକ୍ ବାମରେ କିଏ?",
+    "options": [
+     "C",
+     "E",
+     "A",
+     "B",
+     "F"
+    ],
+    "explanation": "ଘଣ୍ଟା କଣ୍ଟା ଦିଗରେ: A, G, B, C, D, F, E। କେନ୍ଦ୍ରକୁ ମୁହଁ କଲେ ବାମ ହେଉଛି ଘଣ୍ଟା କଣ୍ଟା ଦିଗ।"
+   },
+   {
+    "id": "q72",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "A, B, C, D, E, F ଓ G ସାତଜଣ ଗୋଲ ଟେବୁଲ ଚାରିପଟେ କେନ୍ଦ୍ରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। F, B ର ବାମରେ ତୃତୀୟ। G, D ର ଡାହାଣରେ ତୃତୀୟ। D, B ର ବାମରେ ଦ୍ୱିତୀୟ। C, A ପାଖରେ ନୁହେଁ। F, A ର ଡାହାଣରେ ଦ୍ୱିତୀୟ।\n\nF ର ଡାହାଣରେ ଦ୍ୱିତୀୟ କିଏ?",
+    "options": [
+     "C",
+     "D",
+     "B",
+     "E",
+     "G"
+    ],
+    "explanation": "ଘଣ୍ଟା କଣ୍ଟା ଦିଗରେ: A, G, B, C, D, F, E। କେନ୍ଦ୍ରକୁ ମୁହଁ କଲେ ବାମ ହେଉଛି ଘଣ୍ଟା କଣ୍ଟା ଦିଗ।"
+   },
+   {
+    "id": "q73",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "A, B, C, D, E, F ଓ G ସାତଜଣ ଗୋଲ ଟେବୁଲ ଚାରିପଟେ କେନ୍ଦ୍ରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। F, B ର ବାମରେ ତୃତୀୟ। G, D ର ଡାହାଣରେ ତୃତୀୟ। D, B ର ବାମରେ ଦ୍ୱିତୀୟ। C, A ପାଖରେ ନୁହେଁ। F, A ର ଡାହାଣରେ ଦ୍ୱିତୀୟ।\n\nA ର ବାମରେ ତୃତୀୟ କିଏ?",
+    "options": [
+     "B",
+     "D",
+     "G",
+     "E",
+     "C"
+    ],
+    "explanation": "ଘଣ୍ଟା କଣ୍ଟା ଦିଗରେ: A, G, B, C, D, F, E। କେନ୍ଦ୍ରକୁ ମୁହଁ କଲେ ବାମ ହେଉଛି ଘଣ୍ଟା କଣ୍ଟା ଦିଗ।"
+   },
+   {
+    "id": "q74",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "A, B, C, D, E, F ଓ G ସାତଜଣ ଗୋଲ ଟେବୁଲ ଚାରିପଟେ କେନ୍ଦ୍ରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। F, B ର ବାମରେ ତୃତୀୟ। G, D ର ଡାହାଣରେ ତୃତୀୟ। D, B ର ବାମରେ ଦ୍ୱିତୀୟ। C, A ପାଖରେ ନୁହେଁ। F, A ର ଡାହାଣରେ ଦ୍ୱିତୀୟ।\n\nE ର ଡାହାଣରେ ତୃତୀୟ କିଏ?",
+    "options": [
+     "A",
+     "C",
+     "G",
+     "D",
+     "B"
+    ],
+    "explanation": "ଘଣ୍ଟା କଣ୍ଟା ଦିଗରେ: A, G, B, C, D, F, E। କେନ୍ଦ୍ରକୁ ମୁହଁ କଲେ ବାମ ହେଉଛି ଘଣ୍ଟା କଣ୍ଟା ଦିଗ।"
+   },
+   {
+    "id": "q75",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "A, B, C, D, E, F ଓ G ସାତଜଣ ଗୋଲ ଟେବୁଲ ଚାରିପଟେ କେନ୍ଦ୍ରକୁ ମୁହଁ କରି ବସିଛନ୍ତି। F, B ର ବାମରେ ତୃତୀୟ। G, D ର ଡାହାଣରେ ତୃତୀୟ। D, B ର ବାମରେ ଦ୍ୱିତୀୟ। C, A ପାଖରେ ନୁହେଁ। F, A ର ଡାହାଣରେ ଦ୍ୱିତୀୟ।\n\nD ର ଠିକ୍ ଡାହାଣରେ କିଏ?",
+    "options": [
+     "E",
+     "G",
+     "C",
+     "F",
+     "A"
+    ],
+    "explanation": "ଘଣ୍ଟା କଣ୍ଟା ଦିଗରେ: A, G, B, C, D, F, E। କେନ୍ଦ୍ରକୁ ମୁହଁ କଲେ ବାମ ହେଉଛି ଘଣ୍ଟା କଣ୍ଟା ଦିଗ।"
+   },
+   {
+    "id": "q76",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "ଉକ୍ତି: କୌଣସି ଫଳ ମୁଦ୍ରା ନୁହେଁ। ସମସ୍ତ କବାଟ ମୁଦ୍ରା ଅଟେ।\nସିଦ୍ଧାନ୍ତ: I. କିଛି କବାଟ ଫଳ ଅଟେ। II. କୌଣସି ଫଳ କବାଟ ନୁହେଁ।",
+    "options": [
+     "କେବଳ I ଠିକ୍",
+     "କେବଳ II ଠିକ୍",
+     "I କିମ୍ବା II ଠିକ୍",
+     "I ବା II କେହି ଠିକ୍ ନୁହେଁ",
+     "I ଓ II ଉଭୟ ଠିକ୍"
+    ],
+    "explanation": "ସମସ୍ତ କବାଟ ମୁଦ୍ରା ଅଟେ, କିନ୍ତୁ କୌଣସି ଫଳ ମୁଦ୍ରା ନୁହେଁ। ତେଣୁ ଫଳ ଓ କବାଟ ଅଲଗା।"
+   },
+   {
+    "id": "q77",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "ଉକ୍ତି: କିଛି ବ୍ୟାଗ୍ ପେନ୍ ଅଟେ। କିଛି ପେନ୍ ଟେବୁଲ ଅଟେ।\nସିଦ୍ଧାନ୍ତ: I. କୌଣସି ବ୍ୟାଗ୍ ଟେବୁଲ ନୁହେଁ। II. କିଛି ବ୍ୟାଗ୍ ଟେବୁଲ ଅଟେ।",
+    "options": [
+     "କେବଳ I ଠିକ୍",
+     "କେବଳ II ଠିକ୍",
+     "I କିମ୍ବା II ଠିକ୍",
+     "I ବା II କେହି ଠିକ୍ ନୁହେଁ",
+     "I ଓ II ଉଭୟ ଠିକ୍"
+    ],
+    "explanation": "ଏକାକୀ କୌଣସିଟି ନିଶ୍ଚିତ ନୁହେଁ, କିନ୍ତୁ ଦୁଇଟିରୁ ଗୋଟିଏ ନିଶ୍ଚୟ ସତ।"
+   },
+   {
+    "id": "q78",
+    "correctIndex": 4,
+    "difficulty": "easy",
+    "text": "ଉକ୍ତି: ସମସ୍ତ ପ୍ଲେଟ୍ ଗଛ ଅଟେ। ସମସ୍ତ ଗଛ ବିମାନ ଅଟେ।\nସିଦ୍ଧାନ୍ତ: I. କିଛି ବିମାନ ପ୍ଲେଟ୍ ଅଟେ। II. ସମସ୍ତ ପ୍ଲେଟ୍ ବିମାନ ଅଟେ।",
+    "options": [
+     "କେବଳ I ଠିକ୍",
+     "କେବଳ II ଠିକ୍",
+     "I କିମ୍ବା II ଠିକ୍",
+     "I ବା II କେହି ଠିକ୍ ନୁହେଁ",
+     "I ଓ II ଉଭୟ ଠିକ୍"
+    ],
+    "explanation": "ପ୍ଲେଟ୍ ଗଛ ଭିତରେ, ଓ ଗଛ ବିମାନ ଭିତରେ।"
+   },
+   {
+    "id": "q79",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "ଉକ୍ତି: କିଛି ଚାମଚ ନଦୀ ଅଟେ। କୌଣସି ନଦୀ ରାସ୍ତା ନୁହେଁ।\nସିଦ୍ଧାନ୍ତ: I. କୌଣସି ଚାମଚ ରାସ୍ତା ନୁହେଁ। II. କିଛି ଚାମଚ ରାସ୍ତା ନୁହେଁ।",
+    "options": [
+     "କେବଳ I ଠିକ୍",
+     "କେବଳ II ଠିକ୍",
+     "I କିମ୍ବା II ଠିକ୍",
+     "I ବା II କେହି ଠିକ୍ ନୁହେଁ",
+     "I ଓ II ଉଭୟ ଠିକ୍"
+    ],
+    "explanation": "ଯେଉଁ ଚାମଚ ନଦୀ ଅଟେ, ସେଗୁଡ଼ିକ ରାସ୍ତା ହୋଇପାରିବ ନାହିଁ। ବାକି ଚାମଚ ହୋଇପାରେ।"
+   },
+   {
+    "id": "q80",
+    "correctIndex": 1,
+    "difficulty": "medium",
+    "text": "ଉକ୍ତି: P > Z = Y ≥ Q ≥ W\nସିଦ୍ଧାନ୍ତ: I. Y > W  II. P ≥ Q",
+    "options": [
+     "କେବଳ I ଠିକ୍",
+     "କେବଳ II ଠିକ୍",
+     "I କିମ୍ବା II ଠିକ୍",
+     "I ବା II କେହି ଠିକ୍ ନୁହେଁ",
+     "I ଓ II ଉଭୟ ଠିକ୍"
+    ],
+    "explanation": "ଉକ୍ତିରୁ: Y ≥ W; P > Q।"
+   },
+   {
+    "id": "q81",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "ଉକ୍ତି: Q = K ≤ X > V ≥ A\nସିଦ୍ଧାନ୍ତ: I. Q < X  II. Q = X",
+    "options": [
+     "କେବଳ I ଠିକ୍",
+     "କେବଳ II ଠିକ୍",
+     "I କିମ୍ବା II ଠିକ୍",
+     "I ବା II କେହି ଠିକ୍ ନୁହେଁ",
+     "I ଓ II ଉଭୟ ଠିକ୍"
+    ],
+    "explanation": "ଉକ୍ତିରୁ: Q ≤ X, ତେଣୁ ଦୁଇଟିରୁ ଗୋଟିଏ ସତ।"
+   },
+   {
+    "id": "q82",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "ଉକ୍ତି: K < P ≤ A = J ≥ G\nସିଦ୍ଧାନ୍ତ: I. K < A  II. J < K",
+    "options": [
+     "କେବଳ I ଠିକ୍",
+     "କେବଳ II ଠିକ୍",
+     "I କିମ୍ବା II ଠିକ୍",
+     "I ବା II କେହି ଠିକ୍ ନୁହେଁ",
+     "I ଓ II ଉଭୟ ଠିକ୍"
+    ],
+    "explanation": "ଉକ୍ତିରୁ: K < A; K < J।"
+   },
+   {
+    "id": "q83",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "ଉକ୍ତି: N > T > V > X ≥ Y\nସିଦ୍ଧାନ୍ତ: I. X < N  II. Y ≤ N",
+    "options": [
+     "କେବଳ I ଠିକ୍",
+     "କେବଳ II ଠିକ୍",
+     "I କିମ୍ବା II ଠିକ୍",
+     "I ବା II କେହି ଠିକ୍ ନୁହେଁ",
+     "I ଓ II ଉଭୟ ଠିକ୍"
+    ],
+    "explanation": "ଉକ୍ତିରୁ: N > X; N > Y।"
+   },
+   {
+    "id": "q84",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "ଗୋଟିଏ ସଙ୍କେତରେ CLERK କୁ BJBNF ଲେଖାଯାଏ। ସେହି ସଙ୍କେତରେ BANKS କିପରି ଲେଖାଯିବ?",
+    "options": [
+     "BZLHO",
+     "AYKGN",
+     "CCQOX",
+     "AYKGO",
+     "CYKGN"
+    ],
+    "explanation": "ଅକ୍ଷରଗୁଡ଼ିକ 1, 2, 3, 4, 5 ଘର ପଛକୁ ଯାଏ।"
+   },
+   {
+    "id": "q85",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "ଗୋଟିଏ ସଙ୍କେତ ଭାଷାରେ \"se no ka\" ର ଅର୍ଥ \"new notes printed\", \"no vi ru\" ର ଅର୍ଥ \"old notes returned\", \"ka du vi\" ର ଅର୍ଥ \"new old coins\"। \"printed\" ର ସଙ୍କେତ କ'ଣ?",
+    "options": [
+     "no",
+     "ka",
+     "se",
+     "vi",
+     "ru"
+    ],
+    "explanation": "\"no\" = notes ଓ \"ka\" = new, ତେଣୁ \"se\" = printed।"
+   },
+   {
+    "id": "q86",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "X, Y ଙ୍କ ବାପା। Z, Y ଙ୍କ ମା'। C, Z ଙ୍କ ଭାଇ। C, Y ଙ୍କ କିଏ?",
+    "options": [
+     "କକା ବା ମାମୁଁ",
+     "ବାପା",
+     "ଭାଇ",
+     "ଜେଜେବାପା ବା ଅଜା",
+     "ପୁତୁରା ବା ଭଣଜା"
+    ],
+    "explanation": "ମା'ଙ୍କ ଭାଇ ମାମୁଁ।"
+   },
+   {
+    "id": "q87",
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "text": "S ଙ୍କ ଗୋଟିଏ ପୁଅ R ଓ ଗୋଟିଏ ଝିଅ Q। R ଙ୍କ ପୁଅ P। Q, P ଙ୍କ କିଏ?",
+    "options": [
+     "ଭଉଣୀ",
+     "ମା'",
+     "ମାଉସୀ ବା ପିଉସୀ",
+     "ଜେଜେମା' ବା ଆଈ",
+     "ସମ୍ପର୍କୀୟ ଭାଇ/ଭଉଣୀ"
+    ],
+    "explanation": "Q ହେଉଛନ୍ତି P ଙ୍କ ବାପାଙ୍କ ଭଉଣୀ।"
+   },
+   {
+    "id": "q88",
+    "correctIndex": 4,
+    "difficulty": "easy",
+    "text": "ଫରିଦା 10 ମି. ଦକ୍ଷିଣ, ତା'ପରେ 24 ମି. ପଶ୍ଚିମ ଓ ଶେଷରେ 17 ମି. ଉତ୍ତରକୁ ଚାଲିଲେ। ଆରମ୍ଭ ସ୍ଥାନ ଏବେ କେତେ ଦୂର (ମି.)?",
+    "options": [
+     "27",
+     "29",
+     "24",
+     "32",
+     "25"
+    ],
+    "explanation": "ମୋଟରେ ପୂର୍ବ-ପଶ୍ଚିମ 24 ମି. ଓ ଉତ୍ତର-ଦକ୍ଷିଣ 7 ମି.: √(576 + 49) = 25।"
+   },
+   {
+    "id": "q89",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "ଝିଅଟିଏ ପଶ୍ଚିମକୁ ମୁହଁ କରିଛି। ସେ ବାମ, ତା'ପରେ ବାମ, ତା'ପରେ ବାମକୁ ବୁଲିଲା। ଏବେ ସେ କେଉଁ ଦିଗକୁ ମୁହଁ କରିଛି?",
+    "options": [
+     "ପୂର୍ବ",
+     "ଦକ୍ଷିଣ",
+     "ପଶ୍ଚିମ",
+     "ଉତ୍ତର",
+     "ଉତ୍ତର-ପୂର୍ବ"
+    ],
+    "explanation": "ପ୍ରତି ବୁଲାଣି ଏକ ଚତୁର୍ଥାଂଶ; ଶେଷରେ ଉତ୍ତରକୁ ମୁହଁ।"
+   },
+   {
+    "id": "q90",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "G, H, I, J, K, L ଓ M ସାତଜଣ ଗୋଟିଏ କୋଠାର 7ଟି ମହଲାରେ ରହନ୍ତି, ପ୍ରତି ମହଲାରେ ଜଣେ। ସବୁଠାରୁ ତଳ ମହଲା ନମ୍ବର 1। H, M ର ଠିକ୍ ଉପରେ ରହନ୍ତି। L ମହଲା 2 ରେ ରହନ୍ତି। I, J ର ଉପରେ ରହନ୍ତି। J ଓ G ମଝିରେ ପାଞ୍ଚଜଣ ରହନ୍ତି। H ଓ G ପାଖାପାଖି ମହଲାରେ ରହନ୍ତି ନାହିଁ। H ଓ I ପାଖାପାଖି ମହଲାରେ ରହନ୍ତି ନାହିଁ। M ଓ L ପାଖାପାଖି ମହଲାରେ ରହନ୍ତି ନାହିଁ।\n\nସବୁଠାରୁ ଉପର ମହଲାରେ କିଏ ରହନ୍ତି?",
+    "options": [
+     "L",
+     "G",
+     "M",
+     "I",
+     "H"
+    ],
+    "explanation": "ମହଲା 1 ରୁ ଉପରକୁ: J, L, I, M, H, K, G।"
+   },
+   {
+    "id": "q91",
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "text": "G, H, I, J, K, L ଓ M ସାତଜଣ ଗୋଟିଏ କୋଠାର 7ଟି ମହଲାରେ ରହନ୍ତି, ପ୍ରତି ମହଲାରେ ଜଣେ। ସବୁଠାରୁ ତଳ ମହଲା ନମ୍ବର 1। H, M ର ଠିକ୍ ଉପରେ ରହନ୍ତି। L ମହଲା 2 ରେ ରହନ୍ତି। I, J ର ଉପରେ ରହନ୍ତି। J ଓ G ମଝିରେ ପାଞ୍ଚଜଣ ରହନ୍ତି। H ଓ G ପାଖାପାଖି ମହଲାରେ ରହନ୍ତି ନାହିଁ। H ଓ I ପାଖାପାଖି ମହଲାରେ ରହନ୍ତି ନାହିଁ। M ଓ L ପାଖାପାଖି ମହଲାରେ ରହନ୍ତି ନାହିଁ।\n\nମହଲା 3 ରେ କିଏ ରହନ୍ତି?",
+    "options": [
+     "H",
+     "G",
+     "J",
+     "I",
+     "L"
+    ],
+    "explanation": "ମହଲା 1 ରୁ ଉପରକୁ: J, L, I, M, H, K, G।"
+   },
+   {
+    "id": "q92",
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "text": "G, H, I, J, K, L ଓ M ସାତଜଣ ଗୋଟିଏ କୋଠାର 7ଟି ମହଲାରେ ରହନ୍ତି, ପ୍ରତି ମହଲାରେ ଜଣେ। ସବୁଠାରୁ ତଳ ମହଲା ନମ୍ବର 1। H, M ର ଠିକ୍ ଉପରେ ରହନ୍ତି। L ମହଲା 2 ରେ ରହନ୍ତି। I, J ର ଉପରେ ରହନ୍ତି। J ଓ G ମଝିରେ ପାଞ୍ଚଜଣ ରହନ୍ତି। H ଓ G ପାଖାପାଖି ମହଲାରେ ରହନ୍ତି ନାହିଁ। H ଓ I ପାଖାପାଖି ମହଲାରେ ରହନ୍ତି ନାହିଁ। M ଓ L ପାଖାପାଖି ମହଲାରେ ରହନ୍ତି ନାହିଁ।\n\nI ଓ L ମଝିରେ କେତେଜଣ ରହନ୍ତି?",
+    "options": [
+     "0",
+     "5",
+     "4",
+     "2",
+     "3"
+    ],
+    "explanation": "ମହଲା 1 ରୁ ଉପରକୁ: J, L, I, M, H, K, G।"
+   },
+   {
+    "id": "q93",
+    "correctIndex": 4,
+    "difficulty": "hard",
+    "text": "G, H, I, J, K, L ଓ M ସାତଜଣ ଗୋଟିଏ କୋଠାର 7ଟି ମହଲାରେ ରହନ୍ତି, ପ୍ରତି ମହଲାରେ ଜଣେ। ସବୁଠାରୁ ତଳ ମହଲା ନମ୍ବର 1। H, M ର ଠିକ୍ ଉପରେ ରହନ୍ତି। L ମହଲା 2 ରେ ରହନ୍ତି। I, J ର ଉପରେ ରହନ୍ତି। J ଓ G ମଝିରେ ପାଞ୍ଚଜଣ ରହନ୍ତି। H ଓ G ପାଖାପାଖି ମହଲାରେ ରହନ୍ତି ନାହିଁ। H ଓ I ପାଖାପାଖି ମହଲାରେ ରହନ୍ତି ନାହିଁ। M ଓ L ପାଖାପାଖି ମହଲାରେ ରହନ୍ତି ନାହିଁ।\n\nL କେଉଁ ମହଲାରେ ରହନ୍ତି?",
+    "options": [
+     "1",
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "explanation": "ମହଲା 1 ରୁ ଉପରକୁ: J, L, I, M, H, K, G।"
+   },
+   {
+    "id": "q94",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "G, H, I, J, K, L ଓ M ସାତଜଣ ଗୋଟିଏ କୋଠାର 7ଟି ମହଲାରେ ରହନ୍ତି, ପ୍ରତି ମହଲାରେ ଜଣେ। ସବୁଠାରୁ ତଳ ମହଲା ନମ୍ବର 1। H, M ର ଠିକ୍ ଉପରେ ରହନ୍ତି। L ମହଲା 2 ରେ ରହନ୍ତି। I, J ର ଉପରେ ରହନ୍ତି। J ଓ G ମଝିରେ ପାଞ୍ଚଜଣ ରହନ୍ତି। H ଓ G ପାଖାପାଖି ମହଲାରେ ରହନ୍ତି ନାହିଁ। H ଓ I ପାଖାପାଖି ମହଲାରେ ରହନ୍ତି ନାହିଁ। M ଓ L ପାଖାପାଖି ମହଲାରେ ରହନ୍ତି ନାହିଁ।\n\nI ର ଠିକ୍ ତଳେ କିଏ ରହନ୍ତି?",
+    "options": [
+     "M",
+     "L",
+     "H",
+     "K",
+     "G"
+    ],
+    "explanation": "ମହଲା 1 ରୁ ଉପରକୁ: J, L, I, M, H, K, G।"
+   },
+   {
+    "id": "q95",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "ଏହି ଶ୍ରେଣୀ ଦେଖନ୍ତୁ:\n7 4 W 8 * C M N & L $ A E 5 X P # % 6 S D 9\n\nକେତୋଟି ଚିହ୍ନର ଠିକ୍ ପୂର୍ବରୁ ସଂଖ୍ୟା ଓ ଠିକ୍ ପରେ ଅକ୍ଷର ଅଛି?",
+    "options": [
+     "2",
+     "3",
+     "1",
+     "4",
+     "0"
+    ],
+    "explanation": "8 * C।"
+   },
+   {
+    "id": "q96",
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "text": "ଏହି ଶ୍ରେଣୀ ଦେଖନ୍ତୁ:\n7 4 W 8 * C M N & L $ A E 5 X P # % 6 S D 9\n\nଡାହାଣ ମୁଣ୍ଡରୁ ନବମ କେଉଁଟି?",
+    "options": [
+     "5",
+     "D",
+     "M",
+     "A",
+     "W"
+    ],
+    "explanation": "9 ରୁ ପଛକୁ ଗଣନ୍ତୁ: ନବମ ହେଉଛି 5।"
+   },
+   {
+    "id": "q97",
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "text": "ଏହି ଶ୍ରେଣୀ ଦେଖନ୍ତୁ:\n7 4 W 8 * C M N & L $ A E 5 X P # % 6 S D 9\n\nବାମ ମୁଣ୍ଡରୁ ଅଷ୍ଟମର ଡାହାଣକୁ ଚତୁର୍ଥ କେଉଁଟି?",
+    "options": [
+     "L",
+     "D",
+     "A",
+     "S",
+     "$"
+    ],
+    "explanation": "ବାମରୁ ଅଷ୍ଟମ N; ତା'ର ଚାରି ଘର ଡାହାଣରେ A।"
+   },
+   {
+    "id": "q98",
+    "correctIndex": 4,
+    "difficulty": "medium",
+    "text": "ଏହି ଶ୍ରେଣୀ ଦେଖନ୍ତୁ:\n7 4 W 8 * C M N & L $ A E 5 X P # % 6 S D 9\n\nକେତୋଟି ଅକ୍ଷରର ଠିକ୍ ପରେ ଅକ୍ଷର ଅଛି?",
+    "options": [
+     "6",
+     "7",
+     "8",
+     "4",
+     "5"
+    ],
+    "explanation": "C M, M N, A E, X P, S D।"
+   },
+   {
+    "id": "q99",
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "text": "ଏହି ଶ୍ରେଣୀ ଦେଖନ୍ତୁ:\n7 4 W 8 * C M N & L $ A E 5 X P # % 6 S D 9\n\nସବୁ ସଂଖ୍ୟା କାଢ଼ିଦେଲେ ବାମ ମୁଣ୍ଡରୁ ଦଶମ କେଉଁଟି ହେବ?",
+    "options": [
+     "L",
+     "X",
+     "D",
+     "E",
+     "C"
+    ],
+    "explanation": "ସଂଖ୍ୟା ବିନା: W * C M N & L $ A E X P # % S D।"
+   },
+   {
+    "id": "q100",
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "text": "52 ଜଣ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ଶ୍ରେଣୀରେ ମିତା ଉପରୁ 21 ନମ୍ବରରେ ଅଛି। ତଳୁ ସେ କେତେ ନମ୍ବରରେ?",
+    "options": [
+     "31",
+     "32",
+     "33",
+     "30",
+     "34"
+    ],
+    "explanation": "52 − 21 + 1 = 32।"
+   }
+  ]
+ }
+}

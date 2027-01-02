@@ -65,3 +65,21 @@ for (const f of readdirSync(IN).filter((x) => /^(ossc-|osssc-|police-si-).*\.jso
   writeFileSync(new URL(f, OUT), JSON.stringify(out, null, 1));
   console.log(f, questions.length, 'of', total, 'no why', questions.filter((q) => !q.explanation).length, 'answers differ', differ.length);
 }
+
+// Papers typed by hand: content/retyped/src/<paperId>.txt. First line "# title | total", then "number|answer|question|A|B|C|D|why".
+const SRC = new URL('src/', OUT);
+for (const f of existsSync(SRC) ? readdirSync(SRC).filter((x) => x.endsWith('.txt')) : []) {
+  const [head, ...lines] = readFileSync(new URL(f, SRC), 'utf8').trim().split(/\r?\n/);
+  const [, title, count] = head.match(/^# (.+) \| (\d+)$/);
+  const questions = lines.map((line) => {
+    const c = line.split('|').map((x) => tidy(x.replace(/\\n/g, '\n')));
+    if (c.length !== 8 || !'ABCD'.includes(c[1])) throw new Error(`${f}: ${line.slice(0, 60)}`);
+    return validateQuestion({ id: `q${c[0]}`, text: c[2], options: c.slice(3, 7), correctIndex: 'ABCD'.indexOf(c[1]), explanation: c[7] });
+  });
+  const have = new Set(questions.map((q) => Number(q.id.slice(1))));
+  if (have.size !== questions.length) throw new Error(`${f}: number used twice`);
+  const missing = Array.from({ length: Number(count) }, (_, i) => i + 1).filter((n) => !have.has(n));
+  const paperId = f.replace('.txt', '');
+  writeFileSync(new URL(`${paperId}.json`, OUT), JSON.stringify({ paperId, title, examId: 'odisha-police-constable-examination', marked: false, worked: [], total: Number(count), missing, questions }, null, 1));
+  console.log(f, questions.length, 'of', count);
+}

@@ -18,7 +18,7 @@ const URL_BASE = 'https://raw.githubusercontent.com/ranjanx0x-crypto/exam-app/ma
 const LIST = 'C:/Users/Sasmi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/side-session-notes/local_616a9d74-bcad-4184-bb32-6199e202ec35/retyped-papers.json';
 const SITES = /https?:\/\/|www\.(?!gmail)|drive\.google|t\.me\/|testbook|adda ?247|oliveboard|prepp|gradeup|byju|career ?power|gk ?today|examrace|embibe|unacademy|sarkari|odishajobs|jagran|cracku|chosen option|\[obscured|\[illegible|\uFFFD/i;
 // The booklet itself does not name the exam.
-const UNNAMED = /ossc-cgl-202[34]|icds|surveyor|amin-2015|26-nov-2023/;
+const UNNAMED = /constable-20[12][38]|ossc-cgl-202[34]|icds|surveyor|amin-2015|26-nov-2023/;
 const EXAMS = (p) => (p.examId === 'osssc-combined-recruitment-examination-cre' && !/cre-2023/.test(p.paperId) ? [p.examId, 'osssc-revenue-inspector-ri-examination'] : [p.examId]);
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');

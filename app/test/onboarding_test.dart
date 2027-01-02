@@ -37,7 +37,7 @@ void main() {
         AppRoutes.adultsOnly,
       );
     });
-    test('minor with pending consent and adults reach content', () {
+    test('under 18 is stopped even with an old consent; adults pass', () {
       const minor = UserProfile(
         birthDate: '2010-01-01',
         ageGroup: 'minor',
@@ -51,11 +51,11 @@ void main() {
       );
       expect(
         authRedirect(signedIn, '/', profile: const AsyncData(minor)),
-        isNull,
+        AppRoutes.adultsOnly,
       );
       expect(
-        authRedirect(signedIn, AppRoutes.age, profile: const AsyncData(adult)),
-        AppRoutes.home,
+        authRedirect(signedIn, '/', profile: const AsyncData(adult)),
+        isNull,
       );
     });
     test('no goal exams -> goals step', () {

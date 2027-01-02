@@ -80,7 +80,10 @@ void main() {
     final copy = find.byKey(const Key('pyq.paper.2021.1'));
     await tester.scrollUntilVisible(copy, 200);
     await tester.pumpAndSettle();
-    for (final t in ['Copy of the real paper', 'correct answers marked']) {
+    for (final t in [
+      'Copy of the real paper',
+      'correct answers from the paper',
+    ]) {
       expect(
         find.descendant(of: copy, matching: find.textContaining(t)),
         findsOneWidget,

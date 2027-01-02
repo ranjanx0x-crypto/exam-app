@@ -20,7 +20,7 @@ import '../../features/doubts/doubts_screen.dart';
 import '../../features/premium/premium_screen.dart';
 import '../../features/home/home_screen.dart';
 import '../../features/onboarding/age_screen.dart';
-import '../../features/onboarding/consent_screen.dart';
+import '../../features/onboarding/adults_only_screen.dart';
 import '../../features/onboarding/goals_screen.dart';
 import '../../features/onboarding/language_screen.dart';
 import '../../features/settings/settings_screen.dart';
@@ -34,7 +34,7 @@ abstract final class AppRoutes {
   static const settings = '/settings';
   static const backend = '/settings/backend';
   static const age = '/onboarding/age';
-  static const consent = '/onboarding/consent';
+  static const adultsOnly = '/onboarding/adults-only';
   static const goalsOnboarding = '/onboarding/goals';
   static const welcome = '/welcome';
   static const goals = '/goals';
@@ -69,8 +69,8 @@ abstract final class AppRoutes {
 /// Where to send the user, given auth + profile state and the requested
 /// path. Returns null to stay. Pure function so it is unit-testable.
 ///
-/// Signed-in users must give their birth date, and minors need a parent's
-/// consent, before reaching any content (DPDP Act, docs/DECISIONS.md).
+/// Signed-in users must give their birth date, and only adults reach any
+/// content (DPDP Act, docs/DECISIONS.md).
 String? authRedirect(
   AsyncValue<AuthUser?> auth,
   String path, {
@@ -97,8 +97,8 @@ String? authRedirect(
       ? null
       : p.needsAge
       ? AppRoutes.age
-      : p.needsParentConsent
-      ? AppRoutes.consent
+      : p.isMinor
+      ? AppRoutes.adultsOnly
       : p.needsGoals
       ? AppRoutes.goalsOnboarding
       : null;
@@ -220,8 +220,8 @@ final routerProvider = Provider<GoRouter>((ref) {
         builder: (context, state) => const AgeScreen(),
       ),
       GoRoute(
-        path: AppRoutes.consent,
-        builder: (context, state) => const ConsentScreen(),
+        path: AppRoutes.adultsOnly,
+        builder: (context, state) => const AdultsOnlyScreen(),
       ),
       GoRoute(
         path: AppRoutes.welcome,

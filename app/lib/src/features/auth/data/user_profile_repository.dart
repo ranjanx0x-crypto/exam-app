@@ -25,7 +25,6 @@ class UserProfile {
 
   bool get needsAge => birthDate == null || ageGroup == null;
   bool get isMinor => ageGroup == 'minor';
-  bool get needsParentConsent => isMinor && parentConsent == null;
 
   /// Exam ids the student prepares for ("What are you preparing for?").
   final List<String> goalExams;

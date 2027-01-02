@@ -271,45 +271,6 @@ class AppLocalizationsOr extends AppLocalizations {
   String get continueLabel => 'ଆଗକୁ ବଢ଼ନ୍ତୁ';
 
   @override
-  String get consentTitle => 'ପିତାମାତା ବା ଅଭିଭାବକଙ୍କ ସମ୍ମତି';
-
-  @override
-  String get consentBody =>
-      'ଆପଣଙ୍କ ବୟସ 18ରୁ କମ୍। ଏହି ଆପ୍ ବ୍ୟବହାର କରିବା ପୂର୍ବରୁ ଭାରତୀୟ ଆଇନ ଅନୁଯାୟୀ ଆପଣଙ୍କ ପିତାମାତା ବା ଅଭିଭାବକଙ୍କ ସମ୍ମତି ଆବଶ୍ୟକ। ଦୟାକରି ଫୋନଟି ସେମାନଙ୍କୁ ଦିଅନ୍ତୁ।';
-
-  @override
-  String get consentParentName => 'ପିତାମାତା/ଅଭିଭାବକଙ୍କ ନାମ';
-
-  @override
-  String get consentRelation => 'ସମ୍ପର୍କ';
-
-  @override
-  String get relationParent => 'ପିତାମାତା';
-
-  @override
-  String get relationGuardian => 'ଆଇନଗତ ଅଭିଭାବକ';
-
-  @override
-  String get consentParentEmail => 'ପିତାମାତା/ଅଭିଭାବକଙ୍କ ଇମେଲ୍';
-
-  @override
-  String get consentDeclaration =>
-      'ମୁଁ ଏହି ବ୍ୟବହାରକାରୀଙ୍କ ପିତାମାତା ବା ଆଇନଗତ ଅଭିଭାବକ। ସେମାନେ PrepOdisha ବ୍ୟବହାର କରିବା ଏବଂ ଏହି ଆପ୍ ପାଇଁ ସେମାନଙ୍କ ତଥ୍ୟ ପ୍ରକ୍ରିୟାକରଣ ହେବାରେ ମୁଁ ସମ୍ମତି ଦେଉଛି।';
-
-  @override
-  String get consentSubmit => 'ସମ୍ମତି ଦିଅନ୍ତୁ';
-
-  @override
-  String get consentPendingNote =>
-      'ପିତାମାତାଙ୍କ ଇମେଲ୍ ଯାଞ୍ଚ ଏପର୍ଯ୍ୟନ୍ତ ଚାଲୁ ହୋଇନାହିଁ। ଏହି ଘୋଷଣା ରେକର୍ଡ ହୋଇଛି ଏବଂ ସର୍ବସାଧାରଣ ଲଞ୍ଚ ପୂର୍ବରୁ ଯାଞ୍ଚ କରାଯିବ।';
-
-  @override
-  String get fieldRequired => 'ଆବଶ୍ୟକ';
-
-  @override
-  String get emailInvalid => 'ଏକ ବୈଧ ଇମେଲ୍ ଠିକଣା ଦିଅନ୍ତୁ';
-
-  @override
   String get saveFailedRetry =>
       'ସଞ୍ଚୟ ହୋଇପାରିଲା ନାହିଁ। ସଂଯୋଗ ଯାଞ୍ଚ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।';
 
@@ -978,23 +939,21 @@ class AppLocalizationsOr extends AppLocalizations {
 
   @override
   String get premiumHeadline =>
-      'ଅସୀମିତ ପୂର୍ଣ୍ଣ ମକ୍ ଟେଷ୍ଟ ଓ ପୂର୍ବ ବର୍ଷ ଢାଞ୍ଚା ଟେଷ୍ଟ';
+      'ଅସୀମିତ ପୂର୍ଣ୍ଣ ଟେଷ୍ଟ, ଅଧିକ ବିଷୟ ଟେଷ୍ଟ, ବିଜ୍ଞାପନ ନାହିଁ';
 
   @override
-  String get premiumF1 => 'ପ୍ରକୃତ ପରୀକ୍ଷା ଢାଞ୍ଚାରେ ଅସୀମିତ ସମୟବଦ୍ଧ ମକ୍ ଟେଷ୍ଟ';
+  String get premiumF1 => 'ପରୀକ୍ଷା ଢାଞ୍ଚାରେ ଅସୀମିତ ପୂର୍ଣ୍ଣ ମକ୍ ଟେଷ୍ଟ';
 
   @override
-  String get premiumF2 => 'ପ୍ରତି ପରୀକ୍ଷାର ସମସ୍ତ ୫ଟି ପୂର୍ବ ବର୍ଷ ଢାଞ୍ଚା ଟେଷ୍ଟ';
+  String get premiumF2 =>
+      'ପ୍ରତି ପରୀକ୍ଷାର ସମସ୍ତ ୫ଟି ଢାଞ୍ଚା ଟେଷ୍ଟ ଓ ପ୍ରତି ବିଷୟର ଅଧିକ ଟେଷ୍ଟ';
 
   @override
   String get premiumF3 => 'ବିଜ୍ଞାପନ ନାହିଁ';
 
   @override
-  String get premiumF4 => 'ବିଶେଷଜ୍ଞଙ୍କ ସନ୍ଦେହ ଉତ୍ତର (ଆରମ୍ଭ ହେଲେ)';
-
-  @override
   String get premiumFree =>
-      'ସର୍ବଦା ମାଗଣା: ପାଠ ନୋଟ୍, ବିଷୟ ଅଭ୍ୟାସ, ଦୈନିକ କୁଇଜ୍, ପରୀକ୍ଷା କ୍ୟାଲେଣ୍ଡର, AI ସନ୍ଦେହ ଉତ୍ତର।';
+      'ସର୍ବଦା ମାଗଣା: ସମସ୍ତ ପାଠ, ପ୍ରତି ବିଷୟର ପ୍ରଥମ ଟେଷ୍ଟ, ପ୍ରତି ପରୀକ୍ଷାର ଗୋଟିଏ ପୂର୍ଣ୍ଣ ଢାଞ୍ଚା ଟେଷ୍ଟ, ପୂର୍ବ ପ୍ରଶ୍ନପତ୍ର ଓ ତାହାର ଟେଷ୍ଟ, ଦୈନିକ GK, ପରୀକ୍ଷା ତାରିଖ ଓ ସନ୍ଦେହ ଉତ୍ତର।';
 
   @override
   String get premiumActive => 'ପ୍ରିମିୟମ୍ ସକ୍ରିୟ। ଧନ୍ୟବାଦ!';
@@ -1181,7 +1140,7 @@ class AppLocalizationsOr extends AppLocalizations {
 
   @override
   String get pyqTestNoteBoard =>
-      'ପ୍ରକୃତ ପ୍ରଶ୍ନ, ପ୍ରଶ୍ନପତ୍ରରେ ଚିହ୍ନିତ ଠିକ୍ ଉତ୍ତର ସହ। ଚିତ୍ର ଥିବା ବା ଅସ୍ପଷ୍ଟ ପ୍ରଶ୍ନ ବାଦ ଦିଆଯାଇଛି।';
+      'ପ୍ରକୃତ ପ୍ରଶ୍ନ, ପ୍ରଶ୍ନପତ୍ର ବା ତାହାର ଉତ୍ତର ସୂଚୀର ଠିକ୍ ଉତ୍ତର ସହ। ଚିତ୍ର ଥିବା ବା ଅସ୍ପଷ୍ଟ ପ୍ରଶ୍ନ ବାଦ ଦିଆଯାଇଛି।';
 
   @override
   String get lessonContents => 'ଏହି ପାଠର ସବୁ ପୃଷ୍ଠା';
@@ -1299,4 +1258,21 @@ class AppLocalizationsOr extends AppLocalizations {
   String gkSource(String source) {
     return 'ଉତ୍ସ: $source';
   }
+
+  @override
+  String premiumMonthly(String price) {
+    return '୧ ମାସ · $price';
+  }
+
+  @override
+  String premiumYearly(String price) {
+    return '୧ ବର୍ଷ · $price';
+  }
+
+  @override
+  String get adultsOnlyTitle => '18 ବର୍ଷ ବା ଅଧିକ ବୟସର ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ';
+
+  @override
+  String get adultsOnlyBody =>
+      'ବର୍ତ୍ତମାନ PrepOdisha କେବଳ 18 ବର୍ଷ ବା ଅଧିକ ବୟସର ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ। ସେଟିଂସରେ ଆପଣ ନିଜ ଆକାଉଣ୍ଟ ବିଲୋପ କରିପାରିବେ।';
 }

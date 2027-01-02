@@ -551,78 +551,6 @@ abstract class AppLocalizations {
   /// **'Continue'**
   String get continueLabel;
 
-  /// No description provided for @consentTitle.
-  ///
-  /// In en, this message translates to:
-  /// **'Parent or guardian consent'**
-  String get consentTitle;
-
-  /// No description provided for @consentBody.
-  ///
-  /// In en, this message translates to:
-  /// **'You are under 18. Indian law requires your parent or guardian to agree before you use this app. Please hand the phone to them.'**
-  String get consentBody;
-
-  /// No description provided for @consentParentName.
-  ///
-  /// In en, this message translates to:
-  /// **'Parent/guardian name'**
-  String get consentParentName;
-
-  /// No description provided for @consentRelation.
-  ///
-  /// In en, this message translates to:
-  /// **'Relationship'**
-  String get consentRelation;
-
-  /// No description provided for @relationParent.
-  ///
-  /// In en, this message translates to:
-  /// **'Parent'**
-  String get relationParent;
-
-  /// No description provided for @relationGuardian.
-  ///
-  /// In en, this message translates to:
-  /// **'Legal guardian'**
-  String get relationGuardian;
-
-  /// No description provided for @consentParentEmail.
-  ///
-  /// In en, this message translates to:
-  /// **'Parent/guardian email'**
-  String get consentParentEmail;
-
-  /// No description provided for @consentDeclaration.
-  ///
-  /// In en, this message translates to:
-  /// **'I am this user\'s parent or legal guardian. I agree to them using PrepOdisha and to their data being processed for this app.'**
-  String get consentDeclaration;
-
-  /// No description provided for @consentSubmit.
-  ///
-  /// In en, this message translates to:
-  /// **'Give consent'**
-  String get consentSubmit;
-
-  /// No description provided for @consentPendingNote.
-  ///
-  /// In en, this message translates to:
-  /// **'Email verification of the parent is not live yet. This declaration is recorded and will be verified before public launch.'**
-  String get consentPendingNote;
-
-  /// No description provided for @fieldRequired.
-  ///
-  /// In en, this message translates to:
-  /// **'Required'**
-  String get fieldRequired;
-
-  /// No description provided for @emailInvalid.
-  ///
-  /// In en, this message translates to:
-  /// **'Enter a valid email address'**
-  String get emailInvalid;
-
   /// No description provided for @saveFailedRetry.
   ///
   /// In en, this message translates to:
@@ -1778,19 +1706,19 @@ abstract class AppLocalizations {
   /// No description provided for @premiumHeadline.
   ///
   /// In en, this message translates to:
-  /// **'Unlimited full mock tests and previous-year pattern tests'**
+  /// **'Unlimited full tests, more topic tests and no ads'**
   String get premiumHeadline;
 
   /// No description provided for @premiumF1.
   ///
   /// In en, this message translates to:
-  /// **'Unlimited timed mock tests in the real exam pattern'**
+  /// **'Unlimited full mock tests in the exam pattern'**
   String get premiumF1;
 
   /// No description provided for @premiumF2.
   ///
   /// In en, this message translates to:
-  /// **'All 5 previous-year pattern tests per exam'**
+  /// **'All 5 pattern tests of each exam, and the extra tests of each topic'**
   String get premiumF2;
 
   /// No description provided for @premiumF3.
@@ -1799,16 +1727,10 @@ abstract class AppLocalizations {
   /// **'No ads'**
   String get premiumF3;
 
-  /// No description provided for @premiumF4.
-  ///
-  /// In en, this message translates to:
-  /// **'Expert doubt answers (when launched)'**
-  String get premiumF4;
-
   /// No description provided for @premiumFree.
   ///
   /// In en, this message translates to:
-  /// **'Always free: study notes, topic practice, daily quiz, exam calendar, AI doubt answers.'**
+  /// **'Always free: all lessons, the first test of each topic, one full pattern test per exam, previous papers and their tests, daily GK, exam dates and doubts.'**
   String get premiumFree;
 
   /// No description provided for @premiumActive.
@@ -2150,7 +2072,7 @@ abstract class AppLocalizations {
   /// No description provided for @pyqTestNoteBoard.
   ///
   /// In en, this message translates to:
-  /// **'Real questions with the correct answers marked in the paper. Questions with pictures or unclear text are left out.'**
+  /// **'Real questions with the correct answers from the paper or its answer key. Questions with pictures or unclear text are left out.'**
   String get pyqTestNoteBoard;
 
   /// No description provided for @lessonContents.
@@ -2344,6 +2266,30 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Source: {source}'**
   String gkSource(String source);
+
+  /// No description provided for @premiumMonthly.
+  ///
+  /// In en, this message translates to:
+  /// **'1 month · {price}'**
+  String premiumMonthly(String price);
+
+  /// No description provided for @premiumYearly.
+  ///
+  /// In en, this message translates to:
+  /// **'1 year · {price}'**
+  String premiumYearly(String price);
+
+  /// No description provided for @adultsOnlyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'For students aged 18 or older'**
+  String get adultsOnlyTitle;
+
+  /// No description provided for @adultsOnlyBody.
+  ///
+  /// In en, this message translates to:
+  /// **'PrepOdisha is only for students aged 18 or older right now. You can delete your account in Settings.'**
+  String get adultsOnlyBody;
 }
 
 class _AppLocalizationsDelegate

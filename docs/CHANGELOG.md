@@ -1,5 +1,13 @@
 # Changelog
 
+## App 0.2.9 — 2027-01-03 — Ready for Play
+
+- Free and Premium split (docs/DECISIONS.md). Banners at the end of Practice, Updates, the exam's topic list and Previous papers; none in lessons or tests.
+- Billing: Premium ends when Play no longer reports the subscription; a pending payment does not unlock; plan buttons say month or year.
+- Under 18 is stopped after the birth-date step; the parent form is removed.
+- Release bundle works without `FIREBASE_ENV_JSON`. Store text, banner, terms and privacy updated.
+- Not checked: real purchases and real ads on a phone.
+
 ## 0.2.8 (2027-01-02)
 
 - Two new exams: SBI PO (59 topics) and SBI Clerk / Junior Associate (60 topics), in the Bank group, with lessons, tests, guide, full test and one practice paper each. Patterns are from SBI's own 2026-27 notices.

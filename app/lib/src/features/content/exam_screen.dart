@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../core/router/app_router.dart';
 import '../../l10n/app_localizations.dart';
 import '../listen/listen_screen.dart' show setsFor;
+import '../premium/ads.dart';
 import 'content_providers.dart';
 import 'set_card.dart';
 
@@ -78,6 +79,7 @@ class ExamBody extends ConsumerWidget {
               ),
             ),
           for (final s in list) _SubjectTile(subject: s, lang: lang),
+          const Center(child: AdBanner()),
         ],
       ),
       _ => const Center(child: CircularProgressIndicator()),
@@ -105,10 +107,10 @@ class _SubjectTile extends StatelessWidget {
             children: t.sets.isEmpty
                 ? [ListTile(title: Text(l10n.topicNoSets))]
                 : [
-                    for (final s in setsFor(t, lang))
+                    for (final (i, s) in setsFor(t, lang).indexed)
                       Padding(
                         padding: const EdgeInsets.only(left: 28, right: 12),
-                        child: SetCard(set: s),
+                        child: SetCard(set: s, extra: i > 0),
                       ),
                   ],
           ),

@@ -147,18 +147,6 @@
   "agePick": "Select date of birth",
   "ageInvalid": "Please select a valid date of birth.",
   "continueLabel": "Continue",
-  "consentTitle": "Parent or guardian consent",
-  "consentBody": "You are under 18. Indian law requires your parent or guardian to agree before you use this app. Please hand the phone to them.",
-  "consentParentName": "Parent/guardian name",
-  "consentRelation": "Relationship",
-  "relationParent": "Parent",
-  "relationGuardian": "Legal guardian",
-  "consentParentEmail": "Parent/guardian email",
-  "consentDeclaration": "I am this user's parent or legal guardian. I agree to them using PrepOdisha and to their data being processed for this app.",
-  "consentSubmit": "Give consent",
-  "consentPendingNote": "Email verification of the parent is not live yet. This declaration is recorded and will be verified before public launch.",
-  "fieldRequired": "Required",
-  "emailInvalid": "Enter a valid email address",
   "saveFailedRetry": "Couldn't save. Check your connection and try again.",
   "languageName": "English",
   "@languageName": {
@@ -274,7 +262,16 @@
     }
   },
   "chapterOf": "Chapter {n} of {total}",
-  "@chapterOf": {"placeholders": {"n": {"type": "int"}, "total": {"type": "int"}}},
+  "@chapterOf": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "nextChapter": "Next chapter",
   "notesMissing": "Notes for this topic are being written. You can still take the topic test.",
   "readMinutes": "{n} min read",
@@ -524,13 +521,25 @@
   "pyqNotFound": "Not found on the official site yet",
   "pyqNone": "No real paper of this exam is available yet. Take the full tests above: same pattern, time and marking.",
   "pyqChecked": "Checked on {date}",
-  "@pyqChecked": {"placeholders": {"date": {"type": "String"}}},
+  "@pyqChecked": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "practicePaperHeader": "Practice papers by PrepOdisha",
   "practicePaperNote": "Full-length papers in the exam's pattern, written by PrepOdisha. They are not real previous papers.",
   "pyqPatternHeader": "Practice in the previous-year pattern",
   "pyqPatternNote": "Full tests in the official pattern, timing and marking. Questions are new (written for PrepOdisha), not real past papers.",
   "pyqPatternTest": "Pattern test {n}",
-  "@pyqPatternTest": {"placeholders": {"n": {"type": "int"}}},
+  "@pyqPatternTest": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "pyqPatternLabel": "Not a real past paper",
   "pyqNoPattern": "Pattern tests appear once the exam guide is ready.",
   "pyqOpenFailed": "Could not open the link",
@@ -541,9 +550,21 @@
   "evResult": "Result",
   "evToday": "Today",
   "evInDays": "In {n} days",
-  "@evInDays": {"placeholders": {"n": {"type": "int"}}},
+  "@evInDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "evDaysAgo": "{n} days ago",
-  "@evDaysAgo": {"placeholders": {"n": {"type": "int"}}},
+  "@evDaysAgo": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "evSource": "Official source",
   "updatesPushNote": "You get a notification when a new date is published for your exams.",
   "markWeak": "I'm weak at this",
@@ -564,12 +585,11 @@
   "doubtDelete": "Delete",
   "doubtPrivacy": "Don't include your name, phone number or other personal details.",
   "premiumTitle": "PrepOdisha Premium",
-  "premiumHeadline": "Unlimited full mock tests and previous-year pattern tests",
-  "premiumF1": "Unlimited timed mock tests in the real exam pattern",
-  "premiumF2": "All 5 previous-year pattern tests per exam",
+  "premiumHeadline": "Unlimited full tests, more topic tests and no ads",
+  "premiumF1": "Unlimited full mock tests in the exam pattern",
+  "premiumF2": "All 5 pattern tests of each exam, and the extra tests of each topic",
   "premiumF3": "No ads",
-  "premiumF4": "Expert doubt answers (when launched)",
-  "premiumFree": "Always free: study notes, topic practice, daily quiz, exam calendar, AI doubt answers.",
+  "premiumFree": "Always free: all lessons, the first test of each topic, one full pattern test per exam, previous papers and their tests, daily GK, exam dates and doubts.",
   "premiumActive": "Premium is active. Thank you!",
   "premiumNotYet": "Premium is not on sale yet: all features are free for now.",
   "premiumPending": "Payment pending. Premium unlocks when Google Play confirms it.",
@@ -622,21 +642,51 @@
   "listenDone": "You have reached the end.",
   "notOfficial": "PrepOdisha is a private study app. It is not a government app and is not linked to OSSC, OSSSC, OPSC, SSC or any other board. Always check dates on the official website.",
   "fullTestN": "Test {n}",
-  "@fullTestN": {"placeholders": {"n": {"type": "int"}}},
+  "@fullTestN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "pyqLoadFailed": "Could not load the previous papers. Check your internet and try again.",
   "pyqPatternLoadFailed": "Could not load the pattern tests. Check your internet and try again.",
   "pyqOfficial": "From the exam board's website",
   "pyqCopy": "Copy of the real paper from a free papers site, not from the board's website",
-  "pyqTestNoteBoard": "Real questions with the correct answers marked in the paper. Questions with pictures or unclear text are left out.",
+  "pyqTestNoteBoard": "Real questions with the correct answers from the paper or its answer key. Questions with pictures or unclear text are left out.",
   "lessonContents": "All pages of this lesson",
   "shortNotes": "Short notes · full lesson coming",
   "lessonNextOf": "Next: page {n} of {total}",
-  "@lessonNextOf": {"placeholders": {"n": {"type": "int"}, "total": {"type": "int"}}},
+  "@lessonNextOf": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "fullLesson": "Full lesson · {n} pages",
-  "@fullLesson": {"placeholders": {"n": {"type": "int"}}},
+  "@fullLesson": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "lessonPageOf": "Page {n} of {total}",
   "lessonNextPage": "Next page",
-  "@lessonPageOf": {"placeholders": {"n": {"type": "int"}, "total": {"type": "int"}}},
+  "@lessonPageOf": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "analysisTitle": "My analysis",
   "analysisLoadFailed": "Could not load your tests. Check your internet and try again.",
   "analysisSub": "Section scores, weak topics and past tests",
@@ -646,7 +696,13 @@
   "analysisNoWeak": "No weak topics found yet.",
   "analysisTakeTest": "Take a full test",
   "analysisLastTests": "{n, plural, =1{From your last full test} other{From your last {n} full tests}}",
-  "@analysisLastTests": {"placeholders": {"n": {"type": "int"}}},
+  "@analysisLastTests": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
   "analysisTestGone": "This test is no longer in your recent tests.",
   "gkTitle": "GK & Current Affairs",
   "gkSubtitle": "New every day, plus the Odisha GK book",
@@ -664,5 +720,29 @@
   "areaSports": "Sports",
   "areaAwards": "Awards & people",
   "gkSource": "Source: {source}",
-  "@gkSource": { "placeholders": { "source": { "type": "String" } } }
+  "@gkSource": {
+    "placeholders": {
+      "source": {
+        "type": "String"
+      }
+    }
+  },
+  "premiumMonthly": "1 month · {price}",
+  "premiumYearly": "1 year · {price}",
+  "adultsOnlyTitle": "For students aged 18 or older",
+  "adultsOnlyBody": "PrepOdisha is only for students aged 18 or older right now. You can delete your account in Settings.",
+  "@premiumMonthly": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "@premiumYearly": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  }
 }

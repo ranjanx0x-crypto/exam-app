@@ -7,6 +7,7 @@ import '../../core/router/app_router.dart';
 import '../../l10n/app_localizations.dart';
 import '../content/content_providers.dart';
 import '../pdf/pdf_screen.dart';
+import '../premium/ads.dart';
 
 /// Previous papers: real papers and answer keys opened in the app or taken as
 /// a test, full practice papers written by PrepOdisha, and five fixed practice tests in the exam's pattern, clearly labelled as new
@@ -227,6 +228,7 @@ class PyqScreen extends ConsumerWidget {
             gap,
             ...official,
           ],
+          const Center(child: AdBanner()),
         ],
       ),
     );

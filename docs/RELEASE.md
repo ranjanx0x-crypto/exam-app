@@ -14,7 +14,7 @@ Owner-only steps are marked **[owner]**. Account steps: `docs/OWNER_STEPS.md`.
 | Data safety answers, content rating, target audience | `docs/store/data-safety.md` |
 | Screenshots (1080×2340, real app screens) | `docs/store/screenshots/` (regenerate: `flutter test tool/store_screenshots_test.dart --update-goldens`) |
 | App icon 512×512 (same design as launcher icon) | `docs/store/icon-512.png` |
-| Feature graphic 1024×500 | ⏳ make in Canva/any editor from the icon + "PrepOdisha" (owner) |
+| Feature graphic 1024×500 | `docs/store/feature-1024x500.png` |
 
 ## 1. Upload key **[owner, once]**
 1. PowerShell in the repo: `powershell -ExecutionPolicy Bypass -File app\tool\make_upload_key.ps1`
@@ -22,7 +22,7 @@ Owner-only steps are marked **[owner]**. Account steps: `docs/OWNER_STEPS.md`.
 3. GitHub repo → Settings → Secrets and variables → Actions → New secret:
    - `UPLOAD_KEYSTORE_BASE64`: run `[Convert]::ToBase64String([IO.File]::ReadAllBytes("$env:USERPROFILE\prepodisha-upload.jks")) | Set-Clipboard` and paste.
    - `UPLOAD_STORE_PASSWORD` and `UPLOAD_KEY_PASSWORD`: the password (same for both).
-   - `FIREBASE_ENV_JSON`: production Firebase config (step 2), same keys as `app/env/firebase.example.json`.
+   - `FIREBASE_ENV_JSON` is optional: without it the build uses `env/firebase.dev.json`, the database that holds all content (first launch uses this one).
    - AdMob IDs are built in to the release workflow (app `ca-app-pub-2017644860240554~1379644089`, banner `practice-banner` `ca-app-pub-2017644860240554/8192464440`); debug/CI test APKs keep Google's test ads. Secrets `ADMOB_APP_ID`/`ADMOB_BANNER_ID` override.
 4. Actions → "Release bundle" → Run workflow → download `PrepOdisha-release-aab`. Use **Play App Signing** (default) when uploading.
 
@@ -36,10 +36,10 @@ Owner-only steps are marked **[owner]**. Account steps: `docs/OWNER_STEPS.md`.
 - **Blaze plan** (pay-as-you-go, free tier included; set a budget alert of Rs 500): needed for Cloud Functions → server purchase check, parent email verification (release blocker for under-18), phone OTP, server-graded mocks. Until then the Spark-compatible app works as is.
 
 ## 3. Play Console checklist **[owner]**
-1. App content: privacy policy URL, ads = yes, data safety (`docs/store/data-safety.md`), target audience 13+, content rating questionnaire, government-app declaration = not a government app, account deletion URL.
+1. App content: privacy policy URL, ads = yes, data safety (`docs/store/data-safety.md`), target audience 18+, content rating questionnaire, government-app declaration = not a government app, account deletion URL.
 2. Store listing: paste EN text, add Odia translation, icon, feature graphic, 4+ screenshots.
 3. Testing → Internal testing → create release → upload `.aab` → add your Gmail as tester → install from the opt-in link.
 4. Closed testing with 12+ testers for 14 days (required for new personal accounts), then Production.
 
 ## 4. Manual phone checks before production
-Sign in with Google · Odia/English switch · age + parent consent · goals · notes → topic test · mock submit · Previous papers links open · Updates shows dates · notification arrives after a calendar import · Ask a doubt → answered next day · Premium purchase with a license-test account · test banner on Practice (none for Premium) · Settings → Delete my account → data gone after `node src/local.js deletions`.
+Sign in with Google · Odia/English switch · age (under 18 is stopped) · goals · notes → topic test · mock submit · Previous papers links open · Updates shows dates · notification arrives after a calendar import · Ask a doubt → answered next day · Premium purchase with a license-test account · test banner on Practice (none for Premium) · Settings → Delete my account → data gone after `node src/local.js deletions`.

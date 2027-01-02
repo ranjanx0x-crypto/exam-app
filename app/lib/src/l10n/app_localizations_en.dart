@@ -269,45 +269,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get continueLabel => 'Continue';
 
   @override
-  String get consentTitle => 'Parent or guardian consent';
-
-  @override
-  String get consentBody =>
-      'You are under 18. Indian law requires your parent or guardian to agree before you use this app. Please hand the phone to them.';
-
-  @override
-  String get consentParentName => 'Parent/guardian name';
-
-  @override
-  String get consentRelation => 'Relationship';
-
-  @override
-  String get relationParent => 'Parent';
-
-  @override
-  String get relationGuardian => 'Legal guardian';
-
-  @override
-  String get consentParentEmail => 'Parent/guardian email';
-
-  @override
-  String get consentDeclaration =>
-      'I am this user\'s parent or legal guardian. I agree to them using PrepOdisha and to their data being processed for this app.';
-
-  @override
-  String get consentSubmit => 'Give consent';
-
-  @override
-  String get consentPendingNote =>
-      'Email verification of the parent is not live yet. This declaration is recorded and will be verified before public launch.';
-
-  @override
-  String get fieldRequired => 'Required';
-
-  @override
-  String get emailInvalid => 'Enter a valid email address';
-
-  @override
   String get saveFailedRetry =>
       'Couldn\'t save. Check your connection and try again.';
 
@@ -978,23 +939,21 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get premiumHeadline =>
-      'Unlimited full mock tests and previous-year pattern tests';
+      'Unlimited full tests, more topic tests and no ads';
 
   @override
-  String get premiumF1 => 'Unlimited timed mock tests in the real exam pattern';
+  String get premiumF1 => 'Unlimited full mock tests in the exam pattern';
 
   @override
-  String get premiumF2 => 'All 5 previous-year pattern tests per exam';
+  String get premiumF2 =>
+      'All 5 pattern tests of each exam, and the extra tests of each topic';
 
   @override
   String get premiumF3 => 'No ads';
 
   @override
-  String get premiumF4 => 'Expert doubt answers (when launched)';
-
-  @override
   String get premiumFree =>
-      'Always free: study notes, topic practice, daily quiz, exam calendar, AI doubt answers.';
+      'Always free: all lessons, the first test of each topic, one full pattern test per exam, previous papers and their tests, daily GK, exam dates and doubts.';
 
   @override
   String get premiumActive => 'Premium is active. Thank you!';
@@ -1182,7 +1141,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get pyqTestNoteBoard =>
-      'Real questions with the correct answers marked in the paper. Questions with pictures or unclear text are left out.';
+      'Real questions with the correct answers from the paper or its answer key. Questions with pictures or unclear text are left out.';
 
   @override
   String get lessonContents => 'All pages of this lesson';
@@ -1299,4 +1258,21 @@ class AppLocalizationsEn extends AppLocalizations {
   String gkSource(String source) {
     return 'Source: $source';
   }
+
+  @override
+  String premiumMonthly(String price) {
+    return '1 month · $price';
+  }
+
+  @override
+  String premiumYearly(String price) {
+    return '1 year · $price';
+  }
+
+  @override
+  String get adultsOnlyTitle => 'For students aged 18 or older';
+
+  @override
+  String get adultsOnlyBody =>
+      'PrepOdisha is only for students aged 18 or older right now. You can delete your account in Settings.';
 }

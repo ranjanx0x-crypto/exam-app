@@ -1,32 +1,51 @@
 # Play listing — English (en-IN)
 
-**App name** (≤30): PrepOdisha: OSSC OSSSC OPSC Prep
+**App name** (≤30): PrepOdisha: Odisha Exam Prep
 
-**Short description** (≤80): Odisha govt exam prep in Odia & English: notes, tests, mocks and exam dates
+**Short description** (≤80): Lessons, tests, mocks and exam dates for Odisha govt jobs in Odia and English
 
 **Full description** (≤4000):
 
-PrepOdisha helps you prepare for Odisha government jobs and board exams, in Odia and English.
+PrepOdisha helps you prepare for Odisha government job exams, and for SSC, railway and bank exams, in Odia and English.
 
-Choose your exam — OSSC CGL, OSSSC CRE, OPSC OCS, Odisha Police SI, BSE Class 10 and more — and get a daily study plan made for you.
+Choose your exam: OPSC OCS, OPSC ASO, OSSC CGL, OSSSC CRE, Revenue Inspector (RI), Odisha Police SI, Odisha Police Constable, SSC CGL, SSC CHSL, RRB NTPC, IBPS PO, IBPS Clerk, IBPS RRB, SBI PO, SBI Clerk or RBI Assistant.
 
 WHAT YOU GET
-• Study notes for every syllabus topic: key ideas, formulas, worked examples and memory tips (5–10 minute reads)
-• Topic-wise practice with instant answers and explanations
-• Full mock tests in the real exam pattern: timer, negative marking, question palette, section-wise results
-• Previous papers: links to official question papers and answer keys from the exam boards' own websites, plus practice tests in the previous-year pattern
-• Exam calendar: notifications, last dates, admit cards and results for your exams, always with the official source link, and alerts on your phone
-• Weak areas: mark topics you find hard, and the app finds weak topics from your scores, for extra practice
-• Ask a doubt: type any study question and get a clear explanation
-• Daily streak and progress for your whole syllabus
-• Full Odia (ଓଡ଼ିଆ) and English interface
+• Full lessons for the topics of your exam, written page by page for beginners, with key takeaways at the end
+• A practice test for each topic, with answers and explanations
+• Full mock tests with timer and negative marking
+• Previous papers that open inside the app, with a test for multiple-choice papers
+• PrepOdisha practice papers in the exam pattern
+• Daily GK and current affairs
+• Exam updates: notices, last dates, admit cards and results, with a link to the official source
+• Ask a doubt and get an explanation
+• Daily plan, streak and progress
+• The whole app in Odia (ଓଡ଼ିଆ) and English
 
-FREE AND PREMIUM
-Notes, topic practice, exam calendar and doubt answers are free. Premium (Rs 49/month or Rs 399/year) unlocks unlimited full mock tests and all previous-year pattern tests, with no ads.
+The app is free to use and contains ads. PrepOdisha is for students aged 18 or older.
+
+NOT A GOVERNMENT APP
+PrepOdisha is a private study app. It does not represent, and is not affiliated with, any government body, recruitment board or bank. Always check the official notice before you act.
+
+SOURCES OF EXAM INFORMATION
+OPSC: https://opsc.gov.in
+OSSC: https://ossc.gov.in
+OSSSC: https://osssc.gov.in
+Odisha Police: https://odishapolice.gov.in
+SSC: https://ssc.gov.in
+Railways: https://indianrailways.gov.in
+IBPS: https://www.ibps.in
+SBI: https://sbi.bank.in
+RBI: https://www.rbi.org.in
 
 GOOD TO KNOW
-• Practice questions and notes are written for PrepOdisha with the help of AI and checked by automated rules. Pattern tests are not real past papers.
-• PrepOdisha is not affiliated with OSSC, OSSSC, OPSC, Odisha Police, BSE Odisha or any government body. Always check official notices.
-• Students under 18 need a parent's consent. Privacy policy: https://exam-app-dev-7c0de.web.app/privacy.html
+• Lessons and practice questions are written with the help of AI and can contain mistakes.
+• Papers marked "retyped" were typed again by PrepOdisha and are not the board's own file. Where there is no official answer key, the answers were worked out with AI.
 
-**Category**: Education · **Tags**: exam preparation, government jobs · **Contact email**: (owner's support email)
+Privacy policy: https://exam-app-dev-7c0de.web.app/privacy.html
+
+**Category**: Education · **Contact email**: (owner's support email; it is shown publicly)
+
+Add this after the ads line once `prepodisha_premium` exists in Play Console:
+FREE: all lessons, the first test of each topic, one full pattern test per exam, previous papers and their tests, daily GK, exam dates and doubts.
+PREMIUM (Rs 49/month or Rs 399/year): unlimited full mock tests, all pattern tests, extra topic tests, no ads.

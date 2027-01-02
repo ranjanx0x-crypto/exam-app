@@ -6,6 +6,7 @@ import '../../core/theme/app_theme.dart';
 import '../../core/widgets/brand.dart';
 import '../../l10n/app_localizations.dart';
 import '../content/content_providers.dart';
+import '../premium/ads.dart';
 import '../study/study_providers.dart' show clockProvider;
 import 'tab_header.dart';
 import 'update_screen.dart';
@@ -124,6 +125,7 @@ class _UpdatesTabState extends ConsumerState<UpdatesTab> {
               ),
             ),
           ],
+          const Center(child: AdBanner()),
         ],
       ),
     );

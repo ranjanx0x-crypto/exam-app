@@ -33,12 +33,7 @@ class PremiumScreen extends ConsumerWidget {
             style: text.titleLarge?.copyWith(fontWeight: FontWeight.w800),
           ),
           const SizedBox(height: 12),
-          for (final f in [
-            l10n.premiumF1,
-            l10n.premiumF2,
-            l10n.premiumF3,
-            l10n.premiumF4,
-          ])
+          for (final f in [l10n.premiumF1, l10n.premiumF2, l10n.premiumF3])
             ListTile(
               dense: true,
               leading: const Icon(
@@ -73,7 +68,11 @@ class PremiumScreen extends ConsumerWidget {
                 child: FilledButton(
                   key: Key('premium.buy.${p.id}'),
                   onPressed: s.pending ? null : () => billing.buy(p.id),
-                  child: Text('${p.title} · ${p.price}'),
+                  child: Text(switch (p.period) {
+                    PlanPeriod.monthly => l10n.premiumMonthly(p.price),
+                    PlanPeriod.yearly => l10n.premiumYearly(p.price),
+                    PlanPeriod.other => '${p.title} · ${p.price}',
+                  }),
                 ),
               ),
           if (s.pending) Text(l10n.premiumPending, textAlign: TextAlign.center),

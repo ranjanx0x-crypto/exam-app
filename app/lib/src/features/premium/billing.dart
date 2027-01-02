@@ -3,6 +3,9 @@ import 'dart:io' show Platform;
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
+import 'package:in_app_purchase_android/billing_client_wrappers.dart'
+    show PurchaseStateWrapper;
+import 'package:in_app_purchase_android/in_app_purchase_android.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../core/settings/settings_repository.dart';
@@ -11,17 +14,60 @@ import '../../core/settings/settings_repository.dart';
 /// base plans `monthly` (Rs 49) and `yearly` (Rs 399). docs/RELEASE.md.
 const premiumProductId = 'prepodisha_premium';
 
+enum PlanPeriod { monthly, yearly, other }
+
 class PremiumPlan {
   const PremiumPlan({
     required this.id,
     required this.title,
     required this.price,
+    this.period = PlanPeriod.other,
   });
   final String id;
   final String title;
 
   /// Localised price from Play, e.g. "₹49.00".
   final String price;
+  final PlanPeriod period;
+}
+
+/// Period of a Play base plan id (`monthly`, `yearly`).
+PlanPeriod planPeriod(ProductDetails d) {
+  if (d is! GooglePlayProductDetails) return PlanPeriod.other;
+  final i = d.subscriptionIndex;
+  final offers = d.productDetails.subscriptionOfferDetails;
+  if (i == null || offers == null) return PlanPeriod.other;
+  return switch (offers[i].basePlanId) {
+    'monthly' => PlanPeriod.monthly,
+    'yearly' => PlanPeriod.yearly,
+    _ => PlanPeriod.other,
+  };
+}
+
+/// Whether a purchase gives Premium now. Restoring marks every purchase as
+/// restored, also one whose payment is still pending, so Play's own state is
+/// checked as well.
+bool isPaid(PurchaseDetails p) {
+  if (p is GooglePlayPurchaseDetails &&
+      p.billingClientPurchase.purchaseState != PurchaseStateWrapper.purchased) {
+    return false;
+  }
+  return p.status == PurchaseStatus.purchased ||
+      p.status == PurchaseStatus.restored;
+}
+
+/// Premium after an update from Play. Restoring reports every running
+/// subscription, so an empty or unpaid list ends Premium (subscription over);
+/// a failed or cancelled purchase changes nothing.
+bool premiumAfter(List<PurchaseDetails> list, {required bool before}) {
+  if (list.any((p) => p.productID == premiumProductId && isPaid(p))) {
+    return true;
+  }
+  final failed = list.any(
+    (p) =>
+        p.status == PurchaseStatus.error || p.status == PurchaseStatus.canceled,
+  );
+  return failed && before;
 }
 
 class PremiumState {
@@ -138,6 +184,7 @@ class PlayBillingService implements BillingService {
                 id: e.key,
                 title: e.value.title,
                 price: e.value.price,
+                period: planPeriod(e.value),
               ),
           ],
         ),
@@ -149,19 +196,17 @@ class PlayBillingService implements BillingService {
   }
 
   Future<void> _onPurchases(List<PurchaseDetails> list) async {
-    var active = _state.active;
-    var pending = false;
+    final active = premiumAfter(list, before: _state.active);
+    final pending = list.any(
+      (p) =>
+          p.productID == premiumProductId &&
+          (p.status == PurchaseStatus.pending ||
+              p.status == PurchaseStatus.restored && !isPaid(p)),
+    );
     for (final p in list) {
-      if (p.productID != premiumProductId) continue;
-      switch (p.status) {
-        case PurchaseStatus.purchased || PurchaseStatus.restored:
-          active = true;
-        case PurchaseStatus.pending:
-          pending = true;
-        case PurchaseStatus.error || PurchaseStatus.canceled:
-          break;
+      if (p.pendingCompletePurchase && isPaid(p)) {
+        await _iap.completePurchase(p);
       }
-      if (p.pendingCompletePurchase) await _iap.completePurchase(p);
     }
     await _prefs.setBool(_activeKey, active);
     _emit(_state.copyWith(active: active, pending: pending));

@@ -7,7 +7,7 @@
 | Personal info → Name | Yes | No | Required | Account management, App functionality |
 | Personal info → Email address | Yes | No | Required | Account management |
 | Personal info → User IDs | Yes | No | Required | Account management, App functionality |
-| Personal info → Other info (date of birth; parent/guardian name, relationship, email for under-18) | Yes | No | Required | Account management, legal compliance (parental consent) |
+| Personal info → Other info (date of birth) | Yes | No | Required | Account management, legal compliance (18+ check) |
 | App activity → App interactions (progress, scores, weak topics) | Yes | No | Required | App functionality, Personalisation |
 | App activity → Other user-generated content (doubt questions) | Yes | No | Optional | App functionality |
 | Financial info → Purchase history (subscription status from Play) | Yes | No | Optional | App functionality |
@@ -17,6 +17,6 @@
 
 Not collected: precise location, contacts, photos/videos, audio, files, messages, health, calendar, web browsing.
 
-**Ads**: Contains ads = Yes (AdMob). **Target audience**: 13–15, 16–17, 18+ (not "children under 13"). Families policy: ads for under-18 are non-personalised and PG-rated.
+**Ads**: Contains ads = Yes (AdMob). **Target audience**: 18 and over only (the app stops students under 18 after the date-of-birth step).
 **Content rating questionnaire**: Education; no violence, no user-to-user chat (doubts are private to the student), no gambling → expected rating: Everyone / PEGI 3 / IARC 3+.
 **Account deletion URL** (required field): https://exam-app-dev-7c0de.web.app/privacy.html (section "Your rights") — change to the production domain.

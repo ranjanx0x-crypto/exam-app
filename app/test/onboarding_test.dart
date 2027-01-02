@@ -30,11 +30,11 @@ void main() {
         AppRoutes.age,
       );
     });
-    test('minor without consent -> consent step', () {
+    test('under 18 -> adults-only step', () {
       const p = UserProfile(birthDate: '2010-01-01', ageGroup: 'minor');
       expect(
         authRedirect(signedIn, '/', profile: const AsyncData(p)),
-        AppRoutes.consent,
+        AppRoutes.adultsOnly,
       );
     });
     test('minor with pending consent and adults reach content', () {
@@ -107,45 +107,18 @@ void main() {
     expect(find.byKey(const Key('goals.save')), findsOneWidget);
   });
 
-  testWidgets('minor: consent form validates, then dashboard', (tester) async {
+  testWidgets('under 18: told the app is for adults, settings stay open', (
+    tester,
+  ) async {
     final profiles = FakeUserProfileRepository(
       profile: const UserProfile(birthDate: '2011-05-05', ageGroup: 'minor'),
     );
     await pumpApp(tester, signedIn: user, profileRepo: profiles);
-    expect(find.byKey(const Key('consent.submit')), findsOneWidget);
-
-    // Submit disabled until the declaration is ticked.
-    expect(
-      tester
-          .widget<FilledButton>(find.byKey(const Key('consent.submit')))
-          .onPressed,
-      isNull,
-    );
-    await tester.tap(find.byKey(const Key('consent.agree')));
+    expect(find.byKey(const Key('adultsOnly.body')), findsOneWidget);
+    expect(find.byKey(const Key('goals.save')), findsNothing);
+    await tester.tap(find.byKey(const Key('adultsOnly.settings')));
     await tester.pumpAndSettle();
-    await tester.tap(find.byKey(const Key('consent.submit')));
-    await tester.pumpAndSettle();
-    expect(find.text('Required'), findsOneWidget);
-    expect(profiles.consents, isEmpty);
-
-    await tester.enterText(find.byKey(const Key('consent.name')), 'Ravi');
-    await tester.enterText(find.byKey(const Key('consent.email')), 'bad');
-    await tester.ensureVisible(find.byKey(const Key('consent.submit')));
-    await tester.tap(find.byKey(const Key('consent.submit')));
-    await tester.pumpAndSettle();
-    expect(find.text('Enter a valid email address'), findsOneWidget);
-
-    await tester.enterText(
-      find.byKey(const Key('consent.email')),
-      'ravi@example.com',
-    );
-    await tester.ensureVisible(find.byKey(const Key('consent.submit')));
-    await tester.tap(find.byKey(const Key('consent.submit')));
-    await tester.pumpAndSettle();
-
-    expect(profiles.consents['u1']!.parentEmail, 'ravi@example.com');
-    expect(profiles.consents['u1']!.relationship, 'parent');
-    expect(find.byKey(const Key('goals.save')), findsOneWidget);
+    expect(find.text('Delete my account'), findsWidgets);
   });
 
   testWidgets('Odia UI: picker shows language names and switches strings', (

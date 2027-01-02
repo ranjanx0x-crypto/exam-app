@@ -331,8 +331,8 @@ class _TopicScreenState extends ConsumerState<TopicScreen> {
                     ),
                   ),
                   const SizedBox(height: 6),
-                  for (final s in setsFor(t.topic, lang))
-                    SetCard(set: s, keyPrefix: 'topic.set'),
+                  for (final (i, s) in setsFor(t.topic, lang).indexed)
+                    SetCard(set: s, keyPrefix: 'topic.set', extra: i > 0),
                 ],
               ],
             ),

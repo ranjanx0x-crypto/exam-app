@@ -25,17 +25,15 @@ jobs:
       - name: Check secrets
         env:
           KS: ${{ secrets.UPLOAD_KEYSTORE_BASE64 }}
-          ENVJ: ${{ secrets.FIREBASE_ENV_JSON }}
         run: |
           if [ -z "$KS" ]; then echo "::error::Add secret UPLOAD_KEYSTORE_BASE64 (docs/RELEASE.md)"; exit 1; fi
-          if [ -z "$ENVJ" ]; then echo "::error::Add secret FIREBASE_ENV_JSON (production Firebase config)"; exit 1; fi
       - name: Prepare key and config
         env:
           KS: ${{ secrets.UPLOAD_KEYSTORE_BASE64 }}
           ENVJ: ${{ secrets.FIREBASE_ENV_JSON }}
         run: |
           echo "$KS" | base64 -d > "$RUNNER_TEMP/upload.jks"
-          echo "$ENVJ" > env/firebase.json
+          if [ -n "$ENVJ" ]; then echo "$ENVJ" > env/firebase.json; else cp env/firebase.dev.json env/firebase.json; fi
       - run: flutter pub get
       - run: flutter test
       - name: Build bundle

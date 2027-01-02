@@ -61,6 +61,16 @@ void main() {
     expect(isPaperCopyUrl('$drive$id'), isTrue);
     expect(isPaperCopyUrl('$drive$id&x=https://a.com'), isFalse);
     expect(isPaperCopyUrl('https://drive.google.com.a.com/uc?id=$id'), isFalse);
+    const own =
+        'https://raw.githubusercontent.com/ranjanx0x-crypto/exam-app/main/content/papers-pdf/';
+    expect(isRetypedPaperUrl('${own}ossc-cgl-2024-prelims.pdf'), isTrue);
+    expect(isRetypedPaperUrl('$own../../x.pdf'), isFalse);
+    expect(
+      isRetypedPaperUrl(
+        'https://raw.githubusercontent.com/a/b/main/content/papers-pdf/x-y.pdf',
+      ),
+      isFalse,
+    );
   });
 
   test('board notices behind a button: right button, all form fields', () {

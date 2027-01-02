@@ -31,6 +31,11 @@ bool isPaperCopyUrl(String url) => RegExp(
   r'^https://drive\.google\.com/uc\?export=download&id=[A-Za-z0-9_-]{20,60}$',
 ).hasMatch(url);
 
+/// A previous paper retyped by PrepOdisha, kept in the app's own repository.
+bool isRetypedPaperUrl(String url) => RegExp(
+  r'^https://raw\.githubusercontent\.com/ranjanx0x-crypto/exam-app/main/content/papers-pdf/[a-z0-9-]{3,100}\.pdf$',
+).hasMatch(url);
+
 String _unescape(String s) => s
     .replaceAll('&#39;', "'")
     .replaceAll('&quot;', '"')
@@ -99,7 +104,11 @@ class CachedPdfFiles implements PdfFiles {
 
   @override
   Future<String> fetch(String url, {void Function(double?)? onProgress}) async {
-    if (!isOfficialPdfUrl(url) && !isPaperCopyUrl(url)) throw const NotAPdf();
+    if (!isOfficialPdfUrl(url) &&
+        !isPaperCopyUrl(url) &&
+        !isRetypedPaperUrl(url)) {
+      throw const NotAPdf();
+    }
     final base = await getApplicationCacheDirectory();
     final dir = Directory('${base.path}/papers');
     await dir.create(recursive: true);

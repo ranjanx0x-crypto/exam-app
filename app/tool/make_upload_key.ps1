@@ -14,4 +14,5 @@ $props = Join-Path $PSScriptRoot "..\android\key.properties"
 "storeFile=$($store -replace '\\','/')`nkeyAlias=upload" | Set-Content -Encoding ascii $props
 Write-Host "Created $store and android/key.properties (no passwords stored)."
 Write-Host "SHA-1 for Firebase (add it to the Android app in Firebase console):"
-& $jdk -list -v -keystore $store -alias upload | Select-String "SHA1:|SHA256:"
+# Never pipe this: keytool shows the typed password when its output is piped.
+& $jdk -list -v -keystore $store -alias upload

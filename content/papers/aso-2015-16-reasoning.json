@@ -1,0 +1,391 @@
+{
+ "paperId": "aso-2015-16-reasoning",
+ "title": "ASO 2015-16 · Reasoning",
+ "examId": "opsc-assistant-section-officer-aso-examination",
+ "year": 2015,
+ "paperUrl": "https://opsc.gov.in/wp-content/uploads/2026/09/061516_Reasoning.pdf",
+ "total": 50,
+ "leftOut": {
+  "29": "no sure answer",
+  "31-50": "needs a figure"
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Find out the correct number to fill in the space which will continue the same pattern.\n2, 12, 30, 56, 90, ________ .",
+   "options": [
+    "132",
+    "121",
+    "130",
+    "129"
+   ],
+   "correctIndex": 0,
+   "explanation": "1×2, 3×4, 5×6, 7×8, 9×10, 11×12.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q2",
+   "text": "Find out the correct number to fill in the space which will continue the same pattern.\n2, 7, 28, 63, 126, ________ .",
+   "options": [
+    "216",
+    "217",
+    "215",
+    "219"
+   ],
+   "correctIndex": 2,
+   "explanation": "1³+1, 2³−1, 3³+1, 4³−1, 5³+1, 6³−1.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q3",
+   "text": "Find out the correct number to fill in the space which will continue the same pattern.\n999, 730, 511, 344, 215, ________ .",
+   "options": [
+    "123",
+    "124",
+    "125",
+    "126"
+   ],
+   "correctIndex": 3,
+   "explanation": "10³−1, 9³+1, 8³−1, 7³+1, 6³−1, 5³+1.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q4",
+   "text": "Find out the correct number to fill in the space which will continue the same pattern.\n11, 14, 24, 41, 65, ________ .",
+   "options": [
+    "91",
+    "93",
+    "96",
+    "98"
+   ],
+   "correctIndex": 2,
+   "explanation": "The gaps are 3, 10, 17, 24, 31.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q5",
+   "text": "Find out the correct letters to fill in the spaces which will continue the same pattern.\nZ, L, X, J, V, H, T, F, ________ , ________ .",
+   "options": [
+    "R, D",
+    "R, E",
+    "S, E",
+    "Q, D"
+   ],
+   "correctIndex": 0,
+   "explanation": "Two series each going back two letters: Z X V T R and L J H F D.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q6",
+   "text": "Find out the correct letters to fill in the space which will continue the same pattern.\nBD, GI, LN, QS, ________ .",
+   "options": [
+    "TV",
+    "UW",
+    "WX",
+    "VX"
+   ],
+   "correctIndex": 3,
+   "explanation": "Each letter moves five places forward.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q7",
+   "text": "Find out the correct letters to fill in the space which will continue the same pattern.\ncx, fu, ir, ________ , ol, ri.",
+   "options": [
+    "lo",
+    "mn",
+    "no",
+    "op"
+   ],
+   "correctIndex": 0,
+   "explanation": "The first letter goes forward by 3 and the second goes back by 3.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q8",
+   "text": "Find out the correct letters to fill in the space which will continue the same pattern.\nOTE, PUF, QVG, RWH, ________ .",
+   "options": [
+    "SYJ",
+    "TXI",
+    "SXJ",
+    "SXI"
+   ],
+   "correctIndex": 3,
+   "explanation": "Every letter moves one place forward.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q9",
+   "text": "If South-East becomes North, North-East becomes West and so on. What will West become ?",
+   "options": [
+    "North-East",
+    "North-West",
+    "South-East",
+    "South-West"
+   ],
+   "correctIndex": 2,
+   "explanation": "Every direction turns 135° anticlockwise.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q10",
+   "text": "Rahul put his time piece on the table in such a way that at 6 P.M. hour hand points to North. In which direction the minute hand will point at 9.15 P.M. ?",
+   "options": [
+    "South-East",
+    "South",
+    "North",
+    "West"
+   ],
+   "correctIndex": 3,
+   "explanation": "6 points North, so 12 points South and 3 points West.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q11",
+   "text": "A is 40 m South-West of B. C is 40 m South-East of B. Then, C is in which direction of A ?",
+   "options": [
+    "West",
+    "North-East",
+    "South",
+    "East"
+   ],
+   "correctIndex": 3,
+   "explanation": "Both are equally far south of B, with A to the west and C to the east.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q12",
+   "text": "The town of Paranda is located on Green Lake. The town of Akram is West of Paranda. Tokhada is East of Akram but West of Paranda. Kakran is East of Bopri but West of Tokhada and Akram. If they are all in the same district, which town is the farthest West ?",
+   "options": [
+    "Bopri",
+    "Kakran",
+    "Akram",
+    "Paranda"
+   ],
+   "correctIndex": 0,
+   "explanation": "From west to east: Bopri, Kakran, Akram, Tokhada, Paranda.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q13",
+   "text": "If cloud is called white, white is called rain, rain is called green, green is called air, air is called blue and blue is called water, where will the birds fly ?",
+   "options": [
+    "Air",
+    "Cloud",
+    "Blue",
+    "Rain"
+   ],
+   "correctIndex": 2,
+   "explanation": "Birds fly in air, and air is called blue.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q14",
+   "text": "In a certain code, '37' means 'which class' and '583' means 'caste and class'. What is the code for 'Caste' ?",
+   "options": [
+    "3",
+    "7",
+    "8",
+    "Either 5 or 8"
+   ],
+   "correctIndex": 3,
+   "explanation": "3 is class. 5 and 8 stand for caste and \"and\", in an order we cannot tell.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q15",
+   "text": "If D = 4 and COVER = 63, then BASIS = ?",
+   "options": [
+    "55",
+    "54",
+    "50",
+    "49"
+   ],
+   "correctIndex": 2,
+   "explanation": "Add the places of the letters: 2 + 1 + 19 + 9 + 19 = 50.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q16",
+   "text": "If in a certain language CALCUTTA is coded as GEPGYXXE, which word would be coded as FSQFCE ?",
+   "options": [
+    "BOMBYA",
+    "BOMYAB",
+    "BOMBAY",
+    "BOBAMY"
+   ],
+   "correctIndex": 0,
+   "explanation": "Each letter moves 4 forward, so go back 4: B, O, M, B, Y, A.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q17",
+   "text": "Sanjeev ranks seventh from the top and twenty eight from the bottom in a class. How many students are there in the class ?",
+   "options": [
+    "37",
+    "36",
+    "35",
+    "34"
+   ],
+   "correctIndex": 3,
+   "explanation": "7 + 28 − 1 = 34.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q18",
+   "text": "In a row of trees, one tree is fifth from either end of the row. How many trees are there in the row ?",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "correctIndex": 1,
+   "explanation": "5 + 5 − 1 = 9.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q19",
+   "text": "Raman ranks sixteenth from the top and forty ninth from the bottom in a class. How many students are there in the class ?",
+   "options": [
+    "64",
+    "65",
+    "66",
+    "Can not be determined"
+   ],
+   "correctIndex": 0,
+   "explanation": "16 + 49 − 1 = 64.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q20",
+   "text": "Some boys are sitting in a row. P is sitting fourteenth from the left and Q is seventh from the right. If there are four boys between P and Q, how many boys are there in the row ?",
+   "options": [
+    "25",
+    "23",
+    "21",
+    "19"
+   ],
+   "correctIndex": 0,
+   "explanation": "14 + 4 + 7 = 25.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q21",
+   "text": "A is 3 years older to B and 3 years younger to C, while B and D are twins. How many years older is C and D ?",
+   "options": [
+    "3",
+    "6",
+    "9",
+    "12"
+   ],
+   "correctIndex": 1,
+   "explanation": "C is 6 years older than B, and D is as old as B.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q22",
+   "text": "A farmer built a fence around his square plot. He used 27 fence poles on each side of the square. How many poles did he need altogether ?",
+   "options": [
+    "54",
+    "84",
+    "104",
+    "108"
+   ],
+   "correctIndex": 2,
+   "explanation": "27 × 4 − 4, as each corner pole is counted twice.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q23",
+   "text": "A father is now three times as old as his son. Five years back, he was four times as old as his son. The age of the son (in years) is :",
+   "options": [
+    "10",
+    "12",
+    "15",
+    "18"
+   ],
+   "correctIndex": 2,
+   "explanation": "3s − 5 = 4(s − 5), so s = 15.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q24",
+   "text": "A man has Rs. 480 in the denominations of one rupee notes, five rupee notes and ten rupee notes. The number of each denomination is equal. What is the total number of notes that he has ?",
+   "options": [
+    "45",
+    "75",
+    "90",
+    "120"
+   ],
+   "correctIndex": 2,
+   "explanation": "480 ÷ 16 = 30 of each kind.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q25",
+   "text": "A is two years older than B who is twice as old as C. If the total of the ages of A, B and C be 27, then how old is B ?",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "correctIndex": 3,
+   "explanation": "2c + 2 + 2c + c = 27, so c = 5 and B = 10.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q26",
+   "text": "A man is 24 years older than his son. In two years, his age will be twice the age of his son. The present age of his son is :",
+   "options": [
+    "14 years",
+    "18 years",
+    "20 years",
+    "22 years"
+   ],
+   "correctIndex": 3,
+   "explanation": "s + 26 = 2(s + 2), so s = 22.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q27",
+   "text": "At present, the ratio between the ages of Arun and Deepak is 4 : 3. After 6 years, Arun's age will be 26 years. What is the age of Deepak at present ?",
+   "options": [
+    "12 years",
+    "15 years",
+    "19 and half",
+    "21 years"
+   ],
+   "correctIndex": 1,
+   "explanation": "Arun is 20 now, so Deepak is 15.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q28",
+   "text": "Numismatist : Coins",
+   "options": [
+    "Philatelist : Stamps",
+    "Jeweller : Jewels",
+    "Cartographer : Maps",
+    "Geneticist : Chromosomes"
+   ],
+   "correctIndex": 0,
+   "explanation": "Both collect and study the thing named.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q30",
+   "text": "42 : 20 : : 64 : ?",
+   "options": [
+    "31",
+    "32",
+    "33",
+    "34"
+   ],
+   "correctIndex": 0,
+   "explanation": "Half minus 1: 21 − 1 = 20 and 32 − 1 = 31.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,1095 @@
+{
+ "paperId": "aso-2018-19-reasoning-and-mathematics",
+ "title": "ASO 2018-19 · Reasoning and Mathematics",
+ "examId": "opsc-assistant-section-officer-aso-examination",
+ "year": 2019,
+ "paperUrl": "https://opsc.gov.in/wp-content/uploads/2026/09/101819_ASO_Question.pdf",
+ "note": "The PDF holds all papers of this exam.",
+ "total": 100,
+ "leftOut": {
+  "39": "more words are possible than any option says",
+  "5,37,53,96": "misprint in the paper, no option fits for sure",
+  "27,28,30-35,42-45": "needs a figure"
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "text": "Arrange the words given below in a meaningful sequence :\n(i) Presentation\n(ii) Recommendation\n(iii) Arrival\n(iv) Discussion\n(v) Introduction",
+   "options": [
+    "(v), (iii), (iv), (i), (ii)",
+    "(iii), (v), (iv), (ii), (i)",
+    "(iii), (v), (i), (iv), (ii)",
+    "(v), (iii), (i), (ii), (iv)"
+   ],
+   "correctIndex": 2,
+   "explanation": "Arrival, introduction, presentation, discussion, recommendation.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q2",
+   "text": "How many such pairs of digits are there in the number 421579368 each of which has as many digits between them in the number as when they are arranged in ascending order ?",
+   "options": [
+    "None",
+    "One",
+    "Two",
+    "Three"
+   ],
+   "correctIndex": 3,
+   "explanation": "In order the digits are 123456789. The pairs are 4-9, 2-1 and 1-6.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q3",
+   "text": "How many 4's are there proceeded by 7 but not followed by 3 ?\n5 9 3 2 1 7 4 2 6 9 7 4 6 1 3 2 8 7 4 1 3 8 3 2 5 6 7 4 3 9 5 8 2 0 1 8 7 4 6 3",
+   "options": [
+    "Four",
+    "Three",
+    "Six",
+    "Five"
+   ],
+   "correctIndex": 0,
+   "explanation": "742, 746, 741 and 746 count. 743 does not.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q4",
+   "text": "If South-East becomes North, North-East becomes West and so on, what will West become ?",
+   "options": [
+    "North-East",
+    "North-West",
+    "South-East",
+    "South-West"
+   ],
+   "correctIndex": 2,
+   "explanation": "Every direction turns 135° anticlockwise. West turned this way is South-East.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q6",
+   "text": "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z\nWhich letter in this alphabet is the eighth letter to the right of the letter and which is tenth letter to the left of the last but one letter of the alphabet ?",
+   "options": [
+    "X",
+    "W",
+    "I",
+    "H"
+   ],
+   "correctIndex": 1,
+   "explanation": "Last but one is Y. Ten to its left is O. Eight to the right of O is W.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q7",
+   "text": "If you write down all the numbers from 1 to 100, then how many times do you write 3 ?",
+   "options": [
+    "11",
+    "18",
+    "20",
+    "21"
+   ],
+   "correctIndex": 2,
+   "explanation": "10 times in the units place and 10 times in the tens place.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q8",
+   "text": "P is the brother of Q and R. S is R's mother. T is P's father. Which of the following statements cannot be definitely true ?",
+   "options": [
+    "T is Q's father",
+    "S is P's mother",
+    "P is S's son",
+    "Q is T's son"
+   ],
+   "correctIndex": 3,
+   "explanation": "We do not know whether Q is a boy or a girl.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q9",
+   "text": "Pointing to a lady, a man said, \"The son of her only brother is the brother of my wife.\" How is the lady related to the man ?",
+   "options": [
+    "Mother's sister",
+    "Grandmother",
+    "Mother-in-law",
+    "Sister of father-in-law"
+   ],
+   "correctIndex": 3,
+   "explanation": "Her brother is the father of the man's wife, so she is his father-in-law's sister.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q10",
+   "text": "There are six persons A, B, C, D, E and F. C is the sister of F. B is the brother of E's husband. D is the father of A and grandfather of F. There are two fathers, three brothers and a mother in the group. Who is the mother ?",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "E"
+   ],
+   "correctIndex": 3,
+   "explanation": "A and B are D's sons. A is E's husband. C and F are children of A and E.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q11",
+   "text": "A is B's sister. C is B's mother. D is C's father. E is D's mother. Then, how is A related to D ?",
+   "options": [
+    "Grandfather",
+    "Grandmother",
+    "Daughter",
+    "Granddaughter"
+   ],
+   "correctIndex": 3,
+   "explanation": "D is the father of A's mother C, so A is his granddaughter.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q12",
+   "text": "A woman introduces a man as the son of the brother of her mother. How is the man, related to the woman ?",
+   "options": [
+    "Nephew",
+    "Son",
+    "Cousin",
+    "Uncle to Grandson"
+   ],
+   "correctIndex": 2,
+   "explanation": "The son of her mother's brother is her cousin.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q13",
+   "text": "Find the missing number in the following series :\n4, 18, ?, 100, 180, 294, 448",
+   "options": [
+    "48",
+    "50",
+    "58",
+    "60"
+   ],
+   "correctIndex": 0,
+   "explanation": "2²×1, 3²×2, 4²×3 = 48, 5²×4, and so on.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q14",
+   "text": "Find the missing number in the following series :\n3, 5, 5, 19, 7, 41, 9, ?",
+   "options": [
+    "71",
+    "61",
+    "79",
+    "69"
+   ],
+   "correctIndex": 0,
+   "explanation": "In each pair n gives n² − n − 1: 9² − 9 − 1 = 71.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q15",
+   "text": "Find the missing number in the following series :\n1, 2, 3, 10, ?, 9802",
+   "options": [
+    "99",
+    "199",
+    "299",
+    "999"
+   ],
+   "correctIndex": 0,
+   "explanation": "In each pair n gives n² + 1: 99² + 1 = 9802.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q16",
+   "text": "Two bus tickets from city A to B and three tickets from city A to C cost Rs. 77 but three tickets from city A to B and two tickets from city A to C cost Rs. 73. What are the fares for cities B and C from A ?",
+   "options": [
+    "Rs. 4, Rs. 23",
+    "Rs. 13, Rs. 17",
+    "Rs. 15, Rs. 14",
+    "Rs. 17, Rs. 13"
+   ],
+   "correctIndex": 1,
+   "explanation": "Check: 2×13 + 3×17 = 77 and 3×13 + 2×17 = 73.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q17",
+   "text": "In a certain code language, '134' means 'good and tasty' ; '478' means 'see good pictures' and '729' means 'picture and faint'.\nWhich of the following digits stands for 'see' ?",
+   "options": [
+    "9",
+    "2",
+    "1",
+    "8"
+   ],
+   "correctIndex": 3,
+   "explanation": "4 is good and 7 is picture, so 8 is see.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q18",
+   "text": "583 is related to 293, in the same way as 488 is related to :",
+   "options": [
+    "291",
+    "378",
+    "487",
+    "581"
+   ],
+   "correctIndex": 1,
+   "explanation": "The digit sum falls by 2: 16 to 14, and 20 to 18. Only 378 has digit sum 18.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q19",
+   "text": "Sam ranked 9th from the top and 38th from the bottom in a class. How many students are there in the class ?",
+   "options": [
+    "45",
+    "47",
+    "46",
+    "48"
+   ],
+   "correctIndex": 2,
+   "explanation": "9 + 38 − 1 = 46.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q20",
+   "text": "If FRIEND is coded as HUMJTK, how is CANDLE written in that code ?",
+   "options": [
+    "EDRIRL",
+    "DCQHQK",
+    "ESJFME",
+    "DEQJQM"
+   ],
+   "correctIndex": 0,
+   "explanation": "The letters move forward by 2, 3, 4, 5, 6 and 7.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q21",
+   "text": "In a certain code language COMPUTER is written as RFUVQNPC. How will MEDICINE be written in that code language ?",
+   "options": [
+    "MFEDJJOE",
+    "EOJDEJFM",
+    "MFEJDJOE",
+    "EOJDJEFM"
+   ],
+   "correctIndex": 3,
+   "explanation": "Write the word backwards, then move every letter except the first and last one step forward.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q22",
+   "text": "If ROSE is coded as 6821, CHAIR is coded as 73456 and PREACH is coded as 961473, what will be the code for SEARCH ?",
+   "options": [
+    "246173",
+    "214673",
+    "214763",
+    "216473"
+   ],
+   "correctIndex": 1,
+   "explanation": "S=2, E=1, A=4, R=6, C=7, H=3.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q23",
+   "text": "One morning after sunrise, Suresh was standing facing a pole. The shadow of the pole fell exactly to his right. To which direction was he facing ?",
+   "options": [
+    "East",
+    "West",
+    "South",
+    "Data is inadequate"
+   ],
+   "correctIndex": 2,
+   "explanation": "Morning shadows fall to the west. If west is on his right, he faces south.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q24",
+   "text": "Find the odd one out :",
+   "options": [
+    "Crusade",
+    "Campaign",
+    "Expedition",
+    "Cruise"
+   ],
+   "correctIndex": 3,
+   "explanation": "A cruise is for pleasure. The others are organised efforts for a purpose.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q25",
+   "text": "If in the word 'DISTURBANCE', the first letter is interchanged with the last letter, the second letter is interchanged with the tenth letter and so on, which letter would come after the letter T in the newly formed word ?",
+   "options": [
+    "S",
+    "I",
+    "T",
+    "N"
+   ],
+   "correctIndex": 0,
+   "explanation": "The new word is ECNABRUTSID. S comes after T.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q26",
+   "text": "A tailor had a number of shirt pieces to cut from a roll of fabric. He cut each roll of equal length into 10 pieces. He cut at the rate of 45 cuts a minute. How many rolls would be cut in 24 minutes ?",
+   "options": [
+    "32 rolls",
+    "54 rolls",
+    "108 rolls",
+    "120 rolls"
+   ],
+   "correctIndex": 3,
+   "explanation": "10 pieces need 9 cuts. 45 × 24 ÷ 9 = 120.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q29",
+   "text": "A picture is copied onto a sheet of paper 8.5 inches by 10 inches. A 1.5 inch margin is left all around. What area in square inches does the picture cover ?",
+   "options": [
+    "76",
+    "35",
+    "49",
+    "38.5"
+   ],
+   "correctIndex": 3,
+   "explanation": "(8.5 − 3) × (10 − 3) = 5.5 × 7 = 38.5.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q36",
+   "text": "A dice is numbered from 1 to 6 in different ways. If 1 is opposite to 5 and 2 is opposite to 3, then :",
+   "options": [
+    "4 is adjacent to 3 and 6",
+    "2 is adjacent to 4 and 6",
+    "4 is adjacent to 5 and 6",
+    "6 is adjacent to 3 and 4"
+   ],
+   "correctIndex": 1,
+   "explanation": "4 and 6 must be opposite each other, so 2 touches both.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q38",
+   "text": "How many pairs of letters are there in the word \"CASTRAPHONE\" which have as many letters between them in the word as in the alphabet ?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correctIndex": 3,
+   "explanation": "Counting forwards and backwards: S-T, T-O, T-N, R-P, H-E and O-N.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q40",
+   "text": "34 is related to 12, in the same way as 59 is related to :",
+   "options": [
+    "45",
+    "38",
+    "26",
+    "14"
+   ],
+   "correctIndex": 0,
+   "explanation": "Multiply the digits: 3×4 = 12, 5×9 = 45.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q41",
+   "text": "What is the number of triangles that can be formed whose vertices are the vertices of an octagon but have only one side common with that of octagon ?",
+   "options": [
+    "64",
+    "32",
+    "24",
+    "16"
+   ],
+   "correctIndex": 1,
+   "explanation": "n(n − 4) = 8 × 4 = 32.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q46",
+   "text": "Find the mirror image when the exact time shown in a clock was 8 : 40 :",
+   "options": [
+    "3 : 20",
+    "3 : 30",
+    "8 : 20",
+    "9 : 20"
+   ],
+   "correctIndex": 0,
+   "explanation": "Subtract from 11:60. 11:60 − 8:40 = 3:20.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q47",
+   "text": "Find the mirror image when the exact time shown in a clock was 6 : 07 :",
+   "options": [
+    "5 : 63",
+    "6 : 53",
+    "5 : 53",
+    "8 : 53"
+   ],
+   "correctIndex": 2,
+   "explanation": "11:60 − 6:07 = 5:53.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q48",
+   "text": "In a row of boys, if A who is 10th from the left and B who is 9th from the right interchanges their positions, A becomes 15th from the left. How many boys are there in the row ?",
+   "options": [
+    "23",
+    "31",
+    "27",
+    "28"
+   ],
+   "correctIndex": 0,
+   "explanation": "B's old place is 15th from left and 9th from right: 15 + 9 − 1 = 23.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q49",
+   "text": "If Z = 52 and ACT = 48, then BAT will be equal to :",
+   "options": [
+    "39",
+    "41",
+    "44",
+    "46"
+   ],
+   "correctIndex": 3,
+   "explanation": "Each letter counts double its place: B 4 + A 2 + T 40 = 46.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q50",
+   "text": "If the first and second letters in the word DEPRESSION were interchanged, also the third and the fourth letters, the fifth and the sixth letters and so on, which of the following would be the seventh letter from the right ?",
+   "options": [
+    "R",
+    "O",
+    "S",
+    "P"
+   ],
+   "correctIndex": 3,
+   "explanation": "The new word is EDRPSEISNO. The seventh from the right is P.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q51",
+   "text": "1/(1.4) + 1/(4.7) + 1/(7.10) + 1/(10.13) + 1/(13.16) = ?   (here 1.4 means 1 × 4)",
+   "options": [
+    "1/3",
+    "5/16",
+    "3/8",
+    "41/7280"
+   ],
+   "correctIndex": 1,
+   "explanation": "(1/3)(1 − 1/16) = 5/16.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q52",
+   "text": "What least number of five digits is exactly divisible by 41 ?",
+   "options": [
+    "10045",
+    "10004",
+    "10041",
+    "10025"
+   ],
+   "correctIndex": 1,
+   "explanation": "41 × 244 = 10004.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q54",
+   "text": "0.04 × 0.0162 is equal to :",
+   "options": [
+    "6.48 × 10⁻³",
+    "6.48 × 10⁻⁵",
+    "6.48 × 10⁻⁴",
+    "6.48 × 10⁻⁶"
+   ],
+   "correctIndex": 2,
+   "explanation": "0.000648 = 6.48 × 10⁻⁴.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q55",
+   "text": "[(489 + 375)² − (489 − 375)²] / (489 × 375) = ?",
+   "options": [
+    "144",
+    "864",
+    "2",
+    "4"
+   ],
+   "correctIndex": 3,
+   "explanation": "(a + b)² − (a − b)² = 4ab.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q56",
+   "text": "0.(63) + 0.(37) + 0.(80) = ?   (digits in brackets repeat without end)",
+   "options": [
+    "1.(79)",
+    "1.80",
+    "1.(80)",
+    "1.(81)"
+   ],
+   "correctIndex": 3,
+   "explanation": "63/99 + 37/99 + 80/99 = 180/99 = 1.8181...",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q57",
+   "text": "Two numbers are respectively 20% and 50% more than a third number. These two numbers are in the ratio :",
+   "options": [
+    "2 : 5",
+    "4 : 5",
+    "6 : 7",
+    "3 : 5"
+   ],
+   "correctIndex": 1,
+   "explanation": "120 : 150 = 4 : 5.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q58",
+   "text": "A fruit seller had some apples. He sells 40% and still has 420 apples. Originally he had :",
+   "options": [
+    "588 apples",
+    "600 apples",
+    "672 apples",
+    "700 apples"
+   ],
+   "correctIndex": 3,
+   "explanation": "60% is 420, so 100% is 700.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q59",
+   "text": "100 oranges are bought at the rate of Rs. 350 and sold at the rate of Rs. 48 per dozen. The percentage of profit or loss is :",
+   "options": [
+    "14 2/7% gain",
+    "15% gain",
+    "14 2/7% loss",
+    "15% loss"
+   ],
+   "correctIndex": 0,
+   "explanation": "Cost is Rs. 3.50 and selling price Rs. 4 each. 0.50/3.50 = 14 2/7%.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q60",
+   "text": "The difference between the simple and compound interest on Rs. 4,000 for 2 years at 10% per annum is :",
+   "options": [
+    "Rs. 20",
+    "Rs. 30",
+    "Rs. 40",
+    "Rs. 60"
+   ],
+   "correctIndex": 2,
+   "explanation": "For 2 years it is P(r/100)² = 4000 × 0.01 = 40.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q61",
+   "text": "A and B can do a work in 8 days, B and C can do the same work in 12 days, A, B and C together can finish the work in 6 days. So A and C together will do it in :",
+   "options": [
+    "8 days",
+    "4 days",
+    "6 days",
+    "12 days"
+   ],
+   "correctIndex": 0,
+   "explanation": "A = 1/6 − 1/12 = 1/12 and C = 1/6 − 1/8 = 1/24. Together 1/8.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q62",
+   "text": "A man crosses a 600 m long street in 5 min. His speed in km per hour is :",
+   "options": [
+    "3.6",
+    "7.2",
+    "8.4",
+    "10"
+   ],
+   "correctIndex": 1,
+   "explanation": "600 m in 5 minutes is 7200 m in an hour.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q63",
+   "text": "(64)² ÷ ∛32768 = ?",
+   "options": [
+    "128",
+    "132",
+    "142",
+    "104"
+   ],
+   "correctIndex": 0,
+   "explanation": "4096 ÷ 32 = 128.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q64",
+   "text": "If α, β are the roots of a quadratic equation such that α + β = 24 and α − β = 8, then the equation is :",
+   "options": [
+    "x² − 24x + 128 = 0",
+    "x² + 24x + 128 = 0",
+    "x² + 24x − 128 = 0",
+    "None of these"
+   ],
+   "correctIndex": 0,
+   "explanation": "The roots are 16 and 8. Sum 24, product 128.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q65",
+   "text": "If √3 x − 2 = 2√3 + 4 then the value of x is :",
+   "options": [
+    "2(1 − √3)",
+    "2(1 + √3)",
+    "1 + √3",
+    "1 − √3"
+   ],
+   "correctIndex": 1,
+   "explanation": "√3 x = 2√3 + 6, so x = 2 + 2√3.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q66",
+   "text": "When x³ + 3x² − kx + 4 is divided by x − 2, the remainder is k. The value of k is :",
+   "options": [
+    "2",
+    "4",
+    "8",
+    "6"
+   ],
+   "correctIndex": 2,
+   "explanation": "Put x = 2: 24 − 2k = k, so k = 8.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q67",
+   "text": "If (2x + 5y) : (5x − 7y) = 5 : 3 then x : y is :",
+   "options": [
+    "50 : 19",
+    "56 : 63",
+    "48 : 56",
+    "16 : 25"
+   ],
+   "correctIndex": 0,
+   "explanation": "6x + 15y = 25x − 35y, so 19x = 50y.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q68",
+   "text": "The fourth proportional to 5, 4, 25 is :",
+   "options": [
+    "5",
+    "10",
+    "15",
+    "20"
+   ],
+   "correctIndex": 3,
+   "explanation": "4 × 25 ÷ 5 = 20.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q69",
+   "text": "If the matrix with rows [x + 3y, y] and [7 − x, 4] equals the matrix with rows [4, −1] and [0, 4], then the values of x and y are :",
+   "options": [
+    "−7, −1",
+    "7, −1",
+    "−7, 1",
+    "1, 7"
+   ],
+   "correctIndex": 1,
+   "explanation": "y = −1 and 7 − x = 0. Check: 7 − 3 = 4.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q70",
+   "text": "If M is the matrix with rows [2, 0] and [1, 2], and N is the matrix with rows [2, 0] and [−1, 2], then M + 2N is :",
+   "options": [
+    "rows [6, 0] and [1, 6]",
+    "rows [6, 0] and [−1, 6]",
+    "rows [4, 0] and [−1, 4]",
+    "None of these"
+   ],
+   "correctIndex": 1,
+   "explanation": "2N has rows [4, 0] and [−2, 4]. Add M.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q71",
+   "text": "For which value of p, the pair of equations 4x + py + 8 = 0, x + y + 1 = 0 has not unique solution :",
+   "options": [
+    "4",
+    "2",
+    "1",
+    "3"
+   ],
+   "correctIndex": 0,
+   "explanation": "There is no unique solution when 4/1 = p/1.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q72",
+   "text": "The discriminant of the quadratic equation 2x² − 4x + 3 = 0 is :",
+   "options": [
+    "−4",
+    "2",
+    "3",
+    "−8"
+   ],
+   "correctIndex": 3,
+   "explanation": "b² − 4ac = 16 − 24 = −8.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q73",
+   "text": "If a pair of linear equations is given by a₁x + b₁y + c₁ = 0 and a₂x + b₂y + c₂ = 0 where a₁/a₂ ≠ b₁/b₂ then :",
+   "options": [
+    "The pair of linear equations is consistent",
+    "The pair of linear equations is inconsistent",
+    "The pair of linear equations is independent",
+    "The pair of linear equations is dependent"
+   ],
+   "correctIndex": 0,
+   "explanation": "The lines cross at one point, so there is exactly one solution.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q74",
+   "text": "In an A. P. the 5th and 8th terms are 11 and 17 respectively. The 15th term is :",
+   "options": [
+    "31",
+    "41",
+    "45",
+    "47"
+   ],
+   "correctIndex": 0,
+   "explanation": "The common difference is 2. 11 + 10 × 2 = 31.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q75",
+   "text": "Which of the following are in A. P. ?",
+   "options": [
+    "1/√3 + √3 + 5/√3 + ...",
+    "1/√3 − (√3 + 1) + 5/√3 + ...",
+    "1/√2 + √5 + √3/2 + ...",
+    "1/(√3 + 1) + √3 + 5/(√3 + 2) + ..."
+   ],
+   "correctIndex": 0,
+   "explanation": "√3 is 3/√3, so the terms are 1, 3, 5 over √3.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q76",
+   "text": "The sum of three numbers in A. P. is 36 and their product is 1140, then one of the number is :",
+   "options": [
+    "19",
+    "10",
+    "6",
+    "3"
+   ],
+   "correctIndex": 0,
+   "explanation": "The middle number is 12. The numbers are 5, 12 and 19.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q77",
+   "text": "Find the sum of first 11 terms of an A. P. of which the 6th term is 45 :",
+   "options": [
+    "445",
+    "495",
+    "497",
+    "485"
+   ],
+   "correctIndex": 1,
+   "explanation": "The 6th is the middle term: 11 × 45 = 495.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q78",
+   "text": "A computer company must have 20 programmers to handle system programming jobs and 30 programmers for application programming. Of those hired, 5 are expected to perform jobs of both types. How many programmers must be hired ?",
+   "options": [
+    "50",
+    "45",
+    "35",
+    "25"
+   ],
+   "correctIndex": 1,
+   "explanation": "20 + 30 − 5 = 45.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q79",
+   "text": "For an event if 'p' be the probability of the happening of the event and 'q' be the probability of not happening the event then which one of the following is true ?",
+   "options": [
+    "p > q",
+    "p + q = 1",
+    "p < q",
+    "p + q = 0"
+   ],
+   "correctIndex": 1,
+   "explanation": "An event either happens or does not, so the two add up to 1.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q80",
+   "text": "Two dice are thrown. Find the probability that getting a sum of 6 :",
+   "options": [
+    "5/36",
+    "1/36",
+    "1/6",
+    "5/18"
+   ],
+   "correctIndex": 0,
+   "explanation": "(1,5), (2,4), (3,3), (4,2), (5,1).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q81",
+   "text": "Three coins are tossed. Find the probability of all heads :",
+   "options": [
+    "1/8",
+    "3/8",
+    "5/8",
+    "7/8"
+   ],
+   "correctIndex": 0,
+   "explanation": "½ × ½ × ½.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q82",
+   "text": "The least number which should be added to 2497 so that the sum is exactly divisible by 5, 6, 4 and 3 is :",
+   "options": [
+    "3",
+    "13",
+    "23",
+    "33"
+   ],
+   "correctIndex": 2,
+   "explanation": "The LCM is 60. The next multiple of 60 is 2520.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q83",
+   "text": "If a set has n elements then the power set of that set has ________ elements.",
+   "options": [
+    "n²",
+    "2ⁿ",
+    "2n",
+    "None of these"
+   ],
+   "correctIndex": 1,
+   "explanation": "Each element is either in or out of a subset.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q84",
+   "text": "Find the chance of picking an even number from the series of natural numbers 1 to 100 :",
+   "options": [
+    "1/100",
+    "1/50",
+    "1/2",
+    "None of these"
+   ],
+   "correctIndex": 2,
+   "explanation": "50 of the 100 numbers are even.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q85",
+   "text": "An urn contains a thoroughly mixed set of 10 white, 15 red and 25 black marbles. Determine the probability of drawing a white or a red marble :",
+   "options": [
+    "1/5",
+    "1/2",
+    "3/10",
+    "None of the above"
+   ],
+   "correctIndex": 1,
+   "explanation": "(10 + 15)/50 = 1/2.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q86",
+   "text": "A solid metal cylinder of radius 14 cm and height 21 cm is melted down and recast into spheres of radius 3.5 cm. So the number of spheres that can be made is :",
+   "options": [
+    "48",
+    "54",
+    "63",
+    "72"
+   ],
+   "correctIndex": 3,
+   "explanation": "(14² × 21) ÷ (4/3 × 3.5³) = 72.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q87",
+   "text": "How many times will the wheel of diameter 105 cm rotate in covering a distance of 330 m ?",
+   "options": [
+    "100 revolutions",
+    "110 revolutions",
+    "90 revolutions",
+    "105 revolutions"
+   ],
+   "correctIndex": 0,
+   "explanation": "One turn covers 22/7 × 1.05 = 3.3 m.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q88",
+   "text": "The area of the segment of a circle, if the angle of the sector is 120° and the radius of the circle is 21 cm is given by :",
+   "options": [
+    "190.953 sq. cm.",
+    "180 sq. cm.",
+    "271.047 sq. cm.",
+    "117.041 sq. cm."
+   ],
+   "correctIndex": 2,
+   "explanation": "Sector 462 − triangle 190.953 = 271.047.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q89",
+   "text": "A single letter is selected at random from the word PROBABILITY. The probability that it is a vowel is :",
+   "options": [
+    "3/11",
+    "4/11",
+    "2/11",
+    "0"
+   ],
+   "correctIndex": 1,
+   "explanation": "The vowels are O, A, I, I out of 11 letters.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q90",
+   "text": "A and B are two events such that P(A) = 0.3 and P(A ∪ B) = 0.8. If A and B are independent then P(B) is :",
+   "options": [
+    "2/3",
+    "3/8",
+    "2/7",
+    "None of these"
+   ],
+   "correctIndex": 3,
+   "explanation": "0.8 = 0.3 + 0.7 P(B), so P(B) = 5/7.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q91",
+   "text": "A bag contains 5 brown and 4 white socks. A man pulls out two socks. The probability that they are of the same colour is :",
+   "options": [
+    "5/108",
+    "1/6",
+    "5/18",
+    "4/9"
+   ],
+   "correctIndex": 3,
+   "explanation": "(10 + 6)/36 = 4/9.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q92",
+   "text": "Two dice are thrown simultaneously. The probability of getting a total score 5 is :",
+   "options": [
+    "1/8",
+    "1/12",
+    "1/9",
+    "None of these"
+   ],
+   "correctIndex": 2,
+   "explanation": "4 ways out of 36.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q93",
+   "text": "A bag contains 8 red and 6 blue balls. If 5 balls are drawn at random, what is the probability that 3 are red and 2 are blue ?",
+   "options": [
+    "60/143",
+    "59/141",
+    "60/141",
+    "59/143"
+   ],
+   "correctIndex": 0,
+   "explanation": "56 × 15 ÷ 2002 = 60/143.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q94",
+   "text": "The G. M. of the numbers 3, 3², 3³, ........., 3ⁿ is :",
+   "options": [
+    "3^(2/n)",
+    "3^((n − 1)/2)",
+    "3^(n/2)",
+    "3^((n + 1)/2)"
+   ],
+   "correctIndex": 3,
+   "explanation": "The average of the powers 1 to n is (n + 1)/2.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q95",
+   "text": "In a class of 100 students there are 70 boys whose average marks in a single subject are 75. If the average mark of the complete class is 72, then the average mark of the girls is :",
+   "options": [
+    "73",
+    "65",
+    "68",
+    "74"
+   ],
+   "correctIndex": 1,
+   "explanation": "(7200 − 5250) ÷ 30 = 65.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q97",
+   "text": "The median of the following distribution is :\nWeight in nearest kg. : No. of students\n46 : 7\n48 : 5\n50 : 8\n52 : 12\n53 : 10\n54 : 2\n55 : 1",
+   "options": [
+    "50",
+    "53",
+    "52",
+    "54"
+   ],
+   "correctIndex": 2,
+   "explanation": "There are 45 students. The 23rd has weight 52.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q98",
+   "text": "The mode of the following frequency distribution is :\nMarks obtained (out of 10) : No. of students\n0 : 3\n2 : 5\n3 : 12\n4 : 18\n6 : 21\n7 : 8\n9 : 2\n10 : 1",
+   "options": [
+    "21",
+    "8",
+    "6",
+    "None of these"
+   ],
+   "correctIndex": 2,
+   "explanation": "6 marks were obtained by the most students (21).",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q99",
+   "text": "The variance of the first n natural numbers is :",
+   "options": [
+    "(n² − 1)/12",
+    "(n² − 1)/6",
+    "(n² + 1)/6",
+    "(n² + 1)/12"
+   ],
+   "correctIndex": 0,
+   "explanation": "Mean of squares minus square of mean gives (n² − 1)/12.",
+   "difficulty": "medium"
+  },
+  {
+   "id": "q100",
+   "text": "The lower quartile range for the data 9, 11, 15, 19, 17, 13, 7 is :",
+   "options": [
+    "7",
+    "11",
+    "9",
+    "8"
+   ],
+   "correctIndex": 2,
+   "explanation": "In order: 7, 9, 11, 13, 15, 17, 19. The lower quartile is the 2nd value, 9.",
+   "difficulty": "medium"
+  }
+ ]
+}

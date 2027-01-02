@@ -34,10 +34,10 @@ const autoDir = join(repo, 'content', 'lessons', 'auto');
 export const MODELS = ['gemini-helium', 'gemini-4-hydrogen', 'gemini-3.8-flash'];
 const PARKED = new Set(['school', 'entrance']);
 /** Exams the owner wants now (docs: CLAUDE.md, owner rules). */
-const EXAMS = ['opsc-', 'ossc-', 'osssc-', 'odisha-police-', 'odisha-civil-', 'ssc-', 'rrb-', 'ibps-', 'sbi-'];
+const EXAMS = ['opsc-', 'ossc-', 'osssc-', 'odisha-police-', 'odisha-civil-', 'ssc-', 'rrb-', 'ibps-', 'sbi-', 'rbi-'];
 
 /** The owner wants one exam finished before the next. */
-const EXAM_ORDER = ['opsc-', 'ossc-', 'osssc-', 'odisha-police-', 'odisha-civil-', 'ssc-combined-graduate', 'ssc-combined-higher', 'rrb-', 'ibps-', 'sbi-'];
+const EXAM_ORDER = ['opsc-', 'ossc-', 'osssc-', 'odisha-police-', 'odisha-civil-', 'ssc-combined-graduate', 'ssc-combined-higher', 'rrb-', 'ibps-', 'sbi-', 'rbi-'];
 const MAX_CHAPTERS = 12;
 
 export class OutOfQuota extends Error {}
